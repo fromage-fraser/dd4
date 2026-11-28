@@ -6802,6 +6802,16 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 2200, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_gas_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 760
+        },
+        {
+                "adult_silver_dragon", "dragon", "icon1", "icon2",
+                ACT_FEAR_AURA, AFF_FLYING | AFF_INFRARED | AFF_DETECT_INVIS | AFF_DETECT_HIDDEN,
+                BODY_HUGE,
+                0, RES_MAGIC, 0, RES_COLD,
+                0, 0, 0, 0,
+                400, 9000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_silver", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 2400
         }
 };
 
@@ -8719,8 +8729,14 @@ static const CREATURE_TRAIT_CHANGE myrmyxicus_trait_changes[] =
         {CREATURE_TRAIT_MAGICAL_NATURAL_ATTACKS, 1}
 };
 
+static const CREATURE_TRAIT_CHANGE adult_silver_dragon_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -14}
+};
+
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
+        {"adult_silver_dragon", NULL, adult_silver_dragon_trait_changes, TRAIT_ITEMS(adult_silver_dragon_trait_changes)},
         {"giant_sea_slug", NULL, giant_sea_slug_trait_changes, TRAIT_ITEMS(giant_sea_slug_trait_changes)},
         {"ingkludd", NULL, ingkludd_trait_changes, TRAIT_ITEMS(ingkludd_trait_changes)},
         {"deepsea_harpy", NULL, deepsea_harpy_trait_changes, TRAIT_ITEMS(deepsea_harpy_trait_changes)},
@@ -12580,6 +12596,7 @@ static int mob_special_exp_bonus(SPEC_FUN *special)
                 { "spec_poison_palm", 5 },
                 { "spec_poison_claw", 5 },
                 { "spec_breath_brass", 10 },
+                { "spec_breath_silver", 10 },
                 { "spec_paralysing_bite", 10 },
                 { "spec_myconid_spores", 5 },
                 { "spec_engulf", 10 },
