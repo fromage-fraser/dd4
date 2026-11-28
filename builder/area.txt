@@ -15056,3 +15056,102 @@ Reuse -6 armour, fangs/leg anatomy and the existing guarded poison bite, with in
 
 29237 sea_anemone / radial_invertebrate; common; H/W/L 300/2000/600; Large.
 Reuse tentacle anatomy and sting wording, with individual HUGE/dimensions. Tentacles use the existing arm targeting region, including its trauma gate. Keep rooted Hold/Sentinel, the original spec_poison and paralysis/swallow programs; no second poison special.
+
+Summoned mounts and demons
+-------------------------
+
+This revision converts all seven definitions in mounts.are, the hidden
+Gods Zone used by Summon Familiar, Summon Avatar and Summon Demon. It
+has no rooms, objects, resets or current Scribe source. All seven stay
+Common, with their original base levels, male sex and alignments. Keep
+the area's hidden/no_quest settings and every existing summoning rule.
+
+The current catalogue has 41 body species, 555 archetypes, 61 internal
+traits and 149 Scribe special names. adult_silver_dragon appends at
+index 554. No old body, archetype or trait changes. No new area field,
+body flag, trait, player skill or spell is introduced. All new profile
+HP, damage, critical, haste and profile XP modifiers are zero. The
+silver breath uses the ordinary +10 special XP adjustment; the summons
+still receive NoExperience through their existing spells.
+
+The pony and horse reuse horse, with its hoof attack and -3 natural
+armour. The pony's individual 120cm/250kg/180cm measurements and Medium
+size match its description below four feet. The black horse inherits
+150cm/450kg/230cm and Large. The pegasus reuses its feathered wings,
+hooves, -4 armour, flight, DetectGood/DetectEvil and 170cm/700kg/260cm
+Large measurements. Keep its local neutral alignment, NoSpeech and
+existing DetectInvisible/Infrared; no good-rider requirement is added.
+
+The silver dragon is a four-legged, winged, scaled dragon with claws,
+fangs and tail. Its adult profile has HUGE/Large, natural armour -14,
+Cold immunity, RES_MAGIC and normal dragon senses/flight. Measurements
+are 400cm shoulder height, 9000kg and 2400cm overall length. The body
+size and whole-kg values remain descriptive estimates. Its profile
+has the existing combat fear aura; 19903 cancels that flag individually
+and keeps Mount, neutral alignment and NoSpeech as familiar exceptions.
+
+spec_breath_silver chooses equally between the existing Frost Breath
+payload and short paralysing vapour, aimed at the current legal combat
+opponent. Both require a usable head and the normal native-action,
+safe-room, magic, ownership and combat checks. The action tracks both
+combatants across saves/messages, so movement, death, changing combat
+or a re-entered action cannot apply a stale effect.
+
+Paralysing vapour uses the existing paralysis identity and normal
+Magic/Paralysis/Hold saves and immunities. It adds only AFF_HOLD,
+clearing at the next ordinary affect tick. It does not stack with or
+refresh another Hold/paralysis and adds no movement-pool penalty or
+NoRecall. It is not a call to the longer general Paralysis spell.
+Antimagic gets one decision for this activation. Ordinary paralysis
+cleanup works through the existing affect identity.
+
+The HUGE wolf reuses great_wolf, including its bite, ordinary wolf
+traits and hidden detection. Individual 180cm/400kg/330cm measurements,
+Large and HUGE describe its avatar body. Keep the authored Flying,
+DetectInvisible/Infrared, battle role and non-mount status. It gains
+no additional special function or rank promotion.
+
+Both demons reuse winged_demon: wings, claws/fangs, tail, Fire/Cold
+resistance and Electricity/Poison immunity. Their horned portraits
+justify individual horn anatomy. Keep their original NoHeart while
+XORing out the inherited heart part. Greater is 350cm/400kg with its
+existing HUGE; lesser is 220cm/160kg without HUGE. Both are Large and
+keep their original -1000 alignment, Curse, flight and magical senses.
+No new general demon casting special is added.
+
+Both demons KEEP their original Flaming flag (AFF_FLAMING). This is
+their working fire shield, including the existing retaliation on a
+physical hit. Do not mistake it for duplicate profile data or remove
+it while cleaning up Flying. Do not add Flaming to every winged demon;
+these two keep it as an individual authored property.
+
+Flags use XOR. Duplicate NoArms/NoSpeech on horse, pegasus or wolf
+would cancel their inherited restrictions, so their raw duplicates
+are removed. The resolved anatomy keeps them. Likewise, remove a
+raw Flying bit where the selected profile supplies flight, but retain
+the wolf's raw Flying because great_wolf itself does not fly. The
+silver familiar's raw FearAura flag cancels its inherited aura. Both
+demons' raw NoHeart and heart-part bits make the heartless exception.
+Use MSTAT to check the resolved result and its origins.
+
+The old raw Charm bits are removed from all seven entries. The loader
+already clears Charm as a protected engine bit; this cleanup changes
+no live charm/follower rule. The spells still set ownership and
+NoExperience, and DieIfMasterGone remains. Familiar level thresholds,
+room gates and spellcraft bonuses stay. Demon class choice, level/HP
+formulas, head-trauma restriction and six-follower limit stay. Avatar
+still requires combat and summons at most six flying non-mount wolves.
+The legacy level fuzz and mount worthiness check also stay.
+
+Small text fixes repair the pony's spelling, the horse chewing cud,
+excellent/an excellent, silver-dragon wording, the wolf baring its
+fangs and A lesser demon. Keywords and short names stay, so all seven
+existing exact dd-gui portrait filenames still work. No image change
+is required. There is no matching mounts.src; do not invent an authored
+source or claim its conversion directions were tested. Changes to
+Scribe's registries are checked against fixture exports and all four
+existing authored sources, with converter syntax still documented.
+
+After merge verification, coverage is 121/153 areas (79.1%) and
+2,387/4,131 loaded definitions (57.8%). The 49 inactive definitions
+and five additional runtime bot variants remain separately tracked.

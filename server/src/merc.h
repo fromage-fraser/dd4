@@ -3695,7 +3695,7 @@ typedef enum resistance_result
         RES_RESULT_VULNERABLE
 } RESISTANCE_RESULT;
 
-#define MAX_MOB 554
+#define MAX_MOB 555
 #define MAX_SPECIES 41
 #define MAX_RANK 6
 
@@ -6002,6 +6002,7 @@ DECLARE_SPEC_FUN(spec_paralysing_gas);
 DECLARE_SPEC_FUN(spec_holy_trumpet);
 DECLARE_SPEC_FUN(spec_lulling_drone);
 DECLARE_SPEC_FUN(spec_bloodsucker_bite);
+DECLARE_SPEC_FUN(spec_breath_silver);
 void creature_elemental_reaction(CHAR_DATA *victim, int contact_damage, unsigned long int types);
 
 /* These are registry IDs, not bits in an ACT word. */

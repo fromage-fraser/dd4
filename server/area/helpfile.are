@@ -761,6 +761,7 @@ See 'HELP SUBCLASSES' for more information on subclasses.
 
 0 CHANGES~
 {WNovember 2026{x
+- Convert summoned mounts and demons; keep fire shields and add silver breath.
 - Convert Eakos creatures; keep ranks, fix imp claws and add aquatic regeneration.
 - Convert Bastion mobs; restore an assassin kit and refine creature anatomy.
 - Convert Swamp of Despair mobs; add confusing presence and draining breath.
@@ -5672,6 +5673,9 @@ SUMMON FAMILIAR will summon a beast to aid you in battles (you must be
 outdoors and not underwater--unless you are an aquatic race or a shifter
 in an aquatic form).
 
+Your familiar progresses from pony to horse, pegasus and silver dragon.
+Silver dragons can breathe cold or briefly paralyse their opponent.
+
 NO_UNDEAD checks the familiar's resolved mobile template. Living
 familiars remain allowed; an undead variant is refused before creation
 or follower links. The usual casting costs and restrictions still apply.
@@ -8578,6 +8582,7 @@ Syntax: cast 'summon demon'
 
 This spell calls a demon to aid you in battle. Shapeshifters use the
 same spell to summon its lesser-demon variant.
+Both summoned variants have a fire shield that burns physical attackers.
 
 NO_UNDEAD checks the chosen demon's resolved mobile template. Being a
 demon alone does not make it undead. An undead variant is refused before

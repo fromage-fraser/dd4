@@ -140,6 +140,7 @@ DECLARE_SPEC_FUN( spec_breath_gold_anatomical );
 DECLARE_SPEC_FUN( spec_poison_palm          );
 DECLARE_SPEC_FUN( spec_poison_claw          );
 DECLARE_SPEC_FUN( spec_breath_brass );
+DECLARE_SPEC_FUN( spec_breath_silver );
 DECLARE_SPEC_FUN( spec_paralysing_bite );
 DECLARE_SPEC_FUN( spec_myconid_spores );
 DECLARE_SPEC_FUN( spec_engulf );
@@ -298,6 +299,7 @@ SPEC_FUN *spec_lookup (const char *name )
         if (!str_cmp(name, "spec_poison_palm"))          return spec_poison_palm;
         if (!str_cmp(name, "spec_poison_claw"))          return spec_poison_claw;
         if (!str_cmp(name, "spec_breath_brass")) return spec_breath_brass;
+        if (!str_cmp(name, "spec_breath_silver")) return spec_breath_silver;
         if (!str_cmp(name, "spec_paralysing_bite")) return spec_paralysing_bite;
         if (!str_cmp(name, "spec_myconid_spores")) return spec_myconid_spores;
         if (!str_cmp(name, "spec_engulf")) return spec_engulf;
@@ -461,6 +463,7 @@ const char *mob_special_name(SPEC_FUN *special)
         if (special == spec_poison_palm) return "spec_poison_palm";
         if (special == spec_poison_claw) return "spec_poison_claw";
         if (special == spec_breath_brass) return "spec_breath_brass";
+        if (special == spec_breath_silver) return "spec_breath_silver";
         if (special == spec_paralysing_bite) return "spec_paralysing_bite";
         if (special == spec_myconid_spores) return "spec_myconid_spores";
         if (special == spec_engulf) return "spec_engulf";
@@ -9281,7 +9284,7 @@ enum bounded_power_kind
         BOUNDED_LURKER_WRAP, BOUNDED_WATER_WRAP,
         BOUNDED_FASCINATION, BOUNDED_RETRIEVER_RAY,
         BOUNDED_SLEEP_BITE, BOUNDED_STIFFENING_GAZE, BOUNDED_PARALYSING_GAS,
-        BOUNDED_HOLY_TRUMPET, BOUNDED_LULLING_DRONE
+        BOUNDED_HOLY_TRUMPET, BOUNDED_LULLING_DRONE, BOUNDED_SILVER_BREATH
 };
 typedef struct bounded_power_context
 {
@@ -9332,6 +9335,8 @@ static bool bounded_power_unchanged(const BOUNDED_POWER_CONTEXT *c)
                     && !is_affected(victim, gsn_paralysis)
                     && get_resistance_result(victim,
                         RES_POISON | RES_PARALYSIS | RES_HOLD) != RES_RESULT_IMMUNE;
+        if (c->kind == BOUNDED_SILVER_BREATH)
+                return usable_breath_head(ch);
         if (c->kind == BOUNDED_HOLY_TRUMPET
         || c->kind == BOUNDED_LULLING_DRONE)
         {
@@ -9710,6 +9715,63 @@ done:
         return attempted;
 }
 
+
+/* Silver dragons breathe cold or a brief cloud of paralysis at their foe. */
+bool spec_breath_silver(CHAR_DATA *ch)
+{
+        BOUNDED_POWER_CONTEXT c;
+        MAGIC_ACTIVATION_DATA activation;
+        AFFECT_DATA af;
+        unsigned long types = RES_MAGIC | RES_PARALYSIS | RES_HOLD;
+        bool attempted = FALSE, saved;
+        int sn;
+
+        if (!begin_bounded_power(ch, BOUNDED_SILVER_BREATH, &c))
+                return FALSE;
+        begin_magic_activation(&activation, ch);
+        if (number_bits(1))
+        {
+                sn = skill_lookup("frost breath");
+                if (sn >= 0 && sn < MAX_SKILL && bounded_power_unchanged(&c))
+                {
+                        attempted = TRUE;
+                        /* The old Frost Breath payload has only an elemental type. */
+                        if (!antimagic_blocks_activation(ch, RES_MAGIC)
+                        && bounded_power_unchanged(&c))
+                                cast_native_spell(spell_frost_breath, sn, ch->level, ch, c.victim);
+                }
+                goto done;
+        }
+
+        if (gsn_paralysis <= 0 || !bounded_power_unchanged(&c)
+        || IS_AFFECTED(c.victim, AFF_HOLD)
+        || is_affected(c.victim, gsn_paralysis)
+        || get_resistance_result(c.victim, types) == RES_RESULT_IMMUNE)
+                goto done;
+        attempted = TRUE;
+        if (antimagic_blocks_activation(ch, types) || !bounded_power_unchanged(&c))
+                goto done;
+        saved = saves_resistance_effect(ch, ch->level, c.victim, types);
+        if (!bounded_power_unchanged(&c)
+        || !bounded_power_message(&c, "$n breathes a cloud of paralysing vapour at you!", TO_VICT)
+        || !bounded_power_message(&c, "You breathe paralysing vapour at $N!", TO_CHAR)
+        || !bounded_power_message(&c, "$n breathes paralysing vapour at $N!", TO_NOTVICT)
+        || saved || IS_AFFECTED(c.victim, AFF_HOLD)
+        || is_affected(c.victim, gsn_paralysis)
+        || get_resistance_result(c.victim, types) == RES_RESULT_IMMUNE)
+                goto done;
+
+        memset(&af, 0, sizeof(af));
+        af.type = gsn_paralysis;
+        af.duration = 0; /* It clears at the next ordinary affect tick. */
+        af.location = APPLY_NONE;
+        af.bitvector = AFF_HOLD;
+        affect_to_char_source(c.victim, &af, AFFECT_SOURCE_CREATURE, c.source_id);
+done:
+        end_magic_activation(&activation);
+        end_bounded_power(&c);
+        return attempted;
+}
 
 /* A short physical paralysis, with a daily supply and room to recover. */
 bool spec_paralysing_gas(CHAR_DATA *ch)

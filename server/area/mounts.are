@@ -12,64 +12,77 @@ pony~
 the pony~
 A small pony stands here grazing.
 ~
-You see a malll grey horse standing no higher that 4 feet. Although small, it
+You see a small grey horse standing no higher than 4 feet. Although small, it
 looks very sturdy, and will be able to carry a heavy load.
 ~
-131072|2097152 262144 0 S
+2228224 0 0 S
 15 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< horse~ common~
+MobHeight 120
+MobWeight 250
+MobLength 180
+MobSize 1
 #19901
 horse~
 the horse~
-A black horse chews on some cud.
+A black horse grazes here.
 ~
-This majestic animal, is easily as high as you. It will make a excellent mount,
+This majestic animal is easily as high as you. It will make an excellent mount,
 as you judge it to be very hard working.
 ~
-131072|2097152 262144 0 S
+2228224 0 0 S
 25 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< horse~ common~
 #19902
 pegasus~
 the pegasus~
 A white pegasus stands motionless here.
 ~
 This mythical beast is pure white. Its large wings are tucked up into its
-large muscular body. Being able to fly, will make this beast an excelent
+large muscular body. Its ability to fly will make this beast an excellent
 mount.
 ~
-131072|2097152 8|512|262144|524288 0 S
+2228224 520 0 S
 40 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< pegasus~ common~
 #19903
 silver dragon~
 the silver dragon~
-A silver dragon rests on its hind quarters here.
+A silver dragon rests on its hindquarters here.
 ~
 A large silver dragon returns your examination. Its huge muscular body is
-covered by silver scales, it wings are currently folded into its body. Its
-large jaw is currently closed, however you notice a wisp of smoke escape from
+covered by silver scales, its wings are currently folded into its body. Its
+large jaw is currently closed; however you notice a wisp of vapour escaping from
 its nostrils.
 ~
-131072|2097152 8|512|262144|524288 0 S
+2149711872 0 0 S
 60 0 0 0d0+0 0d0+0
-36 0
+32 0
 8 8 1
+< adult_silver_dragon~ common~
 #19904
 HUGE wolf~
 the HUGE wolf~
 A HUGE wolf snarls as you approach.
 ~
-A HUGE brown wolf, with a thick shaggy coat bears its powerful fangs. A
+A HUGE brown wolf, with a thick shaggy coat bares its powerful fangs. A
 powerful ally this beast would make.
 ~
-2097152 8|512|262144|524288 0 S
+2097152 524808 0 S
 45 0 0 0d0+0 0d0+0
-36 0
+128 0
 8 8 1
+< great_wolf~ common~
+MobHeight 180
+MobWeight 400
+MobLength 330
+MobSize 2
 #19905
 greater demon~
 a greater demon~
@@ -79,23 +92,27 @@ A hideous native of the Abyss, this huge demon delights in dispensing death and
 destruction wherever it goes. While having no true ruler, a sufficiently powerful
 (and evil!) magic-user might hold one temporarily under his sway.
 ~
-2097152 8|32|512|1024|2048|262144|524288|8388608|1073741824  -1000 S
+2097152 1082134056 -1000 S
 46 0 0 0d0+0 0d0+0
-16|128 0
+34360000656 0
 8 8 1
+< winged_demon~ common~
+MobHeight 350
+MobWeight 400
 #19906
 lesser demon~
 a lesser demon~
-An lesser demon glares menacingly at you.
+A lesser demon glares menacingly at you.
 ~
 A hideous native of the Abyss, this demon delights in dispensing death and
 destruction wherever it goes. While having no true ruler, a sufficiently powerful
 (and evil!) magic-user might hold one temporarily under his sway.
 ~
-2097152 8|32|512|1024|2048|262144|524288|8388608|1073741824  -1000 S
+2097152 1082134056 -1000 S
 46 0 0 0d0+0 0d0+0
-16 0
+34360000528 0
 8 8 1
+< winged_demon~ common~
 #0
 
 #$
