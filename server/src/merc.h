@@ -2951,6 +2951,8 @@ struct char_data
         /* These bounded native actions never persist in area/player files. */
         bool bounded_power_running;
         unsigned int bounded_power_generation;
+        int rust_corrosion_cooldown;
+        int iron_gas_cooldown;
         int retriever_ray_cooldown;
         int paralysing_gas_cooldown;
         int paralysing_gas_used;
@@ -3695,7 +3697,7 @@ typedef enum resistance_result
         RES_RESULT_VULNERABLE
 } RESISTANCE_RESULT;
 
-#define MAX_MOB 555
+#define MAX_MOB 559
 #define MAX_SPECIES 41
 #define MAX_RANK 6
 
@@ -6003,6 +6005,9 @@ DECLARE_SPEC_FUN(spec_holy_trumpet);
 DECLARE_SPEC_FUN(spec_lulling_drone);
 DECLARE_SPEC_FUN(spec_bloodsucker_bite);
 DECLARE_SPEC_FUN(spec_breath_silver);
+DECLARE_SPEC_FUN(spec_rust_monster);
+DECLARE_SPEC_FUN(spec_iron_golem_gas);
+void creature_rust_contact(CHAR_DATA *attacker, CHAR_DATA *rust, OBJ_DATA *weapon);
 void creature_elemental_reaction(CHAR_DATA *victim, int contact_damage, unsigned long int types);
 
 /* These are registry IDs, not bits in an ACT word. */
@@ -6069,6 +6074,14 @@ typedef enum creature_trait
         CREATURE_TRAIT_LULLING_DRONE_CHANCE,
         CREATURE_TRAIT_LULLING_DRONE_COOLDOWN,
         CREATURE_TRAIT_NATIVE_REGEN_REQUIRES_WATER,
+        CREATURE_TRAIT_BODY_ARMOUR_LOOT,
+        CREATURE_TRAIT_FEAR_SAVE_BONUS_PERCENT,
+        CREATURE_TRAIT_DRAIN_SAVE_BONUS_PERCENT,
+        CREATURE_TRAIT_CONTROL_SAVE_BONUS_PERCENT,
+        CREATURE_TRAIT_FIRE_HEALING_PERCENT,
+        CREATURE_TRAIT_ELECTRICITY_SLOW_TICKS,
+        CREATURE_TRAIT_RUST_SUSCEPTIBLE,
+        CREATURE_TRAIT_RUST_CONTACT_PERCENT,
         CREATURE_TRAIT_COUNT
 } CREATURE_TRAIT;
 /* Internal damage kinds keep trait strengths small and named. */

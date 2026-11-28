@@ -5,15 +5,19 @@
 #26700
 wolf~
 a wolf~
-A wolf is here bearing his teeth.
+A wolf is here baring his teeth.
 ~
-He is about two foot and a half foot long and has dingy white fur. He does
-not look look to happy to see you, maybe it is time to go.
+He is about two and a half feet long and has dingy white fur. He does
+not look too happy to see you, maybe it is time to go.
 ~
-32|64 8|32|512 -1000 S
+96 520 -1000 S
 55 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< wolf~ common~
+MobHeight 50
+MobWeight 15
+MobLength 76
 #26701
 bat~
 a bat~
@@ -21,10 +25,12 @@ A bat is flapping around here.
 ~
 It looks like a rat with wings. What more can I say?
 ~
-32|64|512 8|32|512 -1000 S
+608 552 -1000 S
 55 0 0 0d0+0 0d0+0
-32 0
+0 0
 8 8 0
+< bat~ common~
+MobLength 10
 #26702
 gypsie~
 a gypsie~
@@ -33,22 +39,25 @@ A gypsie is here trying to figure out how to scam you.
 This woman is filthy. She has obviously not bathed in a while, if ever. She
 beckons you to come let her tell your fortune. You sure you want to do that?
 ~
-64 8|32 -1000 S
+64 40 -1000 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
 #26703
 villager~
 A villager~
 A villager is here looking for something to do.
 ~
-She stands about five foot six and has flowing fold hair. You find yourself
-staring at her, so you quickly turn away before she discovers your gawking.
+She stands about five feet six and has flowing gold hair. You find yourself
+staring at her, so you quickly turn away before she discovers you are gawking.
 ~
-64 8|32 1000 S
+64 40 1000 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+MobHeight 168
 #26704
 zombie~
 a zombie~
@@ -56,10 +65,11 @@ A zombie is roaming around here.
 ~
 He looks human, a mutated human, but human just the same.
 ~
-32|64|4096 8|32 -1000 S
+4192 40 -1000 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< zombie~ common~
 #26705
 ghost~
 a ghost~
@@ -67,22 +77,24 @@ A ghost is floating around here.
 ~
 It looks exactly like the ghosts you have seen in books and on tv.
 ~
-32|64|4096 8|32 -1000 S
+4192 40 -1000 S
 45 0 0 0d0+0 0d0+0
-96 0
+32 0
 8 8 0
+< ghost~ common~
 #26706
 ghoul~
 a ghoul~
-A ghoul is floating around here.
+A ghoul is lurking around here.
 ~
-It looks to have once been human, but now his flesh is falling off his bones.
-His nails and teeth seem to have grown quite a bit too.
+It looks to have once been human, but now its flesh is falling off his bones.
+Its nails and teeth seem to have grown quite a bit too.
 ~
-32|64|4096 8|32 -1000 S
+4192 40 -1000 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< ghoul~ common~
 #26707
 wight~
 a wight~
@@ -90,10 +102,11 @@ A wight is here looking for someone to eat.
 ~
 It looks exactly like a zombie. Perhaps they are related in some way.
 ~
-32|64|4096 8|32 -1000 S
+4192 40 -1000 S
 55 0 0 0d0+0 0d0+0
-96 0
+32 0
 8 8 0
+< wight~ common~
 #26708
 wraith~
 a wraith~
@@ -102,22 +115,24 @@ A wraith is here waiting for someone to eat.
 He looks like a skeleton. Unfortunately is not quite as dead as a skeleton
 should be.
 ~
-32|64|4096 8|32 -1000 S
+4192 40 -1000 S
 66 0 0 0d0+0 0d0+0
-96 0
+32 0
 8 8 1
+< wraith~ common~
 #26709
 maiden vampire~
 a maiden vampire~
 A maiden vampire is here looking for someone to bite.
 ~
-She is a beautiful woman, very beautiful indeed. You better not get to close,
+She is a beautiful woman, very beautiful indeed. You better not get too close,
 remember, she bites. Hmm, maybe living for eternity wouldn't be all that bad.
 ~
-32|64|4096 8|32 -1000 S
+4192 40 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
 #26710
 Gildra~
 Gildra~
@@ -126,22 +141,28 @@ Gildra is here displaying his wares.
 He is a puny little man, only standing about five foot tall and weighing
 barely one hundred pounds.
 ~
-2 8|32 1000 S
+2 40 1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 152
+MobWeight 45
 #26711
 Elpmi~
 Elpmi~
-Elpmi is here gaurding Gildra.
+Elpmi is here guarding Gildra.
 ~
-He is quite a bit bigger than Gildra, standing about six foot tall and
-weighing close to two hundred pounds. I am not to sure I would mess with him.
+He is quite a bit bigger than Gildra, standing about six feet tall and
+weighing close to two hundred pounds. I am not too sure I would mess with him.
 ~
-2 8|32 1000 S
+2 40 1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 183
+MobWeight 91
 #26712
 Kira~
 Kira~
@@ -150,10 +171,11 @@ Kira is here minding his bar.
 He looks at you with kind eyes, imploring you to tell him your life story.
 Just imagine the stories he has heard.
 ~
-2 8|32 1000 S
+2 40 1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 #26713
 Bizmark~
 Bizmark~
@@ -161,10 +183,11 @@ Bizmark is here having a drink.
 ~
 His eyes are droopy and bloodshot. Perhaps he has had a few too many.
 ~
-2 8|32 1000 S
+2 40 1000 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 #26714
 Yram~
 Yram~
@@ -173,10 +196,11 @@ Yram is here mourning the loss of her daughter.
 She looks terrible. She looks like she has not groomed herself in weeks.
 Maybe you should put her out of her misery.
 ~
-2 8|32 1000 S
+2 40 1000 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
 #26715
 Anir~
 Anir~
@@ -185,10 +209,11 @@ Anir is here cowering in a corner.
 She is a pretty woman with flowing black hair. You see two sets of bite marks
 on her neck. Uh oh, one more time and she becomes undead.
 ~
-2 8|32 1000 S
+2 40 1000 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
 #26716
 Donovan~
 Donovan~
@@ -196,10 +221,11 @@ Donovan is here praying.
 ~
 He is kneeling here praying to his god, whichever god that might be.
 ~
-2 8|32 1000 S
+2 40 1000 S
 55 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 #26717
 Ave~
 Ave~
@@ -208,10 +234,11 @@ Ave is here looking into her crystal ball.
 She is an older woman with white hair and wrinkled skin. She begs you to look
 into the ball with her.
 ~
-2 8|32 1000 S
+2 40 1000 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
 #26718
 horse~
 a horse~
@@ -220,10 +247,14 @@ A horse is trotting along here.
 He is quite a large horse, standing about six foot at the shoulders. He is
 jet black. What a beautiful specimen.
 ~
-2 8|32 1000 S
+2 40 1000 S
 45 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< horse~ common~
+MobHeight 183
+MobWeight 800
+MobLength 280
 #26719
 green slime~
 a green slime~
@@ -231,10 +262,11 @@ Some green slime is here oozing down the walls.
 ~
 It looks like slime. What more can I say?
 ~
-2 8|32 -1000 S
+2 40 -1000 S
 45 0 0 0d0+0 0d0+0
-63 0
+0 0
 8 8 0
+< green_slime~ common~
 #26720
 giant spider~
 a giant spider~
@@ -242,10 +274,11 @@ A giant spider is here weaving a web.
 ~
 It looks like a regular, just quite a bit larger than you are familiar with.
 ~
-2 8|32 -1000 S
+2 40 -1000 S
 50 0 0 0d0+0 0d0+0
-52 0
+0 0
 8 8 0
+< giant_spider~ common~
 #26721
 gargoyle~
 a gargoyle~
@@ -254,10 +287,11 @@ A gargoyle is here gaurding against evil.
 It is a stone creature with wings, sharp teeth and claws, and pointy ears. It
 looks quite evil itself.
 ~
-2 8|32 -1000 S
+2 40 -1000 S
 60 0 0 0d0+0 0d0+0
-304 0
+32 0
 8 8 0
+< gargoyle~ common~
 #26722
 vampire~
 a vampire~
@@ -266,21 +300,25 @@ A vampire is here looking for someone to bite.
 He is a handsome man with golden hair and deep blue eyes. Obviously his looks
 help him capture his victims.
 ~
-64 8|32 -1000 S
+64 40 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
 #26723
 rust monster~
 a rust monster~
 A rust monster is here.
 ~
-It is a tall creature with a bony back, a long tail and pointed ears.
+It is a low, four-legged creature with rough rust-red hide, a yellowish-tan
+underside and two long antennae below its eyes. Its armoured tail ends in a
+bony, double-ended paddle.
 ~
-64 8|32 -1000 S
+64 40 -1000 S
 80 0 0 0d0+0 0d0+0
-256 0
+0 0
 8 8 0
+< rust_monster~ common~
 #26724
 spectre~
 a spectre~
@@ -288,46 +326,57 @@ A spectre is floating around here.
 ~
 It looks exactly like a ghost. After all, a spectre is a ghost.
 ~
-64 8|32 -1000 S
+64 40 -1000 S
 80 0 0 0d0+0 0d0+0
-96 0
+32 0
 8 8 0
+< spectre~ common~
 #26725
 Dhart~
 Dhart~
 Dhart is roaming around here.
 ~
-He stands about six foot tall and has long, stringy black hair. He growls at
+He stands about six feet tall and has long, stringy black hair. He growls at
 you for looking at him too long.
 ~
-64 8|32 -1000 S
+64 40 -1000 S
 80 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 183
 #26726
 red dragon~
 a red dragon~
 A red dragon is here looking for someone to eat.
 ~
-He stands about twelve foot tall and three foot wide; he is the color of fire,
+He stands about twelve feet tall and three feet wide; he is the color of fire,
 and appears hungry as hell. Maybe it is time to go.
 ~
-2 8|32 -1000 S
+2 40 -1000 S
 85 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< small_red_dragon~ common~
+MobHeight 366
+MobWeight 2000
+MobLength 1200
 #26727
 guardian of sorrow~
 a guardian of sorrow~
 The guardian of sorrow is here making you sad.
 ~
-He stands about twenty foot tall. He does not look too happy about you waking
+He stands about twenty feet tall. He does not look too happy about you waking
 him from his nap. I would get out of here.
 ~
-2 8|32 -1000 S
+2 40 -1000 S
 85 0 0 0d0+0 0d0+0
-0 0
+128 0
 8 8 1
+< giant~ common~
+MobHeight 610
+MobWeight 1500
+MobSize 2
 #26728
 Fiel~
 Fiel~
@@ -336,10 +385,11 @@ Fiel is here doing some paperwork.
 He is a nerdy looking man, complete with coke bottle glasses. Maybe you
 should kill him for simply being a geek.
 ~
-2 8|32 1000 S
+2 40 1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 #26729
 Agle~
 Agle~
@@ -348,22 +398,24 @@ Agle is here making a bed.
 She appears to be a nice, innocent woman, but something about here tells you
 otherwise.
 ~
-2 8|32 -1000 S
+2 40 -1000 S
 55 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
 #26730
 Durtreg~
 Durtreg~
 Durtreg is here getting ready for bed.
 ~
 You see an older woman with greying hair and wrinkled skin. What the hell,
-she is going to dies soon anyway.
+she is going to die soon anyway.
 ~
-2 8|32 1000 S
+2 40 1000 S
 45 0 0 0d0+0 0d0+0
 0 0
-8 8 1
+8 8 2
+< human~ common~
 #26731
 guardian portrait~
 a guardian portrait~
@@ -372,10 +424,11 @@ A portrait is here hanging on the wall.
 As you look at it, its eyes start to move. Perhaps it is not a portrait at
 all.
 ~
-2 8|32 1000 S
+2 40 1000 S
 85 0 0 0d0+0 0d0+0
-127|256 0
+0 0
 8 8 0
+< enchanted_portrait~ common~
 #26732
 witch~
 A witch~
@@ -384,10 +437,11 @@ A witch is here looking for lizards tails.
 She looks nothing like a witch is fabled to look. She looks like a normal
 person that has just gone insane.
 ~
-2 8|32 -1000 S
+2 40 -1000 S
 85 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
 #26733
 Syrus~
 Syrus~
@@ -396,10 +450,11 @@ Syrus is here preparing to go make dinner.
 He is an old, frazzled man. He has obviously been working too many hours for
 too long.
 ~
-2 8|32 1000 S
+2 40 1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 #26734
 shadow demon~
 a shadow demon~
@@ -408,10 +463,11 @@ A demon is standing here in the shadows.
 He looks like your typical, everyday, run of the mill demon; complete with
 sharp teeth and claws.
 ~
-2 8|32 -1000 S
+2 40 -1000 S
 90 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< shadow_fiend~ common~
 #26735
 werewolf~
 a werewolf~
@@ -419,22 +475,24 @@ A werewolf is here howling at the moon.
 ~
 He looks exactly like a dog. He has sharp fangs and dingy white fur.
 ~
-2 8|32 -1000 S
+2 40 -1000 S
 70 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< werewolf_wolf_form~ common~
 #26736
 iron golem~
 an iron golem~
 An iron golem is solemly standing here.
 ~
-He looks like a man, an iron man. He appears to be gaurding against
+He looks like a man, an iron man. He appears to be guarding against
 something.
 ~
-2 8|32 1000 S
+2 40 1000 S
 80 0 0 0d0+0 0d0+0
-304 0
+0 0
 8 8 1
+< iron_golem~ common~
 #26737
 hellhound~
 a hellhound~
@@ -443,10 +501,15 @@ A hellhound is here waiting to bite you.
 He looks like a dog, a very small but very vicious dog. He begins to bare his
 teeth.
 ~
-2|32 8|32 -1000 S
+34 40 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< hell_hound~ common~
+MobHeight 35
+MobWeight 12
+MobLength 60
+MobSize 0
 #26738
 nightmare~
 a nightmare~
@@ -455,10 +518,11 @@ Your worst nightmare is here.
 It looks like the worst nightmare you have ever had. Too bad this time you
 can't wake up.
 ~
-2|32 8|32 -1000 S
+34 524328 -1000 S
 90 0 0 0d0+0 0d0+0
-96 0
+0 0
 8 8 0
+< dream_shadow~ common~
 #26739
 zombie~
 a zombie~
@@ -466,10 +530,11 @@ A zombie is roaming around here.
 ~
 He looks human, a mutated human, but human just the same.
 ~
-2|32|4096 8|32 -1000 S
+4130 562949953421352 -1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< zombie~ common~
 #26740
 ghost~
 A ghost~
@@ -479,10 +544,11 @@ It looks exactly like the ghosts you have seen in books and on tv.
 
 [The person who wrote this area must die.  Gezhp]
 ~
-2|32|4096 8|32 -1000 S
+4130 40 -1000 S
 43 0 0 0d0+0 0d0+0
-96 0
+32 0
 8 8 0
+< ghost~ common~
 #26741
 ghoul~
 a ghoul~
@@ -491,10 +557,11 @@ A ghoul is roaming here.
 It looks to have once been human, but now its skin seems to be falling off
 its bones. Its teeth and nails seem to have grown quite a bit also.
 ~
-2|32|4096 8|32 -1000 S
+4130 40 -1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< ghoul~ common~
 #26742
 wight~
 a wight~
@@ -502,10 +569,11 @@ A wight is here looking for someone to eat.
 ~
 It looks exactly like a zombie. Perhaps they are related in some way.
 ~
-2|32|4096 8|32 -1000 S
+4130 40 -1000 S
 65 0 0 0d0+0 0d0+0
-96 0
+32 0
 8 8 0
+< wight~ common~
 #26743
 wraith~
 a wraith~
@@ -514,22 +582,24 @@ A wraith is here waiting for someone to eat.
 He looks like a skeleton. Unfortunately is not quite as dead as a skeleton
 should be.
 ~
-2|32|4096 8|32 -1000 S
+4130 40 -1000 S
 63 0 0 0d0+0 0d0+0
-95 0
+0 0
 8 8 1
+< wraith~ common~
 #26744
 maiden vampire~
 a maiden vampire~
 A maiden vampire is here looking for someone to bite.
 ~
-She is a beautiful woman, very beautiful indeed. You better not get to close,
+She is a beautiful woman, very beautiful indeed. You better not get too close,
 remember, she bites. Hmm, maybe living for eternity wouldn't be all that bad.
 ~
-2|32|4096 8|32 -1000 S
+4130 40 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
 #26745
 vampire~
 a vampire~
@@ -538,10 +608,11 @@ A vampire is here looking for someone to bite.
 He is a handsome man with golden hair and deep blue eyes. Obviously his looks
 help him capture his victims.
 ~
-2 8|32 -1000 S
+2 40 -1000 S
 80 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
 #26746
 spectre~
 A spectre~
@@ -549,10 +620,11 @@ A spectre is floating around here.
 ~
 It looks exactly like a ghost. After all, a spectre is a ghost.
 ~
-2 8|32 -1000 S
+2 40 -1000 S
 80 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< spectre~ common~
 #0
 
 
@@ -670,8 +742,8 @@ scales dragon~
 the scales of a dragon~
 The scales of a dragon are lying here.~
 ~
-9 1 1|512
-10~ 0~ 0~ 0~
+9 67108865 1|512
+10~ 7~ 0~ 0~
 5 1000 0
 A
 2 5
@@ -680,16 +752,16 @@ head dragon~
 the head of a dragon~
 The head of a dragon is lying here.~
 ~
-9 1 1|16
-7~ 0~ 0~ 0~
+9 67108865 1|16
+7~ 1~ 0~ 0~
 5 1000 0
 #26715
 tail dragon~
 the tail of a dragon~
 The tail of a dragon is lying here.~
 ~
-9 1 1|32
-7~ 0~ 0~ 0~
+9 67108865 1|32
+7~ 6~ 0~ 0~
 5 1000 0
 A
 19 6
@@ -698,8 +770,8 @@ wings gargoyle~
 the wings of a gargoyle~
 The wings of a gargoyle are lying here.~
 ~
-9 1 1|1024
-9~ 0~ 0~ 0~
+9 67108865 1|1024
+9~ 7~ 0~ 0~
 5 1000 0
 #26717
 calculator~
@@ -766,7 +838,7 @@ ring truth~
 a ring of truth~
 A beautiful ring is lying here.~
 ~
-5 1 1|2
+9 1 1|2
 15~ 0~ 0~ 0~
 2 1000 0
 A
@@ -930,13 +1002,14 @@ silver ankh~
 a silver ankh~
 A silver ankh is lying here.~
 ~
-9 1 1|4
+9 8589934593 1|4
 15~ 0~ 0~ 0~
 5 1000 0
 A
 18 5
 A
 19 5
+T silver~
 #26738
 golden cross~
 a golden cross~
@@ -1849,7 +1922,7 @@ D5
 S
 #26752
 Guard's Quarters~
-This is where then guards spend their time when they are not guarding the
+This is where the guards spend their time when they are not guarding the
 royal family. To the west you see the hallway.
 ~
 0 8 0
@@ -2424,13 +2497,13 @@ M 1 26711 1 26703         Elpmi
 E 1 26704 0 16             wield sword
 E 1 26705 0 11             wear shield
 M 1 26714 1 26706         Yram
-M 1 26715 0 26707         Anir
+M 1 26715 1 26707         Anir
 M 1 26716 1 26710         Donovan
 G 1 26710 0                give bible
 G 1 26711 0                give incense
 M 1 26717 1 26722         Ave
 G 1 26712 0                give crystal ball
-M 1 26718 0 26718         horse
+M 1 26718 1 26718         horse
 M 1 26719 1 26701         green slime
 M 1 26720 2 26725         spider
 M 1 26720 2 26727         spider
@@ -2463,7 +2536,7 @@ G 1 26722 0                give cauldron
 M 1 26732 2 26744         witch
 E 1 26721 0 16             wield broom
 G 1 26722 0                give cauldron
-M 1 26733 1 26752         Syruc
+M 1 26733 1 26752         Syrus
 E 1 26723 0 16             wield tray
 M 1 26734 1 26748         shadow demon
 M 1 26735 1 26750         werewolf
@@ -2498,7 +2571,7 @@ M 1 26743 2 26775         wraith
 M 1 26745 2 26766         vampire
 E 1 26719 0 16             wield teeth
 E 1 26720 0 12             wear cape
-M 1 26745 0 26778         vampire
+M 1 26745 2 26778         vampire
 E 1 26719 0 16             wield teeth
 E 1 26720 0 12             wear cape
 M 1 26746 2 26767         spectre
@@ -2514,28 +2587,13 @@ S
 
 #SPECIALS
 M  26702 spec_cast_psionicist       A gypsie
-M  26706 spec_cast_undead           A ghoul
-M  26707 spec_cast_undead           A wight
-M  26708 spec_cast_undead           A wraith
-M  26709 spec_vampire               A maiden vampire
 M  26716 spec_cast_cleric           Donovan
 M  26717 spec_cast_psionicist       Ave
-M  26724 spec_cast_undead           A spectre
-M  26726 spec_breath_fire           A red dragon
 M  26727 spec_cast_undead           A guardian of sorrow
 M  26731 spec_cast_archmage         Guardian Portrait
 M  26732 spec_cast_archmage         witch
-M  26734 spec_demon                 A shadow demon
-M  26737 spec_breath_fire           A hellhound
 M  26738 spec_cast_psionicist       A nightmare
 M  26739 spec_cast_undead           A zombie
-M  26741 spec_cast_undead           A ghoul
-M  26742 spec_cast_undead           A wight
-M  26743 spec_cast_undead           A wraith
-M  26746 spec_cast_undead           A spectre
-M  26722 spec_vampire               vampire
-M  26744 spec_vampire               vampire
-M  26745 spec_vampire               vampire
 S
 
 

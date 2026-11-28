@@ -64,6 +64,46 @@ spchance 70 30 0
         self.assertIn("SPECIALS", retained)
         self.assertEqual(are2src.read_sections(original), are2src.read_sections(self.rebuild(converted)))
 
+    def test_material_and_instance_limit_are_separate(self):
+        source = """$area
+au Builder
+ti Material example
+ls 1
+us 100
+le 0
+ue 100
+bv 0
+$obj
+vn 99002
+nm test sword
+sh a test sword
+lo A test sword lies here.
+ty weapon
+ex magic
+we take wield
+wg 5
+osl 0
+v0 0
+v1 4
+v2 8
+v3 3
+mi 3
+mt cold iron
+"""
+        original = self.rebuild(source)
+        objects = next(x.data for x in are2src.read_sections(original) if x.name == "OBJECTS")
+        self.assertEqual(objects[0]["material"], "cold iron")
+        self.assertEqual(objects[0]["max_instances"], 3)
+        self.assertIn("M 3\n", original)
+        self.assertIn("T cold iron~\n", original)
+        converted, retained = are2src.convert(original, SCRIBE)
+        self.assertIn("$obj\n", converted)
+        self.assertIn("mi 3\n", converted)
+        self.assertIn("mt cold iron\n", converted)
+        self.assertNotIn("OBJECTS", retained)
+        self.assertEqual([(x.name, x.data) for x in are2src.read_sections(original)],
+                         [(x.name, x.data) for x in are2src.read_sections(self.rebuild(converted))])
+
     def test_native_legacy_combat_values(self):
         original = """#AREA Builder~ Legacy example~
 1 100 0 100

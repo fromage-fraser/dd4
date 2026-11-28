@@ -15155,3 +15155,197 @@ existing authored sources, with converter syntax still documented.
 After merge verification, coverage is 121/153 areas (79.1%) and
 2,387/4,131 loaded definitions (57.8%). The 49 inactive definitions
 and five additional runtime bot variants remain separately tracked.
+
+Thoran
+------
+
+Thoran now uses species and archetypes for all 47 definitions, 26700-26746.
+They remain Common. Keep the area's authored aggression, passivity, senses,
+alignments, base levels, shops, equipment and room flags. NO_UNDEAD remains
+on 26710, 26730 and 26736. There is no current thoran.src to maintain.
+
+The current catalogue has 41 body species, 559 archetypes, 69 internal
+traits and 151 Scribe special names. Four profiles append at IDs 555-558:
+rust_monster, enchanted_portrait, werewolf_wolf_form and iron_golem. Earlier
+indices and all previous ordinary profile values stay. The existing
+gargoyle and small_red_dragon gain only the new body_armour_loot opt-in.
+All 61 previous trait values stay identical for every earlier profile.
+No new body species, area-file field, player skill or player spell is added.
+The two new special functions use the ordinary +10 special XP adjustment;
+the four profiles add no separate HP, damage, critical, haste or XP modifier.
+
+Most people reuse human. The smaller Gildra is 152cm/45kg; his bodyguard
+Elpmi is 183cm/91kg. The villager is 168cm; Dhart is 183cm. Their other
+human measurements use the existing 175cm/75kg starting values. Durtreg
+is female, matching her older-woman description and existing picture.
+Descriptions, rather than portraits alone, determine these identities.
+
+The wolf is a small white animal, 50cm/15kg/76cm. The bat keeps its ordinary
+small body and gains native flight; only its estimated 10cm length is set.
+The black horse is 183cm/800kg/280cm, Large and not a mount. The very small
+hellhound is 35cm/12kg/60cm, Small, with its native anatomical fire breath.
+All dimensions remain descriptive whole-number metadata. Unspecified mass
+does not mean a creature weighs nothing. The dragon and giant guardian
+are Large/HUGE, with the area's explicit 12-foot and 20-foot heights.
+The dragon uses 366cm/2000kg/1200cm; the guardian uses 610cm/1500kg.
+
+The Guardian of Sorrow is a living giant who keeps an undead spellcasting
+role. A caster's spell list does not establish its biological species.
+The crypt zombie 26739 deliberately retains casting and cancels inherited
+Mindless; the ordinary zombie 26704 stays mindless. Keep local mute/speaking
+variants. Corporeal wights have corpses. Wraith 26743 has its described
+humanoid silhouette and the normal spirit physiology, without contradictory
+missing-head/eye/arm/leg overrides. The personal nightmare uses dream_shadow,
+not the nightmare horse: cancel its inherited Flying, keep the psionicist
+override and its intelligent, painless nature. Ordinary giant spiders gain
+no new venom. Generic undead casters and duplicate vampire/demon/Fire records
+give way to native profiles; eight intentional caster records remain.
+
+Rust monster
+
+rust_monster uses quadrupedal_hybrid. It is a living, organic four-legged
+animal, 91cm high, 100kg and 152cm long, Medium, with armour -8. It has
+antennae, a plated tail and a mind. Its old Inorganic flag is removed.
+The antennae use the existing head injury region; no new anatomy flag is
+needed. Keep its authored passive behaviour and ordinary level-scaled melee.
+
+spec_rust_monster attempts corrosion with rust_contact_pct (25 here).
+Its antenna action and incoming damaging weapon contacts share one successful
+corrosion per combat pulse. Only equipped armour or a wielded weapon can be
+affected; it does not rummage through inventory. Protected/owned/quest items
+and attached body parts are excluded. Armour loses one base armour point,
+down to zero. A weapon loses one point from each damage bound, down to one.
+The item is not destroyed, and its other applies remain. These changes are
+persistent like acid pitting. Live worn armour is recalculated immediately.
+Magical equipment gets an ordinary source-aware save from its wearer.
+
+Use authored material information. Unknown composition stays unknown:
+a weapon type or a suggestive name is not enough. Recognised ferrous
+components are iron, steel, cold iron, cold_iron and stainless steel, with
+case/outer spacing ignored. Existing slash-separated materials such as
+steel/wood/leather are read component by component; ironwood is not iron.
+The explicit ColdIron flag also qualifies. No inferred steel tags are added
+to Thoran's unclassified swords, shields or armour. The explicitly silver
+ankh can carry its authored silver material and the ordinary Silver flag.
+Silver alone is not a ferrous tag. This is not a new material catalogue or
+an automatic material-assignment pass.
+
+Head trauma blocks antenna use, but does not disable corrosion from actual
+incoming weapon contact. A miss or zero-damage hit cannot cause defensive
+corrosion. Physical corrosion continues in NoMagic areas. An opted-in
+rust_susceptible body instead takes level-to-twice-level Acid damage, with
+normal saves/resistance. Iron golems opt in; this never destroys one outright.
+The actions recheck combatants, object identity, room and ownership after
+saves and messages, so a moved actor or transferred item is not affected.
+
+Iron golem
+
+iron_golem uses bipedal_construct: 366cm/2300kg, Large/HUGE, Mindless,
+Bloodless, Analgic and Soulless, with no speech or living organs. It uses
+armour -7, magical natural fists, ordinary Magic resistance and immunity to
+Nonmagic, Fire, Electricity, Poison, Sleep, Charm, Hold and Paralysis. Its
+trait parent is stone_golem, within the same body species. This shares only
+traits; it does not inherit the stone golem's casting role. Sword and shield
+remain equipped. No new weapon-enchantment threshold is introduced.
+
+fire_healing_pct 20 repairs the body from positive Fire contact without
+Fire HP damage. NoHeal, the effective maximum and existing healing limits
+still apply. The direct fire-shield path participates too. A firebrand's
+fire component supplies repair; the physical blade still deals its damage.
+electricity_slow_ticks 1 gives one ordinary Slow affect tick without electric
+HP damage. Existing Slow is not stacked or refreshed. As with the earlier
+flesh-golem reaction, an existing Haste/Quicken is cancelled first.
+The flesh golem's existing elemental reactions remain unchanged.
+
+spec_iron_golem_gas targets the current legal combat opponent, never the
+whole room. It acts on the first eligible opportunity, then waits seven
+combat pulses. Damage is level to twice level, Poison/Magic, halved on a
+normal save. Failure can apply ordinary Poison: the existing identity,
+2 + level/5 duration, -2 Strength and ordinary repeat/cap behaviour. Normal
+susceptibility, Resist Toxin, Bonus Exotic, Prayer of the Plague and cures
+still apply. No extra saving throw is added just to apply the condition.
+Head trauma, action/status, safety, NoMagic and antimagic checks apply.
+Antimagic gets one decision for the activation. Re-entrant or moved targets
+cannot receive stale damage or poison. The cooldown is runtime-only data.
+
+Wolf-shaped werewolf and portrait
+
+werewolf_wolf_form uses quadrupedal_mammal, with estimated 100cm/85kg/180cm
+measurements and Medium size. Keep a mind, blood and pain, with paws, claws,
+tail and an ordinary fang bite. Its trait parent is wolf. Armour is -5,
+Nonmagic immunity admits ordinary silver through silver_bypasses_nonmagic,
+and silver gets no extra damage multiplier. Internal fear_save_bonus_pct 15,
+drain_save_bonus_pct 10 and control_save_bonus_pct 10 extend the existing
+supernatural-defence helper. An overlapping effect gets the strongest
+matching benefit, never their sum. Existing PC werewolf values stay the same.
+No new infection, transformation or regeneration is introduced.
+
+enchanted_portrait uses limbless_construct, estimated 100cm/10kg, Medium.
+It has no anatomical head, eyes, limbs, heart, brain or guts, and no speech,
+blood, pain or corpse. Its painted eyes are descriptive. It is intelligent,
+not Mindless. Keep its individual archmage role; native casting is separate
+from conversational speech. Having a mind does not imply feeling pain.
+
+Attached armour and resets
+
+Dragon scales 26713, head 26714, tail 26715 and gargoyle wings 26716 use
+BODY_PART. Armour's value[1] carries target regions 7, 1, 6 and 7 respectively
+(torso, head, tail, torso), following the existing HowTos targeting rules.
+body_armour_loot 1 lets the two profiles detach these takeable pieces as
+ordinary loot on death or disarming. It clears BODY_PART and the region,
+preserving the armour value, applies, slots and original loot. Existing
+body_weapon_loot remains a separate opt-in. Other attached armour keeps
+its existing lifecycle. Detached loot is not silently recreated by Regenerate.
+
+Vampire teeth 26719 already use BODY_PART, weapon head category 1 and bite
+verb 10. Head trauma disables them. The existing Regenerate exception is
+still for vampire PCs only; NPC undead are not newly made healable.
+Ring of truth 26724 is Armour rather than a zero-damage Weapon, with its
+existing values and bonuses. No speculative treasure reset is added.
+
+Anir's existing reset in 26707 and the horse's in 26718 now have cap 1.
+The second 26745 vampire reset uses cap 2, so 26766 and 26778 each get one
+instead of both appearing in the first crypt. Population stays 74 after
+initial load and refill, carrying 56 items. All other placements stay.
+
+Scribe materials and conversion
+
+In an object's Scribe source, use mt for its existing material string:
+
+    $obj
+    vn 99002
+    nm test sword
+    sh a test sword
+    lo A test sword lies here.
+    ty weapon
+    ex magic
+    we take wield
+    wg 5
+    osl 0
+    v0 0
+    v1 4
+    v2 8
+    v3 3
+    mi 3
+    mt cold iron
+
+mi is still the maximum instance count: it writes native M 3. mt writes
+the existing native T cold iron~ material record. Do not confuse the two.
+are2src reads and writes both independently, including multiword materials.
+This adds no engine field and does not guess an item's composition.
+
+From the checkout root on either Windows or Linux:
+
+    python builder/scribe/are2src.py server/area/example.are example.src
+    perl builder/scribe/scribe.pl example.src example.are
+
+Use the actual filename. Do not replace a current authored source with a
+fresh import just to reformat it. Existing source/area pairs must agree in
+both directions; raw masks and overrides must not be flattened into defaults.
+Unknown legacy data can remain in the converter's visible native sections.
+Thoran's conversion check uses a disposable source, not a newly installed src.
+
+All 47 portrait and 87 room filenames keep their exact current dd-gui names.
+Portraits 26711, 26712, 26713, 26723 and 26735 now match the approved human,
+organic rust-monster and wolf-form descriptions. Durtreg's existing female
+portrait and all room images remain.

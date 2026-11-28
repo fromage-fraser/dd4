@@ -6812,6 +6812,46 @@ const struct mob_type mob_table[MAX_MOB] =
                 400, 9000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_silver", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 2400
+        },
+        {
+                "rust_monster", "quadrupedal_hybrid", "icon1", "icon2",
+                0, 0,
+                BODY_NO_SPEECH | PART_TAIL | PART_HUSK_SHELL,
+                0, 0, 0, 0,
+                0, 0, 0, 0,
+                91, 100, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_rust_monster", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 152
+        },
+        {
+                "enchanted_portrait", "limbless_construct", "icon1", "icon2",
+                0, 0,
+                BODY_NO_CORPSE | BODY_BLOODLESS | BODY_ANALGIC,
+                0, 0, 0, 0,
+                0, 0, 0, 0,
+                100, 10, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "werewolf_wolf_form", "quadrupedal_mammal", "icon1", "icon2",
+                0, 0,
+                PART_FANGS | PART_CLAWS | PART_PAWS | PART_TAIL,
+                PART_FANGS, 0, 0, RES_NONMAGIC,
+                0, 0, 0, 0,
+                100, 85, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 180
+        },
+        {
+                "iron_golem", "bipedal_construct", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                BODY_NO_SPEECH | BODY_HUGE | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS,
+                0, RES_MAGIC, 0, RES_FIRE | RES_ELECTRICITY | RES_POISON | RES_SLEEP | RES_CHARM | RES_HOLD | RES_PARALYSIS | RES_NONMAGIC,
+                0, 0, 0, 0,
+                366, 2300, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_iron_golem_gas", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
         }
 };
 
@@ -6929,6 +6969,10 @@ typedef enum creature_trait_effect
         TRAIT_LULLING_DRONE_CHANCE,
         TRAIT_LULLING_DRONE_COOLDOWN,
         TRAIT_NATIVE_REGEN_REQUIRES_WATER,
+        TRAIT_BODY_ARMOUR_LOOT,
+        TRAIT_SUPERNATURAL_SAVE_BONUS,
+        TRAIT_RUST_SUSCEPTIBLE,
+        TRAIT_RUST_CONTACT_PERCENT,
         TRAIT_EFFECT_COUNT
 } CREATURE_TRAIT_EFFECT;
 
@@ -7058,7 +7102,15 @@ static const CREATURE_TRAIT_DEFINITION creature_trait_definitions[] =
         {"holy_trumpet_cooldown", TRAIT_HOLY_TRUMPET_COOLDOWN, NULL},
         {"lulling_drone_chance", TRAIT_LULLING_DRONE_CHANCE, NULL},
         {"lulling_drone_cooldown", TRAIT_LULLING_DRONE_COOLDOWN, NULL},
-        {"native_regen_requires_water", TRAIT_NATIVE_REGEN_REQUIRES_WATER, NULL}
+        {"native_regen_requires_water", TRAIT_NATIVE_REGEN_REQUIRES_WATER, NULL},
+        {"body_armour_loot", TRAIT_BODY_ARMOUR_LOOT, NULL},
+        {"fear_save_bonus_pct", TRAIT_SUPERNATURAL_SAVE_BONUS, NULL},
+        {"drain_save_bonus_pct", TRAIT_SUPERNATURAL_SAVE_BONUS, NULL},
+        {"control_save_bonus_pct", TRAIT_SUPERNATURAL_SAVE_BONUS, NULL},
+        {"fire_healing_pct", TRAIT_ELEMENTAL_REACTION_QUANTITY, NULL},
+        {"electricity_slow_ticks", TRAIT_ELEMENTAL_REACTION_QUANTITY, NULL},
+        {"rust_susceptible", TRAIT_RUST_SUSCEPTIBLE, NULL},
+        {"rust_contact_pct", TRAIT_RUST_CONTACT_PERCENT, NULL}
 };
 
 static const CREATURE_TRAIT_CHANGE guardian_daemon_trait_changes[] =
@@ -7760,7 +7812,8 @@ static const CREATURE_TRAIT_CHANGE gargoyle_trait_changes[] =
 {
         {CREATURE_TRAIT_NATURAL_ARMOUR, -5},
         {CREATURE_TRAIT_MAGICAL_NATURAL_ATTACKS, 1},
-        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1}
+        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1},
+        {CREATURE_TRAIT_BODY_ARMOUR_LOOT, 1}
 };
 
 static const CREATURE_TRAIT_CHANGE killer_frog_trait_changes[] =
@@ -8179,7 +8232,8 @@ static const CREATURE_TRAIT_CHANGE small_red_dragon_trait_changes[] =
 {
         {CREATURE_TRAIT_NATURAL_ARMOUR, -10},
         {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1},
-        {CREATURE_TRAIT_BODY_WEAPON_LOOT, 1}
+        {CREATURE_TRAIT_BODY_WEAPON_LOOT, 1},
+        {CREATURE_TRAIT_BODY_ARMOUR_LOOT, 1}
 };
 
 /* These Sewer profiles use the existing internal traits. */
@@ -8734,8 +8788,33 @@ static const CREATURE_TRAIT_CHANGE adult_silver_dragon_trait_changes[] =
         {CREATURE_TRAIT_NATURAL_ARMOUR, -14}
 };
 
+/* Thoran's passive abilities can also be used by later archetypes. */
+static const CREATURE_TRAIT_CHANGE rust_monster_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -8},
+        {CREATURE_TRAIT_RUST_CONTACT_PERCENT, 25}
+};
+static const CREATURE_TRAIT_CHANGE werewolf_wolf_form_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -5},
+        {CREATURE_TRAIT_SILVER_BYPASSES_NONMAGIC, 1},
+        {CREATURE_TRAIT_FEAR_SAVE_BONUS_PERCENT, 15},
+        {CREATURE_TRAIT_DRAIN_SAVE_BONUS_PERCENT, 10},
+        {CREATURE_TRAIT_CONTROL_SAVE_BONUS_PERCENT, 10}
+};
+static const CREATURE_TRAIT_CHANGE iron_golem_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -7},
+        {CREATURE_TRAIT_FIRE_HEALING_PERCENT, 20},
+        {CREATURE_TRAIT_ELECTRICITY_SLOW_TICKS, 1},
+        {CREATURE_TRAIT_RUST_SUSCEPTIBLE, 1}
+};
+
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
+        {"rust_monster", NULL, rust_monster_trait_changes, TRAIT_ITEMS(rust_monster_trait_changes)},
+        {"werewolf_wolf_form", "wolf", werewolf_wolf_form_trait_changes, TRAIT_ITEMS(werewolf_wolf_form_trait_changes)},
+        {"iron_golem", "stone_golem", iron_golem_trait_changes, TRAIT_ITEMS(iron_golem_trait_changes)},
         {"adult_silver_dragon", NULL, adult_silver_dragon_trait_changes, TRAIT_ITEMS(adult_silver_dragon_trait_changes)},
         {"giant_sea_slug", NULL, giant_sea_slug_trait_changes, TRAIT_ITEMS(giant_sea_slug_trait_changes)},
         {"ingkludd", NULL, ingkludd_trait_changes, TRAIT_ITEMS(ingkludd_trait_changes)},
@@ -9703,6 +9782,7 @@ void creature_elemental_reaction(CHAR_DATA *victim, int contact_damage,
                                 unsigned long int types)
 {
         int percent, heal, limit, ticks;
+        bool fire_healing = FALSE;
         AFFECT_DATA af;
 
         if (!victim || !IS_NPC(victim) || victim->deleted || !victim->in_room
@@ -9712,7 +9792,13 @@ void creature_elemental_reaction(CHAR_DATA *victim, int contact_damage,
                 return;
 
         percent = creature_trait_value(victim, CREATURE_TRAIT_ELECTRICITY_HEALING_PERCENT);
-        if ((types & RES_ELECTRICITY) && percent > 0
+        if ((types & RES_FIRE) && creature_trait_value(victim,
+                CREATURE_TRAIT_FIRE_HEALING_PERCENT) > 0)
+        {
+                percent = creature_trait_value(victim, CREATURE_TRAIT_FIRE_HEALING_PERCENT);
+                fire_healing = TRUE;
+        }
+        if (((types & RES_ELECTRICITY) || fire_healing) && percent > 0
         && !IS_SET(victim->act, ACT_NO_HEAL))
         {
                 limit = UMIN(effective_max_hit(victim), aggravated_healing_limit(victim));
@@ -9722,12 +9808,16 @@ void creature_elemental_reaction(CHAR_DATA *victim, int contact_damage,
                             UMAX(1LL, (long long)contact_damage * URANGE(0, percent, 100) / 100));
                         victim->hit += heal;
                         update_pos(victim);
-                        act("Electricity surges through $n, restoring $s vitality.", victim, NULL, NULL, TO_ROOM);
+                        act(fire_healing ? "Fire warms $n, repairing $s body."
+                            : "Electricity surges through $n, restoring $s vitality.", victim, NULL, NULL, TO_ROOM);
                 }
         }
 
-        ticks = creature_trait_value(victim, CREATURE_TRAIT_FIRE_COLD_SLOW_TICKS);
-        if (!(types & (RES_FIRE | RES_COLD)) || ticks <= 0
+        ticks = (types & (RES_FIRE | RES_COLD))
+              ? creature_trait_value(victim, CREATURE_TRAIT_FIRE_COLD_SLOW_TICKS) : 0;
+        if (types & RES_ELECTRICITY)
+                ticks = UMAX(ticks, creature_trait_value(victim, CREATURE_TRAIT_ELECTRICITY_SLOW_TICKS));
+        if (ticks <= 0
         || gsn_slow < 0 || gsn_slow >= MAX_SKILL
         || IS_AFFECTED(victim, AFF_SLOW) || is_affected(victim, gsn_slow))
                 return;
@@ -9749,7 +9839,9 @@ void creature_elemental_reaction(CHAR_DATA *victim, int contact_damage,
         af.location = APPLY_NONE;
         af.bitvector = AFF_SLOW;
         affect_to_char(victim, &af);
-        act("$n's stitched limbs stiffen and slow down.", victim, NULL, NULL, TO_ROOM);
+        act((types & RES_ELECTRICITY) && creature_trait_value(victim,
+                CREATURE_TRAIT_ELECTRICITY_SLOW_TICKS) > 0 ? "$n's metal limbs stiffen and slow down."
+            : "$n's stitched limbs stiffen and slow down.", victim, NULL, NULL, TO_ROOM);
 }
 
 bool creature_is_sunlight_sensitive(CHAR_DATA *ch)
@@ -12597,6 +12689,8 @@ static int mob_special_exp_bonus(SPEC_FUN *special)
                 { "spec_poison_claw", 5 },
                 { "spec_breath_brass", 10 },
                 { "spec_breath_silver", 10 },
+                { "spec_rust_monster", 10 },
+                { "spec_iron_golem_gas", 10 },
                 { "spec_paralysing_bite", 10 },
                 { "spec_myconid_spores", 5 },
                 { "spec_engulf", 10 },

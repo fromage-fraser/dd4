@@ -761,6 +761,7 @@ See 'HELP SUBCLASSES' for more information on subclasses.
 
 0 CHANGES~
 {WNovember 2026{x
+- Convert Thoran mobs; fix resets and add rust/iron-golem powers.
 - Convert summoned mounts and demons; keep fire shields and add silver breath.
 - Convert Eakos creatures; keep ranks, fix imp claws and add aquatic regeneration.
 - Convert Bastion mobs; restore an assassin kit and refine creature anatomy.
@@ -10367,6 +10368,21 @@ Wisdom below 3. Your stolen clarity returns when the condition wears off.
 A mimic can hold you with an adhesive pseudopod. A saving throw prevents
 the grip. It lasts one tick and cannot stack or refresh while you are held.
 Separation or the mimic's death releases its grip. Freedom also frees you.
+~
+
+0 RUST CORROSION~
+Rust monsters can corrode equipped iron or steel gear. A successful touch
+weakens one piece of armour or a weapon; magical equipment may resist.
+Their antennae and incoming weapon contacts share a limit each combat round.
+A miss or zero-damage blow cannot corrode your attacking weapon.
+
+Corrosion reduces an item's basic armour or weapon damage, preserving its
+other bonuses. It does not destroy the item or search your carried inventory.
+Unknown material is not assumed to be iron or steel. Explicit material tags
+and cold iron matter; silver alone does not make an item ferrous.
+
+Head injury stops antenna attacks, but a weapon touching the creature can
+still corrode. The effect is physical and can work in a NoMagic area.
 ~
 
 0 $~

@@ -141,6 +141,8 @@ DECLARE_SPEC_FUN( spec_poison_palm          );
 DECLARE_SPEC_FUN( spec_poison_claw          );
 DECLARE_SPEC_FUN( spec_breath_brass );
 DECLARE_SPEC_FUN( spec_breath_silver );
+DECLARE_SPEC_FUN( spec_iron_golem_gas );
+DECLARE_SPEC_FUN( spec_rust_monster );
 DECLARE_SPEC_FUN( spec_paralysing_bite );
 DECLARE_SPEC_FUN( spec_myconid_spores );
 DECLARE_SPEC_FUN( spec_engulf );
@@ -300,6 +302,8 @@ SPEC_FUN *spec_lookup (const char *name )
         if (!str_cmp(name, "spec_poison_claw"))          return spec_poison_claw;
         if (!str_cmp(name, "spec_breath_brass")) return spec_breath_brass;
         if (!str_cmp(name, "spec_breath_silver")) return spec_breath_silver;
+        if (!str_cmp(name, "spec_iron_golem_gas")) return spec_iron_golem_gas;
+        if (!str_cmp(name, "spec_rust_monster")) return spec_rust_monster;
         if (!str_cmp(name, "spec_paralysing_bite")) return spec_paralysing_bite;
         if (!str_cmp(name, "spec_myconid_spores")) return spec_myconid_spores;
         if (!str_cmp(name, "spec_engulf")) return spec_engulf;
@@ -464,6 +468,8 @@ const char *mob_special_name(SPEC_FUN *special)
         if (special == spec_poison_claw) return "spec_poison_claw";
         if (special == spec_breath_brass) return "spec_breath_brass";
         if (special == spec_breath_silver) return "spec_breath_silver";
+        if (special == spec_iron_golem_gas) return "spec_iron_golem_gas";
+        if (special == spec_rust_monster) return "spec_rust_monster";
         if (special == spec_paralysing_bite) return "spec_paralysing_bite";
         if (special == spec_myconid_spores) return "spec_myconid_spores";
         if (special == spec_engulf) return "spec_engulf";
@@ -9284,7 +9290,8 @@ enum bounded_power_kind
         BOUNDED_LURKER_WRAP, BOUNDED_WATER_WRAP,
         BOUNDED_FASCINATION, BOUNDED_RETRIEVER_RAY,
         BOUNDED_SLEEP_BITE, BOUNDED_STIFFENING_GAZE, BOUNDED_PARALYSING_GAS,
-        BOUNDED_HOLY_TRUMPET, BOUNDED_LULLING_DRONE, BOUNDED_SILVER_BREATH
+        BOUNDED_HOLY_TRUMPET, BOUNDED_LULLING_DRONE, BOUNDED_SILVER_BREATH,
+        BOUNDED_RUST_ANTENNAE, BOUNDED_RUST_CONTACT, BOUNDED_IRON_GAS
 };
 typedef struct bounded_power_context
 {
@@ -9304,7 +9311,8 @@ static bool bounded_power_unchanged(const BOUNDED_POWER_CONTEXT *c)
         || ch->bounded_power_generation != c->source_generation
         || victim->bounded_power_generation != c->victim_generation
         || ch->hit <= 0 || victim->hit <= 0 || !native_power_ready(ch)
-        || ch->fighting != victim || ch->position != POS_FIGHTING
+        || (c->kind == BOUNDED_RUST_CONTACT ? victim->fighting != ch : ch->fighting != victim)
+        || ch->position != POS_FIGHTING
         || IS_SET(ch->act, ACT_NO_FIGHT)
         || IS_AFFECTED(ch, AFF_NON_CORPOREAL)
         || ch->ghost_phase != GHOST_PHASE_NONE
@@ -9315,6 +9323,7 @@ static bool bounded_power_unchanged(const BOUNDED_POWER_CONTEXT *c)
                 return FALSE;
         if (c->kind != BOUNDED_LURKER_WRAP && c->kind != BOUNDED_SLEEP_BITE
         && c->kind != BOUNDED_PARALYSING_GAS
+        && c->kind != BOUNDED_RUST_ANTENNAE && c->kind != BOUNDED_RUST_CONTACT
         && !innate_spell_ready(ch))
                 return FALSE;
         if (c->kind == BOUNDED_LURKER_WRAP || c->kind == BOUNDED_WATER_WRAP)
@@ -9335,6 +9344,13 @@ static bool bounded_power_unchanged(const BOUNDED_POWER_CONTEXT *c)
                     && !is_affected(victim, gsn_paralysis)
                     && get_resistance_result(victim,
                         RES_POISON | RES_PARALYSIS | RES_HOLD) != RES_RESULT_IMMUNE;
+        if (c->kind == BOUNDED_RUST_CONTACT)
+                return TRUE;
+        if (c->kind == BOUNDED_RUST_ANTENNAE)
+                return usable_breath_head(ch);
+        if (c->kind == BOUNDED_IRON_GAS)
+                return usable_breath_head(ch) && can_be_poisoned(victim)
+                    && get_resistance_result(victim, RES_MAGIC | RES_POISON) != RES_RESULT_IMMUNE;
         if (c->kind == BOUNDED_SILVER_BREATH)
                 return usable_breath_head(ch);
         if (c->kind == BOUNDED_HOLY_TRUMPET
@@ -9390,11 +9406,11 @@ static bool bounded_power_unchanged(const BOUNDED_POWER_CONTEXT *c)
         return can_see(ch, victim);
 }
 
-static bool begin_bounded_power(CHAR_DATA *ch, int kind, BOUNDED_POWER_CONTEXT *c)
+static bool begin_bounded_power_for(CHAR_DATA *ch, CHAR_DATA *victim,
+                                    int kind, BOUNDED_POWER_CONTEXT *c)
 {
-        CHAR_DATA *victim;
         if (!ch || !IS_NPC(ch) || ch->bounded_power_running || !ch->target_id
-        || !(victim = ch->fighting) || victim == ch)
+        || !victim || victim == ch)
                 return FALSE;
         memset(c, 0, sizeof(*c));
         c->source = ch;
@@ -9412,6 +9428,11 @@ static bool begin_bounded_power(CHAR_DATA *ch, int kind, BOUNDED_POWER_CONTEXT *
                 return TRUE;
         ch->bounded_power_running = FALSE;
         return FALSE;
+}
+
+static bool begin_bounded_power(CHAR_DATA *ch, int kind, BOUNDED_POWER_CONTEXT *c)
+{
+        return begin_bounded_power_for(ch, ch ? ch->fighting : NULL, kind, c);
 }
 
 static void end_bounded_power(const BOUNDED_POWER_CONTEXT *c)
@@ -9435,6 +9456,10 @@ void update_bounded_creature_powers(void)
         CHAR_DATA *ch;
         for (ch = char_list; ch; ch = ch->next)
         {
+                if (ch->rust_corrosion_cooldown > 0)
+                        --ch->rust_corrosion_cooldown;
+                if (ch->iron_gas_cooldown > 0)
+                        --ch->iron_gas_cooldown;
                 if (ch->holy_trumpet_cooldown > 0)
                         --ch->holy_trumpet_cooldown;
                 if (ch->lulling_drone_cooldown > 0)
@@ -9767,6 +9792,247 @@ bool spec_breath_silver(CHAR_DATA *ch)
         af.location = APPLY_NONE;
         af.bitvector = AFF_HOLD;
         affect_to_char_source(c.victim, &af, AFFECT_SOURCE_CREATURE, c.source_id);
+done:
+        end_magic_activation(&activation);
+        end_bounded_power(&c);
+        return attempted;
+}
+
+/* Unknown composition stays unknown; a weapon shape alone does not mean metal. */
+static bool rustable_equipment(CHAR_DATA *owner, OBJ_DATA *obj)
+{
+        const char *material;
+        if (!owner || !obj || obj->deleted || obj->carried_by != owner
+        || obj->wear_loc == WEAR_NONE || obj->owner[0]
+        || IS_OBJ_STAT(obj, ITEM_BODY_PART | ITEM_NODROP | ITEM_NOREMOVE
+            | ITEM_INVENTORY | ITEM_CURSED)
+        || (!IS_NPC(owner) && owner->pcdata
+            && owner->pcdata->quest_target_id == obj->target_id))
+                return FALSE;
+        if (obj->item_type == ITEM_ARMOR)
+        {
+                if (obj->value[0] <= 0)
+                        return FALSE;
+        }
+        else if (obj->item_type != ITEM_WEAPON
+        || (obj->wear_loc != WEAR_WIELD && obj->wear_loc != WEAR_DUAL)
+        || obj->value[1] < 1 || obj->value[2] < obj->value[1]
+        || obj->value[2] <= 1)
+                return FALSE;
+        if (IS_OBJ_STAT(obj, ITEM_COLD_IRON))
+                return TRUE;
+        material = obj->material;
+        while (material && *material)
+        {
+                static const char *ferrous[] = {"iron", "steel", "cold iron", "cold_iron", "stainless steel"};
+                const char *separator = strchr(material, '/');
+                const char *end = separator ? separator : material + strlen(material);
+                size_t i, j, length;
+                while (material < end && (*material == ' ' || *material == '\t'))
+                        material++;
+                while (end > material && (end[-1] == ' ' || end[-1] == '\t'))
+                        end--;
+                length = (size_t)(end - material);
+                for (i = 0; i < sizeof(ferrous) / sizeof(ferrous[0]); i++)
+                {
+                        if (length != strlen(ferrous[i]))
+                                continue;
+                        for (j = 0; j < length && LOWER((unsigned char)material[j]) == ferrous[i][j]; j++)
+                                ;
+                        if (j == length)
+                                return TRUE;
+                }
+                if (!separator)
+                        break;
+                material = separator + 1;
+        }
+        return FALSE;
+}
+
+static bool rust_object_unchanged(const BOUNDED_POWER_CONTEXT *c,
+                                 OBJ_DATA *obj, uint64_t id)
+{
+        return bounded_power_unchanged(c) && obj && obj->target_id == id
+            && rustable_equipment(c->victim, obj);
+}
+
+/* Antennae and defensive weapon contact share one round's corrosion budget. */
+static bool rust_equipment(const BOUNDED_POWER_CONTEXT *c, OBJ_DATA *obj)
+{
+        CHAR_DATA *ch = c->source, *owner = c->victim;
+        uint64_t id;
+        int chance, wear;
+        bool saved;
+        if (!rust_object_unchanged(c, obj, obj ? obj->target_id : 0)
+        || ch->rust_corrosion_cooldown > 0)
+                return FALSE;
+        id = obj->target_id;
+        chance = URANGE(0, creature_trait_value(ch,
+            CREATURE_TRAIT_RUST_CONTACT_PERCENT), 100);
+        if (chance == 0 || number_percent() > chance
+        || !rust_object_unchanged(c, obj, id))
+                return FALSE;
+        /* Reserve before a save or message can re-enter combat. */
+        ch->rust_corrosion_cooldown = 1;
+        saved = IS_OBJ_STAT(obj, ITEM_MAGIC) && saves_spell(ch, ch->level, owner);
+        if (!rust_object_unchanged(c, obj, id))
+                return TRUE;
+        if (saved)
+        {
+                ch->rust_corrosion_cooldown = 0;
+                return TRUE;
+        }
+        act("$p corrodes where it touches $n!", ch, obj, owner, TO_VICT);
+        if (!rust_object_unchanged(c, obj, id))
+                return TRUE;
+        act("$p corrodes where it touches $n!", ch, obj, owner, TO_NOTVICT);
+        if (!rust_object_unchanged(c, obj, id))
+                return TRUE;
+        if (obj->item_type == ITEM_ARMOR)
+        {
+                wear = obj->wear_loc;
+                owner->armor += apply_ac(obj, wear);
+                --obj->value[0];
+                owner->armor -= apply_ac(obj, wear);
+        }
+        else
+        {
+                obj->value[1] = UMAX(1, obj->value[1] - 1);
+                obj->value[2] = UMAX(1, obj->value[2] - 1);
+        }
+        obj->cost = 0;
+        return TRUE;
+}
+
+bool spec_rust_monster(CHAR_DATA *ch)
+{
+        BOUNDED_POWER_CONTEXT c;
+        OBJ_DATA *obj, *chosen = NULL;
+        bool attempted = FALSE, saved;
+        int count = 0, chance, level, sn, dam;
+        if (!ch || ch->rust_corrosion_cooldown > 0
+        || !begin_bounded_power(ch, BOUNDED_RUST_ANTENNAE, &c))
+                return FALSE;
+        if (creature_trait_value(c.victim, CREATURE_TRAIT_RUST_SUSCEPTIBLE) > 0)
+        {
+                chance = URANGE(0, creature_trait_value(ch,
+                    CREATURE_TRAIT_RUST_CONTACT_PERCENT), 100);
+                if (chance == 0 || number_percent() > chance || !bounded_power_unchanged(&c))
+                        goto done;
+                sn = skill_lookup("acid blast");
+                if (sn < 0 || sn >= MAX_SKILL)
+                        goto done;
+                attempted = TRUE;
+                ch->rust_corrosion_cooldown = 1;
+                level = URANGE(1, ch->level, MAX_LEVEL);
+                saved = saves_resistance_effect(ch, level, c.victim, RES_ACID);
+                if (!bounded_power_unchanged(&c)
+                || !bounded_power_message(&c, "$n's antennae corrode your metal body!", TO_VICT)
+                || !bounded_power_message(&c, "$n's antennae corrode $N's metal body!", TO_NOTVICT))
+                        goto done;
+                dam = number_range(level, 2 * level);
+                if (saved)
+                        dam /= 2;
+                if (bounded_power_unchanged(&c)
+                && creature_trait_value(c.victim, CREATURE_TRAIT_RUST_SUSCEPTIBLE) > 0)
+                        damage_with_resistance_types(ch, c.victim, dam, sn, FALSE, RES_ACID);
+                goto done;
+        }
+        for (obj = c.victim->carrying; obj; obj = obj->next_content)
+                if (rustable_equipment(c.victim, obj) && number_range(1, ++count) == 1)
+                        chosen = obj;
+        if (chosen)
+                attempted = rust_equipment(&c, chosen);
+done:
+        end_bounded_power(&c);
+        return attempted;
+}
+
+/* Only an actual damaging contact supplies this particular attacking weapon. */
+void creature_rust_contact(CHAR_DATA *attacker, CHAR_DATA *rust, OBJ_DATA *weapon)
+{
+        BOUNDED_POWER_CONTEXT c;
+        if (!rust || !IS_NPC(rust) || rust->rust_corrosion_cooldown > 0
+        || creature_trait_value(rust, CREATURE_TRAIT_RUST_CONTACT_PERCENT) <= 0
+        || !weapon || weapon->item_type != ITEM_WEAPON
+        || !rustable_equipment(attacker, weapon)
+        || !begin_bounded_power_for(rust, attacker, BOUNDED_RUST_CONTACT, &c))
+                return;
+        rust_equipment(&c, weapon);
+        end_bounded_power(&c);
+}
+
+/* Use ordinary Poison's condition and cap after this breath's single save. */
+static void iron_gas_poison(const BOUNDED_POWER_CONTEXT *c, int level)
+{
+        CHAR_DATA *victim = c->victim;
+        AFFECT_DATA af, *paf;
+        if (!bounded_power_unchanged(c) || !can_be_poisoned(victim)
+        || is_affected(victim, gsn_prayer_plague))
+                return;
+        if (!IS_NPC(victim)
+        && (number_percent() < victim->pcdata->learned[gsn_resist_toxin]
+            || is_affected(victim, gsn_bonus_exotic)))
+        {
+                if (bounded_power_unchanged(c) && victim->gag < 2)
+                        send_to_char("You resist the poison surging through your veins.\n\r", victim);
+                return;
+        }
+        if (!bounded_power_unchanged(c) || !can_be_poisoned(victim)
+        || is_affected(victim, gsn_prayer_plague))
+                return;
+        memset(&af, 0, sizeof(af));
+        af.type = gsn_poison;
+        af.duration = 2 + level / 5;
+        af.location = APPLY_STR;
+        af.modifier = -2;
+        af.bitvector = AFF_POISON;
+        for (paf = victim->affected; paf; paf = paf->next)
+                if (!paf->deleted && paf->type == gsn_poison
+                && paf->source_type == AFFECT_SOURCE_NONE)
+                {
+                        af.duration = level / 10;
+                        if (paf->modifier <= -20)
+                        {
+                                af.modifier = 0;
+                                af.duration = 0;
+                        }
+                        break;
+                }
+        affect_join(victim, &af);
+        if (bounded_power_unchanged(c))
+                send_to_char("You feel very sick.\n\r", victim);
+}
+
+bool spec_iron_golem_gas(CHAR_DATA *ch)
+{
+        BOUNDED_POWER_CONTEXT c;
+        MAGIC_ACTIVATION_DATA activation;
+        bool attempted = FALSE, saved;
+        int level, dam;
+        unsigned long types = RES_MAGIC | RES_POISON;
+        if (!ch || ch->iron_gas_cooldown > 0 || gsn_poison <= 0
+        || !begin_bounded_power(ch, BOUNDED_IRON_GAS, &c))
+                return FALSE;
+        begin_magic_activation(&activation, ch);
+        attempted = TRUE;
+        ch->iron_gas_cooldown = 7;
+        if (antimagic_blocks_activation(ch, types) || !bounded_power_unchanged(&c))
+                goto done;
+        level = URANGE(1, ch->level, MAX_LEVEL);
+        saved = saves_resistance_effect(ch, level, c.victim, types);
+        if (!bounded_power_unchanged(&c)
+        || !bounded_power_message(&c, "$n breathes poisonous gas at you!", TO_VICT)
+        || !bounded_power_message(&c, "$n breathes poisonous gas at $N!", TO_NOTVICT))
+                goto done;
+        dam = number_range(level, 2 * level);
+        if (saved)
+                dam /= 2;
+        if (!bounded_power_unchanged(&c))
+                goto done;
+        damage_with_resistance_types(ch, c.victim, dam, gsn_poison, FALSE, types);
+        if (!saved && bounded_power_unchanged(&c))
+                iron_gas_poison(&c, level);
 done:
         end_magic_activation(&activation);
         end_bounded_power(&c);

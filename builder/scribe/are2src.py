@@ -132,7 +132,7 @@ def objects(reader):
         row["values"] = [reader.string() for _ in range(4)]
         row["tail"] = [reader.number() for _ in range(3)]
         row["extra_descriptions"], row["applies"], row["other"] = [], [], []
-        row["material"] = None
+        row["material"], row["max_instances"] = None, None
         while not reader.peek().startswith("#"):
             token = reader.word()
             if token == "E":
@@ -140,7 +140,9 @@ def objects(reader):
             elif token == "A":
                 row["applies"].append([reader.number(), reader.number()])
             elif token == "M":
-                row["material"] = reader.word()
+                row["max_instances"] = reader.number()
+            elif token == "T":
+                row["material"] = reader.string()
             else:
                 row["other"].append(token + " " + reader.line())
         result.append(row)
@@ -309,8 +311,10 @@ def friendly(section):
                 output.append(text_field("ed " + key, description))
             for location, modifier in row["applies"]:
                 output.append(field("ap", str(location) + " " + str(modifier)))
+            if row["max_instances"] is not None:
+                output.append(field("mi", row["max_instances"]))
             if row["material"] is not None:
-                output.append(field("mi", row["material"]))
+                output.append(field("mt", row["material"]))
     elif section.name == "ROOMS":
         for row in section.data:
             if row["numbers"][0] or row["other"]:
