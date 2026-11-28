@@ -184,6 +184,7 @@ my %mob_archetype = map { $_ => 1 } qw/
         soul_collector angel spectral_minion giant_raven
         giant_sea_slug marple ingkludd deepsea_harpy water_giant lorwyn_merrow deinosuchus mosasaur wretchglow deep_scion anguillian ocean_strider pearl_dragon stone_urchin scrag ashiera ocean_sprite giant_seahorse newborn_giant_seahorse vapour_imp sea_wyrm myrmyxicus
         adult_silver_dragon
+        rust_monster enchanted_portrait werewolf_wolf_form iron_golem
 /;
 
 my %mob_act = (
@@ -437,7 +438,7 @@ my @mob_spec = qw/
     spec_firedrake spec_guardian_daemon
     spec_electric_eel spec_bear spec_elephant spec_constrictor spec_breath_gas_anatomical spec_cooshee spec_brownie spec_poison_bite spec_breath_acid_anatomical spec_breath_fire_anatomical
     spec_breath_gold_anatomical spec_breath_any_anatomical spec_breath_frost_anatomical spec_breath_lightning_anatomical spec_breath_steam_anatomical spec_psionic_thief spec_cleric_adept
-    spec_faerie_dragon      spec_duergar            spec_swallow            spec_poison_palm spec_poison_claw spec_breath_brass spec_breath_silver spec_paralysing_bite spec_myconid_spores spec_engulf spec_camel_spit spec_manticore spec_alhoon
+    spec_faerie_dragon      spec_duergar            spec_swallow            spec_poison_palm spec_poison_claw spec_breath_brass spec_breath_silver spec_rust_monster spec_iron_golem_gas spec_paralysing_bite spec_myconid_spores spec_engulf spec_camel_spit spec_manticore spec_alhoon
     spec_cast_slow
     spec_beholder spec_lamia spec_mimic spec_cast_construct_adept
     spec_executioner_local spec_grell spec_flind spec_otyugh spec_horn_gore spec_terrifying_roar spec_confusing_gaze spec_confusing_presence spec_draining_breath spec_breath_crystal spec_elemental_burst spec_sprite spec_innate_fade spec_vine_grip spec_wisp_lightning spec_acid_spray spec_gas_cloud spec_lightning_discharge spec_fire_surge spec_tentacle_grip spec_squid spec_golem_haste
@@ -1020,7 +1021,7 @@ while (1) {
                 next;
             }
 
-            next if &add_field_data(\%obj, $field, $data, 'vn nm sh lo ty ex we wg osl v0 v1 v2 v3 trd trt trc mi');
+            next if &add_field_data(\%obj, $field, $data, 'vn nm sh lo ty ex we wg osl v0 v1 v2 v3 trd trt trc mi mt');
             print "    line $line: obj: unknown field '$field'\n";
         }
 
@@ -1793,6 +1794,11 @@ foreach (0 .. $#objs) {
 
     if ($msg = &get_multiple_flags(\%obj, 'we', \%obj_we, '')) {
         print "$err $msg\n";
+        $obj_errors{$obj{'line'}}++;
+    }
+
+    if (exists $obj{'mt'} && ($obj{'mt'} !~ /\S/ || $obj{'mt'} =~ /[~\r\n]/)) {
+        print "$err field 'mt': use a nonempty material name without a tilde\n";
         $obj_errors{$obj{'line'}}++;
     }
 
@@ -3482,6 +3488,9 @@ if (@objs) {
 
         if ($obj{'mi'}) {
             print AREA "M $obj{'mi'}\n";
+        }
+        if (exists $obj{'mt'}) {
+            print AREA "T $obj{'mt'}~\n";
         }
     }
 

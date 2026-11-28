@@ -1138,6 +1138,7 @@ static void damage_from_object_internal(CHAR_DATA *ch, CHAR_DATA *victim,
                                        OBJ_DATA *source,
                                        const FIREBRAND_COMPONENT *firebrand, BLOOD_CONTACT *blood)
 {
+        int contact_damage = 0;
         if (source && !bodypart_weapon_usable(ch, source))
                 return;
         if (!ch || !victim || ch->deleted || victim->deleted
@@ -1152,7 +1153,9 @@ static void damage_from_object_internal(CHAR_DATA *ch, CHAR_DATA *victim,
         damage_internal(
             ch, victim, dam, dt, poison,
             object_attack_resistance_types(dt, source), FALSE, TRUE, FALSE,
-            0, 0, 0, firebrand, NULL, blood, serrated_weapon_contact(source));
+            0, 0, 0, firebrand, &contact_damage, blood, serrated_weapon_contact(source));
+        if (contact_damage > 0)
+                creature_rust_contact(ch, victim, source);
 }
 
 /*
@@ -1713,6 +1716,8 @@ static bool one_hit_internal(CHAR_DATA *ch, CHAR_DATA *victim, int dt,
                             TRUE, FALSE, 0, 0, 0, &firebrand, &contact_damage, &blood,
                             serrated_weapon_contact(wield));
 
+                        if (wield && contact_damage > 0)
+                                creature_rust_contact(ch, victim, wield);
                         /* Finish the original hit before its touch can cause another death. */
                         if (!wield && IS_NPC(ch))
                                 lich_chill_touch_after_hit(
@@ -2223,6 +2228,7 @@ static void damage_internal(CHAR_DATA *ch,
         int retaliation_hit_before;
         unsigned long int regeneration_types;
         int elemental_contact_damage = UMAX(0, dam);
+        int fire_repair_contact = 0;
         ROOM_INDEX_DATA *elemental_contact_room = victim->in_room;
         unsigned long int elemental_reaction_types = res_types;
 
@@ -2244,6 +2250,16 @@ static void damage_internal(CHAR_DATA *ch,
         {
                 act("$C is {WINVULNERABLE{x and cannot be physically harmed.", ch, NULL, victim, TO_CHAR);
                 return;
+        }
+
+        /* A fire-repaired body still takes the blade's physical damage. */
+        if (!forced_fall && firebrand && firebrand->bonus > 0 && firebrand->total > 0
+        && !(res_types & RES_FIRE)
+        && creature_trait_value(victim, CREATURE_TRAIT_FIRE_HEALING_PERCENT) > 0)
+        {
+                fire_repair_contact = (int)((long long)elemental_contact_damage
+                    * firebrand->bonus / firebrand->total);
+                dam = UMAX(0, dam - fire_repair_contact);
         }
 
         /*
@@ -2608,7 +2624,15 @@ static void damage_internal(CHAR_DATA *ch,
         && (dam > 0 || resistance_result == RES_RESULT_IMMUNE)
         && (!physical_contact || !IS_NPC(ch)
             || ch->ghost_phase != GHOST_PHASE_ETHEREAL))
-                creature_elemental_reaction(victim, elemental_contact_damage, elemental_reaction_types);
+        {
+                if (fire_repair_contact > 0)
+                {
+                        creature_elemental_reaction(victim, fire_repair_contact, RES_FIRE);
+                        elemental_reaction_types &= ~(unsigned long int)RES_FIRE;
+                }
+                if (!victim->deleted && victim->in_room == elemental_contact_room)
+                        creature_elemental_reaction(victim, elemental_contact_damage, elemental_reaction_types);
+        }
 
         if (dt != TYPE_UNDEFINED)
         {
@@ -2664,7 +2688,8 @@ static void damage_internal(CHAR_DATA *ch,
                 creature_elemental_reaction(ch, firedam, RES_FIRE);
                 if (!IS_NPC(ch)
                 || creature_trait_value(ch, CREATURE_TRAIT_FIRE_COLD_SLOW_TICKS) > 0
-                || creature_trait_value(ch, CREATURE_TRAIT_ELECTRICITY_HEALING_PERCENT) > 0)
+                || creature_trait_value(ch, CREATURE_TRAIT_ELECTRICITY_HEALING_PERCENT) > 0
+                || creature_trait_value(ch, CREATURE_TRAIT_FIRE_HEALING_PERCENT) > 0)
                 {
                         firedam = apply_resistance_to_damage(
                             ch, firedam, RES_FIRE);
@@ -4119,16 +4144,23 @@ void change_fighting(CHAR_DATA *ch, CHAR_DATA *victim)
         refresh_combat_gear_stealth(ch);
 }
 
-/* Some reviewed creatures leave their attached weapons as ordinary loot. */
-static bool detach_body_weapon_loot(CHAR_DATA *ch, OBJ_DATA *obj)
+/* Reviewed body weapons and armour can detach as ordinary loot. */
+static bool detach_bodypart_loot(CHAR_DATA *ch, OBJ_DATA *obj)
 {
+        int category;
         if (!IS_NPC(ch) || !IS_OBJ_STAT(obj, ITEM_BODY_PART)
-        || obj->item_type != ITEM_WEAPON || !IS_SET(obj->wear_flags, ITEM_TAKE)
-        || creature_trait_value(ch, CREATURE_TRAIT_BODY_WEAPON_LOOT) <= 0)
+        || !IS_SET(obj->wear_flags, ITEM_TAKE))
                 return FALSE;
-
+        if (obj->item_type == ITEM_WEAPON
+        && creature_trait_value(ch, CREATURE_TRAIT_BODY_WEAPON_LOOT) > 0)
+                category = 0;
+        else if (obj->item_type == ITEM_ARMOR
+        && creature_trait_value(ch, CREATURE_TRAIT_BODY_ARMOUR_LOOT) > 0)
+                category = 1;
+        else
+                return FALSE;
         REMOVE_BIT(obj->extra_flags, ITEM_BODY_PART);
-        obj->value[0] = 0; /* It is held loot now, not an attached body region. */
+        obj->value[category] = 0; /* It is detached loot now, not a body region. */
         return TRUE;
 }
 
@@ -4229,7 +4261,7 @@ void make_corpse(CHAR_DATA *ch)
                         extract_obj(obj);
 
                 else if (IS_SET(obj->extra_flags, ITEM_BODY_PART)
-                         && !detach_body_weapon_loot(ch, obj))
+                         && !detach_bodypart_loot(ch, obj))
                         extract_obj(obj);
 
                 else if (!IS_NPC(ch) || leaves_corpse)
@@ -12238,7 +12270,7 @@ bool remove_bodypart(CHAR_DATA *ch, int iWear, bool fReplace)
         if (!IS_SET(ch->in_room->room_flags, ROOM_NO_DROP))
         {
                 obj_from_char(obj);
-                detach_body_weapon_loot(ch, obj);
+                detach_bodypart_loot(ch, obj);
                 obj_to_room(obj, ch->in_room);
 
                 if (plural)

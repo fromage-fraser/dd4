@@ -1113,16 +1113,23 @@ bool undead_protection_blocks_aggression(CHAR_DATA *mob,
 /* These are werewolf instincts, so changing form does not switch them off. */
 int supernatural_defence_bonus(CHAR_DATA *victim, int effect_types)
 {
-        if (!victim || IS_NPC(victim)
-        ||  victim->sub_class != SUB_CLASS_WEREWOLF)
+        int bonus = 0;
+        bool player_werewolf;
+        if (!victim)
                 return 0;
-
-        /* An effect gets the strongest matching bonus, never their sum. */
+        player_werewolf = !IS_NPC(victim)
+            && victim->sub_class == SUB_CLASS_WEREWOLF;
+        /* An effect uses its strongest matching benefit, never their sum. */
         if (effect_types & SUPERNATURAL_FEAR)
-                return 15;
-        if (effect_types & (SUPERNATURAL_DRAIN | SUPERNATURAL_CONTROL))
-                return 10;
-        return 0;
+                bonus = UMAX(player_werewolf ? 15 : 0, creature_trait_value(victim,
+                    CREATURE_TRAIT_FEAR_SAVE_BONUS_PERCENT));
+        if (effect_types & SUPERNATURAL_DRAIN)
+                bonus = UMAX(bonus, UMAX(player_werewolf ? 10 : 0, creature_trait_value(victim,
+                    CREATURE_TRAIT_DRAIN_SAVE_BONUS_PERCENT)));
+        if (effect_types & SUPERNATURAL_CONTROL)
+                bonus = UMAX(bonus, UMAX(player_werewolf ? 10 : 0, creature_trait_value(victim,
+                    CREATURE_TRAIT_CONTROL_SAVE_BONUS_PERCENT)));
+        return URANGE(0, bonus, 100);
 }
 
 /* Lower an existing attack threshold without adding another roll. */
