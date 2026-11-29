@@ -15349,3 +15349,169 @@ All 47 portrait and 87 room filenames keep their exact current dd-gui names.
 Portraits 26711, 26712, 26713, 26723 and 26735 now match the approved human,
 organic rust-monster and wolf-form descriptions. Durtreg's existing female
 portrait and all room images remain.
+
+High Tower of Sorcery
+---------------------
+
+All 66 definitions in hitower.are, 1300-1365, now select reviewed archetypes.
+The catalogue has 42 basic species, 567 archetypes, 70 internal traits and
+152 Scribe special names. Existing indices and all 559 previous ordinary
+profiles and their 69 earlier trait values stay unchanged.
+
+Append detached_body_parts at species index 41. It is an organic body plan
+for creatures consisting of detached parts, with no head, arms, legs, heart,
+speech or corpse by default. It supplies no eyes until an archetype asks
+for them. It does not imply undeath, an inorganic material or mindlessness.
+The internal torso_absent trait is 1 on this species; it is zero on all
+earlier species and archetypes. MSTAT shows its value and species origin.
+No new area field, Scribe trait command, body-part bit or trauma bit exists.
+
+Eight archetypes append at indices 559-566: diamond_golem, wooden_golem,
+bronze_golem, cloth_golem, adamantite_golem, animated_broom, animated_hands
+and animated_eyes. Scribe uses their names, not their numeric indices.
+Species and trait selection remain internal to those profiles.
+
+People and familiars
+
+The 46 people use humanoid/human. Most keep 175 cm/75 kg/Medium defaults.
+Emaciated adventurer 1301 uses 175/50; young apprentices 1315-1318 use 165/55;
+the small old illusionist 1348 uses 155/50; tall gangly necromancer 1349 uses
+190/65. These measurements are descriptive estimates. The illusionist is
+a man showing a dragon illusion, not a three-headed dragon archetype.
+
+Faceless witch 1352 keeps human and its magical mind, voice and casting.
+Its individual body XOR removes PART_EYE and adds BODY_NO_EYES. The raw
+mask is intentional: blindly adding no_eyes while retaining PART_EYE would
+leave HAS_EYES true. Its existing detection/perception behaviour remains.
+
+Kitten 1319 and familiars 1355/1358/1361/1363 use domestic_cat under
+quadrupedal_mammal. Kitten dimensions are 20 cm shoulder/1 kg/30 cm length.
+The ordinary familiars keep 30/4/50; the unusually large calico 1363 uses
+60/20/100 and Medium. Keep all four familiar mage-casting overrides and
+the calico's collar. Weights remain whole kilograms; unspecified mass is
+unknown, not a claim that a creature weighs nothing.
+
+Golems
+
+All eight golems use bipedal_construct. Granite 1342 reuses stone_golem
+(290 cm/900 kg/Large) and its Slow special. Flesh 1344 uses flesh_golem
+(230/160/Large), with its existing electricity repair and fire/cold slowing.
+Clay 1347 uses clay_golem (244/272/Large), its Haste and established defences.
+These are the existing DD 4 adaptations of the second-edition golem entries.
+
+The five new variants are DD 4 construction profiles with approved estimated
+measurements, not a claim that the sourcebook supplies those exact values:
+
+    diamond_golem:   366 cm/1800 kg,Large,HUGE; armour-8; XP+10 percent.
+    wooden_golem:   220 cm/120 kg,Large; armour-3; XP+5 percent.
+    bronze_golem:   244 cm/900 kg,Large; armour-6; XP+10 percent.
+    cloth_golem:    175 cm/15 kg,Medium; armour 0; XP+0.
+    adamantite_golem:366 cm/2500 kg,Large,HUGE; armour-10; XP+10 percent.
+
+They are mindless, bloodless, analgic and soulless, with no speech or living
+organs. They use magical blunt fists, RES_MAGIC and immunity to poison,
+drain, sleep, charm, hold and paralysis. Diamond/bronze/adamantite also have
+Nonmagic immunity. Wood/cloth can be hit by ordinary weapons and are
+vulnerable to fire. Their current corpse/wreckage behaviour is retained.
+They do not inherit iron-golem gas or elemental reactions by association.
+Existing alignments, aggression, sentinel and scavenger choices remain.
+
+Use authored composition only. Bronze is not given a ferrous trait, and
+dark adamantite is not assumed to be iron. No item tags, material catalogue
+expansion or wider materials pass is included.
+
+Animated guardians and targeting
+
+animated_broom uses limbless_construct,140 cm/2 kg/Small. Its inherited
+no_speech bit is deliberately XORed off: this broom's description quotes
+an insult. It has an enchanted mind, but no blood, pain, soul, organs or
+biological corpse. Keep its individual spec_thief role. It is not given
+flight merely because other magical brooms can fly.
+
+animated_hands uses detached_body_parts,20 cm length/1 kg/Small. Its only
+anatomical additions are PART_HANDS and PART_FINGERS. It floats and is
+mindless, organic, bloodless, analgic and soulless. Armour is-3, natural
+contact is blunt, with Slash resistance, Cold vulnerability and immunity
+to Poison/Drain/Sleep/Charm/Hold/Paralysis. It is not undead. This is a
+floating paired adaptation inspired by the second-edition crawling claw.
+
+spec_strangling_hands has a 15% opportunity to briefly squeeze the
+current opponent's throat. Damage is2d(max(1,(level+1)/2)), bounded by the
+server's level range and resolved as ordinary Nonmagic/Blunt contact. It does not
+apply Hold, repeated suffocation or an execution rule. Target size must be
+Small/Medium, with a head and without HUGE. Native action/status, ownership,
+SAFE, phase and contact defences apply. It works physically in NoMagic.
+It uses the shared bounded-power guard: after messages, actors must still
+have the same identities, generations, room and combat relationship.
+Re-entrant calls cannot squeeze again inside the same activation. The
+ordinary special XP rating is+5, matching spec_constrictor.
+
+Arm trauma stops grasping. A creature with PART_HANDS but no arms accepts
+TARGET HAND or TARGET HANDS, using existing arm trauma and Regenerate
+recovery. It does not pretend to have arms. The existing arm and other
+targeting paths remain. The detached-parts torso_absent trait rejects
+TARGET TORSO/BODY for these hands and eyes; ordinary attacks still work.
+This is a code-only anatomy trait, not a new flag or per-mob area override.
+
+animated_eyes also uses detached_body_parts,6 cm length/Small, with mass
+unspecified. It restores actual eyes by cancelling no_eyes and adding
+PART_EYE. It has a magical mind without a biological brain, blood or pain.
+It is organic, soulless, flying and corpseless, with Poison/Drain/Sleep
+immunity. Keep its individual spec_cast_undead curse/cold-magic role.
+A caster's spell list does not define its species. This is not a new gaze
+that requires a head; normal eye trauma still affects its real eyes.
+
+Dancing sword 1335 reuses animated_blade with 100 cm length/3 kg/Small and
+the existing slashing-body trait. No second weapon object is created.
+Shadow 1300, skeleton 1350 and giant zombie 1351 use their existing undead
+profiles instead of generic undead casting. The shadow keeps its authored
+invisibility/detection/sneak and native strength-drain touch. The giant
+uses 450 cm/700 kg/Large/HUGE and keeps its equipped club 1381.
+
+Ranks, resets and preservation
+
+Grand Mistress 1364 is Boss. Order leaders 1356/1359/1362 are Elite.
+Department heads 1332/1334/1336/1337/1338/1340/1341/1348/1349 and the powerful
+former guild wizard 1354 are Rare. The other 52 definitions remain Common,
+including all constructs and familiars. Existing Rare/Elite/Boss HP factors
+are 2/5/7 and apply once. Base levels, dice and other authored settings stay.
+Edgar's level-one bunny-slayer joke is not a rank promotion. Only his
+undefined ACT value 16 is cleared.
+
+Wandering wizard 1365 now has one cap-1 reset in hallway 1372, among the
+specialist floors. Preserve its passive wandering, detection, sneak and
+casting. Existing resets/caps remain. Population is 110 initially and 123
+once the existing caps fill, with 48 carried objects. The eyes' different
+existing caps fill over more than one reset; do not flatten that design.
+
+Keep both shops and all three complete teachers.1328 retains base 25 and
+every existing 85-percent lesson;1337 retains base 25 and Summoning/
+Conjuration 85;1364 retains base 50 and its three 100-percent lessons.
+Keep their practice flags, the safe lounges, gear, wear slots, carried
+treasury key and the external mithril-bar 1312 reset in Sahuagin Market.
+Keep all 183 room flags/exits, especially NO_UNDEAD 1465/1466/1467/1469/1480.
+The prisoner's muzzle wording and casting remain deliberately ambiguous.
+
+Grand Mistress 1364 already has female sex 2 and a matching female portrait.
+The stray Grand Master wording in her prose, reset comment and room 1476
+is corrected. Apprentice 1357 also already has female sex 2 and she/her prose;
+her portrait is corrected to agree. Six other portraits now match the
+approved human identities, and 1313 shows genuinely detached eyes.
+Rooms 1412/1462 keep their images under dd-gui's exact dotted filenames:
+1412_it_is_very_dark_here....png and 1462_it_is_very_dark_here....png.
+
+Scribe and conversion
+
+From the checkout root on Windows or Linux:
+
+    python builder/scribe/are 2 src.py server/area/example.are example.src
+    perl builder/scribe/scribe.pl example.src example.are
+
+Use the actual filenames. Current authored .src/.are pairs must agree in
+both directions, including raw XOR masks, metadata, music and programs.
+Do not replace a current authored source with a fresh import merely to
+reformat it. There is no hitower.src in this revision. Its full native
+reverse/forward check uses a disposable source outside the project.
+All four existing source exports remain unchanged, including exact Eakos.
+The material/instance commands stay independent: mt writes native T,
+while mi writes native M. No material inference is added.

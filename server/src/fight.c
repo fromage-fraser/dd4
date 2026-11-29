@@ -5871,6 +5871,7 @@ void do_target(CHAR_DATA *ch, char *argument)
         int dot_dam;
         char msg[MAX_STRING_LENGTH];
         bool support_effect_applied = FALSE;
+        bool target_hands = FALSE;
 
         one_argument(argument, arg);
         victim = ch->fighting;
@@ -6450,6 +6451,10 @@ void do_target(CHAR_DATA *ch, char *argument)
 
                 /* PLAYER VERSUS MOB or MOB VERSUS MOB STARTS HERE */
 
+                target_hands = !HAS_ARMS(victim)
+                    && (victim->body_form & PART_HANDS)
+                    && (!str_cmp(arg, "hand") || !str_cmp(arg, "hands"));
+
                 if (((!str_cmp(arg, "eye")) || (!str_cmp(arg, "eyes"))) && HAS_EYES(victim))
                 {
                         WAIT_STATE(ch, PULSE_VIOLENCE);
@@ -6617,25 +6622,36 @@ void do_target(CHAR_DATA *ch, char *argument)
                         }
                         return;
                 }
-                else if (((!str_cmp(arg, "arm")) || (!str_cmp(arg, "arms"))) && HAS_ARMS(victim))
+                else if (target_hands
+                    || ((!str_cmp(arg, "arm") || !str_cmp(arg, "arms")) && HAS_ARMS(victim)))
                 {
                         WAIT_STATE(ch, PULSE_VIOLENCE);
-                        send_to_char("You <10>target<0> your opponent's <174>ARM<0> with a strike!\n\r", ch);
+                        send_to_char(target_hands ? "You <10>target<0> your opponent's <174>HANDS<0> with a strike!\n\r"
+                            : "You <10>target<0> your opponent's <174>ARM<0> with a strike!\n\r", ch);
 
                         if ((!IS_NPC(ch) && (number_percent() < UMAX(5, ((ch->pcdata->learned[gsn_target]) - (victim->level - ch->level))))) || (IS_NPC(ch) && (number_percent() < ch->level)))
                         {
                                 WAIT_STATE(ch, 2 * PULSE_VIOLENCE);
 
-                                arena_commentary("$n targets $N's <174>ARM<0> with a strike!", ch, victim);
+                                arena_commentary(target_hands ? "$n targets $N's <174>HANDS<0> with a strike!"
+                            : "$n targets $N's <174>ARM<0> with a strike!", ch, victim);
 
                                 if (!IS_AFFECTED(victim, AFF_ARM_TRAUMA))
                                 {
-                                        act("You successfully attack $N's arm, and <174>mutilate it beyond recognition<0>!", ch, NULL, victim, TO_CHAR);
-                                        act("$n strikes you in the arm -- it is <174>mutilated beyond recognition<0>!", ch, NULL, victim, TO_VICT);
-                                        act("$n strikes $N in the arm!", ch, NULL, victim, TO_NOTVICT);
-                                        arena_commentary("$n strikes $N solidly in the arm!", ch, victim);
+                                        act(target_hands ? "You successfully attack $N's hands, and <174>seriously damage them<0>!"
+                            : "You successfully attack $N's arm, and <174>mutilate it beyond recognition<0>!", ch, NULL, victim, TO_CHAR);
+                                        act(target_hands ? "$n strikes your hands -- they are <174>seriously damaged<0>!"
+                            : "$n strikes you in the arm -- it is <174>mutilated beyond recognition<0>!", ch, NULL, victim, TO_VICT);
+                                        act(target_hands ? "$n strikes $N's hands!"
+                            : "$n strikes $N in the arm!", ch, NULL, victim, TO_NOTVICT);
+                                        arena_commentary(target_hands ? "$n strikes $N's hands solidly!"
+                            : "$n strikes $N solidly in the arm!", ch, victim);
 
                                         damage(ch, victim, number_range(10, ch->level), gsn_target, FALSE);
+                                        if (victim->deleted || victim->position == POS_DEAD
+                                        || victim->in_room != ch->in_room)
+                                                return;
+
 
                                         af.type = gsn_arm_trauma;
                                         af.duration = -1;
@@ -6648,7 +6664,8 @@ void do_target(CHAR_DATA *ch, char *argument)
                                 }
                                 else
                                 {
-                                        act("<6>You have already inflicted critical arm damage on $N.<0>", ch, NULL, victim, TO_CHAR);
+                                        act(target_hands ? "<6>You have already seriously damaged $N's hands.<0>"
+                            : "<6>You have already inflicted critical arm damage on $N.<0>", ch, NULL, victim, TO_CHAR);
                                 }
 
                                 /* chance of removing any "arm" ITEM_BODY_PARTs ch is wearing, whether arm trauma has
@@ -6865,7 +6882,8 @@ void do_target(CHAR_DATA *ch, char *argument)
                         }
                         return;
                 }
-                else if ((!str_cmp(arg, "torso")) || (!str_cmp(arg, "body")))
+                else if ((!str_cmp(arg, "torso") || !str_cmp(arg, "body"))
+                    && creature_trait_value(victim, CREATURE_TRAIT_TORSO_ABSENT) <= 0)
                 {
                         WAIT_STATE(ch, PULSE_VIOLENCE);
                         send_to_char("You <10>target<0> your opponent's <173>TORSO<0> with a strike!\n\r", ch);

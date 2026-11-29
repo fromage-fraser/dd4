@@ -719,6 +719,19 @@ const struct species_type species_table[MAX_SPECIES] =
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
                 NULL, NULL, NULL, MOB_SPECIAL_CHANCES_INHERIT,
                 GHOST_PHASE_NONE, MOB_TEMPLATE_UNSET
+        },
+        /* A detached part keeps only the anatomy its archetype supplies. */
+        {
+                "detached_body_parts", 0, 0,
+                BODY_NO_HEAD | BODY_NO_EYES | BODY_NO_ARMS | BODY_NO_LEGS
+                    | BODY_NO_HEART | BODY_NO_SPEECH | BODY_NO_CORPSE,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                NULL, NULL, NULL, MOB_SPECIAL_CHANCES_INHERIT,
+                GHOST_PHASE_NONE, MOB_TEMPLATE_UNSET
         }
 };
 
@@ -6852,6 +6865,86 @@ const struct mob_type mob_table[MAX_MOB] =
                 366, 2300, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_iron_golem_gas", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "diamond_golem", "bipedal_construct", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                BODY_NO_SPEECH | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS | BODY_HUGE,
+                0, RES_MAGIC, 0, RES_POISON | RES_DRAIN | RES_SLEEP | RES_CHARM | RES_HOLD | RES_PARALYSIS | RES_NONMAGIC,
+                0, 0, 0, 0,
+                366, 1800, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 10, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "wooden_golem", "bipedal_construct", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                BODY_NO_SPEECH | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS,
+                0, RES_MAGIC, RES_FIRE, RES_POISON | RES_DRAIN | RES_SLEEP | RES_CHARM | RES_HOLD | RES_PARALYSIS,
+                0, 0, 0, 0,
+                220, 120, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 5, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "bronze_golem", "bipedal_construct", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                BODY_NO_SPEECH | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS,
+                0, RES_MAGIC, 0, RES_POISON | RES_DRAIN | RES_SLEEP | RES_CHARM | RES_HOLD | RES_PARALYSIS | RES_NONMAGIC,
+                0, 0, 0, 0,
+                244, 900, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 10, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "cloth_golem", "bipedal_construct", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                BODY_NO_SPEECH | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS,
+                0, RES_MAGIC, RES_FIRE, RES_POISON | RES_DRAIN | RES_SLEEP | RES_CHARM | RES_HOLD | RES_PARALYSIS,
+                0, 0, 0, 0,
+                175, 15, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "adamantite_golem", "bipedal_construct", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                BODY_NO_SPEECH | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS | BODY_HUGE,
+                0, RES_MAGIC, 0, RES_POISON | RES_DRAIN | RES_SLEEP | RES_CHARM | RES_HOLD | RES_PARALYSIS | RES_NONMAGIC,
+                0, 0, 0, 0,
+                366, 2500, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 10, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "animated_broom", "limbless_construct", "icon1", "icon2",
+                0, 0,
+                BODY_NO_SPEECH | BODY_NO_CORPSE | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS,
+                0, 0, 0, RES_POISON | RES_DRAIN | RES_SLEEP,
+                0, 0, 0, 0,
+                140, 2, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "animated_hands", "detached_body_parts", "icon1", "icon2",
+                0, AFF_FLYING | AFF_MINDLESS,
+                PART_HANDS | PART_FINGERS | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS,
+                0, RES_SLASH, RES_COLD, RES_POISON | RES_DRAIN | RES_SLEEP | RES_CHARM | RES_HOLD | RES_PARALYSIS,
+                0, 0, 0, 0,
+                0, 1, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "spec_strangling_hands", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 20
+        },
+        {
+                "animated_eyes", "detached_body_parts", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_NO_EYES | PART_EYE | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS,
+                0, 0, 0, RES_POISON | RES_DRAIN | RES_SLEEP,
+                0, 0, 0, 0,
+                0, 0, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 6
         }
 };
 
@@ -6973,6 +7066,7 @@ typedef enum creature_trait_effect
         TRAIT_SUPERNATURAL_SAVE_BONUS,
         TRAIT_RUST_SUSCEPTIBLE,
         TRAIT_RUST_CONTACT_PERCENT,
+        TRAIT_TORSO_ABSENT,
         TRAIT_EFFECT_COUNT
 } CREATURE_TRAIT_EFFECT;
 
@@ -7110,7 +7204,8 @@ static const CREATURE_TRAIT_DEFINITION creature_trait_definitions[] =
         {"fire_healing_pct", TRAIT_ELEMENTAL_REACTION_QUANTITY, NULL},
         {"electricity_slow_ticks", TRAIT_ELEMENTAL_REACTION_QUANTITY, NULL},
         {"rust_susceptible", TRAIT_RUST_SUSCEPTIBLE, NULL},
-        {"rust_contact_pct", TRAIT_RUST_CONTACT_PERCENT, NULL}
+        {"rust_contact_pct", TRAIT_RUST_CONTACT_PERCENT, NULL},
+        {"torso_absent", TRAIT_TORSO_ABSENT, NULL}
 };
 
 static const CREATURE_TRAIT_CHANGE guardian_daemon_trait_changes[] =
@@ -8498,8 +8593,14 @@ static const CREATURE_TRAIT_CHANGE triton_trait_changes[] =
 };
 
 /* Add body defaults here when a reviewed species needs them. */
+static const CREATURE_TRAIT_CHANGE detached_body_parts_traits[] =
+{
+        {CREATURE_TRAIT_TORSO_ABSENT, 1}
+};
 static const CREATURE_TRAIT_PROFILE species_trait_profiles[] =
 {
+        {"detached_body_parts", NULL, detached_body_parts_traits,
+            TRAIT_ITEMS(detached_body_parts_traits)},
         {NULL, NULL, NULL, 0}
 };
 static const CREATURE_TRAIT_CHANGE frozen_bird_head_traits[] =
@@ -8810,8 +8911,50 @@ static const CREATURE_TRAIT_CHANGE iron_golem_trait_changes[] =
         {CREATURE_TRAIT_RUST_SUSCEPTIBLE, 1}
 };
 
+static const CREATURE_TRAIT_CHANGE diamond_golem_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -8},
+        {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 7},
+        {CREATURE_TRAIT_MAGICAL_NATURAL_ATTACKS, 1}
+};
+static const CREATURE_TRAIT_CHANGE wooden_golem_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -3},
+        {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 7},
+        {CREATURE_TRAIT_MAGICAL_NATURAL_ATTACKS, 1}
+};
+static const CREATURE_TRAIT_CHANGE bronze_golem_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6},
+        {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 7},
+        {CREATURE_TRAIT_MAGICAL_NATURAL_ATTACKS, 1}
+};
+static const CREATURE_TRAIT_CHANGE cloth_golem_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, 0},
+        {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 7},
+        {CREATURE_TRAIT_MAGICAL_NATURAL_ATTACKS, 1}
+};
+static const CREATURE_TRAIT_CHANGE adamantite_golem_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -10},
+        {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 7},
+        {CREATURE_TRAIT_MAGICAL_NATURAL_ATTACKS, 1}
+};
+static const CREATURE_TRAIT_CHANGE animated_hands_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -3},
+        {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 8}
+};
+
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
+        {"diamond_golem", NULL, diamond_golem_traits, TRAIT_ITEMS(diamond_golem_traits)},
+        {"wooden_golem", NULL, wooden_golem_traits, TRAIT_ITEMS(wooden_golem_traits)},
+        {"bronze_golem", NULL, bronze_golem_traits, TRAIT_ITEMS(bronze_golem_traits)},
+        {"cloth_golem", NULL, cloth_golem_traits, TRAIT_ITEMS(cloth_golem_traits)},
+        {"adamantite_golem", NULL, adamantite_golem_traits, TRAIT_ITEMS(adamantite_golem_traits)},
+        {"animated_hands", NULL, animated_hands_traits, TRAIT_ITEMS(animated_hands_traits)},
         {"rust_monster", NULL, rust_monster_trait_changes, TRAIT_ITEMS(rust_monster_trait_changes)},
         {"werewolf_wolf_form", "wolf", werewolf_wolf_form_trait_changes, TRAIT_ITEMS(werewolf_wolf_form_trait_changes)},
         {"iron_golem", "stone_golem", iron_golem_trait_changes, TRAIT_ITEMS(iron_golem_trait_changes)},
@@ -12680,6 +12823,7 @@ static int mob_special_exp_bonus(SPEC_FUN *special)
                 { "spec_poison", 5 },
                 { "spec_bear", 5 },
                 { "spec_constrictor", 5 },
+                { "spec_strangling_hands", 5 },
                 { "spec_fascinating_gaze", 5 },
                 { "spec_draining_bite", 10 },
                 { "spec_electric_eel", 10 },

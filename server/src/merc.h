@@ -3697,8 +3697,8 @@ typedef enum resistance_result
         RES_RESULT_VULNERABLE
 } RESISTANCE_RESULT;
 
-#define MAX_MOB 559
-#define MAX_SPECIES 41
+#define MAX_MOB 567
+#define MAX_SPECIES 42
 #define MAX_RANK 6
 
 /* mob_spec_data Brutus */
@@ -6007,6 +6007,7 @@ DECLARE_SPEC_FUN(spec_bloodsucker_bite);
 DECLARE_SPEC_FUN(spec_breath_silver);
 DECLARE_SPEC_FUN(spec_rust_monster);
 DECLARE_SPEC_FUN(spec_iron_golem_gas);
+DECLARE_SPEC_FUN(spec_strangling_hands);
 void creature_rust_contact(CHAR_DATA *attacker, CHAR_DATA *rust, OBJ_DATA *weapon);
 void creature_elemental_reaction(CHAR_DATA *victim, int contact_damage, unsigned long int types);
 
@@ -6082,6 +6083,7 @@ typedef enum creature_trait
         CREATURE_TRAIT_ELECTRICITY_SLOW_TICKS,
         CREATURE_TRAIT_RUST_SUSCEPTIBLE,
         CREATURE_TRAIT_RUST_CONTACT_PERCENT,
+        CREATURE_TRAIT_TORSO_ABSENT,
         CREATURE_TRAIT_COUNT
 } CREATURE_TRAIT;
 /* Internal damage kinds keep trait strengths small and named. */

@@ -761,6 +761,7 @@ See 'HELP SUBCLASSES' for more information on subclasses.
 
 0 CHANGES~
 {WNovember 2026{x
+- Convert Tower of Sorcery mobs; add animated-hand targeting.
 - Convert Thoran mobs; fix resets and add rust/iron-golem powers.
 - Convert summoned mounts and demons; keep fire shields and add silver breath.
 - Convert Eakos creatures; keep ranks, fix imp claws and add aquatic regeneration.
@@ -2905,6 +2906,10 @@ tail, or torso, with various appropriate TRAUMA-based effects if successful.
 
 Note your target must be made of organic material and possess e.g. a head in
 order for a targeted strike to have any chance of success.
+
+Use TARGET HAND or TARGET HANDS against disembodied hands. A successful hit
+injures their grasp like arm trauma; Regenerate can repair that injury.
+Detached hands and eyes have no torso to target. Ordinary attacks still work.
 ~
 
 0 TRAUMA 'EYE TRAUMA' 'HEAD TRAUMA' 'ARM TRAUMA' 'LEG TRAUMA' 'HEART TRAUMA' 'TAIL TRAUMA' 'TORSO TRAUMA'~
