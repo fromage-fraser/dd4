@@ -18,10 +18,11 @@ The wizard looks old and senile, and yet he looks like a very powerful
 wizard. He is equipped with fine clothing, and is wearing many fine
 rings and bracelets.
 ~
-2|32768|16777216 0 900 S
+16809986 0 900 S
 55 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #3001
 baker~
 the baker~
@@ -30,10 +31,12 @@ The baker looks at you calmly, wiping flour from his face with one hand.
 A fat, nice looking baker. But you can see that he has many scars on his
 body.
 ~
-2|32768|16777216 0 900 S
+16809986 0 900 S
 50 2 2 1d1+30000 1d8+20
 0 0
 8 8 1
+< human~ common~
+MobWeight 110
 #3002
 grocer~
 the grocer~
@@ -41,10 +44,13 @@ A grocer stands at the counter, with a slightly impatient look on his face.
 ~
 A tall grocer, who moves two 200 pounds bags of flour around on his shoulders.
 ~
-2|32768|16777216 0 900 S
+16809986 0 900 S
 50 2 2 1d1+30000 1d8+20
 0 0
 8 8 1
+< human~ common~
+MobHeight 190
+MobWeight 100
 #3003
 weaponsmith~
 the weaponsmith~
@@ -52,10 +58,11 @@ A grizzled weaponsmith watches you closely.
 ~
 A grizzled weaponsmith, who has plied his trade for many years.
 ~
-2|32768|16777216 0 900 S
+16809986 0 900 S
 50 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #3004
 armourer armorer~
 the armourer~
@@ -64,10 +71,11 @@ An armourer stands here.
 An old but very strong armourer, he has made more armour in his
 lifetime than you have ever seen.
 ~
-2|32768|16777216 0 900 S
+16809986 0 900 S
 50 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #3005
 thief~
 the thief~
@@ -75,10 +83,11 @@ A thief, all dressed in black.
 ~
 Well COUNT your money!
 ~
-1|4|128 32768|65536 100 S
+133 98304 100 S
 8 13 3 8d8+80 1d5+5
 0 0
 8 8 1
+< human~ common~
 #3006
 captain~
 the captain~
@@ -86,7 +95,7 @@ A retired captain stands here, selling boats.
 ~
 This captain has killed more sharks than you have eaten peas.
 ~
-2|16777216 0 900 S
+16777218 0 900 S
 23 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
@@ -94,6 +103,7 @@ This captain has killed more sharks than you have eaten peas.
     say Visiting the western sea?  You'll want a boat, if so.  I can help!
 ~
 |
+< human~ common~
 #3007
 sailor~
 the sailor~
@@ -101,10 +111,11 @@ A sailor stands here, waiting to train you.
 ~
 He looks like a strong, fit sailor.
 ~
-2|512|16777216 0 900 S
+16777730 0 900 S
 23 -2 -13 23d23+230 1d4+23
 0 0
 8 8 1
+< human~ common~
 #3008
 boy~
 the pet shop boy~
@@ -112,10 +123,13 @@ A pet shop boy is here, humming gently.
 ~
 He is young and close-cropped and looks quite happy.
 ~
-2|32768|16777216 0 900 S
+16809986 0 900 S
 50 2 2 1d1+30000 1d8+20
 0 0
 8 8 1
+< human~ common~
+MobHeight 170
+MobWeight 60
 #3009
 jeweller~
 the jeweller~
@@ -123,10 +137,12 @@ The jeweller is standing behind the desk.
 ~
 He is fat and has a content although watchful look on his face.
 ~
-2|4096|32768|16777216 0 900 S
+16814082 0 900 S
 50 2 2 1d1+30000 1d10+90
 0 0
 8 8 1
+< human~ common~
+MobWeight 110
 #3010
 leather worker~
 the leather worker~
@@ -135,11 +151,11 @@ The leather worker is sitting by the table, sewing a leather cap.
 He looks like an honest, hard-working artisan who only just earns enough to
 keep himself going.
 ~
-2|32768|16777216 0 900 S
+16809986 0 900 S
 23 2 2 1d1+30000 1d8+20
 0 0
 8 8 1
-
+< human~ common~
 #3011
 executioner~
 the executioner~
@@ -148,7 +164,7 @@ The executioner is here polishing his blade.
 A masked man with muscles bulging all over his body.  You can tell by
 the look in his eyes that he enjoys seeing you cower in his presence.
 ~
-2|64|4096|16777216 8|128|2048|16777216 1000 S
+16781378 16779400 1000 S
 80 -10 -20 1e1+1499 1d4+30
 0 500000
 8 8 1
@@ -156,6 +172,9 @@ the look in his eyes that he enjoys seeing you cower in his presence.
 cackle
 ~
 |
+< human~ elite~
+MobHeight 190
+MobWeight 115
 #3012
 ~
 The Healer~
@@ -164,10 +183,11 @@ The Healer says Type 'heal' for services, or 'list' for holy supplies.
 ~
 Although retired from adventuring, The healer has made a comeback.
 ~
-2|64|4096|8192|32768|16777216|4294967296 8|128|8388608|16777216 1000 S
+4311789634 25165960 1000 S
 40 -10 -20 1r1+29999 2d4+30
 0 0
 8 8 1
+< human~ common~
 #3020
 guildmaster master~
 the guildmaster~
@@ -177,10 +197,11 @@ Even though your guildmaster looks old and tired, you can clearly see the
 vast amount of knowledge she possesses. She is wearing fine magic clothing,
 and you notice that she is surrounded by a blue shimmering aura.
 ~
-2|512|1024|32768|16777216 0 1000 S
+16811522 0 1000 S
 24 0 0 6d10+440 3d8+24
 0 0
 8 8 2
+< human~ rare~
 & 10 'teacher base'
 & 70 'protective magiks'
 & 70 'divination magiks'
@@ -200,10 +221,11 @@ Your guildmaster is standing here.
 You are in no doubt that this guildmaster is truly close to your god; he has
 a peaceful, loving look. You notice that he is surrounded by a white aura.
 ~
-2|512|1024|32768|16777216 128 1000 S
+16811522 128 1000 S
 24 0 0 6d10+440 3d8+24
 0 0
 8 8 1
+< human~ rare~
 & 10 'teacher base'
 & 70 'healing magiks'
 & 70 'harmful magiks'
@@ -228,10 +250,11 @@ You realize that whenever your guildmaster moves, you fail to notice it:
 the way of the true thief.  She is dressed in poor clothing, having
 the appearance of a beggar.
 ~
-2|512|1024|32768|16777216 0 1000 S
+16811522 0 1000 S
 24 0 0 6d10+440 3d8+24
 0 0
 8 8 2
+< human~ rare~
 & 10 'teacher base'
 & 70 'armed combat knowledge'
 & 70 'unarmed combat knowledge'
@@ -252,16 +275,18 @@ This is your master.  Big and strong with bulging muscles.  Several scars
 across his body prove that he was using arms before you were born.  He
 has a calm look on his face.
 ~
-2|512|1024|32768|16777216 0 1000 S
+16811522 0 1000 S
 24 0 0 6d10+440 3d8+24
 0 0
 8 8 1
+< human~ rare~
 & 10 'teacher base'
 & 70 'armed combat knowledge'
 & 70 'unarmed combat knowledge'
 & 70 'defense knowledge'
 & 70 'inner force'
-
+MobHeight 190
+MobWeight 105
 #3024
 sorcerer~
 the sorcerer~
@@ -271,10 +296,11 @@ He is an experienced mage who has specialized in the field of Combat Magic.
 He is here to guard the Mage's Guild and his superior knowledge of offensive
 as well as defensive spells make him a deadly opponent.
 ~
-2|512|32768|16777216 2 800 S
+16810498 2 800 S
 23 2 2 6d10+3900 1d8+22
 0 0
 8 8 1
+< human~ common~
 #3025
 templar~
 the knight templar~
@@ -285,10 +311,11 @@ His duty is to protect the faithful from persecution and infidel attacks and
 his religious devotion combined with his superior skill make him a deadly
 opponent.
 ~
-2|512|32768|16777216 0 800 S
+16810498 0 800 S
 23 2 2 6d10+3900 1d8+22
 0 0
 8 8 1
+< human~ common~
 #3026
 assassin~
 the assassin~
@@ -298,10 +325,11 @@ He is a thief who has specialized in killing others as effectively as possible,
 using all sorts of weapons.  His superior knowledge of how and where to use
 them combined with his extraordinary stealth makes him a deadly opponent.
 ~
-2|512|32768|16777216 65536 800 S
+16810498 65536 800 S
 23 4 4 6d10+3900 1d8+22
 0 0
 8 8 1
+< human~ common~
 #3027
 knight~
 the knight~
@@ -312,10 +340,11 @@ chivalrous deeds.  His duty is to protect the Guild of Swordsmen and his
 extreme skill combined with his experience in warfare makes him a deadly
 opponent.
 ~
-2|512|32768|16777216 0 800 S
+16810498 0 800 S
 23 0 0 6d10+5900 1d8+32
 0 0
 8 8 1
+< human~ common~
 #3040
 teller~
 the teller~
@@ -323,10 +352,13 @@ A bank teller watches you with a keen eye.
 ~
 This teller is a giant of a man. I would not mess with him.
 ~
-2|524288|16777216 0 900 S
+17301506 0 900 S
 500 2 2 1d1+30000 1d8+18
 0 0
 8 8 1
+< human~ common~
+MobHeight 205
+MobWeight 140
 #3041
 waiter~
 the waiter~
@@ -334,10 +366,11 @@ A waiter is going around from one place to another.
 ~
 A tired looking waiter.
 ~
-2|16777216 0 900 S
+16777218 0 900 S
 23 2 2 6d10+390 1d8+18
 0 0
 8 8 1
+< human~ common~
 #3042
 waiter~
 the waiter~
@@ -346,10 +379,11 @@ A waiter is serving tables.
 A man who in his young days was a famous sorcerer but now leads a quiet,
 peaceful life as a waiter.
 ~
-2|16777216 0 600 S
+16777218 0 600 S
 23 1 2 6d10+390 1d8+18
 0 0
 8 8 1
+< human~ common~
 #3043
 waiter~
 the waiter~
@@ -357,10 +391,11 @@ A waiter who seems to have reached contact with God.
 ~
 The waiter was once a powerful cleric but is now a waiter for his Guild.
 ~
-2|16777216 0 600 S
+16777218 0 600 S
 23 1 2 6d10+390 1d8+18
 0 0
 8 8 1
+< human~ common~
 #3044
 waiter~
 the waiter~
@@ -368,10 +403,11 @@ A waiter who knows where all his customers keep their money.
 ~
 The waiter does not look very trustworthy.
 ~
-2|16777216 0 600 S
+16777218 0 600 S
 23 1 2 6d10+390 1d8+18
 0 0
 8 8 1
+< human~ common~
 #3045
 waiter~
 the waiter~
@@ -379,10 +415,13 @@ A burly waiter moves around.
 ~
 A waiter who easily could kill you, and still carry quite a few firebreathers.
 ~
-2|16777216 0 600 S
+16777218 0 600 S
 23 1 2 6d10+390 1d8+18
 0 0
 8 8 1
+< human~ common~
+MobHeight 185
+MobWeight 100
 #3046
 filthy~
 Filthy~
@@ -391,10 +430,11 @@ Filthy is standing here, eager to serve you a special drink.
 Filthy looks real, ehm, dirty. He likes to keep his customers happy,
 but do not mess with him or else he'll get upset.
 ~
-2|16777216 0 600 S
+16777218 0 600 S
 23 1 2 1d1+30000 1d8+18
 0 0
 8 8 1
+< human~ common~
 #3050
 dealer dave~
 Dave the Dealer~
@@ -404,10 +444,11 @@ Dave looks just like the dealer hoodlum you see on T.V.  He's wearing a
 concert shirt and Levi 501's.  His hair is pulled back into a pony tail.
 He's here to sell you trash.  Or is it?
 ~
-4|64|16777216 8|32|512 0 S
+16777284 552 0 S
 45 15 -2 1d1+999 2d10+20
 0 0
 8 8 1
+< human~ common~
 #3060
 cityguard guard~
 the cityguard~
@@ -415,12 +456,15 @@ A cityguard stands here.
 ~
 A big, strong, helpful, trustworthy guard.
 ~
-1|64|32768|16777216 0 1000 S
+16810049 0 1000 S
 15 15 -2 15d15+150 1d4+10
 0 0
 8 8 1
+< human~ common~
 FStepCity sfx.foley.mob.3060.city~
 FStepInside sfx.foley.mob.3060.inside~
+MobHeight 185
+MobWeight 95
 #3061
 janitor~
 the janitor~
@@ -437,6 +481,7 @@ The janitor goes about his business.
     growl $n
 ~
 |
+< human~ common~
 #3062
 fido dog~
 the beastly fido~
@@ -445,12 +490,16 @@ Beastly Fido is here.
 Fido is a small dog that has a foul smell and pieces of rotted meat hanging
 around his teeth.
 ~
-1|32|128 0 -200 S
+161 0 -200 S
 0 20 10 1d6+4 1d4+0
-36 0
+0 0
 8 8 1
+< dog~ common~
 FStepCity sfx.foley.mob.3062.city~
 FStepInside sfx.foley.mob.3062.inside~
+MobHeight 40
+MobWeight 12
+MobLength 70
 #3063
 vagabond~
 the vagabond~
@@ -462,6 +511,7 @@ He looks pretty mean.
 5 16 5 2d6+60 1d8+0
 0 0
 8 8 1
+< human~ common~
 FStepCity sfx.foley.mob.3063.city~
 FStepInside sfx.foley.mob.3063.inside~
 #3064
@@ -491,6 +541,7 @@ say Ahh!  More spirits!  Good spirits!
 sing
 ~
 |
+< human~ common~
 #3065
 beggar~
 the beggar~
@@ -502,6 +553,7 @@ The beggar looks like she is fed up with life.
 1 20 9 2d6+10 1d5+0
 0 0
 8 8 2
+< human~ common~
 #3066
 cat~
 an alley cat~
@@ -509,10 +561,12 @@ An alley cat hisses at you.
 ~
 The alley cat is half starved and more than a little feral.
 ~
-1|32|128 0 -200 S
+161 0 -200 S
 0 20 10 1d6+4 1d4+0
-36 0
+0 0
 8 8 1
+< domestic_cat~ common~
+MobWeight 3
 #3067
 cityguard guard~
 the cityguard~
@@ -520,10 +574,13 @@ A cityguard is here, guarding the gate.
 ~
 A big, strong, helpful, trustworthy guard.
 ~
-1|2|64|32768|16777216 0 1000 S
+16810051 0 1000 S
 15 5 -2 15d15+150 1d4+10
 0 0
 8 8 1
+< human~ common~
+MobHeight 185
+MobWeight 95
 #3068
 cityguard guard~
 the cityguard~
@@ -531,10 +588,13 @@ A cityguard is here, guarding the gate.
 ~
 A big, strong, helpful, trustworthy guard.
 ~
-1|2|64|32768|16777216 0 1000 S
+16810051 0 1000 S
 15 5 -2 15d15+150 1d4+10
 0 0
 8 8 1
+< human~ common~
+MobHeight 185
+MobWeight 95
 #3069
 cityguard guard~
 the cityguard~
@@ -542,10 +602,13 @@ A cityguard is here, guarding the mayor.
 ~
 A big, strong, helpful, trustworthy guard.
 ~
-1|2|64|32768|16777216 2|65536 1000 S
+16810051 65538 1000 S
 20 0 -7 20d20+200 1d4+15
 0 0
 8 8 1
+< human~ common~
+MobHeight 185
+MobWeight 95
 #3090
 kitten~
 the kitten~
@@ -553,10 +616,14 @@ A small loyal kitten is here.
 ~
 The kitten looks like a cute, little, fierce fighter.
 ~
-2|4|512 0 400 S
+518 0 400 S
 1 20 9 1d6+11 1d4+0
-36 0
+0 0
 8 8 0
+< domestic_cat~ common~
+MobHeight 20
+MobWeight 1
+MobLength 30
 #3091
 puppy~
 the puppy~
@@ -564,10 +631,14 @@ A small loyal puppy is here.
 ~
 The puppy looks like a cute, little, fierce fighter.
 ~
-2|4|512 0 400 S
+518 0 400 S
 3 20 9 1d6+11 1d4+0
-36 0
+0 0
 8 8 0
+< dog~ common~
+MobHeight 25
+MobWeight 5
+MobLength 40
 #3092
 beagle~
 the beagle~
@@ -575,10 +646,14 @@ A small, quick, loyal beagle is here.
 ~
 The beagle looks like a fierce fighter.
 ~
-2|4|512 0 400 S
+518 0 400 S
 5 19 8 1d12+22 1d6+0
-36 0
+0 0
 8 8 0
+< dog~ common~
+MobHeight 40
+MobWeight 12
+MobLength 60
 #3093
 rottweiler~
 the rottweiler~
@@ -586,10 +661,14 @@ A large, loyal rottweiler is here.
 ~
 The rottweiler looks like a strong, fierce fighter.
 ~
-2|4|512 0 400 S
+518 0 400 S
 7 18 7 1d12+35 1d7+0
-36 0
+0 0
 8 8 0
+< dog~ common~
+MobHeight 65
+MobWeight 45
+MobLength 105
 #3094
 wolf~
 the wolf~
@@ -597,10 +676,11 @@ A large, trained wolf is here.
 ~
 The wolf looks like a strong, fearless fighter.
 ~
-2|4|512|131072 0 0 S
+131590 0 0 S
 9 17 6 1d12+47 1d8+0
-36 0
+0 0
 8 8 0
+< great_wolf~ common~
 #3100
 maid~
 the maid~
@@ -613,6 +693,7 @@ for coming here more often.
 23 2 -2 6d10+390 1d8+12
 0 0
 8 8 2
+< human~ common~
 #3120
 sexton~
 the sexton~
@@ -624,6 +705,7 @@ The sexton looks like he is relaxing after another grave-digging job.
 3 18 7 2d6+35 1d7+0
 0 0
 8 8 1
+< human~ common~
 #3121
 swan~
 the swan~
@@ -633,8 +715,9 @@ The white swan is very elegant.
 ~
 2 0 1000 S
 1 20 9 2d6+10 1d5+0
-36 0
+0 0
 8 8 0
+< swan~ common~
 #3122
 duckling~
 the duckling~
@@ -642,10 +725,14 @@ A duckling is swimming around in the pond.
 ~
 The duckling is adorable, it looks most of all like a tiny featherball.
 ~
-2 0 1000 S
+2 524288 1000 S
 0 20 10 1d1+0 1d1+0
 0 0
 8 8 0
+< duck~ common~
+MobHeight 10
+MobWeight 0
+MobLength 15
 #3123
 sparrow~
 the sparrow~
@@ -653,10 +740,11 @@ A sparrow is flapping around on the ground.
 ~
 The sparrow looks like it is enjoying life.
 ~
-64|128 0 1000 S
+192 0 1000 S
 0 20 10 2d6+0 1d3+0
 0 0
 8 8 0
+< sparrow~ common~
 #3124
 duck~
 the duck~
@@ -668,6 +756,8 @@ The duck is quite fat.  It looks like it is enjoying life.
 1 20 10 2d6+5 1d4+0
 0 0
 8 8 0
+< duck~ common~
+MobWeight 3
 #3140
 captain~
 the captain~
@@ -675,10 +765,13 @@ The captain of the guard is looking very upset.
 ~
 A big, strong, angry captain.
 ~
-2|4|32|16777216 8 1000 S
+16777254 8 1000 S
 17 4 1 1d12+210 1d8+8
 0 0
 8 8 1
+< human~ rare~
+MobHeight 190
+MobWeight 105
 #3141
 cityguard guard~
 the cityguard~
@@ -686,10 +779,13 @@ A cityguard stands here, looking very upset.
 ~
 A big, strong, angry guard.
 ~
-2|32|32768|16777216 0 1000 S
+16810018 0 1000 S
 15 5 -2 15d15+150 1d4+10
 0 0
 8 8 1
+< human~ common~
+MobHeight 185
+MobWeight 95
 #3142
 secretary~
 the secretary~
@@ -703,6 +799,7 @@ The Secretary says 'Please sit down and have a seat in the meantime'.
 12 9 2 1d12+148 2d7+1
 0 0
 8 8 2
+< human~ common~
 #3143
 mayor~
 the mayor~
@@ -710,10 +807,13 @@ The mayor is here.  He shakes your hand.
 ~
 He is a stocky, middle-aged man with thin, grey hair.
 ~
-1|2 8192 900 S
+3 8192 900 S
 23 2 -2 6d10+500 1d8+12
 0 0
 8 8 1
+< human~ rare~
+MobHeight 170
+MobWeight 90
 #3144
 crier~
 the town crier~
@@ -725,6 +825,7 @@ He is very good at his job - completely dissolved in tears.
 1 20 9 2d6+10 1d5+0
 0 0
 8 8 1
+< human~ common~
 #3150
 guildmaster master~
 the guildmaster~
@@ -735,10 +836,11 @@ vast power you can sense emanating from her.  She notices you as you
 enter, but you can tell that you take up only a small portion of her
 attention.
 ~
-2|512|1024|32768|16777216 0 1000 S
+16811522 524288 1000 S
 23 0 0 6d10+440 3d8+24
 0 0
 8 8 2
+< human~ rare~
 & 10 'teacher base'
 & 70 'mental defense disciplines'
 & 70 'matter control disciplines'
@@ -751,7 +853,6 @@ attention.
 & 70 'divination magiks'
 & 70 'summoning magiks'
 & 70 'enchantment magiks'
-
 #3151
 gypsy~
 the gypsy~
@@ -761,10 +862,13 @@ She used to wander the Realm, practicing her psionic arts, but now she
 is acting as the guard to the Psionicist's Guild.  She may be small,
 but so was Yoda.  I wouldn't cross her.
 ~
-2|512|32768|16777216 2 500 S
+16810498 2 500 S
 22 2 2 6d10+3900 1d8+22
 0 0
 8 8 2
+< human~ common~
+MobHeight 150
+MobWeight 45
 #3152
 waiter~
 the waiter~
@@ -773,10 +877,11 @@ A waiter is here, waiting to serve you a drink.
 A man who once bent spoons with the best of them, he is now content to
 mix drinks and make conversation.
 ~
-2|16777216 0 600 S
+16777218 0 600 S
 25 1 2 6d10+390 1d8+18
 0 0
 8 8 1
+< human~ common~
 #3153
 mapmaker map maker~
 the Map Maker~
@@ -785,10 +890,11 @@ The Map Maker looks up from the map he is working on and offers you assistance.
 A rather old man, wearing spectacles from his years spent staring at pieces
 of parchment under poor lighting.
 ~
-2|16777216 0 900 S
+16777218 0 900 S
 23 2 2 1d1+30000 1d8+20
 0 0
 8 8 1
+< human~ common~
 #3154
 brawler~
 a brawler~
@@ -797,10 +903,11 @@ A rough-looking brawler stands here guarding the entrance.
 The brawler watches you carefully. He stands there with a smug grin on his
 face, as if he knows what you are thinking.
 ~
-2|64|512|32768|16777216 128 0 S
+16810562 128 0 S
 80 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 #3155
 brawler master~
 the guildmaster~
@@ -808,10 +915,11 @@ The Brawler guildmaster stands here, waiting for you.
 ~
 Your guildmaster is all seeing and all knowing.
 ~
-2|64|512|1024|32768|16777216 128 0 S
+16811586 128 0 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
 & 10 'teacher base'
 & 70 'combat knowledge'
 & 70 'unarmed combat knowledge'
@@ -819,7 +927,6 @@ Your guildmaster is all seeing and all knowing.
 & 70 'pugilism knowledge'
 & 70 'inner force'
 & 70 'armed combat knowledge'
-
 #3156
 waiter~
 the waiter~
@@ -827,10 +934,11 @@ A waiter is here ready to take your order.
 ~
 The waiter smiles back at you.
 ~
-2|64|1024|16777216 0 0 S
+16777282 0 0 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 #3157
 shapeshifter cat~
 the shapeshifter~
@@ -839,10 +947,13 @@ A cat stands here guarding the entrance.
 You realise that the cat is actually an accomplished shapeshifter when they
 morph into a burly guard before your eyes.
 ~
-2|64|512|32768|16777216 128 0 S
+16810562 128 0 S
 80 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 185
+MobWeight 100
 #3158
 shapeshifter master~
 the guildmaster~
@@ -850,10 +961,11 @@ The Shapeshifter guildmaster is here, morphing into a bear and back again.
 ~
 Your guildmaster is all seeing and all knowing.
 ~
-2|64|1024|32768|16777216 128 0 S
+16811074 128 0 S
 80 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
 & 10 'teacher base'
 & 70 'morphing knowledge'
 #3159
@@ -865,10 +977,11 @@ The ranger seems wary of you, his face an unreadable mask.
 
 He seems like a man who knows many secrets.
 ~
-2|512|1024|32768|16777216 128 1000 S
+16811522 128 1000 S
 24 0 0 6d10+440 3d8+24
 0 0
 8 8 1
+< human~ rare~
 & 10 'teacher base'
 & 70 'stealth techniques'
 & 70 'thievery skills'
@@ -882,30 +995,34 @@ tinker tinkerer~
 the tinker~
 The tinker stands here.
 ~
-An cheerful older man with a rougish gleam in his eye, the Tinker has the air of an intelligent,
+A cheerful older man with a roguish gleam in his eye, the Tinker has the air of an intelligent,
 well-travelled, and good-natured person who really knows his business.
 ~
-2|32768|262144|16777216 0 900 S
+17072130 0 900 S
 50 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #3161
 smithy master craftsman~
 the master craftsman~
 A master craftsman is here, bent over the forge.
 ~
-Stocky, weathered and knowledgable
+Stocky, weathered and knowledgeable
 
 He seems like a man who knows many secrets.
 ~
-2|512|1024|32768|16777216 128 1000 S
+16811522 128 1000 S
 24 0 0 6d10+440 3d8+24
 0 0
 8 8 1
+< human~ rare~
 & 10 'teacher base'
 & 70 'weaponsmithing'
 & 70 'armoursmithing'
 & 70 'defense knowledge'
+MobHeight 170
+MobWeight 90
 #0
 
 #MOBPROGS
@@ -5022,7 +5139,7 @@ The brawlers bar.
 S
 #3207
 Guild of the Brawler~
-Here you can rest and discuss your adventurers with your fellow woodsmen.
+Here you can rest and discuss your adventures with your fellow brawlers.
 There is a waiter here ready to take your order.
 ~
 0 8|1024 0
@@ -5153,7 +5270,6 @@ S
 #3220
 Guild of the ShapeShifters~
 Here you can rest and discuss your adventurers with your fellow shifters.
-There is a waiter here ready to take your order.
 ~
 0 8|1024 0
 D2
@@ -5169,7 +5285,7 @@ The practice yard.
 S
 #3221
 Practice Yard~
-Here your Guildmaster waits to train you. The only exit is to the west.
+Here your Guildmaster waits to train you. The only exit is to the east.
 ~
 0 8|1024 0
 D1
@@ -5294,7 +5410,7 @@ G 1 3051 10                                  Give canoe to Captain
 *
 M 1 3161 1 3050      Master Smithy to the Forge
 *
-M 1 3040 1 3007      The bartender
+M 1 3040 1 3007      The bank teller
 E 1 3022 100 16                            wields a longsword
 *
 M 1 3043 1 3003      The Clerics waiter.

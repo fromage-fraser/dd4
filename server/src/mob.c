@@ -6945,6 +6945,36 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 6
+        },
+        {
+                "swan", "bird", "icon1", "icon2",
+                0, AFF_FLYING | AFF_SWIM | AFF_DETECT_HIDDEN,
+                0,
+                PART_BEAK, 0, 0, 0,
+                0, 0, 0, 0,
+                80, 12, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 150
+        },
+        {
+                "duck", "bird", "icon1", "icon2",
+                0, AFF_FLYING | AFF_SWIM,
+                0,
+                PART_BEAK, 0, 0, 0,
+                0, 0, 0, 0,
+                30, 2, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 60
+        },
+        {
+                "sparrow", "bird", "icon1", "icon2",
+                0, AFF_FLYING,
+                0,
+                PART_BEAK, 0, 0, 0,
+                0, 0, 0, 0,
+                8, 0, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 16
         }
 };
 
