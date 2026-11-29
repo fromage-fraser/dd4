@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 29 November 2026
-Based on master debe59be8c3ec888241e447197205461e04cd58f (PR #1035),
-with the accompanying Thoran changes.
+Based on master 577e3ed9dbbb65b4efaba14557765e354640411e (PR #1036),
+with the accompanying High Tower of Sorcery changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,8 +15,8 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 41 bodies, 559 archetypes, 69 internal traits
-and 151 Scribe special names. Earlier area notes sometimes record the
+The current tables contain 42 bodies, 567 archetypes, 70 internal traits
+and 152 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
 The server code is the final authority. This is a dated guide, not a promise
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 559, so this single example would make 560.
+guide's checked revision it is 567, so this single example would make 568.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 559.
+valid index. This example would receive index 567.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1048,7 +1048,7 @@ It supplies ordinary living organs, four legs and no humanoid arms/speech.
 It doesn't prescribe a natural attack, dimensions, defences, active power or
 combat bonus for every future creature using it.
 
-Increase MAX_SPECIES by one: 41 would become 42 at this revision. Append
+Increase MAX_SPECIES by one: 42 would become 43 at this revision. Append
 without reordering older bodies. Add an archetype which names the new body
 in its species field, and increase MAX_MOB if that archetype is also new.
 Scribe selects the archetype, never the new body's name directly.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 559;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 567;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 559; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 567; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-41 body rows, 559 archetype rows, 69 internal traits and 151 Scribe
+42 body rows, 567 archetype rows, 70 internal traits and 152 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -8431,9 +8431,175 @@ Portraits 26711, 26712, 26713, 26723 and 26735 now match the approved human,
 organic rust-monster and wolf-form descriptions. Durtreg's existing female
 portrait and all room images remain.
 
+High Tower of Sorcery
+---------------------
+
+All 66 definitions in hitower.are, 1300-1365, now select reviewed archetypes.
+The catalogue has 42 basic species, 567 archetypes, 70 internal traits and
+152 Scribe special names. Existing indices and all 559 previous ordinary
+profiles and their 69 earlier trait values stay unchanged.
+
+Append detached_body_parts at species index 41. It is an organic body plan
+for creatures consisting of detached parts, with no head, arms, legs, heart,
+speech or corpse by default. It supplies no eyes until an archetype asks
+for them. It does not imply undeath, an inorganic material or mindlessness.
+The internal torso_absent trait is 1 on this species; it is zero on all
+earlier species and archetypes. MSTAT shows its value and species origin.
+No new area field, Scribe trait command, body-part bit or trauma bit exists.
+
+Eight archetypes append at indices 559-566: diamond_golem, wooden_golem,
+bronze_golem, cloth_golem, adamantite_golem, animated_broom, animated_hands
+and animated_eyes. Scribe uses their names, not their numeric indices.
+Species and trait selection remain internal to those profiles.
+
+People and familiars
+
+The 46 people use humanoid/human. Most keep 175 cm/75 kg/Medium defaults.
+Emaciated adventurer 1301 uses 175/50; young apprentices 1315-1318 use 165/55;
+the small old illusionist 1348 uses 155/50; tall gangly necromancer 1349 uses
+190/65. These measurements are descriptive estimates. The illusionist is
+a man showing a dragon illusion, not a three-headed dragon archetype.
+
+Faceless witch 1352 keeps human and its magical mind, voice and casting.
+Its individual body XOR removes PART_EYE and adds BODY_NO_EYES. The raw
+mask is intentional: blindly adding no_eyes while retaining PART_EYE would
+leave HAS_EYES true. Its existing detection/perception behaviour remains.
+
+Kitten 1319 and familiars 1355/1358/1361/1363 use domestic_cat under
+quadrupedal_mammal. Kitten dimensions are 20 cm shoulder/1 kg/30 cm length.
+The ordinary familiars keep 30/4/50; the unusually large calico 1363 uses
+60/20/100 and Medium. Keep all four familiar mage-casting overrides and
+the calico's collar. Weights remain whole kilograms; unspecified mass is
+unknown, not a claim that a creature weighs nothing.
+
+Golems
+
+All eight golems use bipedal_construct. Granite 1342 reuses stone_golem
+(290 cm/900 kg/Large) and its Slow special. Flesh 1344 uses flesh_golem
+(230/160/Large), with its existing electricity repair and fire/cold slowing.
+Clay 1347 uses clay_golem (244/272/Large), its Haste and established defences.
+These are the existing DD 4 adaptations of the second-edition golem entries.
+
+The five new variants are DD 4 construction profiles with approved estimated
+measurements, not a claim that the sourcebook supplies those exact values:
+
+    diamond_golem:   366 cm/1800 kg,Large,HUGE; armour-8; XP+10 percent.
+    wooden_golem:   220 cm/120 kg,Large; armour-3; XP+5 percent.
+    bronze_golem:   244 cm/900 kg,Large; armour-6; XP+10 percent.
+    cloth_golem:    175 cm/15 kg,Medium; armour 0; XP+0.
+    adamantite_golem:366 cm/2500 kg,Large,HUGE; armour-10; XP+10 percent.
+
+They are mindless, bloodless, analgic and soulless, with no speech or living
+organs. They use magical blunt fists, RES_MAGIC and immunity to poison,
+drain, sleep, charm, hold and paralysis. Diamond/bronze/adamantite also have
+Nonmagic immunity. Wood/cloth can be hit by ordinary weapons and are
+vulnerable to fire. Their current corpse/wreckage behaviour is retained.
+They do not inherit iron-golem gas or elemental reactions by association.
+Existing alignments, aggression, sentinel and scavenger choices remain.
+
+Use authored composition only. Bronze is not given a ferrous trait, and
+dark adamantite is not assumed to be iron. No item tags, material catalogue
+expansion or wider materials pass is included.
+
+Animated guardians and targeting
+
+animated_broom uses limbless_construct,140 cm/2 kg/Small. Its inherited
+no_speech bit is deliberately XORed off: this broom's description quotes
+an insult. It has an enchanted mind, but no blood, pain, soul, organs or
+biological corpse. Keep its individual spec_thief role. It is not given
+flight merely because other magical brooms can fly.
+
+animated_hands uses detached_body_parts,20 cm length/1 kg/Small. Its only
+anatomical additions are PART_HANDS and PART_FINGERS. It floats and is
+mindless, organic, bloodless, analgic and soulless. Armour is-3, natural
+contact is blunt, with Slash resistance, Cold vulnerability and immunity
+to Poison/Drain/Sleep/Charm/Hold/Paralysis. It is not undead. This is a
+floating paired adaptation inspired by the second-edition crawling claw.
+
+spec_strangling_hands has a 15% opportunity to briefly squeeze the
+current opponent's throat. Damage is2d(max(1,(level+1)/2)), bounded by the
+server's level range and resolved as ordinary Nonmagic/Blunt contact. It does not
+apply Hold, repeated suffocation or an execution rule. Target size must be
+Small/Medium, with a head and without HUGE. Native action/status, ownership,
+SAFE, phase and contact defences apply. It works physically in NoMagic.
+It uses the shared bounded-power guard: after messages, actors must still
+have the same identities, generations, room and combat relationship.
+Re-entrant calls cannot squeeze again inside the same activation. The
+ordinary special XP rating is+5, matching spec_constrictor.
+
+Arm trauma stops grasping. A creature with PART_HANDS but no arms accepts
+TARGET HAND or TARGET HANDS, using existing arm trauma and Regenerate
+recovery. It does not pretend to have arms. The existing arm and other
+targeting paths remain. The detached-parts torso_absent trait rejects
+TARGET TORSO/BODY for these hands and eyes; ordinary attacks still work.
+This is a code-only anatomy trait, not a new flag or per-mob area override.
+
+animated_eyes also uses detached_body_parts,6 cm length/Small, with mass
+unspecified. It restores actual eyes by cancelling no_eyes and adding
+PART_EYE. It has a magical mind without a biological brain, blood or pain.
+It is organic, soulless, flying and corpseless, with Poison/Drain/Sleep
+immunity. Keep its individual spec_cast_undead curse/cold-magic role.
+A caster's spell list does not define its species. This is not a new gaze
+that requires a head; normal eye trauma still affects its real eyes.
+
+Dancing sword 1335 reuses animated_blade with 100 cm length/3 kg/Small and
+the existing slashing-body trait. No second weapon object is created.
+Shadow 1300, skeleton 1350 and giant zombie 1351 use their existing undead
+profiles instead of generic undead casting. The shadow keeps its authored
+invisibility/detection/sneak and native strength-drain touch. The giant
+uses 450 cm/700 kg/Large/HUGE and keeps its equipped club 1381.
+
+Ranks, resets and preservation
+
+Grand Mistress 1364 is Boss. Order leaders 1356/1359/1362 are Elite.
+Department heads 1332/1334/1336/1337/1338/1340/1341/1348/1349 and the powerful
+former guild wizard 1354 are Rare. The other 52 definitions remain Common,
+including all constructs and familiars. Existing Rare/Elite/Boss HP factors
+are 2/5/7 and apply once. Base levels, dice and other authored settings stay.
+Edgar's level-one bunny-slayer joke is not a rank promotion. Only his
+undefined ACT value 16 is cleared.
+
+Wandering wizard 1365 now has one cap-1 reset in hallway 1372, among the
+specialist floors. Preserve its passive wandering, detection, sneak and
+casting. Existing resets/caps remain. Population is 110 initially and 123
+once the existing caps fill, with 48 carried objects. The eyes' different
+existing caps fill over more than one reset; do not flatten that design.
+
+Keep both shops and all three complete teachers.1328 retains base 25 and
+every existing 85-percent lesson;1337 retains base 25 and Summoning/
+Conjuration 85;1364 retains base 50 and its three 100-percent lessons.
+Keep their practice flags, the safe lounges, gear, wear slots, carried
+treasury key and the external mithril-bar 1312 reset in Sahuagin Market.
+Keep all 183 room flags/exits, especially NO_UNDEAD 1465/1466/1467/1469/1480.
+The prisoner's muzzle wording and casting remain deliberately ambiguous.
+
+Grand Mistress 1364 already has female sex 2 and a matching female portrait.
+The stray Grand Master wording in her prose, reset comment and room 1476
+is corrected. Apprentice 1357 also already has female sex 2 and she/her prose;
+her portrait is corrected to agree. Six other portraits now match the
+approved human identities, and 1313 shows genuinely detached eyes.
+Rooms 1412/1462 keep their images under dd-gui's exact dotted filenames:
+1412_it_is_very_dark_here....png and 1462_it_is_very_dark_here....png.
+
+Scribe and conversion
+
+From the checkout root on Windows or Linux:
+
+    python builder/scribe/are 2 src.py server/area/example.are example.src
+    perl builder/scribe/scribe.pl example.src example.are
+
+Use the actual filenames. Current authored .src/.are pairs must agree in
+both directions, including raw XOR masks, metadata, music and programs.
+Do not replace a current authored source with a fresh import merely to
+reformat it. There is no hitower.src in this revision. Its full native
+reverse/forward check uses a disposable source outside the project.
+All four existing source exports remain unchanged, including exact Eakos.
+The material/instance commands stay independent: mt writes native T,
+while mi writes native M. No material inference is added.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
-These are the 41 current rows, including reserved. An index is not an
+These are the 42 current rows, including reserved. An index is not an
 area vnum or a Scribe archetype. Reuse a body where its anatomy fits.
 Older development examples still need review before real use.
 
@@ -8478,6 +8644,7 @@ Older development examples still need review before real use.
     38  geometric_being
     39  bivalve
     40  marine_reptile
+    41  detached_body_parts
 
 marine_reptile has four flippers, a tail and living reptilian organs,
 without hands or walking legs. Eakos mosasaur selects it through its
@@ -8485,7 +8652,7 @@ archetype; there is no new area field for body species.
 
 APPENDIX B. CURRENT ARCHETYPES
 ==============================
-All 559 current table rows follow, grouped by body. Numeric IDs are for
+All 567 current table rows follow, grouped by body. Numeric IDs are for
 cross-checking code only. Do not reorder the table or use an ID in source.
 h=height cm, w=whole kg, l=length cm; ?=unspecified measurement.
 Size is the resolved Small/Medium/Large metadata, separate from HUGE.
@@ -9263,7 +9430,7 @@ WINGED_REPTILE (3)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-BIPEDAL_CONSTRUCT (17)
+BIPEDAL_CONSTRUCT (22)
 -----------------------
   [ 38] animated_soft_toy: h/w/l 30 / 1 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9316,6 +9483,21 @@ BIPEDAL_CONSTRUCT (17)
   [558] iron_golem: h/w/l 366 / 2300 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_iron_golem_gas; policy auto
+  [559] diamond_golem: h/w/l 366 / 1800 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials none; policy auto
+  [560] wooden_golem: h/w/l 220 / 120 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+  [561] bronze_golem: h/w/l 244 / 900 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials none; policy auto
+  [562] cloth_golem: h/w/l 175 / 15 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [563] adamantite_golem: h/w/l 366 / 2500 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials none; policy auto
 
 QUADRUPEDAL_MAMMAL (63)
 ------------------------
@@ -9590,7 +9772,7 @@ LIMBLESS_INVERTEBRATE (20)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-LIMBLESS_CONSTRUCT (11)
+LIMBLESS_CONSTRUCT (12)
 ------------------------
   [ 54] animated_vase: h/w/l 40 / 3 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9623,6 +9805,9 @@ LIMBLESS_CONSTRUCT (11)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_fire; policy auto
   [556] enchanted_portrait: h/w/l 100 / 10 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [564] animated_broom: h/w/l 140 / 2 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
@@ -10289,6 +10474,15 @@ MARINE_REPTILE (1)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
+DETACHED_BODY_PARTS (2)
+-------------------------
+  [565] animated_hands: h/w/l ? / 1 / 20; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_strangling_hands; policy auto
+  [566] animated_eyes: h/w/l ? / ? / 6; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
 APPENDIX C. COMPLETE CURRENT TRAIT REFERENCE
 ===========================================
 The named registry currently contains 61 traits. These are internal
@@ -10686,6 +10880,15 @@ All eight are code-only species/archetype traits, visible with values and
 origins in MSTAT. They are registry IDs, not ACT bits. IDs above 63 work
 normally. No area field, Scribe trait command or individual override exists.
 
+69. torso_absent
+    Value: 0 or 1. The detached_body_parts species supplies 1; every earlier
+    profile remains 0. Rejects targeted torso/body trauma for a creature
+    consisting solely of detached parts. Ordinary damage still works.
+    Its origin is visible in MSTAT, and an archetype can remove it internally
+    with value 0. It adds no area field, Scribe command or body/trauma bit.
+    See the NPC branch of do_target in fight.c. Standalone hands reuse arm
+    trauma through TARGET HANDS; they do not gain invented arms.
+
 APPENDIX D. SCRIBE FLAG AND MASK REFERENCE
 ==========================================
 These spellings and aliases are extracted from the current Scribe maps.
@@ -11053,7 +11256,7 @@ ACT bits34-36 are retired/reserved, not spare racial-ability slots.
 
 APPENDIX E. CURRENT SCRIBE SPECIAL-FUNCTION NAMES
 ===============================================
-These are the 151 names currently accepted by Scribe. Use the exact spelling.
+These are the 152 names currently accepted by Scribe. Use the exact spelling.
 
     spec_aboleth
     spec_acid_spray
@@ -11192,6 +11395,7 @@ These are the 151 names currently accepted by Scribe. Use the exact spelling.
     spec_sprite
     spec_squid
     spec_stiffening_gaze
+    spec_strangling_hands
     spec_succubus_fascination
     spec_superwimpy
     spec_swallow
@@ -11207,8 +11411,8 @@ These are the 151 names currently accepted by Scribe. Use the exact spelling.
     spec_wisp_lightning
     spec_wraith
 
-The Thoran notes explain spec_rust_monster and spec_iron_golem_gas,
-including materials, shared corrosion limits and the seven-round gas interval.
+The Thoran notes explain rust and iron-golem gas. The High Tower notes
+explain spec_strangling_hands and its physical, level-scaled squeeze.
 
 APPENDIX F. ORDINARY ATTACK VERBS AND THEIR BASE CONTACT
 =======================================================

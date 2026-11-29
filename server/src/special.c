@@ -142,6 +142,7 @@ DECLARE_SPEC_FUN( spec_poison_claw          );
 DECLARE_SPEC_FUN( spec_breath_brass );
 DECLARE_SPEC_FUN( spec_breath_silver );
 DECLARE_SPEC_FUN( spec_iron_golem_gas );
+DECLARE_SPEC_FUN( spec_strangling_hands );
 DECLARE_SPEC_FUN( spec_rust_monster );
 DECLARE_SPEC_FUN( spec_paralysing_bite );
 DECLARE_SPEC_FUN( spec_myconid_spores );
@@ -303,6 +304,7 @@ SPEC_FUN *spec_lookup (const char *name )
         if (!str_cmp(name, "spec_breath_brass")) return spec_breath_brass;
         if (!str_cmp(name, "spec_breath_silver")) return spec_breath_silver;
         if (!str_cmp(name, "spec_iron_golem_gas")) return spec_iron_golem_gas;
+        if (!str_cmp(name, "spec_strangling_hands")) return spec_strangling_hands;
         if (!str_cmp(name, "spec_rust_monster")) return spec_rust_monster;
         if (!str_cmp(name, "spec_paralysing_bite")) return spec_paralysing_bite;
         if (!str_cmp(name, "spec_myconid_spores")) return spec_myconid_spores;
@@ -469,6 +471,7 @@ const char *mob_special_name(SPEC_FUN *special)
         if (special == spec_breath_brass) return "spec_breath_brass";
         if (special == spec_breath_silver) return "spec_breath_silver";
         if (special == spec_iron_golem_gas) return "spec_iron_golem_gas";
+        if (special == spec_strangling_hands) return "spec_strangling_hands";
         if (special == spec_rust_monster) return "spec_rust_monster";
         if (special == spec_paralysing_bite) return "spec_paralysing_bite";
         if (special == spec_myconid_spores) return "spec_myconid_spores";
@@ -9291,7 +9294,8 @@ enum bounded_power_kind
         BOUNDED_FASCINATION, BOUNDED_RETRIEVER_RAY,
         BOUNDED_SLEEP_BITE, BOUNDED_STIFFENING_GAZE, BOUNDED_PARALYSING_GAS,
         BOUNDED_HOLY_TRUMPET, BOUNDED_LULLING_DRONE, BOUNDED_SILVER_BREATH,
-        BOUNDED_RUST_ANTENNAE, BOUNDED_RUST_CONTACT, BOUNDED_IRON_GAS
+        BOUNDED_RUST_ANTENNAE, BOUNDED_RUST_CONTACT, BOUNDED_IRON_GAS,
+        BOUNDED_HAND_SQUEEZE
 };
 typedef struct bounded_power_context
 {
@@ -9324,6 +9328,7 @@ static bool bounded_power_unchanged(const BOUNDED_POWER_CONTEXT *c)
         if (c->kind != BOUNDED_LURKER_WRAP && c->kind != BOUNDED_SLEEP_BITE
         && c->kind != BOUNDED_PARALYSING_GAS
         && c->kind != BOUNDED_RUST_ANTENNAE && c->kind != BOUNDED_RUST_CONTACT
+        && c->kind != BOUNDED_HAND_SQUEEZE
         && !innate_spell_ready(ch))
                 return FALSE;
         if (c->kind == BOUNDED_LURKER_WRAP || c->kind == BOUNDED_WATER_WRAP)
@@ -9344,6 +9349,17 @@ static bool bounded_power_unchanged(const BOUNDED_POWER_CONTEXT *c)
                     && !is_affected(victim, gsn_paralysis)
                     && get_resistance_result(victim,
                         RES_POISON | RES_PARALYSIS | RES_HOLD) != RES_RESULT_IMMUNE;
+        if (c->kind == BOUNDED_HAND_SQUEEZE)
+        {
+                unsigned long types = RES_BLUNT | RES_NONMAGIC;
+                return (ch->body_form & PART_HANDS) && (ch->body_form & PART_FINGERS)
+                    && !IS_AFFECTED(ch, AFF_ARM_TRAUMA)
+                    && victim->size >= CHAR_SIZE_SMALL && victim->size <= CHAR_SIZE_MEDIUM
+                    && HAS_HEAD(victim) && !IS_HUGE(victim)
+                    && victim->ghost_phase == GHOST_PHASE_NONE
+                    && !IS_AFFECTED(victim, AFF_NON_CORPOREAL)
+                    && get_contact_resistance_result(ch, victim, types) != RES_RESULT_IMMUNE;
+        }
         if (c->kind == BOUNDED_RUST_CONTACT)
                 return TRUE;
         if (c->kind == BOUNDED_RUST_ANTENNAE)
@@ -9902,6 +9918,31 @@ static bool rust_equipment(const BOUNDED_POWER_CONTEXT *c, OBJ_DATA *obj)
         }
         obj->cost = 0;
         return TRUE;
+}
+
+/* Floating hands briefly squeeze their current opponent's throat. */
+bool spec_strangling_hands(CHAR_DATA *ch)
+{
+        BOUNDED_POWER_CONTEXT c;
+        bool attempted = FALSE;
+        int sides;
+
+        if (!begin_bounded_power(ch, BOUNDED_HAND_SQUEEZE, &c))
+                return FALSE;
+        if (number_percent() > 15 || !bounded_power_unchanged(&c))
+                goto done;
+        attempted = TRUE;
+        if (!bounded_power_message(&c, "You briefly squeeze $N's throat!", TO_CHAR)
+        || !bounded_power_message(&c, "$n briefly squeezes your throat!", TO_VICT)
+        || !bounded_power_message(&c, "$n briefly squeezes $N's throat!", TO_NOTVICT))
+                goto done;
+
+        WAIT_STATE(ch, PULSE_VIOLENCE);
+        sides = UMAX(1, (URANGE(1, ch->level, MAX_LEVEL) + 1) / 2);
+        damage_from_object(ch, c.victim, dice(2, sides), TYPE_HIT + 8, FALSE, NULL);
+done:
+        end_bounded_power(&c);
+        return attempted;
 }
 
 bool spec_rust_monster(CHAR_DATA *ch)

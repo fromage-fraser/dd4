@@ -10,10 +10,11 @@ A shadow guardian screams a challenge and attacks.
 ~
 It seems to be made of nothing more than darkness ...
 ~
-4|32|64 2|8|512|32768 -350 S
+100 10 -350 S
 9 10 1 9d9+90 2d5+5
-96 4000
+0 4000
 8 8 0
+< shadow~ common~
 #1301
 adventurer~
 a lost adventurer~
@@ -25,6 +26,8 @@ He looks haggard and sickly; no doubt he's been lost here for quite some time.
 8 12 6 10d10+10 2d4+4
 0 1500
 6 8 1
+< human~ common~
+MobWeight 50
 #1302
 edgar~
 Edgar~
@@ -35,10 +38,11 @@ Edgar says 'pardon me, can you tell me where to buy cups?'
 You see before you, one of Midgaard's finest fighting elite, the mighty
 bunny slayer himself, Edgar the Horrible!
 ~
-148 0 1000 S
+132 0 1000 S
 1 20 10 3d9+10 1d8+1
 0 100
 8 8 1
+< human~ common~
 #1303
 diamond golem~
 the golem~
@@ -48,8 +52,9 @@ It looks quite strong.
 ~
 66 8 500 S
 23 5 -10 23d23+230 3d6+15
-16|32|256 15000
+0 15000
 8 8 0
+< diamond_golem~ common~
 #1304
 mage young~
 a mage~
@@ -62,6 +67,7 @@ Then again, he may just have a headache.
 10 10 -1 10d10+100 1d8+8
 0 3500
 8 8 1
+< human~ common~
 #1305
 strick bartender~
 Strick the bartender~
@@ -73,6 +79,7 @@ He looks rather harmless, but then again so does a sleeping dragon.
 25 1 -6 1d1+30000 3d7+20
 0 20000
 8 8 1
+< human~ common~
 #1306
 tatorious wizard~
 Tatorious~
@@ -84,6 +91,7 @@ Tatorious winks at you mischievously.
 25 0 -8 1d1+3000 3d7+21
 0 24000
 8 8 1
+< human~ common~
 #1307
 ezmerelda cook~
 Ezmerelda~
@@ -94,6 +102,7 @@ Ezmerelda the cook is here stirring a large pot of something.
 20 6 -1 20d20+200 3d4+8
 0 31300
 8 8 2
+< human~ common~
 #1308
 assistant mage~
 The cook's assistant~
@@ -104,6 +113,7 @@ The cook's assistant is here assisting the cook.
 11 8 1 11d11+110 3d4+4
 0 4600
 8 8 1
+< human~ common~
 #1309
 prisoner~
 The prisoner~
@@ -120,6 +130,7 @@ He looks quite mad, no doubt he's been mistreated horribly.
 16 6 2 3d30+30 2d4+9
 0 1800
 8 8 1
+< human~ common~
 #1310
 jailor mage~
 the Jailor~
@@ -131,6 +142,7 @@ He looks rather dirty.
 17 5 -3 17d17+170 3d5+10
 0 12000
 4 4 1
+< human~ common~
 #1311
 broom~
 a broom~
@@ -140,8 +152,9 @@ The broom screams 'Take that you lout!'
 ~
 102 8 50 S
 7 10 2 7d7+70 2d4+4
-61|2|4|8|16|256 1600
+0 1600
 8 8 0
+< animated_broom~ common~
 #1312
 lesser guardian hands~
 a pair of disembodied hands~
@@ -151,8 +164,9 @@ The hands twitch with anticipation of strangling someone.
 ~
 96 0 -400 S
 9 7 -5 9d9+90 2d4+5
-1|2|4|8|16|32|64 3100
+0 3100
 8 8 0
+< animated_hands~ common~
 #1313
 guardian greater eyes~
 a pair of disembodied eyes~
@@ -162,8 +176,9 @@ The eyes smolder with hatred.
 ~
 96 8 -600 S
 15 5 -9 15d15+150 3d4+8
-1|4|8|16|32|64 9100
+0 9100
 8 8 0
+< animated_eyes~ common~
 #1314
 mage visitor~
 the mage~
@@ -175,6 +190,7 @@ He looks quite sleepy.
 12 8 -2 12d12+120 2d4+5
 0 6200
 4 4 1
+< human~ common~
 #1315
 apprentice young~
 a young apprentice magic user~
@@ -186,6 +202,9 @@ She looks quite intent on her studies.
 7 7 2 7d6+25 2d4+5
 0 2950
 6 6 2
+< human~ common~
+MobHeight 165
+MobWeight 55
 #1316
 apprentice young~
 a young apprentice~
@@ -197,6 +216,9 @@ He looks to be oblivious to all but the spell he is memorising.
 7 6 2 7d6+25 2d4+5
 0 2750
 8 8 1
+< human~ common~
+MobHeight 165
+MobWeight 55
 #1317
 apprentice young~
 a young apprentice~
@@ -208,6 +230,9 @@ He seems to be dreaming.
 7 7 2 7d6+25 2d4+4
 0 2650
 4 4 1
+< human~ common~
+MobHeight 165
+MobWeight 55
 #1318
 apprentice young~
 A young apprentice~
@@ -219,6 +244,9 @@ He looks like a mischievous youth.
 7 7 1 7d6+25 2d4+5
 0 2300
 8 8 1
+< human~ common~
+MobHeight 165
+MobWeight 55
 #1319
 kitten~
 a small kitten~
@@ -229,8 +257,12 @@ mark its mottled coat.
 ~
 194 0 500 S
 1 20 1 1d1+10 1d4+1
-4|32 11
+0 11
 8 8 2
+< domestic_cat~ common~
+MobHeight 20
+MobWeight 1
+MobLength 30
 #1320
 student~
 a student~
@@ -242,6 +274,7 @@ The student yawns.
 8 9 1 8d8+80 2d4+6
 0 3000
 6 6 1
+< human~ common~
 #1321
 instructor teacher mage~
 an instructor of magic~
@@ -253,6 +286,7 @@ He looks quite angry at your interruption.
 14 6 -2 14d14+140 3d4+8
 0 18500
 8 8 1
+< human~ common~
 #1322
 student~
 a student of spells~
@@ -264,6 +298,7 @@ He blinks in and out of existence, trying to master the spell.
 8 8 -2 8d8+80 2d4+6
 0 2200
 8 8 1
+< human~ common~
 #1323
 teacher mage~
 a spell teacher~
@@ -274,6 +309,7 @@ A spell teacher screams at your interruption and attacks.
 15 5 -4 15d15+150 3d4+9
 0 20500
 8 8 1
+< human~ common~
 #1324
 student~
 a student of spells~
@@ -285,6 +321,7 @@ She looks to have collapsed from sheer boredom.
 9 11 -2 9d9+90 2d4+7
 0 3800
 4 4 2
+< human~ common~
 #1325
 wizard speaker mage~
 a wizard~
@@ -295,6 +332,7 @@ An old wizard is here making a speech.
 18 4 -5 18d18+180 3d4+8
 0 31000
 8 8 1
+< human~ common~
 #1326
 mage young~
 a young mage~
@@ -305,6 +343,7 @@ A young mage is here learning hand to hand combat.
 9 11 -1 9d9+90 2d4+8
 0 3800
 8 8 1
+< human~ common~
 #1327
 mistress battle~
 the battle mistress~
@@ -317,6 +356,7 @@ user.
 17 2 -2 17d17+170 3d5+8
 0 23050
 8 8 2
+< human~ common~
 #1328
 mage teacher~
 a spell teacher~
@@ -326,10 +366,11 @@ He looks back at you and you can see the knowledge in his eyes. Although
 not strong in power he is a good teacher and can communicate his knowledge
 easily and effectively.
 ~
-66|1024 8 200 S
+1090 8 200 S
 15 5 1 15d15+150 3d4+4
 0 15800
 5 5 1
+< human~ common~
 & 25 'teacher base'
 & 85 'evocation magiks'
 & 85 'enchantment magiks'
@@ -351,6 +392,7 @@ An aged wizard is sleeping here.
 20 5 -5 20d20+200 3d4+9
 0 37500
 4 4 1
+< human~ common~
 #1330
 scribe mage~
 a scribe~
@@ -361,6 +403,7 @@ A scribe is here working on some manuscripts.
 14 6 -1 14d14+140 3d4+4
 0 14850
 8 8 1
+< human~ common~
 #1331
 scribe mage~
 a scribe~
@@ -373,6 +416,7 @@ lore she is translating.
 15 6 -1 15d15+150 2d4+10
 0 16550
 8 8 2
+< human~ common~
 #1332
 master scribe~
 the master scribe~
@@ -385,6 +429,7 @@ The master scribe screams 'How dare you interrupt my important work???'
 22 4 -5 22d22+220 3d5+8
 0 29500
 8 8 1
+< human~ rare~
 #1333
 assistant scribe~
 the scribe's assistant~
@@ -395,16 +440,18 @@ The scribe's assistant is here folding parchments.
 16 6 -2 16d16+160 3d4+6
 0 21300
 8 8 1
+< human~ common~
 #1334
 master enchanter mage~
 the Enchanter~
-The Enchanter is here placing a dweomer upon well made sword.
+The Enchanter is here placing a dweomer upon a well made sword.
 ~
 ~
 98 8 -200 S
 23 4 -5 23d23+230 3d5+6
 0 30500
 8 8 1
+< human~ rare~
 #1335
 sword dancing~
 a dancing sword~
@@ -414,8 +461,11 @@ It looks quite sharp.
 ~
 98 0 -500 S
 10 1 -10 10d10+100 3d5+5
-1|2|4|8|16|32|64|256 4000
+0 4000
 8 8 0
+< animated_blade~ common~
+MobWeight 3
+MobLength 100
 #1336
 alchemist~
 the Mad Alchemist~
@@ -430,16 +480,18 @@ The Mad Alchemist throws back his head and cackles with insane glee!
 24 4 -4 24d24+240 3d5+10
 0 31500
 8 8 1
+< human~ rare~
 #1337
 master summoner~
 the master summoner~
 The master summoner is here holding gateways open to other planes.
 ~
 ~
-2|32|64|128|1024 8 -200 S
+1250 8 -200 S
 22 5 -2 22d22+220 3d5+6
 0 27050
 8 8 1
+< human~ rare~
 & 25 'teacher base'
 & 85 'summoning magiks'
 & 85 'conjuration magiks'
@@ -454,6 +506,7 @@ The master charmer sizes you up, always looking for a new pet.
 23 4 -4 23d23+230 3d5+10
 0 31050
 8 8 1
+< human~ rare~
 #1339
 golem wooden~
 a wooden golem~
@@ -463,8 +516,9 @@ He looks flammable.
 ~
 98 8 100 S
 16 7 -5 16d16+160 1d10+10
-16|32|256 17500
+0 17500
 8 8 0
+< wooden_golem~ common~
 #1340
 master binder~
 the master spell binder~
@@ -476,6 +530,7 @@ The master spell binder snarls at you and attacks.
 23 5 -4 23d23+230 3d5+8
 0 30500
 8 8 1
+< human~ rare~
 #1341
 master maker~
 the golem maker~
@@ -486,6 +541,7 @@ The golem maker is here chiselling some stone.
 21 6 -2 21d21+210 3d5+5
 0 26850
 8 8 1
+< human~ rare~
 #1342
 golem granite~
 a granite golem~
@@ -495,8 +551,9 @@ It looks like a statue, until you see it shamble towards you.
 ~
 98 0 300 S
 20 7 -6 20d20+200 4d5+10
-16|32|256 25600
+0 25600
 8 8 0
+< stone_golem~ common~
 #1343
 golem bronze~
 a bronze golem~
@@ -506,8 +563,9 @@ He looks rather dim witted.
 ~
 66 0 350 S
 18 8 -3 18d18+180 4d5+5
-16|32|256 22350
+0 22350
 8 8 0
+< bronze_golem~ common~
 #1344
 golem flesh~
 a flesh golem~
@@ -518,8 +576,9 @@ resemble anything human.
 ~
 98 0 200 S
 12 9 -1 12d12+120 4d4+4
-16 8520
+0 8520
 8 8 0
+< flesh_golem~ common~
 #1345
 golem cloth~
 a cloth golem~
@@ -529,8 +588,9 @@ It looks like a bunch of old rags, quite surprising it can actually walk.
 ~
 70 0 350 S
 8 10 1 8d8+80 3d4+1
-16|32|256 2100
+0 2100
 8 8 0
+< cloth_golem~ common~
 #1346
 golem adamantite~
 an adamantite golem~
@@ -541,8 +601,9 @@ but somewhat un-intelligent.
 ~
 70 0 350 S
 25 0 -10 25d25+250 3d7+3
-16|32|256 35650
+0 35650
 8 8 0
+< adamantite_golem~ common~
 #1347
 golem clay~
 a clay golem~
@@ -551,8 +612,9 @@ A clay golem stands guard here.
 ~
 102 8 200 S
 15 5 -1 15d15+150 4d5+3
-16|32|256 18320
+0 18320
 8 8 0
+< clay_golem~ common~
 #1348
 master illusionist mage~
 the master of illusions~
@@ -565,6 +627,9 @@ now stands a small harmless looking old man.
 21 6 -4 21d21+210 3d5+5
 0 26450
 8 8 1
+< human~ rare~
+MobHeight 155
+MobWeight 50
 #1349
 necromancer master~
 the Necromancer~
@@ -580,6 +645,9 @@ The Necromancer shrieks some obscenities and orders his minions to attack.
 25 0 -8 25d25+250 3d7+7
 0 35250
 8 8 1
+< human~ rare~
+MobHeight 190
+MobWeight 65
 #1350
 skeleton undead~
 an animated skeleton~
@@ -589,8 +657,9 @@ It feels no pain, and hacks at you ruthlessly.
 ~
 98 8 -500 S
 15 5 -2 15d15+150 3d4+10
-16|32|256 16500
+0 16500
 8 8 0
+< skeleton~ common~
 #1351
 undead giant~
 an undead giant~
@@ -599,8 +668,9 @@ An undead giant lumbers towards you.
 ~
 102 8 -500 S
 18 5 -4 18d18+180 3d5+10
-128 22000
+0 22000
 8 8 0
+< giant_zombie~ common~
 #1352
 witch hag~
 an ugly witch~
@@ -612,8 +682,9 @@ crawl with revulsion.
 ~
 102 8 -450 S
 20 5 -2 20d20+200 3d6+5
-0 26850
+33554434 26850
 8 8 2
+< human~ common~
 #1353
 librarian mage~
 the Librarian~
@@ -625,6 +696,7 @@ He looks like a rather peaceful old man.
 23 3 -6 23d23+230 3d6+5
 0 29500
 4 4 1
+< human~ common~
 #1354
 apprentice~
 the master's apprentice~
@@ -639,6 +711,7 @@ alone.
 24 -3 -12 24d24+240 3d6+6
 0 30750
 8 8 1
+< human~ rare~
 #1355
 cat grey familiar~
 a grey cat~
@@ -647,10 +720,11 @@ A grey cat is lounging lazily here.
 The grey cat cocks an ear towards you, sensing your scrutiny, then purrs
 contentedly.  It looks rather harmless, until you notice its very large claws.
 ~
-66 32770 0 S
+66 2 0 S
 15 5 -5 15d15+150 5d5+5
-4|32 18750
+0 18750
 8 8 2
+< domestic_cat~ common~
 #1356
 master guildmaster grey~
 the master of Neutrality~
@@ -662,6 +736,7 @@ He looks quite peaceful.
 30 -10 -20 30r30+300 2d5+20
 0 150000
 8 8 1
+< human~ elite~
 #1357
 apprentice black~
 a black robed apprentice~
@@ -675,6 +750,7 @@ permanent scowl make her looks quite fearsome.
 20 2 -6 20d20+200 3d6+6
 0 27800
 8 8 2
+< human~ common~
 #1358
 cat black familiar~
 a black cat~
@@ -683,10 +759,11 @@ A black cat with its fur up hisses at you.
 It looks both mean and dangerous.  Petting seems to be completely out of
 the question.
 ~
-66 32776 -800 S
+66 8 -800 S
 16 5 -4 16d16+160 3d7+3
-36 19950
+0 19950
 8 8 0
+< domestic_cat~ common~
 #1359
 master guildmaster black~
 the master of the black robes~
@@ -698,6 +775,7 @@ The master glares at you.
 30 -10 -20 30d30+300 2d5+20
 0 150000
 8 8 1
+< human~ elite~
 #1360
 apprentice white~
 a white robed apprentice~
@@ -710,6 +788,7 @@ The apprentice screams 'Thou art unworthy of this honour!'
 20 2 -6 20d20+200 3d6+6
 0 27850
 8 8 1
+< human~ common~
 #1361
 cat white familiar~
 a white cat~
@@ -717,10 +796,11 @@ A white cat is here preening its fur.
 ~
 It seems to be nothing more than a large ball of fluff with claws.
 ~
-66 32776 800 S
+66 8 800 S
 15 4 -4 15d8+10 3d7+3
-36 7950
+0 7950
 8 8 0
+< domestic_cat~ common~
 #1362
 master guildmaster white~
 The master of goodness~
@@ -728,10 +808,11 @@ The master of goodness is here frowning at your intrusion.
 ~
 He looks like a self-righteous bastard.
 ~
-66 136|536870912 1000 S
+66 536871048 1000 S
 30 -10 -20 30d30+300 2d5+20
 0 150000
 8 8 1
+< human~ elite~
 #1363
 cat calico familiar~
 A calico cat~
@@ -740,10 +821,15 @@ A large calico cat is here
 It looks incredibly large for a cat, no doubt a giant of its species.
 A beautiful jewel encrusted collar about its neck is its only adornment.
 ~
-66 32776 800 S
+66 8 800 S
 25 1 -9 25d25+250 5d5+10
-36 30000
+0 30000
 8 8 0
+< domestic_cat~ common~
+MobHeight 60
+MobWeight 20
+MobLength 100
+MobSize 1
 #1364
 guildmaster grand mistress~
 The Grand Mistress~
@@ -752,12 +838,13 @@ The Grand Mistress of Magic is sitting here.
 She looks quite comfortable on her emerald throne. Amazingly young and
 pretty for one of such stature in the guild, no doubt she has kept her
 youthful appearance through the use of strong magiks.
-The Grand Master pets her familiar and smiles at you in confidence.
+The Grand Mistress pets her familiar and smiles at you in confidence.
 ~
-66|1024 136 0 S
+1090 136 0 S
 50 -20 -30 50d50+500 3d4+20
 0 500000
 8 8 2
+< human~ boss~
 & 50 'teacher base'
 & 100 'major protective magiks'
 & 100 'destructive magiks'
@@ -772,6 +859,7 @@ A wandering wizard is here mumbling to himself.
 17 5 -3 17d17+170 3d5+5
 0 20500
 8 8 1
+< human~ common~
 #0
 
 
@@ -1736,7 +1824,7 @@ S
 The Shadow Grove~
   You are inside the shadow grove. Giant trees seem to glare at you
 from all sides. The shadowy mist obscures most of your vision. Strange
-sounds moaning and growling come from all directions.
+sounds of moaning and growling come from all directions.
   All exits lead into shadows, you are very confused.
 ~
 13 1|8192 3
@@ -1763,7 +1851,7 @@ The shadows cloud your vision.
 S
 #1303
 The Shadow Grove~
-  You are inside the shadow grove. Giant trees seem the glare at you
+  You are inside the shadow grove. Giant trees seem to glare at you
 from all sides. The shadowy mist obscures most of your vision. Strange
 sounds of moaning and growling come from all directions.
   All exits lead into shadows, you are very confused.
@@ -2006,7 +2094,7 @@ Inside the High Tower of Sorcery~
 From here, it is obvious that somehow, the tower is much larger on the
 inside than it is on the outside. Young mages walk about, completely
 oblivious to your presence.
-  Exits lead north to the common room, west to the dinning room, east to
+  Exits lead north to the common room, west to the dining room, east to
 a plain hallway and back south through the gate.
 ~
 13 4|8|1024 0
@@ -2794,8 +2882,8 @@ D3
 S
 #1359
 The training room~
-  You are in a large training room. It is filled with battle scared manikins
-, and many other devices used in the practice of fighting.
+  You are in a large training room. It is filled with battle scarred manikins,
+and many other devices used in the practice of fighting.
 ~
 13 8 0
 D0
@@ -2822,7 +2910,7 @@ S
 #1361
 A duelling room~
   You are in a large room used for duels arcane. The walls, ceiling and
-floor all bare the scars of many fiery spells, but still look quite strong
+floor all bear the scars of many fiery spells, but still look quite strong
 and hold fast.
   The only exit leads north to the hallway.
 ~
@@ -3768,7 +3856,7 @@ S
 #1417
 The master of illusions' chamber~
   You are in the chamber of the master of illusions. The walls here are
-every changing in colour and texture, as if they were reforming before your
+ever changing in colour and texture, as if they were reforming before your
 very eyes. Many splendourous treasures lie all around in heaps and piles, or
 at least they seem to be treasures...
 ~
@@ -4805,8 +4893,8 @@ door obsidian black~
 S
 #1476
 The entranceway~
-  You are at the entrance to the audience chamber of the grand master of
-magic. Beautiful tapestries displaying the ancient masters of lore are on
+  You are at the entrance to the audience chamber of the Grand Mistress of
+Magic. Beautiful tapestries displaying the ancient masters of lore are on
 the walls, and the floor is covered with a plush multicoloured carpet, which
 seems to rustle and move at the touch of your boots.
 ~
@@ -4915,7 +5003,7 @@ A passage~
 the fact that it ends in a blinding blue light to the west. On hooks set
 into the wall here there hang several travel worthy cloaks, and a small
 leather backpack.  It looks as if someone has prepared this room to be used
-in the event speedy of a evacuation.
+in the event of a speedy evacuation.
 ~
 14 9 0
 D3
@@ -5133,6 +5221,7 @@ D 0 1366 1 1
 *
 D 0 1367 3 1
 M 0 1330 1 1367           scribe
+M 0 1365 1 1372          Wandering Wizard
 *
 M 0 1312 10 1368          Lesser Guardian
 M 0 1339 4 1368           Golem Sentry
@@ -5349,7 +5438,7 @@ D 0 1476 2 1
 *
 M 0 1363 1 1477          Calico Cat
 E 1 1395 1 3               wear collar
-M 0 1364 1 1477          Grand Master of Magic
+M 0 1364 1 1477          Grand Mistress of Magic
 E 1 1401 2 5               wear scale
 E 1 1397 1 1               wear ring
 E 1 1398 1 14              wear bracelet
@@ -5388,7 +5477,6 @@ S
 
 
 #SPECIALS
-M  1300 spec_cast_undead
 M  1301 spec_cast_cleric
 M  1304 spec_cast_mage
 M  1306 spec_cast_mage
@@ -5397,7 +5485,6 @@ M  1308 spec_cast_mage
 M  1309 spec_cast_mage
 M  1310 spec_cast_mage
 M  1311 spec_thief
-M  1312 spec_cast_undead
 M  1313 spec_cast_undead
 M  1314 spec_cast_mage
 M  1315 spec_cast_mage
@@ -5426,8 +5513,6 @@ M  1340 spec_cast_mage
 M  1341 spec_cast_mage
 M  1348 spec_cast_mage
 M  1349 spec_cast_mage
-M  1350 spec_cast_undead
-M  1351 spec_cast_undead
 M  1352 spec_cast_mage
 M  1353 spec_cast_mage
 M  1354 spec_cast_mage
