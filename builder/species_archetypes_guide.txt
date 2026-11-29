@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 29 November 2026
-Based on master 577e3ed9dbbb65b4efaba14557765e354640411e (PR #1036),
-with the accompanying High Tower of Sorcery changes.
+Based on master 3ac9510ef99e59011c326b879613541da794643b (PR #1037),
+with the accompanying Midgaard changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 42 bodies, 567 archetypes, 70 internal traits
+The current tables contain 42 bodies, 570 archetypes, 70 internal traits
 and 152 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 567, so this single example would make 568.
+guide's checked revision it is 570, so this single example would make 571.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 567.
+valid index. This example would receive index 570.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 567;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 570;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 567; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 570; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-42 body rows, 567 archetype rows, 70 internal traits and 152 Scribe
+42 body rows, 570 archetype rows, 70 internal traits and 152 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -8597,6 +8597,157 @@ All four existing source exports remain unchanged, including exact Eakos.
 The material/instance commands stay independent: mt writes native T,
 while mi writes native M. No material inference is added.
 
+Midgaard
+--------
+
+All 67 definitions in midgaard.are now use reviewed archetypes. The current
+catalogue has 42 basic species, 570 archetypes, 70 internal traits and 152
+Scribe special names. The three new entries are swan, duck and sparrow at
+indices 567-569; earlier indices and all 567 earlier profiles stay as they
+were. This step adds no basic species, trait, special or area-file field.
+
+People
+
+The 56 people use humanoid/human. Most use 175 cm/75 kg/Medium, with length
+unspecified. The larger or smaller individuals have these estimates:
+
+    3001 baker and 3009 jeweller:175 cm/110 kg.
+    3002 tall grocer:190 cm/100 kg.
+    3008 young pet-shop worker:170 cm/60 kg.
+    3011 muscular executioner:190 cm/115 kg.
+    3023 warrior guildmaster and 3140 captain:190 cm/105 kg.
+    3040 very large human bank teller:205 cm/140 kg.
+    3045 burly waiter and 3157 human shapeshifter guard:185 cm/100 kg.
+    3060,3067,3068,3069,3141 cityguards:185 cm/95 kg.
+    3143 stocky mayor and 3161 stocky craftsman:170 cm/90 kg.
+    3151 small adult psionic guard:150 cm/45 kg.
+
+They remain Medium, without HUGE. The teller keeps his authored level 500.
+Shapeshifters 3157/3158 have human anatomy; their existing cat/bear changes
+remain descriptive here. No new automatic NPC morphing power is supplied.
+
+Mammals
+
+Fido 3062 uses dog,40 cm at the shoulder/12 kg/70 cm long. The half-starved alley
+cat 3066 uses domestic_cat,30/3/50. Both keep their aggressive/wimpy behaviour
+and individual spec_fido corpse-eating routine. A rotten-meat diet does not
+turn Fido into undead or add venom.
+
+The five pet-shop creatures keep the shop's normal purchase, following and
+charm behaviour. Kitten 3090 uses domestic_cat,20/1/30; puppy 3091 uses dog,
+25/5/40; beagle 3092 uses dog,40/12/60; rottweiler 3093 uses dog,65/45/105.
+All four are Small. The trained wolf 3094 reuses great_wolf,100/85/180/Medium,
+with its existing mount flag. It keeps the large wolf's normal senses and
+fang attack. No breed-specific archetype is needed for the domestic dogs.
+
+The old raw no_arms/no_speech mask 36 is cleared on 3062,3066,3090-3094 and
+3121. Those properties now come from the resolved body. Leaving mask 36 in
+place would XOR them off. Existing cat senses and Sneak still apply;
+NPC Sneak does not hide a stock kitten from the normal pet-buy lookup.
+
+Birds
+
+swan, duck and sparrow use the existing bird body: head, eyes, two legs,
+feet, wings, feathers, beak, tail, heart, brain and guts, without arms or
+human speech. They are ordinary living organic animals, with a mind and
+ordinary blood/pain/soul handling. Their native ordinary attack is the
+existing beak contact type. This adds no extra attacks or active power.
+
+    swan:80 cm standing height/12 kg/150 cm length/Small;
+         flight, swimming and Detect Hidden.
+    duck:30 cm/2 kg/60 cm/Small; flight and swimming.
+    sparrow:8 cm/unspecified weight/16 cm/Small; flight.
+
+The second-edition Monstrous Manual Bird entry supports the swan's aquatic
+life, flight and keen senses. Detect Hidden is the agreed DD 4 translation
+of those senses. Duck and sparrow reuse the ordinary bird model. Exact
+measurements are DD 4 estimates, not sourcebook statistics. All three use
+zero HP/damage/critical/haste/XP modifiers and no resistance bonuses.
+
+Swan 3121 uses its defaults. Duckling 3122 uses duck with individual height 10,
+length 15 and weight 0, and an AFF_FLYING XOR mask to remove inherited flight
+while keeping swimming. The fat duck 3124 has an individual weight 3 override.
+All weights are whole kilograms. A value 0 means unspecified mass, not a
+weightless animal. It is an explicit scalar replacement, distinct from
+omitting a field and inheriting the adult's value. Do not add fractions.
+
+Ranks and deliberate roles
+
+Executioner 3011 is Elite. The nine guildmasters 3020-3023,3150,3155,3158,3159
+and 3161 are Rare, as are captain 3140 and mayor 3143. The other 55 definitions
+stay Common. Rare gives 2 x generated HP and Elite 5 x, applied once. Eligible
+equipment uses the existing rank rules. Preserve the original NO_EXPERIENCE
+and service flags, levels, combat values, positions, alignment and scripts.
+
+Healer 3012 deliberately has no keyword. Keep that field empty, together
+with its adept special, holy supplies, priest services and paid healing.
+Secretary 3142 deliberately keeps spec_cast_hooker and its behaviour.
+
+Waiter 3156 loses only the misplaced ACT_PRACTICE flag. His lesson list was
+already empty, so this removes the misleading trainer marker. Brawler
+guildmaster 3155 keeps his practice flag, base 10 and every 70-percent lesson.
+The other eight teachers keep their complete base 10/70-percent lists too.
+Psionic guildmaster 3150 gains flight to match her levitating description.
+
+Keep all 22 individual special assignments, including guards, executioner,
+janitor, fidos, casters and the secretary. The area keeps its authored safe
+and no_quest settings and music. The no_quest area protection is applied
+when a mob resets; it does not turn an unused definition's raw mask into
+an individually authored no_quest flag.
+
+Preserve all reset commands, positions and caps. There are 88 initial live
+instances of these definitions across the world and 120 once the existing
+caps fill, with 167 then 223 carried objects. One of the thieves 3005 is in
+Moria. It uses this same reviewed human definition. Leave unused sailor 3007
+and waiter 3041 unloaded. The imported Limbo tobacconist 80 and his shop stay
+as authored; his definition is outside these 67 conversions.
+
+Keep all 109 objects and their external uses, all 21 shops here (including
+the imported tobacconist), bank/tinker/healer/pet services, all six inline
+programs and the jeweller's external quest program. Preserve footsteps,
+ambient metadata, music and authored material information.
+
+Rooms, text and images
+
+All 130 room names, flags and actual exits stay. NO_UNDEAD remains on the
+cleric rooms 3002/3003/3004. Temple 3001 and healer altar 3054 remain accessible
+as authored. Room 3207 now says adventures/fellow brawlers; room 3221 says its
+only exit is east, matching its actual exit; room 3220 loses the copied
+waiter sentence because no waiter is loaded there. The teller's reset
+comment says bank teller. Tinker 3160 and craftsman 3161 have small spelling
+corrections. These text changes do not move any exits or inhabitants.
+
+Seven portraits now agree with the approved interpretations:3011 masked
+human executioner;3041 tired living human waiter;3044/3045/3156 human waiters;
+3142 human female secretary;3090 ordinary four-legged kitten. Their original
+GUI names stay. No sex field changes. The existing shapeshifter artwork
+still shows the described transitions.
+
+Room 3057 uses dd-gui's exact name 3057_in_the_air....png. Copy the existing
+image to that filename and keep the old underscore alias. No room artwork
+is regenerated. The other 67 mob and 129 room lookup names already agree.
+
+Scribe
+
+Use the new profile names with the existing command, for example:
+
+    archetype swan
+    rnk common
+
+The corresponding native selector is < swan~ common~. Species and internal
+traits still come from the code; no area trait command exists. Programs
+stay before the native selector, and teacher lists stay after it.
+
+Conversion syntax from the checkout root on Windows or Linux remains:
+
+    python builder/scribe/are 2 src.py server/area/example.are example.src
+    perl builder/scribe/scribe.pl example.src example.are
+
+There is no current midgaard.src. Its conversion test uses a disposable
+import outside the project. All four current authored source exports must
+stay unchanged. Keep explicit zero dimensions, original raw XOR masks,
+scripts, teachers, sound/music and other metadata in any round trip.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
 These are the 42 current rows, including reserved. An index is not an
@@ -8652,7 +8803,7 @@ archetype; there is no new area field for body species.
 
 APPENDIX B. CURRENT ARCHETYPES
 ==============================
-All 567 current table rows follow, grouped by body. Numeric IDs are for
+All 570 current table rows follow, grouped by body. Numeric IDs are for
 cross-checking code only. Do not reorder the table or use an ID in source.
 h=height cm, w=whole kg, l=length cm; ?=unspecified measurement.
 Size is the resolved Small/Medium/Large metadata, separate from HUGE.
@@ -10150,7 +10301,7 @@ QUADRUPEDAL_AMPHIBIAN (3)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-BIRD (13)
+BIRD (16)
 ----------
   [ 98] seagull: h/w/l 25 / 1 / 45; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10189,6 +10340,15 @@ BIRD (13)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [531] giant_raven: h/w/l 100 / 25 / 150; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [567] swan: h/w/l 80 / 12 / 150; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [568] duck: h/w/l 30 / 2 / 60; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [569] sparrow: h/w/l 8 / ? / 16; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 

@@ -761,6 +761,7 @@ See 'HELP SUBCLASSES' for more information on subclasses.
 
 0 CHANGES~
 {WNovember 2026{x
+- Convert Midgaard mobs; tidy guild descriptions and waiter flag.
 - Convert Tower of Sorcery mobs; add animated-hand targeting.
 - Convert Thoran mobs; fix resets and add rust/iron-golem powers.
 - Convert summoned mounts and demons; keep fire shields and add silver breath.

@@ -187,6 +187,7 @@ my %mob_archetype = map { $_ => 1 } qw/
         rust_monster enchanted_portrait werewolf_wolf_form iron_golem
         diamond_golem wooden_golem bronze_golem cloth_golem adamantite_golem
         animated_broom animated_hands animated_eyes
+    swan duck sparrow
 /;
 
 my %mob_act = (
