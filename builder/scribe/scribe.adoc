@@ -19943,3 +19943,143 @@ There is no current midgaard.src. Its conversion test uses a disposable
 import outside the project. All four current authored source exports must
 stay unchanged. Keep explicit zero dimensions, original raw XOR masks,
 scripts, teachers, sound/music and other metadata in any round trip.
+
+== White Lotus Temple
+
+All 74 definitions in lotus_temple.are now use reviewed creature profiles.
+The current catalogue has 42 basic species, 572 archetypes, 70 internal
+traits and 152 Scribe special names. Songbird and animated_statue are the
+new archetypes at indices 570 and 571. Earlier indices, bodies, profiles
+and trait values stay as they were. No new area field or trait is added.
+
+People and ranks
+
+The 64 people use humanoid/human, with the usual descriptive 175 cm/75 kg
+Medium defaults. A student need not be a child. Animal-style teachers are
+human martial artists; a technique name does not give them an animal body
+or an automatic poison, flight or elemental power. Their existing style
+weapons remain part of the area's design, including the book-like dropped
+descriptions. There are no actual lesson lists or practice services here.
+
+Keep the existing Rare statue of Contentment 10729, Boss Chief 10734 and
+Elite arena Grand Abbot 10770. The five Poison Clan experts 10722-10725 and
+10773, plus Abbot 10769, are Rare. The final mortal examiner 10774 is Elite.
+Other chamber teachers and the five numbered masters stay Common; their
+increasing levels already provide the progression. Rare gives 2 x generated
+HP, Elite 5 x and Boss 7 x, applied once. Existing rank equipment rules remain.
+Old letters in the unused HP dice are not rank selectors.
+
+Buddha 10772 uses the existing humanoid_avatar,180 cm/70 kg/Medium, keeping
+silence, no corpse, aggression, evil alignment, both rewards and
+spec_buddha. He stays Common: his existing breath spells use current HP,
+so a rank promotion would also increase his attacks substantially.
+
+Statues
+
+animated_statue uses the existing bipedal_construct body. It is inorganic,
+has no heart or human speech, is bloodless and ANALGIC, and has poison,
+sleep and drain immunity. Its default height is 350 cm, size Large plus
+HUGE. Weight and length are unspecified: golden does not establish a
+solid-gold construction. Do not infer material tags, weight or armour.
+
+The archetype inherits ACT_OBJECT. Keep that bit out of an individual's
+raw ACT mask unless you mean to XOR it off. The three Lotus statues use
+their original raw mask 3, keeping sentinel while inheriting objectlike.
+ACT_OBJECT supplies the ordinary object display, spell/skill exclusions
+and ITEM_REMAINS instead of a flesh corpse, with the normal loot retained.
+The engine also treats an objectlike mobile as having no organic tissue,
+blood, pain or soul. It does not itself make a creature MINDLESS or stop
+its attacks. The statues retain their individual spec_cast_adept roles,
+ordinary retaliation, XP and offerings. Do not copy the Prince's Canton
+statues' separate NO_FIGHT/NO_HEAL/NO_EXPERIENCE, BLIND or MINDLESS settings.
+This profile gives no extra armour, HP, damage, XP or active special.
+
+Animals and venom
+
+The new songbird uses the existing bird body, ordinary beak attack and
+flight,8 cm height/16 cm length/Small. It represents a small colourful bird
+whose exact species is unstated. Its weight stays unspecified. It has no
+magical song, special or extra stat bonus.
+
+The frog 10717 reuses frog,5 cm high/10 cm long/Small, including swimming.
+Its existing venom now uses spec_poison_contact rather than a bite emote.
+Centipede 10718 reuses centipede with an individual 5 cm length; snake 10719
+keeps the existing snake 120 cm/2 kg/Small defaults; lizard 10720 uses lizard
+with 3 cm height,20 cm length and unspecified weight. Those three use the
+existing spec_poison_bite, retaining native Venom and its trigger rate
+while requiring usable fangs and a head. Silver describes snake colour,
+not a metal body. The proper inherited hearts/legs replace old incorrect
+raw anatomy masks; the snake naturally remains legless.
+
+Scorpion 10721 uses small_scorpion, individual 10 cm length and unspecified
+weight. All five original reset placements equip the established attached
+tail stinger 5033. It is a BODY_PART/POISONED/DONOT_RANDOMISE weapon, without
+TAKE, tail category 6 and sting attack 16. No new stinger flag or trauma
+category is needed. Its old generic poison special is removed to avoid a
+second poison source; the archetype's existing+5 XP applies once.
+
+This is ordinary poisoned-weapon contact: a sting must remove HP before
+the normal poison save and player toxin checks apply. The existing NPC
+formula gives the normal 50% armed increase and 25% poisoned-weapon bonus
+against susceptible targets before later modifiers and defences. Weapon
+poison has a one-tick initial duration, reduces Strength by 2 per application
+and caps at-6; the old native Venom starts at 2+level/5 ticks and can reach
+-20 Strength. The weapon's 1 d 4 values do not replace level-based NPC damage.
+Tail trauma disables the attached weapon without unequipping it. Other
+usable natural attacks remain available. Regenerate can heal the trauma
+but does not create another stinger after one has been severed or removed.
+The stinger keeps the existing non-loot policy: it has no TAKE flag or
+body-weapon-loot trait. A severed item stays non-takeable; an attached one
+is removed on death instead of becoming an extra corpse reward.
+
+spec_kungfu_poison retains its existing 75% roll, opponent, messages and
+native Venom. It now needs usable arms without arm trauma. This applies
+to the three Lotus users 10722/10724/10773 and the existing brawler 39018 and
+assassin officer 25639. No new special name or player ability is added.
+
+Keep deliberate area behaviour
+
+Preserve aggression/passivity, sentinel, alignment, sanctuary/protection,
+detection and all other authored flags. The wandering monk stays sentinel;
+the prisoner keeps spec_fido and the barf object;10730/10731 keep sex 0.
+Keep the original cap 2 on personal guard 10735: one initial reset fills its
+second slot later. The population remains 171 initially and 172 after refills.
+Original carried items 145/146 remain, plus the five new stingers 150/151.
+Every other reset cap, placement, key, offering and reward stays. The
+butterfly-sword teacher 10759 now receives existing main sword 10768 rather
+than longsword 10766, retaining off-hand 10790 and its flags.
+
+All 173 room flags and actual exits stay, including NO_UNDEAD 10816-10821,
+10831,10834 and 10873. Room 10845's door prose now agrees with its west exit;
+room 10820 says Enlightenment and gong. Small grammar fixes and the stray
+backslash on 10756 are corrected. All 93 objects and authored materials stay.
+
+Fourteen portraits 10708-10710,10716,10730,10732,10736-10738,10741,10748,
+10755,10761/10762 now use the agreed human identities. Existing mob names
+and sex fields stay. Preserve the Five Chops television joke. Rooms 10810-
+10815 retain the full stop in Hall of the Dragon. The exact dd-gui name is
+<vnum>_hall_of_the_dragon..png; publish the existing art under that filename
+while keeping the old underscore aliases. No room artwork is regenerated.
+
+Scribe
+
+Use the existing syntax, for example:
+
+    archetype animated_statue
+    rnk common
+
+The native selector is < animated_statue~ common~. Basic species and
+internal traits still come from code. Individual masks remain XOR toggles;
+dimensions remain absolute scalar replacements. Zero weight means
+unspecified, not weightless, and fractional weights are not supported.
+
+Conversion syntax from the checkout root on Windows or Linux remains:
+
+    python builder/scribe/are 2 src.py server/area/example.are example.src
+    perl builder/scribe/scribe.pl example.src example.are
+
+No current Lotus.src exists or is introduced. Catalogue fixtures exercise
+both directions in disposable files. All four current authored source
+exports must stay unchanged, including exact Eakos regeneration after
+platform newline normalisation. Keep raw masks, scripts, sound/music,
+dimensions, ranks, equipment, resets and metadata in any round trip.

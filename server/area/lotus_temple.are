@@ -17,10 +17,11 @@ A temple monk is here cleaning and polishing the walkway.
 He looks to be a student of the temple. He is dressed in a loose brown
 robe. He is diligently cleaning the walkway.
 ~
-1|2 0 800 S
+3 0 800 S
 15 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10702
 monk elder~
 elder monk~
@@ -28,10 +29,11 @@ An elder monk is here murmuring and praying.
 ~
 
 ~
-1|2 0 800 S
+3 0 800 S
 25 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10703
 monk student~
 student~
@@ -39,10 +41,11 @@ A temple student is here practising his kung fu.
 ~
 
 ~
-1|2 0 654 S
+3 0 654 S
 5 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10704
 monk advanced student~
 student~
@@ -50,10 +53,11 @@ A temple student is here practising his kung fu.
 ~
 
 ~
-1|2 0 453 S
+3 0 453 S
 12 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10705
 teacher monk~
 teacher~
@@ -61,10 +65,11 @@ A temple teacher is here instructing students.
 ~
 
 ~
-1|2 0 453 S
+3 0 453 S
 20 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10706
 guard temple~
 temple guard~
@@ -72,10 +77,11 @@ A temple guard is here.
 ~
 
 ~
-1|2 0 320 S
+3 0 320 S
 30 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10707
 guard white lotus~
 guard~
@@ -83,10 +89,11 @@ A guard of the White Lotus is standing here.
 ~
 
 ~
-1|2 0 453 S
+3 0 453 S
 30 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10708
 kitchen attendant~
 kitchen attendant~
@@ -94,10 +101,11 @@ A kitchen attendant is here cooking for the soldiers.
 ~
 
 ~
-1|2 0 675 S
+3 0 675 S
 9 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10709
 kitchen attendant~
 kitchen attendant~
@@ -105,10 +113,11 @@ A kitchen attendant is here cooking for the soldiers.
 ~
 
 ~
-1|2 0 675 S
+3 0 675 S
 12 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10710
 soldier temple gambling~
 temple soldier~
@@ -116,10 +125,11 @@ A temple soldier is here gambling.
 ~
 
 ~
-1|2 0 675 S
+3 0 675 S
 13 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10711
 soldier temple eating~
 temple soldier~
@@ -127,10 +137,11 @@ A temple soldier is here stuffing his mouth with rice.
 ~
 
 ~
-1|2 0 675 S
+3 0 675 S
 11 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10712
 officer temple~
 temple officer~
@@ -138,10 +149,11 @@ A temple officer is here drinking wine.
 ~
 
 ~
-1|2 0 675 S
+3 0 675 S
 16 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10713
 prisoner~
 prisoner~
@@ -149,10 +161,11 @@ A prisoner is here barfing on the ground.
 ~
 
 ~
-1|2 0 675 S
+3 0 675 S
 7 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10714
 monk wandering~
 wandering monk~
@@ -160,10 +173,11 @@ A monk is here wandering and praying.
 ~
 
 ~
-1|2 0 675 S
+3 0 675 S
 16 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10715
 song bird songbird~
 song bird~
@@ -171,10 +185,11 @@ A small colorful songbird is here chirping merrily.
 ~
 
 ~
-1|2 0 675 S
+3 0 675 S
 3 2 2 1d1+30000 1d8+32
-36 0
+0 0
 8 8 0
+< songbird~ common~
 #10716
 member poison clan~
 Poison Clan member~
@@ -182,10 +197,11 @@ A member of the Poison clan is here looking tough.
 ~
 
 ~
-1|2 0 -300 S
+3 0 -300 S
 23 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10717
 small frog~
 small frog~
@@ -193,10 +209,11 @@ A small frog is here croaking.
 ~
 
 ~
-1|2 0 200 S
+3 0 200 S
 14 2 2 1d1+30000 1d8+32
-36 0
+0 0
 8 8 0
+< frog~ common~
 #10718
 tiny centipede~
 tiny centipede~
@@ -204,10 +221,12 @@ A tiny centipede is crawling on the ground.
 ~
 
 ~
-1|2 0 -100 S
+3 0 -100 S
 15 2 2 1d1+30000 1d8+32
-60 0
+0 0
 8 8 0
+< centipede~ common~
+MobLength 5
 #10719
 silver snake~
 silver snake~
@@ -215,10 +234,11 @@ A silver snake is slithering at your feet.
 ~
 
 ~
-1|2 0 -100 S
+3 0 -100 S
 17 2 2 1d1+30000 1d8+32
-60 0
+0 0
 8 8 0
+< snake~ common~
 #10720
 small green lizard~
 small green lizard~
@@ -226,10 +246,14 @@ A small green lizard is climbing on a nearby tree.
 ~
 
 ~
-1|2 0 -100 S
+3 0 -100 S
 18 2 2 1d1+30000 1d8+32
-56 0
+0 0
 8 8 0
+< lizard~ common~
+MobHeight 3
+MobWeight 0
+MobLength 20
 #10721
 small red scorpion~
 small red scorpion~
@@ -237,10 +261,13 @@ A small red scorpion is scuttling across the path.
 ~
 
 ~
-1|2 0 -100 S
+3 0 -100 S
 21 2 2 1d1+30000 1d8+32
-52 0
+0 0
 8 8 0
+< small_scorpion~ common~
+MobWeight 0
+MobLength 10
 #10722
 Expert Scorpion ma tang monk~
 Ma Tang~
@@ -248,10 +275,11 @@ Ma Tang, Expert of the Scorpion technique is here.
 ~
 
 ~
-1|2|32 0 -900 S
+35 0 -900 S
 35 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ rare~
 #10723
 Expert Toad lee ho monk~
 Lee Ho~
@@ -259,10 +287,11 @@ Lee Ho, Expert of the Toad technique is here.
 ~
 
 ~
-1|2 128|8192 600 S
+3 8320 600 S
 31 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ rare~
 #10724
 Expert Centipede monk tang seung qwe~
 Tang Seung Qwe~
@@ -270,10 +299,11 @@ Tang Seung Qwe, Expert of the Centipede technique is here.
 ~
 
 ~
-1|2|32 0 -700 S
+35 0 -700 S
 33 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ rare~
 #10725
 Expert Lizard Yeun Sun Ho monk~
 Yeun Sun Ho~
@@ -281,10 +311,11 @@ Yeun Sun Ho, Expert of the Lizard technique is here.
 ~
 
 ~
-1|2 0 -700 S
+3 0 -700 S
 34 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ rare~
 #10726
 teachers last student~
 Teacher's last student~
@@ -292,10 +323,11 @@ Teacher's last student is here searching for the 5 Deadly Venoms.
 ~
 
 ~
-1|2 0 800 S
+3 0 800 S
 32 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10727
 Buddha Golden Enlightenment statue~
 statue of the Golden Buddha~
@@ -303,10 +335,11 @@ The statue of the Golden Buddha of Enlightenment sits here.
 ~
 
 ~
-1|2 0 1000 S
+3 0 1000 S
 44 2 2 1d1+30000 1d8+32
-304 0
+0 0
 8 8 1
+< animated_statue~ common~
 #10728
 Buddha Golden Wisdom statue~
 statue of the Golden Buddha~
@@ -314,10 +347,11 @@ The statue of the Golden Buddha of Wisdom sits here.
 ~
 
 ~
-1|2 0 1000 S
+3 0 1000 S
 45 2 2 1d1+30000 1d8+32
-304 0
+0 0
 8 8 1
+< animated_statue~ common~
 #10729
 Buddha Golden Contentment statue~
 statue of the Golden Buddha~
@@ -325,11 +359,11 @@ The statue of the Golden Buddha of Contentment sits here.
 ~
 
 ~
-1|2 0 1000 S
+3 0 1000 S
 46 2 2 1r1+30000 1d8+32
-304 0
+0 0
 8 8 1
-< reserved~ rare~
+< animated_statue~ rare~
 #10730
 shrine attendant~
 shrine attendant~
@@ -337,10 +371,11 @@ An attendant is here tending to the shrines.
 ~
 
 ~
-1|2 0 1000 S
+3 0 1000 S
 37 2 2 1d1+30000 1d8+32
 0 0
 8 8 0
+< human~ common~
 #10731
 monk chanting~
 chanting monk~
@@ -348,10 +383,11 @@ A monk is sitting here chanting.
 ~
 
 ~
-1|2 0 1000 S
+3 0 1000 S
 25 2 2 1d1+30000 1d8+32
 0 0
 8 8 0
+< human~ common~
 #10732
 Wei Chin~
 Wei Chin~
@@ -359,10 +395,11 @@ Wei Chin is here.
 ~
 
 ~
-1|2 0 -900 S
+3 0 -900 S
 46 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10733
 Wu Tak monk~
 Wu Tak~
@@ -370,10 +407,11 @@ A visiting monk named, 'Wu Tak' is here.
 ~
 
 ~
-1|2 0 -950 S
+3 0 -950 S
 48 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10734
 White Lotus Chief~
 White Lotus Chief~
@@ -381,11 +419,11 @@ The White Lotus Chief is here meditating.
 ~
 
 ~
-1|2|32 8|16|32|512 -1000 S
+35 568 -1000 S
 50 2 2 1b1+30000 1d8+32
 0 0
 8 8 1
-< reserved~ boss~
+< human~ boss~
 #10735
 chief personal guard white lotus~
 personal guard of the White Lotus Chief~
@@ -393,10 +431,11 @@ The personal guard of the White Lotus Chief is here.
 ~
 
 ~
-1|2 8|16|32|512 -1000 S
+3 568 -1000 S
 39 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10736
 chamber attendant~
 chamber attendant~
@@ -404,10 +443,11 @@ The attendant to the 36 chambers is here to welcome you.
 ~
 
 ~
-1|2 8|16|32|512 790 S
+3 568 790 S
 32 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10737
 teacher 1st chamber~
 teacher of the 1st chamber~
@@ -415,10 +455,11 @@ The teacher of the 1st chamber is waiting patiently for a student.
 ~
 
 ~
-1|2 8|16|32|512 790 S
+3 568 790 S
 32 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10738
 teacher 2nd chamber~
 teacher of the 2nd chamber~
@@ -426,10 +467,11 @@ The teacher of the 2nd chamber is waiting patiently for a student.
 ~
 
 ~
-1|2 8|16|32|512 600 S
+3 568 600 S
 33 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10739
 teacher whirlwind kick~
 teacher of the whirlwind kick~
@@ -437,10 +479,11 @@ The teacher of the whirlwind kick is here, waiting to test you.
 ~
 
 ~
-1|2 8|16|32|512 550 S
+3 568 550 S
 34 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10740
 teacher chin kang palm~
 teacher of the chin kang palm~
@@ -448,10 +491,11 @@ The teacher of the chin kang palm is here, waiting to test you.
 ~
 
 ~
-1|2 8|16|32|512 550 S
+3 568 550 S
 35 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10741
 teacher lizard style~
 teacher of the lizard style~
@@ -459,10 +503,11 @@ The teacher of the lizard style is standing on the wall.
 ~
 
 ~
-1|2 8|16|512 990 S
+3 536 990 S
 36 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10742
 teacher crane style~
 teacher of the crane style~
@@ -470,10 +515,11 @@ The teacher of the crane style is here, meditating.
 ~
 
 ~
-1|2 8|16|512 990 S
+3 536 990 S
 37 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10743
 teacher dragon style~
 teacher of the dragon style~
@@ -481,10 +527,11 @@ The teacher of the dragon style is awaiting your arrival.
 ~
 
 ~
-1|2|32 8|16|32|512 -700 S
+35 568 -700 S
 38 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10744
 teacher tiger style~
 teacher of the tiger style~
@@ -492,10 +539,11 @@ The teacher of the tiger style sits here, eating a pork bun.
 ~
 
 ~
-1|2|32 8|16|32|512 -50 S
+35 568 -50 S
 39 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10745
 teacher scorpion style~
 teacher of the scorpion style~
@@ -503,10 +551,11 @@ The teacher of the scorpion style is trying to decide how to kill you.
 ~
 
 ~
-1|2|32 8|16|32|512 -1000 S
+35 568 -1000 S
 40 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10746
 teacher snake style~
 teacher of the snake style~
@@ -514,10 +563,11 @@ The teacher of the snake style is sitting here on a silver throne.
 ~
 
 ~
-1|2 8|16|32|512 -1000 S
+3 568 -1000 S
 41 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10747
 teacher centipede style~
 teacher of the centipede style~
@@ -525,10 +575,11 @@ The teacher of the centipede style is waiting for you.
 ~
 
 ~
-1|2|32 8|16|32|512 -1000 S
+35 568 -1000 S
 42 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10748
 teacher toad style~
 teacher of the toad style~
@@ -536,10 +587,11 @@ The teacher of the toad style is waiting for you.
 ~
 
 ~
-1|2 8|16|32|128|512 400 S
+3 696 400 S
 43 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10749
 teacher iron monk style~
 teacher of the iron monk style~
@@ -547,10 +599,11 @@ The teacher of the iron monk style is here, meditating.
 ~
 
 ~
-1|2 8|16|32|512 -100 S
+3 568 -100 S
 44 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10750
 teacher iron head style~
 teacher of the iron head style~
@@ -558,10 +611,11 @@ The teacher of the iron head style is praying he'll spare you.
 ~
 
 ~
-1|2 8|16|32|512 300 S
+3 568 300 S
 45 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10751
 teacher hawk style~
 teacher of the hawk style~
@@ -569,10 +623,11 @@ The teacher of the hawk style is here, drinking wine.
 ~
 
 ~
-1|2 8|16|32|512 500 S
+3 568 500 S
 46 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10752
 teacher quivering palm style~
 teacher of the quivering palm style~
@@ -580,10 +635,11 @@ The teacher of the quivering palm style sits patiently on a stool.
 ~
 
 ~
-1|2 8|16|32|512 500 S
+3 568 500 S
 47 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10753
 teacher five pace palm style~
 teacher of the five pace palm style~
@@ -591,10 +647,11 @@ The teacher of the five pace palm style is waiting patiently.
 ~
 
 ~
-1|2 8|16|32|512 500 S
+3 568 500 S
 48 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10754
 healing monk chanting~
 chanting monk~
@@ -602,10 +659,11 @@ A monk is here, praying and chanting.
 ~
 
 ~
-1|2 8|16|32|512 500 S
+3 568 500 S
 60 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10755
 teacher weightless boxing~
 teacher of weightless boxing~
@@ -613,21 +671,23 @@ The teacher of weightless boxing is here, saying, 'Damn you!'
 ~
 
 ~
-1|2|32 8|16|32|512 500 S
+35 568 500 S
 49 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10756
 teacher lightning strike~
 teacher of the lightning strike~
-The teacher of the lightning strike sits on the floor\.
+The teacher of the lightning strike sits on the floor.
 ~
 
 ~
-1|2|32 8|16|32|512 -200 S
+35 568 -200 S
 50 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10757
 teacher iron skin~
 teacher of the iron skin technique~
@@ -635,10 +695,11 @@ The teacher of the iron skin technique sits on the floor.
 ~
 
 ~
-1|2|32 8|16|32|128|512 -200 S
+35 696 -200 S
 51 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10758
 teacher chinese long sword~
 teacher of chinese long sword~
@@ -646,10 +707,11 @@ The teacher of the chinese long sword is here, cutting up apples.
 ~
 
 ~
-1|2|32 8|16|32|512 -100 S
+35 568 -100 S
 52 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10759
 teacher butterfly swords~
 teacher of butterfly swords~
@@ -657,10 +719,11 @@ The teacher of the butterfly swords is here, sharpening his blades.
 ~
 
 ~
-1|2|32 8|16|32|512 -100 S
+35 568 -100 S
 52 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10760
 teacher long spear~
 teacher of chinese long spear~
@@ -668,10 +731,11 @@ The teacher of the chinese long spear is here, making kabobs.
 ~
 
 ~
-1|2|32 8|16|32|512 -300 S
+35 568 -300 S
 53 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10761
 teacher deadly palm~
 teacher of deadly palm~
@@ -679,10 +743,11 @@ The teacher of the deadly palm is here, writing poetry.
 ~
 
 ~
-1|2 8|16|32|512 -300 S
+3 568 -300 S
 54 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10762
 teacher fivechops five chops~
 teacher of the five chops~
@@ -690,10 +755,11 @@ The teacher of the five chops is here, watching the home chopping channel.
 ~
 
 ~
-1|2 8|16|32|512 -400 S
+3 568 -400 S
 55 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10763
 teacher angry buddha~
 teacher of the angry buddha~
@@ -701,10 +767,11 @@ The teacher of the angry buddha is here, being... angry.
 ~
 
 ~
-1|2|32 8|16|32|512 -700 S
+35 568 -700 S
 57 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10764
 first master~
 1st master of the White Lotus Clan~
@@ -712,10 +779,11 @@ The 1st master of the White Lotus Clan is here, softly chanting.
 ~
 
 ~
-1|2|32 8|16|32|512 -700 S
+35 568 -700 S
 58 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10765
 second master~
 2nd master of the White Lotus Clan~
@@ -723,10 +791,11 @@ The 2nd master of the White Lotus Clan is here, watching MTV.
 ~
 
 ~
-1|2|32 8|16|32|512 -600 S
+35 568 -600 S
 59 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10766
 third master~
 3rd master of the White Lotus Clan~
@@ -734,10 +803,11 @@ The 3rd master of the White Lotus Clan is here, eating dumplings.
 ~
 
 ~
-1|2|32 8|16|32|512 -500 S
+35 568 -500 S
 60 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10767
 fourth master~
 4th master of the White Lotus Clan~
@@ -745,10 +815,11 @@ The 4th master of the White Lotus Clan is waiting to test you.
 ~
 
 ~
-1|2|32 8|16|32|512 -400 S
+35 568 -400 S
 61 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10768
 fifth master~
 5th master of the White Lotus Clan~
@@ -756,10 +827,11 @@ The 5th master of the White Lotus Clan is here, praying for your soul.
 ~
 
 ~
-1|2|32 8|16|32|512 -300 S
+35 568 -300 S
 62 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10769
 abbot~
 Abbot~
@@ -767,10 +839,11 @@ The Abbot waits patiently to test your kung fu.
 ~
 
 ~
-1|2|32 8|16|32|512 -200 S
+35 568 -200 S
 63 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ rare~
 #10770
 grand abbot~
 Grand Abbot~
@@ -778,11 +851,11 @@ The Grand Abbot is here, doing what Grand Abbots normally do.
 ~
 
 ~
-1|2|32 8|16|32|512 -100 S
+35 568 -100 S
 64 2 2 1e1+30000 1d8+32
 0 0
 8 8 1
-< reserved~ elite~
+< human~ elite~
 #10771
 disciple of buddha~
 disciple of buddha~
@@ -790,10 +863,11 @@ A disciple of buddha is here, chanting and praying.
 ~
 
 ~
-1|2 8|16|32|512 100 S
+3 568 100 S
 65 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 #10772
 Buddha~
 Buddha~
@@ -801,10 +875,11 @@ Before you sits The Buddha.
 ~
 
 ~
-1|2|32 8|16|32|512 -1000 S
+35 568 -1000 S
 70 2 2 1d1+30000 1d8+32
 96 0
 8 8 1
+< humanoid_avatar~ common~
 #10773
 Expert Snake Hung Wei Tung~
 Hung Wei Tung~
@@ -812,11 +887,11 @@ Hung Wei Tung, Expert of the Snake technique, is here.
 ~
 
 ~
-1|2 0 -100 S
+3 0 -100 S
 36 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
-
+< human~ rare~
 #10774
 grand abbot~
 Grand Abbot~
@@ -824,10 +899,11 @@ The Grand Abbot is here, doing what Grand Abbots normally do.
 ~
 
 ~
-1|2|32 8|16|32|512 -100 S
+35 568 -100 S
 64 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ elite~
 #0
 
 
@@ -3234,7 +3310,7 @@ S
 Training Room of the Centipede~
 This room is almost devoid of any furniture or equipment. As you look up
 to the ceiling you notice many objects that look as though they can be
-dropped hanging over you. This the training room of the first pupil of
+dropped hanging over you. This is the training room of the first pupil of
 the Poison Clan, Tang Seung Qwe.
 The path continues to the east and north.
 ~
@@ -4138,11 +4214,11 @@ S
 #10820
 Golden Buddha of Enlightenment~
 Before you stands a giant golden statue of a buddha. This is the Buddha
-of Wisdom. The chanting here seems to be the loudest. The constant
-sounding of a gold and the tapping of a hollow wooden ball drowned
-out any other sound that you might hear. The monks chanting is rhythmic
-and a deep monotone buzz. Any individual voice almost undistinguishable
-from the others.Many red candles surround the statue's base and all around
+of Enlightenment. The chanting here seems to be the loudest. The constant
+sounding of a gong and the tapping of a hollow wooden ball drowns
+out any other sound that you might hear. The monks' chanting is rhythmic
+and a deep monotone buzz. Any individual voice is almost indistinguishable
+from the others. Many red candles surround the statue's base and all around
 the floor. Many offerings of oranges and rice cakes sit in front of the statue.
 ~
 0 8|4194304 0
@@ -4477,7 +4553,7 @@ D1
 S
 #10837
 Entrance to the 36 Chambers~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 This is the entrance to the 36 Chambers of the White Lotus. It is here that
 the higher monks and students come to test their skills. The stairway seems
 to have disappeared behind you.
@@ -4491,7 +4567,7 @@ D1
 S
 #10838
 1st Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This
 is the first chamber. It is a basic skill chamber where students test their
 skill at punches.
@@ -4505,7 +4581,7 @@ D1
 S
 #10839
 2nd Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This
 is the second chamber. It is a basic skill chamber where students test their
 skill at kicks.
@@ -4519,7 +4595,7 @@ D1
 S
 #10840
 3rd Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This is
 the chamber of the Whirlwind Kick technique. It is a a more difficult
 chamber than the two previous ones. From here on, your skills are tested
@@ -4535,7 +4611,7 @@ D1
 S
 #10841
 4th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Chin Kang Palm technique.
 The only exit is to the east.
@@ -4548,7 +4624,7 @@ D1
 S
 #10842
 5th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Lizard style.
 The only exit is to the east.
@@ -4561,7 +4637,7 @@ D1
 S
 #10843
 6th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the south wall.
+This cold stone room is completely bare except for a door on the south wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Northern Crane style.
 The only exit is to the south.
@@ -4574,7 +4650,7 @@ D2
 S
 #10844
 7th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the west wall.
+This cold stone room is completely bare except for a door on the west wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Dragon style.
 The only exit is to the west.
@@ -4587,7 +4663,7 @@ D3
 S
 #10845
 8th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the west wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Tiger style.
 The only exit is to the west.
@@ -4600,7 +4676,7 @@ D3
 S
 #10846
 9th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the west wall.
+This cold stone room is completely bare except for a door on the west wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Scorpion style.
 The only exit is to the west.
@@ -4613,7 +4689,7 @@ D3
 S
 #10847
 10th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the west wall.
+This cold stone room is completely bare except for a door on the west wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Snake style.
 The only exit is to the west.
@@ -4626,7 +4702,7 @@ D3
 S
 #10848
 11th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the west wall.
+This cold stone room is completely bare except for a door on the west wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Centipede style.
 The only exit is to the west.
@@ -4639,7 +4715,7 @@ D3
 S
 #10849
 12th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the south wall.
+This cold stone room is completely bare except for a door on the south wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Toad style.
 The only exit is to the south.
@@ -4652,7 +4728,7 @@ D2
 S
 #10850
 13th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Iron Monk style.
 The only exit is to the east.
@@ -4665,7 +4741,7 @@ D1
 S
 #10851
 14th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Iron head technique.
 The only exit is to the east.
@@ -4678,7 +4754,7 @@ D1
 S
 #10852
 15th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Southern Hawk style.
 The only exit is to the east.
@@ -4691,7 +4767,7 @@ D1
 S
 #10853
 16th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Quivering Palm technique.
 The only exit is to the east.
@@ -4704,7 +4780,7 @@ D1
 S
 #10854
 17th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Five Pace Palm style.
 The only exit is to the east.
@@ -4717,7 +4793,7 @@ D1
 S
 #10855
 18th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the south wall.
+This cold stone room is completely bare except for a door on the south wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of mediation. This room is a room to rest and consider what you
 have accomplished. You are half way to the end of the chambers. No one has
@@ -4732,7 +4808,7 @@ D2
 S
 #10856
 19th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the west wall.
+This cold stone room is completely bare except for a door on the west wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Weightless Boxing Style.
 The only exit is to the west.
@@ -4745,7 +4821,7 @@ D3
 S
 #10857
 20th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the west wall.
+This cold stone room is completely bare except for a door on the west wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Lightning Punch.
 The only exit is to the west.
@@ -4758,7 +4834,7 @@ D3
 S
 #10858
 21st Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the west wall.
+This cold stone room is completely bare except for a door on the west wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Poison touch.
 The only exit is to the west.
@@ -4771,7 +4847,7 @@ D3
 S
 #10859
 22nd Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the west wall.
+This cold stone room is completely bare except for a door on the west wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Shaolin Long Sword.
 The only exit is to the west.
@@ -4784,7 +4860,7 @@ D3
 S
 #10860
 23rd Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the west wall.
+This cold stone room is completely bare except for a door on the west wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Shaolin Butterfly Swords.
 The only exit is to the west.
@@ -4797,7 +4873,7 @@ D3
 S
 #10861
 24th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the south wall.
+This cold stone room is completely bare except for a door on the south wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Shaolin Long Spear.
 The only exit is to the south.
@@ -4810,7 +4886,7 @@ D2
 S
 #10862
 25th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Deadly Palm technique.
 The only exit is to the east.
@@ -4823,7 +4899,7 @@ D1
 S
 #10863
 26th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Flying Buddha.
 The only exit is to the east.
@@ -4836,7 +4912,7 @@ D1
 S
 #10864
 27th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the Angry Buddha.
 The only exit is to the east.
@@ -4849,7 +4925,7 @@ D1
 S
 #10865
 28th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the 1st Master.
 The only exit is to the east.
@@ -4862,7 +4938,7 @@ D1
 S
 #10866
 29th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the east wall.
+This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the 2nd Master.
 The only exit is to the east.
@@ -4875,7 +4951,7 @@ D1
 S
 #10867
 30th Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the south wall.
+This cold stone room is completely bare except for a door on the south wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the 3rd Master.
 The only exit is to the south.
@@ -4888,7 +4964,7 @@ D2
 S
 #10868
 31st Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the west wall.
+This cold stone room is completely bare except for a door on the west wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the 4th Master.
 The only exit is to the west.
@@ -4901,7 +4977,7 @@ D3
 S
 #10869
 32nd Chamber of the White Lotus~
-This cold stone room is complete bare except for a door on the west wall.
+This cold stone room is completely bare except for a door on the west wall.
 It is here that the higher monks and students come to test their skills. This
 is the chamber of the 5th Master.
 The only exit is to the west.
@@ -4916,7 +4992,7 @@ S
 33rd Chamber of the White Lotus~
 This is the chamber of the Abbot of the White Lotus Clan. If you have reached
 this room you are indeed an excellent fighter. The Abbot comes here
-periodically when there is a student that is proficient enought with
+periodically when there is a student that is proficient enough with
 their skills.
 The only exit is to the west.
 ~
@@ -4930,7 +5006,7 @@ S
 34th Chamber of the White Lotus~
 You are indeed an expert! This is the 34th Chamber of the White Lotus
 Clan. Very few people have the stamina or skill to make it here.
-The Grand Abbot of the the Temple awaits you. He is here as the last
+The Grand Abbot of the Temple awaits you. He is here as the last
 test of your skills before you move on to the 36th Chamber.
 The only exit is to the west.
 ~
@@ -5314,10 +5390,15 @@ M 1 10719 3 10766       small snake
 M 1 10720 1 10771       small green lizard
 *
 M 1 10721 5 10773       small red scorpion
+E 1 5033 99 16          (attached scorpion tail stinger)
 M 1 10721 5 10773       small red scorpion
+E 1 5033 99 16          (attached scorpion tail stinger)
 M 1 10721 5 10773       small red scorpion
+E 1 5033 99 16          (attached scorpion tail stinger)
 M 1 10721 5 10773       small red scorpion
+E 1 5033 99 16          (attached scorpion tail stinger)
 M 1 10721 5 10773       small red scorpion
+E 1 5033 99 16          (attached scorpion tail stinger)
 *
 M 1 10722 1 10773       Expert of Scorpion
 E 1 10716 99 16         Scorpion Technique
@@ -5470,7 +5551,7 @@ E 1 10791 99 17         chinese longsword offhand
 G 1 10761 52             Key to the 23rd chamber
 *
 M 1 10759 1 10860       Teacher of the butterfly swords
-E 1 10766 99 16         butterfly sword
+E 1 10768 99 16         butterfly sword
 E 1 10790 99 17         butterfly sword off hand
 G 1 10763 52             Key to the 24th chamber
 *
@@ -5533,11 +5614,10 @@ M  10702 spec_cast_cleric       monk elder
 M  10706 spec_guard             temple guard
 M  10707 spec_guard             white lotus guard
 M  10713 spec_fido              prisoner
-M  10717 spec_poison            small frog
-M  10718 spec_poison            small centipede
-M  10719 spec_poison            small snake
-M  10720 spec_poison            small lizard
-M  10721 spec_poison            small scorpion
+M  10717 spec_poison_contact            small frog
+M  10718 spec_poison_bite            small centipede
+M  10719 spec_poison_bite            small snake
+M  10720 spec_poison_bite            small lizard
 M  10722 spec_kungfu_poison     Expert scorpion
 M  10724 spec_kungfu_poison     Expert centipede
 M  10727 spec_cast_adept        Buddha of Enlightenment

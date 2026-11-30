@@ -188,6 +188,7 @@ my %mob_archetype = map { $_ => 1 } qw/
         diamond_golem wooden_golem bronze_golem cloth_golem adamantite_golem
         animated_broom animated_hands animated_eyes
     swan duck sparrow
+    songbird animated_statue
 /;
 
 my %mob_act = (
