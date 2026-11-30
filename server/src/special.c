@@ -4258,7 +4258,8 @@ bool spec_kungfu_poison( CHAR_DATA *ch )
 {
         CHAR_DATA *victim;
 
-        if ( ch->position != POS_FIGHTING
+        if ( !HAS_ARMS(ch) || IS_AFFECTED(ch, AFF_ARM_TRAUMA)
+            || ch->position != POS_FIGHTING
             || !( victim = ch->fighting )
             || !number_bits(2))
                 return FALSE;

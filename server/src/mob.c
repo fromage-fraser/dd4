@@ -6975,6 +6975,27 @@ const struct mob_type mob_table[MAX_MOB] =
                 8, 0, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 16
+        },
+        /* These enchanted statues keep their individual casting roles. */
+        {
+                "songbird", "bird", "icon1", "icon2",
+                0, AFF_FLYING,
+                0,
+                PART_BEAK, 0, 0, 0,
+                0, 0, 0, 0,
+                8, 0, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 16
+        },
+        {
+                "animated_statue", "bipedal_construct", "icon1", "icon2",
+                ACT_OBJECT, 0,
+                BODY_NO_SPEECH | BODY_BLOODLESS | BODY_ANALGIC | BODY_HUGE,
+                0, 0, 0, RES_POISON | RES_SLEEP | RES_DRAIN,
+                0, 0, 0, 0,
+                350, 0, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
         }
 };
 
