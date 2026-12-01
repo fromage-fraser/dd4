@@ -190,6 +190,10 @@ my %mob_archetype = map { $_ => 1 } qw/
     swan duck sparrow
     songbird animated_statue
     wamphyri_flyer akshashi_devil mist_dragon enchanted_orb
+    vampire_natural_fangs animated_metal_sculpture wamphyri_warrior
+    wamphyri_siphoneer half_dragon small_humanoid
+    animated_marble_arm animated_marble_torso animated_marble_leg
+    demon_steed
 /;
 
 my %mob_act = (
@@ -453,6 +457,7 @@ my @mob_spec = qw/
     spec_poison_contact
     spec_stiffening_gaze spec_medusa_snake_bite
     spec_fascinating_gaze spec_draining_bite
+    spec_vampire_thief spec_vampire_hooker spec_vampire_adept
 /;
 
 my %obj_ex = (

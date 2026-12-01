@@ -20258,3 +20258,40 @@ Portraits 27498 and 27513 now show the approved floating equipment and
 living four-armed ruler. Mob/room names are unchanged. All 147 canonical
 dd-gui media names already match; no filename copy or room regeneration
 is needed. Keep obsolete aliases rather than removing unrelated files.
+
+== Vampire Catacombs
+
+Cyril and Herne use vampire physiology, as do the other coven members.
+Herne and Velkyn use vampire_mage. Greg, Saturnina and Saul use
+spec_vampire_thief, spec_vampire_hooker and spec_vampire_adept. Each goes
+about their usual work between fights and uses vampire combat while
+fighting. Greg and Saturnina keep their roles in extortion. Saul offers
+undead mending. The receptionist is a living human blood servant.
+
+Use vampire_natural_fangs when the vampire's primary starting weapon is
+its own fangs. Peter and Ganymede use the head region for fangs 9536.
+The animated_metal_sculpture uses the arm region for its metal hand.
+Its looted eyes describe the sorcery that gives it sentience.
+
+The wamphyri_warrior is an undead flesh construct with several heads
+and arms. Its poisoned teeth use the head region. The wamphyri_siphoneer
+also uses the head region for its proboscis. Both have organic bodies,
+are Bloodless and immune to poison, and can experience pain. The vat
+Flyer uses the same wamphyri_flyer profile as the Prince's Canton.
+The tail, fangs, metal hand and proboscis keep their original loot rules.
+
+The animated_marble_arm and animated_marble_leg have no targetable
+torso. The animated_marble_torso has a torso and carries its original
+key. All three are ACT_OBJECT. The full marble woman uses animated_statue
+at life size, with speech and its individual undead casting special.
+The metal sculpture also has ACT_OBJECT and continues to guard its room.
+
+The half_dragon profile supplies humanoid dragon anatomy. The bouncer's
+flight, breath and Huge flag are individual. The small_humanoid profile
+can represent a creature whose ancestry is unknown. The demon_steed
+flies, breathes fire and attaches its starting hoof weapon to leg
+region 4. Individual mount flags determine whether it can be ridden.
+
+Use the existing Scribe commands for a round trip:
+    python builder/scribe/are2src.py server/area/example.are example.src
+    perl builder/scribe/scribe.pl example.src example.are

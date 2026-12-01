@@ -156,6 +156,9 @@ DECLARE_SPEC_FUN( spec_cast_orb             );
 DECLARE_SPEC_FUN( spec_assassin             );
 DECLARE_SPEC_FUN( spec_warrior              );
 DECLARE_SPEC_FUN( spec_vampire              );
+DECLARE_SPEC_FUN( spec_vampire_thief        );
+DECLARE_SPEC_FUN( spec_vampire_hooker       );
+DECLARE_SPEC_FUN( spec_vampire_adept        );
 DECLARE_SPEC_FUN( spec_cast_archmage        );
 DECLARE_SPEC_FUN( spec_cast_priestess       );
 DECLARE_SPEC_FUN( spec_mast_vampire         );
@@ -318,6 +321,9 @@ SPEC_FUN *spec_lookup (const char *name )
         if (!str_cmp(name, "spec_assassin"))             return spec_assassin;
         if (!str_cmp(name, "spec_warrior"))              return spec_warrior;
         if (!str_cmp(name, "spec_vampire"))              return spec_vampire;
+        if (!str_cmp(name, "spec_vampire_thief")) return spec_vampire_thief;
+        if (!str_cmp(name, "spec_vampire_hooker")) return spec_vampire_hooker;
+        if (!str_cmp(name, "spec_vampire_adept")) return spec_vampire_adept;
         if (!str_cmp(name, "spec_cast_archmage"))        return spec_cast_archmage;
         if (!str_cmp(name, "spec_cast_priestess"))       return spec_cast_priestess;
         if (!str_cmp(name, "spec_mast_vampire"))         return spec_mast_vampire;
@@ -485,6 +491,9 @@ const char *mob_special_name(SPEC_FUN *special)
         if (special == spec_assassin) return "spec_assassin";
         if (special == spec_warrior) return "spec_warrior";
         if (special == spec_vampire) return "spec_vampire";
+        if (special == spec_vampire_thief) return "spec_vampire_thief";
+        if (special == spec_vampire_hooker) return "spec_vampire_hooker";
+        if (special == spec_vampire_adept) return "spec_vampire_adept";
         if (special == spec_cast_archmage) return "spec_cast_archmage";
         if (special == spec_cast_priestess) return "spec_cast_priestess";
         if (special == spec_mast_vampire) return "spec_mast_vampire";
@@ -4513,6 +4522,22 @@ static bool vampire_gaze(CHAR_DATA *ch, CHAR_DATA *victim)
         WAIT_STATE(victim, 2 * PULSE_VIOLENCE);
 
         return TRUE;
+}
+
+/* These coven members go about their usual work between fights. */
+bool spec_vampire_thief(CHAR_DATA *ch)
+{
+        return ch->fighting ? spec_vampire(ch) : spec_thief(ch);
+}
+
+bool spec_vampire_hooker(CHAR_DATA *ch)
+{
+        return ch->fighting ? spec_vampire(ch) : spec_cast_hooker(ch);
+}
+
+bool spec_vampire_adept(CHAR_DATA *ch)
+{
+        return ch->fighting ? spec_vampire(ch) : spec_cast_adept(ch);
 }
 
 bool spec_vampire(CHAR_DATA *ch)

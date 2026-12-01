@@ -7037,6 +7037,101 @@ const struct mob_type mob_table[MAX_MOB] =
                 50, 0, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "spec_cast_orb", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 50
+        },
+        /* The Vampire Catacombs coven, its creations and its visitors. */
+        VAMPIRE_ARCHETYPE("vampire_natural_fangs", "humanoid", 0, PART_FANGS, 0,
+            CHAR_SIZE_MEDIUM, 175, 75, 0),
+        {
+                "animated_metal_sculpture", "bipedal_construct", "icon1", "icon2",
+                ACT_OBJECT, 0,
+                BODY_NO_SPEECH | PART_CLAWS,
+                0, 0, 0, RES_POISON | RES_SLEEP | RES_CHARM,
+                0, 0, 0, 0,
+                180, 150, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "wamphyri_warrior", "bipedal_construct", "icon1", "icon2",
+                ACT_UNDEAD, 0,
+                BODY_INORGANIC | BODY_BLOODLESS | BODY_NO_SPEECH | BODY_HUGE
+                    | PART_MANY_HEAD | PART_MANY_ARMS | PART_FANGS,
+                0, 0, 0, RES_POISON,
+                0, 0, 0, 0,
+                305, 600, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "wamphyri_siphoneer", "limbless_construct", "icon1", "icon2",
+                0, 0,
+                BODY_INORGANIC | BODY_BLOODLESS | BODY_NO_HEAD | BODY_NO_EYES
+                    | PART_HEAD | PART_MANY_HEAD | PART_EYE | PART_LONG_TONGUE,
+                0, 0, 0, RES_POISON,
+                0, 0, 0, 0,
+                180, 50, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "half_dragon", "humanoid", "icon1", "icon2",
+                0, 0,
+                PART_SCALES | PART_CLAWS | PART_FANGS,
+                PART_CLAWS | PART_FANGS, 0, 0, 0,
+                0, 0, 0, 0,
+                190, 100, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "small_humanoid", "humanoid", "icon1", "icon2",
+                0, 0,
+                0,
+                0, 0, 0, 0,
+                0, 0, 0, 0,
+                80, 12, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "animated_marble_arm", "detached_body_parts", "icon1", "icon2",
+                ACT_OBJECT, 0,
+                BODY_INORGANIC | BODY_NO_ARMS | BODY_NO_CORPSE | PART_ARMS | PART_HANDS | PART_FINGERS,
+                0, 0, 0, 0,
+                0, 0, 0, 0,
+                0, 8, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 60
+        },
+        {
+                "animated_marble_torso", "limbless_construct", "icon1", "icon2",
+                ACT_OBJECT, 0,
+                0,
+                0, 0, 0, 0,
+                0, 0, 0, 0,
+                80, 80, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "animated_marble_leg", "detached_body_parts", "icon1", "icon2",
+                ACT_OBJECT, 0,
+                BODY_INORGANIC | BODY_NO_LEGS | BODY_NO_CORPSE | PART_FEET,
+                0, 0, 0, 0,
+                0, 0, 0, 0,
+                0, 15, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 90
+        },
+        {
+                "demon_steed", "quadrupedal_mammal", "icon1", "icon2",
+                0, AFF_FLYING | AFF_FLAMING | AFF_INFRARED,
+                PART_HOOVES | PART_FANGS | PART_TAIL,
+                PART_HOOVES, 0, 0, 0,
+                0, 0, 0, 0,
+                203, 900, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_fire", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300
         }
 };
 
@@ -9055,6 +9150,29 @@ static const CREATURE_TRAIT_CHANGE mist_dragon_trait_changes[] =
         {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1}
 };
 
+static const CREATURE_TRAIT_CHANGE head_weapon_loot_traits[] =
+{
+        {CREATURE_TRAIT_SPAWN_PRIMARY_BODY_WEAPON_REGION, 1},
+        {CREATURE_TRAIT_BODY_WEAPON_LOOT, 1}
+};
+static const CREATURE_TRAIT_CHANGE arm_weapon_loot_traits[] =
+{
+        {CREATURE_TRAIT_SPAWN_PRIMARY_BODY_WEAPON_REGION, 3},
+        {CREATURE_TRAIT_BODY_WEAPON_LOOT, 1}
+};
+static const CREATURE_TRAIT_CHANGE head_weapon_traits[] =
+{
+        {CREATURE_TRAIT_SPAWN_PRIMARY_BODY_WEAPON_REGION, 1}
+};
+static const CREATURE_TRAIT_CHANGE hoof_weapon_traits[] =
+{
+        {CREATURE_TRAIT_SPAWN_PRIMARY_BODY_WEAPON_REGION, 4}
+};
+static const CREATURE_TRAIT_CHANGE marble_limb_traits[] =
+{
+        {CREATURE_TRAIT_TORSO_ABSENT, 1}
+};
+
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
         {"diamond_golem", NULL, diamond_golem_traits, TRAIT_ITEMS(diamond_golem_traits)},
@@ -9595,6 +9713,13 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
             TRAIT_ITEMS(wamphyri_flyer_trait_changes)},
         {"mist_dragon", NULL, mist_dragon_trait_changes,
             TRAIT_ITEMS(mist_dragon_trait_changes)},
+        {"vampire_natural_fangs", NULL, head_weapon_loot_traits, TRAIT_ITEMS(head_weapon_loot_traits)},
+        {"animated_metal_sculpture", NULL, arm_weapon_loot_traits, TRAIT_ITEMS(arm_weapon_loot_traits)},
+        {"wamphyri_warrior", NULL, head_weapon_traits, TRAIT_ITEMS(head_weapon_traits)},
+        {"wamphyri_siphoneer", NULL, head_weapon_loot_traits, TRAIT_ITEMS(head_weapon_loot_traits)},
+        {"demon_steed", NULL, hoof_weapon_traits, TRAIT_ITEMS(hoof_weapon_traits)},
+        {"animated_marble_arm", NULL, marble_limb_traits, TRAIT_ITEMS(marble_limb_traits)},
+        {"animated_marble_leg", NULL, marble_limb_traits, TRAIT_ITEMS(marble_limb_traits)},
         {NULL, NULL, NULL, 0}
 };
 
