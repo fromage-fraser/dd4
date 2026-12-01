@@ -1445,10 +1445,17 @@ void do_climb(CHAR_DATA *ch, char *argument)
         if ((wall = find_wall(ch, arg)) >= 0)
         {
                 /* 'climb wall' */
-                EXIT_DATA *pexit;
+                ROOM_INDEX_DATA *from_room = ch->in_room;
+                EXIT_DATA *pexit = from_room->exit[wall];
+                ROOM_INDEX_DATA *to_room = pexit->to_room;
                 EXIT_DATA *pexit_rev;
-                ROOM_INDEX_DATA *to_room;
                 OBJ_DATA *cobj;
+
+                if (!to_room)
+                {
+                        send_to_char("You can't climb that way.\n\r", ch);
+                        return;
+                }
 
                 for (cobj = ch->carrying; cobj; cobj = cobj->next_content)
                 {
@@ -1468,7 +1475,6 @@ void do_climb(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
-                pexit = ch->in_room->exit[wall];
                 act("You examine the $d, and decide how best to tackle it.",
                     ch, NULL, pexit->keyword, TO_CHAR);
 
@@ -1500,30 +1506,21 @@ void do_climb(CHAR_DATA *ch, char *argument)
                 }
 
                 GMCPSetArrival(ch->desc,
-                       ch->in_room->vnum,
-                       pexit->to_room->vnum,
+                       from_room->vnum,
+                       to_room->vnum,
                        wall,
                        "climb");
 
                 act("You use your climbing expertise to scale the $d.",
                     ch, NULL, pexit->keyword, TO_CHAR);
                 char_from_room(ch);
-                char_to_room(ch, pexit->to_room);
+                char_to_room(ch, to_room);
                 do_look(ch, "auto");
 
-                /* climb to other side */
-                if ((to_room = pexit->to_room) && (pexit_rev = to_room->exit[directions[wall].reverse]) && pexit_rev->to_room == ch->in_room)
-                {
-                        CHAR_DATA *rch;
-
-                        for (rch = to_room->people; rch; rch = rch->next_in_room)
-                        {
-                                if (rch->deleted)
-                                        continue;
-                                act("$n scales the $d to join you.",
-                                    rch, NULL, pexit_rev->keyword, TO_CHAR);
-                        }
-                }
+                pexit_rev = to_room->exit[directions[wall].reverse];
+                if (pexit_rev && pexit_rev->to_room == from_room)
+                        act("$n scales the $d to join you.",
+                            ch, NULL, pexit_rev->keyword, TO_ROOM);
         }
 
         return;
@@ -2516,12 +2513,10 @@ void do_mist_walk(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if (ch->form == FORM_BAT)
-        {
-                do_morph(ch, "normal");
-        }
-
-        if (!IS_NPC(ch) && !CAN_DO(ch, gsn_mist_walk))
+        /* A bat must be able to use Mist Walk after returning to normal. */
+        if (ch->pcdata->learned[gsn_mist_walk] <= 0
+        ||  !form_skill_allow_in_form(ch, gsn_mist_walk,
+                ch->form == FORM_BAT ? FORM_NORMAL : ch->form))
         {
                 send_to_char("Huh?\n\r", ch);
                 return;
@@ -2552,6 +2547,13 @@ void do_mist_walk(CHAR_DATA *ch, char *argument)
         {
                 send_to_char("Not during the tournament!\n\r", ch);
                 return;
+        }
+
+        if (ch->form == FORM_BAT)
+        {
+                do_morph(ch, "normal");
+                if (ch->form != FORM_NORMAL)
+                        return;
         }
 
         for (paf = ch->affected; paf; paf = paf->next)
@@ -3274,7 +3276,8 @@ void do_home(CHAR_DATA *ch, char *argument)
                 {
                         sprintf(buf, "Your cowardly actions cover you in shame! You lose %d fame.\n\r", ch->pcdata->fame / 20);
                         send_to_char(buf, ch);
-                        ch->pcdata->fame = ch->pcdata->fame - (ch->pcdata->fame / 20);
+                        ch->pcdata->fame -= ch->pcdata->fame / 20;
+                        check_fame_table(ch);
                 }
         }
 

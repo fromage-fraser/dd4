@@ -1212,7 +1212,10 @@ static bool has_immune_elemental_packet(CHAR_DATA *victim, int sn)
 
         if (!victim || !IS_NPC(victim)
         ||  !(((types & RES_ELECTRICITY)
-              && creature_trait_value(victim, CREATURE_TRAIT_ELECTRICITY_HEALING_PERCENT) > 0)
+              && (creature_trait_value(victim, CREATURE_TRAIT_ELECTRICITY_HEALING_PERCENT) > 0
+               || creature_trait_value(victim, CREATURE_TRAIT_ELECTRICITY_SLOW_TICKS) > 0))
+          || ((types & RES_FIRE)
+              && creature_trait_value(victim, CREATURE_TRAIT_FIRE_HEALING_PERCENT) > 0)
           || ((types & (RES_FIRE | RES_COLD))
               && creature_trait_value(victim, CREATURE_TRAIT_FIRE_COLD_SLOW_TICKS) > 0)))
                 return FALSE;

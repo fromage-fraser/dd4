@@ -603,6 +603,17 @@ void ban_from_tournament (CHAR_DATA *ch, char *argument)
 }
 
 
+static int tournament_setting(char *argument, int min, int max)
+{
+        long value;
+
+        if (!is_number(argument))
+                return -1;
+
+        value = strtol(argument, NULL, 10);
+        return value >= min && value <= max ? (int)value : -1;
+}
+
 void set_tournament (CHAR_DATA *ch, char *argument)
 {
         char arg_type [MAX_INPUT_LENGTH];
@@ -663,7 +674,7 @@ void set_tournament (CHAR_DATA *ch, char *argument)
             || type == TOURNAMENT_TYPE_TAG)
         {
                 argument = one_argument(argument, arg_teams);
-                team_count = is_number(arg_teams) ? atoi(arg_teams) : -1;
+                team_count = tournament_setting(arg_teams, 2, TOURNAMENT_MAX_TEAMS);
                 
                 if (team_count < 2 || team_count > TOURNAMENT_MAX_TEAMS)
                 {
@@ -677,8 +688,8 @@ void set_tournament (CHAR_DATA *ch, char *argument)
                                 
         argument = one_argument(argument, arg_lower);
         argument = one_argument(argument, arg_upper);
-        lower = is_number(arg_lower) ? atoi(arg_lower) : -1;
-        upper = is_number(arg_lower) ? atoi(arg_upper) : -1;
+        lower = tournament_setting(arg_lower, 10, 100);
+        upper = tournament_setting(arg_upper, 10, 100);
         
         if (lower < 10 || lower > 100) 
         {
@@ -933,6 +944,7 @@ void transfer_entrants ()
         int h;
         int i;
         int count = 0;
+        int ready_teams = 0;
         int tag_choice;
         int ready;
 
@@ -987,14 +999,22 @@ void transfer_entrants ()
                 }
 
                 tournament_team_alive[h] = ready > 0;
+                if (ready > 0)
+                        ready_teams++;
 
                 if (tag_choice >= 0)
                         travellers[count++] = tournament_entrants[h][tag_choice].ch;
         }
 
-        if (!count)
+        if (tournament_team_count > 1 && ready_teams < 2)
         {
-                cancel_tournament_transfer("No entrants are ready; nobody was transferred.\n\r");
+                cancel_tournament_transfer("Fewer than two teams are ready; nobody was transferred.\n\r");
+                return;
+        }
+
+        if (tournament_team_count == 1 && count < 2)
+        {
+                cancel_tournament_transfer("Fewer than two entrants are ready; nobody was transferred.\n\r");
                 return;
         }
 

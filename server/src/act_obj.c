@@ -8551,12 +8551,15 @@ void do_borrow(CHAR_DATA *ch, char *argument)
         }
         ch->pcdata->bank -= amnt;
 
-        sprintf(buf, "%s, you now owe us: %d coins,", ch->name, -ch->pcdata->bank);
-        do_say(banker, buf);
-        sprintf(buf, "after borrowing: %d coins.", amnt);
-        do_say(banker, buf);
-        sprintf(buf, "%s, shopkeepers will now give the bank 50 percent of anything you sell.", ch->name);
-        do_say(banker, buf);
+        if (ch->pcdata->bank < 0)
+        {
+                sprintf(buf, "%s, you now owe us %d copper after taking out %d.",
+                        ch->name, -ch->pcdata->bank, amnt);
+                do_say(banker, buf);
+                do_say(banker, "While you owe us, half of each sale, rounded down, goes to your bank account.");
+        }
+        else
+                do_say(banker, "That uses your available balance. You owe us nothing.");
 
         return;
 }

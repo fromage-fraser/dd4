@@ -508,39 +508,39 @@ void talk_channel(CHAR_DATA *ch, char *argument, int channel, const char *verb)
         char buf2[MAX_STRING_LENGTH];
         int position;
         char *verb2;
+        bool announcement = channel == CHANNEL_INFO || channel == CHANNEL_ARENA;
 
-        if (argument[0] == '\0')
+        if (!argument || argument[0] == '\0')
         {
+                if (announcement)
+                        return;
                 sprintf(buf, "%s what?\n\r", verb);
                 buf[0] = UPPER(buf[0]);
                 send_to_char(buf, ch);
                 return;
         }
 
-        if (is_silenced(ch) && channel != CHANNEL_INFO)
+        if (!announcement && is_silenced(ch))
         {
                 sprintf(buf, "You can't %s.\n\r", verb);
                 send_to_char(buf, ch);
                 return;
         }
 
-        if (IS_AFFECTED(ch, AFF_NON_CORPOREAL) && channel != CHANNEL_INFO)
+        if (!announcement && IS_AFFECTED(ch, AFF_NON_CORPOREAL))
         {
                 send_to_char("Not in your current form.\n\r", ch);
                 return;
         }
 
-        REMOVE_BIT(ch->deaf, channel);
-
-        if (channel != CHANNEL_INFO)
+        /* Speaking, unlike a system announcement, leaves quiet mode. */
+        if (!announcement)
+        {
+                REMOVE_BIT(ch->deaf, channel);
                 ch->silent_mode = 0;
-
-        /*
-         * Speaking on a channel automatically enables that channel and, for
-         * ordinary channels, leaves quiet mode. Publish the resulting state.
-         */
-        if (!IS_NPC(ch))
-                gmcp_send_channel_state(ch);
+                if (!IS_NPC(ch))
+                        gmcp_send_channel_state(ch);
+        }
 
         if (channel == CHANNEL_INFO)
                 sprintf(buf, "<<INFO>: $t");

@@ -282,6 +282,19 @@ void do_heal(CHAR_DATA *ch, char *argument)
                         return;
                 }
         }
+        else if (service->kind == HEALER_SPELL && sn == gsn_cure_blindness)
+        {
+                if (!IS_AFFECTED(ch, AFF_BLIND))
+                {
+                        send_to_char("You can already see.\n\r", ch);
+                        return;
+                }
+                if (IS_AFFECTED(ch, AFF_EYE_TRAUMA))
+                {
+                        send_to_char("Your eyes are too badly damaged for this cure.\n\r", ch);
+                        return;
+                }
+        }
         else if (service->kind == HEALER_SPELL && sn == gsn_restoration)
         {
                 if (drained_stack_count(ch) == 0
