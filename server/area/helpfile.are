@@ -760,6 +760,9 @@ See 'HELP SUBCLASSES' for more information on subclasses.
 ~
 
 0 CHANGES~
+{WDecember 2026{x
+- Convert Prince's Canton mobs; fix animated bodies and Flyer targeting.
+
 {WNovember 2026{x
 - Convert White Lotus mobs; fix statue handling and butterfly sword.
 - Convert Midgaard mobs; tidy guild descriptions and waiter flag.

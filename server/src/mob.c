@@ -6996,6 +6996,47 @@ const struct mob_type mob_table[MAX_MOB] =
                 350, 0, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        /* The Canton keeps its own odd creatures and enchanted helpers. */
+        {
+                "wamphyri_flyer", "limbless_construct", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_NO_HEAD | BODY_NO_EYES | BODY_INORGANIC | BODY_BLOODLESS | BODY_HUGE | PART_HEAD | PART_EYE | PART_WINGS | PART_TAIL | PART_FANGS,
+                0, 0, 0, RES_POISON,
+                0, 0, 0, 0,
+                0, 1500, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 900
+        },
+        {
+                "akshashi_devil", "humanoid", "icon1", "icon2",
+                0, AFF_FLYING,
+                PART_HORNS | PART_WINGS,
+                0, 0, 0, 0,
+                0, 0, 0, 0,
+                180, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "mist_dragon", "dragon", "icon1", "icon2",
+                0, AFF_FLYING | AFF_SWIM,
+                PART_WINGS | BODY_HUGE,
+                PART_TAILATTACK, 0, 0, RES_FIRE,
+                0, 0, 0, 0,
+                400, 6000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_steam_anatomical", "", "", 10, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 3000
+        },
+        {
+                "enchanted_orb", "limbless_construct", "icon1", "icon2",
+                ACT_OBJECT, AFF_FLYING,
+                0,
+                0, 0, 0, 0,
+                0, 0, 0, 0,
+                50, 0, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "spec_cast_orb", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 50
         }
 };
 
@@ -7118,6 +7159,7 @@ typedef enum creature_trait_effect
         TRAIT_RUST_SUSCEPTIBLE,
         TRAIT_RUST_CONTACT_PERCENT,
         TRAIT_TORSO_ABSENT,
+        TRAIT_SPAWN_BODY_WEAPON_REGION,
         TRAIT_EFFECT_COUNT
 } CREATURE_TRAIT_EFFECT;
 
@@ -7256,7 +7298,9 @@ static const CREATURE_TRAIT_DEFINITION creature_trait_definitions[] =
         {"electricity_slow_ticks", TRAIT_ELEMENTAL_REACTION_QUANTITY, NULL},
         {"rust_susceptible", TRAIT_RUST_SUSCEPTIBLE, NULL},
         {"rust_contact_pct", TRAIT_RUST_CONTACT_PERCENT, NULL},
-        {"torso_absent", TRAIT_TORSO_ABSENT, NULL}
+        {"torso_absent", TRAIT_TORSO_ABSENT, NULL},
+        {"spawn_primary_body_weapon_region", TRAIT_SPAWN_BODY_WEAPON_REGION, NULL},
+        {"spawn_secondary_body_weapon_region", TRAIT_SPAWN_BODY_WEAPON_REGION, NULL}
 };
 
 static const CREATURE_TRAIT_CHANGE guardian_daemon_trait_changes[] =
@@ -8998,6 +9042,19 @@ static const CREATURE_TRAIT_CHANGE animated_hands_traits[] =
         {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 8}
 };
 
+/* Keep these shared loot prototypes intact; attach only this flyer's reset items. */
+static const CREATURE_TRAIT_CHANGE wamphyri_flyer_trait_changes[] =
+{
+        {CREATURE_TRAIT_SPAWN_PRIMARY_BODY_WEAPON_REGION, 6},
+        {CREATURE_TRAIT_SPAWN_SECONDARY_BODY_WEAPON_REGION, 1},
+        {CREATURE_TRAIT_BODY_WEAPON_LOOT, 1}
+};
+static const CREATURE_TRAIT_CHANGE mist_dragon_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -9},
+        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1}
+};
+
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
         {"diamond_golem", NULL, diamond_golem_traits, TRAIT_ITEMS(diamond_golem_traits)},
@@ -9534,6 +9591,10 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
             TRAIT_ITEMS(mosquito_swarm_trait_changes)},
         {"wasp_swarm", NULL, wasp_swarm_trait_changes,
             TRAIT_ITEMS(wasp_swarm_trait_changes)},
+        {"wamphyri_flyer", NULL, wamphyri_flyer_trait_changes,
+            TRAIT_ITEMS(wamphyri_flyer_trait_changes)},
+        {"mist_dragon", NULL, mist_dragon_trait_changes,
+            TRAIT_ITEMS(mist_dragon_trait_changes)},
         {NULL, NULL, NULL, 0}
 };
 
@@ -9756,6 +9817,11 @@ static int validate_trait_profiles(const CREATURE_TRAIT_PROFILE *profiles,
                                 && (profile->changes[i].value < NATURAL_DAMAGE_NONE
                                     || profile->changes[i].value >= NATURAL_DAMAGE_COUNT))
                                         issues++;
+                                /* Zero leaves starting weapons alone; 1-7 are body regions. */
+                                if (effect == TRAIT_SPAWN_BODY_WEAPON_REGION
+                                && (profile->changes[i].value < 0
+                                    || profile->changes[i].value > 7))
+                                        issues++;
                                 /* Zero removes the override; 1-19 are ordinary attack verbs. */
                                 if (effect == TRAIT_NATURAL_ATTACK_TYPE
                                 && (profile->changes[i].value < 0
@@ -9895,6 +9961,30 @@ int creature_trait_value(CHAR_DATA *ch, CREATURE_TRAIT id)
 {
         const CREATURE_TRAIT_VALUE *entry = creature_trait_entry(ch, id);
         return entry ? entry->value : 0;
+}
+
+/* Called only after an E reset equips a new item, never for later replacements. */
+void apply_spawn_body_weapon_region(CHAR_DATA *ch, OBJ_DATA *obj, int wear_loc)
+{
+        CREATURE_TRAIT trait;
+        int region;
+
+        if (!ch || !IS_NPC(ch) || !obj || obj->deleted
+        || obj->item_type != ITEM_WEAPON || obj->carried_by != ch
+        || obj->wear_loc != wear_loc)
+                return;
+        if (wear_loc == WEAR_WIELD)
+                trait = CREATURE_TRAIT_SPAWN_PRIMARY_BODY_WEAPON_REGION;
+        else if (wear_loc == WEAR_DUAL)
+                trait = CREATURE_TRAIT_SPAWN_SECONDARY_BODY_WEAPON_REGION;
+        else
+                return;
+
+        region = creature_trait_value(ch, trait);
+        if (region < 1 || region > 7)
+                return;
+        SET_BIT(obj->extra_flags, ITEM_BODY_PART);
+        obj->value[0] = region;
 }
 
 /* A mixed sleep/charm effect gets one roll at the stronger percentage. */

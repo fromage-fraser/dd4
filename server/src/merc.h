@@ -3697,7 +3697,7 @@ typedef enum resistance_result
         RES_RESULT_VULNERABLE
 } RESISTANCE_RESULT;
 
-#define MAX_MOB 572
+#define MAX_MOB 576
 #define MAX_SPECIES 42
 #define MAX_RANK 6
 
@@ -6084,6 +6084,8 @@ typedef enum creature_trait
         CREATURE_TRAIT_RUST_SUSCEPTIBLE,
         CREATURE_TRAIT_RUST_CONTACT_PERCENT,
         CREATURE_TRAIT_TORSO_ABSENT,
+        CREATURE_TRAIT_SPAWN_PRIMARY_BODY_WEAPON_REGION,
+        CREATURE_TRAIT_SPAWN_SECONDARY_BODY_WEAPON_REGION,
         CREATURE_TRAIT_COUNT
 } CREATURE_TRAIT;
 /* Internal damage kinds keep trait strengths small and named. */
@@ -6117,6 +6119,7 @@ void notify_native_regeneration_damage(CHAR_DATA *victim, int actual_damage,
 int repair_regeneration_trauma(CHAR_DATA *victim, int max_categories);
 int validate_creature_traits args((void));
 int creature_trait_value args((CHAR_DATA *ch, CREATURE_TRAIT id));
+void apply_spawn_body_weapon_region args((CHAR_DATA *ch, OBJ_DATA *obj, int wear_loc));
 int creature_status_resistance_percent args((CHAR_DATA *ch, unsigned long int res_types));
 bool creature_resists_status args((CHAR_DATA *ch, unsigned long int res_types));
 int creature_natural_armour args((CHAR_DATA *ch));

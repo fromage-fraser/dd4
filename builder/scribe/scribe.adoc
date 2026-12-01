@@ -19991,7 +19991,7 @@ The engine also treats an objectlike mobile as having no organic tissue,
 blood, pain or soul. It does not itself make a creature MINDLESS or stop
 its attacks. The statues retain their individual spec_cast_adept roles,
 ordinary retaliation, XP and offerings. Do not copy the Prince's Canton
-statues' separate NO_FIGHT/NO_HEAL/NO_EXPERIENCE, BLIND or MINDLESS settings.
+statues' separate NO_FIGHT/NO_HEAL/NO_EXPERIENCE, BLIND or NO_RECALL settings.
 This profile gives no extra armour, HP, damage, XP or active special.
 
 Animals and venom
@@ -20083,3 +20083,178 @@ both directions in disposable files. All four current authored source
 exports must stay unchanged, including exact Eakos regeneration after
 platform newline normalisation. Keep raw masks, scripts, sound/music,
 dimensions, ranks, equipment, resets and metadata in any round trip.
+
+== Ota'ar Dar Prince's Canton
+
+The Canton's 53 definitions now use reviewed species and archetypes.
+The catalogue has 42 bodies, 576 archetypes, 72 internal traits and
+152 Scribe special names. The four new archetypes occupy IDs 572-575:
+wamphyri_flyer, akshashi_devil, mist_dragon and enchanted_orb. Existing
+profiles, body rows and trait IDs keep their meanings.
+
+The Prince and his household
+
+Prince Elb'kl Ala 27513 remains a living four-armed sahuagin_baron, with
+World rank, regeneration, his complete custom special, both tridents,
+all buffs and the two scripted Power Heals. A pale face and a blood
+fountain do not add vampire physiology. His descriptive dimensions are
+275 cm/250 kg/Large; rank alone does not make him HUGE. World gives
+30x generated HP, once. Do not replace his special with spec_vampire.
+
+The other nineteen sahuagin use the ordinary sahuagin profile. Rani
+Matenn 27482, lieutenant 27487 and eunuch 27509 are Rare; the four
+princeguard spawns 27512 and advisor 27514 are Elite. Rare gives 2x HP,
+Elite 5x, once. Ordinary troops, wives, workers and smiths stay Common.
+Keep the megalodon 27484 Common and the mist dragon 27476 Rare.
+
+Yfavos 27480 is lanky, at 195 cm/85 kg; his short, youngish apprentice
+27481 uses 155 cm/65 kg. These are descriptive estimates, not age or
+training penalties. The royal smith keeps his complete lesson list.
+The apprentice and Rani keep their Practice flags without gaining
+invented lessons or a paid-healer service. The invisible door mechanism
+27502 uses script_controller and keeps its empty long description.
+
+All 32 combinations of the five baron tokens retain their original
+meaning: any one token avoids the token guards' scripted attack, while
+all five unlock the waiting-room door. Both sides unlock and the
+temporary key is removed. Keep all 33 programs, including the advisor's
+retreat, the wives' emotes and the eunuch/Prince healing scripts.
+
+Flying creatures
+
+Reuse the earlier hawk, faerie_dragon, griffin, giant_bat, chasme, fury,
+grell, ghost, efreeti, winged_human, seagull and mosquito_swarm profiles.
+The hawk and giant vampire bat are living animals. The hawkman matches
+the Pirate Isles hawkpeople; his talons are worn gloves, not flesh claws.
+His twelve-foot wingspan remains prose, separate from body height.
+
+The fairy dragon inherits its usual 85% mage/15% gas behaviour, and the
+chasme its 70% demon/30% lulling-drone mix. The grell inherits tentacle
+paralysis rather than generic poison, retaining its authored Pass Door
+and buffs. Keep its approved DD4 senses. The fury remains living and
+keeps the spec_cast_undead repertoire; remove NoSpeech because she
+curses. The ghostly nymph keeps her individual Druid casting and wails.
+Red grung 27510 and Triton 27511 reuse their existing profiles.
+
+wamphyri_flyer uses limbless_construct with a functional front/head,
+eyes, wings and tail. It has no arms, legs, functional heart or speech.
+Its assembled flesh is organic, but Bloodless and poison-immune, keeping
+the old no-blood and poison-protection results. It remains minded,
+pain-capable and soul-bearing. Organic tissue-healing rules now apply
+subject to their other restrictions. Do not infer Mindless, Analgic,
+Soulless or Undead from its manufacture. Length 900 cm, mass 1500 kg,
+Large plus HUGE; height is unspecified. These are DD4 estimates.
+
+akshashi_devil uses humanoid with horns, wings, flight, 180 cm/90 kg
+and Medium size. No canonical subtype was established for the authored
+name, so it gains no invented spell list or resistance package. Keep
+the original armour, spear, carried item and passive behaviour.
+
+mist_dragon uses dragon with the inherited wings XORed off. It flies
+and swims, has fire immunity, -9 natural_armour, ordinary claw/fang
+attack candidates, anatomical Steam Breath and +10 profile XP. Height
+400 cm, total length 3000 cm, mass 6000 kg, Large/HUGE are estimates.
+True mist transformation is deferred: it needs a bounded form that
+suspends physical attacks and breath, not undead GhostPhase or
+permanent incorporeality. No such transformation is supplied here.
+
+enchanted_orb uses limbless_construct with Object, flight and the
+existing spec_cast_orb service. It is Small, with an estimated 50 cm
+diameter and unspecified mass. The individual orb keeps NoFight,
+NoHeal and NoExperience. Do not infer Mindless from an artifact body.
+
+Starting body weapons without changing shared items
+
+Two internal traits attach a creature's starting E-reset weapons:
+
+    spawn_primary_body_weapon_region
+    spawn_secondary_body_weapon_region
+
+Set either to 0 to leave that slot alone, or to a body region from 1-7:
+head, eye, arm, leg, heart, tail, torso. These are code-side profile
+traits only, with normal inheritance/removal and MSTAT origins. There
+is no new ACT bit, area field or Scribe trait command. Ordinary targeting
+and body-weapon injury rules apply; this is not a new trauma system.
+
+The Flyer sets primary to 6 and secondary to 1. Its original tail 9596
+and poisoned teeth 9595 gain ITEM_BODY_PART and the matching value[0]
+only on their live, successfully equipped starting instances. Shared
+object prototypes and other mobs using them stay unchanged. Initial
+E-reset equipment is the scope: later replacement weapons, G resets,
+ordinary wear commands and mpoload do not get retagged automatically.
+This rule changes no damage verb, applies, poison, randomisation policy,
+alignment restriction, take flag, item vnum or worn slot.
+
+The opt-in is defined in mob.c's named registry and profile changes;
+merc.h declares the two appended IDs. The E-reset branch of reset_area
+in db.c calls apply_spawn_body_weapon_region after equip_char. That
+helper checks a live NPC, weapon, correct wearer/slot and a 1-7 value.
+Profile validation rejects other region values. For a new creature,
+add its approved values to its species/archetype trait list, then give
+it the intended ordinary E-reset equipment. Do not hard-code its vnum.
+
+Head or tail trauma disables the corresponding attached weapon without
+removing it. Actual targeting/disarming uses the existing regions.
+Regenerate can heal injury on a still-attached part; it never recreates
+a missing object. The Flyer's existing body_weapon_loot opt-in lets its
+takeable tail detach as ordinary original-vnum loot, clearing BODY_PART
+and value[0]. Its teeth were already non-takeable and do not become a
+new loot reward. Keep all original tail properties. Other profiles
+inherit zero attachment values unless they explicitly opt in.
+
+Statues, animated equipment and mounts
+
+The six statues 27489-27494 use animated_statue at 350 cm/Large/HUGE,
+with unknown mass. Their sculpted heads, eyes, arms and legs are present;
+clear obsolete negative anatomy markers and duplicated inherited Object
+or Huge bits carefully. Preserve NoFight/NoHeal/NoExperience/NoSummon,
+Sentinel/StayArea, neutral sex, held items, BLIND and NO_RECALL. They
+are not Mindless. The earlier Lotus comparison saying MINDLESS was a
+documentation mistake; the actual Lotus implementation was correct.
+Objectlike rules supply the usual no blood, pain or soul and remains.
+INORGANIC alone does not imply Analgic or Soulless.
+
+Battle attire 27495-27498 uses animated_armour with its functional
+animated body, Mindless and construct defences. It keeps Object/NoHeal,
+retaliation, XP, exact equipment, token attacks and fight moves. Their
+old headbutt and kick commands already worked; this corrects anatomy,
+not a failed-command bug. Local height 183 cm fits sahuagin gear; masses
+20/25/25/8 kg describe the different sets. The last has a balteus and
+two short swords, not an invented body or full suit of armour.
+
+The enchanted great white shark remains 600 cm/1500 kg, megalodon
+2000 cm/50000 kg and giant manta 950 cm/3500 kg. Preserve their authored
+flight, mount/pet flags and buffs. The manta's seven-metre span stays
+descriptive, with no stingray venom. The giant sea horse explicitly
+stands three metres high: height is 300 cm, length stays 300 cm, mass
+250 kg. Preserve its Huge, magical flight and Steam Breath, using the
+existing usable-head wrapper. No NPC mounting feature is added.
+
+Preservation and authoring
+
+All 69 inhabitants, 160 carried items, placements/caps, keys, rewards,
+room names/flags/exits, area restrictions and authored materials stay.
+No materials pass is included. Small prose fixes include courtyard,
+prince's servants, the chapel's actual north/east doors, and egg/dagger
+spelling. The four dining tables already reset correctly.
+
+In native files, keep the existing loader order: mob programs first,
+then < archetype~ rank~, teacher entries if present, then MobHeight,
+MobWeight and other scalar overrides. Scribe writes the order for you.
+Traits stay in C; masks are XOR toggles and dimensions are absolute.
+Zero measurement means unspecified, not weightless or zero-sized.
+
+From the checkout root, on Windows or Linux:
+
+    python builder/scribe/are2src.py server/area/example.are example.src
+    perl builder/scribe/scribe.pl example.src example.are
+
+No current matching Canton .src exists or is introduced. Disposable
+fixtures check both directions; keep all four authored source exports
+unchanged, including Eakos. Preserve scripts, sound/music, individual
+raw masks, metadata, ranks, dimensions, equipment and resets in a round trip.
+
+Portraits 27498 and 27513 now show the approved floating equipment and
+living four-armed ruler. Mob/room names are unchanged. All 147 canonical
+dd-gui media names already match; no filename copy or room regeneration
+is needed. Keep obsolete aliases rather than removing unrelated files.
