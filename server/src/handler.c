@@ -5898,7 +5898,12 @@ void end_of_game( void )
 }
 
 
-int form_skill_allow (CHAR_DATA *ch, int sn)
+int form_skill_allow(CHAR_DATA *ch, int sn)
+{
+        return form_skill_allow_in_form(ch, sn, ch->form);
+}
+
+int form_skill_allow_in_form(CHAR_DATA *ch, int sn, int form)
 {
         int iter;
 
@@ -5918,7 +5923,7 @@ int form_skill_allow (CHAR_DATA *ch, int sn)
         }
 
         /* if in normal form return  */
-        if (ch->form == FORM_NORMAL)
+        if (form == FORM_NORMAL)
                 return 1;
 
         if (IS_RACE_ONE(ch) == sn || IS_RACE_TWO(ch) == sn)
@@ -5932,7 +5937,7 @@ int form_skill_allow (CHAR_DATA *ch, int sn)
                         if (form_skill_table[iter].form == FORM_ALL)
                                 return 1;
 
-                        if (ch->form == form_skill_table[iter].form)
+                        if (form == form_skill_table[iter].form)
                                 return 1;
                 }
         }

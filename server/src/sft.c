@@ -2791,7 +2791,7 @@ void do_morph (CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if ((ch->pcdata->learned[sn] < 20) && (form != 0))
+        if (form != FORM_NORMAL && ch->pcdata->learned[sn] < 20)
         {
                 send_to_char("You don't know that form well enough to morph into it.\n\r", ch);
                 return;

@@ -5892,6 +5892,7 @@ bool longstring args((CHAR_DATA * ch, char *argument));
 bool authorized args((CHAR_DATA * ch, int gsn));
 void end_of_game args((void));
 int form_skill_allow args((CHAR_DATA * ch, int sn));
+int form_skill_allow_in_form args((CHAR_DATA *ch, int sn, int form));
 int advatoi args((const char *s));
 void generate_stats(CHAR_DATA *ch);
 int mana_cost(CHAR_DATA *ch, int sn);
