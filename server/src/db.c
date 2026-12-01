@@ -4420,6 +4420,7 @@ void reset_area(AREA_DATA *pArea)
                         if (pReset->command == 'E')
                         {
                                 equip_char(mob, obj, pReset->arg3);
+                                apply_spawn_body_weapon_region(mob, obj, pReset->arg3);
 
                                 switch (pReset->arg3)
                                 {

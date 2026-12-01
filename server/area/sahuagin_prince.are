@@ -19,10 +19,11 @@ A death hawk dives from above at you.
 ~
 The feathers glow evilly.
 ~
-32|64 524288 0 S
+96 0 0 S
 55 0 0 0d0+0 0d0+0
-548 0
+0 0
 8 8 1
+< hawk~ common~
 #27463
 fairy dragon~
 a fairy dragon~
@@ -31,10 +32,11 @@ A fairy dragon is fluttering around here looking for something to do...
 It's a cute little multi-coloured dragon... about 2 foot long.
 It gracefully dances around your head.
 ~
-65 2|4|16|524288 500 S
+65 22 500 S
 55 0 0 0d0+0 0d0+0
-544 900
+32 900
 8 8 0
+< faerie_dragon~ common~
 #27464
 griffin~
 a griffin~
@@ -43,10 +45,11 @@ A large black winged griffin swoops into an attack.
 Golden-maned and black all over.  It's quite a beautiful creature if not
 for the fact it is hungry and is attacking you!
 ~
-96 524288 300 S
+96 0 300 S
 55 14 4 1d1+104 2d5+2
-548 3750
+0 3750
 8 8 1
+< griffin~ common~
 #27465
 giant vampire bat~
 a giant vampire bat~
@@ -55,10 +58,11 @@ a giant vampire bat~
 You catch a glimpse of the huge bat's hideous leering visage as it swoops past
 your head. You recoil in horror.
 ~
-64 8|32|512|524288 0 S
+64 552 0 S
 55 0 0 0d0+0 0d0+0
-32 0
+0 0
 8 8 1
+< giant_bat~ common~
 #27466
 wamphyri flyer enormous stingray mutated~
 a Wamphyri Flyer~
@@ -68,10 +72,11 @@ A Wamphyri Flyer resembles nothing so much as a giant stingray, although its
 bulk, being assembled from the flesh of the dead, is gray and mottled with
 shards of bone and cartilage.
 ~
-64 524288 0 S
+64 0 0 S
 55 0 0 0d0+0 0d0+0
-61|256 0
+0 0
 8 8 0
+< wamphyri_flyer~ common~
 #27467
 chasme fly demon~
 a chasme~
@@ -80,10 +85,11 @@ A chasme is flying around here.
 The chasme or fly demon is half-human and half-fly.  They
 don't like anyone, not even other demons.
 ~
-68 8|32|524288 -900 S
+68 40 -900 S
 56 0 -120 4d10+310 3d10+7
 0 70000
 8 8 1
+< chasme~ common~
 #27468
 fury~
 a fury~
@@ -95,10 +101,11 @@ Her tortured face moans as you step into the cave, her eyes jet black, her
 mouth lined with teeth like needles.  She curses you, and tightens her grip
 about her brilliant, gleaming sword.
 ~
-64 524288 -200 S
+64 0 -200 S
 56 0 0 0d0+0 0d0+0
-96 0
+0 0
 8 8 2
+< fury~ common~
 #27469
 grell~
 a grell~
@@ -107,10 +114,11 @@ A grell gropes at you with its tentacles.
 This looks like a huge brain with green tentacles and a huge squid-like
 beak. It hovers in the air, glaring at you menacingly.
 ~
-32|64 8|32|128|512|8192|524288|1048576 -800 S
+96 1056936 -800 S
 56 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< grell~ common~
 #27470
 akshashi devil horned warrior~
 an Akshashi Devil~
@@ -121,10 +129,11 @@ performing the perverse tasks of their masters.  This warrior is clad in
 strange armour and dress, terrible points of light burning in the sockets
 of its dark fleshy skull.
 ~
-64 524288 -250 S
+64 0 -250 S
 56 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< akshashi_devil~ common~
 #27471
 ghostly nymph~
 a ghostly nymph~
@@ -135,7 +144,7 @@ if to try and touch something.  She looks despairingly at you.
 ~
 64 524288 250 S
 56 0 0 0d0+0 0d0+0
-32|64|256 0
+32 0
 0 0 2
 >rand_prog 15~
     mpasound A despairing wail echoes through the moat.
@@ -144,6 +153,7 @@ if to try and touch something.  She looks despairingly at you.
     mpecho The nymph lets out a despairing wail.
 ~
 |
+< ghost~ common~
 #27472
 efreeti~
 an efreeti~
@@ -152,10 +162,11 @@ An efreeti hovers here.
 This evil genie-like being, summoned from the Elemental Plane of Fire, does not
 appear to be happy.
 ~
-32|64 4|512|8192|524288 -1000 S
+96 8708 -1000 S
 57 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< efreeti~ common~
 #27473
 hawkman hawk man~
 the hawkman~
@@ -166,10 +177,11 @@ and is naked from the waist up. He wears the talons of the hawkpeople,
 a glove fitted with spikes on the fingers. Huge grey wings grow from his
 back, which when extended span 12' from tip to tip.
 ~
-32|64 524288 0 S
+96 0 0 S
 57 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< winged_human~ common~
 #27474
 seagull gull~
 a seagull~
@@ -178,10 +190,11 @@ A seagull swoops down towards you for a closer look.
 Duck !
 Hmm, a seagull on a mission.
 ~
-64 524288 0 S
+64 0 0 S
 57 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< seagull~ common~
 #27475
 mosquitoes mosquitos swarm~
 a swarm of mosquitoes~
@@ -189,14 +202,15 @@ A swarm of mosquitoes is hungrily looking at you.
 ~
 The mosquitoes look lean and in need of blood--YOURS!
 ~
-32|64 524288 -500 S
+96 0 -500 S
 57 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|64 0
+0 0
 8 8 0
 >death_prog 100~
     mpecho {cWhat remains of the swarm quickly disperses.{x
 ~
 |
+< mosquito_swarm~ common~
 #27476
 mist dragon~
 a mist dragon~
@@ -204,11 +218,11 @@ A mist dragon hangs in the vapour.
 ~
 The sleek white dragon curls like a snake through the air.
 ~
-64 8192|524288 100 S
+64 8192 100 S
 57 0 0 0d0+0 0d0+0
 0 0
 8 8 0
-< reserved~ rare~
+< mist_dragon~ rare~
 
 #27478
 Ota'ar Dar infantry soldier member royal~
@@ -219,9 +233,9 @@ Royal Ota'ar Dar soldiers are the cream of the Ota'ar Dar infantry.  This one
 has been tasked with patrolling the grounds of the Prince's Canton.  He stares
 at you coldly.
 ~
-64 512|67108864 -630 S
+64 512 -630 S
 56 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 1
 >all_greet_prog 100~
 if carrying($n)!= 27499
@@ -252,6 +266,7 @@ if carrying($n)!= 27499
 endif
 ~
 |
+< sahuagin~ common~
 #27479
 Ota'ar Dar cavalry cavalryman royal~
 a royal Ota'ar Dar cavalryman~
@@ -261,9 +276,9 @@ Royal Ota'ar Dar cavalrymen are the cream of the Ota'ar Dar cavalry.  This one
 has been tasked with patrolling the grounds and castle of the Prince's Canton,
 which he does diligently, if somewhat disdainfully.
 ~
-64 32|512|67108864 -640 S
+64 544 -640 S
 57 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 1
 >all_greet_prog 100~
 if carrying($n)!= 27499
@@ -294,6 +309,7 @@ if carrying($n)!= 27499
 endif
 ~
 |
+< sahuagin~ common~
 
 #27480
 yfavos smith blacksmith royal~
@@ -305,10 +321,11 @@ of the Prince's troops.  He's very good at what he does, and takes it
 seriously, though it's said he's less stingy and xenophobic about sharing his
 expertise than most sahuagin.
 ~
-2|64|1024 8 -125 S
+1090 8 -125 S
 58 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< sahuagin~ common~
 & 55 'teacher base'
 & 102 'weaponsmithing'
 & 103 'armoursmithing'
@@ -323,6 +340,8 @@ expertise than most sahuagin.
 & 30 'engineer base'
 & 30 'runesmith base'
 
+MobHeight 195
+MobWeight 85
 #27481
 Giknyn apprentice royal~
 Giknyn the apprentice~
@@ -333,11 +352,14 @@ all the smithing grunt work that needs to be done while he learns the finer
 points of the craft.  Right now he's busy smelting metals for use in the
 lower part of the foundry.
 ~
-2|64|1024 8 -225 S
+1090 8 -225 S
 57 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< sahuagin~ common~
 
+MobHeight 155
+MobWeight 65
 #27482
 Rani Matenn Sekolah cleric~
 Rani Matenn~
@@ -350,7 +372,7 @@ She leads the prayers here, perhaps ironically as Sekolah so rarely pays any
 attention to them, despising those weak enough to ask him for help. Still,
 can't hurt to ask.
 ~
-2|64|1024 8|32|128|512|8192|524288|67108864|536870912 -840 S
+1090 537404072 -840 S
 58 0 0 0d0+0 0d0+0
 0 0
 8 8 2
@@ -364,6 +386,7 @@ else
 endif
 ~
 |
+< sahuagin~ rare~
 
 #27483
 great white shark~
@@ -376,10 +399,11 @@ might be 6 metres from snout to tail fin. Best not to annoy it.
 The terrifying beast has been magically enchanted to serve as a mount for
 sahuagin warriors, and can operate on land, under the sea, and in the air.
 ~
-2|64|256|131072 32|512|524288|67108864 0 S
+131394 524832 0 S
 58 0 0 0d0+0 0d0+0
-172|512 0
+0 0
 8 8 1
+< great_white_shark~ common~
 
 #27484
 megalodon shark giant~
@@ -391,10 +415,11 @@ have ever lived; he must be 20 metres long!  His jaws are full of gigantic
 serrated teeth, and open wide enough for a full-grown man to walk around
 inside them. Best hope he's not hungry.
 ~
-2|64|131072 8|32|128|512|33554432|67108864 -250 S
+131138 33555112 -250 S
 60 0 0 0d0+0 0d0+0
-172|512 0
+0 0
 8 8 1
+< megalodon~ common~
 
 #27485
 seahorse giant~
@@ -406,11 +431,13 @@ three metres high, and swims in a vertical posture, using its back fin to
 manoeuvre.  Seahorses of this size are magical creations, and may have
 unusual abilities.
 ~
-2|64|256|131072 32|512|524288|67108864 0 S
+131394 524832 0 S
 58 0 0 0d0+0 0d0+0
-172|512 0
+128 0
 8 8 1
+< giant_seahorse~ common~
 
+MobHeight 300
 #27486
 giant manta ray~
 a giant manta ray~
@@ -423,10 +450,11 @@ combat, especially when ridden and controlled by an experienced warrior.
 This manta has been magically enchanted to serve as a mount for sahuagin
 warriors, and can operate on land, under the sea, and in the air.
 ~
-2|64|256|131072 32|128|512|524288|67108864 0 S
+131394 524960 0 S
 58 0 0 0d0+0 0d0+0
-172 0
+0 0
 8 8 2
+< giant_manta_ray~ common~
 
 #27487
 Ota'ar Dar lieutenant royal~
@@ -434,12 +462,12 @@ a royal Ota'ar Dar lieutenant~
 A royal Ota'ar Dar lieutenant is here, keeping an eye on his troops.
 ~
 Ota'ar Dar lieutenants lead contingents of mixed infantry and cavalry.  This one
-has been tasked with administrating the guard patrolling the courtyward of the
+has been tasked with administrating the guard patrolling the courtyard of the
 Prince's Canton, which he does diligently and efficiently.
 ~
-64 32|512|67108864 -340 S
+64 544 -340 S
 58 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 1
 >all_greet_prog 100~
 if carrying($n)!= 27499
@@ -470,6 +498,7 @@ if carrying($n)!= 27499
 endif
 ~
 |
+< sahuagin~ rare~
 
 #27488
 stable master royal~
@@ -480,10 +509,11 @@ The Prince's stable master is a middle-aged, rather grim-looking sahuagin.  He
 takes pride in his office and ensures the mounts are kept in absolute prime
 condition.
 ~
-64 32|512|67108864 -340 S
+64 544 -340 S
 58 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 1
+< sahuagin~ common~
 
 #27489
 statue Elb'kl Ala prince golden~
@@ -494,10 +524,11 @@ This towering golden statue of Ota'ar Dar's current prince, Elb'kl Ala, portrays
 him as powerful, shrewd, and commanding.  The workmanship of it rivals that of
 the dwarves or elves, and you suspect it has been sourced outside of Ota'ar Dar.
 ~
-2|64|8388608|16777216|33554432|67108864|134217728 1|4294967296 0 S
+125829186 4294967297 0 S
 60 0 0 0d0+0 0d0+0
-316 0
+0 0
 8 8 0
+< animated_statue~ common~
 
 #27490
 statue Tane Xha'do prince silver~
@@ -508,10 +539,11 @@ This towering silver statue of Ota'ar Dar's last prince, Tane Xha'do, portrays
 him as energetic, inspiring, and sneaky.  The workmanship of it rivals that of
 the dwarves or elves, and you suspect it has been sourced outside of Ota'ar Dar.
 ~
-2|64|8388608|16777216|33554432|67108864|134217728 1|4294967296 0 S
+125829186 4294967297 0 S
 60 0 0 0d0+0 0d0+0
-447 0
+0 0
 8 8 0
+< animated_statue~ common~
 
 #27491
 statue Imd'ri Kaiman prince ruby~
@@ -523,10 +555,11 @@ portrays him as creative, bright, and particularly evil.  The workmanship of it
 rivals that of the dwarves or elves, and you suspect it has been sourced
 outside of Ota'ar Dar.
 ~
-2|64|8388608|16777216|33554432|67108864|134217728 1|4294967296 0 S
+125829186 4294967297 0 S
 60 0 0 0d0+0 0d0+0
-447 0
+0 0
 8 8 0
+< animated_statue~ common~
 
 #27492
 statue Molo Paer'e prince emerald~
@@ -538,10 +571,11 @@ portrays him as sadistic, sneaky, and unstable.  The workmanship of it rivals
 that of the dwarves or elves, and you suspect it has been sourced outside of
 Ota'ar Dar.
 ~
-2|64|8388608|16777216|33554432|67108864|134217728 1|4294967296 0 S
+125829186 4294967297 0 S
 60 0 0 0d0+0 0d0+0
-447 0
+0 0
 8 8 0
+< animated_statue~ common~
 
 #27493
 statue Keoki Mia prince sapphire~
@@ -552,10 +586,11 @@ This towering sapphire statue of one of Ota'ar Dar's former princes, Keoki Mia,
 portrays him as brave, stingy, and disloyal.  The workmanship of it rivals that of
 the dwarves or elves, and you suspect it has been sourced outside of Ota'ar Dar.
 ~
-2|64|8388608|16777216|33554432|67108864|134217728 1|4294967296 0 S
+125829186 4294967297 0 S
 60 0 0 0d0+0 0d0+0
-447 0
+0 0
 8 8 0
+< animated_statue~ common~
 
 #27494
 statue Jha'aa Tra'en diamond~
@@ -566,10 +601,11 @@ This towering diamond statue of one of Ota'ar Dar's former princes, Jha'aa Tra'e
 portrays him as violent, lazy, and stable.  The workmanship of it rivals that of
 the dwarves or elves, and you suspect it has been sourced outside of Ota'ar Dar.
 ~
-2|64|8388608|16777216|33554432|67108864|134217728 1|4294967296 0 S
+125829186 4294967297 0 S
 60 0 0 0d0+0 0d0+0
-447 0
+0 0
 8 8 0
+< animated_statue~ common~
 
 #27495
 attire sahuagin battle gladiator~
@@ -580,9 +616,9 @@ These items belonged to a famous sahuagin gladiator, and have been put on
 display here by the Ota'ar Dar prince.  You could have sworn you saw them move
 out of the corner of your eye, but it was probably your imagination.
 ~
-2|64|33554432|134217728 0 0 S
+167772226 0 0 S
 60 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|256 0
+0 0
 8 8 0
 >all_greet_prog 100~
 if carrying($n)!= 27499
@@ -602,7 +638,10 @@ endif
     dirt
 ~
 |
+< animated_armour~ common~
 
+MobHeight 183
+MobWeight 20
 #27496
 attire sahuagin battle gladiator~
 the battle attire~
@@ -612,9 +651,9 @@ These items belonged to a famous sahuagin gladiator, and have been put on
 display here by the Ota'ar Dar prince.  You could have sworn you saw them move
 out of the corner of your eye, but it was probably your imagination.
 ~
-2|64|33554432|134217728 0 0 S
+167772226 0 0 S
 60 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|256 0
+0 0
 8 8 0
 >all_greet_prog 100~
 if carrying($n)!= 27499
@@ -634,7 +673,10 @@ endif
     head
 ~
 |
+< animated_armour~ common~
 
+MobHeight 183
+MobWeight 25
 #27497
 attire sahuagin battle gladiator~
 the battle attire~
@@ -644,9 +686,9 @@ These items belonged to a famous sahuagin gladiator, and have been put on
 display here by the Ota'ar Dar prince.  You could have sworn you saw them move
 out of the corner of your eye, but it was probably your imagination.
 ~
-2|64|33554432|134217728 0 0 S
+167772226 0 0 S
 60 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|256 0
+0 0
 8 8 0
 >all_greet_prog 100~
 if carrying($n)!= 27499
@@ -666,7 +708,10 @@ endif
     smash $n
 ~
 |
+< animated_armour~ common~
 
+MobHeight 183
+MobWeight 25
 #27498
 attire sahuagin battle gladiator~
 the battle attire~
@@ -676,9 +721,9 @@ These items belonged to a famous sahuagin gladiator, and have been put on
 display here by the Ota'ar Dar prince.  You could have sworn you saw them move
 out of the corner of your eye, but it was probably your imagination.
 ~
-2|64|33554432|134217728 0 0 S
+167772226 0 0 S
 60 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|256 0
+0 0
 8 8 0
 >all_greet_prog 100~
 if carrying($n)!= 27499
@@ -698,20 +743,24 @@ endif
     kick
 ~
 |
+< animated_armour~ common~
 
+MobHeight 183
+MobWeight 8
 #27499
 sahuagin royal servant~
 a royal servant~
 A sahuagin servant rushes to and fro, juggling plates of food and drink.
 ~
-This sahuagin is one of the king's servants.  He rushes to and fro about the
+This sahuagin is one of the prince's servants.  He rushes to and fro about the
 dining hall, carrying food and drink to be placed on or collected from the
 long tables in the room.
 ~
 64 0 -238 S
 57 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 1
+< sahuagin~ common~
 
 #27500
 Belena Mailee~
@@ -723,9 +772,9 @@ and drink making it to the prince's tables on time and in perfect order.
 Considering the treatment doled out for less than perfect service and food, her
 job is a very stressful one, and she brooks no interruption to her work.
 ~
-2|32 0 -218 S
+34 0 -218 S
 57 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 2
 >all_greet_prog 100~
 if carrying($n)!= 27499
@@ -742,6 +791,7 @@ if carrying($n)!= 27499
 endif
 ~
 |
+< sahuagin~ common~
 
 #27501
 Keer'u Xha'ga cook~
@@ -754,7 +804,7 @@ like to be disturbed while working.
 ~
 64 0 -438 S
 57 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 1
 >all_greet_prog 100~
 if carrying($n)!= 27499
@@ -771,6 +821,7 @@ if carrying($n)!= 27499
 endif
 ~
 |
+< sahuagin~ common~
 
 #27502
 waitingroomguardian~
@@ -780,7 +831,7 @@ This guy will unlock the door to the waiting room if a player enters the square
 with all the baron tokens.
 
 ~
-2|64|512|4096|65536 4|8|16|32|512|32768|524288|8388608|1073741824 1000 S
+69698 1082688060 1000 S
 104 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -801,6 +852,7 @@ if carrying($n)== 27499
 endif
 ~
 |
+< script_controller~ common~
 
 #27503
 wife female prince wives~
@@ -812,14 +864,15 @@ to do but await his call, and so spends most of her life being attended-to in
 the harem quarters in relative comfort and ease. She is reclining on a large
 golden sponge, and regards you thoughtfully.
 ~
-2|64 128|512|67108864 -370 S
+66 640 -370 S
 58 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 2
 >greet_prog 3~
 emote regards you with seductive curiosity
 ~
 |
+< sahuagin~ common~
 
 #27504
 wife female prince wives~
@@ -831,14 +884,15 @@ to do but await his call, and so spends most of her life being attended-to in
 the harem quarters in relative comfort and ease.  She is furious at your
 intrusion into the harem quarters.
 ~
-32|64 512|67108864 -370 S
+96 512 -370 S
 59 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 2
 >greet_prog 3~
 emote glares at you with cold fury
 ~
 |
+< sahuagin~ common~
 #27505
 wife female prince wives~
 the prince's wife~
@@ -848,14 +902,15 @@ Beautiful for a sahuagin, this is one of the prince's wives.  She has little
 to do but await his call, and so spends most of her life being attended-to in
 the harem quarters in relative comfort and ease.
 ~
-32|64 512|2048|67108864 -370 S
+96 2560 -370 S
 58 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 2
 >greet_prog 3~
 emote eyes you with malevolent intent
 ~
 |
+< sahuagin~ common~
 #27506
 wife female prince wives~
 the prince's wife~
@@ -865,14 +920,15 @@ Beautiful for a sahuagin, this is one of the prince's wives.  She has little
 to do but await his call, and so spends most of her life being attended-to in
 the harem quarters in relative comfort and ease.
 ~
-64 512|8192|67108864 -370 S
+64 8704 -370 S
 59 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 2
 >greet_prog 3~
 emote licks her lips and holds your gaze intently
 ~
 |
+< sahuagin~ common~
 #27507
 wife female prince wives~
 the prince's wife~
@@ -882,14 +938,15 @@ Beautiful for a sahuagin, this is one of the prince's wives.  She has little
 to do but await his call, and so spends most of her life being attended-to in
 the harem quarters in relative comfort and ease.
 ~
-64 512|67108864 -370 S
+64 512 -370 S
 58 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 2
 >greet_prog 3~
 emote regards you with aloof indifference
 ~
 |
+< sahuagin~ common~
 #27508
 wife female prince wives~
 the prince's wife~
@@ -899,10 +956,11 @@ Beautiful for a sahuagin, this is one of the prince's wives.  She has little
 to do but await his call, and so spends most of her life being attended-to in
 the harem quarters in relative comfort and ease.
 ~
-64 512|16777216|67108864 -370 S
+64 16777728 -370 S
 60 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 2
+< sahuagin~ common~
 
 #27509
 eunuch royal~
@@ -928,9 +986,9 @@ him to the inhabitants of the harem. In a world of intrigue and opulence, the
 royal sahuagin eunuch stands as a pillar of stability, his loyalty to the prince
 and his duty to the prince's wives unwavering.
 ~
-64 32|128|512|67108864 -340 S
+64 672 -340 S
 60 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 1
 >all_greet_prog 100~
 if carrying($n)!= 27499
@@ -966,6 +1024,7 @@ endif
     c 'power heal'
 ~
 |
+< sahuagin~ rare~
 
 #27510
 red grung~
@@ -978,10 +1037,11 @@ caste-based, with the grung's colour denoting his role.  This is a red grung,
 indicating that he is a scholar and/or magic-user.  He regards you coldly, with
 forced politeness.
 ~
-64 8|32|512|8388608|67108864 -490 S
+64 8389160 -490 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< red_grung~ common~
 
 #27511
 triton man blue-skinned~
@@ -996,10 +1056,11 @@ being of lawful and good alignment, but that this also means they're likely to
 be extremely haughty and arrogant. The Triton looks at you irritably, with
 pursed lips.
 ~
-64|512 8|32|512|8192|4194304|67108864|1073741824 630 S
+576 1077944872 630 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< triton~ common~
 
 #27512
 princeguard cavalryman~
@@ -1010,9 +1071,9 @@ A handful of the greatest royal cavalrymen in Ota'ar Dar are honoured with the
 duty of guarding the prince, joining his princeguard.  They are the finest
 troops in the city.
 ~
-2|64 32|128|512|2048|16777216|67108864 -750 S
+66 16779936 -750 S
 60 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 1
 >all_greet_prog 100~
 if carrying($n)!= 27499
@@ -1043,6 +1104,7 @@ if carrying($n)!= 27499
 endif
 ~
 |
+< sahuagin~ elite~
 
 #27513
 Elb'kl Ala prince sahuagin~
@@ -1076,9 +1138,9 @@ You can't help but notice Elb'kl Ala's face looks somewhat paler than any other
 sahuagin you've seen, but given he is so extraordinary in other ways, perhaps
 it's nothing to be concerned about.
 ~
-2|64|2048 4|8|16|32|128|512|2048|8192|524288|4194304|8388608|16777216|67108864|536870912|1073741824 -1000 S
+2114 1640508092 -1000 S
 65 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 1
 >hitprcnt_prog 8~
     mpecho {WThe prince looks furious, and waves his arms about rapidly...{X
@@ -1086,8 +1148,10 @@ it's nothing to be concerned about.
     c 'power heal'
 ~
 |
-< reserved~ world~
+< sahuagin_baron~ world~
 
+MobHeight 275
+MobWeight 250
 #27514
 advisor sahuagin~
 The prince's advisor~
@@ -1097,7 +1161,7 @@ This older female sahuagin acts as counsellor and guide to the prince.  Her
 clothing and demeanour make it clear she is an important figure in the
 Sekolah-worshipping theocratic hierarchy.
 ~
-2|64|512 8|32|128|512|8192|524288|67108864|536870912 -840 S
+578 537404072 -840 S
 62 0 0 0d0+0 0d0+0
 0 0
 8 8 2
@@ -1108,6 +1172,7 @@ Sekolah-worshipping theocratic hierarchy.
     mpat $n mpecho {/}B{CThe advisor grins evilly before slowly dematerialising...{x
 ~
 |
+< sahuagin~ elite~
 
 #27517
 pale green orb~
@@ -1117,10 +1182,11 @@ a pale green orb~
 The pale orb hums and pulsates with magical power.  It floats in the centre of
 the room with no evident means of support or propulsion.
 ~
-2|64|8388608|16777216|33554432|67108864|134217728 524288 -1000 S
+125829186 0 -1000 S
 80 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|256 0
+0 0
 8 8 0
+< enchanted_orb~ common~
 
 #0
 
@@ -1229,7 +1295,7 @@ them.
 #27578
 egg misty~
 a misty egg~
-A egg that seems made of mist is here.~
+An egg that seems made of mist is here.~
 ~
 26 0 1|16384
 57~ heal~ heal~ protection~
@@ -1571,7 +1637,7 @@ small fortune.
 #27604
 dagger pearl small~
 a small, pearl-handled dagger~
-A pearl-handed dagger of exquisite craftsmanship lies here.~
+A pearl-handled dagger of exquisite craftsmanship lies here.~
 ~
 5 64|274877906944 1|8192
 0~ 0~ 0~ 11~
@@ -2197,7 +2263,7 @@ Prince's Courtyard, Lower~
 underwater. To the south you see the great gate leading out to the drawbridge
 which traverses the air moat, separating the courtyard from the Ota'ar Dar
 canal system. To the north are the walls of the Prince's castle, but no entrance
-can been seen into them from here.  The courtyard continues east, while the
+can be seen into them from here.  The courtyard continues east, while the
 steady chime of hammer on anvil can be heard coming from the west.
 
 From here, you can explore the courtyard farther east, head south through the
@@ -2328,7 +2394,7 @@ Prince's Courtyard, Lower~
 underwater. To the west you see the great gate leading out to the drawbridge
 which traverses the air moat, separating the courtyard from the Ota'ar Dar
 canal system. To the east are the walls of the Prince's castle, but no entrance
-can been seen into them from here.  The courtyard continues north, while the
+can be seen into them from here.  The courtyard continues north, while the
 steady chime of hammer on anvil can be heard coming from the south.
 
 From here, you can explore the courtyard farther north, head west through the
@@ -2383,7 +2449,7 @@ about the hall, and no expense has been spared generally on its interior
 decoration. You'd imagine the prince could entertain several thousand
 individuals in here, easily.
 
-You can continue to explore the hall to the , north, west, and east.<0>
+You can continue to explore the hall to the north, west, and east.<0>
 ~
 0 8 12
 D0
@@ -2721,7 +2787,7 @@ drawn to the massive gold-plated statue of Sekolah in the centre of the chapel.
 It must be 30 feet tall!
 
 Double doors lead out of the chapel into the castle courtyard to the north and
-south.<0>
+east.<0>
 ~
 0 8 12
 D0
@@ -3963,10 +4029,10 @@ The Royal Chapel of Sekolah, Ceiling~
 shark god Sekolah.  So massive is the golden statue that the head of the god
 fills a good chunk of the space up here.  The ceiling is covered with images
 detailing Sekolah's mythical adventures with Iakhovas, the ancient megalodon
-known "He Who Swims With Sekolah".
+known as "He Who Swims With Sekolah".
 
 Down below you, double doors lead out of the chapel and into the castle
-courtyard to the north and south.<0>
+courtyard to the north and east.<0>
 ~
 0 8 8
 D5
@@ -4818,27 +4884,19 @@ M 1 27517 1 27775       ; pale orb to prince's quarters
 S
 
 #SPECIALS
-M  27463 spec_cast_mage             a fairy dragon
-M  27467 spec_demon                 a chasme
-M  27468 spec_cast_undead           a fury
-M  27469 spec_poison                a grell
 M  27471 spec_cast_druid            a ghostly nymph
 M  27472 spec_cast_mage             an efreeti
-M  27475 spec_poison                a swarm of mosquitoes
-M  27476 spec_breath_steam          a mist dragon
 M  27479 spec_sahuagin_cavalry      a royal cavalryman
 M  27478 spec_sahuagin_infantry     a royal infantryman
 M  27482 spec_sahuagin_cleric       Rani Matenn
-M  27485 spec_breath_steam          A sea horse
+M  27485 spec_breath_steam_anatomical          A sea horse
 M  27487 spec_sahuagin_lieutenant   a royal lieutenant
 M  27505 spec_sahuagin_cleric       a prince's wife
 M  27508 spec_sahuagin_high_cleric  a prince's wife
 M  27509 spec_sahuagin_high_cleric  the royal eunuch
-M  27510 spec_red_grung             a red grung
 M  27512 spec_sahuagin_cavalry      a princeguard
 M  27513 spec_sahuagin_prince       the prince
 M  27514 spec_sahuagin_high_cleric  the prince's advisor
-M  27517 spec_cast_orb              pale green orb
 S
 
 #$
