@@ -3412,7 +3412,9 @@ void do_extort (CHAR_DATA *extortionist, char *targetList)
         ||  IS_SET(victim->pIndexData->act, ACT_IS_HEALER)
         ||  (victim->pIndexData->pGame
              && victim->pIndexData->pGame->game_fun != 0)
+        ||  mob_has_special(victim, spec_lookup("spec_vampire_hooker"))
         ||  mob_has_special(victim, spec_lookup("spec_cast_hooker"))
+        ||  mob_has_special(victim, spec_lookup("spec_vampire_thief"))
         ||  mob_has_special(victim, spec_lookup("spec_thief")))
         {
                 /* is there a guard in the room? */

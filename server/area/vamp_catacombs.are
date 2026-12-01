@@ -13,7 +13,7 @@ laugh is erroneous. The man is near death and seriously in need of immediate
 medical assistance. He sports large bruises all over his body and blood trickles
 from puncture wounds in the back of his neck.
 ~
-2|64 256 500 S
+66 256 500 S
 30 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -29,6 +29,7 @@ endif
 endif
 ~
 |
+< human~ common~
 #9501
 Anton man~
 Anton~
@@ -39,10 +40,13 @@ an odd mixture of amusement and contempt as if deciding whether to engage you in
 intelligent conversation or rip your still-beating heart from your mangled
 corpse. When he smirks at you a little wider you're sure those are fangs you see.
 ~
-2 8|32|512 -100 S
+2 552 -100 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+MobHeight 165
+MobWeight 70
 #9502
 Greg ~
 Greg~
@@ -53,10 +57,11 @@ You wouldn't trust him as far as you could throw him and keep a close eye on
 your money and his hands accordingly. As you hold his gaze you can't help but be
 distracted by the trickle of blood running down his chin. Hmm.
 ~
-2|128 8|32|512|32768 0 S
+130 33320 0 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
 #9503
 Saturnina dominatrix mistress~
 Saturnina~
@@ -68,7 +73,7 @@ Naughty Person and the Mistress is going to have to PUNISH you!"
 
 Saturnina's eyes narrow and she advances.
 ~
-2|128 8|32|128|512 -1000 S
+130 680 -1000 S
 42 0 0 0d0+0 0d0+0
 0 0
 8 8 2
@@ -275,6 +280,8 @@ say Don't waste my time, cheapskate!
 slap $n
 ~
 |
+< vampire~ common~
+MobHeight 183
 #9504
 kitten Steigen cat~
 Steigen the kitten~
@@ -286,10 +293,14 @@ to be looked after - after all she had a social life to lead! You can't help but
 feel sorry for the pathetic little mite. He regards you mournfully with his big
 sad kitten eyes.
 ~
-4|128 512|32768|65536|1048576 0 S
+132 1114112 0 S
 1 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< domestic_cat~ common~
+MobHeight 15
+MobLength 30
+MobWeight 1
 #9505
 Cyril~
 Cyril~
@@ -301,10 +312,11 @@ be. Of course the difference here is that Cyril is a bloodthirsty half-vampire
 and is liable to do more about the intrusion than your average Joe Shmoe. Like
 sever your head from your body and pull your lungs out through your neck. Oh well.
 ~
-2|32|64|128 8|32|512 -1000 S
+226 552 -1000 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
 #9506
 Joan woman vampire~
 Joan~
@@ -316,10 +328,13 @@ Actually you notice her hair looks to be in particularly great condition--bet
 she's using some mighty expensive hair cleaning products. Uhm.. don't think
 she's too happy about being disturbed..
 ~
-2|32|64 8|32|512 -250 S
+98 552 -250 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+MobHeight 170
+MobWeight 55
 #9507
 Peter~
 Peter~
@@ -328,10 +343,11 @@ Peter is just toweling off.
 Peter is naked except for a towel and the variety of tattoos and piercings he
 sports. He seems very laid back and not particularly bothered by your intrusion.
 ~
-2|64 8|32|512 -700 S
+66 552 -700 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire_natural_fangs~ common~
 #9508
 statue sculpture metal~
 a metal sculpture~
@@ -340,10 +356,11 @@ A metal sculpture sits in the corner of the room.
 You look at one of the metal sculptures that sits in the room. You are sure you
 detect a primitive sentience lurking beneath its cool iridescent exterior.
 ~
-2|64 8|32|128|512 -100 S
+66 680 -100 S
 35 0 0 0d0+0 0d0+0
-63|256 0
+0 0
 8 8 0
+< animated_metal_sculpture~ common~
 #9509
 Ganymede man vampire~
 Ganymede~
@@ -368,10 +385,12 @@ your chest.
 
 "Come forward. The Hunger is upon me."
 ~
-2|32|64 8|128|512 -750 S
+98 648 -750 S
 38 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire_natural_fangs~ rare~
+MobHeight 180
 #9510
 Grok~
 Grok~
@@ -387,10 +406,13 @@ yet legs to convey thee, as mine patience hath already been sorely tested this d
 
 "I await thy decision."
 ~
-2|64 8|32|128|512 -500 S
+66 680 -500 S
 40 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ rare~
+MobHeight 165
+MobWeight 110
 #9511
 Herne~
 Herne~
@@ -402,11 +424,13 @@ to face you, his long dreadlocks swinging about his body as he screams at you,
 
 "You are trespassing in my sanctum. You will die this day."
 ~
-2|32|64 8|32|128|512 -1000 S
+98 680 -1000 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ elite~
+< vampire_mage~ elite~
+MobHeight 200
+MobWeight 90
 #9512
 Amanda~
 Amanda~
@@ -421,6 +445,9 @@ continues on her meandering path.
 30 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+MobHeight 170
+MobWeight 55
 #9513
 Martin~
 Martin~
@@ -433,6 +460,7 @@ sharp incisors visible as he smiles at your approach.
 30 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
 #9514
 Sally~
 Sally~
@@ -446,6 +474,9 @@ her live. The world is way over its idiot quota as it is.
 30 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+MobHeight 165
+MobWeight 55
 #9515
 Bevan~
 Bevan~
@@ -461,6 +492,9 @@ blithering madman, Hm.
 30 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+MobHeight 160
+MobWeight 85
 #9516
 Caroline~
 Caroline~
@@ -474,7 +508,7 @@ distress is made manifest.
 
 Caroline is as pickled as a baby onion.
 ~
-64|128 512 -175 S
+192 512 -175 S
 30 0 0 0d0+0 0d0+0
 0 0
 8 8 2
@@ -533,6 +567,9 @@ mpecho $I sighs, `You say you're my friend, but I know you're not really.'
 endif
 ~
 |
+< vampire~ common~
+MobHeight 150
+MobWeight 80
 #9517
 Paul~
 Paul~
@@ -555,6 +592,7 @@ mpecho $I looks at you appraisingly, `Hey man, got an aspirin?'
 endif
 ~
 |
+< vampire~ common~
 #9518
 large wamphyri warrior creature metamorphic vampire flesh~
 a Wamphyri Warrior~
@@ -566,10 +604,11 @@ full 10 feet tall and is as yet not fully formed, you can only imagine how much
 more intimidating it would appear out of the vat and heavily armoured, as it is
 its sharp fangs dripping with noxious Wamphyri poison gives you pause for thought.
 ~
-2|64 128 -250 S
+66 128 -250 S
 35 0 0 0d0+0 0d0+0
-16|32128|256 0
+0 0
 8 8 2
+< wamphyri_warrior~ common~
 #9519
 wamphyri flyer enormous stingray mutated~
 a Wamphyri Flyer~
@@ -579,10 +618,11 @@ A Wamphyri Flyer resembles nothing so much as a giant stingray, although its
 bulk, being assembled from the flesh of the dead, is gray and mottled with
 shards of bone and cartilage.
 ~
-2|64 128|524288 0 S
+66 128 0 S
 35 0 0 0d0+0 0d0+0
-61|256 0
+0 0
 8 8 0
+< wamphyri_flyer~ common~
 #9520
 siphoneer peculiar mosquito mosquito-looking~
 a Wamphyri Siphoneer~
@@ -595,10 +635,11 @@ of their miserable lives bounded by machines which pump the food into them and
 then extract and package it after it has been digested. You'd be doing this one
 a favour by ending its life before it begins.
 ~
-2|64 128 -200 S
+66 128 -200 S
 35 0 0 0d0+0 0d0+0
-61|256 0
+0 0
 8 8 0
+< wamphyri_siphoneer~ common~
 #9521
 Velkyn~
 Velkyn~
@@ -612,10 +653,11 @@ one amongst those who are fear incarnate?
 
 He barely glances up before returning to his alchemical and necromantic labours.
 ~
-2|64 8|32|512 -500 S
+66 552 -500 S
 42 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire_mage~ rare~
 #9522
 Xundus psionic vampire mentalist~
 Xundus~
@@ -635,11 +677,11 @@ his form.
 
 "Now you will die intruder, for already you have seen and know too much."
 ~
-2|32|64 8|32|128|512 -580 S
+98 680 -580 S
 41 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ rare~
+< vampire~ rare~
 #9523
 Mavralyn vampire~
 Mavralyn~
@@ -655,10 +697,11 @@ As you stand regarding him he continues to measure you up, his eyes flicking
 back every now and again to the recessed areas behind him, as if considering
 them a possible escape route...
 ~
-2|128|2048 8|32|512|32768|524288|1048576 -600 S
+130 1606184 -600 S
 41 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
 #9524
 bat giant eyes beady pair~
 the giant bat~
@@ -668,10 +711,13 @@ Staring hard at the eyes you think you distinguish a bat-like form in the
 darkness, the difference being that this bat is as tall as a man and probably
 rather hungry, let's hope you're not on its menu.
 ~
-2|4|64|512 8|32|512|524288 -600 S
+582 552 -600 S
 38 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< giant_bat~ common~
+MobLength 180
+MobWeight 60
 #9525
 bat giant large~
 the giant bat~
@@ -680,10 +726,13 @@ A large bat-like figure scuffles about in front of you.
 Peering at the giant bat you discern from its shape that it's female, though you
 doubt its gender implies it'll go any easier on you should you come to blows.
 ~
-2|4|64|512 8|32|512|524288 -600 S
+582 552 -600 S
 35 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 2
+< giant_bat~ common~
+MobLength 180
+MobWeight 60
 #9526
 bouncer half-dragon dragon guard~
 a half-dragon bouncer~
@@ -698,7 +747,7 @@ raw pummelling power up his sleeves.
 
 He looks like he could chew you up and spit you out.
 ~
-2|64|32768 8|32|128|512|2048|8192|524288|4194304|8388608|16777216 0 S
+32834 29895336 0 S
 103 0 0 0d0+0 0d0+0
 128 0
 8 8 1
@@ -749,6 +798,10 @@ mpgoto 9571
 endif
 ~
 |
+< half_dragon~ common~
+MobHeight 300
+MobWeight 600
+MobSize 2
 #9527
 token~
 A Token Mob~
@@ -756,10 +809,11 @@ A small creature cringes in the corner of the room.
 ~
 The small creature looks at you. You think it wonders why it's here.
 ~
-2|64 2|8192|32768|65536|524288 0 S
+66 630786 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< small_humanoid~ common~
 #9528
 arm statue marble~
 arm of a statue~
@@ -768,10 +822,11 @@ A marble arm lies on the floor.
 A marble arm lies on the floor, it seems innocent enough but you're sure you see
 it twitch out of the corner of your eye.
 ~
-2|64 0 0 S
+66 0 0 S
 35 0 0 0d0+0 0d0+0
-59|256 0
+0 0
 8 8 0
+< animated_marble_arm~ common~
 #9529
 marble torso~
 a marble torso~
@@ -780,10 +835,11 @@ A finely sculpted torso sits on a pedestal.
 You stare at the marble bust in awe, no human could have sculpted something so
 lifelike.
 ~
-2|64 0 0 S
+66 0 0 S
 35 0 0 0d0+0 0d0+0
-63|256 0
+0 0
 8 8 0
+< animated_marble_torso~ common~
 #9530
 marble leg broken~
 a broken marble leg~
@@ -792,10 +848,11 @@ A broken marble leg wriggles on the floor.
 Well something clearly isn't right. The leg is quite obviously moving of its own
 accord. Hmm.. if it moves you imagine it can be killed.
 ~
-2|64 0 0 S
+66 0 0 S
 35 0 0 0d0+0 0d0+0
-55|256 0
+0 0
 8 8 0
+< animated_marble_leg~ common~
 #9531
 Porl~
 Porl~
@@ -811,23 +868,25 @@ contemplation."
 
 Porl leans back against the wall and closes his eyes in silent meditation.
 ~
-2|64 8|32|512 -150 S
+66 552 -150 S
 42 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
 #9532
 Nathaniel dark presence shadowy~
 Nathaniel~
 A dark and shadowy presence lurks here.
 ~
-Peering at the misty figure you discern a elegantly-dressed vampire at its heart.
+Peering at the misty figure you discern an elegantly-dressed vampire at its heart.
 Nathaniel seems bemused by your presence here but secure in his power, considers
 you to be no threat to him.
 ~
-2|64 2|8|32|512|8192|32768|65536|524288|1048576 -500 S
+66 1679914 -500 S
 42 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
 #9533
 female nude naked woman marble sculpture statue~
 the nude sculpture~
@@ -837,10 +896,14 @@ The sculpture is so lifelike it embarrasses you to look at it, the woman seems
 to be staring straight at you with a look of wicked amusement on her face. You
 marvel thinking of the talent required to construct such a piece.
 ~
-2|64 0 0 S
+66 0 0 S
 35 0 0 0d0+0 0d0+0
-256 0
+160 0
 8 8 2
+< animated_statue~ common~
+MobHeight 175
+MobWeight 220
+MobSize 1
 #9534
 Scorpios~
 Scorpios~
@@ -852,7 +915,7 @@ simply another gallery visitor who's found their way here looking for a little
 `extra' entertainment. He informs you that he can obtain for you a wide variety
 of mind-altering substances at short notice... for a price.
 ~
-2|64 8|32|512|8388608 -400 S
+66 8389160 -400 S
 42 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -860,6 +923,8 @@ of mind-altering substances at short notice... for a price.
 say Greetings $n, can I interest you in any of my recreational medicines?
 ~
 |
+< vampire~ common~
+MobHeight 185
 #9535
 Charles~
 Charles~
@@ -870,10 +935,13 @@ his `Vampyres R Us' hand-me-downs. The collar of his black velvet cloak shoots
 up a good foot above his head and his ambassadorial attire creates the impression
 of a man trying too hard to give the plebs what they expect.
 ~
-64|128 0 -200 S
+192 0 -200 S
 30 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+MobHeight 190
+MobWeight 65
 #9536
 Symon~
 Symon~
@@ -893,10 +961,11 @@ in the population. It is all that sustains me."
 
 Symon sighs, sits down and resumes his contemplation.
 ~
-2|64 8192 0 S
+66 8192 0 S
 41 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
 #9537
 receptionist woman pale~
 the receptionist~
@@ -908,10 +977,11 @@ of emotion. Something about her faintly greenish pallor strikes you as odd and
 the old legends of ghouls - human slaves bound by blood to their vampyre masters -
 spring to mind.
 ~
-2|64 8|32|512 0 S
+66 552 0 S
 38 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
 #9538
 demon steed horse~
 the demon steed~
@@ -922,10 +992,11 @@ half-vampyre warlock Herne. It stands at least 20 hands high, dwarfing any ordin
 mount. You notice faint wisps of smoke drift from its nostrils and decide it
 would be a foolish individual indeed that would treat this mount with disrespect.
 ~
-2|131072 512|2048|524288 -1000 S
+131074 0 -1000 S
 45 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< demon_steed~ common~
 #9539
 Christian vampire man~
 Christian~
@@ -939,7 +1010,7 @@ odd that this vampire, with his enhanced sensory powers, has not yet noticed you
 entrance into his abode - and then your gaze slips to the syringe he still
 clutches fiercely in his right hand.
 ~
-2|64 128|512|8192 580 S
+66 8832 580 S
 42 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -977,7 +1048,7 @@ sleep
 endif
 ~
 |
-< reserved~ rare~
+< vampire~ rare~
 #9540
 Saul vampire~
 Saul~
@@ -988,7 +1059,7 @@ true zealot, Saul pounds the pulpit as he delivers his religious polemic, exhort
 vampires everywhere to act in a spirit of moderation and humility when taking
 life and consuming blood.
 ~
-2|64|4096|8192|32768|8589934592 8|32|128|512|2048|8192|524288|16777216 -1000 S
+8589979714 17312424 -1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -1000,7 +1071,9 @@ mpecho $I pounds his fist against the lectern to emphasize a point in his sermon
 endif
 ~
 |
-< reserved~ rare~
+< vampire~ rare~
+MobHeight 190
+MobWeight 95
 #9541
 Augus vampire~
 Augus~
@@ -1012,26 +1085,29 @@ academic pedigree. You feel that you'd like to engage him in earnest intellectua
 debate as to the existentialist implication of you breaking his nose and driving
 the cartilage into his brain with your fist.
 ~
-2|128 0 -200 S
+130 0 -200 S
 42 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ rare~
+< vampire~ rare~
+MobHeight 185
+MobWeight 70
 #9542
 Grieb vampire tortured writer~
 Grieb~
 A tortured writer sits here, clasping his forehead.
 ~
 The archetypal dramatic personae, Grieb wrestles earnestly with issues of
-enormous moral weight and consequence... either that or he's a overconfident,
+enormous moral weight and consequence... either that or he's an overconfident,
 under qualified hackneyed buffoon who wouldn't know a plot or a motive if it
 came up and bit him on the butt. So absorbed in his personal world of melancholy
 and torment is he that he seems to have scarcely registered your presence.
 ~
-2|128 0 0 S
+130 0 0 S
 42 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
 #9543
 gallery visitor man~
 a gallery visitor~
@@ -1045,6 +1121,7 @@ He seems to have gotten a little lost along the way.
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 #9544
 gallery visitor woman~
 a gallery visitor~
@@ -1058,6 +1135,7 @@ She seems to have gotten a little lost along the way.
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
 #9545
 art critic man~
 an art critic~
@@ -1068,14 +1146,15 @@ the exhibitions from behind his spectacles in a manner of cool appraisal. You
 can tell nothing about his opinion on the artworks from his expression, which
 is completely inscrutable.
 ~
-64|128 0 -100 S
+192 0 -100 S
 40 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 #9546
 man middle-aged gallery visitor~
 a gallery visitor~
-An middle-aged man strolls about examining the exhibits.
+A middle-aged man strolls about examining the exhibits.
 ~
 A bland, bored looking middle-aged man of unremarkable appearance, this visitor
 has come here to pass comment on the exhibition currently showing in the Galleria.
@@ -1085,10 +1164,11 @@ Looking at him you can't help but feel faintly sad for reasons you can't ascerta
 38 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 #9547
 woman middle-aged gallery visitor~
 a gallery visitor~
-An middle-aged woman strolls about examining the exhibits.
+A middle-aged woman strolls about examining the exhibits.
 ~
 A bland, bored looking middle-aged woman of unremarkable appearance, this
 visitor has come here to pass comment on the exhibition currently showing in
@@ -1099,6 +1179,7 @@ you can't immediately ascertain.
 38 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
 #9548
 cloakroom attendant~
 the cloakroom attendant~
@@ -1109,10 +1190,11 @@ Although at this point he seems ready to accept the possibility that you've come
 to have your coat checked, your demeanour and dress cause him to have grave
 doubts as to the likelihood of his interpretation of the situation being accurate.
 ~
-2|64|128 0 -400 S
+194 0 -400 S
 37 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 #9549
 chef~
 The chef~
@@ -1122,10 +1204,13 @@ Furious at having the work of his kitchen disrupted this tall thin-faced man
 grabs a wicked set of chef's knives and turns to face you. Ripping aside his
 facemask he reveals his fangs and shrieks.
 ~
-2|4|32|64 8|32|128|512|8192|524288 0 S
+102 533160 0 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+MobHeight 190
+MobWeight 70
 #9550
 kitchenhand kitchen hand~
 a kitchen hand~
@@ -1133,10 +1218,11 @@ A kitchen hand cowers before his master's rage.
 ~
 A callow and servile man of indeterminate age.
 ~
-2|4|32|64 8|32|512|8192 -400 S
+102 8744 -400 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 #9551
 mouse~
 a tiny mouse~
@@ -1144,10 +1230,11 @@ A tiny mouse scurries about at your feet.
 ~
 This small furry rodent looks up at you and squeaks hopefully.
 ~
-128 2|8|32|512|8192|32768|65536|1048576 0 S
+128 1155626 0 S
 1 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< mouse~ common~
 #9552
 shadowthief shadow thief~
 the shadowthief~
@@ -1156,7 +1243,7 @@ the shadowthief~
 Peering into the shadows you think you discern a figure - could it be a legendary
 shadowthief, feared inner-circle member of Midgaard's most notorious thief cult?
 ~
-128 2|8|32|128|512|2048|8192|32768|65536|1048576|4194304|8388608 -600 S
+128 13740714 -600 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -1196,6 +1283,7 @@ mpecho Something metal flashes in the darkness.
 endif
 ~
 |
+< human~ rare~
 #0
 
 
@@ -2710,7 +2798,7 @@ A
 19 2
 E
 dressing gown grubby dirty~
-This women's dressing gown looks filthy. You suspect someone has been living it.~
+This women's dressing gown looks filthy. You suspect someone has been living in it.~
 #9595
 teeth sharp~
 sharp teeth~
@@ -4635,7 +4723,7 @@ Herne's lounge~
 You feel as if you have walked into a scene out of your most horrific nightmare.
 All manner of arcane and evil magikal paraphernalia litter the room, but the
 item that most attracts your attention is a large black box in the northwestern
-corner that thrums and emits an brainmelting cacophony of noise.
+corner that thrums and emits a brainmelting cacophony of noise.
 
 A black ebony door lies to the north.
 ~
@@ -4858,7 +4946,7 @@ S
 #9513
 Saturnina's bathroom~
 You enter Saturnina's bathroom and are confronted by an entire wall covered with
-shelves. The shelves contains endless varieties of cosmetics and anti-aging
+shelves. The shelves contain endless varieties of cosmetics and anti-aging
 lotions and potions. You notice large bottles of shampoo and conditioner with
 notes scrawled on them in the shower.
 ~
@@ -4980,7 +5068,7 @@ S
 #9517
 Showers~
 A row of rusty showers stands here. You notice the walls are splattered with
-blood and chunks of gore lies in the trays. Also there's no partitioning between
+blood and chunks of gore lie in the trays. Also there's no partitioning between
 the shower heads; seems the vamps aren't shy.
 ~
 0 8 0
@@ -5489,7 +5577,7 @@ Velkyn's laboratory~
 Potions and brews of all description exist in various stages of completion about
 this cluttered laboratory. Foul smelling liquids gurgle and splutter through
 clear tubes, and human corpses - some fresh, some not - are piled high in the
-northernmost corner of the room. Enormous vats lies to the west, filled with
+northernmost corner of the room. Enormous vats lie to the west, filled with
 liquids of incandescent colour and other dark floating shapes of sinister design.
 ~
 0 8|256 0
@@ -6096,7 +6184,7 @@ D3
 S
 #9550
 Galleria kitchen~
-You are confronted by a grisly site. The internal organs and hacked-off limbs
+You are confronted by a grisly sight. The internal organs and hacked-off limbs
 of humans and other sentient creatures lie side-by-side with the hors d'oeuvres
 for the gallery visitors on the preparation benches. Clearly this is no ordinary
 kitchen. Doors lead east and north, with a passthrough operating to the south
@@ -7701,21 +7789,27 @@ S
 
 
 #SPECIALS
-M  9502 spec_thief              Greg
-M  9503 spec_cast_hooker        Saturnina
+M 9502 spec_vampire_thief
+M 9503 spec_vampire_hooker
 M  9504 spec_fido               Steigen the kitten
 M  9508 spec_guard              A metal sculpture
-M  9510 spec_warrior            Grok
-M  9511 spec_cast_undead        Herne
-M  9521 spec_cast_undead        Velkyn
-M  9522 spec_cast_psionicist    Xundus the psionic
+N 9510 1 spec_vampire
+N 9510 2 spec_warrior
+N 9510 3 none
+P 9510 70 30 0
+N 9522 1 spec_vampire
+N 9522 2 spec_cast_psionicist
+N 9522 3 none
+P 9522 70 30 0
 M  9526 spec_breath_any         the bouncer
 M  9533 spec_cast_undead        The nude sculpture
 M  9537 spec_cast_undead        the receptionist
-M  9538 spec_breath_fire        the demon steed
-M  9540 spec_cast_adept         Saul
+M 9540 spec_vampire_adept
 M  9548 spec_thief              the cloakroom attendant
-M  9549 spec_poison             The chef
+N 9549 1 spec_vampire
+N 9549 2 spec_poison
+N 9549 3 none
+P 9549 70 30 0
 M  9550 spec_poison             a kitchenhand
 M  9552 spec_thief              the shadowthief
 S

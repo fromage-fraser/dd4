@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 1 December 2026
-Based on master f306af03016d1d927ac0d180fa6cb7a4ee58ed7e (PR #1039),
-with the accompanying Prince's Canton changes.
+Based on master 6a242176d27febd01e09452ec18a5865e6f7080f (PR #1040),
+with the accompanying Vampire Catacombs changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,8 +15,8 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 42 bodies, 576 archetypes, 72 internal traits
-and 152 Scribe special names. Earlier area notes sometimes record the
+The current tables contain 42 bodies, 586 archetypes, 72 internal traits
+and 155 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
 The server code is the final authority. This is a dated guide, not a promise
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 576, so this single example would make 577.
+guide's checked revision it is 586, so this single example would make 587.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 576.
+valid index. This example would receive index 586.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 576;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 586;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 576; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 586; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-42 body rows, 576 archetype rows, 72 internal traits and 152 Scribe
+42 body rows, 586 archetype rows, 72 internal traits and 155 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -9065,6 +9065,43 @@ living four-armed ruler. Mob/room names are unchanged. All 147 canonical
 dd-gui media names already match; no filename copy or room regeneration
 is needed. Keep obsolete aliases rather than removing unrelated files.
 
+Vampire Catacombs
+
+Cyril and Herne use vampire physiology, as do the other coven members.
+Herne and Velkyn use vampire_mage. Greg, Saturnina and Saul use
+spec_vampire_thief, spec_vampire_hooker and spec_vampire_adept. Each goes
+about their usual work between fights and uses vampire combat while
+fighting. Greg and Saturnina keep their roles in extortion. Saul offers
+undead mending. The receptionist is a living human blood servant.
+
+Use vampire_natural_fangs when the vampire's primary starting weapon is
+its own fangs. Peter and Ganymede use the head region for fangs 9536.
+The animated_metal_sculpture uses the arm region for its metal hand.
+Its looted eyes describe the sorcery that gives it sentience.
+
+The wamphyri_warrior is an undead flesh construct with several heads
+and arms. Its poisoned teeth use the head region. The wamphyri_siphoneer
+also uses the head region for its proboscis. Both have organic bodies,
+are Bloodless and immune to poison, and can experience pain. The vat
+Flyer uses the same wamphyri_flyer profile as the Prince's Canton.
+The tail, fangs, metal hand and proboscis keep their original loot rules.
+
+The animated_marble_arm and animated_marble_leg have no targetable
+torso. The animated_marble_torso has a torso and carries its original
+key. All three are ACT_OBJECT. The full marble woman uses animated_statue
+at life size, with speech and its individual undead casting special.
+The metal sculpture also has ACT_OBJECT and continues to guard its room.
+
+The half_dragon profile supplies humanoid dragon anatomy. The bouncer's
+flight, breath and Huge flag are individual. The small_humanoid profile
+can represent a creature whose ancestry is unknown. The demon_steed
+flies, breathes fire and attaches its starting hoof weapon to leg
+region 4. Individual mount flags determine whether it can be ridden.
+
+Use the existing Scribe commands for a round trip:
+    python builder/scribe/are2src.py server/area/example.are example.src
+    perl builder/scribe/scribe.pl example.src example.are
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
 These are the 42 current rows, including reserved. An index is not an
@@ -9120,7 +9157,7 @@ archetype; there is no new area field for body species.
 
 APPENDIX B. CURRENT ARCHETYPES
 ==============================
-All 576 current table rows follow, grouped by body. Numeric IDs are for
+All 586 current table rows follow, grouped by body. Numeric IDs are for
 cross-checking code only. Do not reorder the table or use an ID in source.
 h=height cm, w=whole kg, l=length cm; ?=unspecified measurement.
 Size is the resolved Small/Medium/Large metadata, separate from HUGE.
@@ -9136,7 +9173,7 @@ RESERVED (1)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-HUMANOID (178)
+HUMANOID (181)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9672,6 +9709,15 @@ HUMANOID (178)
   [573] akshashi_devil: h/w/l 180 / 90 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [576] vampire_natural_fangs: h/w/l 175 / 75 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_vampire; policy auto
+  [580] half_dragon: h/w/l 190 / 100 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [581] small_humanoid: h/w/l 80 / 12 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 DRAGON (27)
 ------------
@@ -9904,7 +9950,7 @@ WINGED_REPTILE (3)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-BIPEDAL_CONSTRUCT (23)
+BIPEDAL_CONSTRUCT (25)
 -----------------------
   [ 38] animated_soft_toy: h/w/l 30 / 1 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9975,8 +10021,14 @@ BIPEDAL_CONSTRUCT (23)
   [571] animated_statue: h/w/l 350 / ? / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [577] animated_metal_sculpture: h/w/l 180 / 150 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [578] wamphyri_warrior: h/w/l 305 / 600 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
-QUADRUPEDAL_MAMMAL (63)
+QUADRUPEDAL_MAMMAL (64)
 ------------------------
   [  1] goat: h/w/l 70 / 55 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10167,6 +10219,9 @@ QUADRUPEDAL_MAMMAL (63)
   [557] werewolf_wolf_form: h/w/l 100 / 85 / 180; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [585] demon_steed: h/w/l 203 / 900 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_fire; policy auto
 
 HEAD_ONLY (5)
 ---------------
@@ -10249,7 +10304,7 @@ LIMBLESS_INVERTEBRATE (20)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-LIMBLESS_CONSTRUCT (14)
+LIMBLESS_CONSTRUCT (16)
 ------------------------
   [ 54] animated_vase: h/w/l 40 / 3 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10293,6 +10348,12 @@ LIMBLESS_CONSTRUCT (14)
   [575] enchanted_orb: h/w/l 50 / ? / 50; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_cast_orb; policy auto
+  [579] wamphyri_siphoneer: h/w/l 180 / 50 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [583] animated_marble_torso: h/w/l 80 / 80 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 CENTAUROID_MAMMAL (4)
 -----------------------
@@ -10969,12 +11030,18 @@ MARINE_REPTILE (1)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-DETACHED_BODY_PARTS (2)
+DETACHED_BODY_PARTS (4)
 -------------------------
   [565] animated_hands: h/w/l ? / 1 / 20; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_strangling_hands; policy auto
   [566] animated_eyes: h/w/l ? / ? / 6; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [582] animated_marble_arm: h/w/l ? / 8 / 60; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [584] animated_marble_leg: h/w/l ? / 15 / 90; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
@@ -11764,7 +11831,7 @@ ACT bits34-36 are retired/reserved, not spare racial-ability slots.
 
 APPENDIX E. CURRENT SCRIBE SPECIAL-FUNCTION NAMES
 ===============================================
-These are the 152 names currently accepted by Scribe. Use the exact spelling.
+These are the 155 names currently accepted by Scribe. Use the exact spelling.
 
     spec_aboleth
     spec_acid_spray
@@ -11910,6 +11977,9 @@ These are the 152 names currently accepted by Scribe. Use the exact spelling.
     spec_tentacle_grip
     spec_terrifying_roar
     spec_thief
+    spec_vampire_thief
+    spec_vampire_hooker
+    spec_vampire_adept
     spec_uzollru
     spec_vampire
     spec_vine_grip
