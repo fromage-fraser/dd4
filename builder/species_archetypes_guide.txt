@@ -2,9 +2,9 @@ DRAGON'S DOMAIN
 SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
-Edition: 1 December 2026
-Based on master 6a242176d27febd01e09452ec18a5865e6f7080f (PR #1040),
-with the accompanying Vampire Catacombs changes.
+Edition: 2 December 2026
+Based on master f72039689a67e196509c6ad4fb03e9bea021dca8 (PR #1042),
+with the accompanying Immquest changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -9101,6 +9101,18 @@ region 4. Individual mount flags determine whether it can be ridden.
 Use the existing Scribe commands for a round trip:
     python builder/scribe/are2src.py server/area/example.are example.src
     perl builder/scribe/scribe.pl example.src example.are
+
+Immquest
+
+Slog (371) uses ogre and Common. He inherits Large size and 290 cm height.
+His 220 kg weight and HUGE body flag are individual. Weight is an absolute
+override. The body mask is XOR, and ogre does not already supply HUGE.
+
+The quest portal (382) skips NO_DROP rooms when drawing a random destination.
+Slog checks that he left room 372 before he creates a reward. If all 100
+draws fail, that trip ends at home without creating a piece. The twenty
+speech programs each make one attempt when someone says "Start a quest."
+including the period.
 
 APPENDIX A. CURRENT BODY SPECIES
 ================================
