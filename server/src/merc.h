@@ -2549,6 +2549,9 @@ extern WANTED_DATA *wanted_list_last;
 #define ROOM_VNUM_ARENA 14200
 
 #define OBJECT_VNUM_IMMQUEST_PORTAL 382
+#define OBJECT_VNUM_MOBQUEST_PORTAL 770
+#define MOB_VNUM_SCATTERER 755
+#define ROOM_VNUM_MOBQUEST 755
 #define OBJECT_VNUM_PURGATORY_PORTAL 404
 #define DEFAULT_RECALL ROOM_VNUM_TEMPLE
 
@@ -3698,7 +3701,7 @@ typedef enum resistance_result
         RES_RESULT_VULNERABLE
 } RESISTANCE_RESULT;
 
-#define MAX_MOB 586
+#define MAX_MOB 592
 #define MAX_SPECIES 42
 #define MAX_RANK 6
 
@@ -5037,6 +5040,7 @@ DECLARE_DO_FUN(do_mpgoto);
 DECLARE_DO_FUN(do_mpjunk);
 DECLARE_DO_FUN(do_mpkill);
 DECLARE_DO_FUN(do_mpmload);
+DECLARE_DO_FUN(do_mpscatter);
 DECLARE_DO_FUN(do_mpoload);
 DECLARE_DO_FUN(do_mppurge);
 DECLARE_DO_FUN(do_mpstat);
@@ -6000,6 +6004,7 @@ DECLARE_SPEC_FUN(spec_lurker_wrap);
 DECLARE_SPEC_FUN(spec_water_weird_wrap);
 DECLARE_SPEC_FUN(spec_succubus_fascination);
 DECLARE_SPEC_FUN(spec_fascinating_gaze);
+DECLARE_SPEC_FUN(spec_siren_song);
 DECLARE_SPEC_FUN(spec_draining_bite);
 DECLARE_SPEC_FUN(spec_retriever_rays);
 DECLARE_SPEC_FUN(spec_paralysing_gas);

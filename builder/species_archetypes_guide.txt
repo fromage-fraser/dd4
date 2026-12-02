@@ -2,9 +2,9 @@ DRAGON'S DOMAIN
 SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
-Edition: 2 December 2026
-Based on master f72039689a67e196509c6ad4fb03e9bea021dca8 (PR #1042),
-with the accompanying Immquest changes.
+Edition: 3 December 2026
+Based on master 96d53ae050672def934697296e185df2b555a972 (PR #1043),
+with the accompanying Immquest 2 changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,8 +15,8 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 42 bodies, 586 archetypes, 72 internal traits
-and 155 Scribe special names. Earlier area notes sometimes record the
+The current tables contain 42 bodies, 592 archetypes, 72 internal traits
+and 156 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
 The server code is the final authority. This is a dated guide, not a promise
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 586, so this single example would make 587.
+guide's checked revision it is 592, so this single example would make 593.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 586.
+valid index. This example would receive index 592.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 586;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 592;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 586; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 592; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-42 body rows, 586 archetype rows, 72 internal traits and 155 Scribe
+42 body rows, 592 archetype rows, 72 internal traits and 156 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -9114,6 +9114,31 @@ draws fail, that trip ends at home without creating a piece. The twenty
 speech programs each make one attempt when someone says "Start a quest."
 including the period.
 
+Immquest 2
+
+The Mob Scatterer in room 755 sends out ten quarry when you say
+"Start a mob quest." Include the period. Each selection uses its original
+odds. MPSCATTER takes a mobile vnum and a trophy object vnum. Only the
+Scatterer can use it from his workroom through portal 770. The portal gets
+up to 100 draws to find a room that admits the selected creature. The new
+creature receives the trophy directly. The next MPGOTO brings the Scatterer
+home. Ben the Trapper in the Plains of the South exchanges the trophies.
+
+Use winged_dragon for a flying dragon whose colour carries no elemental
+power. Incubus shares the succubus's defences, natural armour and fascination.
+Erinyes has wings and fighting claws. A bone_golem is a mindless construct
+that has no blood, soul or sense of pain. An ordinary one is 183 cm and
+25 kg. Quest golem 764 uses individual height, weight, size and HUGE.
+Cockatrice uses a brief stiffening gaze. Hrulgin is a living horse with
+hooves and a carnivore's bite.
+
+Shiloh (763) uses merfolk and an individual spec_siren_song. Her audible
+song has a 25 percent chance to distract her opponent for one combat round
+after a failed charm/psychic save. Her existing sonic fight program still
+runs. Roldin (758) uses manifested_double with an individual SOULLESS
+toggle. His soul is the quest trophy. Heather (765) uses banshee. Her
+vial can be recovered even though she leaves no corpse.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
 These are the 42 current rows, including reserved. An index is not an
@@ -9169,7 +9194,7 @@ archetype; there is no new area field for body species.
 
 APPENDIX B. CURRENT ARCHETYPES
 ==============================
-All 586 current table rows follow, grouped by body. Numeric IDs are for
+All 592 current table rows follow, grouped by body. Numeric IDs are for
 cross-checking code only. Do not reorder the table or use an ID in source.
 h=height cm, w=whole kg, l=length cm; ?=unspecified measurement.
 Size is the resolved Small/Medium/Large metadata, separate from HUGE.
@@ -9185,7 +9210,7 @@ RESERVED (1)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-HUMANOID (181)
+HUMANOID (183)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9730,8 +9755,14 @@ HUMANOID (181)
   [581] small_humanoid: h/w/l 80 / 12 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [587] incubus: h/w/l 183 / 80 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_succubus_fascination; policy auto
+  [588] erinyes: h/w/l 183 / 75 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
-DRAGON (27)
+DRAGON (28)
 ------------
   [ 16] dracolich: h/w/l ? / ? / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9814,6 +9845,9 @@ DRAGON (27)
   [574] mist_dragon: h/w/l 400 / 6000 / 3000; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+10; phase none
         specials 1:spec_breath_steam_anatomical; policy auto
+  [586] winged_dragon: h/w/l 180 / 700 / 650; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 QUADRUPEDAL_REPTILE (10)
 -------------------------
@@ -9950,7 +9984,7 @@ WINGED_MAMMAL (9)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-WINGED_REPTILE (3)
+WINGED_REPTILE (4)
 --------------------
   [ 37] darkenbeast: h/w/l ? / ? / 120; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9961,8 +9995,11 @@ WINGED_REPTILE (3)
   [286] pteranodon: h/w/l 120 / 30 / 250; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [590] cockatrice: h/w/l 91 / 12 / 120; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_stiffening_gaze; policy auto
 
-BIPEDAL_CONSTRUCT (25)
+BIPEDAL_CONSTRUCT (26)
 -----------------------
   [ 38] animated_soft_toy: h/w/l 30 / 1 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10039,8 +10076,11 @@ BIPEDAL_CONSTRUCT (25)
   [578] wamphyri_warrior: h/w/l 305 / 600 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [589] bone_golem: h/w/l 183 / 25 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
-QUADRUPEDAL_MAMMAL (64)
+QUADRUPEDAL_MAMMAL (65)
 ------------------------
   [  1] goat: h/w/l 70 / 55 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10234,6 +10274,9 @@ QUADRUPEDAL_MAMMAL (64)
   [585] demon_steed: h/w/l 203 / 900 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_fire; policy auto
+  [591] hrulgin: h/w/l 160 / 450 / 245; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 HEAD_ONLY (5)
 ---------------
@@ -11843,7 +11886,7 @@ ACT bits34-36 are retired/reserved, not spare racial-ability slots.
 
 APPENDIX E. CURRENT SCRIBE SPECIAL-FUNCTION NAMES
 ===============================================
-These are the 155 names currently accepted by Scribe. Use the exact spelling.
+These are the 156 names currently accepted by Scribe. Use the exact spelling.
 
     spec_aboleth
     spec_acid_spray
@@ -11983,6 +12026,7 @@ These are the 155 names currently accepted by Scribe. Use the exact spelling.
     spec_squid
     spec_stiffening_gaze
     spec_strangling_hands
+    spec_siren_song
     spec_succubus_fascination
     spec_superwimpy
     spec_swallow

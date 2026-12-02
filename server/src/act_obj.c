@@ -3454,43 +3454,10 @@ void do_splash(CHAR_DATA *ch, char *argument)
             amount);
 }
 
-void do_enter(CHAR_DATA *ch, char *argument)
+static void enter_portal(CHAR_DATA *ch, OBJ_DATA *obj, MOB_INDEX_DATA *quarry)
 {
-        OBJ_DATA *obj;
-        char arg[MAX_INPUT_LENGTH];
         ROOM_INDEX_DATA *room = NULL;
         int i;
-
-        one_argument(argument, arg);
-
-        if (arg[0] == '\0')
-        {
-                for (obj = ch->in_room->contents; obj; obj = obj->next_content)
-                {
-                        if (obj->item_type == ITEM_PORTAL)
-                                break;
-                }
-
-                if (!obj)
-                {
-                        send_to_char("Enter what?\n\r", ch);
-                        return;
-                }
-        }
-        else
-        {
-                if (!(obj = get_obj_here(ch, arg)))
-                {
-                        send_to_char("You can't find it.\n\r", ch);
-                        return;
-                }
-        }
-
-        if (obj->item_type != ITEM_PORTAL)
-        {
-                send_to_char("You can't enter that.\n\r", ch);
-                return;
-        }
 
         /*
          * Portal code updated by Gezhp, November 2000
@@ -3526,6 +3493,9 @@ void do_enter(CHAR_DATA *ch, char *argument)
                         /* Slog needs somewhere he can drop the quest piece. */
                         if (room && obj->pIndexData->vnum == OBJECT_VNUM_IMMQUEST_PORTAL
                         &&  IS_SET(room->room_flags, ROOM_NO_DROP))
+                                room = NULL;
+                        if (room && quarry && (room == ch->in_room
+                        || !undead_can_spawn_in_room(quarry, room)))
                                 room = NULL;
                         if (room)
                                 break;
@@ -3589,6 +3559,98 @@ void do_enter(CHAR_DATA *ch, char *argument)
 
         if (obj->pIndexData->vnum == OBJECT_VNUM_PURGATORY_PORTAL)
                 save_char_obj(ch);
+}
+
+void do_enter(CHAR_DATA *ch, char *argument)
+{
+        OBJ_DATA *obj;
+        char arg[MAX_INPUT_LENGTH];
+
+        one_argument(argument, arg);
+
+        if (arg[0] == '\0')
+        {
+                for (obj = ch->in_room->contents; obj; obj = obj->next_content)
+                {
+                        if (obj->item_type == ITEM_PORTAL)
+                                break;
+                }
+
+                if (!obj)
+                {
+                        send_to_char("Enter what?\n\r", ch);
+                        return;
+                }
+        }
+        else
+        {
+                if (!(obj = get_obj_here(ch, arg)))
+                {
+                        send_to_char("You can't find it.\n\r", ch);
+                        return;
+                }
+        }
+
+        if (obj->item_type != ITEM_PORTAL)
+        {
+                send_to_char("You can't enter that.\n\r", ch);
+                return;
+        }
+
+        enter_portal(ch, obj, NULL);
+}
+
+/* A quest trophy belongs to the creature we just made, even if another
+ * creature in the room answers to the same name. */
+void do_mpscatter(CHAR_DATA *ch, char *argument)
+{
+        char mob_arg[MAX_INPUT_LENGTH], trophy_arg[MAX_INPUT_LENGTH];
+        MOB_INDEX_DATA *quarry;
+        OBJ_INDEX_DATA *prize;
+        ROOM_INDEX_DATA *home;
+        OBJ_DATA *portal, *trophy;
+        CHAR_DATA *carrier;
+
+        if (!ch || ch->deleted || !IS_NPC(ch) || ch->desc || IS_AFFECTED(ch, AFF_CHARM)
+        || ch->pIndexData->vnum != MOB_VNUM_SCATTERER || !ch->in_room
+        || ch->in_room->vnum != ROOM_VNUM_MOBQUEST)
+                return;
+
+        argument = one_argument(argument, mob_arg);
+        one_argument(argument, trophy_arg);
+        if (!is_number(mob_arg) || !is_number(trophy_arg)
+        || !(quarry = get_mob_index(atoi(mob_arg)))
+        || !(prize = get_obj_index(atoi(trophy_arg)))
+        || !IS_SET(prize->wear_flags, ITEM_TAKE))
+        {
+                bug("Mpscatter - Bad quarry or trophy for mob %d.", ch->pIndexData->vnum);
+                return;
+        }
+
+        home = ch->in_room;
+        for (portal = home->contents; portal; portal = portal->next_content)
+                if (!portal->deleted && portal->item_type == ITEM_PORTAL
+                && portal->pIndexData->vnum == OBJECT_VNUM_MOBQUEST_PORTAL)
+                        break;
+        if (!portal || portal->value[1] <= 0)
+                return;
+
+        enter_portal(ch, portal, quarry);
+        if (ch->deleted || !ch->in_room || ch->in_room == home
+        || !undead_can_spawn_in_room(quarry, ch->in_room))
+                return;
+
+        carrier = create_mobile(quarry);
+        if (!carrier || carrier->deleted)
+                return;
+        char_to_room(carrier, ch->in_room);
+        trophy = create_object(prize, 1, "common", CREATED_NO_RANDOMISER);
+        if (!trophy || trophy->deleted)
+        {
+                extract_char(carrier, TRUE);
+                return;
+        }
+        obj_to_char(trophy, carrier);
 }
 
 /* A consumed spell may kill and respawn its user without deleting them. */

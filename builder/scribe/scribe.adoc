@@ -20307,3 +20307,28 @@ Slog checks that he left room 372 before he creates a reward. If all 100
 draws fail, that trip ends at home without creating a piece. The twenty
 speech programs each make one attempt when someone says "Start a quest."
 including the period.
+
+== Immquest 2
+
+The Mob Scatterer in room 755 sends out ten quarry when you say
+"Start a mob quest." Include the period. Each selection uses its original
+odds. MPSCATTER takes a mobile vnum and a trophy object vnum. Only the
+Scatterer can use it from his workroom through portal 770. The portal gets
+up to 100 draws to find a room that admits the selected creature. The new
+creature receives the trophy directly. The next MPGOTO brings the Scatterer
+home. Ben the Trapper in the Plains of the South exchanges the trophies.
+
+Use winged_dragon for a flying dragon whose colour carries no elemental
+power. Incubus shares the succubus's defences, natural armour and fascination.
+Erinyes has wings and fighting claws. A bone_golem is a mindless construct
+that has no blood, soul or sense of pain. An ordinary one is 183 cm and
+25 kg. Quest golem 764 uses individual height, weight, size and HUGE.
+Cockatrice uses a brief stiffening gaze. Hrulgin is a living horse with
+hooves and a carnivore's bite.
+
+Shiloh (763) uses merfolk and an individual spec_siren_song. Her audible
+song has a 25 percent chance to distract her opponent for one combat round
+after a failed charm/psychic save. Her existing sonic fight program still
+runs. Roldin (758) uses manifested_double with an individual SOULLESS
+toggle. His soul is the quest trophy. Heather (765) uses banshee. Her
+vial can be recovered even though she leaves no corpse.

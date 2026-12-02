@@ -7132,6 +7132,66 @@ const struct mob_type mob_table[MAX_MOB] =
                 203, 900, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_fire", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300
+        },
+        {
+                "winged_dragon", "dragon", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_HUGE,
+                0, 0, 0, 0,
+                0, 0, 0, 0,
+                180, 700, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 650
+        },
+        {
+                "incubus", "humanoid", "icon1", "icon2",
+                0, AFF_FLYING,
+                PART_WINGS | PART_CLAWS | PART_FANGS,
+                PART_CLAWS, RES_COLD | RES_NONMAGIC | RES_MAGIC, 0, RES_FIRE | RES_ELECTRICITY | RES_POISON,
+                0, 0, 0, 0,
+                183, 80, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_succubus_fascination", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "erinyes", "humanoid", "icon1", "icon2",
+                0, AFF_FLYING,
+                PART_WINGS | PART_CLAWS,
+                PART_CLAWS, 0, 0, 0,
+                0, 0, 0, 0,
+                183, 75, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "bone_golem", "bipedal_construct", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                BODY_NO_SPEECH | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS,
+                0, 0, 0, 0,
+                0, 0, 0, 0,
+                183, 25, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "cockatrice", "winged_reptile", "icon1", "icon2",
+                0, AFF_FLYING,
+                PART_BEAK | PART_TAIL,
+                PART_BEAK, 0, 0, 0,
+                0, 0, 0, 0,
+                91, 12, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "spec_stiffening_gaze", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 120
+        },
+        {
+                "hrulgin", "quadrupedal_mammal", "icon1", "icon2",
+                0, 0,
+                PART_TAIL | PART_HOOVES | PART_FANGS,
+                PART_HOOVES | PART_FANGS, 0, 0, 0,
+                0, 0, 0, 0,
+                160, 450, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 245
         }
 };
 
@@ -9370,6 +9430,7 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"crypt_thing", NULL, crypt_thing_trait_changes, TRAIT_ITEMS(crypt_thing_trait_changes)},
         {"lurker_above", NULL, lurker_above_trait_changes, TRAIT_ITEMS(lurker_above_trait_changes)},
         {"succubus", NULL, succubus_trait_changes, TRAIT_ITEMS(succubus_trait_changes)},
+        {"incubus", "succubus", NULL, 0},
         {"gray_ooze", NULL, gray_ooze_trait_changes, TRAIT_ITEMS(gray_ooze_trait_changes)},
         {"nightmare", NULL, nightmare_trait_changes, TRAIT_ITEMS(nightmare_trait_changes)},
         {"retriever", NULL, retriever_trait_changes, TRAIT_ITEMS(retriever_trait_changes)},
