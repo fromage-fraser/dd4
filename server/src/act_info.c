@@ -1353,6 +1353,7 @@ void print_smithy_data(CHAR_DATA *ch, OBJ_DATA *obj, char *buf)
 static void show_drink_contents(CHAR_DATA *ch, OBJ_DATA *obj)
 {
         char buf[MAX_STRING_LENGTH];
+        int liquid;
 
         if (obj->value[1] <= 0)
         {
@@ -1360,13 +1361,7 @@ static void show_drink_contents(CHAR_DATA *ch, OBJ_DATA *obj)
                 return;
         }
 
-        /* Inspection must not trust liquid IDs from saved objects. */
-        if (obj->value[2] < 0 || obj->value[2] >= LIQ_MAX)
-        {
-                bug("Do_look: bad liquid number %d.", obj->value[2]);
-                send_to_char("Something is wrong with the liquid in that container.\n\r", ch);
-                return;
-        }
+        liquid = liquid_id_or_water(obj->value[2]);
 
         sprintf(buf, "It's %s full of a %s liquid.\n\r",
                 obj->value[1] < obj->value[0] / 4
@@ -1374,7 +1369,7 @@ static void show_drink_contents(CHAR_DATA *ch, OBJ_DATA *obj)
                 : obj->value[1] < 3LL * obj->value[0] / 4
                     ? "about"
                     : "more than",
-                liq_table[obj->value[2]].liq_color);
+                liq_table[liquid].liq_color);
 
         send_to_char(buf, ch);
 }
@@ -3822,7 +3817,9 @@ void do_consider(CHAR_DATA *ch, char *argument)
                         buf = " you can take a bit more damage than $E can.";
                 if (hpdiff <= 25)
                         buf = " you can take a tiny bit more damage than $E can.";
-                if (hpdiff <= 0)
+                if (hpdiff == 0)
+                        buf = " you and $E can take the same amount of damage.";
+                if (hpdiff < 0)
                         buf = " $E can take a tiny bit more damage than you can.";
                 if (hpdiff <= -25)
                         buf = " $E can take a bit more damage than you can.";
@@ -3843,7 +3840,9 @@ void do_consider(CHAR_DATA *ch, char *argument)
                         buf = " you are currently slightly healthier than $E.";
                 if (hpdiff <= 25)
                         buf = " you are a teensy bit healthier than $E.";
-                if (hpdiff <= 0)
+                if (hpdiff == 0)
+                        buf = " you and $E have the same current health.";
+                if (hpdiff < 0)
                         buf = " $E is a teensy bit healthier than you.";
                 if (hpdiff <= -25)
                         buf = " $E is slightly healthier than you.";
@@ -3863,7 +3862,15 @@ void do_consider(CHAR_DATA *ch, char *argument)
 
                 hps = (victim->hit / 100) * 100;
 
-                if (IS_SET(victim->act, ACT_OBJECT))
+                if (hps == 0 && victim->hit > 0)
+                {
+                        snprintf(buf1, sizeof(buf1),
+                            IS_SET(victim->act, ACT_OBJECT)
+                            ? "%s looks like it can take under 100 more damage.\n\r"
+                            : "You estimate %s has under 100 hit points.\n\r",
+                            victim->short_descr);
+                }
+                else if (IS_SET(victim->act, ACT_OBJECT))
                 {
                         sprintf(buf1, "You'd have to do %d hit points of damage to %s to destroy it.\n\r",
                                 hps, victim->short_descr);
@@ -5909,17 +5916,17 @@ void do_combine(CHAR_DATA *ch, char *argument)
 void do_pagelen(CHAR_DATA *ch, char *argument)
 {
         char buf[MAX_STRING_LENGTH];
-        char arg[MAX_INPUT_LENGTH];
-        int lines;
+        long lines;
         const int default_len = 100;
         const int max_len = 1000;
 
         if (IS_NPC(ch))
                 return;
 
-        one_argument(argument, arg);
+        while (isspace((unsigned char)*argument))
+                argument++;
 
-        if (arg[0] == '\0')
+        if (*argument == '\0')
         {
                 if (ch->pcdata->pagelen)
                         lines = ch->pcdata->pagelen;
@@ -5928,7 +5935,22 @@ void do_pagelen(CHAR_DATA *ch, char *argument)
         }
         else
         {
-                lines = atoi(arg);
+                char *end;
+
+                errno = 0;
+                lines = strtol(argument, &end, 10);
+                if (end == argument || errno == ERANGE)
+                {
+                        send_to_char("Syntax: pagelength [number]\n\r", ch);
+                        return;
+                }
+                while (isspace((unsigned char)*end))
+                        end++;
+                if (*end != '\0')
+                {
+                        send_to_char("Syntax: pagelength [number]\n\r", ch);
+                        return;
+                }
         }
 
         if (lines < 1)
@@ -5944,8 +5966,8 @@ void do_pagelen(CHAR_DATA *ch, char *argument)
                 lines = max_len;
         }
 
-        ch->pcdata->pagelen = lines;
-        sprintf(buf, "Page pause set to %d lines.\n\r", lines);
+        ch->pcdata->pagelen = (int)lines;
+        sprintf(buf, "Page pause set to %ld lines.\n\r", lines);
         send_to_char(buf, ch);
         return;
 }

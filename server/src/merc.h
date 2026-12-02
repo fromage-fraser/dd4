@@ -3336,6 +3336,11 @@ struct pc_data
 #define LIQ_HOLY_WATER 16
 #define LIQ_MAX 17
 
+static inline int liquid_id_or_water(int liquid)
+{
+        return liquid >= 0 && liquid < LIQ_MAX ? liquid : LIQ_WATER;
+}
+
 struct liq_type
 {
         char *liq_name;

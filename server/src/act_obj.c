@@ -2663,6 +2663,7 @@ void do_fill(CHAR_DATA *ch, char *argument)
         OBJ_DATA *fountain;
         char arg[MAX_INPUT_LENGTH];
         bool found;
+        int liquid;
 
         one_argument(argument, arg);
 
@@ -2708,7 +2709,8 @@ void do_fill(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if (obj->value[1] != 0 && obj->value[2] != fountain->value[2])
+        liquid = liquid_id_or_water(fountain->value[2]);
+        if (obj->value[1] != 0 && liquid_id_or_water(obj->value[2]) != liquid)
         {
                 send_to_char("There is already another liquid in it.\n\r", ch);
                 return;
@@ -2721,13 +2723,13 @@ void do_fill(CHAR_DATA *ch, char *argument)
         }
 
         sound_foley_sfx( ch, "sfx.foley.fill" );
-        act("You fill $p with $T.", ch, obj, liq_table[fountain->value[2]].liq_name, TO_CHAR);
-        act("$n fills $p with $T.", ch, obj, liq_table[fountain->value[2]].liq_name, TO_ROOM);
+        act("You fill $p with $T.", ch, obj, liq_table[liquid].liq_name, TO_CHAR);
+        act("$n fills $p with $T.", ch, obj, liq_table[liquid].liq_name, TO_ROOM);
 
         if (obj->value[1] == 0 || fountain->value[3] != 0)
                 obj->value[3] = fountain->value[3];
 
-        obj->value[2] = fountain->value[2];
+        obj->value[2] = liquid;
         obj->value[1] = obj->value[0];
         return;
 }
@@ -2874,7 +2876,7 @@ void do_drink(CHAR_DATA *ch, char *argument)
 
         case ITEM_FOUNTAIN:
 
-                liquid = obj->value[2];
+                liquid = liquid_id_or_water(obj->value[2]);
 
                 if (ch->race == RACE_SAHUAGIN || ch->race == RACE_GRUNG)
                 {
@@ -2883,14 +2885,14 @@ void do_drink(CHAR_DATA *ch, char *argument)
                         {
                                 ch->pcdata->condition[COND_THIRST] = MAX_DRINK;
                         }
-                        act("You bathe yourself in $T from $p.", ch, obj, liq_table[obj->value[2]].liq_name, TO_CHAR);
+                        act("You bathe yourself in $T from $p.", ch, obj, liq_table[liquid].liq_name, TO_CHAR);
                         send_to_char("You are fully hydrated.\n\r", ch);
-                        act("$n bathes $mself in $T from $p.", ch, obj, liq_table[obj->value[2]].liq_name, TO_ROOM);
+                        act("$n bathes $mself in $T from $p.", ch, obj, liq_table[liquid].liq_name, TO_ROOM);
                 }
                 else
                 {
-                        act("You drink $T from $p.", ch, obj, liq_table[obj->value[2]].liq_name, TO_CHAR);
-                        act("$n drinks $T from $p.", ch, obj, liq_table[obj->value[2]].liq_name, TO_ROOM);
+                        act("You drink $T from $p.", ch, obj, liq_table[liquid].liq_name, TO_CHAR);
+                        act("$n drinks $T from $p.", ch, obj, liq_table[liquid].liq_name, TO_ROOM);
                         media_play_consume_sfx_room(ch->in_room, CONSUME_ACT_DRINK, ch);
 
                         amount = MAX_DRINK;
@@ -2971,10 +2973,11 @@ void do_drink(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
-                if ((liquid = obj->value[2]) >= LIQ_MAX)
+                liquid = liquid_id_or_water(obj->value[2]);
+                if (liquid != obj->value[2])
                 {
-                        bug("Do_drink: bad liquid number %d.", liquid);
-                        liquid = obj->value[2] = 0;
+                        bug("Do_drink: bad liquid number %d.", obj->value[2]);
+                        obj->value[2] = liquid;
                 }
 
                 if (ch->race == RACE_SAHUAGIN || ch->race == RACE_GRUNG)
@@ -6723,10 +6726,34 @@ void do_buy(CHAR_DATA *ch, char *argument)
         }
 }
 
+/* Keep complete rows together and reserve space for a truncation notice. */
+static const char shop_list_omitted[] =
+        "Some entries could not be displayed.\n\r";
+
+static bool append_shop_list_row(char *list, size_t capacity, size_t *used,
+                                 const char *row)
+{
+        size_t length = strlen(row);
+
+        if (*used >= capacity || length >= capacity - *used)
+                return FALSE;
+
+        memcpy(list + *used, row, length + 1);
+        *used += length;
+        return TRUE;
+}
+
 void do_list(CHAR_DATA *ch, char *argument)
 {
         char buf[MAX_STRING_LENGTH];
         char buf1[MAX_STRING_LENGTH * 4];
+
+        const char pet_header[] = "{d[{WLvl  Price{d]{W  Creature for sale{x\n\r";
+        const char item_header[] = "{d[{WLvl Price{d]{W  Item for sale{x\n\r";
+        const size_t capacity = sizeof(buf1) - sizeof(shop_list_omitted) + 1;
+        size_t used = 0;
+        int row_length;
+        bool omitted = FALSE;
 
         buf1[0] = '\0';
 
@@ -6755,13 +6782,13 @@ void do_list(CHAR_DATA *ch, char *argument)
                                 if (!found)
                                 {
                                         found = TRUE;
-                                        strcat(buf1, "{d[{WLvl  Price{d]{W  Creature for sale{x\n\r");
-                                        /*strcat(buf1, "Pets for sale:\n\r");*/
+                                        append_shop_list_row(buf1, capacity,
+                                                             &used, pet_header);
                                 }
                                 if (IS_TARGET_MODE(ch)
                                 &&  pet->target_id != 0)
                                 {
-                                        snprintf(
+                                        row_length = snprintf(
                                                 buf,
                                                 sizeof(buf),
                                                 "{d[{x{w%3d %6d{d]{x [#%llu] %s\n\r",
@@ -6772,7 +6799,7 @@ void do_list(CHAR_DATA *ch, char *argument)
                                 }
                                 else
                                 {
-                                        snprintf(
+                                        row_length = snprintf(
                                                 buf,
                                                 sizeof(buf),
                                                 "{d[{x{w%3d %6d{d]{x  %s\n\r",
@@ -6780,13 +6807,28 @@ void do_list(CHAR_DATA *ch, char *argument)
                                                 10 * pet->level * pet->level,
                                                 pet->short_descr);
                                 }
-                                strcat(buf1, buf);
+                                if (row_length < 0
+                                || (size_t)row_length >= sizeof(buf))
+                                {
+                                        omitted = TRUE;
+                                        continue;
+                                }
+                                if (!append_shop_list_row(buf1, capacity,
+                                                          &used, buf))
+                                {
+                                        omitted = TRUE;
+                                        break;
+                                }
                         }
                 }
                 if (!found)
                         send_to_char("Sorry, we're out of pets right now.\n\r", ch);
 
-                send_to_char(buf1, ch);
+                if (omitted)
+                        append_shop_list_row(buf1, sizeof(buf1), &used,
+                                             shop_list_omitted);
+                if (found)
+                        send_to_char_paged(buf1, ch);
                 return;
         }
         else
@@ -6822,13 +6864,14 @@ void do_list(CHAR_DATA *ch, char *argument)
                                 if (!found)
                                 {
                                         found = TRUE;
-                                        strcat(buf1, "{d[{WLvl Price{d]{W  Item for sale{x\n\r");
+                                        append_shop_list_row(buf1, capacity,
+                                                             &used, item_header);
                                 }
 
                                 if (IS_TARGET_MODE(ch)
                                 &&  obj->target_id != 0)
                                 {
-                                        snprintf(
+                                        row_length = snprintf(
                                                 buf,
                                                 sizeof(buf),
                                                 "{d[{x{w%3d %5d{d]{x [#%llu] %s\n\r",
@@ -6839,7 +6882,7 @@ void do_list(CHAR_DATA *ch, char *argument)
                                 }
                                 else
                                 {
-                                        snprintf(
+                                        row_length = snprintf(
                                                 buf,
                                                 sizeof(buf),
                                                 "{d[{x{w%3d %5d{d]{x  %s\n\r",
@@ -6848,7 +6891,18 @@ void do_list(CHAR_DATA *ch, char *argument)
                                                 obj->short_descr);
                                 }
 
-                                strcat(buf1, buf);
+                                if (row_length < 0
+                                || (size_t)row_length >= sizeof(buf))
+                                {
+                                        omitted = TRUE;
+                                        continue;
+                                }
+                                if (!append_shop_list_row(buf1, capacity,
+                                                          &used, buf))
+                                {
+                                        omitted = TRUE;
+                                        break;
+                                }
                         }
                 }
 
@@ -6861,7 +6915,11 @@ void do_list(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
-                send_to_char(buf1, ch);
+                if (omitted)
+                        append_shop_list_row(buf1, sizeof(buf1), &used,
+                                             shop_list_omitted);
+                if (found)
+                        send_to_char_paged(buf1, ch);
 
                 /* Send shop inventory to web client via GMCP */
                 if (webgate_has_web_desc(ch))
