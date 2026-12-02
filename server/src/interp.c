@@ -494,6 +494,7 @@ const struct cmd_type cmd_table[] =
         {"mpechoaround", do_mpechoaround, POS_DEAD, 0, LOG_NORMAL},
         {"mpkill", do_mpkill, POS_DEAD, 0, LOG_NORMAL},
         {"mpmload", do_mpmload, POS_DEAD, 0, LOG_NORMAL},
+        {"mpscatter", do_mpscatter, POS_DEAD, 0, LOG_NORMAL},
         {"mpoload", do_mpoload, POS_DEAD, 0, LOG_NORMAL},
         {"mppurge", do_mppurge, POS_DEAD, 0, LOG_NORMAL},
         {"mpgoto", do_mpgoto, POS_DEAD, 0, LOG_NORMAL},

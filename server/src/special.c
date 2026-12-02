@@ -208,6 +208,7 @@ SPEC_FUN *spec_lookup (const char *name )
         if (!str_cmp(name, "spec_lurker_wrap")) return spec_lurker_wrap;
         if (!str_cmp(name, "spec_water_weird_wrap")) return spec_water_weird_wrap;
         if (!str_cmp(name, "spec_succubus_fascination")) return spec_succubus_fascination;
+        if (!str_cmp(name, "spec_siren_song")) return spec_siren_song;
         if (!str_cmp(name, "spec_fascinating_gaze")) return spec_fascinating_gaze;
         if (!str_cmp(name, "spec_draining_bite")) return spec_draining_bite;
         if (!str_cmp(name, "spec_retriever_rays")) return spec_retriever_rays;
@@ -378,6 +379,7 @@ const char *mob_special_name(SPEC_FUN *special)
         if (special == spec_lurker_wrap) return "spec_lurker_wrap";
         if (special == spec_water_weird_wrap) return "spec_water_weird_wrap";
         if (special == spec_succubus_fascination) return "spec_succubus_fascination";
+        if (special == spec_siren_song) return "spec_siren_song";
         if (special == spec_fascinating_gaze) return "spec_fascinating_gaze";
         if (special == spec_draining_bite) return "spec_draining_bite";
         if (special == spec_retriever_rays) return "spec_retriever_rays";
@@ -9317,7 +9319,7 @@ bool spec_gold_grung (CHAR_DATA *ch)
 enum bounded_power_kind
 {
         BOUNDED_LURKER_WRAP, BOUNDED_WATER_WRAP,
-        BOUNDED_FASCINATION, BOUNDED_RETRIEVER_RAY,
+        BOUNDED_FASCINATION, BOUNDED_SIREN_SONG, BOUNDED_RETRIEVER_RAY,
         BOUNDED_SLEEP_BITE, BOUNDED_STIFFENING_GAZE, BOUNDED_PARALYSING_GAS,
         BOUNDED_HOLY_TRUMPET, BOUNDED_LULLING_DRONE, BOUNDED_SILVER_BREATH,
         BOUNDED_RUST_ANTENNAE, BOUNDED_RUST_CONTACT, BOUNDED_IRON_GAS,
@@ -9396,12 +9398,17 @@ static bool bounded_power_unchanged(const BOUNDED_POWER_CONTEXT *c)
         if (c->kind == BOUNDED_SILVER_BREATH)
                 return usable_breath_head(ch);
         if (c->kind == BOUNDED_HOLY_TRUMPET
-        || c->kind == BOUNDED_LULLING_DRONE)
+        || c->kind == BOUNDED_SIREN_SONG || c->kind == BOUNDED_LULLING_DRONE)
         {
                 if (!usable_breath_head(ch) || is_affected(ch, gsn_silence)
                 || is_silenced(ch)
                 || IS_SET(c->room->room_flags, ROOM_CONE_OF_SILENCE))
                         return FALSE;
+                if (c->kind == BOUNDED_SIREN_SONG)
+                        return CAN_SPEAK(ch) && IS_AWAKE(victim)
+                            && (victim->body_form & PART_EAR) && !is_mindless(victim)
+                            && !(IS_NPC(victim) && IS_SET(victim->act, ACT_OBJECT))
+                            && get_resistance_result(victim, RES_CHARM | RES_PSYCHIC) != RES_RESULT_IMMUNE;
                 if (c->kind == BOUNDED_HOLY_TRUMPET)
                         return (ch->body_form & PART_TRUNK)
                             && get_resistance_result(victim,
@@ -9607,12 +9614,12 @@ bool spec_succubus_fascination(CHAR_DATA *ch)
         return spec_fascinating_gaze(ch);
 }
 
-bool spec_fascinating_gaze(CHAR_DATA *ch)
+static bool fascinate_opponent(CHAR_DATA *ch, int kind)
 {
         BOUNDED_POWER_CONTEXT c;
         MAGIC_ACTIVATION_DATA activation;
         bool attempted = FALSE, magic_started = FALSE, saved;
-        if (!begin_bounded_power(ch, BOUNDED_FASCINATION, &c))
+        if (!begin_bounded_power(ch, kind, &c))
                 return FALSE;
         if (c.victim->wait >= PULSE_VIOLENCE || number_percent() > 25)
                 goto done;
@@ -9624,7 +9631,14 @@ bool spec_fascinating_gaze(CHAR_DATA *ch)
         saved = saves_resistance_effect(ch, ch->level, c.victim, RES_CHARM | RES_PSYCHIC);
         if (!bounded_power_unchanged(&c) || saved)
                 goto done;
-        if (!bounded_power_message(&c, "$n fixes you with a fascinating gaze.", TO_VICT)
+        if (kind == BOUNDED_SIREN_SONG)
+        {
+                if (!bounded_power_message(&c, "$n's song fills your mind for a moment.", TO_VICT)
+                || !bounded_power_message(&c, "Your song distracts $N.", TO_CHAR)
+                || !bounded_power_message(&c, "$N pauses to listen to $n's song.", TO_NOTVICT))
+                        goto done;
+        }
+        else if (!bounded_power_message(&c, "$n fixes you with a fascinating gaze.", TO_VICT)
         || !bounded_power_message(&c, "You fix $N with a fascinating gaze.", TO_CHAR)
         || !bounded_power_message(&c, "$n fixes $N with a fascinating gaze.", TO_NOTVICT))
                 goto done;
@@ -9634,6 +9648,16 @@ done:
                 end_magic_activation(&activation);
         end_bounded_power(&c);
         return attempted;
+}
+
+bool spec_fascinating_gaze(CHAR_DATA *ch)
+{
+        return fascinate_opponent(ch, BOUNDED_FASCINATION);
+}
+
+bool spec_siren_song(CHAR_DATA *ch)
+{
+        return fascinate_opponent(ch, BOUNDED_SIREN_SONG);
 }
 
 bool spec_retriever_rays(CHAR_DATA *ch)
