@@ -3522,8 +3522,12 @@ void do_enter(CHAR_DATA *ch, char *argument)
         {
                 for (i = 0; i < 100; i++)
                 {
-                        if ((room = get_room_index(number_range(obj->value[0],
-                                                                obj->value[1]))))
+                        room = get_room_index(number_range(obj->value[0], obj->value[1]));
+                        /* Slog needs somewhere he can drop the quest piece. */
+                        if (room && obj->pIndexData->vnum == OBJECT_VNUM_IMMQUEST_PORTAL
+                        &&  IS_SET(room->room_flags, ROOM_NO_DROP))
+                                room = NULL;
+                        if (room)
                                 break;
                 }
         }
