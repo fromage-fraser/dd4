@@ -1640,14 +1640,18 @@ void do_ostat(CHAR_DATA *ch, char *argument)
         }
 
         /* Show liquid type if drink container or fountain. -- Owl 1/7/22 & 9/12/23 */
-        if (obj->item_type == 17 || obj->item_type == 25)
+        if (obj->item_type == ITEM_DRINK_CON || obj->item_type == ITEM_FOUNTAIN)
         {
+                int liquid = liquid_id_or_water(obj->value[2]);
+
                 sprintf(buf, "\n\rLiquid: {G%s{x [{W%d{x]  Appearance: {G%s{x  Poisoned: {G%s{x",
-                        liq_table[obj->value[2]].liq_name,
+                        liq_table[liquid].liq_name,
                         obj->value[2],
-                        liq_table[obj->value[2]].liq_color,
+                        liq_table[liquid].liq_color,
                         (obj->value[3] != 0 ? "{MYes{x" : "{GNo{x"));
                 strcat(buf1, buf);
+                if (liquid != obj->value[2])
+                        strcat(buf1, " {Y(invalid ID; treated as water){x");
         }
 
         sprintf(buf, "\n\r");

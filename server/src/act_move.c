@@ -23,6 +23,8 @@
 #else
 #include <sys/types.h>
 #endif
+#include <ctype.h>
+#include <errno.h>
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>
@@ -343,6 +345,18 @@ void move_char_flee(CHAR_DATA *ch, int door)
         ch->flee_attempt = FALSE;
 }
 
+static bool mist_can_enter_room(CHAR_DATA *ch, const ROOM_INDEX_DATA *room)
+{
+        if ((room->sector_type != SECT_UNDERWATER
+          && room->sector_type != SECT_UNDERWATER_GROUND)
+        || ch->race == RACE_SAHUAGIN || ch->race == RACE_GRUNG
+        || !is_affected(ch, gsn_mist_walk))
+                return TRUE;
+
+        send_to_char("You can't go underwater in mist form.\n\r", ch);
+        return FALSE;
+}
+
 static void move_char_internal(CHAR_DATA *ch, int door, bool fleeing)
 {
         CHAR_DATA *fch;
@@ -445,11 +459,8 @@ static void move_char_internal(CHAR_DATA *ch, int door, bool fleeing)
                 return;
         }
 
-        if (((to_room->sector_type == SECT_UNDERWATER) || (to_room->sector_type == SECT_UNDERWATER_GROUND)) && is_affected(ch, gsn_mist_walk) && ((ch->race != RACE_SAHUAGIN) && (ch->race != RACE_GRUNG)))
-        {
-                send_to_char("You can't go underwater in mist form.\n\r", ch);
+        if (!mist_can_enter_room(ch, to_room))
                 return;
-        }
 
         if (!IS_NPC(ch))
         {
@@ -1456,6 +1467,9 @@ void do_climb(CHAR_DATA *ch, char *argument)
                         send_to_char("You can't climb that way.\n\r", ch);
                         return;
                 }
+
+                if (!mist_can_enter_room(ch, to_room))
+                        return;
 
                 for (cobj = ch->carrying; cobj; cobj = cobj->next_content)
                 {
@@ -2717,7 +2731,7 @@ void do_meditate(CHAR_DATA *ch, char *argument)
 
 void do_visible(CHAR_DATA *ch, char *argument)
 {
-        bool in_cham = FALSE;
+        bool was_mist = is_affected(ch, gsn_mist_walk);
 
         affect_strip(ch, gsn_astral_sidestep);
         affect_strip(ch, gsn_invis);
@@ -2763,11 +2777,9 @@ void do_visible(CHAR_DATA *ch, char *argument)
                 send_to_char(
                     "You will continue to hide for as long as you are in chameleon form.\n\r",
                     ch);
-
-                in_cham = TRUE;
         }
 
-        if (is_affected(ch, gsn_mist_walk))
+        if (was_mist)
         {
                 send_to_char(
                     "You morph from mist form to normal form.\n\r",
@@ -2789,12 +2801,17 @@ void do_visible(CHAR_DATA *ch, char *argument)
                 WAIT_STATE(
                     ch,
                     2 * PULSE_VIOLENCE);
-
-                return;
         }
 
-        if (!in_cham)
-                send_to_char("You make yourself evident.\n\r", ch);
+        if (IS_AFFECTED(ch, AFF_INVISIBLE))
+                send_to_char("An ongoing effect keeps you invisible.\n\r", ch);
+        else if (ch->form != FORM_CHAMELEON)
+        {
+                if (IS_AFFECTED(ch, AFF_HIDE | AFF_SNEAK))
+                        send_to_char("An ongoing effect still conceals you.\n\r", ch);
+                else if (!was_mist)
+                        send_to_char("You make yourself evident.\n\r", ch);
+        }
 }
 
 void do_kiai(CHAR_DATA *ch, char *argument)
@@ -2903,10 +2920,8 @@ void do_recall(CHAR_DATA *ch, char *argument)
         int followers_found;
 
         char arg[MAX_INPUT_LENGTH];
-        char arg2[MAX_INPUT_LENGTH];
 
         argument = one_argument(argument, arg);
-        argument = one_argument(argument, arg2);
 
         followers_found = 0;
 
@@ -3151,14 +3166,27 @@ void do_recall(CHAR_DATA *ch, char *argument)
         /* set a new recall point */
         if (!str_prefix(arg, "set"))
         {
-                int tmp;
+                int tmp = 0;
 
-                if (arg2[0] == '\0')
-                        tmp = 0;
-                else
-                        tmp = atoi(arg2);
+                if (*argument)
+                {
+                        char *end;
+                        long point;
 
-                tmp = URANGE(0, tmp, (MAX_RECALL_POINTS - 1));
+                        errno = 0;
+                        point = strtol(argument, &end, 10);
+                        if (end == argument || errno == ERANGE)
+                                point = -1;
+                        while (isspace((unsigned char)*end))
+                                end++;
+                        if (*end || point < 0 || point >= MAX_RECALL_POINTS)
+                        {
+                                send_to_char(
+                                    "Choose a point from RECALL LIST.\n\r", ch);
+                                return;
+                        }
+                        tmp = (int)point;
+                }
                 place = tmp ? ch->pcdata->recall_points[tmp] : default_recall_vnum(ch);
                 location = get_room_index(place);
 

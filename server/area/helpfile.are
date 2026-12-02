@@ -761,6 +761,12 @@ See 'HELP SUBCLASSES' for more information on subclasses.
 
 0 CHANGES~
 {WDecember 2026{x
+- Shop and pet-shop LIST use bounded, paged output.
+- CLIMB respects the underwater movement restriction for mist form.
+- RECALL SET and PAGELENGTH reject malformed numbers without changing settings.
+- CONSIDER reports equal health and avoids rounding positive health to zero.
+- Repair invalid liquids and handle invalid saved values consistently.
+- Clarify CONFIG options and report if VISIBLE leaves you concealed.
 - Mob quest creatures have new abilities. Failed trips leave no stray trophies.
 - Slog is an ogre. His quest portal skips rooms that forbid drops.
 - HEAL BLINDNESS no longer charges when it cannot cure your eyes.
@@ -3606,7 +3612,7 @@ options, CONFIG shows you your current settings (identical to the AUTO
 command).  With a plus or minus sign and an option, CONFIG turns that
 option on or off.
 
-The options are:
+Options that CONFIG + or - can change:
 
     AUTOEXIT   You automatically see exits.
     AUTOLOOT   You automatically loot corpses.
@@ -3620,14 +3626,12 @@ The options are:
     TARGETMODE You see exact [#number] selectors for mobiles and objects.
     PROMPT     You have a prompt.
     ANSI       You receive colour.
-    GAG        You gag out some less important combat messages.
-    QUIET      You don't receive messages broadcasted to the MUD.
     TELNETGA   You receive a telnet GA sequence.
-    TELL       You don't receive TELL messages.
 
-You can also type AUTOEXIT, AUTOLOOT, AUTOSAC, AUTOWIELD, BLANK, BRIEF,
-COMBINE, QUIET, GAG and TELLMODE directly from the prompt to toggle the status
-of these options.  See the helps for these commands.
+CONFIG also shows GAG, QUIET, ALLOWEQ and TELL status. To change those
+settings, use GAG, QUIET, ALLOWEQ or TELLMODE directly.
+AUTOEXIT, AUTOLOOT, AUTOSAC, AUTOWIELD, BLANK, BRIEF and COMBINE also
+have their own toggle commands.
 ~
 
 0 AUTOWIELD~
@@ -3636,7 +3640,7 @@ Syntax: autowield
 AUTOWIELD toggles your ability to automatically wield a weapon that you
 have picked up while engaged in combat.
 
-See CONFIGURE to find out which toggle is on and which is off.
+See CONFIG to find out which toggle is on and which is off.
 ~
 
 0 AUTOEXIT~
@@ -3645,7 +3649,7 @@ Syntax: autoexit
 AUTOEXIT toggles your ability to automatically see exits as you enter a
 room.
 
-See CONFIGURE to find out which toggle is on and which is off.
+See CONFIG to find out which toggle is on and which is off.
 ~
 0 AUTOCOIN~
 Syntax: autocoin
@@ -3660,7 +3664,7 @@ Syntax: autoloot
 AUTOLOOT toggles your ability to automatically loot corpses after you deal
 the final blow.
 
-See CONFIGURE to find out which toggle is on and which is off.
+See CONFIG to find out which toggle is on and which is off.
 ~
 
 0 AUTOLEVEL~
@@ -3679,7 +3683,7 @@ Syntax: autosac
 AUTOSAC toggles your ability to automatically sacrifice corpses after you
 deal the final blow.
 
-See CONFIGURE to find out which toggle is on and which is off.
+See CONFIG to find out which toggle is on and which is off.
 ~
 
 0 BLANK~
@@ -3687,7 +3691,7 @@ Syntax: blank
 
 BLANK toggles existence of a blank before your prompt.
 
-See CONFIGURE to find out which toggle is on and which is off.
+See CONFIG to find out which toggle is on and which is off.
 ~
 
 0 BRIEF~
@@ -3697,7 +3701,7 @@ BRIEF toggles whether or not you automatically see verbose descriptions of
 rooms when you enter them.  Titles of characters are stripped, and the
 true names of heroes are exposed.
 
-See CONFIGURE to find out which toggle is on and which is off.
+See CONFIG to find out which toggle is on and which is off.
 ~
 
 0 GAG~
@@ -3706,7 +3710,7 @@ Syntax: gag
 GAG toggles combat messages to see verbose combat or not. Parries, dodges will
 be removed as will some flavour text.
 
-See CONFIGURE to find out which toggle is on and which is off.
+See CONFIG to find out which toggle is on and which is off.
 ~
 
 0 COMBINE~
@@ -3715,7 +3719,7 @@ Syntax: combine
 COMBINE toggles your seeing combined format of identical items in the
 room.
 
-See CONFIGURE to find out which toggle is on and which is off.
+See CONFIG to find out which toggle is on and which is off.
 ~
 
 0 CHANNELS~
@@ -4253,8 +4257,9 @@ hence will be able to move in and out of rooms undetected.
 In order to HIDE or SNEAK successfully, you must practice the appropriate
 skill.
 
-VISIBLE cancels your hiding and sneaking, as well as any invisibility,
-making you visible again.
+VISIBLE ends voluntary hiding, sneaking and invisibility. Equipment or
+other continuing effects can still conceal you. Chameleon form keeps its
+hiding but loses its sneaking.
 ~
 
 
