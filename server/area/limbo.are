@@ -23,7 +23,7 @@ confuses your senses and disorientates you.
 ~
 1|2048 0 1000 S
 826 1 -1 5d10+550 4d6+3
-0 0
+128 0
 8 8 2
 >greet_prog 100~
         if carrying($n) == 3005
@@ -91,7 +91,9 @@ emote points to the sign on the wall.
 mpforce $n chat I can't read! Woe is me!
 ~
 |
-< reserved~ world~
+
+< winged_dragon~ world~
+
 #2
 darkside~
 The Mighty Darkside~
@@ -103,9 +105,11 @@ to disintegrate you.  Beholders are not known for their personality.
 ~
 1|2|32|128 8 -870 S
 25 6 0 25d25+250 6d6+5
-12 0
+0 0
 8 8 0
-< reserved~ boss~
+
+< beholder~ boss~
+
 #3
 apprentice mouldy~
 Gezhp's Apprentice~
@@ -115,7 +119,7 @@ A hobbled old dwarf, Gezhp's Apprentice struggles to get through all the work
 his master has given him.  He is balding with a huge, yellowing beard.  His
 features look crazed and it is more than likely that he is mad.
 ~
-2|64|1024 8|32|512|8192|524288 1000 S
+2|64|1024 8|32|8192|524288 1000 S
 500 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -176,6 +180,7 @@ else
 endif
 ~
 |
+< dwarf~ common~
 & 30 'necro base'
 & 30 'warlock base'
 & 30 'templar base'
@@ -201,8 +206,9 @@ The wraith-like form of one of Torment's victims looks piteously at you.
 ~
 512 2048 0 S
 5 0 0 0d0+0 0d0+0
-32|64 0
+32 0
 8 8 1
+< ghost~ common~
 
 #5
 gulgorthil ancient wyrm dragon~
@@ -213,7 +219,7 @@ Captured and tamed by the Dwarven Lord Gezhp, this ancient black dragon
 radiates power and terror so thickly that your pulse races and belly
 freezes.  His eyes gleam like emerald suns, his gaze capturing your mind.
 ~
-2|512|4096|131072 8|32|8388608|524288|16777216 0 S
+2|512|4096|131072 8388608|16777216 0 S
 105 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -240,7 +246,9 @@ else
 endif
 ~
 |
-< reserved~ boss~
+
+< ancient_black_dragon~ boss~
+
 #6
 winged monkey flying~
 a winged monkey~
@@ -249,9 +257,9 @@ A winged monkey inspects the area.
 The winged monkey hovers in the air, furtive eyes scanning for broken
 doors and portals.
 ~
-512|4096|32768 8|16|32|512|8192|32768|524288 0 S
+512|4096|32768 8|16|32|512|8192|32768 0 S
 20 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 1
 >rand_prog 10~
 if rand(25)
@@ -259,6 +267,7 @@ if rand(25)
 endif
 ~
 |
+< winged_monkey~ common~
 
 #75
 hunter grail~
@@ -287,7 +296,11 @@ and alert, this man is more than a match for most mortals.
             mpecho CHAT Masters, I have been defeated!
 ~
 |
-< reserved~ world~
+
+< medium_humanoid~ world~
+MobHeight 185
+MobWeight 92
+
 #76
 watcher~
 The Watcher~
@@ -299,7 +312,9 @@ The Watcher~
 826 1 -1 5d10+550 4d6+3
 0 0
 8 8 2
-< reserved~ boss~
+
+< humanoid_avatar~ boss~
+
 #77
 chicken doom~
 the Chicken of Doom~
@@ -310,7 +325,7 @@ its feet.  It eyes you with its beady eyes, and squawks.
 ~
 2|512|4096|131072 128 0 S
 105 0 0 0d0+0 0d0+0
-0 0
+8589934720 0
 8 8 0
 >rand_prog 10~
 if rand(25)
@@ -320,13 +335,20 @@ if rand(25)
         emote squawks and pecks at the ground
     else
         if rand(25)
-            sratches at the ground with its huge claws
+            emote scratches at the ground with its huge claws
         endif
     endif
 endif
 ~
 |
-< reserved~ boss~
+
+< chicken~ boss~
+MobHeight 180
+MobLength 230
+MobWeight 140
+MobSize 2
+MobAttackParts 558345748480
+
 #78
 Ducky duck~
 Ducky the duck~
@@ -336,13 +358,14 @@ It looks like a duck. It also seems to be wearing a collar.
 ~
 2 128 1000 S
 600 0 0 0d0+0 0d0+0
-0 0
+32 0
 0 0 1
 >speech_prog p Want a cracker?~
    bonk $n
    say Stop asking and just give me a damn cracker!
 ~
 |
+< duck~ common~
 
 #79
 hootfiend~
@@ -352,9 +375,9 @@ Hootfiend the owl~
 This large horned owl has bright orange eyes and regards you with a mix of mild
 curiosity tinged with contempt.
 ~
-2|2048|9223372036854775808 524288 1000 S
+2|2048|9223372036854775808 0 1000 S
 110 0 0 0d0+0 0d0+0
-0 0
+32 0
 0 0 1
 >fight_prog 50~
     c sonic $n
@@ -414,7 +437,7 @@ curiosity tinged with contempt.
     endif
 ~
 |
-
+< horned_owl~ common~
 
 #80
 tobacconist~
@@ -429,6 +452,9 @@ either black or heavily-yellowed. At least he's knowledgeable about his products
 55 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
+MobHeight 160
+MobWeight 90
 
 #81
 Ghelt~
@@ -442,6 +468,7 @@ a good smoke. He grins at you, thumbs behind his overall straps.
 30 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
 
 #82
 man elderly grinning~
@@ -449,12 +476,15 @@ an elderly man~
 A grinning elderly man tends the store.
 ~
 This elderly gentleman grins and mutters as he tends the store.  While wizened
-and stopped, his blue eyes sparkle mischievously.
+and stooped, his blue eyes sparkle mischievously.
 ~
 2|32768 0 900 S
 31 2 2 1d1+30000 1d8+32
 0 0
 8 8 1
+< human~ common~
+MobHeight 165
+MobWeight 62
 
 #83
 spirit guardian~
@@ -468,8 +498,11 @@ room, shrieking for vengeance.
 ~
 2|32|64 8|32|524288|1048576 -1000 S
 64 0 0 0d0+0 0d0+0
-336 0
+0 0
 8 8 0
+< revenant_spirit~ common~
+MobGhostPhase none
+MobImmunes 8192
 
 #84
 hootfiend~
@@ -479,14 +512,15 @@ Hootfiend the owl~
 This large horned owl has bright orange eyes and regards you with a mix of mild
 curiosity tinged with contempt.
 ~
-2|2048|9223372036854775808 524288 1000 S
+2|2048|9223372036854775808 0 1000 S
 110 0 0 0d0+0 0d0+0
-0 0
+32 0
 0 0 1
 >fight_prog 50~
     bubble $n
 ~
 |
+< horned_owl~ common~
 
 #85
 animated_skeleton skeleton servant~
@@ -2273,9 +2307,9 @@ S
 #77
 Inside a bottle~
 You have somehow made your way into this, rather nice looking
-bottle, you know its a bottle by its shape as it curves up to
+bottle, you know it's a bottle by its shape as it curves up to
 a piece of what looks like cork protruding from the ceiling.
-The walls are covered in sparking gems and the floor is covered
+The walls are covered in sparkling gems and the floor is covered
 with cushions. You notice a small sign on the side of the wall.
 ~
 0 4|8|8192|65536 0
@@ -2675,8 +2709,8 @@ M 1 6 2 75                      Monkeys to Grail's lair (2 now, were 3)
 
 
 M 0 79 1 83                     a Hootfiend to Owl's Testing room
-E 0 572 0 6                     wear robot eye
-E 0 573 0 3                     wear robot eyebrow
+E 0 572 0 6                     wear robot tummy
+E 0 573 0 3                     wear robot tummybrow
 E 1 574 100 16
 E 1 575 100 18
 
@@ -2747,7 +2781,10 @@ A 18 10
 M  75 spec_grail                the Hunter
 M   1 spec_warrior              puff
 M   6 spec_celestial_repairman  monkey squadron
-M   5 spec_poison               gulgorthil
+N 5 1 spec_breath_acid_anatomical
+N 5 2 spec_poison
+N 5 3 none
+P 5 60 40 0
 * M  79 spec_bloodsucker          hootfiend
 S
 

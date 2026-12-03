@@ -7192,6 +7192,41 @@ const struct mob_type mob_table[MAX_MOB] =
                 160, 450, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 245
+        },
+        {
+                "ancient_black_dragon", "dragon", "icon1", "icon2",
+                ACT_FEAR_AURA,
+                AFF_FLYING | AFF_SWIM | AFF_INFRARED | AFF_DETECT_INVIS | AFF_DETECT_HIDDEN,
+                BODY_HUGE | PART_HORNS, 0, RES_MAGIC, 0, RES_ACID,
+                0, 0, 0, 0,
+                450, 8200, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_acid_anatomical", "", "", 0,
+                MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 3200
+        },
+        {
+                "winged_monkey", "humanoid", "icon1", "icon2",
+                0, AFF_FLYING, BODY_NO_SPEECH | PART_TAIL | PART_WINGS | PART_FANGS, PART_FANGS, 0, 0, 0,
+                0, 0, 0, 0,
+                55, 12, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 95
+        },
+        {
+                "medium_humanoid", "humanoid", "icon1", "icon2",
+                0, 0, 0, 0, 0, 0, 0,
+                0, 0, 0, 0,
+                175, 75, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "horned_owl", "bird", "icon1", "icon2",
+                0, AFF_FLYING | AFF_INFRARED, PART_CLAWS, PART_BEAK | PART_CLAWS, 0, 0, 0,
+                0, 0, 0, 0,
+                45, 3, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 65
         }
 };
 
@@ -9477,6 +9512,8 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"draconian", NULL, draconian_trait_changes, TRAIT_ITEMS(draconian_trait_changes)},
         {"undead_draconian", NULL, undead_draconian_trait_changes, TRAIT_ITEMS(undead_draconian_trait_changes)},
         {"adult_black_dragon", NULL, adult_black_dragon_trait_changes, TRAIT_ITEMS(adult_black_dragon_trait_changes)},
+        {"ancient_black_dragon", "adult_black_dragon", NULL, 0},
+        {"horned_owl", "hawk", NULL, 0},
         {"ancient_green_dragon", NULL, ancient_green_dragon_trait_changes, TRAIT_ITEMS(ancient_green_dragon_trait_changes)},
         {"phase_dragon", NULL, phase_dragon_trait_changes, TRAIT_ITEMS(phase_dragon_trait_changes)},
         {"tiamat_avatar", NULL, tiamat_avatar_trait_changes, TRAIT_ITEMS(tiamat_avatar_trait_changes)},

@@ -195,6 +195,7 @@ my %mob_archetype = map { $_ => 1 } qw/
     animated_marble_arm animated_marble_torso animated_marble_leg
     demon_steed
     winged_dragon incubus erinyes bone_golem cockatrice hrulgin
+    ancient_black_dragon winged_monkey medium_humanoid horned_owl
 /;
 
 my %mob_act = (
