@@ -16057,3 +16057,23 @@ after a failed charm/psychic save. Her existing sonic fight program still
 runs. Roldin (758) uses manifested_double with an individual SOULLESS
 toggle. His soul is the quest trophy. Heather (765) uses banshee. Her
 vial can be recovered even though she leaves no corpse.
+
+Limbo
+
+Limbo uses four new archetypes on existing body species. Ancient_black_dragon
+shares the adult black dragon's traits and defences with larger dimensions.
+Gulgorthil uses an individual 60% acid breath / 40% poison bite selection.
+Winged_monkey has hands, a tail and leathery wings. Medium_humanoid provides
+an ordinary human-shaped body without specifying ancestry. Horned_owl shares
+the hawk's natural combat traits and adds its own size and low-light sight.
+
+Puff toggles off inherited HUGE. Ducky and both Hootfiends toggle NO_SPEECH
+so their existing dialogue works. Hootfiend's field and underwater programs
+are separate. Keep their original test equipment. The spirit trap guardian
+uses revenant_spirit, with individual ghost phase none and mundane-weapon
+immunity toggled off. It remains a soul-bearing creature. A ward checks its
+resolved undead flag before the trap loads it. The trap spends its charge
+and keeps its existing stat scaling and opening attack.
+
+All current encounter ranks and reset caps are retained. The three Animate
+Dead servant prototypes keep their existing profiles and ghost override.

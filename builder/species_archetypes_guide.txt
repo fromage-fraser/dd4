@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 3 December 2026
-Based on master 96d53ae050672def934697296e185df2b555a972 (PR #1043),
-with the accompanying Immquest 2 changes.
+Based on master 82406d6c6cfd09d26941de52405a7c35a8ae4ce3 (PR #1045),
+with the accompanying Limbo changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 42 bodies, 592 archetypes, 72 internal traits
+The current tables contain 42 bodies, 596 archetypes, 72 internal traits
 and 156 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 592, so this single example would make 593.
+guide's checked revision it is 596, so this single example would make 597.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 592.
+valid index. This example would receive index 596.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 592;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 596;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 592; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 596; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-42 body rows, 592 archetype rows, 72 internal traits and 156 Scribe
+42 body rows, 596 archetype rows, 72 internal traits and 156 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -9139,6 +9139,26 @@ runs. Roldin (758) uses manifested_double with an individual SOULLESS
 toggle. His soul is the quest trophy. Heather (765) uses banshee. Her
 vial can be recovered even though she leaves no corpse.
 
+Limbo
+
+Limbo uses four new archetypes on existing body species. Ancient_black_dragon
+shares the adult black dragon's traits and defences with larger dimensions.
+Gulgorthil uses an individual 60% acid breath / 40% poison bite selection.
+Winged_monkey has hands, a tail and leathery wings. Medium_humanoid provides
+an ordinary human-shaped body without specifying ancestry. Horned_owl shares
+the hawk's natural combat traits and adds its own size and low-light sight.
+
+Puff toggles off inherited HUGE. Ducky and both Hootfiends toggle NO_SPEECH
+so their existing dialogue works. Hootfiend's field and underwater programs
+are separate. Keep their original test equipment. The spirit trap guardian
+uses revenant_spirit, with individual ghost phase none and mundane-weapon
+immunity toggled off. It remains a soul-bearing creature. A ward checks its
+resolved undead flag before the trap loads it. The trap spends its charge
+and keeps its existing stat scaling and opening attack.
+
+All current encounter ranks and reset caps are retained. The three Animate
+Dead servant prototypes keep their existing profiles and ghost override.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
 These are the 42 current rows, including reserved. An index is not an
@@ -9194,7 +9214,7 @@ archetype; there is no new area field for body species.
 
 APPENDIX B. CURRENT ARCHETYPES
 ==============================
-All 592 current table rows follow, grouped by body. Numeric IDs are for
+All 596 current table rows follow, grouped by body. Numeric IDs are for
 cross-checking code only. Do not reorder the table or use an ID in source.
 h=height cm, w=whole kg, l=length cm; ?=unspecified measurement.
 Size is the resolved Small/Medium/Large metadata, separate from HUGE.
@@ -9210,7 +9230,7 @@ RESERVED (1)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-HUMANOID (183)
+HUMANOID (185)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9761,8 +9781,14 @@ HUMANOID (183)
   [588] erinyes: h/w/l 183 / 75 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [593] winged_monkey: h/w/l 55 / 12 / 95; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [594] medium_humanoid: h/w/l 175 / 75 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
-DRAGON (28)
+DRAGON (29)
 ------------
   [ 16] dracolich: h/w/l ? / ? / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9848,6 +9874,9 @@ DRAGON (28)
   [586] winged_dragon: h/w/l 180 / 700 / 650; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [592] ancient_black_dragon: h/w/l 450 / 8200 / 3200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_acid_anatomical; policy auto
 
 QUADRUPEDAL_REPTILE (10)
 -------------------------
@@ -10749,7 +10778,7 @@ QUADRUPEDAL_AMPHIBIAN (3)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-BIRD (17)
+BIRD (18)
 ----------
   [ 98] seagull: h/w/l 25 / 1 / 45; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10800,6 +10829,9 @@ BIRD (17)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [570] songbird: h/w/l 8 / ? / 16; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [595] horned_owl: h/w/l 45 / 3 / 65; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
