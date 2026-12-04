@@ -16100,3 +16100,36 @@ adept healing. The bard's mandolin is an instrument held in slot 17.
 These are encounter-specific interpretations of Ultima's descriptions.
 An area mask is still XOR against the resolved template. Copying the old
 absent-organ bits onto a new body can accidentally cancel its anatomy.
+
+Galaxy
+
+Galaxy uses nine new archetypes on existing body species. Stellar_being,
+nebula_being and comet_being are conscious, flying, inorganic beings with
+minds and souls. Their physical measurements are unspecified. Red
+supergiant and horsehead nebula have individual HUGE and Large overrides;
+the white dwarf is Small. Ordinary physical combat remains available.
+
+Draco_head represents a head and neck, with eyes, brain, scales and fangs.
+Baby_draco has a long serpentine torso, four short legs and undeveloped
+wings. It crawls. Both use anatomical fire breath, which head trauma can
+block. Polaris keeps its ordinary acid special as a stellar emission.
+Giant_scorpion has claws, a tail and shell. Its separately wielded artifact
+stays ordinary equipment. Ram has horns and hooves. Large_fish has the
+ordinary living fish body, including a heart. Keep the individual cleric
+specials on the zodiac guardians, including Leo and Ursa Major.
+
+Nemean_lion shares lion anatomy and traits. Its internal
+mundane_weapon_immunity value of 1 blocks contact from an actual mundane
+weapon or shield used to attack. The delivering object decides this.
+Magical weapons, natural BODY_PART weapons, unarmed attacks and spells
+keep their existing damage rules. A sword in the caster's hand does not
+make a separate spell a weapon attack. Blocked contacts cannot apply
+weapon-based trauma or serrated damage. The trait appears in MSTAT and
+adds no ACT bit, area field or individual trait override.
+
+Keep the intentionally unusual artifact slots, reset populations and
+encounter behaviours. The King's sceptre remains an infinite ITEM_LIGHT
+in its original light slot; its corrected TAKE|HOLD mask allows holding.
+Measurements are descriptive estimates in cm and whole kg. Individual
+area masks still XOR the resolved body; avoid copying absent-organ bits
+back onto the new species.

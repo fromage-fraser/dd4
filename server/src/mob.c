@@ -7326,6 +7326,78 @@ const struct mob_type mob_table[MAX_MOB] =
                 30, 1, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, 30
+        },
+        {
+                "stellar_being", "mysterious_being", "icon1", "icon2",
+                0, AFF_FLYING, 0, 0, 0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "nebula_being", "mysterious_being", "icon1", "icon2",
+                0, AFF_FLYING, 0, 0, 0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "comet_being", "mysterious_being", "icon1", "icon2",
+                0, AFF_FLYING, 0, 0, 0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "draco_head", "head_only", "icon1", "icon2",
+                0, 0, BODY_HUGE | BODY_NO_SPEECH | PART_BRAINS | PART_SCALES | PART_FANGS, PART_FANGS, 0, 0, 0,
+                0, 0, 0, 0,
+                450, 1500, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 600
+        },
+        {
+                "baby_draco", "dragon", "icon1", "icon2",
+                0, 0, BODY_NO_SPEECH, 0, 0, 0, 0,
+                0, 0, 0, 0,
+                20, 8, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 150
+        },
+        {
+                "nemean_lion", "quadrupedal_mammal", "icon1", "icon2",
+                0, AFF_INFRARED, PART_TAIL | PART_PAWS | PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS, 0, 0, 0,
+                0, 0, 0, 0,
+                110, 190, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 280
+        },
+        {
+                "giant_scorpion", "arachnid", "icon1", "icon2",
+                0, 0, PART_HUSK_SHELL | PART_TAIL | PART_CLAWS, PART_CLAWS | PART_TAILATTACK, 0, 0, 0,
+                0, 0, 0, 0,
+                80, 250, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 300
+        },
+        {
+                "ram", "quadrupedal_mammal", "icon1", "icon2",
+                0, 0, PART_HORNS | PART_HOOVES | PART_TAIL, PART_HORNS | PART_HOOVES, 0, 0, 0,
+                0, 0, 0, 0,
+                85, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 140
+        },
+        {
+                "large_fish", "fish", "icon1", "icon2",
+                0, 0, 0, 0, 0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, 45, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 150
         }
 };
 
@@ -7449,6 +7521,7 @@ typedef enum creature_trait_effect
         TRAIT_RUST_CONTACT_PERCENT,
         TRAIT_TORSO_ABSENT,
         TRAIT_SPAWN_BODY_WEAPON_REGION,
+        TRAIT_MUNDANE_WEAPON_IMMUNITY,
         TRAIT_EFFECT_COUNT
 } CREATURE_TRAIT_EFFECT;
 
@@ -7589,7 +7662,8 @@ static const CREATURE_TRAIT_DEFINITION creature_trait_definitions[] =
         {"rust_contact_pct", TRAIT_RUST_CONTACT_PERCENT, NULL},
         {"torso_absent", TRAIT_TORSO_ABSENT, NULL},
         {"spawn_primary_body_weapon_region", TRAIT_SPAWN_BODY_WEAPON_REGION, NULL},
-        {"spawn_secondary_body_weapon_region", TRAIT_SPAWN_BODY_WEAPON_REGION, NULL}
+        {"spawn_secondary_body_weapon_region", TRAIT_SPAWN_BODY_WEAPON_REGION, NULL},
+        {"mundane_weapon_immunity", TRAIT_MUNDANE_WEAPON_IMMUNITY, NULL}
 };
 
 static const CREATURE_TRAIT_CHANGE guardian_daemon_trait_changes[] =
@@ -8027,6 +8101,10 @@ static const CREATURE_TRAIT_CHANGE fire_hazard_trait_changes[] =
         {CREATURE_TRAIT_NATURAL_DAMAGE_TYPE, NATURAL_DAMAGE_FIRE}
 };
 
+static const CREATURE_TRAIT_CHANGE nemean_lion_trait_changes[] =
+{
+        {CREATURE_TRAIT_MUNDANE_WEAPON_IMMUNITY, 1}
+};
 static const CREATURE_TRAIT_CHANGE lion_trait_changes[] =
 {
         {CREATURE_TRAIT_NATURAL_ARMOUR, -4},
@@ -9764,6 +9842,8 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"frost_bat", "bat", NULL, 0},
         {"acid_bat", "bat", NULL, 0},
         {"lion", NULL, lion_trait_changes, TRAIT_ITEMS(lion_trait_changes)},
+        {"nemean_lion", "lion", nemean_lion_trait_changes,
+            TRAIT_ITEMS(nemean_lion_trait_changes)},
         {"elephant", NULL, elephant_trait_changes, TRAIT_ITEMS(elephant_trait_changes)},
         {"mastodon", "elephant", NULL, 0},
         {"fire_hazard", NULL, fire_hazard_trait_changes,

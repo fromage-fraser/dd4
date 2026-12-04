@@ -116,7 +116,7 @@ static void damage_internal args((CHAR_DATA *ch,
                                   int aggravated_cap,
                                   const FIREBRAND_COMPONENT *firebrand,
                                   int *damage_dealt, BLOOD_CONTACT *blood,
-                                  bool serrated_contact));
+                                  const OBJ_DATA *contact_weapon));
 
 /*
  * Death blurb
@@ -1095,6 +1095,17 @@ unsigned long int object_attack_resistance_types(int dt, OBJ_DATA *source)
         return types;
 }
 
+/* The object delivering this contact decides whether the hide blocks it. */
+static bool mundane_weapon_blocked(CHAR_DATA *victim, const OBJ_DATA *weapon)
+{
+        return victim && weapon && !weapon->deleted
+            && (weapon->item_type == ITEM_WEAPON
+                || IS_SET(weapon->wear_flags, ITEM_WEAR_SHIELD))
+            && !IS_OBJ_STAT(weapon, ITEM_MAGIC | ITEM_BODY_PART)
+            && creature_trait_value(victim,
+                CREATURE_TRAIT_MUNDANE_WEAPON_IMMUNITY) > 0;
+}
+
 /*
  * Check an actual object's contact before applying non-damage side effects.
  */
@@ -1109,6 +1120,9 @@ bool object_attack_is_immune(CHAR_DATA *ch, CHAR_DATA *victim,
                 return TRUE;
 
         if (IS_NPC(victim) && IS_SET(victim->act, ACT_INVULNERABLE))
+                return TRUE;
+
+        if (mundane_weapon_blocked(victim, source))
                 return TRUE;
 
         return get_contact_resistance_result(
@@ -1153,7 +1167,7 @@ static void damage_from_object_internal(CHAR_DATA *ch, CHAR_DATA *victim,
         damage_internal(
             ch, victim, dam, dt, poison,
             object_attack_resistance_types(dt, source), FALSE, TRUE, FALSE,
-            0, 0, 0, firebrand, &contact_damage, blood, serrated_weapon_contact(source));
+            0, 0, 0, firebrand, &contact_damage, blood, source);
         if (contact_damage > 0)
                 creature_rust_contact(ch, victim, source);
 }
@@ -1462,12 +1476,13 @@ static bool one_hit_internal(CHAR_DATA *ch, CHAR_DATA *victim, int dt,
                         && ((IS_NPC(ch)
                              && ch->ghost_phase != GHOST_PHASE_NONE)
                          || (IS_NPC(victim)
-                             && victim->ghost_phase != GHOST_PHASE_NONE)))
+                             && victim->ghost_phase != GHOST_PHASE_NONE)
+                         || mundane_weapon_blocked(victim, wield)))
                         {
                                 damage_internal(
                                     ch, victim, 0, dt, poison,
                                     one_hit_resistance_types(ch, dt, wield),
-                                    FALSE, TRUE, FALSE, 0, 0, 0, NULL, NULL, NULL, FALSE);
+                                    FALSE, TRUE, FALSE, 0, 0, 0, NULL, NULL, NULL, wield);
                         }
                         else
                         {
@@ -1714,7 +1729,7 @@ static bool one_hit_internal(CHAR_DATA *ch, CHAR_DATA *victim, int dt,
                             one_hit_resistance_types(ch, dt, wield),
                             !wield && IS_NPC(ch),
                             TRUE, FALSE, 0, 0, 0, &firebrand, &contact_damage, &blood,
-                            serrated_weapon_contact(wield));
+                            wield);
 
                         if (wield && contact_damage > 0)
                                 creature_rust_contact(ch, victim, wield);
@@ -2210,7 +2225,7 @@ static void damage_internal(CHAR_DATA *ch,
                             int aggravated_cap,
                             const FIREBRAND_COMPONENT *firebrand,
                             int *damage_dealt, BLOOD_CONTACT *blood,
-                            bool serrated_contact)
+                            const OBJ_DATA *contact_weapon)
 {
         CHAR_DATA *fighter;
         CHAR_DATA *opponent;
@@ -2222,6 +2237,7 @@ static void damage_internal(CHAR_DATA *ch,
         bool crit = FALSE;
         RESISTANCE_RESULT resistance_result;
         bool dracolich_contact = FALSE;
+        bool serrated_contact = serrated_weapon_contact(contact_weapon);
         int cold_bonus;
         int hit_before;
         int actual_damage;
@@ -2279,6 +2295,9 @@ static void damage_internal(CHAR_DATA *ch,
                 resistance_result = get_resistance_result(
                     victim, res_types);
         }
+
+        if (physical_contact && mundane_weapon_blocked(victim, contact_weapon))
+                resistance_result = RES_RESULT_IMMUNE;
 
         if (dam > 0)
         {

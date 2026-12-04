@@ -20,6 +20,8 @@ You will become him if you are not careful.
 4 16 8 10d5+20 1d6+3
 0 600
 8 8 1
+< human~ common~
+MobWeight 65
 #9302
 star~
 a beautiful star~
@@ -29,8 +31,9 @@ You can't tell what the star looks like, she is too bright!
 ~
 66 0 500 S
 8 15 4 4d5+80 2d3+3
-96 2000
+0 2000
 8 8 2
+< stellar_being~ common~
 #9303
 nebula young~
 a young nebula~
@@ -40,8 +43,9 @@ It hasn't got a definite shape, it is just a cloud of mist.
 ~
 64 0 200 S
 10 10 2 3d6+240 2d4+4
-96 5000
+0 5000
 8 8 2
+< nebula_being~ common~
 #9304
 comet speedy~
 a speedy comet~
@@ -51,8 +55,9 @@ You see the offspring of Halley's comet, here just to wipe everything out.
 ~
 100 0 -500 S
 10 9 2 4d6+160 2d6+4
-96 5000
+0 5000
 8 8 1
+< comet_being~ common~
 #9305
 red supergiant~
 a red supergiant~
@@ -63,8 +68,10 @@ Still he can be very powerful.
 ~
 194 0 0 S
 15 3 6 5d5+200 6d3+2
-96 12000
+128 12000
 4 4 1
+< stellar_being~ common~
+MobSize 2
 #9306
 white dwarf~
 a white dwarf~
@@ -75,8 +82,10 @@ But somehow he manages to escape.  Though tiny, it can take a lot of hits!
 ~
 68 0 0 S
 15 8 3 8d5+280 4d2+10
-96 19000
+0 19000
 8 8 1
+< stellar_being~ common~
+MobSize 0
 #9307
 horsehead nebula~
 a horsehead nebula~
@@ -85,10 +94,12 @@ A huge nebula is here, resembling a horsehead.
 You can only make out its shape from the darkness.  He was cursed to stay in
 here and his face may never be seen by anyone again.
 ~
-66 32768|65536 -1000 S
+66 98304 -1000 S
 18 0 0 8d5+300 4d5+1
-96 30000
+128 30000
 6 6 1
+< nebula_being~ common~
+MobSize 2
 #9308
 andromeda~
 poor Andromeda~
@@ -97,10 +108,13 @@ The poor Andromeda is chained to the wall, suffering ...
 She was once a princess of beauty.  However, her beauty has led to a Goddess's
 jealousy and she has to suffer here endlessly until Perseus comes.
 ~
-82 128 1000 S
+66 128 1000 S
 18 0 0 8d5+300 4d4+0
 0 30000
 8 8 2
+< human~ common~
+MobHeight 170
+MobWeight 60
 #9309
 hercules~
 the mighty Hercules~
@@ -114,6 +128,9 @@ granted immortality. He is a very brave and strong fighter.
 39 0 -3 6e5+400 5d4+10
 0 60000
 8 8 1
+< humanoid_avatar~ rare~
+MobHeight 210
+MobWeight 140
 #9310
 pegasus~
 the wild Pegasus~
@@ -125,6 +142,7 @@ It is the legendary horse with wings on its back.
 17 3 2 5d4+170 2d7+0
 0 20000
 8 8 0
+< pegasus~ common~
 #9311
 orion~
 Orion the hunter~
@@ -139,6 +157,9 @@ never meet.
 39 0 0 6d3+400 4d4+2
 0 40000
 8 8 1
+< humanoid_avatar~ rare~
+MobHeight 190
+MobWeight 95
 #9312
 pleiades~
 the Pleiades~
@@ -151,6 +172,9 @@ one knows; even the Gods themselves have forgotten.
 21 5 3 3d4+120 2d7+0
 0 7000
 8 8 2
+< human~ common~
+MobHeight 170
+MobWeight 60
 #9313
 draco head~
 the Head of Draco~
@@ -162,8 +186,9 @@ hitting the head is certainly not easy.
 ~
 98 136 -1000 S
 35 0 -5 4d4+600 5d5+3
-63 100000
+0 100000
 8 8 0
+< draco_head~ elite~
 #9314
 draco baby~
 a baby draco~
@@ -175,8 +200,9 @@ we are on now?
 ~
 196 0 -700 S
 9 6 3 3d3+100 2d5+0
-512 6000
+0 6000
 8 8 0
+< baby_draco~ common~
 #9315
 aries~
 Aries~
@@ -187,8 +213,9 @@ also the ruler of Spring. He looks as if he is expecting you.
 ~
 66 128 700 S
 33 0 -5 6r4+500 4d5+3
-4 80000
+0 80000
 6 6 1
+< goat~ rare~
 #9316
 taurus~
 Taurus~
@@ -199,8 +226,12 @@ he can fight well ... indeed he has fought with Orion before and survived.
 ~
 98 136 -100 S
 37 0 0 5d3+500 4d6+1
-4 80000
+0 80000
 8 8 1
+< cattle~ rare~
+MobHeight 160
+MobLength 280
+MobWeight 850
 #9317
 gemini~
 Gemini~
@@ -213,6 +244,9 @@ You can't find any imperfections on him.
 32 0 -5 7d3+400 5d4+2
 0 80000
 8 8 1
+< human~ rare~
+MobHeight 180
+MobWeight 80
 #9318
 gemini~
 Gemini~
@@ -225,6 +259,9 @@ How can there be such a contrast?  You wonder ...
 32 5 5 3d4+200 3d4+2
 0 20000
 8 8 1
+< human~ rare~
+MobHeight 180
+MobWeight 80
 #9319
 cancer~
 Cancer~
@@ -236,8 +273,9 @@ So Hera made Cancer a constellation for his work.
 ~
 66 128 0 S
 31 0 -5 2d10+500 4d4+3
-53 80000
+128 80000
 8 8 1
+< giant_land_crab~ rare~
 #9320
 leo~
 Leo~
@@ -249,8 +287,9 @@ his bare hands to tear the lion into two from its mouth!
 ~
 98 136 -100 S
 30 0 -7 2d20+500 5d3+3
-36 80000
+0 80000
 8 8 1
+< nemean_lion~ rare~
 #9321
 virgo~
 Virgo~
@@ -264,6 +303,9 @@ gorgeous and is waiting for your first move, whatever it is ...
 29 0 -5 3d8+450 4d5+1
 0 80000
 6 6 2
+< human~ rare~
+MobHeight 170
+MobWeight 60
 #9322
 libra~
 Libra~
@@ -276,6 +318,9 @@ Now all he can see from you is greed and bloodshed.
 34 0 -5 4d5+500 5d4+2
 0 80000
 8 8 1
+< human~ rare~
+MobHeight 170
+MobWeight 65
 #9323
 scorpio~
 Scorpio~
@@ -286,8 +331,9 @@ Sagittarius' arrow aimed at his heart forever.
 ~
 98 136 -200 S
 36 0 -5 4d3+470 3d7+1
-53 80000
+0 80000
 8 8 1
+< giant_scorpion~ rare~
 #9324
 sagittarius~
 Sagittarius~
@@ -299,6 +345,7 @@ He is a centaur and a well trained archer. No one can escape his arrows.
 32 0 -5 5d6+500 3d9+2
 0 80000
 8 8 1
+< centaur~ rare~
 #9325
 capricorn~
 Capricorn~
@@ -310,8 +357,9 @@ days in peace.
 ~
 66 128 700 S
 33 0 -5 4d7+520 3d10+0
-36 80000
+0 80000
 8 8 1
+< ram~ rare~
 #9326
 aquarius~
 Aquarius~
@@ -324,6 +372,8 @@ hand with holding the vessel.
 32 0 -5 3d5+500 2d10+1
 0 80000
 8 8 2
+< human~ rare~
+MobWeight 65
 #9327
 pisces mermaid~
 Pisces the mermaid~
@@ -336,6 +386,7 @@ fish and she deserves your pity.
 28 0 -5 4d5+500 3d7+0
 0 80000
 6 6 2
+< merfolk~ rare~
 #9328
 pisces fish~
 Pisces the fish~
@@ -346,8 +397,9 @@ So he becomes jealous of any living thing which is more handsome than him.
 ~
 98 128 -1000 S
 32 4 0 3d3+400 3d6+2
-48 80000
+0 80000
 8 8 1
+< large_fish~ rare~
 #9329
 bear ursa major~
 Ursa Major the bear~
@@ -358,8 +410,12 @@ You think you'd better turn back.  At least you have got a chance of survival.
 ~
 98 136 0 S
 37 0 -7 2d4+800 5d5+3
-36 120000
+128 120000
 8 8 0
+< brown_bear~ elite~
+MobHeight 200
+MobLength 400
+MobWeight 900
 #9330
 cassiopeia queen~
 Cassiopeia the Queen~
@@ -371,6 +427,7 @@ She is the Queen of Dignity; facing her you feel all your dignity has gone.
 39 0 -6 10d3+700 4d7+2
 0 110000
 6 6 2
+< humanoid_avatar~ elite~
 #9331
 cepheus king~
 Cepheus the King~
@@ -380,9 +437,12 @@ He is the King of Might as well as of the Universe. You suddenly feel very
 weak and useless in front of him.
 ~
 66 128 700 S
-41 0 -6 10e4+700 4d8+1
+41 0 -6 10d4+700 4d8+1
 0 110000
 6 6 1
+< humanoid_avatar~ boss~
+MobHeight 190
+MobWeight 100
 #9332
 polaris polar star~
 Polaris, the polar star~
@@ -395,8 +455,9 @@ here at all?
 ~
 66 138 1000 S
 44 0 -10 0b0+1500 6d6+3
-96 200000
+0 200000
 8 8 1
+< stellar_being~ boss~
 #0
 
 
@@ -684,7 +745,7 @@ sceptre might~
 the Sceptre of Might~
 A sceptre of interest lies here.~
 ~
-1 1091|274877906944 1|16348
+1 1091|274877906944 1|16384
 0~ 0~ -1~ 0~
 4 20000 10000
 E
@@ -1902,9 +1963,11 @@ S
 
 
 #SPECIALS
+M 9309 spec_warrior
+M 9311 spec_warrior
 M  9301 spec_thief
-M  9313 spec_breath_fire
-M  9314 spec_breath_fire
+M  9313 spec_breath_fire_anatomical
+M  9314 spec_breath_fire_anatomical
 M  9315 spec_cast_cleric
 M  9316 spec_cast_cleric
 M  9317 spec_cast_cleric

@@ -197,6 +197,7 @@ my %mob_archetype = map { $_ => 1 } qw/
     winged_dragon incubus erinyes bone_golem cockatrice hrulgin
     ancient_black_dragon winged_monkey medium_humanoid horned_owl
     flying_insect_swarm information_wisp ultima_gremlin headless_humanoid gazer sandtrap reaper ultima_gargoyle undead_winged_demon guardian_manifestation seahorse
+    stellar_being nebula_being comet_being draco_head baby_draco nemean_lion giant_scorpion ram large_fish
 /;
 
 my %mob_act = (
