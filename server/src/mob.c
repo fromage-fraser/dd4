@@ -7398,6 +7398,216 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_TEMPLATE_UNSET, 45, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, 150
+        },
+        {
+                "animated_blood", "amorphous_organism", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS | BODY_NO_CORPSE, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, 100, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "animated_blood_bowl", "limbless_construct", "icon1", "icon2",
+                ACT_OBJECT, AFF_MINDLESS,
+                BODY_INORGANIC, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                15, 3, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 30
+        },
+        {
+                "animated_food", "limbless_construct", "icon1", "icon2",
+                ACT_OBJECT, AFF_MINDLESS,
+                BODY_INORGANIC, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                10, 1, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 30
+        },
+        {
+                "animated_severed_arm", "detached_body_parts", "icon1", "icon2",
+                ACT_OBJECT, AFF_MINDLESS,
+                BODY_NO_ARMS | BODY_NO_CORPSE | PART_ARMS | PART_HANDS | PART_FINGERS, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, 4, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 70
+        },
+        {
+                "animated_severed_foot", "detached_body_parts", "icon1", "icon2",
+                ACT_OBJECT, AFF_MINDLESS,
+                BODY_NO_CORPSE | PART_FEET, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, 2, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 30
+        },
+        {
+                "animated_severed_nose", "detached_body_parts", "icon1", "icon2",
+                ACT_OBJECT, AFF_MINDLESS,
+                BODY_NO_CORPSE, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 5
+        },
+        {
+                "animated_treasure", "limbless_construct", "icon1", "icon2",
+                ACT_OBJECT, 0,
+                BODY_NO_CORPSE, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                8, 10, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 30
+        },
+        {
+                "bone_heap", "limbless_construct", "icon1", "icon2",
+                ACT_UNDEAD, AFF_MINDLESS,
+                BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                40, 15, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 100
+        },
+        {
+                "damned_soul", "humanoid", "icon1", "icon2",
+                ACT_UNDEAD, 0,
+                BODY_INORGANIC | BODY_NO_HEART | BODY_NO_CORPSE | BODY_NO_SPEECH | PART_HEART | PART_BRAINS | PART_GUTS, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                175, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "hell_weed", "plant", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                40, 1, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "horse_carcass", "quadrupedal_mammal", "icon1", "icon2",
+                ACT_OBJECT, AFF_MINDLESS,
+                BODY_NO_HEART | PART_HEART | PART_TAIL | PART_HOOVES, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                60, 200, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 230
+        },
+        {
+                "ice_devil", "humanoid", "icon1", "icon2",
+                0, 0,
+                PART_HUSK_SHELL | PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS,
+                RES_FIRE, 0, RES_COLD | RES_POISON,
+                0, 0, 0, 0,
+                250, 200, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_frost_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "killer_penguin", "bird", "icon1", "icon2",
+                0, AFF_SWIM,
+                PART_FANGS, PART_FANGS,
+                RES_COLD, 0, 0,
+                0, 0, 0, 0,
+                50, 8, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 50
+        },
+        {
+                "living_wall", "amorphous_organism", "icon1", "icon2",
+                ACT_UNDEAD, 0,
+                BODY_NO_HEAD | BODY_NO_EYES | BODY_NO_ARMS | BODY_NO_LEGS | BODY_NO_SPEECH | BODY_BLOODLESS | BODY_HUGE | PART_HEAD | PART_MANY_HEAD | PART_EYE | PART_MANY_ARMS | PART_HANDS | PART_FINGERS | PART_MANY_LEGS | PART_FEET | PART_BRAINS | PART_GUTS, 0,
+                RES_MAGIC, 0, RES_POISON | RES_SLEEP | RES_DRAIN,
+                0, 0, 0, 0,
+                300, 3000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 600
+        },
+        {
+                "manes", "humanoid", "icon1", "icon2",
+                0, 0,
+                PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS,
+                RES_FIRE | RES_COLD, 0, RES_ELECTRICITY | RES_POISON,
+                0, 0, 0, 0,
+                90, 30, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "meat_carcass", "limbless_construct", "icon1", "icon2",
+                ACT_OBJECT, AFF_MINDLESS,
+                BODY_INORGANIC, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, 200, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 300
+        },
+        {
+                "proton_hazard", "environmental_hazard", "icon1", "icon2",
+                0, 0,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "radiation_hazard", "environmental_hazard", "icon1", "icon2",
+                0, 0,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "scaled_demon", "humanoid", "icon1", "icon2",
+                0, 0,
+                PART_SCALES | PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS,
+                RES_FIRE | RES_COLD, 0, RES_ELECTRICITY | RES_POISON,
+                0, 0, 0, 0,
+                250, 220, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "stomach_dragon", "dragon", "icon1", "icon2",
+                0, 0,
+                BODY_NO_SPEECH | PART_WINGS, 0,
+                RES_ACID, 0, 0,
+                0, 0, 0, 0,
+                100, 400, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_acid_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 450
+        },
+        {
+                "stone_devil", "humanoid", "icon1", "icon2",
+                0, 0,
+                BODY_INORGANIC | BODY_NO_HEART | PART_HEART | PART_BRAINS | PART_GUTS | PART_WINGS | PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                240, 600, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
         }
 };
 
@@ -9054,6 +9264,32 @@ static const CREATURE_TRAIT_CHANGE triton_trait_changes[] =
         {CREATURE_TRAIT_NATURAL_ARMOUR, -5}
 };
 
+static const CREATURE_TRAIT_CHANGE stone_devil_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6},
+        {CREATURE_TRAIT_MUNDANE_WEAPON_IMMUNITY, 1}
+};
+static const CREATURE_TRAIT_CHANGE living_wall_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -2}
+};
+static const CREATURE_TRAIT_CHANGE manes_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -2}
+};
+static const CREATURE_TRAIT_CHANGE scaled_demon_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+static const CREATURE_TRAIT_CHANGE ice_devil_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+static const CREATURE_TRAIT_CHANGE stomach_dragon_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -5}
+};
+
 /* Add body defaults here when a reviewed species needs them. */
 static const CREATURE_TRAIT_CHANGE detached_body_parts_traits[] =
 {
@@ -9447,6 +9683,13 @@ static const CREATURE_TRAIT_CHANGE marble_limb_traits[] =
 
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
+        {"stone_devil", NULL, stone_devil_trait_changes, TRAIT_ITEMS(stone_devil_trait_changes)},
+        {"living_wall", NULL, living_wall_trait_changes, TRAIT_ITEMS(living_wall_trait_changes)},
+        {"manes", NULL, manes_trait_changes, TRAIT_ITEMS(manes_trait_changes)},
+        {"scaled_demon", NULL, scaled_demon_trait_changes, TRAIT_ITEMS(scaled_demon_trait_changes)},
+        {"ice_devil", NULL, ice_devil_trait_changes, TRAIT_ITEMS(ice_devil_trait_changes)},
+        {"killer_penguin", "penguin", NULL, 0},
+        {"stomach_dragon", NULL, stomach_dragon_trait_changes, TRAIT_ITEMS(stomach_dragon_trait_changes)},
         {"diamond_golem", NULL, diamond_golem_traits, TRAIT_ITEMS(diamond_golem_traits)},
         {"wooden_golem", NULL, wooden_golem_traits, TRAIT_ITEMS(wooden_golem_traits)},
         {"bronze_golem", NULL, bronze_golem_traits, TRAIT_ITEMS(bronze_golem_traits)},
