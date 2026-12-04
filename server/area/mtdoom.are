@@ -18,11 +18,15 @@ plate mail, is an imposing... man. It is said his fists have the power to
 rend the very earth asunder if he is angered. It is small wonder the dark
 powers have chosen him as their fell agent on Anon.
 ~
-2|8|64 4|8|16|128|512|8192 -1000 S
+74 8860 -1000 S
 88 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ boss~
+< human~ boss~
+MobHeight 250
+MobWeight 180
+MobSize 2
+
 #15701
 death knight~
 a death knight~
@@ -34,10 +38,12 @@ crush him (and definitely them) with little effort. Krothgar tolerates their
 presence in honor of the alliance he has forged with the dark powers to
 facilitate the conquest of Anon.
 ~
-2|8|64 8|128|512 -1000 S
+74 648 -1000 S
 76 0 0 0d0+0 0d0+0
 0 0
-8 8 0
+8 8 1
+< death_knight~ common~
+
 #15702
 iron golem~
 an iron golem~
@@ -47,10 +53,12 @@ This soulless automaton was created by Krothgar's fell scientist-mages to
 serve him as a bodyguard (for appearance's sake only- he scarcely has need
 of one) and an executioner. It will kill on a command.
 ~
-2|64 0 0 S
+66 0 0 S
 68 0 0 0d0+0 0d0+0
-304 0
+0 0
 8 8 0
+< iron_golem~ common~
+
 #15703
 marmandes demon prince~
 the demon prince Marmandes~
@@ -62,24 +70,27 @@ greatly weaker on this plane than on his native, and being eager to see how
 Krothgar performs. This does not mean that he will fail to defend himself
 to the best of his considerable abilities if the need arises.
 ~
-2|8|64 4|8|16|32|128|512 -1000 S
+74 700 -1000 S
 81 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ elite~
+< greater_demon~ elite~
+
 #15704
 axtraxes arch mage~
-axtraxes~
+Axtraxes~
 A vile arch mage screams at your intrusion and attacks!
 ~
 This foul-tempered, evil man is Krothgar's magical assistant and adviser,
 and in charge of the dark lord's impressive force of mages. He is infuriated
 at your untimely interruption and reacts aggressively.
 ~
-2|32|64|128 8|16|128|512 -1000 S
+226 664 -1000 S
 73 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
+
 #15705
 high priest~
 an evil high priest~
@@ -89,10 +100,12 @@ You have interrupted this foul priest of unspeakable gods during a very
 critical ceremony! He is extremely angry, and so will his worshippers be...
 He is a total fanatic and will battle to the death.
 ~
-2|32|64 8|128|512 -1000 S
+98 648 -1000 S
 73 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
+
 #15706
 elite guard~
 an elite guard~
@@ -102,10 +115,15 @@ This fellow is clad in full body spiked black plate mail just like his lord,
 and carries a HUGE spiked morning star, which he swings casually like it was
 but a wooden stick. He cries out upon spotting you, and prepares for combat.
 ~
-2|32|64 512 -1000 S
+98 512 -1000 S
 68 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ elite~
+MobHeight 200
+MobWeight 125
+MobSize 2
+
 #15707
 destrier~
 a destrier~
@@ -115,10 +133,15 @@ This mammoth horse must weigh double any other equine steed you have ever
 seen. Its jet-black coat seems to glow with an inner evil, and you gasp in
 fear and astonishment at the diabolical gleam in its dark-red eyes.
 ~
-2|64|131072 512 -1000 S
+131138 512 -1000 S
 54 0 0 0d0+0 0d0+0
-36 0
+128 0
 8 8 0
+< horse~ common~
+MobHeight 185
+MobLength 280
+MobWeight 900
+
 #15708
 evil priest~
 an evil priest~
@@ -127,10 +150,12 @@ An evil priest screams in fanatical fury!
 This foul creature is one of the evil priests of the dark lord, and he is
 keen to send your soul to him!
 ~
-2|64 512 -1000 S
+66 512 -1000 S
 54 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #15709
 scientist mage~
 an evil scientist mage~
@@ -141,22 +166,28 @@ Good ;)
 
 However, the vile mage who is now drooling insanely seems a little upset...
 ~
-2|32|64|128 16|512 -1000 S
+226 528 -1000 S
 61 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #15710
 blackguard guard~
 a member of the blackguard~
 A member of the blackguard charges toward you.
 ~
-This guard is a meber of the blackguard, the fanatical warriors who make up
+This guard is a member of the blackguard, the fanatical warriors who make up
 the bulk of Lord Krothgar's evil army.
 ~
-2|32|64 512 -1000 S
+98 512 -1000 S
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 185
+MobWeight 95
+
 #15711
 red dragon~
 a red dragon~
@@ -167,66 +198,81 @@ Huge teeth protrude from a mouth capable of spewing forth destructive matter
 and baleful eyes gleam dangerously from above this maw directly at you. You
 regret your intrusion.
 ~
-2|32|64 8|32|128|512|524288 -1000 S
+98 128 -1000 S
 77 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< adult_red_dragon~ rare~
+MobAttackParts 17179869184
+
 #15712
 black dragon~
 a black dragon~
-A black dragon prepares to incinerate you.
+A black dragon prepares to dissolve you with acid.
 ~
 This dragon is one of Krothgar's five favorites, and is loyal to its master.
 Huge teeth protrude from a mouth capable of spewing forth destructive matter
 and baleful eyes gleam dangerously from above this maw directly at you. You
 regret your intrusion.
 ~
-2|32|64 8|32|128|512|524288 -1000 S
+98 128 -1000 S
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< adult_black_dragon~ rare~
+MobAttackParts 17179869184
+
 #15713
 white dragon~
 a white dragon~
-A white dragon prepares to incinerate you.
+A white dragon prepares to freeze you.
 ~
 This dragon is one of Krothgar's five favorites, and is loyal to its master.
 Huge teeth protrude from a mouth capable of spewing forth destructive matter
 and baleful eyes gleam dangerously from above this maw directly at you. You
 regret your intrusion.
 ~
-2|32|64 8|32|128|512|524288 -1000 S
+98 128 -1000 S
 61 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< adult_white_dragon~ rare~
+MobAttackParts 17179869184
+
 #15714
 blue dragon~
 a blue dragon~
-A blue dragon prepares to incinerate you.
+A blue dragon prepares to blast you with lightning.
 ~
 This dragon is one of Krothgar's five favorites, and is loyal to its master.
 Huge teeth protrude from a mouth capable of spewing forth destructive matter
 and baleful eyes gleam dangerously from above this maw directly at you. You
 regret your intrusion.
 ~
-2|32|64 8|32|128|512|524288 -1000 S
+98 128 -1000 S
 73 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< adult_blue_dragon~ rare~
+MobAttackParts 17179869184
+
 #15715
 green dragon~
 a green dragon~
-A green dragon prepares to incinerate you.
+A green dragon prepares to engulf you in poisonous gas.
 ~
 This dragon is one of Krothgar's five favorites, and is loyal to its master.
 Huge teeth protrude from a mouth capable of spewing forth destructive matter
 and baleful eyes gleam dangerously from above this maw directly at you. You
 regret your intrusion.
 ~
-2|32|64 8|32|128|512|524288 -1000 S
+98 128 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< adult_green_dragon~ rare~
+MobAttackParts 17179869184
+
 #15716
 fire elemental~
 a fire elemental~
@@ -234,10 +280,12 @@ A fire elemental burns everything in sight.
 ~
 This magically-summoned being serves the mages of the tower- sometimes.
 ~
-2|32|64 0 0 S
+98 0 0 S
 72 0 0 0d0+0 0d0+0
-96 0
+32 0
 8 8 0
+< fire_elemental~ common~
+
 #15717
 efreeti~
 an efreeti~
@@ -248,10 +296,12 @@ floor, is not happy, for the power of the flask has been exhausted and he
 has no way of returning home. He reacted by slaying first the summoner, and
 now he will try to slay you!
 ~
-2|32|64 4|512|8192|524288 -1000 S
+98 8708 -1000 S
 66 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< efreeti~ common~
+
 #15718
 shedu~
 a shedu~
@@ -261,10 +311,12 @@ This unfortunate creature was captured by agents of Krothgar, who brought it
 here to amuse him. He occasionally spends time torturing it, but has grown
 bored and will slay it soon.
 ~
-2|64 128|512|8192 1000 S
+66 8832 1000 S
 71 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< shedu~ common~
+
 #15719
 illithid~
 an evil illithid~
@@ -273,10 +325,12 @@ An evil illithid eyes your cranium off.
 This foul mind flayer wants brains, and since Krothgar's followers aren't the
 brightest of creatures it is near starvation. You are a nice surprise...
 ~
-2|32|64|128 8|32|8192 -1000 S
+226 8232 -1000 S
 68 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< mind_flayer~ common~
+
 #15720
 slave~
 a wretched slave~
@@ -285,10 +339,13 @@ A wretched slave awaits sacrifice.
 This pathetic wretch has lost all hope. Squatting naked and shivering in the
 corner of the cell he gibbers insanely and begs for mercy.
 ~
-2|128|512 0 0 S
+642 0 0 S
 15 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobWeight 55
+
 #15721
 slave~
 a wretched slave~
@@ -297,10 +354,14 @@ A female slave will soon "service" Krothgar's legions.
 This pathetic wretch has lost all hope. Squatting naked and shivering in the
 corner of the cell she gibbers insanely and begs for mercy.
 ~
-2|128|512 0 0 S
+642 0 0 S
 15 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+MobHeight 165
+MobWeight 50
+
 #15722
 mutant~
 a mutant~
@@ -308,13 +369,15 @@ A hideous mutant drools and screams insanely.
 ~
 These unnatural beings are foul products of the insane experiments of the
 scientist mages upon captured slaves in an attempt to create the perfect
-fighting race, an experiment finally realised in Korgthar's elite guard.
+fighting race, an experiment finally realised in Krothgar's elite guard.
 These failures have been condemned to a dismal life in the pits.
 ~
-2|32|64 32|512 0 S
+98 544 0 S
 61 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< mutant_humanoid~ common~
+
 #15723
 hydra~
 a twelve-headed hydra~
@@ -324,10 +387,12 @@ This mighty creature has allied with Krothgar in exchange for a steady diet
 of humans and elves. It will fight ferociously to defend the home of its
 meal ticket.
 ~
-2|32|64 512 0 S
+98 512 0 S
 71 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< hydra~ rare~
+
 #15724
 quasit~
 a quasit~
@@ -336,23 +401,27 @@ A quasit squeaks aggressively at you.
 This angry creature is the familiar of some mage or another. It is angered
 at being seen.
 ~
-2|32|64|128 2|8|32|32768|65536|524288 -1000 S
+226 622634 -1000 S
 35 0 0 0d0+0 0d0+0
-0 0
+1073741824 0
 8 8 0
+< quasit~ common~
+
 #15725
 succubus~
 a succubus~
 A succubus smiles seductively at you.
 ~
-This lustful demoness is the current concubine of Korgthar, though her
+This lustful demoness is the current concubine of Krothgar, though her
 appetite is insatiable and she is always on the lookout for new prey... err
 ... lovers.
 ~
-2|64|128 8|128|512|524288 -1000 S
+194 648 -1000 S
 66 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< succubus~ common~
+
 #15726
 earth elemental~
 an earth elemental~
@@ -360,10 +429,12 @@ An earth elemental smashes everything in sight.
 ~
 This magically-summoned being serves the mages of the tower- sometimes.
 ~
-2|32|64 0 0 S
+98 0 0 S
 72 0 0 0d0+0 0d0+0
-304 0
+32 0
 8 8 0
+< earth_elemental~ common~
+
 #15727
 water elemental~
 a water elemental~
@@ -371,10 +442,12 @@ A water elemental inundates everything in sight.
 ~
 This magically-summoned being serves the mages of the tower- sometimes.
 ~
-2|32|64 0 0 S
+98 0 0 S
 72 0 0 0d0+0 0d0+0
-96 0
+32 0
 8 8 0
+< water_elemental~ common~
+
 #15728
 air elemental~
 an air elemental~
@@ -382,10 +455,13 @@ An air elemental blows over everything in sight.
 ~
 This magically-summoned being serves the mages of the tower- sometimes.
 ~
-2|32|64 0 0 S
+98 0 0 S
 72 0 0 0d0+0 0d0+0
-96 0
+0 0
 8 8 0
+< air_elemental~ common~
+MobHeight 300
+
 #15729
 hell hound hellhound~
 a hellhound~
@@ -394,23 +470,27 @@ A hellhound lopes toward you.
 Breathing fire and reeking of brimstone, this unholy red-hued hound is indeed
 a terrible sight to behold.
 ~
-32|64 8|512 -1000 S
+96 8 -1000 S
 61 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< hell_hound~ common~
+
 #15730
 fire giant~
 a fire giant~
 A fire giant waves his sword menacingly at you.
 ~
 These fellows are guardians of the massive volcano known as Mount Doom, upon
-which rests the inpregnable fortress of their master, Lord Krothgar. They
+which rests the impregnable fortress of their master, Lord Krothgar. They
 fight fearlessly to defend it.
 ~
-2|64 512 -1000 S
+66 512 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< fire_giant~ common~
+
 #15731
 frost giant~
 a frost giant~
@@ -419,23 +499,27 @@ A frost giant glares icily at you.
 These emissaries are here to form an alliance with the forces of Mount Doom.
 They do not take kindly to intrusions.
 ~
-2|32|64 512 -1000 S
+98 512 -1000 S
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< frost_giant~ common~
+
 #15732
 hill giant~
 a hill giant~
 A hill giant grunts at you.
 ~
 These fellows are guardians of the lands surrounding the massive volcano
-known as Mount Doom, upon which rests the inpregnable fortress of their
+known as Mount Doom, upon which rests the impregnable fortress of their
 master, Lord Krothgar. They fight fearlessly to defend it.
 ~
-32|64 512 -1000 S
+96 512 -1000 S
 61 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< hill_giant~ common~
+
 #15733
 cloud giant~
 a cloud giant~
@@ -444,10 +528,12 @@ A cloud giant laughs mercilessly at you. Hmph.
 These emissaries are here to form an alliance with the forces of Mount Doom.
 They do not take kindly to intrusions.
 ~
-2|32|64 512 -1000 S
+98 512 -1000 S
 73 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< cloud_giant~ common~
+
 #15734
 ogre~
 an ogre servant~
@@ -457,24 +543,28 @@ This fellow may seem huge to you, but by giant standards he's a veritable
 runt, as they never cease to point out to him as he makes his way about,
 serving food and drinks in between kicks to the head.
 ~
-2|64|128 512 -400 S
+194 512 -400 S
 41 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< ogre~ common~
+
 #15735
 ogre mage~
 an ogre mage~
-An ogre mage glares suspicously at you.
+An ogre mage glares suspiciously at you.
 ~
 These eastern cousins of the ogres and giants of the west have been invited
 here to form an alliance with the troops of Krothgar. They are deeply
 suspicious of the arrangement, however, and view all comers with the same
 degree of caution, but not aggression.
 ~
-2|64 8|16|128|512 -1000 S
+66 152 -1000 S
 66 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< ogre_mage~ common~
+
 #15736
 troll~
 a troll~
@@ -483,10 +573,12 @@ A troll foot soldier yawns loudly.
 These grotesques were bred for combat, not sentry duty, and the boredom is
 almost killing them. They don't even notice your presence.
 ~
-2|8|64 512 -1000 S
+74 0 -1000 S
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< troll~ common~
+
 #15737
 ettin~
 an ettin~
@@ -495,10 +587,12 @@ An ettin turns both its heads to stare at you.
 This two-headed giant is a guard of the more important inhabitants of the
 fortress. He takes his duties very seriously.
 ~
-2|64 512 -1000 S
+66 0 -1000 S
 71 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< ettin~ common~
+
 #15738
 chief assassin~
 the chief assassin~
@@ -508,10 +602,13 @@ This beauty is actually the lethal head of Krothgar's elite assassins, who
 have achieved more for his cause than a dozen armies. She asks for no quarter,
 and nor does she give any herself.
 ~
-2|64 8|512|8192 -1000 S
+66 8712 -1000 S
 72 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ elite~
+MobWeight 65
+
 #15739
 assassin~
 an assassin~
@@ -520,10 +617,14 @@ An assassin prepares for combat.
 This woman is a member of Krothgar's assassin company, and has slain more
 men and women than any one hundred of his regular soldiers.
 ~
-2|32|64 512 -1000 S
+98 512 -1000 S
 64 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+MobHeight 170
+MobWeight 65
+
 #15740
 drow ambassador~
 a drow ambassador~
@@ -532,10 +633,12 @@ A drow ambassador snarls at you.
 This priestess is here to secure an alliance between her people and Krothgar's
 forces. She is not happy about your intrusion into this matter.
 ~
-2|32|64|128 8|16|128|512 -1000 S
+226 152 -1000 S
 68 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< drow~ rare~
+
 #15741
 warg~
 a warg~
@@ -543,10 +646,12 @@ A hairy warg patrols for trespassers here.
 ~
 This beast is a servant of the hill giants who patrol the plains of Doom.
 ~
-32|64 32|512 -1000 S
+96 512 -1000 S
 58 0 0 0d0+0 0d0+0
-36 0
+32 0
 8 8 1
+< warg~ common~
+
 #15742
 ghoul~
 a bloodthirsty ghoul~
@@ -554,10 +659,12 @@ A bloodthirsty ghoul slavers uncontrollably.
 ~
 This hideous undead wants to feast on your flesh!
 ~
-32|64 512 -1000 S
+96 512 -1000 S
 63 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< ghoul~ common~
+
 #15743
 vampire~
 a vampire~
@@ -566,10 +673,13 @@ A vampire smiles at you...
 This vamp is treacherous and deadly. You can see why Krothgar likes having
 her around...
 ~
-2|64|128 8|128|512|524288|1048576 -1000 S
+194 1573512 -1000 S
 71 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+MobWeight 65
+
 #15744
 lich~
 an ancient lich~
@@ -580,10 +690,12 @@ Buried within is the old lord of the Fortress, who was imprisoned in here
 by the forces of Good ages ago. And now you have woken him up. Way to go
 slick.
 ~
-2|8|64 4|8|16|32|128|512|8192|524288 -1000 S
+74 532668 -1000 S
 81 0 0 0d0+0 0d0+0
 0 0
-8 8 0
+8 8 1
+< lich~ elite~
+
 #15745
 stone golem~
 a stone golem~
@@ -593,21 +705,29 @@ This soulless automaton was created by Krothgar's fell evil priests to
 serve him as a bodyguard (for appearance's sake only- he scarcely has need
 of one) and an executioner. It will kill on a command.
 ~
-2|64 0 0 S
+66 0 0 S
 68 0 0 0d0+0 0d0+0
-304 0
+0 0
 8 8 0
+< stone_golem~ common~
+
 #15746
 keeper~
 The keeper of the mutant pit~
 The Keeper of the Mutant Pit snarls angrily at you.
 ~
-
+The keeper is a scarred, hulking humanoid who plainly enjoys tending the
+horrors in the pit. He watches you with a malicious grin.
 ~
-2|32|64 512|8192 -1000 S
+98 8704 -1000 S
 63 0 0 0d0+0 0d0+0
-0 0
-8 8 0
+17179869184 0
+8 8 1
+< mutant_humanoid~ common~
+MobHeight 210
+MobWeight 150
+MobAttackParts 17179869184
+
 #15747
 naga princess~
 a naga princess~
@@ -617,10 +737,12 @@ This snake with a woman's head seems unimpressed by your intrusion, but
 she refrains from attacking, hoping that the guards of the castle will see
 to you so she doesn't have to expend energy fighting.
 ~
-2|8|64 8|128|512 -1000 S
+74 648 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< naga~ rare~
+
 #0
 
 
@@ -724,7 +846,7 @@ iron fist~
 the iron fist~
 The legendary iron fist lies here.~
 ~
-5 2|16|64|512|4096 1|128
+5 4690 8193
 0~ 0~ 0~ 0~
 10 40000 0
 A
@@ -733,6 +855,7 @@ A
 17 10
 A
 19 10
+
 #15707
 barbed flail~
 a demon's barbed flail~
@@ -900,32 +1023,34 @@ dragon scale~
 a dragon scale~
 A huge dragon scale has been dropped here.~
 ~
-9 2|16|512 1|512
-0~ 0~ 0~ 0~
+9 67109394 513
+0~ 7~ 0~ 0~
 10 0 0
 A
 17 -18
 A
 23 -5
+
 #15725
 tooth~
 a dragon tooth~
 A dragon's tooth lies here.~
 ~
-5 2|16|512 1|16384
-0~ 0~ 0~ 11~
+5 67109394 8193
+1~ 0~ 0~ 11~
 10 0 0
 A
 18 10
 A
 19 5
+
 #15726
 claw~
 dragon claws~
 A pair of dragon claws is here.~
 ~
-9 2|16|512 1|128
-0~ 0~ 0~ 0~
+9 67109394 129
+0~ 4~ 0~ 0~
 10 0 0
 A
 2 -2
@@ -933,13 +1058,14 @@ A
 18 4
 A
 19 4
+
 #15727
 hide~
 a dragon hide~
 A dragon hide is piled up here.~
 ~
-9 2|16|512 1|1024
-0~ 0~ 0~ 0~
+9 67109394 1025
+0~ 7~ 0~ 0~
 10 0 0
 A
 13 15
@@ -949,6 +1075,7 @@ A
 23 -2
 A
 24 -2
+
 #15728
 brazier~
 a bronze brazier~
@@ -1489,7 +1616,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -1516,7 +1643,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -1543,7 +1670,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -1570,7 +1697,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -1597,7 +1724,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -1670,7 +1797,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -1695,10 +1822,10 @@ S
 #15717
 The Upper Slopes of Mount Doom~
 You are steadily drawing near the summit. The ground has become quite smooth
-here, to the point of sliperiness, and you stop more than once to regain your
+here, to the point of slipperiness, and you stop more than once to regain your
 footing on the glassy obsidian that coats the upper slopes. The fortress
-of Lord Krogthar looms closer than ever now, and you mentally prepare
-yourself for the the upcoming battles. The foes you have fought so far have
+of Lord Krothgar looms closer than ever now, and you mentally prepare
+yourself for the upcoming battles. The foes you have fought so far have
 been minor compared to those to come.
 ~
 0 0 5
@@ -1722,10 +1849,10 @@ S
 #15718
 The Upper Slopes of Mount Doom~
 You are steadily drawing near the summit. The ground has become quite smooth
-here, to the point of sliperiness, and you stop more than once to regain your
+here, to the point of slipperiness, and you stop more than once to regain your
 footing on the glassy obsidian that coats the upper slopes. The fortress
-of Lord Krogthar looms closer than ever now, and you mentally prepare
-yourself for the the upcoming battles. The foes you have fought so far have
+of Lord Krothgar looms closer than ever now, and you mentally prepare
+yourself for the upcoming battles. The foes you have fought so far have
 been minor compared to those to come.
 
 The fortress lies directly north of here.
@@ -1751,10 +1878,10 @@ S
 #15719
 The Upper Slopes of Mount Doom~
 You are steadily drawing near the summit. The ground has become quite smooth
-here, to the point of sliperiness, and you stop more than once to regain your
+here, to the point of slipperiness, and you stop more than once to regain your
 footing on the glassy obsidian that coats the upper slopes. The fortress
-of Lord Krogthar looms closer than ever now, and you mentally prepare
-yourself for the the upcoming battles. The foes you have fought so far have
+of Lord Krothgar looms closer than ever now, and you mentally prepare
+yourself for the upcoming battles. The foes you have fought so far have
 been minor compared to those to come.
 ~
 0 0 5
@@ -1780,7 +1907,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -1853,7 +1980,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -1878,10 +2005,10 @@ S
 #15724
 The Upper Slopes of Mount Doom~
 You are steadily drawing near the summit. The ground has become quite smooth
-here, to the point of sliperiness, and you stop more than once to regain your
+here, to the point of slipperiness, and you stop more than once to regain your
 footing on the glassy obsidian that coats the upper slopes. The fortress
-of Lord Krogthar looms closer than ever now, and you mentally prepare
-yourself for the the upcoming battles. The foes you have fought so far have
+of Lord Krothgar looms closer than ever now, and you mentally prepare
+yourself for the upcoming battles. The foes you have fought so far have
 been minor compared to those to come.
 
 The Fortress lies directly east of here.
@@ -1905,11 +2032,11 @@ D3
 0 -1 15723
 S
 #15725
-Outside the Fortress of Lord Korgthar~
+Outside the Fortress of Lord Krothgar~
 You have finally reached the summit, and are standing beneath the gates of
 the Fortress, which you may climb up to by means of an iron staircase. You
 can sense many pairs of eyes upon you, and you wonder how far you will be
-permitted to go before Korgthar's forces combine and crush you.
+permitted to go before Krothgar's forces combine and crush you.
 ~
 0 0 5
 D0
@@ -1936,10 +2063,10 @@ S
 #15726
 The Upper Slopes of Mount Doom~
 You are steadily drawing near the summit. The ground has become quite smooth
-here, to the point of sliperiness, and you stop more than once to regain your
+here, to the point of slipperiness, and you stop more than once to regain your
 footing on the glassy obsidian that coats the upper slopes. The fortress
-of Lord Krogthar looms closer than ever now, and you mentally prepare
-yourself for the the upcoming battles. The foes you have fought so far have
+of Lord Krothgar looms closer than ever now, and you mentally prepare
+yourself for the upcoming battles. The foes you have fought so far have
 been minor compared to those to come.
 
 The Fortress lies due west of here.
@@ -1967,7 +2094,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -2040,7 +2167,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -2065,10 +2192,10 @@ S
 #15731
 The Upper Slopes of Mount Doom~
 You are steadily drawing near the summit. The ground has become quite smooth
-here, to the point of sliperiness, and you stop more than once to regain your
+here, to the point of slipperiness, and you stop more than once to regain your
 footing on the glassy obsidian that coats the upper slopes. The fortress
-of Lord Krogthar looms closer than ever now, and you mentally prepare
-yourself for the the upcoming battles. The foes you have fought so far have
+of Lord Krothgar looms closer than ever now, and you mentally prepare
+yourself for the upcoming battles. The foes you have fought so far have
 been minor compared to those to come.
 ~
 0 0 5
@@ -2092,10 +2219,10 @@ S
 #15732
 The Upper Slopes of Mount Doom~
 You are steadily drawing near the summit. The ground has become quite smooth
-here, to the point of sliperiness, and you stop more than once to regain your
+here, to the point of slipperiness, and you stop more than once to regain your
 footing on the glassy obsidian that coats the upper slopes. The fortress
-of Lord Krogthar looms closer than ever now, and you mentally prepare
-yourself for the the upcoming battles. The foes you have fought so far have
+of Lord Krothgar looms closer than ever now, and you mentally prepare
+yourself for the upcoming battles. The foes you have fought so far have
 been minor compared to those to come.
 
 The Fortress lies due south of here.
@@ -2121,10 +2248,10 @@ S
 #15733
 The Upper Slopes of Mount Doom~
 You are steadily drawing near the summit. The ground has become quite smooth
-here, to the point of sliperiness, and you stop more than once to regain your
+here, to the point of slipperiness, and you stop more than once to regain your
 footing on the glassy obsidian that coats the upper slopes. The fortress
-of Lord Krogthar looms closer than ever now, and you mentally prepare
-yourself for the the upcoming battles. The foes you have fought so far have
+of Lord Krothgar looms closer than ever now, and you mentally prepare
+yourself for the upcoming battles. The foes you have fought so far have
 been minor compared to those to come.
 ~
 0 0 5
@@ -2150,7 +2277,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -2223,7 +2350,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -2250,7 +2377,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -2277,7 +2404,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -2304,7 +2431,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -2331,7 +2458,7 @@ The Foothills of Mount Doom~
 You have come to the base of the mountain. From here you may continue to
 slowly make your way up the mountain, or head back to the eerie plains below.
 The ground here is rocky and treacherous, dotted by small crevices in the
-volcanic rock and jagged shards of granite protrustions. The wind is even
+volcanic rock and jagged shards of granite protrusions. The wind is even
 stronger here than on the plains, and you fancy you can hear voices and
 screams.
 ~
@@ -2565,8 +2692,8 @@ D5
 S
 #15751
 The Cell Block~
-Here the prisoner of Krogthar are kept. There are not many cells, as the
-Lord Korgthar is not fond of taking prisoners (hassles, hassles...). If
+Here the prisoner of Krothgar are kept. There are not many cells, as the
+Lord Krothgar is not fond of taking prisoners (hassles, hassles...). If
 you think security is a little lax, think of what lurks outside to deter
 potentianl escapees...
 ~
@@ -2612,8 +2739,8 @@ D0
 S
 #15754
 The Cell Block~
-Here the prisoner of Krogthar are kept. There are not many cells, as the
-Lord Korgthar is not fond of taking prisoners (hassles, hassles...). If
+Here the prisoner of Krothgar are kept. There are not many cells, as the
+Lord Krothgar is not fond of taking prisoners (hassles, hassles...). If
 you think security is a little lax, think of what lurks outside to deter
 potentianl escapees...
 ~
@@ -2709,7 +2836,7 @@ D3
 S
 #15760
 Assassins' Quarters~
-In this room reside some of the assassins that serve Korthgar. He may not
+In this room reside some of the assassins that serve Krothgar. He may not
 be the brightest of tyrants, but Krothgar was smart enough to work out it was
 easier to send a single assassin to slay a king and collapse an empire than
 it was to conquer it by brute force. His assassins live in comfort, as he
@@ -2736,7 +2863,7 @@ D2
 S
 #15762
 Assassins' Quarters~
-In this room reside some of the assassins that serve Korthgar. He may not
+In this room reside some of the assassins that serve Krothgar. He may not
 be the brightest of tyrants, but Krothgar was smart enough to work out it was
 easier to send a single assassin to slay a king and collapse an empire than
 it was to conquer it by brute force. His assassins live in comfort, as he
@@ -2855,7 +2982,7 @@ D5
 S
 #15769
 Guard Quarters~
-This rooms is full of messy bunks and snoring guards. Dice and cards are
+This room is full of messy bunks and snoring guards. Dice and cards are
 scattered across the filthy stone floor, and rats gnaw at the boots of the
 guards.
 ~
@@ -2867,7 +2994,7 @@ D0
 S
 #15770
 Guard Quarters~
-This rooms is full of messy bunks and snoring guards. Dice and cards are
+This room is full of messy bunks and snoring guards. Dice and cards are
 scattered across the filthy stone floor, and rats gnaw at the boots of the
 guards.
 ~
@@ -3231,7 +3358,7 @@ The Unholy Temple~
 You have entered the grounds of the unholy temple of the Fortress. Screaming
 virgins are torn asunder in foul rituals upon altars soaked with the blood
 of thousands of innocents while evil priests look on and pray for a visitation
-from their gods. Down from here lairs Jher, ally of Krogthar.
+from their gods. Down from here lairs Jher, ally of Krothgar.
 ~
 0 1|8 0
 D0
@@ -3626,6 +3753,7 @@ G 1 15758 0 0                     gives key
 M 1 15736 2 15771                  loads trolls
 E 1 15747 1 16                    wields pole arm
 E 1 15748 1 5                     wears chainmail
+M 1 15734 1 15772                  loads the ogre servant
 *
 M 1 15731 3 15773                  loads frost giants
 E 1 15741 1 16                    wields sword
@@ -3656,9 +3784,12 @@ M 1 15704 1 15782                  loads arch mage
 E 1 15709 1 17                    holds staff
 E 1 15710 1 12                    wears robes
 G 1 15711 0 0                     gives dust
+M 1 15724 1 15782                  loads the archmage familiar
 *
 M 1 15716 1 15783                  loads fire elemental
 G 1 15728 0 0                     gives brazier
+M 1 15717 1 15783                  loads the stranded efreeti
+O 1 15729 1 15783                  loads the spent flask
 M 1 15726 1 15784                  loads earth elemental
 G 1 15737 0 0                     gives stone
 M 1 15727 1 15785                  loads water elemental
@@ -3774,8 +3905,7 @@ S
 
 #SPECIALS
 M  15701 spec_cast_judge                         krothgar
-M  15702 spec_executioner                        golem
-M  15703 spec_demon                              demon prince
+M  15702 spec_executioner_local                        golem
 M  15704 spec_cast_mage                          arch mage
 M  15705 spec_cast_cleric                        high priest
 M  15706 spec_guard                              guard
@@ -3783,35 +3913,29 @@ M  15707 spec_fido                               destrier
 M  15708 spec_cast_mage                          mage
 M  15709 spec_cast_cleric                        priest
 M  15710 spec_guard                              guard
-M  15711 spec_breath_fire                        red dragon
-M  15712 spec_breath_acid                        black dragon
-M  15713 spec_breath_frost                       white dragon
-M  15714 spec_breath_lightning                   blue dragon
-M  15715 spec_breath_gas                         green dragon
-M  15716 spec_breath_fire                        fire elemental
+M  15715 spec_breath_gas_anatomical                         green dragon
+M  15716 spec_breath_fire_anatomical                        fire elemental
 M  15717 spec_cast_mage                          efreeti
 M  15718 spec_cast_cleric                        shedu
 M  15722 spec_fido                               mutant
-M  15723 spec_breath_any                         hydra
+M  15723 spec_breath_any_anatomical                         hydra
 M  15724 spec_thief                              quasit
 M  15725 spec_demon                              succubus
 M  15728 spec_breath_gas                         air elemental
-M  15729 spec_breath_fire                        hell hound
 M  15733 spec_cast_cleric                        cloud giant
 M  15734 spec_janitor                            ogre servant
-M  15735 spec_cast_mage                          ogre mage
 M  15736 spec_fido                               troll
 M  15737 spec_guard                              ettin
 M  15738 spec_cast_mage                          chief assassin
 M  15739 spec_thief                              assassins
 M  15740 spec_cast_cleric                        drow
 M  15741 spec_fido                               warg
-M  15742 spec_fido                               ghoul
-M  15743 spec_cast_undead                        vampire
+M  15742 spec_fido
+N 15742 2 spec_ghoul
+P 15742 50 50 0
 M  15744 spec_cast_mage                          lich
-M  15745 spec_executioner                        stone golem
-M  15746 spec_poison                             keeper
-M  15747 spec_poison                             naga
+M  15745 spec_executioner_local                        stone golem
+M  15746 spec_poison_bite                             keeper
 S
 
 

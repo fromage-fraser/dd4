@@ -1429,18 +1429,13 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "ogre_mage", "humanoid", "icon1", "icon2",
-                0, 0,
-                0, 0,
+                ACT_REGENERATOR, AFF_INFRARED | AFF_FLYING,
+                BODY_HUGE | PART_HORNS, 0,
                 0, 0, 0,
                 0, 0, 0, 0,
-                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
-                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
-                "", "", "",
-                0,
-                MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE,
-                CREATURE_FAMILY_OGRE_MAGE,
-                MOB_TEMPLATE_UNSET
+                320, 200, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_cast_mage", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_OGRE_MAGE, MOB_TEMPLATE_UNSET
         },
         {
                 "giant", "humanoid", "icon1", "icon2",
@@ -7961,6 +7956,56 @@ const struct mob_type mob_table[MAX_MOB] =
                 150, 100, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "adult_red_dragon", "dragon", "icon1", "icon2",
+                ACT_FEAR_AURA, AFF_FLYING | AFF_INFRARED | AFF_DETECT_INVIS | AFF_DETECT_HIDDEN,
+                BODY_HUGE | PART_HORNS, 0,
+                RES_MAGIC, 0, RES_FIRE,
+                0, 0, 0, 0,
+                600, 15000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_fire_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 4000
+        },
+        {
+                "cloud_giant", "humanoid", "icon1", "icon2",
+                0, 0,
+                BODY_HUGE, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                732, 5200, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_giant", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_GIANT, MOB_TEMPLATE_UNSET
+        },
+        {
+                "shedu", "quadrupedal_mammal", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_NO_SPEECH | PART_WINGS | PART_TAIL | PART_HOOVES, PART_HOOVES,
+                RES_MAGIC, 0, 0,
+                0, 0, 0, 0,
+                150, 350, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 240
+        },
+        {
+                "mutant_humanoid", "humanoid", "icon1", "icon2",
+                0, 0,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                200, 140, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "naga", "serpentine_reptile", "icon1", "icon2",
+                0, 0,
+                BODY_NO_SPEECH | BODY_HUGE | PART_EAR | PART_FANGS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                100, 180, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_poison_bite", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 610
         }
 };
 
@@ -8468,6 +8513,8 @@ static const CREATURE_TRAIT_CHANGE brownie_trait_changes[] =
 };
 static const CREATURE_TRAIT_CHANGE adult_green_dragon_trait_changes[] =
 {
+        {CREATURE_TRAIT_BODY_WEAPON_LOOT, 1},
+        {CREATURE_TRAIT_BODY_ARMOUR_LOOT, 1},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -20}
 };
 
@@ -8594,6 +8641,8 @@ static const CREATURE_TRAIT_CHANGE polar_bear_trait_changes[] =
 };
 static const CREATURE_TRAIT_CHANGE adult_cold_lightning_dragon_traits[] =
 {
+        {CREATURE_TRAIT_BODY_WEAPON_LOOT, 1},
+        {CREATURE_TRAIT_BODY_ARMOUR_LOOT, 1},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -20}
 };
 static const CREATURE_TRAIT_CHANGE frost_giant_trait_changes[] =
@@ -9049,6 +9098,8 @@ static const CREATURE_TRAIT_CHANGE undead_draconian_trait_changes[] =
 };
 static const CREATURE_TRAIT_CHANGE adult_black_dragon_trait_changes[] =
 {
+        {CREATURE_TRAIT_BODY_WEAPON_LOOT, 1},
+        {CREATURE_TRAIT_BODY_ARMOUR_LOOT, 1},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -16}
 };
 static const CREATURE_TRAIT_CHANGE ancient_green_dragon_trait_changes[] =
@@ -9725,6 +9776,36 @@ static const CREATURE_TRAIT_CHANGE beastman_trait_changes[] =
         {CREATURE_TRAIT_NATURAL_ARMOUR, -4}
 };
 
+static const CREATURE_TRAIT_CHANGE adult_red_dragon_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -20},
+        {CREATURE_TRAIT_BODY_WEAPON_LOOT, 1},
+        {CREATURE_TRAIT_BODY_ARMOUR_LOOT, 1}
+};
+static const CREATURE_TRAIT_CHANGE cloud_giant_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -10}
+};
+static const CREATURE_TRAIT_CHANGE shedu_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+static const CREATURE_TRAIT_CHANGE naga_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -5}
+};
+static const CREATURE_TRAIT_CHANGE ogre_mage_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+
+/* This older child profile keeps its established body-part loot policy. */
+static const CREATURE_TRAIT_CHANGE ancient_black_dragon_trait_changes[] =
+{
+        {CREATURE_TRAIT_BODY_WEAPON_LOOT, 0},
+        {CREATURE_TRAIT_BODY_ARMOUR_LOOT, 0}
+};
+
 /* Add body defaults here when a reviewed species needs them. */
 static const CREATURE_TRAIT_CHANGE detached_body_parts_traits[] =
 {
@@ -10118,6 +10199,11 @@ static const CREATURE_TRAIT_CHANGE marble_limb_traits[] =
 
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
+        {"adult_red_dragon", NULL, adult_red_dragon_trait_changes, TRAIT_ITEMS(adult_red_dragon_trait_changes)},
+        {"cloud_giant", NULL, cloud_giant_trait_changes, TRAIT_ITEMS(cloud_giant_trait_changes)},
+        {"shedu", NULL, shedu_trait_changes, TRAIT_ITEMS(shedu_trait_changes)},
+        {"naga", NULL, naga_trait_changes, TRAIT_ITEMS(naga_trait_changes)},
+        {"ogre_mage", NULL, ogre_mage_trait_changes, TRAIT_ITEMS(ogre_mage_trait_changes)},
         {"fire_orb", "fire_elemental", NULL, 0},
         {"elemental_golem", NULL, elemental_golem_trait_changes, TRAIT_ITEMS(elemental_golem_trait_changes)},
         {"greater_demon", NULL, greater_demon_trait_changes, TRAIT_ITEMS(greater_demon_trait_changes)},
@@ -10395,7 +10481,7 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"draconian", NULL, draconian_trait_changes, TRAIT_ITEMS(draconian_trait_changes)},
         {"undead_draconian", NULL, undead_draconian_trait_changes, TRAIT_ITEMS(undead_draconian_trait_changes)},
         {"adult_black_dragon", NULL, adult_black_dragon_trait_changes, TRAIT_ITEMS(adult_black_dragon_trait_changes)},
-        {"ancient_black_dragon", "adult_black_dragon", NULL, 0},
+        {"ancient_black_dragon", "adult_black_dragon", ancient_black_dragon_trait_changes, TRAIT_ITEMS(ancient_black_dragon_trait_changes)},
         {"horned_owl", "hawk", NULL, 0},
         {"ancient_green_dragon", NULL, ancient_green_dragon_trait_changes, TRAIT_ITEMS(ancient_green_dragon_trait_changes)},
         {"phase_dragon", NULL, phase_dragon_trait_changes, TRAIT_ITEMS(phase_dragon_trait_changes)},

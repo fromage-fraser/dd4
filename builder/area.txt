@@ -16293,3 +16293,81 @@ No matching Tower source exists. Keep testing both conversion directions
 when a current source exists, with semantic round trips and unchanged
 source exports. All measurements remain descriptive whole cm and kg.
 No materials pass, new area field, ACT bit or trait identifier is added.
+
+Mount Doom
+
+Mount Doom uses five new archetypes on existing body species:
+adult_red_dragon, cloud_giant, shedu, mutant_humanoid and naga.
+Ogre_mage is now a complete profile rather than a development placeholder.
+No body species, trait identifier, special function or area field is added.
+
+Adult_red_dragon uses flight, HUGE, fear, magic resistance, fire immunity,
+natural armour -20 and anatomical fire breath. The other four colours use
+their existing profiles and their own acid, frost, lightning or gas breath.
+The local green dragon selects the anatomical gas wrapper. Do not infer an
+exact dragon age from the tower's description of especially large dragons.
+
+The adult colour profiles use the existing body_weapon_loot and
+body_armour_loot traits. TAKE-able attached rewards detach as ordinary loot
+when severed or when the mob dies. Non-TAKE parts still do not become loot.
+These traits do not create items or change the rewards' numbers. Mount
+Doom's tooth uses head region 1; scale and hide use torso region 7; claw
+armour uses leg/foreleg region 4. The equipped tooth replaces native fang
+fallback, without removing the dragons' other natural attacks. Regenerate
+heals trauma but does not recreate a severed item. No new general
+leg-trauma restriction is added for claw attacks.
+
+Keep the original equipment slots and rewards. Correct the iron fist and
+tooth wear flags to WIELD, matching their existing resets. The iron fist is
+a separate legendary weapon, not an attached body part. Preserve generated
+weapon damage, armour, all bonuses, TAKE, alignment flags and other flags.
+
+Cloud_giant is a 732 cm/5200 kg humanoid giant with HUGE and armour -10.
+Its ordinary rock special is overridden here by the existing full cleric
+role. Shedu has an equine quadruped body, a bearded human head, feathered
+wings, hooves, speech, flight, magic resistance and armour -6. This captive
+keeps his good alignment and cleric role; no full psionic suite is implied.
+
+Ogre_mage uses 320 cm/200 kg, horns, HUGE, infrared, flight, regeneration,
+armour -6 and mage casting. Its existing target family stays ogre_mage.
+Do not add unrelated player abilities or a full transformation spell suite.
+Mutant_humanoid is a living organic humanoid, not a claim that every mutant
+has the same extra limbs or heads. The keeper has individual fangs for his
+native Venom bite. Naga has a woman's head on a serpent, without human
+arms or torso, and uses speech, HUGE, armour -5 and native Venom bite.
+Do not import the guardian naga's cleric role or assume it is a ghost.
+
+Elementals retain minds while being analgic and bloodless. Mindless belongs
+to the appropriate constructs. Preserve original speech/remains exceptions
+and recalculate XOR masks from the wanted final anatomy. In particular,
+duplicated no-arms/no-speech flags must not cancel the inherited animal body.
+
+Both golems retain their executioner role through spec_executioner_local,
+which does not import Midgaard guards. It is their sole special: no gas or
+slow opportunity is silently added. Keep the judge death knight, mage priest,
+cleric scientist, mage chief assassin and lich, demon succubus and cleric
+shedu/cloud giant/drow as full individual overrides. Troll/warg/mutant keep
+their scavenger roles. Ghoul uses fido/ghoul at 50/50; the dispatcher picks
+one per opportunity. Both routines can feed while idle; ghoul contact
+paralysis separately uses the same special weights after natural hits.
+Vampire uses its
+native routine instead of generic undead casting.
+
+Keep Boss Krothgar and Elite Marmandes. The inner guard, chief assassin and
+former lich king are Elite. Ten selected guardians/leaders are Rare and 33
+others Common. Rank HP applies once, and HP-based breath damage also grows.
+Preserve all authored aggression, passivity, WIMPY, quest flags and caps.
+
+Three formerly unplaced mobs have one reset each: efreeti 15717 in lab
+15783, quasit familiar 15724 with the archmage in 15782, and ogre servant
+15734 in guest corridor 15772. The existing spent flask 15729 resets on the
+laboratory floor. No other population caps or placements change. Population
+is 70 initially and 78 after refills, with 127/140 carried items.
+
+Use the consistent Krothgar spelling and matching media names. Correct the
+copied fire wording on non-fire dragons and the three male sex fields.
+Room flags, exits, locks and the authored extinct-volcano description stay.
+There is no current Mount Doom source pair. When a current source exists,
+test both .are-to-.src and .src-to-.are and preserve all game data.
+Measurements are descriptive whole centimetres and kilograms. No materials
+pass is part of this conversion.
