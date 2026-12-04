@@ -2,9 +2,9 @@ DRAGON'S DOMAIN
 SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
-Edition: 3 December 2026
-Based on master 82406d6c6cfd09d26941de52405a7c35a8ae4ce3 (PR #1045),
-with the accompanying Limbo changes.
+Edition: 4 December 2026
+Based on master f5c865d678dbf39d78bf9ffe1a1da871782e091d (PR #1046),
+with the accompanying Ultima changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,8 +15,8 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 42 bodies, 596 archetypes, 72 internal traits
-and 156 Scribe special names. Earlier area notes sometimes record the
+The current tables contain 42 bodies, 607 archetypes, 72 internal traits
+and 157 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
 The server code is the final authority. This is a dated guide, not a promise
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 596, so this single example would make 597.
+guide's checked revision it is 607, so this single example would make 608.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 596.
+valid index. This example would receive index 607.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 596;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 607;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 596; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 607; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-42 body rows, 596 archetype rows, 72 internal traits and 156 Scribe
+42 body rows, 607 archetype rows, 72 internal traits and 157 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -9159,6 +9159,29 @@ and keeps its existing stat scaling and opening attack.
 All current encounter ranks and reset caps are retained. The three Animate
 Dead servant prototypes keep their existing profiles and ghost override.
 
+Ultima
+
+Ultima uses eleven new archetypes on existing basic species. Its ordinary
+people use human with individual stature where the description calls for it.
+Information_wisp keeps a mind and soul and can exchange information.
+Ultima_gremlin is a head with hands and feet. Headless_humanoid keeps its
+arms, legs and heart. Gazer has functional eyes and a confusing gaze.
+Ultima_gargoyle is a living winged humanoid. Undead_winged_demon is the
+area's explicitly undead daemon. Guardian_manifestation is the big red
+head described by both the mobile and its trophy. Sandtrap and reaper
+use tentacles. Seahorse represents a small ordinary animal.
+
+The mimic has equal adhesion and poison-spit selection chances. Poison
+spit uses its shaped pseudopod mouth. Arm trauma blocks it, and ordinary
+poison saves and immunities apply. The rooted reaper alternates tentacle
+grip with mage casting. The dragon uses anatomical fire breath. Mr. Smithy
+can speak and bite. Lord British regains speech and a heart and uses free
+adept healing. The bard's mandolin is an instrument held in slot 17.
+
+These are encounter-specific interpretations of Ultima's descriptions.
+An area mask is still XOR against the resolved template. Copying the old
+absent-organ bits onto a new body can accidentally cancel its anatomy.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
 These are the 42 current rows, including reserved. An index is not an
@@ -9214,7 +9237,7 @@ archetype; there is no new area field for body species.
 
 APPENDIX B. CURRENT ARCHETYPES
 ==============================
-All 596 current table rows follow, grouped by body. Numeric IDs are for
+All 607 current table rows follow, grouped by body. Numeric IDs are for
 cross-checking code only. Do not reorder the table or use an ID in source.
 h=height cm, w=whole kg, l=length cm; ?=unspecified measurement.
 Size is the resolved Small/Medium/Large metadata, separate from HUGE.
@@ -9230,7 +9253,7 @@ RESERVED (1)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-HUMANOID (185)
+HUMANOID (188)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9787,6 +9810,15 @@ HUMANOID (185)
   [594] medium_humanoid: h/w/l 175 / 75 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [599] headless_humanoid: h/w/l 175 / 80 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [603] ultima_gargoyle: h/w/l 200 / 110 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [604] undead_winged_demon: h/w/l 220 / 160 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 DRAGON (29)
 ------------
@@ -9950,7 +9982,7 @@ SERPENTINE_REPTILE (12)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_gas_anatomical; policy auto
 
-MYSTERIOUS_BEING (10)
+MYSTERIOUS_BEING (11)
 ----------------------
   [ 32] animated_mist: h/w/l ? / ? / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9982,6 +10014,9 @@ MYSTERIOUS_BEING (10)
   [526] mist_horror: h/w/l ? / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [597] information_wisp: h/w/l 30 / ? / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_innate_fade; policy auto
 
 WINGED_MAMMAL (9)
 -------------------
@@ -10307,7 +10342,7 @@ QUADRUPEDAL_MAMMAL (65)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-HEAD_ONLY (5)
+HEAD_ONLY (7)
 ---------------
   [ 44] preserved_head: h/w/l 30 / 5 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10324,8 +10359,14 @@ HEAD_ONLY (5)
   [314] chimera_dragon_head: h/w/l 75 / 50 / 100; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_any_anatomical; policy auto
+  [598] ultima_gremlin: h/w/l 35 / 8 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_thief; policy auto
+  [605] guardian_manifestation: h/w/l 250 / 300 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
-LIMBLESS_INVERTEBRATE (20)
+LIMBLESS_INVERTEBRATE (21)
 ---------------------------
   [ 48] rock_worm: h/w/l 150 / 8000 / 800; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10387,6 +10428,9 @@ LIMBLESS_INVERTEBRATE (20)
   [534] ingkludd: h/w/l 60 / 90 / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [600] gazer: h/w/l 100 / 60 / 100; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_confusing_gaze; policy auto
 
 LIMBLESS_CONSTRUCT (16)
 ------------------------
@@ -10625,7 +10669,7 @@ AMORPHOUS_ORGANISM (10)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_cast_mage; policy auto
 
-FISH (46)
+FISH (47)
 ----------
   [ 95] eel: h/w/l ? / 5 / 150; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10765,6 +10809,9 @@ FISH (46)
   [550] newborn_giant_seahorse: h/w/l 10 / ? / 15; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [606] seahorse: h/w/l 30 / 1 / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 QUADRUPEDAL_AMPHIBIAN (3)
 ---------------------------
@@ -10850,7 +10897,7 @@ CETACEAN (4)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_large_whale; policy auto
 
-INSECT_SWARM (2)
+INSECT_SWARM (3)
 ------------------
   [104] mosquito_swarm: h/w/l ? / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10858,6 +10905,9 @@ INSECT_SWARM (2)
   [105] wasp_swarm: h/w/l ? / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison; policy auto
+  [596] flying_insect_swarm: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 ARACHNID (9)
 --------------
@@ -10919,7 +10969,7 @@ ARACHNOID_HUMANOID (2)
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
         specials 1:spec_cast_mage, 2:spec_paralysing_bite; policy 70/30/0
 
-PLANT (12)
+PLANT (13)
 -----------
   [136] enchanted_oak: h/w/l 1500 / 10000 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10955,6 +11005,9 @@ PLANT (12)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_fido; policy auto
   [506] carnivorous_bush: h/w/l 150 / 60 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [602] reaper: h/w/l 300 / 400 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
@@ -11075,9 +11128,12 @@ CEPHALOPOD (9)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-LIVING_APPENDAGE (1)
+LIVING_APPENDAGE (2)
 ----------------------
   [293] giant_squid_tentacle: h/w/l ? / 100 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_tentacle_grip; policy auto
+  [601] sandtrap: h/w/l ? / 35 / 250; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_tentacle_grip; policy auto
 
@@ -11918,7 +11974,7 @@ ACT bits34-36 are retired/reserved, not spare racial-ability slots.
 
 APPENDIX E. CURRENT SCRIBE SPECIAL-FUNCTION NAMES
 ===============================================
-These are the 156 names currently accepted by Scribe. Use the exact spelling.
+These are the 157 names currently accepted by Scribe. Use the exact spelling.
 
     spec_aboleth
     spec_acid_spray
@@ -12035,6 +12091,7 @@ These are the 156 names currently accepted by Scribe. Use the exact spelling.
     spec_poison_claw
     spec_poison_contact
     spec_poison_palm
+    spec_poison_spit
     spec_prism_flash
     spec_psionic_thief
     spec_purple_grung
