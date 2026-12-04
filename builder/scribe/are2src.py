@@ -128,6 +128,7 @@ def objects(reader):
         row["type"] = reader.number()
         row["extra"] = reader.number()
         row["trap"] = [reader.number() for _ in range(3)] if row["extra"] & (1 << 21) else None
+        row["ego"] = reader.number() if row["extra"] & (1 << 2) else None
         row["wear"] = reader.number()
         row["values"] = [reader.string() for _ in range(4)]
         row["tail"] = [reader.number() for _ in range(3)]
@@ -302,6 +303,8 @@ def friendly(section):
             output.extend(field(k, v) for k, v in zip(["nm", "sh", "lo"], row["text"][:3]))
             output.extend([field("ty", row["type"]), field("ex", row["extra"]), field("we", row["wear"]),
                            field("wg", row["tail"][0]), field("osl", row["tail"][2])])
+            if row["ego"] is not None:
+                output.append(field("eg", row["ego"]))
             if row["trap"]:
                 trigger, damage, charges = row["trap"]
                 output.extend([field("trt", trigger), field("trd", damage + 1), field("trc", charges)])

@@ -8100,6 +8100,67 @@ const struct mob_type mob_table[MAX_MOB] =
                 450, 6000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_fido", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, 1200
+        },
+        /* Draagdim residents keep their individual jobs and scripts. */
+        {
+                "metal_guardian", "bipedal_construct", "icon1", "icon2",
+                ACT_OBJECT, AFF_MINDLESS,
+                BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                220, 250, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "half_elf", "humanoid", "icon1", "icon2",
+                0, AFF_INFRARED,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                165, 60, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "alaghi", "humanoid", "icon1", "icon2",
+                0, 0,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                183, 150, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "living_whirlpool", "environmental_hazard", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                BODY_HUGE | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS, 0,
+                0, 0, RES_DRAIN | RES_SLEEP | RES_CHARM | RES_PSYCHIC,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 600
+        },
+        {
+                "platinum_dragon", "dragon", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_HUGE, 0,
+                RES_MAGIC, 0, 0,
+                0, 0, 0, 0,
+                800, 20000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 4000
+        },
+        {
+                "vorc", "humanoid", "icon1", "icon2",
+                0, 0,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                100, 35, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
         }
 };
 
@@ -9917,6 +9978,24 @@ static const CREATURE_TRAIT_CHANGE tyrannosaur_trait_changes[] =
         {CREATURE_TRAIT_NATURAL_ARMOUR, -5}
 };
 
+static const CREATURE_TRAIT_CHANGE metal_guardian_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -10}
+};
+static const CREATURE_TRAIT_CHANGE half_elf_trait_changes[] =
+{
+        {CREATURE_TRAIT_SLEEP_RESISTANCE_PERCENT, 30},
+        {CREATURE_TRAIT_CHARM_RESISTANCE_PERCENT, 30}
+};
+static const CREATURE_TRAIT_CHANGE alaghi_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+static const CREATURE_TRAIT_CHANGE platinum_dragon_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -20}
+};
+
 /* Add body defaults here when a reviewed species needs them. */
 static const CREATURE_TRAIT_CHANGE detached_body_parts_traits[] =
 {
@@ -10310,6 +10389,10 @@ static const CREATURE_TRAIT_CHANGE marble_limb_traits[] =
 
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
+        {"metal_guardian", NULL, metal_guardian_trait_changes, TRAIT_ITEMS(metal_guardian_trait_changes)},
+        {"half_elf", NULL, half_elf_trait_changes, TRAIT_ITEMS(half_elf_trait_changes)},
+        {"alaghi", NULL, alaghi_trait_changes, TRAIT_ITEMS(alaghi_trait_changes)},
+        {"platinum_dragon", NULL, platinum_dragon_trait_changes, TRAIT_ITEMS(platinum_dragon_trait_changes)},
         {"giant_fly", NULL, giant_fly_trait_changes, TRAIT_ITEMS(giant_fly_trait_changes)},
         {"bloodbeast", NULL, bloodbeast_trait_changes, TRAIT_ITEMS(bloodbeast_trait_changes)},
         {"troglodyte", NULL, troglodyte_trait_changes, TRAIT_ITEMS(troglodyte_trait_changes)},

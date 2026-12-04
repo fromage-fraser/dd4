@@ -16469,3 +16469,78 @@ Use the documented commands:
   perl builder/scribe/scribe.pl example.src example.are
 Measurements are whole descriptive cm/kg;0 means unspecified, not weightless.
 No materials pass is part of this conversion.
+
+Draagdim
+
+Draagdim uses six new archetypes on existing bodies: metal_guardian,
+half_elf, alaghi, living_whirlpool, platinum_dragon and vorc. The catalogue
+has 44 body rows, 690 archetype rows, 73 traits and 158 Scribe special names.
+No new body, trait identifier, special function, ACT bit or native field
+is added. Most residents are ordinary humans with individual jobs.
+
+Metal guardians use bipedal_construct, ACT_OBJECT, Mindless, Bloodless,
+Analgic, Soulless, an inorganic body and natural armour -10. They are not
+given a complete golem immunity package. Half-elves use infrared and 30%
+Sleep/Charm resistance through existing traits, without player changes.
+Alaghi are broad hairy humanoids with armour -6; Firetongue's smaller
+measurements override the typical 183 cm/150 kg/Large body.
+
+Charybdis is a conscious living whirlpool. Cancel environmental_hazard's
+Mindless/Soulless and mental/life-drain immunities. Keep its headless,
+limbless, inorganic, corpse-free water body, poison/hold/paralysis immunity,
+explicit Bloodless/Analgic and mind/soul. NPCs already survive underwater;
+there is no new water-breathing flag. Its ordinary carried mast still
+drops on death. No new drowning, transfer or area attack is added.
+
+Rak'ben is a living platinum-coloured dragon, not a metal construct or
+Bahamut. Retain banker, nominal level 500, Common rank and no active special.
+The Vorc remains a living small humanoid; no unspecified fighting form
+is invented. Existing ghosts retain conscious souls, including the
+tormented victim's ability to feel pain. Analgic does not mean Mindless.
+Gold/silver healer orbs reuse enchanted_orb and safe spec_cast_orb. Both
+provide the same existing free service; no paid-healer tier is added.
+
+Reuse humanoid_avatar for both Thasei forms and script_controller for the
+two invisible helpers. Preserve all original rumour/transfer/punishment
+programs, all teacher rows, shops, services, deliberate specials, numerical
+levels, aggression/passivity, WIMPY, caps and room flags. Use anatomical
+wrappers for the two deliberate human breathers. Boss Aurak's HP-based
+breath scales with the approved rank; rank HP applies once.
+
+Three unplaced definitions now have cap 1 loads: palace butler 28000 in
+28188, hotel janitor 28003 in 28132 and court jester 28050 in 28189. Thasei 28058
+remains script-only. The eight gate guards wield their battleaxes and wear
+their jerkins on the body. Ring 28024 gains FINGER and Eyes 28011 gains HEAD;
+both keep HOLD, charged staff type, spells and all existing statistics.
+
+Ego-item authoring
+------------------
+`ex ego` enables the native optional ego-powers integer. Use the separate
+`eg` field for those powers; it is not the wear mask or v 0. For example:
+  ex ego
+  eg bloodlust
+  we take wield
+  v 0 0
+Numeric combinations are accepted too: eg 3 means Bloodlust|SoulStealer.
+Names: bloodlust,soul_stealer,firebrand,battle_terror,imbued,balanced,turret,
+turret_module,chained,strengthen,constructed,empowered,engraved,serrated,
+inscribed. Use spaces between names. Omitted eg defaults to 0 when ego is
+enabled. An eg field without ex ego is an error, including eg 0.
+The native order is type,extra,[three trap values],[ego value],wear,then
+four tilde-delimited object values. Cruorlech keeps Bloodlust 1 and
+TAKE|WIELD 8193; its original native record was already correct.
+
+Use both tools on Windows or Linux:
+  python builder/scribe/are 2 src.py server/area/example.are example.src
+  perl builder/scribe/scribe.pl example.src example.are
+Where a maintained pair exists, update and test both directions. Native
+fallback sections may preserve legacy fields; never assume a matching
+parser AST proves C-loaded ego/wear/value metadata is correct. No current
+Draagdim.src exists, so no new maintained source is introduced.
+
+All original quest exchanges, final sword delivery and five minstrel
+branches work. Do not rewrite their blank lines, nested ifs or get/curse
+sequence. Fix only the agreed small wording errors. Question-mark title
+28069 loses its question mark for a stable media name; retain the GUI's
+other literal punctuation and old filename aliases. Measurements remain
+whole descriptive cm/kg;0 means unspecified. No materials pass.
