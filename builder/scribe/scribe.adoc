@@ -20446,3 +20446,40 @@ nose's weight and particle/hazard measurements, remain unspecified.
 Individual masks XOR the resolved body, so copying old absent-organ
 bits onto the new profiles would cancel restored anatomy. No new area
 field, body flag, trait ID or radiation-damage system is introduced.
+
+== The Isle of Quake
+
+The Isle of Quake uses ten new archetypes under existing body species.
+Ants have mandibles, six legs and hearts. The ordinary ants and harmless
+snake gain no venom. Jellyfish use the existing sting attack verb, not
+a new poison special. The small crab has normal head, heart and pincers;
+the larger existing shore_crab profile is unchanged.
+
+The adult silver dragon reuses adult_silver_dragon, including cold
+immunity, magic resistance, fear, flight and its 400/9000/2400 height,
+weight and length. Silver_dragon_wyrmling uses 70/50/350, cold immunity,
+flight and natural armour -10, without adult fear or magic resistance.
+Both use spec_breath_silver, replacing fire with existing cold/paralysis
+breath. Keep their authored alignment, aggression and no-speech masks.
+
+The ordinary eagle can fly; its downy eaglet cannot. The huge snake
+keeps poison, the whale keeps its large-whale/swallow special, and the
+brown bear gains the existing hug. No new special function is added.
+Monkey and gorilla use humanoid hands and feet, not a winged body.
+
+The great sorcerer deliberately looks like a little white mouse. Keep
+its individual mage override and cancel the mouse's inherited NO_SPEECH
+with the individual XOR mask. Ordinary mice still cannot speak. Only
+the sorcerer and cannibal chief are Rare; the other 44 remain Common.
+
+Samuel's shop keeps its stock, prices, hours and NO_EXPERIENCE. Its
+former BANKER is replaced by NOCHARM, preserving charm protection.
+The actual teller keeps banking. Albertus keeps free adept healing,
+without becoming a paid healer. All other services and specials stay.
+
+Human defaults are 175 cm/75 kg. Individual measurements follow the
+explicit fat, tall, small or strong descriptions. Other new dimensions
+are whole-cm/whole-kg estimates; unknown masses stay unspecified.
+Preserve room flags, reset caps, equipment and deliberate behaviour.
+No matching Quake source exists in the current tree. This does not
+change the requirement to keep authored source/area pairs in sync.

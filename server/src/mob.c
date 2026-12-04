@@ -7608,6 +7608,106 @@ const struct mob_type mob_table[MAX_MOB] =
                 240, 600, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "ant", "insect", "icon1", "icon2",
+                0, 0,
+                PART_FANGS | PART_HUSK_SHELL, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 1
+        },
+        {
+                "cockatoo", "bird", "icon1", "icon2",
+                0, AFF_FLYING,
+                PART_CLAWS, PART_BEAK,
+                0, 0, 0,
+                0, 0, 0, 0,
+                40, 1, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 65
+        },
+        {
+                "eagle", "bird", "icon1", "icon2",
+                0, AFF_FLYING,
+                PART_CLAWS, PART_BEAK | PART_CLAWS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                65, 6, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 100
+        },
+        {
+                "eaglet", "bird", "icon1", "icon2",
+                0, 0,
+                PART_CLAWS, PART_BEAK,
+                0, 0, 0,
+                0, 0, 0, 0,
+                20, 1, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 30
+        },
+        {
+                "giant_ant", "insect", "icon1", "icon2",
+                0, 0,
+                PART_FANGS | PART_HUSK_SHELL, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                30, 10, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 90
+        },
+        {
+                "gorilla", "humanoid", "icon1", "icon2",
+                0, 0,
+                BODY_NO_SPEECH | PART_FANGS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                170, 180, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "monkey", "humanoid", "icon1", "icon2",
+                0, 0,
+                BODY_NO_SPEECH | PART_TAIL | PART_FANGS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                55, 8, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 95
+        },
+        {
+                "mountain_lion", "quadrupedal_mammal", "icon1", "icon2",
+                0, 0,
+                PART_TAIL | PART_PAWS | PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                75, 70, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 220
+        },
+        {
+                "silver_dragon_wyrmling", "dragon", "icon1", "icon2",
+                0, AFF_FLYING,
+                0, 0,
+                0, 0, RES_COLD,
+                0, 0, 0, 0,
+                70, 50, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_breath_silver", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 350
+        },
+        {
+                "small_crab", "crustacean", "icon1", "icon2",
+                0, 0,
+                PART_CLAWS, PART_CLAWS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                5, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 20
         }
 };
 
@@ -9290,6 +9390,28 @@ static const CREATURE_TRAIT_CHANGE stomach_dragon_trait_changes[] =
         {CREATURE_TRAIT_NATURAL_ARMOUR, -5}
 };
 
+static const CREATURE_TRAIT_CHANGE ant_trait_changes[] =
+{
+        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1}
+};
+static const CREATURE_TRAIT_CHANGE giant_ant_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -2}
+};
+static const CREATURE_TRAIT_CHANGE gorilla_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -2}
+};
+static const CREATURE_TRAIT_CHANGE small_crab_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -2},
+        {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 8}
+};
+static const CREATURE_TRAIT_CHANGE silver_dragon_wyrmling_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -10}
+};
+
 /* Add body defaults here when a reviewed species needs them. */
 static const CREATURE_TRAIT_CHANGE detached_body_parts_traits[] =
 {
@@ -9683,6 +9805,14 @@ static const CREATURE_TRAIT_CHANGE marble_limb_traits[] =
 
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
+        {"ant", NULL, ant_trait_changes, TRAIT_ITEMS(ant_trait_changes)},
+        {"giant_ant", "ant", giant_ant_trait_changes, TRAIT_ITEMS(giant_ant_trait_changes)},
+        {"gorilla", NULL, gorilla_trait_changes, TRAIT_ITEMS(gorilla_trait_changes)},
+        {"small_crab", NULL, small_crab_trait_changes, TRAIT_ITEMS(small_crab_trait_changes)},
+        {"mountain_lion", "lion", NULL, 0},
+        {"eagle", "hawk", NULL, 0},
+        {"eaglet", "hawk", NULL, 0},
+        {"silver_dragon_wyrmling", NULL, silver_dragon_wyrmling_trait_changes, TRAIT_ITEMS(silver_dragon_wyrmling_trait_changes)},
         {"stone_devil", NULL, stone_devil_trait_changes, TRAIT_ITEMS(stone_devil_trait_changes)},
         {"living_wall", NULL, living_wall_trait_changes, TRAIT_ITEMS(living_wall_trait_changes)},
         {"manes", NULL, manes_trait_changes, TRAIT_ITEMS(manes_trait_changes)},
