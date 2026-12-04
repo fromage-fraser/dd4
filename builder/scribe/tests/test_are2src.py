@@ -159,5 +159,43 @@ A test creature.~
         self.assertEqual(destination.read_text(encoding="utf-8"), "Keep my work.\n")
 
 
+    def ego_source(self, extra="ego", powers="eg bloodlust soul_stealer\n"):
+        return ("$area\nau Builder\nti Ego example\nls 1\nus 100\nle 0\nue 100\nbv 0\n"
+                "$obj\nvn 99003\nnm test sword\nsh a test sword\nlo A sword lies here.\n"
+                "ty weapon\nex " + extra + "\n" + powers +
+                "we take wield\nwg 5\nosl 0\nv0 0\nv1 4\nv2 8\nv3 3\n")
+
+    def test_ego_powers_stay_separate_from_wear_and_values(self):
+        original = self.rebuild(self.ego_source())
+        row = next(x.data for x in are2src.read_sections(original) if x.name == "OBJECTS")[0]
+        self.assertEqual((row["ego"], row["wear"], row["values"]),
+                         (3, 8193, ["0", "4", "8", "3"]))
+        converted, retained = are2src.convert(original, SCRIBE)
+        self.assertIn("eg 3\n", converted)
+        self.assertNotIn("OBJECTS", retained)
+        self.assertEqual([(x.name, x.data) for x in are2src.read_sections(original)],
+                         [(x.name, x.data) for x in are2src.read_sections(self.rebuild(converted))])
+
+    def test_ego_numeric_zero_and_omitted_powers(self):
+        for powers, expected in [("eg 3\n", 3), ("eg 0\n", 0), ("", 0)]:
+            original = self.rebuild(self.ego_source(powers=powers))
+            row = next(x.data for x in are2src.read_sections(original) if x.name == "OBJECTS")[0]
+            self.assertEqual(row["ego"], expected)
+            self.assertEqual(row["wear"], 8193)
+
+    def test_ego_and_trap_use_native_field_order(self):
+        original = self.rebuild(self.ego_source(extra="ego trap") +
+                                "trd fire\ntrt object\ntrc 2\n")
+        row = next(x.data for x in are2src.read_sections(original) if x.name == "OBJECTS")[0]
+        self.assertEqual(row["ego"], 3)
+        self.assertEqual(row["wear"], 8193)
+        self.assertEqual(row["trap"][2], 2)
+
+    def test_ego_field_requires_ego_extra_flag(self):
+        for powers in ["eg bloodlust\n", "eg 0\n"]:
+            with self.assertRaises(are2src.AreaError):
+                self.rebuild(self.ego_source(extra="magic", powers=powers))
+
+
 if __name__ == "__main__":
     unittest.main()

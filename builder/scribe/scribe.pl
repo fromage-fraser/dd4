@@ -202,7 +202,8 @@ my %mob_archetype = map { $_ => 1 } qw/
     ant cockatoo eagle eaglet giant_ant gorilla monkey mountain_lion silver_dragon_wyrmling small_crab
     acid_burrower air_demon air_dragon_elemental animated_refuse animated_stone_giant beastman demi_dragon earth_demon earth_dragon_elemental elemental_golem fire_dragon_elemental fire_orb greater_demon half_giant ice_giant_elemental lotus_elf riddle_imp slimer spider_centaur stone_dragon_statue storm_giant water_demon water_dragon_elemental winged_mutant
     adult_red_dragon cloud_giant shedu mutant_humanoid naga
-    animated_stuffed_bird maggot_swarm giant_fly mirror_demon bloodbeast troglodyte giant_spore_ball tyrannosaur scaled_demon stomach_dragon stone_devil
+    animated_stuffed_bird maggot_swarm giant_fly mirror_demon bloodbeast troglodyte giant_spore_ball tyrannosaur
+    metal_guardian half_elf alaghi living_whirlpool platinum_dragon vorc scaled_demon stomach_dragon stone_devil
 /;
 
 my %mob_act = (
@@ -697,6 +698,24 @@ my @wear_loc = qw/
         pouch       ranged
 /;
 
+my %obj_ego = (
+    bloodlust => 1,
+    soul_stealer => 2,
+    firebrand => 4,
+    battle_terror => 8,
+    imbued => 16,
+    balanced => 32,
+    turret => 64,
+    turret_module => 128,
+    chained => 256,
+    strengthen => 512,
+    constructed => 1024,
+    empowered => 2048,
+    engraved => 4096,
+    serrated => 8192,
+    inscribed => 16384,
+);
+
 my @trap_dam = qw/
         sleep       teleport    fire        cold
         acid        energy      blunt       pierce
@@ -1040,7 +1059,7 @@ while (1) {
                 next;
             }
 
-            next if &add_field_data(\%obj, $field, $data, 'vn nm sh lo ty ex we wg osl v0 v1 v2 v3 trd trt trc mi mt');
+            next if &add_field_data(\%obj, $field, $data, 'vn nm sh lo ty ex we wg osl v0 v1 v2 v3 trd trt trc eg mi mt');
             print "    line $line: obj: unknown field '$field'\n";
         }
 
@@ -1809,6 +1828,19 @@ foreach (0 .. $#objs) {
             print "$err $msg\n";
             $obj_errors{$obj{'line'}}++;
         }
+    }
+
+    # Ego powers are separate from ordinary extra and wear flags.
+    if (&add_bits($obj{'ex'}) & $obj_ex{'ego'}) {
+        $obj{'eg'} = 0 unless exists $obj{'eg'};
+        if ($msg = &get_multiple_flags(\%obj, 'eg', \%obj_ego, '')) {
+            print "$err $msg\n";
+            $obj_errors{$obj{'line'}}++;
+        }
+    }
+    elsif (exists $obj{'eg'}) {
+        print "$err field 'eg' requires the 'ego' extra flag\n";
+        $obj_errors{$obj{'line'}}++;
     }
 
     if ($msg = &get_multiple_flags(\%obj, 'we', \%obj_we, '')) {
@@ -3492,6 +3524,10 @@ if (@objs) {
 
         if (&add_bits($obj{'ex'}) & $obj_ex{'trap'}) {
             print AREA "$obj{'trt'} $obj{'trd'} $obj{'trc'} ";
+        }
+
+        if (&add_bits($obj{'ex'}) & $obj_ex{'ego'}) {
+            print AREA "$obj{'eg'} ";
         }
 
         print AREA "$obj{'we'}\n$obj{'v0'}~ $obj{'v1'}~ $obj{'v2'}~ "

@@ -57,10 +57,11 @@ The Butler stands here, ready if needed.
 The butler is impeccably dressed in servant's clothes and smiles pleasantly at
 you as he keeps a careful eye on the other servants of the house.
 ~
-2|4|64 8|32 200 S
+70 40 200 S
 15 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28056
 the rumour mill~
@@ -69,7 +70,7 @@ The rumour mill cranks out the rumour about the sword.
 ~
 Can't see him!
 ~
-2|64|65536 8|32 0 S
+65602 40 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 0
@@ -78,6 +79,7 @@ mpasound {gAs you wander the city you hear rumours about Silvre Blayde and a{x
 mpasound {gmagic sword.{x
 ~
 |
+< script_controller~ common~
 
 #28057
 Draagdim transfer~
@@ -86,7 +88,7 @@ Draagdim transfer mob trans when you have Cruorlech.
 ~
 Can't see him either.
 ~
-2|64|65536 8|32 0 S
+65602 40 0 S
 130 0 0 0d0+0 0d0+0
 0 0
 0 0 0
@@ -126,6 +128,7 @@ break
 endif
 ~
 |
+< script_controller~ common~
 
 #28053
 Thasei goddess~
@@ -136,7 +139,7 @@ Your heart beats faster and your blood burns at the sight of her.
 She's the most alluring being you've ever even imagined. Your soul
 yearns to be touched by her, to be embraced, to be consumed.
 ~
-2|64|8388608 8|32|128 0 S
+8388674 168 0 S
 999 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -159,6 +162,7 @@ mpgoto 28193
 cast 'complete heal'
 ~
 |
+< humanoid_avatar~ common~
 
 #28058
 2Thasei goddess~
@@ -169,7 +173,7 @@ Your heart beats faster and your blood burns at the sight of her.
 She's the most alluring being you've ever even imagined. Your soul
 yearns to be touched by her, to be embraced, to be consumed.
 ~
-2|64|8388608 8|32|128 0 S
+8388674 168 0 S
 999 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -183,6 +187,7 @@ chat {CBye now.{x
 cast disintegrate $n
 ~
 |
+< humanoid_avatar~ common~
 
 #28046
 gardener~
@@ -191,10 +196,11 @@ A gardener goes about his duties in the garden.
 ~
 The gardener looks back at you then goes silently back to his work.
 ~
-4|64 8|32 300 S
+68 40 300 S
 60 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28047
 Royal Guard Guardsman~
@@ -204,10 +210,11 @@ The Royal Guardsman stands at his post.
 The golden skin of the Royal Guardsman gleams with a definite metallic
 sheen.  He looks down at you with a completely blank expression.
 ~
-2|64 8|32|512|32768 300 S
+66 33320 300 S
 95 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< metal_guardian~ elite~
 
 #28048
 city guard~
@@ -216,10 +223,11 @@ A city guard stands at attention here.
 ~
 The city guard ignores you completely.
 ~
-2|64 8|32 300 S
+66 40 300 S
 50 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28049
 king Aurak~
@@ -228,13 +236,13 @@ King Aurak sits on his throne here.
 ~
 The King looks back at you... in a benevolent kind of way.
 ~
-2|64|128|8388608 8|32|128|512|8192|32768|524288 1000 S
+8388802 565928 1000 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
 >give_prog imperial favour document~
 if number($o) == 28092
-say I can't refuse the bearer of a imperial favour. Very well, I shall
+say I can't refuse the bearer of an imperial favour. Very well, I shall
 say issue orders to the Templar Warden to release the Magus tower key
 say to your keeping. Do with it what you will.
 mpoload 28093 1
@@ -247,6 +255,9 @@ give $o $n
 endif
 ~
 |
+< human~ boss~
+MobHeight 185
+MobWeight 90
 
 #28050
 jester Munky~
@@ -255,10 +266,12 @@ Munky the Jester capers around you telling rude jokes.
 ~
 "Whaddayoolookinat?"
 ~
-2|64 8|32|32768|524288 0 S
+66 557096 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
+MobWeight 65
 
 #28001
 High Quarter Guard~
@@ -269,10 +282,13 @@ The High Quarter guards are hand picked from the city watch, and are
 fearsome in their appearance.  Better keep on the right side of the law in
 this town!
 ~
-2|64 8|32 300 S
+66 40 300 S
 28 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ rare~
+MobHeight 185
+MobWeight 90
 
 #28002
 templar warden~
@@ -282,7 +298,7 @@ The Templar Warden of this Quarter proudly surveys his domain.
 The Templar Warden looks down his nose at you and demands to know what you
 want from him.
 ~
-2|64|128 8|32|128 1000 S
+194 168 1000 S
 999 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -303,6 +319,7 @@ give $o $n
 endif
 ~
 |
+< human~ common~
 
 #28003
 janitor~
@@ -311,10 +328,11 @@ The Janitor stands here, wiping his brow.
 ~
 The janitor looks at you and says "What the hell are you staring at?"
 ~
-4|128 8|32 0 S
+132 40 0 S
 21 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28004
 Groundskeeper~
@@ -323,10 +341,11 @@ The Groundskeeper hurries about his work keeping the park beautiful.
 ~
 The groundskeeper ignores you completely.
 ~
-4|64|128 8|32 0 S
+196 40 0 S
 15 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28005
 receptionist hotel~
@@ -335,7 +354,7 @@ The Hotel receptionist will sell you a room if you want one.
 ~
 She winks at you and gives you a sly smile.
 ~
-2|64|128 8|32 0 S
+194 40 0 S
 40 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -354,6 +373,7 @@ if ispc($n)
 endif
 ~
 |
+< human~ common~
 
 #28006
 citizen High Quarter~
@@ -362,10 +382,11 @@ The Citizen of the High Quarter stands here, looking completely clueless.
 ~
 The Citizen looks back at you!
 ~
-4|64|128 8|32 100 S
+196 40 100 S
 4 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28007
 baker~
@@ -375,10 +396,13 @@ The Baker stands here, behind the counter.
 This powerfully built man (obviously a former adventurer like yourself) is
 covered with flour and whistles cheerily as he waits for your order.
 ~
-2|64 8|32|128 750 S
+66 168 750 S
 72 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
+MobHeight 185
+MobWeight 100
 
 #28008
 Jeweller High Quarter~
@@ -388,7 +412,7 @@ The Jeweller of the High Quarter proudly hoards his wares.
 This snivelling little man radiates magic and you can see that his store is
 well defended.  Better not steal from him.
 ~
-2|4|64|128 8|32|128|8192 500 S
+198 8360 500 S
 75 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -399,6 +423,9 @@ mpoload 28098 1
 give plat $n
 ~
 |
+< human~ common~
+MobHeight 160
+MobWeight 55
 
 #28009
 Wizard Mage Shopkeeper~
@@ -407,7 +434,7 @@ The Wizard smiles benignly at you, hoping you'll buy something.
 ~
 This old looking human hides well the fact that he is a powerful sorcerer.
 ~
-2|64|128|8388608 8|32|128 1000 S
+8388802 168 1000 S
 81 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -445,6 +472,7 @@ say Do I look like the King to you? Give this to him and get me the Flame.
 give $o $n
 ~
 |
+< human~ rare~
 
 #28010
 Bar barkeep barman bartender~
@@ -453,10 +481,11 @@ The Barkeep stands here, efficiently cleaning glasses.
 ~
 He glances at you as he polishes the glass.
 ~
-2|64|128 8|32|128|8192 750 S
+194 8360 750 S
 54 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28011
 Deak Millionaire~
@@ -465,10 +494,13 @@ Deak looks like any other filthy rich person, fat and smug.
 ~
 He wears expensive clothing over his lard filled body.
 ~
-2|64|128|32768|16777216 8|32 0 S
+16810178 40 0 S
 15 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
+MobHeight 180
+MobWeight 160
 
 #28012
 Waiter~
@@ -477,20 +509,21 @@ The waiter is between orders at the moment.
 ~
 The Waiter looks back at you.  "Care to order?"
 ~
-2|64|128|32768|16777216 8|32 0 S
+16810178 40 0 S
 8 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28013
 Eva wife~
 Eva, the Warden's Wife~
-Eva, the Warden's wife, is one of the most beautiful woman you've ever seen.
+Eva, the Warden's wife, is one of the most beautiful women you've ever seen.
 ~
 Eva has eyes of emerald green, a body like an hourglass and legs that go on
 and on and on and on. Make no mistake, this woman is built!
 ~
-2|64|128 8|32|128|8192 500 S
+194 8360 500 S
 61 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -499,6 +532,9 @@ say Are you looking for my husband? He's on the city walls,
 say atop the watch tower.
 ~
 |
+< human~ common~
+MobHeight 178
+MobWeight 65
 
 #28014
 Rene Chef~
@@ -508,10 +544,11 @@ Rene the Chef twirls knives as he creates a new culinary masterpiece.
 Dressed impeccably in white chef's uniform, this culinary genius is fabled
 throughout the land as the best chef of ALL time. (Except for Bliss.)
 ~
-2|64|128|32768|16777216 8|32|128|8192 250 S
+16810178 8360 250 S
 25 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28015
 Spectre ghost ghostly~
@@ -520,10 +557,11 @@ A thin mist floats nearby.
 ~
 You can see right through it!
 ~
-2|64|8388608|16777216 8|32|524288 0 S
+25165890 524328 0 S
 88 0 0 0d0+0 0d0+0
-256 0
+0 0
 0 0 0
+< ghost~ common~
 
 #28016
 Jasmir~
@@ -536,7 +574,7 @@ His fame as an armourer and blacksmith is legendary.  rumours tell of his
 hand in the construction of the fabled "Armour of Daeron", but they are just
 rumours.
 ~
-2|64 8|32|128|8192 900 S
+66 8360 900 S
 65 0 0 0d0+0 0d0+0
 128 0
 0 0 1
@@ -555,6 +593,10 @@ give $o $n
 endif
 ~
 |
+< human~ rare~
+MobHeight 220
+MobWeight 150
+MobSize 2
 
 #28017
 apprentice~
@@ -563,10 +605,14 @@ Jasmir's apprentice stands near Jasmir, eagerly learning his trade.
 ~
 He's already developed the muscle mass to crush you like a bug.
 ~
-2|4|64|128 8|32 500 S
+198 40 500 S
 15 0 0 0d0+0 0d0+0
 128 0
 0 0 1
+< human~ common~
+MobHeight 210
+MobWeight 130
+MobSize 2
 
 #28018
 black mage magus robed~
@@ -575,7 +621,7 @@ The Black robed figure stands silently here.
 ~
 The figure stares into your soul, judging your character.
 ~
-2|64|128|1024|8388608|16777216 8|32|128|8192 360 S
+25167042 8360 360 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -584,6 +630,7 @@ mpecho The Black robed figures shifts beneath its robes.
 mpecho {dWhispered promises of power and wisdom enter your mind.{x
 ~
 |
+< human~ common~
 & 60 'teacher base'
 & 105 'weaponsmithing'
 & 105 'armoursmithing'
@@ -685,10 +732,11 @@ The {GGreen{x Mage stands here conjuring nature.
 ~
 He's {Ggreen{x. Imagine that.
 ~
-2|64|128 8|32|128|8192|524288 0 S
+194 532648 0 S
 28 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28020
 red mage~
@@ -697,10 +745,11 @@ The {RRed{x Mage stands here conjuring fire.
 ~
 He's {Rred{x. Imagine that.
 ~
-2|64 8|32|16777216 0 S
+66 16777256 0 S
 28 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28021
 blue mage~
@@ -709,10 +758,11 @@ The {CBlue{x Mage stands here conjuring water.
 ~
 He's {Bblue{x. Imagine that.
 ~
-2|64 8|32|2048 0 S
+66 2088 0 S
 28 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28022
 minstrel~
@@ -721,7 +771,7 @@ The Minstrel wanders through the city singing.
 ~
 He looks as if he enjoys singing.
 ~
-64|128|1024 2|8|32|512 0 S
+1216 554 0 S
 35 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -745,6 +795,7 @@ say The outline that I trace, around the one that I call mine...
 endif
 ~
 |
+< human~ common~
 & 60 'teacher base'
 & 105 'musicianship'
 
@@ -755,10 +806,11 @@ A {ygold sphere{x floats unobtrusively near the ceiling.
 ~
 It's a shiny gold color and perfectly round.
 ~
-2|64 8|32 0 S
+66 40 0 S
 107 0 0 0d0+0 0d0+0
-1|2|4|8|16|256 0
+0 0
 0 0 0
+< enchanted_orb~ common~
 
 #28024
 silver orb~
@@ -767,10 +819,11 @@ A {wsilver sphere{x floats in mid air, pulsing warmly.
 ~
 It's a shiny silver color and perfectly round.
 ~
-2|64 8|32 0 S
+66 40 0 S
 107 0 0 0d0+0 0d0+0
-1|2|4|8|16|256 0
+0 0
 0 0 0
+< enchanted_orb~ common~
 
 #28025
 jailor~
@@ -783,10 +836,14 @@ this city by being appointed Jailor.  He prides this position, and takes
 extra care in his duties.
 {RNO ONE ESCAPES.{x
 ~
-2|64 8|32 275 S
+66 40 275 S
 98 0 0 0d0+0 0d0+0
 128 0
 0 0 1
+< human~ elite~
+MobHeight 230
+MobWeight 170
+MobSize 2
 
 #28026
 merchant fat~
@@ -795,10 +852,12 @@ The fat merchant waddles along, thinking about his money.
 ~
 This man is opulently dressed, and his pockets jingle heavily.
 ~
-4|64|128 8|32 0 S
+196 40 0 S
 30 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
+MobWeight 130
 
 #28027
 ~
@@ -807,10 +866,11 @@ Jamuir waits patiently for you to lie back and relax.
 Jamuir says 'type 'heal' to see what I offer.
 ~
 ~
-2|64|8192|32768|8388608|16777216 8|32|128|2048|2097152|8388608|16777216 1000 S
+25206850 27265192 1000 S
 80 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28028
 tormented soul~
@@ -819,14 +879,15 @@ A tormented soul writhes in agony.
 ~
 The wraith-like form of one of Shroud's victims looks piteously at you.
 ~
-2|64|512|32768|16777216 8|32|2048 0 S
+16810562 2088 0 S
 5 0 0 0d0+0 0d0+0
-256 0
+0 0
 0 0 1
 >rand_prog 10~
 mpecho The tormented soul wails in terrifying agony.
 ~
 |
+< ghost~ common~
 
 #28029
 firetongue alaghi warlock~
@@ -870,10 +931,14 @@ Firetongue is using:
 [second weapon]     {M(Poisoned){x {ba Shard of Darkness{x
 
 ~
-2|64|512|32768|8388608|16777216 8|32|2048 0 S
+25199170 2088 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< alaghi~ elite~
+MobHeight 175
+MobWeight 130
+MobSize 1
 
 #28030
 gate watch guard~
@@ -883,10 +948,13 @@ The gate guard stands here, proudly protecting the city.
 These men are chosen for their tall menacing demeanour, a necessary evil in
 the current times of unrest and uncertainty.
 ~
-2|64 8|32|512|8192 400 S
+66 8744 400 S
 90 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ rare~
+MobHeight 190
+MobWeight 100
 
 #28031
 elite guard watch~
@@ -896,10 +964,13 @@ The Elite guard ignores you, continuing to do his duty.
 The hand picked elite of the Draagdim guard assumed the coveted position of
 guarding the palace.  They are all veterans and remain alert.
 ~
-2|64 8|32|512|8192 900 S
+66 8744 900 S
 90 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ elite~
+MobHeight 195
+MobWeight 105
 
 #28032
 butler~
@@ -908,10 +979,11 @@ An old butler stands looking down his long nose at you.
 ~
 Why are you looking at this guy.  He has nothing you want!
 ~
-64 8|32|128|512|8192 1000 S
+64 8872 1000 S
 75 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28033
 armourer~
@@ -920,10 +992,14 @@ A massive hulk of a man stands behind the counter here.
 ~
 The armourer looks back at you.
 ~
-2|64 8|32|8192 100 S
+66 8232 100 S
 45 0 0 0d0+0 0d0+0
 128 0
 0 0 1
+< human~ common~
+MobHeight 225
+MobWeight 160
+MobSize 2
 
 #28034
 shopkeeper woman silvre blayde~
@@ -932,7 +1008,7 @@ A beautiful, middle-aged woman stands behind the counter smiling warmly.
 ~
 Silvre Blayde smiles at you and asks "What can I do you for?".
 ~
-2|64|8388608 8|32 300 S
+8388674 40 300 S
 106 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -999,6 +1075,7 @@ say I can't accept this, it was your payment, after all.
 give $o $n
 ~
 |
+< human~ common~
 
 #28035
 shopkeeper alvyn~
@@ -1008,7 +1085,7 @@ Alvyn looks at you over her glasses.
 Alvyn is a small, wizened old half-elf.  She seems to take pride in
 her little shop as she continually pores over her latest stock.
 ~
-2|64 8|32 0 S
+66 40 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -1036,6 +1113,9 @@ mpecho {RAlvyn is surrounded by a {Ccyan{R glow.{x
 cast disintegrate $n
 ~
 |
+< half_elf~ common~
+MobHeight 150
+MobWeight 45
 
 #28036
 guardian sentinel~
@@ -1045,22 +1125,26 @@ The Guardian stands here shining.
 The guardian has silvery skin and looks like he's quite capable of tearing you
 limb from limb.
 ~
-2|32|64 8|32|32768 0 S
+98 32808 0 S
 80 0 0 0d0+0 0d0+0
-16|128 0
-0 0 0
+128 0
+0 0 1
+< metal_guardian~ elite~
+MobHeight 260
+MobWeight 450
 
 #28037
 sailor~
 a sailor~
 A sailor strolls here.
 ~
-The sailor walks with the rolling gate common to seamen on land.
+The sailor walks with the rolling gait common to seamen on land.
 ~
-64 8|32 0 S
+64 40 0 S
 20 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28038
 worker dock~
@@ -1069,10 +1153,13 @@ A dock worker is hefting boxes here.
 ~
 Have you never seen a dock worker before?  Brawn in overalls.
 ~
-2|64|128 8|32 300 S
+194 40 300 S
 15 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
+MobHeight 185
+MobWeight 100
 
 #28039
 citizen~
@@ -1081,10 +1168,11 @@ A citizen strolls about here.
 ~
 The citizen smiles warmly and says "Hello".
 ~
-64 8|32 500 S
+64 40 500 S
 5 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< human~ common~
 
 #28040
 thief~
@@ -1093,10 +1181,11 @@ A citizen strolls about here.
 ~
 The thief tries to hurry away from you.
 ~
-64|128 8|32|32768 -100 S
+192 32808 -100 S
 15 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28041
 thief~
@@ -1105,10 +1194,11 @@ A citizen strolls about here.
 ~
 The thief tries to hurry away from you.
 ~
-64|128 8|32|32768 -100 S
+192 32808 -100 S
 15 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< human~ common~
 
 #28042
 guildmaster thief~
@@ -1117,10 +1207,11 @@ The guildmaster practices his fighting skills here.
 ~
 The guildmaster looks back at you as if noticing you for the first time.
 ~
-2|64|128 8|32|32768 -500 S
+194 32808 -500 S
 70 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ rare~
 
 #28043
 watch watchman~
@@ -1129,10 +1220,11 @@ A watchman strolls around keeping the peace.
 ~
 The watchman nods to you and says "Good day to you, citizen".
 ~
-2|64|128 8|32|32768 300 S
+194 32808 300 S
 35 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28044
 barkeep~
@@ -1143,10 +1235,13 @@ The barkeep is a huge fat man with a perpetual nasty expression. He
 looks down at you from the bar as if you are vermin. He wipes his sweaty
 brow with a meaty hand and asks "Do you want a drink or what?"
 ~
-2|64 8|32 0 S
+66 40 0 S
 25 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
+MobHeight 190
+MobWeight 150
 
 #28062
 Captain Exxd~
@@ -1156,7 +1251,7 @@ Captain Exxd has a thoughtful look on his face.
 He looks fit and has weathered many storms. A scar runs across the back of his
 right hand, but it doesn't seem to interfere with normal operating procedure.
 ~
-2|64|8388608 8|32 1000 S
+8388674 40 1000 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -1192,6 +1287,9 @@ give $o $n
 endif
 ~
 |
+< human~ rare~
+MobHeight 185
+MobWeight 90
 
 #28055
 Lake Gate Guard~
@@ -1201,7 +1299,7 @@ A lake Gate Guard keeps people out of the lake.
 The gate is apparently meant to keep something in and it appears to do such a
 good job these guards don't even need weapons.
 ~
-2|64|8388608 8|32 0 S
+8388674 40 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -1218,6 +1316,7 @@ give $o $n
 endif
 ~
 |
+< human~ common~
 
 #28051
 Charybdis whirlpool~
@@ -1226,14 +1325,15 @@ Charybdis, the raging whirlpool, churns here.
 ~
 As a sentient whirlpool she has no true form.
 ~
-2|64 8|32|16777216 -1000 S
+66 16777256 -1000 S
 103 0 0 0d0+0 0d0+0
-2|4|8|16|256 0
+0 0
 0 0 2
 >death_prog 100~
 mpoload 28090 1
 ~
 |
+< living_whirlpool~ boss~
 
 #28054
 Royal Door Guard~
@@ -1243,7 +1343,7 @@ The Royal Door guard enforces the Royal Lock on the room to the south.
 He doesn't look very intimidating, actually. Not even wearing any
 Weapons or armor. But then, in this place, he doesn't need any.
 ~
-2|64|8388608 8|32 0 S
+8388674 40 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -1260,6 +1360,7 @@ give $o $n
 endif
 ~
 |
+< human~ common~
 
 #28045
 Rak'bensol'lafar Platinum Dragon~
@@ -1270,9 +1371,9 @@ Rak'bensol'lafar (the platinum dragon's full name) is, of course, platinum
 colored. As do all dragons, he looks rather intimidating. He seems to be
 holding a platinum coin on the tip of one of his massive claws.
 ~
-2|64|32768|524288|8388608|16777216 8|32|128|2048|16777216 100 S
+25722946 16779432 100 S
 500 0 0 0d0+0 0d0+0
-128 0
+0 0
 0 0 1
 >all_greet_prog 100~
 say Salutations, $n. Do you wish to increase the size of my hoard?
@@ -1284,6 +1385,7 @@ mpforce $n flee
 cast 'complete heal'
 ~
 |
+< platinum_dragon~ common~
 
 #28059
 Xedd's Vorc~
@@ -1295,7 +1397,7 @@ little pointy floppy ears. It's currently in its Cute Form. Its fighting
 form is much uglier, and it uses it to kill things, so you don't really want
 to see it.
 ~
-2|64|32768|8388608|16777216 8|32 1000 S
+25198658 40 1000 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -1307,20 +1409,22 @@ tell Gillix $n killed me!
 tell Zylix $n killed me!
 ~
 |
+< vorc~ common~
 
 #28060
 tinker gyrne~
 Gyrne the tinker~
 Gyrne the tinker is working here, tinkering away.
 ~
-Gyrne the tinker is one of Draagdim's finest repairsmiths.  Just ask hmi to
+Gyrne the tinker is one of Draagdim's finest repairsmiths.  Just ask him to
 fix anything you have that is falling apart, and assuming you can pay for it
 he will!
 ~
-2|64|262144 8|32|8192 100 S
+262210 8232 100 S
 45 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #28061
 Helian man~
@@ -1332,10 +1436,13 @@ and slicked-back jet-black hair.  He's wearing a sharp-looking purple suit
 and regards you in an oily and predatory manner.  There's something quite
 "off" about him that's hard to put your finger on.
 ~
-2|64|262144 8|32|8192 -375 S
+262210 8232 -375 S
 45 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
+MobHeight 190
+MobWeight 65
 
 #0
 
@@ -1685,7 +1792,7 @@ eyes eagle~
 eyes of the Eagle~
 A pair of perfectly matched and faceted clear gemstones lie here.~
 ~
-4 1024 1|16384
+4 1024 16401
 60~ 20~ 20~ heighten senses~
 1 0 0
 E
@@ -1850,7 +1957,7 @@ High signet ring~
 a High Quarter signet ring~
 A ring bearing the seal of the High Quarter Warden lies here.~
 ~
-4 64 1|16384
+4 64 16387
 60~ 16~ 16~ mental barrier~
 1 0 0
 
@@ -2346,7 +2453,7 @@ A block of solid platinum has been set here.~
 
 #28090
 piece mast Windthief~
-a piece Windthief's mast~
+a piece of Windthief's mast~
 A piece of Windthief's mast has been broken off and lies here.~
 ~
 8 1 1
@@ -2402,7 +2509,7 @@ therealmagustowetkeythatyouwillneversee.~
 #28095
 letter wizard~
 a letter to the Wizard in The Store of Wonders~
-A latter to the Wizard in The Store of Wonders is here.~
+A letter to the Wizard in The Store of Wonders is here.~
 ~
 8 0 1
 ~ ~ ~ ~
@@ -3696,7 +3803,7 @@ D 2
 S
 
 #28069
-Welcome home?~
+Welcome home~
 You stand in a small room with a hole in the floor and a rope ladder
 leading downward. To the north is a door.
 ~
@@ -6489,29 +6596,29 @@ E 0 28076 0 16                      equip a massive platinum claw (wield)
 E 0 28078 0 17                      equip a platinum coin (hold)
 E 0 28076 0 18                      equip a massive platinum claw (dual)
 M 0 28030 8 28001               add the Gate Guard to The North Gate
-E 0 28053 0 5                       equip a City Battleaxe (body)
-E 0 28054 0 16                      equip a City Leather Jerkin (wield)
+E 0 28053 0 16                       equip a City Battleaxe (wield)
+E 0 28054 0 5                      equip a City Leather Jerkin (body)
 M 0 28030 8 28001               add the Gate Guard to The North Gate
-E 0 28053 0 5                       equip a City Battleaxe (body)
-E 0 28054 0 16                      equip a City Leather Jerkin (wield)
+E 0 28053 0 16                       equip a City Battleaxe (wield)
+E 0 28054 0 5                      equip a City Leather Jerkin (body)
 M 0 28030 8 28034               add the Gate Guard to The East Gate
-E 0 28053 0 5                       equip a City Battleaxe (body)
-E 0 28054 0 16                      equip a City Leather Jerkin (wield)
+E 0 28053 0 16                       equip a City Battleaxe (wield)
+E 0 28054 0 5                      equip a City Leather Jerkin (body)
 M 0 28030 5 28034               add the Gate Guard to The East Gate
-E 0 28053 0 5                       equip a City Battleaxe (body)
-E 0 28054 0 16                      equip a City Leather Jerkin (wield)
+E 0 28053 0 16                       equip a City Battleaxe (wield)
+E 0 28054 0 5                      equip a City Leather Jerkin (body)
 M 0 28030 8 28125               add the Gate Guard to The South Gate
-E 0 28053 0 5                       equip a City Battleaxe (body)
-E 0 28054 0 16                      equip a City Leather Jerkin (wield)
+E 0 28053 0 16                       equip a City Battleaxe (wield)
+E 0 28054 0 5                      equip a City Leather Jerkin (body)
 M 0 28030 8 28125               add the Gate Guard to The South Gate
-E 0 28053 0 5                       equip a City Battleaxe (body)
-E 0 28054 0 16                      equip a City Leather Jerkin (wield)
+E 0 28053 0 16                       equip a City Battleaxe (wield)
+E 0 28054 0 5                      equip a City Leather Jerkin (body)
 M 0 28030 8 28018               add the Gate Guard to The West Gate
-E 0 28053 0 5                       equip a City Battleaxe (body)
-E 0 28054 0 16                      equip a City Leather Jerkin (wield)
+E 0 28053 0 16                       equip a City Battleaxe (wield)
+E 0 28054 0 5                      equip a City Leather Jerkin (body)
 M 0 28030 8 28018               add the Gate Guard to The West Gate
-E 0 28053 0 5                       equip a City Battleaxe (body)
-E 0 28054 0 16                      equip a City Leather Jerkin (wield)
+E 0 28053 0 16                       equip a City Battleaxe (wield)
+E 0 28054 0 5                      equip a City Leather Jerkin (body)
 M 0 28031 4 28021               add the Elite Guard to The South Cross
 E 0 28051 0 5                       equip an Elite Breastplate (body)
 E 0 28052 0 6                       equip an Elite Helm (head)
@@ -6847,6 +6954,10 @@ G 1 568 100
 G 1 569 100
 G 1 570 100
 
+M 1 28000 1 28188 Butler
+M 1 28003 1 28132 Janitor
+M 1 28050 1 28189 Munky the Jester
+
 S
 
 #SHOPS
@@ -6867,7 +6978,7 @@ S
 
 #SPECIALS
 M 28046 spec_repairman          The Gardener
-M 28049 spec_breath_any         King Aurak
+M 28049 spec_breath_any_anatomical         King Aurak
 M 28001 spec_guard              the High Quarter Guard
 M 28003 spec_janitor            the Janitor
 M 28004 spec_repairman          the Groundskeeper
@@ -6887,7 +6998,7 @@ M 28027 spec_cast_adept         Jamuir the Masseur
 M 28030 spec_cast_psionicist    the Gate Guard
 M 28031 spec_cast_psionicist    the Elite Guard
 M 28032 spec_cast_orb           Madboy's butler
-M 28033 spec_breath_fire        The armourer
+M 28033 spec_breath_fire_anatomical        The armourer
 M 28034 spec_cast_mage          Silvre Blayde
 M 28035 spec_cast_priestess     Alvyn
 M 28040 spec_thief              a thief
