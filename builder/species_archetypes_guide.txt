@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 5 December 2026
-Based on master e8def9bb174845d69e338d730c964cf50a39375e (PR #1051),
-with the accompanying Mount Doom changes.
+Based on master 19716b49b38a6943dd1d330038c8cc5b343f012d (PR #1052),
+with the accompanying Deathtrap Dungeon changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 43 bodies, 676 archetypes, 73 internal traits
+The current tables contain 44 bodies, 684 archetypes, 73 internal traits
 and 158 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 676, so this single example would make 677.
+guide's checked revision it is 684, so this single example would make 685.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 676.
+valid index. This example would receive index 684.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1048,7 +1048,7 @@ It supplies ordinary living organs, four legs and no humanoid arms/speech.
 It doesn't prescribe a natural attack, dimensions, defences, active power or
 combat bonus for every future creature using it.
 
-Increase MAX_SPECIES by one: 43 would become 44 at this revision. Append
+Increase MAX_SPECIES by one: 44 would become 45 at this revision. Append
 without reordering older bodies. Add an archetype which names the new body
 in its species field, and increase MAX_MOB if that archetype is also new.
 Scribe selects the archetype, never the new body's name directly.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 676;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 684;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 676; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 684; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-43 body rows, 676 archetype rows, 73 internal traits and 158 Scribe
+44 body rows, 684 archetype rows, 73 internal traits and 158 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -9453,9 +9453,107 @@ test both .are-to-.src and .src-to-.are and preserve all game data.
 Measurements are descriptive whole centimetres and kilograms. No materials
 pass is part of this conversion.
 
+Deathtrap Dungeon
+
+Deathtrap Dungeon adds eight profiles: animated_stuffed_bird,
+maggot_swarm, giant_fly, mirror_demon, bloodbeast, troglodyte,
+giant_spore_ball and tyrannosaur. Bipedal_reptile is the one new basic
+body: two hind legs, smaller forelimbs, a tail, scales and living organs.
+It does not make every reptile huge, venomous, mindless or magical.
+There are 44 body rows and 684 archetype rows, including reserved.
+No new trait identifier, ACT bit, special function or area field is added.
+
+The flying guardians are animated stuffed birds, as their room text says.
+Use bird anatomy, flight, beak/talons and ACT_OBJECT. They are Mindless,
+Bloodless, Analgic and Soulless; stuffing does not justify INORGANIC or
+standard golem immunities. Preserve authored materials. Maggot_swarm is
+a crawling aggregate, not one giant worm. Giant_fly is intelligent and
+has ordinary living organs. Their existing Venom uses spec_poison_contact.
+
+Mirror_demon has multiple heads, arms and legs, fire/cold resistance and
+electricity/poison immunity. Keep the full demon caster and pass-door;
+multiple arms do not grant extra equipment slots. Bloodbeast is a HUGE
+limbless reptile with a many-eyed head, armour -8 and anatomical acid
+breath. Its attached stinger 17833 uses tail region 6 and sting verb 16.
+It supplies an ordinary level-scaled weapon attack, not an extra hit or
+added poison. The special's acid breath remains separate.
+
+Troglodyte has scales, claws/fangs/tail, infrared and armour -5. Its existing
+AFF_STENCH aura gives susceptible victims -2 hitroll after a poison save,
+does not stack between emitters and clears after leaving exposure. This
+DD 4 adaptation also works while the mob is calm; it is not 2e's temporary
+Strength loss. Keep all four ritual mobs passive and their existing caps.
+
+Giant_spore_ball has a conscious magical mind but no head, eyes, limbs,
+blood or pain. Keep its full judge caster. Analgic does not mean Mindless.
+The visible, speaking column uses magical_spirit with inherited invisibility
+explicitly cancelled; its ghostly faces do not establish undead nature.
+The local pit fiend is explicitly a ten-metre green dinosaur, so use
+tyrannosaur rather than devil. Keep its Rare rank and fido, not new fire,
+infernal or swallowing powers. Its 1000 cm length overrides the 1200 cm
+reusable default; rank does not determine dimensions or body size.
+
+Reuse the ordinary skeleton, speaking spectre, medusa, mimic, cobra,
+constrictor snake and rock worm profiles. Preserve deliberate full caster,
+thief, janitor and fido overrides. The cave troll has an explicit none
+special override rather than inherited rock throwing; both trolls retain
+regeneration. The rock grub's fido overrides default swallowing and its
+intentional blindness stays. Remove old NO_HEART exclusions on six living
+creatures; keep scorpion tail targeting and use arms for its pincers.
+The cobra's Venom bite is an individual special, so the harmless Mud School
+cobra and all other users of the shared profile are unchanged.
+
+The medusa uses its existing 60/40 stiffening-gaze/snake-hair-bite mixture.
+The gaze is brief Slow/-1 Dexterity, not instant petrification. The scorpion
+uses spec_poison_tail with native Venom, not weapon poison. Preserve the
+headless slime's ordinary acid emission: an anatomical head gate would
+silently disable it. The tiny black widow is 1 cmhigh/2 cmlong with weight
+unspecified, not the much larger inherited spider dimensions.
+
+Manticore volleys require an equipped attached tail weapon. Local 17834
+provides one without the SOM guardian's item bonuses. Both new tail items
+are non-TAKE, BODY_PART and DONOT_RANDOMISE, with no magical item bonuses
+or new loot. Add their E resets; choosing an archetype alone does not
+create equipment. Tail trauma disables the weapon; Regenerate restores
+its usability but does not recreate a severed item. Severing keeps a
+non-TAKE part unavailable as loot; ordinary death removes equipped parts.
+Manticore volleys retain their existing chance/four-per-game-day limit.
+
+Keep BaronBoss and pitfiendRare. Promote the final manticore toBoss,
+dwarf/bloodbeast toElite and five individual rivals/trialmasters toRare.
+Forty definitions remainCommon. Existing HP factors apply once. Preserve
+all authored aggression/passivity/WIMPY/NO_QUEST, sexes, alignments,
+numerical fields, locations, reset caps, room flags, exits and locks.
+One remaining hand is not a reason to disable both arms/hands.
+
+Repair three bribe deliveries using bare $n and the actual key/bread/shell
+keywords. Keep the existing 100 base-unit (one gold) prices and make the
+coin-exchange wording agree. RAND has no $n actor; use its visible random
+player $r in six existing conditions, keeping the balanced endif blocks.
+Move the elf's unreachable ENTRY thanks into the bribe response and enable
+the column's spoken clue. The dwarf wears actual dwarven mail 17761,
+not the extra marble plinth 17741; preserve the separate plinth/skull/gems.
+Keep the tray as a WIELD weapon and add HOLD to the spears/shuriken,
+retaining their original WIELD option. The three final gems unlock by
+exact vnum; they do not need ITEM_KEY. Narrative traps/signs stay narrative.
+
+The GUI preserves periods and exclamation marks in room filenames.
+Remove question marks from four local titles, then use the resulting
+exact filenames; do not broadly change client sanitisation. Keep aliases.
+Five portraits and Poison Ivy's room scene are corrected to descriptions.
+
+No current Deathtrap.src exists. Do not invent one for a conditional pair
+check. Where a current source exists, test both directions and preserve
+raw masks, optional fields, specials, programs, resets, equipment and media.
+Use the documented commands:
+  python builder/scribe/are 2 src.py server/area/example.are example.src
+  perl builder/scribe/scribe.pl example.src example.are
+Measurements are whole descriptive cm/kg;0 means unspecified, not weightless.
+No materials pass is part of this conversion.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
-These are the 42 current rows, including reserved. An index is not an
+These are the 44 current rows, including reserved. An index is not an
 area vnum or a Scribe archetype. Reuse a body where its anatomy fits.
 Older development examples still need review before real use.
 
@@ -9502,10 +9600,11 @@ Older development examples still need review before real use.
     40  marine_reptile
     41  detached_body_parts
     42  quadrupedal_construct
+    43  bipedal_reptile
 
-marine_reptile has four flippers, a tail and living reptilian organs,
-without hands or walking legs. Eakos mosasaur selects it through its
-archetype; there is no new area field for body species.
+Bipedal_reptile has two hind legs and smaller forelimbs, a tail, scales
+and living organs. It is selected through an archetype, not a new area
+field. Marine_reptile has flippers rather than walking legs.
 
 APPENDIX B. CURRENT ARCHETYPES
 ==============================
@@ -9686,7 +9785,13 @@ BIPEDAL_CONSTRUCT (29)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-BIRD (22)
+BIPEDAL_REPTILE (1)
+-------------------
+  [683] tyrannosaur: h/w/l 450 / 6000 / 1200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_fido; policy auto
+
+BIRD (23)
 ---------
   [ 98] seagull: h/w/l 25 / 1 / 45; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9752,6 +9857,9 @@ BIRD (22)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [640] eaglet: h/w/l 20 / 1 / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [676] animated_stuffed_bird: h/w/l 150 / 30 / 180; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
@@ -10268,7 +10376,7 @@ FISH (48)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-FUNGOID (2)
+FUNGOID (3)
 -----------
   [187] myconid: h/w/l 183 / 60 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10276,6 +10384,9 @@ FUNGOID (2)
   [249] mi_go: h/w/l 100 / 45 / 152; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
         specials none; policy auto
+  [682] giant_spore_ball: h/w/l 200 / 100 / 200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_cast_judge; policy auto
 
 GEOMETRIC_BEING (5)
 -------------------
@@ -10328,7 +10439,7 @@ HEXAPODAL_MAMMAL (1)
         HP+0 dam+0 crit+0 swift+0 XP+10; phase none
         specials none; policy auto
 
-HUMANOID (203)
+HUMANOID (205)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10939,8 +11050,14 @@ HUMANOID (203)
   [674] mutant_humanoid: h/w/l 200 / 140 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [679] mirror_demon: h/w/l 175 / 75 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_demon; policy auto
+  [681] troglodyte: h/w/l 183 / 90 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
-INSECT (8)
+INSECT (9)
 ----------
   [119] giant_wasp: h/w/l 60 / 35 / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10966,8 +11083,11 @@ INSECT (8)
   [641] giant_ant: h/w/l 30 / 10 / 90; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [678] giant_fly: h/w/l 100 / 80 / 180; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_contact; policy auto
 
-INSECT_SWARM (3)
+INSECT_SWARM (4)
 ----------------
   [104] mosquito_swarm: h/w/l ? / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10978,6 +11098,9 @@ INSECT_SWARM (3)
   [596] flying_insect_swarm: h/w/l ? / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [677] maggot_swarm: h/w/l 10 / ? / 150; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_contact; policy auto
 
 LIMBLESS_CONSTRUCT (21)
 -----------------------
@@ -11561,7 +11684,7 @@ RESERVED (1)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-SERPENTINE_REPTILE (14)
+SERPENTINE_REPTILE (15)
 -----------------------
   [ 30] giant_pit_viper: h/w/l ? / ? / 366; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11605,6 +11728,9 @@ SERPENTINE_REPTILE (14)
   [675] naga: h/w/l 100 / 180 / 610; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison_bite; policy auto
+  [680] bloodbeast: h/w/l 180 / 1000 / 500; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_acid_anatomical; policy auto
 
 TRIPODAL_ORGANISM (3)
 ---------------------
@@ -12653,8 +12779,8 @@ Natural part selection and an equipped weapon are separate mechanisms.
 SOURCE AND VALIDATION NOTES
 ===========================
 Owning source revision:
-  https://github.com/fromage-fraser/dd4/commit/e8def9bb174845d69e338d730c964cf50a39375e
-  Base PR1051 plus the accompanying Mount Doom changes.
+  https://github.com/fromage-fraser/dd4/commit/19716b49b38a6943dd1d330038c8cc5b343f012d
+  Base PR1052 plus the accompanying Deathtrap Dungeon changes.
 
 Current catalogues are extracted through the actual C template resolver
 and current Scribe maps. Both tables include their reserved entries.
@@ -12662,7 +12788,7 @@ The complete tutorial body/archetype/trait snippets are compiled and
 resolved in an isolated check, and the minimal Scribe source exports.
 New creature definitions still need development-world testing before use.
 
-With this Mount Doom revision, the conversion covers
-136/153 areas (88.9%) and 3,117/4,131 definitions (75.5%).
+With this Deathtrap Dungeon revision, the conversion covers
+137/153 areas (89.5%) and3,167/4,131definitions (76.7%).
 
 END OF GUIDE

@@ -745,6 +745,20 @@ const struct species_type species_table[MAX_SPECIES] =
                 NULL, NULL, NULL,
                 MOB_SPECIAL_CHANCES_INHERIT, GHOST_PHASE_NONE,
                 MOB_TEMPLATE_UNSET
+        },
+        /* Two hind legs support this reptile; the forelimbs remain arms. */
+        {
+                "bipedal_reptile",
+                0, 0,
+                BODY_NO_SPEECH | PART_HEAD | PART_ARMS | PART_2_LEGS | PART_HEART | PART_BRAINS | PART_GUTS | PART_FEET | PART_EYE | PART_TAIL | PART_SCALES, 0,
+                0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                NULL, NULL, NULL,
+                MOB_SPECIAL_CHANCES_INHERIT, GHOST_PHASE_NONE,
+                MOB_TEMPLATE_UNSET
         }
 };
 
@@ -8006,6 +8020,86 @@ const struct mob_type mob_table[MAX_MOB] =
                 100, 180, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_poison_bite", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, 610
+        },
+        {
+                "animated_stuffed_bird", "bird", "icon1", "icon2",
+                ACT_OBJECT, AFF_FLYING | AFF_MINDLESS,
+                BODY_NO_HEART | PART_HEART | PART_BRAINS | PART_GUTS | PART_CLAWS | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS, PART_CLAWS | PART_BEAK,
+                0, 0, 0,
+                0, 0, 0, 0,
+                150, 30, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 180
+        },
+        {
+                "maggot_swarm", "insect_swarm", "icon1", "icon2",
+                0, 0,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                10, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_poison_contact", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 150
+        },
+        {
+                "giant_fly", "insect", "icon1", "icon2",
+                0, AFF_FLYING,
+                PART_WINGS, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                100, 80, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_poison_contact", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 180
+        },
+        {
+                "mirror_demon", "humanoid", "icon1", "icon2",
+                0, 0,
+                PART_HEAD | PART_MANY_HEAD | PART_ARMS | PART_MANY_ARMS | PART_2_LEGS | PART_MANY_LEGS, 0,
+                RES_FIRE | RES_COLD, 0, RES_ELECTRICITY | RES_POISON,
+                0, 0, 0, 0,
+                175, 75, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "bloodbeast", "serpentine_reptile", "icon1", "icon2",
+                0, 0,
+                BODY_HUGE | PART_TAILATTACK, PART_TAILATTACK,
+                0, 0, 0,
+                0, 0, 0, 0,
+                180, 1000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_acid_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 500
+        },
+        {
+                "troglodyte", "humanoid", "icon1", "icon2",
+                0, AFF_INFRARED | AFF_STENCH,
+                PART_TAIL | PART_SCALES | PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                183, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "giant_spore_ball", "fungoid", "icon1", "icon2",
+                0, 0,
+                BODY_NO_HEAD | BODY_NO_ARMS | BODY_NO_LEGS | PART_HEAD | PART_ARMS | PART_2_LEGS | PART_HANDS | PART_FEET | PART_FINGERS | BODY_ANALGIC, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                200, 100, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_cast_judge", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 200
+        },
+        {
+                "tyrannosaur", "bipedal_reptile", "icon1", "icon2",
+                0, 0,
+                BODY_HUGE | PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                450, 6000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_fido", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 1200
         }
 };
 
@@ -9806,6 +9900,23 @@ static const CREATURE_TRAIT_CHANGE ancient_black_dragon_trait_changes[] =
         {CREATURE_TRAIT_BODY_ARMOUR_LOOT, 0}
 };
 
+static const CREATURE_TRAIT_CHANGE giant_fly_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -4}
+};
+static const CREATURE_TRAIT_CHANGE bloodbeast_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -8}
+};
+static const CREATURE_TRAIT_CHANGE troglodyte_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -5}
+};
+static const CREATURE_TRAIT_CHANGE tyrannosaur_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -5}
+};
+
 /* Add body defaults here when a reviewed species needs them. */
 static const CREATURE_TRAIT_CHANGE detached_body_parts_traits[] =
 {
@@ -10199,6 +10310,10 @@ static const CREATURE_TRAIT_CHANGE marble_limb_traits[] =
 
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
+        {"giant_fly", NULL, giant_fly_trait_changes, TRAIT_ITEMS(giant_fly_trait_changes)},
+        {"bloodbeast", NULL, bloodbeast_trait_changes, TRAIT_ITEMS(bloodbeast_trait_changes)},
+        {"troglodyte", NULL, troglodyte_trait_changes, TRAIT_ITEMS(troglodyte_trait_changes)},
+        {"tyrannosaur", NULL, tyrannosaur_trait_changes, TRAIT_ITEMS(tyrannosaur_trait_changes)},
         {"adult_red_dragon", NULL, adult_red_dragon_trait_changes, TRAIT_ITEMS(adult_red_dragon_trait_changes)},
         {"cloud_giant", NULL, cloud_giant_trait_changes, TRAIT_ITEMS(cloud_giant_trait_changes)},
         {"shedu", NULL, shedu_trait_changes, TRAIT_ITEMS(shedu_trait_changes)},

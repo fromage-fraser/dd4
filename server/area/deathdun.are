@@ -22,11 +22,11 @@ Baron Sukumvit~
 Baron Sukumvit welcomes you to the Dungeon of Fang.
 ~
 The baron is a portly man with a long flowing beard. His stern grey eyes
-gaze solemnly at you from above a large nose.  he is clad in the bright robes
+gaze solemnly at you from above a large nose.  He is clad in the bright robes
 of his office, including a very ostentatious piece of headwear, much like
 those worn by the Timelords of Gallifrey, not that the baron would know that.
 ~
-2|64 4|8|16|32|128|512|8192 0 S
+66 8892 0 S
 120 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -36,7 +36,9 @@ if ispc($n)
 endif
 ~
 |
-< reserved~ boss~
+< human~ boss~
+MobWeight 110
+
 #17701
 spectator~
 a spectator~
@@ -45,17 +47,19 @@ A spectator cheers wildly as you prepare to enter the dungeon.
 The locals of Fang love their dungeon and the adventurers it attracts for
 the Trial of Champions.
 ~
-2|64|128|512 0 0 S
+706 0 0 S
 5 0 0 0d0+0 0d0+0
 0 0
 8 8 1
 >rand_prog 30~
-if ispc($n)
+if ispc($r)
         cheer
         say Huzzah!
 endif
 ~
 |
+< human~ common~
+
 #17702
 spectator~
 a spectator~
@@ -64,17 +68,19 @@ A spectator faints with excitement as you prepare to enter the dungeon.
 The locals of Fang love their dungeon and the adventurers it attracts for
 the Trial of Champions.
 ~
-2|64|128|512 0 0 S
+706 0 0 S
 5 0 0 0d0+0 0d0+0
 0 0
 8 8 2
 >rand_prog 30~
-if ispc($n)
+if ispc($r)
         cheer
         say Huzzah!
 endif
 ~
 |
+< human~ common~
+
 #17703
 hobgoblin~
 a hobgoblin~
@@ -84,7 +90,7 @@ These two appear to be fighting over the leather bag. Perhaps it contains
 something of value? If so you may wish to take it for yourself. And who is
 gonna stop you? This HOBGOBLIN? Please.
 ~
-2|64 512 -400 S
+66 0 -400 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -95,6 +101,10 @@ if ispc($n)
 endif
 ~
 |
+< hobgoblin~ common~
+MobHeight 210
+MobWeight 110
+
 #17704
 hobgoblin~
 a hobgoblin~
@@ -104,10 +114,14 @@ These two appear to be fighting over the leather bag. Perhaps it contains
 something of value? If so you may wish to take it for yourself. And who is
 gonna stop you? This HOBGOBLIN? Please.
 ~
-2|64 512 -400 S
+66 0 -400 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< hobgoblin~ common~
+MobHeight 175
+MobWeight 75
+
 #17705
 caveman~
 a caveman~
@@ -117,7 +131,7 @@ This primitive neanderthal is an aggressive inhabitant of this section of
 corridor, employed by the dungeon masters to slay any adventurers. He loves
 his job.
 ~
-2|32|64 0 0 S
+98 0 0 S
 54 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -131,6 +145,10 @@ endif
 yell AUAAAAGGGGHHH!
 ~
 |
+< human~ common~
+MobHeight 165
+MobWeight 80
+
 #17706
 orc~
 a fierce-looking orc~
@@ -143,7 +161,7 @@ fearsome features appear even more menacing. When he snarls you see two rows
 of sharp, stained teeth, from which gobs of green saliva drip, as it eagerly
 anticipates the coming battle.
 ~
-2|32|64 512 -700 S
+98 0 -700 S
 54 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -154,6 +172,9 @@ if ispc($n)
  endif
 ~
 |
+< orc~ common~
+MobHeight 183
+
 #17707
 flying guardian~
 a flying guardian~
@@ -164,10 +185,12 @@ vulture, perhaps, or a buzzard. Their eyes glow with an evil red light,
 which suffuses their beaks with an unearthly hue. You shiver involuntarily
 as you prepare to fight them.
 ~
-2|32|64 512|524288 -500 S
+98 512 -500 S
 56 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< animated_stuffed_bird~ common~
+
 #17708
 fly larvae~
 a writhing mass of fly larvae~
@@ -176,9 +199,9 @@ A writhing, disgusting mass of fly larvae squirms about in this pit.
 These foul worms are the offspring of a BIG fly. They are cold, slimy and
 generally nauseating. Enough to put you off your tea, really.
 ~
-2|64 512 0 S
+66 512 0 S
 50 0 0 0d0+0 0d0+0
-63 0
+0 0
 8 8 0
 >greet_prog 100~
 if ispc($n)
@@ -186,6 +209,8 @@ if ispc($n)
 endif
 ~
 |
+< maggot_swarm~ common~
+
 #17709
 giant fly~
 a giant fly~
@@ -196,9 +221,9 @@ which it is groping at you with. Large, round, multi-faceted eyes glare at
 you with an alien, evil intelligence, and this combined with the loud buzzing
 of its six feet long wings makes you feel disoriented and weak.
 ~
-2|32|64 512|8192|524288 -500 S
+98 8704 -500 S
 55 0 0 0d0+0 0d0+0
-4|16|32 0
+0 0
 8 8 0
 >greet_prog 100~
 if ispc($n)
@@ -209,6 +234,8 @@ endif
 puke
 ~
 |
+< giant_fly~ common~
+
 #17710
 skeleton warrior~
 a skeleton warrior~
@@ -218,9 +245,9 @@ This undead creature was once an adventurer like you, who fell foul of one
 of the many traps or monsters here in Deathtrap Dungeon. It is now jealously
 attempting to slay you and reduce you to the same state as it.
 ~
-2|32|64 128|512 -1000 S
+98 640 -1000 S
 58 0 0 0d0+0 0d0+0
-16|32|256 0
+0 0
 8 8 0
 >greet_prog 100~
 if ispc($n)
@@ -231,6 +258,8 @@ endif
 emote collapses in a tangle of bones and armour!
 ~
 |
+< skeleton~ common~
+
 #17711
 throm barbarian~
 a barbarian~
@@ -241,7 +270,7 @@ of your six rivals. His name is Throm, and he is a good, capable fighter
 with immensely strong arms. You'd do best to leave him be and go your own
 way.
 ~
-2|64 512|8192 400 S
+66 8704 400 S
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -252,6 +281,10 @@ if ispc($n)
 endif
 ~
 |
+< human~ rare~
+MobHeight 190
+MobWeight 110
+
 #17712
 cave troll~
 a cave troll~
@@ -261,7 +294,7 @@ With claws that can cut steel and teeth that can grin rock, this massive
 beast is sure to inflict a fair amount of damage on you. You wince in
 disgust at the foul odor it exudes- perhaps trolls haven't heard of bathing?
 ~
-2|32|64 512 -250 S
+98 0 -250 S
 52 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -274,6 +307,10 @@ endif
 emote falls to the ground, gurgling as its guts fall out.
 ~
 |
+< troll~ common~
+MobHeight 300
+MobWeight 280
+
 #17713
 mouse~
 a tiny mouse~
@@ -282,7 +319,7 @@ A tiny mouse squeaks in fear and runs past you.
 This little rodent is no threat to anyone, except maybe some wet behind the
 ears newbie, who shouldn't (and indeed couldn't) make it this far.
 ~
-2|64|128|512 512 0 S
+706 512 0 S
 2 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -292,6 +329,8 @@ if ispc($n)
 endif
 ~
 |
+< mouse~ common~
+
 #17714
 cobra~
 a cobra~
@@ -300,10 +339,12 @@ A deadly cobra strikes!
 This hooded ophidian stores a lethal venom, which it will attempt to inject
 into you, thus providing it with a substantial meal...
 ~
-2|32|64|128 512 0 S
+226 512 0 S
 50 0 0 0d0+0 0d0+0
-60 0
+0 0
 8 8 1
+< cobra~ common~
+
 #17715
 minotaur~
 a minotaur~
@@ -313,7 +354,7 @@ This monstrous bull-headed man has only one thing on his mind, and you're
 about to find out what it is the hard way. You grimace and prepare to meet
 the beast as it charges.
 ~
-2|32|64 512 -400 S
+98 0 -400 S
 63 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -323,6 +364,8 @@ if ispc($n)
 endif
 ~
 |
+< minotaur~ common~
+
 #17716
 giant scorpion~
 a giant scorpion~
@@ -332,9 +375,9 @@ This creature is a ten foot version of your garden variety scorpion. It has
 a bright red carapace, and a massive yellow-tinged stinger, dripping with
 a potent venom that hisses and melts the sand where it drips.
 ~
-2|32|64 512|8192 -400 S
+98 8704 -400 S
 62 0 0 0d0+0 0d0+0
-16|32 0
+4100 0
 8 8 0
 >greet_prog 100~
 if ispc($n)
@@ -342,16 +385,18 @@ if ispc($n)
  endif
 ~
 |
+< giant_scorpion~ common~
+
 #17717
 dwarf~
 a rough dwarf~
 A rough-looking dwarf clad in finely-made chainmail stares calmly at you.
 ~
 This rugged rogue is one of Sukumvit's hand-picked trialmasters, and you
-will have to slay him to continue. His confident manner and skill with his
+will have to get past him to continue. His confident manner and skill with his
 weapons indicates clearly that this won't be an easy task.
 ~
-2|64 4|8|32|128|512|8192 -400 S
+66 8364 -400 S
 67 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -367,10 +412,13 @@ say Agh! Death finally claimeth me!
 >bribe_prog 100~
 if ispc($n)
      mpoload 17827
-     give key ($n)
+     give key $n
   endif
 ~
 |
+< dwarf~ elite~
+MobWeight 85
+
 #17718
 servant~
 a crippled, shackled servant~
@@ -380,7 +428,7 @@ This poor unfortunate was an adventurer many years ago, but is now a servant
 of the trialmasters, shackled and crippled to prevent him escaping. If you
 give him something to cheer him up, he may give you a clue.
 ~
-2|64|128 0 0 S
+194 0 0 S
 15 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -393,6 +441,10 @@ if ispc($n)
 say Thanks! Find the demon bird to acquire a magic potion!
 ~
 |
+< human~ common~
+MobHeight 165
+MobWeight 50
+
 #17719
 mirror demon~
 a mirror demon~
@@ -403,7 +455,7 @@ from front on at every angle, so she appears to have many heads, limbs and
 torsos. It is a disturbing sight, and you move to quickly end its foul
 existence.
 ~
-2|32|64 8|32|128|512|1048576 -1000 S
+98 1049256 -1000 S
 62 0 0 0d0+0 0d0+0
 0 0
 8 8 2
@@ -414,6 +466,8 @@ if ispc($n)
  endif
 ~
 |
+< mirror_demon~ common~
+
 #17720
 insect swarm~
 a swarm of insects~
@@ -423,10 +477,12 @@ This unearthly swarm is enraged at your intrusion, and they quickly move to
 avenge it. You spot hundreds of varieties of insects in the swarm, including
 bees, wasps, hornets, beetles, cockroaches, flies, mosquitoes and dragonflies.
 ~
-2|32|64 512|8192|524288 0 S
+98 8704 0 S
 64 0 0 0d0+0 0d0+0
-61 0
+0 0
 8 8 0
+< flying_insect_swarm~ common~
+
 #17721
 medusa~
 a medusa~
@@ -437,7 +493,7 @@ gorgon, but you managed to catch a glimpse of a beautiful face, contorted in
 a demonic fury, topped by a writhing mane of hundreds of tiny asps. You
 steel yourself and prepare to do away with this anti-social menace.
 ~
-2|32|64 4|8|16|32|512|8192 -1000 S
+98 8764 -1000 S
 58 0 0 0d0+0 0d0+0
 0 0
 8 8 2
@@ -447,6 +503,8 @@ if ispc($n)
  endif
 ~
 |
+< medusa~ common~
+
 #17722
 leprechaun~
 a leprechaun~
@@ -458,10 +516,12 @@ and cute little green vests and pants, smoking cute little green pipes, you
 feel your resolve to kill them weaken. Until one of them suddenly makes off
 with 1000 gold coins!
 ~
-64|128 8|32|512|8192|32768|65536 400 S
+192 107016 400 S
 30 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< leprechaun~ common~
+
 #17723
 bloodbeast~
 the bloodbeast~
@@ -472,7 +532,7 @@ broad head, and a massive stinger at the end of its spiky limbless torso. It
 looks quite horrible, wallowing here in this fetid pool, but you hesitate
 as it attacks, remembering how tough this beast is rumored to be.
 ~
-2|32|64 4|8|16|32|128|512|8192 -1000 S
+98 8892 -1000 S
 68 0 0 0d0+0 0d0+0
 0 0
 8 8 0
@@ -485,6 +545,8 @@ if ispc($n)
 emote explodes into thousands of bloody chunks!
 ~
 |
+< bloodbeast~ elite~
+
 #17724
 mimic~
 a mimic~
@@ -494,10 +556,12 @@ This "door" is actually a deadly mimic, an amorphous creature that can
 assume the form of any inanimate object it wishes, in order to lure unwary
 adventurers to an early demise.
 ~
-2|32|64 512|8192 -500 S
+98 8192 -500 S
 55 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< mimic~ common~
+
 #17725
 green slime~
 a pool of green slime~
@@ -506,10 +570,15 @@ A pool of green slime lies here.
 This seemingly-harmless substance is actually a mindless predator that seeks
 only to dissolve all it comes into contact with!
 ~
-2|32|64 8|512 0 S
+98 520 0 S
 60 0 0 0d0+0 0d0+0
-63 0
+0 0
 8 8 0
+< green_slime~ common~
+MobLength 200
+MobWeight 100
+MobSize 1
+
 #17726
 boa constrictor~
 a boa constrictor~
@@ -519,9 +588,9 @@ This massive ophidian is too "wrapped up" (ha ha funny pun ha ha *roll*) in
 his work to notice your entry, and it continues to squeeze the life from a
 hapless elf.
 ~
-2|64 512 0 S
+66 512 0 S
 62 0 0 0d0+0 0d0+0
-60 0
+0 0
 8 8 1
 >greet_prog 100~
 if ispc($n)
@@ -529,6 +598,8 @@ if ispc($n)
  endif
 ~
 |
+< constrictor_snake~ common~
+
 #17727
 elf thief~
 an elven thief~
@@ -538,22 +609,20 @@ This elf is one of your fellow competitors in the trial of champions, and she
 looks as if she is in need of serious help. Mind you, she may "repay" you
 with a dagger in the back, as there can be only one winner...
 ~
-2|64|128 512 0 S
+194 0 0 S
 56 0 0 0d0+0 0d0+0
 0 0
 8 8 2
->entry_prog 100~
-if ispc($n)
-        say I thanks you for your aid!
-endif
-~
 >bribe_prog 100~
 if ispc($n)
+     say I thank you for your aid!
      mpoload 17795
-     give key ($n)
+     give bread $n
   endif
 ~
 |
+< elf~ common~
+
 #17728
 trog troglodyte~
 a primitive troglodyte~
@@ -563,16 +632,18 @@ These primitive reptilian tribesmen don't immediately notice your intrusion,
 obsessed as they are with their barbaric pagan rituals. Perhaps you'd do best
 not to disturb them...
 ~
-2|64|128 512 -400 S
+194 0 -400 S
 54 0 0 0d0+0 0d0+0
 0 0
 8 8 1
 >rand_prog 30~
-if ispc($n)
+if ispc($r)
         emote chants and screams gibberish.
  endif
 ~
 |
+< troglodyte~ common~
+
 #17729
 trog troglodyte~
 a primitive troglodyte~
@@ -582,16 +653,18 @@ These primitive reptilian tribesmen don't immediately notice your intrusion,
 obsessed as they are with their barbaric pagan rituals. Perhaps you'd do best
 not to disturb them...
 ~
-2|64|128 512 -400 S
+194 0 -400 S
 54 0 0 0d0+0 0d0+0
 0 0
 8 8 1
 >rand_prog 30~
-if ispc($n)
+if ispc($r)
         say Oogah Boogah Oogah Boogah
  endif
 ~
 |
+< troglodyte~ common~
+
 #17730
 trog troglodyte~
 a primitive troglodyte~
@@ -601,16 +674,18 @@ These primitive reptilian tribesmen don't immediately notice your intrusion,
 obsessed as they are with their barbaric pagan rituals. Perhaps you'd do best
 not to disturb them...
 ~
-2|64|128 512 -400 S
+194 0 -400 S
 54 0 0 0d0+0 0d0+0
 0 0
 8 8 1
 >rand_prog 40~
-if ispc($n)
-        emote writes in a near orgasmic state of joy.
+if ispc($r)
+        emote writhes in a near orgasmic state of joy.
  endif
 ~
 |
+< troglodyte~ common~
+
 #17731
 trog troglodyte~
 a primitive troglodyte~
@@ -620,16 +695,18 @@ These primitive reptilian tribesmen don't immediately notice your intrusion,
 obsessed as they are with their barbaric pagan rituals. Perhaps you'd do best
 not to disturb them...
 ~
-2|64|128 512 -400 S
+194 0 -400 S
 52 0 0 0d0+0 0d0+0
 0 0
 8 8 1
 >rand_prog 40~
-if ispc($n)
+if ispc($r)
         say AAAAAIIIIIIIAAAAAGGGGGGHHHH!
  endif
 ~
 |
+< troglodyte~ common~
+
 #17732
 old man~
 an old man~
@@ -640,24 +717,28 @@ appropriate attire. He bows and smiles at you, and makes no move to impede
 or assault you. Obviously a lackey of the trialmasters, you should just
 ignore him, but perhaps not his advice.
 ~
-2|64|128 0 0 S
+194 0 0 S
 18 0 0 0d0+0 0d0+0
 0 0
 8 8 1
 >greet_prog 100~
 if ispc($n)
-        say Welcome! For an item I'll give you a key to get up from here!
-        say And thats where you want to be!
+        say Welcome! For a gold coin I'll give you a key to get up from here!
+        say And that is where you want to be!
  endif
 ~
 >bribe_prog 100~
 if ispc($n)
      mpoload 17829
-     give key ($n)
+     give shell $n
      say Good Luck!
   endif
 ~
 |
+< human~ common~
+MobHeight 170
+MobWeight 60
+
 #17733
 poison ivy troll~
 poison ivy~
@@ -669,9 +750,9 @@ and you decide to ignore her request, as well has her babblings about her
 brother Sourbelly, who is apparently a troll of some importance in some
 place called Port Blacksand.
 ~
-2|64 512|8192 -400 S
+66 8192 -400 S
 64 0 0 0d0+0 0d0+0
-0 0
+128 0
 8 8 2
 >greet_prog 100~
 if ispc($n)
@@ -680,6 +761,10 @@ if ispc($n)
  endif
 ~
 |
+< troll~ rare~
+MobHeight 330
+MobWeight 350
+
 #17734
 guard dog~
 a guard dog~
@@ -690,10 +775,16 @@ them. You assume they have been placed here to warn others of intruders
 with their loud barking than for actual fighting ability. Then again, you
 have been known to be wrong...
 ~
-2|32|64 512|8192 -230 S
+98 8704 -230 S
 50 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< dog~ common~
+MobHeight 65
+MobLength 110
+MobWeight 35
+MobSize 1
+
 #17735
 guard dog~
 a guard dog~
@@ -704,10 +795,16 @@ them. You assume they have been placed here to warn others of intruders
 with their loud barking than for actual fighting ability. Then again, you
 have been known to be wrong...
 ~
-2|32|64 512|8192 -230 S
+98 8704 -230 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< dog~ common~
+MobHeight 65
+MobLength 110
+MobWeight 35
+MobSize 1
+
 #17736
 ninja~
 a ninja~
@@ -718,10 +815,13 @@ lethal of them. He utters no words of either anger or insult as he attacks,
 and his silence is eerie. You ready your weapons and move to do battle with
 him.
 ~
-2|32|64|128 8|32|128|8192|32768|65536 -800 S
+226 106664 -800 S
 64 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
+MobWeight 70
+
 #17737
 manticore~
 a manticore~
@@ -731,7 +831,7 @@ You shudder with horror as you face the man-headed lion that is the final
 monster you must face in Deathtrap Dungeon. You dodge a volley of spikes
 from its barbed tail and move to close range to do battle.
 ~
-2|32|64 8|32|512|8192|524288 -1000 S
+98 8744 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -741,6 +841,8 @@ if ispc($n)
  endif
 ~
 |
+< manticore~ boss~
+
 #17738
 gnome trialmaster~
 a gnomish trialmaster~
@@ -751,7 +853,7 @@ emerald, sapphire and diamond- to open the doors that lead outside. If you
 do not, you must recall and try again. He laughs evilly and watches as you
 attempt to unlock the doors.
 ~
-2|64|128 8|32|128|512|8192 -350 S
+194 8360 -350 S
 56 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -761,6 +863,8 @@ if ispc($n)
  endif
 ~
 |
+< gnome~ rare~
+
 #17739
 orc~
 a savage orc~
@@ -773,10 +877,13 @@ fearsome features appear even more menacing. When he snarls you see two rows
 of sharp, stained teeth, from which gobs of green saliva drip, as it eagerly
 anticipates the coming battle.
 ~
-2|32|64 512 -700 S
+98 0 -700 S
 52 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< orc~ common~
+MobHeight 183
+
 #17740
 flying guardian~
 a flying guardian~
@@ -787,10 +894,12 @@ vulture, perhaps, or a buzzard. Their eyes glow with an evil red light,
 which suffuses their beaks with an unearthly hue. You shiver involuntarily
 as you prepare to fight them.
 ~
-2|32|64 512|524288 -500 S
+98 512 -500 S
 60 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< animated_stuffed_bird~ common~
+
 #17741
 black widow spider~
 a black widow spider~
@@ -799,10 +908,16 @@ A black widow spider crawls along here.
 This spider is small but it can inject a lethal venom. It might be better
 to leave this deadly arachnid alone.
 ~
-2|64|128 512|32768|65536 -400 S
+194 98816 -400 S
 55 0 0 0d0+0 0d0+0
-52 0
+0 0
 8 8 0
+< venomous_spider~ common~
+MobHeight 1
+MobLength 2
+MobWeight 0
+MobSize 0
+
 #17742
 giant spore ball~
 a giant spore ball~
@@ -812,10 +927,12 @@ There is actually room to squeeze past this strange lifeform, but you may
 attack it if you wish, though you have heard tales of strange effects from
 attacking molds and spores.
 ~
-2|64 128|8192 0 S
+66 8320 0 S
 54 0 0 0d0+0 0d0+0
-63 0
+0 0
 8 8 0
+< giant_spore_ball~ common~
+
 #17743
 column light~
 a column of light~
@@ -825,9 +942,9 @@ There are dozens of different faces, all laughing, crying, singing, talking,
 shouting and screaming different things. You do manage to discern what a
 couple of them are saying, however.
 ~
-2|64|512 8|32|128 0 S
+578 170 0 S
 1 0 0 0d0+0 0d0+0
-127 0
+0 0
 8 8 0
 >greet_prog 100~
 if ispc($n)
@@ -835,6 +952,10 @@ if ispc($n)
  endif
 ~
 |
+< magical_spirit~ common~
+MobHeight 300
+MobSize 2
+
 #17744
 prisoner~
 a one-handed prisoner~
@@ -844,7 +965,7 @@ He is totally malnourished and exhausted, and begs for food, water and
 freedom. He had his hand removed as punishment by the trialmasters for a
 minor infringement.
 ~
-2|64|128 0 0 S
+194 0 0 S
 15 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -859,6 +980,9 @@ if ispc($n)
   endif
 ~
 |
+< human~ common~
+MobWeight 55
+
 #17745
 spectre~
 a spectre~
@@ -868,10 +992,12 @@ The spectre laughs at you and wishes you "luck" in succeeding in finding the
 way out of the dungeon. You notice something glinting on its right ring
 finger.
 ~
-2|64 2|4|8|16|32|128|524288|1048576 -800 S
+66 1573054 -800 S
 58 0 0 0d0+0 0d0+0
-96 0
+0 0
 8 8 0
+< spectre~ rare~
+
 #17746
 rock grub~
 a rock grub~
@@ -880,10 +1006,15 @@ A rock grub burst forth from the ground and attacks!
 Rock grubs are gigantic subterranean burrowers, whose strong mandibles can
 crush stone. Imagine what they'll do to bone and sinew...
 ~
-2 1|8192 0 S
+2 8193 0 S
 59 0 0 0d0+0 0d0+0
-60 0
+0 0
 8 8 0
+< rock_worm~ common~
+MobHeight 80
+MobLength 500
+MobWeight 1000
+
 #17747
 goblin~
 a goblin~
@@ -892,10 +1023,12 @@ A nasty goblin snarls and strikes!
 This irritating little humanoid is actually quite a competent guard, and you
 quickly find yourself sorry for underestimating him.
 ~
-2|64 512 -400 S
+66 0 -400 S
 54 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< goblin~ common~
+
 #17748
 goblin~
 a goblin~
@@ -904,7 +1037,7 @@ A vicious goblin howls and licks his weapons.
 This irritating little humanoid is actually quite a competent guard, and you
 quickly find yourself sorry for underestimating him.
 ~
-2|64 512 -400 S
+66 0 -400 S
 52 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -914,6 +1047,8 @@ if ispc($n)
  endif
 ~
 |
+< goblin~ common~
+
 #17749
 pit fiend~
 a pit fiend~
@@ -922,7 +1057,7 @@ A savage pit fiend lumbers at you.
 Pit Fiends resembles the T-Rex, save that they are a little shorter, and a
 LOT more aggressive.
 ~
-2|32|64 512|8192 -765 S
+98 8704 -765 S
 67 0 0 0d0+0 0d0+0
 0 0
 8 8 0
@@ -932,7 +1067,10 @@ if ispc($n)
  endif
 ~
 |
-< reserved~ rare~
+< tyrannosaur~ rare~
+MobHeight 350
+MobLength 1000
+MobWeight 4000
 
 #0
 
@@ -1390,9 +1528,10 @@ spear~
 a short throwing spear~
 A short throwing spear has been thrust into the dirt here.~
 ~
-5 134217728 1|8192
+5 134217728 24577
 0~ 0~ 0~ 2~
 3 0 0
+
 #17737
 skull~
 a human skull~
@@ -1792,7 +1931,7 @@ tray~
 a serving tray~
 A heavy serving tray has been dropped here.~
 ~
-5 0 1|16384
+5 0 8193
 0~ 0~ 0~ 7~
 10 0 0
 E
@@ -1800,6 +1939,7 @@ tray~
 It weighs a lot, and would doubtless do someone an injury if you hit them
 on the head with it.
 ~
+
 #17770
 glass water~
 a glass of water~
@@ -1980,9 +2120,10 @@ crude wooden spear~
 a crude wooden spear~
 A crude wooden spear.~
 ~
-5 134217728 1|8192
+5 134217728 24577
 0~ 0~ 0~ 2~
 5 0 0
+
 #17786
 loincloth~
 a shit-stained loincloth~
@@ -2160,15 +2301,16 @@ A
 #17802
 shuriken~
 a shuriken~
-A sharp shuriken is deply imbedded in the wall here.~
+A sharp shuriken is deeply embedded in the wall here.~
 ~
-5 1 1|8192
+5 1 24577
 0~ 0~ 0~ 0~
 1 0 0
 A
 18 3
 A
 19 3
+
 #17803
 black robes~
 black ninja robes~
@@ -2489,6 +2631,24 @@ The large ruby is imbued with magical energies that are beyond your
 knowledge to access. It has been cut by a gifted jeweller and you feel
 sure that it must be valuable even without its magical enchantment.
 ~
+#17833
+bloodbeast tail stinger~
+the bloodbeast's tail stinger~
+A massive tail stinger lies here.~
+~
+5 137506062336 8192
+6~ 0~ 0~ 16~
+0 0 0
+
+#17834
+manticore barbed tail~
+the manticore's barbed tail~
+A long barbed tail lies here.~
+~
+5 137506062336 8192
+6~ 0~ 0~ 3~
+0 0 0
+
 #0
 
 
@@ -3132,7 +3292,7 @@ D3
 1 0 17736
 S
 #17736
-A...Museum???~
+A...Museum~
 This room is littered with a variety of stone statues, depicting all types of
 classes and races. They are strikingly realistic... STRIKINGLY realistic...
 and the subjects appear to have been in great pain at the time they posed for
@@ -3197,7 +3357,7 @@ have to recall. Next time, be more careful, hmmm?
 0 1|4|8 0
 S
 #17740
-A Chamber... Or a Crypt?~
+A Chamber... Or a Crypt~
 This dark chamber is devoid of any items of interest, save for an alcove
 you can enter to the west, and a large stone chair containing a skeleton,
 who appears to be not quite dead yet...
@@ -3658,7 +3818,7 @@ S
 The Final Test~
 Here, there is a small but securely locked door leading back into the
 dungeons, the key to which is held by the trialmaster. He is willing to
-give it to you in exchange for another item, but would much rather have a
+give it to you in exchange for a gold coin, but would much rather have a
 good fight over it.
 ~
 0 8 0
@@ -3809,7 +3969,7 @@ D2
 0 -1 17768
 S
 #17776
-Two Doors...Or is it..?~
+Two Doors...Or is it..~
 You enter a chamber with doors on the east and west walls. You can hear
 nothing from behind the east door, but as you go to check the west door,
 you suddenly see, or think you see, it *move* somehow, and you instinctively
@@ -4333,9 +4493,9 @@ D2
 0 -1 17806
 S
 #17808
-The Only Way is Up?~
+The Only Way is Up~
 Here, an elderly man is selling people rides in his basket, taking them
-up to the next level. To get the key to go up, simply give him something.
+up to the next level. To get the key to go up, simply give him a gold coin.
 He asks you not to kill him, for then you won't know the secret. Alternatively
 you can continue east or west.
 ~
@@ -4777,7 +4937,7 @@ G 1 17826 0 0    key
 *
 M 1 17717 1 17767 dwarf
 E 1 17740 1 16   crossbow
-E 1 17741 1 5    mail
+E 1 17761 1 5    mail
 G 1 17827 0 0    key
 *
 O 1 17741 1 17747 plinth
@@ -4887,8 +5047,10 @@ E 1 17812 1 3    collar
 M 1 17749 1 17815 pit fiend
 G 1 17813 0 0    shield
 M 1 17723 1 17817 bloodbeast
+E 1 17833 1 16   tail stinger
 *
 M 1 17737 1 17818 manticore
+E 1 17834 1 16   barbed tail
 *
 M 1 17738 1 17819 gnome
 *
@@ -4907,20 +5069,15 @@ S
 
 
 #SPECIALS
+M 17712 none
 M  17703 spec_thief                     a hobgoblin
 M  17704 spec_thief                     a hobgoblin
-M  17708 spec_poison                    a writhing mass of fly larvae
-M  17709 spec_poison                    a giant fly
-M  17710 spec_cast_undead               a skeleton warrior
-M  17714 spec_poison                    a cobra
-M  17716 spec_poison                    a giant scorpion
+M  17714 spec_poison_bite                    a cobra
+M  17716 spec_poison_tail                    a giant scorpion
 M  17717 spec_cast_judge                a rough dwarf
 M  17718 spec_janitor                   a crippled, shackled servant
 M  17719 spec_demon                     a mirror demon
-M  17720 spec_poison                    a swarm of insects
-M  17721 spec_poison                    a medusa
 M  17722 spec_thief                     a leprechaun
-M  17723 spec_breath_acid               the bloodbeast
 M  17725 spec_breath_acid               a pool of green slime
 M  17727 spec_thief                     an elven thief
 M  17732 spec_janitor                   an old man
@@ -4928,11 +5085,8 @@ M  17733 spec_fido                      poison ivy
 M  17734 spec_fido                      a guard dog
 M  17735 spec_fido                      a guard dog
 M  17736 spec_thief                     a ninja
-M  17737 spec_poison                    a manticore
 M  17738 spec_cast_mage                 a gnomish trialmaster
-M  17741 spec_poison                    a black widow spider
 M  17742 spec_cast_judge                a giant spore ball
-M  17745 spec_cast_undead               a spectre
 M  17746 spec_fido                      a rock grub
 M  17749 spec_fido                      a pit fiend
 S

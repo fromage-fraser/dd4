@@ -3706,8 +3706,8 @@ typedef enum resistance_result
         RES_RESULT_VULNERABLE
 } RESISTANCE_RESULT;
 
-#define MAX_MOB 676
-#define MAX_SPECIES 43
+#define MAX_MOB 684
+#define MAX_SPECIES 44
 #define MAX_RANK 6
 
 /* mob_spec_data Brutus */
