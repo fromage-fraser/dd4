@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 4 December 2026
-Based on master f5c865d678dbf39d78bf9ffe1a1da871782e091d (PR #1046),
-with the accompanying Ultima changes.
+Based on master f85c3453e27904291f43201651bcb869fb188ade (PR #1047),
+with the accompanying Galaxy changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 42 bodies, 607 archetypes, 72 internal traits
+The current tables contain 42 bodies, 616 archetypes, 73 internal traits
 and 157 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 607, so this single example would make 608.
+guide's checked revision it is 616, so this single example would make 617.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 607.
+valid index. This example would receive index 616.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 607;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 616;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 607; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 616; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-42 body rows, 607 archetype rows, 72 internal traits and 157 Scribe
+42 body rows, 616 archetype rows, 73 internal traits and 157 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -7757,7 +7757,7 @@ Use importer --force only when intentionally replacing its output.
 Bastion of Shadows
 
 All 30 definitions now use species and archetypes. Four profiles append at
-IDs 528–531: soul_collector, angel, spectral_minion and giant_raven. MAX_MOB
+IDs 528â€“531: soul_collector, angel, spectral_minion and giant_raven. MAX_MOB
 is 532, with 40 body species,60 internal traits and 148 Scribe special names.
 The Shadow Lord reuses the existing cambion at 328. His claws and ordinary
 claw/fang attacks are individual body and MobAttackParts additions.
@@ -7795,10 +7795,10 @@ gain no caster. None becomes undead because of a special's name.
 Preserve the actual wing damage described by the loot. Item 30612 says
 the captives' primary feathers are clipped;30637 describes the fallen
 ones' down-only wings without flight feathers. Cancel inherited Flying
-on 30605/30606/30624–30626 through raw affect XOR. Keep the wings and all
+on 30605/30606/30624â€“30626 through raw affect XOR. Keep the wings and all
 other authored affects, including the captives' Faerie Fire. Their fatigue
 description does not add a permanent Drained condition. Dark/fallen angels
-30620–30626 retain their repeated NoHeart exception: cancel the positive
+30620â€“30626 retain their repeated NoHeart exception: cancel the positive
 inherited heart too. NoHeart does not automatically remove blood, pain
 or soul; the wing description explicitly describes bleeding.
 
@@ -7844,7 +7844,7 @@ the conscious stone physiology, armour-5, magical natural attacks, Poison/
 Nonmagic immunity and Archmage100. Clear duplicate NoHeart/Inorganic raw
 bits. Add the existing head-attack guard to gargoyle: an injured head stops
 fang/horn contacts while claws and valid weapons retain their rules.
-All five earlier users 1602–1605 and 8321 keep their other properties.
+All five earlier users 1602â€“1605 and 8321 keep their other properties.
 
 Hungry Demons reuse demon, locally160cm/100kg/Medium with claw anatomy and
 ordinary claw attacks. Keep NoSpeech, magic flight and the full Fido 100
@@ -7858,7 +7858,7 @@ head guard. Existing player mount roles stay; NPC riding is a separate task.
 Dark Stalkers are humans at 175cm/75kg/Medium, retaining stealth, flight,
 passivity and Sentinel differences. The name does not force the unrelated
 tabletop dark-stalker species.30612 now receives the six-item assassin kit
-already used by 30607–30611: dagger 30625/wield16, jerkin 30626/body5,
+already used by 30607â€“30611: dagger 30625/wield16, jerkin 30626/body5,
 boots 30627/feet8, pants 30628/legs7, hood 30629/head6 and star 30630/hold17.
 All 111 original item placements stay; carried items become 117 before and
 after refills, with the same37 inhabitants.
@@ -8893,7 +8893,7 @@ Ota'ar Dar Prince's Canton
 -------------------------
 
 The Canton's 53 definitions now use reviewed species and archetypes.
-The catalogue has 42 bodies, 576 archetypes, 72 internal traits and
+The catalogue has 42 bodies, 576 archetypes, 73 internal traits and
 152 Scribe special names. The four new archetypes occupy IDs 572-575:
 wamphyri_flyer, akshashi_devil, mist_dragon and enchanted_orb. Existing
 profiles, body rows and trait IDs keep their meanings.
@@ -9182,6 +9182,39 @@ These are encounter-specific interpretations of Ultima's descriptions.
 An area mask is still XOR against the resolved template. Copying the old
 absent-organ bits onto a new body can accidentally cancel its anatomy.
 
+Galaxy
+
+Galaxy uses nine new archetypes on existing body species. Stellar_being,
+nebula_being and comet_being are conscious, flying, inorganic beings with
+minds and souls. Their physical measurements are unspecified. Red
+supergiant and horsehead nebula have individual HUGE and Large overrides;
+the white dwarf is Small. Ordinary physical combat remains available.
+
+Draco_head represents a head and neck, with eyes, brain, scales and fangs.
+Baby_draco has a long serpentine torso, four short legs and undeveloped
+wings. It crawls. Both use anatomical fire breath, which head trauma can
+block. Polaris keeps its ordinary acid special as a stellar emission.
+Giant_scorpion has claws, a tail and shell. Its separately wielded artifact
+stays ordinary equipment. Ram has horns and hooves. Large_fish has the
+ordinary living fish body, including a heart. Keep the individual cleric
+specials on the zodiac guardians, including Leo and Ursa Major.
+
+Nemean_lion shares lion anatomy and traits. Its internal
+mundane_weapon_immunity value of 1 blocks contact from an actual mundane
+weapon or shield used to attack. The delivering object decides this.
+Magical weapons, natural BODY_PART weapons, unarmed attacks and spells
+keep their existing damage rules. A sword in the caster's hand does not
+make a separate spell a weapon attack. Blocked contacts cannot apply
+weapon-based trauma or serrated damage. The trait appears in MSTAT and
+adds no ACT bit, area field or individual trait override.
+
+Keep the intentionally unusual artifact slots, reset populations and
+encounter behaviours. The King's sceptre remains an infinite ITEM_LIGHT
+in its original light slot; its corrected TAKE|HOLD mask allows holding.
+Measurements are descriptive estimates in cm and whole kg. Individual
+area masks still XOR the resolved body; avoid copying absent-organ bits
+back onto the new species.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
 These are the 42 current rows, including reserved. An index is not an
@@ -9237,7 +9270,7 @@ archetype; there is no new area field for body species.
 
 APPENDIX B. CURRENT ARCHETYPES
 ==============================
-All 607 current table rows follow, grouped by body. Numeric IDs are for
+All 616 current table rows follow, grouped by body. Numeric IDs are for
 cross-checking code only. Do not reorder the table or use an ID in source.
 h=height cm, w=whole kg, l=length cm; ?=unspecified measurement.
 Size is the resolved Small/Medium/Large metadata, separate from HUGE.
@@ -9820,7 +9853,7 @@ HUMANOID (188)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-DRAGON (29)
+DRAGON (30)
 ------------
   [ 16] dracolich: h/w/l ? / ? / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9909,6 +9942,9 @@ DRAGON (29)
   [592] ancient_black_dragon: h/w/l 450 / 8200 / 3200; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_acid_anatomical; policy auto
+  [611] baby_draco: h/w/l 20 / 8 / 150; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 QUADRUPEDAL_REPTILE (10)
 -------------------------
@@ -9982,7 +10018,7 @@ SERPENTINE_REPTILE (12)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_gas_anatomical; policy auto
 
-MYSTERIOUS_BEING (11)
+MYSTERIOUS_BEING (14)
 ----------------------
   [ 32] animated_mist: h/w/l ? / ? / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10017,6 +10053,15 @@ MYSTERIOUS_BEING (11)
   [597] information_wisp: h/w/l 30 / ? / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_innate_fade; policy auto
+  [607] stellar_being: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [608] nebula_being: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [609] comet_being: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 WINGED_MAMMAL (9)
 -------------------
@@ -10144,7 +10189,7 @@ BIPEDAL_CONSTRUCT (26)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-QUADRUPEDAL_MAMMAL (65)
+QUADRUPEDAL_MAMMAL (67)
 ------------------------
   [  1] goat: h/w/l 70 / 55 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10341,8 +10386,14 @@ QUADRUPEDAL_MAMMAL (65)
   [591] hrulgin: h/w/l 160 / 450 / 245; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [612] nemean_lion: h/w/l 110 / 190 / 280; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [614] ram: h/w/l 85 / 90 / 140; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
-HEAD_ONLY (7)
+HEAD_ONLY (8)
 ---------------
   [ 44] preserved_head: h/w/l 30 / 5 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10363,6 +10414,9 @@ HEAD_ONLY (7)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_thief; policy auto
   [605] guardian_manifestation: h/w/l 250 / 300 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [610] draco_head: h/w/l 450 / 1500 / 600; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
@@ -10669,7 +10723,7 @@ AMORPHOUS_ORGANISM (10)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_cast_mage; policy auto
 
-FISH (47)
+FISH (48)
 ----------
   [ 95] eel: h/w/l ? / 5 / 150; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10812,6 +10866,9 @@ FISH (47)
   [606] seahorse: h/w/l 30 / 1 / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [615] large_fish: h/w/l ? / 45 / 150; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 QUADRUPEDAL_AMPHIBIAN (3)
 ---------------------------
@@ -10909,7 +10966,7 @@ INSECT_SWARM (3)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-ARACHNID (9)
+ARACHNID (10)
 --------------
   [114] web_spider: h/w/l 35 / 15 / 70; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10938,6 +10995,9 @@ ARACHNID (9)
   [392] pycnogonid: h/w/l 65 / 75 / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison_bite; policy auto
+  [613] giant_scorpion: h/w/l 80 / 250 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 INSECT (6)
 ------------
@@ -11190,7 +11250,7 @@ DETACHED_BODY_PARTS (4)
 
 APPENDIX C. COMPLETE CURRENT TRAIT REFERENCE
 ===========================================
-The named registry currently contains 61 traits. These are internal
+The named registry currently contains 73 traits. These are internal
 profile values, not Scribe fields. Zero disables an inherited value.
 The general validator uses-100..100 plus the effect-specific limits.
 Use named enum constants for natural damage rather than memorised numbers.
@@ -11606,6 +11666,14 @@ normally. No area field, Scribe trait command or individual override exists.
     its E-reset call in db.c, validation in mob.c and declarations in
     merc.h. Pair with body_weapon_loot only when takeable detached loot
     is intended. MSTAT shows the values and their ordinary origins.
+
+72. mundane_weapon_immunity
+    Values: 0 disables; 1 enables. Contact from an actual nonmagical
+    weapon or shield is immune. ITEM_MAGIC and ITEM_BODY_PART sources
+    remain eligible, as do unarmed attacks and independent spell damage.
+    Only nemean_lion enables this trait. It shares lion's other traits.
+    Consumers: mundane_weapon_blocked, object_attack_is_immune and
+    damage_internal in fight.c. MSTAT uses the ordinary trait registry.
 
 APPENDIX D. SCRIBE FLAG AND MASK REFERENCE
 ==========================================

@@ -3706,7 +3706,7 @@ typedef enum resistance_result
         RES_RESULT_VULNERABLE
 } RESISTANCE_RESULT;
 
-#define MAX_MOB 607
+#define MAX_MOB 616
 #define MAX_SPECIES 42
 #define MAX_RANK 6
 
@@ -6099,6 +6099,7 @@ typedef enum creature_trait
         CREATURE_TRAIT_TORSO_ABSENT,
         CREATURE_TRAIT_SPAWN_PRIMARY_BODY_WEAPON_REGION,
         CREATURE_TRAIT_SPAWN_SECONDARY_BODY_WEAPON_REGION,
+        CREATURE_TRAIT_MUNDANE_WEAPON_IMMUNITY,
         CREATURE_TRAIT_COUNT
 } CREATURE_TRAIT;
 /* Internal damage kinds keep trait strengths small and named. */
