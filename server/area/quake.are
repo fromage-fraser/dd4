@@ -12,8 +12,10 @@ It looks harmless enough.
 ~
 1 32 -500 S
 5 0 0 1d1+1 1d1+1
-60 0
+0 0
 0 0 0
+< snake~ common~
+
 #12002
 snake huge~
 the huge snake~
@@ -23,19 +25,26 @@ It's huge and scary.
 ~
 35 32 -750 S
 20 0 0 1d1+1 1d1+1
-60 0
+128 0
 0 0 0
+< giant_pit_viper~ common~
+MobLength 600
+MobWeight 80
+MobSize 2
+
 #12003
 parrot~
 the parrot~
 A parrot is here sitting on a branch.
 ~
-It's big and colourfull.
+It's big and colourful.
 ~
-5 524288 500 S
+5 0 500 S
 8 0 0 1d1+1 1d1+1
-36 0
+0 0
 0 0 0
+< macaw~ common~
+
 #12004
 cockatoo~
 the cockatoo~
@@ -43,10 +52,12 @@ A white cockatoo is here sitting on a branch.
 ~
 It's big and white.
 ~
-5 524288 500 S
+5 0 500 S
 9 0 0 1d1+1 1d1+1
-36 0
+0 0
 0 0 0
+< cockatoo~ common~
+
 #12005
 ant black~
 the black ant~
@@ -56,8 +67,10 @@ It looks busy.
 ~
 5 0 0 S
 5 0 0 1d1+1 1d1+1
-48 0
+0 0
 0 0 0
+< ant~ common~
+
 #12006
 ant red~
 the red ant~
@@ -67,8 +80,10 @@ It looks busy.
 ~
 5 0 0 S
 5 0 0 1d1+1 1d1+1
-48 0
+0 0
 0 0 0
+< ant~ common~
+
 #12007
 ant giant~
 the giant ant~
@@ -78,8 +93,10 @@ It looks absent-minded.
 ~
 1 0 0 S
 15 0 0 1d1+1 1d1+1
-32 0
+0 0
 0 0 0
+< giant_ant~ common~
+
 #12008
 shark~
 the shark~
@@ -89,8 +106,10 @@ It looks strong and dangerous.
 ~
 3 0 -250 S
 12 0 0 1d1+1 1d1+1
-44 0
+0 0
 0 0 0
+< shark~ common~
+
 #12009
 whale~
 the whale~
@@ -100,8 +119,10 @@ It looks strong.
 ~
 3 0 250 S
 18 0 0 1d1+1 1d1+1
-44|512 0
+0 0
 0 0 0
+< blue_whale~ common~
+
 #12010
 fish jelly jelly-fish~
 the jelly-fish~
@@ -111,8 +132,10 @@ It looks weak and slithery.
 ~
 3 0 500 S
 4 0 0 1d1+1 1d1+1
-1|2|4|8|16|32 0
+0 0
 0 0 0
+< jellyfish~ common~
+
 #12011
 fish~
 the fish~
@@ -122,8 +145,10 @@ It looks weak.
 ~
 3 0 500 S
 4 0 0 1d1+1 1d1+1
-44 0
+0 0
 0 0 0
+< small_fish~ common~
+
 #12012
 dragon silver~
 the silver dragon~
@@ -131,10 +156,12 @@ A silver dragon is standing here.
 ~
 It's very beautiful but also very dangerous.
 ~
-35 8232 -250 S
+35 8192 -250 S
 30 0 0 1d1+1 1d1+1
 32 0
 0 0 0
+< adult_silver_dragon~ common~
+
 #12013
 cannibal~
 the cannibal~
@@ -146,6 +173,8 @@ He looks very hungry.
 22 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+
 #12014
 cannibal chief~
 the chief cannibal~
@@ -157,6 +186,9 @@ He's very fat.  He must have had a lot to eat.
 30 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ rare~
+MobWeight 140
+
 #12015
 bat~
 the bat~
@@ -164,10 +196,13 @@ A bat hangs upside down from the ceiling.
 ~
 It looks like it's sleeping.
 ~
-129 524288 -250 S
+129 0 -250 S
 8 0 0 1d1+1 1d1+1
-4|32 0
+0 0
 0 0 0
+< bat~ common~
+MobLength 10
+
 #12016
 thief~
 the thief~
@@ -179,6 +214,8 @@ He definitely knows what he's doing.  Trust him.
 14 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+
 #12017
 cannibal~
 the cannibal~
@@ -190,6 +227,8 @@ He looks very happy.
 25 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+
 #12018
 fish jelly jelly-fish~
 the jelly-fish~
@@ -199,8 +238,10 @@ It looks weak and slithery.
 ~
 3 0 500 S
 3 0 0 1d1+1 1d1+1
-1|2|4|8|16|32 0
+0 0
 0 0 0
+< jellyfish~ common~
+
 #12019
 monkey~
 the monkey~
@@ -210,19 +251,23 @@ She looks very pretty but has sharp teeth so watch out.
 ~
 5 0 500 S
 10 0 0 1d1+1 1d1+1
-32|512 0
+0 0
 0 0 2
+< monkey~ common~
+
 #12020
 gorilla aggressive~
 the aggressive gorilla~
-A aggressive gorilla is here attacking you !.
+An aggressive gorilla is here attacking you!
 ~
-He's very big and looks very strong.  You can better run away.
+He's very big and looks very strong.  You had better run away.
 ~
 35 0 -500 S
 20 0 0 1d1+1 1d1+1
-32 0
+0 0
 0 0 1
+< gorilla~ common~
+
 #12021
 crab~
 the crab~
@@ -232,8 +277,10 @@ It isn't big but has some dangerous looking pincers.
 ~
 3 0 0 S
 8 0 0 1d1+1 1d1+1
-53 0
+0 0
 0 0 0
+< small_crab~ common~
+
 #12022
 dragon baby silver~
 the silver baby dragon~
@@ -245,17 +292,21 @@ It's very beautiful but also very dangerous.
 15 0 0 1d1+1 1d1+1
 32 0
 0 0 0
+< silver_dragon_wyrmling~ common~
+
 #12023
 lion mountain~
 the mountain lion~
-A mountain lion bears its teeth at the sight of more food.
+A mountain lion bares its teeth at the sight of more food.
 ~
 He has huge claws and big teeth.
 ~
 65 0 -100 S
 21 0 0 1d1+1 1d1+1
-36 0
+0 0
 0 0 1
+< mountain_lion~ common~
+
 #12024
 bear~
 the bear~
@@ -265,8 +316,10 @@ He has huge claws.
 ~
 3 0 0 S
 25 0 0 1d1+1 1d1+1
-36 0
+0 0
 0 0 1
+< brown_bear~ common~
+
 #12025
 cow~
 the cow~
@@ -276,19 +329,25 @@ She looks very peaceful.
 ~
 3 0 0 S
 10 0 0 1d1+1 1d1+1
-36 0
+0 0
 0 0 2
+< cattle~ common~
+
 #12026
 wood cutter wood-cutter pete~
 Pete the wood-cutter~
 Pete the wood-cutter is standing here.
 ~
-He is very big and very strong.  He has been cutting trees all his live.
+He is very big and very strong.  He has been cutting trees all his life.
 ~
 65 0 0 S
 25 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+MobHeight 195
+MobWeight 110
+
 #12027
 eagle~
 the eagle~
@@ -298,8 +357,10 @@ She's very large and beautiful.
 ~
 35 0 0 S
 15 0 0 1d1+1 1d1+1
-36 0
+0 0
 0 0 2
+< eagle~ common~
+
 #12028
 baby eagle~
 the baby eagle~
@@ -309,8 +370,10 @@ He's very beautiful.  One day he'll be as big as his mother.
 ~
 3 0 0 S
 7 0 0 1d1+1 1d1+1
-36 0
+0 0
 0 0 1
+< eaglet~ common~
+
 #12029
 druggist frances~
 Frances the druggist~
@@ -322,6 +385,8 @@ She's very friendly, she will never harm a living thing.
 40 0 0 1d1+1 1d1+1
 0 0
 0 0 2
+< human~ common~
+
 #12030
 green-grocer green grocer patrick~
 Patrick the green-grocer~
@@ -333,6 +398,8 @@ He looks like the average guy.
 45 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+
 #12031
 tailor paul~
 Paul the tailor~
@@ -344,6 +411,8 @@ He's very nicely dressed.
 43 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+
 #12032
 tavern-keeper keeper yves~
 Yves the tavern-keeper~
@@ -355,6 +424,10 @@ A very tall and strong man.  I shouldn't mess with him.
 50 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+MobHeight 200
+MobWeight 110
+
 #12033
 coroner william~
 William the coroner~
@@ -366,17 +439,25 @@ A small, skinny guy.  He has a very pale skin, just like his corpses.
 38 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+MobHeight 160
+MobWeight 50
+
 #12034
 armourer julian~
 Julian the armourer~
 Julian the armourer stands here.
 ~
-An young but strong armourer.
+A young but strong armourer.
 ~
 3 0 900 S
 48 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+MobHeight 180
+MobWeight 90
+
 #12035
 weaponsmith smith steve~
 Steve the weaponsmith~
@@ -388,6 +469,9 @@ An old but strong weaponsmith.
 46 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+MobWeight 90
+
 #12036
 cityguard guard westreen~
 the Westreen cityguard~
@@ -399,10 +483,14 @@ A big, strong, helpful, trustworthy guard.
 35 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+MobHeight 185
+MobWeight 95
+
 #12037
 cityguard guard westreen~
 the Westreen cityguard~
-A Westreen cityguard stands here garding the city gate.
+A Westreen cityguard stands here guarding the city gate.
 ~
 A big, strong, helpful, trustworthy guard.
 ~
@@ -410,6 +498,10 @@ A big, strong, helpful, trustworthy guard.
 37 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+MobHeight 185
+MobWeight 95
+
 #12038
 judge belinda~
 Belinda the judge~
@@ -421,6 +513,8 @@ She's a very wise judge.
 42 0 0 1d1+1 1d1+1
 0 0
 0 0 2
+< human~ common~
+
 #12039
 housewife wife bea~
 Bea the housewife~
@@ -432,6 +526,8 @@ She likes to make everything clean.
 34 0 0 1d1+1 1d1+1
 0 0
 0 0 2
+< human~ common~
+
 #12040
 housewife wife jannet~
 Jannet the housewife~
@@ -443,6 +539,8 @@ She likes to make everything clean.
 34 0 0 1d1+1 1d1+1
 0 0
 0 0 2
+< human~ common~
+
 #12041
 citizen~
 a citizen of Westreen~
@@ -454,6 +552,8 @@ She looks like an ordinary woman.
 30 0 0 1d1+1 1d1+1
 0 0
 0 0 2
+< human~ common~
+
 #12042
 citizen~
 a citizen of Westreen~
@@ -465,6 +565,8 @@ He looks like an ordinary guy.
 32 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+
 #12043
 mouse sorcerer~
 the great sorcerer~
@@ -474,8 +576,10 @@ A little and white mouse.  It can't harm you.
 ~
 3 0 0 S
 50 0 0 1e1+1 1d1+1
-0 0
+32 0
 0 0 0
+< mouse~ rare~
+
 #12044
 healer albertus~
 Albertus the healer~
@@ -487,6 +591,10 @@ A tall and powerful man.
 55 0 0 1r1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+MobHeight 195
+MobWeight 100
+
 #12045
 teller dragonhoard sullen~
 a Dragonhoard teller~
@@ -499,6 +607,8 @@ much.
 32 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+
 #12046
 Samuel tobacconist~
 Samuel the tobacconist~
@@ -507,10 +617,12 @@ Samuel looks at you hopefully.
 Samuel looks anxious and a bit distant.  Perhaps he has consumed too much of
 his own product.
 ~
-2|524288|16777216 0 0 S
+16781314 0 0 S
 32 0 0 1d1+1 1d1+1
 0 0
 0 0 1
+< human~ common~
+
 #0
 
 
@@ -4841,11 +4953,7 @@ S
 
 
 #SPECIALS
-M 12002 spec_poison
-M 12009 spec_large_whale
-M 12012 spec_breath_fire
 M 12016 spec_thief
-M 12022 spec_breath_fire
 M 12043 spec_cast_mage
 M 12044 spec_cast_adept
 S

@@ -2,9 +2,9 @@ DRAGON'S DOMAIN
 SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
-Edition: 4 December 2026
-Based on master 42fda1cdec018c30338ab1bea21f6dbbdf68dfde (PR #1048),
-with the accompanying Descent to Hell changes.
+Edition: 5 December 2026
+Based on master b75064b3055dbb6fb99fb7d8193312c0e0139283 (PR #1049),
+with the accompanying Isle of Quake changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 42 bodies, 637 archetypes, 73 internal traits
+The current tables contain 42 bodies, 647 archetypes, 73 internal traits
 and 157 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 637, so this single example would make 638.
+guide's checked revision it is 647, so this single example would make 648.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 637.
+valid index. This example would receive index 647.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 637;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 647;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 637; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 647; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-42 body rows, 637 archetype rows, 73 internal traits and 157 Scribe
+42 body rows, 647 archetype rows, 73 internal traits and 157 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -1927,7 +1927,7 @@ mixed helpful/harmful potions stay. Only lower cavers/lower caverns twice
 and trangular/triangular are corrected in mobile prose.
 
 At the Warlock Keep step the registry reached 47 traits, 115 Scribe special
-names and 637 skill rows.
+names and 647 skill rows.
 tentacle grip is an internal spell_null condition, not a learnable spell
 or new priest service. Baragar, Alara and grell portraits are regenerated
 separately; portrait publication is independent of applying this patch.
@@ -2053,7 +2053,7 @@ Dark Wood
 ---------
 
 The Dark Wood step brought the catalogue to 227 archetypes, 34 body species,
-48 internal traits, 117 Scribe special names and 637 skill rows. Its entries occupy
+48 internal traits, 117 Scribe special names and 647 skill rows. Its entries occupy
 219-226: mist_hazard, rock_hazard, enchanted_chamber,
 adult_crystal_dragon, forest_giant, tiger, decaying_demon and morepork.
 Existing IDs, body rows, traits, player opt-ins and area fields stay
@@ -2173,7 +2173,7 @@ Sentinel Pass
 -------------
 
 The Sentinel Pass step brought the catalogue to 231 archetypes, 34 body
-species, 48 internal traits, 119 Scribe special names and 637 skill rows. Four archetypes
+species, 48 internal traits, 119 Scribe special names and 647 skill rows. Four archetypes
 append at IDs 227-230: giant_land_crab, sasquatch, boulder_beast and
 sprite. Goat keeps its existing ID 1 but is completely rewritten as a real
 animal. There are no new area fields, body species, trait IDs, ACT bits or
@@ -2293,7 +2293,7 @@ Old Marsh
 ---------
 
 The Old Marsh step brought the catalogue to 238 archetypes, 34 body
-species, 48 internal traits, 121 Scribe special names and 637 skill rows. The seven new entries
+species, 48 internal traits, 121 Scribe special names and 647 skill rows. The seven new entries
 at IDs 231-237 are swamp_thing, small_beast, will_o_wisp,
 death_slaad_humanoid, shambling_mound, marsh_giant and gargoyle. Existing
 rows, body species, trait IDs and player race opt-ins stay unchanged. No
@@ -2438,7 +2438,7 @@ Swamp connector
 
 Swamp (swamp_conn.are) reuses will_o_wisp and crocodile for its two
 definitions. The catalogue remains 238 archetypes, 34 body species and 48
-traits. Scribe now knows 122 special names; there are still 637 skill
+traits. Scribe now knows 122 special names; there are still 647 skill
 rows. No body, archetype, trait, area field or player skill is added.
 
 Will o' the Wisp 31400 inherits the reviewed mysterious_being/will_o_wisp
@@ -2500,7 +2500,7 @@ Wyvern's Tower
 --------------
 
 The catalogue at this step had 245 archetypes, 35 basic body species, 50 internal
-traits, 124 Scribe special names and 637 skill rows. The new body is
+traits, 124 Scribe special names and 647 skill rows. The new body is
 hexapodal_mammal at index 34. The five archetypes append at 238-242:
 killer_frog, giant_flytrap, black_pudding, clay_golem and displacer_beast.
 Existing indices, body profiles, trait values and player opt-ins stay. No
@@ -2628,7 +2628,7 @@ Apocalypse Now
 --------------
 
 The catalogue has 245 archetypes, 35 basic body species, 50 internal
-traits, 124 Scribe special names and 637 skill rows. apocalyptic_avatar
+traits, 124 Scribe special names and 647 skill rows. apocalyptic_avatar
 and apocalyptic_steed append at indices 243 and 244. Existing indices and
 all old profiles, body defaults, traits and player opt-ins stay. There is
 no new field, flag, player ability or special-function implementation.
@@ -2724,7 +2724,7 @@ Purgatory
 Purgatory reuses apocalyptic_avatar for the Reaper of the Dead (401) and
 ghost for the lost soul (402). No new profile, body, trait, skill, special
 or parser feature is added. The catalogue stays at 245 archetypes, 35 body
-species, 50 internal traits, 124 Scribe special names and 637 skill rows.
+species, 50 internal traits, 124 Scribe special names and 647 skill rows.
 All shared defaults and player opt-ins stay unchanged.
 
 The Reaper is a conscious, physically present manifestation of Death, not
@@ -2791,7 +2791,7 @@ The Magic Garden
 ----------------
 
 The catalogue at this step had 249 archetypes, 35 basic body species, 50 internal
-traits, 124 Scribe special names and 637 skill rows. water_drake,
+traits, 124 Scribe special names and 647 skill rows. water_drake,
 water_spirit, animated_vine and pixie append at indices 245 through 248.
 Earlier indices, shared profiles, body defaults and player opt-ins stay.
 These additions use existing traits and specials. No new area field, trait
@@ -2915,7 +2915,7 @@ Chapel Catacombs
 ----------------
 
 The catalogue at this step had 255 archetypes, 35 basic body species, 50 internal
-traits, 124 Scribe special names and 637 skill rows. Six profiles append
+traits, 124 Scribe special names and 647 skill rows. Six profiles append
 at 249-254: mi_go, nightgaunt, hunting_horror, infernal_servitor,
 rock_slug and djinni. Earlier indices stay. Existing trait and special
 mechanics are reused; no new body, flag, area field or individual trait
@@ -3063,7 +3063,7 @@ The Catacombs
 -------------
 
 The catalogue has 259 archetypes, 35 basic body species, 50 internal
-traits, 124 Scribe special names and 637 skill rows. The four appended
+traits, 124 Scribe special names and 647 skill rows. The four appended
 profiles are 255 blood_reaper, 256 ratfolk, 257 neo_otyugh and 258
 ethereal_servitor. Earlier indices stay. No new body species, registry
 trait, flag, special, area field or individual trait override is
@@ -3217,7 +3217,7 @@ The Great Pyramid
 -----------------
 
 The catalogue has 268 archetypes, 35 basic body species, 50 internal
-traits, 125 Scribe special names and 637 skill rows. Nine profiles append
+traits, 125 Scribe special names and 647 skill rows. Nine profiles append
 at259-267: asp, mongoose, animated_carpet, sandman, caryatid_column,
 hieracosphinx, gynosphinx, criosphinx and androsphinx. All259 earlier
 resolved profiles and all35 bodies stay unchanged. New passive bonuses use
@@ -3407,7 +3407,7 @@ Ancalador
 ---------
 
 The catalogue has 273 archetypes, 35 basic body species, 50 internal
-traits, 126 Scribe special names and 637 skill rows. Five profiles append
+traits, 126 Scribe special names and 647 skill rows. Five profiles append
 at 268-272: undead_riding_beetle, green_slime, crystal_spider, umber_hulk
 and ochre_jelly. All 268 earlier resolved profiles and all 35 bodies stay
 unchanged. These creatures use existing internal traits, not new ACT
@@ -3534,7 +3534,7 @@ The Dragon Tower
 ----------------
 
 The catalogue at this step had 279 archetypes, 35 body species, 50 internal traits,
-126 Scribe special names and 637 skill rows. Six profiles append at IDs
+126 Scribe special names and 647 skill rows. Six profiles append at IDs
 273-278: draconian, undead_draconian, adult_black_dragon,
 ancient_green_dragon, phase_dragon and tiamat_avatar. All 273 earlier
 profiles and all body species stay unchanged. There are no new area
@@ -3648,7 +3648,7 @@ The Valley of Dreams
 --------------------
 
 The catalogue at this step had 286 archetypes, 35 body species, 50 internal traits,
-127 Scribe special names and 637 skill rows. Seven profiles append at
+127 Scribe special names and 647 skill rows. Seven profiles append at
 279-285: rhinoceros_beetle, bulette, jaguar, humanoid_gargantua, rakshasa,
 black_phasebeast and great_ape. All 279 earlier profiles and all bodies
 stay unchanged. These creatures use existing traits and area fields. All
@@ -3803,7 +3803,7 @@ Hel's Tower
 -----------
 
 The catalogue at this earlier step had 296 archetypes (MAX_MOB), 37 body species
-(MAX_SPECIES), 50 internal traits, 130 Scribe special names and 637 skill
+(MAX_SPECIES), 50 internal traits, 130 Scribe special names and 647 skill
 rows, including the existing reserved rows where applicable. Two bodies
 append: cephalopod 35 and living_appendage 36. Ten profiles append at
 286-295 in this order: pteranodon, psi_beast, fire_giant, shark,
@@ -4042,7 +4042,7 @@ Elemental Canyon
 ----------------
 
 This revision has 312 archetypes, 37 body species, 50 internal traits, 131
-Scribe special names and 637 skill rows, including reserved rows. Sixteen
+Scribe special names and 647 skill rows, including reserved rows. Sixteen
 profiles append at IDs 296-311; all earlier IDs stay unchanged. There are
 no new body species, area fields, player skills or trait names. Traits
 remain internal species/archetype data. They cannot be set on an
@@ -4221,7 +4221,7 @@ Cyclops Caves
 -------------
 
 The catalogue now contains 316 archetypes, 37 body species, 51 internal
-traits, 131 Scribe special names and 637 skill rows, including reserved
+traits, 131 Scribe special names and 647 skill rows, including reserved
 rows where applicable. Four profiles append at indices 312-315:
 chimera_goat_head, chimera_lion_head, chimera_dragon_head and
 modron_secundus. All earlier profiles and bodies remain unchanged. There
@@ -4428,7 +4428,7 @@ Olympus
 -------
 
 The catalogue at this step had 319 archetypes, 37 body species, 51 internal traits,
-131 Scribe special names and 637 skill rows, including reserved rows where
+131 Scribe special names and 647 skill rows, including reserved rows where
 applicable. Three profiles append at indices 316-318: golden_handmaid,
 chimera and pegasus. All earlier profiles, bodies and trait IDs remain
 unchanged. Scribe gains only these three archetype names. There is no new
@@ -4613,7 +4613,7 @@ Ghost Town
 ----------
 
 The catalogue at this earlier step contained 334 archetypes, 37 body species, 51
-internal traits, 135 Scribe special names and 637 skill rows. The fifteen
+internal traits, 135 Scribe special names and 647 skill rows. The fifteen
 profiles append at indices 319-333, in order: demon, revenant_spirit,
 haunt, crypt_thing, lurker_above, succubus, gray_ooze, nightmare,
 retriever, cambion, orcus_avatar, water_weird, kampflut,
@@ -4877,7 +4877,7 @@ The Astral Plane
 ----------------
 
 The catalogue at this earlier step had 341 archetypes, 37 body species, 51 internal
-traits, 135 Scribe special names and 637 skill rows. The seven new
+traits, 135 Scribe special names and 647 skill rows. The seven new
 profiles use existing bodies. There are no new area fields, body-part
 flags, trait IDs, player skills or special-function names. Earlier
 profiles and player trait choices stay unchanged.
@@ -5027,7 +5027,7 @@ The Sewer
 ---------
 
 The catalogue at this step had 350 archetypes, 38 body species, 51 internal traits,
-137 Scribe special names and 637 skill rows. The new body is
+137 Scribe special names and 647 skill rows. The new body is
 multipedal_reptile, index 37. It represents a living reptile with more
 than four legs, using the existing ManyLegs flag. An eight-legged basilisk
 is neither an arachnid nor a quadruped. No new body-part flag or area
@@ -5458,7 +5458,7 @@ Undersea
 --------
 
 The current catalogue contains 389 archetypes, 39 basic body species,
-60 internal traits, 140 Scribe special names and 637 skill rows. Fourteen
+60 internal traits, 140 Scribe special names and 647 skill rows. Fourteen
 profiles append at 375-388; no basic body, trait ID, active special or
 player-race rule changes. All 375 earlier profiles, including Dolphin,
 remain unchanged. New HP/damage/critical/haste/profile-XP modifiers are
@@ -5622,7 +5622,7 @@ The Abyss
 ---------
 
 The current catalogue contains 402 archetypes, 39 basic body species,
-60 internal traits, 142 Scribe special names and 637 skill rows. Thirteen
+60 internal traits, 142 Scribe special names and 647 skill rows. Thirteen
 profiles append at 389-401, using eight existing body groups. All earlier
 389 profiles, 39 bodies, 60 trait IDs and player opt-ins stay unchanged.
 New profile HP/damage/critical/haste/XP modifiers are zero. Natural armour
@@ -5803,7 +5803,7 @@ Ota'ar Dar Residential South
 ---------------------------
 
 The current catalogue contains 408 archetypes, 39 basic body species,
-60 internal traits, 142 Scribe special names and 637 skill rows. Six
+60 internal traits, 142 Scribe special names and 647 skill rows. Six
 profiles append at 402-407: sawfish, cownose_ray, frilled_shark,
 lemon_shark, fiddler_ray and sahuagin_baron. No basic body, trait ID,
 special name, engine helper, player race or individual trait field is
@@ -5993,7 +5993,7 @@ Ota'ar Dar Residential North
 ---------------------------
 
 The catalogue now has 413 archetypes, 39 basic bodies, 60 internal traits,
-142 Scribe special names and 637 skills. The five new fish profiles append
+142 Scribe special names and 647 skills. The five new fish profiles append
 at 408-412: sheepshead_wrasse, giant_blobfish, moonfish, goliath_grouper
 and stargazer. All 408 earlier profiles, body defaults, trait IDs, special
 functions and player races stay unchanged. No new area fields are needed.
@@ -6134,7 +6134,7 @@ Ota'ar Dar Military Fortress
 ---------------------------
 
 The catalogue now has 420 archetypes, 39 basic bodies, 60 internal traits,
-142 Scribe special names and 637 skills. Seven profiles append at 413-419:
+142 Scribe special names and 647 skills. Seven profiles append at 413-419:
 blue_shark, stingray, skate, great_white_shark, training_dummy, triton and
 green_grung. All earlier profiles, bodies, trait IDs and player races stay
 unchanged. No new area fields or special function names are needed.
@@ -7199,7 +7199,7 @@ animals so XOR does not cancel inherited NoArms/NoSpeech.
 Pig now opts into the existing head_trauma_blocks_attacks trait. An
 injured head disables its ordinary fang attack, without removing the
 stored anatomy or changing independent powers. This is shared pig
-data, so existing pigs 637 in New Ofcol and 1106 in the Shire follow
+data, so existing pigs 647 in New Ofcol and 1106 in the Shire follow
 the same rule. No global trauma rule or new per-mob trait field is
 introduced. Regenerate uses its existing recovery rules.
 
@@ -9253,6 +9253,43 @@ Individual masks XOR the resolved body, so copying old absent-organ
 bits onto the new profiles would cancel restored anatomy. No new area
 field, body flag, trait ID or radiation-damage system is introduced.
 
+The Isle of Quake
+
+The Isle of Quake uses ten new archetypes under existing body species.
+Ants have mandibles, six legs and hearts. The ordinary ants and harmless
+snake gain no venom. Jellyfish use the existing sting attack verb, not
+a new poison special. The small crab has normal head, heart and pincers;
+the larger existing shore_crab profile is unchanged.
+
+The adult silver dragon reuses adult_silver_dragon, including cold
+immunity, magic resistance, fear, flight and its 400/9000/2400 height,
+weight and length. Silver_dragon_wyrmling uses 70/50/350, cold immunity,
+flight and natural armour -10, without adult fear or magic resistance.
+Both use spec_breath_silver, replacing fire with existing cold/paralysis
+breath. Keep their authored alignment, aggression and no-speech masks.
+
+The ordinary eagle can fly; its downy eaglet cannot. The huge snake
+keeps poison, the whale keeps its large-whale/swallow special, and the
+brown bear gains the existing hug. No new special function is added.
+Monkey and gorilla use humanoid hands and feet, not a winged body.
+
+The great sorcerer deliberately looks like a little white mouse. Keep
+its individual mage override and cancel the mouse's inherited NO_SPEECH
+with the individual XOR mask. Ordinary mice still cannot speak. Only
+the sorcerer and cannibal chief are Rare; the other 44 remain Common.
+
+Samuel's shop keeps its stock, prices, hours and NO_EXPERIENCE. Its
+former BANKER is replaced by NOCHARM, preserving charm protection.
+The actual teller keeps banking. Albertus keeps free adept healing,
+without becoming a paid healer. All other services and specials stay.
+
+Human defaults are 175 cm/75 kg. Individual measurements follow the
+explicit fat, tall, small or strong descriptions. Other new dimensions
+are whole-cm/whole-kg estimates; unknown masses stay unspecified.
+Preserve room flags, reset caps, equipment and deliberate behaviour.
+No matching Quake source exists in the current tree. This does not
+change the requirement to keep authored source/area pairs in sync.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
 These are the 42 current rows, including reserved. An index is not an
@@ -9308,7 +9345,7 @@ archetype; there is no new area field for body species.
 
 APPENDIX B. CURRENT ARCHETYPES
 ==============================
-All 637 current table rows follow, grouped by body. Numeric IDs are for
+All 647 current table rows follow, grouped by body. Numeric IDs are for
 cross-checking code only. Do not reorder the table or use an ID in source.
 h=height cm, w=whole kg, l=length cm; ?=unspecified measurement.
 Size is the resolved Small/Medium/Large metadata, separate from HUGE.
@@ -9324,7 +9361,7 @@ RESERVED (1)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-HUMANOID (193)
+HUMANOID (195)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9905,8 +9942,14 @@ HUMANOID (193)
   [636] stone_devil: h/w/l 240 / 600 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [642] gorilla: h/w/l 170 / 180 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [643] monkey: h/w/l 55 / 8 / 95; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
-DRAGON (31)
+DRAGON (32)
 ------------
   [ 16] dracolich: h/w/l ? / ? / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10001,6 +10044,9 @@ DRAGON (31)
   [635] stomach_dragon: h/w/l 100 / 400 / 450; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_acid_anatomical; policy auto
+  [645] silver_dragon_wyrmling: h/w/l 70 / 50 / 350; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_silver; policy auto
 
 QUADRUPEDAL_REPTILE (10)
 -------------------------
@@ -10245,7 +10291,7 @@ BIPEDAL_CONSTRUCT (26)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-QUADRUPEDAL_MAMMAL (68)
+QUADRUPEDAL_MAMMAL (69)
 ------------------------
   [  1] goat: h/w/l 70 / 55 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10449,6 +10495,9 @@ QUADRUPEDAL_MAMMAL (68)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [626] horse_carcass: h/w/l 60 / 200 / 230; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [644] mountain_lion: h/w/l 75 / 70 / 220; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
@@ -10731,7 +10780,7 @@ ELEMENTAL_BEING (24)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_fire; policy auto
 
-CRUSTACEAN (10)
+CRUSTACEAN (11)
 ----------------
   [ 84] giant_hermit_crab: h/w/l 152 / 350 / 250; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
@@ -10761,6 +10810,9 @@ CRUSTACEAN (10)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_fido; policy auto
   [492] emperor_shrimp: h/w/l ? / ? / 3; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [646] small_crab: h/w/l 5 / ? / 20; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
@@ -10962,7 +11014,7 @@ QUADRUPEDAL_AMPHIBIAN (3)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-BIRD (19)
+BIRD (22)
 ----------
   [ 98] seagull: h/w/l 25 / 1 / 45; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11019,6 +11071,15 @@ BIRD (19)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [628] killer_penguin: h/w/l 50 / 8 / 50; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [638] cockatoo: h/w/l 40 / 1 / 65; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [639] eagle: h/w/l 65 / 6 / 100; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [640] eaglet: h/w/l 20 / 1 / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
@@ -11082,7 +11143,7 @@ ARACHNID (10)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-INSECT (6)
+INSECT (8)
 ------------
   [119] giant_wasp: h/w/l 60 / 35 / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11102,6 +11163,12 @@ INSECT (6)
   [365] chasme: h/w/l 90 / 60 / 213; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_demon, 2:spec_lulling_drone; policy 70/30/0
+  [637] ant: h/w/l ? / ? / 1; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [641] giant_ant: h/w/l 30 / 10 / 90; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 ARACHNOID_HUMANOID (2)
 ------------------------
