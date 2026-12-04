@@ -16371,3 +16371,101 @@ There is no current Mount Doom source pair. When a current source exists,
 test both .are-to-.src and .src-to-.are and preserve all game data.
 Measurements are descriptive whole centimetres and kilograms. No materials
 pass is part of this conversion.
+
+Deathtrap Dungeon
+
+Deathtrap Dungeon adds eight profiles: animated_stuffed_bird,
+maggot_swarm, giant_fly, mirror_demon, bloodbeast, troglodyte,
+giant_spore_ball and tyrannosaur. Bipedal_reptile is the one new basic
+body: two hind legs, smaller forelimbs, a tail, scales and living organs.
+It does not make every reptile huge, venomous, mindless or magical.
+There are 44 body rows and 684 archetype rows, including reserved.
+No new trait identifier, ACT bit, special function or area field is added.
+
+The flying guardians are animated stuffed birds, as their room text says.
+Use bird anatomy, flight, beak/talons and ACT_OBJECT. They are Mindless,
+Bloodless, Analgic and Soulless; stuffing does not justify INORGANIC or
+standard golem immunities. Preserve authored materials. Maggot_swarm is
+a crawling aggregate, not one giant worm. Giant_fly is intelligent and
+has ordinary living organs. Their existing Venom uses spec_poison_contact.
+
+Mirror_demon has multiple heads, arms and legs, fire/cold resistance and
+electricity/poison immunity. Keep the full demon caster and pass-door;
+multiple arms do not grant extra equipment slots. Bloodbeast is a HUGE
+limbless reptile with a many-eyed head, armour -8 and anatomical acid
+breath. Its attached stinger 17833 uses tail region 6 and sting verb 16.
+It supplies an ordinary level-scaled weapon attack, not an extra hit or
+added poison. The special's acid breath remains separate.
+
+Troglodyte has scales, claws/fangs/tail, infrared and armour -5. Its existing
+AFF_STENCH aura gives susceptible victims -2 hitroll after a poison save,
+does not stack between emitters and clears after leaving exposure. This
+DD 4 adaptation also works while the mob is calm; it is not 2e's temporary
+Strength loss. Keep all four ritual mobs passive and their existing caps.
+
+Giant_spore_ball has a conscious magical mind but no head, eyes, limbs,
+blood or pain. Keep its full judge caster. Analgic does not mean Mindless.
+The visible, speaking column uses magical_spirit with inherited invisibility
+explicitly cancelled; its ghostly faces do not establish undead nature.
+The local pit fiend is explicitly a ten-metre green dinosaur, so use
+tyrannosaur rather than devil. Keep its Rare rank and fido, not new fire,
+infernal or swallowing powers. Its 1000 cm length overrides the 1200 cm
+reusable default; rank does not determine dimensions or body size.
+
+Reuse the ordinary skeleton, speaking spectre, medusa, mimic, cobra,
+constrictor snake and rock worm profiles. Preserve deliberate full caster,
+thief, janitor and fido overrides. The cave troll has an explicit none
+special override rather than inherited rock throwing; both trolls retain
+regeneration. The rock grub's fido overrides default swallowing and its
+intentional blindness stays. Remove old NO_HEART exclusions on six living
+creatures; keep scorpion tail targeting and use arms for its pincers.
+The cobra's Venom bite is an individual special, so the harmless Mud School
+cobra and all other users of the shared profile are unchanged.
+
+The medusa uses its existing 60/40 stiffening-gaze/snake-hair-bite mixture.
+The gaze is brief Slow/-1 Dexterity, not instant petrification. The scorpion
+uses spec_poison_tail with native Venom, not weapon poison. Preserve the
+headless slime's ordinary acid emission: an anatomical head gate would
+silently disable it. The tiny black widow is 1 cmhigh/2 cmlong with weight
+unspecified, not the much larger inherited spider dimensions.
+
+Manticore volleys require an equipped attached tail weapon. Local 17834
+provides one without the SOM guardian's item bonuses. Both new tail items
+are non-TAKE, BODY_PART and DONOT_RANDOMISE, with no magical item bonuses
+or new loot. Add their E resets; choosing an archetype alone does not
+create equipment. Tail trauma disables the weapon; Regenerate restores
+its usability but does not recreate a severed item. Severing keeps a
+non-TAKE part unavailable as loot; ordinary death removes equipped parts.
+Manticore volleys retain their existing chance/four-per-game-day limit.
+
+Keep BaronBoss and pitfiendRare. Promote the final manticore toBoss,
+dwarf/bloodbeast toElite and five individual rivals/trialmasters toRare.
+Forty definitions remainCommon. Existing HP factors apply once. Preserve
+all authored aggression/passivity/WIMPY/NO_QUEST, sexes, alignments,
+numerical fields, locations, reset caps, room flags, exits and locks.
+One remaining hand is not a reason to disable both arms/hands.
+
+Repair three bribe deliveries using bare $n and the actual key/bread/shell
+keywords. Keep the existing 100 base-unit (one gold) prices and make the
+coin-exchange wording agree. RAND has no $n actor; use its visible random
+player $r in six existing conditions, keeping the balanced endif blocks.
+Move the elf's unreachable ENTRY thanks into the bribe response and enable
+the column's spoken clue. The dwarf wears actual dwarven mail 17761,
+not the extra marble plinth 17741; preserve the separate plinth/skull/gems.
+Keep the tray as a WIELD weapon and add HOLD to the spears/shuriken,
+retaining their original WIELD option. The three final gems unlock by
+exact vnum; they do not need ITEM_KEY. Narrative traps/signs stay narrative.
+
+The GUI preserves periods and exclamation marks in room filenames.
+Remove question marks from four local titles, then use the resulting
+exact filenames; do not broadly change client sanitisation. Keep aliases.
+Five portraits and Poison Ivy's room scene are corrected to descriptions.
+
+No current Deathtrap.src exists. Do not invent one for a conditional pair
+check. Where a current source exists, test both directions and preserve
+raw masks, optional fields, specials, programs, resets, equipment and media.
+Use the documented commands:
+  python builder/scribe/are 2 src.py server/area/example.are example.src
+  perl builder/scribe/scribe.pl example.src example.are
+Measurements are whole descriptive cm/kg;0 means unspecified, not weightless.
+No materials pass is part of this conversion.
