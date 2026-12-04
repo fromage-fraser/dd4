@@ -20352,3 +20352,26 @@ and keeps its existing stat scaling and opening attack.
 
 All current encounter ranks and reset caps are retained. The three Animate
 Dead servant prototypes keep their existing profiles and ghost override.
+
+== Ultima
+
+Ultima uses eleven new archetypes on existing basic species. Its ordinary
+people use human with individual stature where the description calls for it.
+Information_wisp keeps a mind and soul and can exchange information.
+Ultima_gremlin is a head with hands and feet. Headless_humanoid keeps its
+arms, legs and heart. Gazer has functional eyes and a confusing gaze.
+Ultima_gargoyle is a living winged humanoid. Undead_winged_demon is the
+area's explicitly undead daemon. Guardian_manifestation is the big red
+head described by both the mobile and its trophy. Sandtrap and reaper
+use tentacles. Seahorse represents a small ordinary animal.
+
+The mimic has equal adhesion and poison-spit selection chances. Poison
+spit uses its shaped pseudopod mouth. Arm trauma blocks it, and ordinary
+poison saves and immunities apply. The rooted reaper alternates tentacle
+grip with mage casting. The dragon uses anatomical fire breath. Mr. Smithy
+can speak and bite. Lord British regains speech and a heart and uses free
+adept healing. The bard's mandolin is an instrument held in slot 17.
+
+These are encounter-specific interpretations of Ultima's descriptions.
+An area mask is still XOR against the resolved template. Copying the old
+absent-organ bits onto a new body can accidentally cancel its anatomy.

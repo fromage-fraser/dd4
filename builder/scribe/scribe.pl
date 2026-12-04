@@ -196,6 +196,7 @@ my %mob_archetype = map { $_ => 1 } qw/
     demon_steed
     winged_dragon incubus erinyes bone_golem cockatrice hrulgin
     ancient_black_dragon winged_monkey medium_humanoid horned_owl
+    flying_insect_swarm information_wisp ultima_gremlin headless_humanoid gazer sandtrap reaper ultima_gargoyle undead_winged_demon guardian_manifestation seahorse
 /;
 
 my %mob_act = (
@@ -453,7 +454,7 @@ my @mob_spec = qw/
     spec_cast_slow
     spec_beholder spec_lamia spec_mimic spec_cast_construct_adept
     spec_executioner_local spec_grell spec_flind spec_otyugh spec_horn_gore spec_terrifying_roar spec_confusing_gaze spec_confusing_presence spec_draining_breath spec_breath_crystal spec_elemental_burst spec_sprite spec_innate_fade spec_vine_grip spec_wisp_lightning spec_acid_spray spec_gas_cloud spec_lightning_discharge spec_fire_surge spec_tentacle_grip spec_squid spec_golem_haste
-    spec_lurker_wrap spec_water_weird_wrap spec_succubus_fascination spec_siren_song spec_retriever_rays
+    spec_lurker_wrap spec_water_weird_wrap spec_succubus_fascination spec_siren_song spec_poison_spit spec_retriever_rays
     spec_homunculus_sleep_bite spec_basilisk_stiffening_gaze
     spec_paralysing_gas spec_holy_trumpet spec_lulling_drone spec_bloodsucker_bite
     spec_poison_contact

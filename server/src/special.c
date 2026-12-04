@@ -209,6 +209,7 @@ SPEC_FUN *spec_lookup (const char *name )
         if (!str_cmp(name, "spec_water_weird_wrap")) return spec_water_weird_wrap;
         if (!str_cmp(name, "spec_succubus_fascination")) return spec_succubus_fascination;
         if (!str_cmp(name, "spec_siren_song")) return spec_siren_song;
+        if (!str_cmp(name, "spec_poison_spit")) return spec_poison_spit;
         if (!str_cmp(name, "spec_fascinating_gaze")) return spec_fascinating_gaze;
         if (!str_cmp(name, "spec_draining_bite")) return spec_draining_bite;
         if (!str_cmp(name, "spec_retriever_rays")) return spec_retriever_rays;
@@ -380,6 +381,7 @@ const char *mob_special_name(SPEC_FUN *special)
         if (special == spec_water_weird_wrap) return "spec_water_weird_wrap";
         if (special == spec_succubus_fascination) return "spec_succubus_fascination";
         if (special == spec_siren_song) return "spec_siren_song";
+        if (special == spec_poison_spit) return "spec_poison_spit";
         if (special == spec_fascinating_gaze) return "spec_fascinating_gaze";
         if (special == spec_draining_bite) return "spec_draining_bite";
         if (special == spec_retriever_rays) return "spec_retriever_rays";
@@ -9319,7 +9321,7 @@ bool spec_gold_grung (CHAR_DATA *ch)
 enum bounded_power_kind
 {
         BOUNDED_LURKER_WRAP, BOUNDED_WATER_WRAP,
-        BOUNDED_FASCINATION, BOUNDED_SIREN_SONG, BOUNDED_RETRIEVER_RAY,
+        BOUNDED_FASCINATION, BOUNDED_SIREN_SONG, BOUNDED_POISON_SPIT, BOUNDED_RETRIEVER_RAY,
         BOUNDED_SLEEP_BITE, BOUNDED_STIFFENING_GAZE, BOUNDED_PARALYSING_GAS,
         BOUNDED_HOLY_TRUMPET, BOUNDED_LULLING_DRONE, BOUNDED_SILVER_BREATH,
         BOUNDED_RUST_ANTENNAE, BOUNDED_RUST_CONTACT, BOUNDED_IRON_GAS,
@@ -9366,6 +9368,15 @@ static bool bounded_power_unchanged(const BOUNDED_POWER_CONTEXT *c)
                 return !IS_HUGE(victim)
                     && get_contact_resistance_result(ch, victim, types) != RES_RESULT_IMMUNE;
         }
+        if (c->kind == BOUNDED_POISON_SPIT)
+                /* A mimic shapes its mouth from a pseudopod. */
+                return (ch->body_form & PART_TENTACLES)
+                    && !IS_AFFECTED(ch, AFF_ARM_TRAUMA)
+                    && can_be_poisoned(victim)
+                    && victim->ghost_phase == GHOST_PHASE_NONE
+                    && !IS_AFFECTED(victim, AFF_NON_CORPOREAL | AFF_POISON)
+                    && can_see(ch, victim)
+                    && get_resistance_result(victim, RES_POISON) != RES_RESULT_IMMUNE;
         if (c->kind == BOUNDED_PARALYSING_GAS)
                 /* Body emitters keep working headless; breath users opt in. */
                 return (creature_trait_value(ch,
@@ -9653,6 +9664,30 @@ done:
 bool spec_fascinating_gaze(CHAR_DATA *ch)
 {
         return fascinate_opponent(ch, BOUNDED_FASCINATION);
+}
+
+bool spec_poison_spit(CHAR_DATA *ch)
+{
+        BOUNDED_POWER_CONTEXT c;
+        MAGIC_ACTIVATION_DATA activation;
+
+        if (!begin_bounded_power(ch, BOUNDED_POISON_SPIT, &c))
+                return FALSE;
+        if (number_percent() > 25)
+        {
+                end_bounded_power(&c);
+                return FALSE;
+        }
+        begin_magic_activation(&activation, ch);
+        if (!antimagic_blocks_activation(ch, RES_POISON)
+        && bounded_power_unchanged(&c)
+        && bounded_power_message(&c, "$n spits a glob of poison at you!", TO_VICT)
+        && bounded_power_message(&c, "You spit a glob of poison at $N.", TO_CHAR)
+        && bounded_power_message(&c, "$n spits a glob of poison at $N.", TO_NOTVICT))
+                spell_poison(gsn_poison, ch->level, ch, c.victim);
+        end_magic_activation(&activation);
+        end_bounded_power(&c);
+        return TRUE;
 }
 
 bool spec_siren_song(CHAR_DATA *ch)

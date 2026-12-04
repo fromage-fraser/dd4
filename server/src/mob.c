@@ -7227,6 +7227,105 @@ const struct mob_type mob_table[MAX_MOB] =
                 45, 3, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, 65
+        },
+        {
+                "flying_insect_swarm", "insect_swarm", "icon1", "icon2",
+                0, AFF_FLYING,
+                0, 0, 0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "information_wisp", "mysterious_being", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_NO_SPEECH, 0, 0, 0, 0,
+                0, 0, 0, 0,
+                30, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "spec_innate_fade", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 30
+        },
+        {
+                "ultima_gremlin", "head_only", "icon1", "icon2",
+                0, 0,
+                BODY_NO_ARMS | BODY_NO_LEGS | PART_ARMS | PART_HANDS | PART_FINGERS | PART_2_LEGS | PART_FEET, 0, 0, 0, 0,
+                0, 0, 0, 0,
+                35, 8, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "spec_thief", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "headless_humanoid", "humanoid", "icon1", "icon2",
+                0, 0,
+                BODY_NO_HEAD | BODY_NO_EYES | BODY_NO_SPEECH | PART_HEAD | PART_EYE | PART_EAR, 0, 0, 0, 0,
+                0, 0, 0, 0,
+                175, 80, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "gazer", "limbless_invertebrate", "icon1", "icon2",
+                0, AFF_FLYING,
+                PART_EYESTALKS, 0, 0, 0, 0,
+                0, 0, 0, 0,
+                100, 60, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_confusing_gaze", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 100
+        },
+        {
+                "sandtrap", "living_appendage", "icon1", "icon2",
+                0, 0,
+                0, PART_TENTACLES, 0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, 35, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_tentacle_grip", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 250
+        },
+        {
+                "reaper", "plant", "icon1", "icon2",
+                0, 0,
+                BODY_NO_ARMS | PART_ARMS | PART_TENTACLES, PART_TENTACLES, 0, 0, 0,
+                0, 0, 0, 0,
+                300, 400, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "ultima_gargoyle", "humanoid", "icon1", "icon2",
+                0, AFF_FLYING,
+                PART_WINGS | PART_HORNS | PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS, 0, 0, 0,
+                0, 0, 0, 0,
+                200, 110, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "undead_winged_demon", "humanoid", "icon1", "icon2",
+                ACT_UNDEAD, AFF_FLYING,
+                PART_WINGS | PART_TAIL | PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS, RES_FIRE | RES_COLD, 0, RES_ELECTRICITY | RES_POISON,
+                0, 0, 0, 0,
+                220, 160, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "guardian_manifestation", "head_only", "icon1", "icon2",
+                0, AFF_FLYING,
+                PART_FANGS, PART_FANGS, 0, 0, 0,
+                0, 0, 0, 0,
+                250, 300, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "seahorse", "fish", "icon1", "icon2",
+                0, 0,
+                PART_HUSK_SHELL, 0, 0, 0, 0,
+                0, 0, 0, 0,
+                30, 1, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 30
         }
 };
 
