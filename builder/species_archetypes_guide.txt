@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 5 December 2026
-Based on master b75064b3055dbb6fb99fb7d8193312c0e0139283 (PR #1049),
-with the accompanying Isle of Quake changes.
+Based on master ca2e1866f89b0619034533378b05132b9fe3444f (PR #1050),
+with the accompanying Zyklor's Tower changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,8 +15,8 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 42 bodies, 647 archetypes, 73 internal traits
-and 157 Scribe special names. Earlier area notes sometimes record the
+The current tables contain 43 bodies, 671 archetypes, 73 internal traits
+and 158 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
 The server code is the final authority. This is a dated guide, not a promise
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 647, so this single example would make 648.
+guide's checked revision it is 671, so this single example would make 672.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 647.
+valid index. This example would receive index 671.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1048,7 +1048,7 @@ It supplies ordinary living organs, four legs and no humanoid arms/speech.
 It doesn't prescribe a natural attack, dimensions, defences, active power or
 combat bonus for every future creature using it.
 
-Increase MAX_SPECIES by one: 42 would become 43 at this revision. Append
+Increase MAX_SPECIES by one: 43 would become 44 at this revision. Append
 without reordering older bodies. Add an archetype which names the new body
 in its species field, and increase MAX_MOB if that archetype is also new.
 Scribe selects the archetype, never the new body's name directly.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 647;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 671;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 647; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 671; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-42 body rows, 647 archetype rows, 73 internal traits and 157 Scribe
+43 body rows, 671 archetype rows, 73 internal traits and 158 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -1927,7 +1927,7 @@ mixed helpful/harmful potions stay. Only lower cavers/lower caverns twice
 and trangular/triangular are corrected in mobile prose.
 
 At the Warlock Keep step the registry reached 47 traits, 115 Scribe special
-names and 647 skill rows.
+names and 637 skill rows.
 tentacle grip is an internal spell_null condition, not a learnable spell
 or new priest service. Baragar, Alara and grell portraits are regenerated
 separately; portrait publication is independent of applying this patch.
@@ -2053,7 +2053,7 @@ Dark Wood
 ---------
 
 The Dark Wood step brought the catalogue to 227 archetypes, 34 body species,
-48 internal traits, 117 Scribe special names and 647 skill rows. Its entries occupy
+48 internal traits, 117 Scribe special names and 637 skill rows. Its entries occupy
 219-226: mist_hazard, rock_hazard, enchanted_chamber,
 adult_crystal_dragon, forest_giant, tiger, decaying_demon and morepork.
 Existing IDs, body rows, traits, player opt-ins and area fields stay
@@ -2173,7 +2173,7 @@ Sentinel Pass
 -------------
 
 The Sentinel Pass step brought the catalogue to 231 archetypes, 34 body
-species, 48 internal traits, 119 Scribe special names and 647 skill rows. Four archetypes
+species, 48 internal traits, 119 Scribe special names and 637 skill rows. Four archetypes
 append at IDs 227-230: giant_land_crab, sasquatch, boulder_beast and
 sprite. Goat keeps its existing ID 1 but is completely rewritten as a real
 animal. There are no new area fields, body species, trait IDs, ACT bits or
@@ -2293,7 +2293,7 @@ Old Marsh
 ---------
 
 The Old Marsh step brought the catalogue to 238 archetypes, 34 body
-species, 48 internal traits, 121 Scribe special names and 647 skill rows. The seven new entries
+species, 48 internal traits, 121 Scribe special names and 637 skill rows. The seven new entries
 at IDs 231-237 are swamp_thing, small_beast, will_o_wisp,
 death_slaad_humanoid, shambling_mound, marsh_giant and gargoyle. Existing
 rows, body species, trait IDs and player race opt-ins stay unchanged. No
@@ -2438,7 +2438,7 @@ Swamp connector
 
 Swamp (swamp_conn.are) reuses will_o_wisp and crocodile for its two
 definitions. The catalogue remains 238 archetypes, 34 body species and 48
-traits. Scribe now knows 122 special names; there are still 647 skill
+traits. Scribe now knows 122 special names; there are still 637 skill
 rows. No body, archetype, trait, area field or player skill is added.
 
 Will o' the Wisp 31400 inherits the reviewed mysterious_being/will_o_wisp
@@ -2500,7 +2500,7 @@ Wyvern's Tower
 --------------
 
 The catalogue at this step had 245 archetypes, 35 basic body species, 50 internal
-traits, 124 Scribe special names and 647 skill rows. The new body is
+traits, 124 Scribe special names and 637 skill rows. The new body is
 hexapodal_mammal at index 34. The five archetypes append at 238-242:
 killer_frog, giant_flytrap, black_pudding, clay_golem and displacer_beast.
 Existing indices, body profiles, trait values and player opt-ins stay. No
@@ -2628,7 +2628,7 @@ Apocalypse Now
 --------------
 
 The catalogue has 245 archetypes, 35 basic body species, 50 internal
-traits, 124 Scribe special names and 647 skill rows. apocalyptic_avatar
+traits, 124 Scribe special names and 637 skill rows. apocalyptic_avatar
 and apocalyptic_steed append at indices 243 and 244. Existing indices and
 all old profiles, body defaults, traits and player opt-ins stay. There is
 no new field, flag, player ability or special-function implementation.
@@ -2724,7 +2724,7 @@ Purgatory
 Purgatory reuses apocalyptic_avatar for the Reaper of the Dead (401) and
 ghost for the lost soul (402). No new profile, body, trait, skill, special
 or parser feature is added. The catalogue stays at 245 archetypes, 35 body
-species, 50 internal traits, 124 Scribe special names and 647 skill rows.
+species, 50 internal traits, 124 Scribe special names and 637 skill rows.
 All shared defaults and player opt-ins stay unchanged.
 
 The Reaper is a conscious, physically present manifestation of Death, not
@@ -2791,7 +2791,7 @@ The Magic Garden
 ----------------
 
 The catalogue at this step had 249 archetypes, 35 basic body species, 50 internal
-traits, 124 Scribe special names and 647 skill rows. water_drake,
+traits, 124 Scribe special names and 637 skill rows. water_drake,
 water_spirit, animated_vine and pixie append at indices 245 through 248.
 Earlier indices, shared profiles, body defaults and player opt-ins stay.
 These additions use existing traits and specials. No new area field, trait
@@ -2915,7 +2915,7 @@ Chapel Catacombs
 ----------------
 
 The catalogue at this step had 255 archetypes, 35 basic body species, 50 internal
-traits, 124 Scribe special names and 647 skill rows. Six profiles append
+traits, 124 Scribe special names and 637 skill rows. Six profiles append
 at 249-254: mi_go, nightgaunt, hunting_horror, infernal_servitor,
 rock_slug and djinni. Earlier indices stay. Existing trait and special
 mechanics are reused; no new body, flag, area field or individual trait
@@ -3063,7 +3063,7 @@ The Catacombs
 -------------
 
 The catalogue has 259 archetypes, 35 basic body species, 50 internal
-traits, 124 Scribe special names and 647 skill rows. The four appended
+traits, 124 Scribe special names and 637 skill rows. The four appended
 profiles are 255 blood_reaper, 256 ratfolk, 257 neo_otyugh and 258
 ethereal_servitor. Earlier indices stay. No new body species, registry
 trait, flag, special, area field or individual trait override is
@@ -3217,7 +3217,7 @@ The Great Pyramid
 -----------------
 
 The catalogue has 268 archetypes, 35 basic body species, 50 internal
-traits, 125 Scribe special names and 647 skill rows. Nine profiles append
+traits, 125 Scribe special names and 637 skill rows. Nine profiles append
 at259-267: asp, mongoose, animated_carpet, sandman, caryatid_column,
 hieracosphinx, gynosphinx, criosphinx and androsphinx. All259 earlier
 resolved profiles and all35 bodies stay unchanged. New passive bonuses use
@@ -3407,7 +3407,7 @@ Ancalador
 ---------
 
 The catalogue has 273 archetypes, 35 basic body species, 50 internal
-traits, 126 Scribe special names and 647 skill rows. Five profiles append
+traits, 126 Scribe special names and 637 skill rows. Five profiles append
 at 268-272: undead_riding_beetle, green_slime, crystal_spider, umber_hulk
 and ochre_jelly. All 268 earlier resolved profiles and all 35 bodies stay
 unchanged. These creatures use existing internal traits, not new ACT
@@ -3534,7 +3534,7 @@ The Dragon Tower
 ----------------
 
 The catalogue at this step had 279 archetypes, 35 body species, 50 internal traits,
-126 Scribe special names and 647 skill rows. Six profiles append at IDs
+126 Scribe special names and 637 skill rows. Six profiles append at IDs
 273-278: draconian, undead_draconian, adult_black_dragon,
 ancient_green_dragon, phase_dragon and tiamat_avatar. All 273 earlier
 profiles and all body species stay unchanged. There are no new area
@@ -3648,7 +3648,7 @@ The Valley of Dreams
 --------------------
 
 The catalogue at this step had 286 archetypes, 35 body species, 50 internal traits,
-127 Scribe special names and 647 skill rows. Seven profiles append at
+127 Scribe special names and 637 skill rows. Seven profiles append at
 279-285: rhinoceros_beetle, bulette, jaguar, humanoid_gargantua, rakshasa,
 black_phasebeast and great_ape. All 279 earlier profiles and all bodies
 stay unchanged. These creatures use existing traits and area fields. All
@@ -3803,7 +3803,7 @@ Hel's Tower
 -----------
 
 The catalogue at this earlier step had 296 archetypes (MAX_MOB), 37 body species
-(MAX_SPECIES), 50 internal traits, 130 Scribe special names and 647 skill
+(MAX_SPECIES), 50 internal traits, 130 Scribe special names and 637 skill
 rows, including the existing reserved rows where applicable. Two bodies
 append: cephalopod 35 and living_appendage 36. Ten profiles append at
 286-295 in this order: pteranodon, psi_beast, fire_giant, shark,
@@ -4042,7 +4042,7 @@ Elemental Canyon
 ----------------
 
 This revision has 312 archetypes, 37 body species, 50 internal traits, 131
-Scribe special names and 647 skill rows, including reserved rows. Sixteen
+Scribe special names and 637 skill rows, including reserved rows. Sixteen
 profiles append at IDs 296-311; all earlier IDs stay unchanged. There are
 no new body species, area fields, player skills or trait names. Traits
 remain internal species/archetype data. They cannot be set on an
@@ -4221,7 +4221,7 @@ Cyclops Caves
 -------------
 
 The catalogue now contains 316 archetypes, 37 body species, 51 internal
-traits, 131 Scribe special names and 647 skill rows, including reserved
+traits, 131 Scribe special names and 637 skill rows, including reserved
 rows where applicable. Four profiles append at indices 312-315:
 chimera_goat_head, chimera_lion_head, chimera_dragon_head and
 modron_secundus. All earlier profiles and bodies remain unchanged. There
@@ -4428,7 +4428,7 @@ Olympus
 -------
 
 The catalogue at this step had 319 archetypes, 37 body species, 51 internal traits,
-131 Scribe special names and 647 skill rows, including reserved rows where
+131 Scribe special names and 637 skill rows, including reserved rows where
 applicable. Three profiles append at indices 316-318: golden_handmaid,
 chimera and pegasus. All earlier profiles, bodies and trait IDs remain
 unchanged. Scribe gains only these three archetype names. There is no new
@@ -4613,7 +4613,7 @@ Ghost Town
 ----------
 
 The catalogue at this earlier step contained 334 archetypes, 37 body species, 51
-internal traits, 135 Scribe special names and 647 skill rows. The fifteen
+internal traits, 135 Scribe special names and 637 skill rows. The fifteen
 profiles append at indices 319-333, in order: demon, revenant_spirit,
 haunt, crypt_thing, lurker_above, succubus, gray_ooze, nightmare,
 retriever, cambion, orcus_avatar, water_weird, kampflut,
@@ -4877,7 +4877,7 @@ The Astral Plane
 ----------------
 
 The catalogue at this earlier step had 341 archetypes, 37 body species, 51 internal
-traits, 135 Scribe special names and 647 skill rows. The seven new
+traits, 135 Scribe special names and 637 skill rows. The seven new
 profiles use existing bodies. There are no new area fields, body-part
 flags, trait IDs, player skills or special-function names. Earlier
 profiles and player trait choices stay unchanged.
@@ -5027,7 +5027,7 @@ The Sewer
 ---------
 
 The catalogue at this step had 350 archetypes, 38 body species, 51 internal traits,
-137 Scribe special names and 647 skill rows. The new body is
+137 Scribe special names and 637 skill rows. The new body is
 multipedal_reptile, index 37. It represents a living reptile with more
 than four legs, using the existing ManyLegs flag. An eight-legged basilisk
 is neither an arachnid nor a quadruped. No new body-part flag or area
@@ -5458,7 +5458,7 @@ Undersea
 --------
 
 The current catalogue contains 389 archetypes, 39 basic body species,
-60 internal traits, 140 Scribe special names and 647 skill rows. Fourteen
+60 internal traits, 140 Scribe special names and 637 skill rows. Fourteen
 profiles append at 375-388; no basic body, trait ID, active special or
 player-race rule changes. All 375 earlier profiles, including Dolphin,
 remain unchanged. New HP/damage/critical/haste/profile-XP modifiers are
@@ -5622,7 +5622,7 @@ The Abyss
 ---------
 
 The current catalogue contains 402 archetypes, 39 basic body species,
-60 internal traits, 142 Scribe special names and 647 skill rows. Thirteen
+60 internal traits, 142 Scribe special names and 637 skill rows. Thirteen
 profiles append at 389-401, using eight existing body groups. All earlier
 389 profiles, 39 bodies, 60 trait IDs and player opt-ins stay unchanged.
 New profile HP/damage/critical/haste/XP modifiers are zero. Natural armour
@@ -5803,7 +5803,7 @@ Ota'ar Dar Residential South
 ---------------------------
 
 The current catalogue contains 408 archetypes, 39 basic body species,
-60 internal traits, 142 Scribe special names and 647 skill rows. Six
+60 internal traits, 142 Scribe special names and 637 skill rows. Six
 profiles append at 402-407: sawfish, cownose_ray, frilled_shark,
 lemon_shark, fiddler_ray and sahuagin_baron. No basic body, trait ID,
 special name, engine helper, player race or individual trait field is
@@ -9290,6 +9290,91 @@ Preserve room flags, reset caps, equipment and deliberate behaviour.
 No matching Quake source exists in the current tree. This does not
 change the requirement to keep authored source/area pairs in sync.
 
+Zyklor's Tower
+
+Zyklor's Tower adds quadrupedal_construct for four-legged constructed
+bodies. It shares the nonliving foundation of bipedal_construct, with
+four legs and forelegs instead of humanoid arms and hands. Individual
+archetypes decide speech, minds, souls, materials and special powers.
+The dragon statue uses it with Object, eyeless/no-speech physiology,
+natural armour -8 and its original acid breath. It remains attackable.
+
+The 24 new archetypes cover the tower's elemental forms, mutants and
+other creatures. Fire_orb is a headless, limbless ball of flame. It
+reuses the developed fire elemental's heat and protections. Elemental
+dragons keep their minds and their elemental composition. Fire and air
+weights remain unspecified; zero metadata is not a physics simulation.
+The earth dragon keeps its full individual mage override and original
+remains policy. Water's wave-shaped demon emits frost without a head;
+other actual breath users keep the existing anatomical head gates.
+
+Storm_giant has a reusable 792 cm/6800 kg default, electricity immunity,
+aquatic support and natural armour -10. The tower's explicitly ten-foot
+individual uses 305 cm/600 kg and keeps its lightning weapon and magical
+levitation. No weather spell suite or rock-throw special is added.
+Animated_stone_giant and ice_giant_elemental represent literal stone
+and ice bodies. The former is mindless; the latter keeps a mind.
+
+The dwarf keeps dwarf training/resistances, three-arm anatomy and torn
+wings without flight or an extra wield slot. Winged_mutant has the
+described elf/dwarf-looking body without guessed combined racial powers.
+Riddle_imp keeps the four clue-givers' small speaking bodies and colours
+without extra flight or infernal abilities. Preserve the green one's
+aggression and the blue one's intentionally scrambled speech.
+
+Lotus_elf has living elf head/torso tissues over a plant lower body.
+It has animal blood, a heart and brain, a mind, a soul and pain sensation;
+cancel the plant's Bloodless/Analgic/no-heart defaults in that profile.
+Spider_centaur has human upper anatomy and eight spider legs, without
+drider magic. Slimer is a living serpentine creature under its sludge.
+Animated_refuse has arms/legs but no added plant immunities or vine grip.
+
+The vampire's text has already transformed it into humanoid form, so
+restore arms and speech. The priest can curse aloud. The ghost retains
+voice and ghost physiology. Stone giant 14514 and ghost 14534 are male.
+Keep the male lotus-elf and use matching artwork. All other sexes stay.
+
+The Dungeonmaster is a human-looking demon at 244 cm/180 kg/Large/Elite.
+Reuse demon defences and ordinary humanoid appearance. An individual
+none special override keeps his authored melee role; the room still
+calls him a demon. Keep his whip and key. Shokh'Torg is a living woman.
+
+Keep Boss warlock 14562. Dragon 14563 is also Boss, four elemental
+guardians/Dungeonmaster/Arms-master are Elite, eight selected encounters
+are Rare and 50 others remain Common. The two Zyklors still reset
+separately with their original greet attacks. No transformation script
+or combined inventory is introduced. Ancient dragon keeps any-breath.
+Demi_dragon keeps Pass Door, with no new ghost phase or weapon immunity.
+Its existing poisoned body-part fang retains head category 1 and loot
+policy. Correct this scorpion's individual tail/pincer XOR without
+changing the earlier giant_scorpion profile or its existing users.
+
+Spec_poison_tail reuses native Venom, with the original chance, save,
+level, duration and Strength penalty. It needs a positive Tail and stops
+with tail trauma. Its messages say sting. There is no extra damage,
+new stinger body part or switch to poisoned-weapon toxin. Keep the same
+five-point native-special XP classification as spec_poison.
+
+Binding 14543 stays a treasure item in HOLD; remove only ANTI_EVIL so
+the evil water guardian can keep it equipped. Its other flags stay.
+Bone club 14626 is an ordinary weapon for the sewer guardian's described
+club, using existing wooden-club mechanics. It is not an attached part.
+The other sword parts, keys, equipment, dialogue and puzzle answers stay.
+
+The four golem and four archdemon resets now use global cap four at
+each placement, allowing all four realms to populate at initial boot.
+Ordinary global reset limits still apply after deaths; this does not
+guarantee a fixed survivor per room or add a per-room field. Initial
+population/items become 75/103, then 88/128 after refills.
+
+Correct druidesss to druidess and room 14784's name to End of the tunnel
+for a valid Windows media filename. Its description, flags and exits
+stay. Media names must match dd-gui exactly; preserve old aliases.
+No matching Tower source exists. Keep testing both conversion directions
+when a current source exists, with semantic round trips and unchanged
+source exports. All measurements remain descriptive whole cm and kg.
+No materials pass, new area field, ACT bit or trait identifier is added.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
 These are the 42 current rows, including reserved. An index is not an
@@ -9338,6 +9423,7 @@ Older development examples still need review before real use.
     39  bivalve
     40  marine_reptile
     41  detached_body_parts
+    42  quadrupedal_construct
 
 marine_reptile has four flippers, a tail and living reptilian organs,
 without hands or walking legs. Eakos mosasaur selects it through its
@@ -9345,23 +9431,823 @@ archetype; there is no new area field for body species.
 
 APPENDIX B. CURRENT ARCHETYPES
 ==============================
-All 647 current table rows follow, grouped by body. Numeric IDs are for
-cross-checking code only. Do not reorder the table or use an ID in source.
-h=height cm, w=whole kg, l=length cm; ?=unspecified measurement.
-Size is the resolved Small/Medium/Large metadata, separate from HUGE.
-HP/dam are percentage adjustments; crit/swift are score adjustments;
-XP is the archetype percentage-point addition. These are resolved template
-values before individual area overrides, equipment, spells and injuries.
-Flags/defences/trait details still require the actual profile and MSTAT.
-An old or placeholder entry is not automatically a model for new work.
+These rows come from the current compiled template resolver. Both tables
+include their reserved entries. H/w/l are whole cm/kg/cm; ? is unspecified.
 
-RESERVED (1)
---------------
-  [  0] reserved: h/w/l ? / ? / ?; Small; family none
+AMORPHOUS_ORGANISM (12)
+-----------------------
+  [ 91] green_ooze: h/w/l 30 / 80 / 150; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+  [ 92] yochlol: h/w/l 180 / 100 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials none; policy auto
+  [205] mimic: h/w/l 90 / 500 / 240; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials 1:spec_mimic; policy auto
+  [240] black_pudding: h/w/l 60 / 450 / 244; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials 1:spec_acid_spray; policy auto
+  [269] green_slime: h/w/l 20 / 40 / 100; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+  [272] ochre_jelly: h/w/l 40 / 150 / 180; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials 1:spec_acid_spray; policy auto
+  [325] gray_ooze: h/w/l 20 / 120 / 244; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [348] lemure: h/w/l 152 / 75 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [389] photophore: h/w/l 80 / 30 / 80; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [467] ahrganite: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_cast_mage; policy auto
+  [616] animated_blood: h/w/l ? / 100 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [629] living_wall: h/w/l 300 / 3000 / 600; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-HUMANOID (195)
+ARACHNID (10)
+-------------
+  [114] web_spider: h/w/l 35 / 15 / 70; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [115] hunting_spider: h/w/l 45 / 30 / 90; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [116] giant_spider: h/w/l 90 / 120 / 180; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [117] venomous_spider: h/w/l 65 / 75 / 150; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_bite; policy auto
+  [118] phase_spider: h/w/l 70 / 85 / 160; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_bite; policy auto
+  [183] small_scorpion: h/w/l ? / 1 / 20; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+  [270] crystal_spider: h/w/l 90 / 350 / 200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials 1:spec_poison_bite; policy auto
+  [327] retriever: h/w/l 366 / 2000 / 450; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_retriever_rays; policy auto
+  [392] pycnogonid: h/w/l 65 / 75 / 150; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_bite; policy auto
+  [613] giant_scorpion: h/w/l 80 / 250 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+ARACHNOID_HUMANOID (3)
+----------------------
+  [120] spider_empress: h/w/l 220 / 250 / 280; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_gas; policy auto
+  [186] drider: h/w/l 200 / 250 / 250; Large; family elf
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials 1:spec_cast_mage; 2:spec_paralysing_bite; policy 70/30/0
+  [665] spider_centaur: h/w/l 200 / 250 / 250; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_bite; policy auto
+
+BIPEDAL_CONSTRUCT (29)
+----------------------
+  [ 38] animated_soft_toy: h/w/l 30 / 1 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [ 39] animated_toy_soldier: h/w/l 30 / 2 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [ 50] wooden_automaton: h/w/l 175 / 50 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [ 51] animated_relic: h/w/l 175 / 45 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [172] animated_armour: h/w/l 175 / 35 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [202] stone_golem: h/w/l 290 / 900 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials 1:spec_cast_slow; policy auto
+  [206] awakened_golem: h/w/l 240 / 300 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials none; policy auto
+  [208] flesh_golem: h/w/l 230 / 160 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+15; phase none
+        specials none; policy auto
+  [229] boulder_beast: h/w/l 250 / 1200 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials 1:spec_elemental_burst; policy auto
+  [237] gargoyle: h/w/l 183 / 180 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials none; policy auto
+  [241] clay_golem: h/w/l 244 / 272 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+15; phase none
+        specials 1:spec_golem_haste; policy auto
+  [263] caryatid_column: h/w/l 213 / 300 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+  [316] golden_handmaid: h/w/l 170 / 1250 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [486] headless_training_dummy: h/w/l 100 / 80 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [513] enchanted_guardian: h/w/l 300 / 600 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [518] brass_automaton: h/w/l 250 / 700 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [558] iron_golem: h/w/l 366 / 2300 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_iron_golem_gas; policy auto
+  [559] diamond_golem: h/w/l 366 / 1800 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials none; policy auto
+  [560] wooden_golem: h/w/l 220 / 120 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+  [561] bronze_golem: h/w/l 244 / 900 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials none; policy auto
+  [562] cloth_golem: h/w/l 175 / 15 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [563] adamantite_golem: h/w/l 366 / 2500 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials none; policy auto
+  [571] animated_statue: h/w/l 350 / ? / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [577] animated_metal_sculpture: h/w/l 180 / 150 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [578] wamphyri_warrior: h/w/l 305 / 600 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [589] bone_golem: h/w/l 183 / 25 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [650] animated_refuse: h/w/l 250 / 500 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [651] animated_stone_giant: h/w/l 550 / 8000 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [656] elemental_golem: h/w/l 400 / 3500 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+BIRD (22)
+---------
+  [ 98] seagull: h/w/l 25 / 1 / 45; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [107] robin: h/w/l 7 / ? / 10; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [127] roc: h/w/l 250 / 650 / 450; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [155] chicken: h/w/l 40 / 3 / 50; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [158] pigeon: h/w/l 15 / ? / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [174] macaw: h/w/l 40 / 1 / 90; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [175] raven: h/w/l 25 / 1 / 65; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [176] hawk: h/w/l 30 / 1 / 60; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [177] giant_falcon: h/w/l 80 / 25 / 150; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [226] morepork: h/w/l 20 / ? / 29; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [445] terra_kan: h/w/l 175 / 75 / 160; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [448] penguin: h/w/l 100 / 35 / 70; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [531] giant_raven: h/w/l 100 / 25 / 150; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [567] swan: h/w/l 80 / 12 / 150; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [568] duck: h/w/l 30 / 2 / 60; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [569] sparrow: h/w/l 8 / ? / 16; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [570] songbird: h/w/l 8 / ? / 16; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [595] horned_owl: h/w/l 45 / 3 / 65; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [628] killer_penguin: h/w/l 50 / 8 / 50; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [638] cockatoo: h/w/l 40 / 1 / 65; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [639] eagle: h/w/l 65 / 6 / 100; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [640] eaglet: h/w/l 20 / 1 / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+BIVALVE (1)
+-----------
+  [444] giant_clam: h/w/l ? / 200 / 120; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+CENTAUROID_MAMMAL (4)
+---------------------
+  [ 59] centaur: h/w/l 260 / 600 / 250; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+  [201] tame_lamia: h/w/l 150 / 140 / 210; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [204] lamia: h/w/l 150 / 140 / 210; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_lamia; policy auto
+  [372] wemic: h/w/l 213 / 350 / 305; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_thief; policy auto
+
+CEPHALOPOD (9)
+--------------
+  [294] giant_squid: h/w/l ? / 2000 / 1830; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_squid; policy auto
+  [376] vampire_squid: h/w/l ? / 1 / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [382] cuttlefish: h/w/l ? / 10 / 120; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [387] giant_octopus: h/w/l ? / 10000 / 2000; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [398] abralia: h/w/l ? / 500 / 900; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [400] calimedusae: h/w/l ? / 300 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [422] laghathti: h/w/l ? / 350 / 244; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_laghathti; policy auto
+  [437] kraken: h/w/l ? / 6000 / 2750; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_squid; policy auto
+  [485] octopus: h/w/l ? / 15 / 300; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+CETACEAN (4)
+------------
+  [ 99] dolphin: h/w/l ? / 90 / 180; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_small_whale; policy auto
+  [100] blue_whale: h/w/l ? / 100000 / 2400; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_large_whale; policy auto
+  [434] sperm_whale: h/w/l ? / 40000 / 1600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_large_whale; policy auto
+  [446] orca: h/w/l ? / 3000 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_large_whale; policy auto
+
+CRUSTACEAN (11)
+---------------
+  [ 84] giant_hermit_crab: h/w/l 152 / 350 / 250; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+  [227] giant_land_crab: h/w/l 100 / 250 / 250; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+  [377] spider_crab: h/w/l 40 / 15 / 60; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [386] giant_lobster: h/w/l 60 / 200 / 250; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [391] malacost: h/w/l 50 / 30 / 100; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [397] copepod: h/w/l 40 / 25 / 150; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [438] shore_crab: h/w/l 91 / 10 / 35; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+  [479] uchuulon: h/w/l 100 / 290 / 244; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials 1:spec_poison_contact; policy auto
+  [489] giant_isopod: h/w/l ? / 2 / 50; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_fido; policy auto
+  [492] emperor_shrimp: h/w/l ? / ? / 3; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [646] small_crab: h/w/l 5 / ? / 20; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+DETACHED_BODY_PARTS (7)
+-----------------------
+  [565] animated_hands: h/w/l ? / 1 / 20; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_strangling_hands; policy auto
+  [566] animated_eyes: h/w/l ? / ? / 6; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [582] animated_marble_arm: h/w/l ? / 8 / 60; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [584] animated_marble_leg: h/w/l ? / 15 / 90; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [619] animated_severed_arm: h/w/l ? / 4 / 70; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [620] animated_severed_foot: h/w/l ? / 2 / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [621] animated_severed_nose: h/w/l ? / ? / 5; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+DRAGON (33)
+-----------
+  [ 16] dracolich: h/w/l ? / ? / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_dracolich; 2:spec_breath_any; policy 70/30/0
+  [ 36] prism_dragon: h/w/l 300 / 3000 / 1200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_any; 2:spec_prism_flash; policy 75/25/0
+  [ 52] black_dragon_hatchling: h/w/l 60 / 70 / 250; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials 1:spec_breath_acid; policy auto
+  [ 53] young_lightning_dragon: h/w/l 120 / 400 / 550; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials 1:spec_breath_lightning; policy auto
+  [ 70] dragon_hatchling: h/w/l 91 / 70 / 250; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [ 71] faerie_dragon: h/w/l 20 / 2 / 61; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials 1:spec_faerie_dragon; policy auto
+  [ 90] firedrake: h/w/l 65 / 25 / 122; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials 1:spec_firedrake; policy auto
+  [113] adult_green_dragon: h/w/l 400 / 8000 / 3200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_gas; policy auto
+  [140] adult_white_dragon: h/w/l 350 / 6000 / 3000; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_frost_anatomical; policy auto
+  [141] adult_blue_dragon: h/w/l 500 / 12000 / 4000; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_lightning_anatomical; policy auto
+  [157] ancient_gold_dragon: h/w/l 700 / 40000 / 6000; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_gold_anatomical; 2:spec_cast_mage; policy 70/30/0
+  [185] adult_brass_dragon: h/w/l 300 / 6000 / 2400; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_brass; policy auto
+  [196] ancient_fire_dragon: h/w/l 700 / 30000 / 4500; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_any_anatomical; policy auto
+  [222] adult_crystal_dragon: h/w/l 300 / 5000 / 2000; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_crystal; policy auto
+  [275] adult_black_dragon: h/w/l 350 / 5000 / 2500; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_acid_anatomical; policy auto
+  [276] ancient_green_dragon: h/w/l 600 / 18000 / 4000; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_gas_anatomical; policy auto
+  [277] phase_dragon: h/w/l 25 / 8 / 100; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_gas_anatomical; policy auto
+  [278] tiamat_avatar: h/w/l 1200 / 80000 / 6500; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials 1:spec_breath_any_anatomical; policy auto
+  [340] small_red_dragon: h/w/l 150 / 500 / 610; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_fire_anatomical; policy auto
+  [370] cloud_dragon: h/w/l 300 / 2500 / 1200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_frost_anatomical; policy auto
+  [452] young_white_dragon: h/w/l 120 / 400 / 550; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_frost_anatomical; policy auto
+  [469] three_headed_dragon: h/w/l 400 / 6000 / 2400; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials 1:spec_breath_any; policy auto
+  [472] infernal_wyrm: h/w/l 700 / 30000 / 4500; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [527] shadow_dragon: h/w/l 300 / 3000 / 1200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_draining_breath; policy auto
+  [544] pearl_dragon: h/w/l 300 / 6000 / 1800; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_steam_anatomical; policy auto
+  [554] adult_silver_dragon: h/w/l 400 / 9000 / 2400; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_silver; policy auto
+  [574] mist_dragon: h/w/l 400 / 6000 / 3000; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials 1:spec_breath_steam_anatomical; policy auto
+  [586] winged_dragon: h/w/l 180 / 700 / 650; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [592] ancient_black_dragon: h/w/l 450 / 8200 / 3200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_acid_anatomical; policy auto
+  [611] baby_draco: h/w/l 20 / 8 / 150; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [635] stomach_dragon: h/w/l 100 / 400 / 450; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_acid_anatomical; policy auto
+  [645] silver_dragon_wyrmling: h/w/l 70 / 50 / 350; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_silver; policy auto
+  [653] demi_dragon: h/w/l 300 / 2500 / 1200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_any_anatomical; policy auto
+
+ELEMENTAL_BEING (33)
+--------------------
+  [  2] fire_elemental: h/w/l 300 / ? / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials none; policy auto
+  [ 83] fire_bat: h/w/l 30 / ? / 61; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials 1:spec_breath_fire_anatomical; policy auto
+  [125] air_elemental: h/w/l ? / ? / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [246] water_spirit: h/w/l 90 / ? / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+  [262] sandman: h/w/l 240 / 250 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+  [290] water_elemental: h/w/l 300 / 500 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [291] earth_elemental: h/w/l 300 / 1500 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [297] mixed_elemental: h/w/l 175 / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [298] lightning_elemental: h/w/l 300 / ? / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_lightning_discharge; policy auto
+  [300] water_mote: h/w/l 5 / 10 / 100; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [301] fire_mote: h/w/l 50 / ? / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [302] ice_mote: h/w/l ? / ? / 2; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [303] stone_mote: h/w/l ? / 1 / 10; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [304] lightning_mote: h/w/l ? / ? / 10; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [305] acid_elemental: h/w/l 30 / 50 / 100; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_acid_spray; policy auto
+  [306] lava_elemental: h/w/l 100 / 400 / 150; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [307] mud_elemental: h/w/l 100 / 200 / 150; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [308] mist_elemental: h/w/l 150 / ? / 200; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [309] energy_mote: h/w/l ? / ? / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_lightning_discharge; policy auto
+  [310] dust_elemental: h/w/l 100 / ? / 150; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_thief; policy auto
+  [311] air_eddy: h/w/l 50 / ? / 100; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_thief; policy auto
+  [330] water_weird: h/w/l 91 / 250 / 305; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_water_weird_wrap; policy auto
+  [338] invisible_stalker: h/w/l 244 / ? / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [441] fire_avatar: h/w/l 610 / ? / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_fire; policy auto
+  [648] air_demon: h/w/l 400 / ? / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_lightning; policy auto
+  [649] air_dragon_elemental: h/w/l 400 / ? / 1600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_lightning_anatomical; policy auto
+  [654] earth_demon: h/w/l 400 / 3000 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_acid_anatomical; policy auto
+  [655] earth_dragon_elemental: h/w/l 400 / 20000 / 1600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [657] fire_dragon_elemental: h/w/l 350 / ? / 1200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_fire_anatomical; policy auto
+  [658] fire_orb: h/w/l 300 / ? / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [661] ice_giant_elemental: h/w/l 640 / 3000 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [668] water_demon: h/w/l 400 / 3000 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_frost; policy auto
+  [669] water_dragon_elemental: h/w/l 400 / 5000 / 1600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_frost_anatomical; policy auto
+
+ENVIRONMENTAL_HAZARD (10)
+-------------------------
+  [159] fire_hazard: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [160] smoke_hazard: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [219] mist_hazard: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [220] rock_hazard: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [221] enchanted_chamber: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [436] typhoon: h/w/l ? / ? / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_lightning; policy auto
+  [463] poison_floor: h/w/l ? / ? / 183; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_contact; policy auto
+  [517] steam_jet: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_steam; policy auto
+  [632] proton_hazard: h/w/l ? / ? / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [633] radiation_hazard: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+FISH (48)
+---------
+  [ 95] eel: h/w/l ? / 5 / 150; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [101] hammerhead_shark: h/w/l ? / 200 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [102] small_fish: h/w/l ? / ? / 20; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [144] barracuda: h/w/l ? / 10 / 120; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [170] giant_electric_eel: h/w/l ? / 30 / 300; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_electric_eel; policy auto
+  [289] shark: h/w/l ? / 200 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [375] megalodon: h/w/l ? / 50000 / 2000; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [379] anglerfish: h/w/l ? / 10 / 80; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [384] goblin_shark: h/w/l ? / 150 / 350; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [385] porcupinefish: h/w/l ? / 2 / 50; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [390] mesopelag: h/w/l ? / 200 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [399] veranyi: h/w/l ? / 2000 / 800; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_bloodsucker_bite; policy auto
+  [401] cyclothone: h/w/l ? / 300 / 700; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_cast_electric; policy auto
+  [402] sawfish: h/w/l ? / 600 / 700; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_fido; policy auto
+  [403] cownose_ray: h/w/l ? / 75 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [404] frilled_shark: h/w/l ? / 20 / 200; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [405] lemon_shark: h/w/l ? / 90 / 280; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [406] fiddler_ray: h/w/l ? / 10 / 120; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [408] sheepshead_wrasse: h/w/l ? / 40 / 150; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [409] giant_blobfish: h/w/l ? / 100 / 250; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [410] moonfish: h/w/l ? / 100 / 180; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [411] goliath_grouper: h/w/l ? / 3000 / 1000; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_large_whale; policy auto
+  [412] stargazer: h/w/l ? / 5 / 60; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [413] blue_shark: h/w/l ? / 100 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [414] stingray: h/w/l ? / 150 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [415] skate: h/w/l ? / 35 / 180; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [416] great_white_shark: h/w/l ? / 1500 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [421] aboleth: h/w/l ? / 1600 / 610; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_aboleth; policy auto
+  [423] giant_alligator_gar: h/w/l ? / 150 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [442] tiger_shark: h/w/l ? / 450 / 400; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [443] mako_shark: h/w/l ? / 90 / 270; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [450] ice_fish: h/w/l ? / 2 / 60; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [477] vampiric_ixzan: h/w/l ? / 100 / 250; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials 1:spec_draining_bite; policy auto
+  [483] sharptooth_catfish: h/w/l ? / 60 / 200; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [484] conger_eel: h/w/l ? / 60 / 300; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [490] boxfish: h/w/l ? / 3 / 45; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_contact; policy auto
+  [491] blacktip_shark: h/w/l ? / 40 / 200; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [493] dunkleosteus: h/w/l ? / 1000 / 400; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [499] manta_ray: h/w/l ? / 1200 / 500; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [500] giant_manta_ray: h/w/l ? / 3500 / 950; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [501] bull_shark: h/w/l ? / 150 / 250; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [502] devil_ray: h/w/l ? / 300 / 450; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [503] spotted_eagle_ray: h/w/l ? / 200 / 500; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [533] marple: h/w/l ? / 5 / 60; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [549] giant_seahorse: h/w/l 180 / 250 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [550] newborn_giant_seahorse: h/w/l 10 / ? / 15; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [606] seahorse: h/w/l 30 / 1 / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [615] large_fish: h/w/l ? / 45 / 150; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+FUNGOID (2)
+-----------
+  [187] myconid: h/w/l 183 / 60 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_myconid_spores; policy auto
+  [249] mi_go: h/w/l 100 / 45 / 152; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+
+GEOMETRIC_BEING (5)
+-------------------
+  [351] modron_quadrone: h/w/l 150 / 100 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [352] modron_pentadrone: h/w/l 180 / 100 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_paralysing_gas; policy auto
+  [353] modron_decaton: h/w/l 160 / 150 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_cast_cleric; policy auto
+  [354] modron_nonaton: h/w/l 240 / 200 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_cast_cleric; policy auto
+  [355] modron_octon: h/w/l 240 / 150 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_cast_cleric; policy auto
+
+HEAD_ONLY (8)
+-------------
+  [ 44] preserved_head: h/w/l 30 / 5 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [148] animated_toy_head: h/w/l 15 / ? / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [312] chimera_goat_head: h/w/l 50 / 25 / 75; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [313] chimera_lion_head: h/w/l 60 / 35 / 75; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [314] chimera_dragon_head: h/w/l 75 / 50 / 100; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_any_anatomical; policy auto
+  [598] ultima_gremlin: h/w/l 35 / 8 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_thief; policy auto
+  [605] guardian_manifestation: h/w/l 250 / 300 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [610] draco_head: h/w/l 450 / 1500 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+HEXAPODAL_MAMMAL (1)
+--------------------
+  [242] displacer_beast: h/w/l 100 / 220 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials none; policy auto
+
+HUMANOID (201)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9770,13 +10656,13 @@ HUMANOID (195)
         specials none; policy auto
   [455] venomous_vampire: h/w/l 175 / 75 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_vampire, 2:spec_poison; policy 70/30/0
+        specials 1:spec_vampire; 2:spec_poison; policy 70/30/0
   [456] gas_vampire: h/w/l 175 / 75 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_vampire, 2:spec_breath_gas; policy 70/30/0
+        specials 1:spec_vampire; 2:spec_breath_gas; policy 70/30/0
   [457] vampire_mage: h/w/l 175 / 75 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_vampire, 2:spec_cast_undead; policy 70/30/0
+        specials 1:spec_vampire; 2:spec_cast_undead; policy 70/30/0
   [461] bat_humanoid: h/w/l 185 / 85 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
@@ -9788,7 +10674,7 @@ HUMANOID (195)
         specials none; policy auto
   [470] medusa: h/w/l 205 / 70 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials 1:spec_stiffening_gaze, 2:spec_medusa_snake_bite; policy 60/40/0
+        specials 1:spec_stiffening_gaze; 2:spec_medusa_snake_bite; policy 60/40/0
   [474] kuo_toa: h/w/l 150 / 70 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
         specials none; policy auto
@@ -9948,180 +10834,234 @@ HUMANOID (195)
   [643] monkey: h/w/l 55 / 8 / 95; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [652] beastman: h/w/l 280 / 300 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_bite; policy auto
+  [659] greater_demon: h/w/l 350 / 600 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_demon; policy auto
+  [660] half_giant: h/w/l 305 / 350 / ?; Large; family giant
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [663] riddle_imp: h/w/l 61 / 12 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [667] storm_giant: h/w/l 792 / 6800 / ?; Large; family giant
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [670] winged_mutant: h/w/l 150 / 100 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
-DRAGON (32)
-------------
-  [ 16] dracolich: h/w/l ? / ? / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_dracolich, 2:spec_breath_any; policy 70/30/0
-  [ 36] prism_dragon: h/w/l 300 / 3000 / 1200; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_any, 2:spec_prism_flash; policy 75/25/0
-  [ 52] black_dragon_hatchling: h/w/l 60 / 70 / 250; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials 1:spec_breath_acid; policy auto
-  [ 53] young_lightning_dragon: h/w/l 120 / 400 / 550; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials 1:spec_breath_lightning; policy auto
-  [ 70] dragon_hatchling: h/w/l 91 / 70 / 250; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [ 71] faerie_dragon: h/w/l 20 / 2 / 61; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials 1:spec_faerie_dragon; policy auto
-  [ 90] firedrake: h/w/l 65 / 25 / 122; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials 1:spec_firedrake; policy auto
-  [113] adult_green_dragon: h/w/l 400 / 8000 / 3200; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_gas; policy auto
-  [140] adult_white_dragon: h/w/l 350 / 6000 / 3000; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_frost_anatomical; policy auto
-  [141] adult_blue_dragon: h/w/l 500 / 12000 / 4000; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_lightning_anatomical; policy auto
-  [157] ancient_gold_dragon: h/w/l 700 / 40000 / 6000; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_gold_anatomical, 2:spec_cast_mage; policy 70/30/0
-  [185] adult_brass_dragon: h/w/l 300 / 6000 / 2400; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_brass; policy auto
-  [196] ancient_fire_dragon: h/w/l 700 / 30000 / 4500; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_any_anatomical; policy auto
-  [222] adult_crystal_dragon: h/w/l 300 / 5000 / 2000; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_crystal; policy auto
-  [275] adult_black_dragon: h/w/l 350 / 5000 / 2500; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_acid_anatomical; policy auto
-  [276] ancient_green_dragon: h/w/l 600 / 18000 / 4000; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_gas_anatomical; policy auto
-  [277] phase_dragon: h/w/l 25 / 8 / 100; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_gas_anatomical; policy auto
-  [278] tiamat_avatar: h/w/l 1200 / 80000 / 6500; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials 1:spec_breath_any_anatomical; policy auto
-  [340] small_red_dragon: h/w/l 150 / 500 / 610; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_fire_anatomical; policy auto
-  [370] cloud_dragon: h/w/l 300 / 2500 / 1200; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_frost_anatomical; policy auto
-  [452] young_white_dragon: h/w/l 120 / 400 / 550; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_frost_anatomical; policy auto
-  [469] three_headed_dragon: h/w/l 400 / 6000 / 2400; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials 1:spec_breath_any; policy auto
-  [472] infernal_wyrm: h/w/l 700 / 30000 / 4500; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [527] shadow_dragon: h/w/l 300 / 3000 / 1200; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_draining_breath; policy auto
-  [544] pearl_dragon: h/w/l 300 / 6000 / 1800; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_steam_anatomical; policy auto
-  [554] adult_silver_dragon: h/w/l 400 / 9000 / 2400; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_silver; policy auto
-  [574] mist_dragon: h/w/l 400 / 6000 / 3000; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials 1:spec_breath_steam_anatomical; policy auto
-  [586] winged_dragon: h/w/l 180 / 700 / 650; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [592] ancient_black_dragon: h/w/l 450 / 8200 / 3200; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_acid_anatomical; policy auto
-  [611] baby_draco: h/w/l 20 / 8 / 150; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [635] stomach_dragon: h/w/l 100 / 400 / 450; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_acid_anatomical; policy auto
-  [645] silver_dragon_wyrmling: h/w/l 70 / 50 / 350; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_silver; policy auto
-
-QUADRUPEDAL_REPTILE (10)
--------------------------
-  [ 29] giant_lizard: h/w/l ? / ? / 457; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [ 45] lizard: h/w/l 8 / 1 / 46; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [130] hydra: h/w/l 250 / 3000 / 900; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [145] dragon_turtle: h/w/l 350 / 25000 / 1200; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_steam_anatomical; policy auto
-  [194] plesiosaur: h/w/l ? / 5000 / 1500; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [210] crocodile: h/w/l 45 / 150 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
-  [245] water_drake: h/w/l 250 / 2500 / 1000; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [440] lava_lizard: h/w/l 45 / 65 / 180; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [538] deinosuchus: h/w/l 100 / 5000 / 1000; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [540] wretchglow: h/w/l 300 / 7000 / 1500; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_steam_anatomical; policy auto
-
-SERPENTINE_REPTILE (12)
-------------------------
-  [ 30] giant_pit_viper: h/w/l ? / ? / 366; Medium; family none
+INSECT (8)
+----------
+  [119] giant_wasp: h/w/l 60 / 35 / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison; policy auto
-  [ 88] snake: h/w/l ? / 2 / 120; Small; family none
+  [135] bee: h/w/l ? / ? / 2; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison; policy auto
+  [268] undead_riding_beetle: h/w/l 120 / 350 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-  [123] wormkin: h/w/l 60 / 55 / 230; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_gas; policy auto
-  [150] cobra: h/w/l ? / 3 / 200; Small; family none
+  [279] rhinoceros_beetle: h/w/l 120 / 350 / 366; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-  [163] constrictor_snake: h/w/l ? / 70 / 600; Large; family none
+  [341] giant_ground_beetle: h/w/l 40 / 15 / 100; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_constrictor; policy auto
-  [259] asp: h/w/l ? / 1 / 60; Small; family none
+        specials none; policy auto
+  [365] chasme: h/w/l 90 / 60 / 213; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_demon; 2:spec_lulling_drone; policy 70/30/0
+  [637] ant: h/w/l ? / ? / 1; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [641] giant_ant: h/w/l 30 / 10 / 90; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+INSECT_SWARM (3)
+----------------
+  [104] mosquito_swarm: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison; policy auto
+  [105] wasp_swarm: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison; policy auto
+  [596] flying_insect_swarm: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+LIMBLESS_CONSTRUCT (21)
+-----------------------
+  [ 54] animated_vase: h/w/l 40 / 3 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [ 55] animated_blade: h/w/l ? / 1 / 50; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [ 56] animated_mirror: h/w/l 100 / 15 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [190] rolling_boulder: h/w/l 150 / 4000 / 150; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [261] animated_carpet: h/w/l 5 / 8 / 200; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [295] soul_gem: h/w/l 20 / 10 / 20; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_cast_orb; policy auto
+  [417] training_dummy: h/w/l 175 / 100 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [432] sailing_ship: h/w/l ? / ? / 3000; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [433] ghost_ship: h/w/l ? / ? / 3000; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [439] forged_lava_worm: h/w/l ? / 90 / 180; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_fire; policy auto
+  [556] enchanted_portrait: h/w/l 100 / 10 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [564] animated_broom: h/w/l 140 / 2 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [572] wamphyri_flyer: h/w/l ? / 1500 / 900; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [575] enchanted_orb: h/w/l 50 / ? / 50; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_cast_orb; policy auto
+  [579] wamphyri_siphoneer: h/w/l 180 / 50 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [583] animated_marble_torso: h/w/l 80 / 80 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [617] animated_blood_bowl: h/w/l 15 / 3 / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [618] animated_food: h/w/l 10 / 1 / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [622] animated_treasure: h/w/l 8 / 10 / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [623] bone_heap: h/w/l 40 / 15 / 100; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [631] meat_carcass: h/w/l ? / 200 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+LIMBLESS_INVERTEBRATE (22)
+--------------------------
+  [ 48] rock_worm: h/w/l 150 / 8000 / 800; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_swallow; policy auto
+  [ 68] giant_worm: h/w/l 70 / 1000 / 460; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_swallow; policy auto
+  [ 78] carrion_worm: h/w/l 10 / 12 / 150; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_fido; policy auto
+  [184] purple_worm: h/w/l ? / 12000 / 1500; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials 1:spec_swallow; policy auto
+  [195] giant_leech: h/w/l 10 / 8 / 100; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_bloodsucker; policy auto
+  [200] baby_beholder: h/w/l 45 / 12 / 45; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_cast_mage; policy auto
+  [203] beholder: h/w/l 180 / 250 / 180; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+15; phase none
+        specials 1:spec_beholder; policy auto
+  [209] grell: h/w/l 300 / 150 / 120; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials 1:spec_grell; policy auto
+  [217] ice_worm: h/w/l 150 / 12000 / 1500; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials 1:spec_breath_frost_anatomical; policy auto
+  [251] hunting_horror: h/w/l ? / 500 / 1220; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [253] rock_slug: h/w/l 20 / 40 / 120; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [323] lurker_above: h/w/l 30 / 300 / 610; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_lurker_wrap; policy auto
+  [342] giant_maggot: h/w/l 25 / 8 / 100; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [394] scyph: h/w/l 80 / 200 / 200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [458] vampire_leech: h/w/l ? / 8 / 100; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [471] acid_worm: h/w/l 100 / 4000 / 800; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials 1:spec_breath_acid_anatomical; policy auto
+  [504] giant_sea_worm: h/w/l ? / 150 / 400; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_cast_electric; policy auto
+  [520] blood_worm: h/w/l ? / 250 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_bloodsucker_bite; policy auto
+  [532] giant_sea_slug: h/w/l 100 / 1500 / 800; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [534] ingkludd: h/w/l 60 / 90 / 150; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [600] gazer: h/w/l 100 / 60 / 100; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_confusing_gaze; policy auto
+  [647] acid_burrower: h/w/l 200 / 5000 / 1200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_acid_anatomical; policy auto
+
+LIVING_APPENDAGE (2)
+--------------------
+  [293] giant_squid_tentacle: h/w/l ? / 100 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_tentacle_grip; policy auto
+  [601] sandtrap: h/w/l ? / 35 / 250; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_tentacle_grip; policy auto
+
+MARINE_REPTILE (1)
+------------------
+  [539] mosasaur: h/w/l ? / 7000 / 1200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+MULTIPEDAL_REPTILE (1)
+----------------------
+  [347] basilisk: h/w/l 45 / 90 / 213; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_basilisk_stiffening_gaze; policy auto
+
+MYRIAPOD (3)
+------------
+  [164] centipede: h/w/l ? / ? / 15; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [466] giant_millipede: h/w/l ? / 100 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_contact; policy auto
+  [507] giant_centipede: h/w/l ? / ? / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison_bite; policy auto
-  [346] guardian_naga: h/w/l 100 / 180 / 610; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_cast_cleric, 2:spec_poison_bite; policy 50/50/0
-  [381] sea_snake: h/w/l ? / 2 / 180; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [473] giant_sea_python: h/w/l ? / 800 / 1200; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_constrictor; policy auto
-  [478] water_naga: h/w/l 80 / 100 / 305; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_poison_bite; policy auto
-  [519] serpent_avatar: h/w/l ? / 1500 / 1200; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_fire_anatomical, 2:spec_poison_bite; policy 70/30/0
-  [552] sea_wyrm: h/w/l ? / 900 / 760; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_gas_anatomical; policy auto
 
 MYSTERIOUS_BEING (14)
-----------------------
+---------------------
   [ 32] animated_mist: h/w/l ? / ? / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
@@ -10165,134 +11105,104 @@ MYSTERIOUS_BEING (14)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-WINGED_MAMMAL (9)
--------------------
-  [ 31] bat: h/w/l ? / ? / ?; Small; family none
+PLANT (15)
+----------
+  [136] enchanted_oak: h/w/l 1500 / 10000 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-  [ 35] vampire_bat_form: h/w/l ? / 10 / 91; Medium; family none
+  [191] carnivorous_grass: h/w/l 60 / 10 / 80; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_vampire; policy auto
-  [ 64] talking_bat: h/w/l ? / ? / 10; Small; family none
+        specials 1:spec_fido; policy auto
+  [213] treant: h/w/l 450 / 2000 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials none; policy auto
+  [231] swamp_thing: h/w/l 240 / 300 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+  [235] shambling_mound: h/w/l 210 / 350 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+15; phase none
+        specials 1:spec_vine_grip; policy auto
+  [239] giant_flytrap: h/w/l 300 / 250 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials 1:spec_vine_grip; policy auto
+  [247] animated_vine: h/w/l 30 / 40 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_vine_grip; policy auto
+  [331] kampflut: h/w/l 600 / 4000 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_tentacle_grip; policy auto
+  [332] animated_evil_tree: h/w/l 450 / 2000 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-  [165] lightning_bat: h/w/l ? / 1 / 30; Small; family none
+  [333] tree_spirit: h/w/l 175 / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_lightning_anatomical; policy auto
-  [166] fire_breathing_bat: h/w/l ? / 1 / 30; Small; family none
+        specials 1:spec_cast_adept; policy auto
+  [395] siph: h/w/l 200 / 20 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_fire_anatomical; policy auto
-  [167] gas_bat: h/w/l ? / 1 / 30; Small; family none
+        specials 1:spec_fido; policy auto
+  [506] carnivorous_bush: h/w/l 150 / 60 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_gas_anatomical; policy auto
-  [168] frost_bat: h/w/l ? / 1 / 30; Small; family none
+        specials none; policy auto
+  [602] reaper: h/w/l 300 / 400 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_frost_anatomical; policy auto
-  [169] acid_bat: h/w/l ? / 1 / 30; Small; family none
+        specials none; policy auto
+  [625] hell_weed: h/w/l 40 / 1 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [662] lotus_elf: h/w/l 200 / 200 / 200; Large; family elf
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_bite; policy auto
+
+QUADRUPEDAL_AMPHIBIAN (3)
+-------------------------
+  [ 97] frog: h/w/l 5 / ? / 10; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [192] giant_frog: h/w/l 60 / 110 / 180; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [238] killer_frog: h/w/l 30 / 25 / 91; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+QUADRUPEDAL_CONSTRUCT (1)
+-------------------------
+  [666] stone_dragon_statue: h/w/l 400 / 15000 / 1200; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_acid_anatomical; policy auto
-  [460] giant_bat: h/w/l ? / 35 / 150; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
 
-WINGED_REPTILE (4)
---------------------
-  [ 37] darkenbeast: h/w/l ? / ? / 120; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [ 40] wyvern: h/w/l ? / ? / 1070; Large; family none
+QUADRUPEDAL_HYBRID (9)
+----------------------
+  [ 72] griffin: h/w/l 152 / 600 / 275; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
         specials none; policy auto
-  [286] pteranodon: h/w/l 120 / 30 / 250; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [590] cockatrice: h/w/l 91 / 12 / 120; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_stiffening_gaze; policy auto
-
-BIPEDAL_CONSTRUCT (26)
------------------------
-  [ 38] animated_soft_toy: h/w/l 30 / 1 / ?; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [ 39] animated_toy_soldier: h/w/l 30 / 2 / ?; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [ 50] wooden_automaton: h/w/l 175 / 50 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [ 51] animated_relic: h/w/l 175 / 45 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [172] animated_armour: h/w/l 175 / 35 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [202] stone_golem: h/w/l 290 / 900 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials 1:spec_cast_slow; policy auto
-  [206] awakened_golem: h/w/l 240 / 300 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials none; policy auto
-  [208] flesh_golem: h/w/l 230 / 160 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+15; phase none
-        specials none; policy auto
-  [229] boulder_beast: h/w/l 250 / 1200 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials 1:spec_elemental_burst; policy auto
-  [237] gargoyle: h/w/l 183 / 180 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials none; policy auto
-  [241] clay_golem: h/w/l 244 / 272 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+15; phase none
-        specials 1:spec_golem_haste; policy auto
-  [263] caryatid_column: h/w/l 213 / 300 / ?; Medium; family none
+  [264] hieracosphinx: h/w/l 213 / 300 / 350; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
         specials none; policy auto
-  [316] golden_handmaid: h/w/l 170 / 1250 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [486] headless_training_dummy: h/w/l 100 / 80 / ?; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [513] enchanted_guardian: h/w/l 300 / 600 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [518] brass_automaton: h/w/l 250 / 700 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [558] iron_golem: h/w/l 366 / 2300 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_iron_golem_gas; policy auto
-  [559] diamond_golem: h/w/l 366 / 1800 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials none; policy auto
-  [560] wooden_golem: h/w/l 220 / 120 / ?; Large; family none
+  [265] gynosphinx: h/w/l 213 / 260 / 330; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
         specials none; policy auto
-  [561] bronze_golem: h/w/l 244 / 900 / ?; Large; family none
+  [266] criosphinx: h/w/l 229 / 400 / 400; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials 1:spec_horn_gore; policy auto
+  [267] androsphinx: h/w/l 244 / 500 / 450; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+10; phase none
+        specials 1:spec_cast_cleric; 2:spec_terrifying_roar; policy 70/30/0
+  [280] bulette: h/w/l 290 / 1800 / 366; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
         specials none; policy auto
-  [562] cloth_golem: h/w/l 175 / 15 / ?; Medium; family none
+  [465] grottobeast: h/w/l 180 / 700 / 400; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [563] adamantite_golem: h/w/l 366 / 2500 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials none; policy auto
-  [571] animated_statue: h/w/l 350 / ? / ?; Large; family none
+        specials 1:spec_poison_bite; policy auto
+  [468] bleeder: h/w/l 80 / 100 / 240; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [577] animated_metal_sculpture: h/w/l 180 / 150 / ?; Medium; family none
+        specials 1:spec_cast_psionicist; policy auto
+  [555] rust_monster: h/w/l 91 / 100 / 152; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [578] wamphyri_warrior: h/w/l 305 / 600 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [589] bone_golem: h/w/l 183 / 25 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
+        specials 1:spec_rust_monster; policy auto
 
 QUADRUPEDAL_MAMMAL (69)
-------------------------
+-----------------------
   [  1] goat: h/w/l 70 / 55 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
@@ -10427,13 +11337,13 @@ QUADRUPEDAL_MAMMAL (69)
         specials none; policy auto
   [361] hollyphant: h/w/l 45 / 30 / 61; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_cast_cleric, 2:spec_holy_trumpet; policy 70/30/0
+        specials 1:spec_cast_cleric; 2:spec_holy_trumpet; policy 70/30/0
   [363] lesser_shedu: h/w/l 160 / 600 / 250; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_cast_psionicist; policy auto
   [373] gorgimera: h/w/l 150 / 500 / 350; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_fire_anatomical, 2:spec_paralysing_gas; policy 50/50/0
+        specials 1:spec_breath_fire_anatomical; 2:spec_paralysing_gas; policy 50/50/0
   [374] giant_squirrel: h/w/l 100 / 80 / 240; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
@@ -10501,785 +11411,41 @@ QUADRUPEDAL_MAMMAL (69)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-HEAD_ONLY (8)
----------------
-  [ 44] preserved_head: h/w/l 30 / 5 / ?; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [148] animated_toy_head: h/w/l 15 / ? / ?; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [312] chimera_goat_head: h/w/l 50 / 25 / 75; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [313] chimera_lion_head: h/w/l 60 / 35 / 75; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [314] chimera_dragon_head: h/w/l 75 / 50 / 100; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_any_anatomical; policy auto
-  [598] ultima_gremlin: h/w/l 35 / 8 / ?; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_thief; policy auto
-  [605] guardian_manifestation: h/w/l 250 / 300 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [610] draco_head: h/w/l 450 / 1500 / 600; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-
-LIMBLESS_INVERTEBRATE (21)
----------------------------
-  [ 48] rock_worm: h/w/l 150 / 8000 / 800; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_swallow; policy auto
-  [ 68] giant_worm: h/w/l 70 / 1000 / 460; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_swallow; policy auto
-  [ 78] carrion_worm: h/w/l 10 / 12 / 150; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_fido; policy auto
-  [184] purple_worm: h/w/l ? / 12000 / 1500; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials 1:spec_swallow; policy auto
-  [195] giant_leech: h/w/l 10 / 8 / 100; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_bloodsucker; policy auto
-  [200] baby_beholder: h/w/l 45 / 12 / 45; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_cast_mage; policy auto
-  [203] beholder: h/w/l 180 / 250 / 180; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+15; phase none
-        specials 1:spec_beholder; policy auto
-  [209] grell: h/w/l 300 / 150 / 120; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials 1:spec_grell; policy auto
-  [217] ice_worm: h/w/l 150 / 12000 / 1500; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials 1:spec_breath_frost_anatomical; policy auto
-  [251] hunting_horror: h/w/l ? / 500 / 1220; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [253] rock_slug: h/w/l 20 / 40 / 120; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [323] lurker_above: h/w/l 30 / 300 / 610; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_lurker_wrap; policy auto
-  [342] giant_maggot: h/w/l 25 / 8 / 100; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [394] scyph: h/w/l 80 / 200 / 200; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [458] vampire_leech: h/w/l ? / 8 / 100; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [471] acid_worm: h/w/l 100 / 4000 / 800; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials 1:spec_breath_acid_anatomical; policy auto
-  [504] giant_sea_worm: h/w/l ? / 150 / 400; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_cast_electric; policy auto
-  [520] blood_worm: h/w/l ? / 250 / 600; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_bloodsucker_bite; policy auto
-  [532] giant_sea_slug: h/w/l 100 / 1500 / 800; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [534] ingkludd: h/w/l 60 / 90 / 150; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [600] gazer: h/w/l 100 / 60 / 100; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_confusing_gaze; policy auto
-
-LIMBLESS_CONSTRUCT (21)
+QUADRUPEDAL_REPTILE (10)
 ------------------------
-  [ 54] animated_vase: h/w/l 40 / 3 / ?; Small; family none
+  [ 29] giant_lizard: h/w/l ? / ? / 457; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-  [ 55] animated_blade: h/w/l ? / 1 / 50; Small; family none
+  [ 45] lizard: h/w/l 8 / 1 / 46; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-  [ 56] animated_mirror: h/w/l 100 / 15 / ?; Medium; family none
+  [130] hydra: h/w/l 250 / 3000 / 900; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-  [190] rolling_boulder: h/w/l 150 / 4000 / 150; Large; family none
+  [145] dragon_turtle: h/w/l 350 / 25000 / 1200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_steam_anatomical; policy auto
+  [194] plesiosaur: h/w/l ? / 5000 / 1500; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-  [261] animated_carpet: h/w/l 5 / 8 / 200; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [295] soul_gem: h/w/l 20 / 10 / 20; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_cast_orb; policy auto
-  [417] training_dummy: h/w/l 175 / 100 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [432] sailing_ship: h/w/l ? / ? / 3000; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [433] ghost_ship: h/w/l ? / ? / 3000; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [439] forged_lava_worm: h/w/l ? / 90 / 180; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_fire; policy auto
-  [556] enchanted_portrait: h/w/l 100 / 10 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [564] animated_broom: h/w/l 140 / 2 / ?; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [572] wamphyri_flyer: h/w/l ? / 1500 / 900; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [575] enchanted_orb: h/w/l 50 / ? / 50; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_cast_orb; policy auto
-  [579] wamphyri_siphoneer: h/w/l 180 / 50 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [583] animated_marble_torso: h/w/l 80 / 80 / ?; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [617] animated_blood_bowl: h/w/l 15 / 3 / 30; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [618] animated_food: h/w/l 10 / 1 / 30; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [622] animated_treasure: h/w/l 8 / 10 / 30; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [623] bone_heap: h/w/l 40 / 15 / 100; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [631] meat_carcass: h/w/l ? / 200 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-
-CENTAUROID_MAMMAL (4)
------------------------
-  [ 59] centaur: h/w/l 260 / 600 / 250; Large; family none
+  [210] crocodile: h/w/l 45 / 150 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
         specials none; policy auto
-  [201] tame_lamia: h/w/l 150 / 140 / 210; Medium; family none
+  [245] water_drake: h/w/l 250 / 2500 / 1000; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-  [204] lamia: h/w/l 150 / 140 / 210; Medium; family none
+  [440] lava_lizard: h/w/l 45 / 65 / 180; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_lamia; policy auto
-  [372] wemic: h/w/l 213 / 350 / 305; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_thief; policy auto
-
-QUADRUPEDAL_HYBRID (9)
-------------------------
-  [ 72] griffin: h/w/l 152 / 600 / 275; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
-  [264] hieracosphinx: h/w/l 213 / 300 / 350; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
-  [265] gynosphinx: h/w/l 213 / 260 / 330; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
-  [266] criosphinx: h/w/l 229 / 400 / 400; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials 1:spec_horn_gore; policy auto
-  [267] androsphinx: h/w/l 244 / 500 / 450; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials 1:spec_cast_cleric, 2:spec_terrifying_roar; policy 70/30/0
-  [280] bulette: h/w/l 290 / 1800 / 366; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
-  [465] grottobeast: h/w/l 180 / 700 / 400; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_poison_bite; policy auto
-  [468] bleeder: h/w/l 80 / 100 / 240; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_cast_psionicist; policy auto
-  [555] rust_monster: h/w/l 91 / 100 / 152; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_rust_monster; policy auto
-
-ELEMENTAL_BEING (24)
----------------------
-  [  2] fire_elemental: h/w/l 300 / ? / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials none; policy auto
-  [ 83] fire_bat: h/w/l 30 / ? / 61; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials 1:spec_breath_fire_anatomical; policy auto
-  [125] air_elemental: h/w/l ? / ? / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [246] water_spirit: h/w/l 90 / ? / ?; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
-  [262] sandman: h/w/l 240 / 250 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
-  [290] water_elemental: h/w/l 300 / 500 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [291] earth_elemental: h/w/l 300 / 1500 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [297] mixed_elemental: h/w/l 175 / ? / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [298] lightning_elemental: h/w/l 300 / ? / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_lightning_discharge; policy auto
-  [300] water_mote: h/w/l 5 / 10 / 100; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [301] fire_mote: h/w/l 50 / ? / ?; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [302] ice_mote: h/w/l ? / ? / 2; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [303] stone_mote: h/w/l ? / 1 / 10; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [304] lightning_mote: h/w/l ? / ? / 10; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [305] acid_elemental: h/w/l 30 / 50 / 100; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_acid_spray; policy auto
-  [306] lava_elemental: h/w/l 100 / 400 / 150; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [307] mud_elemental: h/w/l 100 / 200 / 150; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [308] mist_elemental: h/w/l 150 / ? / 200; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [309] energy_mote: h/w/l ? / ? / ?; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_lightning_discharge; policy auto
-  [310] dust_elemental: h/w/l 100 / ? / 150; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_thief; policy auto
-  [311] air_eddy: h/w/l 50 / ? / 100; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_thief; policy auto
-  [330] water_weird: h/w/l 91 / 250 / 305; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_water_weird_wrap; policy auto
-  [338] invisible_stalker: h/w/l 244 / ? / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [441] fire_avatar: h/w/l 610 / ? / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_fire; policy auto
-
-CRUSTACEAN (11)
-----------------
-  [ 84] giant_hermit_crab: h/w/l 152 / 350 / 250; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
-  [227] giant_land_crab: h/w/l 100 / 250 / 250; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
-  [377] spider_crab: h/w/l 40 / 15 / 60; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [386] giant_lobster: h/w/l 60 / 200 / 250; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [391] malacost: h/w/l 50 / 30 / 100; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [397] copepod: h/w/l 40 / 25 / 150; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [438] shore_crab: h/w/l 91 / 10 / 35; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
-  [479] uchuulon: h/w/l 100 / 290 / 244; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials 1:spec_poison_contact; policy auto
-  [489] giant_isopod: h/w/l ? / 2 / 50; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_fido; policy auto
-  [492] emperor_shrimp: h/w/l ? / ? / 3; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [646] small_crab: h/w/l 5 / ? / 20; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-
-AMORPHOUS_ORGANISM (12)
-------------------------
-  [ 91] green_ooze: h/w/l 30 / 80 / 150; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
-  [ 92] yochlol: h/w/l 180 / 100 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials none; policy auto
-  [205] mimic: h/w/l 90 / 500 / 240; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials 1:spec_mimic; policy auto
-  [240] black_pudding: h/w/l 60 / 450 / 244; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials 1:spec_acid_spray; policy auto
-  [269] green_slime: h/w/l 20 / 40 / 100; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
-  [272] ochre_jelly: h/w/l 40 / 150 / 180; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials 1:spec_acid_spray; policy auto
-  [325] gray_ooze: h/w/l 20 / 120 / 244; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [348] lemure: h/w/l 152 / 75 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [389] photophore: h/w/l 80 / 30 / 80; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [467] ahrganite: h/w/l ? / ? / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_cast_mage; policy auto
-  [616] animated_blood: h/w/l ? / 100 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [629] living_wall: h/w/l 300 / 3000 / 600; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-
-FISH (48)
-----------
-  [ 95] eel: h/w/l ? / 5 / 150; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [101] hammerhead_shark: h/w/l ? / 200 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [102] small_fish: h/w/l ? / ? / 20; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [144] barracuda: h/w/l ? / 10 / 120; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [170] giant_electric_eel: h/w/l ? / 30 / 300; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_electric_eel; policy auto
-  [289] shark: h/w/l ? / 200 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [375] megalodon: h/w/l ? / 50000 / 2000; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [379] anglerfish: h/w/l ? / 10 / 80; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [384] goblin_shark: h/w/l ? / 150 / 350; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [385] porcupinefish: h/w/l ? / 2 / 50; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [390] mesopelag: h/w/l ? / 200 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [399] veranyi: h/w/l ? / 2000 / 800; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_bloodsucker_bite; policy auto
-  [401] cyclothone: h/w/l ? / 300 / 700; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_cast_electric; policy auto
-  [402] sawfish: h/w/l ? / 600 / 700; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_fido; policy auto
-  [403] cownose_ray: h/w/l ? / 75 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [404] frilled_shark: h/w/l ? / 20 / 200; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [405] lemon_shark: h/w/l ? / 90 / 280; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [406] fiddler_ray: h/w/l ? / 10 / 120; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [408] sheepshead_wrasse: h/w/l ? / 40 / 150; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [409] giant_blobfish: h/w/l ? / 100 / 250; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [410] moonfish: h/w/l ? / 100 / 180; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [411] goliath_grouper: h/w/l ? / 3000 / 1000; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_large_whale; policy auto
-  [412] stargazer: h/w/l ? / 5 / 60; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [413] blue_shark: h/w/l ? / 100 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [414] stingray: h/w/l ? / 150 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [415] skate: h/w/l ? / 35 / 180; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [416] great_white_shark: h/w/l ? / 1500 / 600; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [421] aboleth: h/w/l ? / 1600 / 610; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_aboleth; policy auto
-  [423] giant_alligator_gar: h/w/l ? / 150 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [442] tiger_shark: h/w/l ? / 450 / 400; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [443] mako_shark: h/w/l ? / 90 / 270; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [450] ice_fish: h/w/l ? / 2 / 60; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [477] vampiric_ixzan: h/w/l ? / 100 / 250; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials 1:spec_draining_bite; policy auto
-  [483] sharptooth_catfish: h/w/l ? / 60 / 200; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [484] conger_eel: h/w/l ? / 60 / 300; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [490] boxfish: h/w/l ? / 3 / 45; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_poison_contact; policy auto
-  [491] blacktip_shark: h/w/l ? / 40 / 200; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [493] dunkleosteus: h/w/l ? / 1000 / 400; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [499] manta_ray: h/w/l ? / 1200 / 500; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [500] giant_manta_ray: h/w/l ? / 3500 / 950; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [501] bull_shark: h/w/l ? / 150 / 250; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [502] devil_ray: h/w/l ? / 300 / 450; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [503] spotted_eagle_ray: h/w/l ? / 200 / 500; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [533] marple: h/w/l ? / 5 / 60; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [549] giant_seahorse: h/w/l 180 / 250 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [550] newborn_giant_seahorse: h/w/l 10 / ? / 15; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [606] seahorse: h/w/l 30 / 1 / 30; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [615] large_fish: h/w/l ? / 45 / 150; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-
-QUADRUPEDAL_AMPHIBIAN (3)
----------------------------
-  [ 97] frog: h/w/l 5 / ? / 10; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [192] giant_frog: h/w/l 60 / 110 / 180; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [238] killer_frog: h/w/l 30 / 25 / 91; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-
-BIRD (22)
-----------
-  [ 98] seagull: h/w/l 25 / 1 / 45; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [107] robin: h/w/l 7 / ? / 10; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [127] roc: h/w/l 250 / 650 / 450; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [155] chicken: h/w/l 40 / 3 / 50; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [158] pigeon: h/w/l 15 / ? / 30; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [174] macaw: h/w/l 40 / 1 / 90; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [175] raven: h/w/l 25 / 1 / 65; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [176] hawk: h/w/l 30 / 1 / 60; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [177] giant_falcon: h/w/l 80 / 25 / 150; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [226] morepork: h/w/l 20 / ? / 29; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [445] terra_kan: h/w/l 175 / 75 / 160; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [448] penguin: h/w/l 100 / 35 / 70; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [531] giant_raven: h/w/l 100 / 25 / 150; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [567] swan: h/w/l 80 / 12 / 150; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [568] duck: h/w/l 30 / 2 / 60; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [569] sparrow: h/w/l 8 / ? / 16; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [570] songbird: h/w/l 8 / ? / 16; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [595] horned_owl: h/w/l 45 / 3 / 65; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [628] killer_penguin: h/w/l 50 / 8 / 50; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [638] cockatoo: h/w/l 40 / 1 / 65; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [639] eagle: h/w/l 65 / 6 / 100; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [640] eaglet: h/w/l 20 / 1 / 30; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-
-CETACEAN (4)
---------------
-  [ 99] dolphin: h/w/l ? / 90 / 180; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_small_whale; policy auto
-  [100] blue_whale: h/w/l ? / 100000 / 2400; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_large_whale; policy auto
-  [434] sperm_whale: h/w/l ? / 40000 / 1600; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_large_whale; policy auto
-  [446] orca: h/w/l ? / 3000 / 600; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_large_whale; policy auto
-
-INSECT_SWARM (3)
-------------------
-  [104] mosquito_swarm: h/w/l ? / ? / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_poison; policy auto
-  [105] wasp_swarm: h/w/l ? / ? / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_poison; policy auto
-  [596] flying_insect_swarm: h/w/l ? / ? / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-
-ARACHNID (10)
---------------
-  [114] web_spider: h/w/l 35 / 15 / 70; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [115] hunting_spider: h/w/l 45 / 30 / 90; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [116] giant_spider: h/w/l 90 / 120 / 180; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [117] venomous_spider: h/w/l 65 / 75 / 150; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_poison_bite; policy auto
-  [118] phase_spider: h/w/l 70 / 85 / 160; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_poison_bite; policy auto
-  [183] small_scorpion: h/w/l ? / 1 / 20; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
-  [270] crystal_spider: h/w/l 90 / 350 / 200; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials 1:spec_poison_bite; policy auto
-  [327] retriever: h/w/l 366 / 2000 / 450; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_retriever_rays; policy auto
-  [392] pycnogonid: h/w/l 65 / 75 / 150; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_poison_bite; policy auto
-  [613] giant_scorpion: h/w/l 80 / 250 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-
-INSECT (8)
-------------
-  [119] giant_wasp: h/w/l 60 / 35 / 150; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_poison; policy auto
-  [135] bee: h/w/l ? / ? / 2; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_poison; policy auto
-  [268] undead_riding_beetle: h/w/l 120 / 350 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [279] rhinoceros_beetle: h/w/l 120 / 350 / 366; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [341] giant_ground_beetle: h/w/l 40 / 15 / 100; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [365] chasme: h/w/l 90 / 60 / 213; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_demon, 2:spec_lulling_drone; policy 70/30/0
-  [637] ant: h/w/l ? / ? / 1; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [641] giant_ant: h/w/l 30 / 10 / 90; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-
-ARACHNOID_HUMANOID (2)
-------------------------
-  [120] spider_empress: h/w/l 220 / 250 / 280; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_gas; policy auto
-  [186] drider: h/w/l 200 / 250 / 250; Large; family elf
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials 1:spec_cast_mage, 2:spec_paralysing_bite; policy 70/30/0
-
-PLANT (14)
------------
-  [136] enchanted_oak: h/w/l 1500 / 10000 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [191] carnivorous_grass: h/w/l 60 / 10 / 80; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_fido; policy auto
-  [213] treant: h/w/l 450 / 2000 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials none; policy auto
-  [231] swamp_thing: h/w/l 240 / 300 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
-  [235] shambling_mound: h/w/l 210 / 350 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+15; phase none
-        specials 1:spec_vine_grip; policy auto
-  [239] giant_flytrap: h/w/l 300 / 250 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials 1:spec_vine_grip; policy auto
-  [247] animated_vine: h/w/l 30 / 40 / 600; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_vine_grip; policy auto
-  [331] kampflut: h/w/l 600 / 4000 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_tentacle_grip; policy auto
-  [332] animated_evil_tree: h/w/l 450 / 2000 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [333] tree_spirit: h/w/l 175 / ? / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_cast_adept; policy auto
-  [395] siph: h/w/l 200 / 20 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_fido; policy auto
-  [506] carnivorous_bush: h/w/l 150 / 60 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [602] reaper: h/w/l 300 / 400 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [625] hell_weed: h/w/l 40 / 1 / ?; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-
-ENVIRONMENTAL_HAZARD (10)
---------------------------
-  [159] fire_hazard: h/w/l ? / ? / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-  [160] smoke_hazard: h/w/l ? / ? / ?; Medium; family none
+  [538] deinosuchus: h/w/l 100 / 5000 / 1000; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-  [219] mist_hazard: h/w/l ? / ? / ?; Medium; family none
+  [540] wretchglow: h/w/l 300 / 7000 / 1500; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [220] rock_hazard: h/w/l ? / ? / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [221] enchanted_chamber: h/w/l ? / ? / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [436] typhoon: h/w/l ? / ? / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_lightning; policy auto
-  [463] poison_floor: h/w/l ? / ? / 183; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_poison_contact; policy auto
-  [517] steam_jet: h/w/l ? / ? / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_steam; policy auto
-  [632] proton_hazard: h/w/l ? / ? / ?; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [633] radiation_hazard: h/w/l ? / ? / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-
-MYRIAPOD (3)
---------------
-  [164] centipede: h/w/l ? / ? / 15; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [466] giant_millipede: h/w/l ? / 100 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_poison_contact; policy auto
-  [507] giant_centipede: h/w/l ? / ? / 30; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_poison_bite; policy auto
-
-FUNGOID (2)
--------------
-  [187] myconid: h/w/l 183 / 60 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_myconid_spores; policy auto
-  [249] mi_go: h/w/l 100 / 45 / 152; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials none; policy auto
+        specials 1:spec_breath_steam_anatomical; policy auto
 
 RADIAL_INVERTEBRATE (6)
--------------------------
+-----------------------
   [188] dustdigger: h/w/l 40 / 200 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_engulf; policy auto
@@ -11299,8 +11465,56 @@ RADIAL_INVERTEBRATE (6)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-TRIPODAL_ORGANISM (3)
+RESERVED (1)
+------------
+  [  0] reserved: h/w/l ? / ? / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+
+SERPENTINE_REPTILE (13)
 -----------------------
+  [ 30] giant_pit_viper: h/w/l ? / ? / 366; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison; policy auto
+  [ 88] snake: h/w/l ? / 2 / 120; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [123] wormkin: h/w/l 60 / 55 / 230; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_gas; policy auto
+  [150] cobra: h/w/l ? / 3 / 200; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [163] constrictor_snake: h/w/l ? / 70 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_constrictor; policy auto
+  [259] asp: h/w/l ? / 1 / 60; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_bite; policy auto
+  [346] guardian_naga: h/w/l 100 / 180 / 610; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_cast_cleric; 2:spec_poison_bite; policy 50/50/0
+  [381] sea_snake: h/w/l ? / 2 / 180; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [473] giant_sea_python: h/w/l ? / 800 / 1200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_constrictor; policy auto
+  [478] water_naga: h/w/l 80 / 100 / 305; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_bite; policy auto
+  [519] serpent_avatar: h/w/l ? / 1500 / 1200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_fire_anatomical; 2:spec_poison_bite; policy 70/30/0
+  [552] sea_wyrm: h/w/l ? / 900 / 760; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_gas_anatomical; policy auto
+  [664] slimer: h/w/l 80 / 250 / 500; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_bite; policy auto
+
+TRIPODAL_ORGANISM (3)
+---------------------
   [212] otyugh: h/w/l 140 / 400 / 210; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+10; phase none
         specials 1:spec_otyugh; policy auto
@@ -11311,110 +11525,50 @@ TRIPODAL_ORGANISM (3)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-HEXAPODAL_MAMMAL (1)
-----------------------
-  [242] displacer_beast: h/w/l 100 / 220 / 300; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+10; phase none
-        specials none; policy auto
-
-CEPHALOPOD (9)
-----------------
-  [294] giant_squid: h/w/l ? / 2000 / 1830; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_squid; policy auto
-  [376] vampire_squid: h/w/l ? / 1 / 30; Small; family none
+WINGED_MAMMAL (9)
+-----------------
+  [ 31] bat: h/w/l ? / ? / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-  [382] cuttlefish: h/w/l ? / 10 / 120; Medium; family none
+  [ 35] vampire_bat_form: h/w/l ? / 10 / 91; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_vampire; policy auto
+  [ 64] talking_bat: h/w/l ? / ? / 10; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-  [387] giant_octopus: h/w/l ? / 10000 / 2000; Large; family none
+  [165] lightning_bat: h/w/l ? / 1 / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [398] abralia: h/w/l ? / 500 / 900; Large; family none
+        specials 1:spec_breath_lightning_anatomical; policy auto
+  [166] fire_breathing_bat: h/w/l ? / 1 / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [400] calimedusae: h/w/l ? / 300 / 600; Large; family none
+        specials 1:spec_breath_fire_anatomical; policy auto
+  [167] gas_bat: h/w/l ? / 1 / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [422] laghathti: h/w/l ? / 350 / 244; Large; family none
+        specials 1:spec_breath_gas_anatomical; policy auto
+  [168] frost_bat: h/w/l ? / 1 / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_laghathti; policy auto
-  [437] kraken: h/w/l ? / 6000 / 2750; Large; family none
+        specials 1:spec_breath_frost_anatomical; policy auto
+  [169] acid_bat: h/w/l ? / 1 / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_squid; policy auto
-  [485] octopus: h/w/l ? / 15 / 300; Medium; family none
+        specials 1:spec_breath_acid_anatomical; policy auto
+  [460] giant_bat: h/w/l ? / 35 / 150; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-LIVING_APPENDAGE (2)
-----------------------
-  [293] giant_squid_tentacle: h/w/l ? / 100 / 600; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_tentacle_grip; policy auto
-  [601] sandtrap: h/w/l ? / 35 / 250; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_tentacle_grip; policy auto
-
-MULTIPEDAL_REPTILE (1)
-------------------------
-  [347] basilisk: h/w/l 45 / 90 / 213; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_basilisk_stiffening_gaze; policy auto
-
-GEOMETRIC_BEING (5)
----------------------
-  [351] modron_quadrone: h/w/l 150 / 100 / ?; Medium; family none
+WINGED_REPTILE (4)
+------------------
+  [ 37] darkenbeast: h/w/l ? / ? / 120; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-  [352] modron_pentadrone: h/w/l 180 / 100 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_paralysing_gas; policy auto
-  [353] modron_decaton: h/w/l 160 / 150 / ?; Medium; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_cast_cleric; policy auto
-  [354] modron_nonaton: h/w/l 240 / 200 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_cast_cleric; policy auto
-  [355] modron_octon: h/w/l 240 / 150 / ?; Large; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_cast_cleric; policy auto
-
-BIVALVE (1)
--------------
-  [444] giant_clam: h/w/l ? / 200 / 120; Medium; family none
+  [ 40] wyvern: h/w/l ? / ? / 1070; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+5; phase none
+        specials none; policy auto
+  [286] pteranodon: h/w/l 120 / 30 / 250; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-
-MARINE_REPTILE (1)
---------------------
-  [539] mosasaur: h/w/l ? / 7000 / 1200; Large; family none
+  [590] cockatrice: h/w/l 91 / 12 / 120; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-
-DETACHED_BODY_PARTS (7)
--------------------------
-  [565] animated_hands: h/w/l ? / 1 / 20; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_strangling_hands; policy auto
-  [566] animated_eyes: h/w/l ? / ? / 6; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [582] animated_marble_arm: h/w/l ? / 8 / 60; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [584] animated_marble_leg: h/w/l ? / 15 / 90; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [619] animated_severed_arm: h/w/l ? / 4 / 70; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [620] animated_severed_foot: h/w/l ? / 2 / 30; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
-  [621] animated_severed_nose: h/w/l ? / ? / 5; Small; family none
-        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials none; policy auto
+        specials 1:spec_stiffening_gaze; policy auto
 
 APPENDIX C. COMPLETE CURRENT TRAIT REFERENCE
 ===========================================
@@ -12211,7 +12365,7 @@ ACT bits34-36 are retired/reserved, not spare racial-ability slots.
 
 APPENDIX E. CURRENT SCRIBE SPECIAL-FUNCTION NAMES
 ===============================================
-These are the 157 names currently accepted by Scribe. Use the exact spelling.
+These are the 158 names currently accepted by Scribe. Use the exact spelling.
 
     spec_aboleth
     spec_acid_spray
@@ -12329,6 +12483,7 @@ These are the 157 names currently accepted by Scribe. Use the exact spelling.
     spec_poison_contact
     spec_poison_palm
     spec_poison_spit
+    spec_poison_tail
     spec_prism_flash
     spec_psionic_thief
     spec_purple_grung
@@ -12405,18 +12560,16 @@ Natural part selection and an equipped weapon are separate mechanisms.
 SOURCE AND VALIDATION NOTES
 ===========================
 Owning source revision:
-  https://github.com/fromage-fraser/dd4/commit/175b03e869792a954a2aaf080d47a9510f163b5d
-  Base PR1032 plus the accompanying Bastion of Shadows patch; earlier fixes are preserved.
+  https://github.com/fromage-fraser/dd4/commit/ca2e1866f89b0619034533378b05132b9fe3444f
+  Base PR1050 plus the accompanying Zyklor's Tower changes.
 
-The current catalogues were extracted through the actual C template resolver
+Current catalogues are extracted through the actual C template resolver
 and current Scribe maps. Both tables include their reserved entries.
-The complete tutorial archetype/body/trait snippets compile and resolve in
-an isolated check; the minimal Scribe source exports successfully there.
-That is a tutorial verification, not a proposed production patch or a full
-live-game validation of a new creature. All preparation stays outside the
-official checkout; the user applies and merges the supplied patch.
+The complete tutorial body/archetype/trait snippets are compiled and
+resolved in an isolated check, and the minimal Scribe source exports.
+New creature definitions still need development-world testing before use.
 
-With this Bastion of Shadows revision, the conversion covers
-119/153 areas (77.8%) and 2,342/4,131 definitions (56.7%).
+With this Tower revision, the conversion covers
+135/153 areas (88.2%) and 3,069/4,131 definitions (74.3%).
 
 END OF GUIDE

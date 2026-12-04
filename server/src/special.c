@@ -130,6 +130,7 @@ DECLARE_SPEC_FUN( spec_cooshee              );
 DECLARE_SPEC_FUN( spec_brownie              );
 DECLARE_SPEC_FUN( spec_firedrake );
 DECLARE_SPEC_FUN( spec_poison_bite );
+DECLARE_SPEC_FUN( spec_poison_tail );
 DECLARE_SPEC_FUN( spec_breath_acid_anatomical );
 DECLARE_SPEC_FUN( spec_breath_fire_anatomical );
 DECLARE_SPEC_FUN( spec_breath_frost_anatomical );
@@ -297,6 +298,7 @@ SPEC_FUN *spec_lookup (const char *name )
         if (!str_cmp(name, "spec_brownie"))              return spec_brownie;
         if (!str_cmp(name, "spec_firedrake")) return spec_firedrake;
         if (!str_cmp(name, "spec_poison_bite")) return spec_poison_bite;
+        if (!str_cmp(name, "spec_poison_tail")) return spec_poison_tail;
         if (!str_cmp(name, "spec_breath_acid_anatomical")) return spec_breath_acid_anatomical;
         if (!str_cmp(name, "spec_breath_fire_anatomical")) return spec_breath_fire_anatomical;
         if (!str_cmp(name, "spec_breath_frost_anatomical")) return spec_breath_frost_anatomical;
@@ -469,6 +471,7 @@ const char *mob_special_name(SPEC_FUN *special)
         if (special == spec_brownie) return "spec_brownie";
         if (special == spec_firedrake) return "spec_firedrake";
         if (special == spec_poison_bite) return "spec_poison_bite";
+        if (special == spec_poison_tail) return "spec_poison_tail";
         if (special == spec_breath_acid_anatomical) return "spec_breath_acid_anatomical";
         if (special == spec_breath_fire_anatomical) return "spec_breath_fire_anatomical";
         if (special == spec_breath_frost_anatomical) return "spec_breath_frost_anatomical";
@@ -3176,6 +3179,7 @@ bool spec_janitor( CHAR_DATA *ch )
 enum poison_contact_kind
 {
         POISON_CONTACT_BITE,
+        POISON_CONTACT_TAIL,
         POISON_CONTACT_PALM,
         POISON_CONTACT_SURFACE,
         POISON_CONTACT_SNAKE_HAIR
@@ -3222,7 +3226,8 @@ static bool poison_contact_special(CHAR_DATA *ch, enum poison_contact_kind kind)
                 act("Contact with $n exposes you to poison!", ch, NULL, victim, TO_VICT);
                 act("Contact with $n exposes $N to poison.", ch, NULL, victim, TO_NOTVICT);
         }
-        else if (creature_trait_value(ch, CREATURE_TRAIT_NATURAL_ATTACK_TYPE) == 16)
+        else if (kind == POISON_CONTACT_TAIL
+        || creature_trait_value(ch, CREATURE_TRAIT_NATURAL_ATTACK_TYPE) == 16)
         {
                 act("You sting $N!", ch, NULL, victim, TO_CHAR);
                 act("$n stings you!", ch, NULL, victim, TO_VICT);
@@ -3397,6 +3402,15 @@ static bool has_usable_poison_fangs(CHAR_DATA *ch)
 {
         return usable_breath_head(ch) && (ch->body_form & PART_FANGS)
             && (mob_usable_attack_parts(ch) & PART_FANGS);
+}
+
+/* Keep native Venom, but a damaged tail cannot deliver the sting. */
+bool spec_poison_tail(CHAR_DATA *ch)
+{
+        if (!ch || !(ch->body_form & PART_TAIL)
+        || IS_AFFECTED(ch, AFF_TAIL_TRAUMA))
+                return FALSE;
+        return poison_contact_special(ch, POISON_CONTACT_TAIL);
 }
 
 bool spec_poison_bite(CHAR_DATA *ch)

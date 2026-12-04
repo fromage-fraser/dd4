@@ -20483,3 +20483,88 @@ are whole-cm/whole-kg estimates; unknown masses stay unspecified.
 Preserve room flags, reset caps, equipment and deliberate behaviour.
 No matching Quake source exists in the current tree. This does not
 change the requirement to keep authored source/area pairs in sync.
+
+== Zyklor's Tower
+
+Zyklor's Tower adds quadrupedal_construct for four-legged constructed
+bodies. It shares the nonliving foundation of bipedal_construct, with
+four legs and forelegs instead of humanoid arms and hands. Individual
+archetypes decide speech, minds, souls, materials and special powers.
+The dragon statue uses it with Object, eyeless/no-speech physiology,
+natural armour -8 and its original acid breath. It remains attackable.
+
+The 24 new archetypes cover the tower's elemental forms, mutants and
+other creatures. Fire_orb is a headless, limbless ball of flame. It
+reuses the developed fire elemental's heat and protections. Elemental
+dragons keep their minds and their elemental composition. Fire and air
+weights remain unspecified; zero metadata is not a physics simulation.
+The earth dragon keeps its full individual mage override and original
+remains policy. Water's wave-shaped demon emits frost without a head;
+other actual breath users keep the existing anatomical head gates.
+
+Storm_giant has a reusable 792 cm/6800 kg default, electricity immunity,
+aquatic support and natural armour -10. The tower's explicitly ten-foot
+individual uses 305 cm/600 kg and keeps its lightning weapon and magical
+levitation. No weather spell suite or rock-throw special is added.
+Animated_stone_giant and ice_giant_elemental represent literal stone
+and ice bodies. The former is mindless; the latter keeps a mind.
+
+The dwarf keeps dwarf training/resistances, three-arm anatomy and torn
+wings without flight or an extra wield slot. Winged_mutant has the
+described elf/dwarf-looking body without guessed combined racial powers.
+Riddle_imp keeps the four clue-givers' small speaking bodies and colours
+without extra flight or infernal abilities. Preserve the green one's
+aggression and the blue one's intentionally scrambled speech.
+
+Lotus_elf has living elf head/torso tissues over a plant lower body.
+It has animal blood, a heart and brain, a mind, a soul and pain sensation;
+cancel the plant's Bloodless/Analgic/no-heart defaults in that profile.
+Spider_centaur has human upper anatomy and eight spider legs, without
+drider magic. Slimer is a living serpentine creature under its sludge.
+Animated_refuse has arms/legs but no added plant immunities or vine grip.
+
+The vampire's text has already transformed it into humanoid form, so
+restore arms and speech. The priest can curse aloud. The ghost retains
+voice and ghost physiology. Stone giant 14514 and ghost 14534 are male.
+Keep the male lotus-elf and use matching artwork. All other sexes stay.
+
+The Dungeonmaster is a human-looking demon at 244 cm/180 kg/Large/Elite.
+Reuse demon defences and ordinary humanoid appearance. An individual
+none special override keeps his authored melee role; the room still
+calls him a demon. Keep his whip and key. Shokh'Torg is a living woman.
+
+Keep Boss warlock 14562. Dragon 14563 is also Boss, four elemental
+guardians/Dungeonmaster/Arms-master are Elite, eight selected encounters
+are Rare and 50 others remain Common. The two Zyklors still reset
+separately with their original greet attacks. No transformation script
+or combined inventory is introduced. Ancient dragon keeps any-breath.
+Demi_dragon keeps Pass Door, with no new ghost phase or weapon immunity.
+Its existing poisoned body-part fang retains head category 1 and loot
+policy. Correct this scorpion's individual tail/pincer XOR without
+changing the earlier giant_scorpion profile or its existing users.
+
+Spec_poison_tail reuses native Venom, with the original chance, save,
+level, duration and Strength penalty. It needs a positive Tail and stops
+with tail trauma. Its messages say sting. There is no extra damage,
+new stinger body part or switch to poisoned-weapon toxin. Keep the same
+five-point native-special XP classification as spec_poison.
+
+Binding 14543 stays a treasure item in HOLD; remove only ANTI_EVIL so
+the evil water guardian can keep it equipped. Its other flags stay.
+Bone club 14626 is an ordinary weapon for the sewer guardian's described
+club, using existing wooden-club mechanics. It is not an attached part.
+The other sword parts, keys, equipment, dialogue and puzzle answers stay.
+
+The four golem and four archdemon resets now use global cap four at
+each placement, allowing all four realms to populate at initial boot.
+Ordinary global reset limits still apply after deaths; this does not
+guarantee a fixed survivor per room or add a per-room field. Initial
+population/items become 75/103, then 88/128 after refills.
+
+Correct druidesss to druidess and room 14784's name to End of the tunnel
+for a valid Windows media filename. Its description, flags and exits
+stay. Media names must match dd-gui exactly; preserve old aliases.
+No matching Tower source exists. Keep testing both conversion directions
+when a current source exists, with semantic round trips and unchanged
+source exports. All measurements remain descriptive whole cm and kg.
+No materials pass, new area field, ACT bit or trait identifier is added.
