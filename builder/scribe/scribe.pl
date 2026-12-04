@@ -199,7 +199,8 @@ my %mob_archetype = map { $_ => 1 } qw/
     flying_insect_swarm information_wisp ultima_gremlin headless_humanoid gazer sandtrap reaper ultima_gargoyle undead_winged_demon guardian_manifestation seahorse
     stellar_being nebula_being comet_being draco_head baby_draco nemean_lion giant_scorpion ram large_fish
     animated_blood animated_blood_bowl animated_food animated_severed_arm animated_severed_foot animated_severed_nose animated_treasure bone_heap damned_soul hell_weed horse_carcass ice_devil killer_penguin living_wall manes meat_carcass proton_hazard radiation_hazard
-    ant cockatoo eagle eaglet giant_ant gorilla monkey mountain_lion silver_dragon_wyrmling small_crab scaled_demon stomach_dragon stone_devil
+    ant cockatoo eagle eaglet giant_ant gorilla monkey mountain_lion silver_dragon_wyrmling small_crab
+    acid_burrower air_demon air_dragon_elemental animated_refuse animated_stone_giant beastman demi_dragon earth_demon earth_dragon_elemental elemental_golem fire_dragon_elemental fire_orb greater_demon half_giant ice_giant_elemental lotus_elf riddle_imp slimer spider_centaur stone_dragon_statue storm_giant water_demon water_dragon_elemental winged_mutant scaled_demon stomach_dragon stone_devil
 /;
 
 my %mob_act = (
@@ -451,7 +452,7 @@ my @mob_spec = qw/
     spec_mummy              spec_banshee            spec_death_knight         spec_lich
     spec_giant             spec_cast_cleric_helper
     spec_firedrake spec_guardian_daemon
-    spec_electric_eel spec_bear spec_elephant spec_constrictor spec_breath_gas_anatomical spec_cooshee spec_brownie spec_poison_bite spec_breath_acid_anatomical spec_breath_fire_anatomical
+    spec_electric_eel spec_bear spec_elephant spec_constrictor spec_breath_gas_anatomical spec_cooshee spec_brownie spec_poison_bite spec_poison_tail spec_breath_acid_anatomical spec_breath_fire_anatomical
     spec_breath_gold_anatomical spec_breath_any_anatomical spec_breath_frost_anatomical spec_breath_lightning_anatomical spec_breath_steam_anatomical spec_psionic_thief spec_cleric_adept
     spec_faerie_dragon      spec_duergar            spec_swallow            spec_poison_palm spec_poison_claw spec_breath_brass spec_breath_silver spec_rust_monster spec_iron_golem_gas spec_strangling_hands spec_paralysing_bite spec_myconid_spores spec_engulf spec_camel_spit spec_manticore spec_alhoon
     spec_cast_slow

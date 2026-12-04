@@ -65,13 +65,15 @@ the dwarf~
 A mutant Dwarf crawls from the slimy lake, exhausted.
 ~
 This is like no other dwarf you have seen before, other than the fact that it
-has 3 arms, 2 ripped wings extrude from its back. Its eyes seem in agony,
+has 3 arms, 2 ripped wings protrude from its back. Its eyes seem in agony,
 and it pleads you to end its misery.
 ~
-2|64 256 1000 S
+66 256 1000 S
 59 0 0 0d0+0 0d0+0
-0 0
+1073750016 0
 8 8 1
+< dwarf~ common~
+
 #14501
 golem iron~
 the iron golem~
@@ -80,10 +82,14 @@ A huge iron golem stands here, motionless.
 This golem stands 10 feet tall, and wields a rather large two-handed sword.
 A glowing amulet around its neck attracts your attention.
 ~
-2|64 8|32 -500 S
+66 40 -500 S
 83 0 0 0d0+0 0d0+0
-128|304 0
+0 0
 8 8 0
+< iron_golem~ common~
+MobHeight 305
+MobWeight 1330
+
 #14502
 wooden golem~
 the wooden golem~
@@ -93,10 +99,14 @@ This golem is made from wood. It stands 12 feet high, and although may be
 easier to kill than the iron golem, will still put up a good fight. A
 glowing amulet around its neck attracts your attention
 ~
-2|64 0 -500 S
+66 0 -500 S
 71 0 0 0d0+0 0d0+0
-128|304 0
+128 0
 8 8 0
+< wooden_golem~ common~
+MobHeight 366
+MobWeight 550
+
 #14503
 hobbit~
 the hobbit~
@@ -106,15 +116,17 @@ This hobbit is dressed in workers overalls, and is obviously happy to see you.
 The hobbit says
         "God-dam, hmmm, I wonder if you can help me. I lost
         my key to my workshop, just across the corridor. I accidentally threw
-        it down the garbage shute on the eastern side of this floor. The shute
-        leads to the towers sewers. I don't suppose you would like to retrieve
+        it down the garbage chute on the eastern side of this floor. The chute
+        leads to the tower's sewers. I don't suppose you would like to retrieve
         it for me? You can take anything you want from my workshop if you do
         manage to find it. Please?"
 ~
-2|4|64 8|32 500 S
+70 40 500 S
 66 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< halfling~ common~
+
 #14504
 fire giant~
 the fire giant~
@@ -123,10 +135,13 @@ A huge flaming giant advances toward you.
 This fire giant towers above you. The flames that surround him seem to have no
 effect on his health or fighting ability.
 ~
-2|32|64 8|32 0 S
+98 40 0 S
 75 0 0 0d0+0 0d0+0
-128 0
+0 0
 8 8 1
+< fire_giant~ common~
+MobImmunes 1
+
 #14505
 fire elemental~
 the fire elemental~
@@ -135,10 +150,12 @@ A fire elemental burns before you.
 Before you is a ball of flame, it seems quite at home in this hell as it
 combusts quietly in the centre of the room.
 ~
-2|32|64 8|32 0 S
+98 40 0 S
 80 0 0 0d0+0 0d0+0
-2|96 0
+0 0
 8 8 0
+< fire_orb~ common~
+
 #14506
 elemental golem~
 an elemental golem~
@@ -146,10 +163,12 @@ A golem created from the elements, stands in your way.
 ~
 A huge golem, created from the forces of nature, blocks your way onwards.
 ~
-2|32|64 8|32 0 S
+98 40 0 S
 85 0 0 0d0+0 0d0+0
-304 0
+0 0
 8 8 1
+< elemental_golem~ common~
+
 #14507
 fire demon~
 the fire demon~
@@ -159,10 +178,12 @@ The demon seems to be thriving in this hell. It has two horns which protrude
 from its pointed head. A long thin tail sways from side to side, obviously
 annoyed with something or someone.
 ~
-2|32|64 8|32 -500 S
+98 524328 -500 S
 90 0 0 0d0+0 0d0+0
-96 0
+35433480288 0
 8 8 0
+< fiery_demon~ common~
+
 #14508
 archdemon demon~
 the archdemon~
@@ -172,10 +193,12 @@ The archdemon, is a more powerful version of the demon, its huge frame towering
 over you. It opens its jaw and screams a terrifying cry before leaping toward
 you. Not only powerful, but magical, this demon will put up a good fight.
 ~
-2|4|32|64 8|32|524288 -1000 S
+102 40 -1000 S
 94 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< greater_demon~ common~
+
 #14509
 fire guardian~
 the fire guardian~
@@ -185,10 +208,12 @@ This 'creature' is unlike any you have seen before. Its body takes the form of
 a dragon, but is made from pure fire. It hovers over a chest, also made from
 fire.
 ~
-2|4|64 8|32|128|524288 -1000 S
+70 168 -1000 S
 99 0 0 0d0+0 0d0+0
-2|96|128 0
+0 0
 8 8 0
+< fire_dragon_elemental~ elite~
+
 #14510
 giant storm~
 the storm giant~
@@ -198,10 +223,14 @@ This giant towers above you. Dressed in leather armor, the giant raises his
 hand, and a bolt of lightning strikes him from the heavens above. He clutches
 the bolt, now using it as a weapon.
 ~
-2|32|64 512|524288 0 S
+98 524800 0 S
 75 0 0 0d0+0 0d0+0
-128 0
+0 0
 8 8 1
+< storm_giant~ common~
+MobHeight 305
+MobWeight 600
+
 #14511
 air elemental~
 an air elemental~
@@ -210,10 +239,13 @@ An elemental formed from the air that surrounds you floats here.
 You can see clear through this beast. A displaced image is formed by the
 surrounding air, into that of a demon.
 ~
-2|32|64 2|8|512|524288|1048576 0 S
+98 522 0 S
 80 0 0 0d0+0 0d0+0
-2|96 0
+70368754701325 0
 8 8 1
+< air_elemental~ common~
+MobHeight 300
+
 #14512
 demon air~
 the air demon~
@@ -223,10 +255,12 @@ This giant demon, sizzles with energy, bolts of static electricity leaping from
 its body in random directions. A giant trident formed from out of a lightning
 bolt rests in its clutches.
 ~
-2|32|64 2|8|32|512|524288|1048576 -100 S
+98 554 -100 S
 90 0 0 0d0+0 0d0+0
-32|64|128 0
+0 0
 8 8 1
+< air_demon~ common~
+
 #14513
 air guardian~
 the Air Guardian~
@@ -236,10 +270,12 @@ This 'creature' is unlike any you have seen before. It's body takes the form of
 a dragon, but it is translucent, and has no mass. It clutches tightly to
 one part of the sword that is your ultimate goal.
 ~
-2|64 2|8|32|512|524288|1048576 250 S
+66 554 250 S
 99 0 0 0d0+0 0d0+0
-2|96|128 0
+0 0
 8 8 0
+< air_dragon_elemental~ elite~
+
 #14514
 stone giant~
 the stone giant~
@@ -250,10 +286,12 @@ eyes. It seems this giant is lifeless, as he stares right through you.
 Although being very dull, his size and great strength, make him a worthy
 adversary.
 ~
-2|32|64 512 0 S
+98 512 0 S
 75 0 0 0d0+0 0d0+0
-32|128|256 0
-8 8 0
+0 0
+8 8 1
+< animated_stone_giant~ common~
+
 #14515
 elemental earth~
 the earth elemental~
@@ -263,10 +301,12 @@ This creature appears as a large humanoid. You cannot distinguish where the
 elemental stops and the surrounding earth begins, as they are one. Although it
 has no armor or weapons, the elemental's huge fists look very menacing.
 ~
-2|32|64 8|512 0 S
+98 520 0 S
 80 0 0 0d0+0 0d0+0
-2|64|256 0
+33554434 0
 8 8 0
+< earth_elemental~ common~
+
 #14516
 earth demon~
 the earth demon~
@@ -276,10 +316,12 @@ This roughly humanoid looking demon is forged from the surrounding earth. Its
 mud coloured body towers above you, and its eyes, formed from diamond, pierce
 your soul.
 ~
-2|32|64 8|32|512 -1000 S
+98 552 -1000 S
 90 0 0 0d0+0 0d0+0
-128|256 0
+0 0
 8 8 1
+< earth_demon~ common~
+
 #14517
 guardian earth~
 the earth guardian~
@@ -289,10 +331,12 @@ This 'creature' is unlike any you have seen before. It's body takes the form of
 a dragon, but it is made from solid rock, and would weigh several tons. Its
 huge bulk stands before a chest.
 ~
-2|4|64 8|32|128|512 0 S
+70 680 0 S
 99 0 0 0d0+0 0d0+0
-2|32|128|256 0
+0 0
 8 8 1
+< earth_dragon_elemental~ elite~
+
 #14518
 frost giant~
 the frost giant~
@@ -301,10 +345,12 @@ A frost giant, immune to the effects of water, scans for intruders.
 This giant, made entirely from ice, sends a cold chill down your spine.
 The icicle that he wields draws your attention.
 ~
-2|32|64 512 0 S
+98 512 0 S
 75 0 0 0d0+0 0d0+0
-128|256 0
+0 0
 8 8 1
+< ice_giant_elemental~ common~
+
 #14519
 water elemental~
 the water elemental~
@@ -315,10 +361,12 @@ and completely translucent, the elemental will make an interesting opponent.
 Having no weapons, you are aware that this elemental makes good use of water
 based attacks, including frost.
 ~
-2|32|64 8|512|1048576 -1000 S
+98 1049096 -1000 S
 80 0 0 0d0+0 0d0+0
-2|96|256 0
+33554466 0
 8 8 0
+< water_elemental~ common~
+
 #14520
 water demon wave~
 the water demon~
@@ -327,10 +375,12 @@ A huge wave forms before your eyes.
 The huge wave you see before you is in fact a water demon. It takes the form of
 a huge high-crested wave, with two wave like arms.
 ~
-2|32|64 8|32|512|1048576 -1000 S
+98 552 -1000 S
 90 0 0 0d0+0 0d0+0
-2|32|64|128|256 0
+0 0
 8 8 1
+< water_demon~ common~
+
 #14521
 water Guardian~
 the water guardian~
@@ -339,10 +389,12 @@ An amorphous water being raises its great trident as you enter.
 This 'creature' is unlike any you have seen before. It's body takes the form of
 a dragon, but it is made from the surrounding water.
 ~
-2|4|64 8|32|128|512|1048576 -1000 S
+70 680 -1000 S
 99 0 0 0d0+0 0d0+0
-2|96|128 0
+0 0
 8 8 0
+< water_dragon_elemental~ elite~
+
 #14522
 slimer~
 a slimer~
@@ -353,23 +405,27 @@ sharp teeth that extrude from its mouth. Getting in the way of these will be
 hazardous to your health. The slimer's body is snake like, and covered with
 green sludge.
 ~
-2|32|64 8|32|512 -1000 S
+98 552 -1000 S
 77 0 0 0d0+0 0d0+0
-4|8|32 0
+0 0
 8 8 0
+< slimer~ common~
+
 #14523
 guard mutant~
 the guard~
 A mutant guard wanders the halls looking for intruders.
 ~
 This creature is in fact a combination of many. Its features are elf-like,
-however its build suggests a dwarven descent. Two large wings extrude from
+however its build suggests a dwarven descent. Two large wings protrude from
 its back. Whether these are functional is unknown.
 ~
-32|64 512 -500 S
+96 512 -500 S
 72 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< winged_mutant~ common~
+
 #14524
 mage archmage~
 the archmage~
@@ -385,10 +441,12 @@ and dangerous, the black maze is one obstacle. This may help you find your way
 through it. Deep in the castles wine cellar, there lies a single bottle.
 The blind bottle will lead you in the right direction through the maze."
 ~
-2|64|128 8|32|512 0 S
+194 552 0 S
 83 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+
 #14525
 imp demon~
 the imp~
@@ -406,10 +464,12 @@ the 4 keys for the 4 portals, you will find the 4 parts and make the One
 again. Me like to talk. Me tell you about me. Me is......"
 You nod politely to the little man, then run quickly from the room.
 ~
-2|64|128 512 0 S
+194 512 0 S
 66 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< riddle_imp~ common~
+
 #14526
 witch black~
 the black witch~
@@ -419,10 +479,12 @@ This witch is an ugly bitch. Many a wart covers her face, and a long pointed
 nose accentuates her raw features. She wears black robes covered in runes, and
 holds a translucent skull in one hand.
 ~
-2|32|64|128 8|32|128|512 -1000 S
+226 680 -1000 S
 80 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ rare~
+
 #14527
 cat spike~
 Spike~
@@ -431,10 +493,12 @@ A nasty little cat arches its back to you.
 This black little cat, obviously the witches familiar, hisses as you try and pat
 it. Its entirely black coat lets it blend well with the shadows.
 ~
-2|64|128 8|32|512|65536 0 S
+194 65576 0 S
 65 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< domestic_cat~ common~
+
 #14528
 guardian form guard~
 the guardian~
@@ -443,27 +507,36 @@ A huge form blocks the way onwards.
 A huge grey humanoid, with glowing green eyes, blocks any attempts to proceed
 onward. Its emotionless face stares back as you examine it.
 ~
-2|32|64 8|32|512 0 S
+98 552 0 S
 83 0 0 0d0+0 0d0+0
 128 0
 8 8 0
+< giant~ common~
+MobHeight 350
+MobWeight 500
+MobSize 2
+
 #14529
 green man~
 the green one~
 A small skinny green man jumps up and down excitedly.
 ~
 This small man, dressed entirely in green, looks excited to see you. You watch
-quietly has he calms down, and begins to speak.
+quietly as he calms down, and begins to speak.
     "You have made it to the great tower. But be warned the way on is blocked
-be many evil ones and riddles. One such trap are the 4 talking doors. Half of
+by many evil ones and riddles. One such trap are the 4 talking doors. Half of
 them lie, the other half are truthful. I have 2 brothers in this castle. Seek
 them out for they will tell you more. One is down a level and directly west
 from here. The other, 2 levels down and directly south from here. Good luck"
 ~
-2|32|64|128 8|32|512 0 S
+226 552 0 S
 71 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< riddle_imp~ common~
+MobHeight 80
+MobWeight 15
+
 #14530
 mercenary man dark~
 the mercenary~
@@ -472,10 +545,12 @@ A dark-skinned man searches for intruders.
 This dark-skinned man, probably a foreigner from the east, wanders the castle
 looking for unwanteds.
 ~
-4|32|64 32768 0 S
+100 32768 0 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #14531
 blue man riddler~
 the blue one~
@@ -490,10 +565,14 @@ speak to you.
         Know that is all speak I. Seek red brother of mine, but beware,
         speak thy truth does he not."
 ~
-2|4|64|128 8|32 0 S
+198 40 0 S
 66 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< riddle_imp~ common~
+MobHeight 122
+MobWeight 30
+
 #14532
 waiter human~
 the waiter~
@@ -502,10 +581,12 @@ A human waiter sits on a toilet, with his pants around his ankles.
 This man blushes. You have caught him in mid-shit. He sits here, totally
 defenseless.
 ~
-2|64 0 0 S
+66 0 0 S
 71 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #14533
 cook~
 the cook~
@@ -515,10 +596,13 @@ An extremely fat woman, stands over a steaming pot. She has her back to you,
 and the loud bubbling coming from within the pots prevents her from hearing
 your approach.
 ~
-2|4|64 0 -1000 S
+70 0 -1000 S
 83 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+MobWeight 200
+
 #14534
 ghost guest man~
 the ghostly guest~
@@ -536,10 +620,12 @@ surrounded by evil, there lies somewhere deep in the earth below this castle
 a feeling of good. In there I believe you find information to get through
 his black maze"
 ~
-2|64 8|128|1048576 0 S
+66 1048712 0 S
 83 0 0 0d0+0 0d0+0
-64 0
-8 8 0
+0 0
+8 8 1
+< ghost~ common~
+
 #14535
 voodoo man priest~
 the voodoo priest~
@@ -549,10 +635,12 @@ This man is a voodoo priest. He smiles with pleasure as he inserts a pin into
 a doll that he holds. Dressed in a simple straw skirt, you shudder as you
 notice a necklace made from fingers hanging loosely around his neck.
 ~
-2|4|64 128|512 -1000 S
+70 640 -1000 S
 87 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
+
 #14536
 half giant half-giant jailor~
 the jailor~
@@ -562,10 +650,12 @@ This half-giant looks extremely stupid. His rough features are accentuated by
 a large nose, and buck-teeth. His blond matted hair hangs loosely over his
 face. You notice a key hanging off his large belt.
 ~
-2|64 512 -1000 S
+66 512 -1000 S
 83 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< half_giant~ common~
+
 #14537
 master dungeonmaster~
 the Dungeonmaster~
@@ -574,10 +664,15 @@ The dungeonmaster stands up from behind a desk, surprised to see you.
 The dungeonmaster is a giant of a man, standing 8 feet tall. His huge muscles
 ripple as he reaches for his barbed whip.
 ~
-2|4|32|64 8|32|128|512 0 S
+102 680 0 S
 93 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< demon~ elite~
+MobHeight 244
+MobWeight 180
+MobSize 2
+
 #14538
 prisoner man human~
 the prisoner~
@@ -596,10 +691,13 @@ Zyklor's father was a servant to one of the druid. Zyklor heard of the legend
 of the sword and vowed to make it his. I believe he is close to recovering
 the sword. You must stop him and recover the sword so it is safe.
 ~
-2|64 256 1000 S
+66 256 1000 S
 51 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobWeight 50
+
 #14539
 druid man prisoner~
 the druid~
@@ -617,13 +715,15 @@ warlock has used his great power to discover the art of transforming. Some
 have seen a great dragon fly from the top of this tower. Whether it be him is
 not clear. But use caution when fighting him.
 ~
-2|64 256 0 S
+66 256 0 S
 51 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #14540
 druidess woman~
-the druidesss~
+the druidess~
 A druidess weeps in the corner.
 ~
 You attract the attention of the druidess, she wipes the tears from her eyes,
@@ -636,16 +736,18 @@ above Midgaard, in mid-air, the other below Midgaard in the sewers. The third
 is deep in the fiery pit that is Hell. That is all I know, may this knowledge
 help you in recovering the sword."
 ~
-2|64 256 1000 S
+66 256 1000 S
 51 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+
 #14541
 psionic prisoner~
 the psionic~
 A psionic greets you as you enter his cell.
 ~
-This psionic has predicted you arrival, as he stands ready to greet you. He is
+This psionic has predicted your arrival, as he stands ready to greet you. He is
 dressed in a torn cloak, and shabby boots. Looking at him, he smiles, for it
 seems he knows what you want before you can introduce yourself.
    "I know why you are here" he starts, "I was brought along to probe the mind
@@ -653,10 +755,12 @@ of the warlock Zyklor. From my brief encounters with his psyche, I can tell he
 is pure evil, although I can sense he is hiding something. I believe he may
 have a weakness, but what it is, I am unable to tell...........................
 ~
-2|64 256 500 S
+66 256 500 S
 51 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #14542
 vampire bat~
 the vampire~
@@ -665,10 +769,12 @@ A small bat morphs into a vampire before launching its attack.
 This vampire snarls at you, as it tries to sink its pointed fangs into your
 neck. His dark, black eyes, complement his dark, black presence.
 ~
-32|64 8|32|524288 -1000 S
+96 524328 -1000 S
 77 0 0 0d0+0 0d0+0
-4|32 0
+0 0
 8 8 1
+< vampire~ common~
+
 #14543
 arachnid spider man~
 the arachnid~
@@ -678,10 +784,12 @@ This obviously mutant half-breed has the body of a giant spider, whilst where
 its head should be, the torso and head of a man sprouts. Having 8 legs, makes
 this arachnid capable of moving at great speeds.
 ~
-32|64 0 0 S
+96 0 0 S
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< spider_centaur~ common~
+
 #14544
 lotus man elf~
 the lotus-elf~
@@ -690,16 +798,18 @@ A lotus-elf cross crouches here, waiting for its prey.
 Having the head and torso of an elf, and the body of a giant lotus, this beast
 makes a terrifying sight.
 ~
-32|64 0 -600 S
+96 0 -600 S
 72 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< lotus_elf~ common~
+
 #14545
 ettin~
 the ettin~
 A two-headed ettin stands here looking confused.
 ~
-This ettin stands 8 feet tall, its two heads are it striking contrast to one
+This ettin stands 8 feet tall, its two heads are in striking contrast to one
 another. The first is of light colouration, blue eyes, blonde hair. The other
 has dark skin and black eyes. A very weird combination.
 ~
@@ -707,6 +817,10 @@ has dark skin and black eyes. A very weird combination.
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< ettin~ common~
+MobHeight 244
+MobWeight 260
+
 #14546
 victim man ~
 the man~
@@ -716,10 +830,13 @@ A skinny man, dressed in green robes, lies on the floor in the fetal position,
 screaming in agony due to the voodoo priests actions. He rolls over, sees you
 and then looks at the priest, as if wanting you to kill his torturer.
 ~
-2|64 256 0 S
+66 256 0 S
 51 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobWeight 50
+
 #14547
 statue dragon black~
 the statue~
@@ -732,10 +849,12 @@ from it. As you stand there admiring it, you think you see its head move. You
 look away, as you return to face the statue, you find it no longer on its
 pedestal, but right beside you, breathing down your neck.
 ~
-2|32|64|16384 8 -1000 S
+16482 8 -1000 S
 83 0 0 0d0+0 0d0+0
-2|4|16|32|128|256 0
+0 0
 8 8 1
+< stone_dragon_statue~ rare~
+
 #14548
 priest black~
 the black priest~
@@ -747,10 +866,12 @@ hood falls off, revealing a scaled green skin! It hisses at you with a forked
 tongue. It appears this is some sort of dragon-man cross, and looks extremely
 nasty.
 ~
-2|32|64 8|128 -1000 S
+98 136 -1000 S
 88 0 0 0d0+0 0d0+0
-32 0
+0 0
 8 8 1
+< half_dragon~ rare~
+
 #14549
 scientist mad man~
 the mad scientist~
@@ -761,10 +882,14 @@ strapped to a table in the middle of the room. It raises what you make out
 to be a scalpel, and is about to plunge it into the thing squirming on the
 table.
 ~
-2|64 8 0 S
+66 8 0 S
 83 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 190
+MobWeight 80
+
 #14550
 sorcerer~
 a sorcerer~
@@ -774,10 +899,12 @@ You stare at your opponent, his drawn out, weather beaten face shows no
 expression, as his grey eyes pierce your soul. You can tell this sorcerer is
 a worthy and powerful opponent.
 ~
-2|32|64 2|8|32|128|512 -500 S
+98 682 -500 S
 93 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
+
 #14551
 ninja black~
 a black ninja~
@@ -787,10 +914,14 @@ A small man crouched in an offensive position, wields a sharp katana which he
 swings in your direction. He is dressed entirely in black, from head to foot,
 the only part of his body that is visible are his narrow, slanted brown eyes.
 ~
-2|32|64 8|32|128|32768|65536 -1000 S
+98 98472 -1000 S
 93 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
+MobHeight 160
+MobWeight 60
+
 #14552
 artist~
 the artist~
@@ -800,10 +931,12 @@ This woman has her back to you. A long mane of fiery red hair covers a
 multi-coloured robe. She sits on a long stool in front of a large canvas and
 paints the portrait of someone.
 ~
-2|64 0 0 S
+66 0 0 S
 80 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+
 #14553
 painting ~
 a painting~
@@ -814,10 +947,14 @@ Standing on top of a hill stands a man, his face not yet completed. He wields
 a large sword that glows so brightly, that it lights the surrounding valley.
 Spirits seems to circle around the form on the mountain.
 ~
-2|64 0 0 S
+134217794 562949953421312 0 S
 77 0 0 0d0+0 0d0+0
-2|64|256 0
+0 0
 8 8 0
+< enchanted_portrait~ common~
+MobHeight 150
+MobWeight 15
+
 #14554
 guard Shokh'Torg~
 the Shokh'Torg~
@@ -828,10 +965,15 @@ tall, she is dressed in full battle gear, and wields a Skip-Torg, or barbed
 sword. It seems it would be wise to avoid this impressive warrior-mage angel
 of death.
 ~
-4|32|64 32|128|512|32768 0 S
+100 33440 0 S
 81 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+MobHeight 244
+MobWeight 150
+MobSize 2
+
 #14555
 burrower worm~
 the burrower~
@@ -842,10 +984,12 @@ somewhat different however, having 8 large circular 'fangs' centered around
 its mouth, which drips acid. It seems this 'worm' dissolves the rock with acid
 from its stomach.
 ~
-2|64 0 0 S
+66 0 0 S
 80 0 0 0d0+0 0d0+0
-128|60 0
+0 0
 8 8 0
+< acid_burrower~ common~
+
 #14556
 sewer humanoid shape dweller~
 the sewer dweller~
@@ -855,10 +999,14 @@ You can vaguely make out humanoid features on this beast. It hunches over,
 trying to take up as little room as possible. It is covered in rags, and torn
 armour, and wields a bone as a weapon.
 ~
-4|32|64|128 0 0 S
+228 0 0 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< humanoid_avatar~ common~
+MobHeight 160
+MobWeight 65
+
 #14557
 scorpions giant~
 a giant scorpion~
@@ -869,10 +1017,15 @@ to stand on this beast. The scorpion stands 5 feet high, its pointed barb
 stands another 5 feet above you, ready to strike. Beware its poison, for it
 can kill.
 ~
-4|32|64 512 -1000 S
+100 512 -1000 S
 75 0 0 0d0+0 0d0+0
-52 0
+4100 0
 8 8 0
+< giant_scorpion~ common~
+MobHeight 153
+MobLength 500
+MobWeight 600
+
 #14558
 sewer demon~
 the sewer demon~
@@ -881,10 +1034,15 @@ A demon raises its head as you enter.
 This demon, is of humanoid shape, it has thick brown skin, and its eyes glow
 an evil red. It will fight to the death to protect its lair.
 ~
-2|4|32|64 8|32|512 -1000 S
+102 552 -1000 S
 88 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< demon~ common~
+MobHeight 240
+MobWeight 180
+MobSize 2
+
 #14559
 mound shambling~
 the shambling mound~
@@ -894,10 +1052,12 @@ This 'creature' can only be described as walking garbage. It is roughly of
 humanoid shape, having two arms and two legs, but that is where the
 similarities end. It is made entirely from garbage.
 ~
-2|4|32|64 128 0 S
+102 128 0 S
 80 0 0 0d0+0 0d0+0
-63|256 0
+0 0
 8 8 0
+< animated_refuse~ common~
+
 #14560
 demi-dragon demi dragon~
 a demi-dragon~
@@ -906,9 +1066,9 @@ A demi-dragon raises its head to examine what sort of meal you would make.
 This dragon is not like any you have seen before. It seems to phase in and out
 of reality, making it an extremely difficult target to hit.
 ~
-2|4|32|64|16384 8|32|128|1048576 -1000 S
+16486 168 -1000 S
 93 0 0 0d0+0 0d0+0
-4|32|64|128 0
+0 0
 8 8 1
 >all_greet_prog 100~
 if ispc($n)
@@ -916,20 +1076,24 @@ mpkill $n
 endif
 ~
 |
+< demi_dragon~ rare~
+
 #14561
 sewer guard guardian~
 the sewer guardian~
 The guardian of the sewers will make sure you progress no further.
 ~
-A huge beast-man stands before you. Covered in think natural fur, and wielding
-and extremely large bone club. Its large, yellow fang-like teeth extrude
+A huge beast-man stands before you. Covered in thick natural fur, and wielding
+an extremely large bone club. Its large, yellow fang-like teeth protrude
 from its primitive skull. Large and powerful, yet slow and dumb, this beast
 knows the sewers well.
 ~
-2|4|32|64 8|32 -1000 S
+102 40 -1000 S
 83 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< beastman~ rare~
+
 #14562
 Zyklor warlock~
 Zyklor~
@@ -944,7 +1108,7 @@ your fun and games. For now you will either become a legendary Hero or will
 meet your maker, and I know who I am betting on. Be warned however, you cannot
 defeat me......"
 ~
-2|4|64 8|32|128|512|8192|1048576 -1000 S
+70 1057448 -1000 S
 107 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -954,7 +1118,8 @@ if ispc($n)
     endif
 ~
 |
-< reserved~ boss~
+< human~ boss~
+
 #14563
 red dragon zyklor warlock~
 Zyklor~
@@ -966,9 +1131,9 @@ body is covered in many red scales. His fangs drip a green liquid, that drops
 to the floor, reacting viciously with the marble floor. The dragon speaks.
 "You fools, I warned you, I am immortal, feel my wrath!!!"
 ~
-2|64|16384 8|32|128|524288 -1000 S
+16450 128 -1000 S
 107 0 0 0d0+0 0d0+0
-640 0
+0 0
 8 8 1
 >greet_prog 100~
 if ispc($n)
@@ -976,19 +1141,26 @@ if ispc($n)
     endif
 ~
 |
+< ancient_fire_dragon~ boss~
+
 #14564
 arms arms-master master~
 Arms-master~
-The Arms-master laughs at your mercilessly.
+The Arms-master laughs at you mercilessly.
 ~
 A Large Half-dragon stands here, eyeing you. Its huge presence sends shivers
 down your spine. It speaks in a deep booming voice.
 "Your fun and games must end here. Prepare to die..."
 ~
-2|4|64 8|32|128|65536|524288 0 S
+70 589992 0 S
 99 0 0 0d0+0 0d0+0
-128 0
+1073741952 0
 8 8 1
+< half_dragon~ elite~
+MobHeight 300
+MobWeight 400
+MobSize 2
+
 #14565
 red one man~
 the red one~
@@ -1001,10 +1173,12 @@ a helpful clue. My brothers have told me that you need help to get through
 the room of the talking doors. All I will say, is that the blue door is
 Lying..."
 ~
-2|4|64 0 0 S
+70 0 0 S
 66 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< riddle_imp~ common~
+
 #0
 
 
@@ -1519,7 +1693,7 @@ binding one~
 the binding of the one~
 The leather binding of the One, lies abandoned here~
 ~
-8 1|2|64|1024|2048 1|16384
+8 1|2|64|2048 1|16384
 0~ 0~ 0~ 0~
 5 0 0
 A
@@ -2361,6 +2535,14 @@ A workbench for magical crafting stands here.~
 41 64 0
 15~ 0~ 0~ 0~
 1000 0 0
+#14626
+club bone massive~
+a massive bone club~
+A massive bone club lies here.~
+~
+5 0 1|8192
+0~ 30~ 40~ 7~
+25 0 0
 #0
 
 
@@ -7543,7 +7725,7 @@ D2
 0 -1 14784
 S
 #14784
-End of the tunnel?~
+End of the tunnel~
 You are picking up speed, and running out of oxygen. The water here is very
 turbulent. You have no idea which way is up, still you are dragged onwards by
 the raging current.
@@ -7663,11 +7845,11 @@ M 1 14504 1 14695   the fire giant to Fire
 *
 M 1 14505 1 14698   the fire elemental to Fire
 *
-M 1 14506 1 14700   an elemental golem to Fire
+M 1 14506 4 14700   an elemental golem to Fire
 *
 M 1 14507 1 14702   the fire demon to Fire
 *
-M 1 14508 1 14704   the archdemon to Fire
+M 1 14508 4 14704   the archdemon to Fire
 *
 M 1 14509 1 14705   the fire guardian to Room of the Guardian
 G 1 14544 100
@@ -7836,11 +8018,11 @@ E 1 14606 100 16
 *
 M 1 14519 1 14711   the water elemental to Water
 *
-M 1 14506 1 14713   an elemental golem to Water
+M 1 14506 4 14713   an elemental golem to Water
 *
 M 1 14520 1 14715   the water demon to Water
 *
-M 1 14508 1 14717   the archdemon to Water
+M 1 14508 4 14717   the archdemon to Water
 *
 M 1 14521 1 14718   the water guardian to Room of the Guardian
 E 1 14616 100 16
@@ -7851,12 +8033,12 @@ E 1 14604 100 16
 *
 M 1 14511 1 14724   an air elemental to Air
 *
-M 1 14506 1 14726   an elemental golem to Air
+M 1 14506 4 14726   an elemental golem to Air
 *
 M 1 14512 1 14728   the air demon to Air
 E 1 14605 100 16
 *
-M 1 14508 1 14730   the archdemon to Air
+M 1 14508 4 14730   the archdemon to Air
 *
 M 1 14513 1 14731   the Air Guardian to Room of the Guardian
 E 1 14541 100 17
@@ -7865,7 +8047,7 @@ M 1 14514 1 14734   the stone giant to Earth
 *
 M 1 14515 1 14737   the earth elemental to Earth
 *
-M 1 14506 1 14739   an elemental golem to Earth
+M 1 14506 4 14739   an elemental golem to Earth
 *
 M 1 14516 1 14741   the earth demon to Earth
 *
@@ -7877,6 +8059,7 @@ E 1 14542 100 17
 M 1 14557 2 14750   a giant scorpion to Limestone Cavern
 *
 M 1 14561 1 14755   the sewer guardian to 4-way junction
+E 1 14626 100 16
 *
 M 1 14560 1 14766   a demi-dragon to The Lair
 E 1 14535 100 11
@@ -7981,38 +8164,22 @@ S
 
 
 #SPECIALS
+M 14537 none
 M  14503 spec_cast_mage                         the hobbit
-M  14507 spec_breath_fire                       the fire demon
-M  14508 spec_demon                             the archdemon
-M  14509 spec_breath_fire                       the fire guardian
+M  14507 spec_breath_fire_anatomical                       the fire demon
 M  14511 spec_breath_lightning                  an air elemental
-M  14512 spec_breath_lightning                  the air demon
-M  14513 spec_breath_lightning                  the Air Guardian
-M  14516 spec_breath_acid                       the earth demon
 M  14517 spec_cast_mage                         the earth guardian
-M  14519 spec_breath_frost                      the water elemental
-M  14520 spec_breath_frost                      the water demon
-M  14521 spec_breath_frost                      the water guardian
-M  14522 spec_poison                            a slimer
+M  14519 spec_breath_frost_anatomical                      the water elemental
 M  14524 spec_cast_archmage                     the archmage
 M  14526 spec_cast_priestess                    the black witch
 M  14535 spec_cast_psionicist                   the voodoo priest
-M  14542 spec_vampire                           the vampire
-M  14543 spec_poison                            the arachnid
-M  14544 spec_poison                            the lotus-elf
-M  14547 spec_breath_acid                       the statue
 M  14548 spec_cast_cleric                       the black priest
 M  14549 spec_cast_judge                        the mad scientist
 M  14550 spec_cast_archmage                     a sorcerer
 M  14551 spec_assassin                          ninja
 M  14554 spec_cast_mage                         the Shokh'Torg
-M  14555 spec_breath_acid                       the burrower
-M  14557 spec_poison                            a giant scorpion
-M  14558 spec_demon                             the sewer demon
-M  14560 spec_breath_any                        a demi-dragon
-M  14561 spec_poison                            the sewer guardian
+M  14557 spec_poison_tail                            a giant scorpion
 M  14562 spec_cast_archmage                     Zyklor
-M  14563 spec_breath_any                        Zyklor
 M  14564 spec_warrior                           Arms-master
 S
 
