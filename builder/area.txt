@@ -16133,3 +16133,41 @@ in its original light slot; its corrected TAKE|HOLD mask allows holding.
 Measurements are descriptive estimates in cm and whole kg. Individual
 area masks still XOR the resolved body; avoid copying absent-organ bits
 back onto the new species.
+
+Descent to Hell
+
+Descent to Hell uses 21 new archetypes on existing body species. The
+stone devil is conscious and has a soul. Its mundane_weapon_immunity
+blocks the actual mundane weapon or attacking shield, with the same
+magic, natural-body-weapon, unarmed and spell exceptions as Leo. Its
+wings are ornamental. The scaled demon has no granted wings or flight.
+Ice devil and stomach dragon use anatomical frost and acid breath.
+Killer penguin has teeth and can swim, but cannot fly.
+
+The living wall is an organic undead composite. Its trapped creatures
+keep their minds, souls, pain and existing spellcasting. It has multiple
+faces, eyes, arms, hands and feet. Do not add ACT_OBJECT, Mindless or
+Analgic to this profile. Its length is the wall's span. The two damned
+souls keep their minds, souls and pain without new ghost phases or drain
+powers. Tortured human victims still breathe and feel pain; their setting
+does not itself make them undead.
+
+Food, treasure, severed parts, carcasses and the bowl are attackable
+object scenery, preserving combat, XP and loot. ACT_OBJECT supplies the
+existing blood, pain and soul restrictions. Food and carcasses retain
+organic material. The separate animated fountain blood is blood-eligible:
+its archetype cancels the amorphous body's Bloodless default and does
+not use ACT_OBJECT. It is mindless, analgic and soulless.
+
+Keep the explicit individual caster overrides on the two Dees and the
+half-eaten person, and Raiden's corpse-eating special. The fire devil and
+jury member use explicit none overrides to avoid gaining a new caster.
+The matches staff, seven figurine wands, shield, other equipment, original
+reset caps and all room flags are preserved. Stanley's duplicate shop
+keeper vnum is corrected to 10454; prices, hours and trade types stay.
+
+Measurements use whole cm and kg. Unspecified values, including the
+nose's weight and particle/hazard measurements, remain unspecified.
+Individual masks XOR the resolved body, so copying old absent-organ
+bits onto the new profiles would cancel restored anatomy. No new area
+field, body flag, trait ID or radiation-damage system is introduced.

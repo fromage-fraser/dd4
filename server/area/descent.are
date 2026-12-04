@@ -8,14 +8,15 @@ the Guardian of Hell~
 A Guardian of Hell stands here keeping you the hell out.
 ~
 The guardian is a stone devil. A hideous creation from the dark laboratories
-of hell. Its black eyes stare into you soul with a hunger that makes you
+of hell. Its black eyes stare into your soul with a hunger that makes you
 shiver. The guardian stands motionless before you, its rough grey skin
 looks impervious to normal weapons.
 ~
-1|2|64 8|16|32|512 -900 S
+1|2|64 568 -900 S
 55 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< stone_devil~ rare~
 
 #10402
 pile coins~
@@ -26,8 +27,13 @@ A large sparkly pile of gold coins.
 ~
 1|2|64 512 -800 S
 35 2 2 1d1+30000 1d8+32
-127|256 80000
+0 80000
 8 8 0
+< animated_treasure~ common~
+MobHeight 40
+MobLength 120
+MobWeight 250
+MobSize 1
 
 #10403
 male dee demon~
@@ -41,6 +47,7 @@ makes your mouth water.
 46 2 2 1d1+30000 1d8+32
 0 80000
 8 8 1
+< incubus~ common~
 
 #10404
 female dee demon~
@@ -54,6 +61,7 @@ naked body make you sweat, and babble uncontrollably.
 45 2 2 1d1+30000 1d8+32
 0 80000
 8 8 2
+< succubus~ common~
 
 #10405
 bar gold~
@@ -64,8 +72,9 @@ This gold bar must be worth bucks!
 ~
 1|2|64 512 -800 S
 37 2 2 1d1+30000 1d8+32
-127|256 80
+0 80
 8 8 0
+< animated_treasure~ common~
 
 #10406
 chicken pot pie~
@@ -76,8 +85,9 @@ You see a golden crusted pot pie filled with chicken and vegetables.
 ~
 1|2|64 512 -800 S
 42 2 2 1d1+30000 1d8+32
-63 800
+0 800
 8 8 0
+< animated_food~ common~
 
 #10407
 beef pot pie~
@@ -88,8 +98,9 @@ You see a golden crusted pot pie filled with beef and vegetables.
 ~
 1|2|64 512 -800 S
 42 2 2 1d1+30000 1d8+32
-63 80000
+0 80000
 8 8 0
+< animated_food~ common~
 
 #10408
 vegetable pot pie~
@@ -100,8 +111,9 @@ You see a golden crusted pot pie filled with vegetables.
 ~
 1|2|64 512 -800 S
 42 2 2 1d1+30000 1d8+32
-63 80000
+0 80000
 8 8 0
+< animated_food~ common~
 
 #10409
 damned soul~
@@ -113,8 +125,9 @@ make out features that would identify it as the person it was in life.
 ~
 1|64 512 -700 S
 32 2 2 1d1+30000 1d8+32
-96 80000
+0 80000
 8 8 0
+< damned_soul~ common~
 
 #10410
 tortured soul~
@@ -128,6 +141,8 @@ indescribable torture. It screams out at you in pain and terror.
 34 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< human~ common~
+MobWeight 55
 
 #10411
 half-eaten person~
@@ -141,7 +156,9 @@ its desperate plea...
 1|2|64 512 -757 S
 26 2 2 1d1+30000 1d8+32
 0 80000
-8 8 0
+8 8 1
+< human~ common~
+MobWeight 45
 
 #10412
 living wall~
@@ -154,8 +171,9 @@ of horror, pain, and sorrow issuing from the walls.
 ~
 1|2|64 512 -1000 S
 55 2 2 1d1+30000 1d8+32
-63 80000
+0 80000
 8 8 0
+< living_wall~ common~
 
 #10413
 skeletal warrior~
@@ -168,8 +186,9 @@ delicious and juicy brain.
 ~
 1|32|64 512 -743 S
 40 2 2 1d1+30000 1d8+32
-16|32|256 80000
+0 80000
 8 8 0
+< skeleton~ common~
 
 #10414
 bloody severed arm~
@@ -181,8 +200,9 @@ gore covered limb makes you want to retch.
 ~
 1|2|64 512 -884 S
 33 2 2 1d1+30000 1d8+32
-63 80000
+0 80000
 8 8 0
+< animated_severed_arm~ common~
 
 #10415
 bloody severed foot~
@@ -193,8 +213,9 @@ This bloody foot definitely wasn't a lucky one.
 ~
 1|2|64 512 -800 S
 33 2 2 1d1+30000 1d8+32
-63 80000
+0 80000
 8 8 0
+< animated_severed_foot~ common~
 
 #10416
 bloody severed nose~
@@ -206,8 +227,9 @@ this nose does...
 ~
 1|2|64 512 -800 S
 23 2 2 1d1+30000 1d8+32
-63 80000
+0 80000
 8 8 0
+< animated_severed_nose~ common~
 
 #10417
 blood~
@@ -218,21 +240,23 @@ You see gallons and gallons of thick red blood gurgling in the fountain.
 ~
 1|2|32|64 512 -950 S
 25 2 2 1d1+30000 1d8+32
-63 80000
+0 80000
 8 8 0
+< animated_blood~ common~
 
 #10418
 Lost soul~
 the lost soul~
 A lost soul stands here looking lost.
 ~
-This soul is definetely clueless to where it is. He holds a ticket
+This soul is definitely clueless to where it is. He holds a ticket
 that reads #14349023402342039840293481234900049.
 ~
 1|2|64 512 -500 S
 24 2 2 1d1+30000 1d8+32
-96 80000
-8 8 0
+0 80000
+8 8 1
+< damned_soul~ common~
 
 #10419
 crispy critter~
@@ -240,13 +264,15 @@ crispy critter~
 A crispy critter is here being burned to death.
 ~
 This once used to be a person. Now it is only a charred and smoking
-hulk that is being burned for eternity...I screams out as the flames lick
+hulk that is being burned for eternity...It screams out as the flames lick
 at its body and devour its flesh...
 ~
 1|2|32|64 512 -800 S
 24 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< human~ common~
+MobWeight 45
 
 #10420
 pile bones skeleton~
@@ -258,8 +284,9 @@ by them.
 ~
 1|2|32|64 512 -700 S
 27 2 2 1d1+30000 1d8+32
-16|32|256 80000
+0 80000
 8 8 0
+< bone_heap~ common~
 
 #10421
 manes sub-demon~
@@ -268,7 +295,7 @@ A manes is here wandering the planes of hell looking for something to kill.
 ~
 A gruesome sub-demon who used to be a mortal. It is a semi-intelligent
 creature who attacks anyone they encounter with nails and teeth. They are
-often feed apon by Demon lords and princes. there green and red blotched
+often fed upon by Demon lords and princes. Their green and red blotched
 skin gives them a diseased and decaying look. They somewhat resemble
 shadows or ghasts.
 ~
@@ -276,6 +303,7 @@ shadows or ghasts.
 32 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< manes~ common~
 
 #10422
 prisoner raiden~
@@ -290,6 +318,8 @@ the God.
 25 2 2 1d1+30000 1d8+32
 0 80000
 8 8 1
+< human~ common~
+MobWeight 60
 
 #10423
 prisoner hell~
@@ -303,6 +333,9 @@ and burns cover her face and arms.
 28 2 2 1d1+30000 1d8+32
 0 80000
 8 8 2
+< human~ common~
+MobHeight 165
+MobWeight 55
 
 #10424
 prisoner hell~
@@ -310,13 +343,15 @@ a prisoner in hell~
 A sad looking individual sits here awaiting torture.
 ~
 He is sad looking indeed. Cuts and scraps all over him. Many scars
-and burns cover her face and arms. One of his arms is broken at the
+and burns cover his face and arms. One of his arms is broken at the
 forearm and hangs limply by his side.
 ~
 1|2|64 512 -800 S
 28 2 2 1d1+30000 1d8+32
 0 80000
 8 8 1
+< human~ common~
+MobWeight 65
 
 #10425
 demonguard demon guard~
@@ -329,7 +364,8 @@ Yellow spittle runs down the scales of his blackened skin.
 1|32|64 512 -800 S
 40 2 2 1d1+30000 1d8+32
 0 80000
-8 8 0
+8 8 1
+< scaled_demon~ common~
 
 #10426
 burning fool~
@@ -343,13 +379,15 @@ of hell consuming it and the smell of burning flesh.
 22 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< human~ common~
+MobWeight 50
 
 #10427
 construction worker male~
 male construction worker~
 A construction worker is here welding pipework.
 ~
-He is the typical contruction worker. T-shirt, jeans, yellow hard hat.
+He is the typical construction worker. T-shirt, jeans, yellow hard hat.
 As you look closer at the hard hat you notice
 it says, '4th DEMONsion Construction Co.'
 ~
@@ -357,13 +395,16 @@ it says, '4th DEMONsion Construction Co.'
 25 2 2 1d1+30000 1d8+32
 0 80000
 8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 85
 
 #10428
 construction worker female~
 female construction worker~
-A construction worker is here working riviting framework.
+A construction worker is here riveting framework.
 ~
-He is the typical contruction worker. T-shirt, jeans, yellow hard hat.
+She is the typical construction worker. T-shirt, jeans, yellow hard hat.
 As you look closer at the hard hat you notice
 it says, '4th DEMONsion Construction Co.'
 ~
@@ -371,13 +412,16 @@ it says, '4th DEMONsion Construction Co.'
 26 2 2 1d1+30000 1d8+32
 0 80000
 8 8 2
+< human~ common~
+MobHeight 170
+MobWeight 70
 
 #10429
 construction worker female~
 female construction worker~
-A construction worker is here working cutting structural steel.
+A construction worker is here cutting structural steel.
 ~
-she is the typical contruction worker. T-shirt, jeans, yellow hard hat.
+She is the typical construction worker. T-shirt, jeans, yellow hard hat.
 As you look closer at the hard hat you notice
 it says, '4th DEMONsion Construction Co.'
 ~
@@ -385,6 +429,9 @@ it says, '4th DEMONsion Construction Co.'
 26 2 2 1d1+30000 1d8+32
 0 80000
 8 8 2
+< human~ common~
+MobHeight 170
+MobWeight 70
 
 #10430
 fire devil~
@@ -399,6 +446,10 @@ covered teeth. This is definetly a face only a mother could love.
 38 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< decaying_demon~ common~
+MobHeight 200
+MobWeight 100
+MobSize 1
 
 #10431
 wall fire~
@@ -411,8 +462,11 @@ various posts around the room.
 ~
 1|2|64 512 -600 S
 46 2 2 1d1+30000 1d8+32
-127|256 80000
+0 80000
 8 8 0
+< fire_hazard~ common~
+MobHeight 200
+MobLength 100
 
 #10432
 hell hound~
@@ -423,10 +477,11 @@ This freak of a canine is rusty red to red brown in color. Its eyes glow an
 ghastly red. Its sooty black teeth and tongue are covered with green spittle
 that runs down its  dung covered coat.
 ~
-1|2|32|64 8|32|512|65536 -900 S
+1|2|32|64 65576 -900 S
 35 2 2 1d1+30000 1d8+32
-36 80000
+0 80000
 8 8 0
+< hell_hound~ common~
 
 #10433
 frozen body~
@@ -440,6 +495,8 @@ They stare intently from its bluish face as if pleading for your help.
 27 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< human~ common~
+MobWeight 65
 
 #10434
 ice devil~
@@ -456,6 +513,7 @@ break an apendage off of a nearby soul and beat the soul with it.
 52 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< ice_devil~ elite~
 
 #10435
 trapped soul ice~
@@ -470,6 +528,8 @@ die for a second before it is restored and begins thrashing about again.
 29 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< human~ common~
+MobWeight 65
 
 #10436
 half frozen body~
@@ -484,6 +544,8 @@ move and wriggle with a life of its own...
 31 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< human~ common~
+MobWeight 60
 
 #10437
 killer penguin~
@@ -495,8 +557,9 @@ HEY! penguins don't have teeth!
 ~
 1|2|32|64 512 -876 S
 32 2 2 1d1+30000 1d8+32
-36 80000
+0 80000
 8 8 0
+< killer_penguin~ common~
 
 #10438
 I-scream worker~
@@ -511,13 +574,15 @@ WE ALL SCREAM FOR I SCREAM!!!'
 42 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< human~ common~
+MobWeight 65
 
 #10439
 Ice Screamer~
 Ice Screamer~
 An Ice Screamer is here yelling into empty cartons.
 ~
-He is dressing in a white jumpsuit with the words,
+He is dressed in a white jumpsuit with the words,
 
 'Eye Spleen I Screamery'
 
@@ -526,7 +591,9 @@ written on it in large yellow letters.
 1|2|64 512 -706 S
 42 2 2 1d1+30000 1d8+32
 0 80000
-8 8 0
+8 8 1
+< human~ common~
+MobWeight 70
 
 #10440
 Construction Foreman Demonic~
@@ -540,10 +607,14 @@ a oversized orange jumpsuit. The words,
 back in large black letters.
 He seems none to happy to see you.
 ~
-1|2|32|64 8|32|512 -1000 S
+1|2|32|64 552 -1000 S
 43 2 2 1d1+30000 1d8+32
-0 80000
+128 80000
 8 8 1
+< demon~ rare~
+MobHeight 320
+MobWeight 450
+MobSize 2
 
 #10441
 Secretary of Hell~
@@ -554,10 +625,13 @@ This very sexy secretary seems to be just sitting here amusing herself
 by watching the little lights on the telephone blink. She is oblivious
 to your presence and seems fascinated by the phones.
 ~
-1|2|64 8|32|512 -700 S
+1|2|64 552 -700 S
 43 2 2 1d1+30000 1d8+32
 0 80000
 8 8 2
+< human~ common~
+MobHeight 170
+MobWeight 60
 
 #10442
 office worker hell~
@@ -567,22 +641,25 @@ An office worker from hell is here looking for a boss to piss off.
 Just looking at them makes your blood boil.
 AAAAAAAAAAaaaaaaaaaaaarrrrrrrrgggggghhhhh!!!!!!!!!!!
 ~
-1|2|32|64 8|32|512 -1000 S
+1|2|32|64 552 -1000 S
 43 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< human~ common~
 
 #10443
 records worker~
 records worker~
 A records worker is here filing bad reports.
 ~
-You see a rather plain looking office personel here filing a file on someone.
+You see a rather plain looking office personnel here filing a file on someone.
 ~
-1|2|64 8|32|512 -1000 S
+1|2|64 552 -1000 S
 41 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< human~ common~
+MobWeight 70
 
 #10444
 santa claus~
@@ -592,10 +669,13 @@ Santa Claus is here checking who has been naughty...
 Its a jolly old man, with red cheeks and a rolly poley belly and a laugh
 as jolly as you can get.
 ~
-1|2|64 8|32|512 1000 S
+1|2|64 552 1000 S
 43 2 2 1d1+30000 1d8+32
 0 80000
 8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 120
 
 #10445
 high priest hell~
@@ -605,22 +685,26 @@ The High Priest of Hell is here eating 'I Scream'.
 The dark black robes hide most of his features, but you can barely make
 out his emaciated face beneath his hood.
 ~
-1|2|32|64 8|32|512 -1000 S
+1|2|32|64 552 -1000 S
 53 2 2 1e1+30000 1d8+32
 0 80000
 8 8 1
+< human~ elite~
+MobHeight 180
+MobWeight 55
 
 #10446
 bowl blood~
 a bowl of blood~
 A bowl of blood sits here on the altar.
 ~
-Its is a wooden bowl filled with blood and bits of flesh.
+It is a wooden bowl filled with blood and bits of flesh.
 ~
-1|2|32|64 8|32|512 -900 S
+1|2|32|64 552 -900 S
 28 2 2 1d1+30000 1d8+32
-127|256 80000
+0 80000
 8 8 0
+< animated_blood_bowl~ common~
 
 #10447
 jury member~
@@ -629,10 +713,11 @@ A jury member sits here with a guilty sign, waiting for a trial to begin.
 ~
 It seems to be a lesser demon disguised as mortal. Fair trial...not likely.
 ~
-1|2|64 8|32|512 -800 S
+1|2|64 552 -800 S
 40 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< demon~ common~
 
 #10448
 Judge Whopper~
@@ -642,10 +727,13 @@ Judge Whopper sits here trying to think of a painful sentence.
 This is the High Judge of Hell. He has never found anyone innocent,
 and is notorious for his painful and harsh punishments.
 ~
-1|2|64 8|32|512 -1000 S
+1|2|64 552 -1000 S
 52 2 2 1e1+30000 1d8+32
 0 80000
-8 8 0
+8 8 1
+< human~ elite~
+MobHeight 180
+MobWeight 95
 
 #10449
 lawyer hell~
@@ -654,10 +742,13 @@ The Lawyer from Hell sits here playing games on his laptop computer.
 ~
 Slimy, sleezy and has very sharp teeth...a lawyer all right...
 ~
-1|2|32|64 8|32|512 -1000 S
+1|2|32|64 552 -1000 S
 53 2 2 1d1+30000 1d8+32
-0 80000
+17179869184 80000
 8 8 0
+< human~ common~
+MobHeight 180
+MobWeight 70
 
 #10450
 complaints officer~
@@ -669,10 +760,13 @@ She seems not to notice you; But is absorbed in her favorite soap,
 'As The Hell Burns'
 
 ~
-1|2|64 8|32|512 -1000 S
+1|2|64 552 -1000 S
 41 2 2 1d1+30000 1d8+32
 0 80000
 8 8 2
+< human~ common~
+MobHeight 170
+MobWeight 65
 
 #10451
 bastard hiramoto~
@@ -684,10 +778,12 @@ and then goes back to practicing.
 
 He is known to buy anything....and sell anything people sell him.
 ~
-1|2|64 8|32|512 -600 S
+1|2|64 552 -600 S
 41 2 2 1d1+30000 1d8+32
 0 80000
 8 8 1
+< human~ common~
+MobWeight 70
 
 #10452
 maintenance worker~
@@ -696,10 +792,12 @@ A maintenance worker is here fixing stuff.
 ~
 He is in a yellow jumpsuit with a large nuclear warning symbol on the back.
 ~
-1|2|64 8|32|512 -750 S
+1|2|64 552 -750 S
 40 2 2 1d1+30000 1d8+32
 0 80000
-8 8 0
+8 8 1
+< human~ common~
+MobWeight 80
 
 #10453
 weeds~
@@ -708,10 +806,11 @@ A weed is growing out of the cement here.
 ~
 You see a nasty yellow and purple weed.
 ~
-1|2|64 8|32|512 -1000 S
+1|2|64 552 -1000 S
 30 2 2 1d1+30000 1d8+32
-63 80000
+0 80000
 8 8 0
+< hell_weed~ common~
 
 #10454
 stanley~
@@ -722,10 +821,13 @@ He is a crafty old fart who looks about 1000 years old. But his figurines
 are pretty well known. He was rumored to disappear around Solace
 100 years ago.
 ~
-1|2|64 8|32|512 -700 S
+1|2|64 552 -700 S
 44 2 2 1d1+30000 1d8+32
 0 80000
 8 8 1
+< human~ common~
+MobHeight 170
+MobWeight 60
 
 #10455
 half eaten horse carcass~
@@ -735,10 +837,11 @@ A half eaten horse carcass is here being digested.
 This is what used to be a horse....maybe...its hard to tell; half of it has
 been digested already.
 ~
-1|2|64 8|32|512 -800 S
+1|2|64 552 -800 S
 27 2 2 1d1+30000 1d8+32
-36 80000
+0 80000
 8 8 0
+< horse_carcass~ common~
 
 #10456
 stomach dragon~
@@ -748,10 +851,11 @@ A stomach dragon is here digesting Big Mouth's food.
 A large brown and green slime covered reptile. It seems to move around
 to each food item and proceed to barf acid all over it.
 ~
-1|2|64 8|32|512 -900 S
+1|2|64 552 -900 S
 43 2 2 1d1+30000 1d8+32
 0 80000
 8 8 0
+< stomach_dragon~ common~
 
 #10457
 rancid turkey leg~
@@ -761,10 +865,12 @@ A rancid turkey leg sits in a pool of slime here.
 Its one of those really nasty pieces of food in the refrigerator that
 disappears and you wonder if it just walked away....
 ~
-1|2|64 8|32|512 -900 S
+1|2|64 552 -900 S
 21 2 2 1d1+30000 1d8+32
-63 80000
+0 80000
 8 8 0
+< animated_food~ common~
+MobHeight 8
 
 #10458
 reactor specialist~
@@ -778,6 +884,9 @@ the back.
 42 2 2 1d1+30000 1d8+32
 0 80000
 8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 80
 
 #10459
 reactor worker~
@@ -791,6 +900,7 @@ the back.
 37 2 2 1d1+30000 1d8+32
 0 80000
 8 8 1
+< human~ common~
 
 #10460
 homer simpson~
@@ -807,6 +917,9 @@ for a nap.
 42 2 2 1d1+30000 1d8+32
 0 80000
 8 8 1
+< human~ common~
+MobHeight 183
+MobWeight 110
 
 #10461
 Devils food cake~
@@ -817,15 +930,18 @@ Mmmmmm...don't you just want to take a bite?
 ~
 1|2|64 512 -900 S
 32 2 2 1d1+30000 1d8+32
-63 80000
+0 80000
 8 8 0
+< animated_food~ common~
+MobHeight 12
+MobLength 25
 
 #10462
 mad cook~
 mad cook~
 A mad cook is here cooking up a storm.
 ~
-You spots you and screams, 'Git awa froom mi food!'
+He spots you and screams, 'Git awa froom mi food!'
 
 'I'll kill you!'
 ~
@@ -833,6 +949,9 @@ You spots you and screams, 'Git awa froom mi food!'
 42 2 2 1d1+30000 1d8+32
 0 80000
 8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 95
 
 #10463
 frantic lady~
@@ -844,6 +963,9 @@ A frantic lady is here tearing her hair out looking for a sale.
 39 2 2 1d1+30000 1d8+32
 0 80000
 8 8 2
+< human~ common~
+MobHeight 165
+MobWeight 55
 
 #10464
 nuclear technician~
@@ -855,6 +977,7 @@ A nuclear technician is here fiddling with his rad suit.
 42 2 2 1d1+30000 1d8+32
 0 80000
 8 8 1
+< human~ common~
 
 #10465
 stray proton~
@@ -864,8 +987,9 @@ A stray proton is here wizzing about.
 ~
 1|2|32|64 512 -850 S
 32 2 2 1d1+30000 1d8+32
-127|256 80000
+0 80000
 8 8 0
+< proton_hazard~ common~
 
 #10466
 radiation~
@@ -875,8 +999,9 @@ Radiation is here doing unknown things to you.
 ~
 1|2|32|64 512 -1000 S
 43 2 2 1d1+30000 1d8+32
-127|126 80000
+0 80000
 8 8 0
+< radiation_hazard~ common~
 
 #10467
 chief engineer hell~
@@ -892,6 +1017,9 @@ and sirens sound.
 54 2 2 1d1+30000 1d8+32
 0 80000
 8 8 1
+< human~ elite~
+MobHeight 178
+MobWeight 80
 
 #10468
 Greater Fire Demon~
@@ -907,7 +1035,10 @@ sounds of their unending pain...
 1|2|64 512 -1000 S
 56 2 2 1e1+30000 1d8+32
 0 80000
-8 8 0
+8 8 1
+< scaled_demon~ elite~
+MobWeight 250
+MobImmunes 1
 
 #10469
 frozen side beef~
@@ -919,8 +1050,9 @@ large cow.
 ~
 1|2|64 512 -675 S
 29 2 2 1d1+30000 1d8+32
-63 80
+0 80
 8 8 0
+< meat_carcass~ common~
 
 #10470
 guard dog~
@@ -931,8 +1063,11 @@ A vicious looking pit bull / demon dog mix is here slobering on the donuts.
 ~
 1|2|32|64 512 -900 S
 35 2 2 1d1+30000 1d8+32
-36 80000
+0 80000
 8 8 0
+< dog~ common~
+MobWeight 30
+MobSize 1
 
 #10471
 juicy steak~
@@ -943,8 +1078,11 @@ Mmmmmmm.....steak....mmmmmm...you feel your mouth start to water.
 ~
 1|2|64 512 -900 S
 32 2 2 1d1+30000 1d8+32
-63 80000
+0 80000
 8 8 0
+< animated_food~ common~
+MobHeight 5
+MobLength 25
 
 #0
 
@@ -4685,12 +4823,14 @@ S
 
 #SHOPS
 10451   5  2  9  4  3    110 75  0 23   ; Hiramoto
-10451   0  0  0  0  0    110 75  0 23   ; Stanley
+10454   0  0  0  0  0    110 75  0 23   ; Stanley
 0
 
 
 
 #SPECIALS
+M 10430 none
+M 10447 none
 M  10401 spec_cast_judge                Guardian of Hell
 M  10402 spec_thief                     Pile of Coins (mob)
 M  10403 spec_demon                     Male dee demon
@@ -4701,16 +4841,12 @@ M  10412 spec_cast_undead               living wall
 M  10413 spec_warrior                   warrior
 M  10421 spec_fido                      manes
 M  10422 spec_fido                      Prisoner Raiden
-M  10425 spec_demon                     demonguard
-M  10432 spec_breath_fire               hell hound
-M  10434 spec_breath_frost              ice devil
-M  10439 spec_breath_frost              Ice Screamer
+M  10434 spec_breath_frost_anatomical              ice devil
+M  10439 spec_breath_frost_anatomical              Ice Screamer
 M  10440 spec_demon                     Demonic foreman
 M  10442 spec_thief                     office worker from hell
 M  10445 spec_cast_cleric               High Priest of Hell
 M  10448 spec_cast_judge                Judge Whopper
-M  10456 spec_breath_acid               stomach dragon
-M  10468 spec_demon                     Greater Fire Demon
 M  10470 spec_fido                      guard dog
 *
 *

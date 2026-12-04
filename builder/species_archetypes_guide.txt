@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 4 December 2026
-Based on master f85c3453e27904291f43201651bcb869fb188ade (PR #1047),
-with the accompanying Galaxy changes.
+Based on master 42fda1cdec018c30338ab1bea21f6dbbdf68dfde (PR #1048),
+with the accompanying Descent to Hell changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 42 bodies, 616 archetypes, 73 internal traits
+The current tables contain 42 bodies, 637 archetypes, 73 internal traits
 and 157 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 616, so this single example would make 617.
+guide's checked revision it is 637, so this single example would make 638.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 616.
+valid index. This example would receive index 637.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 616;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 637;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 616; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 637; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-42 body rows, 616 archetype rows, 73 internal traits and 157 Scribe
+42 body rows, 637 archetype rows, 73 internal traits and 157 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -7199,7 +7199,7 @@ animals so XOR does not cancel inherited NoArms/NoSpeech.
 Pig now opts into the existing head_trauma_blocks_attacks trait. An
 injured head disables its ordinary fang attack, without removing the
 stored anatomy or changing independent powers. This is shared pig
-data, so existing pigs 616 in New Ofcol and 1106 in the Shire follow
+data, so existing pigs 637 in New Ofcol and 1106 in the Shire follow
 the same rule. No global trauma rule or new per-mob trait field is
 introduced. Regenerate uses its existing recovery rules.
 
@@ -9215,6 +9215,44 @@ Measurements are descriptive estimates in cm and whole kg. Individual
 area masks still XOR the resolved body; avoid copying absent-organ bits
 back onto the new species.
 
+Descent to Hell
+
+Descent to Hell uses 21 new archetypes on existing body species. The
+stone devil is conscious and has a soul. Its mundane_weapon_immunity
+blocks the actual mundane weapon or attacking shield, with the same
+magic, natural-body-weapon, unarmed and spell exceptions as Leo. Its
+wings are ornamental. The scaled demon has no granted wings or flight.
+Ice devil and stomach dragon use anatomical frost and acid breath.
+Killer penguin has teeth and can swim, but cannot fly.
+
+The living wall is an organic undead composite. Its trapped creatures
+keep their minds, souls, pain and existing spellcasting. It has multiple
+faces, eyes, arms, hands and feet. Do not add ACT_OBJECT, Mindless or
+Analgic to this profile. Its length is the wall's span. The two damned
+souls keep their minds, souls and pain without new ghost phases or drain
+powers. Tortured human victims still breathe and feel pain; their setting
+does not itself make them undead.
+
+Food, treasure, severed parts, carcasses and the bowl are attackable
+object scenery, preserving combat, XP and loot. ACT_OBJECT supplies the
+existing blood, pain and soul restrictions. Food and carcasses retain
+organic material. The separate animated fountain blood is blood-eligible:
+its archetype cancels the amorphous body's Bloodless default and does
+not use ACT_OBJECT. It is mindless, analgic and soulless.
+
+Keep the explicit individual caster overrides on the two Dees and the
+half-eaten person, and Raiden's corpse-eating special. The fire devil and
+jury member use explicit none overrides to avoid gaining a new caster.
+The matches staff, seven figurine wands, shield, other equipment, original
+reset caps and all room flags are preserved. Stanley's duplicate shop
+keeper vnum is corrected to 10454; prices, hours and trade types stay.
+
+Measurements use whole cm and kg. Unspecified values, including the
+nose's weight and particle/hazard measurements, remain unspecified.
+Individual masks XOR the resolved body, so copying old absent-organ
+bits onto the new profiles would cancel restored anatomy. No new area
+field, body flag, trait ID or radiation-damage system is introduced.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
 These are the 42 current rows, including reserved. An index is not an
@@ -9270,7 +9308,7 @@ archetype; there is no new area field for body species.
 
 APPENDIX B. CURRENT ARCHETYPES
 ==============================
-All 616 current table rows follow, grouped by body. Numeric IDs are for
+All 637 current table rows follow, grouped by body. Numeric IDs are for
 cross-checking code only. Do not reorder the table or use an ID in source.
 h=height cm, w=whole kg, l=length cm; ?=unspecified measurement.
 Size is the resolved Small/Medium/Large metadata, separate from HUGE.
@@ -9286,7 +9324,7 @@ RESERVED (1)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-HUMANOID (188)
+HUMANOID (193)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9852,8 +9890,23 @@ HUMANOID (188)
   [604] undead_winged_demon: h/w/l 220 / 160 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [624] damned_soul: h/w/l 175 / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [627] ice_devil: h/w/l 250 / 200 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_frost_anatomical; policy auto
+  [630] manes: h/w/l 90 / 30 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [634] scaled_demon: h/w/l 250 / 220 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_demon; policy auto
+  [636] stone_devil: h/w/l 240 / 600 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
-DRAGON (30)
+DRAGON (31)
 ------------
   [ 16] dracolich: h/w/l ? / ? / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9945,6 +9998,9 @@ DRAGON (30)
   [611] baby_draco: h/w/l 20 / 8 / 150; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [635] stomach_dragon: h/w/l 100 / 400 / 450; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_acid_anatomical; policy auto
 
 QUADRUPEDAL_REPTILE (10)
 -------------------------
@@ -10189,7 +10245,7 @@ BIPEDAL_CONSTRUCT (26)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-QUADRUPEDAL_MAMMAL (67)
+QUADRUPEDAL_MAMMAL (68)
 ------------------------
   [  1] goat: h/w/l 70 / 55 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10392,6 +10448,9 @@ QUADRUPEDAL_MAMMAL (67)
   [614] ram: h/w/l 85 / 90 / 140; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [626] horse_carcass: h/w/l 60 / 200 / 230; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 HEAD_ONLY (8)
 ---------------
@@ -10486,7 +10545,7 @@ LIMBLESS_INVERTEBRATE (21)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_confusing_gaze; policy auto
 
-LIMBLESS_CONSTRUCT (16)
+LIMBLESS_CONSTRUCT (21)
 ------------------------
   [ 54] animated_vase: h/w/l 40 / 3 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10534,6 +10593,21 @@ LIMBLESS_CONSTRUCT (16)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [583] animated_marble_torso: h/w/l 80 / 80 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [617] animated_blood_bowl: h/w/l 15 / 3 / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [618] animated_food: h/w/l 10 / 1 / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [622] animated_treasure: h/w/l 8 / 10 / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [623] bone_heap: h/w/l 40 / 15 / 100; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [631] meat_carcass: h/w/l ? / 200 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
@@ -10690,7 +10764,7 @@ CRUSTACEAN (10)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-AMORPHOUS_ORGANISM (10)
+AMORPHOUS_ORGANISM (12)
 ------------------------
   [ 91] green_ooze: h/w/l 30 / 80 / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
@@ -10722,6 +10796,12 @@ AMORPHOUS_ORGANISM (10)
   [467] ahrganite: h/w/l ? / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_cast_mage; policy auto
+  [616] animated_blood: h/w/l ? / 100 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [629] living_wall: h/w/l 300 / 3000 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 FISH (48)
 ----------
@@ -10882,7 +10962,7 @@ QUADRUPEDAL_AMPHIBIAN (3)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-BIRD (18)
+BIRD (19)
 ----------
   [ 98] seagull: h/w/l 25 / 1 / 45; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10936,6 +11016,9 @@ BIRD (18)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [595] horned_owl: h/w/l 45 / 3 / 65; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [628] killer_penguin: h/w/l 50 / 8 / 50; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
@@ -11029,7 +11112,7 @@ ARACHNOID_HUMANOID (2)
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
         specials 1:spec_cast_mage, 2:spec_paralysing_bite; policy 70/30/0
 
-PLANT (13)
+PLANT (14)
 -----------
   [136] enchanted_oak: h/w/l 1500 / 10000 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11070,8 +11153,11 @@ PLANT (13)
   [602] reaper: h/w/l 300 / 400 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [625] hell_weed: h/w/l 40 / 1 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
-ENVIRONMENTAL_HAZARD (8)
+ENVIRONMENTAL_HAZARD (10)
 --------------------------
   [159] fire_hazard: h/w/l ? / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11097,6 +11183,12 @@ ENVIRONMENTAL_HAZARD (8)
   [517] steam_jet: h/w/l ? / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_steam; policy auto
+  [632] proton_hazard: h/w/l ? / ? / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [633] radiation_hazard: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 MYRIAPOD (3)
 --------------
@@ -11233,7 +11325,7 @@ MARINE_REPTILE (1)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
-DETACHED_BODY_PARTS (4)
+DETACHED_BODY_PARTS (7)
 -------------------------
   [565] animated_hands: h/w/l ? / 1 / 20; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11245,6 +11337,15 @@ DETACHED_BODY_PARTS (4)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [584] animated_marble_leg: h/w/l ? / 15 / 90; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [619] animated_severed_arm: h/w/l ? / 4 / 70; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [620] animated_severed_foot: h/w/l ? / 2 / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [621] animated_severed_nose: h/w/l ? / ? / 5; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 
@@ -11671,7 +11772,8 @@ normally. No area field, Scribe trait command or individual override exists.
     Values: 0 disables; 1 enables. Contact from an actual nonmagical
     weapon or shield is immune. ITEM_MAGIC and ITEM_BODY_PART sources
     remain eligible, as do unarmed attacks and independent spell damage.
-    Only nemean_lion enables this trait. It shares lion's other traits.
+    Nemean_lion and stone_devil enable this trait. Nemean_lion also
+    shares lion's other traits.
     Consumers: mundane_weapon_blocked, object_attack_is_immune and
     damage_internal in fight.c. MSTAT uses the ordinary trait registry.
 
