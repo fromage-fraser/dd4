@@ -8425,6 +8425,127 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, 400
+        },
+        /* These bodies leave encounter behaviour to the individual build. */
+        {
+                "marsh_glider", "winged_reptile", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_NO_LEGS | PART_2_LEGS | PART_FEET | PART_FANGS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, 45, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_poison_bite", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 180
+        },
+        {
+                "gethgul", "humanoid", "icon1", "icon2",
+                0, 0,
+                PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                180, 85, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "putrid_filth", "amorphous_organism", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                BODY_ANALGIC, 0,
+                0, 0, RES_POISON | RES_SLEEP | RES_CHARM | RES_HOLD | RES_PARALYSIS,
+                0, 0, 0, 0,
+                60, 150, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 200
+        },
+        {
+                "ooze_beast", "amorphous_organism", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                PART_TENTACLES | BODY_ANALGIC, 0,
+                0, 0, RES_POISON | RES_SLEEP | RES_CHARM | RES_HOLD | RES_PARALYSIS,
+                0, 0, 0, 0,
+                40, 100, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 200
+        },
+        {
+                "swamp_serpent", "serpentine_reptile", "icon1", "icon2",
+                0, 0,
+                PART_FANGS, PART_FANGS,
+                RES_ACID, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, 120, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_acid_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 400
+        },
+        {
+                "smoke_demon", "humanoid", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_NO_HEART | BODY_NO_SPEECH | BODY_NO_CORPSE | BODY_INORGANIC | PART_HEART | PART_BRAINS | PART_GUTS | BODY_BLOODLESS | BODY_ANALGIC, 0,
+                RES_FIRE | RES_COLD, 0, RES_ELECTRICITY | RES_POISON,
+                0, 0, 0, 0,
+                200, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "clay_giant", "elemental_being", "icon1", "icon2",
+                0, 0,
+                BODY_NO_SPEECH | PART_HEAD | PART_ARMS | PART_2_LEGS | PART_HANDS | PART_FEET | PART_FINGERS | PART_EAR | PART_EYE | BODY_BLOODLESS | BODY_ANALGIC, 0,
+                RES_NONMAGIC, 0, RES_POISON | RES_DRAIN | RES_SLEEP,
+                0, 0, 0, 0,
+                300, 1800, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "boiling_water", "environmental_hazard", "icon1", "icon2",
+                0, 0,
+                BODY_BLOODLESS | BODY_ANALGIC, 0,
+                0, 0, RES_PSYCHIC,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "mormogol", "quadrupedal_reptile", "icon1", "icon2",
+                0, 0,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                140, 1800, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_gas_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 350
+        },
+        {
+                "beetle_larva", "insect", "icon1", "icon2",
+                0, 0,
+                BODY_NO_LEGS | PART_MANY_LEGS | PART_FANGS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                20, 20, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 120
+        },
+        {
+                "mud_beetle_queen", "insect", "icon1", "icon2",
+                0, 0,
+                BODY_HUGE | PART_FANGS | PART_FORELEGS | PART_HUSK_SHELL, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                160, 500, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_fire_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 600
+        },
+        {
+                "fire_wyrm", "winged_reptile", "icon1", "icon2",
+                0, AFF_FLYING,
+                PART_FANGS, PART_FANGS,
+                RES_FIRE, 0, 0,
+                0, 0, 0, 0,
+                80, 180, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 350
         }
 };
 
@@ -10277,6 +10398,11 @@ static const CREATURE_TRAIT_CHANGE copper_dragon_trait_changes[] =
         {CREATURE_TRAIT_NATURAL_ARMOUR, -9}
 };
 
+static const CREATURE_TRAIT_CHANGE mormogol_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -3}
+};
+
 /* Add body defaults here when a reviewed species needs them. */
 static const CREATURE_TRAIT_CHANGE detached_body_parts_traits[] =
 {
@@ -10670,6 +10796,7 @@ static const CREATURE_TRAIT_CHANGE marble_limb_traits[] =
 
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
+        {"mormogol", NULL, mormogol_trait_changes, TRAIT_ITEMS(mormogol_trait_changes)},
         {"copper_dragon", NULL, copper_dragon_trait_changes, TRAIT_ITEMS(copper_dragon_trait_changes)},
         {"werewolf_hybrid", NULL, werewolf_wolf_form_trait_changes, TRAIT_ITEMS(werewolf_wolf_form_trait_changes)},
         {"unicorn", NULL, unicorn_trait_changes, TRAIT_ITEMS(unicorn_trait_changes)},
