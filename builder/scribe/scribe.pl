@@ -206,7 +206,7 @@ my %mob_archetype = map { $_ => 1 } qw/
     metal_guardian half_elf alaghi living_whirlpool platinum_dragon vorc
     sentinel_beast radiant_light crystal_orb edimmu
     giant_green_plant painted_knight painted_dragon dust_dweller unicorn mousefolk electric_eel humanoid_projection featureless_servitor living_darkness
-    kangaroo copper_dragon astral_rabbit horned_jungle_beast jungle_spawn frozen_mist werewolf_hybrid squirrel blood_minion living_remnants scaled_demon stomach_dragon stone_devil
+    kangaroo copper_dragon astral_rabbit horned_jungle_beast jungle_spawn frozen_mist werewolf_hybrid squirrel blood_minion living_remnants planar_avatar shadow_serpent scaled_demon stomach_dragon stone_devil
 /;
 
 my %mob_act = (

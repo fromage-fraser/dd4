@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 5 December 2026
-Based on master 1d646ea3c77ef837eb47682fad395718517af6c7 (PR #1057),
-with the accompanying Hinterland changes.
+Based on master 824cd2838916b4c6d263233587fa92dffa69bf4f (PR #1058),
+with the accompanying Plane Inn changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 44 bodies, 714 archetypes, 73 internal traits
+The current tables contain 44 bodies, 716 archetypes, 73 internal traits
 and 159 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 714, so this single example would make 715.
+guide's checked revision it is 716, so this single example would make 717.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 714.
+valid index. This example would receive index 716.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 714;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 716;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 714; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 716; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-44 body rows, 714 archetype rows, 73 internal traits and 159 Scribe
+44 body rows, 716 archetype rows, 73 internal traits and 159 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -9555,7 +9555,7 @@ Draagdim
 
 Draagdim uses six new archetypes on existing bodies: metal_guardian,
 half_elf, alaghi, living_whirlpool, platinum_dragon and vorc. The catalogue
-has 44 body rows, 714 archetype rows, 73 traits and 158 Scribe special names.
+has 44 body rows, 716 archetype rows, 73 traits and 158 Scribe special names.
 No new body, trait identifier, special function, ACT bit or native field
 is added. Most residents are ordinary humans with individual jobs.
 
@@ -9898,6 +9898,46 @@ explicit HOLD wear flag. The trader keeps archmage/Identify and behaviour;
 only the undefined ACT value16 is removed. Manuel remains male; the joey
 is removed from the conflicting ASCII drawing. Small dialogue/endif and
 entry LOOK corrections leave the original quest transitions intact.
+
+The Plane Inn
+-------------
+Two reusable archetypes join the catalogue: planar_avatar (humanoid) and
+shadow_serpent (serpentine_reptile). Both describe conscious, soul-bearing
+inorganic forms. They are bloodless and analgic, with no organic heart,
+brain or guts; that does not make them mindless, soulless or undead.
+They add no automatic resistance, immunity, flight or special function.
+The serpent has fangs, but this area's existing poisoned fang weapon still
+supplies its venom. Its original flight stays on the individual mob.
+
+Keep allegiances, individual spells and encounter rank separate from body
+shape. This area's twelve maze echoes share the planar humanoid body,
+while the named real people use human. The echoes keep BLIND/NO_CORPSE.
+Essence uses radiant_light with inherited flight cancelled; Blackness
+uses living_darkness with its original flight and mage overrides.
+Nothing reuses mysterious_being but individually cancels NO_SPEECH and
+NO_CORPSE to keep its original permissions. Its absent anatomy remains.
+For Annoyed, NO_HEART also needs PART_HEART toggled off: a negative flag
+alone does not cancel an inherited positive organ.
+
+Tahlia uses dog with individual HUGE and enlarged dimensions. Keep both
+existing paw weapons and their leg/claw categories; there is no new
+leg-trauma claw restriction. The invisible helpers use script_controller
+with NO_FIGHT cancelled to preserve their existing command permissions.
+Whole-number cm/kg are descriptive; an unspecified weight is unknown.
+
+For one affirmative conversation, speech any yes yeah yes. yeah. runs
+once even when a message contains more than one alias. A leading100 in
+a speech trigger is an ordinary word, not a percentage. The Plane Inn
+machine threshold is70, and its Destabilizer must be carried outside a
+container. All original shops, services, aggression, room flags and
+reset caps stay. The former literal-pipe room title is now Chamber of
+{dDarkness{x so the media filename works on Windows and in the manifest.
+
+There is no current matching tpi.src. Existing source pairs elsewhere
+still require both conversion directions with their individual XOR masks
+and all game data retained. The established syntax remains:
+  python builder/scribe/are2src.py input.are output.src
+  perl builder/scribe/scribe.pl input.src output.are
 
 APPENDIX A. CURRENT BODY SPECIES
 ================================
@@ -10794,7 +10834,7 @@ HEXAPODAL_MAMMAL (1)
   [242] displacer_beast: h/w/l 100 / 220 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+10; phase none
         specials none; policy auto
-HUMANOID (214)
+HUMANOID (215)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11436,6 +11476,9 @@ HUMANOID (214)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [712] blood_minion: h/w/l 300 / 700 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [714] planar_avatar: h/w/l 180 / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 INSECT (9)
@@ -12084,7 +12127,7 @@ RESERVED (1)
   [  0] reserved: h/w/l ? / ? / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-SERPENTINE_REPTILE (15)
+SERPENTINE_REPTILE (16)
 -----------------------
   [ 30] giant_pit_viper: h/w/l ? / ? / 366; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12131,6 +12174,9 @@ SERPENTINE_REPTILE (15)
   [680] bloodbeast: h/w/l 180 / 1000 / 500; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_acid_anatomical; policy auto
+  [715] shadow_serpent: h/w/l ? / ? / 400; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 TRIPODAL_ORGANISM (3)
 ---------------------
   [212] otyugh: h/w/l 140 / 400 / 210; Large; family none
@@ -13176,8 +13222,8 @@ Natural part selection and an equipped weapon are separate mechanisms.
 SOURCE AND VALIDATION NOTES
 ===========================
 Owning source revision:
-  https://github.com/fromage-fraser/dd4/commit/1d646ea3c77ef837eb47682fad395718517af6c7
-  Base PR1057 plus the accompanying Hinterland changes.
+  https://github.com/fromage-fraser/dd4/commit/824cd2838916b4c6d263233587fa92dffa69bf4f
+  Base PR1057 plus the accompanying Plane Inn changes.
 
 Current catalogues are extracted through the actual C template resolver
 and current Scribe maps. Both tables include their reserved entries.
@@ -13185,7 +13231,7 @@ The complete tutorial body/archetype/trait snippets are compiled and
 resolved in an isolated check, and the minimal Scribe source exports.
 New creature definitions still need development-world testing before use.
 
-With this Hinterland revision, the conversion covers
-141/153 areas (92.2%) and 3,373/4,131 definitions (81.7%).
+With this Plane Inn revision, the conversion covers
+142/153 areas (92.8%) and 3,421/4,131 definitions (82.8%).
 
 END OF GUIDE

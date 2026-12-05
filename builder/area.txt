@@ -16817,3 +16817,43 @@ explicit HOLD wear flag. The trader keeps archmage/Identify and behaviour;
 only the undefined ACT value16 is removed. Manuel remains male; the joey
 is removed from the conflicting ASCII drawing. Small dialogue/endif and
 entry LOOK corrections leave the original quest transitions intact.
+
+The Plane Inn
+-------------
+Two reusable archetypes join the catalogue: planar_avatar (humanoid) and
+shadow_serpent (serpentine_reptile). Both describe conscious, soul-bearing
+inorganic forms. They are bloodless and analgic, with no organic heart,
+brain or guts; that does not make them mindless, soulless or undead.
+They add no automatic resistance, immunity, flight or special function.
+The serpent has fangs, but this area's existing poisoned fang weapon still
+supplies its venom. Its original flight stays on the individual mob.
+
+Keep allegiances, individual spells and encounter rank separate from body
+shape. This area's twelve maze echoes share the planar humanoid body,
+while the named real people use human. The echoes keep BLIND/NO_CORPSE.
+Essence uses radiant_light with inherited flight cancelled; Blackness
+uses living_darkness with its original flight and mage overrides.
+Nothing reuses mysterious_being but individually cancels NO_SPEECH and
+NO_CORPSE to keep its original permissions. Its absent anatomy remains.
+For Annoyed, NO_HEART also needs PART_HEART toggled off: a negative flag
+alone does not cancel an inherited positive organ.
+
+Tahlia uses dog with individual HUGE and enlarged dimensions. Keep both
+existing paw weapons and their leg/claw categories; there is no new
+leg-trauma claw restriction. The invisible helpers use script_controller
+with NO_FIGHT cancelled to preserve their existing command permissions.
+Whole-number cm/kg are descriptive; an unspecified weight is unknown.
+
+For one affirmative conversation, speech any yes yeah yes. yeah. runs
+once even when a message contains more than one alias. A leading100 in
+a speech trigger is an ordinary word, not a percentage. The Plane Inn
+machine threshold is70, and its Destabilizer must be carried outside a
+container. All original shops, services, aggression, room flags and
+reset caps stay. The former literal-pipe room title is now Chamber of
+{dDarkness{x so the media filename works on Windows and in the manifest.
+
+There is no current matching tpi.src. Existing source pairs elsewhere
+still require both conversion directions with their individual XOR masks
+and all game data retained. The established syntax remains:
+  python builder/scribe/are2src.py input.are output.src
+  perl builder/scribe/scribe.pl input.src output.are
