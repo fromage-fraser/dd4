@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 6 December 2026
-Based on master e105492546815e145d6eb2552d2e979bf53624e7 (PR #1059),
-with the accompanying TenTusks changes.
+Based on master 0c617d3f7796a942050e6020cfb200a1e805eb02 (PR #1060),
+with the accompanying Vampyre Hive changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 44 bodies, 728 archetypes, 73 internal traits
+The current tables contain 44 bodies, 735 archetypes, 73 internal traits
 and 159 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 728, so this single example would make 729.
+guide's checked revision it is 735, so this single example would make 736.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 728.
+valid index. This example would receive index 735.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 728;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 735;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 728; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 735; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-44 body rows, 728 archetype rows, 73 internal traits and 159 Scribe
+44 body rows, 735 archetype rows, 73 internal traits and 159 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -9555,7 +9555,7 @@ Draagdim
 
 Draagdim uses six new archetypes on existing bodies: metal_guardian,
 half_elf, alaghi, living_whirlpool, platinum_dragon and vorc. The catalogue
-has 44 body rows, 728 archetype rows, 73 traits and 158 Scribe special names.
+has 44 body rows, 735 archetype rows, 73 traits and 158 Scribe special names.
 No new body, trait identifier, special function, ACT bit or native field
 is added. Most residents are ordinary humans with individual jobs.
 
@@ -9981,6 +9981,58 @@ No current matching tentusks.src exists. Elsewhere, update real source pairs
 in both directions without flattening individual XOR or losing game data:
   python builder/scribe/are2src.py input.are output.src
   perl builder/scribe/scribe.pl input.src output.are
+
+The Vampyre Hive
+---------------
+The four vampire disguise profiles use dog, rat, dragon and metal-deer
+bodies while sharing the ordinary vampire defences. A disguise does not
+copy the original mob's level, rank or services. The canine and rat forms
+have fangs; the rat swims. The dragon flies but gains no breath weapon.
+The metal deer has four legs and hooves, an inorganic body and no heart.
+It remains conscious and soul-bearing, but is bloodless and analgic. It
+has no feeding or gaze special. Do not add ACT_OBJECT just because a
+vampire has taken a metal form.
+
+Keep original specialist roles as full overrides. Fido still eats corpses,
+Nidhogg keeps poison, the captive elf keeps priestess casting and the
+Overseer keeps spec_mast_vampire. The secretary is a living human despite
+her undead-named casting special. The martial instructor has had his
+fangs ground down: cancel the inherited fang part on that individual.
+
+The shadowbeast is a living, magically shadowed feline. Keep its flight,
+claws, fangs, paws and tail without inventing ghost, fear or drain powers.
+The Bogmonster is an organic muck-eater with ordinary poison resistance;
+its poison and gas variants keep their different original specials.
+
+The frozen troll corpse moves through residual reflexes. Its profile is
+mindless, bloodless, analgic and soulless, with poison, drain and sleep
+immunity. It remains an organic troll body, without undeath, regeneration
+or a new special. The living dwarf and elf prisoners are different cases:
+they retain their minds, souls and ability to suffer. The two explicitly
+bloodless mortal thralls use an individual BLOODLESS flag; this does not
+remove their minds, souls or pain. An explicitly exsanguinated corpse can
+similarly use ITEM_BLOODLESS without changing its other item flags.
+
+Body measurements and encounter rank remain separate. The seven-and-a-
+half-foot Assassinmaster is 229cm; the seven-foot Overseer is 213cm. Both
+are Large without HUGE. The ordinary shadowbeasts are Medium; the larger
+one has individual measurements and HUGE. The gold statue uses individual
+human-scale dimensions instead of the shared giant statue defaults.
+
+Keep the password controller's voice and relocking scripts, both equipped
+alarm reinforcements, sleeping vampires, all deliberate aggression and
+all original gear and reset caps. Bat 25604 now reforms as its own variant
+rather than becoming 25603. The mace of Purity is deliberately carried
+loot, not the Overseer's equipped weapon.
+
+No current matching vamp_hive.src exists. When a real source pair exists,
+keep both directions working without flattening inherited defaults or
+losing individual XOR, ranks, dimensions, scripts, equipment or metadata:
+  python builder/scribe/are2src.py input.are output.src
+  perl builder/scribe/scribe.pl input.src output.are
+
+With this Hive revision, coverage is 144/153 areas (94.1%) and
+3,547/4,131 mobile definitions (85.9%).
 
 APPENDIX A. CURRENT BODY SPECIES
 ================================
@@ -10429,7 +10481,7 @@ DETACHED_BODY_PARTS (8)
   [713] living_remnants: h/w/l ? / 20 / 100; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-DRAGON (36)
+DRAGON (37)
 -----------
   [ 16] dracolich: h/w/l ? / ? / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10539,6 +10591,9 @@ DRAGON (36)
   [705] copper_dragon: h/w/l 300 / 3000 / 1800; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_copper; policy auto
+  [730] vampire_dragon_form: h/w/l 150 / 500 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_vampire; policy auto
 ELEMENTAL_BEING (34)
 --------------------
   [  2] fire_elemental: h/w/l 300 / ? / ?; Large; family none
@@ -10889,7 +10944,7 @@ HEXAPODAL_MAMMAL (1)
   [242] displacer_beast: h/w/l 100 / 220 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+10; phase none
         specials none; policy auto
-HUMANOID (217)
+HUMANOID (219)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11542,6 +11597,12 @@ HUMANOID (217)
   [721] smoke_demon: h/w/l 200 / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_demon; policy auto
+  [733] bog_monster: h/w/l 240 / 300 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [734] twitching_troll_corpse: h/w/l 275 / 225 / ?; Large; family troll
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 INSECT (11)
 -----------
   [119] giant_wasp: h/w/l 60 / 35 / 150; Medium; family none
@@ -11876,12 +11937,15 @@ QUADRUPEDAL_AMPHIBIAN (3)
   [238] killer_frog: h/w/l 30 / 25 / 91; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-QUADRUPEDAL_CONSTRUCT (2)
+QUADRUPEDAL_CONSTRUCT (3)
 -------------------------
   [666] stone_dragon_statue: h/w/l 400 / 15000 / 1200; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_acid_anatomical; policy auto
   [696] painted_dragon: h/w/l 200 / ? / 800; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [731] vampire_deer_form: h/w/l 90 / 150 / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 QUADRUPEDAL_HYBRID (9)
@@ -11913,7 +11977,7 @@ QUADRUPEDAL_HYBRID (9)
   [555] rust_monster: h/w/l 91 / 100 / 152; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_rust_monster; policy auto
-QUADRUPEDAL_MAMMAL (74)
+QUADRUPEDAL_MAMMAL (77)
 -----------------------
   [  1] goat: h/w/l 70 / 55 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12135,6 +12199,15 @@ QUADRUPEDAL_MAMMAL (74)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [711] squirrel: h/w/l 20 / ? / 40; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [728] vampire_canine_form: h/w/l 50 / 25 / 90; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_vampire; policy auto
+  [729] vampire_rat_form: h/w/l 30 / 8 / 60; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_vampire; policy auto
+  [732] shadowbeast: h/w/l 80 / 90 / 220; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 QUADRUPEDAL_REPTILE (11)
@@ -13301,8 +13374,8 @@ Natural part selection and an equipped weapon are separate mechanisms.
 SOURCE AND VALIDATION NOTES
 ===========================
 Owning source revision:
-  https://github.com/fromage-fraser/dd4/commit/e105492546815e145d6eb2552d2e979bf53624e7
-  Base PR1057 plus the accompanying TenTusks changes.
+  https://github.com/fromage-fraser/dd4/commit/0c617d3f7796a942050e6020cfb200a1e805eb02
+  Base PR1057 plus the accompanying The Vampyre Hive changes.
 
 Current catalogues are extracted through the actual C template resolver
 and current Scribe maps. Both tables include their reserved entries.
@@ -13310,7 +13383,7 @@ The complete tutorial body/archetype/trait snippets are compiled and
 resolved in an isolated check, and the minimal Scribe source exports.
 New creature definitions still need development-world testing before use.
 
-With this TenTusks revision, the conversion covers
-143/153 areas (93.5%) and 3,470/4,131 definitions (84.0%).
+With this Vampyre Hive revision, the conversion covers
+144/153 areas (94.1%) and 3,547/4,131 definitions (85.9%).
 
 END OF GUIDE
