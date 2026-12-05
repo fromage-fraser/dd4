@@ -28,6 +28,8 @@ how he could have all that knowledge and not want power.
 8 20 100 1d4+2 1d4+0
 0 0
 8 8 1
+< human~ common~
+
 #30201
 Sentinel Beast~
 the Sentinel Beast~
@@ -36,10 +38,12 @@ The Sentinel Beast's eyes glow chaotically as it attacks!
 The Sentinel Beast is somewhat reminiscent of a wolf if you ignore the
 multi-colored glowing eyes, the horns, the six inch long claws...
 ~
-2|32 8 0 S
+34 8 0 S
 43 0 -20 5d10+300 5d6+0
 0 0
 8 8 0
+< sentinel_beast~ rare~
+
 #30202
 Leonna~
 Leonna~
@@ -50,10 +54,11 @@ guildmaster due more to her personality than her wizardly power.  Her
 powers are no small matter, however; she is still one of the best
 mages in the city.
 ~
-2|512|1024|32768|16777216 0 700 S
+16811522 0 700 S
 51 0 -40 5d10+600 2d6+10
 0 0
 8 8 2
+< human~ common~
 & 20 'teacher base'
 & 80 'protective magiks'
 & 80 'divination magiks'
@@ -71,6 +76,7 @@ mages in the city.
 & 30 'warlock base'
 & 30 'necro base'
 & 30 'mage base'
+
 #30203
 Bookstore Owner~
 the Bookstore Owner~
@@ -80,22 +86,25 @@ The Bookstore Owner looks very bored in his job here.  From the way
 his fingers twitch and his eyes dart, you wonder if he really is what
 he appears...
 ~
-2|512|32768|16777216 0 -500 S
+16810498 0 -500 S
 49 2 20 6d10+390 1d8+10
 0 0
 8 8 1
+< human~ common~
+
 #30204
 Seobagn Thieves Thief Guildmaster~
 Seobagn~
 The Thieves' Guildmaster, Seobagn, watches you with narrowed eyes.
 ~
 Seobagn snickers at you while he spins a coin around his fingers with
-practised ease.  You wonder if its your coin.
+practised ease.  You wonder if it's your coin.
 ~
-2|512|1024|32768|16777216 0 -800 S
+16811522 0 -800 S
 51 0 -40 3d10+490 3d6+10
 0 0
 8 8 1
+< human~ common~
 & 20 'teacher base'
 & 80 'armed combat knowledge'
 & 80 'unarmed combat knowledge'
@@ -110,6 +119,7 @@ practised ease.  You wonder if its your coin.
 & 30 'thief base'
 & 30 'ninja base'
 & 30 'bounty base'
+
 #30205
 Bartender~
 the Bartender~
@@ -123,6 +133,8 @@ later...
 31 8 20 4d4+160 2d8+2
 0 0
 8 8 1
+< human~ common~
+
 #30206
 Barmaid~
 the Barmaid~
@@ -132,10 +144,12 @@ The barmaid looks at you with a tired glance as she struggles to keep
 up with the thirsty populace.
 'What do you want?' she asks while pulling out an order pad.
 ~
-2|128 0 100 S
+130 0 100 S
 13 16 60 1d10+60 2d4+0
 0 0
 8 8 2
+< human~ common~
+
 #30207
 drunk person~
 the Drunk~
@@ -148,6 +162,8 @@ bozo?"
 11 19 60 5d10+50 1d6+1
 0 0
 8 8 1
+< human~ common~
+
 #30208
 lucky gambler~
 the Gambler~
@@ -155,10 +171,12 @@ A lucky gambler is here, striking it rich!
 ~
 The lucky gambler looks at you and snickers.  Poor Boy!
 ~
-2|4 0 0 S
+6 0 0 S
 28 6 30 3d4+147 2d8+0
 0 0
 8 8 1
+< human~ common~
+
 #30209
 croupier~
 the croupier~
@@ -171,6 +189,8 @@ really doesn't seem to care one way or another.
 49 2 20 6d10+390 1d8+12
 0 0
 8 8 1
+< human~ common~
+
 #30210
 Ben Benzaldehyde~
 Ben~
@@ -180,10 +200,14 @@ Benzaldehyde is a big man, reminding you of some elephants you've
 seen.  His eyes light up while he counts his money--a man possessed by
 his greed.
 ~
-2|128 0 -785 S
+130 0 -785 S
 51 0 -20 10d10+400 2d6+4
 0 0
 8 8 1
+< human~ common~
+MobHeight 190
+MobWeight 140
+
 #30211
 Ginger shopkeeper~
 Ginger the Shopkeeper~
@@ -193,10 +217,12 @@ The shopkeeper here is the legendary Bob's wife Ginger.  She welcomes
 you to her establishment and invites you to browse as long as you
 wish.
 ~
-2|512|32768|16777216 0 900 S
+16810498 0 900 S
 49 0 20 6d10+390 1d8+12
 0 0
 8 8 2
+< human~ common~
+
 #30212
 unlucky gambler~
 the Gambler~
@@ -206,10 +232,12 @@ The unlucky gambler just doesn't say a word, he just keeps putting the
 money down, hoping to at least break even.  It doesn't even look like
 he's got a chance.
 ~
-2|4 0 0 S
+6 0 0 S
 28 12 50 10d10+100 2d7+0
 0 0
 8 8 1
+< human~ common~
+
 #30213
 citizen~
 the citizen~
@@ -219,10 +247,12 @@ The citizen seems very upset about something.  You're not sure exactly
 what, but he seems anxious to tell you.  The more he talks, the more
 your attention wanders until you're ready to go.
 ~
-2|128 0 350 S
+130 0 350 S
 19 13 30 3d4+95 2d4+2
 0 0
 8 8 1
+< human~ common~
+
 #30214
 receptionist wife~
 the Receptionist~
@@ -235,6 +265,8 @@ the only reason why Kell is so successful.  Myrama is truly marvelous!
 8 20 100 1d4+0 1d4+0
 0 0
 8 8 2
+< human~ common~
+
 #30215
 herbalist shopkeeper~
 the Herbalist~
@@ -244,10 +276,11 @@ The herbalist is an ancient woman, but she still seems spry and
 sharp-minded when it comes to plants.  You've no doubt this woman is
 an expert in her field.
 ~
-2|512|1024|32768|16777216 0 500 S
+16811522 0 500 S
 49 0 20 6d10+390 1d8+12
 0 0
 8 8 2
+< human~ common~
 & 20 'teacher base'
 & 80 'herb lore'
 & 80 'archery knowledge'
@@ -255,6 +288,9 @@ an expert in her field.
 & 80 'forage'
 & 30 'bard base'
 & 30 'ranger base'
+MobHeight 165
+MobWeight 60
+
 #30216
 lawyer~
 the Lawyer~
@@ -263,10 +299,12 @@ The lawyer is here, ready to lie his tongue out.
 The lawyer looks at you, ready to spot anything he can sue you for.
 This has got to be one of the most loathsome mobs in the whole mud!
 ~
-2|128 0 -1000 S
+130 0 -1000 S
 31 3 60 3d10+150 2d8+3
 0 0
 8 8 1
+< human~ common~
+
 #30217
 secretary~
 the Secretary~
@@ -281,6 +319,8 @@ protect the mayor than to do office work.
 51 0 -40 5d10+450 1d8+12
 0 0
 8 8 1
+< human~ rare~
+
 #30218
 mayor kell~
 Kell~
@@ -294,19 +334,25 @@ he can do for you.
 8 20 100 1d6+3 1d4+3
 0 0
 8 8 1
+< human~ common~
+
 #30219
 council guard~
 the Council Guard~
 The Council Guards look ready to rip you apart if you disturb the meeting.
 ~
 The Council Guards are impressive.  As you look upon their pikes and
-plate armor, a little part of your brain start screaming about how
+plate armor, a little part of your brain starts screaming about how
 you'd be crazy to mess with them.
 ~
 2 8 0 S
 49 0 -50 10d10+390 3d8+5
 0 0
 8 8 1
+< human~ rare~
+MobHeight 190
+MobWeight 100
+
 #30220
 council members~
 the Council Member~
@@ -314,10 +360,12 @@ The council member looks quite upset as you interrupt them!
 ~
 The council member is not just another politician...he can fight, too!
 ~
-2|128 0 350 S
+130 0 350 S
 33 6 10 3d6+180 2d8+2
 0 0
 8 8 1
+< human~ common~
+
 #30221
 jailer~
 the Jailer~
@@ -330,6 +378,8 @@ bored...really!
 24 11 20 3d5+120 2d6+1
 0 0
 8 8 1
+< human~ common~
+
 #30222
 prisoner~
 the Prisoner~
@@ -342,18 +392,22 @@ The prisoner looks up at you weakly and mumbles,
 9 19 80 3d5+20 1d6+0
 0 0
 8 8 1
+< human~ common~
+
 #30223
 innguard guard~
 the Innguard~
-A innguard is here, ready to fight off some marauding hordes.
+An innguard is here, ready to fight off some marauding hordes.
 ~
 The innguard looks fearless and ready to defend the patrons of the
-Fortress at a moments notice.
+Fortress at a moment's notice.
 ~
 2 0 600 S
 53 0 -50 6d10+490 4d6+4
 0 0
 8 8 1
+< human~ rare~
+
 #30224
 Jenk~
 Jenk~
@@ -362,10 +416,12 @@ Jenk is here, ready to sell you anything!
 Jenk is a lowdown no good shopkeeper who'll sell anything to make a
 gold coin!  He's corrupt, greedy, and your kind of man!
 ~
-2|512|32768|16777216 0 -500 S
+16810498 0 -500 S
 53 0 0 6d10+590 1d8+18
 0 0
 8 8 1
+< human~ common~
+
 #30225
 black marketeer~
 the Black Marketeer~
@@ -378,6 +434,8 @@ you need...  Now what is it that you need?
 53 0 0 7d10+700 2d6+15
 0 0
 8 8 1
+< human~ common~
+
 #30226
 priest~
 the Priest~
@@ -387,10 +445,12 @@ The priest looks like a kindly man who has seen too much suffering for
 one life.  He now devotes his life to Edahs, hoping to one day ascend to
 immortality.
 ~
-2|128 0 0 S
+130 0 0 S
 17 14 40 3d5+83 2d4+1
 0 0
 8 8 1
+< human~ common~
+
 #30227
 high priest guildmaster~
 the High Priest~
@@ -399,10 +459,11 @@ The High Priest is here, glowing with the benevolence of Brutus.
 The High Priest will be ascending to the realm of Brutus soon, and now his
 entire body glows with the same light as his soul.
 ~
-2|512|1024|32768|16777216 128 1000 S
+16811522 128 1000 S
 51 0 -30 4d6+483 3d8+4
 0 0
 8 8 1
+< human~ common~
 & 20 'teacher base'
 & 80 'healing magiks'
 & 80 'harmful magiks'
@@ -423,6 +484,7 @@ entire body glows with the same light as his soul.
 & 30 'templar base'
 & 30 'cleric base'
 & 30 'druid base'
+
 #30228
 sergeant recruiting~
 the Sergeant~
@@ -435,6 +497,8 @@ you do the same.  ARGH!!! Resist!  Resist!!
 49 0 -20 6d10+390 1d8+12
 0 0
 8 8 1
+< human~ common~
+
 #30229
 captain guard~
 the Captain~
@@ -443,10 +507,11 @@ The Captain of the Guard salutes you with his epee.
 The Captain has a true love of civilized fighting.  He raises his
 eyebrow to you...shall we have a go at it?
 ~
-2|512|1024|32768|16777216 0 200 S
+16811522 0 200 S
 53 0 -40 6d10+490 4d6+4
 0 0
 8 8 1
+< human~ rare~
 & 20 'teacher base'
 & 80 'armed combat knowledge'
 & 80 'unarmed combat knowledge'
@@ -460,6 +525,7 @@ eyebrow to you...shall we have a go at it?
 & 30 'warrior base'
 & 30 'barbarian base'
 & 30 'ranger base'
+
 #30230
 beggar~
 the Beggar~
@@ -468,10 +534,12 @@ A beggar sits here, waiting for handouts.
 The beggar looks up at you with sad eyes.  However, you notice
 something shiny clenched in his hand...  What is he hiding?
 ~
-64|128 0 900 S
+192 0 900 S
 8 20 100 1d4+1 1d4+0
 0 0
 8 8 1
+< human~ common~
+
 #30231
 citizen~
 the Citizen~
@@ -484,6 +552,8 @@ wondering if you'll butt in line.
 21 12 30 2d6+109 2d5+1
 0 0
 8 8 1
+< human~ common~
+
 #30232
 citizen~
 the Citizen~
@@ -496,6 +566,8 @@ he has too much to do.
 21 12 30 2d6+109 2d5+1
 0 0
 8 8 1
+< human~ common~
+
 #30233
 militia guard~
 the Militia Man~
@@ -507,19 +579,23 @@ The militia guardsman looks very well trained, for a citizen.
 30 8 0 2d12+130 2d8+1
 0 0
 8 8 1
+< human~ common~
+
 #30234
 Kervin~
 Kervin~
 Kervin the wandering mage is well, ...wandering here.
 ~
 Kervin is very odd looking....  He has a big unkempt shock of white
-hair that stick straight up and wears an electric blue robe to hide
+hair that sticks straight up and wears an electric blue robe to hide
 the rest of his features.
 ~
 64 8 700 S
 53 0 -40 5d10+600 3d8+6
 0 0
 8 8 1
+< human~ common~
+
 #30235
 gateguard~
 the Gateguard~
@@ -533,6 +609,8 @@ The guard guard looks at you and enunciates very clearly,
 33 6 10 3d6+180 2d8+2
 0 0
 8 8 1
+< human~ common~
+
 #30236
 bright light~
 the Bright Light~
@@ -541,10 +619,12 @@ A bright shining light here nearly blinds you!
 You try to look closer at the light and nearly burn your retinas clear
 off.  That wasn't too bright now, was it?
 ~
-2|32 8 0 S
+34 8 0 S
 39 3 0 1d1+400 3d6+2
-96 0
+0 0
 8 8 0
+< radiant_light~ common~
+
 #30237
 guardian wisp~
 the Guardian Wisp~
@@ -552,10 +632,13 @@ Some guardian wisps here attack!
 ~
 The wisp is made up of clammy, misty air, and a bad attitude.
 ~
-2|32 1048576 0 S
+34 1048576 0 S
 39 0 0 1d1+199 1d1+19
-96 0
+0 0
 8 8 0
+< mistling~ common~
+MobLength 120
+
 #30238
 orb~
 the Orb~
@@ -566,8 +649,10 @@ the object of your quest!
 ~
 2 8 1000 S
 59 0 -80 1d1+1200 4d6+6
-96 0
+64 0
 8 8 0
+< crystal_orb~ common~
+
 #30239
 liche mouserider~
 the Liche~
@@ -577,10 +662,12 @@ This liche was once the troubled MouseRider.  Now he has finally
 lunged for power and achieved it, making him immortal.  Will you be
 able to stop him?
 ~
-2|32 128 -1000 S
+34 128 -1000 S
 63 0 -100 1d1+1499 4d8+5
-96 0
-8 8 0
+64 0
+8 8 1
+< lich~ boss~
+
 #30240
 storm demon~
 the Storm Demon~
@@ -589,10 +676,15 @@ The storm demons attack on the Liche's order!
 The demons are spindly with great bats wings and glowing blue eyes.
 They are twisted things not of nature.  They attack!
 ~
-2|32 8 -900 S
+34 8 -900 S
 24 0 50 1d1+199 2d6+1
 0 0
 8 8 0
+< winged_demon~ common~
+MobHeight 190
+MobWeight 60
+MobSize 1
+
 #30241
 Tiersten vampire~
 Tiersten~
@@ -602,10 +694,12 @@ Tiersten, the patriarch of this odd, odd, family, turns out to be a
 vampire.  And a demonologist to boot!  He growls incoherently at you
 as he attacks!
 ~
-2|32 8|128 -1000 S
+34 136 -1000 S
 54 0 -60 1d1+499 4d6+4
 0 0
 8 8 1
+< vampire~ elite~
+
 #30242
 Edimmu~
 the Edimmu~
@@ -614,10 +708,12 @@ A mist-like being stabs at you with a tendril!
 There doesn't seem to be much to look at, besides the coiling mist
 attacking you!
 ~
-2|32 2|8|128|524288|1048576 0 S
+34 1048714 0 S
 43 0 -100 1d1+249 4d6+0
-96 0
+0 0
 8 8 0
+< edimmu~ rare~
+
 #30243
 Sosivia~
 Sosivia~
@@ -627,10 +723,12 @@ Sosivia struggles to hold onto her artist's soul, in spite of her
 family.  She is a beautiful woman that you wish you could take away
 from all this.
 ~
-2|16 0 1000 S
+2 0 1000 S
 28 9 20 1d1+149 2d7+1
 0 0
 8 8 2
+< human~ common~
+
 #30244
 Celia~
 Celia~
@@ -640,10 +738,12 @@ Celia is Talbot and Korino's sister, and Sosivia's mother.  She is the
 head of the household as far as you can tell, and leeches onto the
 power with a death-grip.  What a horrible woman!
 ~
-2|4 0 -600 S
+6 0 -600 S
 35 5 10 1d1+199 2d8+2
 0 0
 8 8 2
+< human~ common~
+
 #30245
 Talbot~
 Talbot~
@@ -656,6 +756,8 @@ he beats his brother's sword back to take a vicious swipe...
 33 6 10 1d1+189 2d8+2
 0 0
 8 8 1
+< human~ common~
+
 #30246
 Korino~
 Korino~
@@ -666,8 +768,10 @@ Talbot's blow and ripostes around...
 ~
 2 0 0 S
 33 6 10 1d1+189 2d8+2
-15000 0
+0 0
 8 8 1
+< human~ common~
+
 #30247
 Fleecem Bungle~
 Bungle Fleecem~
@@ -676,10 +780,12 @@ Bungle Fleecem, esquire, looks at you expectantly.
 He smiles, leans back, and tries to look bored to cover that vulturous
 attitude.  He doesn't quite succeed; he IS a lawyer, after all.
 ~
-2|512|32768|16777216 0 -600 S
+16810498 0 -600 S
 31 7 10 3d5+170 2d8+1
-8000 0
+0 0
 8 8 1
+< human~ common~
+
 #30248
 digger gravedigger~
 the gravedigger~
@@ -692,6 +798,8 @@ he dismisses you easily.  He doesn't seem to care one whit about you.
 21 12 40 3d5+108 2d7+2
 0 0
 8 8 1
+< human~ common~
+
 #30249
 citizen~
 the Citizen~
@@ -704,19 +812,23 @@ she has far too much to do.
 21 12 30 2d6+109 2d5+1
 0 0
 8 8 2
+< human~ common~
+
 #30250
 hellhounds hounds hell hell-hounds~
 a hellhound~
 A hellhound looks at you with hunger.
 ~
-It's hide is a deep brownish-red hue, but its eyes are the most
+Its hide is a deep brownish-red hue, but its eyes are the most
 noticeable about this magnificent beast.  Red within red eyes, with
 tiny pupils of black in the center.
 ~
-2|32 8|32 -500 S
+34 40 -500 S
 39 13 -30 3d5+220 3d8+0
 0 0
 8 8 0
+< hell_hound~ common~
+
 #30251
 goblin~
 a goblin~
@@ -725,10 +837,12 @@ A goblin launches into a frenzied attack!
 You see the bloodlust in its eyes, and know there's no reasoning with
 this creature...
 ~
-2|32 8|32 -600 S
+34 40 -600 S
 24 5 10 3d5+120 2d5+3
 0 0
 8 8 0
+< goblin~ common~
+
 #30252
 Farmer~
 the Farmer~
@@ -740,6 +854,8 @@ She looks wearied, but keeps hanging in there!
 39 13 20 3d5+220 3d6+2
 0 0
 8 8 2
+< human~ common~
+
 #30253
 Receptionist~
 the Receptionist~
@@ -751,6 +867,8 @@ She looks at you happily, and pushes a ledger at you.
 39 13 0 3d5+250 3d5+2
 0 0
 8 8 2
+< human~ common~
+
 #30254
 Bartender~
 the Bartender~
@@ -764,6 +882,8 @@ later...
 31 8 20 4d4+160 2d8+2
 0 0
 8 8 1
+< human~ common~
+
 #30255
 brawler man large pugilist~
 the Pugilist~
@@ -773,10 +893,11 @@ This pugilist has a true love of unarmed fighting. His combo of
 punches astounds you as you watch his shadow dance. He may
 be able to teach you some of his ways..
 ~
-2|512|1024|32768|16777216 0 200 S
+16811522 0 200 S
 53 0 -40 6d10+490 4d6+4
 0 0
 8 8 1
+< human~ common~
 & 20 'teacher base'
 & 80 'combat knowledge'
 & 80 'unarmed combat knowledge'
@@ -787,19 +908,23 @@ be able to teach you some of his ways..
 & 30 'brawler base'
 & 30 'artist base'
 & 30 'monk base'
+MobHeight 190
+MobWeight 110
+
 #30256
 psionic woman master~
 the Psionic master~
 A woman in flowing robes levitates before you.
 ~
-The psionic master seems at one with his surroundings as she floats
+The psionic master seems at one with her surroundings as she floats
 effortlessly before you. Before you can speak, a reply to your questions
-appears in your minds eye. You could well learn a great deal here.
+appears in your mind's eye. You could well learn a great deal here.
 ~
-2|512|1024|32768|16777216 0 200 S
+16811522 524288 200 S
 53 0 -40 6d10+490 4d6+4
 0 0
-8 8 1
+8 8 2
+< human~ common~
 & 20 'teacher base'
 & 80 'mental defense disciplines'
 & 80 'matter control disciplines'
@@ -816,6 +941,7 @@ appears in your minds eye. You could well learn a great deal here.
 & 30 'psionic base'
 & 30 'infernalist base'
 & 30 'witch base'
+
 #30257
 shifter background shimmer presence shapeshifter~
 the shifter~
@@ -826,14 +952,16 @@ chameleon form, shapeshifters are nearly impossible to spot and are
 greatly feared in battle. This rare encounter may prove a great learning
 opportunity.
 ~
-64|512|1024|32768|16777216 8 200 S
+16811584 8 200 S
 53 0 -40 6d10+490 4d6+4
 0 0
 8 8 1
+< human~ common~
 & 20 'teacher base'
 & 80 'morphing knowledge'
 & 30 'vampire base'
 & 30 'werewolf base'
+
 #30258
 tim timothy tinker~
 Tim the Tinker~
@@ -845,10 +973,12 @@ more than rescuing old, tired equipment from the scrap heap.   He welcomes
 you to his establishment and asks you just to let him know if you want him
 to REPAIR something.
 ~
-2|32768|262144|16777216 0 800 S
+17072130 0 800 S
 49 0 20 6d10+390 1d8+12
 0 0
 8 8 1
+< human~ common~
+
 #30259
 gorn blacksmith smithy~
 Gorn the Blacksmith~
@@ -858,14 +988,16 @@ Gorn is Kerofk's blacksmith. His spectacles hang low on his nose, allowing
 him to look over them as you approach. His orderly workshop provides a
 welcoming abode for those who wish to use his tools or simply converse.
 ~
-2|64|512|1024|32768|16777216 8 200 S
+16811586 8 200 S
 53 0 -40 6d10+490 4d6+4
 0 0
 8 8 1
+< human~ common~
 & 20 'teacher base'
 & 80 'weaponsmithing'
 & 80 'armoursmithing'
 & 80 'defense knowledge'
+
 #30260
 dragonhoard clerk banker~
 the Dragonhoard clerk~
@@ -875,10 +1007,11 @@ A kindly-looking man, he peers cheerfully at you over the brims of his half-moon
 spectacles.  He will be happy to assist you with any of your vault or bank account
 related inquiries.
 ~
-2|32768|524288|16777216 0 800 S
+17334274 0 800 S
 49 0 20 6d10+390 1d8+12
 0 0
 8 8 1
+< human~ common~
 
 #0
 
@@ -889,7 +1022,7 @@ white glove~
 a white glove~
 There is a small white glove on the ground here.~
 ~
-3 64 1|16384
+3 64 16513
 15~ 25~ 25~ identify~
 1 52500 0
 E
@@ -897,6 +1030,7 @@ white glove~
 This white glove looks rather like its worth no protection
 what-so-ever.
 ~
+
 #30201
 crystal shard~
 a crystal shard~
@@ -1222,9 +1356,10 @@ space warp wand space-warp~
 the space-warp wand~
 A wand might be here.~
 ~
-15 64 1
+15 64 16385
 200~ 0~ 0~ 0~
 1 50000 0
+
 #30232
 elite sword~
 an elite sword~
@@ -2481,7 +2616,7 @@ D0
 S
 #30244
 The Fortress~
-Wow! This place is better defended that some castles you've seen.
+Wow! This place is better defended than some castles you've seen.
 In case Kerofk ever falls, this place will surely be the last to go,
 for this inn lives up to its name: 15 foot high walls, crenellations,
 arrow slits...its a remarkable bit of engineering.  As you walk in,
@@ -2625,7 +2760,7 @@ This is Guildmistress Leonna's office.  It is bright and cheery,
 with a roaring fire in a fireplace and several songbirds in cages
 providing color.  Her desk is spotless but for some work she was just
 at a moment ago.  Black satin-covered chairs are arranged for comfort
-of her guests, and you have a sudden urge to just sit and rest snd
+of her guests, and you have a sudden urge to just sit and rest and
 perhaps talk a bit.
 ~
 0 8|1024 0
@@ -2651,7 +2786,7 @@ S
 The Mages' Library~
 The first thing you notice about this room, (other than the
 countless number of books inside), is the fact that the inside of this
-room couldn't possible fit into the building.  Hmm, you never can tell
+room couldn't possibly fit into the building.  Hmm, you never can tell
 with those mages.  The books seem very well organized by the 'Tewey
 Teleportation System', another one of those mage gimmicks.  You wonder
 what you'd like to read.
@@ -3019,7 +3154,7 @@ S
 #30273
 Blacksmiths Foundry~
 A brick foundry houses the local blacksmith. Tools are neatly stacked
-next to the forge and anvil, and raw matierals are heaped into piles
+next to the forge and anvil, and raw materials are heaped into piles
 across the western wall.
 ~
 0 8 0
@@ -4031,7 +4166,7 @@ Temple of MouseRider~
 Here you are again at the Temple of MouseRider, through a bizarre
 twist of space.  The main entrance seems to be gone, however...
    MouseRider is clutching one of the shards of the destroyed orb.  He
-laughs evilly as he takes a vicious dagger and disembowls himself,
+laughs evilly as he takes a vicious dagger and disembowels himself,
 spilling organs all over his feet and the floor.
    'Fools!'  he cries, 'I am now an immortal, I am now a liche!!'  He
 laughs, and directs his minions to attack!
@@ -4396,8 +4531,8 @@ S
 #30353
 House of Pugilism~
 Upon entering the house you notice it is one big training yard. Heavy
-weights line the walls, and a roped of section in the middle of the room
-forms what look like a ring for fighting. The ai is rich with the scent of
+weights line the walls, and a roped off section in the middle of the room
+forms what looks like a ring for fighting. The air is rich with the scent of
 bodily odour. Torches adorn the walls, and you see a few trainees
 shadow boxing beneath them.
 ~
@@ -4715,6 +4850,9 @@ S
 0
 
 #SPECIALS
+N 30241 1 spec_vampire
+N 30241 2 spec_demon
+P 30241 70 30 0
 M  30240        spec_demon      storm demon
 S
 

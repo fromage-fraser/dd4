@@ -16544,3 +16544,75 @@ sequence. Fix only the agreed small wording errors. Question-mark title
 28069 loses its question mark for a stable media name; retain the GUI's
 other literal punctuation and old filename aliases. Measurements remain
 whole descriptive cm/kg;0 means unspecified. No materials pass.
+
+Kerofk
+------
+Kerofk adds sentinel_beast, radiant_light, crystal_orb and edimmu on
+existing bodies. The catalogue now has 44 body rows, 694 archetypes,
+73 traits and 158 Scribe special names. No new species, trait identifier,
+active special, ACT bit or native area field is needed.
+
+The sentinel beast is a horned, clawed wolf-like quadruped. Its ordinary
+attack chooses among fangs, claws and horns; it does not get an extra hit.
+It shares the wolf's armour -3 and existing head-trauma rules. Typical
+dimensions are 110cm shoulder height, 90kg and 190cm length, Medium.
+
+Radiant light is conscious, soulful, flying and analgic. It has no fixed
+head, eyes, limbs, blood or corpse. Eye absence does not set Blind; this
+is magical light, not a blinded animal. It has no new electrical attack
+or blinding power. Its length is 100cm, Small; height and mass are unknown.
+
+The crystal orb is a flying, mindless inorganic object: Bloodless,
+Analgic and Soulless, with no active special. Its dimensions are
+30cm/35kg/30cm, Small. Do not substitute enchanted_orb, whose inherited
+healing service would change this quest object.
+
+The edimmu is conscious, soulful undead mist. It uses the ordinary
+ghost's semi-material phase and nonmagical immunity, not possession,
+life drain or complete magical immunity. Bloodless/Analgic does not
+mean Mindless/Soulless. Its manifested tendrils use PART_ARMS and
+PART_TENTACLES, with BODY_NO_ARMS cancelled. Otherwise the existing
+usable-attack test would reject those tendrils. NATURAL_DAMAGE_TYPE
+makes their ordinary contact pierce rather than use the usual whip
+slash. It has no fixed head, heart or legs, and no corpse. Length is
+180cm, Medium; height and mass remain unknown. This is a DD4 adaptation
+informed by Kerofk's P&P origin, not a new full sourcebook power package.
+
+The Guardian Wisp reuses mistling, retaining a mind and soul. The lich
+inherits native lich defences, fear and spec_lich; it can speak, remains
+corpse-free and is male like the mortal MouseRider stage. Those stages
+remain separate mobs without a new transformation script. Tiersten uses
+vampire with an individual 70% spec_vampire / 30% spec_demon mix, not
+master vampire. Storm demons reuse winged_demon, keep spec_demon and
+use individual 190cm/60kg/Medium dimensions. Hellhounds and goblins reuse
+their existing anatomy, breath and sunlight rules.
+
+Keep ordinary human roles as humans, including the furtive bookseller
+and the shifter teacher's underlying body. A reptilian portrait may show
+the teacher's guise; it does not install player-form machinery on an NPC.
+Korino and Bungle Fleecem have normal human bodies instead of the old
+15000/8000 body masks. Sosivia loses only undefined ACT value16. The
+psionic teacher is female and Flying, matching her described levitation.
+
+Boss:30239. Elite:30241. Rare:30201,30217,30219,30223,30229,30242.
+All other53 remain Common. Rank multiplies HP once. Ben190cm/140kg,
+the herbalist165cm/60kg, Council Guards190cm/100kg and pugilist190cm/110kg
+are individual descriptive overrides, not new HUGE flags. All dimensions
+use whole cm/kg;0 means unspecified, never a fractional weight.
+
+White glove30200 gains HANDS while keeping HOLD, its charged Identify
+wand type and statistics. Space-warp wand30231 gains HOLD while keeping
+its container type and capacity200. Existing equipment slots do not move.
+Keep all other objects, materials, shops, prices, exact lesson lists,
+games, services, numerical combat fields, aggression/passivity, WIMPY,
+caps, resets, room flags, locks and quest paths. Shared tobacconist82
+and paid recall room30234 remain unchanged. No materials pass is made.
+
+There is no maintained matching Kerofk.src. Disposable conversions still
+test authoring without adding a new maintained source. For any current
+pair, update both files and check both directions on Windows or Linux:
+  python builder/scribe/are2src.py server/area/example.are example.src
+  perl builder/scribe/scribe.pl example.src example.are
+Do not flatten inherited masks; native individual masks XOR against the
+chosen archetype. Preserve literal dd-gui filename punctuation and old
+aliases when repairing media names.

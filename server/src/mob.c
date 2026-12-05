@@ -8161,6 +8161,47 @@ const struct mob_type mob_table[MAX_MOB] =
                 100, 35, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        /* Kerofk uses these bodies without changing their individual jobs. */
+        {
+                "sentinel_beast", "quadrupedal_mammal", "icon1", "icon2",
+                0, 0,
+                PART_TAIL | PART_CLAWS | PART_FANGS | PART_HORNS | PART_PAWS, PART_CLAWS | PART_FANGS | PART_HORNS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                110, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 190
+        },
+        {
+                "radiant_light", "mysterious_being", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_BLOODLESS | BODY_ANALGIC, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 100
+        },
+        {
+                "crystal_orb", "limbless_construct", "icon1", "icon2",
+                ACT_OBJECT, AFF_FLYING | AFF_MINDLESS,
+                BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                30, 35, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 30
+        },
+        {
+                "edimmu", "mysterious_being", "icon1", "icon2",
+                ACT_UNDEAD, AFF_FLYING,
+                BODY_NO_ARMS | PART_ARMS | PART_TENTACLES | BODY_BLOODLESS | BODY_ANALGIC, PART_TENTACLES,
+                0, 0, RES_NONMAGIC,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_SEMI_MATERIAL,
+                CREATURE_FAMILY_NONE, 180
         }
 };
 
@@ -9996,6 +10037,11 @@ static const CREATURE_TRAIT_CHANGE platinum_dragon_trait_changes[] =
         {CREATURE_TRAIT_NATURAL_ARMOUR, -20}
 };
 
+static const CREATURE_TRAIT_CHANGE edimmu_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_DAMAGE_TYPE, NATURAL_DAMAGE_PIERCE}
+};
+
 /* Add body defaults here when a reviewed species needs them. */
 static const CREATURE_TRAIT_CHANGE detached_body_parts_traits[] =
 {
@@ -10389,6 +10435,8 @@ static const CREATURE_TRAIT_CHANGE marble_limb_traits[] =
 
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
+        {"sentinel_beast", "wolf", NULL, 0},
+        {"edimmu", NULL, edimmu_trait_changes, TRAIT_ITEMS(edimmu_trait_changes)},
         {"metal_guardian", NULL, metal_guardian_trait_changes, TRAIT_ITEMS(metal_guardian_trait_changes)},
         {"half_elf", NULL, half_elf_trait_changes, TRAIT_ITEMS(half_elf_trait_changes)},
         {"alaghi", NULL, alaghi_trait_changes, TRAIT_ITEMS(alaghi_trait_changes)},

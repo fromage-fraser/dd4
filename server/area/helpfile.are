@@ -761,6 +761,7 @@ See 'HELP SUBCLASSES' for more information on subclasses.
 
 0 CHANGES~
 {WDecember 2026{x
+- Kerofk species/ranks added; anatomy, levitation and two item wear options corrected.
 - Auction leaders pay only the increase when raising their own bids.
 - Shops reject invalid wand and staff charge data when pricing items.
 - NOTELL blocks starting tells, not replies, and is separate from TELLMODE.
