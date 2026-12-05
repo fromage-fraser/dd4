@@ -5268,6 +5268,7 @@ char *pact_bit_name (unsigned long int vector)
         if ( vector & PLR_NO_EMOTE      ) return "no_emote";
         if ( vector & PLR_TARGETMODE    ) return "targetmode";
         if ( vector & PLR_NO_TELL       ) return "no_tell";
+        if ( vector & PLR_NOTELL        ) return "notell";
         if ( vector & PLR_LOG           ) return "logged";
         if ( vector & PLR_DENY          ) return "denied";
         if ( vector & PLR_FREEZE        ) return "frozen";

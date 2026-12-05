@@ -964,7 +964,8 @@ void do_tell(CHAR_DATA *ch, char *argument)
 
         if (is_silenced(ch)
         ||  (!IS_NPC(speaker)
-                && (speaker->silent_mode || IS_SET(speaker->act, PLR_NO_TELL))))
+                && (speaker->silent_mode || IS_SET(speaker->act, PLR_NO_TELL)
+                    || IS_SET(speaker->act, PLR_NOTELL))))
         {
                 send_to_char("Your message didn't get through.\n\r", ch);
                 return;

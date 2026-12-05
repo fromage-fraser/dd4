@@ -1363,12 +1363,14 @@ static void show_drink_contents(CHAR_DATA *ch, OBJ_DATA *obj)
 
         liquid = liquid_id_or_water(obj->value[2]);
 
-        sprintf(buf, "It's %s full of a %s liquid.\n\r",
-                obj->value[1] < obj->value[0] / 4
-                    ? "less than"
-                : obj->value[1] < 3LL * obj->value[0] / 4
-                    ? "about"
-                    : "more than",
+        sprintf(buf, "It's %sfull of a %s liquid.\n\r",
+                obj->value[1] >= obj->value[0]
+                    ? ""
+                : 4LL * obj->value[1] < obj->value[0]
+                    ? "less than half "
+                : 4LL * obj->value[1] < 3LL * obj->value[0]
+                    ? "about half "
+                    : "more than half ",
                 liq_table[liquid].liq_color);
 
         send_to_char(buf, ch);
@@ -5678,6 +5680,12 @@ void do_config(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
+                if (fSet && bit == PLR_AUTOWIELD && ch->class == CLASS_BRAWLER)
+                {
+                        send_to_char("Brawlers cannot autowield weapons!\n\r", ch);
+                        return;
+                }
+
                 if (fSet)
                 {
                         SET_BIT(ch->act, bit);
@@ -5787,20 +5795,7 @@ void do_spells(CHAR_DATA *ch, char *argument)
 
 void do_autowield(CHAR_DATA *ch, char *argument)
 {
-        char buf[MAX_STRING_LENGTH];
-
-        if (ch->class == CLASS_BRAWLER)
-                send_to_char("Brawlers cannot autowield weapons!\n\r", ch);
-        else
-        {
-                (IS_SET(ch->act, PLR_AUTOWIELD)
-                     ? sprintf(buf, "-autowield")
-                     : sprintf(buf, "+autowield"));
-
-                do_config(ch, buf);
-        }
-
-        return;
+        do_config(ch, IS_SET(ch->act, PLR_AUTOWIELD) ? "-autowield" : "+autowield");
 }
 
 void do_autoexit(CHAR_DATA *ch, char *argument)

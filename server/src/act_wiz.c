@@ -5680,17 +5680,17 @@ void do_notell(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if (IS_SET(victim->act, PLR_NO_TELL))
+        if (IS_SET(victim->act, PLR_NOTELL))
         {
-                REMOVE_BIT(victim->act, PLR_NO_TELL);
-                send_to_char("NO_TELL removed.\n\r", ch);
-                send_to_char("You can tell again.\n\r", victim);
+                REMOVE_BIT(victim->act, PLR_NOTELL);
+                send_to_char("NOTELL removed.\n\r", ch);
+                send_to_char("Your NOTELL restriction has been lifted.\n\r", victim);
         }
         else
         {
-                SET_BIT(victim->act, PLR_NO_TELL);
-                send_to_char("NO_TELL set.\n\r", ch);
-                send_to_char("You can't tell!\n\r", victim);
+                SET_BIT(victim->act, PLR_NOTELL);
+                send_to_char("NOTELL set.\n\r", ch);
+                send_to_char("You can't start tells. You can still reply.\n\r", victim);
         }
 
         return;

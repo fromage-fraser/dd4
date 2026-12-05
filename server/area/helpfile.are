@@ -761,6 +761,12 @@ See 'HELP SUBCLASSES' for more information on subclasses.
 
 0 CHANGES~
 {WDecember 2026{x
+- Auction leaders pay only the increase when raising their own bids.
+- Shops reject invalid wand and staff charge data when pricing items.
+- NOTELL blocks starting tells, not replies, and is separate from TELLMODE.
+- Changing clan membership clears pending LEAVE confirmation.
+- Scripted bribes refuse payment from players the recipient cannot see.
+- Full drinks display correctly; Brawlers cannot enable AutoWield via CONFIG.
 - Draagdim species/ranks added; equipment, healer orbs and ego-item authoring fixed.
 - Deathtrap Dungeon species/ranks added; trial rewards, scripts and equipment fixed.
 - Mount Doom creatures use species/ranks; missing inhabitants and equipment corrected.
@@ -4377,9 +4383,9 @@ underwater.
 
 
 0 'POISON WEAPON'~
-Syntax: poison <<weapon>
+Syntax: poison weapon <<weapon>
 
-Create a deadly poison that can be poured onto any weapon, rendering it
+Create a deadly poison that can be poured onto a bladed weapon, rendering it
 more deadly.  This skill is not easy, however, because the poison itself
 requires special ingredients, and you must be steady of hand and
 clear of mind.
@@ -4689,8 +4695,8 @@ Syntax: silence <<character>
 
 NOEMOTE, NOTELL, and SILENCE are used to muffle other characters, by
 preventing them from emoting, telling, and using channels, respectively.
-Characters who are notelled will also not receive those forms of
-communication.
+NOTELL blocks starting new tells. It does not block receiving tells or
+using REPLY. TELLMODE remains a separate player preference.
 ~
 
 102 MLOAD OLOAD~
@@ -6483,9 +6489,9 @@ off.
 0 TELLMODE 'TELL MODE'~
 Syntax: tellmode
 
-Toggles whether you will receive TELL messages from other players.
-Immortals will still be able to send TELLs to you, however.  You can use
-REPLY if you have tellmode set, too.
+Toggles whether you can start TELLs and receive TELLs from other players.
+Immortals can still send TELLs to you, and you can still use REPLY.
+TELLMODE does not change an immortal's NOTELL restriction.
 ~
 
 0 HERO~

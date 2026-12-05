@@ -863,7 +863,7 @@ struct auction_data
         int going;         /* 1,2, sold */
         int pulse;         /* how many pulses (.25 sec) until another call-out ? */
         int reserve;       /* Reserve price */
-        bool from_bank;    /* TRUE if bet was placed from bank funds (else from purse) */
+        int bank_bet;      /* Platinum funded from bank; remaining bet came from purse. */
 };
 
 /*
@@ -2740,6 +2740,7 @@ extern DIR_DATA directions[MAX_DIR];
 #define PLR_AFK BIT_26
 #define PLR_AUTOWIELD BIT_27
 #define PLR_AUTOCOIN BIT_28 /* Automatically loot coins; Gez */
+#define PLR_NOTELL BIT_29 /* Immortal restriction on initiating TELL. */
 
 /*
  * Status bits
