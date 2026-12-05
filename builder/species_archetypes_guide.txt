@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 5 December 2026
-Based on master 0d9af9c5ff8ef0f6554eab3d0484baa22ee347aa (PR #1053),
-with the accompanying Draagdim changes.
+Based on master ff37c01ca82a13c8cc719e8471778d27a6c7651b (PR #1055),
+with the accompanying Kerofk changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 44 bodies, 690 archetypes, 73 internal traits
+The current tables contain 44 bodies, 694 archetypes, 73 internal traits
 and 158 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 690, so this single example would make 691.
+guide's checked revision it is 694, so this single example would make 695.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 690.
+valid index. This example would receive index 694.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 690;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 694;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 690; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 694; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-44 body rows, 690 archetype rows, 73 internal traits and 158 Scribe
+44 body rows, 694 archetype rows, 73 internal traits and 158 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -9555,7 +9555,7 @@ Draagdim
 
 Draagdim uses six new archetypes on existing bodies: metal_guardian,
 half_elf, alaghi, living_whirlpool, platinum_dragon and vorc. The catalogue
-has 44 body rows, 690 archetype rows, 73 traits and 158 Scribe special names.
+has 44 body rows, 694 archetype rows, 73 traits and 158 Scribe special names.
 No new body, trait identifier, special function, ACT bit or native field
 is added. Most residents are ordinary humans with individual jobs.
 
@@ -9625,6 +9625,78 @@ sequence. Fix only the agreed small wording errors. Question-mark title
 28069 loses its question mark for a stable media name; retain the GUI's
 other literal punctuation and old filename aliases. Measurements remain
 whole descriptive cm/kg;0 means unspecified. No materials pass.
+
+Kerofk
+------
+Kerofk adds sentinel_beast, radiant_light, crystal_orb and edimmu on
+existing bodies. The catalogue now has 44 body rows, 694 archetypes,
+73 traits and 158 Scribe special names. No new species, trait identifier,
+active special, ACT bit or native area field is needed.
+
+The sentinel beast is a horned, clawed wolf-like quadruped. Its ordinary
+attack chooses among fangs, claws and horns; it does not get an extra hit.
+It shares the wolf's armour -3 and existing head-trauma rules. Typical
+dimensions are 110cm shoulder height, 90kg and 190cm length, Medium.
+
+Radiant light is conscious, soulful, flying and analgic. It has no fixed
+head, eyes, limbs, blood or corpse. Eye absence does not set Blind; this
+is magical light, not a blinded animal. It has no new electrical attack
+or blinding power. Its length is 100cm, Small; height and mass are unknown.
+
+The crystal orb is a flying, mindless inorganic object: Bloodless,
+Analgic and Soulless, with no active special. Its dimensions are
+30cm/35kg/30cm, Small. Do not substitute enchanted_orb, whose inherited
+healing service would change this quest object.
+
+The edimmu is conscious, soulful undead mist. It uses the ordinary
+ghost's semi-material phase and nonmagical immunity, not possession,
+life drain or complete magical immunity. Bloodless/Analgic does not
+mean Mindless/Soulless. Its manifested tendrils use PART_ARMS and
+PART_TENTACLES, with BODY_NO_ARMS cancelled. Otherwise the existing
+usable-attack test would reject those tendrils. NATURAL_DAMAGE_TYPE
+makes their ordinary contact pierce rather than use the usual whip
+slash. It has no fixed head, heart or legs, and no corpse. Length is
+180cm, Medium; height and mass remain unknown. This is a DD4 adaptation
+informed by Kerofk's P&P origin, not a new full sourcebook power package.
+
+The Guardian Wisp reuses mistling, retaining a mind and soul. The lich
+inherits native lich defences, fear and spec_lich; it can speak, remains
+corpse-free and is male like the mortal MouseRider stage. Those stages
+remain separate mobs without a new transformation script. Tiersten uses
+vampire with an individual 70% spec_vampire / 30% spec_demon mix, not
+master vampire. Storm demons reuse winged_demon, keep spec_demon and
+use individual 190cm/60kg/Medium dimensions. Hellhounds and goblins reuse
+their existing anatomy, breath and sunlight rules.
+
+Keep ordinary human roles as humans, including the furtive bookseller
+and the shifter teacher's underlying body. A reptilian portrait may show
+the teacher's guise; it does not install player-form machinery on an NPC.
+Korino and Bungle Fleecem have normal human bodies instead of the old
+15000/8000 body masks. Sosivia loses only undefined ACT value16. The
+psionic teacher is female and Flying, matching her described levitation.
+
+Boss:30239. Elite:30241. Rare:30201,30217,30219,30223,30229,30242.
+All other53 remain Common. Rank multiplies HP once. Ben190cm/140kg,
+the herbalist165cm/60kg, Council Guards190cm/100kg and pugilist190cm/110kg
+are individual descriptive overrides, not new HUGE flags. All dimensions
+use whole cm/kg;0 means unspecified, never a fractional weight.
+
+White glove30200 gains HANDS while keeping HOLD, its charged Identify
+wand type and statistics. Space-warp wand30231 gains HOLD while keeping
+its container type and capacity200. Existing equipment slots do not move.
+Keep all other objects, materials, shops, prices, exact lesson lists,
+games, services, numerical combat fields, aggression/passivity, WIMPY,
+caps, resets, room flags, locks and quest paths. Shared tobacconist82
+and paid recall room30234 remain unchanged. No materials pass is made.
+
+There is no maintained matching Kerofk.src. Disposable conversions still
+test authoring without adding a new maintained source. For any current
+pair, update both files and check both directions on Windows or Linux:
+  python builder/scribe/are2src.py server/area/example.are example.src
+  perl builder/scribe/scribe.pl example.src example.are
+Do not flatten inherited masks; native individual masks XOR against the
+chosen archetype. Preserve literal dd-gui filename punctuation and old
+aliases when repairing media names.
 
 APPENDIX A. CURRENT BODY SPECIES
 ================================
@@ -11172,7 +11244,7 @@ INSECT_SWARM (4)
   [677] maggot_swarm: h/w/l 10 / ? / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison_contact; policy auto
-LIMBLESS_CONSTRUCT (21)
+LIMBLESS_CONSTRUCT (22)
 -----------------------
   [ 54] animated_vase: h/w/l 40 / 3 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11235,6 +11307,9 @@ LIMBLESS_CONSTRUCT (21)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [631] meat_carcass: h/w/l ? / 200 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [692] crystal_orb: h/w/l 30 / 35 / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 LIMBLESS_INVERTEBRATE (22)
@@ -11334,7 +11409,7 @@ MYRIAPOD (3)
   [507] giant_centipede: h/w/l ? / ? / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison_bite; policy auto
-MYSTERIOUS_BEING (14)
+MYSTERIOUS_BEING (16)
 ---------------------
   [ 32] animated_mist: h/w/l ? / ? / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11377,6 +11452,12 @@ MYSTERIOUS_BEING (14)
         specials none; policy auto
   [609] comet_being: h/w/l ? / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [691] radiant_light: h/w/l ? / ? / 100; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [693] edimmu: h/w/l ? / ? / 180; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase semi_material
         specials none; policy auto
 PLANT (15)
 ----------
@@ -11470,7 +11551,7 @@ QUADRUPEDAL_HYBRID (9)
   [555] rust_monster: h/w/l 91 / 100 / 152; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_rust_monster; policy auto
-QUADRUPEDAL_MAMMAL (70)
+QUADRUPEDAL_MAMMAL (71)
 -----------------------
   [  1] goat: h/w/l 70 / 55 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11680,6 +11761,9 @@ QUADRUPEDAL_MAMMAL (70)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [673] shedu: h/w/l 150 / 350 / 240; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [690] sentinel_beast: h/w/l 110 / 90 / 190; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 QUADRUPEDAL_REPTILE (10)
@@ -12831,8 +12915,8 @@ Natural part selection and an equipped weapon are separate mechanisms.
 SOURCE AND VALIDATION NOTES
 ===========================
 Owning source revision:
-  https://github.com/fromage-fraser/dd4/commit/0d9af9c5ff8ef0f6554eab3d0484baa22ee347aa
-  Base PR1053 plus the accompanying Draagdim changes.
+  https://github.com/fromage-fraser/dd4/commit/ff37c01ca82a13c8cc719e8471778d27a6c7651b
+  Base PR1055 plus the accompanying Kerofk changes.
 
 Current catalogues are extracted through the actual C template resolver
 and current Scribe maps. Both tables include their reserved entries.
@@ -12840,7 +12924,7 @@ The complete tutorial body/archetype/trait snippets are compiled and
 resolved in an isolated check, and the minimal Scribe source exports.
 New creature definitions still need development-world testing before use.
 
-With this Draagdim revision, the conversion covers
-138/153 areas (90.2%) and 3,229/4,131 definitions (78.2%).
+With this Kerofk revision, the conversion covers
+139/153 areas (90.8%) and 3,290/4,131 definitions (79.6%).
 
 END OF GUIDE

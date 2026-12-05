@@ -203,7 +203,8 @@ my %mob_archetype = map { $_ => 1 } qw/
     acid_burrower air_demon air_dragon_elemental animated_refuse animated_stone_giant beastman demi_dragon earth_demon earth_dragon_elemental elemental_golem fire_dragon_elemental fire_orb greater_demon half_giant ice_giant_elemental lotus_elf riddle_imp slimer spider_centaur stone_dragon_statue storm_giant water_demon water_dragon_elemental winged_mutant
     adult_red_dragon cloud_giant shedu mutant_humanoid naga
     animated_stuffed_bird maggot_swarm giant_fly mirror_demon bloodbeast troglodyte giant_spore_ball tyrannosaur
-    metal_guardian half_elf alaghi living_whirlpool platinum_dragon vorc scaled_demon stomach_dragon stone_devil
+    metal_guardian half_elf alaghi living_whirlpool platinum_dragon vorc
+    sentinel_beast radiant_light crystal_orb edimmu scaled_demon stomach_dragon stone_devil
 /;
 
 my %mob_act = (
