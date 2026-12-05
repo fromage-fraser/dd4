@@ -16952,3 +16952,98 @@ losing individual XOR, ranks, dimensions, scripts, equipment or metadata:
 
 With this Hive revision, coverage is 144/153 areas (94.1%) and
 3,547/4,131 mobile definitions (85.9%).
+
+Arcanum Castle
+--------------
+This revision adds nine archetypes on existing bodies: scarren, moogle,
+gerbil, stork, anteater, budong, adult_gold_dragon, ice_wibble and
+giant_caterpillar. The catalogue has 44 body rows, 744 archetype rows,
+73 internal traits and 159 Scribe special names, including reserved rows.
+No new body, trait ID, special function or area-file field is required.
+
+Scarren is a living, speaking scaled humanoid with claws and existing
+natural_armour -2. Its skin does not imply heat powers or fire resistance.
+Moogle is a small living, speaking, handed humanoid with wings and flight:
+the ten variants explicitly hover. Colours stay individual, and only the
+healer keeps its original full adept override; generic moogles gain no
+healing or other spell special.
+
+Gerbil is a small rodent with paws, tail and an ordinary bite, without
+speech or venom. Stork has feathers, beak, wings and claws, but remains
+grounded by default: wings do not automatically mean AFF_FLYING. Anteater
+has four legs, foreclaws, a long tongue and tail, without fangs or venom.
+Budong uses the approved worm-like, headed, eyed, fanged-maw interpretation
+with HUGE and no arms, legs or speech. Its existing spec_swallow refuses
+HUGE targets but permits merely Large targets. Its exact height, weight
+and length remain unspecified; zero metadata means unknown.
+
+The adult gold dragon has HUGE, flight, swimming, fire/poison immunity,
+magic resistance and the existing anatomical fire/gas breath. It does not
+inherit ancient-age fear or mage casting. Ice Wibble is the approved
+wingless scaled quadruped with eyes, tail, HUGE, cold resistance and the
+existing anatomical frost breath; it has no flight or extra magic. Giant
+caterpillar is a soft living insect with many legs/prolegs and HUGE,
+without arms, speech, venom, web or swallow. Keep its individual flaming
+shield, mount flag and forced-sitting program.
+
+Ordinary castle people use human. The one-foot black critter uses
+small_humanoid without a guessed racial power package. Teacher 26017,
+prisoners 26058-26061/26063 and disintegration monster 26055 use
+medium_humanoid because their race is unspecified. The monster is living;
+the powder in its description suggests destroyed equipment, not a stone
+or powder body. Its male sex now agrees with the authored He/him.
+
+The cloaked figure and Reaper use conscious, soul-bearing planar_avatar,
+without inferred undeath. Keep the figure's original NO_CORPSE and the
+Reaper's original corpse permission. The reaper archetype is a plant and
+is not this creature. Phzeg uses the approved dwarf interpretation,
+including its existing defences and training traits. The invisible
+give-up controller retains WIZINVIS, level 201, its reset chain and
+original fight permission: cancel inherited NO_FIGHT on the individual.
+
+Encounter rank is separate from physical size. Keep Rare 26003 and Elite
+26062/26063; add Rare 26016/26017/26018/26070, Elite 26049/26050 and Boss
+26023. Totals are 58 Common, five Rare, four Elite and one Boss. The
+level-one teacher 26019 remains the intended Common decoy whose death
+loads 26023 wielding 26090 in room 26080. His revealed form stays the same
+155cm/55kg body. Milo stays an ordinary 50cm/25kg/90cm dog at level 198;
+Tweety stays 8cm high and 16cm long with weight unspecified, and remains
+mountable. Neither level nor rank is a reason to enlarge a creature.
+
+Keep all original aggression/passivity and sentinel distinctions,
+defensive affects, numerical combat inputs, reset placements/caps,
+equipment, services and materials. The five warrior overrides, healer's
+adept override and archmage override retain their full original strength.
+The cloaked figure's fire breath and Nykkard's any-breath use existing
+head-aware wrappers. Keep Nykkard's random movement, Milo's self-heal,
+the hero gate, riddle answers and the give-up scripts.
+
+Vorc now has one speech_prog any yes yes. yeah yeah. reward handler.
+Yes/yes./yeah/yeah. are aliases, 100 alone is not an answer, and a single
+utterance pays once. Keep the two rings 26034, plate 26048, crystal 26061
+and transfer to 26002. Disintegration monster's 10-percent fight command
+now uses cast disintegrate $n, the existing spell name; its separate
+60-percent misses message stays. Combining Vorc's duplicate handlers
+reduces the program count from 57 to 56 without dropping a reward.
+
+Only the approved local prose corrections and room 26148's punctuation
+change accompany this conversion. Its title is now Finally, a door that
+{YISN'T{x locked... kidding!; the description, exits, locks and flags stay.
+All 89 objects, including black powder 26032 shared with Omu, stay intact.
+There is no materials pass.
+
+No current matching arcanum.src exists. An imported source is a disposable
+validation copy, not a new maintained source. For a real current source
+pair, update both files and verify both directions without flattening
+inheritance or losing raw XOR, ranks, dimensions, scripts, equipment,
+resets or metadata. From the project root, using disposable output paths:
+  python builder/scribe/are2src.py server/area/arcanum.are /tmp/arcanum-check.src
+  perl builder/scribe/scribe.pl /tmp/arcanum-check.src /tmp/arcanum-roundtrip.are
+On Windows PowerShell:
+  python .\builder\scribe\are2src.py .\server\area\arcanum.are "$env:TEMP\arcanum-check.src"
+  perl .\builder\scribe\scribe.pl "$env:TEMP\arcanum-check.src" "$env:TEMP\arcanum-roundtrip.are"
+All four other current authored source exports must remain unchanged.
+
+With this Arcanum revision, coverage is 145/153 areas (94.8%) and
+3,615/4,131 mobile definitions (87.5%), leaving eight areas and 516
+definitions. Verified completion advances only after the merge is checked.

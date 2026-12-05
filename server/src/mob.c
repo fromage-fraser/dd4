@@ -8617,6 +8617,97 @@ const struct mob_type mob_table[MAX_MOB] =
                 275, 225, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_TROLL, MOB_TEMPLATE_UNSET
+        },
+        /* Approved Arcanum bodies keep encounter behaviour individual. */
+        {
+                "scarren", "humanoid", "icon1", "icon2",
+                0, 0,
+                PART_SCALES | PART_CLAWS, PART_CLAWS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                175, 75, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "moogle", "humanoid", "icon1", "icon2",
+                0, AFF_FLYING,
+                PART_WINGS, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                30, 2, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "gerbil", "quadrupedal_mammal", "icon1", "icon2",
+                0, 0,
+                PART_TAIL | PART_CLAWS | PART_FANGS | PART_PAWS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                5, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 12
+        },
+        {
+                "stork", "bird", "icon1", "icon2",
+                0, 0,
+                PART_CLAWS, PART_CLAWS | PART_BEAK,
+                0, 0, 0,
+                0, 0, 0, 0,
+                100, 4, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 110
+        },
+        {
+                "anteater", "quadrupedal_mammal", "icon1", "icon2",
+                0, 0,
+                PART_LONG_TONGUE | PART_TAIL | PART_CLAWS, PART_CLAWS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                80, 40, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 200
+        },
+        {
+                "budong", "limbless_invertebrate", "icon1", "icon2",
+                0, 0,
+                BODY_HUGE | PART_FANGS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_swallow", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "adult_gold_dragon", "dragon", "icon1", "icon2",
+                0, AFF_DETECT_INVIS | AFF_DETECT_HIDDEN | AFF_INFRARED | AFF_FLYING | AFF_SWIM,
+                BODY_HUGE, 0,
+                RES_MAGIC, 0, RES_FIRE | RES_POISON,
+                0, 0, 0, 0,
+                300, 3000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_gold_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 1200
+        },
+        {
+                "ice_wibble", "quadrupedal_reptile", "icon1", "icon2",
+                0, 0,
+                BODY_HUGE, 0,
+                RES_COLD, 0, 0,
+                0, 0, 0, 0,
+                150, 300, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_frost_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 350
+        },
+        {
+                "giant_caterpillar", "insect", "icon1", "icon2",
+                0, 0,
+                BODY_HUGE, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                120, 350, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 600
         }
 };
 
@@ -10865,8 +10956,14 @@ static const CREATURE_TRAIT_CHANGE marble_limb_traits[] =
         {CREATURE_TRAIT_TORSO_ABSENT, 1}
 };
 
+static const CREATURE_TRAIT_CHANGE scarren_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -2}
+};
+
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
+        {"scarren", NULL, scarren_trait_changes, TRAIT_ITEMS(scarren_trait_changes)},
         {"mormogol", NULL, mormogol_trait_changes, TRAIT_ITEMS(mormogol_trait_changes)},
         {"copper_dragon", NULL, copper_dragon_trait_changes, TRAIT_ITEMS(copper_dragon_trait_changes)},
         {"werewolf_hybrid", NULL, werewolf_wolf_form_trait_changes, TRAIT_ITEMS(werewolf_wolf_form_trait_changes)},

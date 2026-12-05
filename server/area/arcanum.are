@@ -10,7 +10,7 @@ A castle door guard smiles at you.
 He's dressed in a standard issue uniform and doesn't appear to be concerned
 about anything.
 ~
-2|512 8 0 S
+514 8 0 S
 1 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -25,6 +25,7 @@ about anything.
    mpjunk key
 ~
 |
+< human~ common~
 
 #26002
 small black critter~
@@ -34,7 +35,7 @@ A small black critter scuttles around.
 Standing just a foot tall and so dark it seems to absorb light, it's
 the most wicked little thing you've ever seen.
 ~
-2|512|32768 8|32|2048|8388608 0 S
+33282 8390696 0 S
 1 0 0 0d0+0 0d0+0
 0 0
 0 0 0
@@ -57,6 +58,9 @@ the most wicked little thing you've ever seen.
    mptransfer $n 26021
 ~
 |
+< small_humanoid~ common~
+MobHeight 30
+MobWeight 3
 
 #26003
 cloaked figure~
@@ -65,9 +69,9 @@ A cloaked figure shifts slightly as you enter.
 ~
 He is cloaked from head to foot in dark garb and you can't make out any of his features.
 ~
-2|32768 2048 0 S
+32770 2048 0 S
 101 0 0 0d0+0 0d0+0
-64|256 0
+64 0
 0 0 1
 >all_greet_prog 100~
    mpecho Out of the silence a barely audible whisper rises up from the figure.
@@ -110,7 +114,7 @@ He is cloaked from head to foot in dark garb and you can't make out any of his f
 endif
 ~
 |
-< reserved~ rare~
+< planar_avatar~ rare~
 
 #26004
 cyan guard~
@@ -120,10 +124,11 @@ A {Ccyan{x guard stands here, guarding the door.
 Clad in sturdy {Ccyan{x armor from head to toe and with a sour expression
 on his face, he appears to take his job seriously.
 ~
-2|32 8|8388608 0 S
+34 8388616 0 S
 70 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26005
 purple guard~
@@ -133,10 +138,11 @@ A {Mpurple{x guard stands here, guarding the door.
 Clad in sturdy {Mpurple{x armor from head to toe and with a sour expression
 on his face, he appears to take his job seriously.
 ~
-2|32 8|8388608 0 S
+34 8388616 0 S
 70 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26006
 female servant~
@@ -150,6 +156,7 @@ She looks busy and ignores you when you try and talk to her.
 75 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< human~ common~
 
 #26007
 give up mob~
@@ -158,7 +165,7 @@ Transfers players out when they give up
 ~
 blah blah cant see him (note to self: REMEMBER TO FLAG WIZINVIS!)
 ~
-2|512|65536 0 0 S
+67174402 0 0 S
 201 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -166,6 +173,7 @@ blah blah cant see him (note to self: REMEMBER TO FLAG WIZINVIS!)
    mptransfer $n 26004
 ~
 |
+< script_controller~ common~
 
 #26008
 yellow guard~
@@ -175,10 +183,11 @@ A {Yyellow{x guard stands here, guarding the door.
 Clad in sturdy {Yyellow{x armor from head to toe and with a sour expression
 on his face, he appears to take his job seriously.
 ~
-2|32 8|8388608 0 S
+34 8388616 0 S
 70 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26009
 orange guard~
@@ -188,10 +197,11 @@ An {yorange{x guard stands here, guarding the door.
 Clad in sturdy {yorange{x armor from head to toe and with a sour expression
 on his face, he appears to take his job seriously.
 ~
-2|32 8|8388608 0 S
+34 8388616 0 S
 70 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26010
 green guard~
@@ -201,10 +211,11 @@ A {Ggreen{x guard stands here, guarding the door.
 Clad in sturdy {Ggreen{x armor from head to toe and with a sour expression
 on his face, he appears to take his job seriously.
 ~
-2|32 8|8388608 0 S
+34 8388616 0 S
 70 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26011
 male servant~
@@ -218,6 +229,7 @@ He looks busy and ignores you when you try and talk to him.
 80 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26012
 beginning combatant~
@@ -232,6 +244,7 @@ to be learning quickly.
 85 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26073
 beginning combatant~
@@ -246,6 +259,7 @@ to be learning quickly.
 85 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26074
 beginning combatant~
@@ -260,6 +274,7 @@ to be learning quickly.
 85 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26075
 beginning combatant~
@@ -274,6 +289,7 @@ to be learning quickly.
 85 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26076
 beginning combatant~
@@ -288,6 +304,7 @@ to be learning quickly.
 85 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26013
 intermediate combatant~
@@ -302,6 +319,7 @@ to be learning just as quickly.
 90 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< human~ common~
 
 #26014
 expert combatant~
@@ -319,6 +337,7 @@ He appears to be proficient in what he's doing and knows it.
    dirt $n
 ~
 |
+< human~ common~
 
 #26015
 master combatant~
@@ -331,6 +350,7 @@ His skill is, in a word, masterful.
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26016
 beginning combatants teacher~
@@ -338,25 +358,31 @@ the beginning combatant's teacher~
 The beginning combatant's teacher stands here looking fearsome.
 ~
 Scars criss-cross his face and arms, and he doesn't look overly friendly.
-He looks big and tuff.
+He looks big and tough.
 ~
 2 8192 0 S
 101 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ rare~
+MobHeight 190
+MobWeight 110
 
 #26017
 intermediate combatants teacher~
 the intermediate combatant's teacher~
 The intermediate combatant's teacher rests against the wall..
 ~
-Slightly smaller in stature then you'd expect, he has an unmistakable aura about
+Slightly smaller in stature than you'd expect, he has an unmistakable aura about
 him. You decide he looks intimidating after all.
 ~
-2 8192|16777216 0 S
+2 16785408 0 S
 102 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< medium_humanoid~ rare~
+MobHeight 160
+MobWeight 65
 
 #26018
 expert combatants teacher~
@@ -366,10 +392,11 @@ The expert combatant's teacher is going through fighting stances.
 He looks like he could kill you without breaking the rhythm of his poses he's
 going through.
 ~
-2 128|8192|16777216 0 S
+2 16785536 0 S
 103 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ rare~
 
 #26019
 master combatants teacher~
@@ -378,7 +405,7 @@ The master combatant's teacher sits here meditating.
 ~
 He looks..well, rather small. But he radiates...danger.
 ~
-2|512 8192|16384 0 S
+514 24576 0 S
 1 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -391,6 +418,9 @@ He looks..well, rather small. But he radiates...danger.
    mpforce master mpgoto 26080
 ~
 |
+< human~ common~
+MobHeight 155
+MobWeight 55
 
 #26020
 stable master~
@@ -404,6 +434,7 @@ one in charge of taking care of the mounts.
 87 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26021
 scarren~
@@ -411,12 +442,13 @@ a scarren~
 A scarren stands here, ready to kill you.
 ~
 He appears humanoid, with an elongated skull like a dog and
-claws. His skin appears to be scale-like and rather tuff.
+claws. His skin appears to be scale-like and rather tough.
 ~
-2|512 0 0 S
+514 0 0 S
 95 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< scarren~ common~
 
 #26022
 moogle~
@@ -426,7 +458,7 @@ A {wwhite{x moogle bobs up and down slightly.
 A small {Wwhite{x creature with tiny wings. It stands only about a foot tall,
 has small eyes and hovers a little above the ground.
 ~
-2|512 0 1000 S
+514 0 1000 S
 500 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -449,6 +481,7 @@ has small eyes and hovers a little above the ground.
    mpjunk key
 ~
 |
+< moogle~ common~
 
 #26023
 master combatants teacher~
@@ -458,7 +491,7 @@ The master combatant's teacher sits here meditating.
 He looks like death incarnate. He also looks like he's going to
 tear you apart, so why are you stopping to look at him? RUN!
 ~
-2|32|16384 524288 0 S
+16418 524288 0 S
 105 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -481,6 +514,9 @@ endif
    cast blindness $n
 ~
 |
+< human~ boss~
+MobHeight 155
+MobWeight 55
 
 #26024
 crazed gerbil~
@@ -489,10 +525,11 @@ a crazed gerbil lunges!
 ~
 A furry little rodent of surprisingly disturbing temperament.
 ~
-2|32|512 8|32|8388608 0 S
+546 8388648 0 S
 90 0 0 0d0+0 0d0+0
-4 0
+0 0
 0 0 2
+< gerbil~ common~
 
 #26025
 raging stork~
@@ -501,10 +538,11 @@ A raging stork tries to tear you apart!
 ~
 Its all beak, claws and feathers.
 ~
-2|32|512 8|32|8388608 0 S
+546 8388648 0 S
 91 0 0 0d0+0 0d0+0
-4 0
+0 0
 0 0 1
+< stork~ common~
 
 #26026
 bloodthirsty anteater~
@@ -513,27 +551,29 @@ An anteater tries to devour you!
 ~
 Its long nose and large body streak towards you with surprising speed.
 ~
-2|32|512 8|32|8388608 0 S
+546 8388648 0 S
 92 0 0 0d0+0 0d0+0
-4 0
+0 0
 0 0 2
+< anteater~ common~
 
 #26027
 budong~
 a budong~
 A HUGE monster tries to swallow you!
 ~
-This thing is massive! It's bigger then the entire castle! How it's in here
+This thing is massive! It's bigger than the entire castle! How it's in here
 you don't have time to think about, as it's trying to swallow you!
 ~
-2|32|512 8|32|8388608 0 S
+546 8388648 0 S
 95 0 0 0d0+0 0d0+0
-128 0
+0 0
 0 0 0
 >death_prog 100~
    mpoload 26038
 ~
 |
+< budong~ common~
 
 #26028
 explanation moogle~
@@ -543,7 +583,7 @@ a {Rred{x moogle stands here.
 A {Rred{x little creature with tiny wings. It stands only about a foot tall,
 has small eyes and hovers a little above the ground.
 ~
-2|512|32768 0 0 S
+33282 0 0 S
 1 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -553,6 +593,7 @@ say {Rthe riddles (like the one given to you here) to proceed and pay
 say {Rattention to the explanations.{x
 ~
 |
+< moogle~ common~
 
 #26029
 moogle~
@@ -562,7 +603,7 @@ a {Yyellow{x moogle.
 A {Yyellow{x one. It stands only about a foot tall,
 has small eyes and hovers a little above the ground.
 ~
-2|512 0 0 S
+514 0 0 S
 89 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -570,6 +611,7 @@ has small eyes and hovers a little above the ground.
    say {YEnter the portal. And hope you end up at the next test.{x
 ~
 |
+< moogle~ common~
 
 #26030
 moogle~
@@ -579,7 +621,7 @@ a {Ggreen{x moogle.
 A {Ggreen{x one. It stands only about a foot tall,
 has small eyes and hovers a little above the ground.
 ~
-2|512 0 1000 S
+514 0 1000 S
 87 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -602,6 +644,7 @@ has small eyes and hovers a little above the ground.
    mpjunk key
 ~
 |
+< moogle~ common~
 
 #26031
 a purple moogle~
@@ -611,7 +654,7 @@ a {Mpurple{x moogle flutters a bit.
 A {Mpurple{x one. It stands only about a foot tall,
 has small eyes and hovers a little above the ground.
 ~
-2|512 0 1000 S
+514 0 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -619,6 +662,7 @@ has small eyes and hovers a little above the ground.
    say {MLet your actions speak for you. Dispose of one of them.{x
 ~
 |
+< moogle~ common~
 
 #26032
 moogle~
@@ -628,7 +672,7 @@ a {Bblue{x moogle watches you.
 A {Bblue{x one. It stands only about a foot tall,
 has small eyes and hovers a little above the ground.
 ~
-2|512 0 0 S
+514 0 0 S
 81 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -638,6 +682,7 @@ has small eyes and hovers a little above the ground.
    say {Bto make the sacrifice.{x
 ~
 |
+< moogle~ common~
 
 #26033
 healer moogle~
@@ -648,10 +693,11 @@ Looks like the others, small with tiny wings. It stands only about a foot tall,
 has small eyes and hovers a little above the ground. This one is also
 {Wwhite{x.
 ~
-2|512 128 1000 S
+514 128 1000 S
 150 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< moogle~ common~
 
 #26034
 gray moogle~
@@ -661,7 +707,7 @@ A {dgray{x moogle hovers a tad.
 A {dgray{x one. It stands only about a foot tall,
 has small eyes and hovers a little above the ground.
 ~
-2|512 0 1000 S
+514 0 1000 S
 95 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -685,6 +731,7 @@ has small eyes and hovers a little above the ground.
    mpjunk key
 ~
 |
+< moogle~ common~
 
 #26035
 a moogle~
@@ -694,7 +741,7 @@ a {Wmoogle{x flies over your shoulder and lands in front of you.
 Yet another {Wwhite{x one. It stands only about a foot tall,
 has small eyes and hovers a little above the ground.
 ~
-2|512 0 789 S
+514 0 789 S
 99 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -733,6 +780,7 @@ has small eyes and hovers a little above the ground.
    mpjunk key
 ~
 |
+< moogle~ common~
 
 #26036
 vorc~
@@ -742,14 +790,14 @@ A vorc stands here, its pointy ears wobbling around a bit.
 It's E.T.'ish, with big pointy ears, and pink. It occasionally makes some
 high pitched screech-like sounds.
 ~
-2|512|32768 0 1000 S
+33282 0 1000 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 0
 >all_greet_prog 100~
    say (roughly translated){c <<Good job. You want prize now?>{x
 ~
->speech_prog 100 Yes.~
+>speech_prog any yes yes. yeah yeah.~
    mpoload 26034
    mpoload 26034
    give ring $n
@@ -761,19 +809,9 @@ high pitched screech-like sounds.
    mpecho {cThe vorc twitches its ears.{x
    mptransfer $n 26002
 ~
->speech_prog 100 Yeah.~
-   mpoload 26034
-   mpoload 26034
-   give ring $n
-   give ring $n
-   mpoload 26048
-   give plat $n
-   mpoload 26061
-   give crystal $n
-   mpecho {cThe vorc twitches its ears.{x
-   mptransfer $n 26002
-~
+
 |
+< vorc~ common~
 
 #26037
 king's guard~
@@ -791,13 +829,14 @@ he looks to be decently armed, if not really expecting any trouble.
    say {rFor the king!{x
 ~
 |
+< human~ common~
 
 #26038
 queen's guard~
 a queen's guard~
 A queen's guard patrols the halls.
 ~
-Wielding sturdier weapons and armor then you've seen to far you notice
+Wielding sturdier weapons and armor than you've seen so far you notice
 she looks to be decently armed, if not really expecting any trouble.
 ~
 0 0 0 S
@@ -808,26 +847,28 @@ she looks to be decently armed, if not really expecting any trouble.
    say {rFor the queen!{x
 ~
 |
+< human~ common~
 
 #26039
 king door guard~
 the kings door guard~
 The kings door guard stands here, guarding the kings and queens door.
 ~
-He is even more heavily armed then the other guards you've seen so far.
+He is even more heavily armed than the other guards you've seen so far.
 Looks like his function is to keep people from passing through the doors...
 ~
 2 128 0 S
 103 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26040
 queen door guard~
 the queen door guard~
 The queen's door guards stand here, guarding the kings and queens door.
 ~
-She is even more heavily armed then the other guards you've seen so far.
+She is even more heavily armed than the other guards you've seen so far.
 Chances are she's here to keep you from using the doors she's standing
 in front of.
 ~
@@ -835,6 +876,7 @@ in front of.
 103 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< human~ common~
 
 #26047
 visiting noble~
@@ -847,6 +889,7 @@ He looks rich. Expensive robe, rings and a really ugly hat.
 84 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #26048
 visiting noble~
@@ -859,6 +902,7 @@ She looks rich. Expensive dress, rings, necklace and everything else about her.
 84 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< human~ common~
 
 #26049
 king~
@@ -869,10 +913,11 @@ He's dressed in grand robes and a huge gold crown. He looks to hate wearing
 the crown, though. He occasionally fingers his side and you think you detect
 the shape of a sword under his robes.
 ~
-2 128|16777216 0 S
+2 16777344 0 S
 89 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ elite~
 
 #26050
 queen~
@@ -882,10 +927,11 @@ The queen stands here looking queenly.
 She's dressed in an extremely beautiful dress and a small gold crown. After a
 moment, you think you just see the hilt of a dagger sticking up from her bodice!
 ~
-2 128|16777216 0 S
+2 16777344 0 S
 87 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< human~ elite~
 
 #26052
 reaper~
@@ -898,6 +944,7 @@ Ever smiling, he doesn't seem to mind being stuck here for eternity.
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< planar_avatar~ common~
 
 #26053
 scruffy rat~
@@ -908,10 +955,11 @@ It's small and rodent looking, nothing too exciting. You've seen one rat,
 you've seen them all. Except for the kind that breath fire or are 40 feet
 tall, etc...
 ~
-4|512 32768 0 S
+516 32768 0 S
 1 0 0 0d0+0 0d0+0
-4|32 0
+0 0
 0 0 0
+< rat~ common~
 
 #26054
 scruffy rat~
@@ -922,10 +970,11 @@ It's small and rodent looking, nothing too exciting. You've seen one rat,
 you've seen them all. Except for the kind that breath fire or are 40 feet
 tall, etc...
 ~
-4|512 32768 0 S
+516 32768 0 S
 1 0 0 0d0+0 0d0+0
-4|32 0
+0 0
 0 0 0
+< rat~ common~
 
 #26055
 disintegration monster~
@@ -935,20 +984,21 @@ A {rdisintegration{x monster prepares to disintegrate you.
 He isn't wearing anything. Nothing at all...except...except for some fine
 fine powder that occasionally falls off him. Could that be......old equipment?
 ~
-2|512 0 0 S
+514 0 0 S
 98 0 0 0d0+0 0d0+0
 0 0
-0 0 0
+0 0 1
 >fight_prog 60~
    mpecho The disintegration monster's disintegrate misses you.
 ~
 >fight_prog 10~
-   cast disintegration $n
+   cast disintegrate $n
 ~
 >death_prog 100~
    mpoload 26042
 ~
 |
+< medium_humanoid~ common~
 
 #26056
 poor tormented man~
@@ -959,7 +1009,7 @@ He looks half dead. Blood runs from numerous wounds on left side while his
 right looks to be in perfect condition. Seems Krissy is tormenting him for
 as long as possible.
 ~
-2|512 256 1000 S
+514 256 1000 S
 1 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -969,6 +1019,7 @@ as long as possible.
    mptransfer all 26004
 ~
 |
+< human~ common~
 
 #26057
 Krissy witch~
@@ -978,7 +1029,7 @@ Krissy the evil witch tortures a man here.
 She has blond hair, blues eyes and is a total witch! She kicks at the
 man's left side as he lies bleeding.
 ~
-2|512 0 -1000 S
+514 0 -1000 S
 1 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -987,6 +1038,7 @@ man's left side as he lies bleeding.
    mpoload 26041
 ~
 |
+< human~ common~
 
 #26058
 Dalag~
@@ -999,6 +1051,7 @@ He looks like he's been here awhile and doesn't plan on getting out soon.
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< medium_humanoid~ common~
 
 #26059
 Xyr~
@@ -1012,6 +1065,7 @@ to his cell and when it doesn't give he kicks it.
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< medium_humanoid~ common~
 
 #26060
 Isebada~
@@ -1025,6 +1079,7 @@ bandage around his head as you watch.
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< medium_humanoid~ common~
 
 #26061
 Nykkard~
@@ -1049,6 +1104,7 @@ he could leave at any time he wished.
    mpecho Nykkard suddenly winks into existence!
 ~
 |
+< medium_humanoid~ common~
 
 #26062
 Phzeg~
@@ -1066,7 +1122,9 @@ just a tad of Dwarf thrown in.
    yell Dwarves rule!
 ~
 |
-< reserved~ elite~
+< dwarf~ elite~
+MobHeight 120
+MobWeight 65
 
 #26063
 Rzzrdehcurfn~
@@ -1080,7 +1138,7 @@ gaze seems to challenge you to call the bluff.
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
-< reserved~ elite~
+< medium_humanoid~ elite~
 
 #26064
 milo dungeon guard dog~
@@ -1089,9 +1147,9 @@ Milo, the dungeon guard dog, snarls at Phzeg from across the dungeon.
 ~
 It's a medium sized brown dog wearing a glowing collar.
 ~
-2|512 0 1000 S
+514 0 1000 S
 198 0 0 0d0+0 0d0+0
-4|32 0
+0 0
 0 0 1
 >all_greet_prog 100~
    mpecho Milo wags his tail as he spots you.
@@ -1104,6 +1162,7 @@ It's a medium sized brown dog wearing a glowing collar.
    mpjunk rope
 ~
 |
+< dog~ common~
 
 #26065
 65~
@@ -1112,10 +1171,11 @@ A giant {ygold{x dragon lies  here.
 ~
 Covered in radiant {ygold{x scales, it's blinding to look at.
 ~
-2|131072 8192 0 S
+131074 8192 0 S
 96 0 0 0d0+0 0d0+0
-128 0
+0 0
 0 0 1
+< adult_gold_dragon~ common~
 
 #26066
 tweety bird~
@@ -1125,10 +1185,11 @@ A little tweety bird flutters around.
 It's small and yellow and really cute. It flutters about as you try and
 swat it.
 ~
-2|131072 8192|16777216 1000 S
+131074 16785408 1000 S
 97 0 0 0d0+0 0d0+0
-4|32 0
+0 0
 0 0 1
+< songbird~ common~
 
 #26067
 ice wibble~
@@ -1136,17 +1197,18 @@ An Ice Wibble~
 An Ice Wibble sways back and forth wibbling here.
 ~
 It has pearly white scales and eyes the color of a winter sky. It looks at you
-curiously, then breaths a cloud of frost into the air that ices its
+curiously, then breathes a cloud of frost into the air that ices its
 immediate surroundings slightly. It seems to look pleased with itself.
 ~
-2|131072 128|8192|16777216 1000 S
+131074 16785536 1000 S
 100 0 0 0d0+0 0d0+0
-128 0
+0 0
 0 0 1
 >rand_prog 15~
    emote ices its immediate vicinity.
 ~
 |
+< ice_wibble~ common~
 
 #26068
 giant green caterpillar~
@@ -1156,15 +1218,16 @@ A giant green caterpillar ripples along.
 It's really big and really {ggreen{x. REALLY big and REALLY {Ggreen{x.
 Otherwise, it's a normal old caterpillar.
 ~
-2|131072 2048 0 S
+131074 2048 0 S
 98 0 0 0d0+0 0d0+0
-4|8|32|128 0
+0 0
 0 0 0
 >rand_prog 1~
    mpecho Suddenly, the caterpillar goes crazy, thrashing the ground!
    mpforce all sit
 ~
 |
+< giant_caterpillar~ common~
 
 #26070
 emerald guard~
@@ -1174,10 +1237,11 @@ The emerald guard protects the emerald.
 He's clad in plenty of armor and weaponry. He doesn't appear
 to want to give up the emerald.
 ~
-2 128|2048 0 S
+2 2176 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ rare~
 
 #26071
 moogle~
@@ -1187,7 +1251,7 @@ A moogle watches you enter.
 It looks like the rest. It stands only about a foot tall,
 has small eyes and hovers a little above the ground.
 ~
-2|512 0 0 S
+514 0 0 S
 78 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -1207,14 +1271,14 @@ has small eyes and hovers a little above the ground.
    mptransfer $n 26004
 ~
 |
-
+< moogle~ common~
 
 #26083
 king's guard~
 a kings guard~
 A king's guard patrols the halls.
 ~
-Wielding sturdier weapons and armor then you've seen so far you notice
+Wielding sturdier weapons and armor than you've seen so far you notice
 he looks to be decently armed, if not really expecting any trouble.
 ~
 2 0 0 S
@@ -1225,6 +1289,8 @@ he looks to be decently armed, if not really expecting any trouble.
    say {rFor the king!{x
 ~
 |
+< human~ common~
+
 #0
 
 #OBJECTS
@@ -4740,7 +4806,7 @@ S
 #26144
 Another short passageway~
 Again the passageway runs a short distance then comes to a locked door.
-A single torch provides light, but it's a oddly {wwhite{x light. You
+A single torch provides light, but it's an oddly {wwhite{x light. You
 decide it must be magical.
 ~
 0 8 0
@@ -4774,7 +4840,7 @@ S
 #26146
 Southwards in the secret passageway~
 You walk south a bit before once again coming to another locked door.
-A single torch provides light, but it's a oddly {wwhite{x light. You
+A single torch provides light, but it's an oddly {wwhite{x light. You
 decide it must be magical.
 ~
 0 8 0
@@ -4791,7 +4857,7 @@ S
 #26147
 South some more and a door~
 You find, surprise, another locked door. A single torch provides light, but
-it's a oddly {wwhite{x light. You decide it must be magical.
+it's an oddly {wwhite{x light. You decide it must be magical.
 ~
 0 8 0
 D 0
@@ -4805,10 +4871,10 @@ D 2
 S
 
 #26148
-Finally, a door that {YISN'T{x locked....kidding. :)~
+Finally, a door that {YISN'T{x locked... kidding!~
 Same thing as the last seven...you wonder if anyone has actually ever
 made it to the end of these things. A single torch provides light, but
-it's a oddly {wwhite{x light. You decide it must be magical.
+it's an oddly {wwhite{x light. You decide it must be magical.
 ~
 0 8 0
 D 0
@@ -5268,14 +5334,14 @@ I 26086 100 26150 1             A {Yglowing{x tablet to A place
 S
 
 #SPECIALS
-M 26003 spec_breath_fire        a cloaked figure
+M 26003 spec_breath_fire_anatomical        a cloaked figure
 M 26015 spec_warrior            a master combatant
 M 26016 spec_warrior            the beginning combatant's teacher
 M 26017 spec_warrior            the intermediate combatant's teacher
 M 26018 spec_warrior            the expert combatant's teacher
 M 26019 spec_warrior            the master combatant's teacher
 M 26033 spec_cast_adept         a healer moogle
-M 26061 spec_breath_any         Nykkard
+M 26061 spec_breath_any_anatomical         Nykkard
 M 26063 spec_cast_archmage      Rzzrdehcurfn
 S
 
