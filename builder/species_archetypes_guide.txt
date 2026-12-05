@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 6 December 2026
-Based on master 0c617d3f7796a942050e6020cfb200a1e805eb02 (PR #1060),
-with the accompanying Vampyre Hive changes.
+Based on master 3ef193c07857c54a1b3c1fe2e5304f3f60900f90 (PR #1061),
+with the accompanying Arcanum Castle changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 44 bodies, 735 archetypes, 73 internal traits
+The current tables contain 44 bodies, 744 archetypes, 73 internal traits
 and 159 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 735, so this single example would make 736.
+guide's checked revision it is 744, so this single example would make 745.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 735.
+valid index. This example would receive index 744.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 735;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 744;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 735; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 744; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-44 body rows, 735 archetype rows, 73 internal traits and 159 Scribe
+44 body rows, 744 archetype rows, 73 internal traits and 159 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -9555,7 +9555,7 @@ Draagdim
 
 Draagdim uses six new archetypes on existing bodies: metal_guardian,
 half_elf, alaghi, living_whirlpool, platinum_dragon and vorc. The catalogue
-has 44 body rows, 735 archetype rows, 73 traits and 158 Scribe special names.
+has 44 body rows, 744 archetype rows, 73 traits and 158 Scribe special names.
 No new body, trait identifier, special function, ACT bit or native field
 is added. Most residents are ordinary humans with individual jobs.
 
@@ -10034,6 +10034,101 @@ losing individual XOR, ranks, dimensions, scripts, equipment or metadata:
 With this Hive revision, coverage is 144/153 areas (94.1%) and
 3,547/4,131 mobile definitions (85.9%).
 
+Arcanum Castle
+--------------
+This revision adds nine archetypes on existing bodies: scarren, moogle,
+gerbil, stork, anteater, budong, adult_gold_dragon, ice_wibble and
+giant_caterpillar. The catalogue has 44 body rows, 744 archetype rows,
+73 internal traits and 159 Scribe special names, including reserved rows.
+No new body, trait ID, special function or area-file field is required.
+
+Scarren is a living, speaking scaled humanoid with claws and existing
+natural_armour -2. Its skin does not imply heat powers or fire resistance.
+Moogle is a small living, speaking, handed humanoid with wings and flight:
+the ten variants explicitly hover. Colours stay individual, and only the
+healer keeps its original full adept override; generic moogles gain no
+healing or other spell special.
+
+Gerbil is a small rodent with paws, tail and an ordinary bite, without
+speech or venom. Stork has feathers, beak, wings and claws, but remains
+grounded by default: wings do not automatically mean AFF_FLYING. Anteater
+has four legs, foreclaws, a long tongue and tail, without fangs or venom.
+Budong uses the approved worm-like, headed, eyed, fanged-maw interpretation
+with HUGE and no arms, legs or speech. Its existing spec_swallow refuses
+HUGE targets but permits merely Large targets. Its exact height, weight
+and length remain unspecified; zero metadata means unknown.
+
+The adult gold dragon has HUGE, flight, swimming, fire/poison immunity,
+magic resistance and the existing anatomical fire/gas breath. It does not
+inherit ancient-age fear or mage casting. Ice Wibble is the approved
+wingless scaled quadruped with eyes, tail, HUGE, cold resistance and the
+existing anatomical frost breath; it has no flight or extra magic. Giant
+caterpillar is a soft living insect with many legs/prolegs and HUGE,
+without arms, speech, venom, web or swallow. Keep its individual flaming
+shield, mount flag and forced-sitting program.
+
+Ordinary castle people use human. The one-foot black critter uses
+small_humanoid without a guessed racial power package. Teacher 26017,
+prisoners 26058-26061/26063 and disintegration monster 26055 use
+medium_humanoid because their race is unspecified. The monster is living;
+the powder in its description suggests destroyed equipment, not a stone
+or powder body. Its male sex now agrees with the authored He/him.
+
+The cloaked figure and Reaper use conscious, soul-bearing planar_avatar,
+without inferred undeath. Keep the figure's original NO_CORPSE and the
+Reaper's original corpse permission. The reaper archetype is a plant and
+is not this creature. Phzeg uses the approved dwarf interpretation,
+including its existing defences and training traits. The invisible
+give-up controller retains WIZINVIS, level 201, its reset chain and
+original fight permission: cancel inherited NO_FIGHT on the individual.
+
+Encounter rank is separate from physical size. Keep Rare 26003 and Elite
+26062/26063; add Rare 26016/26017/26018/26070, Elite 26049/26050 and Boss
+26023. Totals are 58 Common, five Rare, four Elite and one Boss. The
+level-one teacher 26019 remains the intended Common decoy whose death
+loads 26023 wielding 26090 in room 26080. His revealed form stays the same
+155cm/55kg body. Milo stays an ordinary 50cm/25kg/90cm dog at level 198;
+Tweety stays 8cm high and 16cm long with weight unspecified, and remains
+mountable. Neither level nor rank is a reason to enlarge a creature.
+
+Keep all original aggression/passivity and sentinel distinctions,
+defensive affects, numerical combat inputs, reset placements/caps,
+equipment, services and materials. The five warrior overrides, healer's
+adept override and archmage override retain their full original strength.
+The cloaked figure's fire breath and Nykkard's any-breath use existing
+head-aware wrappers. Keep Nykkard's random movement, Milo's self-heal,
+the hero gate, riddle answers and the give-up scripts.
+
+Vorc now has one speech_prog any yes yes. yeah yeah. reward handler.
+Yes/yes./yeah/yeah. are aliases, 100 alone is not an answer, and a single
+utterance pays once. Keep the two rings 26034, plate 26048, crystal 26061
+and transfer to 26002. Disintegration monster's 10-percent fight command
+now uses cast disintegrate $n, the existing spell name; its separate
+60-percent misses message stays. Combining Vorc's duplicate handlers
+reduces the program count from 57 to 56 without dropping a reward.
+
+Only the approved local prose corrections and room 26148's punctuation
+change accompany this conversion. Its title is now Finally, a door that
+{YISN'T{x locked... kidding!; the description, exits, locks and flags stay.
+All 89 objects, including black powder 26032 shared with Omu, stay intact.
+There is no materials pass.
+
+No current matching arcanum.src exists. An imported source is a disposable
+validation copy, not a new maintained source. For a real current source
+pair, update both files and verify both directions without flattening
+inheritance or losing raw XOR, ranks, dimensions, scripts, equipment,
+resets or metadata. From the project root, using disposable output paths:
+  python builder/scribe/are2src.py server/area/arcanum.are /tmp/arcanum-check.src
+  perl builder/scribe/scribe.pl /tmp/arcanum-check.src /tmp/arcanum-roundtrip.are
+On Windows PowerShell:
+  python .\builder\scribe\are2src.py .\server\area\arcanum.are "$env:TEMP\arcanum-check.src"
+  perl .\builder\scribe\scribe.pl "$env:TEMP\arcanum-check.src" "$env:TEMP\arcanum-roundtrip.are"
+All four other current authored source exports must remain unchanged.
+
+With this Arcanum revision, coverage is 145/153 areas (94.8%) and
+3,615/4,131 mobile definitions (87.5%), leaving eight areas and 516
+definitions. Verified completion advances only after the merge is checked.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
 These are the 44 current rows, including reserved. An index is not an
@@ -10287,7 +10382,7 @@ BIPEDAL_REPTILE (1)
   [683] tyrannosaur: h/w/l 450 / 6000 / 1200; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_fido; policy auto
-BIRD (23)
+BIRD (24)
 ---------
   [ 98] seagull: h/w/l 25 / 1 / 45; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10356,6 +10451,9 @@ BIRD (23)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [676] animated_stuffed_bird: h/w/l 150 / 30 / 180; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [738] stork: h/w/l 100 / 4 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 BIVALVE (1)
@@ -10481,7 +10579,7 @@ DETACHED_BODY_PARTS (8)
   [713] living_remnants: h/w/l ? / 20 / 100; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-DRAGON (37)
+DRAGON (38)
 -----------
   [ 16] dracolich: h/w/l ? / ? / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10594,6 +10692,9 @@ DRAGON (37)
   [730] vampire_dragon_form: h/w/l 150 / 500 / 600; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_vampire; policy auto
+  [741] adult_gold_dragon: h/w/l 300 / 3000 / 1200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_gold_anatomical; policy auto
 ELEMENTAL_BEING (34)
 --------------------
   [  2] fire_elemental: h/w/l 300 / ? / ?; Large; family none
@@ -10944,7 +11045,7 @@ HEXAPODAL_MAMMAL (1)
   [242] displacer_beast: h/w/l 100 / 220 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+10; phase none
         specials none; policy auto
-HUMANOID (219)
+HUMANOID (221)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11603,7 +11704,13 @@ HUMANOID (219)
   [734] twitching_troll_corpse: h/w/l 275 / 225 / ?; Large; family troll
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-INSECT (11)
+  [735] scarren: h/w/l 175 / 75 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [736] moogle: h/w/l 30 / 2 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+INSECT (12)
 -----------
   [119] giant_wasp: h/w/l 60 / 35 / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11638,6 +11745,9 @@ INSECT (11)
   [726] mud_beetle_queen: h/w/l 160 / 500 / 600; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_fire_anatomical; policy auto
+  [743] giant_caterpillar: h/w/l 120 / 350 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 INSECT_SWARM (4)
 ----------------
   [104] mosquito_swarm: h/w/l ? / ? / ?; Medium; family none
@@ -11720,7 +11830,7 @@ LIMBLESS_CONSTRUCT (22)
   [692] crystal_orb: h/w/l 30 / 35 / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-LIMBLESS_INVERTEBRATE (23)
+LIMBLESS_INVERTEBRATE (24)
 --------------------------
   [ 48] rock_worm: h/w/l 150 / 8000 / 800; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11791,6 +11901,9 @@ LIMBLESS_INVERTEBRATE (23)
   [697] dust_dweller: h/w/l ? / ? / 300; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [740] budong: h/w/l ? / ? / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_swallow; policy auto
 LIVING_APPENDAGE (2)
 --------------------
   [293] giant_squid_tentacle: h/w/l ? / 100 / 600; Large; family none
@@ -11977,7 +12090,7 @@ QUADRUPEDAL_HYBRID (9)
   [555] rust_monster: h/w/l 91 / 100 / 152; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_rust_monster; policy auto
-QUADRUPEDAL_MAMMAL (77)
+QUADRUPEDAL_MAMMAL (79)
 -----------------------
   [  1] goat: h/w/l 70 / 55 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12210,7 +12323,13 @@ QUADRUPEDAL_MAMMAL (77)
   [732] shadowbeast: h/w/l 80 / 90 / 220; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-QUADRUPEDAL_REPTILE (11)
+  [737] gerbil: h/w/l 5 / ? / 12; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [739] anteater: h/w/l 80 / 40 / 200; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+QUADRUPEDAL_REPTILE (12)
 ------------------------
   [ 29] giant_lizard: h/w/l ? / ? / 457; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12245,6 +12364,9 @@ QUADRUPEDAL_REPTILE (11)
   [724] mormogol: h/w/l 140 / 1800 / 350; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_gas_anatomical; policy auto
+  [742] ice_wibble: h/w/l 150 / 300 / 350; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_frost_anatomical; policy auto
 RADIAL_INVERTEBRATE (6)
 -----------------------
   [188] dustdigger: h/w/l 40 / 200 / 300; Large; family none
@@ -13179,7 +13301,7 @@ ACT bits34-36 are retired/reserved, not spare racial-ability slots.
 
 APPENDIX E. CURRENT SCRIBE SPECIAL-FUNCTION NAMES
 ===============================================
-These are the 158 names currently accepted by Scribe. Use the exact spelling.
+These are the 159 names currently accepted by Scribe. Use the exact spelling.
 
     spec_aboleth
     spec_acid_spray
@@ -13198,6 +13320,7 @@ These are the 158 names currently accepted by Scribe. Use the exact spelling.
     spec_breath_any
     spec_breath_any_anatomical
     spec_breath_brass
+    spec_breath_copper
     spec_breath_crystal
     spec_breath_fire
     spec_breath_fire_anatomical
@@ -13314,6 +13437,7 @@ These are the 158 names currently accepted by Scribe. Use the exact spelling.
     spec_sahuagin_infantry
     spec_sahuagin_lieutenant
     spec_sahuagin_prince
+    spec_siren_song
     spec_small_whale
     spec_spectral_minion
     spec_spectre
@@ -13321,18 +13445,17 @@ These are the 158 names currently accepted by Scribe. Use the exact spelling.
     spec_squid
     spec_stiffening_gaze
     spec_strangling_hands
-    spec_siren_song
     spec_succubus_fascination
     spec_superwimpy
     spec_swallow
     spec_tentacle_grip
     spec_terrifying_roar
     spec_thief
-    spec_vampire_thief
-    spec_vampire_hooker
-    spec_vampire_adept
     spec_uzollru
     spec_vampire
+    spec_vampire_adept
+    spec_vampire_hooker
+    spec_vampire_thief
     spec_vine_grip
     spec_warrior
     spec_water_weird_wrap
@@ -13374,8 +13497,8 @@ Natural part selection and an equipped weapon are separate mechanisms.
 SOURCE AND VALIDATION NOTES
 ===========================
 Owning source revision:
-  https://github.com/fromage-fraser/dd4/commit/0c617d3f7796a942050e6020cfb200a1e805eb02
-  Base PR1057 plus the accompanying The Vampyre Hive changes.
+  https://github.com/fromage-fraser/dd4/commit/3ef193c07857c54a1b3c1fe2e5304f3f60900f90
+  Base PR1061 plus the accompanying Arcanum Castle changes.
 
 Current catalogues are extracted through the actual C template resolver
 and current Scribe maps. Both tables include their reserved entries.
@@ -13383,7 +13506,8 @@ The complete tutorial body/archetype/trait snippets are compiled and
 resolved in an isolated check, and the minimal Scribe source exports.
 New creature definitions still need development-world testing before use.
 
-With this Vampyre Hive revision, the conversion covers
-144/153 areas (94.1%) and 3,547/4,131 definitions (85.9%).
+With this Arcanum revision, the conversion covers
+145/153 areas (94.8%) and 3,615/4,131 definitions (87.5%).
+Verified completion advances only after the merge is checked.
 
 END OF GUIDE
