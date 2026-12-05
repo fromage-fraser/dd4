@@ -14,6 +14,9 @@ the look in his eyes that he enjoys seeing you cower in his presence.
 40 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
+MobHeight 190
+MobWeight 110
 
 #39001
 teleporter 1~
@@ -22,17 +25,18 @@ The teleporter mob number 1 is here, but you can't see him (unless you're an imm
 ~
 Doing his teleporting job day in and day out.
 ~
-2|512|65536 0 1000 S
+65538 0 1000 S
 100 0 0 0d0+0 0d0+0
-64 0
+0 0
 0 0 1
 >speech_prog p Hesad sent me~
-   mptransfer $n 39058 group
+   mptransfer $n group 39058
 ~
 >speech_prog p Hesad sent me.~
-   mptransfer $n 39058 group
+   mptransfer $n group 39058
 ~
 |
+< script_controller~ common~
 
 #39002
 dryad~
@@ -51,6 +55,8 @@ oak serves as her home and feeds her the energy of the forest.
         mpecho Faint laughter floats through the air.
 ~
 |
+< dryad~ common~
+
 #39003
 dying man~
 a dying man~
@@ -59,7 +65,7 @@ A dying man lies here about to breathe his last breath.
 This man has a ghastly wound across his chest. You can make out his
 soon to be stopped heart through the wound.
 ~
-2 8|32|8388608 1000 S
+2 8388648 1000 S
 1 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -68,6 +74,7 @@ soon to be stopped heart through the wound.
    emote chokes and gags.
 ~
 |
+< human~ common~
 
 #39004
 sand worm~
@@ -78,8 +85,12 @@ It's BIG. REALLY big.
 ~
 2 0 -1000 S
 45 0 0 0d0+0 0d0+0
-4|8|32|128 0
+0 0
 0 0 0
+< giant_worm~ common~
+MobHeight 150
+MobLength 1200
+MobWeight 4000
 
 #39005
 green plant~
@@ -88,10 +99,11 @@ An enormous plant leans toward you.
 ~
 A really big and really green plant.
 ~
-2|32 8|32|512 0 S
+34 552 0 S
 42 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|128 0
+0 0
 0 0 0
+< giant_green_plant~ common~
 
 #39006
 knight~
@@ -103,6 +115,7 @@ He looks grand and determined as he faces a dragon.
 50 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< painted_knight~ common~
 
 #39007
 dragon~
@@ -112,8 +125,9 @@ Its huge body is posed in a stance striking at a knight.
 ~
 2 0 -1000 S
 54 0 0 0d0+0 0d0+0
-4|32|128 0
+0 0
 0 0 1
+< painted_dragon~ common~
 
 #39008
 Dust dweller~
@@ -124,8 +138,9 @@ It looks a bit dusty.
 ~
 2 65536 0 S
 50 0 0 0d0+0 0d0+0
-64 0
+0 0
 0 0 1
+< dust_dweller~ common~
 
 #39009
 unicorn~
@@ -134,10 +149,11 @@ A unicorn is standing here gazing peacefully at you.
 ~
 White, horn on the head, yep, it's a unicorn all right.
 ~
-2|4096|32768 4|8|32|8388608|1073741824 1000 S
+36866 1082130476 1000 S
 99 0 0 0d0+0 0d0+0
-4|32 0
+0 0
 0 0 2
+< unicorn~ common~
 
 #39010
 burning wall~
@@ -147,10 +163,14 @@ A wall engulfed in flames.
 You know what a wall looks like? Ok then, this one looks like that
 but it's on fire too.
 ~
-2 2048 0 S
+134217730 2048 0 S
 52 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|128|256 0
+128 0
 0 0 1
+< fire_hazard~ common~
+MobHeight 300
+MobLength 500
+MobSize 2
 
 #39011
 tiny mouse~
@@ -168,6 +188,7 @@ This tiny little mouse looks awfully violent.
    emote draws its sword.
 ~
 |
+< mousefolk~ common~
 
 #39012
 electric eel~
@@ -178,12 +199,13 @@ It's long, black, and electrifies itself occasionally.
 ~
 2 0 0 S
 41 0 0 0d0+0 0d0+0
-4|8|32 0
+0 0
 0 0 1
 >rand_prog 41~
    mpecho BZZzzz.
 ~
 |
+< electric_eel~ common~
 
 #39013
 hulking beast~
@@ -194,12 +216,15 @@ This thing looks mean, deadly and is very very large.
 ~
 2 0 0 S
 65 0 0 0d0+0 0d0+0
-128 0
+32 0
 0 0 1
 >all_greet_prog 100~
    yell MOMMY!
 ~
 |
+< cave_beast~ common~
+MobHeight 600
+MobWeight 3000
 
 #39014
 Asverna's baby~
@@ -210,8 +235,12 @@ Looks like Asverna, only a lot smaller.
 ~
 2 0 -1000 S
 50 0 0 0d0+0 0d0+0
-4|32|128 0
+32 0
 0 0 2
+< infernal_wyrm~ common~
+MobHeight 180
+MobLength 650
+MobWeight 700
 
 #39015
 Zyklor's baby~
@@ -222,8 +251,13 @@ Zyklor minus a few... well, okay, A LOT of years.
 ~
 2 0 -1000 S
 40 0 0 0d0+0 0d0+0
-4|32|128 0
+160 0
 0 0 1
+< dragon_hatchling~ common~
+MobHeight 120
+MobLength 550
+MobWeight 400
+MobSize 2
 
 #39016
 warrior~
@@ -237,6 +271,7 @@ warrior look.
 55 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #39017
 psionic~
@@ -249,6 +284,7 @@ She used to look safe but now she looks like one mean bitch!
 40 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< human~ common~
 
 #39018
 brawler~
@@ -261,6 +297,9 @@ Tall, muscled and looking for a fight.
 57 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
+MobHeight 190
+MobWeight 105
 
 #39019
 Thief~
@@ -274,6 +313,7 @@ would.
 61 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #39020
 Shapeshifter~
@@ -287,6 +327,7 @@ impossible to give an accurate description.
 60 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #39021
 cleric~
@@ -300,6 +341,8 @@ and wearing a green robe.
 54 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< human~ common~
+MobHeight 183
 
 #39022
 mage~
@@ -309,7 +352,7 @@ A mage spots you and suddenly the air is alive with magic.
 Through the waves of power emanating off of him, you make out a
 slender figure in a simple robe.
 ~
-2 2048|524288|16777216 -1000 S
+2 17303552 -1000 S
 65 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -320,6 +363,8 @@ slender figure in a simple robe.
    say You DARE challenge me!
 ~
 |
+< human~ common~
+MobWeight 65
 
 #39023
 Ranger~
@@ -337,19 +382,23 @@ attention is drawn to the arrow he's pointing at you.
    mpecho The ranger draws his bow and trains his arrow on you.
 ~
 |
+< human~ common~
 
 #39024
 baby kraken~
 a baby kraken~
 A baby kraken tries to take a bite out of you.
 ~
-Slightly bigger then 3 men standing on each others shoulders,
+Slightly bigger than 3 men standing on each other's shoulders,
 this thing scares the crap out of you.
 ~
-2|32 0 -1000 S
+34 0 -1000 S
 63 0 0 0d0+0 0d0+0
-4|8|128 0
+0 0
 0 0 2
+< kraken~ common~
+MobLength 650
+MobWeight 250
 
 #39025
 Hesad's guard~
@@ -363,6 +412,7 @@ aren't used to combat. Most intruders must never make it this far.
 65 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #39026
 red light~
@@ -371,10 +421,12 @@ A {rred{x shaft of light beams across the room.
 ~
 It's....{rred{x.
 ~
-2 2048 -1000 S
+2 526336 -1000 S
 62 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|64|256 0
+0 0
 0 0 0
+< radiant_light~ common~
+MobLength 300
 
 #39027
 cyan light~
@@ -383,10 +435,12 @@ A {ccyan{x shaft of light beams across the room.
 ~
 It's....{ccyan{x.
 ~
-2 2 -1000 S
+2 524290 -1000 S
 63 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|64|256 0
+0 0
 0 0 0
+< radiant_light~ common~
+MobLength 300
 
 #39028
 yellow light~
@@ -395,10 +449,12 @@ A {yyellow{x shaft of light beams across the room.
 ~
 It's....{yyellow{x.
 ~
-2 16777216 -1000 S
+2 17301504 -1000 S
 64 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|64|256 0
+0 0
 0 0 0
+< radiant_light~ common~
+MobLength 300
 
 #39029
 green light~
@@ -407,10 +463,12 @@ A {ggreen{x shaft of light beams across the room.
 ~
 It's....{ggreen{x.
 ~
-2 8192 -1000 S
+2 532480 -1000 S
 65 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|64|256 0
+0 0
 0 0 0
+< radiant_light~ common~
+MobLength 300
 
 #39030
 blue light~
@@ -419,10 +477,12 @@ A {bblue{x shaft of light beams across the room.
 ~
 It's....{bblue{x.
 ~
-2 524288|1048756 -1000 S
+2 1048756 -1000 S
 66 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|64|256 0
+0 0
 0 0 0
+< radiant_light~ common~
+MobLength 300
 
 #39031
 multicolored light~
@@ -431,10 +491,12 @@ a {ym{cu{rl{bt{gi{yc{co{rl{yo{cr{re{bd{x shaft of light beams across the room.
 ~
 It's....{ym{cu{rl{bt{gi{yc{co{rl{yo{cr{re{bd{x.
 ~
-2|32 128|256|2048|524288|16777216 -1000 S
+34 16779648 -1000 S
 70 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|64|256 0
+0 0
 0 0 0
+< radiant_light~ common~
+MobLength 300
 
 #39032
 Hesad illusionist~
@@ -446,7 +508,7 @@ be attacked.
 ~
 2 16777216 -1000 S
 60 0 0 0d0+0 0d0+0
-64 0
+0 0
 0 0 1
 >death_prog 100~
    mpecho Hesad says '{GHAHAHA. You think you've won do you?{x'
@@ -459,6 +521,7 @@ be attacked.
    mpecho Hesad says '{G Go on, take your best shot, HAHAHAHAHA!{x'
 ~
 |
+< humanoid_projection~ elite~
 
 #39033
 Hesad illusionist~
@@ -468,7 +531,7 @@ The REAL Hesad stands before you now. And he looks angry.
 This one doesn't have the calm stance of the illusion, but
 a dangerous look of anger in his eyes.
 ~
-2 128|2048|8192|524288|16777216 -1000 S
+2 17311872 -1000 S
 75 0 0 0d0+0 0d0+0
 64 0
 0 0 1
@@ -481,7 +544,8 @@ a dangerous look of anger in his eyes.
    mpat 39059 mpforce all look
 ~
 |
-< reserved~ boss~
+< human~ boss~
+
 #39034
 featureless humanoid~
 a featureless humanoid~
@@ -494,6 +558,7 @@ to the river....weird.
 55 0 0 0d0+0 0d0+0
 0 0
 0 0 0
+< featureless_servitor~ common~
 
 #39035
 Water splashing mob~
@@ -502,7 +567,7 @@ Mpechoes water splashing. wizinvis.
 ~
 Splash.
 ~
-2|65536 0 0 S
+65538 0 0 S
 1 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -510,6 +575,7 @@ Splash.
    mpecho You think you hear....{cwater{x splashing...from below..
 ~
 |
+< script_controller~ common~
 
 #39036
 crazy man~
@@ -537,6 +603,9 @@ He looks dirty, ragged and old.
    mpjunk ruby
 ~
 |
+< human~ common~
+MobHeight 170
+MobWeight 60
 
 #39038
 living shadow~
@@ -546,8 +615,10 @@ It's pitch black. You can barely see it.
 ~
 2 0 0 S
 43 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|64|256 0
+0 0
 0 0 1
+< living_darkness~ common~
+
 #0
 
 #OBJECTS
@@ -917,7 +988,7 @@ D 3
 0 -1 39004
 E
 plants green~
-A few of the plants look they're moving, but this place doesn't seem to shimmer
+A few of the plants look as if they're moving, but this place doesn't seem to shimmer
 the way the rest do.
 ~
 S
@@ -960,7 +1031,7 @@ D 1
 0 -1 39004
 E
 dark darkness black blackness~
-Everywhere you see darkness. Occasionaly, out of the corner of your eye, you see
+Everywhere you see darkness. Occasionally, out of the corner of your eye, you see
 ripples of shadow.
 ~
 S
@@ -1102,7 +1173,7 @@ D 3
 0 -1 39012
 E
 fire flame heat flames~
-The flame's flicker and dance around the room and occassionly seem to..fade
+The flames flicker and dance around the room and occasionally seem to..fade
 slightly.
 ~
 S
@@ -1146,9 +1217,9 @@ S
 #39016
 Run!~
 The {ybiggest{x monster you've ever seen is here. It looks as if it could
-{rkill{x a 100 men with a single swipe of its {gmassive{x claws, it seems
+{rkill{x 100 men with a single swipe of its {gmassive{x claws, it seems
 as if it could {mtear{x you apart in the blink of an eye, it....sees you and
-screams like a little girl as it trys to flee.
+screams like a little girl as it tries to flee.
 ~
 0 8 1
 D 0
@@ -1801,7 +1872,7 @@ D 2
 ~
 0 -1 39050
 E
-red light~
+blue light~
 The light seems to come from nowhere and everywhere.
 ~
 S
@@ -1891,7 +1962,7 @@ S
 
 #39056
 A simple door~
-You come open a closed simple door leading north.
+You come upon a closed simple door leading north.
 ~
 0 8 0
 D 0
@@ -2284,14 +2355,14 @@ S
 #SPECIALS
 M 39009 spec_cast_druid         a unicorn
 M 39002 spec_cast_druid         dryads
-M 39014 spec_breath_gas         Asverna's baby
+M 39014 spec_breath_gas_anatomical         Asverna's baby
 M 39007 spec_breath_lightning   a painted dragon
-M 39015 spec_poison             Zyklor's baby
+M 39015 spec_poison_bite             Zyklor's baby
 M 39016 spec_warrior            a warrior
 M 39017 spec_cast_psionicist    a psionic
 M 39018 spec_kungfu_poison      a brawler
 M 39019 spec_assassin           a thief
-M 39020 spec_breath_any         a shapeshifter
+M 39020 spec_breath_any_anatomical         a shapeshifter
 M 39021 spec_cast_priestess     a cleric
 M 39022 spec_cast_archmage      a mage
 M 39023 spec_vampire            a ranger

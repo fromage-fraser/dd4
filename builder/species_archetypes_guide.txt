@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 5 December 2026
-Based on master ff37c01ca82a13c8cc719e8471778d27a6c7651b (PR #1055),
-with the accompanying Kerofk changes.
+Based on master c735d0a45c82f61780c5a3eed36a2ab7fd100f56 (PR #1056),
+with the accompanying Tabernacle changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 44 bodies, 694 archetypes, 73 internal traits
+The current tables contain 44 bodies, 704 archetypes, 73 internal traits
 and 158 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 694, so this single example would make 695.
+guide's checked revision it is 704, so this single example would make 705.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 694.
+valid index. This example would receive index 704.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 694;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 704;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 694; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 704; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-44 body rows, 694 archetype rows, 73 internal traits and 158 Scribe
+44 body rows, 704 archetype rows, 73 internal traits and 158 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -9555,7 +9555,7 @@ Draagdim
 
 Draagdim uses six new archetypes on existing bodies: metal_guardian,
 half_elf, alaghi, living_whirlpool, platinum_dragon and vorc. The catalogue
-has 44 body rows, 694 archetype rows, 73 traits and 158 Scribe special names.
+has 44 body rows, 704 archetype rows, 73 traits and 158 Scribe special names.
 No new body, trait identifier, special function, ACT bit or native field
 is added. Most residents are ordinary humans with individual jobs.
 
@@ -9698,6 +9698,106 @@ Do not flatten inherited masks; native individual masks XOR against the
 chosen archetype. Preserve literal dd-gui filename punctuation and old
 aliases when repairing media names.
 
+Tabernacle of Coggery
+--------------------
+The Tabernacle adds ten archetypes on existing bodies: giant_green_plant,
+painted_knight, painted_dragon, dust_dweller, unicorn, mousefolk,
+electric_eel, humanoid_projection, featureless_servitor and living_darkness.
+The catalogue has 44 body rows, 704 archetypes, 73 traits and 158 Scribe
+special names. No basic body, native field, trait ID, ACT bit or special
+function is added.
+
+The painted figures are corpse-free, mindless constructs with ACT_OBJECT,
+Bloodless, Analgic and Soulless. Their original equipment remains loot and
+drops to the floor. The dragon has depicted wings, tail, claws and fangs,
+but does not gain flight or a golem immunity package. Its lightning breath
+is magic from a painting and keeps the non-anatomical special.
+
+The first Hesad uses humanoid_projection. He is a speaking, conscious,
+soul-free construct, not Mindless. Keep spec_cast_cleric and the entire
+death reveal. The real Hesad is human, with his original Boss rank,
+spec_cast_priestess, buffs and NO_CORPSE. The staged corpse-container
+already exists at the quest exit; do not create an additional corpse.
+The first form is Elite; all other 36 definitions remain Common.
+
+Featureless servants are blank-faced, mindless, soul-free constructs with
+usable arms and legs. Their eyes and speech are absent, but they use
+magical sight rather than AFF_BLIND. No golem immunity package is added.
+The giant plant is an organic, headless and limbless plant. It is Mindless,
+Bloodless and Analgic, with its soul retained. It gets no invented mouth,
+vine grip or active special. Dust dwellers are worm-like organic creatures
+with an ordinary fang bite and no corpse; no elemental package is assumed.
+
+The unicorn has horse anatomy, a horn, ordinary horn/hoof choices, natural
+armour -8, poison/charm/hold immunity and magical natural attacks. Head
+trauma disables the horn while usable hooves remain. Speech is allowed;
+the individual retains its full druid special, NO_CHARM, LOSE_FAME and all
+detection flags. General magic resistance is nil, so RES_MAGIC is not set.
+Magical natural attacks also cover hoof contact: this is a DD4 adaptation.
+Per-horn-only +2 accuracy/charge, the sourcebook's daily teleport and
+death-spell-specific immunity remain later details. Do not replace the
+latter with broad immunity to Drain, or add a three-hit attack sequence.
+
+Mousefolk has a tiny humanoid body with hands, speech, tail, claws and
+fangs. This preserves the sword-wielding mouse's greeting and equipment.
+Its height is 15cm and length 20cm; weight is unspecified, not fractional.
+The ordinary electric_eel is 150cm/5kg/Small, with electricity immunity and
+the existing tail-dependent spec_electric_eel. It does not inherit the
+broad electric caster list. Keep its original buzzing echo.
+
+The sand worm reuses giant_worm at 150cm/4000kg/1200cm/Large, including its
+ordinary bite and existing swallow. The hulking beast reuses cave_beast
+at 600cm/3000kg/Large, but cancels NO_SPEECH so its MOMMY! yell still works.
+Do not add WIMPY merely because the description jokes about fleeing.
+Asverna's baby reuses infernal_wyrm at 180cm/700kg/650cm/Large; Zyklor's
+reuses dragon_hatchling at 120cm/400kg/550cm/Large. Both retain HUGE and
+their individual gas/poison powers with the existing anatomy gates.
+
+The baby kraken is 650cm long and 250kg, Large/HUGE. Use normal beak,
+tentacles and usable arm anatomy, clearing the old NO_ARMS input. Its
+individual spec_sahuagin overrides the default squid routine completely.
+Keep that original protection/healing/attack/berserk behaviour and its
+aggression. Do not add squid grip, ink or corpse-eating behaviour.
+
+The ranger remains human with its original spec_vampire feeding/gaze
+routine. A special's name does not silently add vampire physiology.
+The shifter keeps a human underlying body and its changing-form flavour,
+with spec_breath_any_anatomical; do not call player-form code for this NPC.
+
+The six light shafts reuse radiant_light, retaining a mind and soul. Their
+height and mass are unspecified; length is a 300cm extent, Small. Keep
+every original affect and magical breath. Cancel inherited Flying for
+red, cyan, yellow and green, while blue and multicoloured already fly.
+Their headless magical breaths keep non-anatomical specials. Living
+darkness is conscious and soulful, Bloodless/Analgic and corpse-free,
+without fixed organs. It gains no undead, drain, fear, phase or flight
+package. The two invisible helpers reuse script_controller.
+
+Native group-transfer syntax puts group before the destination:
+  mptransfer $n group 39058
+Both password variants use it. The original reversed order moved only the
+speaker. Keep both exact password phrases and all other programs. The
+actual Hesad deaths and ruby-eye clue exchange work without further edits.
+Keep all original numerical inputs, sexes, alignments, aggression,
+passivity, reset caps, loot, room flags, exits and materials. The light's
+anti-evil armbands remain carried loot; do not give light arms to wear them.
+
+There is no maintained Tabernacle.src. Temporary authoring checks do not
+introduce a new maintained pair. On Windows or Linux, conversion syntax is:
+  python builder/scribe/are2src.py server/area/example.are example.src
+  perl builder/scribe/scribe.pl example.src example.are
+Where a current pair exists, update and test both directions. Preserve
+individual XOR masks against their selected archetype; do not flatten
+inherited defaults. Measurements remain whole cm/kg, with 0 unspecified.
+Keep literal punctuation and colour markers in dd-gui filenames, and keep
+old aliases when repairing names. No materials pass is included.
+
+Current GUI limitation: literal question marks in three room filenames
+match the public lookup but need URL encoding in the downloader, and
+Windows cannot cache those literal names. Keep the existing safe aliases.
+This conversion preserves the authored room titles and records the client
+fix separately; public URL checks are not Windows-client display tests.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
 These are the 44 current rows, including reserved. An index is not an
@@ -9839,7 +9939,7 @@ ARACHNOID_HUMANOID (3)
   [665] spider_centaur: h/w/l 200 / 250 / 250; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison_bite; policy auto
-BIPEDAL_CONSTRUCT (30)
+BIPEDAL_CONSTRUCT (33)
 ----------------------
   [ 38] animated_soft_toy: h/w/l 30 / 1 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -9929,6 +10029,15 @@ BIPEDAL_CONSTRUCT (30)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [684] metal_guardian: h/w/l 220 / 250 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [695] painted_knight: h/w/l 175 / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [701] humanoid_projection: h/w/l 175 / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [702] featureless_servitor: h/w/l 175 / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 BIPEDAL_REPTILE (1)
@@ -10370,7 +10479,7 @@ ENVIRONMENTAL_HAZARD (11)
   [687] living_whirlpool: h/w/l ? / ? / 600; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-FISH (48)
+FISH (49)
 ---------
   [ 95] eel: h/w/l ? / 5 / 150; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10516,6 +10625,9 @@ FISH (48)
   [615] large_fish: h/w/l ? / 45 / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [700] electric_eel: h/w/l ? / 5 / 150; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_electric_eel; policy auto
 FUNGOID (3)
 -----------
   [187] myconid: h/w/l 183 / 60 / ?; Medium; family none
@@ -10575,7 +10687,7 @@ HEXAPODAL_MAMMAL (1)
   [242] displacer_beast: h/w/l 100 / 220 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+10; phase none
         specials none; policy auto
-HUMANOID (208)
+HUMANOID (209)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11201,6 +11313,9 @@ HUMANOID (208)
   [689] vorc: h/w/l 100 / 35 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [699] mousefolk: h/w/l 15 / ? / 20; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 INSECT (9)
 ----------
   [119] giant_wasp: h/w/l 60 / 35 / 150; Medium; family none
@@ -11312,7 +11427,7 @@ LIMBLESS_CONSTRUCT (22)
   [692] crystal_orb: h/w/l 30 / 35 / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-LIMBLESS_INVERTEBRATE (22)
+LIMBLESS_INVERTEBRATE (23)
 --------------------------
   [ 48] rock_worm: h/w/l 150 / 8000 / 800; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11380,6 +11495,9 @@ LIMBLESS_INVERTEBRATE (22)
   [647] acid_burrower: h/w/l 200 / 5000 / 1200; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_acid_anatomical; policy auto
+  [697] dust_dweller: h/w/l ? / ? / 300; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 LIVING_APPENDAGE (2)
 --------------------
   [293] giant_squid_tentacle: h/w/l ? / 100 / 600; Large; family none
@@ -11409,7 +11527,7 @@ MYRIAPOD (3)
   [507] giant_centipede: h/w/l ? / ? / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison_bite; policy auto
-MYSTERIOUS_BEING (16)
+MYSTERIOUS_BEING (17)
 ---------------------
   [ 32] animated_mist: h/w/l ? / ? / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11459,7 +11577,10 @@ MYSTERIOUS_BEING (16)
   [693] edimmu: h/w/l ? / ? / 180; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase semi_material
         specials none; policy auto
-PLANT (15)
+  [703] living_darkness: h/w/l ? / ? / 180; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+PLANT (16)
 ----------
   [136] enchanted_oak: h/w/l 1500 / 10000 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11506,6 +11627,9 @@ PLANT (15)
   [662] lotus_elf: h/w/l 200 / 200 / 200; Large; family elf
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison_bite; policy auto
+  [694] giant_green_plant: h/w/l 300 / 500 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 QUADRUPEDAL_AMPHIBIAN (3)
 -------------------------
   [ 97] frog: h/w/l 5 / ? / 10; Small; family none
@@ -11517,11 +11641,14 @@ QUADRUPEDAL_AMPHIBIAN (3)
   [238] killer_frog: h/w/l 30 / 25 / 91; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-QUADRUPEDAL_CONSTRUCT (1)
+QUADRUPEDAL_CONSTRUCT (2)
 -------------------------
   [666] stone_dragon_statue: h/w/l 400 / 15000 / 1200; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_acid_anatomical; policy auto
+  [696] painted_dragon: h/w/l 200 / ? / 800; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 QUADRUPEDAL_HYBRID (9)
 ----------------------
   [ 72] griffin: h/w/l 152 / 600 / 275; Large; family none
@@ -11551,7 +11678,7 @@ QUADRUPEDAL_HYBRID (9)
   [555] rust_monster: h/w/l 91 / 100 / 152; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_rust_monster; policy auto
-QUADRUPEDAL_MAMMAL (71)
+QUADRUPEDAL_MAMMAL (72)
 -----------------------
   [  1] goat: h/w/l 70 / 55 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11764,6 +11891,9 @@ QUADRUPEDAL_MAMMAL (71)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [690] sentinel_beast: h/w/l 110 / 90 / 190; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [698] unicorn: h/w/l 150 / 450 / 230; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 QUADRUPEDAL_REPTILE (10)
@@ -12915,8 +13045,8 @@ Natural part selection and an equipped weapon are separate mechanisms.
 SOURCE AND VALIDATION NOTES
 ===========================
 Owning source revision:
-  https://github.com/fromage-fraser/dd4/commit/ff37c01ca82a13c8cc719e8471778d27a6c7651b
-  Base PR1055 plus the accompanying Kerofk changes.
+  https://github.com/fromage-fraser/dd4/commit/c735d0a45c82f61780c5a3eed36a2ab7fd100f56
+  Base PR1056 plus the accompanying Tabernacle changes.
 
 Current catalogues are extracted through the actual C template resolver
 and current Scribe maps. Both tables include their reserved entries.
@@ -12924,7 +13054,7 @@ The complete tutorial body/archetype/trait snippets are compiled and
 resolved in an isolated check, and the minimal Scribe source exports.
 New creature definitions still need development-world testing before use.
 
-With this Kerofk revision, the conversion covers
-139/153 areas (90.8%) and 3,290/4,131 definitions (79.6%).
+With this Tabernacle revision, the conversion covers
+140/153 areas (91.5%) and 3,328/4,131 definitions (80.6%).
 
 END OF GUIDE
