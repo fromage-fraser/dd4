@@ -142,6 +142,7 @@ DECLARE_SPEC_FUN( spec_poison_palm          );
 DECLARE_SPEC_FUN( spec_poison_claw          );
 DECLARE_SPEC_FUN( spec_breath_brass );
 DECLARE_SPEC_FUN( spec_breath_silver );
+DECLARE_SPEC_FUN( spec_breath_copper );
 DECLARE_SPEC_FUN( spec_iron_golem_gas );
 DECLARE_SPEC_FUN( spec_strangling_hands );
 DECLARE_SPEC_FUN( spec_rust_monster );
@@ -310,6 +311,7 @@ SPEC_FUN *spec_lookup (const char *name )
         if (!str_cmp(name, "spec_poison_claw"))          return spec_poison_claw;
         if (!str_cmp(name, "spec_breath_brass")) return spec_breath_brass;
         if (!str_cmp(name, "spec_breath_silver")) return spec_breath_silver;
+        if (!str_cmp(name, "spec_breath_copper")) return spec_breath_copper;
         if (!str_cmp(name, "spec_iron_golem_gas")) return spec_iron_golem_gas;
         if (!str_cmp(name, "spec_strangling_hands")) return spec_strangling_hands;
         if (!str_cmp(name, "spec_rust_monster")) return spec_rust_monster;
@@ -483,6 +485,7 @@ const char *mob_special_name(SPEC_FUN *special)
         if (special == spec_poison_claw) return "spec_poison_claw";
         if (special == spec_breath_brass) return "spec_breath_brass";
         if (special == spec_breath_silver) return "spec_breath_silver";
+        if (special == spec_breath_copper) return "spec_breath_copper";
         if (special == spec_iron_golem_gas) return "spec_iron_golem_gas";
         if (special == spec_strangling_hands) return "spec_strangling_hands";
         if (special == spec_rust_monster) return "spec_rust_monster";
@@ -9339,7 +9342,7 @@ enum bounded_power_kind
         BOUNDED_SLEEP_BITE, BOUNDED_STIFFENING_GAZE, BOUNDED_PARALYSING_GAS,
         BOUNDED_HOLY_TRUMPET, BOUNDED_LULLING_DRONE, BOUNDED_SILVER_BREATH,
         BOUNDED_RUST_ANTENNAE, BOUNDED_RUST_CONTACT, BOUNDED_IRON_GAS,
-        BOUNDED_HAND_SQUEEZE
+        BOUNDED_HAND_SQUEEZE, BOUNDED_COPPER_BREATH
 };
 typedef struct bounded_power_context
 {
@@ -9420,7 +9423,8 @@ static bool bounded_power_unchanged(const BOUNDED_POWER_CONTEXT *c)
         if (c->kind == BOUNDED_IRON_GAS)
                 return usable_breath_head(ch) && can_be_poisoned(victim)
                     && get_resistance_result(victim, RES_MAGIC | RES_POISON) != RES_RESULT_IMMUNE;
-        if (c->kind == BOUNDED_SILVER_BREATH)
+        if (c->kind == BOUNDED_SILVER_BREATH
+        || c->kind == BOUNDED_COPPER_BREATH)
                 return usable_breath_head(ch);
         if (c->kind == BOUNDED_HOLY_TRUMPET
         || c->kind == BOUNDED_SIREN_SONG || c->kind == BOUNDED_LULLING_DRONE)
@@ -9907,6 +9911,74 @@ bool spec_breath_silver(CHAR_DATA *ch)
         af.location = APPLY_NONE;
         af.bitvector = AFF_HOLD;
         affect_to_char_source(c.victim, &af, AFFECT_SOURCE_CREATURE, c.source_id);
+done:
+        end_magic_activation(&activation);
+        end_bounded_power(&c);
+        return attempted;
+}
+
+/* Copper dragons alternate acid with a short, non-damaging slowing cloud. */
+bool spec_breath_copper(CHAR_DATA *ch)
+{
+        BOUNDED_POWER_CONTEXT c;
+        MAGIC_ACTIVATION_DATA activation;
+        AFFECT_DATA af;
+        unsigned long types = RES_MAGIC | RES_HOLD;
+        bool attempted = FALSE, saved;
+        int sn;
+
+        if (!begin_bounded_power(ch, BOUNDED_COPPER_BREATH, &c))
+                return FALSE;
+        begin_magic_activation(&activation, ch);
+        if (number_bits(1))
+        {
+                sn = skill_lookup("acid breath");
+                if (sn >= 0 && sn < MAX_SKILL && bounded_power_unchanged(&c))
+                {
+                        attempted = TRUE;
+                        if (!antimagic_blocks_activation(ch, RES_MAGIC)
+                        && bounded_power_unchanged(&c))
+                                cast_native_spell(spell_acid_breath, sn, ch->level, ch, c.victim);
+                }
+                goto done;
+        }
+
+        if (gsn_slow <= 0 || !bounded_power_unchanged(&c)
+        || IS_AFFECTED(c.victim, AFF_SLOW)
+        || is_affected(c.victim, gsn_slow)
+        || get_resistance_result(c.victim, types) == RES_RESULT_IMMUNE)
+                goto done;
+        attempted = TRUE;
+        if (antimagic_blocks_activation(ch, types) || !bounded_power_unchanged(&c))
+                goto done;
+        saved = saves_resistance_effect(ch, ch->level, c.victim, types);
+        if (!bounded_power_unchanged(&c)
+        || !bounded_power_message(&c, "$n breathes a cloud of slowing vapour at you!", TO_VICT)
+        || !bounded_power_message(&c, "You breathe slowing vapour at $N!", TO_CHAR)
+        || !bounded_power_message(&c, "$n breathes slowing vapour at $N!", TO_NOTVICT)
+        || saved || IS_AFFECTED(c.victim, AFF_SLOW)
+        || is_affected(c.victim, gsn_slow)
+        || get_resistance_result(c.victim, types) == RES_RESULT_IMMUNE)
+                goto done;
+
+        /* As with Slow, an existing speed spell is removed first. No damage. */
+        if (is_affected(c.victim, gsn_haste))
+        {
+                affect_strip(c.victim, gsn_haste);
+                goto done;
+        }
+        if (is_affected(c.victim, gsn_quicken))
+        {
+                affect_strip(c.victim, gsn_quicken);
+                goto done;
+        }
+        memset(&af, 0, sizeof(af));
+        af.type = gsn_slow;
+        af.duration = 0; /* It clears at the next ordinary affect tick. */
+        af.location = APPLY_NONE;
+        af.bitvector = AFF_SLOW;
+        /* Ordinary Slow ownership keeps its existing cures available. */
+        affect_to_char(c.victim, &af);
 done:
         end_magic_activation(&activation);
         end_bounded_power(&c);

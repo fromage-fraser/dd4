@@ -8303,6 +8303,107 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, 180
+        },
+        /* These Hinterland creatures keep their individual quest roles. */
+        {
+                "kangaroo", "humanoid", "icon1", "icon2",
+                0, 0,
+                BODY_NO_SPEECH | PART_TAIL | PART_PAWS, PART_HAUNCH,
+                0, 0, 0,
+                0, 0, 0, 0,
+                160, 80, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 240
+        },
+        {
+                "copper_dragon", "dragon", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_HUGE, 0,
+                0, 0, RES_ACID,
+                0, 0, 0, 0,
+                300, 3000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_copper", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 1800
+        },
+        {
+                "astral_rabbit", "quadrupedal_mammal", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_INORGANIC | PART_TAIL | PART_CLAWS | PART_PAWS, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                100, MOB_TEMPLATE_UNSET, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 180
+        },
+        {
+                "horned_jungle_beast", "humanoid", "icon1", "icon2",
+                0, 0,
+                BODY_NO_SPEECH | BODY_HUGE | PART_CLAWS | PART_HORNS, PART_CLAWS | PART_HORNS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                300, 600, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "jungle_spawn", "humanoid", "icon1", "icon2",
+                0, 0,
+                BODY_NO_SPEECH | PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                100, 25, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "frozen_mist", "mysterious_being", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_ANALGIC, 0,
+                0, 0, RES_COLD,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_breath_frost", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 200
+        },
+        {
+                "werewolf_hybrid", "humanoid", "icon1", "icon2",
+                0, 0,
+                PART_TAIL | PART_CLAWS | PART_FANGS | PART_PAWS, PART_CLAWS | PART_FANGS,
+                0, 0, RES_NONMAGIC,
+                0, 0, 0, 0,
+                200, 110, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "squirrel", "quadrupedal_mammal", "icon1", "icon2",
+                0, 0,
+                PART_TAIL | PART_CLAWS | PART_FANGS | PART_PAWS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                20, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 40
+        },
+        {
+                "blood_minion", "humanoid", "icon1", "icon2",
+                0, 0,
+                BODY_NO_SPEECH | BODY_HUGE | PART_CLAWS | PART_FANGS | PART_HORNS, PART_CLAWS | PART_FANGS | PART_HORNS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                300, 700, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "living_remnants", "detached_body_parts", "icon1", "icon2",
+                0, 0,
+                BODY_NO_CORPSE, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, 20, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 100
         }
 };
 
@@ -10150,6 +10251,11 @@ static const CREATURE_TRAIT_CHANGE unicorn_trait_changes[] =
         {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1}
 };
 
+static const CREATURE_TRAIT_CHANGE copper_dragon_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -9}
+};
+
 /* Add body defaults here when a reviewed species needs them. */
 static const CREATURE_TRAIT_CHANGE detached_body_parts_traits[] =
 {
@@ -10543,6 +10649,8 @@ static const CREATURE_TRAIT_CHANGE marble_limb_traits[] =
 
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
+        {"copper_dragon", NULL, copper_dragon_trait_changes, TRAIT_ITEMS(copper_dragon_trait_changes)},
+        {"werewolf_hybrid", NULL, werewolf_wolf_form_trait_changes, TRAIT_ITEMS(werewolf_wolf_form_trait_changes)},
         {"unicorn", NULL, unicorn_trait_changes, TRAIT_ITEMS(unicorn_trait_changes)},
         {"sentinel_beast", "wolf", NULL, 0},
         {"edimmu", NULL, edimmu_trait_changes, TRAIT_ITEMS(edimmu_trait_changes)},
