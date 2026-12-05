@@ -3939,15 +3939,15 @@ void form_equipment_update(CHAR_DATA *ch)
  * the auction update - another very important part
  */
 /*
- * Return escrow to its original destination, then the alternate destination.
- * When both are full, a room money object preserves the complete refund.
+ * Return escrow to its original sources when possible. If either share
+ * cannot fit, try the whole refund in one place before dropping it.
  * Clear escrow before messages so repeated cleanup cannot pay it twice.
  */
 bool refund_auction_bid(void)
 {
         CHAR_DATA *buyer;
-        int64_t amount;
-        int destination;
+        enum { REFUND_BANK, REFUND_PURSE, REFUND_ROOM, REFUND_SPLIT } destination;
+        int64_t amount, bank_share, purse_share;
         bool bank_fits;
         bool purse_fits;
         OBJ_DATA *money;
@@ -3957,6 +3957,7 @@ bool refund_auction_bid(void)
 
         buyer = auction->buyer;
         if (auction->bet < 0 || auction->bet > 1000000
+            || auction->bank_bet < 0 || auction->bank_bet > auction->bet
             || !buyer || buyer->deleted || IS_NPC(buyer) || !buyer->pcdata)
         {
                 bug("Refund_auction_bid: invalid escrow or buyer.", 0);
@@ -3964,27 +3965,41 @@ bool refund_auction_bid(void)
         }
 
         amount = (int64_t)auction->bet * COIN_PLAT;
+        bank_share = (int64_t)auction->bank_bet * COIN_PLAT;
+        purse_share = amount - bank_share;
         bank_fits = (int64_t)buyer->pcdata->bank + amount <= INT_MAX;
         purse_fits = can_receive_coins(amount, buyer);
 
-        if (auction->from_bank)
-                destination = bank_fits ? 1 : purse_fits ? 2 : 3;
+        if (bank_share && purse_share
+        &&  (int64_t)buyer->pcdata->bank + bank_share <= INT_MAX
+        &&  can_receive_coins(purse_share, buyer))
+                destination = REFUND_SPLIT;
+        else if (bank_share)
+                destination = bank_fits ? REFUND_BANK
+                            : purse_fits ? REFUND_PURSE : REFUND_ROOM;
         else
-                destination = purse_fits ? 2 : bank_fits ? 1 : 3;
+                destination = purse_fits ? REFUND_PURSE
+                            : bank_fits ? REFUND_BANK : REFUND_ROOM;
 
-        if (destination == 3 && !buyer->in_room)
+        if (destination == REFUND_ROOM && !buyer->in_room)
         {
                 /* Leave escrow intact if an invalid lifecycle removed its room. */
                 bug("Refund_auction_bid: buyer has no room for refund.", 0);
                 return FALSE;
         }
 
-        if (destination == 1)
-                buyer->pcdata->bank = (int)((int64_t)buyer->pcdata->bank + amount);
-        else if (destination == 2)
+        if (destination == REFUND_BANK)
+                buyer->pcdata->bank += (int)amount;
+        else if (destination == REFUND_PURSE)
         {
                 if (!coins_to_char(amount, buyer, COINS_ADD))
                         return FALSE;
+        }
+        else if (destination == REFUND_SPLIT)
+        {
+                if (!coins_to_char(purse_share, buyer, COINS_ADD))
+                        return FALSE;
+                buyer->pcdata->bank += (int)bank_share;
         }
         else
         {
@@ -3999,12 +4014,14 @@ bool refund_auction_bid(void)
 
         auction->buyer = NULL;
         auction->bet = 0;
-        auction->from_bank = FALSE;
+        auction->bank_bet = 0;
 
-        if (destination == 1)
+        if (destination == REFUND_BANK)
                 send_to_char("Your auction money has been refunded to your bank account.\n\r", buyer);
-        else if (destination == 2)
+        else if (destination == REFUND_PURSE)
                 send_to_char("Your auction money has been refunded to your purse.\n\r", buyer);
+        else if (destination == REFUND_SPLIT)
+                send_to_char("Your auction money has been refunded to your bank account and purse.\n\r", buyer);
         else
         {
                 send_to_char("Your auction refund will not fit in your purse or bank account.\n\r"

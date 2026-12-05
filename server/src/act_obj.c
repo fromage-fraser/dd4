@@ -2449,6 +2449,18 @@ void do_give(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
+                /*
+                 * Bribe scripts can give rewards or services to a named payer.
+                 * Do not take payment when the mob cannot address the player.
+                 */
+                if (!IS_NPC(ch) && IS_NPC(victim)
+                &&  (victim->pIndexData->progtypes & BRIBE_PROG)
+                &&  !can_see(victim, ch))
+                {
+                        send_to_char("They won't take a bribe from someone they can't see.\n\r", ch);
+                        return;
+                }
+
                 bribe_amount = amount;
                 giveok = FALSE;
 
@@ -4885,6 +4897,8 @@ void do_guild(CHAR_DATA *ch, char *argument)
                         }
                 }
 
+                if (victim->clan != clan)
+                        victim->pcdata->confirm_leave = FALSE;
                 victim->clan = clan;
                 victim->clan_level = 0;
                 REMOVE_BIT(victim->act, PLR_LEADER);
@@ -6331,13 +6345,13 @@ CHAR_DATA *find_keeper(CHAR_DATA *ch)
 int get_cost(CHAR_DATA *keeper, OBJ_DATA *obj, bool fBuy)
 {
         SHOP_DATA *pShop;
-        int cost;
+        int64_t cost;
 
         if (!obj || !(pShop = keeper->pIndexData->pShop))
                 return 0;
 
         if (fBuy)
-                cost = obj->cost * (pShop->profit_buy + 100) / 100;
+                cost = (int64_t)obj->cost * (pShop->profit_buy + INT64_C(100)) / 100;
         else
         {
                 OBJ_DATA *obj2;
@@ -6349,7 +6363,7 @@ int get_cost(CHAR_DATA *keeper, OBJ_DATA *obj, bool fBuy)
                 {
                         if (obj->item_type == pShop->buy_type[itype])
                         {
-                                cost = (obj->cost * pShop->profit_sell) / 100;
+                                cost = (int64_t)obj->cost * pShop->profit_sell / 100;
                                 break;
                         }
                 }
@@ -6361,10 +6375,27 @@ int get_cost(CHAR_DATA *keeper, OBJ_DATA *obj, bool fBuy)
                 }
         }
 
-        if (obj->item_type == ITEM_STAFF || obj->item_type == ITEM_WAND)
-                cost = cost * obj->value[2] / obj->value[1];
+        if (cost < 0)
+                return -1;
 
-        return cost;
+        if (obj->item_type == ITEM_STAFF || obj->item_type == ITEM_WAND)
+        {
+                int maximum = obj->value[1];
+                int charges = obj->value[2];
+
+                if (maximum <= 0 || charges < 0)
+                        return -1;
+                if (charges == 0)
+                        return 0;
+
+                /* Crafted recharges can leave a valid extra charge. */
+                if (cost / maximum > INT_MAX / charges)
+                        return -1;
+                cost = (cost / maximum) * charges
+                     + (cost % maximum) * charges / maximum;
+        }
+
+        return cost <= INT_MAX ? (int)cost : -1;
 }
 
 void do_buy(CHAR_DATA *ch, char *argument)
@@ -7907,6 +7938,8 @@ void do_auction(CHAR_DATA *ch, char *argument)
                 if (auction->item)
                 {
                         int newbet;
+                        int payment;
+                        bool raising;
                         bool use_bank_for_bet;
 
                         if (arg2[0] == '\0')
@@ -7944,14 +7977,16 @@ void do_auction(CHAR_DATA *ch, char *argument)
                                 return;
                         }
 
-                        /*
-                         * Bet payment: try the bank first, then carried coin
-                         */
-                        if (newbet * COIN_PLAT <= ch->pcdata->bank)
+                        raising = ch == auction->buyer;
+                        payment = (newbet - (raising ? auction->bet : 0))
+                                * COIN_PLAT;
+
+                        /* Try the bank first, then carried coins. */
+                        if (payment <= ch->pcdata->bank)
                         {
                                 use_bank_for_bet = TRUE;
                         }
-                        else if (newbet * COIN_PLAT <= total_coins_char(ch)
+                        else if (payment <= total_coins_char(ch)
                                  && can_receive_coins(0, ch))
                         {
                                 use_bank_for_bet = FALSE;
@@ -7962,20 +7997,22 @@ void do_auction(CHAR_DATA *ch, char *argument)
                                 return;
                         }
 
-                        /* Refund existing escrow before replacing its owner. */
-                        if (!refund_auction_bid())
+                        /* A raise keeps existing escrow and charges only the increase. */
+                        if (!raising && !refund_auction_bid())
                                 return;
 
                         if (use_bank_for_bet)
-                                ch->pcdata->bank -= newbet * COIN_PLAT;
-                        else if (!coins_from_char((int64_t)newbet * COIN_PLAT, ch))
+                        {
+                                ch->pcdata->bank -= payment;
+                                auction->bank_bet += payment / COIN_PLAT;
+                        }
+                        else if (!coins_from_char(payment, ch))
                                 return;
 
                         auction->buyer = ch;
                         auction->bet = newbet;
                         auction->going = 0;
                         auction->pulse = PULSE_AUCTION;
-                        auction->from_bank = use_bank_for_bet;
 
                         sprintf(buf, "A bet of %d platinum has been received on %s.",
                                 newbet,
@@ -9107,6 +9144,7 @@ void player_leaves_clan(CHAR_DATA *ch)
         if (IS_NPC(ch) || !ch->clan)
                 return;
 
+        ch->pcdata->confirm_leave = FALSE;
         SET_BIT(ch->status, PLR_LEFT_CLAN);
         REMOVE_BIT(ch->act, PLR_LEADER);
         REMOVE_BIT(ch->status, PLR_HUNTED);
