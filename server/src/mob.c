@@ -8404,6 +8404,27 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_TEMPLATE_UNSET, 20, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, 100
+        },
+        /* These planar forms keep their individual allegiances and spells. */
+        {
+                "planar_avatar", "humanoid", "icon1", "icon2",
+                0, 0,
+                BODY_NO_HEART | BODY_INORGANIC | PART_HEART | PART_BRAINS | PART_GUTS | BODY_BLOODLESS | BODY_ANALGIC, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                180, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "shadow_serpent", "serpentine_reptile", "icon1", "icon2",
+                0, 0,
+                BODY_NO_HEART | BODY_NO_SPEECH | BODY_INORGANIC | PART_HEART | PART_BRAINS | PART_GUTS | BODY_BLOODLESS | BODY_ANALGIC, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 400
         }
 };
 

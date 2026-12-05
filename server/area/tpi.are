@@ -9,9 +9,9 @@ The Sentinel stands here radiating golden light.
 ~
 {YThe light is too strong to make anything out.{x
 ~
-2|64 8|32|2048|8388608 1000 S
+66 8390696 1000 S
 70 0 0 0d0+0 0d0+0
-256 0
+0 0
 0 0 1
 >all_greet_prog 100~
 if isevil ($n)
@@ -37,6 +37,7 @@ endif
 mpoload 56051
 ~
 |
+< planar_avatar~ common~
 
 #56052
 Essence Light~
@@ -45,9 +46,9 @@ The Essence of Light.
 ~
 {YThe brightness is too strong to penetrate with your limited vision.{x
 ~
-2|64 8|32|2048|8388608 1000 S
+66 8914984 1000 S
 71 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|64|256 0
+0 0
 0 0 2
 >all_greet_prog 100~
 if isevil ($n)
@@ -62,6 +63,9 @@ doesn't react.{X
 endif
 ~
 |
+< radiant_light~ common~
+MobLength 180
+MobSize 1
 
 #56053
 Being Perfection~
@@ -70,9 +74,9 @@ A being of Perfection glides through the light.
 ~
 {YThe light is all encompassing.{x
 ~
-2|64 8|32|2048|8388608 1000 S
+66 8390696 1000 S
 72 0 0 0d0+0 0d0+0
-256 0
+0 0
 0 0 0
 >all_greet_prog 100~
 if isevil ($n)
@@ -95,6 +99,7 @@ endif
 mpoload 56053
 ~
 |
+< planar_avatar~ rare~
 
 #56066
 Wrath Light~
@@ -103,9 +108,9 @@ The Wrath of the Light burns radiantly.
 ~
 {YYou risk your mortal vision trying to gaze at The Wrath of Light.{x
 ~
-2|64 8|32|2048|8388608 1000 S
+66 8390696 1000 S
 73 0 0 0d0+0 0d0+0
-128|256 0
+128 0
 0 0 1
 >all_greet_prog 100~
 if isevil ($n)
@@ -115,12 +120,15 @@ else
 if isgood($n)
 say {YYou burn with the righteous wrath of the holy $n.{x
 else
-say {YThe weak fall pray to the Dark, the timid to{x
+say {YThe weak fall prey to the Dark, the timid to{x
 say {Yindecision. Thou art timid $n. Pray thee it{x
 say {Ydoes not cost you your soul.{x
 endif
 ~
 |
+< planar_avatar~ elite~
+MobHeight 300
+MobSize 2
 
 #56055
 Sustainer Purity~
@@ -129,9 +137,9 @@ The Sustainer of Purity blazes across your vision.
 ~
 {YEven with your eyes closed the light is painful.{x
 ~
-2|64 8|32|2048|8388608 1000 S
+66 8390696 1000 S
 76 0 0 0d0+0 0d0+0
-128|256 0
+128 0
 0 0 0
 >all_greet_prog 100~
 if isevil ($n)
@@ -160,6 +168,9 @@ endif
 mpoload 56070
 ~
 |
+< planar_avatar~ boss~
+MobHeight 300
+MobSize 2
 
 #56054
 Wrath Light~
@@ -168,9 +179,9 @@ The Wrath of the Light burns radiantly.
 ~
 {YYou risk your mortal vision trying to gaze at The Wrath of Light.{x
 ~
-2|64 8|32|2048|8388608 1000 S
+66 8390696 1000 S
 73 0 0 0d0+0 0d0+0
-128|256 0
+128 0
 0 0 2
 >all_greet_prog 100~
 if isevil ($n)
@@ -180,12 +191,15 @@ else
 if isgood($n)
 say {YYou burn with the righteous wrath of the holy $n.{x
 else
-say {YThe weak fall pray to the Dark, the timid to{x
+say {YThe weak fall prey to the Dark, the timid to{x
 say {Yindecision. Thou art timid $n. Pray thee it {x
 say {Ydoes not cost you your soul.{x
 endif
 ~
 |
+< planar_avatar~ elite~
+MobHeight 300
+MobSize 2
 
 #56056
 Inviting Shadow~
@@ -194,7 +208,7 @@ An Inviting Shadow beckons from the darkness.
 ~
 {dIt is simply a darker smudge amongst the darkness.{x
 ~
-2|64 8|32|512|8192|524288|8388608 -1000 S
+66 8921640 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -210,6 +224,7 @@ say {dThe Light is weak. The Darkness consumes all. Come to us, come...{x
 endif
 ~
 |
+< planar_avatar~ common~
 
 #56057
 Denizen Darkness~
@@ -218,7 +233,7 @@ A Denizen of Darkness floats within the shadows.
 ~
 {dIt is much too dark to see.{x
 ~
-2|64 8|32|512|8192|524288|8388608 -1000 S
+66 8921640 -1000 S
 71 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -231,13 +246,14 @@ mpecho {dThe Denizen darkens a moment and then passes through you.{x
 cast haste $n
 else
 if rand(50)
-mpecho{dThe Denizen's voice whispers into your mind, luring you to Darkness.{x
+mpecho {dThe Denizen's voice whispers into your mind, luring you to Darkness.{x
 else
 mpecho {dThe Denizen suddenly rushes at you!{x
 mpkill $n
 endif
 ~
 |
+< planar_avatar~ common~
 
 #56058
 Serpent Deceit~
@@ -246,9 +262,9 @@ A Serpent of Deceit glides through the dark.
 ~
 {dThe darkness obscures your vision and smothers your soul.{x
 ~
-2|64 8|32|512|8192|524288|8388608 -1000 S
+66 8921640 -1000 S
 72 0 0 0d0+0 0d0+0
-4|8 0
+0 0
 0 0 1
 >all_greet_prog 100~
 if isgood ($n)
@@ -268,6 +284,7 @@ endif
 mpjunk all
 ~
 |
+< shadow_serpent~ rare~
 
 #56059
 Blackness~
@@ -276,9 +293,9 @@ Blackness.
 ~
 {dBlackness.{x
 ~
-2|64 8|32|512|8192|524288|8388608 -1000 S
+66 8921640 -1000 S
 73 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|64|256 0
+0 0
 0 0 1
 >all_greet_prog 100~
 if isgood ($n)
@@ -291,6 +308,7 @@ cast fly $n
 endif
 ~
 |
+< living_darkness~ elite~
 
 #56068
 Blackness~
@@ -299,9 +317,9 @@ Blackness.
 ~
 {dBlackness.{x
 ~
-2|64 8|32|512|8192|524288|8388608 -1000 S
+66 8921640 -1000 S
 73 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|64|256 0
+0 0
 0 0 2
 >all_greet_prog 100~
 if isgood ($n)
@@ -314,6 +332,7 @@ cast weaken $n
 endif
 ~
 |
+< living_darkness~ elite~
 
 #56060
 Nature Wickedness~
@@ -322,7 +341,7 @@ The Nature of Wickedness emanates Darkness.
 ~
 {dThe darkness pulls you in and drowns you.{x
 ~
-2|64 8|32|512|8192|524288|8388608 -1000 S
+66 8921640 -1000 S
 76 0 0 0d0+0 0d0+0
 0 0
 0 0 0
@@ -349,6 +368,8 @@ endif
 mpoload 56072
 ~
 |
+< planar_avatar~ boss~
+MobHeight 200
 
 #56061
 Inviting Dissuader~
@@ -358,9 +379,9 @@ An Inviting Dissuader waves you on and pushes you away.
 It weaves in and out of the fog and trees making it impossible
 to see clearly.
 ~
-2|64 8|32|128|65536|8388608 0 S
+66 8454312 0 S
 70 0 0 0d0+0 0d0+0
-256 0
+0 0
 0 0 0
 >all_greet_prog 100~
 if rand (50)
@@ -370,6 +391,7 @@ cast heal $n
 endif
 ~
 |
+< planar_avatar~ common~
 
 #56062
 Existing Being~
@@ -378,7 +400,7 @@ An Existing Being spins in the fog.
 ~
 The fog blocks most of your vision.
 ~
-2|64 8|32|128|65536|8388608 0 S
+66 8454312 0 S
 71 0 0 0d0+0 0d0+0
 0 0
 0 0 0
@@ -390,6 +412,7 @@ cast bless $n
 endif
 ~
 |
+< planar_avatar~ common~
 
 #56063
 Grotesque Beauty~
@@ -398,7 +421,7 @@ A Grotesque Beauty draws you in and repels you.
 ~
 The fog largely masks your view.
 ~
-64 8|32|128|65536|8388608 0 S
+64 8454312 0 S
 72 0 0 0d0+0 0d0+0
 0 0
 0 0 0
@@ -410,6 +433,7 @@ cast shield $n
 endif
 ~
 |
+< planar_avatar~ rare~
 
 #56065
 Nothing~
@@ -418,9 +442,9 @@ Nothing.
 ~
 Nothing.
 ~
-2|64 8|32|128|65536|8388608 0 S
+66 8454312 0 S
 73 0 0 0d0+0 0d0+0
-1|2|4|8|16|256 0
+211106232533088 0
 0 0 0
 >all_greet_prog 100~
 if rand (50)
@@ -430,6 +454,9 @@ cast 'giant strength' $n
 endif
 ~
 |
+< mysterious_being~ elite~
+MobLength 180
+MobSize 1
 
 #56064
 Balance All~
@@ -438,7 +465,7 @@ The Balance of All lives and dies, creates and destroys.
 ~
 The allness and nothingness of the Balance is All.
 ~
-2|64 8|32|128|65536|8388608 0 S
+66 8454312 0 S
 76 0 0 0d0+0 0d0+0
 0 0
 0 0 0
@@ -454,6 +481,8 @@ endif
 mpoload 56071
 ~
 |
+< planar_avatar~ boss~
+MobHeight 200
 
 #56069
 Maze Dweller~
@@ -463,10 +492,12 @@ A Maze Dweller sits here, having given up hope.
 Pale and weak, the Maze Dwellers appear to be the manifestations of the beings
 who have made their way through (or got forever lost in) the Maze.
 ~
-2|64 1 0 S
+66 1 0 S
 36 0 0 0d0+0 0d0+0
-64|256 0
+64 0
 0 0 0
+< planar_avatar~ common~
+MobHeight 175
 
 #56081
 Minsax~
@@ -487,6 +518,7 @@ say {rXedd you bastard, it's only been 2,439 years...{x
 emote kicks the wall of the maze.
 ~
 |
+< human~ common~
 
 #56070
 Maze Dweller~
@@ -496,10 +528,12 @@ A Maze Dweller sits here, having given up hope.
 Pale and weak, the Maze Dwellers appear to be the manifestations of the beings
 who have made their way through (or got forever lost in) the Maze.
 ~
-2|64 1 0 S
+66 1 0 S
 34 0 0 0d0+0 0d0+0
-64|256 0
+64 0
 0 0 0
+< planar_avatar~ common~
+MobHeight 175
 
 #56082
 Athesi~
@@ -512,6 +546,7 @@ She looks surprisingly good for being trapped in the Maze for centuries.
 40 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< human~ common~
 
 #56071
 Maze Dweller~
@@ -521,10 +556,12 @@ A Maze Dweller sits here, having given up hope.
 Pale and weak, the Maze Dwellers appear to be the manifestations of the beings
 who have made their way through (or got forever lost in) the Maze.
 ~
-2|64 1 0 S
+66 1 0 S
 35 0 0 0d0+0 0d0+0
-64|256 0
+64 0
 0 0 0
+< planar_avatar~ common~
+MobHeight 175
 
 #56083
 Boo Pug~
@@ -534,24 +571,30 @@ Boo sniffs around, looking cute and acting stupid.
 Someone seems to have thrown this Pug here a few million years ago. Boo seems
 happy as can be, though. Probably because he doesn't realize where he is.
 ~
-4|64 256 0 S
+68 256 0 S
 40 0 0 0d0+0 0d0+0
-32 0
+0 0
 0 0 1
+< dog~ common~
+MobHeight 30
+MobLength 50
+MobWeight 8
 
 #56072
 Maze Dweller~
 a maze dweller~
 A Maze Dweller sits here, having given up hope.
 ~
-Pale and weak, the Maze Dwellers appear to be the manifestations of the beings
+Pale and weak, the Maze Dwellers appear to be the manifestations
 of the beings who have made their way through (or got forever lost in) the
 Maze.
 ~
-2|64 1 0 S
+66 1 0 S
 35 0 0 0d0+0 0d0+0
-64|256 0
+64 0
 0 0 0
+< planar_avatar~ common~
+MobHeight 175
 
 #56084
 Kirgo~
@@ -564,20 +607,23 @@ He looks as if he's hunting for something specific.
 40 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #56073
 Maze Dweller~
 a maze dweller~
 A Maze Dweller sits here, having given up hope.
 ~
-Pale and weak, the Maze Dwellers appear to be the manifestations of the beings
+Pale and weak, the Maze Dwellers appear to be the manifestations
 of the beings who have made their way through (or got forever lost in) the
 Maze.
 ~
-2|64 1 0 S
+66 1 0 S
 35 0 0 0d0+0 0d0+0
-64|256 0
+64 0
 0 0 0
+< planar_avatar~ common~
+MobHeight 175
 
 #56085
 Ryan~
@@ -589,22 +635,27 @@ shadow not knowing that you are watching.
 ~
 64 32768 0 S
 40 0 0 0d0+0 0d0+0
-128 0
+0 0
 0 0 1
+< human~ common~
+MobHeight 170
+MobWeight 65
 
 #56074
 Maze Dweller~
 a maze dweller~
 A Maze Dweller sits here, having given up hope.
 ~
-Pale and weak, the Maze Dwellers appear to be the manifestations of the beings
+Pale and weak, the Maze Dwellers appear to be the manifestations
 of the beings who have made their way through (or got forever lost in) the
 Maze.
 ~
-2|64 1 0 S
+66 1 0 S
 35 0 0 0d0+0 0d0+0
-64|256 0
+64 0
 0 0 0
+< planar_avatar~ common~
+MobHeight 175
 
 #56086
 Malagrith~
@@ -613,24 +664,27 @@ Malagrith searches for a way out.
 ~
 You interrupt his meal of rotting meat and he looks angry.
 ~
-32|64 8192 0 S
+96 8192 0 S
 40 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #56075
 Maze Dweller~
 a maze dweller~
 A Maze Dweller sits here, having given up hope.
 ~
-Pale and weak, the Maze Dwellers appear to be the manifestations of the beings
+Pale and weak, the Maze Dwellers appear to be the manifestations
 of the beings who have made their way through (or got forever lost in) the
 Maze.
 ~
-2|32|64 1 0 S
+98 1 0 S
 34 0 0 0d0+0 0d0+0
-64|256 0
+64 0
 0 0 0
+< planar_avatar~ common~
+MobHeight 175
 
 #56087
 Enkrin~
@@ -643,34 +697,39 @@ He looks shabby, run down, dressed in the same rags as everyone else.
 40 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #56076
 Maze Dweller~
 a maze dweller~
 A Maze Dweller sits here, having given up hope.
 ~
-Pale and weak, the Maze Dwellers appear to be the manifestations of the beings
+Pale and weak, the Maze Dwellers appear to be the manifestations
 of the beings who have made their way through (or got forever lost in) the
 Maze.
 ~
-2|64 1 0 S
+66 1 0 S
 34 0 0 0d0+0 0d0+0
-64|256 0
+64 0
 0 0 0
+< planar_avatar~ common~
+MobHeight 175
 
 #56077
 Maze Dweller~
 a maze dweller~
 A Maze Dweller sits here, having given up hope.
 ~
-Pale and weak, the Maze Dwellers appear to be the manifestations of the beings
+Pale and weak, the Maze Dwellers appear to be the manifestations
 of the beings who have made their way through (or got forever lost in) the
 Maze.
 ~
-2|64 1 0 S
+66 1 0 S
 35 0 0 0d0+0 0d0+0
-64|256 0
+64 0
 0 0 0
+< planar_avatar~ common~
+MobHeight 175
 
 #56088
 Frep~
@@ -684,34 +743,39 @@ seems to be wearing the same thing as everyone else, though.
 40 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #56078
 Maze Dweller~
 a maze dweller~
 A Maze Dweller sits here, having given up hope.
 ~
-Pale and weak, the Maze Dwellers appear to be the manifestations of the beings
+Pale and weak, the Maze Dwellers appear to be the manifestations
 of the beings who have made their way through (or got forever lost in) the
 Maze.
 ~
-2|64 1 0 S
+66 1 0 S
 36 0 0 0d0+0 0d0+0
-64|256 0
+64 0
 0 0 0
+< planar_avatar~ common~
+MobHeight 175
 
 #56079
 Maze Dweller~
 a maze dweller~
 A Maze Dweller sits here, having given up hope.
 ~
-Pale and weak, the Maze Dwellers appear to be the manifestations of the beings
+Pale and weak, the Maze Dwellers appear to be the manifestations
 of the beings who have made their way through (or got forever lost in) the
 Maze.
 ~
-2|64 1 0 S
+66 1 0 S
 35 0 0 0d0+0 0d0+0
-64|256 0
+64 0
 0 0 0
+< planar_avatar~ common~
+MobHeight 175
 
 #56089
 Belle~
@@ -724,20 +788,23 @@ She's attired in the same drab rags as the other people who are real.
 40 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< human~ common~
 
 #56080
 Maze Dweller~
 a maze dweller~
 A Maze Dweller sits here, having given up hope.
 ~
-Pale and weak, the Maze Dwellers appear to be the manifestations of the beings
+Pale and weak, the Maze Dwellers appear to be the manifestations
 of the beings who have made their way through (or got forever lost in) the
 Maze.
 ~
-2|64 1 0 S
+66 1 0 S
 35 0 0 0d0+0 0d0+0
-64|256 0
+64 0
 0 0 0
+< planar_avatar~ common~
+MobHeight 175
 
 #56090
 Rommie~
@@ -750,6 +817,7 @@ She looks very calm for being lost in a maze for a millennium.
 40 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< human~ common~
 
 #56092
 Sit Mob~
@@ -758,7 +826,7 @@ Sit Mob makes Annoyed rest.
 ~
 Player walks in, mob jumps north, forces Annoyed to rest.
 ~
-2|64|512|65536 0 0 S
+67174466 0 0 S
 1 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -766,6 +834,7 @@ Player walks in, mob jumps north, forces Annoyed to rest.
 mpat 56177 mpforce Annoyedthemob rest
 ~
 |
+< script_controller~ common~
 
 #56091
 Annoyedthemob~
@@ -775,9 +844,9 @@ Annoyed looks rather demented.
 He stares at you crazily and mutters something about the maze that you can't
 quite make out.
 ~
-2|64 8|32|8192|8388608|16777216 0 S
+66 25174056 0 S
 45 0 0 0d0+0 0d0+0
-16 0
+262160 0
 0 0 1
 >all_greet_prog 100~
 stand
@@ -802,6 +871,7 @@ mpforce Tahlia mpkill $n
 endif
 ~
 |
+< human~ boss~
 
 #56093
 Tahlia dog~
@@ -812,7 +882,7 @@ Black and white with wicked looking white paws, this Border Collie looks to
 have been the recipient of some of Annoyed's experiments. It looks as if she
 could tear your arms off without even trying.
 ~
-2|64 128 9 S
+66 128 9 S
 45 0 0 0d0+0 0d0+0
 128 0
 0 0 2
@@ -820,15 +890,20 @@ could tear your arms off without even trying.
 mpecho {rTahlia drops a bloody ball from her jaws and pins it with her paws.{x
 ~
 |
+< dog~ elite~
+MobHeight 150
+MobLength 260
+MobWeight 180
+MobSize 2
 
 #56094
 blow up mob BOOM~
 {YBOOM!{x~
-This mob 'blows up' the player or pushes them out if they're under 75.
+This mob 'blows up' the player or pushes them out if they're under 70.
 ~
 See long desc.
 ~
-2|64|512|65536 8|32|8388608 0 S
+67174466 8388648 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -852,16 +927,17 @@ mpforce $n west
 endif
 ~
 |
+< script_controller~ common~
 
 #56101
 Gleag innkeeper bar keep~
 The innkeeper Gleag~
 The innkeeper, Gleag, is here serving customers.
 ~
-The innkeeper looks like your standard issue person who runs an inn. Expect
+The innkeeper looks like your standard issue person who runs an inn. Except
 for that weird twinkle in his eyes.
 ~
-2|32768 8|32|8388608 0 S
+32770 8388648 0 S
 950 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -880,8 +956,8 @@ say {gI have a problem $n. I was wondering...{x
 say {gYou think you could do me a favor?{x
 endif
 ~
->speech_prog 100 Yes~
-if level($n) < 75
+>speech_prog any yes yeah yes. yeah.~
+if level($n) < 70
 say {gThanks! I'd do it myself, but I gotta mind the bar.{x
 say {gYou see, there's a lunatic under the inn. A long time{x
 say {gago someone or something built this maze, see. A magic{x
@@ -904,7 +980,7 @@ say {ghall and to the north. I'd do it myself but, like I said,{x
 say {gI gotta mind the bar. If I leave the main inn he'd be{x
 say {gable to escape. Good luck.{x
 say {gOh! One more thing. Take this, too. I don't think you're{x
-say {gpoweful enough to use it yet, but it's worth a shot.{x
+say {gpowerful enough to use it yet, but it's worth a shot.{x
 mpoload 56063 1
 give dest $n
 say {gThis will destroy the Machine Room he has down there.{x
@@ -920,14 +996,14 @@ say {gAll you need to do to use the Destabilizer is have it on{x
 say {gyou and {rnot concealed in a container{g when you walk into{x
 say {gthe room.{x
 else
-if level($n) > 74
+if level($n) > 69
 say {gThanks! I'd do it myself, but I gotta mind the bar.{x
 say {gYou see, there's a lunatic under the inn. A long time{x
 say {gago someone or something built this maze, see. A magic{x
 say {gmaze that preserves your life for as long as you're stuck{x
 say {gin it. Well, eventually some twisted psycho moved in at{x
 say {gthe end of it, used the people trapped in it for weird{x
-say {gexperiments. I came along and built my inn on top of it{x
+say {gexperiments. I came along and built my inn on top of{x
 say {gthe maze to trap him there, keep him from hurting anyone{x
 say {gelse. I tried to get the people lost in the maze out, but{x
 say {gno-one can leave unless they find their own way out. So,{x
@@ -943,7 +1019,7 @@ say {ghall and to the north. I'd do it myself but, like I said,{x
 say {gI gotta mind the bar. If I leave the main inn he'd be{x
 say {gable to escape. Good luck.{x
 say {gOh! One more thing. Take this, too. I think you're{x
-say {gpoweful enough to use it, worth a shot.{x
+say {gpowerful enough to use it, worth a shot.{x
 mpoload 56063 1
 give dest $n
 say {gThis will destroy the Machine Room he has down there.{x
@@ -959,248 +1035,10 @@ say {gAll you need to do to use the Destabilizer is have it on{x
 say {gyou and {rnot concealed in a container{g when you walk into{x
 say {gthe room.{x
 endif
-~
->speech_prog 100 Yeah~
-if level($n) < 75
-say {gThanks! I'd do it myself, but I gotta mind the bar.{x
-say {gYou see, there's a lunatic under the inn. A long time{x
-say {gago someone or something built this maze, see. A magic{x
-say {gmaze that preserves your life for as long as you're stuck{x
-say {gin it. Well, eventually some twisted psycho moved in at{x
-say {gthe end of it, used the people trapped in it for weird{x
-say {gexperiments. I came along and built my inn on top of{x
-say {gthe maze to trap him there, keep him from hurting anyone{x
-say {gelse. I tried to get the people lost in the maze out, but{x
-say {gno-one can leave unless they find their own way out. So,{x
-say {gall I could do was trap the lunatic in his laboratory.{x
-say {gBut, people still wander into him sometimes and they{x
-say {gusually don't live to tell about it. I'm sick of it.{x
-mpecho The innkeeper reaches into his pocket and brings out a key.
-mpoload 56069 1
-give key $n
-say {gTake that and go down to the cellar and kill the bastard,{x
-say {gwould you? The cellar is just through the door down the{x
-say {ghall and to the north. I'd do it myself but, like I said,{x
-say {gI gotta mind the bar. If I leave the main inn he'd be{x
-say {gable to escape. Good luck.{x
-say {gOh! One more thing. Take this, too. I don't think you're{x
-say {gpoweful enough to use it yet, but it's worth a shot.{x
-mpoload 56063 1
-give dest $n
-say {gThis will destroy the Machine Room he has down there.{x
-say {gThe problem is there's a repulsion effect as the forces{x
-say {gbuild. If you're not powerful enough to withstand them{x
-say {gyou'll just be thrown out of the room as the reactions{x
-say {gstart. And if you do withstand the pressure, there's no{x
-say {gtelling what'll happen exactly when it blows, though you{x
-say {gwont be hurt, the same forces that destroy the machines{x
-say {gprotect you. If you want to try to destroy his machine{x
-say {groom it lies {Reast{g of his lab through a {rsecret door{g.{x
-say {gAll you need to do to use the Destabilizer is have it on{x
-say {gyou and {rnot concealed in a container{g when you walk into{x
-say {gthe room.{x
-else
-if level($n) > 74
-say {gThanks! I'd do it myself, but I gotta mind the bar.{x
-say {gYou see, there's a lunatic under the inn. A long time{x
-say {gago someone or something built this maze, see. A magic{x
-say {gmaze that preserves your life for as long as you're stuck{x
-say {gin it. Well, eventually some twisted psycho moved in at{x
-say {gthe end of it, used the people trapped in it for weird{x
-say {gexperiments. I came along and built my inn on top of it{x
-say {gthe maze to trap him there, keep him from hurting anyone{x
-say {gelse. I tried to get the people lost in the maze out, but{x
-say {gno-one can leave unless they find their own way out. So,{x
-say {gall I could do was trap the lunatic in his laboratory.{x
-say {gBut, people still wander into him sometimes and they{x
-say {gusually don't live to tell about it. I'm sick of it.{x
-mpecho The innkeeper reaches into his pocket and brings out a key.
-mpoload 56069 1
-give key $n
-say {gTake that and go down to the cellar and kill the bastard,{x
-say {gwould you? The cellar is just through the door down the{x
-say {ghall and to the north. I'd do it myself but, like I said,{x
-say {gI gotta mind the bar. If I leave the main inn he'd be{x
-say {gable to escape. Good luck.{x
-say {gOh! One more thing. Take this, too. I think you're{x
-say {gpoweful enough to use it, worth a shot.{x
-mpoload 56063 1
-give dest $n
-say {gThis will destroy the Machine Room he has down there.{x
-say {gThe problem is there's a repulsion effect as the forces{x
-say {gbuild. If you're not powerful enough to withstand them{x
-say {gyou'll just be thrown out of the room as the reactions{x
-say {gstart. And if you do withstand the pressure, there's no{x
-say {gtelling what'll happen exactly when it blows, though you{x
-say {gwont be hurt, the same forces that destroy the machines{x
-say {gprotect you. If you want to try to destroy his machine{x
-say {groom it lies {Reast{g of his lab through a {rsecret door{g.{x
-say {gAll you need to do to use the Destabilizer is have it on{x
-say {gyou and {rnot concealed in a container{g when you walk into{x
-say {gthe room.{x
-endif
-~
->speech_prog 100 Yes.~
-if level($n) < 75
-say {gThanks! I'd do it myself, but I gotta mind the bar.{x
-say {gYou see, there's a lunatic under the inn. A long time{x
-say {gago someone or something built this maze, see. A magic{x
-say {gmaze that preserves your life for as long as you're stuck{x
-say {gin it. Well, eventually some twisted psycho moved in at{x
-say {gthe end of it, used the people trapped in it for weird{x
-say {gexperiments. I came along and built my inn on top of{x
-say {gthe maze to trap him there, keep him from hurting anyone{x
-say {gelse. I tried to get the people lost in the maze out, but{x
-say {gno-one can leave unless they find their own way out. So,{x
-say {gall I could do was trap the lunatic in his laboratory.{x
-say {gBut, people still wander into him sometimes and they{x
-say {gusually don't live to tell about it. I'm sick of it.{x
-mpecho The innkeeper reaches into his pocket and brings out a key.
-mpoload 56069 1
-give key $n
-say {gTake that and go down to the cellar and kill the bastard,{x
-say {gwould you? The cellar is just through the door down the{x
-say {ghall and to the north. I'd do it myself but, like I said,{x
-say {gI gotta mind the bar. If I leave the main inn he'd be{x
-say {gable to escape. Good luck.{x
-say {gOh! One more thing. Take this, too. I don't think you're{x
-say {gpoweful enough to use it yet, but it's worth a shot.{x
-mpoload 56063 1
-give dest $n
-say {gThis will destroy the Machine Room he has down there.{x
-say {gThe problem is there's a repulsion effect as the forces{x
-say {gbuild. If you're not powerful enough to withstand them{x
-say {gyou'll just be thrown out of the room as the reactions{x
-say {gstart. And if you do withstand the pressure, there's no{x
-say {gtelling what'll happen exactly when it blows, though you{x
-say {gwont be hurt, the same forces that destroy the machines{x
-say {gprotect you. If you want to try to destroy his machine{x
-say {groom it lies {Reast{g of his lab through a {rsecret door{g.{x
-say {gAll you need to do to use the Destabilizer is have it on{x
-say {gyou and {rnot concealed in a container{g when you walk into{x
-say {gthe room.{x
-else
-if level($n) > 74
-say {gThanks! I'd do it myself, but I gotta mind the bar.{x
-say {gYou see, there's a lunatic under the inn. A long time{x
-say {gago someone or something built this maze, see. A magic{x
-say {gmaze that preserves your life for as long as you're stuck{x
-say {gin it. Well, eventually some twisted psycho moved in at{x
-say {gthe end of it, used the people trapped in it for weird{x
-say {gexperiments. I came along and built my inn on top of it{x
-say {gthe maze to trap him there, keep him from hurting anyone{x
-say {gelse. I tried to get the people lost in the maze out, but{x
-say {gno-one can leave unless they find their own way out. So,{x
-say {gall I could do was trap the lunatic in his laboratory.{x
-say {gBut, people still wander into him sometimes and they{x
-say {gusually don't live to tell about it. I'm sick of it.{x
-mpecho The innkeeper reaches into his pocket and brings out a key.
-mpoload 56069 1
-give key $n
-say {gTake that and go down to the cellar and kill the bastard,{x
-say {gwould you? The cellar is just through the door down the{x
-say {ghall and to the north. I'd do it myself but, like I said,{x
-say {gI gotta mind the bar. If I leave the main inn he'd be{x
-say {gable to escape. Good luck.{x
-say {gOh! One more thing. Take this, too. I think you're{x
-say {gpoweful enough to use it, worth a shot.{x
-mpoload 56063 1
-give dest $n
-say {gThis will destroy the Machine Room he has down there.{x
-say {gThe problem is there's a repulsion effect as the forces{x
-say {gbuild. If you're not powerful enough to withstand them{x
-say {gyou'll just be thrown out of the room as the reactions{x
-say {gstart. And if you do withstand the pressure, there's no{x
-say {gtelling what'll happen exactly when it blows, though you{x
-say {gwont be hurt, the same forces that destroy the machines{x
-say {gprotect you. If you want to try to destroy his machine{x
-say {groom it lies {Reast{g of his lab through a {rsecret door{g.{x
-say {gAll you need to do to use the Destabilizer is have it on{x
-say {gyou and {rnot concealed in a container{g when you walk into{x
-say {gthe room.{x
-endif
-~
->speech_prog 100 Yeah.~
-if level($n) < 75
-say {gThanks! I'd do it myself, but I gotta mind the bar.{x
-say {gYou see, there's a lunatic under the inn. A long time{x
-say {gago someone or something built this maze, see. A magic{x
-say {gmaze that preserves your life for as long as you're stuck{x
-say {gin it. Well, eventually some twisted psycho moved in at{x
-say {gthe end of it, used the people trapped in it for weird{x
-say {gexperiments. I came along and built my inn on top of{x
-say {gthe maze to trap him there, keep him from hurting anyone{x
-say {gelse. I tried to get the people lost in the maze out, but{x
-say {gno-one can leave unless they find their own way out. So,{x
-say {gall I could do was trap the lunatic in his laboratory.{x
-say {gBut, people still wander into him sometimes and they{x
-say {gusually don't live to tell about it. I'm sick of it.{x
-mpecho The innkeeper reaches into his pocket and brings out a key.
-mpoload 56069 1
-give key $n
-say {gTake that and go down to the cellar and kill the bastard,{x
-say {gwould you? The cellar is just through the door down the{x
-say {ghall and to the north. I'd do it myself but, like I said,{x
-say {gI gotta mind the bar. If I leave the main inn he'd be{x
-say {gable to escape. Good luck.{x
-say {gOh! One more thing. Take this, too. I don't think you're{x
-say {gpoweful enough to use it yet, but it's worth a shot.{x
-mpoload 56063 1
-give dest $n
-say {gThis will destroy the Machine Room he has down there.{x
-say {gThe problem is there's a repulsion effect as the forces{x
-say {gbuild. If you're not powerful enough to withstand them{x
-say {gyou'll just be thrown out of the room as the reactions{x
-say {gstart. And if you do withstand the pressure, there's no{x
-say {gtelling what'll happen exactly when it blows, though you{x
-say {gwont be hurt, the same forces that destroy the machines{x
-say {gprotect you. If you want to try to destroy his machine{x
-say {groom it lies {Reast{g of his lab through a {rsecret door{g.{x
-say {gAll you need to do to use the Destabilizer is have it on{x
-say {gyou and {rnot concealed in a container{g when you walk into{x
-say {gthe room.{x
-else
-if level($n) > 74
-say {gThanks! I'd do it myself, but I gotta mind the bar.{x
-say {gYou see, there's a lunatic under the inn. A long time{x
-say {gago someone or something built this maze, see. A magic{x
-say {gmaze that preserves your life for as long as you're stuck{x
-say {gin it. Well, eventually some twisted psycho moved in at{x
-say {gthe end of it, used the people trapped in it for weird{x
-say {gexperiments. I came along and built my inn on top of it{x
-say {gthe maze to trap him there, keep him from hurting anyone{x
-say {gelse. I tried to get the people lost in the maze out, but{x
-say {gno-one can leave unless they find their own way out. So,{x
-say {gall I could do was trap the lunatic in his laboratory.{x
-say {gBut, people still wander into him sometimes and they{x
-say {gusually don't live to tell about it. I'm sick of it.{x
-mpecho The innkeeper reaches into his pocket and brings out a key.
-mpoload 56069 1
-give key $n
-say {gTake that and go down to the cellar and kill the bastard,{x
-say {gwould you? The cellar is just through the door down the{x
-say {ghall and to the north. I'd do it myself but, like I said,{x
-say {gI gotta mind the bar. If I leave the main inn he'd be{x
-say {gable to escape. Good luck.{x
-say {gOh! One more thing. Take this, too. I think you're{x
-say {gpoweful enough to use it, worth a shot.{x
-mpoload 56063 1
-give dest $n
-say {gThis will destroy the Machine Room he has down there.{x
-say {gThe problem is there's a repulsion effect as the forces{x
-say {gbuild. If you're not powerful enough to withstand them{x
-say {gyou'll just be thrown out of the room as the reactions{x
-say {gstart. And if you do withstand the pressure, there's no{x
-say {gtelling what'll happen exactly when it blows, though you{x
-say {gwont be hurt, the same forces that destroy the machines{x
-say {gprotect you. If you want to try to destroy his machine{x
-say {groom it lies {Reast{g of his lab through a {rsecret door{g.{x
-say {gAll you need to do to use the Destabilizer is have it on{x
-say {gyou and {rnot concealed in a container{g when you walk into{x
-say {gthe room.{x
 endif
 ~
 |
+< human~ common~
 
 #56102
 Igec De Elt Raltov~
@@ -1209,10 +1047,11 @@ Igec De Elt Raltov stands here ready with his service.
 ~
 He's dressed in a casual manner and seems trustworthy.
 ~
-2|32768|1048756 0 1000 S
+1081510 0 1000 S
 150 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #56103
 Friy Dlisle~
@@ -1222,23 +1061,25 @@ Friy Dlisle~
 She's covered in flour. So much so it radiates out from her every time she
 moves.
 ~
-2|32768 0 0 S
+32770 0 0 S
 150 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< human~ common~
 
 #56104
 Kaugh Boum~
 Kaugh Boum~
-Kaugh Boum stand behind the counter mixing stuff that occasionally
+Kaugh Boum stands behind the counter, mixing things that occasionally explode.
 ~
 It's hard to make out what he's wearing, as it's all covered in black marks
 from explosions and various tears probably from the same culprit.
 ~
-2|32768 0 -1000 S
+32770 0 -1000 S
 150 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #56105
 Nam Dlo Ey Man~
@@ -1247,10 +1088,14 @@ The extremely elderly man in the un-describably white robes heals here.
 ~
 He looks very, very old and very, very white.
 ~
-2|32768 0 1000 S
+32770 0 1000 S
 200 0 0 0d0+0 0d0+0
 64 0
 0 0 1
+< human~ common~
+MobHeight 170
+MobWeight 60
+
 #0
 
 #OBJECTS
@@ -2522,7 +2367,7 @@ D 5
 S
 
 #56099
-Chamber of {d|||||||||||{x~
+Chamber of {dDarkness{x~
 The darkness is totally beyond your comprehension now. The water tears at
 your being and you feel your soul cry out in pain.
 ~
@@ -2729,7 +2574,6 @@ A regular, non impressive, yet not pathetic looking tree quietly grows here.
 ~
 0 8192 3
 D 0
-n
 A hollow is ahead.
 ~
 ~
@@ -3084,7 +2928,7 @@ S
 #56111
 Deciphering Is Us~
 This man seems to run an identify shop. You get this impression since he
-starts digging through your items pronouncing must things as "Junk" and
+starts digging through your items pronouncing most things as "Junk" and
 "Garbage". There is a {ysign{x on the wall that explains how to get him to
 identify a specific item. For a small fee, of course.
 ~
