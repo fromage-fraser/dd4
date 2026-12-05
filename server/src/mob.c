@@ -8202,6 +8202,107 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_SEMI_MATERIAL,
                 CREATURE_FAMILY_NONE, 180
+        },
+        /* These Tabernacle bodies keep the individual encounter roles. */
+        {
+                "giant_green_plant", "plant", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                BODY_HUGE, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                300, 500, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "painted_knight", "bipedal_construct", "icon1", "icon2",
+                ACT_OBJECT, AFF_MINDLESS,
+                BODY_NO_CORPSE | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                175, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "painted_dragon", "quadrupedal_construct", "icon1", "icon2",
+                ACT_OBJECT, AFF_MINDLESS,
+                BODY_NO_SPEECH | BODY_NO_CORPSE | BODY_HUGE | PART_WINGS | PART_TAIL | PART_SCALES | PART_CLAWS | PART_FANGS | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS, PART_CLAWS | PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                200, MOB_TEMPLATE_UNSET, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 800
+        },
+        {
+                "dust_dweller", "limbless_invertebrate", "icon1", "icon2",
+                0, 0,
+                BODY_NO_CORPSE | PART_FANGS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 300
+        },
+        {
+                "unicorn", "quadrupedal_mammal", "icon1", "icon2",
+                0, 0,
+                BODY_NO_SPEECH | PART_TAIL | PART_HORNS | PART_HOOVES, PART_HORNS | PART_HOOVES,
+                0, 0, RES_POISON | RES_CHARM | RES_HOLD,
+                0, 0, 0, 0,
+                150, 450, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 230
+        },
+        {
+                "mousefolk", "humanoid", "icon1", "icon2",
+                0, 0,
+                PART_TAIL | PART_CLAWS | PART_FANGS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                15, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 20
+        },
+        {
+                "electric_eel", "fish", "icon1", "icon2",
+                0, 0,
+                PART_FANGS, PART_FANGS,
+                0, 0, RES_ELECTRICITY,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, 5, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "spec_electric_eel", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 150
+        },
+        {
+                "humanoid_projection", "bipedal_construct", "icon1", "icon2",
+                ACT_OBJECT, 0,
+                BODY_NO_CORPSE | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                175, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "featureless_servitor", "bipedal_construct", "icon1", "icon2",
+                ACT_OBJECT, AFF_MINDLESS,
+                BODY_NO_EYES | BODY_NO_SPEECH | BODY_NO_CORPSE | PART_EAR | PART_EYE | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                175, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "living_darkness", "mysterious_being", "icon1", "icon2",
+                0, 0,
+                BODY_BLOODLESS | BODY_ANALGIC, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 180
         }
 };
 
@@ -10042,6 +10143,13 @@ static const CREATURE_TRAIT_CHANGE edimmu_trait_changes[] =
         {CREATURE_TRAIT_NATURAL_DAMAGE_TYPE, NATURAL_DAMAGE_PIERCE}
 };
 
+static const CREATURE_TRAIT_CHANGE unicorn_trait_changes[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -8},
+        {CREATURE_TRAIT_MAGICAL_NATURAL_ATTACKS, 1},
+        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1}
+};
+
 /* Add body defaults here when a reviewed species needs them. */
 static const CREATURE_TRAIT_CHANGE detached_body_parts_traits[] =
 {
@@ -10435,6 +10543,7 @@ static const CREATURE_TRAIT_CHANGE marble_limb_traits[] =
 
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
+        {"unicorn", NULL, unicorn_trait_changes, TRAIT_ITEMS(unicorn_trait_changes)},
         {"sentinel_beast", "wolf", NULL, 0},
         {"edimmu", NULL, edimmu_trait_changes, TRAIT_ITEMS(edimmu_trait_changes)},
         {"metal_guardian", NULL, metal_guardian_trait_changes, TRAIT_ITEMS(metal_guardian_trait_changes)},
