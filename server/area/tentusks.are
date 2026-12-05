@@ -11,7 +11,7 @@ This wood nymph flits between the large trees of the ancient forest, her
 eyes gleaming.  Deep in the impenetrable heart of the woods, an ancient oak
 serves as her home and feeds her the energy of the forest.
 ~
-64 32768|524288 0 S
+64 557056 0 S
 20 0 0 0d0+0 0d0+0
 0 0
 8 8 2
@@ -19,6 +19,8 @@ serves as her home and feeds her the energy of the forest.
         mpecho Faint laughter floats through the air.
 ~
 |
+< dryad~ common~
+
 #25401
 treant~
 a treant~
@@ -29,8 +31,10 @@ Ents, watches over the forest as his masters sleep.
 ~
 64 512 0 S
 22 0 0 0d0+0 0d0+0
-4|16|256 0
+0 0
 8 8 1
+< treant~ common~
+
 #25402
 cave beast~
 a cave beast~
@@ -39,10 +43,12 @@ A cave beast rears before you.
 This enormous, scaled beast charges down the stone corridor and attacks
 with bared fangs!
 ~
-32|64 512 -250 S
+96 512 -250 S
 25 0 0 0d0+0 0d0+0
-0 0
+4294967424 0
 8 8 0
+< cave_beast~ common~
+
 #25403
 tunnel worm~
 a tunnel worm~
@@ -51,10 +57,15 @@ The slimy body of a gigantic worm oozes past you.
 The slime covered worm burrows throughout the mountain, devouring every
 piece of refuse in its path.
 ~
-4|64 512 0 S
+68 512 0 S
 27 0 0 0d0+0 0d0+0
-60 0
+0 0
 8 8 0
+< giant_worm~ common~
+MobHeight 80
+MobLength 600
+MobWeight 1600
+
 #25404
 stone beard rock giant~
 Stone Beard~
@@ -69,6 +80,8 @@ an evil looking mithril axe.
 29 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< stone_giant~ common~
+
 #25405
 octopus~
 an octopus~
@@ -77,10 +90,14 @@ A huge blue octopus sits curled against the stone.
 The octopus sits in a tight ball in between some sunken rubble.  Something
 appears to be clutched by the creature's mass of tentacles.
 ~
-2|64 0 0 S
+66 0 0 S
 26 0 0 0d0+0 0d0+0
-4|16|32 0
+0 0
 8 8 0
+< giant_octopus~ common~
+MobLength 600
+MobWeight 100
+
 #25406
 water nymph~
 a water nymph~
@@ -90,7 +107,7 @@ The form of a elfin woman has emerged from the turgid waters.  She is very
 beautiful and smiles widely at you, ripples spreading gently across her
 features.
 ~
-2|64 8192|524288 250 S
+66 67641344 250 S
 25 0 0 0d0+0 0d0+0
 96 0
 8 8 2
@@ -103,6 +120,9 @@ features.
         mpmload 25448
 ~
 |
+< planar_avatar~ common~
+MobHeight 165
+
 #25407
 water demon~
 a water demon~
@@ -111,31 +131,39 @@ A water demon forms from the flooded floor.
 A huge formless mass of liquid spurts from the water before you, tortured
 and screaming faces appearing instantaneously across its body.
 ~
-64 524288 -500 S
+64 1572864 -500 S
 27 0 0 0d0+0 0d0+0
-96 0
+0 0
 8 8 0
+< water_demon~ common~
+MobHeight 250
+MobWeight 1000
+
 #25408
 broken statue~
 a broken statue~
 A broken statue stands against the northern door.
 ~
-The golem stands rigidly in by the portal to the north.  It is badly
+The golem stands rigidly by the portal to the north.  It is badly
 chipped and damaged: half of one arm is gone and the head is missing
 completely.  The statue shifts slightly at your approach.
 ~
-2|64 8192 750 S
+66 8192 750 S
 60 0 0 0d0+0 0d0+0
-304 0
+50332675 0
 8 8 1
 >give_prog badly chipped stone head~
         mpoload 25405
         unlock n
-        mprecho The statue turns and unlocks the door to the north.
+        mpecho The statue turns and unlocks the door to the north.
         mpjunk head
         mpjunk key
 ~
 |
+< stone_golem~ common~
+MobHeight 250
+MobWeight 650
+
 #25409
 swamp ogre~
 a swamp ogre~
@@ -144,10 +172,12 @@ A swamp ogre lumbers through the tepid water.
 The greenish blue hide of this monster is covered in the disgusting slime
 that fills this swamp.
 ~
-32|64 8|32|512 -200 S
+96 552 -200 S
 25 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< ogre~ common~
+
 #25410
 marsh glider~
 a marsh glider~
@@ -156,10 +186,12 @@ A marsh glider sails through the air.
 The bulbous mass of this beast's body is carried through the air by a pair
 of thin leathery wings.  Teeth like needles surround its gaping maw.
 ~
-32|64|128 32768|524288 0 S
+224 32768 0 S
 28 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< marsh_glider~ common~
+
 #25411
 mud worm mudworm~
 a mudworm~
@@ -168,22 +200,26 @@ A mudworm slides about your ankles.
 Huge and tough, the sinewy body of this giant worm slithers about your
 submerged legs.
 ~
-4|64|128 32768 0 S
+196 32768 0 S
 32 0 0 0d0+0 0d0+0
-60 0
+0 0
 8 8 0
+< giant_worm~ common~
+
 #25412
 gethgul~
 a gethgul~
 A gethgul eyes you and snarls.
 ~
-This humanoid monster will feed of the rotting carcasses it finds in the
+This humanoid monster will feed on the rotting carcasses it finds in the
 swamps, but will eagerly slice you to pieces for your tastier flesh.
 ~
 64 0 -350 S
 34 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< gethgul~ common~
+
 #25413
 green slime~
 some green slime~
@@ -192,10 +228,12 @@ Green slime oozes and bubbles.
 This disgusting mound of bubbling green filth slowly oozes over the surface
 of the mire.
 ~
-4|64 0 0 S
+68 0 0 S
 30 0 0 0d0+0 0d0+0
-63 0
+0 0
 8 8 0
+< green_slime~ common~
+
 #25414
 putrid filth mound~
 some putrid filth~
@@ -204,10 +242,12 @@ A mound of putrid filth lays piled before you.
 Composed of rotting vegetation and nameless filth, this reeking pile of
 swamp garbage heaves and steams.
 ~
-2|64 0 0 S
+66 0 0 S
 37 0 0 0d0+0 0d0+0
-63 0
+0 0
 8 8 1
+< putrid_filth~ common~
+
 #25415
 swamp serpent~
 a swamp serpent~
@@ -215,12 +255,14 @@ A scaled swamp serpent lays coiled here.
 ~
 The swamp dragon sits high above the muddy landscape in its comfortable
 nest.  Several small skeletons lay scattered about the roost, along with
-some large skulls and torn apart rib cages,
+some large skulls and torn apart rib cages.
 ~
-2|64 8|32|512 -250 S
+66 552 -250 S
 36 0 0 0d0+0 0d0+0
-60 0
+0 0
 8 8 2
+< swamp_serpent~ rare~
+
 #25416
 gortholsa marsh lord~
 Gortholsa~
@@ -229,11 +271,12 @@ Gortholsa the Marsh Lord stands here.
 Gortholsa the hobgoblin has claimed this swamp as his own, jealously
 patrolling its waters and chasing off intruders.  He leers at you evilly.
 ~
-2|64 0 -150 S
+66 0 -150 S
 40 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ elite~
+< hobgoblin~ elite~
+
 #25417
 smoke demon~
 a smoke demon~
@@ -242,10 +285,12 @@ The vague outline of a smoke demon floats before you.
 The demon appears as a thicker, darker patch of smoke within the vapour.
 Two intense pinholes of light peer at you through the haze.
 ~
-32|64 128|512|32768|524288 -200 S
+96 33408 -200 S
 26 0 0 0d0+0 0d0+0
-96 0
+0 0
 8 8 0
+< smoke_demon~ common~
+
 #25418
 xabashu fog beast~
 Xabashu~
@@ -257,8 +302,14 @@ growls.
 ~
 64 0 300 S
 29 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< den_beast~ rare~
+MobHeight 180
+MobLength 350
+MobWeight 500
+MobSize 2
+
 #25419
 fortress trooper~
 a fortress trooper~
@@ -266,10 +317,12 @@ A fortress trooper rushes at you.
 ~
 The dark skinned warrior is heavily armoured and a fierce fighter.
 ~
-32|64 8192 100 S
+96 8192 100 S
 29 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #25420
 fortress mage~
 a fortress mage~
@@ -278,10 +331,12 @@ A fortress mage glares at you.
 The wizard frowns at you, surrounded by a flowing cape. 'You don't belong
 here...' he sneers, before sending for the fortress guards.
 ~
-4|64 0 -150 S
+68 0 -150 S
 32 0 0 0d0+0 0d0+0
 0 0
-8 8 2
+8 8 1
+< human~ common~
+
 #25421
 mist dragon~
 a mist dragon~
@@ -289,11 +344,15 @@ A mist dragon hangs in the vapour.
 ~
 The sleek white dragon curls like a snake through the air.
 ~
-64 8192|524288 100 S
+64 8192 100 S
 35 0 0 0d0+0 0d0+0
-0 0
+128 0
 8 8 0
-< reserved~ rare~
+< mist_dragon~ rare~
+MobHeight 80
+MobLength 600
+MobWeight 250
+
 #25422
 weathermonger weather monger~
 the Weathermonger~
@@ -303,10 +362,13 @@ The powerful wizard is dressed in an expansive, flowing robe that hides his
 tungsten armour.  His hair is pure white and his skin pale; blue lightning
 crackles about his body as he floats through the corridors.
 ~
-64 0 -350 S
+64 524288 -350 S
 38 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
+MobHeight 180
+
 #25423
 astrologer~
 the Astrologer~
@@ -316,10 +378,13 @@ The old conjurer peers carefully through his telescope, periodically
 recording astrological data in a tattered notebook.  He appears not to have
 noticed your entry.
 ~
-2|64 8192 350 S
+66 8192 350 S
 42 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
+MobWeight 65
+
 #25424
 mudman mud man~
 a mud man~
@@ -329,10 +394,15 @@ Made from wet, solid mud, this elemental is slow but strong and well
 armoured.  Its tortured features constantly warp and alter as his skin
 oozes and drips.
 ~
-32|64 0 0 S
+96 0 0 S
 25 0 0 0d0+0 0d0+0
-304 0
+96 0
 8 8 0
+< mud_elemental~ common~
+MobHeight 180
+MobLength 0
+MobWeight 400
+
 #25425
 ooze beast mound oozing mud~
 an ooze beast~
@@ -344,8 +414,10 @@ turn in your direction as the beast moves closer.
 ~
 64 0 0 S
 29 0 0 0d0+0 0d0+0
-63 0
+0 0
 8 8 0
+< ooze_beast~ common~
+
 #25426
 clay giant~
 a clay giant~
@@ -356,8 +428,10 @@ Two tiny black eyes glare at you from within the monster's triangular head.
 ~
 64 0 -200 S
 33 0 0 0d0+0 0d0+0
-304 0
+0 0
 8 8 1
+< clay_giant~ common~
+
 #25427
 akshashi devil horned warrior~
 an Akshashi Devil~
@@ -368,10 +442,12 @@ performing the perverse tasks of their masters.  This warrior is clad in
 strange armour and dress, terrible points of light burning in the sockets
 of its dark fleshy skull.
 ~
-64 524288 -250 S
+64 0 -250 S
 36 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< akshashi_devil~ common~
+
 #25428
 geyser water boiling~
 boiling water~
@@ -379,10 +455,12 @@ The geyser is filled with scalding hot water.
 ~
 The super-hot waters of the geyser quickly overcome you.
 ~
-2|32|64|33554432 8|32|512 0 S
+33554530 552 0 S
 100 0 0 0d0+0 0d0+0
-511 0
+128 0
 8 8 0
+< boiling_water~ common~
+
 #25429
 mormogol four legged beast~
 a mormogol~
@@ -393,8 +471,10 @@ the sludge of the mud flats.
 ~
 64 0 100 S
 40 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 2
+< mormogol~ common~
+
 #25430
 black mud beetle~
 a mud beetle~
@@ -403,10 +483,16 @@ A large black beetle crawls through the tunnels.
 The beetle is gigantic, with two enormous sets of jaws: one pair to hold
 you prone while the other tears your flesh to shreds.
 ~
-64 8|32|512 0 S
+64 552 0 S
 28 0 0 0d0+0 0d0+0
-52 0
+0 0
 8 8 1
+< giant_ground_beetle~ common~
+MobHeight 80
+MobLength 200
+MobWeight 60
+MobSize 1
+
 #25431
 horned mud beetle~
 a horned mud beetle~
@@ -415,10 +501,12 @@ A horned mud beetle patrols the burrow.
 Brilliant red stripes mark the carapace of this monstrous beetle, which has
 several sharp horns protruding from the plates above its head.
 ~
-32|64 8|32|512 0 S
+96 552 0 S
 32 0 0 0d0+0 0d0+0
-52 0
+0 0
 8 8 2
+< rhinoceros_beetle~ common~
+
 #25432
 slimy white beetle larva~
 a beetle larva~
@@ -427,10 +515,12 @@ A slimy white beetle larva squirms in the mud.
 Squirming and undulating, this disgusting, fleshy larva gropes for filth
 to devour.
 ~
-2|64 8|32|512 0 S
+66 552 0 S
 20 0 0 0d0+0 0d0+0
-60 0
+0 0
 8 8 0
+< beetle_larva~ common~
+
 #25433
 burrow worm~
 a burrow worm~
@@ -439,10 +529,15 @@ A burrow worm slides past you.
 The thick wet body of the tunnel worm almost crushes you against the walls
 of the burrow.
 ~
-2|4|64 0 0 S
+70 0 0 S
 35 0 0 0d0+0 0d0+0
-60 0
+0 0
 8 8 0
+< giant_worm~ common~
+MobHeight 100
+MobLength 800
+MobWeight 3000
+
 #25434
 black mud beetle~
 a mud beetle~
@@ -450,10 +545,16 @@ A large black beetle tends to the nest.
 ~
 The huge beetle watches over any larvae in the nest.
 ~
-2|64 8|32|512 0 S
+66 552 0 S
 30 0 0 0d0+0 0d0+0
-60 0
+0 0
 8 8 1
+< giant_ground_beetle~ common~
+MobHeight 80
+MobLength 200
+MobWeight 60
+MobSize 1
+
 #25435
 mud beetle queen~
 a mud beetle queen~
@@ -463,10 +564,12 @@ Truly enormous, the queen beetle's belly is swollen with eggs as she pumps
 forth her offspring into the nests of the burrow.  Covered in brilliant red
 stripes, her horned forelegs lash out in your direction.
 ~
-2|64 0 0 S
+66 0 0 S
 42 0 0 0d0+0 0d0+0
-128|52 0
+0 0
 8 8 2
+< mud_beetle_queen~ elite~
+
 #25436
 jket j'ket volcano beast~
 J'ket~
@@ -476,10 +579,16 @@ The terrifying form of J'ket sprouts from the lava sea filling the volcanic
 crater.  Roughly humanoid, its malformed arms reach out to grasp and crush
 you.
 ~
-2|64 8|32|512 -450 S
+66 552 -450 S
 45 0 0 0d0+0 0d0+0
-256|16|8 0
+72 0
 8 8 1
+< lava_elemental~ elite~
+MobHeight 450
+MobLength 0
+MobWeight 0
+MobSize 2
+
 #25437
 llewllokin high druid~
 Llewllokin~
@@ -487,11 +596,12 @@ Llewllokin the High Druid chants and gestures.
 ~
 Clad in pale white robes, the High Druid conducts some obscene pagan rite.
 ~
-64 128|8192 0 S
+64 8320 0 S
 41 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ rare~
+< human~ rare~
+
 #25438
 druid berserker~
 a druid berserker~
@@ -500,10 +610,12 @@ A druid draws his long scimitar.
 The pagan warrior wields a sharp, pale white scimitar, and will willingly
 give his life to protect his masters.
 ~
-64 8|32|512 0 S
+64 552 0 S
 36 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #25439
 white robed druid spellcaster~
 a druid spellcaster~
@@ -513,10 +625,12 @@ The druid's skin is covered in lines of pale blue paint, magical symbols
 anointed upon his palms.  His lips move silently as he recites his pagan
 magicks.
 ~
-64 8|32|512 0 S
+64 552 0 S
 32 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #25440
 fire serpent~
 a fire serpent~
@@ -525,10 +639,12 @@ A fire serpent dives from the smoke filled air.
 Leathery wings carry this fiery red wyrm through the barren volcanic
 landscape.  Dozens of razor sharp fangs fill this beast's open maw.
 ~
-32|64 524288 -100 S
+96 0 -100 S
 27 0 0 0d0+0 0d0+0
-4 0
+0 0
 8 8 2
+< fire_wyrm~ common~
+
 #25441
 molten uzuz creature~
 a molten uzuz~
@@ -539,8 +655,14 @@ rocky ground.  Its single red eye glares at you.
 ~
 64 32768 0 S
 31 0 0 0d0+0 0d0+0
-96 0
+32 0
 8 8 0
+< lava_elemental~ common~
+MobHeight 80
+MobLength 0
+MobWeight 50
+MobSize 0
+
 #25442
 fire giant~
 a fire giant~
@@ -551,8 +673,12 @@ his trident in an effort to skewer you.
 ~
 64 0 -50 S
 34 0 0 0d0+0 0d0+0
-0 0
+128 0
 8 8 1
+< fire_giant~ common~
+MobHeight 274
+MobWeight 450
+
 #25443
 winged terror beast~
 a winged terror~
@@ -561,10 +687,12 @@ A winged beast circles above you.
 The monstrous dragon glides above the wastelands to swoop down and devour
 anything that moves.
 ~
-64 524288 0 S
+64 0 0 S
 37 0 0 0d0+0 0d0+0
-4 0
+128 0
 8 8 1
+< winged_dragon~ common~
+
 #25444
 one tusk~
 One Tusk~
@@ -574,15 +702,20 @@ The weakest of the Nexus Beasts is hideous to behold, a large black skinned
 humanoid with one blazing eye and a single black horn sprouting from his
 forehead.
 ~
-2|64 128|1048576 0 S
+66 1048704 0 S
 35 0 0 0d0+0 0d0+0
-0 0
+34359738368 0
 8 8 0
 >hitprcnt_prog 30~
         snicker
         circle
 ~
 |
+< demon~ common~
+MobHeight 240
+MobWeight 180
+MobSize 2
+
 #25445
 two tusks~
 Two Tusks~
@@ -591,9 +724,9 @@ Two Tusks emerges from the void.
 Larger and uglier than One Tusk, this demon stands ten feet tall, two
 thick ram's horns curling from the sides of his head.
 ~
-2|64 128|1048576 0 S
+66 1048704 0 S
 40 0 0 0d0+0 0d0+0
-0 0
+34359738368 0
 8 8 0
 >hitprcnt_prog 30~
         head
@@ -602,7 +735,11 @@ thick ram's horns curling from the sides of his head.
         kick
 ~
 |
-< reserved~ rare~
+< demon~ rare~
+MobHeight 305
+MobWeight 300
+MobSize 2
+
 #25446
 three tusks~
 Three Tusks~
@@ -611,27 +748,31 @@ Three Tusks stands before you.
 This twelve foot giant dissolves from the ether of the Nexus, stooping over
 you and roaring terribly.
 ~
-2|64 128|1048576 0 S
+66 1048704 0 S
 45 0 0 0d0+0 0d0+0
-0 0
+128 0
 8 8 0
 >hitprcnt_prog 50~
         head
 ~
 |
-< reserved~ elite~
+< demon~ elite~
+MobHeight 366
+MobWeight 500
+MobSize 2
+
 #25447
 four tusks~
 Four Tusks~
 Four Tusks towers before you.
 ~
 The most powerful of the Nexus beasts has four gleaming white tusks
-growing from each side of his head, and stands fifteen feet tall.  His very
+growing from the sides of his head, and stands fifteen feet tall.  His very
 presence fills you with complete terror.
 ~
-2|64 128|1048576 0 S
+66 1048704 0 S
 50 0 0 0d0+0 0d0+0
-0 0
+68719476864 0
 8 8 0
 >hitprcnt_prog 30~
         if rand(40)
@@ -648,17 +789,23 @@ presence fills you with complete terror.
         berserk
 ~
 |
-< reserved~ boss~
+< demon~ boss~
+MobHeight 457
+MobWeight 900
+MobSize 2
+
 #25448
 water elemental~
 a water elemental~
 A water elemental has been summoned.
 ~
 ~
-2|32|64 8|16|32|128 0 S
+98 184 0 S
 35 0 0 0d0+0 0d0+0
-64 0
+0 0
 8 8 0
+< water_elemental~ common~
+
 #0
 
 
@@ -2659,7 +2806,7 @@ S
 Cliff Face~
 Steep, smooth cliffs tower to the east; they rise sharply and disappear
 into the low clouds above you.  It would be impossible for you to climb
-more than a dozen feet.  You can head north and west from here.
+more than a dozen feet.  You can head south and west from here.
 ~
 0 0 3
 D2
@@ -2971,7 +3118,7 @@ D4
 S
 #25481
 Stairwell~
-A narrow spiral staircase winds down from here, while an archway north
+A narrow spiral staircase winds down from here, while an archway west
 opens into a large, narrow common room.
 ~
 0 1|8 0
@@ -3126,7 +3273,7 @@ The mud here smells worse than ever.  Dominating this area of the mudflats
 is an enormous opening to some sort of burrow leading directly downwards.
 Several trails of strange footprints lead in many directions from the rim
 of the opening, while small skeletons litter the surrounding flats.  You
-can head east of south along the flats, or dare to head down into the
+can head east or south along the flats, or dare to head down into the
 burrow.
 ~
 0 0 4
@@ -3146,7 +3293,7 @@ S
 #25491
 Mudflats~
 You wade through the thick, stinking mud, which steams in several places.
-Dirty puddles float of the surface of the filth.  You can travel west and
+Dirty puddles float on the surface of the filth.  You can travel west and
 south along the flats, or eastwards to several mudpools.
 ~
 0 0 4
@@ -3165,7 +3312,7 @@ D3
 S
 #25492
 Hot Pools~
-Steams rises from the surface of several greenish hotpools sitting in stone
+Steam rises from the surface of several greenish hotpools sitting in stone
 beds amongst the mud.  The air is rich with sulfur and it is very hot: the
 water must be boiling.  You can head west or south from here along the
 mudflats.
@@ -3183,7 +3330,7 @@ S
 #25493
 Mudflats~
 You wade through the thick, stinking mud, which steams in several places.
-Dirty puddles float of the surface of the filth.  You can travel north,
+Dirty puddles float on the surface of the filth.  You can travel north,
 east and south along the flats.
 ~
 0 0 4
@@ -3203,7 +3350,7 @@ S
 #25494
 Mudflats~
 You wade through the thick, stinking mud, which steams in several places.
-Dirty puddles float of the surface of the filth.  You can travel north,
+Dirty puddles float on the surface of the filth.  You can travel north,
 south, east and west along the flats.
 ~
 0 0 4
@@ -3227,7 +3374,7 @@ S
 #25495
 Mudflats~
 You wade through the thick, stinking mud, which steams in several places.
-Dirty puddles float of the surface of the filth.  The flats return west,
+Dirty puddles float on the surface of the filth.  The flats return west,
 while mud pools bubble to the north.  A large pond can be seen to the east,
 while a gigantic geyser spurts water high into the air to the south.
 ~
@@ -3269,7 +3416,7 @@ S
 #25497
 Mudflats~
 You wade through the thick, stinking mud, which steams in several places.
-Dirty puddles float of the surface of the filth.  You can travel north and
+Dirty puddles float on the surface of the filth.  You can travel north and
 east along the flats.
 ~
 0 0 4
@@ -3320,7 +3467,7 @@ S
 #25499
 Mudflats~
 You wade through the thick, stinking mud, which steams in several places.
-Dirty puddles float of the surface of the filth.  You can travel north to a
+Dirty puddles float on the surface of the filth.  You can travel north to a
 large body of water, or westwards towards a gigantic geyser.
 ~
 0 0 4
@@ -3335,7 +3482,7 @@ D3
 S
 #25500
 Hot Pools~
-Steams rises from the surface of several greenish hotpools sitting in stone
+Steam rises from the surface of several greenish hotpools sitting in stone
 beds amongst the mud.  The air is rich with sulfur and it is very hot: the
 water must be boiling.  A large white circle of light hangs in the air to
 the west, the dark outline of a dungeon corridor framed within.  You can
@@ -3358,7 +3505,7 @@ A circle of white light hangs in the air before you.
 S
 #25501
 Hot Pools~
-Steams rises from the surface of several greenish hotpools sitting in stone
+Steam rises from the surface of several greenish hotpools sitting in stone
 beds amongst the mud.  The air is rich with sulfur and it is very hot: the
 water must be boiling.  You can head west along the pools, or north towards
 a large geyser.
@@ -3722,7 +3869,7 @@ Central Nest~
 Stinking filth lines the walls of this larger chamber hollowed from the
 surrounding mud.  All manner of carcasses and mounds of rot and offal have
 been collected and arranged into piles; the smell is simply unbearable.
-The nest continues east and west from here, while a small opening is
+The nest continues east and south from here, while a small opening is
 visible in the roof.
 ~
 0 1|8 0
@@ -4001,7 +4148,7 @@ D3
 S
 #25537
 Magma River~
-A thick magma river roles slowly from the massive sea of larva in the
+A thick magma river rolls slowly from the massive sea of lava in the
 north.  You can travel north and south along the banks of the river, or
 head west up the face of a large volcano.
 ~
@@ -4117,7 +4264,7 @@ D3
 S
 #25542
 Magma River~
-A thick magma river roles slowly from the massive sea of larva in the
+A thick magma river rolls slowly from the massive sea of lava in the
 north.  You can travel north and south along the banks of the river, or
 head west up the face of a large volcano.
 ~
@@ -4230,7 +4377,7 @@ D3
 S
 #25547
 Magma River~
-A thick magma river roles slowly from the massive sea of larva in the
+A thick magma river rolls slowly from the massive sea of lava in the
 north.  You can travel north along the banks of the river, or head west up
 the face of a large volcano.
 ~
@@ -4422,7 +4569,7 @@ S
 #25559
 The Nexus~
 The blue-green haze of the Nexus surrounds you like thick, cloying smoke.
-A crackling portals rises to the south.
+A crackling portal rises to the south.
 ~
 0 0 0
 D2
@@ -4853,24 +5000,22 @@ S
 #SPECIALS
 M  25400 spec_cast_druid                a druid
 M  25401 spec_cast_mage                 a treant
-M  25406 spec_breath_frost              a water nymph
+M  25406 spec_breath_frost_anatomical              a water nymph
 M  25407 spec_demon                     a water demon
-M  25410 spec_poison                    a marsh glider
 M  25413 spec_breath_acid               some green slime
-M  25415 spec_breath_acid               a swamp serpent
-M  25417 spec_demon                     a smoke demon
 M  25420 spec_cast_mage                 a fortress mage
-M  25429 spec_breath_gas                a mormogol
-M  25435 spec_breath_fire               a mud beetle queen
-M  25436 spec_breath_fire               J'ket
+M  25436 spec_breath_fire_anatomical               J'ket
 M  25437 spec_cast_psionicist           Llewllokin
 M  25439 spec_cast_druid                a druid spellcaster
 M  25441 spec_thief                     a molten uzuz
-M  25443 spec_breath_fire               a winged terror
+M  25443 spec_breath_fire_anatomical               a winged terror
 M  25444 spec_poison                    One Tusk
-M  25445 spec_breath_lightning          Two Tusks
+M  25445 spec_breath_lightning_anatomical          Two Tusks
 M  25446 spec_cast_mage                 Three Tusks
-M  25447 spec_breath_gas                Four Tusks
+M  25447 spec_breath_gas_anatomical                Four Tusks
+M 25408 none                       keep the damaged statue without a caster role
+M 25422 spec_cast_electric          the Weathermonger
+M 25423 spec_cast_mage              the Astrologer
 S
 
 

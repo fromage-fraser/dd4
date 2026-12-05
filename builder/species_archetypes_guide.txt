@@ -2,9 +2,9 @@ DRAGON'S DOMAIN
 SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
-Edition: 5 December 2026
-Based on master 824cd2838916b4c6d263233587fa92dffa69bf4f (PR #1058),
-with the accompanying Plane Inn changes.
+Edition: 6 December 2026
+Based on master e105492546815e145d6eb2552d2e979bf53624e7 (PR #1059),
+with the accompanying TenTusks changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 44 bodies, 716 archetypes, 73 internal traits
+The current tables contain 44 bodies, 728 archetypes, 73 internal traits
 and 159 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 716, so this single example would make 717.
+guide's checked revision it is 728, so this single example would make 729.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 716.
+valid index. This example would receive index 728.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 716;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 728;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 716; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 728; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-44 body rows, 716 archetype rows, 73 internal traits and 159 Scribe
+44 body rows, 728 archetype rows, 73 internal traits and 159 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -9555,7 +9555,7 @@ Draagdim
 
 Draagdim uses six new archetypes on existing bodies: metal_guardian,
 half_elf, alaghi, living_whirlpool, platinum_dragon and vorc. The catalogue
-has 44 body rows, 716 archetype rows, 73 traits and 158 Scribe special names.
+has 44 body rows, 728 archetype rows, 73 traits and 158 Scribe special names.
 No new body, trait identifier, special function, ACT bit or native field
 is added. Most residents are ordinary humans with individual jobs.
 
@@ -9939,6 +9939,49 @@ and all game data retained. The established syntax remains:
   python builder/scribe/are2src.py input.are output.src
   perl builder/scribe/scribe.pl input.src output.are
 
+TenTusks
+--------
+These twelve archetypes use existing bodies: marsh_glider, gethgul,
+putrid_filth, ooze_beast, swamp_serpent, smoke_demon, clay_giant,
+boiling_water, mormogol, beetle_larva, mud_beetle_queen and fire_wyrm.
+There is no new body species, trait ID, special name or area-file field.
+
+Keep body shape, mind, soul and pain separate. The smoke demon and clay
+giant are conscious, soul-bearing inorganic beings that cannot feel pain.
+The ooze and rotting mound are organic, primitive and mindless. The geyser
+is an impersonal hazard. The gethgul is a living carrion eater, not undead.
+A treant uses living plant anatomy; worms, octopuses and beetles have
+organic hearts. A negative NO_HEART flag must not contradict the positive
+heart inherited from the selected body. The same care applies to limbs:
+the broken statue has no head or eyes but still has a usable arm, and the
+adult nest beetle has legs even though the old definition lacked them.
+
+Original specials remain deliberate choices. The treant keeps mage casting
+and the High Druid keeps psionicist casting. A non-anatomical acid attack
+still works for the headless slime; headed breathers use the matching
+anatomical wrapper. The fire wyrm has fire resistance but no new breath.
+The damaged statue explicitly uses sp none, so it does not gain Slow.
+The water demon keeps its original demon special instead of frost breath.
+
+Whole-number dimensions describe the body without changing its level or
+rank. This fire giant is explicitly nine feet tall: 274cm replaces the
+standard giant height, and HUGE is cancelled. The smaller mist dragon also
+cancels HUGE. J'ket is a legless lava body; the uzuz is a small, one-eyed
+lava body with its original thief role. The queen keeps HUGE and spiked
+forelegs; those are not a head-horn attack. Stone Beard stays Common.
+The original Nexus Common/Rare/Elite/Boss sequence remains.
+
+Keep all gear, caps, placements, room flags, numeric combat inputs and
+aggression choices. The nymph's death summons four water elementals; that
+helper needs no ordinary reset. The statue's exact head-gift trigger and
+all four tusk keys retain their existing routes. Only the misspelled
+statue announcement, the mage sex field and approved prose are corrected.
+
+No current matching tentusks.src exists. Elsewhere, update real source pairs
+in both directions without flattening individual XOR or losing game data:
+  python builder/scribe/are2src.py input.are output.src
+  perl builder/scribe/scribe.pl input.src output.are
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
 These are the 44 current rows, including reserved. An index is not an
@@ -9999,7 +10042,7 @@ APPENDIX B. CURRENT ARCHETYPES
 These rows come from the current compiled template resolver. Both tables
 include their reserved entries. H/w/l are whole cm/kg/cm; ? is unspecified.
 
-AMORPHOUS_ORGANISM (12)
+AMORPHOUS_ORGANISM (14)
 -----------------------
   [ 91] green_ooze: h/w/l 30 / 80 / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
@@ -10035,6 +10078,12 @@ AMORPHOUS_ORGANISM (12)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [629] living_wall: h/w/l 300 / 3000 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [718] putrid_filth: h/w/l 60 / 150 / 200; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [719] ooze_beast: h/w/l 40 / 100 / 200; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 ARACHNID (10)
@@ -10490,7 +10539,7 @@ DRAGON (36)
   [705] copper_dragon: h/w/l 300 / 3000 / 1800; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_copper; policy auto
-ELEMENTAL_BEING (33)
+ELEMENTAL_BEING (34)
 --------------------
   [  2] fire_elemental: h/w/l 300 / ? / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+10; phase none
@@ -10591,7 +10640,10 @@ ELEMENTAL_BEING (33)
   [669] water_dragon_elemental: h/w/l 400 / 5000 / 1600; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_frost_anatomical; policy auto
-ENVIRONMENTAL_HAZARD (11)
+  [722] clay_giant: h/w/l 300 / 1800 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+ENVIRONMENTAL_HAZARD (12)
 -------------------------
   [159] fire_hazard: h/w/l ? / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10624,6 +10676,9 @@ ENVIRONMENTAL_HAZARD (11)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [687] living_whirlpool: h/w/l ? / ? / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [723] boiling_water: h/w/l ? / ? / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 FISH (49)
@@ -10834,7 +10889,7 @@ HEXAPODAL_MAMMAL (1)
   [242] displacer_beast: h/w/l 100 / 220 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+10; phase none
         specials none; policy auto
-HUMANOID (215)
+HUMANOID (217)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11481,8 +11536,14 @@ HUMANOID (215)
   [714] planar_avatar: h/w/l 180 / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-INSECT (9)
-----------
+  [717] gethgul: h/w/l 180 / 85 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [721] smoke_demon: h/w/l 200 / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_demon; policy auto
+INSECT (11)
+-----------
   [119] giant_wasp: h/w/l 60 / 35 / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison; policy auto
@@ -11510,6 +11571,12 @@ INSECT (9)
   [678] giant_fly: h/w/l 100 / 80 / 180; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison_contact; policy auto
+  [725] beetle_larva: h/w/l 20 / 20 / 120; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [726] mud_beetle_queen: h/w/l 160 / 500 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_fire_anatomical; policy auto
 INSECT_SWARM (4)
 ----------------
   [104] mosquito_swarm: h/w/l ? / ? / ?; Medium; family none
@@ -12070,7 +12137,7 @@ QUADRUPEDAL_MAMMAL (74)
   [711] squirrel: h/w/l 20 / ? / 40; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-QUADRUPEDAL_REPTILE (10)
+QUADRUPEDAL_REPTILE (11)
 ------------------------
   [ 29] giant_lizard: h/w/l ? / ? / 457; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12102,6 +12169,9 @@ QUADRUPEDAL_REPTILE (10)
   [540] wretchglow: h/w/l 300 / 7000 / 1500; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_steam_anatomical; policy auto
+  [724] mormogol: h/w/l 140 / 1800 / 350; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_gas_anatomical; policy auto
 RADIAL_INVERTEBRATE (6)
 -----------------------
   [188] dustdigger: h/w/l 40 / 200 / 300; Large; family none
@@ -12127,7 +12197,7 @@ RESERVED (1)
   [  0] reserved: h/w/l ? / ? / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-SERPENTINE_REPTILE (16)
+SERPENTINE_REPTILE (17)
 -----------------------
   [ 30] giant_pit_viper: h/w/l ? / ? / 366; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12177,6 +12247,9 @@ SERPENTINE_REPTILE (16)
   [715] shadow_serpent: h/w/l ? / ? / 400; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [720] swamp_serpent: h/w/l ? / 120 / 400; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_acid_anatomical; policy auto
 TRIPODAL_ORGANISM (3)
 ---------------------
   [212] otyugh: h/w/l 140 / 400 / 210; Large; family none
@@ -12217,7 +12290,7 @@ WINGED_MAMMAL (9)
   [460] giant_bat: h/w/l ? / 35 / 150; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-WINGED_REPTILE (4)
+WINGED_REPTILE (6)
 ------------------
   [ 37] darkenbeast: h/w/l ? / ? / 120; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12231,6 +12304,12 @@ WINGED_REPTILE (4)
   [590] cockatrice: h/w/l 91 / 12 / 120; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_stiffening_gaze; policy auto
+  [716] marsh_glider: h/w/l ? / 45 / 180; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_bite; policy auto
+  [727] fire_wyrm: h/w/l 80 / 180 / 350; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 
 APPENDIX C. COMPLETE CURRENT TRAIT REFERENCE
 ===========================================
@@ -13222,8 +13301,8 @@ Natural part selection and an equipped weapon are separate mechanisms.
 SOURCE AND VALIDATION NOTES
 ===========================
 Owning source revision:
-  https://github.com/fromage-fraser/dd4/commit/824cd2838916b4c6d263233587fa92dffa69bf4f
-  Base PR1057 plus the accompanying Plane Inn changes.
+  https://github.com/fromage-fraser/dd4/commit/e105492546815e145d6eb2552d2e979bf53624e7
+  Base PR1057 plus the accompanying TenTusks changes.
 
 Current catalogues are extracted through the actual C template resolver
 and current Scribe maps. Both tables include their reserved entries.
@@ -13231,7 +13310,7 @@ The complete tutorial body/archetype/trait snippets are compiled and
 resolved in an isolated check, and the minimal Scribe source exports.
 New creature definitions still need development-world testing before use.
 
-With this Plane Inn revision, the conversion covers
-142/153 areas (92.8%) and 3,421/4,131 definitions (82.8%).
+With this TenTusks revision, the conversion covers
+143/153 areas (93.5%) and 3,470/4,131 definitions (84.0%).
 
 END OF GUIDE

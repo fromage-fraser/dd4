@@ -16857,3 +16857,46 @@ still require both conversion directions with their individual XOR masks
 and all game data retained. The established syntax remains:
   python builder/scribe/are2src.py input.are output.src
   perl builder/scribe/scribe.pl input.src output.are
+
+TenTusks
+--------
+These twelve archetypes use existing bodies: marsh_glider, gethgul,
+putrid_filth, ooze_beast, swamp_serpent, smoke_demon, clay_giant,
+boiling_water, mormogol, beetle_larva, mud_beetle_queen and fire_wyrm.
+There is no new body species, trait ID, special name or area-file field.
+
+Keep body shape, mind, soul and pain separate. The smoke demon and clay
+giant are conscious, soul-bearing inorganic beings that cannot feel pain.
+The ooze and rotting mound are organic, primitive and mindless. The geyser
+is an impersonal hazard. The gethgul is a living carrion eater, not undead.
+A treant uses living plant anatomy; worms, octopuses and beetles have
+organic hearts. A negative NO_HEART flag must not contradict the positive
+heart inherited from the selected body. The same care applies to limbs:
+the broken statue has no head or eyes but still has a usable arm, and the
+adult nest beetle has legs even though the old definition lacked them.
+
+Original specials remain deliberate choices. The treant keeps mage casting
+and the High Druid keeps psionicist casting. A non-anatomical acid attack
+still works for the headless slime; headed breathers use the matching
+anatomical wrapper. The fire wyrm has fire resistance but no new breath.
+The damaged statue explicitly uses sp none, so it does not gain Slow.
+The water demon keeps its original demon special instead of frost breath.
+
+Whole-number dimensions describe the body without changing its level or
+rank. This fire giant is explicitly nine feet tall: 274cm replaces the
+standard giant height, and HUGE is cancelled. The smaller mist dragon also
+cancels HUGE. J'ket is a legless lava body; the uzuz is a small, one-eyed
+lava body with its original thief role. The queen keeps HUGE and spiked
+forelegs; those are not a head-horn attack. Stone Beard stays Common.
+The original Nexus Common/Rare/Elite/Boss sequence remains.
+
+Keep all gear, caps, placements, room flags, numeric combat inputs and
+aggression choices. The nymph's death summons four water elementals; that
+helper needs no ordinary reset. The statue's exact head-gift trigger and
+all four tusk keys retain their existing routes. Only the misspelled
+statue announcement, the mage sex field and approved prose are corrected.
+
+No current matching tentusks.src exists. Elsewhere, update real source pairs
+in both directions without flattening individual XOR or losing game data:
+  python builder/scribe/are2src.py input.are output.src
+  perl builder/scribe/scribe.pl input.src output.are
