@@ -17,10 +17,12 @@ the shadowbeast~
 You can dimly perceive the form of a large clawed cat-like creature in the
 moving shadow that attacks you.
 ~
-2|32|64|4096 8|32|512|32768|524288|8388608 0 S
+4194 8421928 0 S
 46 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< shadowbeast~ common~
+
 #25601
 giant rat~
 a giant rat~
@@ -30,9 +32,9 @@ The rat has grown huge feeding off the refuse and food waste in the sewer
 system. It regards you steadily with its beady eyes, its whiskers bristling in
 fury at your intrusion into its territory.
 ~
-64 8|512 0 S
+64 520 0 S
 50 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 2
 >death_prog 90~
 mpecho {wAs the giant rat dies its body dissolves into putrid black smoke.{x
@@ -42,6 +44,8 @@ mpforce rat mpoload 25603
 mpforce rat wie incis
 ~
 |
+< giant_rat~ common~
+
 #25602
 giant rat rodent~
 a giant rat~
@@ -51,9 +55,9 @@ The enormous rat's beady red eyes flit over you as it first appraises you as a
 potential food source and then sniffs and continues on its way, deciding you not
 worth the trouble.
 ~
-64 8|512|32768 0 S
+64 33288 0 S
 52 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
 >death_prog 90~
 mpecho {wAs the giant rat dies its body dissolves into putrid black smoke.{x
@@ -63,6 +67,8 @@ mpforce rat mpoload 25603
 mpforce rat wie incis
 ~
 |
+< giant_rat~ common~
+
 #25603
 giant bat vampire form~
 a giant vampire bat~
@@ -71,9 +77,9 @@ A giant winged form looms out of the darkness.
 The giant vampire bat hisses and screeches as it swoops through the air on its
 great leathery wings.
 ~
-64 8|32|512|524288 0 S
+64 552 0 S
 55 0 0 0d0+0 0d0+0
-32 0
+0 0
 8 8 2
 >death_prog 90~
 mpecho {wThe giant bat's body vanishes in a puff of smoke.{x
@@ -83,6 +89,8 @@ mpforce bat mpoload 25604
 mpforce bat wie fangs
 ~
 |
+< giant_bat~ common~
+
 #25604
 giant vampire bat~
 a giant vampire bat~
@@ -91,18 +99,20 @@ A giant vampire bat swoops down from the ceiling.
 You catch a glimpse of the huge bat's hideous leering visage as it swoops past
 your head. You recoil in horror.
 ~
-64 8|32|512|524288 0 S
+64 552 0 S
 57 0 0 0d0+0 0d0+0
-32 0
+0 0
 8 8 1
 >death_prog 90~
 mpecho {wThe giant bat's body vanishes in a puff of smoke.{x
 mpgoto 25654
-mpmload 25603
+mpmload 25604
 mpforce bat mpoload 25604
 mpforce bat wie fangs
 ~
 |
+< giant_bat~ common~
+
 #25605
 giant python~
 the giant water python~
@@ -110,9 +120,9 @@ A giant water python slithers in the muck.
 ~
 The huge snake squirms and writhes in the muck.
 ~
-2|64 128|65536 -750 S
+66 65664 -750 S
 55 0 0 0d0+0 0d0+0
-60 0
+0 0
 8 8 0
 >rand_prog 1~
 mpecho Slap!
@@ -136,6 +146,10 @@ mpecho ::glibberglobber::
 hide
 ~
 |
+< giant_sea_python~ common~
+MobLength 600
+MobWeight 120
+
 #25606
 giant python ~
 the giant water python~
@@ -143,9 +157,9 @@ A giant water python slithers in the muck.
 ~
 The huge snake squirms and writhes in the muck.
 ~
-64 128|32768|65536 -750 S
+64 98432 -750 S
 55 0 0 0d0+0 0d0+0
-60 0
+0 0
 8 8 0
 >rand_prog 1~
 mpecho Slap!
@@ -169,9 +183,13 @@ mpecho ::glibberglobber::
 hide
 ~
 |
+< giant_sea_python~ common~
+MobLength 600
+MobWeight 120
+
 #25607
 ~Someone~{y{x~~
-2|64|128|4096|65536|8388608 0 0 S
+75567810 0 0 S
 1000 0 0 0d0+0 0d0+0
 0 0
 8 8 0
@@ -201,6 +219,8 @@ open west
 mpjunk inviskey
 ~
 |
+< script_controller~ common~
+
 #25608
 spymaster executioner~
 the Spymaster~
@@ -209,10 +229,14 @@ The executioner is here polishing his blade.
 It seems to be the well-bemuscled executioner from Midgaard's Temple Square,
 yet something about him that you cannot put your finger on strikes you as odd.
 ~
-2|64|4096 8|32|128|512|2048|32768|16777216 -1000 S
+4162 16812712 -1000 S
 80 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ elite~
+MobHeight 190
+MobWeight 115
+
 #25609
 fido dog spy~
 the spy recruit~
@@ -221,10 +245,15 @@ Beastly Fido is here.
 This is Fido, the small, foul-smelling dog often seen mooching about
 Midgaard looking for food - or is it?
 ~
-2|64|4096 0 -1000 S
+4162 0 -1000 S
 65 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< vampire_canine_form~ common~
+MobHeight 40
+MobLength 70
+MobWeight 12
+
 #25610
 headhunter head hunter spy elder~
 the spy elder~
@@ -232,10 +261,15 @@ A massive Giant of a man is here weapons glistening from his side.
 ~
 Before you stands the huge figure of Krondor's Head hunter - or so it would seem..
 ~
-2|64|4096 2|8|32|128|512|8192 0 S
+4162 8874 0 S
 76 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ rare~
+MobHeight 230
+MobWeight 130
+MobSize 2
+
 #25611
 spy officer imperial cityguard guard~
 the spy officer~
@@ -244,10 +278,12 @@ An imperial cityguard is here, keeping the peace of Krondor.
 He is dressed for the desert, and he looks quite formidable.  The guard
 regards you with cold contempt.
 ~
-64|4096 8|32|128|512|8192 0 S
+4160 8872 0 S
 69 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+
 #25612
 shadowbeast~
 the shadowbeast~
@@ -256,10 +292,12 @@ the shadowbeast~
 You can dimly perceive the form of a large clawed cat-like creature in the
 moving shadow that attacks you.
 ~
-2|32|64|4096 8|32|512|32768|524288|8388608 0 S
+4194 8421928 0 S
 66 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< shadowbeast~ common~
+
 #25613
 shifter background shimmer presence spy elder~
 the spy elder~
@@ -268,10 +306,12 @@ The background shimmers before your eyes, you feel a presence...
 Out of nowhere a shapeshifter materializes. He regards you blankly, as if
 waiting for you to announce the reason for your intrusion.
 ~
-64|4096 8|32|512|32768 0 S
+4160 33320 0 S
 74 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ rare~
+
 #25614
 cuervo headsman spy elder~
 the spy elder~
@@ -280,10 +320,12 @@ Cuervo the Headsman stands here eyeing you cautiously.
 Cuervo has lopped more heads off with his trusty guillotine than you EVER
 will with your weapons. He smiles at you slyly.
 ~
-64|4096 8|32|128|512 -750 S
+4160 680 -750 S
 77 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ rare~
+
 #25615
 spy officer nidhogg dragon~
 the spy officer~
@@ -293,10 +335,12 @@ Nidhogg the dragon eyes you warily. He appears more intelligent than the
 mad beast that struggles against its chains in the Temple of Krondor and a
 dark malice glistens in the depths of his hooded reptilian eyes..
 ~
-2|64|4096 8|32|128|512|524288 63 S
+4162 680 63 S
 69 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire_dragon_form~ common~
+
 #25616
 alix thaumaturgist~
 the spy officer~
@@ -305,10 +349,12 @@ Alix the Thaumaturgist is here to help rid you of unwanted items.
 Alix sneers and does not ask you to tell him the name of the item you wish to be
 rid of, as he normally would.
 ~
-2|64|4096 8|32|128|512 -250 S
+4162 680 -250 S
 71 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+
 #25617
 guardian statue golden naked adonis~
 the treasure guardian~
@@ -316,10 +362,15 @@ the treasure guardian~
 ~
 The golden statue seems most lifelike.
 ~
-2|4|32|64|4096|134217728 8|32|512|8388608 0 S
+4198 8389160 0 S
 84 0 0 0d0+0 0d0+0
-304 0
+128 0
 8 8 0
+< animated_statue~ rare~
+MobHeight 180
+MobWeight 1500
+MobSize 1
+
 #25618
 spy officer clea artificer~
 the spy officer~
@@ -327,10 +378,12 @@ Clea the Artificer is ready to recharge your magic items.
 ~
 Clea smiles languidly and nods politely in your direction.
 ~
-64|4096 8|32|128|512 -350 S
+4160 680 -350 S
 71 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+
 #25619
 captain guard spy officer~
 the spy officer~
@@ -339,10 +392,12 @@ The Captain of the Guard salutes you with his epee.
 The Captain has a true love of civilized fighting.  He raises his
 eyebrow to you...shall we have a go at it?
 ~
-2|64|4096 8|32|512 84 S
+4162 552 84 S
 69 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+
 #25620
 teller spy officer bank~
 the spy officer~
@@ -350,10 +405,14 @@ A bank teller watches you with a keen eye.
 ~
 This `teller' is a giant of a man.
 ~
-2|64|4096 8|32|512 0 S
+4162 552 0 S
 72 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+MobHeight 205
+MobWeight 140
+
 #25621
 janitor spy recruit~
 the spy recruit~
@@ -361,10 +420,12 @@ A janitor is walking around, cleaning up.
 ~
 You see nothing special about him.
 ~
-64|4096 0 -500 S
+4160 0 -500 S
 64 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+
 #25622
 sphere humming~
 the Sphere~
@@ -372,10 +433,12 @@ the Sphere~
 ~
 The sphere hums and pulsates with magical power.
 ~
-2|64|4096|16777216|33554432|67108864|134217728 524288 -1000 S
+117444674 0 -1000 S
 80 0 0 0d0+0 0d0+0
-319 0
+0 0
 8 8 0
+< enchanted_orb~ common~
+
 #25623
 thief master thiefmaster~
 the Thiefmaster~
@@ -384,7 +447,7 @@ the Thiefmaster~
 The figure in the heart of the shadows is barely visible to you even with
 your enhanced sensory powers, she seems no more than the fading memory of a woman.
 ~
-2|4|32|64|4096 2|8|32|512|32768|65536|524288|1048576|8388608 -400 S
+4198 10060330 -400 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 2
@@ -393,6 +456,8 @@ say You dare intrude on me unannounced? Perish!
 mpkill $n
 ~
 |
+< vampire~ elite~
+
 #25624
 vagabond spy recruit~
 the spy recruit~
@@ -400,10 +465,12 @@ A vagabond is here, looking for victims.
 ~
 He looks pretty mean.
 ~
-64|4096 8|32|512 0 S
+4160 552 0 S
 64 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+
 #25625
 spy recruit joining~
 the spy recruit~
@@ -415,10 +482,14 @@ domestic, or exotic uses.  The most popular forms are those combined with
 panthers, wolves, bears, or horses. For some reason, this particular Joining
 strikes you as odd.
 ~
-128|4096 8|32|512 0 S
+4224 552 0 S
 66 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< vampire~ common~
+MobHeight 185
+MobWeight 85
+
 #25626
 deer statue spy recruit~
 the spy recruit~
@@ -428,10 +499,12 @@ The statue almost appears life-like, but with each move comes the creak of
 metal.  The deer looks angered at your intrusion.  He butts his head against
 you, albeit ineffectively.
 ~
-64|128|4096 8|32|512 0 S
+4288 552 0 S
 65 0 0 0d0+0 0d0+0
-304|8 0
+0 0
 8 8 1
+< vampire_deer_form~ common~
+
 #25627
 hound master large man spy recruit~
 the spy recruit~
@@ -441,10 +514,14 @@ The master appears to be close to his trade. He is wearing durable leather
 breeches and a heavily-padded, long-sleeve tunic. Noticing your interest in
 him he smiles slyly.
 ~
-64|4096 8|32|128|512 -450 S
+4160 680 -450 S
 64 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+MobHeight 190
+MobWeight 105
+
 #25628
 footpad spy recruit~
 the spy recruit~
@@ -452,10 +529,12 @@ A footpad stalks around looking for an easy victim.
 ~
 The footpad skulks about, looking for someone to conk over the head.
 ~
-64|4096 8|32|512 0 S
+4160 552 0 S
 66 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+
 #25629
 citizen spy recruit~
 the spy recruit~
@@ -464,10 +543,12 @@ A citizen of Anon passes by you.
 Anon is not a huge city in terms of population, but there are a fair number
 of residents, such as this lady. She glares at you coldly.
 ~
-64|4096 8|32|512 0 S
+4160 552 0 S
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+
 #25630
 huge sewer rat spy recruit~
 the spy recruit~
@@ -476,10 +557,12 @@ A huge sewer rat that probably WOULDN'T taste like pumpkin pie.
 Rats! Eeyew! They come up out of the sewer and steal the children of Anon.
 This one regards you curiously, as if waiting for you to explain your presence.
 ~
-64|4096 8|32|512 -175 S
+4160 552 -175 S
 64 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< vampire_rat_form~ common~
+
 #25631
 bookstore owner spy recruit~
 the spy recruit~
@@ -488,10 +571,12 @@ The Bookstore Owner looks up from a paperback as you come in.
 The Bookstore Owner looks very bored.  From the way his fingers twitch and
 his eyes dart, you wonder if he really is what he appears...
 ~
-2|64|4096 8|32|512 135 S
+4162 552 135 S
 66 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+
 #25632
 celia spy recruit~
 the spy recruit~
@@ -502,10 +587,12 @@ head of the household as far as you can tell, and leeches onto the
 power with a death-grip.  What a horrible woman!
 She winks at you as you study her.
 ~
-2|64|4096 8|32|512 -125 S
+4162 552 -125 S
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+
 #25633
 kervin mage wandering spy recruit~
 the spy recruit~
@@ -515,10 +602,12 @@ Kervin is very odd looking....  He has a big unkempt shock of white
 hair that stick straight up and wears an electric blue robe to hide
 the rest of his features.
 ~
-64|4096 8|32|512|524288 0 S
+4160 524840 0 S
 64 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+
 #25634
 bogmonster~
 the Bogmonster~
@@ -527,7 +616,7 @@ Something dangerous lurks in the filth...
 Horror of horrors! A creature that lives, nay THRIVES on raw filth and effluent.
 It's BIG, it's DIRTY, it's UGLY and it has YOU on its dinner menu!
 ~
-2|4|32|64 8|32|512|32768|65536|1048576 -1000 S
+102 1147432 -1000 S
 56 0 0 0d0+0 0d0+0
 0 0
 8 8 0
@@ -536,6 +625,8 @@ mpecho {bThe Bogmonster explodes in a shower of putrid filth!{x
 mpoload 25645
 ~
 |
+< bog_monster~ common~
+
 #25635
 bogmonster~
 the Bogmonster~
@@ -544,7 +635,7 @@ Something dangerous lurks in the filth...
 Horror of horrors! A creature that lives, nay THRIVES on raw filth and effluent.
 It's BIG, it's DIRTY, it's UGLY and it has YOU on its dinner menu!
 ~
-2|4|32|64 8|32|512|32768|65536|1048576 -1000 S
+102 1147432 -1000 S
 59 0 0 0d0+0 0d0+0
 0 0
 8 8 0
@@ -553,6 +644,8 @@ mpecho {bThe Bogmonster explodes in a shower of putrid filth!{x
 mpoload 25646
 ~
 |
+< bog_monster~ common~
+
 #25636
 guard~
 the hive guard~
@@ -563,7 +656,7 @@ the stereotypical picture of a hired thug, all jawline and broken nose. He seems
 relatively unperturbed by your appearance, it must be a common mistake for people
 to wander into this room accidentally.
 ~
-2|64|4096 8|32|512|8388608 -600 S
+4162 8389160 -600 S
 61 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -607,6 +700,10 @@ else
 endif
 ~
 |
+< human~ common~
+MobHeight 195
+MobWeight 105
+
 #25637
 guard~
 the hive guard~
@@ -617,7 +714,7 @@ the stereotypical picture of a hired thug, all jawline and broken nose. He seems
 relatively unperturbed by your appearance; it must be a common mistake for people
 to wander into this room accidentally.
 ~
-2|64|4096 8|32|512|8388608 -350 S
+4162 8389160 -350 S
 59 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -661,6 +758,10 @@ else
 endif
 ~
 |
+< human~ common~
+MobHeight 195
+MobWeight 105
+
 #25638
 assassin officers man~
 the assassin officer~
@@ -670,7 +771,7 @@ These specially-trained assassin officers respond to the guards' alarm, which is
 wired directly to their sleeping quarters. They regard their positions very seriously
 and take a dim view of intruders.
 ~
-2|32|64|4096 2|8|32|512|32768|8388608 -125 S
+4194 8421930 -125 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -684,6 +785,8 @@ else
 endif
 ~
 |
+< vampire~ common~
+
 #25639
 assassin officer man~
 the assassin officer~
@@ -694,10 +797,12 @@ passing on his knowledge and skill to new recruits to the Hive. So confident
 is he of his abilities he has had his fangs ground down to demonstrate his
 freedom from reliance on them.
 ~
-2|64|4096 8|32|512 0 S
+4162 552 0 S
 74 0 0 0d0+0 0d0+0
-0 0
+17179869184 0
 8 8 1
+< vampire~ common~
+
 #25640
 assassin officer woman~
 the assassin officer~
@@ -706,10 +811,12 @@ A grim woman clad in black trains recruits in the art of stealth.
 This assassin officer is highly skilled in the art of avoiding detection and is
 passing on her knowledge and skill to new recruits.
 ~
-64|4096 2|8|32|512|32768|65536|1048576 -120 S
+4160 1147434 -120 S
 76 0 0 0d0+0 0d0+0
 0 0
-8 8 1
+8 8 2
+< vampire~ common~
+
 #25641
 assassin recruit man~
 the assassin recruit~
@@ -718,10 +825,12 @@ A young man clad in black practices sparring with a mock-weapon.
 This assassin recruit is brushing up on his skill with a polearm, using a plain
 length of wood to practice with.
 ~
-2|64|4096 8|32|512 0 S
+4162 552 0 S
 69 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+
 #25642
 assassin recruit man~
 the assassin recruit~
@@ -730,10 +839,12 @@ A young man clad in black pants and puffs as he lifts weights above his head.
 The young assassin recruit strains and grunts as he struggles to heave the dumbbell
 above his head.
 ~
-2|64|4096 8|32|512 -50 S
+4162 552 -50 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+
 #25643
 assassin recruit woman~
 the assassin recruit~
@@ -742,10 +853,12 @@ A young woman clad in black practices with a dagger.
 This recruit is practicing her dagger-work, slicing and jabbing at her shadow
 on the wall.
 ~
-2|64|4096 8|32|512 -115 S
+4162 552 -115 S
 71 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+
 #25644
 assassin recruit man~
 the assassin recruit~
@@ -754,10 +867,12 @@ A young man clad in black roams about the barracks.
 This recruit wanders about the barracks looking for ways to spend his time
 profitably while he waits for his next job.
 ~
-64|4096 8|32|512|32768 0 S
+4160 33320 0 S
 68 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+
 #25645
 assassin recruit woman~
 the assassin recruit~
@@ -766,10 +881,12 @@ A young woman clad in black roams about the barracks.
 This recruit wanders about the barracks looking for ways to spend her time
 profitably while she waits for her next job.
 ~
-64|4096 8|32|512|32768 60 S
+4160 33320 60 S
 72 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+
 #25646
 assassin officer man~
 the assassin officer~
@@ -778,10 +895,12 @@ A grim man clad in black marches about with an intense expression.
 The assassin officer returns your stare with a distinctly unfriendly look and
 wonders out loud whether they're still teaching good manners in the spy barracks.
 ~
-64|4096 8|32|512|32768 -400 S
+4160 33320 -400 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+
 #25647
 assassin officer woman~
 the assassin officer~
@@ -791,10 +910,12 @@ The assassin officer looks far from pleased to see you in her quarters but
 doesn't behave in an overtly hostile manner. You wonder if perhaps she's mistaken
 you for someone else.
 ~
-2|64|4096 8|32|512|32768 125 S
+4162 33320 125 S
 76 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+
 #25648
 assassin elder~
 the assassin elder~
@@ -804,10 +925,14 @@ The assassin elder is furious at your unannounced intrusion but, assuming you
 are a messenger from the spy wing, represses his obvious desire to separate your
 head from your neck.
 ~
-2|64|4096 8|32|512|32768 -450 S
+4162 33320 -450 S
 79 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ rare~
+MobHeight 190
+MobWeight 85
+
 #25649
 assassin elder~
 the assassin elder~
@@ -816,10 +941,14 @@ A tall man clad in black strolls about the room examining the maps.
 This elder barely pays you any attention as he scrutinizes the maps, making marks
 and notes on them with a pencil.
 ~
-64|4096 8|32|512 -35 S
+4160 552 -35 S
 80 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ rare~
+MobHeight 190
+MobWeight 85
+
 #25650
 assassin elder tall woman~
 the assassin elder~
@@ -827,10 +956,13 @@ A tall woman clad in black stands here looking thoughtful.
 ~
 The assassin elder seems to be pondering something, wonder what?
 ~
-2|64|4096 8|32|512 150 S
+4162 552 150 S
 81 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ rare~
+MobHeight 185
+
 #25651
 Assassinmaster~
 the Assassinmaster~
@@ -841,10 +973,15 @@ with eyes that burn with quiet intensity. He looks at you rather as a spider
 might regard a struggling fly that has just become entangled in its web. Hope
 your life insurance is paid up.
 ~
-2|64|4096 8|32|512|8192 -750 S
+4162 8744 -750 S
 85 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ elite~
+MobHeight 229
+MobWeight 110
+MobSize 2
+
 #25652
 assassin recruit man vampire~
 the wounded vampire~
@@ -855,7 +992,7 @@ and his clothes are no better than rags. He regards you with a look of dazed
 incomprehension and as he turns you catch a glimpse of fangs in his mouth - a vampire!
 He then shrugs vaguely and returns to his stumbling and burbling...
 ~
-64|128|4096 8|32|256|512 -125 S
+4288 808 -125 S
 59 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -932,6 +1069,8 @@ if rand(50)
     endif
 ~
 |
+< vampire~ common~
+
 #25653
 thief recruit soft padding feet~
 the thief recruit~
@@ -939,10 +1078,12 @@ You hear the soft padding of feet.
 ~
 A male humanoid shape can be seen in the darkness, flitting from shadow to shadow.
 ~
-64|4096 8|32|512|32768|65536|8388608 -40 S
+4160 8487464 -40 S
 61 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+
 #25654
 thief recruit movement gloom~
 the thief recruit~
@@ -950,10 +1091,12 @@ You detect movement in the gloom.
 ~
 You catch a glimpse of a female face in the darkness.. a female face with fangs..
 ~
-64|4096 8|32|512|32768|65536|8388608 -125 S
+4160 8487464 -125 S
 59 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+
 #25655
 thief recruit shape darkness~
 the thief recruit~
@@ -963,10 +1106,12 @@ A dark male figure skirts the walls cautiously, seeming at times to disappear at
 will into the inky shadows only to re-emerge from them suddenly on the opposite
 side of the room, grinning.
 ~
-64|128|4096 8|32|512|32768|65536|8388608 32 S
+4288 8487464 32 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+
 #25656
 thief recruit tall woman~
 the thief recruit~
@@ -975,10 +1120,13 @@ A tall woman in a black bodysuit wanders about the barracks.
 The woman regards you loftily, considering it beneath her dignity to engage in
 conversation with mortals .
 ~
-64|4096 8|32|512|8388608 0 S
+4160 8389160 0 S
 61 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+MobHeight 185
+
 #25657
 thief recruit tall man~
 the thief recruit~
@@ -987,10 +1135,14 @@ A tall man in a black bodysuit rises from a copper coffin.
 The tall vampire's preternatural senses have detected that you are no ordinary
 visitor and he turns on you with cold fury.
 ~
-32|64|4096 8|32|512|8388608 -69 S
+4192 8389160 -69 S
 59 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+MobHeight 190
+MobWeight 85
+
 #25658
 thief recruit tall woman~
 the thief recruit~
@@ -1000,10 +1152,13 @@ The tall woman regards you with a certain amount of nervousness and
 apprehension, displaying none of the aggression or thinly-disguised contempt you
 encounter with vampires of the more combative orders.
 ~
-2|32|64|128|4096 8|32|512|8388608 135 S
+4322 8389160 135 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+MobHeight 185
+
 #25659
 thief officer whispering shadows~
 the thief officer~
@@ -1012,10 +1167,14 @@ There is whispering in the shadows.
 You strain to see a tall black male figure concealed in the darkness, he looks
 to be whispering behind his hand to someone else nearby.
 ~
-2|64|4096 2|8|32|512|32768|65536|8388608 0 S
+4162 8487466 0 S
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+MobHeight 190
+MobWeight 85
+
 #25660
 thief officer flashes metal~
 the thief officer~
@@ -1023,10 +1182,12 @@ Something metal flashes in the dim light.
 ~
 A dark female shape is crouched in the shadows, whispering apparently to no one.
 ~
-2|64|4096 2|8|32|512|32768|65536|8388608 -400 S
+4162 8487466 -400 S
 66 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+
 #25661
 thief officer~
 the thief officer~
@@ -1036,10 +1197,14 @@ This vampire looks almost peaceful in repose, yet you know only too well with
 what speed his demeanor might be turned to one of savage ferocity and
 bloodthirsty terror.
 ~
-2|64|4096 8|32|512|131072|8388608 0 S
+4162 8520232 0 S
 64 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ common~
+MobHeight 190
+MobWeight 85
+
 #25662
 dwarf disemboweled female~
 the disemboweled dwarf~
@@ -1049,10 +1214,12 @@ The female dwarf looks at you desperately for help through pain-crazed eyes as
 she clings hopelessly to her ebbing life. It would be charity to end her
 suffering.
 ~
-2|128|4096 256|8192 600 S
+4226 8448 600 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< dwarf~ common~
+
 #25663
 thief officer tall woman~
 the thief officer~
@@ -1062,10 +1229,13 @@ This vampire looks almost peaceful in repose, yet you know only too well with
 what speed her demeanor might be turned to one of savage ferocity and
 bloodthirsty terror.
 ~
-2|4096 8|32|512|131072 -350 S
+4098 131624 -350 S
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+MobHeight 185
+
 #25664
 thief officer~
 the thief officer~
@@ -1074,10 +1244,14 @@ A tall man with an intense expression stalks about.
 This vampire is an intensely serious looking individual and stalks about the
 corridor with an air of confidence and authority.
 ~
-64|4096 8|32|512|8388608 -125 S
+4160 8389160 -125 S
 64 0 0 0d0+0 0d0+0
 0 0
-8 8 2
+8 8 1
+< vampire~ common~
+MobHeight 190
+MobWeight 85
+
 #25665
 thief officer tall woman vampire~
 the thief officer~
@@ -1085,10 +1259,13 @@ A tall woman in a state of half-dress wanders the corridor.
 ~
 She seems to have just gotten out of her coffin, perhaps she's looking for breakfast.
 ~
-64|4096 8|32|512|8388608 200 S
+4160 8389160 200 S
 66 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ common~
+MobHeight 185
+
 #25666
 thief elder tall man~
 the thief elder~
@@ -1099,10 +1276,14 @@ observations with an air of cool and logical detachment. He seems unperturbed by
 your presence, evidently he does not think it possible you could have arrived
 here without having good reason.
 ~
-64|4096 8|32|512|8388608 -213 S
+4160 8389160 -213 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ rare~
+MobHeight 190
+MobWeight 90
+
 #25667
 thief elder tall woman~
 the thief elder~
@@ -1113,10 +1294,13 @@ making observations with an air of cool and logical detachment. She seems
 unperturbed by your presence, evidently not thinking it possible you could have
 arrived here without having good reason.
 ~
-64|4096 8|32|512|32768|8388608 -700 S
+4160 8421928 -700 S
 71 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ rare~
+MobHeight 185
+
 #25668
 thief elder pale woman~
 the thief elder~
@@ -1125,10 +1309,12 @@ A pale woman sleeps in a golden coffin.
 The vampire is calm and beautiful in repose, but you remind yourself of the
 bloodthirsty monster that lurks beneath her pale flesh and are repulsed.
 ~
-2|64|4096 8|32|512|131072|8388608 200 S
+4162 8520232 200 S
 69 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< vampire~ rare~
+
 #25669
 thief officer vampire~
 the thief officer~
@@ -1137,7 +1323,7 @@ You have disturbed a vampire while they were feeding.. oops..
 The vampire here feasting on a fresh corpse turns on you savagely when you
 interrupt her meal..
 ~
-2|4|32|64|4096 8|32|512|524288|8388608 0 S
+4198 8913448 0 S
 71 0 0 0d0+0 0d0+0
 0 0
 8 8 2
@@ -1146,6 +1332,8 @@ mpecho {RThe vampire roars in fury!{x
 mpkill $n
 ~
 |
+< vampire~ common~
+
 #25670
 woman secretary~
 the Spymaster's secretary~
@@ -1156,10 +1344,14 @@ women as thralls/blood slaves and forcing them to perform menial tasks in return
 for sharing a small portion of their vampyric powers with them. You wonder if
 this might be an example of such a case.
 ~
-2|64 8|32|128|512 -350 S
+66 680 -350 S
 74 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+MobHeight 180
+MobWeight 95
+
 #25671
 frozen troll~
 the frozen troll~
@@ -1168,10 +1360,12 @@ A frozen troll corpse squirms and writhes.
 The huge frozen troll's nervous system doesn't quite seem to realize it's dead
 yet and its limbs thrash wildly, devoid of mind or reason.
 ~
-2|32|64 8|32|256|512 0 S
+98 808 0 S
 76 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< twitching_troll_corpse~ common~
+
 #25672
 female elf semiconscious~
 the female elf~
@@ -1182,10 +1376,12 @@ extensively tortured and abused and you doubt she will survive much longer. You
 get an odd tingling feeling when you come closer to her, she may be a magic-user
 of some sort...
 ~
-2|64|128|4096 8|32|128|256|512|8192 35 S
+4290 8616 35 S
 84 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< elf~ common~
+
 #25673
 shadowbeast~
 the shadowbeast~
@@ -1193,9 +1389,9 @@ the shadowbeast~
 You can dimly perceive the form of a huge clawed cat-like creature in the
 moving shadow that attacks you.
 ~
-32|64|4096 8|32|512|524288|8388608 0 S
+4192 8389160 0 S
 90 0 0 0d0+0 0d0+0
-0 0
+128 0
 8 8 0
 >rand_prog 2~
 mpasound groooOoowwwwl...
@@ -1211,6 +1407,12 @@ endif
 mpasound ::snort::
 ~
 |
+< shadowbeast~ common~
+MobHeight 140
+MobLength 350
+MobWeight 250
+MobSize 2
+
 #25674
 Overseer~
 the Overseer~
@@ -1223,10 +1425,15 @@ with the image of a giant bat covers one pale but muscular arm while a cruelly
 spiked gothic mace is slung casually from the other. He turns to face you, his
 face an iconic vision of anger and barely contained rage.
 ~
-64|4096|16384 2|8|32|128|512|2048|8192|32768|65536|524288|1048576|8388608 -1000 S
+20544 10070698 -1000 S
 92 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< vampire~ boss~
+MobHeight 213
+MobWeight 100
+MobSize 2
+
 #25676
 thrall man~
 the vampire thrall~
@@ -1237,10 +1444,14 @@ to serve them, being particularly responsible for conducting their masters'
 business during daylight hours. Tragically they retain their mortal memories
 and dispositions yet are powerless to disobey their masters' commands.
 ~
-64|4096 524288 1000 S
+4160 524288 1000 S
 60 0 0 0d0+0 0d0+0
-0 0
+70368744177664 0
 8 8 1
+< human~ common~
+MobHeight 185
+MobWeight 60
+
 #25677
 thrall woman~
 the vampire thrall~
@@ -1251,10 +1462,14 @@ to serve them, being particularly responsible for conducting their masters'
 business during daylight hours. Tragically they retain their mortal memories
 and dispositions yet are powerless to disobey their masters' commands.
 ~
-64|4096 524288 1000 S
+4160 524288 1000 S
 61 0 0 0d0+0 0d0+0
-0 0
+70368744177664 0
 8 8 2
+< human~ common~
+MobHeight 180
+MobWeight 55
+
 #0
 
 
@@ -2605,7 +2820,7 @@ corpse dryad~
 corpse of a dryad~
 The exsanguinated corpse of a dryad lies at your feet.~
 ~
-23 0 0
+23 1099511627776 0
 0~ 0~ 0~ 0~
 5 0 0
 E
@@ -2615,6 +2830,7 @@ evil vampires for them to consume like some witless beast at their leisure. It
 just makes you so gosh-darn MAD.
 
 ~
+
 #25708
 filthy rags~
 filthy rags~
@@ -3821,7 +4037,7 @@ light-source.
 This appears to be a reception area of some sort, evidenced by the plain wooden
 chairs set about the room and the small room lying to the south into which you
 can see courtesy of a hole (window?) that has been dug into it. The small room
-can be walked into via a opening to the southwest, while a door has been set into
+can be walked into via an opening to the southwest, while a door has been set into
 the far western wall, presumably leading farther into the complex.
 ~
 0 8|8192 0
@@ -3868,7 +4084,7 @@ S
 Tunnel in the Sewers~
 You stand inside a dank concrete sewer tunnel that runs east-west. Untreated
 sewage congeals about your feet and the stench of filth and decay is overpowering.
-A north-south junction lies east, while westwards the becomes darker and more narrow.
+A north-south junction lies east, while westwards the tunnel becomes darker and more narrow.
 ~
 0 1|8|1048576 0
 D1
@@ -3935,9 +4151,9 @@ D5
 S
 #25659
 In the Snake Pit~
-You float shoulder-deep in muddy water in the northeastern corner of a small
+You float shoulder-deep in muddy water in the northwestern corner of a small
 (perhaps 20' square) grimy concrete chamber, deep underground. You may paddle
-south or west from here. About 15 feet above you see the bottom end of a small
+south or east from here. About 15 feet above you see the bottom end of a small
 rounded access shaft leading upwards, the chamber's only exit.
 ~
 0 1|8 6
@@ -4285,7 +4501,7 @@ Training area~
 You stand in the middle of a long rectangular room in an earthen burrow, deep
 underground. From the equipment lying about you would guess this area is used
 for training warriors of some sort. There are doors to the east and northwest
-and a you can see a hole in the ground with the top of a ladder poking out of
+and you can see a hole in the ground with the top of a ladder poking out of
 it a short distance to the south.
 ~
 0 8|8192 0
@@ -5203,7 +5419,7 @@ S
 #25719
 The Spymaster's office~
 This large cavernous room, hewn from the very bedrock of the earth has been
-turned into a military-style office. It contains of a huge cast-iron desk that
+turned into a military-style office. It contains a huge cast-iron desk that
 stands against the north wall as well as several steel-framed sitting chairs
 that lie strewn about somewhat haphazardly. Huge cast-iron doors lie east and
 west while a reinforced steel door leads out southward.
@@ -7046,7 +7262,7 @@ S
 Elder Quarters~
 You stand in the northwestern corner of a large square room. This part of the
 chamber is devoid of maps and diagrams, being devoted to the presentation of the
-three golden coffins that stand before you on a raised dias.
+three golden coffins that stand before you on a raised dais.
 ~
 0 4|8|8192 0
 D1

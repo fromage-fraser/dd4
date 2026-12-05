@@ -8546,6 +8546,77 @@ const struct mob_type mob_table[MAX_MOB] =
                 80, 180, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, 350
+        },
+        /* A disguise can change the body without changing the vampire beneath it. */
+        {
+                "vampire_canine_form", "quadrupedal_mammal", "icon1", "icon2",
+                ACT_REGENERATOR | ACT_UNDEAD, 0,
+                PART_TAIL | PART_CLAWS | PART_FANGS | PART_PAWS, PART_FANGS,
+                RES_COLD | RES_ELECTRICITY | RES_PSYCHIC | RES_DARK, RES_HOLY | RES_WATER | RES_SILVER, RES_POISON | RES_SLEEP | RES_CHARM | RES_NONMAGIC | RES_CURSE,
+                0, 0, 0, 0,
+                50, 25, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "spec_vampire", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 90
+        },
+        {
+                "vampire_rat_form", "quadrupedal_mammal", "icon1", "icon2",
+                ACT_REGENERATOR | ACT_UNDEAD, AFF_SWIM,
+                PART_TAIL | PART_CLAWS | PART_FANGS | PART_PAWS, PART_FANGS,
+                RES_COLD | RES_ELECTRICITY | RES_PSYCHIC | RES_DARK, RES_HOLY | RES_WATER | RES_SILVER, RES_POISON | RES_SLEEP | RES_CHARM | RES_NONMAGIC | RES_CURSE,
+                0, 0, 0, 0,
+                30, 8, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "spec_vampire", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 60
+        },
+        {
+                "vampire_dragon_form", "dragon", "icon1", "icon2",
+                ACT_REGENERATOR | ACT_UNDEAD, AFF_FLYING,
+                0, PART_TAILATTACK,
+                RES_COLD | RES_ELECTRICITY | RES_PSYCHIC | RES_DARK, RES_HOLY | RES_WATER | RES_SILVER, RES_POISON | RES_SLEEP | RES_CHARM | RES_NONMAGIC | RES_CURSE,
+                0, 0, 0, 0,
+                150, 500, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_vampire", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 600
+        },
+        {
+                "vampire_deer_form", "quadrupedal_construct", "icon1", "icon2",
+                ACT_REGENERATOR | ACT_UNDEAD, 0,
+                BODY_NO_SPEECH | PART_HORNS | PART_HOOVES | BODY_BLOODLESS | BODY_ANALGIC, 0,
+                RES_COLD | RES_ELECTRICITY | RES_PSYCHIC | RES_DARK, RES_HOLY | RES_WATER | RES_SILVER, RES_POISON | RES_SLEEP | RES_CHARM | RES_NONMAGIC | RES_CURSE,
+                0, 0, 0, 0,
+                90, 150, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 150
+        },
+        {
+                "shadowbeast", "quadrupedal_mammal", "icon1", "icon2",
+                0, AFF_FLYING,
+                PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                80, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 220
+        },
+        {
+                "bog_monster", "humanoid", "icon1", "icon2",
+                0, 0,
+                0, 0,
+                RES_POISON, 0, 0,
+                0, 0, 0, 0,
+                240, 300, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "twitching_troll_corpse", "humanoid", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                BODY_NO_SPEECH | PART_CLAWS | PART_FANGS | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS, 0,
+                0, 0, RES_POISON | RES_DRAIN | RES_SLEEP,
+                0, 0, 0, 0,
+                275, 225, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_TROLL, MOB_TEMPLATE_UNSET
         }
 };
 

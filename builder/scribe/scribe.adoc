@@ -21185,3 +21185,57 @@ No current matching tentusks.src exists. Elsewhere, update real source pairs
 in both directions without flattening individual XOR or losing game data:
   python builder/scribe/are2src.py input.are output.src
   perl builder/scribe/scribe.pl input.src output.are
+
+== The Vampyre Hive
+
+The Vampyre Hive
+---------------
+The four vampire disguise profiles use dog, rat, dragon and metal-deer
+bodies while sharing the ordinary vampire defences. A disguise does not
+copy the original mob's level, rank or services. The canine and rat forms
+have fangs; the rat swims. The dragon flies but gains no breath weapon.
+The metal deer has four legs and hooves, an inorganic body and no heart.
+It remains conscious and soul-bearing, but is bloodless and analgic. It
+has no feeding or gaze special. Do not add ACT_OBJECT just because a
+vampire has taken a metal form.
+
+Keep original specialist roles as full overrides. Fido still eats corpses,
+Nidhogg keeps poison, the captive elf keeps priestess casting and the
+Overseer keeps spec_mast_vampire. The secretary is a living human despite
+her undead-named casting special. The martial instructor has had his
+fangs ground down: cancel the inherited fang part on that individual.
+
+The shadowbeast is a living, magically shadowed feline. Keep its flight,
+claws, fangs, paws and tail without inventing ghost, fear or drain powers.
+The Bogmonster is an organic muck-eater with ordinary poison resistance;
+its poison and gas variants keep their different original specials.
+
+The frozen troll corpse moves through residual reflexes. Its profile is
+mindless, bloodless, analgic and soulless, with poison, drain and sleep
+immunity. It remains an organic troll body, without undeath, regeneration
+or a new special. The living dwarf and elf prisoners are different cases:
+they retain their minds, souls and ability to suffer. The two explicitly
+bloodless mortal thralls use an individual BLOODLESS flag; this does not
+remove their minds, souls or pain. An explicitly exsanguinated corpse can
+similarly use ITEM_BLOODLESS without changing its other item flags.
+
+Body measurements and encounter rank remain separate. The seven-and-a-
+half-foot Assassinmaster is 229cm; the seven-foot Overseer is 213cm. Both
+are Large without HUGE. The ordinary shadowbeasts are Medium; the larger
+one has individual measurements and HUGE. The gold statue uses individual
+human-scale dimensions instead of the shared giant statue defaults.
+
+Keep the password controller's voice and relocking scripts, both equipped
+alarm reinforcements, sleeping vampires, all deliberate aggression and
+all original gear and reset caps. Bat 25604 now reforms as its own variant
+rather than becoming 25603. The mace of Purity is deliberately carried
+loot, not the Overseer's equipped weapon.
+
+No current matching vamp_hive.src exists. When a real source pair exists,
+keep both directions working without flattening inherited defaults or
+losing individual XOR, ranks, dimensions, scripts, equipment or metadata:
+  python builder/scribe/are2src.py input.are output.src
+  perl builder/scribe/scribe.pl input.src output.are
+
+With this Hive revision, coverage is 144/153 areas (94.1%) and
+3,547/4,131 mobile definitions (85.9%).
