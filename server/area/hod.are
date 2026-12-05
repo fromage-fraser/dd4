@@ -30,7 +30,7 @@ A large white tiger with shining blue eyes licks her lips at you.
 {w              __/   /_..-' `  ),'  //
 {w             ((__.-'((___..-'' \__.'{x
 ~
-2|64|131072 65536 0 S
+131138 65536 0 S
 90 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -38,6 +38,7 @@ A large white tiger with shining blue eyes licks her lips at you.
 follow $n
 ~
 |
+< tiger~ common~
 
 #55046
 kangaroo Manuel~
@@ -52,15 +53,15 @@ A red kangaroo bobs several times and looks around anxiously.
 {r       /       \  |
 {r       \ (   ) /  |
 {r      / \_) (_/ \ /
-{r     |   (\-/)   |
-{r     \  --^o^--  /
-{r      \ '.___.' /
+{r     |           |
+{r     \           /
+{r      \         /
 {r     .'  \-=-/  '.
 {r    /   /`   `\   \
 {r   (//./       \.\\)
 {r    `"`         `"`{x
 ~
-2|64|131072 8|32 1000 S
+131138 40 1000 S
 90 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -68,6 +69,7 @@ A red kangaroo bobs several times and looks around anxiously.
 follow $n
 ~
 |
+< kangaroo~ common~
 
 #55047
 Giant Penguin Squeekers~
@@ -99,7 +101,7 @@ A giant blue penguin is here, staring at you with one eye.
 {b            <<,--''`.._>8888(
 {b             `>__...--' `''`{x
 ~
-2|64|131072 8192 -1000 S
+131138 8192 -1000 S
 90 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -107,6 +109,11 @@ A giant blue penguin is here, staring at you with one eye.
 follow $n
 ~
 |
+< penguin~ common~
+MobHeight 250
+MobLength 150
+MobWeight 180
+MobSize 2
 
 #55048
 Copper Dragon Arelith~
@@ -130,15 +137,15 @@ A Copper Dragon is here, waiting to take to the skies with its master.
 {y
 ``--------..._``--.__{X
 ~
-2|64|131072 8|32|128|2048|524288|16777216 0 S
+131138 16779432 0 S
 90 0 0 0d0+0 0d0+0
-128 0
+0 0
 0 0 2
 >speech_prog p Arelith follow me.~
 follow $n
 ~
 |
-< reserved~ elite~
+< copper_dragon~ elite~
 
 #55049
 Pink Bunny Punnbinky~
@@ -169,14 +176,15 @@ A {mPink Bunny{x gazes at you and you see the universe in its eyes. Whoa.
 {m              '//-''   \     ||     /   ``-\\`
 {m                        \____/\____/{x
 ~
-2|64|131072 8|32|32768|524288 1000 S
+131138 32808 1000 S
 90 0 0 0d0+0 0d0+0
-256 0
+0 0
 0 0 1
 >speech_prog p Punnbinky follow me.~
 follow $n
 ~
 |
+< astral_rabbit~ common~
 
 #55044
 jungle teleporter mob~
@@ -185,7 +193,7 @@ He's wizinvis so you see nothing.
 ~
 See the long desc.
 ~
-2|64|512|65536 8|32|8388608 0 S
+67174466 8388648 0 S
 101 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -207,10 +215,11 @@ mpecho "{rVery well.{x"
 mpecho You instinctively grasp the shard as the voice guides your mind to
 mpecho working its energies.
 mptransfer $n 55060
-mpforce $n look
+mpat $n mpforce $n look
 endif
 ~
 |
+< script_controller~ common~
 
 #55035
 Silver wolf~
@@ -233,10 +242,15 @@ A silver wolf pads along.
 {w                           /     ^^--__  ^-',
 {w                          /            ^^--'{x
 ~
-64 32|8388608 0 S
+64 8388608 0 S
 60 0 0 0d0+0 0d0+0
 128 0
 0 0 1
+< great_wolf~ common~
+MobHeight 150
+MobLength 300
+MobWeight 180
+MobSize 2
 
 #55036
 angel~
@@ -263,10 +277,11 @@ An Angel flits around soothing your wounds.
 {x             /'           '\
 {x             '---..___..---'
 ~
-64 8|32|128|8388608 1000 S
+64 8388776 1000 S
 70 0 0 0d0+0 0d0+0
 256 0
 0 0 2
+< angel~ common~
 
 #55011
 ancient old imp~
@@ -275,7 +290,7 @@ An ancient looking imp mutters to itself.
 ~
 It looks like an imp. A really, really, really, old imp.
 ~
-2|64 8|32|524288|8388608 0 S
+66 8388648 0 S
 63 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -301,14 +316,14 @@ mpkill $n
 ~
 >speech_prog p Adonis?~
 mpecho At your prompting the little imp continues...
-say {mYes, THEY! Adonis and Vesta, oh, how Master Tynan hates th..hates
-all..{x
+say {mYes, THEY! Adonis and Vesta, oh, how Master Tynan hates th..hates all..{x
 say {mEvil..great..but Master Tynan trusts ME, yes, he does..to..to...{x
 mpecho The Imp looks as if it's just remembered something.
 say {mTo KILL!{x
 mpkill $n
 ~
 |
+< imp~ common~
 
 #55012
 chatty critter~
@@ -334,7 +349,7 @@ A chatty critter wants to tell you a lot.
 {x            ,'  ,----'   |        \
 {x            `--{__________)       \/
 ~
-2|64 8|32|8388608 1000 S
+66 8388648 1000 S
 65 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -407,6 +422,7 @@ say me once. He keep trying. Me kill him soon, now.
 endif
 ~
 |
+< imp~ common~
 
 #55028
 hostile creature~
@@ -425,7 +441,7 @@ A hostile creature shoots dirty looks your way.
 {x       /`    \      /    `\
 {x      /       '----'       \
 ~
-2|64 8|32|8388608 -1000 S
+66 8388648 -1000 S
 65 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -446,6 +462,7 @@ give stone $n
 endif
 ~
 |
+< imp~ common~
 
 #55004
 Hulking Beast~
@@ -462,9 +479,9 @@ A hulking {rbea{gst{x slathers as it tries to rip you apart.
 
 {x               `---`
 ~
-32|64 8|32|32768|8388608 0 S
+96 8421416 0 S
 64 0 0 0d0+0 0d0+0
-128 0
+0 0
 0 0 1
 >rand_prog 75~
 if inroom ($i) == 55095
@@ -485,6 +502,7 @@ mpmload 55017
 mpmload 55017
 ~
 |
+< horned_jungle_beast~ common~
 
 #55017
 little monsters~
@@ -494,10 +512,11 @@ A little monster walks around.
 These little horrors are hard to make out as well, as they too are
 trying to rip your eyes out.
 ~
-32|64 0 0 S
+96 0 0 S
 63 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< jungle_spawn~ common~
 
 #55009
 solidified shadow~
@@ -506,9 +525,9 @@ A {dshadow{x moves through the air.
 ~
 It's {ddark{x and seems to waver in shape as you watch.
 ~
-32|64 8|32|32768|65536|8388608 0 S
+96 9011240 0 S
 64 0 0 0d0+0 0d0+0
-1|64|256 0
+0 0
 0 0 0
 >rand_prog 75~
 if inroom ($i) == 55095
@@ -535,6 +554,7 @@ mpmload 55018
 mpmload 55018
 ~
 |
+< living_darkness~ common~
 
 #55018
 shaft darkness~
@@ -543,10 +563,11 @@ A shaft of {ddarkness{x exists here.
 ~
 It's just a darkness in the air, yet it seems to be alive.
 ~
-32|64 8|32|32768|65536|8388608 0 S
+96 9011240 0 S
 63 0 0 0d0+0 0d0+0
-1|64|256 0
+0 0
 0 0 0
+< living_darkness~ common~
 
 #55010
 twitching vine~
@@ -556,9 +577,9 @@ A twitching {gvi{one{x thrashes about the ground.
 It shoots out from the surrounding jungle like lightning so you have no time
 to really discern any characteristics.
 ~
-32|64 8|32|32768|8388608 0 S
+96 8421416 0 S
 63 0 0 0d0+0 0d0+0
-1|4|8 0
+0 0
 0 0 0
 >rand_prog 75~
 if inroom ($i) == 55095
@@ -579,6 +600,7 @@ mpmload 55019
 mpmload 55019
 ~
 |
+< animated_vine~ common~
 
 #55019
 strand flora~
@@ -587,10 +609,15 @@ A strand of flora writhes here.
 ~
 As you gaze at it it tries to crawl down your throat!
 ~
-32|64 8|32|8388608 0 S
+96 8388648 0 S
 64 0 0 0d0+0 0d0+0
-1|4|8 0
+0 0
 0 0 0
+< animated_vine~ common~
+MobHeight 0
+MobLength 150
+MobWeight 5
+MobSize 0
 
 #55029
 faerie fire mob~
@@ -599,7 +626,7 @@ The faerie fire mob is here.
 ~
 {mCan't see him.{x
 ~
-2|64|512|65536 8|32|8388608 0 S
+67174466 8388648 0 S
 101 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -608,6 +635,7 @@ mpecho There is a {mflash{x in the air.
 cast 'faerie fire' $n
 ~
 |
+< script_controller~ common~
 
 #55030
 Trip mob~
@@ -616,7 +644,7 @@ The Trip mob is here.
 ~
 {mCan't see him.{x
 ~
-2|64|512|65536 8|32|8388608 0 S
+67174466 8388648 0 S
 101 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -625,6 +653,7 @@ mpecho You trip over a vine.
 mpforce $n rest
 ~
 |
+< script_controller~ common~
 
 #55031
 Hex mob~
@@ -633,7 +662,7 @@ The Hex mob is here.
 ~
 {mCan't see him.{x
 ~
-2|64|512|65536 8|32|8388608 0 S
+67174466 8388648 0 S
 70 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -645,6 +674,7 @@ cast hex $n
 endif
 ~
 |
+< script_controller~ common~
 
 #55032
 Rift mob~
@@ -653,7 +683,7 @@ The rift mob is here.
 ~
 {mCan't see him.{x
 ~
-2|64|512|65536 8|32|8388608 0 S
+67174466 8388648 0 S
 101 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -662,6 +692,7 @@ mpecho {gSuddenly, you fall through a rift of energy!!{x
 mptransfer $n 3101
 ~
 |
+< script_controller~ common~
 
 #55034
 teleporter mob~
@@ -670,7 +701,7 @@ Vesta teleporter mob
 ~
 Blah blah blah
 ~
-2|64|512|65536 8|32|8388608 0 S
+67174466 8388648 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -679,13 +710,13 @@ if carrying($n) == 55048
 mpat 55096 mptransfer Vesta 55055
 mpecho {YSuddenly, a woman appears! By her looks she must be Vesta.{x
 mpecho {yBut, she seems...misty.{x
-mpecho {yShe beckons to you and after a moment you realize she wants the lock
-of hair.{X
+mpecho {yShe beckons to you and after a moment you realize she wants the lock of hair.{X
 mpecho {YFor some reason you reach out and hand it to her without thought.{x
 mpforce $n give lock Vesta
 endif
 ~
 |
+< script_controller~ common~
 
 #55025
 Tynan lackey~
@@ -713,10 +744,11 @@ One of Tynan's lackeys that are trapped here with him walks around.
 {x         / |   \_____\
 {x         `-'
 ~
-32|64 0 0 S
+96 0 0 S
 65 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< human~ common~
 
 #55013
 metal muncher~
@@ -728,7 +760,7 @@ A creature rummages around picking up metallic objects and consuming them.
 {x  _____((_     \-/ ____/ /   {   { \\       }
 {x 0__________\\\---//____/----//__|-^\\\\\\\\
 ~
-2|64 0 0 S
+66 0 0 S
 67 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -742,6 +774,7 @@ drop shavings
 endif
 ~
 |
+< rust_monster~ common~
 
 #55037
 frantic goblin~
@@ -759,10 +792,11 @@ a frantic goblin~
 {x             /  |  \
 {x             """ """
 ~
-2|64 0 0 S
+66 0 0 S
 67 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< goblin~ common~
 
 #55016
 frozen mist~
@@ -781,9 +815,9 @@ A {cFrozen{x Mist hovers around here.
     `--(___.-'  (_.'          .')                    `(    )  ))
                              (_  )                     ` __.:'  {x
 ~
-2|64 524288 0 S
+66 0 0 S
 63 0 0 0d0+0 0d0+0
-1|4|64|256 0
+0 0
 0 0 0
 >death_prog 100~
 mpoload 55034 20
@@ -791,6 +825,7 @@ mpoload 55034 20
 mpoload 55034 20
 ~
 |
+< frozen_mist~ common~
 
 #55015
 angry werewolf~
@@ -810,10 +845,11 @@ An angry werewolf lunges at you!
 {x                                   '". _
 {x                                        \
 ~
-2|32|64 8|32|8388608 0 S
+98 8388648 0 S
 69 0 0 0d0+0 0d0+0
 0 0
 0 0 2
+< werewolf_hybrid~ common~
 
 #55039
 angry squirrel~
@@ -829,10 +865,11 @@ An angry squirrel rips you apart with its eyes.
 {x  ``( //
 {x   ^^^'
 ~
-2|64 8|32|8388608|16777216 -1000 S
+66 25165864 -1000 S
 65 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< squirrel~ common~
 
 #55040
 angry squirrel~
@@ -848,10 +885,11 @@ An angry squirrel rips you apart with its eyes.
 {x  ``( //
 {x   ^^^'
 ~
-2|64 8|32|128|8388608 -1000 S
+66 8388776 -1000 S
 65 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< squirrel~ common~
 
 #55041
 angry squirrel~
@@ -867,10 +905,11 @@ An angry squirrel rips you apart with its eyes.
 {x  ``( //
 {x   ^^^'
 ~
-2|64 8|32|2048|8388608 -1000 S
+66 8390696 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< squirrel~ common~
 
 #55038
 Manticore~
@@ -885,7 +924,7 @@ A manticore rises up and speaks.
 {X   ((((()))))
 {X     /    \
 ~
-2|64 8|32|128|2048|8388608 0 S
+66 8390824 0 S
 63 0 0 0d0+0 0d0+0
 0 0
 0 0 0
@@ -895,6 +934,7 @@ say {RYour flesh shall be stripped from your bones{X
 say {Rand your soul consumed. Be warned, stranger.{x
 ~
 |
+< manticore~ common~
 
 #55020
 blood minion~
@@ -926,10 +966,11 @@ A {rBlood{x Minion lumbers toward you.
 {r  \( `   <.,../`     `-.._   _,-`
 {r   `                      ```{x
 ~
-2|32|64 0 -1000 S
+98 0 -1000 S
 63 0 0 0d0+0 0d0+0
-128 0
+0 0
 0 0 1
+< blood_minion~ common~
 
 #55021
 valig~
@@ -949,10 +990,11 @@ A Valig sits on the ceiling.
 {x   ,  .   ,`'-., , ,.-'',   .  ,
 {x    ,  .  ,`'-..,,,..-'',  .  ,
 ~
-2|32|64 2048|16777216 0 S
+98 16779264 0 S
 65 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< gorilla~ common~
 
 #55022
 god trader~
@@ -979,9 +1021,9 @@ A god-like being awaits items of all kinds.
 {x       ===========`-.`___`-.__\ \___  /__.-'_.'_.-'================
 {X                               `=--=-'
 ~
-2|64|1048756 8|32|128|2048|8192|524288|8388608|16777216 1000 S
+1048806 25700520 1000 S
 150 0 0 0d0+0 0d0+0
-128|256 0
+384 0
 0 0 1
 >all_greet_prog 100~
 if ispc ($n)
@@ -1072,6 +1114,10 @@ say {cbut YOU'LL really want to keep it, I think.{x
 give ess $n
 ~
 |
+< humanoid_avatar~ common~
+MobHeight 300
+MobWeight 0
+MobSize 2
 
 #55024
 torn apart creature~
@@ -1080,10 +1126,11 @@ This creature has been torn almost to pieces, but it's still alive!
 ~
 It's in pieces. Lots of pieces. Use your imagination.
 ~
-2|64 1|64|256|16384 0 S
+66 16705 0 S
 64 0 0 0d0+0 0d0+0
-1|2|4|8|16|32 0
+0 0
 0 0 2
+< living_remnants~ common~
 
 #55050
 Sword Essence Checker~
@@ -1092,7 +1139,7 @@ Checks to see if player has the sword/essence, then teleports.
 ~
 Wizzy invis.
 ~
-2|64|512|65536 0 0 S
+67174466 0 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 0
@@ -1106,6 +1153,7 @@ endif
 endif
 ~
 |
+< script_controller~ common~
 
 #55042
 stone teleporter~
@@ -1114,7 +1162,7 @@ If you have Adonis' rock you get teleported.
 ~
 Wizinvis.
 ~
-2|64|512|65536 8|32|8388608 0 S
+67174466 8388648 0 S
 101 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -1128,6 +1176,7 @@ mpgoto 55096
 endif
 ~
 |
+< script_controller~ common~
 
 #55003
 Adonis(1Tynan1)~
@@ -1157,7 +1206,7 @@ Adonis stands here, gazing at you steadily.
 {x                              | \    | \_
 {x                             /__(    '-._`,
 ~
-2|64 8|32|2048|8388608 -1000 S
+66 8390696 -1000 S
 65 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -1203,7 +1252,10 @@ endif
 mppurge
 ~
 |
-< reserved~ elite~
+< humanoid_avatar~ elite~
+MobHeight 185
+MobWeight 85
+
 #55043
 Adonis(2Tynan2)~
 Adonis~
@@ -1232,7 +1284,7 @@ Adonis stands here, gazing at you steadily.
 {x                              | \    | \_
 {x                             /__(    '-._`,
 ~
-2|64 8|32|2048|8388608 -1000 S
+66 8390696 -1000 S
 65 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -1246,6 +1298,7 @@ say {dWelcome, $n. You must find me my sword.{x
 say {dThat bastard Tynan trapped Vesta and I here.{x
 say {dWith my sword I can get out of here.{x
 say {dPlease, find it.{x
+endif
 ~
 >give_prog Adonis sword~
 say {dThank you... you FOOL!
@@ -1277,6 +1330,9 @@ endif
 mppurge
 ~
 |
+< humanoid_avatar~ elite~
+MobHeight 185
+MobWeight 85
 
 #55001
 Adonis(Real)~
@@ -1306,7 +1362,7 @@ Adonis stands here looking grave yet hopeful.
 {x                              | \    | \_
 {x                             /__(    '-._`,
 ~
-2|64|512|32768 8|32|8388608 1000 S
+33346 8388648 1000 S
 999 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -1452,6 +1508,9 @@ say {yit.{x
 endif
 ~
 |
+< humanoid_avatar~ common~
+MobHeight 185
+MobWeight 85
 
 #55002
 Vesta~
@@ -1472,7 +1531,7 @@ Vesta stands before you.
 {x               |     \   \  \  \
 {x               |\     `. /  /   \
 ~
-2|64|512|32768 8|32|8388608|16777216 1000 S
+33346 25165864 1000 S
 999 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -1518,6 +1577,9 @@ mpgoto 55096
 endif
 ~
 |
+< humanoid_avatar~ common~
+MobHeight 170
+MobWeight 65
 
 #55023
 Tynan(real)~
@@ -1539,10 +1601,13 @@ Revealed, Tynan stands before you.
 {X         '//|||||||\\`
 {x           '|||||||`{x
 ~
-2|32|64|512 8|32|128|2048|8388608|16777216 -1000 S
+610 25168040 -1000 S
 1000 0 0 0d0+0 0d0+0
 0 0
 0 0 1
+< humanoid_avatar~ common~
+MobHeight 185
+MobWeight 95
 
 #55033
 dispel magic mob~
@@ -1551,7 +1616,7 @@ Dispel magic mob is wizinvis...
 ~
 Can't see him. Hopefully.
 ~
-2|64|512|65536 8|32|8388608 0 S
+67174466 8388648 0 S
 110 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -1560,6 +1625,7 @@ mpecho A wave of {rene{grg{yy{x passes through you.
 cast 'dispel magic' $n
 ~
 |
+< script_controller~ common~
 
 #55051
 Adonis(3Tynan3)~
@@ -1589,7 +1655,7 @@ Adonis stands here, gazing at you steadily.
 {x                              | \    | \_
 {x                             /__(    '-._`,
 ~
-2|64 8|32|2048|8388608 -1000 S
+66 8390696 -1000 S
 65 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -1634,6 +1700,9 @@ mpforce Tynan(Dazed) wear all
 mptransfer Tynan(Dazed) 55102
 ~
 |
+< humanoid_avatar~ elite~
+MobHeight 185
+MobWeight 85
 
 #55052
 Tynan(Dazed)~
@@ -1655,7 +1724,7 @@ Tynan stumbles for a moment, dazed.
 {x         '//|||||||\\`
 {x           '|||||||`{x
 ~
-2|64 2048 -1000 S
+66 2048 -1000 S
 66 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -1663,6 +1732,10 @@ Tynan stumbles for a moment, dazed.
 mpmload 55052
 ~
 |
+< humanoid_avatar~ common~
+MobHeight 185
+MobWeight 95
+
 #0
 
 #OBJECTS
@@ -2389,6 +2462,25 @@ A void wand erases a bit of reality here.~
 3 1 1
 100~ 10~ 10~ dispel magic~
 1 0 0
+
+#55078
+barbed tail~
+a manticore's barbed tail~
+A manticore's barbed tail lies here.~
+~
+5 137506062336 8192
+6~ ~ ~ 3~
+2 0 0
+
+#55079
+sharp teeth~
+a manticore's sharp teeth~
+A manticore's sharp teeth lie here.~
+~
+5 137506062336 8192
+1~ ~ ~ 10~
+2 0 0
+
 
 #0
 
@@ -4201,7 +4293,7 @@ S
 
 #55083
 A noise from the north~
-As you come to this intersection you faintly here a voice coming from the
+As you come to this intersection you faintly hear a voice coming from the
 north. You can't quite make out what it's saying.
 ~
 0 8|8192 0
@@ -4681,6 +4773,8 @@ M 0 55040 1 55072               add an angry squirrel to Death
 M 0 55041 1 55072               add an angry squirrel to Death
 E 0 55060 0 17                      equip an ancient acorn (hold)
 M 0 55038 1 55073               add a Manticore to A warning
+E 0 55078 0 16                      equip the manticore's tail (wield)
+E 0 55079 0 18                      equip the manticore's teeth (dual)
 M 0 55020 1 55077               add a Blood Minion to A {rBlood{c Minion{x
 M 0 55021 1 55080               add a Valig to Rotted floor
 M 0 55022 1 55087               add a god-like trader to A trader

@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 5 December 2026
-Based on master c735d0a45c82f61780c5a3eed36a2ab7fd100f56 (PR #1056),
-with the accompanying Tabernacle changes.
+Based on master 1d646ea3c77ef837eb47682fad395718517af6c7 (PR #1057),
+with the accompanying Hinterland changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,8 +15,8 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 44 bodies, 704 archetypes, 73 internal traits
-and 158 Scribe special names. Earlier area notes sometimes record the
+The current tables contain 44 bodies, 714 archetypes, 73 internal traits
+and 159 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
 The server code is the final authority. This is a dated guide, not a promise
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 704, so this single example would make 705.
+guide's checked revision it is 714, so this single example would make 715.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 704.
+valid index. This example would receive index 714.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 704;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 714;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 704; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 714; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-44 body rows, 704 archetype rows, 73 internal traits and 158 Scribe
+44 body rows, 714 archetype rows, 73 internal traits and 159 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -9555,7 +9555,7 @@ Draagdim
 
 Draagdim uses six new archetypes on existing bodies: metal_guardian,
 half_elf, alaghi, living_whirlpool, platinum_dragon and vorc. The catalogue
-has 44 body rows, 704 archetype rows, 73 traits and 158 Scribe special names.
+has 44 body rows, 714 archetype rows, 73 traits and 158 Scribe special names.
 No new body, trait identifier, special function, ACT bit or native field
 is added. Most residents are ordinary humans with individual jobs.
 
@@ -9797,6 +9797,107 @@ match the public lookup but need URL encoding in the downloader, and
 Windows cannot cache those literal names. Keep the existing safe aliases.
 This conversion preserves the authored room titles and records the client
 fix separately; public URL checks are not Windows-client display tests.
+
+Hinterland of Dole
+------------------
+Hinterland adds ten archetypes on existing bodies: kangaroo, copper_dragon,
+astral_rabbit, horned_jungle_beast, jungle_spawn, frozen_mist,
+werewolf_hybrid, squirrel, blood_minion and living_remnants. The catalogue
+now has 44 body rows, 714 archetypes, 73 traits and 159 Scribe special names.
+No basic body, area field, trait ID or ACT bit is added.
+
+Copper dragons use the dragon body, flight, HUGE, ordinary claws/bite/tail,
+acid immunity and natural armour -9. spec_breath_copper chooses native acid
+breath or a brief slowing cloud equally while fighting. Both need a usable
+head and obey the existing bounded-power, safety and anti-magic checks.
+Slow is non-damaging, saves against magic/hold, never stacks or refreshes,
+and expires at the next ordinary affect tick. A successful cloud removes
+Haste or Quicken first without also applying Slow. Ordinary Slow cures work.
+This is a bounded DD4 adaptation, not the whole sourcebook ability list.
+Age-dependent fear, magic resistance, terrain spells and stone climbing
+are not supplied. Arelith retains her original Elite, alignment and buffs.
+
+The humanoid werewolf_hybrid is separate from werewolf_wolf_form. It has
+fangs, claws, paws and tail, but keeps speech. It uses the same existing
+trait-change array: natural armour -5, silver bypass of nonmagic immunity,
+fear-save +15 percentage points, drain-save +10 and control-save +10.
+Sharing the array does not make one body species the other's trait parent.
+The HOD werewolf retains her female sex, original fangs item and aggression.
+
+Kangaroo uses the existing bipedal humanoid layout with forepaws, tail and
+hind-leg/haunch attack. That body layout does not mean human ancestry.
+Squirrel is a small quadrupedal mammal, not giant_squirrel. Whole-kg weight
+is left unspecified rather than inventing fractional support. The special
+astral_rabbit is inorganic and flying, but retains a mind, soul and pain
+eligibility. Its large dimensions fit the existing magical mount role.
+The five companions retain MOUNTABLE, their levels and speech FOLLOW
+scripts. The normal FOLLOW level rule still applies; NPC riding is not added.
+
+The hulking beast keeps its original horn/claw items, jungle portal route
+and three-child death spawn. The new horned_jungle_beast and jungle_spawn
+provide matching anatomy, not another gore/blindness special. Blood Minion
+is a living humanoid monster with a horned draconic head, claws and HUGE;
+it gains no inferred wings, breath, demon or undead package. Valig reuses
+gorilla; its ceiling pose remains descriptive rather than granting flight.
+
+The conscious non-undead living_darkness bodies retain souls but lack
+blood, pain and corpses. HOD instances fly as described; only the parent's
+original script supplies Energy Drain, retaining its vampire exception.
+Frozen_mist is conscious, inorganic and ANALGIC, with cold immunity and
+its original headless-compatible spec_breath_frost. It is not undead or
+soulless. The three crystal drops remain in its death script.
+
+Living_remnants uses detached_body_parts but cancels the body's NO_CORPSE
+default. It remains a living, conscious, organic creature, with blood, pain
+and soul available. The HOD instance keeps its missing head/eyes/arms/legs/
+heart/speech and its original Blind/Hold/Faerie Fire/Meditate affects.
+Do not infer Mindless, Undead or ACT_OBJECT from dismemberment.
+
+The ordinary animated_vine package keeps tentacles in the arm targeting
+and injury group. Clear an old raw NO_ARMS override when converting these
+HOD vines, or it would disable their intended tendril attacks and grip.
+The small strand uses individual dimensions; it gets no swallow power.
+The rust monster keeps its key/shavings script and passive Sentinel role,
+with the existing natural armour -8, combat rust and 25% contact defence.
+Rust still uses authored materials; no materials pass is included.
+
+The manticore's resolved shared profile already permits speech: another
+NO_SPEECH XOR would silence it. It keeps its warning and passive role.
+The standard package has flight/HUGE, natural armour -15 and a 25% tail
+volley, capped at four per game day and subject to tail trauma/safety.
+New attached HOD tail55078/teeth55079 use tail region6/head region1,
+slash3/bite10, BODY_PART and DONOT_RANDOMISE, no TAKE and no fixed combat
+applies. Blank damage fields use the existing level-based reset rules.
+Do not copy SOM471/472's +50 hitroll/+50 damage apiece into these items.
+Original shared objects and the other HOD body weapons are unchanged.
+
+The humanoid_avatar quest forms keep their human-looking bodies without
+claiming a mortal/deity/demon origin or granting new defences. Real Adonis,
+Vesta, punishment Tynan and dazed Tynan retain their authored levels and
+Common ranks. All three false-Adonis forms are Elite; Arelith stays Elite.
+The other 41 definitions are Common. All original seven special overrides,
+quest loops, resets, rewards and actor staging are preserved.
+
+Nine invisible helpers use script_controller with an individual NO_FIGHT
+cancellation to retain their original combat permissions. The profile's
+inert, mindless, bloodless, ANALGIC and soulless body remains; those body
+flags do not prevent their original scripted magic. Keep all trigger
+chances, vampire exceptions, detection flags and placements.
+
+As always, compute the resolved result before writing XOR masks. Do not
+leave duplicate inherited HUGE/INORGANIC/missing-part bits in an area mask,
+or they will remove the very property the author intended. Dimensions
+remain descriptive whole cm/kg/cm; unknown is not physical zero.
+
+No new .src is invented for HOD; none currently exists. Where a current
+source does exist, keep it with its .are and verify conversion both ways.
+All normal Scribe and are2src syntax still applies. Preserve authored
+materials, aggression/passivity/WIMPY, room flags, numeric inputs and caps.
+The void wand holds through the engine's existing wand rule without an
+explicit HOLD wear flag. The trader keeps archmage/Identify and behaviour;
+only the undefined ACT value16 is removed. Manuel remains male; the joey
+is removed from the conflicting ASCII drawing. Small dialogue/endif and
+entry LOOK corrections leave the original quest transitions intact.
 
 APPENDIX A. CURRENT BODY SPECIES
 ================================
@@ -10213,7 +10314,7 @@ CRUSTACEAN (11)
   [646] small_crab: h/w/l 5 / ? / 20; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-DETACHED_BODY_PARTS (7)
+DETACHED_BODY_PARTS (8)
 -----------------------
   [565] animated_hands: h/w/l ? / 1 / 20; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10236,7 +10337,10 @@ DETACHED_BODY_PARTS (7)
   [621] animated_severed_nose: h/w/l ? / ? / 5; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-DRAGON (35)
+  [713] living_remnants: h/w/l ? / 20 / 100; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+DRAGON (36)
 -----------
   [ 16] dracolich: h/w/l ? / ? / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10343,6 +10447,9 @@ DRAGON (35)
   [688] platinum_dragon: h/w/l 800 / 20000 / 4000; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [705] copper_dragon: h/w/l 300 / 3000 / 1800; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_copper; policy auto
 ELEMENTAL_BEING (33)
 --------------------
   [  2] fire_elemental: h/w/l 300 / ? / ?; Large; family none
@@ -10687,7 +10794,7 @@ HEXAPODAL_MAMMAL (1)
   [242] displacer_beast: h/w/l 100 / 220 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+10; phase none
         specials none; policy auto
-HUMANOID (209)
+HUMANOID (214)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11316,6 +11423,21 @@ HUMANOID (209)
   [699] mousefolk: h/w/l 15 / ? / 20; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [704] kangaroo: h/w/l 160 / 80 / 240; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [707] horned_jungle_beast: h/w/l 300 / 600 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [708] jungle_spawn: h/w/l 100 / 25 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [710] werewolf_hybrid: h/w/l 200 / 110 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [712] blood_minion: h/w/l 300 / 700 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 INSECT (9)
 ----------
   [119] giant_wasp: h/w/l 60 / 35 / 150; Medium; family none
@@ -11527,7 +11649,7 @@ MYRIAPOD (3)
   [507] giant_centipede: h/w/l ? / ? / 30; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison_bite; policy auto
-MYSTERIOUS_BEING (17)
+MYSTERIOUS_BEING (18)
 ---------------------
   [ 32] animated_mist: h/w/l ? / ? / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11580,6 +11702,9 @@ MYSTERIOUS_BEING (17)
   [703] living_darkness: h/w/l ? / ? / 180; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [709] frozen_mist: h/w/l ? / ? / 200; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_frost; policy auto
 PLANT (16)
 ----------
   [136] enchanted_oak: h/w/l 1500 / 10000 / ?; Large; family none
@@ -11678,7 +11803,7 @@ QUADRUPEDAL_HYBRID (9)
   [555] rust_monster: h/w/l 91 / 100 / 152; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_rust_monster; policy auto
-QUADRUPEDAL_MAMMAL (72)
+QUADRUPEDAL_MAMMAL (74)
 -----------------------
   [  1] goat: h/w/l 70 / 55 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11894,6 +12019,12 @@ QUADRUPEDAL_MAMMAL (72)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [698] unicorn: h/w/l 150 / 450 / 230; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [706] astral_rabbit: h/w/l 100 / ? / 180; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [711] squirrel: h/w/l 20 / ? / 40; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 QUADRUPEDAL_REPTILE (10)
@@ -13045,8 +13176,8 @@ Natural part selection and an equipped weapon are separate mechanisms.
 SOURCE AND VALIDATION NOTES
 ===========================
 Owning source revision:
-  https://github.com/fromage-fraser/dd4/commit/c735d0a45c82f61780c5a3eed36a2ab7fd100f56
-  Base PR1056 plus the accompanying Tabernacle changes.
+  https://github.com/fromage-fraser/dd4/commit/1d646ea3c77ef837eb47682fad395718517af6c7
+  Base PR1057 plus the accompanying Hinterland changes.
 
 Current catalogues are extracted through the actual C template resolver
 and current Scribe maps. Both tables include their reserved entries.
@@ -13054,7 +13185,7 @@ The complete tutorial body/archetype/trait snippets are compiled and
 resolved in an isolated check, and the minimal Scribe source exports.
 New creature definitions still need development-world testing before use.
 
-With this Tabernacle revision, the conversion covers
-140/153 areas (91.5%) and 3,328/4,131 definitions (80.6%).
+With this Hinterland revision, the conversion covers
+141/153 areas (92.2%) and 3,373/4,131 definitions (81.7%).
 
 END OF GUIDE

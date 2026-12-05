@@ -3707,7 +3707,7 @@ typedef enum resistance_result
         RES_RESULT_VULNERABLE
 } RESISTANCE_RESULT;
 
-#define MAX_MOB 704
+#define MAX_MOB 714
 #define MAX_SPECIES 44
 #define MAX_RANK 6
 
@@ -6019,6 +6019,7 @@ DECLARE_SPEC_FUN(spec_holy_trumpet);
 DECLARE_SPEC_FUN(spec_lulling_drone);
 DECLARE_SPEC_FUN(spec_bloodsucker_bite);
 DECLARE_SPEC_FUN(spec_breath_silver);
+DECLARE_SPEC_FUN(spec_breath_copper);
 DECLARE_SPEC_FUN(spec_rust_monster);
 DECLARE_SPEC_FUN(spec_iron_golem_gas);
 DECLARE_SPEC_FUN(spec_strangling_hands);

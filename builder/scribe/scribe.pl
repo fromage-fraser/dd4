@@ -205,7 +205,8 @@ my %mob_archetype = map { $_ => 1 } qw/
     animated_stuffed_bird maggot_swarm giant_fly mirror_demon bloodbeast troglodyte giant_spore_ball tyrannosaur
     metal_guardian half_elf alaghi living_whirlpool platinum_dragon vorc
     sentinel_beast radiant_light crystal_orb edimmu
-    giant_green_plant painted_knight painted_dragon dust_dweller unicorn mousefolk electric_eel humanoid_projection featureless_servitor living_darkness scaled_demon stomach_dragon stone_devil
+    giant_green_plant painted_knight painted_dragon dust_dweller unicorn mousefolk electric_eel humanoid_projection featureless_servitor living_darkness
+    kangaroo copper_dragon astral_rabbit horned_jungle_beast jungle_spawn frozen_mist werewolf_hybrid squirrel blood_minion living_remnants scaled_demon stomach_dragon stone_devil
 /;
 
 my %mob_act = (
@@ -459,7 +460,7 @@ my @mob_spec = qw/
     spec_firedrake spec_guardian_daemon
     spec_electric_eel spec_bear spec_elephant spec_constrictor spec_breath_gas_anatomical spec_cooshee spec_brownie spec_poison_bite spec_poison_tail spec_breath_acid_anatomical spec_breath_fire_anatomical
     spec_breath_gold_anatomical spec_breath_any_anatomical spec_breath_frost_anatomical spec_breath_lightning_anatomical spec_breath_steam_anatomical spec_psionic_thief spec_cleric_adept
-    spec_faerie_dragon      spec_duergar            spec_swallow            spec_poison_palm spec_poison_claw spec_breath_brass spec_breath_silver spec_rust_monster spec_iron_golem_gas spec_strangling_hands spec_paralysing_bite spec_myconid_spores spec_engulf spec_camel_spit spec_manticore spec_alhoon
+    spec_faerie_dragon      spec_duergar            spec_swallow            spec_poison_palm spec_poison_claw spec_breath_brass spec_breath_silver spec_breath_copper spec_rust_monster spec_iron_golem_gas spec_strangling_hands spec_paralysing_bite spec_myconid_spores spec_engulf spec_camel_spit spec_manticore spec_alhoon
     spec_cast_slow
     spec_beholder spec_lamia spec_mimic spec_cast_construct_adept
     spec_executioner_local spec_grell spec_flind spec_otyugh spec_horn_gore spec_terrifying_roar spec_confusing_gaze spec_confusing_presence spec_draining_breath spec_breath_crystal spec_elemental_burst spec_sprite spec_innate_fade spec_vine_grip spec_wisp_lightning spec_acid_spray spec_gas_cloud spec_lightning_discharge spec_fire_surge spec_tentacle_grip spec_squid spec_golem_haste
