@@ -10065,7 +10065,8 @@ wingless scaled quadruped with eyes, tail, HUGE, cold resistance and the
 existing anatomical frost breath; it has no flight or extra magic. Giant
 caterpillar is a soft living insect with many legs/prolegs and HUGE,
 without arms, speech, venom, web or swallow. Keep its individual flaming
-shield, mount flag and forced-sitting program.
+shield and mount flag. Its program uses `mpforce all rest`, keeping the
+normal restrictions on resting during combat or while mounted.
 
 Ordinary castle people use human. The one-foot black critter uses
 small_humanoid without a guessed racial power package. Teacher 26017,
