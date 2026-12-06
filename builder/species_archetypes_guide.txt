@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 6 December 2026
-Based on master 3ef193c07857c54a1b3c1fe2e5304f3f60900f90 (PR #1061),
-with the accompanying Arcanum Castle changes.
+Based on master 53dd058dc7c109b20da06751dd9c6251c8c7a02e (PR #1063),
+with the accompanying City of Anon changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 44 bodies, 744 archetypes, 73 internal traits
+The current tables contain 44 bodies, 746 archetypes, 73 internal traits
 and 159 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 744, so this single example would make 745.
+guide's checked revision it is 746, so this single example would make 747.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 744.
+valid index. This example would receive index 746.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 744;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 746;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 744; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 746; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-44 body rows, 744 archetype rows, 73 internal traits and 159 Scribe
+44 body rows, 746 archetype rows, 73 internal traits and 159 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -9555,7 +9555,7 @@ Draagdim
 
 Draagdim uses six new archetypes on existing bodies: metal_guardian,
 half_elf, alaghi, living_whirlpool, platinum_dragon and vorc. The catalogue
-has 44 body rows, 744 archetype rows, 73 traits and 158 Scribe special names.
+has 44 body rows, 746 archetype rows, 73 traits and 158 Scribe special names.
 No new body, trait identifier, special function, ACT bit or native field
 is added. Most residents are ordinary humans with individual jobs.
 
@@ -10038,7 +10038,7 @@ Arcanum Castle
 --------------
 This revision adds nine archetypes on existing bodies: scarren, moogle,
 gerbil, stork, anteater, budong, adult_gold_dragon, ice_wibble and
-giant_caterpillar. The catalogue has 44 body rows, 744 archetype rows,
+giant_caterpillar. The catalogue has 44 body rows, 746 archetype rows,
 73 internal traits and 159 Scribe special names, including reserved rows.
 No new body, trait ID, special function or area-file field is required.
 
@@ -10128,6 +10128,94 @@ All four other current authored source exports must remain unchanged.
 
 With this Arcanum revision, coverage is 145/153 areas (94.8%) and
 3,615/4,131 mobile definitions (87.5%), leaving eight areas and 516
+definitions. Verified completion advances only after the merge is checked.
+
+City of Anon
+------------
+This revision converts all 68 definitions and adds two archetypes on
+existing bodies: phoenix_form on bird and banking_terminal on
+limbless_construct. The current catalogue has 44 body rows, 746 archetype
+rows, 73 internal traits and 159 Scribe special names, including reserved
+rows. No new body, trait ID, special function or area-file field is needed.
+
+The speaking phoenix_form is the authored ShapeShifter Guildmistress's
+form, estimated at 120cm/30kg/200cm and Medium. It inherits bird anatomy,
+cancels NoSpeech and adds RES_FIRE. Wings do not automatically grant
+Flying: this form remains grounded, keeping its individual Flaming and
+Globed affects. It gains no active special, resurrection, fire immunity,
+extra magic or full tabletop phoenix power package.
+
+The banking_terminal is the approved authored ATM interpretation. It
+retains physical body mask 383, Small size and unknown height, weight and
+length (zero means unspecified). ACT_OBJECT makes it implicitly bloodless,
+painless and soulless through the existing physiology helpers; it does
+not imply Mindless. Do not add a redundant BODY_SOULLESS flag, Mindless,
+HUGE, resistance or immunity. Keep the complete individual psionicist
+special and bank role: the ATM choice does not remove its mental powers.
+Its description now presents a magical banking terminal rather than a
+person clearing his throat or pointing with a nonexistent arm.
+
+Use medium_humanoid for the 44 people whose race is unspecified; a guild,
+profession or portrait alone does not establish ancestry. Five explicit
+ordinary human readings use human, and three dwarves use dwarf. Keep the
+six mercenaries' explicit halfling, elf, dwarf, troll, hill_giant and
+half_dragon identities and existing pet mechanics. Their inherited racial
+traits are deliberate; do not rewrite shared profiles. The half-dragon
+remains wingless with its original magical flight. Use the approved
+ordinary fauna profiles for the shifter forms, Fido, sewer rat, cat and
+direwolf. Recalculate raw XOR masks against resolved profiles: raw body
+36 on an old animal must not cancel inherited NoArms and NoSpeech.
+
+Only Castellan 31032 becomes Elite; the other 67 definitions stay Common.
+Rank and level do not determine anatomy or dimensions. The bear and troll
+are Large without HUGE; the elephant and hill giant have HUGE. Preserve
+all numerical combat inputs; apply the Elite generated-HP factor once.
+
+Psionic Guildmaster 31026 loses only undefined ACT value 16 and gains
+individual Flying, as his room describes hovering. Waiter 31029 and Fido
+31041 become male to agree with their prose. Correct the articles on Mage
+Waiter 31016, Psionic Waiter 31029 and ShapeShifter Waitress 31031, and use
+ShapeShifter Guildmistress for 31028's short and long descriptions. Keep
+lookup aliases. Cuervo 31024's comparison uses than; Tolstif 31068 is more
+relaxed than seems possible. Room 31017's east-gate prose points east,
+31092 spells particularly/furniture correctly, and 31093 identifies the
+ShapeShifter Guildmistress. Room titles, flags, exits and locks stay.
+
+Preserve all 98 objects, 113 rooms, zero programs, 21 shops, 13 original
+special overrides and 155 lessons across 11 teacher definitions (ten
+placed). Keep shop prices, hours, stock, imported objects, equipment,
+resets and caps, all original aggression/passivity, Sentinel and Wimpy
+distinctions, NoExperience, CannotFight and defensive affects. Keep SAFE
+and NO_QUEST. Gath's keywords remain intentionally empty; healer room
+31001 and recall room 31000 stay unwarded, while wards 31035/31036/31037
+remain. Do not add spec_guard to guard 31054. Keep the dishonest roles,
+Cuervo's two generic 3060 backup guards and placeholder services.
+
+Fragsteed 31067 remains unplaced: Jolob teaches all his lessons plus two,
+and object reset 31067 loads a sticky bun, not the mobile. Materials stay
+as authored; this revision contains no materials pass.
+
+No current matching anon.src exists. A reverse-converted source is a
+disposable validation copy, not a new maintained source. For a real
+current source pair, update both files and verify both directions without
+flattening inherited defaults or losing raw XOR, ranks, dimensions,
+special overrides, scripts, equipment, resets or metadata. From the
+project root, using disposable output paths:
+  python builder/scribe/are2src.py server/area/anon.are /tmp/anon-check.src
+  perl builder/scribe/scribe.pl /tmp/anon-check.src /tmp/anon-roundtrip.are
+On Windows PowerShell:
+  python .\builder\scribe\are2src.py .\server\area\anon.are "$env:TEMP\anon-check.src"
+  perl .\builder\scribe\scribe.pl "$env:TEMP\anon-check.src" "$env:TEMP\anon-roundtrip.are"
+Compare the complete semantics, not just the classification fields. All
+four existing authored source exports must remain unchanged.
+In a native mobile block, the loader requires this tail order: mobile
+programs, the < archetype~ rank~ selector, & teacher lessons, then any
+Mob* override fields. Moving the selector after lessons or an override
+before lessons can break native loading even if a reverse parser accepts
+the text. Scribe already emits the required order.
+
+With this Anon revision, coverage is 146/153 areas (95.4%) and
+3,683/4,131 mobile definitions (89.2%), leaving seven areas and 448
 definitions. Verified completion advances only after the merge is checked.
 
 APPENDIX A. CURRENT BODY SPECIES
@@ -10383,7 +10471,7 @@ BIPEDAL_REPTILE (1)
   [683] tyrannosaur: h/w/l 450 / 6000 / 1200; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_fido; policy auto
-BIRD (24)
+BIRD (25)
 ---------
   [ 98] seagull: h/w/l 25 / 1 / 45; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10455,6 +10543,9 @@ BIRD (24)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [738] stork: h/w/l 100 / 4 / 110; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [744] phoenix_form: h/w/l 120 / 30 / 200; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 BIVALVE (1)
@@ -11763,7 +11854,7 @@ INSECT_SWARM (4)
   [677] maggot_swarm: h/w/l 10 / ? / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison_contact; policy auto
-LIMBLESS_CONSTRUCT (22)
+LIMBLESS_CONSTRUCT (23)
 -----------------------
   [ 54] animated_vase: h/w/l 40 / 3 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11829,6 +11920,9 @@ LIMBLESS_CONSTRUCT (22)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [692] crystal_orb: h/w/l 30 / 35 / 30; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [745] banking_terminal: h/w/l ? / ? / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 LIMBLESS_INVERTEBRATE (24)
@@ -13498,8 +13592,8 @@ Natural part selection and an equipped weapon are separate mechanisms.
 SOURCE AND VALIDATION NOTES
 ===========================
 Owning source revision:
-  https://github.com/fromage-fraser/dd4/commit/3ef193c07857c54a1b3c1fe2e5304f3f60900f90
-  Base PR1061 plus the accompanying Arcanum Castle changes.
+  https://github.com/fromage-fraser/dd4/commit/53dd058dc7c109b20da06751dd9c6251c8c7a02e
+  Base PR1063 plus the accompanying City of Anon changes.
 
 Current catalogues are extracted through the actual C template resolver
 and current Scribe maps. Both tables include their reserved entries.
@@ -13507,8 +13601,8 @@ The complete tutorial body/archetype/trait snippets are compiled and
 resolved in an isolated check, and the minimal Scribe source exports.
 New creature definitions still need development-world testing before use.
 
-With this Arcanum revision, the conversion covers
-145/153 areas (94.8%) and 3,615/4,131 definitions (87.5%).
+With this Anon revision, the conversion covers
+146/153 areas (95.4%) and 3,683/4,131 definitions (89.2%).
 Verified completion advances only after the merge is checked.
 
 END OF GUIDE
