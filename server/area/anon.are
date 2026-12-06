@@ -45,10 +45,12 @@ Gath, High Priest and Healer of Anon, greets you politely.
  To see how I may help thee, type HEAL, which will also
  show you the cost of each service".
 ~
-2|64|4096|8192|32768|16777216 8|128|8388608|16777216 1000 S
+16822338 25165960 1000 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31001
 Cleric guildmaster~
 the Cleric Guildmaster~
@@ -59,10 +61,11 @@ The Cleric Guildmaster stands here, patiently watching you.
  type PRAC <<skillname>. Typing PRAC without an argument will display what
  skills or spells you may learn here".
 ~
-2|64|1024|8192|16777216 128|8192 1000 S
+16786498 8320 1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
 & 35 'teacher base'
 & 95 'healing magiks'
 & 95 'harmful magiks'
@@ -97,10 +100,11 @@ heating a breastplate to glowing heat so that it can be pounded
 into shape. He looks you up and down, but as none of your armor
 is damaged it hardly needs repair.
 ~
-2|64|512|1024|32768|16777216 8 1000 S
+16811586 8 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 & 35 'teacher base'
 & 95 'weaponsmithing'
 & 95 'armoursmithing'
@@ -114,6 +118,9 @@ is damaged it hardly needs repair.
 & 30 'engineer base'
 & 30 'runesmith base'
 & 30 'smithy base'
+MobHeight 190
+MobWeight 110
+
 #31003
 armorer~
 the Armorer~
@@ -127,11 +134,13 @@ The Armorer offers to show you some of his wares.
  just want to know what it's worth, type VALUE <<item> and I'll give you a
  free estimation".
 ~
-2|64|32768|16777216 512 1000 S
+16810050 512 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8
 8 1
+< medium_humanoid~ common~
+
 #31004
 weaponsmith smith~
 the Weaponsmith~
@@ -143,10 +152,12 @@ The Weaponsmith eyes you curiously.
  you, type SELL <<item>. If you just want an estimation of the worth of your
  item, type VALUE <<item> and I'll let you know what its worth for free".
 ~
-2|64|32768|16777216 2097152 1000 S
+16810050 2097152 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31005
 mercenary master~
 the Mercenary Master~
@@ -156,10 +167,12 @@ The Mercenary Master grunts as you enter.
  to hire 'im. That's it. If yer wantin a quest, type QUEST REQUEST and i'll
  see what I can do.".
 ~
-2|8|64|4096|32768|16777216 0 1000 S
+16814154 0 1000 S
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31006
 mage~
 the Mage~
@@ -170,13 +183,15 @@ The Mage smiles sweetly and asks how she may be of service.
  think I may like to buy, type SELL <<item>. Alternatively I can give you
  a free appraisal of the item- simply type VALUE <<item>".
 ~
-2|64|1024|32768|16777216 8|16 1000 S
+16811074 24 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
 & 35 'teacher base'
 & 95 'herb lore'
 & 95 'dowse'
+
 #31007
 mitzak sage~
 Mitzak the Sage~
@@ -189,10 +204,12 @@ in your inventory, then type IDENTIFY <<OBJECT>.  Or if you've just come to
 hear an old adventurer tell tales of their exploits, well, have I got a
 tale for you...'  You thank him quickly and rise to leave.
 ~
-2|64|32768|1048576|16777216 4|8|16|32|128|8192 1000 S
+17858626 8380 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31008
 pet owner~
 the Pet Shop Owner~
@@ -204,10 +221,12 @@ The Pet Shop Owner smiles politely and waits for your request.
  to buy, simply type BUY <<pet>, and if you wish to name it, add the name that
  you want it to have to the same line, i.e, BUY mouse harold".
 ~
-2|64|32768|16777216 4 1000 S
+16810050 4 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31009
 Mage guildmaster~
 the Mage Guildmaster~
@@ -218,10 +237,11 @@ The Mage Guildmaster welcomes you to his office.
  <<skillname>. Typing PRAC without an argument will display what skills or
  spells you may learn here".
 ~
-2|64|1024|32768|16777216 8|16|32 1000 S
+16811074 56 1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
 & 35 'teacher base'
 & 95 'protective magiks'
 & 95 'divination magiks'
@@ -246,6 +266,7 @@ The Mage Guildmaster welcomes you to his office.
 & 95 'shield'
 & 30 'warlock base'
 & 30 'mage base'
+
 #31010
 grocer~
 the Grocer~
@@ -256,10 +277,12 @@ The Grocer smiles and welcomes you to her store.
  think I may like to buy, type SELL <<item>. Also I can give you
  a free evaluation of the item- simply type VALUE <<item>".
 ~
-2|64|32768|16777216 4 1000 S
+16810050 4 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #31011
 dwarf baker~
 the Baker~
@@ -271,10 +294,12 @@ The Baker, a rough-looking dwarf, demands your business.
  I might wanna buy, type SELL <<item>, but it better not be rotten.
  Now buy up!"
 ~
-2|64|32768|16777216 4 1000 S
+16810050 4 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< dwarf~ common~
+
 #31012
 bartender~
 the Bartender~
@@ -283,10 +308,12 @@ The Bartender grins smugly as he cleans a glass.
 "Want a drink, friend? Of COURSE you do. To see whats on tap, type LIST.
  If you see something you fancy, well, then type BUY <<item>. OK?"
 ~
-2|64|32768|16777216 4 1000 S
+16810050 4 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31013
 Warrior Warrior guildmaster~
 the Warrior Guildmaster~
@@ -297,10 +324,11 @@ The Warrior Guildmaster stares at you grimly.
  currently. If you see something you want to learn, type PRAC <<skill>.
  Then you can kill Kill KILL!"
 ~
-2|64|1024|16777216 4 1000 S
+16778306 4 1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
 & 35 'teacher base'
 & 95 'archery knowledge'
 & 95 'armed combat knowledge'
@@ -318,6 +346,7 @@ The Warrior Guildmaster stares at you grimly.
 & 30 'ranger base'
 & 30 'thug base'
 & 30 'warrior base'
+
 #31014
 Thief guildmaster~
 the Thief Guildmaster~
@@ -328,10 +357,11 @@ The Thief Guildmaster grins impishly at you.
  do not steal! We borrow... Now with that out of the way, type PRAC to see
  what you can learn, and PRAC <<skill> to learn one of the skills shown."
 ~
-2|4|64|1024|16384|16777216 3276 1000 S
+16794694 3276 1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
 & 35 'teacher base'
 & 95 'armed combat knowledge'
 & 95 'unarmed combat knowledge'
@@ -350,6 +380,7 @@ The Thief Guildmaster grins impishly at you.
 & 30 'thief base'
 & 30 'ninja base'
 & 30 'bounty base'
+
 #31015
 Cleric waiter~
 a Cleric Waiter~
@@ -359,23 +390,27 @@ A prominent employee of the Guild.
 Honest, Reliable and Courteous, except to
 dirty thieves who try to steal from him.
 ~
-2|64|16777216 4 0 S
+16777282 4 0 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31016
 Mage waiter~
-an Mage Waiter~
-An Mage Waiter is here serving drinks.
+a Mage Waiter~
+A Mage Waiter is here serving drinks.
 ~
 A prominent employee of the Guild.
 Honest, Reliable and Courteous, except to
 dirty thieves who try to steal from him.
 ~
-2|64|16777216 4 0 S
+16777282 4 0 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31017
 Warrior waiter~
 a Warrior Waiter~
@@ -385,10 +420,12 @@ A prominent employee of the Guild.
 Honest, Reliable and Courteous, except to
 dirty thieves who try to steal from him.
 ~
-2|64|16777216 4 0 S
+16777282 4 0 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31018
 greasy bartender~
 a Greasy Bartender~
@@ -397,10 +434,12 @@ A Greasy Bartender is here serving drinks.
 A prominent employee of the Guild.
 Honest, Reliable and Courteous (yeah right).
 ~
-2|64|16777216 4 0 S
+16777282 4 0 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31019
 mouse~
 the mouse~
@@ -408,10 +447,12 @@ A small field mouse.
 ~
 The mouse looks like a cute, little, mouse.
 ~
-256|16777216 0 400 S
+16777472 0 400 S
 4 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< mouse~ common~
+
 #31020
 badger~
 the badger~
@@ -419,10 +460,12 @@ A loyal, vicious badger growls at you.
 ~
 The badger looks like a fierce fighter.
 ~
-256|16777216 0 400 S
+16777472 0 400 S
 10 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< badger~ common~
+
 #31021
 eagle~
 the eagle~
@@ -430,10 +473,12 @@ A large, quick, loyal eagle is here.
 ~
 The eagle looks like a fierce fighter.
 ~
-256|16777216 524288 400 S
+16777472 0 400 S
 15 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< eagle~ common~
+
 #31022
 grizzly bear~
 the grizzly bear~
@@ -441,10 +486,12 @@ A large, loyal grizzly bear is here.
 ~
 The grizzly bear looks like a strong, fierce fighter.
 ~
-256|16777216 0 0 S
+16777472 0 0 S
 20 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< brown_bear~ common~
+
 #31023
 elephant~
 the elephant~
@@ -452,22 +499,26 @@ The elephant looks like a very large, yet fierce fighter.
 ~
 The elephant is a rather large pet, careful not to anger it.
 ~
-256|16777216 0 0 S
+16777472 0 0 S
 30 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< elephant~ common~
+
 #31024
 cuervo headsman~
 Cuervo the headsman~
 Cuervo the Headsman stands here eyeing you cautiously.
 ~
-Cuervo has lopped more heads off with his trusty guillotine then you EVER
+Cuervo has lopped more heads off with his trusty guillotine than you EVER
 will with your weapons.
 ~
-2|64|16777216 128|512|8192 0 S
+16777282 8832 0 S
 69 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31025
 aod dealer~
 Aod the dealer~
@@ -477,10 +528,12 @@ Dressed in flashy clothes and covered in cheap jewelry, Aod struts the
 streets selling his home-made drugs to whomever he can. He will also
 attempt to sell any trash he can find laying on the ground for profit.
 ~
-4|64|16777216 8|32|512 0 S
+16777284 552 0 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31026
 Psionic guildmaster~
 the Psionic Guildmaster~
@@ -491,10 +544,11 @@ The Psionic Guildmaster greets you telepathically.
  learn from me, then PRAC <<skill> to learn the skill that you desire.
  Say... you have a NICE cranium..."
 ~
-2|16|64|1024|16777216 128|8192 0 S
+16778306 532608 0 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
 & 35 'teacher base'
 & 95 'mental defense disciplines'
 & 95 'matter control disciplines'
@@ -517,6 +571,7 @@ The Psionic Guildmaster greets you telepathically.
 & 30 'witch base'
 & 30 'psionic base'
 & 95 'awe'
+
 #31027
 brawler guildmaster~
 the Brawler Guildmaster~
@@ -528,10 +583,11 @@ The Brawler Guildmaster bows before you.
  train hard, and dedicate yourself to the higher disciplines of the martial
  arts, that you may crush your enemies."
 ~
-2|64|1024|32768|16777216 4194304 1000 S
+16811074 4194304 1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
 & 35 'teacher base'
 & 95 'combat knowledge'
 & 95 'unarmed combat knowledge'
@@ -543,19 +599,21 @@ The Brawler Guildmaster bows before you.
 & 95 'martial arts'
 & 30 'brawler base'
 & 30 'artist base'
+
 #31028
 shapeshifter guildmaster~
-the ShapeShifter Guildmaster~
-The phoenix form of the ShapeShifter Guildmaster welcomes you to her home.
+the ShapeShifter Guildmistress~
+The phoenix form of the ShapeShifter Guildmistress welcomes you to her home.
 ~
 "Welcome to the ShapeShifter guild. Type PRAC to see what I can
  teach you, and if there is something I can teach you that you wish to learn,
  type PRAC <<skill>."
 ~
-2|64|1024|16777216 2048|16777216 1000 S
+16778306 16779264 1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< phoenix_form~ common~
 & 35 'teacher base'
 & 95 'morphing knowledge'
 & 95 'lycanthropy skills'
@@ -567,19 +625,22 @@ The phoenix form of the ShapeShifter Guildmaster welcomes you to her home.
 & 30 'vampire base'
 & 30 'shifter base'
 & 30 'werewolf base'
+
 #31029
 Psionic waiter~
-an Psionic Waiter~
-An Psionic Waiter is here serving drinks.
+a Psionic Waiter~
+A Psionic Waiter is here serving drinks.
 ~
 A prominent employee of the Guild.
 Honest, Reliable and Courteous, except to
 dirty thieves who try to steal from him.
 ~
-2|64|16777216 0 0 S
+16777282 0 0 S
 60 0 0 0d0+0 0d0+0
 0 0
-8 8 0
+8 8 1
+< medium_humanoid~ common~
+
 #31030
 Brawler waiter~
 a Brawler Waiter~
@@ -589,23 +650,27 @@ A prominent employee of the Guild.
 Honest, Reliable and Courteous, except to
 dirty thieves who try to steal from him.
 ~
-2|64|16777216 0 0 S
+16777282 0 0 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31031
 ShapeShifter waitress~
-an ShapeShifter Waitress~
-An ShapeShifter Waitress is here serving drinks.
+a ShapeShifter Waitress~
+A ShapeShifter Waitress is here serving drinks.
 ~
 A prominent employee of the Guild.
 Honest, Reliable and Courteous, except to
 dirty thieves who try to steal from her.
 ~
-2|64|16777216 0 0 S
+16777282 0 0 S
 60 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #31032
 castellan~
 the Castellan of Anon~
@@ -616,10 +681,14 @@ a sinewy frame. He is always polite and helpful, but is more than prepared
 to do what it takes to defend his city. A veteran of more than twenty years
 of combat, he is not a man to be toyed with.
 ~
-64|16777216 4|8 1000 S
+16777280 12 1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ elite~
+MobHeight 190
+MobWeight 80
+
 #31033
 citizen~
 a citizen~
@@ -628,10 +697,12 @@ A citizen of Anon passes by you.
 Anon is not a huge city in terms of population, but there are a fair number
 of residents, such as this fellow.
 ~
-1|64|16777216 0 0 S
+16777281 0 0 S
 5 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31034
 citizen~
 a citizen~
@@ -640,10 +711,12 @@ A citizen of Anon passes by you.
 Anon is not a huge city in terms of population, but there are a fair number
 of residents, such as this lady.
 ~
-1|64|16777216 0 0 S
+16777281 0 0 S
 5 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #31035
 child~
 a child~
@@ -653,10 +726,15 @@ There are not that many children in Anon, so those that are present are
 treasured by the locals. However, this endearment certainly isn't shared by
 visitors, who find the spoiled brats insufferable.
 ~
-1|64|16777216 0 0 S
+16777281 0 0 S
 3 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+MobHeight 110
+MobWeight 20
+MobSize 0
+
 #31036
 janitor~
 the janitor~
@@ -665,10 +743,12 @@ A janitor is walking around, cleaning up.
 "Grumble grumble... you don't think I got anything better to do than pick up
  YOUR crap? Corpses.. body parts... and these BLOODSTAINS! *SIGH*"
 ~
-1|64|16777216 8 900 S
+16777281 8 900 S
 6 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31037
 footpad~
 a footpad~
@@ -676,10 +756,12 @@ A footpad stalks around looking for an easy victim.
 ~
 The footpad skulks about, looking for someone to conk over the head.
 ~
-4|64|16777216 0 -200 S
+16777284 0 -200 S
 6 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31038
 drunk~
 a drunk~
@@ -688,10 +770,12 @@ A singing, happy drunk.
 A drunk who seems to be too happy, and to carry too much money. He mumbles
 something unintelligible and stumbles away.
 ~
-64|16777216 0 400 S
+16777280 0 400 S
 4 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31039
 beggar~
 a beggar~
@@ -699,10 +783,12 @@ A beggar is here, well... begging.
 ~
 "Hey mista! Spare a veteran a dime?"
 ~
-2|64|16777216 0 400 S
+16777282 0 400 S
 3 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31040
 thief~
 a thief~
@@ -710,10 +796,12 @@ A thief adroitly cuts the strings of another fat merchant's purse.
 ~
 This clever fellow has robbed dozens of unsuspecting visitors to Anon.
 ~
-64|128|16777216 2|32768|65536|1048576 0 S
+16777408 1146882 0 S
 10 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31041
 fido~
 a beastly fido~
@@ -721,10 +809,12 @@ The beastly fido is here looking for food.
 ~
 The beastly fido is foaming at the mouth. You smell the aroma of his latest kill.
 ~
-64|128|16777216 0 0 S
+16777408 0 0 S
 5 0 0 0d0+0 0d0+0
-36 0
-8 8 0
+0 0
+8 8 1
+< dog~ common~
+
 #31042
 rat~
 a huge sewer rat~
@@ -733,10 +823,16 @@ A huge sewer rat that probably wouldn't taste like pumpkin pie.
 Rats! Eeyew! They come up out of the sewer and steal the children of Anon.
 Good.
 ~
-64|128|16777216 0 0 S
+16777408 0 0 S
 3 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< giant_rat~ common~
+MobHeight 45
+MobWeight 20
+MobLength 100
+MobSize 1
+
 #31043
 cat~
 a cat~
@@ -744,10 +840,12 @@ A stray cat rummages through some trash here.
 ~
 The cat suddenly emerges, triumphant, with a half-eaten steak, and runs off.
 ~
-64|128|16777216 0 0 S
+16777408 0 0 S
 2 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 2
+< domestic_cat~ common~
+
 #31044
 guard~
 a City Guard~
@@ -757,10 +855,12 @@ This fellow is a member of one of the best Law Enforcement Agencies on the
 continent. Dedicated, loyal, efficient, he is the epitome of Truth, Justice
 and the Anon Way.
 ~
-64|32768|16777216 4 1000 S
+16810048 4 1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31045
 guard~
 a City Guard~
@@ -770,10 +870,12 @@ This lady is a member of one of the best Law Enforcement Agencies on the
 continent. Dedicated, loyal, efficient, she is the epitome of Truth, Justice
 and the Anon Way.
 ~
-64|32768|16777216 4 1000 S
+16810048 4 1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #31046
 guard~
 a City Guard~
@@ -783,10 +885,12 @@ This fellow is a member of one of the best Law Enforcement Agencies on the
 continent. Dedicated, loyal, efficient, he is the epitome of Truth, Justice
 and the Anon Way.
 ~
-2|64|32768|16777216 4 1000 S
+16810050 4 1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31047
 hobbit merc1~
 Hobbit Mercenary~
@@ -794,10 +898,14 @@ A Hobbit Mercenary scowls menacingly at you.
 ~
 This Merc looks big and tough. Better be careful.
 ~
-256|16777216 32|512 0 S
+16777472 544 0 S
 15 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< halfling~ common~
+MobHeight 105
+MobWeight 40
+
 #31048
 elven elf merc2~
 Elven Mercenary~
@@ -805,10 +913,14 @@ An Elven Mercenary scowls menacingly at you.
 ~
 This Merc looks big and tough. Better be careful.
 ~
-256|16777216 8|512 0 S
+16777472 8 0 S
 20 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< elf~ common~
+MobHeight 165
+MobWeight 60
+
 #31049
 dwarf dwarven merc3~
 Dwarven Mercenary~
@@ -816,10 +928,14 @@ A Dwarven Mercenary scowls menacingly at you.
 ~
 This Merc looks big and tough. Better be careful.
 ~
-256|16777216 512|8192 0 S
+16777472 8192 0 S
 25 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< dwarf~ common~
+MobHeight 145
+MobWeight 90
+
 #31050
 troll trollish merc4~
 Trollish Mercenary~
@@ -827,10 +943,12 @@ A Trollish Mercenary scowls menacingly at you.
 ~
 This Merc looks big and tough. Better be careful.
 ~
-256|16777216 512|8192 0 S
+16777472 8192 0 S
 30 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< troll~ common~
+
 #31051
 giant merc5~
 Hill Giant Mercenary~
@@ -838,10 +956,12 @@ A Hill Giant Mercenary scowls menacingly at you.
 ~
 This Merc looks big and tough. Better be careful.
 ~
-256|16777216 8192 0 S
+16777472 8192 0 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< hill_giant~ common~
+
 #31052
 half-dragon dragon merc6~
 Half-Dragon Mercenary~
@@ -849,10 +969,12 @@ A Half-Dragon Mercenary scowls menacingly at you.
 ~
 This Merc looks big and tough. Better be careful.
 ~
-256|16777216 8|32|512|524288 0 S
+16777472 524840 0 S
 40 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< half_dragon~ common~
+
 #31053
 salvatore~
 Salvatore~
@@ -862,10 +984,14 @@ Salvatore is a broad man of Kerofkian descent in his middle years. He
 goes on to tell you that you can have anything you want, as long as it's
 deep-fried. That includes the pizza...
 ~
-2|64|32768|16777216 0 1000 S
+16810050 0 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 100
+
 #31054
 guard~
 a City Guard~
@@ -875,10 +1001,12 @@ This fellow is a member of one of the best Law Enforcement Agencies on the
 continent. Dedicated, loyal, efficient, he is the epitome of Truth, Justice
 and the Anon Way.
 ~
-2|64|32768|16777216 4 1000 S
+16810050 4 1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31055
 tracey owner co-owner~
 the co-owner Tracey~
@@ -889,10 +1017,12 @@ up from scratch. It serves the best Cafe-style food on all of Anon, which
 isn't saying much as it is the only place that serves Cafe-style food in
 all of Anon...
 ~
-2|64|32768|16777216 0 1000 S
+16810050 0 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #31057
 thaumaturgist alix~
 Alix the Thaumaturgist~
@@ -900,10 +1030,12 @@ Alix the Thaumaturgist is carefully studying a borrowed book.
 ~
 Alix looks up as you enter, but quickly returns to his book.
 ~
-2|64|32768|67108864|16777216 4|8|16|32|128|512|8192 1000 S
+83918914 8892 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31058
 clea artificer~
 Clea the Artificer~
@@ -912,10 +1044,12 @@ Clea the Artificer is scribbling notes on a piece of parchment.
 Clea looks up as you enter, and smiles at you, but returns to her
 scribbling and ignores you.
 ~
-2|64|32768|67108864|16777216 4|8|16|32|128|512|8192 1000 S
+83918914 8892 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #31059
 xanafax book seller~
 Xanafax~
@@ -925,10 +1059,12 @@ Xanafax is a dealer in rare and ancient books detailing the geography,
 history, social structure and legends of the many races of Anon. He is more
 than willing to sell you a book.
 ~
-2|64|32768|16777216 8 1000 S
+16810050 8 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31060
 locksmith dwart~
 Dwart~
@@ -938,10 +1074,12 @@ Dwart makes locks and keys, and he makes them well. For a Dwarf he is
 surprisingly dexterous. He also purchases keys off of players. Try selling
 him one!
 ~
-2|64|32768|16777216 8 1000 S
+16810050 8 1000 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< dwarf~ common~
+
 #31061
 thom enhancer~
 Thom the Enhancer~
@@ -950,10 +1088,12 @@ Thom the Enhancer practices on a rabbit.
 Thom seems to be trying to enhance the speed of this poor rabbit, but seems
 to be having little luck. Poor Thom! Keep studying!
 ~
-2|64|512|32768|16777216 0 0 S
+16810562 0 0 S
 99 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #31062
 pharlas merchant~
 Pharlas~
@@ -961,21 +1101,28 @@ The merchant Pharlas sits in a booth, drinking beer.
 ~
 Pharlas is a stout, well-dressed merchant in his mid-fifties.
 ~
-2|64|16777216 0 0 S
+16777282 0 0 S
 6 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+MobHeight 170
+MobWeight 95
+
 #31063
 banker dragonhoard~
 the banker~
-The Dragonhoard Banker waits patiently.
+The Dragonhoard banking terminal waits for your instructions.
 ~
-The banker clears his throat and points to the sign on the wall.
+An automated magical banking device stands here. A softly lit panel directs
+you to the sign on the wall.
 ~
-2|64|128|4096|524288|16777216 0 0 S
+17305794 0 0 S
 300 0 0 0d0+0 0d0+0
-127|256 0
+0 0
 8 8 1
+< banking_terminal~ common~
+
 #31064
 minstrel wandering halifar~
 the wandering minstrel~
@@ -986,12 +1133,14 @@ A minstrel wanders the streets of Anon.
  entertaining, yet for the serious student there is much musical lore
  I will impart. Good day!"
 ~
-64|128|1024|4096|32768|16777216 4|8|16|32|8192|8388608 1000 S
+16815296 8396860 1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
 & 30 'teacher base'
 & 95 'musicianship'
+
 #31065
 direwolf~
 the direwolf~
@@ -999,10 +1148,12 @@ The direwolf growls and paces.
 ~
 The direwolf is a dangerous and fierce pet, treat it with respect.
 ~
-256|16777216 0 0 S
+16777472 0 0 S
 40 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 0
+< great_wolf~ common~
+
 #31066
 simeon tinker~
 Simeon the tinker~
@@ -1012,10 +1163,13 @@ Simeon is a trim, orderly-looking gentleman in his mid-60s.  He politely
 informs you that if you'd like him to repair an item simply to let him
 know and he'll get to work on it straight away.
 ~
-2|64|262144|16777216 0 0 S
+17039426 0 0 S
 53 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobWeight 65
+
 #31067
 Fragsteed blacksmith smithy~
 Fragsteed the Blacksmith~
@@ -1025,10 +1179,11 @@ Fragsteed is Anon's blacksmith. He's a bit messed up, with a long scar on his
 right cheek, and a left ear that has been nearly completely burned off.
 Nonetheless he appears interested in your presence. He has knowledge to share.
 ~
-2|64|512|1024|32768|16777216 8 200 S
+16811586 8 200 S
 53 0 -40 6d10+490 4d6+4
 0 0
 8 8 1
+< medium_humanoid~ common~
 & 35 'teacher base'
 & 95 'weaponsmithing'
 & 95 'armoursmithing'
@@ -1047,14 +1202,16 @@ Tolstif~
 A young man with a scraggly blonde beard smiles as you enter.
 ~
 Tolstif is a cheerful, friendly sort, who you suspect has partaken in more
-than a little of his own supply.  He seems more relaxed that seems humanly
+than a little of his own supply.  He seems more relaxed than seems humanly
 possible, but within the limits of his sloth, is quite willing to help out
 with recommendations and demonstrations of his goods.
 ~
-2|64|262144|16777216 0 0 S
+17039426 0 0 S
 53 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #0
 
 
@@ -2802,8 +2959,8 @@ Outside the Gates
 S
 #31017
 Inside the Victory Parade East Gate~
-You have reached the westernmost extent of Victory Parade, the long road that
-bisects the city. Tall, mithril gates rise above you to the west, standing
+You have reached the easternmost extent of Victory Parade, the long road that
+bisects the city. Tall, mithril gates rise above you to the east, standing
 open as they always are, save in times of trouble. Guards nod politely at
 you, but remain alert. Above you, you see murderholes in the floor of the
 gatehouse, allowing defenders to pour boiling oil upon any foolish enough
@@ -4294,8 +4451,8 @@ The Guild
 S
 #31092
 The Guildmaster~
-You have entered a particuarly small, dark and cramped chamber that is
-devoid of funiture- the powerful psionicist hovering in the center of the
+You have entered a particularly small, dark and cramped chamber that is
+devoid of furniture- the powerful psionicist hovering in the center of the
 room has no need for any. If you don't know what to do, try looking at the
 Guildmaster and see what he has to think...
 ~
@@ -4310,7 +4467,7 @@ S
 Justice Street~
 You are strolling through the fairly deserted northeastern quarter of town.
 Up ahead lies the Dojo where the Brawler Guildmaster trains his students, and
-to the northeast looms the aerie of the ShapeShifter Guildmaster.
+to the northeast looms the aerie of the ShapeShifter Guildmistress.
 ~
 0 1024 1
 D1

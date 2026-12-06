@@ -21337,3 +21337,93 @@ All four other current authored source exports must remain unchanged.
 With this Arcanum revision, coverage is 145/153 areas (94.8%) and
 3,615/4,131 mobile definitions (87.5%), leaving eight areas and 516
 definitions. Verified completion advances only after the merge is checked.
+
+== City of Anon
+
+City of Anon
+------------
+This revision converts all 68 definitions and adds two archetypes on
+existing bodies: phoenix_form on bird and banking_terminal on
+limbless_construct. The current catalogue has 44 body rows, 746 archetype
+rows, 73 internal traits and 159 Scribe special names, including reserved
+rows. No new body, trait ID, special function or area-file field is needed.
+
+The speaking phoenix_form is the authored ShapeShifter Guildmistress's
+form, estimated at 120cm/30kg/200cm and Medium. It inherits bird anatomy,
+cancels NoSpeech and adds RES_FIRE. Wings do not automatically grant
+Flying: this form remains grounded, keeping its individual Flaming and
+Globed affects. It gains no active special, resurrection, fire immunity,
+extra magic or full tabletop phoenix power package.
+
+The banking_terminal is the approved authored ATM interpretation. It
+retains physical body mask 383, Small size and unknown height, weight and
+length (zero means unspecified). ACT_OBJECT makes it implicitly bloodless,
+painless and soulless through the existing physiology helpers; it does
+not imply Mindless. Do not add a redundant BODY_SOULLESS flag, Mindless,
+HUGE, resistance or immunity. Keep the complete individual psionicist
+special and bank role: the ATM choice does not remove its mental powers.
+Its description now presents a magical banking terminal rather than a
+person clearing his throat or pointing with a nonexistent arm.
+
+Use medium_humanoid for the 44 people whose race is unspecified; a guild,
+profession or portrait alone does not establish ancestry. Five explicit
+ordinary human readings use human, and three dwarves use dwarf. Keep the
+six mercenaries' explicit halfling, elf, dwarf, troll, hill_giant and
+half_dragon identities and existing pet mechanics. Their inherited racial
+traits are deliberate; do not rewrite shared profiles. The half-dragon
+remains wingless with its original magical flight. Use the approved
+ordinary fauna profiles for the shifter forms, Fido, sewer rat, cat and
+direwolf. Recalculate raw XOR masks against resolved profiles: raw body
+36 on an old animal must not cancel inherited NoArms and NoSpeech.
+
+Only Castellan 31032 becomes Elite; the other 67 definitions stay Common.
+Rank and level do not determine anatomy or dimensions. The bear and troll
+are Large without HUGE; the elephant and hill giant have HUGE. Preserve
+all numerical combat inputs; apply the Elite generated-HP factor once.
+
+Psionic Guildmaster 31026 loses only undefined ACT value 16 and gains
+individual Flying, as his room describes hovering. Waiter 31029 and Fido
+31041 become male to agree with their prose. Correct the articles on Mage
+Waiter 31016, Psionic Waiter 31029 and ShapeShifter Waitress 31031, and use
+ShapeShifter Guildmistress for 31028's short and long descriptions. Keep
+lookup aliases. Cuervo 31024's comparison uses than; Tolstif 31068 is more
+relaxed than seems possible. Room 31017's east-gate prose points east,
+31092 spells particularly/furniture correctly, and 31093 identifies the
+ShapeShifter Guildmistress. Room titles, flags, exits and locks stay.
+
+Preserve all 98 objects, 113 rooms, zero programs, 21 shops, 13 original
+special overrides and 155 lessons across 11 teacher definitions (ten
+placed). Keep shop prices, hours, stock, imported objects, equipment,
+resets and caps, all original aggression/passivity, Sentinel and Wimpy
+distinctions, NoExperience, CannotFight and defensive affects. Keep SAFE
+and NO_QUEST. Gath's keywords remain intentionally empty; healer room
+31001 and recall room 31000 stay unwarded, while wards 31035/31036/31037
+remain. Do not add spec_guard to guard 31054. Keep the dishonest roles,
+Cuervo's two generic 3060 backup guards and placeholder services.
+
+Fragsteed 31067 remains unplaced: Jolob teaches all his lessons plus two,
+and object reset 31067 loads a sticky bun, not the mobile. Materials stay
+as authored; this revision contains no materials pass.
+
+No current matching anon.src exists. A reverse-converted source is a
+disposable validation copy, not a new maintained source. For a real
+current source pair, update both files and verify both directions without
+flattening inherited defaults or losing raw XOR, ranks, dimensions,
+special overrides, scripts, equipment, resets or metadata. From the
+project root, using disposable output paths:
+  python builder/scribe/are2src.py server/area/anon.are /tmp/anon-check.src
+  perl builder/scribe/scribe.pl /tmp/anon-check.src /tmp/anon-roundtrip.are
+On Windows PowerShell:
+  python .\builder\scribe\are2src.py .\server\area\anon.are "$env:TEMP\anon-check.src"
+  perl .\builder\scribe\scribe.pl "$env:TEMP\anon-check.src" "$env:TEMP\anon-roundtrip.are"
+Compare the complete semantics, not just the classification fields. All
+four existing authored source exports must remain unchanged.
+In a native mobile block, the loader requires this tail order: mobile
+programs, the < archetype~ rank~ selector, & teacher lessons, then any
+Mob* override fields. Moving the selector after lessons or an override
+before lessons can break native loading even if a reverse parser accepts
+the text. Scribe already emits the required order.
+
+With this Anon revision, coverage is 146/153 areas (95.4%) and
+3,683/4,131 mobile definitions (89.2%), leaving seven areas and 448
+definitions. Verified completion advances only after the merge is checked.

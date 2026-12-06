@@ -8708,6 +8708,27 @@ const struct mob_type mob_table[MAX_MOB] =
                 120, 350, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, 600
+        },
+        /* These forms keep flight, shields and service spells individual. */
+        {
+                "phoenix_form", "bird", "icon1", "icon2",
+                0, 0,
+                BODY_NO_SPEECH | PART_CLAWS, PART_CLAWS | PART_BEAK,
+                RES_FIRE, 0, 0,
+                0, 0, 0, 0,
+                120, 30, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 200
+        },
+        {
+                "banking_terminal", "limbless_construct", "icon1", "icon2",
+                ACT_OBJECT, 0,
+                BODY_NO_CORPSE, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
         }
 };
 
