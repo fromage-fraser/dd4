@@ -1224,7 +1224,7 @@ Otherwise, it's a normal old caterpillar.
 0 0 0
 >rand_prog 1~
    mpecho Suddenly, the caterpillar goes crazy, thrashing the ground!
-   mpforce all sit
+   mpforce all rest
 ~
 |
 < giant_caterpillar~ common~
