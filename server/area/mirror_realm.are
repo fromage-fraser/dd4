@@ -21,10 +21,12 @@ probable from the silence around you that this part of the land gets few
 visitors.  Even so, the guard stands motionless at his post, eyes fixed firmly
 on the empty space in front of him.
 ~
-2|64 8|32 0 S
+66 40 0 S
 23 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19002
 pale withered knight~
 a withered knight~
@@ -35,10 +37,12 @@ wrinkled face; however, you can still see strong muscles below the tattered
 hauberk he wears.  As he sees you, his gray, papery mouth opens, and his
 eyes widen in surprise.....
 ~
-2|4|32|64 8|32|512|65536 0 S
+102 66088 0 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19003
 king loranhir man~
 King Loranhir~
@@ -54,10 +58,12 @@ himself to destroy his own creations, and instead raised the mountains from the
 earth through a powerful spell, splitting the land in two--but leaving him
 unable to face his failure.
 ~
-2|64 8|32|512|8192|1048576 0 S
+66 1057320 0 S
 49 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ elite~
+
 #19004
 caerlin bard~
 Caerlin~
@@ -71,6 +77,8 @@ money to help the poor and the sick....and lending a hand to the giver as well.
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19005
 commoner citizen man~
 the young man~
@@ -85,6 +93,8 @@ he smiles at you as you walk by, and nods his head in greeting.
 19 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19006
 citizen mirror commoner woman~
 the woman~
@@ -100,6 +110,8 @@ in greeting.
 19 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #19007
 unicorne silver horse~
 the unicorne~
@@ -109,10 +121,12 @@ Instead of being normal and white, this unicorne's coat is silvery, shining
 faintly as the light strikes it.  The horn itself is even more distinctive--
 it appears to be golden, and tipped with something that looks like a diamond.
 ~
-64 8|32|128|8192 1000 S
+64 8360 1000 S
 39 0 0 0d0+0 0d0+0
-36 0
+32 0
 8 8 0
+< unicorn~ common~
+
 #19008
 watchman~
 a watchman~
@@ -122,10 +136,12 @@ The watchman's brown robe blends him in perfectly with the rock face; it is
 almost impossible to distinguish him from the mountain, since he stands
 completely still with the hood of his robe pulled far over his head.
 ~
-2|64 8|32|8192 0 S
+66 8232 0 S
 19 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19009
 watchman~
 a watchman~
@@ -134,10 +150,12 @@ The watchman stands here, eyeing you carefully.
 The watchman's brown robe completely envelops him; only the faint glimmer of
 his eyes shines through the dark shadows inside the robe's hood.
 ~
-2|64 8|32|512 0 S
+66 552 0 S
 19 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19010
 watchman~
 a watchman~
@@ -146,10 +164,12 @@ The watchman stands here, eyeing you carefully.
 The watchman's brown robe completely envelops him; only the faint glimmer of
 his eyes shines through the dark shadows inside the robe's hood.
 ~
-2|64 8|32|512 0 S
+66 552 0 S
 19 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19011
 bear zbear~
 Bear-de-bear~
@@ -160,10 +180,12 @@ drawn-on pfeatures and a sishy guvuhvin vich erases the aura of ebilness in his
 pshadovy form.  Psort of.  Onyee his faice can be pseen, as dee rest of him is
 enveyoped in a pcheckered guvuhveen bag and hood dat cobers his tiny ears.
 ~
-2|64|128|512 2|8|32|8192|1048576 1000 S
+706 1056810 1000 S
 99 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< enchanted_fabric_blob~ common~
+
 #19012
 knight withered~
 a withered knight~
@@ -174,10 +196,12 @@ wrinkled face; however, you can still see strong muscles below the tattered
 hauberk he wears.  As he sees you, his gray papery mouth opens, and his eyes
 widen in surprise....
 ~
-2|4|32|64 8|32|512|65536 0 S
+102 66088 0 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19013
 grey mare horse skeleton~
 the Grey Mare~
@@ -187,23 +211,27 @@ The Grey Mare's fleshless skull seems to laugh at you as it inspects you
 carefully; as it approaches, it lowers its head, pointing its bone horn
 directly at your chest.
 ~
-64 8|32|512|32768 -1000 S
+64 33320 -1000 S
 45 0 0 0d0+0 0d0+0
-36|256 0
-8 8 0
+0 0
+8 8 2
+< skeletal_unicorn~ common~
+
 #19014
 bride woman~
 the bride~
 A young woman stands here, taking her vows of marriage.
 ~
-The girl's green eyes sparkle almost mischeviously as she peeks out from
+The girl's green eyes sparkle almost mischievously as she peeks out from
 underneath her veil; she catches her fiance's eye and winks at him, giggling
 silently as he blushes and smiles.
 ~
-2|64 128|8192 1000 S
+66 8320 1000 S
 25 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #19015
 groom man~
 the groom~
@@ -213,10 +241,12 @@ The groom shivers faintly with nervousness as he gets ready to marry his bride;
 he's rigid with anticipation.  As his wife-to-be turns and winks at him,
 he relaxes, blushing faintly and smiling at her.
 ~
-2|64 128|8192 1000 S
+66 8320 1000 S
 25 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19016
 red lord scarlet~
 the Red Lord~
@@ -226,11 +256,12 @@ The Red Lord's deep green eyes shine brightly as he looks about his land, and so
 towards you, you catch a glimpse of his face: thin, well-worn laugh lines
 intersect with thick, brownish scars.
 ~
-64 8|32|8192 1000 S
+64 8232 1000 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ elite~
+< medium_humanoid~ elite~
+
 #19017
 orange lord~
 the Orange Lord~
@@ -242,11 +273,12 @@ hair almost hides his thin, pale face; in any case, it casts a dark shadow
 over his hooded eyes, making it almost impossible to tell just where he's
 looking.
 ~
-64 8|32|512|8192 1000 S
+64 8744 1000 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ elite~
+< medium_humanoid~ elite~
+
 #19018
 yellow lord~
 the Yellow Lord~
@@ -257,11 +289,12 @@ yellow robe, and her bright blue eyes sparkle in the bright sunlight.  Though
 her face has a certain beauty, it has an air of sternness as well, enhanced by
 the razor-sharp crystal sword at her side.
 ~
-64 8|32|512|8192 1000 S
+64 8744 1000 S
 35 0 0 0d0+0 0d0+0
 0 0
-8 8 1
-< reserved~ elite~
+8 8 2
+< medium_humanoid~ elite~
+
 #19019
 green lord~
 the Green Lord~
@@ -272,11 +305,12 @@ smile and his golden brown eyes.  He moves slowly about this part of the Mirror
 Realm, constantly shifting his gaze as he enjoys the land's beauty and watches
 for possible threats.
 ~
-64 8|32|512|8192 1000 S
+64 8744 1000 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ elite~
+< medium_humanoid~ elite~
+
 #19020
 blue lord~
 the Blue Lord~
@@ -287,11 +321,12 @@ bright sunlight. As you pass by, he raises his weapon--possibly in salute,
 possibly in challenge--catching the light and the blue of his robe in the
 facets of his sword.
 ~
-64 8|32|512|8192 1000 S
+64 8744 1000 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ elite~
+< medium_humanoid~ elite~
+
 #19021
 violet lord~
 the Violet Lord~
@@ -302,11 +337,12 @@ shadows cast by its loose hood, and even keeps his hands hidden somewhere
 in its folds.  At his side, his clear crystal sword looks almost dark as it
 absorbs and reflects the colors of his robe.
 ~
-64 8|32|512|8192 1000 S
+64 8744 1000 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ elite~
+< medium_humanoid~ elite~
+
 #19022
 gardner gardener lady~
 the gardener~
@@ -318,6 +354,8 @@ An old lady bends over her plants, clearing away the moss and dead leaves.
 25 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #19023
 priest brother thomas~
 Brother Thomas~
@@ -327,10 +365,12 @@ A cheerful, red-faced priest stands here, preparing to marry whoever needs to
 be married; he is Father Franklin's assistant, and has taken over most of the
 religious duties in the town.
 ~
-2|64 128 1000 S
+66 128 1000 S
 39 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19024
 wizard standard~
 a standard issue wizard~
@@ -341,10 +381,12 @@ spectacles, check; benevolent smile, check, clueless, forgetful attitude,
 check.  The wizard giggles as you look at him, and holds up his "Wizard
 Finishing School" diploma.
 ~
-2|64 8|32|128|512|8192 1000 S
+66 8872 1000 S
 39 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19025
 pool man player~
 the pool player~
@@ -353,10 +395,12 @@ A pool player stands here practicing his game.
 A citizen of the Mirror Realm strolls around the pool table, casually sinking
 rack after rack; he smiles as you enter, then turns back to his game.
 ~
-2|64 0 1000 S
+66 0 1000 S
 25 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19026
 barkeep~
 Lauraine the barkeep~
@@ -365,10 +409,12 @@ Lauraine paces behind the bar, waiting for your order.
 Lauraine is a cheerful, middle-aged woman wearing a plain white apron and a
 white lace cap; she gently dusts the edge of the bar, waiting for a customer.
 ~
-2|64 0 1000 S
+66 0 1000 S
 39 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #19027
 waiter~
 the waiter~
@@ -377,10 +423,12 @@ A waiter hustles about the room taking orders and delivering food.
 Sweat pours down the waiter's bald head as he dashes from table to table,
 trying to keep track of all the checks, the food, and the special orders.
 ~
-2|64 0 1000 S
+66 0 1000 S
 39 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19028
 master karate dunn~
 Master Dunn~
@@ -392,10 +440,12 @@ through the blocks and attacks, but stop powerfully as each move ends.  He
 bows to you as you approach, and motions with his hands, inviting you to
 train with him.
 ~
-2|64|512|1024 8|32|128|8192 1000 S
+1602 8360 1000 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19029
 proprietor shopkeeper man~
 the proprietor~
@@ -404,10 +454,13 @@ The proprietor of the Travellers' Shop stands here, dusting off his stock.
 The proprietor is a thin, tired old man; the adventurers' business isn't doing
 so well right now, what with the land being completely closed off and all.
 ~
-2|64|512|1024 8|32|8192 1000 S
+578 8232 1000 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+MobWeight 60
+
 #19030
 truxton librarian~
 Mrs. Truxton the Librarian~
@@ -418,10 +471,12 @@ peers down at you, trying to judge whether or not you're one of her customers
 with overdue books....her glare chills you to the bone.  Hope you returned
 your books on time.
 ~
-2|64 8|32|8192 1000 S
+66 8232 1000 S
 45 0 0 0d0+0 0d0+0
 0 0
-8 8 1
+8 8 2
+< medium_humanoid~ common~
+
 #19031
 father franklin~
 Father Franklin~
@@ -433,24 +488,28 @@ the inhabitants of the good side of the realm.  The other ordained priest
 of the town helps out with most of the religious duties, but almost everything
 else has become Father Franklin's responsibility.
 ~
-2|64 128 1000 S
+66 128 1000 S
 39 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19032
 dark lord white~
 the White Lord~
 A Lord of the Dark stands here, clothed in ice-white robes.
 ~
 The White Lord's face is hidden within the shadows of his cold white robes;
-still, thee is a cruel, chilling air about him that seems to pulsate from
+still, there is a cruel, chilling air about him that seems to pulsate from
 the Signs of the Dark on the sigil around his neck and on the hilt of his
 sword.
 ~
-64 8|32|512|32768 -1000 S
+64 33320 -1000 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19033
 lord dark black~
 the Black Lord~
@@ -460,10 +519,12 @@ You can only see the Black Lord's glowing eyes within the shadows of his
 dark robes; his cold blue eyes transfix you as they slowly pass over your
 figure.
 ~
-64 8|32|512|32768 -1000 S
+64 33320 -1000 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19034
 assassin storn~
 Storn the assassin~
@@ -474,10 +535,13 @@ target with a faint smile on his face.  You see a few knife slashes across his
 cheeks and arms; you also see that many of those slashes have long healed,
 forming thick, hard scars.
 ~
-2|64 8|32|512|32768|65536 -1000 S
+66 98856 -1000 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+MobWeight 65
+
 #19035
 wizard evil~
 the wizard~
@@ -487,10 +551,12 @@ Long white beard, check; cap and cloak covered with stars and moons, check;
 spectacles, check; evil grin, check; otherworldly air, check.  The wizard
 smirks as you look at him, and taps his "Wizard's Finishing School" diploma.
 ~
-2|64 8|32|512 -1000 S
+66 552 -1000 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19036
 gardener gardner lady~
 the gardener~
@@ -498,10 +564,12 @@ The gardener stands here, hacking away at the tangles of vines.
 ~
 The gardener grins evilly at you as she decapitates a dead rose bush.
 ~
-4|64 8|32|512 -1000 S
+68 552 -1000 S
 25 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #19037
 kid boy child~
 the young boy~
@@ -510,10 +578,14 @@ A young boy tries to climb the tree; he struggles and grabs at the high, thick b
 The young child's knees are green and scraped from all the tree climbing and
 running; still, he looks healthy and strong.
 ~
-2|4|64|128 0 1000 S
+198 0 1000 S
 20 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< small_humanoid~ common~
+MobHeight 125
+MobWeight 25
+
 #19038
 fisherman man~
 the fisherman~
@@ -522,10 +594,12 @@ A fisherman floats here in his dinghy, trying to add to his catch.
 The fisherman glances up at you as you approach, motioning you to be quiet
 so that you don't disturb the fish.
 ~
-2|64 0 1000 S
+66 0 1000 S
 25 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19039
 deer buck~
 the buck~
@@ -533,13 +607,20 @@ A deer stands here rubbing his antlers against a tree.
 ~
 The young male deer is trying to shake last year's antlers off his head,
 butting hard against the nearest tree.  His big brown eyes gaze at you fearfully
-as you approach; still, he's an big, big animal, and those antlers look sharp,
+as you approach; still, he's a big, big animal, and those antlers look sharp,
 even if they are shaky.
 ~
-2|64 0 1000 S
+66 0 1000 S
 30 0 0 0d0+0 0d0+0
-0 0
+34359738368 0
 8 8 1
+< deer~ common~
+MobHeight 130
+MobWeight 150
+MobLength 210
+MobSize 2
+MobAttackParts 34359738368
+
 #19040
 something~
 something~
@@ -548,10 +629,12 @@ Something swirls about the mists.
 You can't tell anything about whatever this might be...the mists are just too
 thick.
 ~
-2|32|64 2|8|32|512|8192|65536 -1000 S
+98 74282 -1000 S
 50 0 0 0d0+0 0d0+0
-96 0
+0 0
 8 8 0
+< mysterious_being~ common~
+
 #19041
 mass red ants~
 the mass of red ants~
@@ -561,10 +644,12 @@ Thousands of ants have clumped together here to form a basketball-sized mass;
 your skin prickles faintly as you watch the creepy creatures climb all over
 each other in their search for food.
 ~
-2|4|32|64 512 -1000 S
+102 512 -1000 S
 35 0 0 0d0+0 0d0+0
-61 0
+0 0
 8 8 0
+< crawling_insect_swarm~ common~
+
 #19042
 card shark~
 the card shark~
@@ -574,10 +659,12 @@ The card shark is a greasy, scruffy man with ragged, moth-eaten clothes;
 apparently, the cheating business isn't doing too well here.  The shark's eyes
 light up as you enter, however, and he motions you over to play a game.
 ~
-2|4|64 512|32768 -1000 S
+70 33280 -1000 S
 25 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19043
 hepzibah bartender~
 Hepzibah the Barkeep~
@@ -589,10 +676,13 @@ are deeply hollowed from a combination of exhaustion and toothlessness.  She
 peers at you with red-rimmed eyes as you enter, and mumbles a request for your
 order.
 ~
-2|64 8|32 -1000 S
+66 40 -1000 S
 40 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+MobWeight 50
+
 #19044
 carvallo undertaker~
 Carvallo~
@@ -603,10 +693,12 @@ to get rid of rather quickly--or at least anything that no one else will touch
 (and he does mean ANYTHING).  Whatever you've got, he'll buy it...(and most
 likely turn it around for a handsome profit).
 ~
-2|4|64 8|32|512|32768 -1000 S
+70 33320 -1000 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19045
 citizen man commoner~
 the young man~
@@ -621,6 +713,9 @@ go.
 20 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+MobWeight 55
+
 #19046
 commoner citizen woman~
 the woman~
@@ -634,6 +729,8 @@ you.
 20 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #19047
 fox grey~
 the grey fox~
@@ -644,10 +741,12 @@ eyes are filled with animal rage.
 
 Uh-oh.
 ~
-2|32|64 8|32|32768 -1000 S
+98 32776 -1000 S
 35 0 0 0d0+0 0d0+0
-36 0
-8 8 0
+0 0
+8 8 1
+< fox~ common~
+
 #19048
 moose~
 the moose~
@@ -659,10 +758,14 @@ Strangely, the moose isn't a mythical creature, but is quite real, all 1200
 pounds of him.  Including the antlers.  And the hooves.  And the teeth.  Sure,
 he's dopey, but still.....
 ~
-2|4|64 0 1000 S
+70 0 1000 S
 30 0 0 0d0+0 0d0+0
-36 0
-8 8 0
+34359738368 0
+8 8 1
+< moose~ common~
+MobWeight 544
+MobAttackParts 34359738368
+
 #19049
 bear~
 the bear~
@@ -672,10 +775,16 @@ It's a big black bear....sharp claws, big teeth, the works.
 
 And it's coming right at you.
 ~
-2|4|32|64 8|32|512|32768 -1000 S
+102 33320 -1000 S
 30 0 0 0d0+0 0d0+0
 0 0
-8 8 0
+8 8 1
+< black_bear~ common~
+MobHeight 110
+MobWeight 180
+MobLength 200
+MobSize 2
+
 #19050
 waiter~
 the waiter~
@@ -683,10 +792,12 @@ A waiter slouches against the wall waiting to serve you stew.
 ~
 You can only order stew from this fellow, so go ahead.
 ~
-2|4|64 8|32|512|32768 -1000 S
+70 33320 -1000 S
 40 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19051
 urchin boy~
 the young urchin~
@@ -697,10 +808,14 @@ shoulders; apparently the boy had decided that a swim in the swamp would do him
 some good.  He refuses to raise his head, or even lift his feet off the ground;
 he only extends his hand towards you, silently asking for money.
 ~
-2|4|64 8|32|32768|65536 -1000 S
+70 98344 -1000 S
 20 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< small_humanoid~ common~
+MobHeight 125
+MobWeight 25
+
 #19052
 woman lady ill-repute prostitute hooker~
 the lady of ill repute~
@@ -712,10 +827,12 @@ beckons you closer.
 
 What could she possibly want?
 ~
-2|4|64 8|32 -1000 S
+70 40 -1000 S
 25 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #19053
 pimp man master greasy~
 the master~
@@ -725,10 +842,12 @@ This greasy young man appears to have some control over the young lady, almost
 as if she was somehow bound to him.  Though he doesn't seem attracted to her,
 he still eyes her carefully, seeming to watch her every move.
 ~
-2|64 8|32 -1000 S
+66 40 -1000 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19054
 thief hidden~
 the wily little thief~
@@ -736,10 +855,12 @@ The shadows shift faintly.
 ~
 You see only a shifty black mass.
 ~
-2|64 2|8|32|512|8192|32768|65536 -1000 S
+66 107050 -1000 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19055
 red master~
 the Red Master~
@@ -748,10 +869,12 @@ The Red Master rises from his throne as you enter.
 The Red Master's cloak completely covers his face and body; even his hands and
 feet are hidden somewhere inside its folds.
 ~
-2|64 8|32|128|512|8192 1000 S
+66 8872 1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19056
 amber master~
 the Amber Master~
@@ -760,10 +883,12 @@ The Amber Master rises from his throne as you appear in the room.
 The Amber Master's cloak completely covers his face and body; even his hands
 and feet are hidden somewhere inside its folds.
 ~
-2|64 8|32|128|512|8192 1000 S
+66 8872 1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19057
 green master~
 the Green Master~
@@ -772,10 +897,12 @@ The Green Master rises from his throne as you appear in the room.
 The Green Master's cloak completely covers his face and body; even his hands
 and feet are hidden somewhere inside its folds.
 ~
-2|64 8|32|128|512|8192 1000 S
+66 8872 1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19058
 blue master~
 the Blue Master~
@@ -784,22 +911,26 @@ The Blue Master rises from his throne as you appear in the room.
 The Blue Master's cloak completely covers his face and body; even his hands
 and feet are hidden somewhere inside its folds.
 ~
-2|64 8|32|128|512|8192 1000 S
+66 8872 1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19059
 violet master~
 the Violet Master~
 The Violet Master rises from his throne as you appear in the room.
 ~
-The Violet Master's cloak completely covers his hands and face; even his hands
+The Violet Master's cloak completely covers his face and body; even his hands
 and feet are hidden somewhere inside its folds.
 ~
-2|64 8|32|128|512|8192 1000 S
+66 8872 1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19060
 yellow master~
 the Yellow Master~
@@ -808,10 +939,12 @@ The Yellow Master rises from his throne as you enter.
 The Yellow Master's cloak completely covers his face and body; even his hands
 and feet are hidden somewhere in its folds.
 ~
-2|64 8|32|128|512|8192 1000 S
+66 8872 1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19061
 light figure being lord master~
 the Master of Light~
@@ -825,11 +958,12 @@ whatsoever.  Though you see the basic human form--two arms, two legs, a body
 and head--they contain no features at all, and only radiate a bright golden
 glow.
 ~
-2|64 8|32|128|512|8192 1000 S
+66 8872 1000 S
 50 0 0 0d0+0 0d0+0
-0 0
+58720322 0
 8 8 0
-< reserved~ boss~
+< planar_avatar~ boss~
+
 #19062
 phoenix bird~
 the Phoenix~
@@ -840,11 +974,16 @@ look in its eyes.  The Phoenix's plumage glitters brightly, with reddish-purple
 feathers intertwined with a few golden ones; its silvery beak glistens in the
 light, with faint sparkles shining on its razor-sharp edges.
 ~
-2|4|32|64 8|32|512|8192 0 S
+102 8744 0 S
 50 0 0 0d0+0 0d0+0
-36 0
+32 0
 8 8 0
-< reserved~ rare~
+< phoenix_form~ rare~
+MobHeight 150
+MobWeight 50
+MobLength 250
+MobSize 2
+
 #19063
 mandeep beekeeper bee keeper~
 Mandeep the Beekeeper~
@@ -855,10 +994,12 @@ quite happy in their glass-enclosed hives.  The smoke he puffs at them from
 a small metal can keeps them calm--calm enough to pick up and inspect at close
 hand.
 ~
-2|64 8192 1000 S
+66 8192 1000 S
 40 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19064
 white master~
 the White Master~
@@ -867,10 +1008,12 @@ The White Master stands quietly at the northern end of the room.
 The White Master's cloak completely covers him; not even his hands and feet
 can be seen.
 ~
-2|32|64 8|32|512 -1000 S
+98 552 -1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19065
 white master~
 the White Master~
@@ -879,10 +1022,12 @@ The White Master stands quietly at the northern end of the room.
 The White Master's cloak completely covers him; not even his face and hands
 can be seen.
 ~
-2|32|64 8|32|512 -1000 S
+98 552 -1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19066
 black master~
 the Black Master~
@@ -891,10 +1036,12 @@ The Black Master stands quietly at the northern end of the room.
 The Black Master's cloak completely covers his body; not even his hands and feet
 are visible.
 ~
-2|32|64 8|32|512 -1000 S
+98 552 -1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19067
 black master~
 the Black Master~
@@ -903,10 +1050,12 @@ The Black Master stands quietly at the northern end of the room.
 The Black Master's cloak completely covers his body; not even his hands and feet
 can be seen.
 ~
-2|32|64 8|32|512 -1000 S
+98 552 -1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19068
 jerry garcia~
 Jerry Garcia~
@@ -915,10 +1064,12 @@ Jerry Garcia hovers in the center of this room healing the sick.
 Jerry Garcia, famous musician, artist, and demigod rock-and-roller of the 60s
 through the 90s has returned from the dead to heal your wounds.
 ~
-64 8|32|8192|1048576 0 S
+64 1581096 0 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #19069
 mr mr. teece~
 Mr. Teece~
@@ -928,10 +1079,12 @@ Mr. Teece's deep black skin contrasts sharply with his white hair; he appears
 to be immeasurably old.  He strums on his banjo as you approach, and invites
 you to have a seat and listen.
 ~
-2|64 8|32|8192|1048576 1000 S
+66 1056808 1000 S
 40 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #0
 
 
@@ -1273,8 +1426,8 @@ horn golden unicorn~
 a unicorn's golden horn~
 A unicorn's horn is here.~
 ~
-5 1|64|1024 1|8192
-0~ 1~ 6~ 11~
+5 67109953 1|8192
+1~ 1~ 6~ 11~
 10 0 0
 A
 18 10
@@ -1990,8 +2143,8 @@ bone horn~
 a horn of bone~
 A unicorn's bony horn lies here.~
 ~
-5 16|64|128|512 1|8192
-0~ 1~ 6~ 11~
+5 67109584 1|8192
+1~ 1~ 6~ 11~
 5 0 0
 A
 1 -1
@@ -3808,8 +3961,7 @@ S
 #19044
 Below the Watchtower~
 Small cones of rock line the walls, forming a solid if somewhat uneven ladder
-that begins just below the wooden floor of the watchtower and continues
-continues downwards to the ground below.  The faint light of a torch flickers
+that begins just below the wooden floor of the watchtower and continues downwards to the ground below.  The faint light of a torch flickers
 upwards from the base of this tall, narrow chamber, allowing you to see
 a small handle attached to the hatchway above.
 ~
@@ -4591,7 +4743,7 @@ throughout the room; even the Sign of the Light on the north wall has taken on
 a reddish glow.  A large throne stands against the north wall, flanked by two
 small pots of roses; two mahogany tables stand on the walls to the left and
 right, while a long velvet couch sits against the southern wall.  An intricately
-patterened Persian rug covers the floor, with a small octagonal section cut out
+patterned Persian rug covers the floor, with a small octagonal section cut out
 above the hatch that allowed you into this room.
 ~
 0 8 0
@@ -4674,7 +4826,7 @@ S
 The Blue Room~
 Sparkling azure water ripples gently against the eight blue stained-glass walls,
 sometimes splashing over the hourglass-shaped platform below your feet.
-A beautiful oak throne stans at the other end of the hourglass platform, just
+A beautiful oak throne stands at the other end of the hourglass platform, just
 below the Sign of the Light on the north wall.  A few bluebells grow in planters
 around the room, matching the blue speedwell of the throne as well as the blue
 marble below your feet.
@@ -4715,7 +4867,7 @@ sign light~
 You see the Sign of the Light, a rainbow surrounded by a circle of ivy.~
 S
 #19086
-At the Top of the Tower: The Prism Room~
+At the Top of the Tower - The Prism Room~
 Beams of rainbow light fly across the room, reflected over and over again by
 the curving, faceted crystal walls: you stand in a glittering half-globe made
 of thousands of tiny prisms.  Warm rainbows flow over your entire body, bending
@@ -4952,7 +5104,7 @@ D3
 0 -1 19087
 S
 #19097
-A Grove of Trees ~
+A Grove of Trees~
 The thick grove of trees blocks almost all light from reaching the ground;
 the forest grows densely here beside the rock wall to the north, stretching
 high into the air as it tries to catch the few feeble rays of light that do
@@ -5014,7 +5166,7 @@ D3
 0 -1 19094
 S
 #19100
-The Swamp ~
+The Swamp~
 The black swamp water deepens here, splashing gently against the more solid
 land to the east and south.  A rickety hut stands above the southern edge of
 the pond, half over the swamp and half over the marshland; the supports on its
@@ -5070,7 +5222,7 @@ D4
 0 -1 19148
 S
 #19102
-Corner of the Path ~
+Corner of the Path~
 The wooden path bends here, heading west through a thicker grove of trees and
 southwards past a row of old, flimsy wooden houses.  The stench of the swamp is
 somewhat less here, probably because of the fresh air that spills over the
@@ -5108,7 +5260,7 @@ D3
 0 -1 19098
 S
 #19104
-The Intersection ~
+The Intersection~
 Two paths meet here at the edge of the swamp: one leads north and south along
 the back of a row of wooden buildings, while the other leads over the water to
 the west, passing through a wooden gazebo, and continues eastwards between two
@@ -5155,7 +5307,7 @@ D3
 0 -1 19100
 S
 #19106
-The End of the Path ~
+The End of the Path~
 The wooden path breaks up here, with a last few boards lying dry and decaying
 on the ground.  A dark forest lies to the south, filled with thick trees and
 dangling branches that sweep along the ground...and keep you from seeing
@@ -5193,7 +5345,7 @@ D5
 0 -1 19108
 S
 #19108
-The Foot of the Rock Ladder ~
+The Foot of the Rock Ladder~
 The rock ladder comes to an end here, its rungs shrinking and disappearing as
 the chamber gently widens.  A torch bolted into the side of the chamber reveals
 a door set into the eastern wall, as well as a small figure carved into the
@@ -5241,7 +5393,7 @@ D3
 0 -1 19104
 S
 #19110
-Street ~
+Street~
 Mud and pond scum have oozed over the wooden pathway and are flowing down the
 gutters of the muddy street, picking up garbage on the way.  This whole section
 of the street has a pungent, almost acidic smell, though you can't tell whether
@@ -5313,7 +5465,7 @@ You can't understand them....but you find that every hair of your body is
 tingling faintly and beginning to stand on end.~
 S
 #19113
-The Restaurant of the Hemlock Bush ~
+The Restaurant of the Hemlock Bush~
 Strange murals cover the walls of this restaurant--they're apparently some sort
 of abstract art, since instead of portraying a series of figures or a broad
 landscape, they contain dizzying (and rather unappetizing) swirls of colors,
@@ -5328,7 +5480,7 @@ D2
 0 -1 19111
 S
 #19114
-A Dark House ~
+A Dark House~
 Only one small candle lights the inside of this house, and it hardly provides
 any illumination at all; dark shadows seem to swallow up every last ray of
 light.
@@ -5364,7 +5516,7 @@ D3
 0 -1 19117
 S
 #19116
-The Library and Bookstore ~
+The Library and Bookstore~
 Only one bookcase remains in the old Library and Bookshop; it was abandoned
 long ago when the realm was split in two.  A few of the books still look
 readable, though most seem to have been burned or waterlogged as various
@@ -5377,7 +5529,7 @@ D3
 0 -1 19115
 S
 #19117
-The Travellers' Shop ~
+The Travellers' Shop~
 A layer of dust covers the empty counters and bare shelves, thick enough
 to write in; discolored rectangles on the walls reveal where signs and posters
 used to hang.  Though the store might have been prosperous at one time, it now
@@ -5406,7 +5558,7 @@ D2
 0 -1 19115
 S
 #19119
-Path to the Dark Tower ~
+Path to the Dark Tower~
 The dark tower looms over you from the east, seeming to blot out the sun
 as it stretches high into the sky.  From here, you can see that the tower is
 made of polished obsidian, faintly reflecting what little light there is in
@@ -5425,7 +5577,7 @@ D3
 0 -1 19109
 S
 #19120
-The Bridge over the Swamp ~
+The Bridge over the Swamp~
 The wooden path rises upwards from the ground here, forming a bridge over a
 much wetter and soggier part of the swamp.  A decrepit gazebo lies just to the
 east; several of its floorboards have fallen into the marsh below, and just
@@ -5442,7 +5594,7 @@ D3
 0 -1 19089
 S
 #19121
-The Gazebo ~
+The Gazebo~
 Saltwater and pondscum have eaten away at the wood of this gazebo, making it
 frighteningly unstable; several floorboards have fallen down into the ooze
 below, while others are precariously balanced, supported only by a loose nail
@@ -5550,7 +5702,7 @@ D5
 1 -1 19125
 S
 #19127
-The Top of the Dark Tower: Gray Mists~
+The Top of the Dark Tower - Gray Mists~
 A thick grey fog swirls around you, blinding you entirely and swallowing up
 every ray of light in the room.  You can only vaguely see what might be the
 sign of the Dark, suspended somewhere in the distance.
@@ -6078,7 +6230,7 @@ D5
 S
 #19154
 Inside the Hive~
-Honeybees surround you on all sides, completely covering the to and sides of
+Honeybees surround you on all sides, completely covering the top and sides of
 this hollow in the tree; in some places, the bees are two or three deep, and
 crawl over each other as they move seemingly randomly about the hive.  The
 bees buzz loudly but not ominously; many of them have been calmed by the
@@ -6108,7 +6260,7 @@ D4
 1 -1 19137
 S
 #19156
-Inside the House: The Living Room~
+Inside the House - The Living Room~
 Splintered wood and shattered furniture are everywhere: the rising of the
 mountain wall has almost completely destroyed this room.  Falling rock has
 bashed a large hole in the wall to the west, allowing you to head outside;
@@ -6125,7 +6277,7 @@ D3
 0 -1 19049
 S
 #19157
-Inside the House: The Kitchen~
+Inside the House - The Kitchen~
 Strangely, the rising of the mountain has barely affected this room:
 the furniture stands intact, and the walls are unscathed; even the
 brick oven rests unaffected in a fissure in the mountain wall.
@@ -6148,13 +6300,13 @@ D2
 0 -1 19156
 S
 #19158
-Inside the Fire: The Red Altar~
+Inside the Fire - The Red Altar~
 You enter the fire....and find an open space in its midst.
 
 The roaring fire surrounds you, but somehow does not touch you: the
 glittering altar before you seems to cast a sphere of protection about
 itself, keeping the flames at a safe distance.  The heat still envelops
-you, though, threatening to cook you with its intensity; the fire is
+you, though, threatening to cook you with its intensity; the fire seems
 to be far hotter and larger than it seemed from the outside.
 ~
 0 2048 1
@@ -6218,7 +6370,7 @@ D4
 0 -1 19053
 S
 #19162
-Underwater Cave: The Blue Altar~
+Underwater Cave - The Blue Altar~
 As you swim onwards, you see a light above you and a rock wall ahead of you;
 you surface, and find yourself inside a cool subterranean cave.  Gentle
 waterfalls splash downwards from large cracks in the ceiling; they completely
@@ -6693,7 +6845,7 @@ P 1 19116 100 19115                     an acorn to container oak tree poison
 P 1 19116 100 19115                     an acorn to container oak tree poison
 P 1 19116 100 19115                     an acorn to container oak tree poison
 *
-M 1 19050 1 19092                       the waiter to A Grove of Trees
+M 1 19051 1 19092                       the young urchin to A Grove of Trees
 *
 M 1 19052 1 19121                       the lady of ill repute to The Gazebo
 E 1 19117 100 5

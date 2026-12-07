@@ -212,6 +212,7 @@ my %mob_archetype = map { $_ => 1 } qw/
     scarren moogle gerbil stork anteater budong adult_gold_dragon ice_wibble giant_caterpillar
     phoenix_form banking_terminal
     giant_starfish baleen_whale froghemoth locathah seal zin elemental_water_drake yurian chuul reekmurk uzollru marid giant_limpet coral_colony sea_cucumber
+    enchanted_fabric_blob skeletal_unicorn crawling_insect_swarm moose
     scaled_demon stomach_dragon stone_devil
 /;
 
