@@ -2,9 +2,9 @@ DRAGON'S DOMAIN
 SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
-Edition: 6 December 2026
-Based on master 01d93b93356f7984912ccc5fc4ec386610380c82 (PR #1064),
-with the accompanying Ota'ar Dar Canals changes.
+Edition: 7 December 2026
+Based on master ae5f16b85a0f1455f5235d5d5429eeeb1968aae8 (PR #1065),
+with the accompanying Mirror Realm changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 44 bodies, 761 archetypes, 73 internal traits
+The current tables contain 44 bodies, 765 archetypes, 73 internal traits
 and 159 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 761, so this single example would make 762.
+guide's checked revision it is 765, so this single example would make 766.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 761.
+valid index. This example would receive index 765.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 761;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 765;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,7 +1726,7 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 761; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 765; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
 44 body rows, 761 archetype rows, 73 internal traits and 159 Scribe
 special-function names. No area field, body flag or trait ID is added.
@@ -10309,6 +10309,97 @@ With this Canals revision, coverage is 147/153 areas (96.1%) and
 3,745/4,131 definitions (90.7%). Verified completion advances only after
 the merge is checked.
 
+The Mirror Realm
+----------------
+All 69 Mirror Realm definitions now have species and archetype selectors.
+There are 44 body species, 765 archetypes, 73 internal traits and 159 Scribe
+special names. No new area fields, ACT bits, body species or trait IDs were
+needed. The new profiles are enchanted_fabric_blob, skeletal_unicorn,
+crawling_insect_swarm and moose.
+
+Use enchanted_fabric_blob for an animated, limbless cloth creature such as
+Bear-de-bear. It has a targetable face/head and tiny ears, but no real eyes,
+arms, legs or internal organs. It is inorganic, bloodless, ANALGIC and
+corpseless, but still has a mind and remains eligible for soul effects.
+Its individual fire breath, invisibility, pass-door and personality are
+not shared toy defaults. No fire vulnerability or general construct
+immunity was added. Unknown measurements stay unspecified.
+
+skeletal_unicorn is an undead quadruped with a horn and hooves. It is
+conscious and remains eligible for soul effects; bones alone do not imply
+Mindless or SoulLess. It has the skeleton's piercing/slash/dark resistance,
+blunt/holy vulnerability and cold/poison/drain/sleep/hold/paralysis immunity.
+Its natural armour is -8 and its natural attacks count as magical. The
+Grey Mare retains her individual poison special. Her dimensions are
+150 cm high, 230 cm long and an estimated 45 whole kilograms.
+
+crawling_insect_swarm is a ground swarm, not one giant insect. It has no
+collective targetable head, eyes, limbs or heart, and leaves no corpse.
+It is bloodless but not automatically Mindless or SoulLess. The shared
+natural bite uses the existing attack type; the Mirror ants keep their
+individual poison. No damage immunity, flight or new venom was added.
+
+moose supplies quadruped anatomy and hoof attacks. Add antlers and their
+attack to an individual when the description calls for them. This male's
+544 kg follows the original 1,200 lb description, rounded to whole kg;
+200 cm height and 270 cm length are descriptive estimates. Large and the
+HUGE body flag remain separate: this moose is Large without HUGE.
+
+The existing planar_avatar can describe a featureless humanoid light
+figure. Remove local features such as eyes, ears and fingers individually,
+and add NoCorpse when needed. Keep the head/arms/legs of its stated shape.
+No physical eyes does not itself mean AFF_BLIND: magical perception can
+remain. ANALGIC removes pain, not a mind or soul. Inorganic also does not
+automatically remove either. Do not infer flight or pass-door from light.
+
+The Phoenix uses phoenix_form with individual NoSpeech and larger
+measurements. It keeps its authored magical breath, grounded state and
+Rare rank. This does not add Flaming, rebirth or a new HUGE flag. Concealed
+humanoids do not become dragons because they have magical breaths, and an
+undead-caster special does not itself establish undead physiology.
+
+The two unicorn horns use ITEM_BODY_PART and weapon value[0] = 1 for the
+head. Keep TAKE and the original level-generated damage; do not freeze
+the small prototype damage by adding DONOT_RANDOMISE. Both unicorn and
+skeletal_unicorn opt into body_weapon_loot. When severed or dropped on
+death, the horn becomes ordinary loot: BODY_PART and its head category
+are removed. Head trauma disables an attached horn without unequipping
+it. Regenerate can repair an attached living creature's trauma, but does
+not recreate a severed object. Existing holy-healing rules still harm
+undead NPCs such as the Grey Mare. The old Tabernacle unicorn has no
+attached item, and keeps its druid role and loot.
+
+The black bear inherits its ordinary hug, armour -3 and claws/fangs.
+The fox keeps its authored fido role. All other original magical roles,
+aggression, passivity, Wimpy, shops/prices/stock, equipment and room flags
+stay. Only King Loranhir gains Elite; the six Elite Lords, Boss light
+figure and Rare Phoenix keep their ranks. HP factors apply once.
+
+The grove reset now loads the missing urchin instead of trying to load a
+second cap-one restaurant waiter. Other repeated reset locations and
+unequal caps remain as authored. The proprietor loses only the misleading
+practice flag. Master Dunn still has his mentor flag but no lesson table:
+the flag alone does not let do_practice teach anything. A lesson curriculum
+needs a separate design decision; no abilities were invented here.
+
+For client pictures, dd-gui preserves periods in Mr./Mrs., replaces spaces
+and apostrophes with underscores, and has its own room transformations.
+Use the exact current Lua rules rather than a generic punctuation scrubber.
+Fourteen room titles lose trailing spaces and six replace a colon with a
+dash, so the Windows client can save the resulting filenames. Keep old
+server aliases when installing canonical copies. Artwork edits do not
+change gameplay or justify unsupported ancestry/material tags.
+
+There is no current matching Mirror Realm .src. The checks use disposable
+.are -> .src -> .are -> .src -> .are conversions on Windows and Linux and
+confirm that all four existing source exports stay unchanged. When a real
+matching source exists, update it with its area and test both directions.
+The conversion syntax in the authoring sections remains unchanged.
+
+With this Mirror Realm revision, coverage is 148/153 areas (96.7%) and
+3,814/4,131 definitions (92.3%). Completion advances only after the merge
+has been checked. No materials pass was made.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
 These are the 44 current rows, including reserved. An index is not an
@@ -11952,7 +12043,7 @@ INSECT (12)
   [743] giant_caterpillar: h/w/l 120 / 350 / 600; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-INSECT_SWARM (4)
+INSECT_SWARM (5)
 ----------------
   [104] mosquito_swarm: h/w/l ? / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11966,7 +12057,10 @@ INSECT_SWARM (4)
   [677] maggot_swarm: h/w/l 10 / ? / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison_contact; policy auto
-LIMBLESS_CONSTRUCT (23)
+  [763] crawling_insect_swarm: h/w/l ? / ? / 25; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
+LIMBLESS_CONSTRUCT (24)
 -----------------------
   [ 54] animated_vase: h/w/l 40 / 3 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12037,6 +12131,9 @@ LIMBLESS_CONSTRUCT (23)
   [745] banking_terminal: h/w/l ? / ? / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [761] enchanted_fabric_blob: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
 LIMBLESS_INVERTEBRATE (25)
 --------------------------
   [ 48] rock_worm: h/w/l 150 / 8000 / 800; Large; family none
@@ -12303,7 +12400,7 @@ QUADRUPEDAL_HYBRID (9)
   [555] rust_monster: h/w/l 91 / 100 / 152; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_rust_monster; policy auto
-QUADRUPEDAL_MAMMAL (80)
+QUADRUPEDAL_MAMMAL (82)
 -----------------------
   [  1] goat: h/w/l 70 / 55 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12543,6 +12640,12 @@ QUADRUPEDAL_MAMMAL (80)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [750] seal: h/w/l ? / 90 / 170; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
+  [762] skeletal_unicorn: h/w/l 150 / 45 / 230; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
+  [764] moose: h/w/l 200 / 500 / 270; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy 0/0/0
 QUADRUPEDAL_REPTILE (12)
@@ -13728,8 +13831,8 @@ Natural part selection and an equipped weapon are separate mechanisms.
 SOURCE AND VALIDATION NOTES
 ===========================
 Owning source revision:
-  https://github.com/fromage-fraser/dd4/commit/01d93b93356f7984912ccc5fc4ec386610380c82
-  Base PR1064 plus the accompanying Ota'ar Dar Canals changes.
+  https://github.com/fromage-fraser/dd4/commit/ae5f16b85a0f1455f5235d5d5429eeeb1968aae8
+  Base PR1065 plus the accompanying Mirror Realm changes.
 
 Current catalogues are extracted through the actual C template resolver
 and current Scribe maps. Both tables include their reserved entries.
@@ -13737,8 +13840,8 @@ The complete tutorial body/archetype/trait snippets are compiled and
 resolved in an isolated check, and the minimal Scribe source exports.
 New creature definitions still need development-world testing before use.
 
-With this Canals revision, the conversion covers
-147/153 areas (96.1%) and 3,745/4,131 definitions (90.7%).
+With this Mirror Realm revision, the conversion covers
+148/153 areas (96.7%) and 3,814/4,131 definitions (92.3%).
 Verified completion advances only after the merge is checked.
 
 END OF GUIDE

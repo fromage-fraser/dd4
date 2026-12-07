@@ -8880,6 +8880,47 @@ const struct mob_type mob_table[MAX_MOB] =
                 30, 150, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, 300
+        },
+        /* Keep the Mirror Realm's spells and personalities individual. */
+        {
+                "enchanted_fabric_blob", "limbless_construct", "icon1", "icon2",
+                0, 0,
+                BODY_NO_HEAD | BODY_NO_CORPSE | PART_HEAD | PART_EAR | BODY_BLOODLESS | BODY_ANALGIC, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                0, 0, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "skeletal_unicorn", "quadrupedal_mammal", "icon1", "icon2",
+                ACT_UNDEAD, 0,
+                BODY_NO_EYES | BODY_NO_HEART | BODY_INORGANIC | PART_HEART | PART_BRAINS | PART_GUTS | PART_EYE | PART_TAIL | PART_HORNS | PART_HOOVES | BODY_BLOODLESS | BODY_ANALGIC, PART_HORNS | PART_HOOVES,
+                RES_PIERCE | RES_SLASH | RES_DARK, RES_BLUNT | RES_HOLY, RES_COLD | RES_POISON | RES_DRAIN | RES_SLEEP | RES_HOLD | RES_PARALYSIS,
+                0, 0, 0, 0,
+                150, 45, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 230
+        },
+        {
+                "crawling_insect_swarm", "insect_swarm", "icon1", "icon2",
+                0, 0,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                0, 0, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 25
+        },
+        {
+                "moose", "quadrupedal_mammal", "icon1", "icon2",
+                0, 0,
+                PART_TAIL | PART_HOOVES, PART_HOOVES,
+                0, 0, 0,
+                0, 0, 0, 0,
+                200, 500, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 270
         }
 };
 
@@ -10724,7 +10765,8 @@ static const CREATURE_TRAIT_CHANGE unicorn_trait_changes[] =
 {
         {CREATURE_TRAIT_NATURAL_ARMOUR, -8},
         {CREATURE_TRAIT_MAGICAL_NATURAL_ATTACKS, 1},
-        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1}
+        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1},
+        {CREATURE_TRAIT_BODY_WEAPON_LOOT, 1}
 };
 
 static const CREATURE_TRAIT_CHANGE copper_dragon_trait_changes[] =
@@ -11156,6 +11198,18 @@ static const CREATURE_TRAIT_CHANGE canals_chuul_traits[] =
 static const CREATURE_TRAIT_CHANGE canals_giant_limpet_traits[] =
 {
         {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+
+static const CREATURE_TRAIT_CHANGE mirror_skeletal_unicorn_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -8},
+        {CREATURE_TRAIT_MAGICAL_NATURAL_ATTACKS, 1},
+        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1},
+        {CREATURE_TRAIT_BODY_WEAPON_LOOT, 1}
+};
+static const CREATURE_TRAIT_CHANGE mirror_crawling_insect_swarm_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 10}
 };
 
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
@@ -11771,6 +11825,8 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"yurian", NULL, canals_yurian_traits, TRAIT_ITEMS(canals_yurian_traits)},
         {"chuul", NULL, canals_chuul_traits, TRAIT_ITEMS(canals_chuul_traits)},
         {"giant_limpet", NULL, canals_giant_limpet_traits, TRAIT_ITEMS(canals_giant_limpet_traits)},
+        {"skeletal_unicorn", NULL, mirror_skeletal_unicorn_traits, TRAIT_ITEMS(mirror_skeletal_unicorn_traits)},
+        {"crawling_insect_swarm", NULL, mirror_crawling_insect_swarm_traits, TRAIT_ITEMS(mirror_crawling_insect_swarm_traits)},
         {NULL, NULL, NULL, 0}
 };
 
