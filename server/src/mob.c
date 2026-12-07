@@ -8729,6 +8729,157 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+        },
+        /* Keep individual spells and behaviours with their original mobs. */
+        {
+                "giant_starfish", "radial_invertebrate", "icon1", "icon2",
+                0, AFF_SWIM,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                25, 50, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 152
+        },
+        {
+                "baleen_whale", "cetacean", "icon1", "icon2",
+                0, 0,
+                BODY_HUGE, PART_TAILATTACK,
+                0, 0, 0,
+                0, 0, 0, 0,
+                0, 40000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_large_whale", "", "", 0, { 100, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 1500
+        },
+        {
+                "froghemoth", "quadrupedal_amphibian", "icon1", "icon2",
+                0, 0,
+                BODY_NO_ARMS | BODY_HUGE | PART_ARMS | PART_MANY_ARMS | PART_2_LEGS | PART_4_LEGS | PART_TENTACLES | PART_FORELEGS, PART_TENTACLES,
+                0, 0, 0,
+                0, 0, 0, 0,
+                300, 6000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 600
+        },
+        {
+                "locathah", "humanoid", "icon1", "icon2",
+                0, AFF_SWIM,
+                PART_FINS | PART_TAIL | PART_SCALES, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                150, 60, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "seal", "quadrupedal_mammal", "icon1", "icon2",
+                0, AFF_SWIM,
+                BODY_NO_LEGS | PART_4_LEGS | PART_FEET | PART_FINS | PART_FANGS | PART_FORELEGS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                0, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 170
+        },
+        {
+                "zin", "serpentine_reptile", "icon1", "icon2",
+                0, AFF_FLYING | AFF_PASS_DOOR | AFF_SWIM,
+                BODY_NO_SPEECH | BODY_NO_CORPSE | PART_FANGS, PART_FANGS,
+                RES_MAGIC, 0, 0,
+                0, 0, 0, 0,
+                0, 40, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 275
+        },
+        {
+                "elemental_water_drake", "winged_reptile", "icon1", "icon2",
+                0, AFF_FLYING | AFF_SWIM,
+                BODY_NO_SPEECH | PART_TAIL | PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS,
+                0, 0, RES_SLEEP | RES_PARALYSIS,
+                0, 0, 0, 0,
+                90, 450, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 370
+        },
+        {
+                "yurian", "humanoid", "icon1", "icon2",
+                0, AFF_SWIM,
+                PART_HANDS | PART_FINGERS | PART_EAR | PART_EYESTALKS | PART_TAIL | PART_CLAWS | PART_HUSK_SHELL, PART_CLAWS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                175, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "chuul", "crustacean", "icon1", "icon2",
+                0, AFF_SWIM,
+                PART_4_LEGS | PART_MANY_LEGS | PART_EYESTALKS | PART_TENTACLES | PART_TAIL | PART_CLAWS, PART_CLAWS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                244, 300, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_poison", "", "", 0, { 100, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 300
+        },
+        {
+                "reekmurk", "amorphous_organism", "icon1", "icon2",
+                0, AFF_FLYING | AFF_PASS_DOOR | AFF_SWIM,
+                BODY_NO_CORPSE | BODY_HUGE, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                0, 0, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_acid", "", "", 0, { 100, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 600
+        },
+        {
+                "uzollru", "crustacean", "icon1", "icon2",
+                0, AFF_SWIM,
+                BODY_NO_LEGS | BODY_HUGE | PART_MANY_LEGS | PART_EYESTALKS | PART_TENTACLES | PART_FINS | PART_TAIL | PART_CLAWS | PART_HUSK_SHELL, PART_CLAWS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                0, 0, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_uzollru", "", "", 0, { 100, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "marid", "humanoid", "icon1", "icon2",
+                0, AFF_SWIM,
+                BODY_NO_LEGS | BODY_NO_HEART | BODY_NO_CORPSE | BODY_HUGE | PART_2_LEGS | PART_HEART | PART_FEET, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                500, 1000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "giant_limpet", "limbless_invertebrate", "icon1", "icon2",
+                0, AFF_SWIM,
+                PART_HUSK_SHELL, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                75, 300, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 200
+        },
+        {
+                "coral_colony", "radial_invertebrate", "icon1", "icon2",
+                0, AFF_SWIM,
+                BODY_NO_ARMS | BODY_NO_CORPSE | PART_ARMS | PART_MANY_ARMS, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                0, 0, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "sea_cucumber", "radial_invertebrate", "icon1", "icon2",
+                0, AFF_SWIM,
+                BODY_NO_ARMS | PART_ARMS | PART_MANY_ARMS, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                30, 150, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
+                CREATURE_FAMILY_NONE, 300
         }
 };
 
@@ -10982,6 +11133,31 @@ static const CREATURE_TRAIT_CHANGE scarren_trait_changes[] =
         {CREATURE_TRAIT_NATURAL_ARMOUR, -2}
 };
 
+static const CREATURE_TRAIT_CHANGE canals_baleen_whale_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+static const CREATURE_TRAIT_CHANGE canals_zin_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -5}
+};
+static const CREATURE_TRAIT_CHANGE canals_elemental_water_drake_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -10}
+};
+static const CREATURE_TRAIT_CHANGE canals_yurian_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+static const CREATURE_TRAIT_CHANGE canals_chuul_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+static const CREATURE_TRAIT_CHANGE canals_giant_limpet_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
         {"scarren", NULL, scarren_trait_changes, TRAIT_ITEMS(scarren_trait_changes)},
@@ -11589,6 +11765,12 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"demon_steed", NULL, hoof_weapon_traits, TRAIT_ITEMS(hoof_weapon_traits)},
         {"animated_marble_arm", NULL, marble_limb_traits, TRAIT_ITEMS(marble_limb_traits)},
         {"animated_marble_leg", NULL, marble_limb_traits, TRAIT_ITEMS(marble_limb_traits)},
+        {"baleen_whale", NULL, canals_baleen_whale_traits, TRAIT_ITEMS(canals_baleen_whale_traits)},
+        {"zin", NULL, canals_zin_traits, TRAIT_ITEMS(canals_zin_traits)},
+        {"elemental_water_drake", NULL, canals_elemental_water_drake_traits, TRAIT_ITEMS(canals_elemental_water_drake_traits)},
+        {"yurian", NULL, canals_yurian_traits, TRAIT_ITEMS(canals_yurian_traits)},
+        {"chuul", NULL, canals_chuul_traits, TRAIT_ITEMS(canals_chuul_traits)},
+        {"giant_limpet", NULL, canals_giant_limpet_traits, TRAIT_ITEMS(canals_giant_limpet_traits)},
         {NULL, NULL, NULL, 0}
 };
 

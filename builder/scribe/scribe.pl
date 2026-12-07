@@ -210,7 +210,9 @@ my %mob_archetype = map { $_ => 1 } qw/
     marsh_glider gethgul putrid_filth ooze_beast swamp_serpent smoke_demon clay_giant boiling_water mormogol beetle_larva mud_beetle_queen fire_wyrm
     vampire_canine_form vampire_rat_form vampire_dragon_form vampire_deer_form shadowbeast bog_monster twitching_troll_corpse
     scarren moogle gerbil stork anteater budong adult_gold_dragon ice_wibble giant_caterpillar
-    phoenix_form banking_terminal scaled_demon stomach_dragon stone_devil
+    phoenix_form banking_terminal
+    giant_starfish baleen_whale froghemoth locathah seal zin elemental_water_drake yurian chuul reekmurk uzollru marid giant_limpet coral_colony sea_cucumber
+    scaled_demon stomach_dragon stone_devil
 /;
 
 my %mob_act = (

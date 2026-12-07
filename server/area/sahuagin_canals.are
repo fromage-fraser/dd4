@@ -26,19 +26,27 @@ You'd guess it'd be 5 feet in diameter. It's minding its own business searching
 for large gastropods and limpets it can use its flexible stomach to pry open
 and absorb.
 ~
-4|64|2048 8192|67108864|9223372036854775808  0 S
+2116 9223372036854784000  0 S
 35 0 0 0d0+0 0d0+0
-63 0
+0 0
 8 8 2
 >greet_prog 5~
 mpecho <94>A giant starfish suddenly launches itself at you!<0>
 mpkill $n
 ~
 >entry_prog 5~
-mpecho <94>A giant starfish suddenly launches itself at you!<0>
-mpkill $n
+if ispc($r)
+    mpecho <94>A giant starfish suddenly launches itself at you!<0>
+    mpkill $r
+endif
 ~
 |
+< giant_starfish~ common~
+MobHeight 25
+MobWeight 50
+MobLength 152
+MobSize 1
+
 #27268
 giant starfish~
 a giant starfish~
@@ -51,19 +59,27 @@ You'd guess it'd be 5 feet in diameter. It's minding its own business searching
 for large gastropods and limpets it can use its flexible stomach to pry open
 and absorb.
 ~
-4|64|2048 8192|67108864|9223372036854775808  0 S
+2116 9223372036854784000  0 S
 35 0 0 0d0+0 0d0+0
-63 0
+0 0
 8 8 1
 >greet_prog 5~
 mpecho <94>A giant starfish suddenly launches itself at you!<0>
 mpkill $n
 ~
 >entry_prog 5~
-mpecho <94>A giant starfish suddenly launches itself at you!<0>
-mpkill $n
+if ispc($r)
+    mpecho <94>A giant starfish suddenly launches itself at you!<0>
+    mpkill $r
+endif
 ~
 |
+< giant_starfish~ common~
+MobHeight 25
+MobWeight 50
+MobLength 152
+MobSize 1
+
 #27269
 pilot whale~
 a pilot whale~
@@ -76,10 +92,16 @@ robust than most dolphins, pilot whales have a distinctive large, bulbous
 melon. This guy is deep-diving to try and find some squid, one of his
 favourite snacks.
 ~
-64 512|8192|67108864 0 S
+64 8704 0 S
 36 0 0 0d0+0 0d0+0
-684 0
+128 0
 8 8 1
+< dolphin~ common~
+MobHeight 0
+MobWeight 2300
+MobLength 600
+MobSize 2
+
 #27270
 pilot whale~
 a pilot whale~
@@ -92,10 +114,16 @@ robust than most dolphins, pilot whales have a distinctive large, bulbous
 melon. This pilot whale is deep-diving to try and find some squid, one of
 her favourite snacks.
 ~
-64 512|8192|67108864 0 S
+64 8704 0 S
 36 0 0 0d0+0 0d0+0
-684 0
+128 0
 8 8 2
+< dolphin~ common~
+MobHeight 0
+MobWeight 1300
+MobLength 450
+MobSize 2
+
 #27271
 minke whale~
 a minke whale~
@@ -105,10 +133,16 @@ While small for a baleen whale, the minke whale is still nearly 30 feet long
 and weighs almost 7 tons. This one is cruising for krill, though he'd be happy
 to take herring or capelin if there were none to be found.
 ~
-64 512|8192|67108864 0 S
+64 8704 0 S
 37 0 0 0d0+0 0d0+0
-684 0
+0 0
 8 8 1
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 6800
+MobLength 900
+MobSize 2
+
 #27272
 minke whale~
 a minke whale~
@@ -118,10 +152,16 @@ While small for a baleen whale, the minke whale is still nearly 30 feet long
 and weighs almost 7 tons. This one is cruising for krill, though she'd be happy
 to take herring or capelin if there were none to be found.
 ~
-64 512|8192|67108864 0 S
+64 8704 0 S
 37 0 0 0d0+0 0d0+0
-684 0
+0 0
 8 8 2
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 6800
+MobLength 900
+MobSize 2
+
 #27273
 baiji pale dolphin~
 a baiji~
@@ -131,10 +171,16 @@ The baiji is pale blue to gray on her back, and white on her belly. She has a
 long and slightly upturned beak and a low and triangular dorsal fin. You also
 notice her eyes are much smaller than those of most of the dolphins you've seen.
 ~
-64 512|32768|67108864 0 S
+64 33280 0 S
 38 0 0 0d0+0 0d0+0
-556 0
+0 0
 8 8 2
+< dolphin~ common~
+MobHeight 0
+MobWeight 120
+MobLength 230
+MobSize 1
+
 #27274
 dolphin baiji pale odd~
 a baiji~
@@ -144,10 +190,16 @@ The baiji is pale blue to gray on his back, and white on his belly. He has a
 long and slightly upturned beak and a low and triangular dorsal fin. You also
 notice his eyes are much smaller than those of most of the dolphins you've seen.
 ~
-64 512|32768|67108864 0 S
+64 33280 0 S
 38 0 0 0d0+0 0d0+0
-556 0
+0 0
 8 8 1
+< dolphin~ common~
+MobHeight 0
+MobWeight 90
+MobLength 210
+MobSize 1
+
 #27275
 right whale~
 a right whale~
@@ -157,10 +209,16 @@ This right whale is easily 15 metres long. She has an extremely thick body,
 and large, broad and blunt pectoral flippers. A filter-feeder, she cruises
 obliviously through the water, paying no attention to you at all.
 ~
-64 512|8192|67108864 0 S
+64 8704 0 S
 40 0 0 0d0+0 0d0+0
-684 0
-8 8 1
+0 0
+8 8 2
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 50000
+MobLength 1500
+MobSize 2
+
 #27276
 spectacled porpoise~
 a spectacled porpoise~
@@ -170,10 +228,16 @@ This spectacled porpoise has a black dorsal region which is sharply delineated
 from his white belly, and an obvious dark eye patch. He looks like he's having
 a lot of fun just frolicking about.
 ~
-64|128 512|67108864 0 S
+192 512 0 S
 39 0 0 0d0+0 0d0+0
-556 0
+0 0
 8 8 1
+< dolphin~ common~
+MobHeight 0
+MobWeight 100
+MobLength 220
+MobSize 1
+
 #27277
 spectacled porpoise~
 a spectacled porpoise~
@@ -183,10 +247,16 @@ This spectacled porpoise has a lightish-grey dorsal region which is delineated
 from her white belly, and an obvious dark eye patch. She looks like she's
 having a lot of fun just frolicking about.
 ~
-64|128 512|67108864 0 S
+192 512 0 S
 39 0 0 0d0+0 0d0+0
-556 0
+0 0
 8 8 2
+< dolphin~ common~
+MobHeight 0
+MobWeight 80
+MobLength 200
+MobSize 1
+
 #27278
 fin whale~
 a fin whale~
@@ -197,10 +267,16 @@ paler underside.  It is known as the greyhound of the sea for its speed and
 elegance. It's not very interested in you, and won't attack unless you
 provoke it.
 ~
-64 512|8192|67108864 0 S
+64 8704 0 S
 35 0 0 0d0+0 0d0+0
-684 0
+0 0
 8 8 1
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 45000
+MobLength 2200
+MobSize 2
+
 #27279
 fin whale~
 a fin whale~
@@ -211,10 +287,16 @@ paler underside.  It is known as the greyhound of the sea for its speed and
 elegance.  It's not very interested in you, and won't attack unless you
 provoke it.
 ~
-64 512|8192|67108864 0 S
+64 8704 0 S
 35 0 0 0d0+0 0d0+0
-684 0
+0 0
 8 8 2
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 55000
+MobLength 2400
+MobSize 2
+
 #27280
 sperm whale~
 a sperm whale~
@@ -225,10 +307,16 @@ least 20 metres long.  With a huge head and a mouth full of large, conical
 teeth, it busies itself searching for the giant squid that are its favourite
 meal.
 ~
-64 512|8192|67108864 0 S
+64 8704 0 S
 38 0 0 0d0+0 0d0+0
-684 0
+0 0
 8 8 1
+< sperm_whale~ common~
+MobHeight 0
+MobWeight 50000
+MobLength 2000
+MobSize 2
+
 #27281
 sperm whale~
 a sperm whale~
@@ -239,10 +327,16 @@ least 11 metres long but mature--meaning it is probably a female.  With a
 huge head and a mouth full of large, conical teeth, it busies itself
 searching for the giant squid that are its favourite meal.
 ~
-64 512|8192|67108864 0 S
+64 8704 0 S
 38 0 0 0d0+0 0d0+0
-684 0
+0 0
 8 8 2
+< sperm_whale~ common~
+MobHeight 0
+MobWeight 14000
+MobLength 1100
+MobSize 2
+
 #27282
 female nixie~
 a female nixie~
@@ -253,10 +347,16 @@ This one has pale green skin, dark green hair, webbed fingers and toes,
 pointed ears, and wide, silvery eyes.  She stands about 4 feet tall, and
 is wearing colourful clothing made out of seaweed, shells, and pearls.
 ~
-64|4096|8388608 4|8|32|128|512|8192|32768|524288|8388608|67108864|1073741824 0 S
+8392768 1082696364 0 S
 41 0 0 0d0+0 0d0+0
-0 0
+4294967296 0
 8 8 2
+< nixie~ common~
+MobHeight 122
+MobWeight 25
+MobLength 0
+MobSize 0
+
 #27283
 male nixie~
 a male nixie~
@@ -267,10 +367,16 @@ This one has pale green skin, dark green hair, webbed fingers and toes,
 pointed ears, and wide, silvery eyes.  He stands about 4 feet tall, and is
 wearing a loincloth made out of colourful seaweed.
 ~
-64|4096|8388608 4|8|32|512|8192|32768|8388608|67108864|1073741824 0 S
+8392768 1082171948 0 S
 41 0 0 0d0+0 0d0+0
-0 0
+4294967296 0
 8 8 1
+< nixie~ common~
+MobHeight 122
+MobWeight 25
+MobLength 0
+MobSize 0
+
 #27284
 froghemoth hideous froglike monstrosity elephant-sized~
 the froghemoth~
@@ -280,9 +386,9 @@ A hideous froghemoth stands before you, and it looks hungry. These
 elephant-sized amphibious predators have four tentacles, three eyes,
 and six tons of bad attitude.
 ~
-2|4|32|64 32|512|67108864 0 S
+102 544 0 S
 45 0 0 0d0+0 0d0+0
-164 0
+0 0
 8 8 1
 >all_greet_prog 100~
 mpecho {GThe hideous froghemoth lunges at you, its tentacles flailing!{x
@@ -299,7 +405,12 @@ mpasound You hear something slimy slithering over rock.
 	mpoload 27412
 ~
 |
-< reserved~ rare~
+< froghemoth~ rare~
+MobHeight 300
+MobWeight 6000
+MobLength 600
+MobSize 2
+
 #27285
 bowhead whale~
 a bowhead whale~
@@ -310,10 +421,16 @@ chin/lower jaw. It has a massive triangular skull, which it uses to break
 through ice to breathe. This one is looking for zooplankton, which it strains
 using the massive baleen plates inside its huge mouth.
 ~
-64 512|8192|67108864 0 S
+64 8704 0 S
 40 0 0 0d0+0 0d0+0
-684 0
+0 0
 8 8 1
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 70000
+MobLength 1600
+MobSize 2
+
 #27286
 bowhead whale~
 a bowhead whale~
@@ -324,10 +441,16 @@ chin/lower jaw. It has a massive triangular skull, which it uses to break
 through ice to breathe. This one is looking for zooplankton, which it strains
 using the massive baleen plates inside its huge mouth.
 ~
-64 512|8192|67108864 0 S
+64 8704 0 S
 40 0 0 0d0+0 0d0+0
-684 0
+0 0
 8 8 2
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 80000
+MobLength 1750
+MobSize 2
+
 #27287
 humpback whale~
 a humpback whale~
@@ -338,10 +461,16 @@ proportionally long flippers, each around one-third of its body length.
 It has a short dorsal fin and its head is covered with bumps full of
 nerves that serve as sensory organs.
 ~
-64 512|8192|67108864 0 S
+64 8704 0 S
 41 0 0 0d0+0 0d0+0
-684 0
+0 0
 8 8 2
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 30000
+MobLength 1500
+MobSize 2
+
 #27288
 ocean sunfish fish~
 an ocean sunfish~
@@ -353,10 +482,16 @@ giving it a long oval shape when seen head-on. The pectoral fins are small and
 fan-shaped, while the dorsal fin and the anal fin are lengthened, often making
 the fish as tall as it is long.  This one looks to be nearly 3 metres tall.
 ~
-64 512|8192|67108864 0 S
+64 8704 0 S
 43 0 0 0d0+0 0d0+0
-556 0
+2147483648 0
 8 8 2
+< large_fish~ common~
+MobHeight 300
+MobWeight 1000
+MobLength 280
+MobSize 2
+
 #27289
 giant gar alligator~
 a giant gar~
@@ -372,10 +507,16 @@ to impale and hold prey. This is a stalking, ambush predator, primarily
 a piscivore, but they also prepared to ambush and eat waterfowl and small
 mammals found floating on the water's surface.
 ~
-4|32|64 32|512|32768|67108864 0 S
+100 33312 0 S
 45 0 0 0d0+0 0d0+0
-4|8|512 0
+0 0
 8 8 2
+< giant_alligator_gar~ common~
+MobHeight 0
+MobWeight 150
+MobLength 300
+MobSize 2
+
 #27290
 locathah hunter~
 a locathah hunter~
@@ -386,10 +527,16 @@ features large eyes, a toothless mouth,  and small fins where ears would
 normally be. Instead of hair, he has a dorsal fin and flukes.  Usually
 locathah hunt with seals; there's likely to be one around here someplace.
 ~
-64|128 32|512|32768|8388608|67108864 125 S
+192 8421920 125 S
 42 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 1
+< locathah~ common~
+MobHeight 150
+MobWeight 60
+MobLength 0
+MobSize 1
+
 #27291
 hunting seal~
 a hunting seal~
@@ -398,14 +545,20 @@ a hunting seal~
 This seal swims about anxiously, looking both distressed and aggressive.
 It might pay not to get too close.
 ~
-4|32|64 32|512|8192|8388608|67108864 50 S
+100 8397344 50 S
 42 0 0 0d0+0 0d0+0
-44 0
+0 0
 8 8 2
 >rand_prog 5~
 mpasound You hear a distressed whining sound.
 ~
 |
+< seal~ common~
+MobHeight 0
+MobWeight 90
+MobLength 170
+MobSize 1
+
 #27292
 sea zombie~
 a sea zombie~
@@ -416,7 +569,7 @@ discoloured flesh is foul with putrefaction. His eye-sockets are empty,
 his lips are blackened, and his tongue protrudes hideously. You notice his
 body is encrusted with barnacles.
 ~
-64 4|8|16|32|512|1024|67108864|1073741824 -545 S
+64 1073743420 -545 S
 40 0 0 0d0+0 0d0+0
 32 0
 8 8 1
@@ -424,6 +577,12 @@ body is encrusted with barnacles.
 mpasound GroOOooooOan...
 ~
 |
+< sea_zombie~ common~
+MobHeight 183
+MobWeight 85
+MobLength 0
+MobSize 1
+
 #27293
 sea zombie~
 a sea zombie~
@@ -434,7 +593,7 @@ discoloured flesh is foul with putrefaction. Her eye-sockets are empty,
 her lips are blackened, and her tongue protrudes hideously. You notice her
 body is encrusted with small starfish.
 ~
-64 4|8|16|32|512|1024|67108864|1073741824 -530 S
+64 1073743420 -530 S
 40 0 0 0d0+0 0d0+0
 32 0
 8 8 2
@@ -442,6 +601,12 @@ body is encrusted with small starfish.
 mpasound gRoOOooooOaN...
 ~
 |
+< sea_zombie~ common~
+MobHeight 183
+MobWeight 85
+MobLength 0
+MobSize 1
+
 #27294
 zin snake pale blue~
 a Zin~
@@ -450,9 +615,9 @@ a Zin~
 It is a large, pale blue--nearly transparent--snake that is covered in a very
 unusual mosaic pattern.  It has a very sly and mischievous look about it.
 ~
-64|8388608 4|8|16|32|512|32768|524288|1048576|67108864|1073741824 -125 S
+8388672 1073775164 -125 S
 43 0 0 0d0+0 0d0+0
-588 0
+0 0
 8 8 1
 >rand_prog 1~
 say How do you make a pool table laugh? Tickle its balls!
@@ -473,6 +638,12 @@ say Did you know that diarrhea was hereditary? Yep.  It runs in your genes!
 say What do you get when you cross a dick with a potato? A dictator!
 ~
 |
+< zin~ common~
+MobHeight 0
+MobWeight 40
+MobLength 275
+MobSize 1
+
 #27295
 zin snake pale green~
 a Zin~
@@ -481,9 +652,9 @@ a Zin~
 It is a large, pale green--nearly transparent--snake that is covered in a very
 unusual mosaic pattern. It has a very sly and mischievous look about it.
 ~
-64|8388608 4|8|16|32|512|32768|524288|1048576|67108864|1073741824 -125 S
+8388672 1073775164 -125 S
 43 0 0 0d0+0 0d0+0
-588 0
+0 0
 8 8 2
 >rand_prog 1~
 say What do you call an expert fisherman? A Master Baiter.
@@ -504,6 +675,12 @@ say What does the sign on an out-of-business brothel say? Beat it. We're closed.
 say If your Uncle Jack was on his roof, and he wanted you to help him down, would you help your Uncle Jack off?
 ~
 |
+< zin~ common~
+MobHeight 0
+MobWeight 40
+MobLength 275
+MobSize 1
+
 #27296
 water drake silvery-blue elemental ~
 a water drake~
@@ -512,10 +689,16 @@ a water drake~
 Draconic in form and about 3.7 metres long, he has silvery-blue scales that
 appear more fish-like than reptilian.
 ~
-64 8|16|32|512|524288|67108864 -100 S
+64 568 -100 S
 45 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 1
+< elemental_water_drake~ common~
+MobHeight 90
+MobWeight 450
+MobLength 370
+MobSize 2
+
 #27297
 water drake silvery-blue elemental ~
 a water drake~
@@ -524,10 +707,16 @@ a water drake~
 Draconic in form and about 3.7 metres long, she has silvery-blue scales that
 appear more fish-like than reptilian.
 ~
-64 8|16|32|512|524288|67108864 -85 S
+64 568 -85 S
 45 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 2
+< elemental_water_drake~ common~
+MobHeight 90
+MobWeight 450
+MobLength 370
+MobSize 2
+
 #27298
 kappa hard-shelled humanoid creature~
 a kappa~
@@ -537,10 +726,16 @@ The creature is of small-humanoid size and has a stooped stance; his main
 distinguishing feature is a hard shell that covers his back. His head is flat
 and pudgy, and his webbed hands end in sharp claws.
 ~
-64 512|67108864 -210 S
+64 512 -210 S
 47 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< kappa~ common~
+MobHeight 61
+MobWeight 9
+MobLength 0
+MobSize 0
+
 #27299
 kappa hard-shelled humanoid creature~
 a kappa~
@@ -550,10 +745,16 @@ The creature is of small-humanoid size and has a stooped stance; her main
 distinguishing feature is a hard shell that covers her back. Her head is flat
 and pudgy, and her webbed hands end in sharp claws.
 ~
-64 512|67108864 -235 S
+64 512 -235 S
 47 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< kappa~ common~
+MobHeight 61
+MobWeight 9
+MobLength 0
+MobSize 0
+
 #27300
 giant squid huge~
 a giant squid~
@@ -564,9 +765,9 @@ itself against most predators with its enormous tentacles and large beak.
 It doesn't look interested in you, and you'd imagine it's focused more on
 evading the larger toothed-whale predators it has down here.
 ~
-4|64 32|512|67108864 0 S
+68 544 0 S
 50 0 0 0d0+0 0d0+0
-168 0
+0 0
 8 8 2
 >hitprcnt_prog 10~
     mpecho <317><7>A huge cloud of black ink forms in the water.<0>
@@ -579,6 +780,12 @@ evading the larger toothed-whale predators it has down here.
 vis
 ~
 |
+< giant_squid~ common~
+MobHeight 0
+MobWeight 500
+MobLength 1250
+MobSize 2
+
 #27301
 giant lobster~
 a giant lobster~
@@ -588,10 +795,16 @@ This 20-foot monster crustacean has a long body with a muscular tail and a
 pair of huge, frightening-looking claws.  It doesn't seem interested in your
 presence and will probably leave you alone if you don't harass it.
 ~
-4|64 512|67108864 0 S
+68 512 0 S
 45 0 0 0d0+0 0d0+0
-672 0
+128 0
 8 8 2
+< giant_lobster~ common~
+MobHeight 150
+MobWeight 3000
+MobLength 610
+MobSize 2
+
 #27302
 giant lobster~
 a giant lobster~
@@ -607,10 +820,16 @@ its (relatively) tiny brain.
 It doesn't seem interested in your presence, though, and will probably leave
 you alone if you don't harass it.
 ~
-4|64 512|67108864 -200 S
+68 512 -200 S
 45 0 0 0d0+0 0d0+0
-672 0
+128 0
 8 8 1
+< giant_lobster~ common~
+MobHeight 160
+MobWeight 4000
+MobLength 670
+MobSize 2
+
 #27303
 vodyanoi creature large lumbering~
 a vodyanoi~
@@ -622,7 +841,7 @@ powerful mandibles.  They have a reputation as an evil and violent creature,
 but this one's attention doesn't seem to have turned to you... yet.
 
 ~
-64 512|67108864 -1000 S
+64 0 -1000 S
 47 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -631,8 +850,10 @@ mpecho A <58>vodyanoi<0> lunges for you with its powerful mandibles!
 mpkill $n
 ~
 >entry_prog 10~
-mpecho A <58>vodyanoi<0> lunges at you suddenly!
-mpkill $n
+if ispc($r)
+    mpecho A <58>vodyanoi<0> lunges at you suddenly!
+    mpkill $r
+endif
 ~
 >death_prog 70~
 	mpecho {RWhen the vodyanoi dies, a swarm of electric eels rush to its corpse!{x
@@ -642,6 +863,12 @@ mpkill $n
 	mpmload 27252
 ~
 |
+< vodyanoi~ common~
+MobHeight 275
+MobWeight 900
+MobLength 0
+MobSize 2
+
 #27304
 merrow male~
 a male merrow~
@@ -650,10 +877,16 @@ a male merrow~
 He has black teeth and nails, webbed hands and feet, a long, thick neck, an
 underbite, and sloping shoulders. He does not seem pleased to see you.
 ~
-2|32|64 512|4194304|67108864 -1000 S
+98 4194816 -1000 S
 49 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< merrow~ common~
+MobHeight 275
+MobWeight 160
+MobLength 0
+MobSize 2
+
 #27305
 female merrow~
 a female merrow~
@@ -664,10 +897,16 @@ underbite, and sloping shoulders. She is also covered in tattoos that seem
 mainly to depict acts of death and destruction.
 
 ~
-2|32|64 512|67108864 -1000 S
+98 512 -1000 S
 49 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< merrow~ common~
+MobHeight 275
+MobWeight 160
+MobLength 0
+MobSize 2
+
 #27306
 eel-like creature aboleth~
 an aboleth~
@@ -679,10 +918,16 @@ filled with serrated, jawless teeth. You feel afraid just being in its presence,
 and have a strong intuition that it might be best to leave it alone.
 
 ~
-64|2048|16384|8388608 4|8|16|32|512|524288|2097152|8388608|67108864|1073741824 -730 S
+8407104 1084752444 -730 S
 50 0 0 0d0+0 0d0+0
-648 0
+0 0
 8 8 0
+< aboleth~ common~
+MobHeight 0
+MobWeight 1600
+MobLength 610
+MobSize 2
+
 #27307
 yurian lobster male~
 a yurian male~
@@ -693,10 +938,16 @@ but also able to swim like a lobster. His face is similar to that of a human,
 though encased in chitinous armor and with eyes on stalks.
 
 ~
-64 512|67108864 125 S
+64 512 125 S
 50 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 1
+< yurian~ common~
+MobHeight 175
+MobWeight 90
+MobLength 0
+MobSize 1
+
 #27308
 yurian lobster female~
 a yurian female~
@@ -707,10 +958,16 @@ but also able to swim like a lobster. Her face is similar to that of a human,
 though encased in chitinous armor and with eyes on stalks.
 
 ~
-64 512|67108864 135 S
+64 512 135 S
 50 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 2
+< yurian~ common~
+MobHeight 175
+MobWeight 90
+MobLength 0
+MobSize 1
+
 #27309
 chuul horrible mix crustacean insect serpent~
 a chuul~
@@ -722,10 +979,16 @@ lobster, weighing around 300 kilograms with four long legs, two large claws,
 a strong protective exoskeleton, a fan-like tail, and a mass of poisonous
 tentacles around its mouth.  Yikes.
 ~
-64 512|67108864 -850 S
+64 512 -850 S
 52 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 1
+< chuul~ common~
+MobHeight 244
+MobWeight 300
+MobLength 300
+MobSize 2
+
 #27310
 chuul horrible mix crustacean insect serpent~
 a chuul~
@@ -737,10 +1000,16 @@ lobster, weighing around 300 kilograms with four long legs, two large claws,
 a strong protective exoskeleton, a fan-like tail, and a mass of poisonous
 tentacles around its mouth.  Yikes.
 ~
-64 512|67108864 -800 S
+64 512 -800 S
 52 0 0 0d0+0 0d0+0
-512 0
+0 0
 8 8 2
+< chuul~ common~
+MobHeight 244
+MobWeight 300
+MobLength 300
+MobSize 2
+
 #27311
 giant sea leech~
 a giant sea leech~
@@ -749,16 +1018,22 @@ a giant sea leech~
 It similar in all morphological respects to a regular sea leech--wormlike with
 large suckers at both ends--but huge.  You'd hate to have it feasting on you.
 ~
-4|64 1|512|67108864 -147 S
+68 513 -147 S
 53 0 0 0d0+0 0d0+0
-686 0
+33554562 0
 8 8 0
+< giant_leech~ common~
+MobHeight 40
+MobWeight 150
+MobLength 400
+MobSize 2
+
 #27312
 laghathti~
 a laghathti~
 <21>A spherical mass of writhing tentacles radiates pure evil.<0>
 ~
-This is a laghathti,a kind of cephalopodan obyrith demon.  It has a loose
+This is a laghathti, a kind of cephalopodan obyrith demon.  It has a loose
 resemblance to octopuses, but that comparison in no way captures its alien
 appearance. For one, it seemingly has no core; what passes for a body is
 really just a spherical mass of writhing tendrils, roughly 8 feet in diameter.
@@ -768,9 +1043,9 @@ five are slimmer and ended in wide, paddle-like fins, and the other two are
 shorter, stronger, and end in long, crocodilian jaws from which the creature's
 high-pitched wails emanate.
 ~
-64|2048|8388608 1|4|8|16|32|512|524288|67108864|1073741824 -1000 S
+8390720 1074266685 -1000 S
 54 0 0 0d0+0 0d0+0
-27 0
+0 0
 8 8 0
 >rand_prog 3~
 mpasound A high-pitched wail echoes through the deep water.
@@ -779,6 +1054,12 @@ mpasound A high-pitched wail echoes through the deep water.
 mpasound You hear a hideous high-pitched wailing in the distance.
 ~
 |
+< laghathti~ common~
+MobHeight 0
+MobWeight 350
+MobLength 244
+MobSize 2
+
 #27313
 reekmurk dark ink cloud~
 a reekmurk~
@@ -789,10 +1070,16 @@ gains its name from its appearance and horrible smell.  It resembles nothing
 so much as a drifting cloud of ink, though can move surprisingly fast when it
 wants to.
 ~
-64|128|2048 1|32768|524288|1048576|67108864 0 S
+2240 32769 0 S
 55 0 0 0d0+0 0d0+0
-255 0
+0 0
 8 8 0
+< reekmurk~ common~
+MobHeight 0
+MobWeight 0
+MobLength 600
+MobSize 2
+
 #27314
 uzollru giant centipede~
 an uzollru~
@@ -804,23 +1091,29 @@ a bulging red eye at the center and five long tentacles extending from behind
 the eye in a radial pattern around it. On both sides of its head are gigantic
 arms like those of a lobster ending in tremendous, barbed claws.
 ~
-4|64 4|8|32|512|67108864|1073741824 -1000 S
+68 1073742380 -1000 S
 56 0 0 0d0+0 0d0+0
-672 0
+0 0
 8 8 1
+< uzollru~ common~
+MobHeight 0
+MobWeight 0
+MobLength 0
+MobSize 2
+
 #27315
 marid warrior humanoid~
 a Marid warrior~
 <32>A <33>v<69>e<105>r<104>y<68> t<67>a<31>l<30>l<29>, <30>f<31>i<32>s<33>h<69>-<105>l<104>i<68>k<67>e <31>h<30>u<31>m<32>a<33>n<69>o<105>i<104>d <68>r<67>e<31>g<30>a<31>r<32>d<33>s<69> y<105>o<104>u<68> h<67>a<31>u<30>g<31>h<32>t<33>i<69>l<105>y<104>.<0>
 ~
-This a Marid, an aquatic genie. He is perhaps 16 or 17 feet tall, unclothed,
+This is a Marid, an aquatic genie. He is perhaps 16 or 17 feet tall, unclothed,
 and with a skin colour containing a variety of blue hues, which seem to change
 with  his mood. A very impressive creature, he seems to be waiting for you to
 say something to him.  Perhaps flattery?
 ~
-64|2048|16384 2|4|8|16|32|128|512|8192|524288|1048576|16777216|67108864|1073741824 -35 S
+18496 1092100798 -35 S
 57 0 0 0d0+0 0d0+0
-216 0
+0 0
 8 8 1
 >speech_prog p endless wave upon the sea of fate~
 say It is so rare to find someone with good manners! For you.
@@ -828,21 +1121,27 @@ say It is so rare to find someone with good manners! For you.
     give pearls $n
 ~
 |
+< marid~ common~
+MobHeight 500
+MobWeight 1000
+MobLength 0
+MobSize 2
+
 #27316
 marid humanoid~
 a Marid~
 <32>A <33>v<69>e<105>r<104>y<68> t<67>a<31>l<30>l<29>, <30>f<31>i<32>s<33>h<69>-<105>l<104>i<68>k<67>e <31>h<30>u<31>m<32>a<33>n<69>o<105>i<104>d <68>r<67>e<31>g<30>a<31>r<32>d<33>s<69> y<105>o<104>u<68> h<67>a<31>u<30>g<31>h<32>t<33>i<69>l<105>y<104>.<0>
 ~
-This a Marid, an aquatic genie. She is perhaps 15 or 16 feet tall, unclothed,
+This is a Marid, an aquatic genie. She is perhaps 15 or 16 feet tall, unclothed,
 and with a skin colour containing a variety of blue hues, which seem to change
 with her mood. She crackles with magical energy.
 
 A very impressive creature, she seems to be waiting for you to say something
 to her.  Perhaps flattery?
 ~
-64|2048|16384 2|4|8|16|32|128|512|8192|524288|1048576|16777216|67108864|1073741824 -60 S
+18496 1092100798 -60 S
 57 0 0 0d0+0 0d0+0
-216 0
+0 0
 8 8 2
 >speech_prog p endless wave upon the sea of fate~
 say Hmph, very nice.  About time one of you learned some manners.
@@ -850,6 +1149,12 @@ say Hmph, very nice.  About time one of you learned some manners.
     give coral $n
 ~
 |
+< marid~ common~
+MobHeight 470
+MobWeight 800
+MobLength 0
+MobSize 2
+
 #27317
 dragon turtle fearsome huge~
 a dragon turtle~
@@ -861,9 +1166,9 @@ and a massive shell that must be 7 metres in diameter, which is covered in
 wicked, jagged protrusions.  An ambush predator, it has been lurking here for
 many hours, waiting for someone foolish enough to venture within its reach.
 ~
-2|4|32|64|16384 32|512|8192|4194304|67108864 -35 S
+16486 71311904 -35 S
 58 0 0 0d0+0 0d0+0
-676 0
+541065248 0
 8 8 2
 >rand_prog 3~
 mpasound You hear what sounds like a VERY large animal shifting its weight around.
@@ -878,7 +1183,12 @@ mpasound You hear the sharp hiss of expelled steam.
 bubble $n
 ~
 |
-< reserved~ elite~
+< dragon_turtle~ elite~
+MobHeight 350
+MobWeight 25000
+MobLength 1200
+MobSize 2
+
 #27318
 large black dragon Arlauthra~
 Arlauthra~
@@ -892,9 +1202,9 @@ around, projecting forward. A large frill adorns the upper part of its neck.
 He smells like nothing so much as rotting vegetation and foul water. He must
 be 5 metres tall and 25 metres long. He is not at all pleased to see you here.
 ~
-2|32|64|16384 4|8|16|32|512|8192|524288|4194304|8388608|1073741824 -1000 S
+16482 1086332948 -1000 S
 60 0 0 0d0+0 0d0+0
-640 0
+0 0
 8 8 1
 >rand_prog 3~
     mpasound A hideous reptilian screeching comes from the rocky island.
@@ -924,20 +1234,31 @@ mpasound A hideous reptilian screeching comes from the rocky island.
 murder $n
 ~
 |
-< reserved~ boss~
+< adult_black_dragon~ boss~
+MobHeight 500
+MobWeight 5000
+MobLength 2500
+MobSize 2
+
 #27319
 giant limpet~
 a giant limpet~
 <103>A giant limpet is here, clinging resolutely to a rock.<0>
 ~
-Limpets are a kind of aquatic snail that with a conical shell shape and a
+Limpets are a kind of aquatic snail with a conical shell shape and a
 strong, muscular foot. This might be the largest one you've ever seen--it
 must be 2 metres across!
 ~
-2|64 64|8192|131072|67108864|9223372036854775808  0 S
+66 9223372036854915136  0 S
 41 0 0 0d0+0 0d0+0
-44 0
+0 0
 8 8 1
+< giant_limpet~ common~
+MobHeight 75
+MobWeight 300
+MobLength 200
+MobSize 2
+
 #27320
 coral reef~
 a coral reef~
@@ -948,23 +1269,35 @@ This reef was formed by colonies of coral polyps held together by calcium
 carbonate. Like most coral reefs, this one was built from stony corals, whose
 polyps cluster in groups.  It really is beautiful.
 ~
-2|64|2048|4096 1|64|256|8192|67108864|9223372036854775808  0 S
+6210 9223372036854784321  0 S
 49 0 0 0d0+0 0d0+0
-511 0
+384 0
 8 8 0
+< coral_colony~ common~
+MobHeight 0
+MobWeight 0
+MobLength 0
+MobSize 2
+
 #27321
 giant sea cucumber~
 a giant sea cucumber~
 <143>A giant sea cucumber is here, scavenging on the ocean floor.<0>
 ~
 Sea cucumbers are marine animals with a leathery skin and an elongated body
-containing a single, branched gonad, and are found of sea floors the world
+containing a single, branched gonad, and are found on sea floors the world
 over. This one is several metres long.
 ~
-2|4|64 1|67108864|9223372036854775808  0 S
+70 9223372036854775809  0 S
 36 0 0 0d0+0 0d0+0
-574 0
+0 0
 8 8 1
+< sea_cucumber~ common~
+MobHeight 30
+MobWeight 150
+MobLength 300
+MobSize 2
+
 #27322
 polyp colony coral~
 a polyp colony~
@@ -974,10 +1307,16 @@ Many thousands of tiny coral polyps have joined together to form a colony here.
 They sway in the ocean currents as they wait for morsels of food to fall into
 their mouths.
 ~
-2|64|2048|4096 1|64|67108864|9223372036854775808  0 S
+6210 9223372036854775873  0 S
 42 0 0 0d0+0 0d0+0
-127 0
+0 0
 8 8 0
+< coral_colony~ common~
+MobHeight 0
+MobWeight 0
+MobLength 0
+MobSize 1
+
 #27323
 zoanthid network coral~
 a zoanthid network~
@@ -985,14 +1324,20 @@ a zoanthid network~
 ~
 Zoanthids are an order of cnidarians commonly found in coral reefs, the deep
 sea and many other marine environments around the world. They come in a variety
-of different colonizing formations and in numerous colors; these one are a
+of different colonizing formations and in numerous colors; these ones are a
 rather delicate yellow colour, and exist as a large 'mat' created from small
 pieces of sediment, sand and rock.
 ~
-2|64|2048|4096 1|64|67108864|9223372036854775808 0 S
+6210 9223372036854775873 0 S
 49 0 0 0d0+0 0d0+0
-127 0
+0 0
 8 8 0
+< coral_colony~ common~
+MobHeight 0
+MobWeight 0
+MobLength 0
+MobSize 2
+
 #27324
 viperfish deep sea deep-sea fish~
 a viperfish~
@@ -1002,10 +1347,17 @@ This unusually large viperfish has long, needle-like teeth and a hinged lower
 jaw.  It cruises through deep-sea tunnels, looking for smaller fish and
 crustaceans to feed upon.
 ~
-4|64 512|67108864 0 S
+68 512 0 S
 36 0 0 0d0+0 0d0+0
-556 0
+17179869184 0
 8 8 1
+< large_fish~ common~
+MobHeight 0
+MobWeight 5
+MobLength 60
+MobSize 0
+MobAttackParts 17179869184
+
 #27325
 giant bat vampire form~
 a giant vampire bat~
@@ -1014,10 +1366,16 @@ a giant vampire bat~
 The giant vampire bat hisses and screeches as it swoops through the air on its
 great leathery wings.
 ~
-64 8|32|512|524288 0 S
+64 552 0 S
 56 0 0 0d0+0 0d0+0
-32 0
+0 0
 8 8 2
+< giant_bat~ common~
+MobHeight 0
+MobWeight 35
+MobLength 150
+MobSize 2
+
 #27326
 giant vampire bat~
 a giant vampire bat~
@@ -1026,10 +1384,15 @@ a giant vampire bat~
 You catch a glimpse of the huge bat's hideous leering visage as it swoops past
 your head. You recoil in horror.
 ~
-64 8|32|512|524288 0 S
+64 552 0 S
 56 0 0 0d0+0 0d0+0
-32 0
+0 0
 8 8 1
+< giant_bat~ common~
+MobHeight 0
+MobWeight 35
+MobLength 150
+MobSize 2
 
 #27515
 statelywayguardian~
@@ -1039,7 +1402,7 @@ This guy will unlock the west bridge to the prince's canton if a player enters
 his square with a baron token or amulet.
 
 ~
-2|64|512|4096|65536 4|8|16|32|512|32768|524288|8388608|1073741824 1000 S
+69698 1082688060 1000 S
 104 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -1057,6 +1420,11 @@ or carrying($n) == 27584
 endif
 ~
 |
+< script_controller~ common~
+MobHeight 0
+MobWeight 0
+MobLength 0
+MobSize 0
 
 #27516
 princescrossguardian~
@@ -1066,7 +1434,7 @@ This guy will unlock the south bridge to the prince's canton if a player enters
 his square with a baron token or amulet.
 
 ~
-2|64|512|4096|65536 4|8|16|32|512|32768|524288|8388608|1073741824 1000 S
+69698 1082688060 1000 S
 104 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -1084,6 +1452,11 @@ or carrying($n) == 27584
 endif
 ~
 |
+< script_controller~ common~
+MobHeight 0
+MobWeight 0
+MobLength 0
+MobSize 0
 
 #0
 
@@ -5055,7 +5428,7 @@ D5
 0 -1 27360
 S
 #27661
-252>Ota'ar Dar Northern/Southern Residential Canton Canal, Upper<0>~
+<252>Ota'ar Dar Northern/Southern Residential Canton Canal, Upper<0>~
 <237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
 <238>Dar's northern and southern residential cantons. The high canal walls prevent
 <241>access from here to either canton, but you may travel south or east,
@@ -7814,40 +8187,16 @@ S
 
 
 #SPECIALS
-M  27269 spec_small_whale           a pilot whale
-M  27270 spec_small_whale           a pilot whale
-M  27271 spec_large_whale           a minke whale
-M  27272 spec_large_whale           a minke whale
-M  27273 spec_small_whale           a baiji
-M  27274 spec_small_whale           a baiji
-M  27275 spec_large_whale           a right whale
-M  27276 spec_small_whale           a spectacled porpoise
-M  27277 spec_small_whale           a spectacled porpoise
-M  27278 spec_large_whale           a fin whale
-M  27279 spec_large_whale           a fin whale
-M  27280 spec_large_whale           a sperm whale
-M  27281 spec_large_whale           a sperm whale
-M  27282 spec_cast_water_sprite     a female nixie
+M  27283 none
+M  27299 none
+M  27300 none
 M  27284 spec_warrior               a froghemoth
-M  27285 spec_large_whale           a bowhead whale
-M  27286 spec_large_whale           a bowhead whale
-M  27287 spec_large_whale           a humpback whale
 M  27290 spec_superwimpy            a locathah hunter
 M  27292 spec_cast_undead           a sea zombie
 M  27293 spec_cast_undead           a sea zombie
 M  27294 spec_cast_undead           a Zin
-M  27298 spec_kappa                 a kappa (male)
-M  27306 spec_aboleth               an aboleth
-M  27309 spec_poison                a chuul
-M  27310 spec_poison                a chuul
-M  27311 spec_bloodsucker           a giant sea leech
-M  27312 spec_laghathti             a laghathti
-M  27313 spec_breath_acid			a reekmurk
-M  27314 spec_uzollru			    an uzollru
 M  27315 spec_warrior               a Marid warrior
 M  27316 spec_cast_water_sprite     a Marid caster
-M  27317 spec_breath_steam          a dragon turtle
-M  27318 spec_breath_acid			Arlauthra
 M  27322 spec_poison			    a polyp colony
 S
 
