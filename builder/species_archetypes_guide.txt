@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 6 December 2026
-Based on master 53dd058dc7c109b20da06751dd9c6251c8c7a02e (PR #1063),
-with the accompanying City of Anon changes.
+Based on master 01d93b93356f7984912ccc5fc4ec386610380c82 (PR #1064),
+with the accompanying Ota'ar Dar Canals changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 44 bodies, 746 archetypes, 73 internal traits
+The current tables contain 44 bodies, 761 archetypes, 73 internal traits
 and 159 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 746, so this single example would make 747.
+guide's checked revision it is 761, so this single example would make 762.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 746.
+valid index. This example would receive index 761.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 746;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 761;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,9 +1726,9 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 746; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 761; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
-44 body rows, 746 archetype rows, 73 internal traits and 159 Scribe
+44 body rows, 761 archetype rows, 73 internal traits and 159 Scribe
 special-function names. No area field, body flag or trait ID is added.
 
 These golems are independent people with families, jobs and spellcasting.
@@ -9555,7 +9555,7 @@ Draagdim
 
 Draagdim uses six new archetypes on existing bodies: metal_guardian,
 half_elf, alaghi, living_whirlpool, platinum_dragon and vorc. The catalogue
-has 44 body rows, 746 archetype rows, 73 traits and 158 Scribe special names.
+has 44 body rows, 761 archetype rows, 73 traits and 158 Scribe special names.
 No new body, trait identifier, special function, ACT bit or native field
 is added. Most residents are ordinary humans with individual jobs.
 
@@ -10038,7 +10038,7 @@ Arcanum Castle
 --------------
 This revision adds nine archetypes on existing bodies: scarren, moogle,
 gerbil, stork, anteater, budong, adult_gold_dragon, ice_wibble and
-giant_caterpillar. The catalogue has 44 body rows, 746 archetype rows,
+giant_caterpillar. The catalogue has 44 body rows, 761 archetype rows,
 73 internal traits and 159 Scribe special names, including reserved rows.
 No new body, trait ID, special function or area-file field is required.
 
@@ -10218,6 +10218,97 @@ With this Anon revision, coverage is 146/153 areas (95.4%) and
 3,683/4,131 mobile definitions (89.2%), leaving seven areas and 448
 definitions. Verified completion advances only after the merge is checked.
 
+Ota'ar Dar Canals
+------------------
+All 62 Canals definitions now select a body species and archetype. The
+catalogue has 44 bodies, 761 archetypes, 73 internal traits and 159 Scribe
+special-function names. No new area fields or body species were needed.
+
+These fifteen profiles are available:
+  giant_starfish       baleen_whale          froghemoth
+  locathah             seal                  zin
+  elemental_water_drake yurian               chuul
+  reekmurk             uzollru               marid
+  giant_limpet         coral_colony          sea_cucumber
+
+Use baleen_whale for the shared body and behaviour of the minke, right,
+fin, bowhead and humpback whales. Give each individual its own length and
+whole-kilogram mass. Pilot whales, baiji and porpoises use dolphin with
+individual measurements; the two sperm whales have their own overrides.
+The source's male and female sperm whales are about 20 m and 11 m long.
+Large size and the HUGE body flag remain separate choices.
+
+The new profiles describe living animals, genies or monsters, not undead
+merely because they look unusual. Zin are speaking spirit snakes with
+RES_MAGIC and natural armour -5. Their NoCorpse, flight and pass-door
+properties do not make them undead. elemental_water_drake is a physical,
+two-legged winged dragon, not a body made of water. It has natural armour
+-10 and sleep/paralysis immunity; the older, larger quadrupedal water_drake
+is a different profile and is unchanged.
+
+Baleen whales, yurians, chuuls and giant limpets have natural armour -6.
+The froghemoth's four tentacles use the existing arms targeting and trauma
+group, while its two hind legs remain. The dragon turtle keeps four
+targetable flipper limbs in the leg group, with fins instead of feet.
+These mappings add no new global leg restriction or trauma category.
+
+An anatomical tail and a tail attack are separate. In C, PART_TAIL marks
+the body part, while PART_TAILATTACK enables its ordinary attack. Do not
+substitute one for the other: a configured attack still needs a usable
+tail. Use exact 64-bit integers or decimal text for flags; a JavaScript
+Number can round a large mask and lose unrelated bits.
+
+Keep the whole active role when a creature needs a deliberate override.
+In this area the female nixie casts but the male does not; the male Zin
+casts but the female does not; and only the male kappa has its active
+kappa special. Explicitly disable inherited specials on the empty variant.
+The giant squid also disables inherited spec_squid, retaining its existing
+ink, hiding and fleeing programs. Identical inherited specials can replace
+redundant area assignments only when their effective function and chance
+are unchanged.
+
+The dragon turtle and Arlauthra use the existing anatomical steam and acid
+breath variants. Their power and timing remain the same, but a missing or
+injured head stops them. The headless reekmurk keeps its original acid
+function: its acid comes from its body, so it must not inherit that mouth
+restriction. The two giant vampire bats are living giant_bat creatures,
+not vampire_bat_form, and gain no undead weaknesses or new drain special.
+
+The established intelligent sea_zombie package supplies undead physiology
+and defences while the two existing caster roles remain. Do not add
+Mindless. The reef, polyps and zoanthids are living coral_colony animals.
+Only the reef retains its authored inorganic framework flag; none becomes
+ACT_OBJECT or a plant. Only the polyp colony retains poison. No materials
+pass was made.
+
+Keep the ranks Common except Rare froghemoth 27284, Elite dragon turtle
+27317 and Boss Arlauthra 27318. The dominant lobster stays Common. Keep all
+population caps, gear, rewards, room flags and authored aggression. The
+two invisible gate devices use script_controller and keep their token
+permissions. A token inside a container still does not satisfy carrying().
+
+Entry programs do not receive the entering-character actor used by greet
+programs. In the two starfish and vodyanoi entry bodies, guard the random
+visible mortal with if ispc($r) before using $r. Bare $n can crash there;
+bare $r can also be unsafe in an empty room. Keep the original 5%, 5% and
+10% entry probabilities and all existing greet programs.
+
+Room 27661's title now starts with the complete <252> colour code. dd-gui
+preserves the colour-code characters in its filename transformation, so
+copy the existing room picture to the corresponding new canonical name
+and keep the old alias. No room artwork replacement is needed. Portrait
+edits preserve the described creatures and their original identities.
+
+There is no current matching Canals .src. The development checks still use
+a disposable .are -> .src -> .are -> .src -> .are round trip after the
+Scribe map changes, and verify all four existing source exports unchanged.
+For a real existing source/area pair, keep both files together and test both
+directions before merging. The existing conversion commands still apply.
+
+With this Canals revision, coverage is 147/153 areas (96.1%) and
+3,745/4,131 definitions (90.7%). Verified completion advances only after
+the merge is checked.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
 These are the 44 current rows, including reserved. An index is not an
@@ -10278,7 +10369,7 @@ APPENDIX B. CURRENT ARCHETYPES
 These rows come from the current compiled template resolver. Both tables
 include their reserved entries. H/w/l are whole cm/kg/cm; ? is unspecified.
 
-AMORPHOUS_ORGANISM (14)
+AMORPHOUS_ORGANISM (15)
 -----------------------
   [ 91] green_ooze: h/w/l 30 / 80 / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
@@ -10322,6 +10413,9 @@ AMORPHOUS_ORGANISM (14)
   [719] ooze_beast: h/w/l 40 / 100 / 200; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [755] reekmurk: h/w/l ? / ? / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_acid; policy 100/0/0
 ARACHNID (10)
 -------------
   [114] web_spider: h/w/l 35 / 15 / 70; Small; family none
@@ -10596,7 +10690,7 @@ CEPHALOPOD (9)
   [485] octopus: h/w/l ? / 15 / 300; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-CETACEAN (4)
+CETACEAN (5)
 ------------
   [ 99] dolphin: h/w/l ? / 90 / 180; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10610,7 +10704,10 @@ CETACEAN (4)
   [446] orca: h/w/l ? / 3000 / 600; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_large_whale; policy auto
-CRUSTACEAN (11)
+  [747] baleen_whale: h/w/l ? / 40000 / 1500; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_large_whale; policy 100/0/0
+CRUSTACEAN (13)
 ---------------
   [ 84] giant_hermit_crab: h/w/l 152 / 350 / 250; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
@@ -10645,6 +10742,12 @@ CRUSTACEAN (11)
   [646] small_crab: h/w/l 5 / ? / 20; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [754] chuul: h/w/l 244 / 300 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison; policy 100/0/0
+  [756] uzollru: h/w/l ? / ? / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_uzollru; policy 100/0/0
 DETACHED_BODY_PARTS (8)
 -----------------------
   [565] animated_hands: h/w/l ? / 1 / 20; Small; family none
@@ -11137,7 +11240,7 @@ HEXAPODAL_MAMMAL (1)
   [242] displacer_beast: h/w/l 100 / 220 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+10; phase none
         specials none; policy auto
-HUMANOID (221)
+HUMANOID (224)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11802,6 +11905,15 @@ HUMANOID (221)
   [736] moogle: h/w/l 30 / 2 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [749] locathah: h/w/l 150 / 60 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
+  [753] yurian: h/w/l 175 / 90 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
+  [757] marid: h/w/l 500 / 1000 / ?; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
 INSECT (12)
 -----------
   [119] giant_wasp: h/w/l 60 / 35 / 150; Medium; family none
@@ -11925,7 +12037,7 @@ LIMBLESS_CONSTRUCT (23)
   [745] banking_terminal: h/w/l ? / ? / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-LIMBLESS_INVERTEBRATE (24)
+LIMBLESS_INVERTEBRATE (25)
 --------------------------
   [ 48] rock_worm: h/w/l 150 / 8000 / 800; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11999,6 +12111,9 @@ LIMBLESS_INVERTEBRATE (24)
   [740] budong: h/w/l ? / ? / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_swallow; policy auto
+  [758] giant_limpet: h/w/l 75 / 300 / 200; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
 LIVING_APPENDAGE (2)
 --------------------
   [293] giant_squid_tentacle: h/w/l ? / 100 / 600; Large; family none
@@ -12134,7 +12249,7 @@ PLANT (16)
   [694] giant_green_plant: h/w/l 300 / 500 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-QUADRUPEDAL_AMPHIBIAN (3)
+QUADRUPEDAL_AMPHIBIAN (4)
 -------------------------
   [ 97] frog: h/w/l 5 / ? / 10; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12145,6 +12260,9 @@ QUADRUPEDAL_AMPHIBIAN (3)
   [238] killer_frog: h/w/l 30 / 25 / 91; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [748] froghemoth: h/w/l 300 / 6000 / 600; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
 QUADRUPEDAL_CONSTRUCT (3)
 -------------------------
   [666] stone_dragon_statue: h/w/l 400 / 15000 / 1200; Large; family none
@@ -12185,7 +12303,7 @@ QUADRUPEDAL_HYBRID (9)
   [555] rust_monster: h/w/l 91 / 100 / 152; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_rust_monster; policy auto
-QUADRUPEDAL_MAMMAL (79)
+QUADRUPEDAL_MAMMAL (80)
 -----------------------
   [  1] goat: h/w/l 70 / 55 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12424,6 +12542,9 @@ QUADRUPEDAL_MAMMAL (79)
   [739] anteater: h/w/l 80 / 40 / 200; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [750] seal: h/w/l ? / 90 / 170; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
 QUADRUPEDAL_REPTILE (12)
 ------------------------
   [ 29] giant_lizard: h/w/l ? / ? / 457; Large; family none
@@ -12462,7 +12583,7 @@ QUADRUPEDAL_REPTILE (12)
   [742] ice_wibble: h/w/l 150 / 300 / 350; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_frost_anatomical; policy auto
-RADIAL_INVERTEBRATE (6)
+RADIAL_INVERTEBRATE (9)
 -----------------------
   [188] dustdigger: h/w/l 40 / 200 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12482,12 +12603,21 @@ RADIAL_INVERTEBRATE (6)
   [545] stone_urchin: h/w/l 60 / 35 / 90; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [746] giant_starfish: h/w/l 25 / 50 / 152; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
+  [759] coral_colony: h/w/l ? / ? / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
+  [760] sea_cucumber: h/w/l 30 / 150 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
 RESERVED (1)
 ------------
   [  0] reserved: h/w/l ? / ? / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-SERPENTINE_REPTILE (17)
+SERPENTINE_REPTILE (18)
 -----------------------
   [ 30] giant_pit_viper: h/w/l ? / ? / 366; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12540,6 +12670,9 @@ SERPENTINE_REPTILE (17)
   [720] swamp_serpent: h/w/l ? / 120 / 400; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_acid_anatomical; policy auto
+  [751] zin: h/w/l ? / 40 / 275; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
 TRIPODAL_ORGANISM (3)
 ---------------------
   [212] otyugh: h/w/l 140 / 400 / 210; Large; family none
@@ -12580,7 +12713,7 @@ WINGED_MAMMAL (9)
   [460] giant_bat: h/w/l ? / 35 / 150; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
-WINGED_REPTILE (6)
+WINGED_REPTILE (7)
 ------------------
   [ 37] darkenbeast: h/w/l ? / ? / 120; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12600,6 +12733,9 @@ WINGED_REPTILE (6)
   [727] fire_wyrm: h/w/l 80 / 180 / 350; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [752] elemental_water_drake: h/w/l 90 / 450 / 370; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy 0/0/0
 
 APPENDIX C. COMPLETE CURRENT TRAIT REFERENCE
 ===========================================
@@ -13592,8 +13728,8 @@ Natural part selection and an equipped weapon are separate mechanisms.
 SOURCE AND VALIDATION NOTES
 ===========================
 Owning source revision:
-  https://github.com/fromage-fraser/dd4/commit/53dd058dc7c109b20da06751dd9c6251c8c7a02e
-  Base PR1063 plus the accompanying City of Anon changes.
+  https://github.com/fromage-fraser/dd4/commit/01d93b93356f7984912ccc5fc4ec386610380c82
+  Base PR1064 plus the accompanying Ota'ar Dar Canals changes.
 
 Current catalogues are extracted through the actual C template resolver
 and current Scribe maps. Both tables include their reserved entries.
@@ -13601,8 +13737,8 @@ The complete tutorial body/archetype/trait snippets are compiled and
 resolved in an isolated check, and the minimal Scribe source exports.
 New creature definitions still need development-world testing before use.
 
-With this Anon revision, the conversion covers
-146/153 areas (95.4%) and 3,683/4,131 definitions (89.2%).
+With this Canals revision, the conversion covers
+147/153 areas (96.1%) and 3,745/4,131 definitions (90.7%).
 Verified completion advances only after the merge is checked.
 
 END OF GUIDE
