@@ -2375,6 +2375,34 @@ void clear_stench_exposure(CHAR_DATA *ch, bool notify)
 }
 
 /* Strongest eligible emitter sets the save level for a new exposure. */
+/* A defensive scent expires without changing the creature's inherited flags. */
+bool creature_emits_stench(CHAR_DATA *ch)
+{
+        return ch && IS_NPC(ch) && !ch->deleted
+            && (IS_AFFECTED(ch, AFF_STENCH) || ch->defensive_stench_ticks > 0);
+}
+
+void creature_defensive_stench_after_hit(CHAR_DATA *attacker,
+    CHAR_DATA *victim, int actual_damage)
+{
+        int chance;
+        if (!attacker || !victim || attacker == victim || actual_damage <= 0
+        || !IS_NPC(victim) || attacker->deleted || victim->deleted
+        || !victim->in_room || attacker->in_room != victim->in_room
+        || attacker->hit <= 0 || victim->hit <= 0
+        || victim->position == POS_DEAD || !mob_interacts_players(victim)
+        || IS_AFFECTED(victim, AFF_NON_CORPOREAL))
+                return;
+        chance = URANGE(0, creature_trait_value(victim,
+            CREATURE_TRAIT_DEFENSIVE_STENCH_PERCENT), 100);
+        if (chance <= 0 || number_percent() > chance)
+                return;
+        if (victim->defensive_stench_ticks == 0)
+                act("$n releases a foul-smelling spray!",
+                    victim, NULL, NULL, TO_ROOM);
+        victim->defensive_stench_ticks = 1;
+}
+
 static CHAR_DATA *stench_source_for(CHAR_DATA *victim)
 {
         CHAR_DATA *source;
@@ -2383,6 +2411,7 @@ static CHAR_DATA *stench_source_for(CHAR_DATA *victim)
         if (!victim || victim->deleted || !victim->in_room
         ||  victim->hit <= 0 || victim->position == POS_DEAD
         ||  IS_AFFECTED(victim, AFF_STENCH)
+        ||  creature_emits_stench(victim)
         ||  IS_AFFECTED(victim, AFF_NON_CORPOREAL)
         ||  IS_INORGANIC(victim)
         ||  (IS_NPC(victim) && IS_SET(victim->act, ACT_OBJECT))
@@ -2400,7 +2429,7 @@ static CHAR_DATA *stench_source_for(CHAR_DATA *victim)
                 if (!IS_NPC(source) || source->deleted
                 ||  source->in_room != victim->in_room
                 ||  source->hit <= 0 || source->position == POS_DEAD
-                ||  !IS_AFFECTED(source, AFF_STENCH)
+                ||  !creature_emits_stench(source)
                 ||  IS_AFFECTED(source, AFF_NON_CORPOREAL)
                 ||  !mob_interacts_players(source))
                 {

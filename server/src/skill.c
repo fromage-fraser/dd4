@@ -895,83 +895,74 @@ void strip_swallow (CHAR_DATA* ch)
 }
 
 
+/* Keep the command and scripted sales on the same riding rules. */
+static const char *mount_refusal(CHAR_DATA *ch, CHAR_DATA *mount)
+{
+        if (!ch || ch->deleted || IS_NPC(ch))
+                return "Only players can ride mounts.\n\r";
+        if (!CAN_DO(ch, gsn_mount))
+                return "You aren't skilled enough to ride a mount.\n\r";
+        if (ch->race == RACE_CENTAUR)
+                return "Centaurs may not ride mounts.\n\r";
+        if (!mount)
+                return NULL;
+        if (mount->deleted || !IS_NPC(mount)
+        || !ch->in_room || mount->in_room != ch->in_room
+        || !IS_SET(mount->act, ACT_MOUNTABLE))
+                return "You must find a suitable mount!\n\r";
+        if (mount->rider)
+                return "They are already mounted!\n\r";
+        if (ch->mount)
+                return "You are already mounted.\n\r";
+        if (mount->position <= POS_RESTING)
+                return "They are not ready to be mounted.\n\r";
+        if (mount == ch)
+                return "You can't mount yourself.\n\r";
+        if (IS_AFFECTED(ch, AFF_NON_CORPOREAL))
+                return "Not in your current form.\n\r";
+        if ((mount->master && mount->master != ch) || ch->level < mount->level)
+                return "Your intended mount thinks you're unworthy and will not allow you to mount.\n\r";
+        return NULL;
+}
+
+bool can_mount_character(CHAR_DATA *rider, CHAR_DATA *mount)
+{
+        return mount && mount_refusal(rider, mount) == NULL;
+}
+
 void do_mount(CHAR_DATA *ch, char *argument)
 {
         CHAR_DATA *victim;
-        char arg [MAX_INPUT_LENGTH];
+        char arg[MAX_INPUT_LENGTH];
         AFFECT_DATA af;
+        const char *refusal;
 
         if (IS_NPC(ch))
                 return;
-
-        if (!CAN_DO(ch, gsn_mount))
+        refusal = mount_refusal(ch, NULL);
+        if (refusal)
         {
-                send_to_char ("You aren't skilled enough to ride a mount.\n\r", ch);
+                send_to_char(refusal, ch);
                 return;
         }
-
-        if (ch->race == RACE_CENTAUR)
-        {
-                send_to_char ("Centaurs may not ride mounts.\n\r", ch);
-                return;
-        }
-
         one_argument(argument, arg);
-
         if (arg[0] == '\0')
         {
                 send_to_char("What would you like to mount?\n\r", ch);
                 return;
         }
-
-        if (!(victim = get_char_room(ch, arg)))
+        victim = get_char_room(ch, arg);
+        if (!victim)
         {
-                send_to_char ("They aren't here.\n\r", ch);
+                send_to_char("They aren't here.\n\r", ch);
                 return;
         }
-
         if (!IS_NPC(victim))
                 return;
-
-        if (!IS_SET(victim->act, ACT_MOUNTABLE))
+        refusal = mount_refusal(ch, victim);
+        if (refusal)
         {
-                send_to_char("You must find a suitable mount!\n\r", ch);
-                return;
-        }
-
-        if (victim->rider)
-        {
-                send_to_char("They are already mounted!\n\r",ch);
-                return;
-        }
-
-        if (ch->mount)
-        {
-                send_to_char( "You are already mounted.\n\r",ch );
-                return;
-        }
-
-        if ( victim->position <= POS_RESTING )
-        {
-                send_to_char( "They are not ready to be mounted.\n\r", ch);
-                return;
-        }
-
-        if (victim == ch)
-        {
-                send_to_char("You can't mount yourself.\n\r", ch);
-                return;
-        }
-
-        if (IS_AFFECTED(ch, AFF_NON_CORPOREAL))
-        {
-                send_to_char ("Not in your current form.\n\r", ch);
-                return;
-        }
-
-        if ((victim->master && victim->master != ch) || ch->level < victim->level)
-        {
-                send_to_char("Your intended mount thinks you're unworthy and will not allow you to mount.\n\r", ch);
+                send_to_char(refusal, ch);
                 return;
         }
 

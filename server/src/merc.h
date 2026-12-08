@@ -2970,6 +2970,7 @@ struct char_data
         int holy_trumpet_month;
         int holy_trumpet_year;
         int lulling_drone_cooldown;
+        int defensive_stench_ticks; /* Brief defensive scent, not a permanent aura. */
         CHAR_DATA *body_wrap_source;
         CHAR_DATA *body_wrap_target;
         AFFECT_DATA *body_wrap_affect;
@@ -3707,8 +3708,8 @@ typedef enum resistance_result
         RES_RESULT_VULNERABLE
 } RESISTANCE_RESULT;
 
-#define MAX_MOB 765
-#define MAX_SPECIES 44
+#define MAX_MOB 780
+#define MAX_SPECIES 45
 #define MAX_RANK 6
 
 /* mob_spec_data Brutus */
@@ -6102,6 +6103,8 @@ typedef enum creature_trait
         CREATURE_TRAIT_SPAWN_PRIMARY_BODY_WEAPON_REGION,
         CREATURE_TRAIT_SPAWN_SECONDARY_BODY_WEAPON_REGION,
         CREATURE_TRAIT_MUNDANE_WEAPON_IMMUNITY,
+        CREATURE_TRAIT_SUNLIGHT_BURN_PERCENT,
+        CREATURE_TRAIT_DEFENSIVE_STENCH_PERCENT,
         CREATURE_TRAIT_COUNT
 } CREATURE_TRAIT;
 /* Internal damage kinds keep trait strengths small and named. */
@@ -6215,6 +6218,10 @@ void dracolich_paralysis_after_hit args((CHAR_DATA *ch, CHAR_DATA *victim));
 bool is_stench_exposure args((const AFFECT_DATA *paf));
 void clear_stench_exposure args((CHAR_DATA *ch, bool notify));
 void update_stench args((void));
+bool creature_emits_stench(CHAR_DATA *ch);
+void creature_defensive_stench_after_hit(CHAR_DATA *attacker, CHAR_DATA *victim, int actual_damage);
+int creature_sunlight_burn_damage(CHAR_DATA *ch);
+bool can_mount_character(CHAR_DATA *rider, CHAR_DATA *mount);
 void update_fear_auras args((void));
 void update_manticore_volleys args((void));
 void update_giant_rocks args((void));

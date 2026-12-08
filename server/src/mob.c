@@ -759,6 +759,19 @@ const struct species_type species_table[MAX_SPECIES] =
                 NULL, NULL, NULL,
                 MOB_SPECIAL_CHANCES_INHERIT, GHOST_PHASE_NONE,
                 MOB_TEMPLATE_UNSET
+        },
+        /* A swarm has no single head or limb to target; its animals are alive. */
+        {
+                "animal_swarm", 0, 0,
+                BODY_NO_HEAD | BODY_NO_EYES | BODY_NO_ARMS | BODY_NO_LEGS
+                    | BODY_NO_HEART | BODY_NO_SPEECH | BODY_NO_CORPSE,
+                0, 0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                NULL, NULL, NULL, MOB_SPECIAL_CHANCES_INHERIT,
+                GHOST_PHASE_NONE, MOB_TEMPLATE_UNSET
         }
 };
 
@@ -8921,6 +8934,157 @@ const struct mob_type mob_table[MAX_MOB] =
                 200, 500, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE, 270
+        },
+        /* Krondor keeps each creature's authored role and personality. */
+        {
+                "floating_flesh_disk", "amorphous_organism", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_NO_EYES | BODY_NO_ARMS | PART_ARMS | PART_EYE | PART_TENTACLES | BODY_BLOODLESS, PART_TENTACLES,
+                0, 0, 0,
+                0, 0, 0, 0,
+                50, 100, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 200
+        },
+        {
+                "metal_deer", "quadrupedal_construct", "icon1", "icon2",
+                ACT_OBJECT, 0,
+                BODY_NO_SPEECH | PART_TAIL | PART_HOOVES, PART_HOOVES,
+                0, 0, 0,
+                0, 0, 0, 0,
+                110, 150, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 180
+        },
+        {
+                "dire_hyena", "quadrupedal_mammal", "icon1", "icon2",
+                0, 0,
+                PART_TAIL | PART_CLAWS | PART_FANGS | PART_PAWS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                100, 80, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 160
+        },
+        {
+                "aardwolf", "quadrupedal_mammal", "icon1", "icon2",
+                0, 0,
+                PART_TAIL | PART_CLAWS | PART_FANGS | PART_PAWS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                50, 12, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "spec_fido", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 90
+        },
+        {
+                "rat_swarm", "animal_swarm", "icon1", "icon2",
+                0, 0,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                30, 50, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300
+        },
+        {
+                "animated_ropes", "limbless_construct", "icon1", "icon2",
+                ACT_OBJECT, 0,
+                BODY_NO_ARMS | BODY_NO_CORPSE | PART_ARMS | PART_TENTACLES, PART_TENTACLES,
+                0, 0, 0,
+                0, 0, 0, 0,
+                300, 40, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_tentacle_grip", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 500
+        },
+        {
+                "fungal_spore", "fungoid", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_NO_HEAD | BODY_NO_ARMS | BODY_NO_LEGS | PART_HEAD | PART_ARMS | PART_2_LEGS | PART_HANDS | PART_FEET | PART_FINGERS | BODY_ANALGIC, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                25, 1, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "spec_poison_contact", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 25
+        },
+        {
+                "fungusaur", "fungoid", "icon1", "icon2",
+                0, 0,
+                BODY_NO_ARMS | BODY_NO_LEGS | PART_ARMS | PART_2_LEGS | PART_HANDS | PART_FEET | PART_FINGERS | BODY_ANALGIC, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                200, 400, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300
+        },
+        {
+                "tentacled_leviathan", "cephalopod", "icon1", "icon2",
+                0, 0,
+                BODY_NO_EYES | BODY_HUGE | PART_EYE, PART_TENTACLES,
+                0, 0, 0,
+                0, 0, 0, 0,
+                200, 2000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_swallow", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 800
+        },
+        {
+                "morris_worm", "limbless_invertebrate", "icon1", "icon2",
+                0, 0,
+                BODY_NO_HEAD | BODY_NO_EYES | BODY_NO_HEART | PART_HEAD | PART_HEART | PART_BRAINS | PART_EYE, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                0, 0, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 6
+        },
+        {
+                "mould_demon", "humanoid", "icon1", "icon2",
+                0, 0,
+                BODY_NO_SPEECH, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                200, 120, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_breath_gas", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "drake_goat_chimera", "quadrupedal_mammal", "icon1", "icon2",
+                0, 0,
+                BODY_HUGE | PART_TAIL | PART_FANGS | PART_HOOVES, PART_FANGS | PART_TAILATTACK | PART_HOOVES,
+                0, 0, 0,
+                0, 0, 0, 0,
+                250, 1200, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_breath_fire_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 650
+        },
+        {
+                "quartz_demon", "humanoid", "icon1", "icon2",
+                0, 0,
+                BODY_NO_HEART | BODY_INORGANIC | PART_HEART | PART_BRAINS | PART_GUTS | BODY_BLOODLESS | BODY_ANALGIC, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                180, 300, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "gilded_icon", "bipedal_construct", "icon1", "icon2",
+                ACT_OBJECT, 0,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                60, 40, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "spec_cast_judge", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "warp_hound", "quadrupedal_mammal", "icon1", "icon2",
+                0, AFF_INVISIBLE | AFF_FLYING,
+                PART_TAIL | PART_CLAWS | PART_FANGS | PART_PAWS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                122, 150, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_cast_psionicist", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 220
         }
 };
 
@@ -9045,6 +9209,8 @@ typedef enum creature_trait_effect
         TRAIT_TORSO_ABSENT,
         TRAIT_SPAWN_BODY_WEAPON_REGION,
         TRAIT_MUNDANE_WEAPON_IMMUNITY,
+        TRAIT_SUNLIGHT_BURN_PERCENT,
+        TRAIT_DEFENSIVE_STENCH_PERCENT,
         TRAIT_EFFECT_COUNT
 } CREATURE_TRAIT_EFFECT;
 
@@ -9186,7 +9352,9 @@ static const CREATURE_TRAIT_DEFINITION creature_trait_definitions[] =
         {"torso_absent", TRAIT_TORSO_ABSENT, NULL},
         {"spawn_primary_body_weapon_region", TRAIT_SPAWN_BODY_WEAPON_REGION, NULL},
         {"spawn_secondary_body_weapon_region", TRAIT_SPAWN_BODY_WEAPON_REGION, NULL},
-        {"mundane_weapon_immunity", TRAIT_MUNDANE_WEAPON_IMMUNITY, NULL}
+        {"mundane_weapon_immunity", TRAIT_MUNDANE_WEAPON_IMMUNITY, NULL},
+        {"sunlight_burn_percent", TRAIT_SUNLIGHT_BURN_PERCENT, NULL},
+        {"defensive_stench_percent", TRAIT_DEFENSIVE_STENCH_PERCENT, NULL}
 };
 
 static const CREATURE_TRAIT_CHANGE guardian_daemon_trait_changes[] =
@@ -11212,6 +11380,44 @@ static const CREATURE_TRAIT_CHANGE mirror_crawling_insect_swarm_traits[] =
         {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 10}
 };
 
+static const CREATURE_TRAIT_CHANGE krondor_metal_deer_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+static const CREATURE_TRAIT_CHANGE krondor_dire_hyena_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -3},
+        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1},
+        {CREATURE_TRAIT_SUNLIGHT_BURN_PERCENT, 20}
+};
+static const CREATURE_TRAIT_CHANGE krondor_aardwolf_traits[] =
+{
+        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1},
+        {CREATURE_TRAIT_DEFENSIVE_STENCH_PERCENT, 20}
+};
+static const CREATURE_TRAIT_CHANGE krondor_rat_swarm_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 10}
+};
+static const CREATURE_TRAIT_CHANGE krondor_morris_worm_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 10}
+};
+static const CREATURE_TRAIT_CHANGE krondor_drake_goat_chimera_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6},
+        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1}
+};
+static const CREATURE_TRAIT_CHANGE krondor_quartz_demon_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+static const CREATURE_TRAIT_CHANGE krondor_warp_hound_traits[] =
+{
+        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1},
+        {CREATURE_TRAIT_DISPLACEMENT_MELEE_PENALTY, -2}
+};
+
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
         {"scarren", NULL, scarren_trait_changes, TRAIT_ITEMS(scarren_trait_changes)},
@@ -11827,6 +12033,14 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"giant_limpet", NULL, canals_giant_limpet_traits, TRAIT_ITEMS(canals_giant_limpet_traits)},
         {"skeletal_unicorn", NULL, mirror_skeletal_unicorn_traits, TRAIT_ITEMS(mirror_skeletal_unicorn_traits)},
         {"crawling_insect_swarm", NULL, mirror_crawling_insect_swarm_traits, TRAIT_ITEMS(mirror_crawling_insect_swarm_traits)},
+        {"metal_deer", NULL, krondor_metal_deer_traits, TRAIT_ITEMS(krondor_metal_deer_traits)},
+        {"dire_hyena", NULL, krondor_dire_hyena_traits, TRAIT_ITEMS(krondor_dire_hyena_traits)},
+        {"aardwolf", NULL, krondor_aardwolf_traits, TRAIT_ITEMS(krondor_aardwolf_traits)},
+        {"rat_swarm", NULL, krondor_rat_swarm_traits, TRAIT_ITEMS(krondor_rat_swarm_traits)},
+        {"morris_worm", NULL, krondor_morris_worm_traits, TRAIT_ITEMS(krondor_morris_worm_traits)},
+        {"drake_goat_chimera", NULL, krondor_drake_goat_chimera_traits, TRAIT_ITEMS(krondor_drake_goat_chimera_traits)},
+        {"quartz_demon", NULL, krondor_quartz_demon_traits, TRAIT_ITEMS(krondor_quartz_demon_traits)},
+        {"warp_hound", NULL, krondor_warp_hound_traits, TRAIT_ITEMS(krondor_warp_hound_traits)},
         {NULL, NULL, NULL, 0}
 };
 
@@ -12044,6 +12258,11 @@ static int validate_trait_profiles(const CREATURE_TRAIT_PROFILE *profiles,
                                     || effect == TRAIT_LULLING_DRONE_CHANCE
                                     || effect == TRAIT_LULLING_DRONE_COOLDOWN)
                                 && profile->changes[i].value < 0)
+                                        issues++;
+                                if ((effect == TRAIT_SUNLIGHT_BURN_PERCENT
+                                    || effect == TRAIT_DEFENSIVE_STENCH_PERCENT)
+                                && (profile->changes[i].value < 0
+                                    || profile->changes[i].value > 100))
                                         issues++;
                                 if (effect == TRAIT_NATURAL_DAMAGE_TYPE
                                 && (profile->changes[i].value < NATURAL_DAMAGE_NONE
@@ -12380,6 +12599,21 @@ static bool creature_in_direct_sunlight(CHAR_DATA *ch)
             && weather_info.sky == SKY_CLOUDLESS;
 }
 
+/* This is sunlight physiology, independent of undeath and holy damage. */
+int creature_sunlight_burn_damage(CHAR_DATA *ch)
+{
+        int percent;
+        if (!ch || !IS_NPC(ch) || ch->deleted || !ch->in_room
+        || ch->hit <= 0 || ch->position == POS_DEAD
+        || !creature_in_direct_sunlight(ch))
+                return 0;
+        percent = URANGE(0, creature_trait_value(ch,
+            CREATURE_TRAIT_SUNLIGHT_BURN_PERCENT), 100);
+        if (percent == 0)
+                return 0;
+        return (int)UMAX(1LL, (long long)effective_max_hit(ch) * percent / 100);
+}
+
 bool creature_sunlight_powerless(CHAR_DATA *ch)
 {
         return creature_trait_value(ch, CREATURE_TRAIT_SUNLIGHT_POWERLESS) > 0
@@ -12493,7 +12727,9 @@ void show_creature_traits(CHAR_DATA *viewer, CHAR_DATA *victim)
                 else if (creature_trait_definitions[id].effect == TRAIT_STATUS_RESISTANCE_PERCENT
                 ||  creature_trait_definitions[id].effect == TRAIT_COMBAT_VOLLEY_PERCENT
                 ||  creature_trait_definitions[id].effect == TRAIT_COMBAT_CASTING_PERCENT
-                ||  creature_trait_definitions[id].effect == TRAIT_NATIVE_ROCK_PERCENT)
+                ||  creature_trait_definitions[id].effect == TRAIT_NATIVE_ROCK_PERCENT
+                ||  creature_trait_definitions[id].effect == TRAIT_SUNLIGHT_BURN_PERCENT
+                ||  creature_trait_definitions[id].effect == TRAIT_DEFENSIVE_STENCH_PERCENT)
                         snprintf(buf, sizeof(buf), "  %s: %d%%%s; %s %s%s.\n\r",
                             creature_trait_definitions[id].name, entry->value,
                             entry->value == 0 ? " (disabled)" : "",
