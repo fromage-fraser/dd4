@@ -31,10 +31,12 @@ since the dragon is both muzzled and several huge chains are used to bind
 him firmly to the ground.  Nidhogg gnaws on the chains in a vain attempt
 to escape.
 ~
-2|4|16777216 8|16|32|128|512 0 S
+16777222 524984 0 S
 75 20 -280 4e50+700 4d10+35
 0 0
 8 8 1
+< winged_dragon~ common~
+
 #30001
 joining~
 the Joining~
@@ -45,10 +47,13 @@ of man and beast.  Most Joinings are designed for warfare, domestic, or
 exotic uses.  The most popular forms are those combined with panthers,
 wolves, bears, or horses.
 ~
-4|128 512 0 S
+132 512 0 S
 61 30 -150 4d8+44 2d15+30
 0 0
 8 8 0
+< medium_humanoid~ common~
+MobWeight 85
+
 #30002
 citizen man~
 a citizen of Krondor~
@@ -58,10 +63,12 @@ The citizen is dressed in the current fashion: leather breeches
 with doeskin boots and linen tunic.  Since you are one of the many
 barbarians visiting his city, he pays no notice to you.
 ~
-64|128 512 500 S
+192 512 500 S
 54 16 5 5d5+55 3d4+25
 0 0
 8 8 1
+< human~ common~
+
 #30003
 citizen woman female~
 a female citizen of Krondor~
@@ -71,10 +78,12 @@ The citizen is dressed in the current fashion: silk pantaloons
 with doeskin boots and linen tunic.  Since you are one of the many
 barbarians visiting his city, she pays no notice to you.
 ~
-64|128 512 500 S
+192 512 500 S
 57 16 5 5d5+55 3d4+25
 0 0
 8 8 2
+< human~ common~
+
 #30004
 guard imperial cityguard~
 an imperial cityguard~
@@ -83,10 +92,11 @@ An imperial cityguard is here, keeping the peace of Krondor.
 He is dressed for the desert, and he looks quite formidable.  At the
 moment, though, he has not noticed you.
 ~
-4|64 512 1000 S
+68 512 1000 S
 64 10 -25 15d15+150 3d4+10
 0 0
 8 8 1
+< human~ common~
 
 #30005
 guard imperial cityguard~
@@ -97,10 +107,11 @@ He is dressed for the desert, and he looks quite formidable.  At the moment,
 he is looking at a map of Krondor aside his fellow co-workers keeping
 track of each city patrol.
 ~
-2|4|64 512 1000 S
+70 512 1000 S
 64 10 -25 15d15+150 3d4+10
 0 0
 8 8 1
+< human~ common~
 
 #30006
 guard cityguard~
@@ -110,10 +121,11 @@ An imperial cityguard guards access into the city.
 He is dressed for the desert, and he looks quite formidable.  At the moment,
 he is watching the people come and go.
 ~
-2|4|64 512 1000 S
+70 512 1000 S
 64 10 -25 15d15+150 3d4+10
 0 0
 8 8 1
+< human~ common~
 
 #30007
 sumbasi archer guard~
@@ -123,10 +135,12 @@ A Sumbasi archer stands here.
 He is dressed for the desert, and he looks quite formidable.  Luckily,
 they are the allies of Krondor.
 ~
-2|4|64 4|8|16|32|512 1000 S
+70 572 1000 S
 71 15 -30 15d15+150 2d5+25
 0 0
 8 8 1
+< human~ common~
+
 #30008
 Paradigm paradigm brave defender~
 Paradigm the Brave~
@@ -136,10 +150,14 @@ Paradigm is dressed in full plate, and he looks indestructible.
 He eyes you suspiciously not only because you are a stranger, but because
 you are an ARMED stranger.  Better not do any funny stuff in his presence.
 ~
-1 128|512|32768 1000 S
+1 33408 1000 S
 75 30 -30 5r35+350 3d15+30
 0 0
 8 8 1
+< human~ elite~
+MobHeight 185
+MobWeight 100
+
 #30009
 blob flesh nevinyrral's disk~
 Nevinyrral's disk~
@@ -150,10 +168,12 @@ is a big chunk of flesh that has been magically created from left over
 body parts.  It now acts as a sentinel for the city.  Upon your arrival,
 the disk quickly rotates to expose the many tendrils used for defense.
 ~
-2 8|512|8192 0 S
+2 8712 0 S
 68 20 -25 30d30+300 3d8+25
 0 0
 8 8 0
+< floating_flesh_disk~ common~
+
 #30010
 priest~
 the fanatic priest~
@@ -165,10 +185,12 @@ no one listens to this fool.  The priest's right fist is covered in
 golden silk, and he clenches it at you.  Other than that, he is dressed
 all in black.
 ~
-2|128 128|512 -500 S
+130 640 -500 S
 58 10 0 10d10+100 2d4+20
 0 0
 8 8 1
+< human~ common~
+
 #30011
 priest~
 the priest of Krondor~
@@ -177,10 +199,12 @@ The priest of Krondor tells you of the glories of the city.
 He stands here gloriously telling of Krondor's might.
 He is very happy to be the high priest here.
 ~
-2|16777216 128|512 1000 S
+16777218 640 1000 S
 54 5 -5 20d20+200 3d7+25
 0 0
 8 8 1
+< human~ common~
+
 #30012
 chancellor~
 the Chancellor of Krondor~
@@ -190,10 +214,12 @@ He is very dark and appears to be a descendent from one of the desert
 nomad tribes indigenous to the area.  He is dressed in loose robes and
 carries an evil looking kukri.
 ~
-2|32 16|512 800 S
+34 528 800 S
 81 35 -50 20d20+200 3d10+40
 0 0
 8 8 1
+< human~ elite~
+
 #30013
 barkeep~
 the Barkeep~
@@ -202,10 +228,12 @@ The Barkeep stands by the counter wiping a glass.
 He looks at you, belches loudly, scratches his armpit and says, ''Whatcha
 need?'.
 ~
-2 8|512 600 S
+2 520 600 S
 54 0 -300 30d30+300 99d99+40
 0 0
 8 8 1
+< human~ common~
+
 #30014
 butcher~
 the Butcher~
@@ -214,10 +242,12 @@ The Butcher is here hacking away at a side of beef.
 Looking down at you with blood splattered all over his face and apron,
 he asks, 'What the hell do you want?'
 ~
-2 8|512 600 S
+2 520 600 S
 54 0 -300 30d30+300 99d99+40
 0 0
 8 8 1
+< human~ common~
+
 #30015
 aachbar dwarf~
 Aachbar the dwarf~
@@ -226,10 +256,12 @@ Aachbar is here selling his metal wares.
 Aachbar sweats rivers and complains about the heat as he pounds the
 metal into items of defense and destruction.
 ~
-2 8|512 550 S
+2 8 550 S
 54 0 -300 30d30+300 99d99+40
 0 0
 8 8 1
+< dwarf~ common~
+
 #30016
 gryphon smith~
 Gryphon the Smith~
@@ -237,10 +269,12 @@ Gryphon the Smith sells metal odds and ends to anyone interested.
 ~
 The Smith tries to pawn his various wares to you.
 ~
-2 8|512 600 S
+2 520 600 S
 54 0 -300 30d30+30 99d99+40
 0 0
 8 8 1
+< human~ common~
+
 #30017
 wizard~
 an old wizard~
@@ -248,12 +282,14 @@ An old wizard sits quietly at the counter waiting for a sale.
 ~
 This old wizard almost looks like he is about to fall over and sleep.
 ~
-2 8|128|512|1024|8192 550 S
+2 9864 550 S
 84 0 -300 30d30+300 99d99+40
 0 0
 8 8 1
+< human~ common~
 & 50 'teacher base'
 & 100 'herb lore'
+
 #30018
 farmer~
 a local farmer~
@@ -262,10 +298,12 @@ The farmer grins at you, showing a mouth full of blackened stubs.
 Due to the hostile environment Krondor is in, the farmer relies on
 scrounging for his next meal.
 ~
-2|4 512|32768 650 S
+6 33280 650 S
 52 0 -10 30d30+300 2d6+0
 0 0
 8 8 1
+< human~ common~
+
 #30019
 librarian~
 the librarian~
@@ -274,10 +312,12 @@ The librarian is here shelving books away neatly.
 The librarian glances at you warily, protectively clutching a stack of
 books.
 ~
-2|128 512 500 S
+130 512 500 S
 61 0 2 8d8+80 2d4+26
 0 0
 8 8 2
+< human~ common~
+
 #30020
 preceptor~
 a preceptor~
@@ -285,23 +325,27 @@ A preceptor studies quietly in the corner.
 ~
 The preceptor is quietly doing some research and mumbling to himself.
 ~
-2|128 512 500 S
+130 512 500 S
 59 0 4 6d6+60 3d4+20
 0 0
 8 8 1
+< human~ common~
+
 #30021
 masseuse woman~
 a beautiful masseuse~
 A beautiful woman is here offering you a massage.
 ~
-She is beautiful, dressed in a sundress that sparkles with gems sown in.  She
+She is beautiful, dressed in a sundress that sparkles with gems sewn in.  She
 smiles at you, and your heart flutters at the thought that you have her
 attention, and you jump to her offer for a massage.
 ~
-2|128|512 512 700 S
+642 512 700 S
 35 15 -5 5d5+50 3d4+4
 0 0
 8 8 2
+< human~ common~
+
 #30022
 bather man~
 an enraged bather~
@@ -311,10 +355,12 @@ He smiles at you, almost as if he knows you.  He is so friendly, you have no
 choice but to reciprocate and join him and the others in the soothing pool.
 Your heart flutters at the thought that you have his attention.
 ~
-2|128 0 650 S
+130 0 650 S
 53 15 -5 5d5+50 3d4+14
 0 0
 8 8 1
+< human~ common~
+
 #30023
 necromancer~
 a necromancer~
@@ -322,10 +368,12 @@ A necromancer is here preparing a sacrifice.
 ~
 He doesn't like you bothering him, but is too polite to ask you to leave.
 ~
-2|32 8|512|8192 1000 S
+34 8712 1000 S
 68 10 -10 10d10+100 3d4+26
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #30024
 necromancer~
 a necromancer~
@@ -333,10 +381,12 @@ A necromancer peers at you.
 ~
 She wonders why you are staring at her, and how you got in here.
 ~
-2 8|512|8192 1000 S
+2 8712 1000 S
 68 10 -10 10d10+100 3d4+26
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #30025
 musician bard~
 bard of Krondor~
@@ -345,12 +395,14 @@ A bard sings of the glory of Krondor.
 This musical fellow plays a happy song with his fellow comrades.
 For some reason, you think being a bard does not really suit him.
 ~
-2|4|1024 512 450 S
+1030 512 450 S
 68 15 4 6d6+600 5d5+35
 0 0
 8 8 1
+< human~ common~
 & 50 'teacher base'
 & 100 'musicianship'
+
 #30026
 musician bard~
 bard of Krondor~
@@ -358,12 +410,14 @@ This bard merrily skips along singing of the glory of getting drunk.
 ~
 This musical fellow wanders the world singing of the glory of drinking.
 ~
-4|1024 512 550 S
+1028 512 550 S
 58 15 3 7d7+70 3d4+30
 0 0
 8 8 1
+< human~ common~
 & 50 'teacher base'
 & 100 'musicianship'
+
 #30027
 doe statue~
 an enchanted statue of a doe~
@@ -373,10 +427,15 @@ The statue almost appears life-like, but with each move comes the creak of
 metal.  This peaceful creature looks at you with big dark eyes.  Her nose
 twitches as she sniffs at you, but she goes back to chewing some grass.
 ~
-2|128|512 0 0 S
+642 0 0 S
 8 15 5 5d5+55 1d4+3
-304|4 0
+0 0
 8 8 2
+< metal_deer~ common~
+MobHeight 100
+MobWeight 120
+MobLength 160
+
 #30028
 deer statue~
 an enchanted statue of a deer~
@@ -386,10 +445,13 @@ The statue almost appears life-like, but with each move comes the creak of
 metal.  The deer looks angered at your intrusion.  He butts his head against
 you, albeit ineffectively.
 ~
-2|128|512 0 0 S
+642 0 0 S
 9 14 4 6d6+66 1d4+4
-304|4 0
+34359738368 0
 8 8 1
+< metal_deer~ common~
+MobAttackParts 34359738368
+
 #30029
 stag deer statue~
 an enchanted statue of a stag~
@@ -398,10 +460,17 @@ A large statue of a deer stag stands here.
 The statue almost appears life-like, but with each move comes the creak of
 metal.  He eyes you with contained anger.  You'd better leave him alone!
 ~
-2|32|128|512 0 0 S
+674 0 0 S
 25 12 2 8d8+88 1d4+9
-304|4 0
+34359738368 0
 8 8 1
+< metal_deer~ common~
+MobHeight 130
+MobWeight 250
+MobLength 210
+MobSize 2
+MobAttackParts 34359738368
+
 #30030
 war hound~
 the Krondor war hound~
@@ -409,10 +478,16 @@ A war hound growls at you.
 ~
 He eyes you with contained anger.  You'd better leave him alone.
 ~
-4|128 4|8|16|32|512 0 S
+132 572 0 S
 61 20 -9 2d6+100 3d5+35
-36 0
-8 8 0
+0 0
+8 8 1
+< dog~ common~
+MobHeight 80
+MobWeight 60
+MobLength 140
+MobSize 1
+
 #30031
 dire hyena hyenas~
 the dire hyenas~
@@ -422,10 +497,12 @@ The dire hyenas sneak into the city at night from the desert looking
 for scraps.  Their fear of sunlight is justified since they are readily
 destroyed by it.
 ~
-4|32|128 512 -100 S
+164 512 -100 S
 58 20 -9 2d6+10 3d5+3
 0 0
 8 8 0
+< dire_hyena~ common~
+
 #30032
 daboia snake~
 a daboia snake~
@@ -434,10 +511,14 @@ A small snake slithers in the forest debris.
 Upon careful inspection, you are sure what it is.  It appears
 to be a snake with no eyes.  It is brightly colored.
 ~
-2|32|128|512 512|65536 0 S
+674 66048 0 S
 7 16 4 4d4+200 1d8+4
-0 0
+33554434 0
 8 8 0
+< snake~ common~
+MobWeight 1
+MobLength 80
+
 #30033
 aardwolf~
 an aardwolf~
@@ -448,10 +529,12 @@ Krondor.  It is light buff in color, with an orange tint and dark brown in
 bands.  It is reported that when attacked, the aardwolf erects its mane
 and ejects a foul smelling fluid.
 ~
-4|32|128 512 -100 S
+164 512 -100 S
 41 20 -9 2d6+10 3d5+7
-36 0
+0 0
 8 8 0
+< aardwolf~ common~
+
 #30034
 sumbasi guard footman~
 the Sumbasi guard~
@@ -460,10 +543,14 @@ An elite footman is here, guarding the gate.
 He is dressed for the desert, and he looks quite formidable.  Luckily,
 they are the allies of Krondor.
 ~
-2|4|64 4|8|16|32|512|8192 1000 S
+70 8764 1000 S
 78 20 -30 15d15+150 4d8+25
-55000 0
+0 0
 8 8 1
+< human~ elite~
+MobHeight 190
+MobWeight 100
+
 #30035
 swarm rats~
 the swarm of rats~
@@ -472,10 +559,12 @@ A huge swarm of rats pours out from the walls.
 The rats swarm over everything and anything.  You see large amounts
 of fleas and lice hopping over their scab-ridden bodies.
 ~
-4|32|512 8|65536 -250 S
+548 65544 -250 S
 28 0 0 15d15+350 2d2+0
-36 0
+0 0
 8 8 0
+< rat_swarm~ common~
+
 #30036
 cat~
 a scaredy cat~
@@ -485,22 +574,26 @@ The cat is a common tabby.  It is terrified of everything and cringes
 at your approach.  You have no idea why its so terrified.  All you can
 see are numerous bite and scratch marks covering its body.
 ~
-2|128|512 8 0 S
+642 8 0 S
 8 0 0 15d15+0 3d3+4
-36 0
+0 0
 8 8 0
+< domestic_cat~ common~
+
 #30037
 ropes gallows~
-the gallow ropes~
+the gallows ropes~
 Ropes from the gallows writhe around the gallows.
 ~
 You'd swear you heard the gallows growl.  It appears all those bodies
 hanging on it were deserving the punishment.
 ~
-2|4|32 8|16|32|512 -1000 S
+38 568 -1000 S
 68 20 10 15d15+300 3d4+30
-127|256 0
+0 0
 8 8 0
+< animated_ropes~ common~
+
 #30038
 spores spore fungus~
 the spore casings~
@@ -510,10 +603,12 @@ The spores float above the surface of the ground.  They are about
 the size of a person's head with a grey, leather-like appearance.  They
 appear to be ready to burst any second.
 ~
-2|32 512 0 S
+34 512 0 S
 55 0 0 15d15+800 5d5+50
-63 0
+0 0
 8 8 0
+< fungal_spore~ common~
+
 #30039
 su-chi su chi~
 Su-Chi~
@@ -523,10 +618,13 @@ Su-Chi is the dreaded horror from the Ginnungagap.  It has no form
 but pure evil.  Its ember eyes pierce through your soul, and you feel part
 of your existence consumed.
 ~
-2|32 2|4|16|32|128|512|8192|65536 -1000 S
+34 74422 -1000 S
 100 -20 -280 4e50+700 2d10+60
-0 0
+33554434 0
 8 8 0
+< living_darkness~ boss~
+MobLength 0
+
 #30040
 assassin form~
 the shadowy form~
@@ -535,10 +633,12 @@ the shadowy form~
 The assassin is dressed in all black and wields a blackened blade.
 He appears he knows how to do his job quietly and efficiently.
 ~
-4|128 8|32|32768|65536 -250 S
+132 98344 -250 S
 90 10 -10 15d15+500 5d7+35
 0 0
 8 8 1
+< human~ common~
+
 #30041
 citizen man~
 a citizen of Krondor~
@@ -548,10 +648,12 @@ The citizen is dressed in the current fashion: leather breeches
 with doeskin boots and linen tunic.  Since you are one of the many
 barbarians visiting his city, he pays no notice to you.
 ~
-32|64|128 8|16|32|512 -200 S
+224 568 -200 S
 54 16 5 5d5+55 3d4+25
 0 0
 8 8 1
+< human~ common~
+
 #30042
 fungusaur mound fungus~
 the fungusaur~
@@ -561,10 +663,12 @@ The giant mound of fungus moves and reveals a head covered in
 toadstools and slime mold.  It appears quite spongy, and to you it's
 surprising it's alive.
 ~
-2|4 8|16|32|512|8192 0 S
+6 8760 0 S
 70 20 -150 15d15+350 2d4+60
-63 0
+0 0
 8 8 0
+< fungusaur~ common~
+
 #30043
 leviathan mouth~
 the leviathan~
@@ -575,10 +679,12 @@ ended here is beyond your guess, but there must be access to the sea
 somewhere underneath Krondor.  Only a portion of the creature is
 visible.  It is the size of a small whale and is covered in tentacles.
 ~
-2|4|32 8|16|32|512|8192 -350 S
+38 8760 -350 S
 80 20 -70 15d15+150 4d10+30
-63 0
+0 0
 8 8 0
+< tentacled_leviathan~ rare~
+
 #30044
 morris worm~
 a Morris worm~
@@ -588,10 +694,12 @@ The worms are the size of a person's thumb and are translucent.
 You see small particles of pink flow inside the individual worms.
 Each worm has a small mouth surrounded by fish-hook like teeth.
 ~
-2 512|65536 -100 S
+2 66048 -100 S
 50 10 0 5d5+500 3d3+4
-63 0
+0 0
 8 8 0
+< morris_worm~ common~
+
 #30045
 ball lightning energy~
 the ball lightning~
@@ -601,10 +709,15 @@ Usually keeping to the higher planes, a ball of energy has
 found its way here.  The ball of lightning crackles with
 pure energy and sends out tendrils that sear ground.
 ~
-2|32|128 8|512|8192|524288 0 S
+162 8712 0 S
 68 10 -100 13d13+20 3d10+35
-96 0
+32 0
 8 8 0
+< lightning_mote~ common~
+MobHeight 200
+MobLength 200
+MobSize 1
+
 #30046
 kudzu~
 Kudzu~
@@ -614,10 +727,12 @@ It appears in the competition for food, this plant has taken
 it one step further.  Around the plant's base are seen many
 bleached bones and pieces of rotting clothing.
 ~
-2|4|32 8|512|8192 0 S
+38 8712 0 S
 54 10 -30 8d8+10 8d8+20
 0 0
 8 8 0
+< animated_vine~ common~
+
 #30047
 sengir necromancer figure~
 Sengir the necromancer~
@@ -628,10 +743,13 @@ guild itself remains allusive and is reported to be hidden
 somewhere in the dires.  Many of the people from Krondor
 believe failed experiments end up roaming the forest.
 ~
-2 8|16|32|128|512 -1000 S
+2 696 -1000 S
 80 20 -10 15d15+200 5d4+40
 0 0
 8 8 1
+< medium_humanoid~ elite~
+MobWeight 55
+
 #30048
 mold demon~
 the hideous demon~
@@ -641,10 +759,12 @@ The demon is humanoid in shape but is coated in a slime of
 glowing fungus and spurting puffballs.  Every few seconds, a
 mushroom sprouts out with a loud popping noise.
 ~
-2|4 8|16|32|512 -800 S
+6 568 -800 S
 87 20 -150 15d15+50 5d4+55
-63 0
+0 0
 8 8 0
+< mould_demon~ rare~
+
 #30049
 man cambyses~
 Cambyses~
@@ -655,10 +775,12 @@ in the keep he once sacked.  He spends his time wandering the halls
 alone with his insanity.  It is reported that in his day, Cambyses was
 once a master of illusion.
 ~
-2 8|16|32|128|512 0 S
+2 696 0 S
 81 20 -10 15d15+200 5d4+40
 0 0
 8 8 1
+< human~ rare~
+
 #30050
 chimera~
 the Chimera~
@@ -669,10 +791,12 @@ of the damage in the room.  The monster has a head of drake,
 body of a she-goat, and the tail of a dragon.  Fortunately, Chimeras
 are known to be docile since they sleep most of the time.
 ~
-2|4 8|16|32|128|512|131072 250 S
+6 131768 250 S
 95 20 -280 4d50+700 4d10+25
 0 0
 8 8 2
+< drake_goat_chimera~ rare~
+
 #30051
 quartz demon~
 the Quartz Demon~
@@ -683,10 +807,12 @@ demon appears to be interested in the observatory's equipment instead
 of you.  According to folklore it appears only at night.  Fortunately
 you are one of the few who have seen it.
 ~
-2 8|512|8192 -500 S
+2 8712 -500 S
 83 20 -25 30d30+300 3d8+25
-256 0
+0 0
 8 8 0
+< quartz_demon~ rare~
+
 #30052
 nettling imp demon~
 the nettling imp~
@@ -696,10 +822,12 @@ The imp appears to be enjoying his work.  The small, skeletal
 looking demon is perched on one of the book shelves and is
 carefully erasing part of a book and adding in his own words.
 ~
-2|128 8|512|32768 -500 S
+130 32776 -500 S
 70 10 0 3d15+50 8d6+25
 0 0
-8 8 0
+8 8 1
+< imp~ common~
+
 #30053
 produce seller vegetable head man~
 the giant vegetable head~
@@ -710,10 +838,12 @@ have been cursed.  His head is shaped like a giant turnip - complete
 with a small tuft of hair.  While noticing all these details, the seller
 has shoved a sample of his goods into your face.
 ~
-2 8|512 600 S
+2 520 600 S
 70 0 -10 30d30+30 3d6+40
 0 0
 8 8 1
+< human~ common~
+
 #30054
 assassin form~
 the shadowy form~
@@ -722,10 +852,12 @@ the shadowy form~
 The assassin is dressed in all black and wields a blackened blade.
 He appears he knows how to do his job quietly and efficiently.
 ~
-4|128 32|32768|65536 -250 S
+132 98336 -250 S
 90 10 -10 15d15+500 5d7+35
 0 0
 8 8 1
+< human~ common~
+
 #30055
 weaver guildmaster man~
 the Weaver~
@@ -735,10 +867,15 @@ The guildmaster is huge and appears as if he can carry several
 bales of wool easily.  He appears eager at your arrival and leads
 you to his display of goods.
 ~
-2 8|512 600 S
+2 520 600 S
 81 0 -10 30d30+30 3d6+40
 0 0
 8 8 1
+< human~ common~
+MobHeight 200
+MobWeight 140
+MobSize 2
+
 #30056
 jeweler guildmaster man~
 the Jeweller~
@@ -748,10 +885,13 @@ The jeweller does not appear too healthy, but you know appearances
 may be deceiving.  He is only wearing a small, simple brooch - probably
 his first work as an apprentice.
 ~
-2 8|512 600 S
+2 520 600 S
 81 0 -10 30d30+30 3d6+40
 0 0
 8 8 1
+< human~ common~
+MobWeight 55
+
 #30057
 shrine icon~
 a gilded icon~
@@ -760,10 +900,12 @@ You start to pass off the shrine as another religious icon,
 but notice that it's breathing.  The shrine is a small golden
 figure with ruby eyes and a large paunch.
 ~
-2 4|8|16|32|512|8192 0 S
+2 8764 0 S
 85 10 -100 15d15+50 5d3+30
 0 0
 8 8 0
+< gilded_icon~ common~
+
 #30058
 hound master man~
 the Hound Master~
@@ -773,10 +915,15 @@ The master appears to be close to his trade.  In fact he appears to
 have a few live-in guests.  He is wearing durable leather breeches
 and a heavily-padded, long-sleeved tunic.
 ~
-2 8|512 600 S
+2 520 600 S
 81 0 -10 30d30+30 3d6+40
 0 0
 8 8 1
+< human~ common~
+MobHeight 190
+MobWeight 110
+MobSize 2
+
 #30059
 carnivorous plant vines~
 the carnivorous plant~
@@ -786,10 +933,15 @@ A huge plant fills the greenhouse.  The plant appears to be an experiment
 gone wrong.  It behaves as if it has a mind of it own.  Thick branches
 and constantly-moving vines make it almost impossible to hit.
 ~
-2|4|32 8|16|32|512 -10 S
+38 562949953421880 -10 S
 75 20 -35 8d8+10 2d4+60
-63 0
+128 0
 8 8 0
+< animated_vine~ common~
+MobHeight 300
+MobWeight 500
+MobLength 800
+
 #30060
 chaipaku lich~
 Chaipaku~
@@ -800,10 +952,12 @@ a lich, an undead sorcerer.  It appears that the clergy of Krondor made
 their punishment extend into death.  Fortunately the lich does not appear
 hostile.
 ~
-2|4 8|16|32|512|8192 0 S
+6 8248 0 S
 79 20 -150 15d15+350 2d4+60
 96 0
 8 8 1
+< lich~ common~
+
 #30061
 group clergy~
 the Krondor clergy~
@@ -814,10 +968,12 @@ All of them chant in unison in some unknown language.  After studying
 their appearance for several minutes, you definitely do not think these
 are the head members of the church.
 ~
-2 128|512 1000 S
+2 524928 1000 S
 70 5 -5 20d20+200 3d7+25
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #30062
 warp hound~
 a warp hound~
@@ -829,10 +985,12 @@ these creatures.  They stand about four feet tall and appear to blink
 in and out of existence every few seconds.  They are a grey-blue to
 turquois in color and are reported to be quite fierce in combat.
 ~
-256 2|512|524288 0 S
+256 512 0 S
 70 20 -9 2d8+50 3d6+50
-36 0
+0 0
 8 8 0
+< warp_hound~ common~
+
 #30063
 miacis wolf~
 a miacis~
@@ -843,24 +1001,31 @@ are an intelligent species of canine inhabiting a distant land across
 the desert near Krondor.  Most of the time they are concealed in
 shadows, but can always be spotted due to the red glow of their eyes.
 ~
-256 2|512 0 S
+256 514 0 S
 41 20 -9 2d6+50 3d5+50
-36 0
+0 0
 8 8 0
+< wolf~ common~
+
 #30064
-ussurian racoon dog~
-a ussurian racoon~
+ussurian raccoon racoon dog~
+an Ussurian raccoon dog~
 
 ~
-The ussurian racoon dog, named for its facial markings, is a long-haired,
-bushy-tailed animal.  I has just until recently been unknown.  Not much is
+The Ussurian raccoon dog, named for its facial markings, is a long-haired,
+bushy-tailed animal.  It has just until recently been unknown.  Not much is
 known about the canine except that it is reported to inhabit the mountainous
 regions around Krondor.
 ~
-256 2|512 0 S
+256 514 0 S
 41 20 -9 2d6+50 3d5+50
-36 0
+0 0
 8 8 0
+< dog~ common~
+MobHeight 35
+MobWeight 8
+MobLength 75
+
 #30065
 lady young librarian~
 a young lady~
@@ -870,10 +1035,13 @@ While being plainly dressed this young lady is very attractive,
 about 5' 8" she is well built.  Standing tall and straight in a flowing
 floral dress she is a handsome lady.
 ~
-2|64 0 1000 S
+66 0 1000 S
 50 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 2
+< human~ common~
+MobHeight 173
+
 #30066
 cobbler shoemaker~
 the cobbler~
@@ -882,10 +1050,12 @@ The cobbler is busy here working on a pair of bushman's boots.
 The cobbler has sweat running down his brow as he works laboriously on the
 pair of boots at his stand.
 ~
-2|64 0 1000 S
+66 0 1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #30067
 head hunter headhunter~
 the Headhunter~
@@ -895,7 +1065,7 @@ Huge is the only size this giant's feet would be described as. His thick, heavy
 armour sparkles. With a heavy sword hanging from one side and a sharp dagger
 on the other, this man looks tough.
 ~
-2|64|1024 2|8|128|8192 0 S
+1090 8330 0 S
 150 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -908,6 +1078,7 @@ if ispc($n)
 endif
 ~
 |
+< human~ common~
 & 50 'teacher base'
 & 100 'weaponsmithing'
 & 100 'armoursmithing'
@@ -956,6 +1127,10 @@ endif
 & 30 'smithy base'
 & 30 'engineer base'
 & 30 'runesmith base'
+MobHeight 220
+MobWeight 180
+MobSize 2
+
 #30068
 slayer evil attendant~
 the slayer~
@@ -964,7 +1139,7 @@ Standing here in long white robes is a tall slim attendant.
 From underneath his long robes you see the end of a long slender
 sword.  Clean white gloves adorn his hands. While in his hand is a long lance.
 ~
-2|64 8|32|128|8192 250 S
+66 8360 250 S
 125 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -977,18 +1152,23 @@ if ispc($n)
 endif
 ~
 |
+< human~ common~
+MobHeight 190
+MobWeight 70
+
 #30069
 high priest adonai~
 the high priest~
 The high priest stands here.
 ~
 Red robes flow from shoulders that are just able to hold upright
-the large white has with a cross insignia in the centre of it.
+the large white hat with a cross insignia in the centre of it.
 ~
-2|64|1024 8|32|128|8192 1000 S
+1090 8360 1000 S
 80 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
 & 50 'teacher base'
 & 100 'nature skills'
 & 100 'healing magiks'
@@ -1041,10 +1221,12 @@ An attendant of the Adonai is here.
 ~
 The attendant looks a little bored with his duties.
 ~
-2|64 8|32|128|8192 0 S
+66 8360 0 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #30071
 stablemaster kennan~
 Kennan~
@@ -1053,7 +1235,7 @@ The stablemaster for the Imperials Guards stands at attention
 A very heavy clad stablemaster that looks more like a warrior
 than someone ready to deck you with a new horse.
 ~
-2|64|1024 8|32|8192|524288 1000 S
+1090 532520 1000 S
 131 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -1075,106 +1257,119 @@ than someone ready to deck you with a new horse.
     mpat 1 mppurge
 ~
 >bribe_prog 150000~
-    if ispc($n)
-        if level($n) > 85
-            if class($n) == 3
-                mpat 1 mpmload 30074
-                mpat 1 mpoload 30085 95
-                mpat 1 mpoload 30086 95
-                mpat 1 mpoload 30087 95
-                mpat 1 mpoload 30088 95
-                mpat 1 give saddle warhorse
-                mpat 1 give heavy warhorse
-                mpat 1 give heavy warhorse
-                mpat 1 give heavy warhorse
-                mpat 1 mpforce warhorse wear all
-                mpat 1 mptransfer warhorse 30124
-                mpecho Kennan leads a very large Warhorse in.
-                say This is my finest, good luck Sir.
-                bow $n
-                mpforce $n mount warhorse
-                mpat 1 drop coins
-            else
-                say Sorry $n but only the most righteous Warriors have access to the Warhorse.
-                drop coins
-            endif
-        else
-            say I am sorry $n but you lack the experience for such a beast
-            drop coins
-            snicker
-        endif
-    else
-    endif
+if ispc($n)
+else
+    break
+endif
+if level($n) < 86
+    say I am sorry $n but you lack the experience for such a beast
+    drop coins
+    snicker
+    break
+endif
+if class($n) != 3
+    say Sorry $n but only the most righteous Warriors have access to the Warhorse.
+    drop coins
+    break
+endif
+mpat 1 mpmload 30074
+mpat 1 mpoload 30085 95
+mpat 1 mpoload 30086 95
+mpat 1 mpoload 30087 95
+mpat 1 mpoload 30088 95
+mpat 1 give saddle warhorse
+mpat 1 give heavy warhorse
+mpat 1 give heavy warhorse
+mpat 1 give heavy warhorse
+mpat 1 mpforce warhorse wear all
+mpat 1 mptransfer warhorse 30124
+if canmount($n) != warhorse
+    say I am sorry $n, but you cannot ride this horse yet. Here is your money back.
+    mppurge warhorse
+    drop coins
+    break
+endif
+mpecho Kennan leads a very large Warhorse in.
+say This is my finest, good luck Sir.
+bow $n
+mpforce $n mount warhorse
+mpat 1 drop coins
 ~
 >bribe_prog 100000~
-    if ispc($n)
-        if class($n) == 3
-                mpat 1 mpmload 30073
-                mpat 1 mpoload 30085 80
-                mpat 1 mpoload 30086 80
-                mpat 1 give saddle charger
-                mpat 1 give heavy charger
-                mpat 1 mpforce charger wear all
-                mpat 1 mptransfer charger 30124
-                emote leads a Charger into the room.
-                say There you go mighty Knight.
-                bow $n
-                mpforce $n mount charger
-                mpat 1 drop coins
-        else
-            if level($n) > 65
-                mpat 1 mpmload 30073
-                mpat 1 mpoload 30085 80
-                mpat 1 mpoload 30086 80
-                mpat 1 give saddle charger
-                mpat 1 give heavy charger
-                mpat 1 mpforce charger wear all
-                mpat 1 mptransfer charger 30124
-                emote leads a Charger from the back of the Stables.
-                say One charger mighty adventurer.
-                mpforce $n mount charger
-                mpat 1 drop coins
-            else
-            say I am sorry $n but you lack the experience for such a beast
-            drop coins
-            endif
-        endif
-    endif
+if ispc($n)
+else
+    break
+endif
+if class($n) == 3
+or level($n) > 65
+else
+    say I am sorry $n but you lack the experience for such a beast
+    drop coins
+    break
+endif
+mpat 1 mpmload 30073
+mpat 1 mpoload 30085 80
+mpat 1 mpoload 30086 80
+mpat 1 give saddle charger
+mpat 1 give heavy charger
+mpat 1 mpforce charger wear all
+mpat 1 mptransfer charger 30124
+if canmount($n) != charger
+    say I am sorry $n, but you cannot ride this horse yet. Here is your money back.
+    mppurge charger
+    drop coins
+    break
+endif
+if class($n) == 3
+    emote leads a Charger into the room.
+    say There you go mighty Knight.
+    bow $n
+else
+    emote leads a Charger from the back of the Stables.
+    say One charger mighty adventurer.
+endif
+mpforce $n mount charger
+mpat 1 drop coins
 ~
 >bribe_prog 50000~
-    if ispc($n)
-        if class($n) == 3
-            mpat 1 mpmload 30072
-            mpat 1 mpoload 30085 60
-            mpat 1 give saddle stallion
-            mpat 1 mpforce stallion wear all
-            mpat 1 mptransfer stallion 30124
-            emote leads a stallion towards you.
-            say This is the finest Stallion we have mighty Knight.
-            bow $n
-            mpforce $n mount stallion
-            mpat 1 drop coins
-        else
-            if level($n) > 50
-                mpat 1 mpmload 30072
-                mpat 1 mpoload 30085 60
-                mpat 1 give saddle stallion
-                mpat 1 mpforce stallion wear all
-                mpat 1 mptransfer stallion 30124
-                mpecho A stallion is lead from the rear of the stables towards you.
-                say This Stallion will serve you well.
-                mpforce $n mount stallion
-                mpat 1 50000 coins
-            else
-            say I am sorry $n but you lack the experience for such a beast
-            drop coins
-            endif
-        endif
-    endif
+if ispc($n)
+else
+    break
+endif
+if class($n) == 3
+or level($n) > 50
+else
+    say I am sorry $n but you lack the experience for such a beast
+    drop coins
+    break
+endif
+mpat 1 mpmload 30072
+mpat 1 mpoload 30085 60
+mpat 1 give saddle stallion
+mpat 1 mpforce stallion wear all
+mpat 1 mptransfer stallion 30124
+if canmount($n) != stallion
+    say I am sorry $n, but you cannot ride this horse yet. Here is your money back.
+    mppurge stallion
+    drop coins
+    break
+endif
+if class($n) == 3
+    emote leads a stallion towards you.
+    say This is the finest Stallion we have mighty Knight.
+    bow $n
+else
+    mpecho A stallion is lead from the rear of the stables towards you.
+    say This Stallion will serve you well.
+endif
+mpforce $n mount stallion
+mpat 1 drop coins
 ~
 |
+< human~ common~
 & 50 'teacher base'
 & 100 'riding techniques'
+
 #30072
 horse stallion~
 a stallion~
@@ -1182,29 +1377,36 @@ A shiny black stallion is here.
 ~
 This shiny black stallion has a very detailed saddle.
 ~
-2|128|131072 8|32 0 S
+131202 40 0 S
 70 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
 >speech_prog p stallion stay~
     sleep
 ~
 |
+< horse~ common~
+
 #30073
 horse charger~
 a charger~
 A powerful charger is here.
 ~
-A powerful with a very complex saddle and some heavy armor.
+A powerful charger with a very complex saddle and some heavy armor.
 ~
-2|128|131072 8|32 0 S
+131202 40 0 S
 85 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
 >speech_prog p charger stay~
     sleep
 ~
 |
+< horse~ common~
+MobHeight 165
+MobWeight 650
+MobLength 260
+
 #30074
 warhorse horse~
 a warhorse~
@@ -1213,9 +1415,9 @@ A huge warhorse dressed for combat is here.
 You look at this huge mass of muscle and metal and shiver
 at the power this warhorse possesses.
 ~
-2|131072 8|32 0 S
+131074 40 0 S
 100 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
 >speech_prog p warhorse stay~
     sleep
@@ -1224,6 +1426,10 @@ at the power this warhorse possesses.
     mpecho The warhorse snorts and shuffles.
 ~
 |
+< horse~ common~
+MobHeight 180
+MobWeight 850
+MobLength 290
 
 #30075
 blob flesh nevinyrral's disk~
@@ -1235,10 +1441,11 @@ is a big chunk of flesh that has been magically created from left over
 body parts.  It now acts as a sentinel for the city.  Upon your arrival,
 the disk quickly rotates to expose the many tendrils used for defense.
 ~
-2 8|512|8192 0 S
+2 8712 0 S
 68 20 -25 30d30+300 3d8+25
 0 0
 8 8 0
+< floating_flesh_disk~ common~
 
 #30076
 blob flesh nevinyrral's disk~
@@ -1250,10 +1457,11 @@ is a big chunk of flesh that has been magically created from left over
 body parts.  It now acts as a sentinel for the city.  Upon your arrival,
 the disk quickly rotates to expose the many tendrils used for defense.
 ~
-2 8|512|8192 0 S
+2 8712 0 S
 68 20 -25 30d30+300 3d8+25
 0 0
 8 8 0
+< floating_flesh_disk~ common~
 
 #30077
 blob flesh nevinyrral's disk~
@@ -1265,10 +1473,11 @@ is a big chunk of flesh that has been magically created from left over
 body parts.  It now acts as a sentinel for the city.  Upon your arrival,
 the disk quickly rotates to expose the many tendrils used for defense.
 ~
-2 8|512|8192 0 S
+2 8712 0 S
 68 20 -25 30d30+300 3d8+25
 0 0
 8 8 0
+< floating_flesh_disk~ common~
 
 #30078
 tinker master~
@@ -1277,12 +1486,13 @@ Krondor's master tinker is busy repairing something.
 ~
 Krondor's master tinker is a serious-looking man with a grim expression on his
 face.  While not friendly, he reeks of competence, and of someone who has put
-in the thousands of gruelling, lonely hours required ot master such a craft.
+in the thousands of gruelling, lonely hours required to master such a craft.
 ~
-2|64|262144 0 1000 S
+262210 0 1000 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 
 #30079
 female teller dragonhoard~
@@ -1291,10 +1501,11 @@ A Dragonhoard teller sits quietly behind a counter, awaiting your business.
 ~
 She is polite, composed, calm, and sanguine in demeanour and temperament.
 ~
-2|64|524288 8|32|128 0 S
+524354 168 0 S
 50 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 2
+< human~ common~
 
 #30080
 Gillian blench elderly woman~
@@ -1305,10 +1516,14 @@ This diminutive elderly lady doesn't look much like any long-term smoker you've
 encountered before.  She sits cheerfully behind her cart, happy for you to
 browse and ask any questions as they might occur to you.
 ~
-2 8|512 600 S
+2 520 600 S
 81 0 -10 30d30+30 3d6+40
 0 0
 8 8 2
+< human~ common~
+MobHeight 150
+MobWeight 50
+
 #0
 
 
@@ -5211,7 +5426,7 @@ barking dogs.  There are no exits.
 0 4 1
 S
 #30113
-Library Counter.~
+Library Counter~
 Before you, behind the large counter sits a helpful young lady.  Behind her is a shelf
 of scrolls of various scrolls.  The young lady looks very shy but subtly confident.
 ~
@@ -5261,7 +5476,7 @@ Only those of good character may enter; pawns of the infernal are not welcome.
 This is your only warning.~
 S
 #30116
-Shrine of Adonai.~
+Shrine of Adonai~
 This place radiates good, the walls around are all light colours,
 white ceilings and an off-white colour on the walls.  A small box
 for placing money for the up keep of this shrine is set into the wall.
@@ -5278,7 +5493,7 @@ D1
 0 -1 30115
 S
 #30117
-Entrance of the Hall.~
+Entrance of the Hall~
 What a grand sight! You stand before a large hall with an altar at the
 far end with candles lit.  The hall has seating in two rows one on
 your left and one on your right.  There is room to walk three abreast
@@ -5304,7 +5519,7 @@ D3
 0 -1 30118
 S
 #30118
-Side of the Hall.~
+Side of the Hall~
 You stand at the left hand side of this magnificent shrine.  People
 spend time praying and worshipping here.  The seating is made of the
 highest quality wood with the finest workmanship.  Gold fittings adorn
@@ -5322,7 +5537,7 @@ D1
 0 -1 30117
 S
 #30119
-Side of the Hall.~
+Side of the Hall~
 You stand at the right hand side of this magnificent shrine.  People
 spend time praying and worshipping here.  The seating is made of the
 highest quality wood with the finest workmanship.  Gold fittings adorn
@@ -5339,7 +5554,7 @@ D3
 0 -1 30117
 S
 #30120
-Front of the hall.~
+Front of the hall~
 You stand at the front of the hall, making you presence known.  The
 altar is quite plainly seen from here and you have a good view from
 here of what goes on.  The Shrine attendants keep this place spotless.
@@ -5382,7 +5597,7 @@ panelling.  One of the panels appears to be damaged.
 ~
 S
 #30122
-Before the Altar.~
+Before the Altar~
 Before you is the altar upon which the High Priest gives his sermons.
 Stairs lead up to the altar from here, although usually the only
 person to go there is the High Priest himself.
@@ -5406,7 +5621,7 @@ D3
 0 -1 30123
 S
 #30123
-Front of the Hall.~
+Front of the Hall~
 You stand at the front of the hall, making you presence known.  The
 altar is quite plainly seen from here and you have a good view from
 here of what goes on.  The Shrine attendants keep this place spotless.
@@ -5427,7 +5642,7 @@ A crackling noise can be heard south.
 0 -1 30118
 S
 #30124
-the Imperial Stables.~
+the Imperial Stables~
 You are standing in the great imperial stables, there are tapestries
 and ornate ornaments on a very large desk which you wouldn't have
 expected to find in here.
@@ -5623,7 +5838,7 @@ G 1 603 99    (pork)
 G 1 604 99    (horse)
 G 1 605 99    (chicken)
 *
-M 1 30052 1 30020           Produce Seller
+M 1 30053 1 30020           Produce Seller
 G 1 609 99    (cabbage)
 G 1 610 99    (lettuce)
 G 1 611 99    (milk)
@@ -5943,7 +6158,7 @@ G 1 30041 2   (idol)
 *
 M 1 30046 1 30057           Kudzu
 *
-M 1 30047 1 30086           Chimera
+M 1 30050 1 30086           Chimera
 *
 M 1 30049 1 30087           Cambyses (Insane)
 *
@@ -6052,12 +6267,12 @@ S
 
 
 #SPECIALS
-M  30000 spec_breath_any          Nidhogg
-M  30003 spec_guard               Imperial guard
+M  30000 spec_breath_any_anatomical Nidhogg
+M  30004 spec_guard               Imperial guard
 M  30005 spec_guard               Imperial guard
 M  30006 spec_guard               Imperial guard
 M  30007 spec_guard               Sumbasi guard
-M  30008 spec_executioner         Paradigm
+M  30008 spec_executioner_local   Paradigm
 M  30010 spec_cast_psionicist     Crazy Priest
 M  30011 spec_cast_psionicist     Priest
 M  30012 spec_cast_archmage           Chancellor
@@ -6071,14 +6286,14 @@ M  30032 spec_poison              Daboia snake
 M  30033 spec_fido                Aardwolf
 M  30034 spec_guard               Sumbasi guard
 M  30035 spec_poison              Swarm of Rats
-M  30038 spec_poison              Spores
+M  30038 spec_poison_contact      Spores
 M  30039 spec_breath_any          Su Chi
 M  30040 spec_assassin            Assassin (aggr)
 M  30045 spec_breath_lightning    Ball Lightning
 M  30047 spec_cast_undead         Sengir
 M  30048 spec_breath_gas          Mold Demon
 M  30049 spec_cast_archmage       Cambyses
-M  30050 spec_breath_fire         Chimera
+M  30050 spec_breath_fire_anatomical Chimera
 M  30051 spec_demon               Quartz demon
 M  30052 spec_thief               Nettling Imp
 M  30054 spec_assassin            Assassin

@@ -213,6 +213,7 @@ my %mob_archetype = map { $_ => 1 } qw/
     phoenix_form banking_terminal
     giant_starfish baleen_whale froghemoth locathah seal zin elemental_water_drake yurian chuul reekmurk uzollru marid giant_limpet coral_colony sea_cucumber
     enchanted_fabric_blob skeletal_unicorn crawling_insect_swarm moose
+    floating_flesh_disk metal_deer dire_hyena aardwolf rat_swarm animated_ropes fungal_spore fungusaur tentacled_leviathan morris_worm mould_demon drake_goat_chimera quartz_demon gilded_icon warp_hound
     scaled_demon stomach_dragon stone_devil
 /;
 

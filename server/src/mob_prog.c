@@ -271,6 +271,32 @@ bool mprog_do_ifchck( char *ifchck, CHAR_DATA *mob, CHAR_DATA *actor,
       return ( number_percent() <= atoi(arg) );
     }
 
+  /* Read-only: can this character ride the named mount here right now? */
+  if (!str_cmp(buf, "canmount"))
+    {
+      CHAR_DATA *rider = NULL, *known;
+      if (arg[0] != '$' || strlen(arg) != 2 || (str_cmp(opr, "==") && str_cmp(opr, "!="))
+          || val[0] == '\0')
+        return FALSE;
+      switch (arg[1])
+        {
+        case 'i': rider = mob; break;
+        case 'n': rider = actor; break;
+        case 't': rider = vict; break;
+        case 'r': rider = rndm; break;
+        default: return FALSE;
+        }
+      for (known = char_list; known; known = known->next)
+        if (known == rider)
+          break;
+      if (!known || rider->deleted || !rider->in_room
+          || rider->in_room != mob->in_room)
+        return FALSE;
+      return !str_cmp(opr, "!=")
+          ? !can_mount_character(rider, get_char_room(rider, val))
+          : can_mount_character(rider, get_char_room(rider, val));
+    }
+
   if ( !str_cmp( buf, "ispc" ) )
     {
       switch ( arg[1] )  /* arg should be "$*" so just get the letter */

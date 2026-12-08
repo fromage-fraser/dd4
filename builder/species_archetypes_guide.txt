@@ -2,9 +2,9 @@ DRAGON'S DOMAIN
 SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
-Edition: 7 December 2026
-Based on master ae5f16b85a0f1455f5235d5d5429eeeb1968aae8 (PR #1065),
-with the accompanying Mirror Realm changes.
+Edition: 8 December 2026
+Based on master e36dcfc4a4eec67a88a9f941c0048a9a40346b08 (PR #1066),
+with the accompanying Krondor changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 44 bodies, 765 archetypes, 73 internal traits
+The current tables contain 45 bodies, 780 archetypes, 75 internal traits
 and 159 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -914,10 +914,10 @@ with its documented arguments or copy a compatible full row. Don't guess
 which hidden fields the macro supplies.
 
 Increase MAX_MOB in merc.h by the number of entries actually added. At this
-guide's checked revision it is 765, so this single example would make 766.
+guide's checked revision it is 780, so this single example would make 781.
 Use the current value when doing real work, not this historical number.
 MAX_MOB is the number of rows, including the reserved row, not the largest
-valid index. This example would receive index 765.
+valid index. This example would receive index 780.
 
 Do not increase MAX_SPECIES when reusing an existing body. Do not add an
 ACT bit, an area-file column or a trait ID merely to add this archetype.
@@ -1048,7 +1048,7 @@ It supplies ordinary living organs, four legs and no humanoid arms/speech.
 It doesn't prescribe a natural attack, dimensions, defences, active power or
 combat bonus for every future creature using it.
 
-Increase MAX_SPECIES by one: 44 would become 45 at this revision. Append
+Increase MAX_SPECIES by one: 45 would become 46 at this revision. Append
 without reordering older bodies. Add an archetype which names the new body
 in its species field, and increase MAX_MOB if that archetype is also new.
 Scribe selects the archetype, never the new body's name directly.
@@ -1616,7 +1616,7 @@ THALOS: NATIVE POWERS AND ACTIVATIONS
 Thalos creatures
 ----------------
 
-beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 765;
+beholder, lamia and mimic occupy IDs 203-205. MAX_MOB is now 780;
 earlier profiles keep their indices. No basic species or area field
 is added. The internal trait catalogue gains antimagic_gaze_pct.
 The ordinary archetype field selects these creatures in Scribe.
@@ -1726,7 +1726,7 @@ The baby beholder and tame lamias in Old Thalos keep their existing powers.
 Golem Settlement and awakened golems
 -----------------------------------
 
-awakened_golem occupies ID 206. MAX_MOB is now 765; all earlier indices
+awakened_golem occupies ID 206. MAX_MOB is now 780; all earlier indices
 stay unchanged. It uses the existing bipedal_construct body. There are
 44 body rows, 761 archetype rows, 73 internal traits and 159 Scribe
 special-function names. No area field, body flag or trait ID is added.
@@ -10400,9 +10400,175 @@ With this Mirror Realm revision, coverage is 148/153 areas (96.7%) and
 3,814/4,131 definitions (92.3%). Completion advances only after the merge
 has been checked. No materials pass was made.
 
+Krondor
+-------
+All 81 Krondor definitions now select a species and archetype. The current
+catalogue has 45 body species, 780 archetypes, 75 internal traits and 159
+Scribe special names. There are no new ACT bits or area-file fields.
+
+The new animal_swarm body describes an aggregate, not one giant animal.
+There is no single targetable head, eye, limb or heart and no single corpse.
+The rats remain organic, with blood, minds, pain and soul eligibility.
+Do not use insect_swarm for a swarm of mammals or automatically infer
+Mindless, Bloodless or SoulLess from collective anatomy.
+
+New profiles are floating_flesh_disk, metal_deer, dire_hyena, aardwolf,
+rat_swarm, animated_ropes, fungal_spore, fungusaur, tentacled_leviathan,
+morris_worm, mould_demon, drake_goat_chimera, quartz_demon, gilded_icon and
+warp_hound. These are the authored Krondor creatures, not extra powers
+inferred from names borrowed from another game or bestiary.
+
+floating_flesh_disk is conscious, living flesh with eyes and grasping
+tendrils, but no separate head, legs or internal organs. It floats and
+has ordinary tentacle attacks. It is not automatically undead, mindless,
+bloodless or painless because necromancers made it.
+
+metal_deer uses ACT_OBJECT and hoof attacks, with armour -6. Give the two
+male statues antlers individually; the doe has none. Keep their peaceful,
+angry and aggressive variants distinct. animated_ropes and gilded_icon
+are also conscious animated objects. Object blood/pain/soul rules apply,
+but this does not add Mindless or blanket construct immunities.
+
+The headless ropes grasp with coils in the arms/tentacles target group.
+spec_tentacle_grip respects arm trauma, saves, Hold immunity, safety and
+its existing short nonstacking duration. Do not invent a head and tail
+just to reuse a snake's constrictor. Kudzu uses the existing mindless
+animated_vine. The greenhouse plant explicitly cancels Mindless: it has
+a mind of its own. Both use the existing bounded vine grip. Their leaves
+and vines are not human hands. The greenhouse plant is HUGE.
+
+The fungal spore is about a person's head in size, not the older giant
+caster-spore profile. It floats and uses spec_poison_contact, retaining
+the poison effect without saying a headless casing bites. The fungusaur
+has the head stated in its description but no arms or legs. These fungi
+are Bloodless and ANALGIC while retaining minds and soul eligibility.
+The mould demon is a humanoid coated in fungus; it keeps its original
+NoSpeech and full magical/fungal gas emission.
+
+The tentacled leviathan is HUGE and uses spec_swallow, not the whale
+special with flukeslap. A usable head, valid fighting target, size and
+occupancy still matter. The Morris worm is thumb-sized: length 6 cm,
+mass unspecified, no fractional or invented whole-kilogram mass. Its
+ordinary bite verb does not create a separately targetable head.
+
+The Chimera has one dragon head, a goat body and dragon tail, without
+wings or multiple heads. It keeps AFF_SLEEP and its original numerical
+position fields; that affect alone does not set POS_SLEEPING. Its full
+fire breath and Nidhogg's full mixed breath use the existing anatomical
+wrappers, which require a usable head but impose no daily limit. Nidhogg
+stays chained, grounded and NO_EXPERIENCE. Su-Chi's mixed breath, ball
+lightning's electrical emission and the mould demon's gas remain magical
+powers without an added mouth gate.
+
+quartz_demon is a conscious crystalline humanoid, Bloodless and ANALGIC
+with armour -6, but retains soul eligibility. It is not a mindless carved
+statue and does not use ACT_OBJECT. Keep its full demon caster. Su-Chi
+uses living_darkness with its ember eyes restored; it is conscious and
+soulful but Bloodless/ANALGIC and not undead. Keep its dimensions unknown.
+The warp hound keeps its full psionic role, pet status, flight and
+invisibility. Its blinking supplies the existing -2 displacement melee
+penalty, which does not stack with the spell and respects area NO_MAGIC.
+
+Two reusable internal traits were added. They are profile values in
+mob.c and enum IDs in merc.h, not new area flags or .src fields. mstat
+shows their percentage and the profile that supplied it. Zero disables
+either trait; valid values are 0..100.
+
+sunlight_burn_percent is 20 for dire_hyena. It burns that percentage of
+maximum HP each normal health tick instead of regeneration, including
+at full health, and can kill. It is NPC physiology, not holy damage or
+an undead flag. Direct sunlight uses the existing natural-light test:
+outside, clear sky, SUN_LIGHT, no DARK/NO_WEATHER shelter and no underwater
+sector. The normal damage/death path preserves corpses and loot. Existing
+sunlight-sensitive accuracy and powerless traits still mean what they did.
+
+defensive_stench_percent is 20 for aardwolf. After an actual damaging hit,
+it can emit a foul spray until the next health tick. Another hit refreshes
+that short emission, not its strength. Exposure reuses the saved,
+nonstacking -2 hitroll stench effect and clears when the source leaves or
+expires. Its original fido corpse-scavenging special remains at full
+dispatch. Permanent AFF_STENCH emitters are unchanged; there is no new
+poison, extra damage or permanent idle aura.
+
+The Sumbasi footman no longer has the corrupt raw body value 55000. That
+value already occupied the anatomy word in the oldest available 2019
+import. Its possible gold origin is unproved; no money was invented.
+The library woman and female bank teller regain ordinary arms and speech.
+The war hound and nettling imp are male to match their descriptions.
+Necromancers and Sengir remain living; undead casting and a skeletal
+appearance do not prove undeath. Chaipaku is explicitly a lich and uses
+that established physiology while retaining his full judge special,
+NoSpeech, NoCorpse and passive behaviour. Floating clergy are not ghosts.
+
+The Produce Seller reset now loads 30053 in 30020 with the existing five
+goods; the imp loads at its library reset. The Atrium's Chimera reset now
+loads 30050 instead of another Sengir. Other caps and equipment remain.
+The likely misplaced guard special moves from citizen 30003 to patrol
+guard 30004. Paradigm uses the local executioner without Midgaard guards.
+No aggression/passivity, Wimpy or service-price changes were made.
+
+MobProg now has a read-only riding check:
+    if canmount($n) == stallion
+        say You can ride this horse.
+    endif
+Use != for the opposite result. $i/$n/$t/$r select the rider; the value is
+the mount's visible local keyword, resolved just as the mount command
+resolves it. The shared check preserves skill/form, centaur, ownership,
+existing rider/mount, readiness and actual level restrictions. It does
+not load, transfer, charge or mount anyone; it does not allow NPC riders.
+
+Kennan keeps the original Warrior class 3 restrictions, prices, training,
+gear and stay commands. Sales now refuse an actual horse the buyer cannot
+ride. Refused payment is dropped as coins for the buyer to collect, just
+as in the existing refusal branches; it is not silently lost or given as
+an unusable carried money object. Normal mob-level variation remains,
+including the possibility of a level-101 horse for a level-100 buyer.
+
+The old interpreter does not count nested IF depth when skipping a false
+branch. Keep the revised purchase bodies flat: simple guard/refund/break
+clauses, load the horse, test it, then finish the sale. Do not nest a new
+ELSE-bearing check inside a branch that the old interpreter might skip.
+The interpreter itself was not broadly rewritten. Price/greeting/random
+programs and horse stay/snort programs remain. The successful stallion
+branch also uses drop coins, fixing the old literal 50000 command typo.
+
+Gryphon, the Weaver and the produce seller have no shop tables. Free
+samples are description flavour, not a giveaway program. This conversion
+does not invent their stock, prices, lessons or commercial services.
+Keep the working anvil, all nine actual shops and all six curricula.
+
+Su-Chi is Boss. Paradigm, Chancellor, elite Sumbasi footman and Sengir
+are Elite. Leviathan, mould demon, Cambyses, Chimera, quartz demon and
+the advanced high priest are Rare. The other 70 remain Common, including
+the high-level Headhunter, Kennan and Slayer. Rank HP factors apply once.
+Measurements are whole cm/kg/cm estimates unless stated by the author.
+HUGE remains separate from Large: ordinary big humans and horses do not
+automatically become giant-bodied. Unknown measurements remain zero.
+
+The ten portrait corrections retain their described identities and
+environments. The librarian's left hand was corrected to support her
+books naturally. The charger is a horse with saddle and leg armour.
+For media filenames, keep the north-west hyphen, trim the nine final room
+title periods, and copy existing art to the exact dd-gui names. Preserve
+all old aliases. The gallows/raccoon-dog name fixes also get matching
+copies. No room artwork regeneration or materials pass was made.
+
+There is no current matching Krondor .src. Use disposable semantic
+.are -> .src -> .are -> .src -> .are checks on Windows and Linux and keep
+the four current source exports unchanged. When a current real pair
+exists, update and test both together. From builder/scribe, syntax is:
+    python are2src.py --scribe scribe.pl input.are output.src
+    perl scribe.pl input.src output.are
+The same commands work on Linux (use python3 where appropriate).
+
+With this Krondor revision, conversion coverage becomes 149/153 areas
+(97.4%) and 3,895/4,131 definitions (94.3%) after verified merge. Before
+that verification, completed coverage stays 148/153 (96.7%) and 3,814/4,131
+(92.3%). Underdark, Demondium, bot_data and Sets remain. No materials pass.
+
 APPENDIX A. CURRENT BODY SPECIES
 ================================
-These are the 44 current rows, including reserved. An index is not an
+These are the 45 current rows, including reserved. An index is not an
 area vnum or a Scribe archetype. Reuse a body where its anatomy fits.
 Older development examples still need review before real use.
 
@@ -10450,17 +10616,14 @@ Older development examples still need review before real use.
     41  detached_body_parts
     42  quadrupedal_construct
     43  bipedal_reptile
-
-Bipedal_reptile has two hind legs and smaller forelimbs, a tail, scales
-and living organs. It is selected through an archetype, not a new area
-field. Marine_reptile has flippers rather than walking legs.
+    44  animal_swarm
 
 APPENDIX B. CURRENT ARCHETYPES
 ==============================
 These rows come from the current compiled template resolver. Both tables
 include their reserved entries. H/w/l are whole cm/kg/cm; ? is unspecified.
 
-AMORPHOUS_ORGANISM (15)
+AMORPHOUS_ORGANISM (16)
 -----------------------
   [ 91] green_ooze: h/w/l 30 / 80 / 150; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
@@ -10507,6 +10670,14 @@ AMORPHOUS_ORGANISM (15)
   [755] reekmurk: h/w/l ? / ? / 600; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_acid; policy 100/0/0
+  [765] floating_flesh_disk: h/w/l 50 / 100 / 200; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+ANIMAL_SWARM (1)
+----------------
+  [769] rat_swarm: h/w/l 30 / 50 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 ARACHNID (10)
 -------------
   [114] web_spider: h/w/l 35 / 15 / 70; Small; family none
@@ -10550,7 +10721,7 @@ ARACHNOID_HUMANOID (3)
   [665] spider_centaur: h/w/l 200 / 250 / 250; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_poison_bite; policy auto
-BIPEDAL_CONSTRUCT (33)
+BIPEDAL_CONSTRUCT (34)
 ----------------------
   [ 38] animated_soft_toy: h/w/l 30 / 1 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -10651,6 +10822,9 @@ BIPEDAL_CONSTRUCT (33)
   [702] featureless_servitor: h/w/l 175 / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [778] gilded_icon: h/w/l 60 / 40 / ?; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_cast_judge; policy auto
 BIPEDAL_REPTILE (1)
 -------------------
   [683] tyrannosaur: h/w/l 450 / 6000 / 1200; Large; family none
@@ -10752,8 +10926,8 @@ CENTAUROID_MAMMAL (4)
   [372] wemic: h/w/l 213 / 350 / 305; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_thief; policy auto
-CEPHALOPOD (9)
---------------
+CEPHALOPOD (10)
+---------------
   [294] giant_squid: h/w/l ? / 2000 / 1830; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_squid; policy auto
@@ -10781,6 +10955,9 @@ CEPHALOPOD (9)
   [485] octopus: h/w/l ? / 15 / 300; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
+  [773] tentacled_leviathan: h/w/l 200 / 2000 / 800; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_swallow; policy auto
 CETACEAN (5)
 ------------
   [ 99] dolphin: h/w/l ? / 90 / 180; Medium; family none
@@ -11272,7 +11449,7 @@ FISH (49)
   [700] electric_eel: h/w/l ? / 5 / 150; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_electric_eel; policy auto
-FUNGOID (3)
+FUNGOID (5)
 -----------
   [187] myconid: h/w/l 183 / 60 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -11283,6 +11460,12 @@ FUNGOID (3)
   [682] giant_spore_ball: h/w/l 200 / 100 / 200; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_cast_judge; policy auto
+  [771] fungal_spore: h/w/l 25 / 1 / 25; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_poison_contact; policy auto
+  [772] fungusaur: h/w/l 200 / 400 / 300; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 GEOMETRIC_BEING (5)
 -------------------
   [351] modron_quadrone: h/w/l 150 / 100 / ?; Medium; family none
@@ -11331,7 +11514,7 @@ HEXAPODAL_MAMMAL (1)
   [242] displacer_beast: h/w/l 100 / 220 / 300; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+10; phase none
         specials none; policy auto
-HUMANOID (224)
+HUMANOID (226)
 --------------
   [  3] skeleton: h/w/l 175 / 12 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12005,6 +12188,12 @@ HUMANOID (224)
   [757] marid: h/w/l 500 / 1000 / ?; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy 0/0/0
+  [775] mould_demon: h/w/l 200 / 120 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_gas; policy auto
+  [777] quartz_demon: h/w/l 180 / 300 / ?; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_demon; policy auto
 INSECT (12)
 -----------
   [119] giant_wasp: h/w/l 60 / 35 / 150; Medium; family none
@@ -12060,7 +12249,7 @@ INSECT_SWARM (5)
   [763] crawling_insect_swarm: h/w/l ? / ? / 25; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy 0/0/0
-LIMBLESS_CONSTRUCT (24)
+LIMBLESS_CONSTRUCT (25)
 -----------------------
   [ 54] animated_vase: h/w/l 40 / 3 / ?; Small; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12134,7 +12323,10 @@ LIMBLESS_CONSTRUCT (24)
   [761] enchanted_fabric_blob: h/w/l ? / ? / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy 0/0/0
-LIMBLESS_INVERTEBRATE (25)
+  [770] animated_ropes: h/w/l 300 / 40 / 500; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_tentacle_grip; policy auto
+LIMBLESS_INVERTEBRATE (26)
 --------------------------
   [ 48] rock_worm: h/w/l 150 / 8000 / 800; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12211,6 +12403,9 @@ LIMBLESS_INVERTEBRATE (25)
   [758] giant_limpet: h/w/l 75 / 300 / 200; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy 0/0/0
+  [774] morris_worm: h/w/l ? / ? / 6; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
 LIVING_APPENDAGE (2)
 --------------------
   [293] giant_squid_tentacle: h/w/l ? / 100 / 600; Large; family none
@@ -12360,7 +12555,7 @@ QUADRUPEDAL_AMPHIBIAN (4)
   [748] froghemoth: h/w/l 300 / 6000 / 600; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy 0/0/0
-QUADRUPEDAL_CONSTRUCT (3)
+QUADRUPEDAL_CONSTRUCT (4)
 -------------------------
   [666] stone_dragon_statue: h/w/l 400 / 15000 / 1200; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12369,6 +12564,9 @@ QUADRUPEDAL_CONSTRUCT (3)
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
   [731] vampire_deer_form: h/w/l 90 / 150 / 150; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [766] metal_deer: h/w/l 110 / 150 / 180; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
 QUADRUPEDAL_HYBRID (9)
@@ -12400,7 +12598,7 @@ QUADRUPEDAL_HYBRID (9)
   [555] rust_monster: h/w/l 91 / 100 / 152; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_rust_monster; policy auto
-QUADRUPEDAL_MAMMAL (82)
+QUADRUPEDAL_MAMMAL (86)
 -----------------------
   [  1] goat: h/w/l 70 / 55 / 110; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
@@ -12648,6 +12846,18 @@ QUADRUPEDAL_MAMMAL (82)
   [764] moose: h/w/l 200 / 500 / 270; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy 0/0/0
+  [767] dire_hyena: h/w/l 100 / 80 / 160; Medium; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials none; policy auto
+  [768] aardwolf: h/w/l 50 / 12 / 90; Small; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_fido; policy auto
+  [776] drake_goat_chimera: h/w/l 250 / 1200 / 650; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_breath_fire_anatomical; policy auto
+  [779] warp_hound: h/w/l 122 / 150 / 220; Large; family none
+        HP+0 dam+0 crit+0 swift+0 XP+0; phase none
+        specials 1:spec_cast_psionicist; policy auto
 QUADRUPEDAL_REPTILE (12)
 ------------------------
   [ 29] giant_lizard: h/w/l ? / ? / 457; Large; family none
@@ -12842,7 +13052,7 @@ WINGED_REPTILE (7)
 
 APPENDIX C. COMPLETE CURRENT TRAIT REFERENCE
 ===========================================
-The named registry currently contains 73 traits. These are internal
+The named registry currently contains 75 traits. These are internal
 profile values, not Scribe fields. Zero disables an inherited value.
 The general validator uses-100..100 plus the effect-specific limits.
 Use named enum constants for natural damage rather than memorised numbers.
@@ -13267,6 +13477,20 @@ normally. No area field, Scribe trait command or individual override exists.
     shares lion's other traits.
     Consumers: mundane_weapon_blocked, object_attack_is_immune and
     damage_internal in fight.c. MSTAT uses the ordinary trait registry.
+
+73. sunlight_burn_percent
+    Value: 0..100 percent of effective maximum HP; zero disables.
+    Consumer: mob.c creature_sunlight_burn_damage and update.c char_update.
+    NPC-only direct natural sunlight; replaces that tick's regeneration and
+    can kill through the normal damage/death path. Shelter/weather rules
+    match the existing direct-sunlight helper. Not an undead/holy flag.
+
+74. defensive_stench_percent
+    Value: 0..100 chance after actual damaging contact; zero disables.
+    Consumer: fight.c actual-damage hook and special.c defensive stench.
+    A short live timer emits until the next health tick. Existing stench
+    saves, nonstacking -2 hitroll and departure/expiry recovery apply.
+    Permanent AFF_STENCH and the creature's active specials are unchanged.
 
 APPENDIX D. SCRIBE FLAG AND MASK REFERENCE
 ==========================================

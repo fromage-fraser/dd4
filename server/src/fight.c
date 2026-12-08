@@ -2821,6 +2821,7 @@ static void damage_internal(CHAR_DATA *ch,
                         mark_aggravated_damage(victim, amount);
         }
 
+        creature_defensive_stench_after_hit(ch, victim, actual_damage);
         burning_blood_contact(ch, victim, actual_damage, res_types, blood);
 
         /* this is for exp (damage bonus) */

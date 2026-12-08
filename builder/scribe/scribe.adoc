@@ -21609,3 +21609,169 @@ The conversion syntax in the authoring sections remains unchanged.
 With this Mirror Realm revision, coverage is 148/153 areas (96.7%) and
 3,814/4,131 definitions (92.3%). Completion advances only after the merge
 has been checked. No materials pass was made.
+
+== Krondor
+
+All 81 Krondor definitions now select a species and archetype. The current
+catalogue has 45 body species, 780 archetypes, 75 internal traits and 159
+Scribe special names. There are no new ACT bits or area-file fields.
+
+The new animal_swarm body describes an aggregate, not one giant animal.
+There is no single targetable head, eye, limb or heart and no single corpse.
+The rats remain organic, with blood, minds, pain and soul eligibility.
+Do not use insect_swarm for a swarm of mammals or automatically infer
+Mindless, Bloodless or SoulLess from collective anatomy.
+
+New profiles are floating_flesh_disk, metal_deer, dire_hyena, aardwolf,
+rat_swarm, animated_ropes, fungal_spore, fungusaur, tentacled_leviathan,
+morris_worm, mould_demon, drake_goat_chimera, quartz_demon, gilded_icon and
+warp_hound. These are the authored Krondor creatures, not extra powers
+inferred from names borrowed from another game or bestiary.
+
+floating_flesh_disk is conscious, living flesh with eyes and grasping
+tendrils, but no separate head, legs or internal organs. It floats and
+has ordinary tentacle attacks. It is not automatically undead, mindless,
+bloodless or painless because necromancers made it.
+
+metal_deer uses ACT_OBJECT and hoof attacks, with armour -6. Give the two
+male statues antlers individually; the doe has none. Keep their peaceful,
+angry and aggressive variants distinct. animated_ropes and gilded_icon
+are also conscious animated objects. Object blood/pain/soul rules apply,
+but this does not add Mindless or blanket construct immunities.
+
+The headless ropes grasp with coils in the arms/tentacles target group.
+spec_tentacle_grip respects arm trauma, saves, Hold immunity, safety and
+its existing short nonstacking duration. Do not invent a head and tail
+just to reuse a snake's constrictor. Kudzu uses the existing mindless
+animated_vine. The greenhouse plant explicitly cancels Mindless: it has
+a mind of its own. Both use the existing bounded vine grip. Their leaves
+and vines are not human hands. The greenhouse plant is HUGE.
+
+The fungal spore is about a person's head in size, not the older giant
+caster-spore profile. It floats and uses spec_poison_contact, retaining
+the poison effect without saying a headless casing bites. The fungusaur
+has the head stated in its description but no arms or legs. These fungi
+are Bloodless and ANALGIC while retaining minds and soul eligibility.
+The mould demon is a humanoid coated in fungus; it keeps its original
+NoSpeech and full magical/fungal gas emission.
+
+The tentacled leviathan is HUGE and uses spec_swallow, not the whale
+special with flukeslap. A usable head, valid fighting target, size and
+occupancy still matter. The Morris worm is thumb-sized: length 6 cm,
+mass unspecified, no fractional or invented whole-kilogram mass. Its
+ordinary bite verb does not create a separately targetable head.
+
+The Chimera has one dragon head, a goat body and dragon tail, without
+wings or multiple heads. It keeps AFF_SLEEP and its original numerical
+position fields; that affect alone does not set POS_SLEEPING. Its full
+fire breath and Nidhogg's full mixed breath use the existing anatomical
+wrappers, which require a usable head but impose no daily limit. Nidhogg
+stays chained, grounded and NO_EXPERIENCE. Su-Chi's mixed breath, ball
+lightning's electrical emission and the mould demon's gas remain magical
+powers without an added mouth gate.
+
+quartz_demon is a conscious crystalline humanoid, Bloodless and ANALGIC
+with armour -6, but retains soul eligibility. It is not a mindless carved
+statue and does not use ACT_OBJECT. Keep its full demon caster. Su-Chi
+uses living_darkness with its ember eyes restored; it is conscious and
+soulful but Bloodless/ANALGIC and not undead. Keep its dimensions unknown.
+The warp hound keeps its full psionic role, pet status, flight and
+invisibility. Its blinking supplies the existing -2 displacement melee
+penalty, which does not stack with the spell and respects area NO_MAGIC.
+
+Two reusable internal traits were added. They are profile values in
+mob.c and enum IDs in merc.h, not new area flags or .src fields. mstat
+shows their percentage and the profile that supplied it. Zero disables
+either trait; valid values are 0..100.
+
+sunlight_burn_percent is 20 for dire_hyena. It burns that percentage of
+maximum HP each normal health tick instead of regeneration, including
+at full health, and can kill. It is NPC physiology, not holy damage or
+an undead flag. Direct sunlight uses the existing natural-light test:
+outside, clear sky, SUN_LIGHT, no DARK/NO_WEATHER shelter and no underwater
+sector. The normal damage/death path preserves corpses and loot. Existing
+sunlight-sensitive accuracy and powerless traits still mean what they did.
+
+defensive_stench_percent is 20 for aardwolf. After an actual damaging hit,
+it can emit a foul spray until the next health tick. Another hit refreshes
+that short emission, not its strength. Exposure reuses the saved,
+nonstacking -2 hitroll stench effect and clears when the source leaves or
+expires. Its original fido corpse-scavenging special remains at full
+dispatch. Permanent AFF_STENCH emitters are unchanged; there is no new
+poison, extra damage or permanent idle aura.
+
+The Sumbasi footman no longer has the corrupt raw body value 55000. That
+value already occupied the anatomy word in the oldest available 2019
+import. Its possible gold origin is unproved; no money was invented.
+The library woman and female bank teller regain ordinary arms and speech.
+The war hound and nettling imp are male to match their descriptions.
+Necromancers and Sengir remain living; undead casting and a skeletal
+appearance do not prove undeath. Chaipaku is explicitly a lich and uses
+that established physiology while retaining his full judge special,
+NoSpeech, NoCorpse and passive behaviour. Floating clergy are not ghosts.
+
+The Produce Seller reset now loads 30053 in 30020 with the existing five
+goods; the imp loads at its library reset. The Atrium's Chimera reset now
+loads 30050 instead of another Sengir. Other caps and equipment remain.
+The likely misplaced guard special moves from citizen 30003 to patrol
+guard 30004. Paradigm uses the local executioner without Midgaard guards.
+No aggression/passivity, Wimpy or service-price changes were made.
+
+MobProg now has a read-only riding check:
+    if canmount($n) == stallion
+        say You can ride this horse.
+    endif
+Use != for the opposite result. $i/$n/$t/$r select the rider; the value is
+the mount's visible local keyword, resolved just as the mount command
+resolves it. The shared check preserves skill/form, centaur, ownership,
+existing rider/mount, readiness and actual level restrictions. It does
+not load, transfer, charge or mount anyone; it does not allow NPC riders.
+
+Kennan keeps the original Warrior class 3 restrictions, prices, training,
+gear and stay commands. Sales now refuse an actual horse the buyer cannot
+ride. Refused payment is dropped as coins for the buyer to collect, just
+as in the existing refusal branches; it is not silently lost or given as
+an unusable carried money object. Normal mob-level variation remains,
+including the possibility of a level-101 horse for a level-100 buyer.
+
+The old interpreter does not count nested IF depth when skipping a false
+branch. Keep the revised purchase bodies flat: simple guard/refund/break
+clauses, load the horse, test it, then finish the sale. Do not nest a new
+ELSE-bearing check inside a branch that the old interpreter might skip.
+The interpreter itself was not broadly rewritten. Price/greeting/random
+programs and horse stay/snort programs remain. The successful stallion
+branch also uses drop coins, fixing the old literal 50000 command typo.
+
+Gryphon, the Weaver and the produce seller have no shop tables. Free
+samples are description flavour, not a giveaway program. This conversion
+does not invent their stock, prices, lessons or commercial services.
+Keep the working anvil, all nine actual shops and all six curricula.
+
+Su-Chi is Boss. Paradigm, Chancellor, elite Sumbasi footman and Sengir
+are Elite. Leviathan, mould demon, Cambyses, Chimera, quartz demon and
+the advanced high priest are Rare. The other 70 remain Common, including
+the high-level Headhunter, Kennan and Slayer. Rank HP factors apply once.
+Measurements are whole cm/kg/cm estimates unless stated by the author.
+HUGE remains separate from Large: ordinary big humans and horses do not
+automatically become giant-bodied. Unknown measurements remain zero.
+
+The ten portrait corrections retain their described identities and
+environments. The librarian's left hand was corrected to support her
+books naturally. The charger is a horse with saddle and leg armour.
+For media filenames, keep the north-west hyphen, trim the nine final room
+title periods, and copy existing art to the exact dd-gui names. Preserve
+all old aliases. The gallows/raccoon-dog name fixes also get matching
+copies. No room artwork regeneration or materials pass was made.
+
+There is no current matching Krondor .src. Use disposable semantic
+.are -> .src -> .are -> .src -> .are checks on Windows and Linux and keep
+the four current source exports unchanged. When a current real pair
+exists, update and test both together. From builder/scribe, syntax is:
+    python are2src.py --scribe scribe.pl input.are output.src
+    perl scribe.pl input.src output.are
+The same commands work on Linux (use python3 where appropriate).
+
+With this Krondor revision, conversion coverage becomes 149/153 areas
+(97.4%) and 3,895/4,131 definitions (94.3%) after verified merge. Before
+that verification, completed coverage stays 148/153 (96.7%) and 3,814/4,131
+(92.3%). Underdark, Demondium, bot_data and Sets remain. No materials pass.

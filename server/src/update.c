@@ -2477,6 +2477,9 @@ void char_update(void)
                                 continue;
                 }
 
+                if (ch->defensive_stench_ticks > 0)
+                        ch->defensive_stench_ticks--;
+
                 if (ch->backstab > 0)
                         ch->backstab--;
 
@@ -2492,7 +2495,20 @@ void char_update(void)
 
                 if (ch->position >= POS_STUNNED)
                 {
-                        int hit_change = hit_gain(ch);
+                        int burn = creature_sunlight_burn_damage(ch);
+                        int hit_change;
+
+                        /* Burning replaces regeneration, including at full health. */
+                        if (burn > 0)
+                        {
+                                act("$n burns in the sunlight!", ch, NULL, NULL, TO_ROOM);
+                                damage(ch, ch, burn, TYPE_UNDEFINED, FALSE);
+                                if (ch->deleted || !ch->in_room || ch->position == POS_DEAD)
+                                        continue;
+                                hit_change = 0;
+                        }
+                        else
+                                hit_change = hit_gain(ch);
 
                         if (ch->deleted)
                                 continue;
