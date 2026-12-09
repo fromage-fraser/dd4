@@ -21775,3 +21775,173 @@ With this Krondor revision, conversion coverage becomes 149/153 areas
 (97.4%) and 3,895/4,131 definitions (94.3%) after verified merge. Before
 that verification, completed coverage stays 148/153 (96.7%) and 3,814/4,131
 (92.3%). Underdark, Demondium, bot_data and Sets remain. No materials pass.
+
+== Demondium
+
+All 102 Demondium definitions now select a body species and archetype.
+The catalogue contains 45 body species, 789 archetypes, 75 internal traits
+and 159 Scribe special names. No new body species, trait IDs, special
+functions, ACT bits or area fields were introduced.
+
+Reuse the existing profiles where they fit. The seven creature additions are
+cavewight, sandgorgon, absorbing_protoplasm, wind_vortex, cleansing_flame,
+sacred_tree and dead_tree. These describe this area's authored creatures;
+they are not a reason to import every ability of another game's namesake.
+
+Cavewights are living eyeless humanoids here. They have a head, hands,
+legs and ordinary organs, retain blood, pain, mind and soul eligibility,
+and keep the two original poison roles and Amarth-stone items. The word
+wight alone does not make them undead. Their new profile adds no spell,
+paralysis, life drain or armour bonus. Drow use the existing magic and
+elf protections, including sunlight sensitivity. The black-magic dwarf
+uses ordinary dwarf, not automatic duergar. All four female dwarves stay
+female; a beard does not establish a different sex.
+
+Carak Atar is a large quadrupedal wolf, not a werewolf-shaped humanoid.
+Kano Thoron is a large eagle, but starts grounded/perched as described.
+The black hatchling is Medium and no longer HUGE; the young white dragon
+is Large and retains its authored HUGE. Both start grounded. Their acid
+and frost powers use the existing anatomical wrappers: the same original
+breaths need a usable head and respect head trauma, without new daily
+limits. Both young nagas have ordinary hearts and serpent anatomy, with
+no arms or legs; their original poison uses the existing bite wrapper.
+The rock slug has a real head and eyestalks and keeps its acid breath.
+
+Mist remains conscious and non-undead. Kemen Hith's floating eyes are
+individual anatomy, without inventing a human head or limbs. He keeps
+magical speech eligibility; ordinary mist remains mute. Consciousness,
+pain sensitivity and soul eligibility are separate properties.
+
+Sandgorgon is the described huge biped with fists, clawed feet and a tail.
+It has natural armour -10 and ordinary level-scaled melee. Giant-sized
+does not automatically mean giant family. There is no new petrification,
+breath, poison, rock throwing or summoning. The two actual giants use
+the existing generic giant profile and explicit measurements; no new
+subtype powers were invented.
+
+The wind vortex has no ordinary head, eyes, limbs, organs or corpse.
+It is Inorganic, Bloodless and ANALGIC, but retains mind and soul. It
+flies/passes doors and keeps its full original demon role. No extra
+lightning breath or elemental immunity was borrowed from air_demon.
+The protoplasmic ancient enemy is organic, conscious, Bloodless/ANALGIC
+and HUGE, with armour -4 and no separate organs or animal mouth. It
+keeps poison through spec_poison_contact, without a new acid, drain,
+automatic kill or head-dependent swallow power.
+
+The master of shadows uses conscious living_darkness, not an assumed
+undead caster or mindless object. Its dimensions remain unknown and
+its deliberately blank descriptions remain blank. Existing poison is
+contact poison rather than an impossible bite. The immaterial poisonous
+lost soul uses the same contact wrapper at its original full weight.
+
+The quasit regains a physical head, eyes, arms, legs and organs. The old
+copied headless/limbless inorganic package is removed; NoCorpse remains
+as its planar disappearance. Its existing quasit profile supplies Blink,
+Regenerator, armour -8, RES_MAGIC/RES_NONMAGIC and fire/cold/electricity
+immunity. Its pictured tail does not gain a new tail attack. No new
+poison, polymorph or summoned ally was added.
+
+Use the existing undead bodies for actual undead. Wraiths are conscious
+spirits with no ordinary organs. The spectral wraith and nightcrawler
+inherit the existing native drain/phasing role. Wraith soldiers and the
+commander keep full spec_guard instead, without mixing in a diluted
+wraith special. Three dancing wraiths are only 30 cm tall and keep their
+good alignment, NO_QUEST and different levels; explicitly disable the
+drain special. Passive departed souls reuse damned_soul physiology with
+semi_material phase and original speech eligibility. The internal profile
+name does not change alignment or mean a cleansed soul is damned.
+
+Ordinary mummies gain the existing fear/rot package and -7 armour, with
+its weapon resistances and fire/holy weaknesses. Armed attacks still do
+not transmit unarmed contact rot. The royal mummies retain their full
+original undead caster instead of inherited spec_mummy; a disabled
+special does not grant extra fear or rot. Ordinary skeletons retain the
+existing Mindless/SoulLess package and their different behaviour/gear.
+Living necromancers, Akmar, Iggy, Chaymi and Zarcnor are not automatically
+undead because of a title, place of origin or caster special. The female
+apprentice gains the existing undead-caster routine described by her
+visible magic. Six ritual acolytes/priests get no new combat routine.
+The red sorcerer gains Flying to match his and his hut's levitation text.
+
+Both Osiris versions use planar_avatar: conscious, soulful, Bloodless
+and ANALGIC, with no ordinary internal organs, but no automatic undeath
+or invulnerability. Their distinct full caster roles and Boss ranks stay.
+Thrasher uses greater_demon with wings, HUGE, armour -8, fire/cold
+resistance and electricity/poison immunity. Keep full spec_cast_archmage
+instead of the inherited demon special, all equipment and the original
+75-percent fight-trip program. No extra god immunity or army was added.
+
+Cleansing flame is actual ritual fire, not a hooded priest. It is built
+directly on elemental_being without using the old fire_elemental training
+example: no head, limbs or ordinary organs, no corpse, Inorganic,
+Bloodless/ANALGIC, fire immunity and cold/water vulnerability. Mind and
+soul eligibility remain. There is no new resurrection/reincarnation,
+healer shop, cleansing script or special attack.
+The sacred tree is conscious/soulful living wood, rooted, HUGE and
+Bloodless/ANALGIC, with a trunk rather than human limbs or organs. Armour
+is -8, fire vulnerability applies, and full spec_cast_cleric remains.
+Its prose does not create a new paid healer or automatic healing aura.
+The dead tree is genuinely decaying wood: ACT_OBJECT and explicitly
+Mindless, not undead or animated. Object rules provide no usable
+blood/pain/soul; armour is -4, with fire vulnerability and no active role.
+It remains unplaced. There was no materials pass.
+
+The rat's level30|512 really loaded as542 before normal level variation.
+History proves a 2022 tail edit changed the level line from30. The level
+is30 again and the tail belongs to anatomy. The green snake's old token
+4|8|32 is now plain44, preserving its effective level rather than guessing
+another value. Wraith soldier21579 loses only the wrong PET flag and
+undefined bit16; its sentinel/nonaggressive behaviour remains.
+
+Three existing weapons now represent attached natural attacks:
+  21561 Jaguar's fang: BODY_PART, weapon value[0] 1 (head).
+  21538 mummy's arm: BODY_PART and UNDEAD, value[0] 3 (arm).
+  21541 mummy's leg: BODY_PART and UNDEAD, value[0] 4 (leg).
+Keep TAKE, original flags, damage, attack verbs, affects and death loot.
+Two small variants, jaguar_body_weapon and mummy_body_weapon, inherit the
+existing parent traits and add only body_weapon_loot1. This scopes the
+approved detached-loot policy to those three mobs; all existing jaguar and
+mummy profiles remain unchanged. The catalogue therefore adds nine rows
+in total. Severed/dead weapons become ordinary loot without attachment
+flags, preserving their damage and undead provenance where applicable.
+Leg trauma follows the existing policy: no new attack restriction was
+added. It can still sever the leg weapon through normal targeting.
+The loose-item descriptions are still appropriate after severing. Test
+trauma severing, no accidental recreation/duplication, undead Regenerate
+restrictions and player use. The Swamp Lord's corpse club is a carried
+improvised weapon, not his own body part. Osiris's whip now has the whip
+keyword and matching floor text; sword remains a compatibility alias.
+
+The keeper's seven travel prices/outcomes and key price remain. Key21511
+opens eight matching exit records, not every door. It does not need a new
+universal-key rule. The first guardian's silver bullet and final escape
+spoon still work by exact object VNUM; an object need not have ITEM_KEY.
+The seventh portal deliberately returns the player and keeps the fee.
+Its two warnings now run through mpat $n mpechoat $n because the recipient
+has already moved to another room. No new refund or destination was added.
+
+Ranks are 78 Common, 12 Rare, nine Elite and three Boss. Existing special ranks remain;
+leaders/rulers/commander become Elite and individual guardians Rare.
+Rank HP factors apply once. Existing levels/combat inputs stay except
+the proven rat correction. Measurements are whole cm/kg/cm estimates;
+zero means unknown/no ordinary mass or unspecified length. Size Large
+and HUGE remain separate decisions.
+
+All original caps, placements, aggression/passivity, other equipment,
+services, 451 room flags/exits and unplaced definitions remain. Portrait
+and guardian-room edits keep existing identities/settings where possible.
+Four canonical filename copies retain Dead end... and Landslide! titles,
+punctuation and old aliases; do not rewrite titles just to avoid a dot.
+
+There is no current matching Demondium .src. Validate disposable semantic
+round trips in both directions on Windows and Linux, retain four unchanged
+source exports, and load the generated area in the native test world.
+When a real current pair exists, update/test both together. Syntax from
+builder/scribe is:
+    python are2src.py --scribe scribe.pl input.are output.src
+    perl scribe.pl input.src output.are
+On Linux use python3 where appropriate; Perl syntax is unchanged.
+
+After verified merge, coverage is 150/153 areas (98.0%) and 3,997/4,131
+definitions (96.8%). Before that verification, completed coverage stays
+149/153 areas (97.4%) and 3,895/4,131 definitions (94.3%). Underdark, bot_data and Sets remain.
