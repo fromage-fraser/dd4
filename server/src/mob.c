@@ -9085,6 +9085,97 @@ const struct mob_type mob_table[MAX_MOB] =
                 122, 150, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_cast_psionicist", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 220
+        },
+        /* These profiles keep Demondium's authored forms and roles. */
+        {
+                "cavewight", "humanoid", "icon1", "icon2",
+                0, 0,
+                BODY_NO_EYES | PART_EYE, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                180, 85, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "sandgorgon", "humanoid", "icon1", "icon2",
+                0, 0,
+                BODY_HUGE | PART_TAIL | PART_CLAWS, PART_CLAWS | PART_TAILATTACK,
+                0, 0, 0,
+                0, 0, 0, 0,
+                450, 1800, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 250
+        },
+        {
+                "absorbing_protoplasm", "amorphous_organism", "icon1", "icon2",
+                0, 0,
+                BODY_HUGE | BODY_ANALGIC, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                100, 800, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_poison_contact", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 400
+        },
+        {
+                "wind_vortex", "mysterious_being", "icon1", "icon2",
+                0, AFF_FLYING | AFF_PASS_DOOR,
+                BODY_BLOODLESS | BODY_ANALGIC, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                250, 0, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 150
+        },
+        {
+                "cleansing_flame", "elemental_being", "icon1", "icon2",
+                0, 0,
+                BODY_NO_HEAD | BODY_NO_EYES | BODY_NO_ARMS | BODY_NO_LEGS | BODY_NO_SPEECH | BODY_NO_CORPSE | BODY_BLOODLESS | BODY_ANALGIC, 0,
+                0, RES_COLD | RES_WATER, RES_FIRE,
+                0, 0, 0, 0,
+                150, 0, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 100
+        },
+        {
+                "sacred_tree", "plant", "icon1", "icon2",
+                0, 0,
+                BODY_HUGE | PART_TRUNK, 0,
+                0, RES_FIRE, 0,
+                0, 0, 0, 0,
+                1500, 20000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_cast_cleric", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "dead_tree", "plant", "icon1", "icon2",
+                ACT_OBJECT, AFF_MINDLESS,
+                BODY_HUGE | PART_TRUNK, 0,
+                0, RES_FIRE, 0,
+                0, 0, 0, 0,
+                800, 8000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "jaguar_body_weapon", "quadrupedal_mammal", "icon1", "icon2",
+                0, AFF_INFRARED | AFF_SNEAK | AFF_HIDE | AFF_SWIM,
+                PART_TAIL | PART_CLAWS | PART_FANGS | PART_PAWS, PART_CLAWS | PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                75, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 200
+        },
+        {
+                "mummy_body_weapon", "humanoid", "icon1", "icon2",
+                ACT_UNDEAD, 0,
+                BODY_BLOODLESS | BODY_ANALGIC, 0,
+                RES_BLUNT | RES_PIERCE | RES_SLASH | RES_DARK, RES_FIRE | RES_HOLY, RES_COLD | RES_POISON | RES_DRAIN | RES_SLEEP | RES_CHARM | RES_HOLD | RES_PARALYSIS,
+                0, 0, 0, 0,
+                175, 45, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_mummy", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
         }
 };
 
@@ -11418,6 +11509,31 @@ static const CREATURE_TRAIT_CHANGE krondor_warp_hound_traits[] =
         {CREATURE_TRAIT_DISPLACEMENT_MELEE_PENALTY, -2}
 };
 
+static const CREATURE_TRAIT_CHANGE demondium_sandgorgon_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -10}
+};
+static const CREATURE_TRAIT_CHANGE demondium_absorbing_protoplasm_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -4}
+};
+static const CREATURE_TRAIT_CHANGE demondium_sacred_tree_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -8}
+};
+static const CREATURE_TRAIT_CHANGE demondium_dead_tree_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -4}
+};
+static const CREATURE_TRAIT_CHANGE demondium_jaguar_body_weapon_traits[] =
+{
+        {CREATURE_TRAIT_BODY_WEAPON_LOOT, 1}
+};
+static const CREATURE_TRAIT_CHANGE demondium_mummy_body_weapon_traits[] =
+{
+        {CREATURE_TRAIT_BODY_WEAPON_LOOT, 1}
+};
+
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
         {"scarren", NULL, scarren_trait_changes, TRAIT_ITEMS(scarren_trait_changes)},
@@ -12041,6 +12157,12 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"drake_goat_chimera", NULL, krondor_drake_goat_chimera_traits, TRAIT_ITEMS(krondor_drake_goat_chimera_traits)},
         {"quartz_demon", NULL, krondor_quartz_demon_traits, TRAIT_ITEMS(krondor_quartz_demon_traits)},
         {"warp_hound", NULL, krondor_warp_hound_traits, TRAIT_ITEMS(krondor_warp_hound_traits)},
+        {"sandgorgon", NULL, demondium_sandgorgon_traits, TRAIT_ITEMS(demondium_sandgorgon_traits)},
+        {"absorbing_protoplasm", NULL, demondium_absorbing_protoplasm_traits, TRAIT_ITEMS(demondium_absorbing_protoplasm_traits)},
+        {"sacred_tree", NULL, demondium_sacred_tree_traits, TRAIT_ITEMS(demondium_sacred_tree_traits)},
+        {"dead_tree", NULL, demondium_dead_tree_traits, TRAIT_ITEMS(demondium_dead_tree_traits)},
+        {"jaguar_body_weapon", "jaguar", demondium_jaguar_body_weapon_traits, TRAIT_ITEMS(demondium_jaguar_body_weapon_traits)},
+        {"mummy_body_weapon", "mummy", demondium_mummy_body_weapon_traits, TRAIT_ITEMS(demondium_mummy_body_weapon_traits)},
         {NULL, NULL, NULL, 0}
 };
 

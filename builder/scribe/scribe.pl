@@ -215,6 +215,7 @@ my %mob_archetype = map { $_ => 1 } qw/
     enchanted_fabric_blob skeletal_unicorn crawling_insect_swarm moose
     floating_flesh_disk metal_deer dire_hyena aardwolf rat_swarm animated_ropes fungal_spore fungusaur tentacled_leviathan morris_worm mould_demon drake_goat_chimera quartz_demon gilded_icon warp_hound
     scaled_demon stomach_dragon stone_devil
+    cavewight sandgorgon absorbing_protoplasm wind_vortex cleansing_flame sacred_tree dead_tree jaguar_body_weapon mummy_body_weapon
 /;
 
 my %mob_act = (

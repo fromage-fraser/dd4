@@ -32,10 +32,13 @@ The lost adventurer stands here, completely clueless.
 The lost adventurer looks completely lost.
 He also looks half starved from lack of food.
 ~
-64|128 0 0 S
+192 0 0 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobWeight 65
+
 #21501
 spectral wraith~
 the spectral wraith~
@@ -44,10 +47,12 @@ The spectral wraith roams freely here.
 The spectral wraith is an insubstantial, almost invisible haunted figure of an
 adventurer who became lost here some hundreds of years ago.
 ~
-64|128 2|1048576 0 S
+192 1048578 0 S
 75 0 0 0d0+0 0d0+0
-2|16|64|256 0
+33554434 0
 8 8 1
+< wraith~ common~
+
 #21502
 goblin~
 the goblin~
@@ -55,10 +60,12 @@ The goblin mills about here.
 ~
 The goblin sees you and thinks dinner!
 ~
-2|4|64 0 -1000 S
+70 0 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< goblin~ common~
+
 #21503
 goblin~
 the goblin leader~
@@ -66,10 +73,14 @@ A tall goblin stands here yelling orders.
 ~
 This goblin looks pretty smart - for a goblin.
 ~
-2|64 0 -1000 S
+66 0 -1000 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< goblin~ elite~
+MobHeight 135
+MobWeight 38
+
 #21504
 goblin~
 the goblin~
@@ -77,10 +88,12 @@ The goblin is running around, following orders.
 ~
 The goblin glares at you with hunger in his eyes.
 ~
-2|4|64 0 -1000 S
+70 0 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< goblin~ common~
+
 #21505
 baby black dragon~
 the baby black dragon~
@@ -89,10 +102,12 @@ The baby black dragon is practicing her acid breath on the wall.
 The baby black dragon looks cute and not too strong, but watch out for that
 acid!
 ~
-64|128 0 0 S
+192 524288 0 S
 85 0 0 0d0+0 0d0+0
-4|32|128 0
+32 0
 8 8 2
+< black_dragon_hatchling~ common~
+
 #21506
 hound dog~
 the rabid dog~
@@ -100,10 +115,16 @@ The rabid dog is here foaming at the mouth.
 ~
 The rabid dog makes Cujo look friendly.
 ~
-4|32|64 0 -1000 S
+100 0 -1000 S
 45 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< dog~ common~
+MobHeight 65
+MobWeight 40
+MobLength 110
+MobSize 1
+
 #21507
 ghast~
 the ghast~
@@ -112,10 +133,12 @@ The ghastly ghast assails your senses.
 The ghastly ghast is a decaying creature of some kind, animated after death by
 some unknown power.
 ~
-64 1048576 -500 S
+64 0 -500 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< ghast~ common~
+
 #21508
 snake~
 the green snake~
@@ -123,10 +146,16 @@ The green snake slithers past your feet.
 ~
 This snake is actually a baby naga snake, the most deadly species of snake known.
 ~
-64|128 0 0 S
-4|8|32 0 0 0d0+0 0d0+0
-60|512 0
+192 0 0 S
+44 0 0 0d0+0 0d0+0
+160 0
 8 8 0
+< naga~ common~
+MobHeight 20
+MobWeight 5
+MobLength 150
+MobSize 0
+
 #21509
 troll~
 the troll~
@@ -138,6 +167,8 @@ The troll sees you and grins evilly.
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< troll~ common~
+
 #21510
 stray cat~
 the stray cat~
@@ -145,10 +176,14 @@ The stray cat prowls around here.
 ~
 The stray cat will eat anything, even you if you give it a chance!
 ~
-64|128 0 -1000 S
+192 0 -1000 S
 10 0 0 0d0+0 0d0+0
-4|32 0
+0 0
 8 8 2
+< domestic_cat~ common~
+MobHeight 25
+MobLength 45
+
 #21511
 small rat~
 the small rat~
@@ -156,10 +191,12 @@ The small rat scurries around.
 ~
 The small rat lives on the detritus of the pits.
 ~
-4|32 0 -1000 S
+36 0 -1000 S
 30 0 0 0d0+0 0d0+0
-36 0
+0 0
 8 8 1
+< rat~ common~
+
 #21512
 large rat~
 the large rat~
@@ -167,10 +204,12 @@ The large rat nibbles on your boots.
 ~
 The large rat will eat anything that moves, including you!
 ~
-4|32 0 -1000 S
-30|512 0 0 0d0+0 0d0+0
-36 0
+36 0 -1000 S
+30 0 0 0d0+0 0d0+0
+0 0
 8 8 1
+< giant_rat~ common~
+
 #21513
 carak atar~
 Carak Atar~
@@ -178,10 +217,16 @@ Carak Atar the Wolf Father stands here appraising you coolly.
 ~
 Carak Atar is the father of all wolves, his lupine form hulks over you.
 ~
-2|64 128 -250 S
+66 128 -250 S
 77 0 0 0d0+0 0d0+0
-4|32 0
+0 0
 8 8 1
+< wolf~ rare~
+MobHeight 150
+MobWeight 180
+MobLength 260
+MobSize 2
+
 #21514
 bragol sereg~
 Bragol Sereg~
@@ -190,22 +235,30 @@ Bragol Sereg crouches in a corner.
 Bragol Sereg is a deadly fast dark elf.  He is swift and deadly, limber and
 light, sudden death.
 ~
-2|64 128 -125 S
+66 128 -125 S
 88 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< drow~ rare~
+MobHeight 175
+MobWeight 60
+
 #21515
 kemen hith~
 Kemen Hith~
-Kemen Hith rises from the floor to great you.
+Kemen Hith rises from the floor to greet you.
 ~
 Kemen Hith, the earth mist rises from the ground
 and confidently stares you in the eye.
 ~
-2|64 128 -50 S
+66 1048704 -50 S
 89 0 0 0d0+0 0d0+0
-4|8|16|64 0
+33554466 0
 8 8 1
+< mistling~ rare~
+MobHeight 180
+MobLength 150
+
 #21516
 kano thoron~
 Kano Thoron~
@@ -213,10 +266,16 @@ Kano Thoron the great black eagle is perched here.
 ~
 Kano Thoron the eagle lord glares back at you!
 ~
-2|64 128 0 S
+66 524416 0 S
 80 0 0 0d0+0 0d0+0
-4|32 0
+0 0
 8 8 1
+< eagle~ rare~
+MobHeight 120
+MobWeight 25
+MobLength 160
+MobSize 1
+
 #21517
 wolf black~
 the black wolf~
@@ -224,10 +283,12 @@ The black wolf prowls around here.
 ~
 The black wolf growls at you and attacks!
 ~
-4|32|64|128 0 0 S
+228 0 0 S
 20 0 0 0d0+0 0d0+0
-4|32|512 0
+0 0
 8 8 0
+< wolf~ common~
+
 #21518
 elf dark~
 the dark elf~
@@ -239,6 +300,8 @@ This dark elf has turned to evil, black arts in search of power.
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< drow~ common~
+
 #21519
 mist~
 the mist~
@@ -246,10 +309,14 @@ The mist floats slowly by.
 ~
 The mist is insubstantial...but alive!
 ~
-64 0 0 S
+64 1048576 0 S
 70 0 0 0d0+0 0d0+0
-16|32|64 0
+0 0
 8 8 0
+< mistling~ common~
+MobHeight 100
+MobLength 180
+
 #21520
 dwarf~
 the dwarf~
@@ -257,10 +324,12 @@ The stout dwarf is here digging deeper and deeper.
 ~
 The dwarf stops swinging his pick at the floor and swings at you instead!
 ~
-2|64 0 -50 S
+66 0 -50 S
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< dwarf~ common~
+
 #21521
 dark dwarf~
 the dark dwarf~
@@ -268,10 +337,12 @@ The dark dwarf is here, using black magic to find the hidden banes.
 ~
 The dark dwarf has turned to the black arts.
 ~
-2|64 0 -125 S
+66 0 -125 S
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< dwarf~ common~
+
 #21522
 dwarf mine leader~
 the dwarf mine leader~
@@ -279,10 +350,14 @@ The dwarf mine leader is here, leading.
 ~
 The dwarf mine leader got to his position by being tough, and smart.
 ~
-2|64 0 -115 S
+66 0 -115 S
 73 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< dwarf~ elite~
+MobHeight 140
+MobWeight 85
+
 #21523
 dwarf~
 the dwarf~
@@ -291,10 +366,12 @@ The dwarf works hard at digging a hole.
 The dwarf seems to have one purpose in life...to
 dig holes.
 ~
-2|64 0 0 S
+66 0 0 S
 71 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< dwarf~ common~
+
 #21524
 young white dragon~
 the young white dragon~
@@ -303,10 +380,12 @@ The young white dragon is here, radiating coldness.
 The dragon glares at you icily.  Crystallized ice forms all
 over its body.
 ~
-64 0 0 S
+64 524288 0 S
 75 0 0 0d0+0 0d0+0
-4|32|128|512 0
+160 0
 8 8 2
+< young_white_dragon~ common~
+
 #21525
 troll~
 the large troll~
@@ -318,6 +397,10 @@ The large troll grunts and swings at you.
 78 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< troll~ common~
+MobHeight 320
+MobWeight 320
+
 #21526
 drunk dwarf~
 the drunk dwarf~
@@ -325,10 +408,12 @@ The dwarf is staggering around in circles here.
 ~
 This dwarf is totally and utterly DRUNK!
 ~
-4|64|128 0 -125 S
+196 0 -125 S
 66 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< dwarf~ common~
+
 #21527
 baby naga~
 the baby naga~
@@ -336,10 +421,16 @@ The baby black naga slithers across the floor.
 ~
 The baby black naga is kinda cute...for a snake.
 ~
-64|128 0 0 S
+192 0 0 S
 65 0 0 0d0+0 0d0+0
-4|8|32|512 0
+160 0
 8 8 1
+< naga~ common~
+MobHeight 40
+MobWeight 15
+MobLength 240
+MobSize 1
+
 #21528
 giant~
 the giant~
@@ -348,10 +439,15 @@ The giant crawls through the tunnels on his hands and knees.
 The giant is too tall to fit in the mines,
 and he doesn't seem to be too pleased about it.
 ~
-64|128 0 -125 S
+192 0 -125 S
 78 0 0 0d0+0 0d0+0
 128 0
 8 8 1
+< giant~ common~
+MobHeight 490
+MobWeight 2050
+MobSize 2
+
 #21529
 apprentice psionic~
 the apprentice psionic~
@@ -360,10 +456,12 @@ The apprentice psionic is levitating here in the lotus position.
 The apprentice psionic stares deep into your eyes, and you feel your willpower
 draining away!
 ~
-64 2|8|524288 -300 S
+64 524298 -300 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #21530
 apprentice necromancer~
 the apprentice necromancer~
@@ -372,10 +470,12 @@ The apprentice necromancer stands over an animated corpse.
 The necromancer cackles madly and turns towards you, magical energies flying
 from her fingertips!
 ~
-64 2|8 -1000 S
+64 10 -1000 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+
 #21531
 cavewight~
 the cavewight~
@@ -385,24 +485,28 @@ The cavewight is pitch black, and has no eyes from living its entire life
 underground. The cavewight is evil and insane, but holds strange magical
 powers...
 ~
-2|64 2|8 -1000 S
+66 10 -1000 S
 77 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< cavewight~ common~
+
 #21532
 cavewight~
 the cavewight~
 The cavewight cackles and brandishes an evil bane at you.
 ~
-This cavewight has long known the secrets of the rocks all around you has a
+This cavewight has long known the secrets of the rocks all around you and has a
 fragment of the Amarth stone, a bane of unimaginable power that was destroyed
 and scattered many centuries ago.  Just the small fragment the cavewight holds
 radiates powers that you can not even begin to imagine.
 ~
-2|64 8|32768|65536 -1000 S
+66 98312 -1000 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< cavewight~ common~
+
 #21533
 animated skeleton~
 the animated skeleton~
@@ -411,10 +515,12 @@ The animated skeleton of a lost adventurer rattles around.
 The skeleton has been animated by evil arts, cursing it to wander forever
 seeking death for others.
 ~
-32|64 0 0 S
+96 0 0 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< skeleton~ common~
+
 #21534
 skeletal warrior~
 the skeletal warrior~
@@ -427,6 +533,8 @@ here forever....
 68 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< skeleton~ common~
+
 #21535
 rock slug~
 the rock slug~
@@ -435,10 +543,12 @@ The rock slug is here, chewing on the wall.
 The rock slug doesn't seem to notice you, but you feel it must be pretty
 powerful to be able to dissolve the walls so easily.
 ~
-64|128 0 0 S
+192 0 0 S
 70 0 0 0d0+0 0d0+0
-4|8|32 0
+0 0
 8 8 0
+< rock_slug~ common~
+
 #21536
 petty dwarf~
 the petty dwarf~
@@ -450,6 +560,8 @@ The petty dwarf eyes your money pouch greedily.
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< dwarf~ common~
+
 #21537
 rice paddy worker~
 the rice paddy worker~
@@ -458,10 +570,12 @@ The rice paddy worker is totally lost.
 The rice paddy worker entered the shrine some while ago, and has been lost
 here ever since.
 ~
-64|128 0 0 S
+192 0 0 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #21538
 orc~
 the orc~
@@ -470,10 +584,12 @@ The twisted orc glares at you.
 The orc is a twisted creature made by using evil arts and powers on natural
 creatures.
 ~
-64|128 0 0 S
+192 0 0 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< orc~ common~
+
 #21539
 goblin~
 the goblin~
@@ -486,6 +602,8 @@ of security.
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< goblin~ common~
+
 #21540
 Ered Wethrin~
 Ered Wethrin~
@@ -494,10 +612,14 @@ Ered Wethrin, the shadow master is here.
 Ered Wethrin is a sub lieutenant of the cult of Thrasher, assigned to watch
 over the mines and report all that happens.
 ~
-2|64 2|8|128|512|8192|32768|65536 -1000 S
+66 107146 -1000 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ rare~
+MobHeight 180
+MobWeight 80
+
 #21541
 portal keeper~
 the portal keeper~
@@ -505,7 +627,7 @@ The portal keeper stands here, controlling access to the portals.
 ~
 The portal keeper has the power to open any of the portals here for you.
 ~
-2|64 8|32|8388608 0 S
+66 8388648 0 S
 999 0 0 0d0+0 0d0+0
 0 0
 8 8 0
@@ -534,8 +656,8 @@ say Thank you for your business!
 mptrans $n 21901
 mpat $n mpforce $n look
 emote has transferred $n to the Seventh Level of Demondium
-mpechoat $n Thrasher says 'I will not have you entering my domain in this way!!'
-mpechoat $n A huge hand grabs you and throws you back to where you came from!
+mpat $n mpechoat $n Thrasher says 'I will not have you entering my domain in this way!!'
+mpat $n mpechoat $n A huge hand grabs you and throws you back to where you came from!
 mpat $n mptrans $n 21644
 mpforce $n look
 say ACK!
@@ -575,10 +697,13 @@ mptrans $n 21522
 mpat $n say Bye $n.
 ~
 >speech_prog p refund~
-say Refund? I have not head of that word before.
+say Refund? I have not heard of that word before.
 snicker
 ~
 |
+< medium_humanoid~ common~
+MobHeight 180
+
 #21542
 swamp ogre~
 the swamp ogre~
@@ -586,7 +711,7 @@ The swamp ogre emerges from the mists.
 ~
 The swamp ogre is huge, over 11 feet tall, and he has muscles on his muscles.
 ~
-32|64 0 0 S
+96 0 0 S
 75 0 0 0d0+0 0d0+0
 128 0
 8 8 1
@@ -594,6 +719,10 @@ The swamp ogre is huge, over 11 feet tall, and he has muscles on his muscles.
 fart $n
 ~
 |
+< ogre~ common~
+MobHeight 340
+MobWeight 450
+
 #21543
 swamp thing~
 the swamp thing~
@@ -601,10 +730,16 @@ The swamp thing slithers around stealthily.
 ~
 The swamp thing is like a huge snake, or at least the part that you can see is...
 ~
-32|64 32768|65536 0 S
+96 98304 0 S
 68 0 0 0d0+0 0d0+0
-4|8|32 0
+128 0
 8 8 0
+< snake~ common~
+MobHeight 100
+MobWeight 180
+MobLength 700
+MobSize 2
+
 #21544
 bog dweller~
 the bog dweller~
@@ -612,10 +747,12 @@ The bog dweller sifts through the decay in search of food.
 ~
 The bog dweller looks like a reject from an evil magic experiment gone wrong.
 ~
-4|64 0 -1000 S
+68 0 -1000 S
 65 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< mutant_humanoid~ common~
+
 #21545
 swamp lord~
 the Swamp Lord~
@@ -625,10 +762,14 @@ The Swamp Lord is bigger than Jabba, and uglier than a mutant beastly
 fido...and stronger than the executioner.  He does not seem to like you
 intruding upon his domain.
 ~
-2|32|64 8 -1000 S
+98 8 -1000 S
 78 0 0 0d0+0 0d0+0
 128 0
 8 8 1
+< mutant_humanoid~ elite~
+MobHeight 350
+MobWeight 1600
+
 #21546
 Aros~
 Aros~
@@ -636,10 +777,14 @@ Aros smiles brightly at you.
 ~
 Aros smiles at you and asks you what you would like to order.
 ~
-2|64|2048 8|32|128|512|8192 1000 S
+2114 8872 1000 S
 85 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+MobHeight 170
+MobWeight 80
+
 #21547
 nomad~
 the nomad~
@@ -651,6 +796,8 @@ The nomad has lived his entire life under this harsh sun and looks like old leat
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #21548
 bedouin~
 the bedouin~
@@ -663,6 +810,8 @@ all his life.
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #21549
 camel~
 the camel~
@@ -670,10 +819,12 @@ The camel looks warily at you.
 ~
 The camel is very wary of strangers.
 ~
-2|32|64 0 0 S
+98 0 0 S
 38 0 0 0d0+0 0d0+0
-4|32 0
+0 0
 8 8 0
+< camel~ common~
+
 #21550
 lawrence traveller arabia~
 the traveller~
@@ -682,10 +833,12 @@ The weathered traveller stands here looking at you.
 The man looks as if he has spent his entire life travelling these deserts and
 knows them well.
 ~
-2|64 8|128|8192 1000 S
+66 8328 1000 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #21551
 nomad~
 the nomad~
@@ -693,10 +846,12 @@ The nomad stands here watching you suspiciously.
 ~
 The nomad is naturally suspicious of strangers wandering around his campsite.
 ~
-2|64 0 -1000 S
+66 0 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #21552
 nomad guard~
 the nomad guard~
@@ -704,10 +859,12 @@ The nomad guard protects his leader from harm.
 ~
 The guard yells a bloodcurdling warcry and attacks!
 ~
-2|32|64 0 400 S
+98 0 400 S
 71 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #21553
 bedouin~
 the bedouin~
@@ -715,10 +872,12 @@ The bedouin stands here, feeding his camel.
 ~
 The bedouin looks back at you with suspicion.
 ~
-2|64 0 0 S
+66 0 0 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #21554
 bedouin guard~
 the bedouin guard~
@@ -726,10 +885,12 @@ The bedouin guard is protecting his leader.
 ~
 The guard screams at you and attacks!
 ~
-2|32|64 0 0 S
+98 0 0 S
 71 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #21555
 nomad leader~
 the nomad leader~
@@ -737,10 +898,14 @@ The nomad leader is here planning an attack on the bedouins.
 ~
 The nomad leader looks at you then ignores you.
 ~
-2|64 0 -1000 S
+66 0 -1000 S
 77 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ elite~
+MobHeight 180
+MobWeight 85
+
 #21556
 harem girl~
 the harem girl~
@@ -749,10 +914,12 @@ The harem girl flutters her eyelashes at you seductively.
 The harem girl is very beautiful, and scantily dressed.  She belongs to the
 leader, but perhaps you should make her yours instead?
 ~
-2|64|128 0 0 S
+194 0 0 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+
 #21557
 bedouin leader~
 the bedouin leader~
@@ -761,23 +928,29 @@ The bedouin leader stands here, planning his attack on the nomads.
 The bedouin leader looks up briefly, but ignores
 you.
 ~
-2|64 0 -1000 S
+66 0 -1000 S
 77 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ elite~
+MobHeight 180
+MobWeight 85
+
 #21558
 sandgorgon~
 the sandgorgon~
 A mighty sandgorgon stands in front of you, its huge fists poised to attack.
 ~
 The sandgorgon is the size of a giant, but looks far stronger. It has huge
-fists and meaty arms. It stands on two strong legs with viscous claws, and
+fists and meaty arms. It stands on two strong legs with vicious claws, and
 uses its tail for balance and attack.
 ~
-2|32|64 8|32|512|8192|32768|65536 -1000 S
+98 107048 -1000 S
 75 0 0 0d0+0 0d0+0
-128 0
+0 0
 8 8 0
+< sandgorgon~ rare~
+
 #21559
 osiris~
 Osiris~
@@ -786,11 +959,14 @@ Osiris stands here watching over the Underworld.
 Osiris is the protector of the Underworld, and as such knows everything that
 happens or has happened here. Perhaps he may be able to help you.
 ~
-2|64 8|32|128 1000 S
+66 168 1000 S
 90 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ boss~
+< planar_avatar~ boss~
+MobHeight 220
+MobSize 2
+
 #21560
 pharaoh undead~
 the undead pharaoh~
@@ -799,10 +975,14 @@ The undead pharaoh is angry you disturbed his rest.
 The undead pharaoh has been sleeping here for thousands of years and now you
 have disturbed him and he is not very happy about it.
 ~
-2|32|64 8|32|128 -1000 S
+98 168 -1000 S
 79 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< mummy~ elite~
+MobHeight 180
+MobWeight 55
+
 #21561
 queen undead~
 the undead queen~
@@ -811,10 +991,13 @@ The undead queen rises from her tomb.
 The undead queen has been sleeping here for thousands of years and now you
 have disturbed her and she is not very happy about it.
 ~
-2|32|64 8|32|128 -1000 S
+98 168 -1000 S
 79 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< mummy~ elite~
+MobHeight 170
+
 #21562
 osiris~
 Osiris~
@@ -823,11 +1006,14 @@ Osiris is here, judging your soul.
 Osiris is the protector of this realm.  He also decides where the souls that
 come through here will go next.  What will he decide about you?
 ~
-2|32|64 8|32|128 1000 S
+98 168 1000 S
 90 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ boss~
+< planar_avatar~ boss~
+MobHeight 220
+MobSize 2
+
 #21563
 mummy~
 the mummy~
@@ -839,18 +1025,22 @@ The mummy is thousands of years old, and covered in rotting bandages.
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< mummy_body_weapon~ common~
+
 #21564
 servant undead~
 the undead servant~
-The undead servant protects its masters belongings.
+The undead servant protects its master's belongings.
 ~
 The undead servant was killed and mummified when its master died so that it
 could protect its master's treasures in the Underworld.
 ~
-2|32|64 0 -1000 S
+98 0 -1000 S
 75 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< mummy~ common~
+
 #21565
 lost soul~
 the lost soul~
@@ -861,8 +1051,12 @@ forever...
 ~
 64 0 0 S
 65 0 0 0d0+0 0d0+0
-16|64 0
+32 0
 8 8 0
+< damned_soul~ common~
+MobHeight 170
+MobGhostPhase semi_material
+
 #21566
 lost soul~
 the lost soul~
@@ -870,10 +1064,13 @@ The lost soul is trapped in limbo.
 ~
 The lost soul has been trapped in limbo for thousands of years.
 ~
-32|64 0 -1000 S
-16|64 0 0 0d0+0 0d0+0
-0 0
+96 0 -1000 S
+80 0 0 0d0+0 0d0+0
+32 0
 8 8 0
+< damned_soul~ common~
+MobGhostPhase semi_material
+
 #21567
 mummy~
 the mummy~
@@ -881,10 +1078,12 @@ The mummy stands in the corner.
 ~
 The mummy has been standing here for thousands of years.
 ~
-2|64 0 -1000 S
+66 0 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< mummy_body_weapon~ common~
+
 #21568
 wind demon~
 the wind demon~
@@ -893,10 +1092,12 @@ A small twisting tornado rushes towards you!
 This is a wind demon, originally a being of chaos, but it has been controlled
 by dark dark magic and set here to stop anyone from entering the mountain.
 ~
-2|32|64 8|32 -1000 S
+98 40 -1000 S
 75 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|64|256 0
+0 0
 8 8 0
+< wind_vortex~ common~
+
 #21569
 quasit~
 the quasit~
@@ -905,10 +1106,12 @@ The quasit blinks in and out of this dimension.
 The quasit is blacker than black, and has the ability to blink in and out of
 other dimensions at will.
 ~
-2|32|64 2|8|32 0 S
+98 42 0 S
 75 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|64|256 0
+2147483712 0
 8 8 1
+< quasit~ common~
+
 #21570
 nightcrawler~
 the nightcrawler~
@@ -917,10 +1120,12 @@ The nightcrawler crawls in the night.
 The nightcrawler is an evil powerful wraith. Dead for at least 1000 years it
 seeks to destroy any life forms it encounters.
 ~
-2|32|64 2|8|32 -1000 S
+98 42 -1000 S
 75 0 0 0d0+0 0d0+0
-2|16|64|256 0
+33554434 0
 8 8 1
+< wraith~ common~
+
 #21571
 evil iggy~
 evil Iggy~
@@ -929,10 +1134,12 @@ Evil Iggy insults your mother.
 Evil Iggy is like the playground bully, except this is not any playground you
 would let your kids play in.
 ~
-2|64 2|8|32|128|512|8192 -1000 S
+66 8874 -1000 S
 80 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
 #21572
 akmar~
 Akmar~
@@ -941,11 +1148,14 @@ Akmar the Dark Knight looks at you and laughs.
 Akmar is the first guardian of the hall of Thrasher.  He once was chief deputy
 under Redferne, but came here after being bewitched by Primus.
 ~
-2|64 8|32|128|512|8192 -1000 S
+66 8872 -1000 S
 90 0 0 0d0+0 0d0+0
 0 0
 8 8 1
-< reserved~ elite~
+< medium_humanoid~ elite~
+MobHeight 190
+MobWeight 100
+
 #21573
 chaymi~
 Chaymi~
@@ -954,11 +1164,13 @@ Chaymi the priestess of Hell glares at you.
 Chaymi is a powerful priestess from the region of Hell who was sent here to
 teach black magic to the followers of Thrasher.
 ~
-2|64 8|32|128|512|8192|524288 -1000 S
+66 533160 -1000 S
 85 0 0 0d0+0 0d0+0
 0 0
 8 8 2
-< reserved~ rare~
+< medium_humanoid~ rare~
+MobWeight 65
+
 #21574
 jaguar~
 Jaguar~
@@ -967,11 +1179,12 @@ The master of disguise prowls around here.
 Jaguar is the master of disguise, and appears to be a large feline with huge
 fangs and claws.  Maybe it is a disguise.  Then again maybe not.
 ~
-2|64 8|32|128|512|8192 -1000 S
+66 8360 -1000 S
 87 0 0 0d0+0 0d0+0
-4|32 0
+0 0
 8 8 1
-< reserved~ rare~
+< jaguar_body_weapon~ rare~
+
 #21575
 shadow master~
 the master of shadows~
@@ -979,10 +1192,13 @@ the master of shadows~
 ~
 
 ~
-2|64 2|8|32|128|512|8192|32768|65536 -1000 S
+66 107178 -1000 S
 93 0 0 0d0+0 0d0+0
-1|2|4|8|32|64|256 0
+0 0
 8 8 1
+< living_darkness~ rare~
+MobLength 0
+
 #21576
 ancient enemy~
 the ancient enemy~
@@ -991,10 +1207,12 @@ A huge ancient protoplasmic blob covers the floor.
 The ancient enemy is a protoplasmic blob that feeds by absorbing its prey.
 Right now it looks very hungry.
 ~
-2|64 8|32|128|512|8192 -1000 S
+66 8872 -1000 S
 84 0 0 0d0+0 0d0+0
-1|2|4|8|32 0
+0 0
 8 8 0
+< absorbing_protoplasm~ rare~
+
 #21577
 zrack spirit~
 the undead spirit of Zrack~
@@ -1004,10 +1222,14 @@ Zrack was once a mighty mage, and he along with Absulom was responsible for
 banishing Thrasher to Demondium.  But Thrasher has enslaved his soul for
 eternity and forced him into eternal servitude.
 ~
-2|64 2|8|32|128|256|512|8192 -1000 S
+66 9130 -1000 S
 75 0 0 0d0+0 0d0+0
-16|64 0
+32 0
 8 8 1
+< damned_soul~ rare~
+MobHeight 180
+MobGhostPhase semi_material
+
 #21578
 zarcnor~
 Zarcnor the mage~
@@ -1016,10 +1238,13 @@ Zarcnor the mage cackles at you with insane glee!
 Zarcnor the mage took over from Zrack, but has been corrupted - not by
 Thrasher, but by someone else.  He now serves Thrasher willingly.
 ~
-2|64 8|32|128|512|8192 -1000 S
+66 8872 -1000 S
 76 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ rare~
+MobWeight 65
+
 #21579
 wraith soldier~
 the wraith soldier~
@@ -1028,10 +1253,12 @@ The wraith patrols the tunnels of the netherworld.
 The wraith has been enslaved and corrupted. Now it patrols the tunnels of the
 netherworld seeking out intruders.
 ~
-2|16|64|256 0 -1000 S
+66 0 -1000 S
 75 0 0 0d0+0 0d0+0
-64 0
+0 0
 8 8 0
+< wraith~ common~
+
 #21580
 raver~
 the raver~
@@ -1040,10 +1267,12 @@ The raver careens madly towards you!
 The raver is insane and evil. Driven by a hunger for flesh that it does not
 often get a chance to feed, it has smelt you out and hunted you down.
 ~
-32|64 0 -1000 S
+96 0 -1000 S
 80 0 0 0d0+0 0d0+0
 0 0
 8 8 0
+< medium_humanoid~ common~
+
 #21581
 berserker~
 the berserker~
@@ -1052,10 +1281,15 @@ The berserker crushes rocks on his forehead.
 The berserker is a corrupted giant, now truly insane and full of hatred. So
 much hatred that it is enraged by the mere sight of living creatures.
 ~
-32|64 0 -1000 S
+96 0 -1000 S
 77 0 0 0d0+0 0d0+0
-0 0
+128 0
 8 8 1
+< giant~ common~
+MobHeight 490
+MobWeight 2050
+MobSize 2
+
 #21582
 wraith commander~
 the wraith commander~
@@ -1064,10 +1298,13 @@ The wraith commander silently directs his troops.
 The wraith commander is a powerful wraith, placed in charge of a platoon of
 wraith soldiers and charged with protecting the tunnels from intruders.
 ~
-32|64 8|32|8192|32768|65536 -1000 S
+96 106536 -1000 S
 79 0 0 0d0+0 0d0+0
-2|16|64|256 0
+33554434 0
 8 8 1
+< wraith~ elite~
+MobHeight 185
+
 #21583
 dancing wraith~
 the dancing wraith~
@@ -1075,10 +1312,14 @@ The wraith dances from place to place.
 ~
 The wraith dances from place to place in some unfathomable pattern.
 ~
-2|64|512 0 1000 S
+578 0 1000 S
 30 0 0 0d0+0 0d0+0
-2|16|64|256 0
+33554434 0
 8 8 0
+< wraith~ common~
+MobHeight 30
+MobSize 0
+
 #21584
 dancing wraith~
 the dancing wraith~
@@ -1086,10 +1327,14 @@ The wraith flickers, twists and spins.
 ~
 The wraith dances in an unfathomable pattern.
 ~
-2|64|512 0 1000 S
+578 0 1000 S
 30 0 0 0d0+0 0d0+0
-2|16|64|256 0
+33554434 0
 8 8 0
+< wraith~ common~
+MobHeight 30
+MobSize 0
+
 #21585
 wraith~
 the dancing wraith~
@@ -1097,10 +1342,14 @@ The wraith flickers and changes colour.
 ~
 The wraith is dancing in an unfathomable pattern.
 ~
-2|64|512 0 1000 S
+578 0 1000 S
 10 0 0 0d0+0 0d0+0
-2|16|64|256 0
+33554434 0
 8 8 0
+< wraith~ common~
+MobHeight 30
+MobSize 0
+
 #21586
 soul~
 the soul~
@@ -1109,10 +1358,14 @@ The soul awaits cleansing.
 The soul has been judged and now awaits cleansing and the ultimate reward -
 reincarnation.
 ~
-2|64|512 0 0 S
+578 0 0 S
 30 0 0 0d0+0 0d0+0
-2|16|64|256 0
+33554466 0
 8 8 0
+< damned_soul~ common~
+MobHeight 170
+MobGhostPhase semi_material
+
 #21587
 soul~
 the cleansed soul~
@@ -1120,10 +1373,14 @@ The cleansed soul awaits reincarnation.
 ~
 The soul is pure white and awaits reincarnation.
 ~
-2|64|512 0 0 S
+578 0 0 S
 30 0 0 0d0+0 0d0+0
-2|16|64|256 0
+33554466 0
 8 8 0
+< damned_soul~ common~
+MobHeight 170
+MobGhostPhase semi_material
+
 #21588
 cleaner~
 the cleaner of souls~
@@ -1132,10 +1389,12 @@ The fire of cleansing burns brightly.
 The fire is used to cleanse souls so that they may pass back into the land of
 the living.
 ~
-2|64|512 0 1000 S
+578 0 1000 S
 30 0 0 0d0+0 0d0+0
-2|16|64|256 0
+0 0
 8 8 0
+< cleansing_flame~ common~
+
 #21589
 tree law~
 the tree of law~
@@ -1145,10 +1404,12 @@ The tree of law is ancient, as old as the land itself.  It is the source of
 vitality and healing powers for all the land.  Just being in its aura makes
 you feel good.
 ~
-2|64 8|32 1000 S
+66 40 1000 S
 100 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|128 0
+0 0
 8 8 0
+< sacred_tree~ common~
+
 #21590
 red sorcerer~
 the red sorcerer~
@@ -1156,10 +1417,14 @@ The red sorcerer levitates in mid air.
 ~
 The red sorcerer looks at you benignly.  'How may I help you?' he says.
 ~
-2|64 8|32|128|8192 1000 S
+66 532648 1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 155
+MobWeight 50
+
 #21591
 acolyte red~
 the red acolyte~
@@ -1168,10 +1433,12 @@ The red robed acolyte of Thrasher spits curses.
 The red robed acolyte spits curses and invocations to make the sacrifice more
 powerful.
 ~
-2|64 8|32 -1000 S
+66 40 -1000 S
 70 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #21592
 acolyte yellow~
 the yellow acolyte~
@@ -1180,10 +1447,12 @@ The yellow robed acolyte holds down the sacrifice victim.
 The yellow robed acolyte holds down the pretty sacrifice victim and glares at
 her with mad lust in his eyes.
 ~
-2|64 8|32 -1000 S
+66 40 -1000 S
 69 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #21593
 acolyte black~
 the black acolyte~
@@ -1192,10 +1461,12 @@ The black robed acolyte prepares to make the sacrifice to Thrasher.
 The black robed acolyte is preparing for the final gory moment of sacrifice.
 He raises a bloodied cursed spike above his head...
 ~
-2|64 8|32 -1000 S
+66 40 -1000 S
 69 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #21594
 priest red~
 the red priest~
@@ -1204,10 +1475,12 @@ The red robed priest stands here spitting curses.
 The red robed priest spits curses and invocations to make the sacrifice more
 powerful.
 ~
-2|64 8|32 -1000 S
+66 40 -1000 S
 69 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #21595
 priest yellow~
 the yellow priest~
@@ -1216,10 +1489,12 @@ The yellow robed priest holds down the sacrifice victim.
 The yellow robed priest holds down the pretty sacrifice victim and glares at
 her with mad lust in his eyes.
 ~
-2|64 8|32 -1000 S
+66 40 -1000 S
 69 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #21596
 priest black~
 the black priest~
@@ -1228,10 +1503,12 @@ The black robed priest prepares to make the sacrifice.
 The black robed priest is preparing for the final gory moment of sacrifice.
 He raises a bloodied cursed spike above his head...
 ~
-2|64 8|32 -1000 S
+66 40 -1000 S
 69 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
 #21597
 victim sacrifice~
 the sacrifice victim~
@@ -1240,10 +1517,14 @@ A very pretty girl is tied to the sacrificial table.
 She is very beautiful, only 21, and destined to be a victim on Thrashers
 sacrificial tables.
 ~
-2|64|512 0 1000 S
+578 0 1000 S
 21 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+MobHeight 165
+MobWeight 55
+
 #21598
 victim sacrifice~
 the sacrifice victim~
@@ -1257,10 +1538,14 @@ did not get to flee..." With that she breaks down into uncontrollable
 weeping and you motion to the black priest to get on with it just to shut her
 up.
 ~
-2|64|512 0 1000 S
+578 0 1000 S
 21 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+MobHeight 165
+MobWeight 55
+
 #21599
 recruiter~
 the cult recruiter~
@@ -1270,10 +1555,14 @@ The cult recruiter uses all the old tricks and some new ones too.  Brain
 washing, torture, starvation and much much more are the stock tools of this
 unholy fiend.
 ~
-2|64 0 -1000 S
+66 0 -1000 S
 85 0 0 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 85
+
 #21600
 thrasher~
 Thrasher~
@@ -1284,9 +1573,9 @@ he bears. Trapped here by Zrack and Absulom, he plans revenge with the
 patience of the immortal being that he is.  He flicks out a small
 burst of power from his mind and you are instantly frozen to the spot!
 ~
-2|64 128 -1000 S
+66 128 -1000 S
 90 0 0 0d0+0 0d0+0
-0 0
+1073741824 0
 8 8 1
 >fight_prog 75~
 if ispc($n)
@@ -1294,7 +1583,8 @@ if ispc($n)
    endif
 ~
 |
-< reserved~ boss~
+< greater_demon~ boss~
+
 #21601
 dead tree~
 the dead tree~
@@ -1303,10 +1593,12 @@ A long dead tree sits here, only its trunk and a few old branches remaining.
 The tree lived for thousands of years and now it is taking thousands of years to
 slowly decompose.
 ~
-2|64 0 -1000 S
+66 0 -1000 S
 100 0 0 0d0+0 0d0+0
-1|2|4|8|16|32|128 0
+0 0
 8 8 0
+< dead_tree~ common~
+
 #0
 
 
@@ -1696,8 +1988,8 @@ mummy arm~
 a mummy's arm~
 An arm of a mummy lies on the floor.~
 ~
-5 0 1|8192
-0~ 10~ 15~ 7~
+5 2214592512 1|8192
+3~ 10~ 15~ 7~
 5 0 0
 A
 9 5000
@@ -1736,8 +2028,8 @@ mummy leg~
 a mummy's leg~
 A mummy's leg...~
 ~
-5 16 1|8192
-0~ 1~ 6~ 0~
+5 2214592528 1|8192
+4~ 1~ 6~ 0~
 25 0 0
 #21542
 belt Underworld~
@@ -1810,9 +2102,9 @@ A silver flask sits on the floor.~
 45~ heal~ ~ ~
 5 0 0
 #21548
-osiris Underworld sword~
+osiris Underworld sword whip~
 osiris's whip of the Underworld~
-Osiris' powerful sword shines here.~
+Osiris' powerful whip lies here.~
 ~
 5 1 1|8192
 0~ 20~ 35~ 4~
@@ -1944,8 +2236,8 @@ tooth jaguar~
 a jaguar's tooth~
 A large jaguars tooth has been removed from a jaw.~
 ~
-5 16 1|8192
-0~ 20~ 30~ 11~
+5 67108880 1|8192
+1~ 20~ 30~ 11~
 5 0 0
 A
 19 5
@@ -5933,7 +6225,7 @@ Sand Vortex~
 Suddenly the wind picks up and you are lost
 in a whirling vortex....you instantly lose
 track of the path you were following and
-stagger through the viscous winds. A gap in
+stagger through the vicious winds. A gap in
 the wind and sand momentarily opens to the south.
 
 You wonder if you have followed the right
@@ -10564,16 +10856,16 @@ S
 
 #SPECIALS
 M  21506 spec_fido                      the rabid dog
-M  21508 spec_poison                    the green snake
+M  21508 spec_poison_bite                    the green snake
 M  21518 spec_cast_mage                 the dark elf
 M  21521 spec_cast_mage                 the dark dwarf
-M  21524 spec_breath_frost              the young white dragon
+M  21524 spec_breath_frost_anatomical              the young white dragon
 M  21526 spec_thief                     the drunk dwarf
-M  21527 spec_poison                    the baby naga
+M  21527 spec_poison_bite                    the baby naga
 M  21529 spec_cast_psionicist           the apprentice psionic
 M  21531 spec_poison                    the cavewight
 M  21532 spec_poison                    the cavewight
-M  21535 spec_breath_acid               the rock slug
+M  21535 spec_breath_acid_anatomical               the rock slug
 M  21541 spec_cast_psionicist           the portal keeper
 M  21550 spec_poison                    the traveller
 M  21556 spec_poison                    the harem girl
@@ -10581,14 +10873,14 @@ M  21559 spec_cast_undead               Osiris
 M  21560 spec_cast_undead               the undead pharaoh
 M  21561 spec_cast_undead               the undead queen
 M  21562 spec_cast_psionicist           Osiris
-M  21566 spec_poison                    the lost soul
+M  21566 spec_poison_contact                    the lost soul
 M  21568 spec_demon                     the wind demon
 M  21571 spec_cast_undead               evil Iggy
 M  21572 spec_poison                    Akmar
 M  21573 spec_cast_priestess            Chaymi
 M  21574 spec_poison                    Jaguar
-M  21575 spec_poison                    the master of shadows
-M  21576 spec_poison                    the ancient enemy
+M  21575 spec_poison_contact                    the master of shadows
+M  21576 spec_poison_contact                    the ancient enemy
 M  21577 spec_cast_mage                 the undead spirit of Zrack
 M  21578 spec_cast_mage                 Zarcnor the mage
 M  21579 spec_guard                     the wraith soldier
@@ -10596,6 +10888,11 @@ M  21582 spec_guard                     the wraith commander
 M  21589 spec_cast_cleric               the tree of law
 M  21590 spec_cast_mage                 the red sorcerer
 M  21600 spec_cast_archmage             Thrasher
+M 21505 spec_breath_acid_anatomical
+M 21530 spec_cast_undead
+M 21583 none
+M 21584 none
+M 21585 none
 S
 
 
