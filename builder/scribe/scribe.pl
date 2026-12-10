@@ -216,6 +216,7 @@ my %mob_archetype = map { $_ => 1 } qw/
     floating_flesh_disk metal_deer dire_hyena aardwolf rat_swarm animated_ropes fungal_spore fungusaur tentacled_leviathan morris_worm mould_demon drake_goat_chimera quartz_demon gilded_icon warp_hound
     scaled_demon stomach_dragon stone_devil
     cavewight sandgorgon absorbing_protoplasm wind_vortex cleansing_flame sacred_tree dead_tree jaguar_body_weapon mummy_body_weapon
+    shelled_eye svirfneblin behir jermlaine bodak gibbering_mouther platinum_golem skyzorrn xaren cloaker hezron eye_of_fear_and_flame corporeal_revenant eye_killer underdark_darkenbeast
 /;
 
 my %mob_act = (
@@ -380,6 +381,7 @@ my %mob_bf = (
         feathers      => '17592186044416',
         husk_shell    => '35184372088832',
         trunk         => '562949953421312',
+        mouth         => '2251799813685248',
 );
 
 my %mob_resistance = (
@@ -480,6 +482,7 @@ my @mob_spec = qw/
     spec_stiffening_gaze spec_medusa_snake_bite
     spec_fascinating_gaze spec_draining_bite
     spec_vampire_thief spec_vampire_hooker spec_vampire_adept
+    spec_behir spec_bodak_gaze spec_gibbering_mouther spec_cloaker spec_eye_of_fear_and_flame spec_eye_killer
 /;
 
 my %obj_ex = (

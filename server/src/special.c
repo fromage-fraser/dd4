@@ -98,6 +98,12 @@ DECLARE_SPEC_FUN( spec_cast_mage            );
 DECLARE_SPEC_FUN( spec_cast_slow            );
 DECLARE_SPEC_FUN( spec_mimic );
 DECLARE_SPEC_FUN( spec_lamia );
+DECLARE_SPEC_FUN( spec_behir );
+DECLARE_SPEC_FUN( spec_bodak_gaze );
+DECLARE_SPEC_FUN( spec_gibbering_mouther );
+DECLARE_SPEC_FUN( spec_cloaker );
+DECLARE_SPEC_FUN( spec_eye_of_fear_and_flame );
+DECLARE_SPEC_FUN( spec_eye_killer );
 DECLARE_SPEC_FUN( spec_beholder );
 DECLARE_SPEC_FUN( spec_cast_druid           );
 DECLARE_SPEC_FUN( spec_cast_water_sprite    );
@@ -262,6 +268,12 @@ SPEC_FUN *spec_lookup (const char *name )
         if (!str_cmp(name, "spec_cast_slow"))           return spec_cast_slow;
         if (!str_cmp(name, "spec_mimic")) return spec_mimic;
         if (!str_cmp(name, "spec_lamia")) return spec_lamia;
+        if (!str_cmp(name, "spec_behir")) return spec_behir;
+        if (!str_cmp(name, "spec_bodak_gaze")) return spec_bodak_gaze;
+        if (!str_cmp(name, "spec_gibbering_mouther")) return spec_gibbering_mouther;
+        if (!str_cmp(name, "spec_cloaker")) return spec_cloaker;
+        if (!str_cmp(name, "spec_eye_of_fear_and_flame")) return spec_eye_of_fear_and_flame;
+        if (!str_cmp(name, "spec_eye_killer")) return spec_eye_killer;
         if (!str_cmp(name, "spec_beholder")) return spec_beholder;
         if (!str_cmp(name, "spec_faerie_dragon"))        return spec_faerie_dragon;
         if (!str_cmp(name, "spec_cast_druid"))           return spec_cast_druid;
@@ -436,6 +448,12 @@ const char *mob_special_name(SPEC_FUN *special)
         if (special == spec_cast_slow) return "spec_cast_slow";
         if (special == spec_mimic) return "spec_mimic";
         if (special == spec_lamia) return "spec_lamia";
+        if (special == spec_behir) return "spec_behir";
+        if (special == spec_bodak_gaze) return "spec_bodak_gaze";
+        if (special == spec_gibbering_mouther) return "spec_gibbering_mouther";
+        if (special == spec_cloaker) return "spec_cloaker";
+        if (special == spec_eye_of_fear_and_flame) return "spec_eye_of_fear_and_flame";
+        if (special == spec_eye_killer) return "spec_eye_killer";
         if (special == spec_beholder) return "spec_beholder";
         if (special == spec_faerie_dragon) return "spec_faerie_dragon";
         if (special == spec_cast_druid) return "spec_cast_druid";
@@ -9371,7 +9389,9 @@ enum bounded_power_kind
         BOUNDED_SLEEP_BITE, BOUNDED_STIFFENING_GAZE, BOUNDED_PARALYSING_GAS,
         BOUNDED_HOLY_TRUMPET, BOUNDED_LULLING_DRONE, BOUNDED_SILVER_BREATH,
         BOUNDED_RUST_ANTENNAE, BOUNDED_RUST_CONTACT, BOUNDED_IRON_GAS,
-        BOUNDED_HAND_SQUEEZE, BOUNDED_COPPER_BREATH
+        BOUNDED_HAND_SQUEEZE, BOUNDED_COPPER_BREATH,
+        BOUNDED_BEHIR, BOUNDED_BODAK, BOUNDED_MOUTHER, BOUNDED_CLOAKER,
+        BOUNDED_FEAR_FLAME, BOUNDED_EYE_KILLER
 };
 typedef struct bounded_power_context
 {
@@ -9404,9 +9424,15 @@ static bool bounded_power_unchanged(const BOUNDED_POWER_CONTEXT *c)
         if (c->kind != BOUNDED_LURKER_WRAP && c->kind != BOUNDED_SLEEP_BITE
         && c->kind != BOUNDED_PARALYSING_GAS
         && c->kind != BOUNDED_RUST_ANTENNAE && c->kind != BOUNDED_RUST_CONTACT
-        && c->kind != BOUNDED_HAND_SQUEEZE
+        && c->kind != BOUNDED_HAND_SQUEEZE && c->kind != BOUNDED_BEHIR
         && !innate_spell_ready(ch))
                 return FALSE;
+        if (c->kind == BOUNDED_BEHIR)
+                return usable_breath_head(ch) && HAS_TAIL(ch);
+        if (c->kind == BOUNDED_MOUTHER || c->kind == BOUNDED_CLOAKER)
+                return HAS_MOUTH(ch) && !IS_AFFECTED(ch, AFF_HEAD_TRAUMA)
+                    && !is_silenced(ch) && !is_affected(ch, gsn_silence)
+                    && !IS_SET(c->room->room_flags, ROOM_CONE_OF_SILENCE);
         if (c->kind == BOUNDED_LURKER_WRAP || c->kind == BOUNDED_WATER_WRAP)
         {
                 unsigned long types = RES_HOLD
@@ -9493,6 +9519,12 @@ static bool bounded_power_unchanged(const BOUNDED_POWER_CONTEXT *c)
         if (!HAS_HEAD(ch) || !HAS_EYES(ch)
         || IS_AFFECTED(ch, AFF_BLIND | AFF_EYE_TRAUMA | AFF_HEAD_TRAUMA))
                 return FALSE;
+        if (c->kind == BOUNDED_FEAR_FLAME || c->kind == BOUNDED_EYE_KILLER)
+                return can_see(ch, victim);
+        if (c->kind == BOUNDED_BODAK)
+                return IS_AWAKE(victim) && HAS_EYES(victim)
+                    && !IS_AFFECTED(victim, AFF_BLIND | AFF_EYE_TRAUMA)
+                    && can_see(victim, ch);
         if (c->kind == BOUNDED_STIFFENING_GAZE)
                 /* A viewer can be invisible and still see the creature's eyes. */
                 return gsn_slow > 0 && IS_AWAKE(victim) && HAS_EYES(victim)
@@ -9563,6 +9595,12 @@ void update_bounded_creature_powers(void)
         CHAR_DATA *ch;
         for (ch = char_list; ch; ch = ch->next)
         {
+                if (ch->behir_breath_cooldown > 0)
+                        --ch->behir_breath_cooldown;
+                if (ch->fear_flame_cooldown > 0)
+                        --ch->fear_flame_cooldown;
+                if (ch->eye_killer_cooldown > 0)
+                        --ch->eye_killer_cooldown;
                 if (ch->rust_corrosion_cooldown > 0)
                         --ch->rust_corrosion_cooldown;
                 if (ch->iron_gas_cooldown > 0)
@@ -10443,6 +10481,214 @@ bool spec_lulling_drone(CHAR_DATA *ch)
 done:
         if (magic_started)
                 end_magic_activation(&activation);
+        end_bounded_power(&c);
+        return attempted;
+}
+
+
+/* These powers stay on the current opponent and share the usual action guards. */
+bool spec_behir(CHAR_DATA *ch)
+{
+        BOUNDED_POWER_CONTEXT c;
+        MAGIC_ACTIVATION_DATA activation;
+        int choice;
+        bool attempted = FALSE;
+
+        if (!begin_bounded_power(ch, BOUNDED_BEHIR, &c))
+                return FALSE;
+        choice = number_range(0, 2);
+        if (choice == 0 && ch->behir_breath_cooldown <= 0
+        && innate_spell_ready(ch) && number_percent() <= 25)
+        {
+                attempted = TRUE;
+                ch->behir_breath_cooldown = 10;
+                begin_magic_activation(&activation, ch);
+                if (!antimagic_blocks_activation(ch, RES_MAGIC | RES_ELECTRICITY)
+                && bounded_power_unchanged(&c)
+                && bounded_power_message(&c, "$n breathes a bolt of lightning at you!", TO_VICT)
+                && bounded_power_message(&c, "You breathe lightning at $N!", TO_CHAR)
+                && bounded_power_unchanged(&c))
+                        spell_lightning_breath(gsn_lightning_breath, ch->level, ch, c.victim);
+                end_magic_activation(&activation);
+        }
+        else if (choice == 1 && bounded_power_unchanged(&c))
+                attempted = spec_constrictor(ch);
+        else if (choice == 2 && bounded_power_unchanged(&c))
+                attempted = spec_swallow(ch);
+        end_bounded_power(&c);
+        return attempted;
+}
+
+bool spec_bodak_gaze(CHAR_DATA *ch)
+{
+        BOUNDED_POWER_CONTEXT c;
+        MAGIC_ACTIVATION_DATA activation;
+        bool attempted = FALSE;
+
+        if (gsn_energy_drain <= 0 || !begin_bounded_power(ch, BOUNDED_BODAK, &c))
+                return FALSE;
+        if (number_percent() <= 20)
+        {
+                attempted = TRUE;
+                begin_magic_activation(&activation, ch);
+                if (!antimagic_blocks_activation(ch, skill_table[gsn_energy_drain].res_type)
+                && bounded_power_unchanged(&c)
+                && bounded_power_message(&c, "$n's empty gaze draws at your life!", TO_VICT)
+                && bounded_power_message(&c, "Your gaze draws at $N's life!", TO_CHAR)
+                && bounded_power_unchanged(&c))
+                        spell_energy_drain(gsn_energy_drain, ch->level, ch, c.victim);
+                end_magic_activation(&activation);
+        }
+        end_bounded_power(&c);
+        return attempted;
+}
+
+/* The flash is brief blindness, rather than the ordinary spell's extra damage. */
+static void mouther_flash(const BOUNDED_POWER_CONTEXT *c)
+{
+        AFFECT_DATA af;
+        bool saved;
+        if (!bounded_power_unchanged(c) || !HAS_EYES(c->victim)
+        || IS_AFFECTED(c->victim, AFF_BLIND) || !can_see(c->victim, c->source)
+        || get_resistance_result(c->victim, RES_MAGIC) == RES_RESULT_IMMUNE)
+                return;
+        saved = saves_resistance_effect(c->source, c->source->level, c->victim, RES_MAGIC);
+        if (saved || !bounded_power_unchanged(c))
+                return;
+        if (!bounded_power_message(c, "$n's mouths spit a dazzling flash!", TO_VICT))
+                return;
+        memset(&af, 0, sizeof(af));
+        af.type = gsn_blindness;
+        af.duration = 0;
+        af.location = APPLY_HITROLL;
+        af.modifier = -4;
+        af.bitvector = AFF_BLIND;
+        affect_to_char(c->victim, &af);
+}
+
+static bool unnerving_mouths(CHAR_DATA *ch, bool cloaker)
+{
+        BOUNDED_POWER_CONTEXT c;
+        MAGIC_ACTIVATION_DATA activation;
+        bool saved, attempted = FALSE;
+        int choice, sn;
+        if (gsn_confusion <= 0 || gsn_blindness <= 0 || gsn_fear <= 0
+        || !begin_bounded_power(ch, cloaker ? BOUNDED_CLOAKER : BOUNDED_MOUTHER, &c))
+                return FALSE;
+        if (number_percent() > 25)
+                goto done;
+        choice = number_range(0, 1);
+        attempted = TRUE;
+        sn = cloaker && choice ? gsn_fear : gsn_confusion;
+        begin_magic_activation(&activation, ch);
+        if (antimagic_blocks_activation(ch, RES_MAGIC) || !bounded_power_unchanged(&c))
+                goto magic_done;
+        if (!cloaker && choice)
+        {
+                mouther_flash(&c);
+                goto magic_done;
+        }
+        if (is_mindless(c.victim) || (IS_NPC(c.victim) && IS_SET(c.victim->act, ACT_OBJECT)))
+                goto magic_done;
+        if (cloaker && choice)
+        {
+                if (bounded_power_message(&c, "$n's low moan fills you with dread!", TO_VICT))
+                        spell_fear(sn, ch->level, ch, c.victim);
+                goto magic_done;
+        }
+        if (is_affected(c.victim, sn) || IS_AFFECTED(c.victim, AFF_CONFUSION)
+        || get_resistance_result(c.victim, skill_table[sn].res_type) == RES_RESULT_IMMUNE)
+                goto magic_done;
+        saved = saves_resistance_effect(ch, ch->level, c.victim, skill_table[sn].res_type);
+        if (!saved && bounded_power_unchanged(&c)
+        && bounded_power_message(&c, "$n's unsettling sounds leave you confused!", TO_VICT))
+                apply_short_confusion(sn, ch->level, c.victim);
+magic_done:
+        end_magic_activation(&activation);
+done:
+        end_bounded_power(&c);
+        return attempted;
+}
+
+bool spec_gibbering_mouther(CHAR_DATA *ch)
+{
+        return unnerving_mouths(ch, FALSE);
+}
+
+bool spec_cloaker(CHAR_DATA *ch)
+{
+        return unnerving_mouths(ch, TRUE);
+}
+
+bool spec_eye_of_fear_and_flame(CHAR_DATA *ch)
+{
+        BOUNDED_POWER_CONTEXT c;
+        MAGIC_ACTIVATION_DATA activation;
+        bool fire, attempted = FALSE;
+        int sn;
+        if (gsn_fireball <= 0 || gsn_fear <= 0
+        || !begin_bounded_power(ch, BOUNDED_FEAR_FLAME, &c))
+                return FALSE;
+        if (number_percent() > 25)
+                goto done;
+        fire = number_range(0, 1) != 0;
+        if (fire && ch->fear_flame_cooldown > 0)
+                goto done;
+        if (!fire && (!HAS_EYES(c.victim) || !IS_AWAKE(c.victim)
+            || IS_AFFECTED(c.victim, AFF_BLIND | AFF_EYE_TRAUMA)
+            || !can_see(c.victim, ch) || is_mindless(c.victim)
+            || (IS_NPC(c.victim) && IS_SET(c.victim->act, ACT_OBJECT))))
+                goto done;
+        attempted = TRUE;
+        if (fire)
+                ch->fear_flame_cooldown = 3;
+        sn = fire ? gsn_fireball : gsn_fear;
+        begin_magic_activation(&activation, ch);
+        if (!antimagic_blocks_activation(ch, skill_table[sn].res_type)
+        && bounded_power_unchanged(&c)
+        && bounded_power_message(&c, fire ? "$n's eye flares with fire!" : "$n's eye fixes you with terror!", TO_VICT)
+        && bounded_power_unchanged(&c))
+                (fire ? spell_fireball : spell_fear)(sn, ch->level, ch, c.victim);
+        end_magic_activation(&activation);
+done:
+        end_bounded_power(&c);
+        return attempted;
+}
+
+bool spec_eye_killer(CHAR_DATA *ch)
+{
+        BOUNDED_POWER_CONTEXT c;
+        MAGIC_ACTIVATION_DATA activation;
+        bool attempted = FALSE, saved;
+        CHAR_DATA *issuer;
+        int dam;
+        if (!ch || ch->bounded_power_running || !native_combat_opponent(ch)
+        || get_ordered_player(ch, &issuer))
+                return FALSE;
+        /* A disabled gaze does not remove this animal's ordinary constriction. */
+        if (ch->eye_killer_cooldown > 0 || !innate_spell_ready(ch)
+        || !HAS_HEAD(ch) || !HAS_EYES(ch)
+        || IS_AFFECTED(ch, AFF_BLIND | AFF_EYE_TRAUMA | AFF_HEAD_TRAUMA)
+        || !can_see(ch, ch->fighting) || room_is_dark(ch->in_room) || number_percent() > 20)
+                return spec_constrictor(ch);
+        if (!begin_bounded_power(ch, BOUNDED_EYE_KILLER, &c))
+                return FALSE;
+        attempted = TRUE;
+        ch->eye_killer_cooldown = 6;
+        begin_magic_activation(&activation, ch);
+        if (antimagic_blocks_activation(ch, RES_MAGIC | RES_ENERGY)
+        || !bounded_power_unchanged(&c))
+                goto magic_done;
+        saved = saves_resistance_effect(ch, ch->level, c.victim, RES_MAGIC | RES_ENERGY);
+        if (!bounded_power_unchanged(&c)
+        || !bounded_power_message(&c, "$n's eyes release a brilliant ray at you!", TO_VICT))
+                goto magic_done;
+        dam = dice(2, UMAX(1, ch->level));
+        if (saved)
+                dam /= 2;
+        damage_with_resistance_types(ch, c.victim, dam, TYPE_UNDEFINED, FALSE, RES_MAGIC | RES_ENERGY);
+magic_done:
+        end_magic_activation(&activation);
         end_bounded_power(&c);
         return attempted;
 }

@@ -1326,7 +1326,7 @@ the post-70 abilities roadmap.  They permit, respectively, the targeting and +
 healing of damage (`trauma`) that is localised to body regions. Both abilities +
 are available to PCs and NPCs.
 
-The `target` skill takes one of the following as an argument: `head`, `eye`, `arm`, `leg`, +
+The `target` skill takes one of the following as an argument: `head`, `mouth`, `eye`, `arm`, `leg`, +
 `heart`, `tail` and `torso` (or `body`).
 
 Generally speaking, you will only be able to `target` a body region that a PC or +
@@ -1641,3 +1641,15 @@ generation has been added to the auto quest function (roughly a third of +
 automated quests will be of this type), and random loot can be found in these +
 hoards. +
 
+
+
+== Mouths without separate heads
+
+Use `bf mouth` for physical mouth anatomy that cannot be inferred from a head.
+It is body bit51 (`PART_MOUTH`, decimal2251799813685248), not an attack flag.
+Select `atk fangs` separately when the creature should make ordinary bite attacks.
+An explicit jaw can bite while headless; head/mouth trauma disables it.
+`target mouth` uses head trauma with mouth messages, without decapitating a
+headless creature or creating head loot. Existing inorganic/object restrictions
+still apply. The bit does not grant speech or let every breath work headless.
+The existing BODY_PART weapon region numbers remain unchanged.

@@ -2948,7 +2948,7 @@ eyestalks       tentacles       fins            wings
 tail            scales          claws           fangs
 horns           tusks           tail_attack     sharp_scales
 beak            haunch          hooves          paws
-forelegs        feathers        husk_shell      trunk
+forelegs        feathers        husk_shell      trunk          mouth
 ----
 
 These remain individual XOR inputs. Repeating an inherited part cancels that
@@ -21945,3 +21945,194 @@ On Linux use python3 where appropriate; Perl syntax is unchanged.
 After verified merge, coverage is 150/153 areas (98.0%) and 3,997/4,131
 definitions (96.8%). Before that verification, completed coverage stays
 149/153 areas (97.4%) and 3,895/4,131 definitions (94.3%). Underdark, bot_data and Sets remain.
+
+== Underdark
+
+All 132 Underdark definitions select species and archetypes, with individual
+whole-unit measurements and ranks. The catalogue now contains 46 bodies,
+804 archetypes, 75 internal traits and 165 Scribe special names. All older
+profiles remain unchanged. There are no new ACT bits, trait IDs or area
+fields, and this was not a materials pass.
+
+The new winged_flat_organism body is a fixed, folding mantle with clawed
+wing margins, eyes, mouth, tail and organic organs. It has no separate head
+or legs. Wing-margin claws use the existing arm trauma group; Large does
+not automatically mean HUGE. Cloaker is its first archetype.
+
+PART_MOUTH is body bit 51, decimal 2251799813685248. Scribe accepts bf mouth.
+It is anatomy, not an atk candidate. Existing headed mouths stay inferred;
+the explicit bit lets a headless creature have a physical jaw. A headless
+mouth does not grant a head, speech, language, a mind or a soul. It also
+does not bypass the head checks on ordinary breath wrappers. Xaren and
+mouther bites work without imaginary heads. Mouth/head trauma disables
+their jaws; head-targeting still rejects them. Inorganic creatures remain
+ineligible for targeted flesh-and-blood injuries. MSTAT names the mouth bit.
+
+TARGET MOUTH uses the existing head-trauma condition with mouth messages,
+without a new affect bit, brain-stat penalties, decapitation or invented
+head loot. Regenerate treats the existing trauma condition normally;
+its established harmful effect on undead NPCs still applies. Other target
+regions and the established leg-trauma attack policy are unchanged.
+
+The new archetypes and their intended packages follow. Dimensions are
+height/weight/body length in cm/kg/cm; zero length is unspecified.
+Natural armour is an inherited adjustment, not replacement worn armour.
+Area combat inputs, alignment and authored behaviour remain individual.
+
+shelled_eye (detached_body_parts)
+  100/60/100, Medium; XP +0 percent.
+  Organic, conscious, soulful floating eye with a physical shell; eye but no separate head, arms, legs, heart, brain or gut. Normal blood/pain and corpse; no automatic Mindless, Inorganic, SoulLess or eye rays. No natural armour bonus: original worn scale armour stays.
+  No inherited active power. Keep 16004 full mage; add existing spec_thief only to the explicitly thieving 16002.
+
+svirfneblin (humanoid)
+  90/30/0, Small; XP +5 percent.
+  Inherit current gnome training (+1 versus kobolds/goblins and -4 giant defence), infrared, RES_MAGIC; add RES_POISON, Sneak and existing illusion-immunity trait. Keep mind, blood, pain and soul.
+  Passive package only; preserve Snarombaâ€™s full mage and every authored role. Do not add daily illusion/blindness spells or new equipment.
+
+behir (multipedal_reptile)
+  180/3000/1220, Large; XP +10 percent.
+  Living reptile with twelve clawed legs, crocodilian head, scales, tail, organs and non-attacking preening horns; HUGE. Immune electricity/poison.
+  New spec_behir: mix existing anatomical lightning, level-scaled constriction and swallow; lightning at most once per ten violence pulses. Use existing size/trauma/save/Safe rules, no instant digestion.
+
+jermlaine (humanoid)
+  30/2/0, Small; XP +5 percent.
+  Tiny living humanoid with thick nails, head/limbs/organs; Sneak/Hide. Jinxkin and jermlaine use the same profile; preserve their different clothes and original pin/branch/dart loot.
+  Keep existing spec_thief; no elder magic-item draining or scripted traps.
+
+bodak (humanoid)
+  183/85/0, Medium; XP +15 percent.
+  Corporeal undead, Bloodless/ANALGIC/NoHeart but conscious and soulful for DD4. Infrared; resist ordinary weapons/fire/cold, immune electricity/poison/sleep/charm/hold; cold-iron weakness using existing authored tags. Direct clear sunlight burns 1% max HP per native update.
+  Replace broad spec_demon with spec_bodak_gaze: 20% combat opportunity uses existing Energy Drain/Drained rules after eye/sight checks. No instant death, corpse conversion or summoning.
+
+gibbering_mouther (amorphous_organism)
+  120/120/180, Medium; XP +10 percent.
+  Headless organic body with distributed eyes, actual mouths/teeth, internal brain and gut; no limbs/heart. Bloodless/ANALGIC yet minded/soulful. Mouth anatomy supports biting without inventing a head.
+  New spec_gibbering_mouther: 25% opportunity, choose short Confusion or one-tick flash blindness on current opponent. Respect mind/sight/resistance and Cone of Silence. No permanent HP growth, map changes or gear destruction.
+
+platinum_golem (bipedal_construct)
+  350/6000/0, Large; XP +10 percent.
+  HUGE animated platinum humanoid; inorganic/Bloodless/ANALGIC/SoulLess/Mindless, normal construct anatomy and no organic internal organs. RES_MAGIC/RES_NONMAGIC; immune poison/drain/sleep/charm/hold/paralysis.
+  Preserve full existing spec_cast_cleric. No copied iron gas, fire healing, electricity slowdown or stone Slow.
+
+skyzorrn (humanoid)
+  183/75/0, Medium; XP +5 percent.
+  Living insectoid humanoid: four arms, two legs, shell, compound eyes, mandibles and hearing holes rather than external ears. Infrared; resist poison/fire/cold/slash/pierce/paralysis. No blanket magical-paralysis immunity.
+  Keep full spec_assassin and this individualâ€™s authored NoSpeech. No extra poison attack or new fourth-arm equipment slots.
+
+xaren (tripodal_organism)
+  122/300/122, Medium; XP +10 percent.
+  Three legs, three clawed arms, distributed eyes and a top mouth; no separate head. Propose inorganic/Bloodless/ANALGIC but minded/soulful earth-being with no organic organs. Immune fire/cold; resist electricity/slash.
+  Ordinary claw/bite anatomy, no generic caster. No automatic item destruction or blanket PassDoor; earth-burrowing is not a licence to bypass every wooden/metal door.
+
+cloaker (winged_flat_organism)
+  120/45/244, Large; XP +10 percent.
+  Fixed, foldable cloak/manta-like body, two clawed wing margins using arm trauma, tail, mouth and eyes; organic organs, blood/pain/mind/soul. Flying; Large, not HUGE. No separate head or legs.
+  Replace broad spec_cast_mage with spec_cloaker: 25% combat opportunity chooses existing Fear or short Confusion against current opponent; Cone of Silence and mind/resistance checks, no bystander aura or random Fireballs.
+
+hezron (humanoid)
+  183/150/0, Medium; XP +0 percent.
+  Authored green/red, broad spiked demon with claws. Reuse demon fire/cold resistance and electricity/poison immunity; living minded/soulful physiology. Do not rename or force a toad-shaped hezrou interpretation.
+  Preserve full spec_demon. No newly invented wings, flight, stench, summoning or poison.
+
+eye_of_fear_and_flame (humanoid)
+  175/35/0, Medium; XP +10 percent.
+  Conscious, soulful skeletal undead concealed by its hood; Bloodless/ANALGIC/NoHeart, eyes/gems, cold immunity, slash/pierce resistance. Propose existing turn-immunity trait as an explicit DD4 adaptation.
+  New spec_eye_of_fear_and_flame: 25% combat opportunity, choose existing Fear/Fireball; Fireball at most once per three violence pulses. Eye/head trauma gates; no added ethereal movement or vision-spell reflection.
+
+corporeal_revenant (humanoid)
+  175/65/0, Medium; XP +10 percent.
+  Physical undead corpse with mind/soul, Bloodless/ANALGIC/NoHeart; no phasing or mundane-weapon immunity. Immune acid/poison/sleep/charm/hold/paralysis, fire weakness; existing turn/holy-water immunity.
+  Native healing max(3, level/5) HP every 3 seconds; ordinary hits do not delay, fire suppresses for 9 seconds; one trauma repair per12 active healing seconds. No target-hunting script, new aggression, instant resurrection or missing-item recreation.
+
+eye_killer (serpentine_reptile)
+  100/80/300, Large; XP +5 percent.
+  Bat upper body and snake lower body, large eyes, stunted wings and tail. Living ordinary organs/heart restored; NoArms/NoLegs/NoSpeech; grounded, not HUGE. No owl beak or invented poison.
+  New spec_eye_killer: in a lit room, 20% chance of finite 2d(level) energy/magic gaze, save for half, six-violence-pulse cooldown; otherwise existing level-scaled constrictor. No instant death, holy damage or automatic fleeing.
+
+underdark_darkenbeast (winged_mammal)
+  152/50/180, Medium; XP +5 percent.
+  Authored bat/weasel variant, organic furred body, two legs, wing forelimbs, tail/claws/fangs and Flying; not reptilian scales. Preserve charm immunity and sunlight -1; textâ€™s wingspan is 305cm, not body length.
+  Ordinary natural attacks only. Keep the shared darkenbeast and Dwarven Catacombs boss completely unchanged; this is a new local variant, not a rewrite.
+
+Svirfneblin inherit current gnome training and magic resistance. They add
+poison resistance, infrared, Sneak and illusion immunity, not extra daily
+spells. The five-foot refugee remains152 cm/Medium, an authored exception.
+Snaromba remains female and keeps her full mage role. The caretaker's
+deep-gnome classification follows the embassy context. Existing duergar
+casters retain full mage/archmage roles instead of mixing in invisibility.
+
+The beholders use current spec_beholder rays and the existing 25 percent
+combat-only antimagic gaze. Their special damaging ray remains Unmaking
+Ray, not Disintegrate. Bodak demon casting and cloaker generic mage casting
+are replaced by their disclosed native powers. Other authored caster,
+thief, assassin, repairman and banker roles stay at full weight. Floating
+eye16002 gains the existing thief role because theft is explicit.
+
+The animated mage uses zombie anatomy but cancels Mindless, SoulLess and
+NoSpeech for this individual. Keep its full mage and detached-eye loot.
+The babau's loose horn is carried loot, not an attached body-part weapon.
+The local darkenbeast does not change the older shared darkenbeast used
+by the Dwarven Catacombs boss. Skyzorr'n is a first-edition fallback from
+Dragon 45; Hezron retains the area's authored form rather than becoming a
+guessed hezrou. Turning immunity for the Eye is an explicit DD4 adaptation.
+
+Native powers need the current opponent and respect normal action, safety,
+ordered-player, anatomy, trauma, resistance and antimagic restrictions.
+Runtime cooldowns count violence pulses, including pulses when the source
+cannot act. Charges are reserved before messages or saves; callback guards
+prevent using a stale opponent after movement, death or nested actions.
+Mouther/cloaker sounds respect Cone of Silence without requiring language.
+The eye-killer's gaze uses finite typed energy damage, not instant death.
+
+The physical revenant uses native recovery, not an added ordinary regenerator
+flag. It recovers max(3,level/5) HP per 3 seconds, fire suppresses recovery for 9 seconds,
+and one trauma heals per 12 active healing seconds. It does not phase through
+weapons, seek a killer, acquire aggression or recreate missing equipment.
+Undead wards still reject undead spawns and movement normally.
+
+Ranks are 114 Common, 12 Rare and 6 Elite, with no Boss. Preserve existing Rare 16005;
+leaders and selected exceptional individuals receive the approved promotions.
+Rank HP factors apply once; do not increase the authored base stats as well.
+The iron/stone/platinum golems and both purple worms are HUGE. Cloaker,
+eye-killer and the larger beholder are Large without being HUGE.
+
+The Bodak's old helm16008 belongs onHEAD6, notWIELD16; existing sword16041
+now occupiesWIELD16. Its wand, girth and all other original items remain.
+The choke wire16077 retainsTAKE/HOLD and addsWIELD, matching both assassin
+resets. Holy symbol16012 gainsHOLY_FOCUS without changing type, wear slots,
+affects or other flags. Female slave16061 now has sex2, matching her existing
+description and portrait. Trainer16090 gains teacher base 25, stealth
+techniques 85 and thievery skills 85; existing prerequisites still apply.
+Trainer16100 keeps every original lesson, including repeated spellcraft.
+
+Keep all original aggression/passivity, sentinel/scavenger choices, prices,
+shop stock, other alignments, caps and unequal enforcer equipment. Keep all
+16 NO_UNDEAD rooms 16108-16123. The slave market is descriptive rather than an
+enabled NPC-purchasing service: its room lacks PET_SHOP and slaves lack PET.
+Do not enable that mechanic as a side effect of species conversion. The
+repairwoman's existing special repairs doors, not items or player health.
+
+The eye of fear and flame16127 reset moves from the warded Street of the
+Gods16123 one room south to Road of Shadows16139. Keep its cap4 and the
+following fire-gem16090 reset. This keeps all four eyes in the initial
+population without weakening the ward or changing their equipment.
+
+Thirty-one portraits and 29 room images are corrected using the originals
+as references. Background-only edits preserve character identity/equipment;
+room edits retain the architecture and magical illumination. Trim room 16190's
+single trailing title space to use its already-existing canonical image.
+No new filename convention or dd-gui change is needed.
+
+There is no matching current Underdark.src. When a current pair exists,
+update both files and test both directions. Converter changes still get
+disposable semantic round trips on Windows/Linux, unchanged exports for
+the four existing sources, and a native load of the regenerated area.
+From builder/scribe, use:
+    python are2src.py --scribe scribe.pl input.are output.src
+    perl scribe.pl input.src output.are
+On Linux use python3 where appropriate; the Perl command is the same.
+
+Before verified merge, completed coverage remains150/153 areas(98.0%) and
+3,997/4,131 definitions(96.8%). After verification it becomes151/153(98.7%) and
+4,129/4,131(99.95%); bot_data and Sets are the final two definitions. Showing
+one decimal would round the latter to100.0%, so keep the two remaining clear.

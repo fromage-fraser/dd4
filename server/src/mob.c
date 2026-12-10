@@ -772,6 +772,21 @@ const struct species_type species_table[MAX_SPECIES] =
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
                 NULL, NULL, NULL, MOB_SPECIAL_CHANCES_INHERIT,
                 GHOST_PHASE_NONE, MOB_TEMPLATE_UNSET
+        },
+        {
+                "winged_flat_organism",
+                0, AFF_FLYING,
+                BODY_NO_HEAD | BODY_NO_LEGS | PART_ARMS | PART_WINGS | PART_TAIL
+                    | PART_EYE | PART_MOUTH | PART_CLAWS | PART_FANGS
+                    | PART_HEART | PART_BRAINS | PART_GUTS,
+                PART_CLAWS | PART_FANGS | PART_TAILATTACK,
+                0, 0, 0,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
+                NULL, NULL, NULL, MOB_SPECIAL_CHANCES_INHERIT,
+                GHOST_PHASE_NONE, MOB_TEMPLATE_UNSET
         }
 };
 
@@ -9176,6 +9191,157 @@ const struct mob_type mob_table[MAX_MOB] =
                 175, 45, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_mummy", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        /* These creatures keep their own anatomy and authored roles. */
+        {
+                "shelled_eye", "detached_body_parts", "icon1", "icon2",
+                0, AFF_FLYING,
+                BODY_NO_EYES | BODY_NO_SPEECH | BODY_NO_CORPSE | PART_EYE | PART_HUSK_SHELL, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                100, 60, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 100
+        },
+        {
+                "svirfneblin", "humanoid", "icon1", "icon2",
+                0, AFF_INFRARED | AFF_SNEAK,
+                0, 0,
+                RES_POISON | RES_MAGIC, 0, 0,
+                0, 0, 0, 0,
+                90, 30, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "", "", "", 5, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "behir", "multipedal_reptile", "icon1", "icon2",
+                0, 0,
+                BODY_HUGE | PART_CLAWS | PART_FANGS | PART_HORNS, PART_CLAWS | PART_FANGS | PART_TAILATTACK,
+                0, 0, RES_ELECTRICITY | RES_POISON,
+                0, 0, 0, 0,
+                180, 3000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_behir", "", "", 10, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 1220
+        },
+        {
+                "jermlaine", "humanoid", "icon1", "icon2",
+                0, AFF_SNEAK | AFF_HIDE,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                30, 2, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
+                "spec_thief", "", "", 5, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "bodak", "humanoid", "icon1", "icon2",
+                ACT_UNDEAD, AFF_INFRARED,
+                BODY_NO_HEART | PART_HEART | PART_BRAINS | PART_GUTS | BODY_BLOODLESS | BODY_ANALGIC, 0,
+                RES_FIRE | RES_COLD | RES_NONMAGIC, RES_COLD_IRON, RES_ELECTRICITY | RES_POISON | RES_SLEEP | RES_CHARM | RES_HOLD,
+                0, 0, 0, 0,
+                183, 85, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_bodak_gaze", "", "", 15, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "gibbering_mouther", "amorphous_organism", "icon1", "icon2",
+                0, 0,
+                BODY_NO_EYES | PART_BRAINS | PART_GUTS | PART_EYE | PART_FANGS | BODY_ANALGIC | PART_MOUTH, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                120, 120, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_gibbering_mouther", "", "", 10, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 180
+        },
+        {
+                "platinum_golem", "bipedal_construct", "icon1", "icon2",
+                0, AFF_MINDLESS,
+                BODY_HUGE | BODY_BLOODLESS | BODY_ANALGIC | BODY_SOULLESS, 0,
+                RES_NONMAGIC | RES_MAGIC, 0, RES_POISON | RES_DRAIN | RES_SLEEP | RES_CHARM | RES_HOLD | RES_PARALYSIS,
+                0, 0, 0, 0,
+                350, 6000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_cast_cleric", "", "", 10, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "skyzorrn", "humanoid", "icon1", "icon2",
+                0, AFF_INFRARED,
+                PART_ARMS | PART_MANY_ARMS | PART_EAR | PART_FANGS | PART_HUSK_SHELL, 0,
+                RES_FIRE | RES_COLD | RES_PIERCE | RES_SLASH | RES_POISON | RES_PARALYSIS, 0, 0,
+                0, 0, 0, 0,
+                183, 75, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_assassin", "", "", 5, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "xaren", "tripodal_organism", "icon1", "icon2",
+                0, 0,
+                BODY_NO_ARMS | BODY_NO_HEART | BODY_NO_SPEECH | BODY_INORGANIC | PART_MANY_ARMS | PART_HEART | PART_BRAINS | PART_GUTS | PART_CLAWS | PART_FANGS | BODY_BLOODLESS | BODY_ANALGIC | PART_MOUTH, PART_CLAWS | PART_FANGS,
+                RES_ELECTRICITY | RES_SLASH, 0, RES_FIRE | RES_COLD,
+                0, 0, 0, 0,
+                122, 300, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 10, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 122
+        },
+        {
+                "cloaker", "winged_flat_organism", "icon1", "icon2",
+                0, 0,
+                0, 0,
+                0, 0, 0,
+                0, 0, 0, 0,
+                120, 45, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_cloaker", "", "", 10, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 244
+        },
+        {
+                "hezron", "humanoid", "icon1", "icon2",
+                0, 0,
+                PART_CLAWS, PART_CLAWS,
+                RES_FIRE | RES_COLD, 0, RES_ELECTRICITY | RES_POISON,
+                0, 0, 0, 0,
+                183, 150, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "eye_of_fear_and_flame", "humanoid", "icon1", "icon2",
+                ACT_UNDEAD, 0,
+                BODY_NO_HEART | PART_HEART | PART_BRAINS | PART_GUTS | BODY_BLOODLESS | BODY_ANALGIC, 0,
+                RES_PIERCE | RES_SLASH, 0, RES_COLD,
+                0, 0, 0, 0,
+                175, 35, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "spec_eye_of_fear_and_flame", "", "", 10, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "corporeal_revenant", "humanoid", "icon1", "icon2",
+                ACT_UNDEAD, 0,
+                BODY_NO_HEART | PART_HEART | PART_BRAINS | PART_GUTS | BODY_BLOODLESS | BODY_ANALGIC, 0,
+                0, RES_FIRE, RES_ACID | RES_POISON | RES_SLEEP | RES_CHARM | RES_HOLD | RES_PARALYSIS,
+                0, 0, 0, 0,
+                175, 65, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 10, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+        },
+        {
+                "eye_killer", "serpentine_reptile", "icon1", "icon2",
+                0, 0,
+                PART_EAR | PART_WINGS | PART_SCALES | PART_FANGS, PART_FANGS,
+                0, 0, 0,
+                0, 0, 0, 0,
+                100, 80, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "spec_eye_killer", "", "", 5, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300
+        },
+        {
+                "underdark_darkenbeast", "winged_mammal", "icon1", "icon2",
+                0, AFF_FLYING,
+                PART_TAIL | PART_CLAWS | PART_FANGS, PART_CLAWS | PART_FANGS,
+                0, 0, RES_CHARM,
+                0, 0, 0, 0,
+                152, 50, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
+                "", "", "", 5, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 180
         }
 };
 
@@ -11534,6 +11700,81 @@ static const CREATURE_TRAIT_CHANGE demondium_mummy_body_weapon_traits[] =
         {CREATURE_TRAIT_BODY_WEAPON_LOOT, 1}
 };
 
+static const CREATURE_TRAIT_CHANGE underdark_shelled_eye_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, 0}
+};
+static const CREATURE_TRAIT_CHANGE underdark_svirfneblin_traits[] =
+{
+        {CREATURE_TRAIT_ILLUSION_IMMUNITY, 1}
+};
+static const CREATURE_TRAIT_CHANGE underdark_behir_traits[] =
+{
+        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1},
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+static const CREATURE_TRAIT_CHANGE underdark_jermlaine_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -3}
+};
+static const CREATURE_TRAIT_CHANGE underdark_bodak_traits[] =
+{
+        {CREATURE_TRAIT_SUNLIGHT_BURN_PERCENT, 1},
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -5}
+};
+static const CREATURE_TRAIT_CHANGE underdark_gibbering_mouther_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -9}
+};
+static const CREATURE_TRAIT_CHANGE underdark_platinum_golem_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -10}
+};
+static const CREATURE_TRAIT_CHANGE underdark_skyzorrn_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+static const CREATURE_TRAIT_CHANGE underdark_xaren_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -9}
+};
+static const CREATURE_TRAIT_CHANGE underdark_cloaker_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -7}
+};
+static const CREATURE_TRAIT_CHANGE underdark_hezron_traits[] =
+{
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+static const CREATURE_TRAIT_CHANGE underdark_eye_of_fear_and_flame_traits[] =
+{
+        {CREATURE_TRAIT_TURN_IMMUNITY, 1},
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -8}
+};
+static const CREATURE_TRAIT_CHANGE underdark_corporeal_revenant_traits[] =
+{
+        {CREATURE_TRAIT_TURN_IMMUNITY, 1},
+        {CREATURE_TRAIT_HOLY_WATER_IMMUNITY, 1},
+        {CREATURE_TRAIT_NATIVE_REGEN_MIN_HP, 3},
+        {CREATURE_TRAIT_NATIVE_REGEN_LEVEL_DIVISOR, 5},
+        {CREATURE_TRAIT_NATIVE_REGEN_INTERVAL, 3},
+        {CREATURE_TRAIT_NATIVE_REGEN_DELAY, 0},
+        {CREATURE_TRAIT_NATIVE_REGEN_SUPPRESSION, 9},
+        {CREATURE_TRAIT_NATIVE_REGEN_TRAUMA_INTERVAL, 12},
+        {CREATURE_TRAIT_NATURAL_ARMOUR, 0}
+};
+static const CREATURE_TRAIT_CHANGE underdark_eye_killer_traits[] =
+{
+        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1},
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -5}
+};
+static const CREATURE_TRAIT_CHANGE underdark_underdark_darkenbeast_traits[] =
+{
+        {CREATURE_TRAIT_SUNLIGHT_SENSITIVE, -1},
+        {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1},
+        {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
+};
+
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
         {"scarren", NULL, scarren_trait_changes, TRAIT_ITEMS(scarren_trait_changes)},
@@ -12163,6 +12404,21 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"dead_tree", NULL, demondium_dead_tree_traits, TRAIT_ITEMS(demondium_dead_tree_traits)},
         {"jaguar_body_weapon", "jaguar", demondium_jaguar_body_weapon_traits, TRAIT_ITEMS(demondium_jaguar_body_weapon_traits)},
         {"mummy_body_weapon", "mummy", demondium_mummy_body_weapon_traits, TRAIT_ITEMS(demondium_mummy_body_weapon_traits)},
+        {"shelled_eye", NULL, underdark_shelled_eye_traits, TRAIT_ITEMS(underdark_shelled_eye_traits)},
+        {"svirfneblin", "gnome", underdark_svirfneblin_traits, TRAIT_ITEMS(underdark_svirfneblin_traits)},
+        {"behir", NULL, underdark_behir_traits, TRAIT_ITEMS(underdark_behir_traits)},
+        {"jermlaine", NULL, underdark_jermlaine_traits, TRAIT_ITEMS(underdark_jermlaine_traits)},
+        {"bodak", NULL, underdark_bodak_traits, TRAIT_ITEMS(underdark_bodak_traits)},
+        {"gibbering_mouther", NULL, underdark_gibbering_mouther_traits, TRAIT_ITEMS(underdark_gibbering_mouther_traits)},
+        {"platinum_golem", NULL, underdark_platinum_golem_traits, TRAIT_ITEMS(underdark_platinum_golem_traits)},
+        {"skyzorrn", NULL, underdark_skyzorrn_traits, TRAIT_ITEMS(underdark_skyzorrn_traits)},
+        {"xaren", NULL, underdark_xaren_traits, TRAIT_ITEMS(underdark_xaren_traits)},
+        {"cloaker", NULL, underdark_cloaker_traits, TRAIT_ITEMS(underdark_cloaker_traits)},
+        {"hezron", NULL, underdark_hezron_traits, TRAIT_ITEMS(underdark_hezron_traits)},
+        {"eye_of_fear_and_flame", NULL, underdark_eye_of_fear_and_flame_traits, TRAIT_ITEMS(underdark_eye_of_fear_and_flame_traits)},
+        {"corporeal_revenant", NULL, underdark_corporeal_revenant_traits, TRAIT_ITEMS(underdark_corporeal_revenant_traits)},
+        {"eye_killer", NULL, underdark_eye_killer_traits, TRAIT_ITEMS(underdark_eye_killer_traits)},
+        {"underdark_darkenbeast", NULL, underdark_underdark_darkenbeast_traits, TRAIT_ITEMS(underdark_underdark_darkenbeast_traits)},
         {NULL, NULL, NULL, 0}
 };
 
@@ -14055,7 +14311,14 @@ unsigned long int mob_usable_attack_parts(CHAR_DATA *mob)
         ||  (IS_AFFECTED(mob, AFF_HEAD_TRAUMA)
              && creature_trait_value(mob,
                  CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS) > 0))
-                parts &= ~(PART_FANGS | PART_HORNS | PART_TUSKS | PART_BEAK);
+                parts &= ~(PART_HORNS | PART_TUSKS | PART_BEAK);
+
+        /* A headless jaw can bite, but mouth trauma still disables it. */
+        if (!HAS_MOUTH(mob)
+        || ((mob->body_form & PART_MOUTH) && IS_AFFECTED(mob, AFF_HEAD_TRAUMA))
+        || (IS_AFFECTED(mob, AFF_HEAD_TRAUMA)
+            && creature_trait_value(mob, CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS) > 0))
+                parts &= ~PART_FANGS;
 
         arms_usable =
             HAS_ARMS(mob) && !IS_AFFECTED(mob, AFF_ARM_TRAUMA);
