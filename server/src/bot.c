@@ -49,7 +49,7 @@ struct bot_template bot_template_table [BOT_TEMPLATE_NUMBER] =
          * bot_flags,
          * speed, sight,
          * affect_flags (on top of defaults),
-         * body_form, sex,
+         * archetype, sex,
          * spec_fun name,
          * opening_attack,
          * eq array { vnum, wear_pos }, 15 pieces max; terminate with vnum -1)
@@ -62,7 +62,7 @@ struct bot_template bot_template_table [BOT_TEMPLATE_NUMBER] =
                     | BOT_FLAG_DAMROLL_BONUS,
                 BOT_SPEED_FAST,  4,
                 AFF_DETECT_HIDDEN,
-                0,  SEX_MALE,
+                "medium_humanoid", SEX_MALE,
                 "spec_warrior",
                 BOT_OPENING_MURDER,
 
@@ -85,7 +85,7 @@ struct bot_template bot_template_table [BOT_TEMPLATE_NUMBER] =
                     | BOT_FLAG_RANDOM_TARGET,
                 BOT_SPEED_MEDIUM,  4,
                 AFF_DETECT_SNEAK,
-                0,  SEX_MALE,
+                "medium_humanoid", SEX_MALE,
                 "none",
                 BOT_OPENING_GOUGE,
 
@@ -106,7 +106,7 @@ struct bot_template bot_template_table [BOT_TEMPLATE_NUMBER] =
                 BOT_FLAG_HITROLL_BONUS | BOT_FLAG_IGNORE_EASY_TARGETS,
                 BOT_SPEED_FAST,  6,
                 AFF_DETECT_SNEAK | AFF_DETECT_HIDDEN | AFF_SNEAK | AFF_HIDE,
-                0,  SEX_MALE,
+                "medium_humanoid", SEX_MALE,
                 "spec_assassin",
                 BOT_OPENING_TRAP_BACKSTAB,
 
@@ -127,7 +127,7 @@ struct bot_template bot_template_table [BOT_TEMPLATE_NUMBER] =
                 BOT_FLAG_WIMPY | BOT_FLAG_STEALS_KILLS | BOT_FLAG_OPENS_IMMEDIATELY,
                 BOT_SPEED_MEDIUM,  4,
                 AFF_GLOBE | AFF_SNEAK,
-                0,  SEX_NEUTRAL,
+                "medium_humanoid", SEX_NEUTRAL,
                 "spec_cast_archmage",
                 BOT_OPENING_MURDER,
 
@@ -147,7 +147,7 @@ struct bot_template bot_template_table [BOT_TEMPLATE_NUMBER] =
                 BOT_FLAG_IGNORE_EASY_TARGETS | BOT_FLAG_HEALTH_BONUS,
                 BOT_SPEED_MEDIUM,  5,
                 AFF_SNEAK | AFF_HIDE | AFF_DETECT_HIDDEN,
-                0, SEX_MALE,
+                "vampire", SEX_MALE,
                 "spec_vampire",
                 BOT_OPENING_LUNGE,
 
@@ -578,12 +578,16 @@ CHAR_DATA* create_bot (int id, int level)
                 return NULL;
         }
 
-        bot = create_mobile(bot_index);
+        bot = create_mobile_as(bot_index, bot_template_table[id].archetype);
+        if (!bot)
+        {
+                bug("Create_bot: invalid archetype for bot %d.", id);
+                return NULL;
+        }
 
         bot->level              = level;
         bot->alignment          = bot_template_table[id].alignment;
-        bot->affected_by        = bot_template_table[id].affect_flags;
-        bot->body_form          = bot_template_table[id].body_form;
+        bot->affected_by       |= bot_template_table[id].affect_flags;
         bot->sex                = bot_template_table[id].sex;
 
         sprintf(buf, "%s is here.\n\r", bot_template_table[id].name);
@@ -600,6 +604,9 @@ CHAR_DATA* create_bot (int id, int level)
         if (IS_SET(bot_template_table[id].bot_flags, BOT_FLAG_HEALTH_BONUS))
                 bot->max_hit *= 1.33;
 
+        bot->spawn_base_hit = bot->max_hit;
+        bot->max_hit = apply_mob_hp_modifier(bot->spawn_base_hit, bot->spawn_hp_mod);
+        bot->spawn_max_hit = bot->max_hit;
         bot->hit = effective_max_hit(bot);
         bot->hitroll = level * 1.2;
         bot->damroll = level * 1.2;
@@ -614,7 +621,7 @@ CHAR_DATA* create_bot (int id, int level)
             bot,
             spec_lookup(bot_template_table[id].special));
 
-        bot->act = (ACT_IS_NPC
+        bot->act |= (ACT_IS_NPC
                     | ACT_SENTINEL
                     | ACT_NO_QUEST
                     | ACT_NOCHARM
@@ -625,7 +632,7 @@ CHAR_DATA* create_bot (int id, int level)
         SET_BIT(bot->affected_by, AFF_SANCTUARY);
 
         /*
-         * The bot template replaces the ordinary BOT_VNUM AFF mask and the
+         * The bot template adds its own affects to the archetype and the
          * standard bot defaults above add further permanent starting flags.
          * Treat the completed result as this bot instance's intrinsic state.
          */

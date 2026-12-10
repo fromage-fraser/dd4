@@ -17845,3 +17845,23 @@ Before verified merge, completed coverage remains150/153 areas(98.0%) and
 3,997/4,131 definitions(96.8%). After verification it becomes151/153(98.7%) and
 4,129/4,131(99.95%); bot_data and Sets are the final two definitions. Showing
 one decimal would round the latter to100.0%, so keep the two remaining clear.
+
+Arena Bots and Sets
+-------------------
+
+Arena vnum 11000 is shared by five tournament opponents. A plain mload uses
+medium_humanoid at Common rank. When you enter a named bot, its entry in
+bot_template_table chooses the live archetype. Vargo, Mongol, Shingozu and
+Azog use medium_humanoid. Balisarious uses vampire, including regeneration,
+immunity to nonmagical damage and vulnerability to holy effects. All five
+are Medium, 175 cm and 75 kg. Tournament entry supplies the level, equipment,
+combat routine and permanent starting affects for that particular opponent.
+
+To change one opponent's body, edit its archetype in server/src/bot.c. A
+change to the shared prototype in bot_data.are can affect every opponent.
+For portraits dd-gui uses the shared number and the opponent's live name,
+so Vargo's portrait is mobs/11000_vargo.png.
+
+Sets vnum 2700 is an unplaced Common skeleton for builder tests. Its humanoid
+body and skeleton archetype already supply Medium size, 175 cm and 12 kg.
+The conversion inventory covers 153 loaded areas and 4,131 mob definitions.

@@ -1788,7 +1788,7 @@ struct bot_template
         int speed;
         int sight;
         int affect_flags;
-        unsigned long int body_form;
+        const char *archetype;
         int sex;
         char *special;
         int opening_attack;
@@ -5653,6 +5653,7 @@ int mob_lookup args((const char *name));
 void area_update args((void));
 CD *create_mobile args((MOB_INDEX_DATA * pMobIndex));
 CD *create_mobile_at_level args((MOB_INDEX_DATA *pMobIndex, int level));
+CD *create_mobile_as args((MOB_INDEX_DATA *index, const char *archetype));
 OD *create_object args((OBJ_INDEX_DATA * pObjIndex, int level, char *rank, int randomise));
 void clear_char args((CHAR_DATA * ch));
 void free_char args((CHAR_DATA * ch));

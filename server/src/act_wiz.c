@@ -2180,6 +2180,14 @@ void do_mstat(CHAR_DATA *ch, char *argument)
         }
         show_drained_condition(ch, victim);
         show_creature_traits(ch, victim);
+        if (IS_NPC(victim) && victim->pIndexData->vnum == BOT_VNUM)
+        {
+                snprintf(buf, sizeof(buf),
+                    "Arena archetype: {W%s{x (shared prototype: %s).\n\r",
+                    victim->mobspec ? victim->mobspec : "none",
+                    victim->pIndexData->mobspec ? victim->pIndexData->mobspec : "none");
+                send_to_char(buf, ch);
+        }
         snprintf(buf, sizeof(buf),
             "Creature family: {W%s{x.\n\r",
             creature_family_name(creature_family(victim)));

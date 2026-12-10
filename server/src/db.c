@@ -4547,9 +4547,11 @@ void reset_area(AREA_DATA *pArea)
         }
 }
 
-/*
- * Create an instance of a mobile.
- */
+/* The shared index owns the population count, including runtime variants. */
+static CHAR_DATA *spawn_mobile(MOB_INDEX_DATA *index, MOB_INDEX_DATA *pMobIndex,
+                               int level);
+
+/* Create an instance of a mobile. */
 CHAR_DATA *create_mobile(MOB_INDEX_DATA *pMobIndex)
 {
         return create_mobile_at_level(pMobIndex, 0);
@@ -4557,6 +4559,38 @@ CHAR_DATA *create_mobile(MOB_INDEX_DATA *pMobIndex)
 
 /* A positive level is fixed; zero retains the normal random variation. */
 CHAR_DATA *create_mobile_at_level(MOB_INDEX_DATA *pMobIndex, int level)
+{
+        return spawn_mobile(pMobIndex, pMobIndex, level);
+}
+
+/* Arena opponents share a vnum, but each can inherit its own profile. */
+CHAR_DATA *create_mobile_as(MOB_INDEX_DATA *index, const char *archetype)
+{
+        MOB_INDEX_DATA variant;
+        char error[MAX_STRING_LENGTH];
+
+        if (!index || mob_lookup(archetype) < 0)
+                return NULL;
+
+        if (index->mobspec && !str_cmp(index->mobspec, archetype))
+                return create_mobile(index);
+
+        variant = *index;
+        variant.mobspec = str_dup(archetype);
+        initialise_mob_index_flags(&variant);
+        if (!resolve_mob_index_specials(&variant, error, sizeof(error)))
+        {
+                log_string(error);
+                free_string(variant.mobspec);
+                return NULL;
+        }
+
+        /* The live character takes ownership of the variant's name. */
+        return spawn_mobile(index, &variant, 0);
+}
+
+static CHAR_DATA *spawn_mobile(MOB_INDEX_DATA *index, MOB_INDEX_DATA *pMobIndex,
+                               int level)
 {
         CHAR_DATA *mob;
         if (!pMobIndex)
@@ -4587,7 +4621,7 @@ CHAR_DATA *create_mobile_at_level(MOB_INDEX_DATA *pMobIndex, int level)
                 mob->target_id = 0;
         }
 
-        mob->pIndexData = pMobIndex;
+        mob->pIndexData = index;
 
         mob->name = pMobIndex->player_name;
         mob->short_descr = pMobIndex->short_descr;
@@ -4684,7 +4718,7 @@ CHAR_DATA *create_mobile_at_level(MOB_INDEX_DATA *pMobIndex, int level)
 
         mob->next = char_list;
         char_list = mob;
-        pMobIndex->count++;
+        index->count++;
         return mob;
 }
 
