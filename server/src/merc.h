@@ -988,6 +988,7 @@ struct descriptor_data
 #define BODY_SOULLESS BIT_48       /* Has no soul available to these effects */
 #define PART_TRUNK BIT_49           /* Trunk anatomy; uses the existing head injury group */
 #define PART_3_LEGS BIT_50          /* A tripod still uses the ordinary leg injury group. */
+#define PART_MOUTH BIT_51           /* A physical mouth need not have a separate head. */
 
 /*
  * Existing PART_* flags designated for natural combat features.
@@ -1001,6 +1002,7 @@ struct descriptor_data
                              PART_FEATHERS | PART_HUSK_SHELL | PART_TENTACLES))
 
 #define HAS_HEAD(ch) (!(ch->body_form & BODY_NO_HEAD) || (ch->body_form & PART_HEAD) || (ch->body_form & PART_MANY_HEAD))
+#define HAS_MOUTH(ch) (HAS_HEAD(ch) || (ch->body_form & PART_MOUTH))
 #define HAS_EYES(ch) (!(ch->body_form & BODY_NO_EYES) || (ch->body_form & PART_EYE))
 #define HAS_ARMS(ch) (!(ch->body_form & BODY_NO_ARMS) || (ch->body_form & PART_ARMS) || (ch->body_form & PART_MANY_ARMS))
 #define HAS_LEGS(ch) (!(ch->body_form & BODY_NO_LEGS) || (ch->body_form & PART_2_LEGS) || (ch->body_form & PART_3_LEGS) || (ch->body_form & PART_4_LEGS) || (ch->body_form & PART_MANY_LEGS))
@@ -2959,6 +2961,9 @@ struct char_data
         int rust_corrosion_cooldown;
         int iron_gas_cooldown;
         int retriever_ray_cooldown;
+        int behir_breath_cooldown;
+        int fear_flame_cooldown;
+        int eye_killer_cooldown;
         int paralysing_gas_cooldown;
         int paralysing_gas_used;
         int paralysing_gas_day;
@@ -3708,8 +3713,8 @@ typedef enum resistance_result
         RES_RESULT_VULNERABLE
 } RESISTANCE_RESULT;
 
-#define MAX_MOB 789
-#define MAX_SPECIES 45
+#define MAX_MOB 804
+#define MAX_SPECIES 46
 #define MAX_RANK 6
 
 /* mob_spec_data Brutus */
@@ -6021,6 +6026,12 @@ DECLARE_SPEC_FUN(spec_lulling_drone);
 DECLARE_SPEC_FUN(spec_bloodsucker_bite);
 DECLARE_SPEC_FUN(spec_breath_silver);
 DECLARE_SPEC_FUN(spec_breath_copper);
+DECLARE_SPEC_FUN(spec_behir);
+DECLARE_SPEC_FUN(spec_bodak_gaze);
+DECLARE_SPEC_FUN(spec_gibbering_mouther);
+DECLARE_SPEC_FUN(spec_cloaker);
+DECLARE_SPEC_FUN(spec_eye_of_fear_and_flame);
+DECLARE_SPEC_FUN(spec_eye_killer);
 DECLARE_SPEC_FUN(spec_rust_monster);
 DECLARE_SPEC_FUN(spec_iron_golem_gas);
 DECLARE_SPEC_FUN(spec_strangling_hands);

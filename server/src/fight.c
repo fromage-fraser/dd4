@@ -5944,6 +5944,43 @@ void do_target(CHAR_DATA *ch, char *argument)
                 return;
         }
 
+        /* A mouth is not a detachable head, even on a creature without a neck. */
+        if (!str_cmp(arg, "mouth") || !str_cmp(arg, "mouths"))
+        {
+                if (!HAS_MOUTH(victim))
+                {
+                        act("$N has no mouth to target.", ch, NULL, victim, TO_CHAR);
+                        return;
+                }
+                WAIT_STATE(ch, PULSE_VIOLENCE);
+                if ((!IS_NPC(ch) && number_percent() >= UMAX(5,
+                    ch->pcdata->learned[gsn_target] - (victim->level - ch->level)))
+                || (IS_NPC(ch) && number_percent() >= ch->level))
+                {
+                        damage(ch, victim, 0, gsn_target, FALSE);
+                        return;
+                }
+                if (IS_AFFECTED(victim, AFF_HEAD_TRAUMA))
+                {
+                        act("$N's mouth is already badly injured.", ch, NULL, victim, TO_CHAR);
+                        return;
+                }
+                WAIT_STATE(ch, 2 * PULSE_VIOLENCE);
+                act("You strike $N's mouth!", ch, NULL, victim, TO_CHAR);
+                act("$n strikes you in the mouth!", ch, NULL, victim, TO_VICT);
+                damage(ch, victim, number_range(10, UMAX(10, ch->level)), gsn_head_trauma, FALSE);
+                if (victim->deleted || victim->position == POS_DEAD || ch->in_room != victim->in_room)
+                        return;
+                memset(&af, 0, sizeof(af));
+                af.type = gsn_head_trauma;
+                af.duration = -1;
+                af.location = APPLY_NONE;
+                af.bitvector = AFF_HEAD_TRAUMA;
+                affect_to_char(victim, &af);
+                check_group_bonus(ch, victim);
+                return;
+        }
+
         if (!IS_NPC(victim))
         {
                 /*

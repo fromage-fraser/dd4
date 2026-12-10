@@ -5356,6 +5356,7 @@ char* body_form_name (unsigned long int vector)
                 case PART_2_LEGS:               return "two_legs";
                 case PART_4_LEGS:               return "four_legs";
                 case PART_3_LEGS:               return "three_legs";
+                case PART_MOUTH:                return "mouth";
                 case PART_MANY_LEGS:            return "many_legs";
                 case PART_HEART:                return "heart";
                 case PART_BRAINS:               return "brains";

@@ -19,10 +19,13 @@ obeyed.  They are just that, huge eyes that float above the ground.  The
 eye has a dark brown shell, with a huge pupil that never seems to blink.
 The pupil is a very dark green and takes in every action you do.
 ~
-1|64 4|8|16|32 0 S
+65 60 0 S
 42 0 2 0d0+0 0d0+0
-1|4|8|16|32 0
+32 0
 8 8 0
+< shelled_eye~ common~
+
+
 #16002
 floating eye~
 The floating eye~
@@ -33,10 +36,17 @@ These eyes have been known to steal from people and to play "jokes" on
 others.  The eye's pupil is a very dark gray and you can't tell where it is
 focused.
 ~
-1|64 8 -350 S
+65 8 -350 S
 28 0 2 0d0+0 0d0+0
-1|4|8|16|32 0
+32 0
 8 8 0
+< shelled_eye~ common~
+MobHeight 60
+MobWeight 20
+MobLength 60
+MobSize 0
+
+
 #16003
 prisoner~
 The prisoner~
@@ -47,10 +57,14 @@ this city?  This fellow must have committed the ultimate in crimes.  He
 stares at you and does nothing else.  It looks as if he has lost the will to
 live.. you wonder what the enforcers did to him.
 ~
-1|2|64 4|4096 -400 S
+67 4100 -400 S
 28 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+MobWeight 55
+
+
 #16004
 great enforcer eye~
 The great enforcing eye~
@@ -61,10 +75,16 @@ enforcers.  The shell of this eye is brown and crusty, almost like scales.
 The pupil of this eye is a very deep red.  Looking at it makes you slightly
 dizzy.
 ~
-1|64 4|8|16|32 0 S
+65 60 0 S
 53 0 2 0d0+0 0d0+0
-1|4|8|16|32 0
+32 0
 8 8 0
+< shelled_eye~ rare~
+MobHeight 150
+MobWeight 120
+MobLength 150
+
+
 #16005
 beholder eye~
 The huge beholder~
@@ -77,11 +97,13 @@ This body is a sphere with ten eyestalks on top.  A huge eleventh eye
 resides in the central area.  A large mouth with razor sharp teeth lies below
 this huge eye.  A hard chitinous covering protects the body.
 ~
-1|2|64 4|8|16|32 0 S
+67 60 0 S
 60 0 2 0d0+0 0d0+0
-1|4|8|16|32 0
+0 0
 8 8 0
-< reserved~ rare~
+< beholder~ rare~
+
+
 #16006
 beholder~
 The beholder~
@@ -92,10 +114,17 @@ moving eyestalks.  A huge eye is in the center of the sphere.  This huge eye
 seems to disrupt your casting abilities.  This beholder lives in this city and
 masterminds many evil operations.
 ~
-1|2|4|64 4|8|16|32|128 -1000 S
+71 188 -1000 S
 59 0 2 0d0+0 0d0+0
-1|4|8|16|32 0
+0 0
 8 8 0
+< beholder~ rare~
+MobHeight 210
+MobWeight 350
+MobLength 210
+MobSize 2
+
+
 #16007
 svirfneblin deep gnome~
 The svirfneblin~
@@ -105,10 +134,13 @@ Before you stands a svirfneblin, a deep gnome.  Much like a regular gnome
 the only real difference is the fact that this gnome's skin is a brownish gray
 and he is going slightly bald.
 ~
-1|4|64 16 -500 S
+69 16 -500 S
 29 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< svirfneblin~ common~
+
+
 #16008
 drow trader~
 The drow trader~
@@ -118,10 +150,13 @@ A black-skinned and pale-haired elf stands before you heading somewhere
 with a purpose to sell his goods.  Although he looks skinny he looks very
 deadly and quick.
 ~
-1|64 8 -750 S
+65 8 -750 S
 26 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< drow~ common~
+
+
 #16009
 dwarf duergar~
 The duergar~
@@ -131,10 +166,13 @@ Before you stands an emaciated, evil-visaged dwarf.  His skin is dark gray.
 He wears clothing that is a dark gray, he seems to blend into his
 surroundings.
 ~
-1|64 4 -600 S
+65 4 -600 S
 31 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< duergar~ common~
+
+
 #16010
 necromancer mage~
 The necromancer~
@@ -144,10 +182,15 @@ You turn your gaze on a necromancer who seems to have power flowing
 through every one of her movements.  Her visage is gaunt and strained, it
 seems as if at every moment she is concentrating on a spell of some sort.
 ~
-1|2|64 8 -850 S
+67 8 -850 S
 53 0 2 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+MobHeight 170
+MobWeight 50
+
+
 #16011
 behir~
 The behir~
@@ -159,10 +202,13 @@ heard stories of these creatures climbing walls.  The head is more
 crocodilian than snake-like.  The scales are ultramarine with bands of
 gray-brown.  The belly is pale blue.
 ~
-1|2|64 8 -100 S
+67 8 -100 S
 48 0 2 0d0+0 0d0+0
-4|32 0
+0 0
 8 8 0
+< behir~ common~
+
+
 #16012
 fighter evil~
 The fighter~
@@ -174,10 +220,15 @@ perhaps there is some creature that has had a reward placed on its head,
 whatever the reason is the fighter doesn't seem that happy that you are
 staring at him.
 ~
-1|2|64 4 -850 S
+67 4 -850 S
 53 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+MobHeight 185
+MobWeight 95
+
+
 #16013
 high priest~
 A high priest of Xevior~
@@ -187,10 +238,15 @@ Before you stands a cleric of Xevior.  He is tall and lanky, he seems to
 shimmer in and out of existence much like a mirage.  He bears the design
 of Xevior on his forehead.
 ~
-1|2|64 4|8|16|32|128 -666 S
+67 188 -666 S
 53 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+MobHeight 190
+MobWeight 65
+
+
 #16014
 lizard man~
 The lizard man~
@@ -200,10 +256,13 @@ A figure of muscular build that looks vaguely human, he is covered in
 little scales and seems to be light green in color.  He stares at you as you
 look at him.  He is ready for any move you may make on him.
 ~
-1|64 8 -600 S
+65 8 -600 S
 26 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< lizardman~ common~
+
+
 #16015
 purple worm~
 The purple worm~
@@ -214,10 +273,15 @@ Before you lies a worm of incredible size and power.  The worm is about
 uses to slowly crush its prey if they are unlucky enough not to be
 swallowed whole.
 ~
-1|2|32|64 128|65536 -100 S
+99 65664 -100 S
 54 0 2 0d0+0 0d0+0
-4|8|16|32|128 0
+0 0
 8 8 0
+< purple_worm~ common~
+MobHeight 180
+MobLength 1220
+
+
 #16016
 purple worm huge~
 The huge purple worm~
@@ -228,10 +292,16 @@ purple and has teeth about 4 inches long each.  The mouth is so large that
 it looks like a small cavern.  You can only see the front of the worm since
 its whole mass can not possibly fit in the corridor.
 ~
-1|2|32|64 128|65536 -250 S
+99 65664 -250 S
 58 0 2 0d0+0 0d0+0
-4|8|16|32|128 0
+0 0
 8 8 0
+< purple_worm~ common~
+MobHeight 396
+MobWeight 100000
+MobLength 1830
+
+
 #16017
 underling beholder~
 The beholder's underling~
@@ -242,10 +312,13 @@ goal is to serve the beholder.  He is dressed in green and black.  On his
 hands he wears a pair of gauntlets that bear the beholders symbol, an eye
 with ten eyestalks around it.
 ~
-1|64 8|32 -750 S
+65 40 -750 S
 53 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
+
 #16018
 beholder legionnaire~
 The beholder legionnaire~
@@ -257,10 +330,13 @@ aren't, you look closer to see just what type of humanoid he is.  Then he
 looks straight at you and you see two glowing red eyes.  This figure is a
 githzerai!  You wonder how that happened.
 ~
-1|64 8|32 -850 S
+65 40 -850 S
 56 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< githzerai~ common~
+
+
 #16019
 beholder attendant~
 The supreme attendant~
@@ -271,10 +347,14 @@ glowing green in this light.  His gaze challenges you to either attack or
 leave him in peace.  He holds himself with confidence and you realize it
 would be no easy matter to defeat him.
 ~
-1|2|64 8|32|8192 -900 S
+67 8232 -900 S
 58 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ rare~
+MobHeight 180
+
+
 #16020
 grell brain~
 The grell~
@@ -286,10 +366,13 @@ beak below which, trail ten six-foot long tentacles hang.  The body of the
 grell is a drab olive color streaked with white; the tentacles are pale
 olive-green.  This grell is the beloved pet of the beholder.
 ~
-1|2|32|64 128 -750 S
+99 128 -750 S
 56 0 2 0d0+0 0d0+0
-1|2|4|8|16|32 0
+33554434 0
 8 8 0
+< grell~ common~
+
+
 #16021
 barkeep bartender~
 The Barkeep~
@@ -299,10 +382,15 @@ You are looking at the barkeep of the gemstone.  This is his establishment,
 and you get the feeling if you do anything destructive or stupid he will
 make you pay.
 ~
-1|2|64 4|8|8192 0 S
+67 8204 0 S
 60 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+MobHeight 200
+MobWeight 120
+
+
 #16022
 patron duergar~
 The duergar patron~
@@ -313,10 +401,13 @@ stand about four feet tall at max you figure.  Built like an ox this guy could
 easily pick you up.  You figure he frequents the Gemstone since he just
 seems to fit in.
 ~
-1|2|64 16 -500 S
+67 16 -500 S
 21 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< duergar~ common~
+
+
 #16023
 patron drow~
 The drow patron~
@@ -325,10 +416,13 @@ A drow sits here quietly minding his own business.
 The drow doesn't seem to be looking at anything at all.  His dark skin
 blends in with the murky lighting.  The drow looks quick and deadly.
 ~
-1|2|64 16 -600 S
+67 16 -600 S
 23 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< drow~ common~
+
+
 #16024
 patron human~
 The human patron~
@@ -338,10 +432,15 @@ This drunk is a slob, he has no life.  You can tell that he is fat and out of
 shape, the only thing going for him is the fact that he looks strong.  He has
 a gut that hangs out right over his belt, and a few scars on his face.
 ~
-1|2|64 16 -250 S
+67 16 -250 S
 24 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 178
+MobWeight 120
+
+
 #16025
 adventurer caris~
 Caris~
@@ -352,10 +451,13 @@ he has taken care of.  Caris is human and has dark brown hair, he is quite
 good looking.  His eyes are green and seem to hold the key to power in
 them.
 ~
-1|2|64 16 0 S
+67 16 0 S
 32 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
+
 #16026
 adventurer antryg~
 Antryg~
@@ -364,10 +466,13 @@ Antryg sits here sipping on his beer.
 Antryg is dressed in long robes that cover up his body.  You can't tell how
 well built he is, but you do know he looks very deadly and dangerous
 ~
-1|2|64 16 0 S
+67 16 0 S
 32 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
+
 #16027
 gremlin form~
 The gremlin~
@@ -378,10 +483,13 @@ beady yellow eyes.  It's skin is a dark greenish color and looks to be
 slimy.  This little fellow has nasty little teeth and thieving hands that pick
 up anything.
 ~
-1|4|64 32768|65536 -350 S
+69 98304 -350 S
 27 0 2 0d0+0 0d0+0
 0 0
 8 8 0
+< lair_gremlin~ common~
+
+
 #16028
 creature slime~
 The slime creature~
@@ -391,10 +499,13 @@ The slime is green and oozes slowly down the wall onto the floor.  You
 look closely and notice with a start that it seems to be alive.  The slime is
 slowly eating its way through the wall and floor.
 ~
-1|64 0 0 S
+65 0 0 S
 30 0 2 0d0+0 0d0+0
-1|2|4|8|16|32 0
+0 0
 8 8 0
+< green_slime~ common~
+
+
 #16029
 huge rat~
 The huge rat~
@@ -404,10 +515,17 @@ This is an incredibly huge rat, you have never seen anything comparable
 on the surface.  The rat has green eyes that seem to shimmer with hatred.
 The rat's fur is black and brown and very dirty.
 ~
-1|64 0 0 S
+65 0 0 S
 29 0 2 0d0+0 0d0+0
-4|32 0
+0 0
 8 8 0
+< giant_rat~ common~
+MobHeight 50
+MobWeight 45
+MobLength 152
+MobSize 1
+
+
 #16030
 jinxkin humanoid form~
 The jinxkin~
@@ -418,10 +536,13 @@ clothing and an ill fitting leather helmet.  You realize right away, this is
 one of the "little people" who cause trouble.  You then notice this jinxkin
 has dirty but sharp nails.
 ~
-1|4|64 32768|65536 -400 S
+69 0 -400 S
 32 0 2 0d0+0 0d0+0
 0 0
 8 8 0
+< jermlaine~ common~
+
+
 #16031
 jermlaine human form~
 The jermlaine~
@@ -433,10 +554,13 @@ clothing isn't actually clothing but it is folds of skin and the helmet is just
 the head, all leathery and smooth.  The limbs of this creature are knotty
 and bowed, with hands and feet tipped with thick nails which are filthy.
 ~
-1|4|64 32768 -600 S
+69 0 -600 S
 31 0 2 0d0+0 0d0+0
 0 0
 8 8 0
+< jermlaine~ common~
+
+
 #16032
 bodak humanoid~
 The bodak~
@@ -448,10 +572,13 @@ has dark gray, pearly skin.  Its muscular body has no hair, and the head is
 long with oddly distorted features.  The eyes are milky-white, vertical
 ovals of large size.
 ~
-1|2|64 8|32|128|512 -999 S
+67 168 -999 S
 55 0 2 0d0+0 0d0+0
 0 0
 8 8 0
+< bodak~ elite~
+
+
 #16033
 mage corpse~
 The mage~
@@ -462,10 +589,14 @@ then found out just how little his own power was.  The bodak sucked his
 life away and left him as this husk, skin that clings to the bones.  The mage
 stares at you, his eyes bloodshot and sunken into their sockets.
 ~
-1|2|32|64 16 -500 S
+99 562949953421328 -500 S
 48 0 2 0d0+0 0d0+0
-0 0
+281474976710688 0
 8 8 1
+< zombie~ common~
+MobWeight 45
+
+
 #16034
 iron golem~
 The iron golem~
@@ -475,10 +606,15 @@ This looks to be an iron statue of a human.  The statue stands a good
 fifteen feet tall.  In fact it almost looks as if it can move.  You then
 glance at its eyes and notice with a shock that they are watching you.
 ~
-1|2|64 8 0 S
+67 8 0 S
 50 0 2 0d0+0 0d0+0
-16|32|256 0
+0 0
 8 8 0
+< iron_golem~ common~
+MobHeight 457
+MobWeight 4500
+
+
 #16035
 stone golem~
 The stone golem~
@@ -488,10 +624,15 @@ This is a large stone statue of a man.  The statue stands ten feet tall and
 looks powerful enough to rip off your head without straining.  The statue
 looks as if it is watching you.
 ~
-1|2|64 8 0 S
+67 8 0 S
 49 0 2 0d0+0 0d0+0
-16|32|256 0
+128 0
 8 8 0
+< stone_golem~ common~
+MobHeight 305
+MobWeight 1100
+
+
 #16036
 human warlord itreres~
 Itreres~
@@ -502,10 +643,15 @@ alliance with one of the most powerful figures in the underdark.  Itreres is
 a bear of a man, he ripples with muscles.  He has scars all over his arms
 and you are pretty sure all over his body.
 ~
-1|2|64 8192 -500 S
+67 8192 -500 S
 52 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 205
+MobWeight 130
+
+
 #16037
 imp~
 The imp~
@@ -514,10 +660,13 @@ A small imp is here spying for the bodak
 This is a small imp who has become the familiar of the bodak.  He is the
 eyes and ears of the bodak, if the bodak so desires.
 ~
-1|64 2|8|32|512|32768|65536 -750 S
+65 98346 -750 S
 49 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< imp~ common~
+
+
 #16038
 minor demon babau~
 The babau~
@@ -529,10 +678,13 @@ tall and appears much as a skeleton in form-fitting black leather.  Its
 extremities are larger than normal, however.  Its feet, hands, and head are
 the size of a hill giant's.  The taloned fingers are deadly.  This is the babau.
 ~
-1|4|32|64 512 -1000 S
+101 512 -1000 S
 50 0 2 0d0+0 0d0+0
 0 0
 8 8 0
+< babau~ common~
+
+
 #16039
 servant~
 The servant~
@@ -540,10 +692,13 @@ A servant stands off to the side ready to serve his master.
 ~
 This is a servant.  He is ready to serve whomever his current master is.
 ~
-1|64 512 0 S
+65 512 0 S
 20 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
+
 #16040
 gibbering mouther lump~
 The gibbering mouther~
@@ -554,10 +709,13 @@ is an amoeboid-like form of life, composed of all mouths and eyes.  The
 thing looks like a large blob that has eyes and mouths all over it, the blob
 is basically earthy in color.
 ~
-1|4|32|64 2|16|512|65536 -1000 S
+101 66066 -1000 S
 51 0 2 0d0+0 0d0+0
-1|4|8|16|32 0
+0 0
 8 8 0
+< gibbering_mouther~ common~
+
+
 #16041
 worker female~
 The worker of the night~
@@ -566,10 +724,15 @@ A luscious female offers her services to you.
 You behold a beautiful girl who is yours to command, for a price.  You
 realize that if you touch the goods her "boss" will be mighty upset.
 ~
-1|4|64 512 0 S
+69 512 0 S
 22 0 2 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+MobHeight 170
+MobWeight 60
+
+
 #16042
 maid woman~
 A maid of passion~
@@ -580,10 +743,15 @@ beautiful and her shape awakens your desire.  She looks disappointed
 when she realizes that you haven't paid for her services and ignores you
 from then on.
 ~
-1|4|64 512 0 S
+69 512 0 S
 20 0 2 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+MobHeight 168
+MobWeight 58
+
+
 #16043
 granter man~
 A granter of pleasure~
@@ -593,10 +761,15 @@ This man is truly amazing.  He is muscular and well built.  Everything
 about him is perfect.  He looks you over and licks his lips indicating he's
 ready when you have paid up.
 ~
-1|4|64 512 0 S
+69 512 0 S
 20 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 185
+MobWeight 85
+
+
 #16044
 noble customer~
 A preferred customer~
@@ -606,10 +779,14 @@ This is noble who has a bit too much time on his hands.  He has spent quite
 a fortune in this establishment.  He is a little overweight and his belly
 spills over his pants.
 ~
-1|64 512 0 S
+65 512 0 S
 20 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobWeight 110
+
+
 #16045
 man pimp~
 The pimp~
@@ -619,10 +796,15 @@ This is the pimp of the girls and guys of this establishment.  He wears
 expensive jewelry and has a few gold teeth.  He seems nice enough here
 but you realize that he must be a terror to his underlings.
 ~
-1|4|64 512 -1000 S
+69 512 -1000 S
 26 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 90
+
+
 #16046
 halfling patron~
 The halfling patron~
@@ -633,10 +815,13 @@ difference being, this halfling looks to be very dangerous.  He seems to
 have the confidence that one could only find if he had been brought up on
 the streets of this foul city.
 ~
-1|2|64 512 -500 S
+67 512 -500 S
 23 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< halfling~ common~
+
+
 #16047
 half-orc patron~
 The half-orc~
@@ -646,10 +831,13 @@ This half-orc is extremely built with many scars over its ugly visage.  The
 half-orc has a huge nose and its teeth are yellow and fang like.  The
 half-orc is guzzling down the ale looking for trouble.
 ~
-1|2|64 512 -900 S
+67 0 -900 S
 21 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< half_orc~ common~
+
+
 #16048
 gnome patron svirfneblin~
 The svirfneblin patron~
@@ -658,10 +846,13 @@ A deep gnome sits here watching his back.
 This deep gnome sits at the table watching for suckers to prey upon.  His
 skin is gray and his eyes are also gray.  He looks to be very dangerous.
 ~
-1|2|64 512 -750 S
+67 0 -750 S
 22 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< svirfneblin~ common~
+
+
 #16049
 inn keeper~
 The inn keeper~
@@ -672,10 +863,15 @@ pay up for food eaten.  Apart from that the innkeeper is a very kind person
 who listens patiently to the stories of the adventurers that pass through
 here.
 ~
-1|2|64 512 0 S
+67 512 0 S
 60 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 200
+MobWeight 115
+
+
 #16050
 duergar limbeck~
 Limbeck~
@@ -685,10 +881,15 @@ Before you sits a duergar of impressive build.  From the mutterings around
 you know his name is Limbeck, a hero down here.  He has reputedly killed
 a purple worm single-handed.
 ~
-1|2|64 512 -500 S
+67 0 -500 S
 43 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< duergar~ rare~
+MobHeight 130
+MobWeight 75
+
+
 #16051
 gnome geg~
 Geg~
@@ -698,10 +899,15 @@ This deep gnome goes by the name Geg, which you overheard while
 walking through the inn.  He is one of the heroes of this city, and for that
 reason many people are after his life.
 ~
-1|2|64 512 -600 S
+67 0 -600 S
 40 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< svirfneblin~ rare~
+MobHeight 95
+MobWeight 35
+
+
 #16052
 drow drevlin~
 Drevlin~
@@ -711,10 +917,15 @@ This is Drevlin, one of the drow's most powerful warriors.  He once
 defeated the drow weapons master without a weapon.  He is very ruthless
 and quick.  His dark skin and pointed ears makes him look like a demon.
 ~
-1|2|64 512 -999 S
+67 0 -999 S
 41 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< drow~ rare~
+MobHeight 160
+MobWeight 55
+
+
 #16053
 half-orc jarre orc~
 Jarre~
@@ -725,10 +936,15 @@ the champion of this facility. Although the inn keeper doesn't allow him to
 fight inside the inn, Jarre has crushed many an opponent's skull just outside
 the door.
 ~
-1|2|64 512 -999 S
+67 0 -999 S
 40 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< half_orc~ rare~
+MobHeight 205
+MobWeight 140
+
+
 #16054
 serving wench~
 The serving wench~
@@ -739,10 +955,15 @@ what she would be like if hadn't been worked to the bone for about three
 years now.  You figure her hair hasn't been washed for a few weeks now,
 although that is better than you yourself.
 ~
-1|2|64 512 0 S
+67 512 0 S
 20 0 2 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+MobHeight 163
+MobWeight 50
+
+
 #16055
 slave dealer~
 The slave dealer~
@@ -751,10 +972,15 @@ The slave dealer stands ready to sell you slaves.
 The slave dealer is huge and looks mighty mean.  He patiently waits for
 you to decide on which slave you wish to buy.
 ~
-1|2|64 0 900 S
+67 0 900 S
 60 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 200
+MobWeight 140
+
+
 #16056
 slave trader~
 The slave trader~
@@ -764,10 +990,15 @@ The slave trader deals in slaves.  This trader is obviously very wealthy
 sporting much jewelry that he has garnished from this prosperous
 trading.
 ~
-1|4|64 512 -500 S
+69 512 -500 S
 33 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 100
+
+
 #16057
 merchant slave buyer~
 A slaver buyer~
@@ -776,10 +1007,15 @@ A merchant looks ready to buy all the slaves he sees.
 The merchant has a cruel look in his eye, he looks like the type of master
 that any slave would dread.
 ~
-1|4|64 512 -900 S
+69 512 -900 S
 31 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 95
+
+
 #16058
 orc slave~
 The orc slave~
@@ -787,10 +1023,13 @@ An orc slave stands here waiting for orders.
 ~
 The orc slave looks none too pleased about being a slave.
 ~
-1|2|4|64 0 0 S
+71 0 0 S
 28 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< orc~ common~
+
+
 #16059
 goblin slave~
 The goblin slave~
@@ -798,10 +1037,13 @@ A goblin slave waits for his orders.
 ~
 The goblin slave watches you with distrust and hatred.
 ~
-1|2|4|64 0 0 S
+71 0 0 S
 26 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< goblin~ common~
+
+
 #16060
 male human slave~
 A male human slave~
@@ -810,10 +1052,15 @@ A male human slave waits for his orders.
 A male human slave stands before you with his back rigid, his spirit hasn't
 been broken... yet.
 ~
-1|2|4|64 0 0 S
+71 0 0 S
 29 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 80
+
+
 #16061
 female human slave~
 the female human slave~
@@ -821,10 +1068,15 @@ A female human slave waits for her orders.
 ~
 A female human slave stands before you watching you carefully.
 ~
-1|2|4|64 0 0 S
+71 0 0 S
 21 0 2 0d0+0 0d0+0
 0 0
-8 8 1
+8 8 2
+< human~ common~
+MobHeight 165
+MobWeight 50
+
+
 #16062
 kobold slave~
 The kobold~
@@ -832,10 +1084,13 @@ A small kobold stands ready.
 ~
 A small kobold looks like a strong fierce fighter.
 ~
-1|2|4|64 0 0 S
+71 0 0 S
 20 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< kobold~ common~
+
+
 #16063
 elf slave~
 The elven slave~
@@ -843,10 +1098,13 @@ An elven slave stands ready for orders.
 ~
 The elven slave looks as if he would defend his master, if he had to.
 ~
-1|2|4|64 0 0 S
+71 0 0 S
 24 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< elf~ common~
+
+
 #16064
 dwarf slave~
 The dwarven slave~
@@ -855,10 +1113,13 @@ A dwarven slave stands ready for his orders.
 The dwarven slave looks outright rebellious, but you realize he would fight
 if ordered to.
 ~
-1|2|4|64 0 0 S
+71 0 0 S
 26 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< dwarf~ common~
+
+
 #16065
 bar tender~
 The bar tender~
@@ -868,10 +1129,15 @@ Before you stands a large man who has seen everything in his life.  He is a
 retired adventurer and can defeat most mortals who would be brave enough
 to attack him.
 ~
-1|2|64 4 0 S
+67 4 0 S
 60 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 195
+MobWeight 105
+
+
 #16066
 drow adventurer prax~
 Prax~
@@ -880,10 +1146,15 @@ A drow adventurer sits with his party watching you.
 This adventurer's name is well known in this establishment, he goes by the
 name Prax.  He is an accomplished mage, and seems to breathe magic.
 ~
-1|2|64 8 -500 S
+67 8 -500 S
 38 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< drow~ common~
+MobHeight 155
+MobWeight 50
+
+
 #16067
 drow warrior thespan~
 Thespan~
@@ -892,10 +1163,15 @@ A drow warrior watches you keenly while sipping his ale.
 This drow is a very strong warrior.  He has never been defeated in his
 entire career.  He goes by the name Thespan.
 ~
-1|2|64 0 -600 S
+67 0 -600 S
 36 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< drow~ common~
+MobHeight 160
+MobWeight 60
+
+
 #16068
 drow thief endolar~
 Endolar~
@@ -904,23 +1180,31 @@ A drow thief sits at the table with his companions watching you.
 This drow is not to be trusted, he has a well-earned reputation of being
 able to steal anything off of anyone.  Maybe you should check your gold.
 ~
-1|2|64 0 -600 S
+67 0 -600 S
 36 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< drow~ common~
+
+
 #16069
 gnome mage snaromba~
 Snaromba~
 A deep gnome mage sits quietly watching you with disinterest.
 ~
-This gnome has just begun to build herself a reputation.  She is has just on
+This gnome has just begun to build herself a reputation.  She is just on
 the threshold of becoming powerful, no easy feat in the Underdark.  She is
 clearly very intelligent and cunning.
 ~
-1|2|64 8 -600 S
+67 8 -600 S
 26 0 2 0d0+0 0d0+0
 0 0
 8 8 2
+< svirfneblin~ common~
+MobHeight 88
+MobWeight 28
+
+
 #16070
 gnome thief anmictes~
 Anmictes~
@@ -931,10 +1215,13 @@ becoming a powerful force in the Underdark, given a few more years and
 they will be a force to be reckoned with.  Knowing this one of the city's
 beholder's has outfitted them and protects them.
 ~
-1|2|64 0 -700 S
+67 0 -700 S
 25 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< svirfneblin~ common~
+
+
 #16071
 duergar warrior emba~
 Emba~
@@ -946,10 +1233,15 @@ wonder if this group is an indication that the under world races may be
 getting closer together, which would be a very bad thing for the surface
 races.
 ~
-1|2|64 0 -800 S
+67 0 -800 S
 27 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< duergar~ common~
+MobHeight 125
+MobWeight 65
+
+
 #16072
 drow thief shillikif~
 Shillikif~
@@ -960,10 +1252,13 @@ From the conversations around you, you figure his name is Shillikif.  This
 group has reputedly found a way into the githzerai keep from the
 Underdark.
 ~
-1|2|64 0 -700 S
+67 0 -700 S
 26 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< drow~ common~
+
+
 #16073
 drow Yie'Stei~
 Yie'Stei~
@@ -973,10 +1268,13 @@ Yie'Stei is a drow mage of some repute, he's been able to maintain this
 shop even while others have tried to take it from him.  He has a very
 profitable business going.
 ~
-1|2|64 8|32 0 S
+67 40 0 S
 60 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< drow~ common~
+
+
 #16074
 drow zae'tres~
 Zae'tres~
@@ -987,10 +1285,13 @@ Underdark.  When the town was first established he quickly realized that
 there would be a profitable trade in selling arms, especially drow arms to
 those who visit this unique city.
 ~
-1|2|64 8|32 0 S
+67 40 0 S
 60 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< drow~ common~
+
+
 #16075
 duergar Raesarnt~
 Raesarnt~
@@ -1002,10 +1303,15 @@ obviously has been through a lot in his life.  He walks with quiet
 confidence of one who has seen everything and knows nothing can best
 him.
 ~
-1|2|64 8|32 0 S
+67 40 0 S
 60 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< duergar~ common~
+MobHeight 127
+MobWeight 70
+
+
 #16076
 satori human~
 Satori~
@@ -1015,10 +1321,15 @@ Satori is one of the few female merchants of the Underdark.  It is
 rumored that she killed all her rivals by murdering them while they slept.
 She is a beautiful lady who always gets her way.
 ~
-1|2|64 8|32 -999 S
+67 40 -999 S
 50 0 2 0d0+0 0d0+0
 0 0
 8 8 2
+< medium_humanoid~ common~
+MobHeight 168
+MobWeight 55
+
+
 #16077
 jiestis~
 Jiestis~
@@ -1030,10 +1341,14 @@ food has healing properties.  Jiestis is a small figure who is easy to
 overlook, yet he seems to be very, very powerful, not a person to mess
 with.
 ~
-1|2|64 8|32 0 S
+67 40 0 S
 59 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< svirfneblin~ common~
+MobHeight 92
+
+
 #16078
 svirfneblin gnome~
 The svirfneblin~
@@ -1043,10 +1358,16 @@ This svirfneblin or deep gnome has taken sanctuary in the embassy.  By
 the way he is acting you figure he is running from something.  He is
 dressed is dark gray clothing and stands a good five feet tall.
 ~
-1|64 0 -500 S
+65 0 -500 S
 27 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< svirfneblin~ common~
+MobHeight 152
+MobWeight 45
+MobSize 1
+
+
 #16079
 svirfneblin dignitary~
 The svirfneblin dignitary~
@@ -1057,10 +1378,14 @@ He has just been rather shaken up by his visit to the Drow City and has
 come here to find comfort in the safe walls of this building.  He is dressed
 in different shades of gray and sports a nice looking necklace
 ~
-1|64|512 0 -500 S
+577 0 -500 S
 26 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< svirfneblin~ common~
+MobWeight 28
+
+
 #16080
 svirfneblin caretaker~
 The caretaker~
@@ -1071,10 +1396,15 @@ building is kept clean and open all year round.  He was once a powerful
 figure in his homeland, but he fell out of favor and was sent here.  He
 does his duty with a fanatic pride.
 ~
-1|2|64|512 0 -700 S
+579 0 -700 S
 20 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< svirfneblin~ common~
+MobHeight 92
+MobWeight 33
+
+
 #16081
 footpad~
 The footpad~
@@ -1084,10 +1414,13 @@ This is one of the younger thieves of the guild.  He has considerable
 experience, like all the thieves in the Underdark.  Although he has plenty
 of experience his skills aren't refined like those of his superiors.
 ~
-1|64 65536 -450 S
+65 65536 -450 S
 26 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
+
 #16082
 cutpurse~
 The cutpurse~
@@ -1097,10 +1430,13 @@ This thief has begun his climb to the top.  He has just begun to prove
 himself to the guild, by working the streets he is looking for that perfect
 steal or kill.
 ~
-1|64|128 32768 -600 S
+193 32768 -600 S
 27 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
+
 #16083
 filcher~
 The filcher~
@@ -1110,23 +1446,29 @@ This figure is a thief of minor repute.  He's been in the city for awhile now
 and knows who to pick on.  He is lean but covered in muscles, with many
 scars from countless fights.
 ~
-1|64|128 8 -600 S
+193 8 -600 S
 28 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
+
 #16084
 rogue~
 The rogue~
 A rogue disappears amongst the shadows.
 ~
 This thief is on the threshold of becoming a high ranking member of the
-guild.  He only has to make his name even and bigger, and thus he is
+guild.  He only has to make his name even bigger, and thus he is
 willing to take greater risks.
 ~
-1|64|128 8|65536 -700 S
+193 65544 -700 S
 29 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
+
 #16085
 sharper~
 The sharper~
@@ -1136,10 +1478,13 @@ This thief has finally made it into the guild itself.  Although just a guard,
 he is proud to be in the guild's main building.  He will defend the guild
 with his life.
 ~
-1|2|32|64 8 -500 S
+99 8 -500 S
 31 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
+
 #16086
 magsman thief~
 The magsman~
@@ -1149,10 +1494,13 @@ This thief is dressed richly and has lots of money.  He is very confident in
 his ability to both kill and steal.  He lives in the guild where the head thief
 can watch him.
 ~
-1|2|64 8 -500 S
+67 8 -500 S
 33 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
+
 #16087
 master thief~
 The master thief~
@@ -1162,10 +1510,13 @@ This thief is one of the most powerful figures of the guild.  He is dressed in
 silk and has many items of jewelry.  The thief's movements are as fluid as
 water, he seems to flow rather than move.
 ~
-1|2|64 8|16|32 -700 S
+67 56 -700 S
 35 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
+
+
 #16088
 head thief~
 The head thief~
@@ -1176,10 +1527,15 @@ he has a quiet certainty about him, all his movements are precise and
 calculated.  The thief has a cunning that made him the head of this guild,
 and he makes sure none of the other thieves gets near him in power.
 ~
-1|2|64 8|16|32 -1000 S
+67 56 -1000 S
 57 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ elite~
+MobHeight 168
+MobWeight 65
+
+
 #16089
 mage meliadus~
 Meliadus~
@@ -1189,10 +1545,15 @@ This is the thief's guild main mage.  He is the only one whose power gets
 anywhere near that of the head thief's.  Meliadus is dressed in a long flowing
 robe and lights the room with a rod shaped like a hand holding an orb.
 ~
-1|2|64 8|16|32|128 -500 S
+67 184 -500 S
 50 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
+MobHeight 180
+MobWeight 70
+
+
 #16090
 trainer~
 The trainer~
@@ -1202,10 +1563,15 @@ This is the trainer of the thief's guild.  He is the one that helps the thieves
 increase in ability and skill.  He is also the only member of the guild who
 is stronger than the leader.
 ~
-1|2|64|1024 8|8192 0 S
+1091 8200 0 S
 60 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+& 25 'teacher base'
+& 85 'stealth techniques'
+& 85 'thievery skills'
+
 #16091
 bravo assassin~
 The bravo~
@@ -1215,10 +1581,13 @@ Before you stands a human of extreme danger, he is an assassin.  He is
 dressed in black.  He is very skilled at the art of hitting the critical spot,
 so watch your back.
 ~
-1|64 32768 -900 S
+65 32768 -900 S
 30 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
+
 #16092
 murderer assassin~
 The murderer~
@@ -1228,10 +1597,13 @@ This is a drow assassin, he blends into the shadows on each side of the
 street.  You can barely make out his form as he moves silently, looking for
 the opening.
 ~
-1|64 8|32768|65536 -999 S
+65 98312 -999 S
 31 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< drow~ common~
+
+
 #16093
 thug assassin~
 The thug~
@@ -1241,10 +1613,13 @@ This assassin is very dangerous, he is built and strong.  He flits in and out
 of the shadows.  As an assassin he has the capability of nailing you with a
 critical hit, watch your back and don't hang around.
 ~
-1|64 8|32768|65536 -999 S
+65 98312 -999 S
 32 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
+
 #16094
 killer assassin~
 The killer~
@@ -1254,10 +1629,13 @@ Before you stands a killer of extreme power and might, although if you can
 survive the first hit, you may be able to kill him.  Do not be deceived by
 the match up, his strike is deadly.
 ~
-1|64 8|65536 -999 S
+65 65544 -999 S
 33 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
+
 #16095
 assassin~
 The assassin~
@@ -1267,10 +1645,13 @@ This assassin is very dangerous.  There are very few creatures out there
 who match up with the power of the assassin.  Should you take the time to
 read all of this, I caution you to move right away.
 ~
-1|64 8 -999 S
+65 8 -999 S
 35 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
+
 #16096
 expert assassin~
 The expert assassin~
@@ -1280,10 +1661,13 @@ This assassin has become extremely powerful and dangerous.  The
 assassin is sheathed completely in black.  Wearing a mask you can not tell
 what this assassin really looks like.
 ~
-1|64 8 -999 S
+65 8 -999 S
 37 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+
+
 #16097
 senior assassin~
 The senior assassin~
@@ -1291,12 +1675,15 @@ An assassin of extreme beauty and power waits for the perfect moment.
 ~
 This assassin is ready to kill you if need be.  His list of victims is way too
 long to write out.  One of the most powerful assassins of the land, he can
-take out almost foe.
+take out almost any foe.
 ~
-1|64 8 -999 S
+65 8 -999 S
 39 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
+
+
 #16098
 prime assassin~
 The prime assassin~
@@ -1306,10 +1693,13 @@ This is one of the most powerful assassins in the realm.  His power goes
 beyond just fighting, he is versed in the art of death.  He has practiced
 many long hours to learn how to hit the critical spot.
 ~
-1|64 8 -999 S
+65 8 -999 S
 41 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ rare~
+
+
 #16099
 guildmaster assassin~
 The guildmaster~
@@ -1318,10 +1708,13 @@ An assassin of awesome repute stands here debating to kill you.
 This is the most powerful assassin in the realm, he has the ability to kill
 any mortal.  His price is extremely high, but he has never failed.
 ~
-1|64 8 -999 S
+65 8 -999 S
 60 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ elite~
+
+
 #16100
 assassin trainer~
 The trainer~
@@ -1330,10 +1723,11 @@ The assassin's trainer stands here ready to help you progress.
 This is a figure of extreme power.  He can defeat anything that walks the
 land and is mortal.
 ~
-1|2|64|1024 8|8192 0 S
+1091 8200 0 S
 60 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
 & 25 'teacher base'
 & 85 'divination magiks'
 & 85 'spellcraft'
@@ -1347,20 +1741,24 @@ land and is mortal.
 & 85 'poison arts'
 & 85 'thievery skills'
 & 85 'disease magiks'
+
 #16101
 darken beast~
 The darken beast~
 A disfigured cross between a large bat and a weasel screams at you.
 ~
-This is creature is about five feet tall with wings that spread out ten feet
+This creature is about five feet tall with wings that spread out ten feet
 wide.  The wings are membrane and you can see the sickly green blood
-pulsating through them.  The beast's eyes are a dirty reddish color and the
+pulsating through them.  The beast's eyes are a dirty reddish color and they
 focus right at you.
 ~
-1|64 32 -500 S
+65 32 -500 S
 54 0 2 0d0+0 0d0+0
-32 0
+0 0
 8 8 0
+< underdark_darkenbeast~ common~
+
+
 #16102
 skyzorr'n~
 The skyzorr'n~
@@ -1374,10 +1772,13 @@ and stick-like.  It has four arm/claw appendages, with reasonably
 developed pincer-hands on the two uppermost and dagger-like claws on
 the two lower ones.
 ~
-1|64 32 -600 S
+65 32 -600 S
 55 0 2 0d0+0 0d0+0
 32 0
 8 8 0
+< skyzorrn~ common~
+
+
 #16103
 dretch demon~
 The dretch~
@@ -1389,10 +1790,13 @@ is sparse and bristly, the ears are lopped and they stick out.  The eyes are
 slanted downward and the nose appears to be squashed.  The mouth is
 slack and slobbering with many small fangs.
 ~
-1|64 32 -800 S
+65 32 -800 S
 56 0 2 0d0+0 0d0+0
 0 0
 8 8 0
+< dretch~ common~
+
+
 #16104
 platinum golem statue~
 The platinum golem~
@@ -1402,10 +1806,13 @@ This is a huge golem, but not like any you have seen before.  This golem is
 made out of platinum and it looks to be very strong.  You wouldn't want to
 end up in a battle with a foe like this if you were weak.
 ~
-1|2|64 128 0 S
+67 128 0 S
 57 0 2 0d0+0 0d0+0
-16|32|256 0
+32 0
 8 8 1
+< platinum_golem~ common~
+
+
 #16105
 duergar merchant gulthac~
 Gulthac~
@@ -1415,10 +1822,15 @@ This is Gulthac who has a booming trade dealing with all sorts of
 grotesque creatures, like the ones that Eurandus creates.  He is a powerful
 warrior and is rarely beaten in a fight.
 ~
-1|64 512 -800 S
+65 0 -800 S
 56 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< duergar~ common~
+MobHeight 135
+MobWeight 80
+
+
 #16106
 mage eurandus~
 Eurandus~
@@ -1429,10 +1841,15 @@ as the strongest fighter and as quick as any thief.  He has jet-black hair
 which he holds back in braids.  He is very handsome, but his eyes give
 away his insanity.
 ~
-1|2|64 128 -999 S
+67 128 -999 S
 60 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ elite~
+MobHeight 190
+MobWeight 90
+
+
 #16107
 keeper~
 The keeper~
@@ -1443,10 +1860,15 @@ carved from the very stones of the underdark.  His gaze pierces through the
 darkness between you and him and penetrates into your mind.  You can
 tell that this man is extremely powerful.
 ~
-1|2|64 8|128 0 S
+67 136 0 S
 59 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ elite~
+MobHeight 195
+MobWeight 100
+
+
 #16108
 xaren~
 The xaren~
@@ -1459,10 +1881,13 @@ should be is a huge gaping mouth.  On both sides of the appendage facing
 you are two large eyes.  The skin of this creature looks just like rock and
 thus it seems to fade into the background.
 ~
-1|2|64 8 -500 S
+67 8 -500 S
 58 0 2 0d0+0 0d0+0
-1|32 0
+32 0
 8 8 0
+< xaren~ common~
+
+
 #16109
 cloaker cloak~
 The cloaker~
@@ -1475,24 +1900,32 @@ back like buttons on a cloak, and when the tail is hidden it is almost
 impossible to distinguish from a real cloak.  In the middle of the front is a
 large gaping mouth and two glowing eyespots.
 ~
-1|2|64 32 -999 S
+67 32 -999 S
 58 0 2 0d0+0 0d0+0
-1|16 0
+0 0
 8 8 0
+< cloaker~ common~
+
+
 #16110
 human fighter lord rygar~
 Lord Rygar~
 A human fighter sits at a table minding his own business.
 ~
 Before you sits Lord Rygar, a fighter of some repute.  People have said
-that he once killed a wrym single-handed.  He is a brute of a man, with
+that he once killed a wyrm single-handed.  He is a brute of a man, with
 muscles rippling all over his body.  He sports a long black beard and his
 hair is black.  He looks very evil.
 ~
-1|2|64 0 -500 S
+67 0 -500 S
 35 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 195
+MobWeight 110
+
+
 #16111
 half-orc thief orak orc~
 Orak~
@@ -1503,10 +1936,13 @@ freely.  Orak has a great name, although slow at times his remarkable
 dexterity and intelligence has helped him become one of the leading
 thieves in the Underdark.
 ~
-1|2|64 0 -500 S
+67 0 -500 S
 36 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< half_orc~ common~
+
+
 #16112
 drow mage sabrakarn~
 Sabrakarn~
@@ -1516,10 +1952,13 @@ This is Sabrakarn a drow mage.  He has become a powerful force in the
 politics of his homeland.  He is here to learn new destructive spells so he
 can become the most feared drow in the land
 ~
-1|2|64 0 -700 S
+67 0 -700 S
 36 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< drow~ common~
+
+
 #16113
 svirfneblin fighter hangharid~
 Hangharid~
@@ -1529,22 +1968,30 @@ This is Hangharid, a svirfneblin fighter.  He has vanquished many foes and
 all his enemies fear him.  Even though he is a gnome, he has strength that
 rivals that of an ogre.
 ~
-1|2|64 0 -500 S
+67 0 -500 S
 34 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< svirfneblin~ common~
+MobHeight 110
+MobWeight 45
+
+
 #16114
 drow cleric sifrim~
 Sifrim~
 A drow cleric sits cross-legged on the ground.
 ~
 Sifrim is one of the few powerful drow clerics.  He is dressed all in black
-and stares at your with glowing eyes.  A dangerous fellow by far.
+and stares at you with glowing eyes.  A dangerous fellow by far.
 ~
-1|2|64 0 -800 S
+67 0 -800 S
 35 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< drow~ common~
+
+
 #16115
 duergar fighter wismarel~
 Wismarel~
@@ -1553,10 +2000,13 @@ A duergar fighter polishes his sword.
 This is Wismarel, a duergar fighter.  Wismarel is here to find his fortune
 and hopes to find many powerful magical items.
 ~
-1|2|64 0 -500 S
+67 0 -500 S
 36 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< duergar~ common~
+
+
 #16116
 human mage methuen~
 Methuen~
@@ -1565,10 +2015,15 @@ A human mage opens his eyes as you barge into his room.
 This is Methuen, a mage.  Methuen has come to the Underdark in search
 of magical items to enhance his considerable magical prowess.
 ~
-1|2|64 0 -400 S
+67 0 -400 S
 37 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 178
+MobWeight 70
+
+
 #16117
 human fighter cedrena~
 Cedrena~
@@ -1578,10 +2033,15 @@ This is Cedrena, a fighter.  She seeks items of power and might to enhance
 her fighting abilities.  She is also seeking the fabled purple worms of the
 Underdark.
 ~
-1|2|64 0 -250 S
+67 0 -250 S
 35 0 2 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+MobHeight 173
+MobWeight 70
+
+
 #16118
 inn keep~
 The inn keep~
@@ -1590,10 +2050,15 @@ The inn keep stands ready to take your order.
 This is the inn keep of the Traveler's Den.  He makes sure everyone gets
 what they want and provides soft beds for those who wish to stay here.
 ~
-1|2|64 0 0 S
+67 0 0 S
 60 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 90
+
+
 #16119
 clan member~
 The demon clan member~
@@ -1603,10 +2068,15 @@ Before you stands a human who is dressed in black and red.  He has
 dedicated his life to serving the demons of the abyss.  His eyes glow with
 fanatical desire to be one with the demons.
 ~
-1|64 8192 -500 S
+65 8192 -500 S
 27 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 80
+
+
 #16120
 demon clan mage~
 A demon clan mage~
@@ -1615,10 +2085,13 @@ A clan mage walks about lost in thought.
 This is one of the clan mages, he is dressed in flowing red and black robes.
 He is also wearing red and black bracers.
 ~
-1|64 8192 -600 S
+65 8192 -600 S
 31 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
+
 #16121
 demon clan fighter~
 A demon clan fighter~
@@ -1628,10 +2101,13 @@ Before you stands an impressive fighter who is sheathed completely in
 black and red platemail.  He wields a glowing blade that seems to be
 possessed by an evil force.
 ~
-1|2|64 8192 -900 S
+67 8192 -900 S
 33 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
+
 #16122
 demon summoner~
 The demon summoner~
@@ -1641,23 +2117,29 @@ This mage is dressed in a flowing black and red robe.  His eyes glow with
 the power that is coursing through his body as he attempts to bring demons
 to this plane of existence.
 ~
-1|2|64 8192 -600 S
+67 8192 -600 S
 37 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ common~
+
+
 #16123
 cambion~
 The cambion~
 A cambion stands off to the side watching carefully.
 ~
 Before you stands a cross between a demon and a human.  His build is
-stocky and strong.  He has scaly skin and fangs.  Small fangs protrude
+stocky and strong.  He has scaly skin and fangs.  Small horns protrude
 from his head.
 ~
-1|64 8192 -999 S
+65 8192 -999 S
 40 0 2 0d0+0 0d0+0
-0 0
+34359738368 0
 8 8 1
+< cambion~ common~
+
+
 #16124
 noble cambion~
 A noble cambion~
@@ -1668,10 +2150,15 @@ mates with a demon lord.  He looks very human, just the glowing red eyes
 and dark skin give him away.  He opens his mouth and you notice small
 red fangs instead of teeth.
 ~
-1|64 8192 -999 S
+65 8192 -999 S
 45 0 2 0d0+0 0d0+0
-0 0
+4294967296 0
 8 8 1
+< cambion~ common~
+MobHeight 190
+MobWeight 85
+
+
 #16125
 clan head irmugar~
 Irmugar~
@@ -1683,10 +2170,15 @@ support he took control of the clan and now is attempting to open
 permanent gates to the abyss so the demons can come and go as they
 please.
 ~
-1|2|64 128|8192 -999 S
+67 8320 -999 S
 47 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< medium_humanoid~ elite~
+MobHeight 195
+MobWeight 110
+
+
 #16126
 demon hezron~
 The hezron~
@@ -1697,10 +2189,13 @@ red.  His eyes glow green in the light.  His skin is smooth and shimmers in
 the light.  He stands about six feet tall and four feet across.  Down his back
 he has spikes and his hands end with large claws.
 ~
-1|32|64 0 -999 S
+97 0 -999 S
 35 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< hezron~ common~
+
+
 #16127
 eye of fear and flame~
 An eye of fear and flame~
@@ -1710,10 +2205,13 @@ The eye of fear and flame is a hooded man-sized figure.  You can't see the
 face since the interior of the hood is an opaque black screen.  You can
 sense an aura of pure evil emanating from this creature.
 ~
-1|64 0 -999 S
+65 0 -999 S
 35 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< eye_of_fear_and_flame~ common~
+
+
 #16128
 revenant~
 The revenant~
@@ -1723,10 +2221,13 @@ This humanoid figure presents a pale, corpse-like appearance, with pallid
 skin drawn tightly over hollow cheekbones; its flesh is unusually cold and
 clammy.  Its eyes - sunken in the face - are dull and heavy lidded.
 ~
-1|64 0 -500 S
+65 0 -500 S
 35 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< corporeal_revenant~ common~
+
+
 #16129
 eye killer~
 The eye killer~
@@ -1737,24 +2238,32 @@ stunted wings cannot support flight.  The upper part of its body is a dark
 gray-green while the lower part is a medium green flecked with dull
 yellow. Its eyes are disproportionately large and apparently lidless.
 ~
-1|64 0 -700 S
+65 0 -700 S
 34 0 2 0d0+0 0d0+0
-4|8|16|32 0
+0 0
 8 8 0
+< eye_killer~ common~
+
+
 #16130
 young woman~
 A young woman with fiery red hair~
-A firey red-haired young woman winks at you.
+A fiery red-haired young woman winks at you.
 ~
 Damn, she must be the most beautiful woman you have ever laid eyes on! I
 wouldn't mess with her if I were you though.  This is Silence's Chamber,
 which Telsanor has taken up residence in, and that's his woman. Besides,
 she could beat you to a pulp.
 ~
-2|64 8|128|8192 1000 S
+66 8328 1000 S
 150 0 0 0d0+0 0d0+0
 0 0
 8 8 2
+< human~ common~
+MobHeight 165
+MobWeight 55
+
+
 #16131
 svirfneblin clerk~
 a svirfneblin clerk~
@@ -1763,10 +2272,15 @@ A svirfneblin clerk sits at a desk.
 This svirfneblin clerk has the unenviable job of running the Underdark branch
 of Dragonhoard bank. He appears melancholy and resigned.
 ~
-1|2|64|524288 0 -500 S
+524355 0 -500 S
 34 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< svirfneblin~ common~
+MobHeight 88
+MobWeight 27
+
+
 #16132
 fidgety drow~
 a fidgety drow~
@@ -1775,10 +2289,13 @@ A fidgety drow peers at you expectantly.
 This drow twitches involuntarily and looks like he can't wait for you to hurry
 up and buy something or leave.
 ~
-1|2|64|524288 0 -610 S
+524355 0 -610 S
 34 0 2 0d0+0 0d0+0
 0 0
 8 8 1
+< drow~ common~
+
+
 #0
 
 
@@ -1906,7 +2423,7 @@ holy symbol xevior~
 a shining holy symbol of Xevior~
 A holy symbol of Xevior floats above the ground.~
 ~
-9 2|128|256|512 1|16384
+9 4398046512002 1|16384
 0~ 0~ 0~ 0~
 3 0 0
 A
@@ -2702,7 +3219,7 @@ choke wire~
 a choke wire~
 A thin wire lies on the ground humming.~
 ~
-5 2|64 1|16384
+5 2|64 24577
 0~ 0~ 0~ 9~
 1 0 0
 A
@@ -7661,7 +8178,7 @@ Death's lane
 0 -1 16188
 S
 #16190
-Death's Lane ~
+Death's Lane~
 This is Death's Lane, where the assassins and thieves come to settle old
 scores.  The sounds of the city are very faint here.  The lighting is non-
 existent.  The air seems to whisper of death.
@@ -15276,7 +15793,8 @@ M 1 16031 7 16269           ; loads jermlaine
 E 1 16019 0 16          ; wields dart
 *
 M 1 16032 1 16298           ; loads the bodak
-E 1 16008 0 16          ; wields silver sword
+E 1 16008 0 6           ; wears dark gray helm
+E 1 16041 0 16          ; wields jagged long sword
 E 1 16021 0 17          ; holds wand
 E 1 16022 0 13          ; wears girth
 M 1 16033 1 16285           ; loads drained mage
@@ -15693,7 +16211,7 @@ M 1 16126 1 16478           ; loads hezron
 *
 M 1 16127 4 16100           ; loads eye of fear and flame
 G 1 16090 0         ; gives fire gem
-M 1 16127 4 16123           ; loads eye of fear and flame
+M 1 16127 4 16139           ; loads eye of fear and flame
 G 1 16090 0         ; gives fire gem
 M 1 16127 4 16140           ; loads eye of fear
 M 1 16127 4 16074           ; loads eye of fear
@@ -16022,8 +16540,8 @@ S
 
 #SPECIALS
 M  16004 spec_cast_mage         The great enforcing eye
-M  16005 spec_cast_mage         The huge beholder
-M  16006 spec_cast_mage         The beholder
+M  16005 spec_beholder         The huge beholder
+M  16006 spec_beholder         The beholder
 M  16010 spec_cast_undead       The necromancer
 M  16013 spec_cast_cleric       A high priest of Xevior
 M  16018 spec_cast_mage         The beholder legionnaire
@@ -16033,7 +16551,7 @@ M  16026 spec_cast_mage         Antryg
 M  16027 spec_thief             The gremlin
 M  16030 spec_thief             The jinxkin
 M  16031 spec_thief             The jermlaine
-M  16032 spec_demon
+M  16032 spec_bodak_gaze
 M  16033 spec_cast_mage         The mage
 M  16037 spec_thief             The imp
 M  16038 spec_demon             The babau
@@ -16066,18 +16584,19 @@ M  16103 spec_demon             the dretches
 M  16105 spec_cast_archmage     Gulthac merchant
 M  16106 spec_cast_archmage     Eurandus
 M  16107 spec_cast_archmage     The Keeper
-M  16109 spec_cast_mage         The cloaker
+M  16109 spec_cloaker         The cloaker
 M  16111 spec_thief             Orak
 M  16112 spec_cast_mage         Sabrakarn
 M  16114 spec_cast_cleric       Sifrim
 M  16116 spec_cast_mage         Methuen
 M  16120 spec_cast_mage         A demon clan mage
 M  16122 spec_cast_mage         The demon summoner
-M  16123 spec_breath_fire       The cambion
-M  16124 spec_breath_fire       A noble cambion
+M  16123 spec_breath_fire_anatomical       The cambion
+M  16124 spec_breath_fire_anatomical       A noble cambion
 M  16125 spec_cast_mage         Irmugar
 M  16126 spec_demon             The hezron
 M  16130 spec_repairman         A young woman with fiery red hair
+M 16002 spec_thief
 S
 
 

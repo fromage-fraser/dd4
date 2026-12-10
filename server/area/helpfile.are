@@ -761,6 +761,7 @@ See 'HELP SUBCLASSES' for more information on subclasses.
 
 0 CHANGES~
 {WDecember 2026{x
+- Underdark species, ranks, native powers, mouth targeting and trainer fixes.
 - Demondium species, anatomy, ranks and portal warnings updated.
 - Krondor mobs converted; anatomy, resets and horse sales fixed.
 - Mirror Realm mobs converted; horn targeting, urchin reset and local details fixed.
@@ -2950,7 +2951,7 @@ Kick an opponent during battle, causing some damage.
 0 TARGET~
 Syntax: target <<body zone>
 
-Target a strike at one of the following body zones: head, eye, arm, leg, heart,
+Target a strike at one of the following body zones: head, mouth, eye, arm, leg, heart,
 tail, or torso, with various appropriate TRAUMA-based effects if successful.
 
 Note your target must be made of organic material and possess e.g. a head in
@@ -2959,6 +2960,9 @@ order for a targeted strike to have any chance of success.
 Use TARGET HAND or TARGET HANDS against disembodied hands. A successful hit
 injures their grasp like arm trauma; Regenerate can repair that injury.
 Detached hands and eyes have no torso to target. Ordinary attacks still work.
+TARGET MOUTH can injure a headless creature with an actual mouth. It uses
+head trauma without decapitation or an invented head. Inorganic and object
+restrictions still apply.
 ~
 
 0 TRAUMA 'EYE TRAUMA' 'HEAD TRAUMA' 'ARM TRAUMA' 'LEG TRAUMA' 'HEART TRAUMA' 'TAIL TRAUMA' 'TORSO TRAUMA'~
@@ -9344,6 +9348,7 @@ merc.h):
         BODY_BLOODLESS  BIT_46  No usable blood
         BODY_ANALGIC    BIT_47  Insensible to pain
         BODY_SOULLESS   BIT_48  No soul for the affected soul mechanics
+        PART_MOUTH      BIT_51  Actual mouth, even without a separate head
 
 Scribe accepts bf bloodless, bf analgic and bf soulless. These explicit
 restrictions supplement the older tests; removing a flag does not guarantee
