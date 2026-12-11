@@ -1000,12 +1000,16 @@ void webgate_send_room_info(WEB_DESCRIPTOR_DATA *web_desc, ROOM_INDEX_DATA *room
         }
         description_escaped[j] = '\0';
 
-        if (!first)
-            strcat(extra_descr_json, ",");
-        sprintf(extra_descr_json + strlen(extra_descr_json),
-                "{\"keyword\":\"%s\",\"description\":\"%s\"}",
-                keyword_escaped,
-                description_escaped);
+        size_t used = strlen(extra_descr_json);
+        size_t space = sizeof(extra_descr_json) - used - 1;
+        int written = snprintf(extra_descr_json + used, space,
+                               "%s{\"keyword\":\"%s\",\"description\":\"%s\"}",
+                               first ? "" : ",", keyword_escaped, description_escaped);
+        if (written < 0 || (size_t)written >= space)
+        {
+            extra_descr_json[used] = '\0';
+            break;
+        }
         first = false;
     }
     strcat(extra_descr_json, "]");
@@ -1443,27 +1447,27 @@ void webgate_send_healer_services(CHAR_DATA *ch, CHAR_DATA *healer)
         }
         temp_description[k] = '\0';
 
-        /* Add service to array */
-        if (!first)
-            strcat(services_json, ",");
-
-        sprintf(services_json + strlen(services_json),
-                "{\"keyword\":\"%s\",\"name\":\"%s\",\"description\":\"%s\",\"cost\":%d,\"category\":\"%s\"}",
-                temp_keyword,
-                temp_name,
-                temp_description,
-                spell_list[i].price,
-                spell_list[i].category);
-
+        size_t used = strlen(services_json);
+        size_t space = sizeof(services_json) - used - 1;
+        int written = snprintf(services_json + used, space,
+                               "%s{\"keyword\":\"%s\",\"name\":\"%s\",\"description\":\"%s\",\"cost\":%d,\"category\":\"%s\"}",
+                               first ? "" : ",", temp_keyword, temp_name, temp_description,
+                               spell_list[i].price, spell_list[i].category);
+        if (written < 0 || (size_t)written >= space)
+        {
+            services_json[used] = '\0';
+            break;
+        }
         first = false;
     }
 
     strcat(services_json, "]");
 
     /* Build final GMCP message */
-    sprintf(json, "{\"healer\":\"%s\",\"services\":%s}",
-            healer_name_escaped,
-            services_json);
+    int length = snprintf(json, sizeof(json), "{\"healer\":\"%s\",\"services\":%s}",
+                          healer_name_escaped, services_json);
+    if (length < 0 || (size_t)length >= sizeof(json))
+        return;
 
     webgate_send_gmcp(web_desc, "Healer.Services", json);
 }
@@ -2701,8 +2705,7 @@ void webgate_send_char_equipment(WEB_DESCRIPTOR_DATA *web_desc, CHAR_DATA *ch)
     /* Iterate through all equipment slots */
     for (wear_loc = WEAR_LIGHT; wear_loc < MAX_WEAR; wear_loc++)
     {
-        if (!first)
-            strcat(json, ",");
+        int entry_length;
 
         obj = get_eq_char(ch, wear_loc);
 
@@ -2823,7 +2826,7 @@ void webgate_send_char_equipment(WEB_DESCRIPTOR_DATA *web_desc, CHAR_DATA *ch)
                 /* Build item entry with all identification details */
                 if (obj->item_type == ITEM_WEAPON)
                 {
-                    sprintf(item_entry,
+                    entry_length = snprintf(item_entry, sizeof(item_entry),
                             "\"%s\":{\"id\":%d,\"name\":\"%s\",\"keywords\":\"%s\","
                             "\"level\":%d,\"type\":%d,\"weight\":%d,"
                             "\"identified\":%s,\"material\":\"%s\",\"rarity\":\"%s\",\"setName\":\"%s\","
@@ -2856,7 +2859,7 @@ void webgate_send_char_equipment(WEB_DESCRIPTOR_DATA *web_desc, CHAR_DATA *ch)
                 }
                 else if (obj->item_type == ITEM_ARMOR)
                 {
-                    sprintf(item_entry,
+                    entry_length = snprintf(item_entry, sizeof(item_entry),
                             "\"%s\":{\"id\":%d,\"name\":\"%s\",\"keywords\":\"%s\","
                             "\"level\":%d,\"type\":%d,\"weight\":%d,"
                             "\"identified\":%s,\"material\":\"%s\",\"rarity\":\"%s\",\"setName\":\"%s\","
@@ -2887,7 +2890,7 @@ void webgate_send_char_equipment(WEB_DESCRIPTOR_DATA *web_desc, CHAR_DATA *ch)
                 }
                 else
                 {
-                    sprintf(item_entry,
+                    entry_length = snprintf(item_entry, sizeof(item_entry),
                             "\"%s\":{\"id\":%d,\"name\":\"%s\",\"keywords\":\"%s\","
                             "\"level\":%d,\"type\":%d,\"weight\":%d,"
                             "\"identified\":%s,\"material\":\"%s\",\"rarity\":\"%s\",\"setName\":\"%s\","
@@ -2919,17 +2922,20 @@ void webgate_send_char_equipment(WEB_DESCRIPTOR_DATA *web_desc, CHAR_DATA *ch)
         else
         {
             /* Empty slot */
-            sprintf(item_entry, "\"%s\":null", slot_names[wear_loc]);
+            entry_length = snprintf(item_entry, sizeof(item_entry), "\"%s\":null", slot_names[wear_loc]);
         }
 
         /* Check buffer overflow */
-        if (strlen(json) + strlen(item_entry) + 10 >= sizeof(json))
+        if (entry_length < 0 || (size_t)entry_length >= sizeof(item_entry)
+            || strlen(json) + (size_t)entry_length + 10 >= sizeof(json))
         {
             sprintf(log_buf, "WebGate: Equipment list too large for %s, truncating", ch->name);
             log_string(log_buf);
             break;
         }
 
+        if (!first)
+            strcat(json, ",");
         strcat(json, item_entry);
         first = false;
     }

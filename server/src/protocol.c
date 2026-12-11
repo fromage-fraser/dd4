@@ -3225,9 +3225,9 @@ static char *AllocString(const char *apString)
 }
 
 /*************** START GMCP ***************/
-const char GoAheadStr[] = {IAC, GA, '\0'};
-const char iac_sb_gmcp[] = {IAC, SB, TELOPT_GMCP, '\0'};
-const char iac_se[] = {IAC, SE, '\0'};
+const char GoAheadStr[] = {(char)IAC, (char)GA, '\0'};
+const char iac_sb_gmcp[] = {(char)IAC, (char)SB, (char)TELOPT_GMCP, '\0'};
+const char iac_se[] = {(char)IAC, (char)SE, '\0'};
 
 const struct gmcp_receive_struct GMCPReceiveTable[GMCP_RECEIVE_MAX + 1] =
     {
@@ -3774,9 +3774,9 @@ void ParseGMCP(descriptor_t *apDescriptor, char *string)
       break;
 
    case GMCP_CORE_HELLO:
-      if (t[1].type == JSMN_OBJECT)
+      if (tokens > 1 && t[1].type == JSMN_OBJECT)
       {
-         for (i = 2; i < tokens; i++)
+         for (i = 2; i + 1 < tokens; i++)
          {
             key = PullJSONString(t[i].start, t[i].end, string);
 
@@ -3799,73 +3799,35 @@ void ParseGMCP(descriptor_t *apDescriptor, char *string)
       break;
 
    case GMCP_CORE_SUPPORTS_SET:
-   {
-      char buf[MAX_PROTOCOL_BUFFER];
-      char toggle = 0;
-      int j;
-
-      for (i = 2; i < t[1].size + 2; i++)
-      {
-         module = PullJSONString(t[i].start, t[i].end, string);
-         module = OneArg(module, buf);
-         toggle = atoi(module);
-
-         for (j = 0; bGMCPSupportTable[j].module != GMCP_SUPPORT_MAX; j++)
-         {
-            if (!strcmp(buf, bGMCPSupportTable[j].name))
-            {
-               apDescriptor->pProtocol->bGMCPSupport[j] = toggle;
-               break;
-            }
-         }
-      }
-   }
-   break;
-
    case GMCP_CORE_SUPPORTS_ADD:
-   {
-      char buf[MAX_PROTOCOL_BUFFER];
-      char toggle = 0;
-      int j;
-
-      for (i = 2; i < t[1].size + 2; i++)
-      {
-         module = PullJSONString(t[i].start, t[i].end, string);
-         module = OneArg(module, buf);
-         toggle = atoi(module);
-
-         for (j = 0; bGMCPSupportTable[j].module != GMCP_SUPPORT_MAX; j++)
-         {
-            if (!strcmp(buf, bGMCPSupportTable[j].name))
-            {
-               apDescriptor->pProtocol->bGMCPSupport[j] = toggle;
-               break;
-            }
-         }
-      }
-   }
-   break;
-
    case GMCP_CORE_SUPPORTS_REMOVE:
    {
-      char buf[MAX_PROTOCOL_BUFFER];
-      int j;
+      char name[MAX_PROTOCOL_BUFFER];
+      bool_t remove = GMCPReceiveTable[i].module == GMCP_CORE_SUPPORTS_REMOVE;
 
-      for (i = 2; i < t[1].size + 2; i++)
+      if (tokens < 2 || t[1].type != JSMN_ARRAY || t[1].size != tokens - 2)
+         break;
+
+      for (i = 2; i < tokens; i++)
       {
-         module = PullJSONString(t[i].start, t[i].end, string);
+         if (t[i].type != JSMN_STRING)
+            continue;
 
-         for (j = 0; bGMCPSupportTable[j].module != GMCP_SUPPORT_MAX; j++)
+         /* Remove can name a module with or without a version number. */
+         module = PullJSONString(t[i].start, t[i].end, string);
+         char *version = OneArg(module, name);
+
+         for (int j = 0; bGMCPSupportTable[j].module != GMCP_SUPPORT_MAX; j++)
          {
-            if (!strcmp(buf, bGMCPSupportTable[j].name))
+            if (!strcmp(name, bGMCPSupportTable[j].name))
             {
-               apDescriptor->pProtocol->bGMCPSupport[j] = false;
+               apDescriptor->pProtocol->bGMCPSupport[j] = remove ? false : atoi(version);
                break;
             }
          }
       }
+      break;
    }
-   break;
 
    case GMCP_EXTERNAL_DISCORD_HELLO:
    {
@@ -3965,10 +3927,19 @@ void WriteGMCP(descriptor_t *apDescriptor, GMCP_PACKAGE package)
             break;
 
          case GMCP_ARRAY:
-            sprintf(buf, "%s%s.%s [ %s ]%s", (char *)iac_sb_gmcp, GMCPPackageTable[package].module, GMCPPackageTable[package].message, apDescriptor->pProtocol->GMCPVariable[i], (char *)iac_se);
+         {
+            int length = snprintf(buf, sizeof(buf), "%s%s.%s [ %s ]%s",
+                                  iac_sb_gmcp, GMCPPackageTable[package].module,
+                                  GMCPPackageTable[package].message,
+                                  apDescriptor->pProtocol->GMCPVariable[i], iac_se);
+            if (length < 0 || (size_t)length >= sizeof(buf))
+            {
+               ReportBug("WriteGMCP: array does not fit in the protocol buffer.\n");
+               return;
+            }
             Write(apDescriptor, buf);
             return;
-            break;
+         }
 
          default:
             break;
@@ -4018,28 +3989,30 @@ void WriteGMCP(descriptor_t *apDescriptor, GMCP_PACKAGE package)
    return;
 }
 
-void GMCPEmit(descriptor_t *d, const char *module, const char *json_body)
+bool_t GMCPEmit(descriptor_t *d, const char *module, const char *json_body)
 {
-   if (!d || !d->pProtocol || !d->pProtocol->bGMCP)
-      return;
-
-   /* Only send if client said it supports Client.Media when we’re using it */
-   /* (Callers for other modules can skip this check or add their own.) */
-
    char buf[MAX_PROTOCOL_BUFFER];
+   int length;
+
+   if (!d || !d->pProtocol || !d->pProtocol->bGMCP)
+      return false;
+
 #ifndef COLOR_CODE_FIX
-   /* e.g. "Client.Media.Play { ... }" */
-   snprintf(buf, sizeof(buf), "%s%s %s%s",
-            (char *)iac_sb_gmcp, module,
-            (json_body && *json_body) ? json_body : "{}", (char *)iac_se);
+   length = snprintf(buf, sizeof(buf), "%s%s %s%s", iac_sb_gmcp, module,
+                     (json_body && *json_body) ? json_body : "{}", iac_se);
 #else
-   /* If your build uses '{' as a colour code and COLOR_CODE_FIX is enabled,
-      you can choose to wrap the body the same way other GMCP senders do. */
-   snprintf(buf, sizeof(buf), "%s%s {{ %s }%s",
-            (char *)iac_sb_gmcp, module,
-            (json_body && *json_body) ? json_body : "", (char *)iac_se);
+   length = snprintf(buf, sizeof(buf), "%s%s {{ %s }%s", iac_sb_gmcp, module,
+                     (json_body && *json_body) ? json_body : "", iac_se);
 #endif
+   /* A partial message would leave the client waiting for the Telnet terminator. */
+   if (length < 0 || (size_t)length >= sizeof(buf))
+   {
+      ReportBug("GMCPEmit: message does not fit in the protocol buffer.\n");
+      return false;
+   }
+
    Write(d, buf);
+   return true;
 }
 
 /*
@@ -4236,21 +4209,26 @@ void GMCPSendChannelState(descriptor_t *d,
       return;
    }
 
+   if (!GMCPEmit(d, "Char.Channels", body))
+   {
+      free(copy);
+      return;
+   }
+
    free(protocol->GMCPChannelState);
    protocol->GMCPChannelState = copy;
-
-   GMCPEmit(d, "Char.Channels", body);
 }
 
-void GMCP_Media_Default(descriptor_t *d, const char *base_url)
+bool_t GMCP_Media_Default(descriptor_t *d, const char *base_url)
 {
-   if (!d || !d->pProtocol || !d->pProtocol->bGMCP)
-      return;
+   if (!d || !d->pProtocol || !d->pProtocol->bGMCP || !base_url)
+      return false;
    if (!d->pProtocol->bGMCPSupport[GMCP_SUPPORT_CLIENT_MEDIA])
-      return;
+      return false;
    char body[MAX_PROTOCOL_BUFFER];
-   snprintf(body, sizeof(body), "{\"url\":\"%s\"}", base_url);
-   GMCPEmit(d, "Client.Media.Default", body);
+   int length = snprintf(body, sizeof(body), "{\"url\":\"%s\"}", base_url);
+   return length >= 0 && (size_t)length < sizeof(body)
+          && GMCPEmit(d, "Client.Media.Default", body);
 }
 
 void GMCP_Media_Default_Ensure(descriptor_t *d, const char *base_url)
@@ -4264,9 +4242,7 @@ void GMCP_Media_Default_Ensure(descriptor_t *d, const char *base_url)
    if (d->pProtocol->bClientMediaDefaultSent)
       return;
 
-   /* Send once, then latch */
-   GMCP_Media_Default(d, base_url);
-   d->pProtocol->bClientMediaDefaultSent = true;
+   d->pProtocol->bClientMediaDefaultSent = GMCP_Media_Default(d, base_url);
 }
 
 void GMCP_Media_Play(descriptor_t *d, const char *name, const char *opts_json)

@@ -505,7 +505,7 @@ void talk_channel(CHAR_DATA *ch, char *argument, int channel, const char *verb)
 {
         DESCRIPTOR_DATA *d;
         char buf[MAX_STRING_LENGTH];
-        char buf2[MAX_STRING_LENGTH];
+        char buf2[sizeof(buf) + sizeof(color_table_8bit[0].act_code) + sizeof("$R")];
         int position;
         char *verb2;
         bool announcement = channel == CHANNEL_INFO || channel == CHANNEL_ARENA;
@@ -1456,7 +1456,7 @@ void do_delet(CHAR_DATA *ch, char *argument)
 void do_delete(CHAR_DATA *ch, char *argument)
 {
         char strsave[MAX_INPUT_LENGTH];
-        char buf[MAX_INPUT_LENGTH];
+        char vault[sizeof(strsave) + sizeof(".vault")];
 
         if (IS_NPC(ch))
         {
@@ -1474,18 +1474,27 @@ void do_delete(CHAR_DATA *ch, char *argument)
                 }
                 else
                 {
+                        int length;
 #if !defined(macintosh) && !defined(MSDOS)
-                        sprintf(strsave, "%s%s%s%s", PLAYER_DIR, initial(ch->name),
-                                "/", capitalize(ch->name));
+                        length = snprintf(strsave, sizeof(strsave), "%s%s/%s", PLAYER_DIR,
+                                          initial(ch->name), capitalize(ch->name));
 #else
-                        sprintf(strsave, "%s%s", PLAYER_DIR, capitalize(ch->name));
+                        length = snprintf(strsave, sizeof(strsave), "%s%s", PLAYER_DIR, capitalize(ch->name));
 #endif
+                        if (length < 0 || (size_t)length >= sizeof(strsave))
+                        {
+                                bug("Do_delete: invalid player file path.", 0);
+                                return;
+                        }
+
+                        snprintf(vault, sizeof(vault), "%s.vault", strsave);
                         if (!quit_char(ch))
                                 return;
-                        sprintf(buf, "rm %s", strsave);
-                        sprintf(buf, "rm %s.vault", strsave);
-                        system(buf);
-                        unlink(strsave);
+
+                        if (unlink(vault) != 0 && errno != ENOENT)
+                                perror(vault);
+                        if (unlink(strsave) != 0)
+                                perror(strsave);
                         return;
                 }
         }

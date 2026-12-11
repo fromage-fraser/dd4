@@ -167,7 +167,6 @@ char *const dir_desc[] =
 void scan(CHAR_DATA *ch, int door)
 {
         char buf[MAX_STRING_LENGTH];
-        char buf2[MAX_STRING_LENGTH];
         int distance, visibility, sky_penalty;
         bool found;
         ROOM_INDEX_DATA *was_in_room;
@@ -283,9 +282,11 @@ void scan(CHAR_DATA *ch, int door)
 
                                         if (is_affected(rch, gsn_mist_walk))
                                         {
-                                                sprintf(buf2, "[%s] ", rch->name);
-                                                sprintf(buf, "{W%sA glowing mist{x who is %s %s.\n\r",
-                                                        CAN_SEE_MIST(ch) ? buf2 : "",
+                                                bool show_name = CAN_SEE_MIST(ch);
+                                                snprintf(buf, sizeof(buf), "{W%s%s%sA glowing mist{x who is %s %s.\n\r",
+                                                        show_name ? "[" : "",
+                                                        show_name ? rch->name : "",
+                                                        show_name ? "] " : "",
                                                         dist_name[distance],
                                                         dir_desc[door]);
                                         }

@@ -267,10 +267,15 @@ static void save_board (BOARD_DATA *board)
 {
         FILE *fp;
         char filename[200];
-        char buf[200];
+        char buf[sizeof(filename) + sizeof("Error writing to: ")];
         NOTE_DATA *note;
 
-        sprintf (filename, "%s%s", NOTE_DIR, board->short_name);
+        int length = snprintf(filename, sizeof(filename), "%s%s", NOTE_DIR, board->short_name);
+        if (length < 0 || (size_t)length >= sizeof(filename))
+        {
+                bug("Save_board: invalid board file path.", 0);
+                return;
+        }
 
         fp = fopen (filename, "w");
         if (!fp)

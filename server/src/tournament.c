@@ -60,7 +60,7 @@ static int tournament_banned_count;
 
 bool tournament_team_alive [TOURNAMENT_MAX_TEAMS];
 int tournament_tag_order [TOURNAMENT_MAX_TEAMS] [TOURNAMENT_MAX_ENTRANTS];
-char option_string [MAX_STRING_LENGTH];
+static char option_string[128];
 CHAR_DATA *tournament_host;
 const int COUNTDOWN = 4;
 
@@ -749,7 +749,7 @@ void set_tournament (CHAR_DATA *ch, char *argument)
                 }
         }
         
-        sprintf(option_string,
+        snprintf(option_string, sizeof(option_string),
                 "entry:%s flee:%s wimpy:%s potions:%s pills:%s staves:%s summon:%s",
                 (options & TOURNAMENT_OPTION_SAMEROOM) ? "same" : "random",
                 (options & TOURNAMENT_OPTION_NOFLEE) ? "NO" : "yes",
@@ -1337,7 +1337,7 @@ void arena_commentary (char *text, CHAR_DATA *ch, CHAR_DATA *victim)
 {
         DESCRIPTOR_DATA *d;
         char buf [MAX_STRING_LENGTH];
-        char buf2 [MAX_STRING_LENGTH];
+        char buf2[sizeof(buf) + sizeof(color_table_8bit[0].act_code) + sizeof("<Arena> $R")];
         char *write;
         const char *read, *token;
         

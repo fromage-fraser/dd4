@@ -651,11 +651,11 @@ const struct social_type social_table[] =
          "$n bearhugs $mself."},
 
         {"beef",
-         "You loudly exclaim 'WHERE'S THE BEEF??????'",
-         "$n loudly exclaims 'WHERE'S THE BEEF??????'",
-         "You poke $N and exclaim, 'WHERE'S THE BEEF?????'",
-         "$n pokes $N, and exclaims, 'WHERE'S THE BEEF????'",
-         "$n pokes you and exclaims, 'WHERE'S THE BEEF????'",
+         "You loudly exclaim 'WHERE'S THE BEEF?????\?'",
+         "$n loudly exclaims 'WHERE'S THE BEEF?????\?'",
+         "You poke $N and exclaim, 'WHERE'S THE BEEF????\?'",
+         "$n pokes $N, and exclaims, 'WHERE'S THE BEEF???\?'",
+         "$n pokes you and exclaims, 'WHERE'S THE BEEF???\?'",
          "You poke your fat rolls and exclaim, 'Oh, THERE'S THE BEEF!'",
          "$n pokes his fat rolls, and exclaims, 'Oh, THERE'S THE BEEF!'"},
 

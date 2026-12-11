@@ -317,19 +317,21 @@ For production deployment:
 - [ ] A/B testing framework
 - [ ] Feature flags
 
+## Server build
+
+Run `make` in `server/src`. Compiler and linker warnings stop the build.
+The Docker server uses the same build and includes the shared libraries
+DD4 needs for name lookups and OpenSSL.
+
 ## Known Issues
 
-1. **Build Error**: Multiple definition errors in `merc.h` (pre-existing issue)
-   - Workaround: Use `LINK=-static` flag in Docker build
-   - Does not affect WebSocket gateway code
-
-2. **WebSocket Handshake**: Simplified for MVP
+1. **WebSocket Handshake**: Simplified for MVP
    - Full RFC 6455 implementation needed for production
 
-3. **Authentication**: Not yet implemented
+2. **Authentication**: Not yet implemented
    - Web clients cannot authenticate as game characters
 
-4. **Command Parsing**: Basic implementation
+3. **Command Parsing**: Basic implementation
    - Needs proper JSON parsing library integration
 
 ## Contributing

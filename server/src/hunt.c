@@ -15,12 +15,10 @@
 
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include <time.h>
 #include "merc.h"
 
-
-void bcopy(char *s1, char* s2, size_t len);
-void bzero(char *sp, size_t len);
 
 struct hash_link
 {
@@ -82,7 +80,7 @@ void init_hash_table(struct hash_header *ht,int rec_size,int table_size)
 void init_world(ROOM_INDEX_DATA *room_db[])
 {
         /* zero out the world */
-        bzero((char *)room_db,sizeof(ROOM_INDEX_DATA *)*WORLD_SIZE);
+        memset(room_db, 0, sizeof(*room_db) * WORLD_SIZE);
 }
 
 
@@ -249,9 +247,9 @@ void *hash_remove(struct hash_header *ht,int key)
 
                 if(i<ht->klistlen)
                 {
-                        bcopy((char *)ht->keylist+i+1,(char *)ht->keylist+i,(ht->klistlen-i)
-                              *sizeof(*ht->keylist));
                         ht->klistlen--;
+                        memmove(&ht->keylist[i], &ht->keylist[i + 1],
+                                (ht->klistlen - i) * sizeof(*ht->keylist));
                 }
 
                 return temp;

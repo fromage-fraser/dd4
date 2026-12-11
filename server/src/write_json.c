@@ -550,19 +550,17 @@ void json_write_events(CHAR_DATA *ch, const char *message)
         char *p = buf;
         while ((p = strstr(p, "\"timestamp\"")) && count < MAX_EVENTS) {
             EVENT_ENTRY *e = &events[count];
-            char player[MAX_INPUT_LENGTH] = "";
-            char msg[MAX_STRING_LENGTH] = "";
+            e->player[0] = '\0';
+            e->message[0] = '\0';
             long ts = 0;
 
             sscanf(p, "\"timestamp\":%ld", &ts);
             char *pp = strstr(p, "\"player\"");
             char *pm = strstr(p, "\"message\"");
-            if (pp) sscanf(pp, "\"player\":\"%[^\"]\"", player);
-            if (pm) sscanf(pm, "\"message\":\"%[^\"]\"", msg);
+            if (pp) sscanf(pp, "\"player\":\"%1023[^\"]\"", e->player);
+            if (pm) sscanf(pm, "\"message\":\"%32767[^\"]\"", e->message);
 
             e->timestamp = ts;
-            strncpy(e->player, player, sizeof(e->player)-1);
-            strncpy(e->message, msg, sizeof(e->message)-1);
 
             count++;
             p++;
@@ -573,8 +571,8 @@ void json_write_events(CHAR_DATA *ch, const char *message)
     if (message && *message) {
         EVENT_ENTRY *e = &events[count++];
         e->timestamp = time(NULL);
-        strncpy(e->player, IS_NPC(ch) ? "NPC" : ch->name, sizeof(e->player)-1);
-        strncpy(e->message, message, sizeof(e->message)-1);
+        snprintf(e->player, sizeof(e->player), "%s", IS_NPC(ch) ? "NPC" : ch->name);
+        snprintf(e->message, sizeof(e->message), "%s", message);
     }
 
     if (count > MAX_EVENTS) {
