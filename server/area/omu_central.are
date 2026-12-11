@@ -166,8 +166,10 @@ fish by making whirling lunges out of the ocean.
     murder $n
 ~
 >entry_prog 10~
-    mpechoat $n <9>A blacktip shark LUNGES at you suddenly!<0>
-    murder $n
+    if ispc($r)
+        mpechoat $r <9>A blacktip shark LUNGES at you suddenly!<0>
+        murder $r
+    endif
 ~
 |
 < blacktip_shark~ common~
@@ -191,8 +193,10 @@ fish by making whirling lunges out of the ocean.
     murder $n
 ~
 >entry_prog 10~
-    mpechoat $n <9>A blacktip shark LUNGES at you suddenly!<0>
-    murder $n
+    if ispc($r)
+        mpechoat $r <9>A blacktip shark LUNGES at you suddenly!<0>
+        murder $r
+    endif
 ~
 |
 < blacktip_shark~ common~
@@ -316,15 +320,16 @@ this individual, are warriors, hunters, and labourers.
 >entry_prog 100~
     if isfight($i)
         break
-    else
-        if carrying($n) == 28427
-            break
-        else
-        if race($n) != 24
-            yell Vin rotinivokar! Vin rotinivokar persvek wer taoul!
-            murder $n
-        endif
-        endif
+    endif
+    if carrying($r) == 28427
+        break
+    endif
+    if race($r) == 24
+        break
+    endif
+    if ispc($r)
+        yell Vin rotinivokar! Vin rotinivokar persvek wer taoul!
+        murder $r
     endif
 ~
 |
@@ -361,15 +366,16 @@ this individual, are warriors, hunters, and labourers.
 >entry_prog 100~
     if isfight($i)
         break
-    else
-        if carrying($n) == 28427
-            break
-        else
-        if race($n) != 24
-            yell Rotinivokari persvek Omu! Nelithik!
-            murder $n
-        endif
-        endif
+    endif
+    if carrying($r) == 28427
+        break
+    endif
+    if race($r) == 24
+        break
+    endif
+    if ispc($r)
+        yell Rotinivokari persvek Omu! Nelithik!
+        murder $r
     endif
 ~
 |
@@ -407,15 +413,16 @@ grung race.
 >entry_prog 100~
     if isfight($i)
         break
-    else
-        if carrying($n) == 28427
-            break
-        else
-        if race($n) != 24
-            yell Wistui! Wistui persvek wer taoul!
-            murder $n
-        endif
-        endif
+    endif
+    if carrying($r) == 28427
+        break
+    endif
+    if race($r) == 24
+        break
+    endif
+    if ispc($r)
+        yell Wistui! Wistui persvek wer taoul!
+        murder $r
     endif
 ~
 |
@@ -453,15 +460,16 @@ grung race.
 >entry_prog 100~
     if isfight($i)
         break
-    else
-        if carrying($n) == 28427
-            break
-        else
-        if race($n) != 24
-            yell Lpuul fueryon! Vortall! Letoclo ve!
-            murder $n
-        endif
-        endif
+    endif
+    if carrying($r) == 28427
+        break
+    endif
+    if race($r) == 24
+        break
+    endif
+    if ispc($r)
+        yell Lpuul fueryon! Vortall! Letoclo ve!
+        murder $r
     endif
 ~
 |
@@ -510,15 +518,16 @@ quarter.
 >entry_prog 100~
     if isfight($i)
         break
-    else
-        if carrying($n) == 28427
-            break
-        else
-        if race($n) != 24
-            yell Ekess ve, sia isthasyi! Vekim!
-            murder $n
-        endif
-        endif
+    endif
+    if carrying($r) == 28427
+        break
+    endif
+    if race($r) == 24
+        break
+    endif
+    if ispc($r)
+        yell Ekess ve, sia isthasyi! Vekim!
+        murder $r
     endif
 ~
 |
@@ -567,15 +576,16 @@ quarter.
 >entry_prog 100~
     if isfight($i)
         break
-    else
-        if carrying($n) == 28427
-            break
-        else
-        if race($n) != 24
-            yell Si geou airem wux, wux lpuul rekisix!
-            murder $n
-        endif
-        endif
+    endif
+    if carrying($r) == 28427
+        break
+    endif
+    if race($r) == 24
+        break
+    endif
+    if ispc($r)
+        yell Si geou airem wux, wux lpuul rekisix!
+        murder $r
     endif
 ~
 |
@@ -1081,15 +1091,16 @@ lost, as if trying to recall something he's just forgotten.
 >entry_prog 100~
     if isfight($i)
         break
-    else
-        if carrying($n) == 28427
-            break
-        else
-        if race($n) != 24
-            yell Gethrisj mojka kagh jaseve ve!
-            murder $n
-        endif
-        endif
+    endif
+    if carrying($r) == 28427
+        break
+    endif
+    if race($r) == 24
+        break
+    endif
+    if ispc($r)
+        yell Gethrisj mojka kagh jaseve ve!
+        murder $r
     endif
 ~
 |
@@ -1126,15 +1137,16 @@ this individual, are warriors, hunters, and labourers.
 >entry_prog 100~
     if isfight($i)
         break
-    else
-        if carrying($n) == 28427
-            break
-        else
-        if race($n) != 24
-            yell Lpuul!
-            murder $n
-        endif
-        endif
+    endif
+    if carrying($r) == 28427
+        break
+    endif
+    if race($r) == 24
+        break
+    endif
+    if ispc($r)
+        yell Lpuul!
+        murder $r
     endif
 ~
 |
@@ -1172,15 +1184,16 @@ grung race.  This grung seems to be looking carefully for something.
 >entry_prog 100~
     if isfight($i)
         break
-    else
-        if carrying($n) == 28427
-            break
-        else
-        if race($n) != 24
-            yell Wux xurwk ve jimva ekess sia resksik!
-            murder $n
-        endif
-        endif
+    endif
+    if carrying($r) == 28427
+        break
+    endif
+    if race($r) == 24
+        break
+    endif
+    if ispc($r)
+        yell Wux xurwk ve jimva ekess sia resksik!
+        murder $r
     endif
 ~
 |
@@ -1218,15 +1231,16 @@ grung race.  This grung looks unusually thoughtful.
 >entry_prog 100~
     if isfight($i)
         break
-    else
-        if carrying($n) == 28427
-            break
-        else
-        if race($n) != 24
-            yell Svabol? Svabol?
-            murder $n
-        endif
-        endif
+    endif
+    if carrying($r) == 28427
+        break
+    endif
+    if race($r) == 24
+        break
+    endif
+    if ispc($r)
+        yell Svabol? Svabol?
+        murder $r
     endif
 ~
 |
@@ -1263,15 +1277,16 @@ this individual, are the scholars and magic-users of the grung race.
 >entry_prog 100~
     if isfight($i)
         break
-    else
-        if carrying($n) == 28427
-            break
-        else
-        if race($n) != 24
-            yell Svanoa bevi wux vorq acht ve!
-            murder $n
-        endif
-        endif
+    endif
+    if carrying($r) == 28427
+        break
+    endif
+    if race($r) == 24
+        break
+    endif
+    if ispc($r)
+        yell Svanoa bevi wux vorq acht ve!
+        murder $r
     endif
 ~
 |
@@ -1309,15 +1324,16 @@ looks deeply preoccupied by something.
 >entry_prog 100~
     if isfight($i)
         break
-    else
-        if carrying($n) == 28427
-            break
-        else
-        if race($n) != 24
-            yell Filki--tir ti!
-            murder $n
-        endif
-        endif
+    endif
+    if carrying($r) == 28427
+        break
+    endif
+    if race($r) == 24
+        break
+    endif
+    if ispc($r)
+        yell Filki--tir ti!
+        murder $r
     endif
 ~
 |
@@ -1376,14 +1392,15 @@ Common embroidered on his clothing--perhaps he speaks it?
 >entry_prog 100~
     if isfight($i)
         break
-    else
-        if carrying($n) == 28427
-            break
-        else
-        if race($n) != 24
-            say Qe japachi. Confn svern tenpiswo.
-        endif
-        endif
+    endif
+    if carrying($r) == 28427
+        break
+    endif
+    if race($r) == 24
+        break
+    endif
+    if ispc($r)
+        say Qe japachi. Confn svern tenpiswo.
     endif
 ~
 |

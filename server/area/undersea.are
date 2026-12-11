@@ -313,8 +313,10 @@ mpecho A {Ggoblin shark{x turns suddenly to attack you!
 mpkill $n
 ~
 >entry_prog 10~
-mpecho A {Ggoblin shark{x turns suddenly to attack you!
-mpkill $n
+if ispc($r)
+    mpecho A {Ggoblin shark{x turns suddenly to attack you!
+    mpkill $r
+endif
 ~
 |
 < goblin_shark~ common~

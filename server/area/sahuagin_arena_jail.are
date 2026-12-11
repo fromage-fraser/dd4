@@ -174,8 +174,10 @@ mpecho A <58>vodyanoi<0> lunges for you with its powerful mandibles!
 mpkill $n
 ~
 >entry_prog 10~
-mpecho A <58>vodyanoi<0> lunges at you suddenly!
-mpkill $n
+if ispc($r)
+    mpecho A <58>vodyanoi<0> lunges at you suddenly!
+    mpkill $r
+endif
 ~
 >death_prog 70~
 	mpecho {RWhen the vodyanoi dies, a swarm of electric eels rush to its corpse!{x

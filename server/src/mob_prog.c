@@ -1208,20 +1208,21 @@ bool mprog_do_ifchck( char *ifchck, CHAR_DATA *mob, CHAR_DATA *actor,
                             return FALSE;
 
                     case 'n':
-                        if (actor)
-                        {
-                            OBJ_DATA* pobj;
+                    case 'r':
+                    {
+                        CHAR_DATA *carrier = arg[1] == 'n' ? actor : rndm;
+                        OBJ_DATA *pobj;
 
-                            for (pobj = actor->carrying; pobj; pobj = pobj->next_content)
-                            {
-                                if (pobj->pIndexData->vnum == vnum)
-                                   return mprog_veval(pobj->pIndexData->vnum, opr, vnum);
-                            }
-
-                            return mprog_veval(0, opr, vnum);
-                        }
-                        else
+                        if (!carrier)
                             return FALSE;
+
+                        for (pobj = carrier->carrying; pobj; pobj = pobj->next_content)
+                        {
+                            if (pobj->pIndexData->vnum == vnum)
+                                return mprog_veval(vnum, opr, vnum);
+                        }
+                        return mprog_veval(0, opr, vnum);
+                    }
 
                     case 't':
                         if (vict)
@@ -1238,9 +1239,6 @@ bool mprog_do_ifchck( char *ifchck, CHAR_DATA *mob, CHAR_DATA *actor,
                         }
                         else
                             return FALSE;
-
-                    case 'r':
-                        return FALSE;
 
                     case 'o':
                         return FALSE;
