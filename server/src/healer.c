@@ -146,10 +146,10 @@ void do_heal(CHAR_DATA *ch, char *argument)
                         if (service->kind == HEALER_MEND && !IS_UNDEAD(ch))
                                 continue;
                         if (service->kind == HEALER_BLESS_WEAPON)
-                                sprintf(buf, " {W%-13s{x {w%-22s {Y100 + 5 per weapon level gold{x\n\r",
+                                sprintf(buf, " {W%-13s{x {w%-22s {Y100 + 5/weapon level gold{x\n\r",
                                         service->keyword, service->spell_name);
                         else if (service->kind == HEALER_REFILL)
-                                sprintf(buf, " {W%-13s{x {w%-22s {Y8 gold / 15 units, rounded up{x\n\r",
+                                sprintf(buf, " {W%-13s{x {w%-22s {Y8 gold / 15 units{x\n\r",
                                         service->keyword, service->spell_name);
                         else
                                 sprintf(buf, " {W%-13s{x {w%-22s {Y%5d gold{x\n\r",

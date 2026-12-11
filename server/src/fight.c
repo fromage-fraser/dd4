@@ -4334,72 +4334,73 @@ typedef struct death_part_data
         int vnum;
         const char *keywords;
         const char *noun;
+        bool plural;
         int food;
 } DEATH_PART_DATA;
 
 static const DEATH_PART_DATA death_parts[] =
 {
         { PART_HEAD | PART_MANY_HEAD,
-          OBJ_VNUM_SEVERED_HEAD, "head", "head", 0 },
+          OBJ_VNUM_SEVERED_HEAD, "head", "head", FALSE, 0 },
         { PART_HEART,
-          OBJ_VNUM_TORN_HEART, "heart", "heart", 0 },
+          OBJ_VNUM_TORN_HEART, "heart", "heart", FALSE, 0 },
         { PART_ARMS | PART_MANY_ARMS,
-          OBJ_VNUM_SLICED_ARM, "arm", "arm", 0 },
+          OBJ_VNUM_SLICED_ARM, "arm", "arm", FALSE, 0 },
         { PART_2_LEGS | PART_3_LEGS | PART_4_LEGS | PART_MANY_LEGS,
-          OBJ_VNUM_SLICED_LEG, "leg", "leg", 0 },
+          OBJ_VNUM_SLICED_LEG, "leg", "leg", FALSE, 0 },
         { PART_TAIL | PART_TAILATTACK,
-          OBJ_VNUM_SLICED_TAIL, "tail", "tail", 0 },
+          OBJ_VNUM_SLICED_TAIL, "tail", "tail", FALSE, 0 },
 
         { PART_BRAINS, OBJ_VNUM_GENERIC_BODY_PART,
-          "brain brains", "brain", 5 },
+          "brain brains", "brain", FALSE, 5 },
         { PART_GUTS, OBJ_VNUM_GENERIC_BODY_PART,
-          "guts entrails", "bundle of entrails", 5 },
+          "guts entrails viscera", "entrails", TRUE, 5 },
         { PART_HANDS, OBJ_VNUM_GENERIC_BODY_PART,
-          "hand hands", "hand", 5 },
+          "hand hands", "hand", FALSE, 5 },
         { PART_FEET, OBJ_VNUM_GENERIC_BODY_PART,
-          "foot feet", "foot", 5 },
+          "foot feet", "foot", FALSE, 5 },
         { PART_FINGERS, OBJ_VNUM_GENERIC_BODY_PART,
-          "finger fingers", "finger", 1 },
+          "finger fingers", "finger", FALSE, 1 },
         { PART_EAR, OBJ_VNUM_GENERIC_BODY_PART,
-          "ear ears", "ear", 1 },
+          "ear ears", "ear", FALSE, 1 },
         { PART_EYE, OBJ_VNUM_GENERIC_BODY_PART,
-          "eye eyes", "eye", 1 },
+          "eye eyes", "eye", FALSE, 1 },
         { PART_LONG_TONGUE, OBJ_VNUM_GENERIC_BODY_PART,
-          "tongue", "long tongue", 3 },
+          "tongue", "long tongue", FALSE, 3 },
         { PART_EYESTALKS, OBJ_VNUM_GENERIC_BODY_PART,
-          "eyestalk eyestalks", "eyestalk", 3 },
+          "eyestalk eyestalks", "eyestalk", FALSE, 3 },
         { PART_TENTACLES, OBJ_VNUM_GENERIC_BODY_PART,
-          "tentacle tentacles", "tentacle", 5 },
+          "tentacle tentacles", "tentacle", FALSE, 5 },
         { PART_FINS, OBJ_VNUM_GENERIC_BODY_PART,
-          "fin fins", "fin", 2 },
+          "fin fins", "fin", FALSE, 2 },
         { PART_WINGS, OBJ_VNUM_GENERIC_BODY_PART,
-          "wing wings", "wing", 5 },
+          "wing wings", "wing", FALSE, 5 },
         { PART_SCALES | PART_SHARPSCALES, OBJ_VNUM_GENERIC_BODY_PART,
-          "scale scales", "patch of scales", 0 },
+          "scale scales", "scales", TRUE, 0 },
         { PART_CLAWS, OBJ_VNUM_GENERIC_BODY_PART,
-          "claw claws", "claw", 0 },
+          "claw claws", "claw", FALSE, 0 },
         { PART_FANGS, OBJ_VNUM_GENERIC_BODY_PART,
-          "fang fangs", "fang", 0 },
+          "fang fangs", "fang", FALSE, 0 },
         { PART_HORNS, OBJ_VNUM_GENERIC_BODY_PART,
-          "horn horns", "horn", 0 },
+          "horn horns", "horn", FALSE, 0 },
         { PART_TUSKS, OBJ_VNUM_GENERIC_BODY_PART,
-          "tusk tusks", "tusk", 0 },
+          "tusk tusks", "tusk", FALSE, 0 },
         { PART_TRUNK, OBJ_VNUM_GENERIC_BODY_PART,
-          "trunk", "trunk", 5 },
+          "trunk", "trunk", FALSE, 5 },
         { PART_BEAK, OBJ_VNUM_GENERIC_BODY_PART,
-          "beak", "beak", 0 },
+          "beak", "beak", FALSE, 0 },
         { PART_HAUNCH, OBJ_VNUM_GENERIC_BODY_PART,
-          "haunch", "haunch", 5 },
+          "haunch", "haunch", FALSE, 5 },
         { PART_HOOVES, OBJ_VNUM_GENERIC_BODY_PART,
-          "hoof hooves", "hoof", 0 },
+          "hoof hooves", "hoof", FALSE, 0 },
         { PART_PAWS, OBJ_VNUM_GENERIC_BODY_PART,
-          "paw paws", "paw", 5 },
+          "paw paws", "paw", FALSE, 5 },
         { PART_FORELEGS, OBJ_VNUM_GENERIC_BODY_PART,
-          "foreleg forelegs", "foreleg", 5 },
+          "foreleg forelegs", "foreleg", FALSE, 5 },
         { PART_FEATHERS, OBJ_VNUM_GENERIC_BODY_PART,
-          "feather feathers", "feather", 0 },
+          "feather feathers", "feathers", TRUE, 0 },
         { PART_HUSK_SHELL, OBJ_VNUM_GENERIC_BODY_PART,
-          "husk shell fragment", "shell fragment", 0 }
+          "husk shell fragment", "shell fragment", FALSE, 0 }
 };
 
 /*
@@ -4550,7 +4551,8 @@ static OBJ_DATA *create_death_part(
                 obj->short_descr = str_dup(buf);
 
                 snprintf(buf, sizeof(buf),
-                         "The %s of %s lies here.", part->noun, name);
+                         "The %s of %s %s here.", part->noun, name,
+                         part->plural ? "lie" : "lies");
                 free_string(obj->description);
                 obj->description = str_dup(buf);
 
@@ -4663,8 +4665,8 @@ void death_cry(CHAR_DATA *ch)
                         {
                                 snprintf(
                                     msg, sizeof(msg),
-                                    "As $n perishes, $s %s is separated from $s body.",
-                                    part->noun);
+                                    "As $n perishes, $s %s %s separated from $s body.",
+                                    part->noun, part->plural ? "are" : "is");
                         }
                 }
                 break;
