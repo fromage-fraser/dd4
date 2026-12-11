@@ -196,7 +196,7 @@ const struct cmd_type cmd_table[] =
         {"feed", do_feed, POS_FIGHTING, 0, LOG_NORMAL},
         {"fill", do_fill, POS_RESTING, 0, LOG_NORMAL},
         {"give", do_give, POS_RESTING, 0, LOG_NEVER},
-        {"hold", do_wear, POS_RESTING, 0, LOG_NORMAL},
+        {"hold", do_hold, POS_RESTING, 0, LOG_NORMAL},
         {"list", do_list, POS_STANDING, 0, LOG_NORMAL},
         {"lock", do_lock, POS_RESTING, 0, LOG_NORMAL},
         {"open", do_open, POS_RESTING, 0, LOG_NORMAL},

@@ -2951,16 +2951,17 @@ void spell_cure_blindness(int sn, int level, CHAR_DATA *ch, void *vo)
             victim,
             AFF_BLIND);
 
-        if (ch != victim)
-        {
-                send_to_char("You restore their vision.\n\r", ch);
-                if (spell_support_affect_count(victim) < old_affect_count
-                ||  (old_affected_by & ~victim->affected_by) != 0)
-                        credit_group_support(ch, victim);
-                return;
-        }
+        if (ch != victim
+        &&  (spell_support_affect_count(victim) < old_affect_count
+             || (old_affected_by & ~victim->affected_by) != 0))
+                credit_group_support(ch, victim);
 
-        send_to_char("Your vision returns!\n\r", victim);
+        if (IS_AFFECTED(victim, AFF_BLIND))
+                send_to_char(ch == victim ? "You still can't see.\n\r"
+                                          : "They still can't see.\n\r", ch);
+        else
+                send_to_char(ch == victim ? "Your vision returns!\n\r"
+                                          : "You restore their vision.\n\r", ch);
         return;
 }
 
@@ -7900,6 +7901,13 @@ void spell_summon(int sn, int level, CHAR_DATA *ch, void *vo)
         if (tournament_action_illegal(ch, TOURNAMENT_OPTION_NOSUMMON))
         {
                 send_to_char("You may not summon during this tournament.\n\r", ch);
+                return;
+        }
+
+        if (!mounted_travel_ready(victim)
+        ||  (victim->mount && IS_SET(ch->in_room->room_flags, ROOM_NO_MOUNT)))
+        {
+                send_to_char("They cannot travel with their mount.\n\r", ch);
                 return;
         }
 

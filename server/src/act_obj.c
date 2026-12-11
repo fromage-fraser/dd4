@@ -106,7 +106,8 @@ static bool can_access_player_corpse(CHAR_DATA *ch, OBJ_DATA *obj)
         return TRUE;
 }
 
-void get_obj(CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container)
+static void get_obj_internal(CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container,
+                             bool retracting)
 {
         OBJ_DATA *carrier_container;
         char buf[MAX_STRING_LENGTH];
@@ -133,7 +134,7 @@ void get_obj(CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container)
                 return;
         }
 
-        if (IS_SET(obj->extra_flags, ITEM_DEPLOYED))
+        if (!retracting && IS_SET(obj->extra_flags, ITEM_DEPLOYED))
         {
                 send_to_char("The turret is deployed, try RETRACTING it.\n\r", ch);
                 return;
@@ -249,8 +250,17 @@ void get_obj(CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container)
         }
         else
         {
-                act("You get $p.", ch, obj, container, TO_CHAR);
-                act("$n gets $p.", ch, obj, container, TO_ROOM);
+                if (retracting)
+                {
+                        REMOVE_BIT(obj->extra_flags, ITEM_DEPLOYED);
+                        act("You retract your $p.", ch, obj, NULL, TO_CHAR);
+                        act("$n retracts their $p.", ch, obj, NULL, TO_ROOM);
+                }
+                else
+                {
+                        act("You get $p.", ch, obj, NULL, TO_CHAR);
+                        act("$n gets $p.", ch, obj, NULL, TO_ROOM);
+                }
                 obj_from_room(obj);
         }
 
@@ -306,6 +316,11 @@ void get_obj(CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container)
                 webgate_notify_room_update(ch->in_room);
         }
         return;
+}
+
+void get_obj(CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container)
+{
+        get_obj_internal(ch, obj, container, FALSE);
 }
 
 /* Retrieve objects from a player's vault */
@@ -1177,6 +1192,8 @@ void do_claim(CHAR_DATA *ch, char *argument)
         char arg2[MAX_INPUT_LENGTH];
         char buf[MAX_STRING_LENGTH];
         bool found;
+        ROOM_INDEX_DATA *room;
+        int deaths;
 
         argument = one_argument(argument, arg1);
         argument = one_argument(argument, arg2);
@@ -1203,6 +1220,9 @@ void do_claim(CHAR_DATA *ch, char *argument)
                 send_to_char("Claim what?\n\r", ch);
                 return;
         }
+
+        room = ch->in_room;
+        deaths = action_deaths(ch);
 
         if (arg2[0] == '\0')
         {
@@ -1241,6 +1261,10 @@ void do_claim(CHAR_DATA *ch, char *argument)
                                 {
                                         found = TRUE;
                                         get_obj_vault(ch, obj, NULL);
+                                        if (!action_character_in_room(ch, room, deaths)
+                                        ||  !IS_AWAKE(ch)
+                                        ||  IS_AFFECTED(ch, AFF_NON_CORPOREAL))
+                                                return;
                                 }
                         }
 
@@ -1326,6 +1350,12 @@ void do_claim(CHAR_DATA *ch, char *argument)
                                 {
                                         found = TRUE;
                                         get_obj_vault(ch, obj, container);
+                                        if (!action_character_in_room(ch, room, deaths)
+                                        ||  !IS_AWAKE(ch)
+                                        ||  IS_AFFECTED(ch, AFF_NON_CORPOREAL))
+                                                return;
+                                        if (container->deleted)
+                                                return;
                                 }
                         }
 
@@ -1820,6 +1850,12 @@ void do_deploy(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
+                if (obj->item_type != ITEM_TURRET)
+                {
+                        send_to_char("You can only deploy a turret.\n\r", ch);
+                        return;
+                }
+
                 if (!can_drop_obj(ch, obj))
                 {
                         send_to_char("You can't let go of it.\n\r", ch);
@@ -1869,20 +1905,14 @@ void do_retract(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
-                REMOVE_BIT(obj->extra_flags, ITEM_DEPLOYED);
-                act("You retract your $p.", ch, obj, NULL, TO_CHAR);
-                act("$n retracts their $p.", ch, obj, NULL, TO_ROOM);
-                get_obj(ch, obj, NULL);
-
-                /* Do we get the object??
-                for (obj = ch->carrying; obj; obj = obj->next_content)
+                if (obj->item_type != ITEM_TURRET
+                ||  !IS_SET(obj->extra_flags, ITEM_DEPLOYED))
                 {
-                        if (pobj == obj)
-                                break;
+                        send_to_char("That is not a deployed turret.\n\r", ch);
+                        return;
                 }
 
-                if (!pobj)
-                        return; */
+                get_obj_internal(ch, obj, NULL, TRUE);
         }
         else
         {
@@ -4040,7 +4070,8 @@ static void wield_melee_weapon(CHAR_DATA *ch, OBJ_DATA *obj, bool fReplace,
  *
  * Learn C they said.  Write beautiful code they said.  Run a MUD they said.
  */
-void wear_obj(CHAR_DATA *ch, OBJ_DATA *obj, bool fReplace)
+static void wear_obj_internal(CHAR_DATA *ch, OBJ_DATA *obj, bool fReplace,
+                              bool hold_wand_or_staff)
 {
         char buf[MAX_STRING_LENGTH];
         int eff_class;
@@ -4075,6 +4106,22 @@ void wear_obj(CHAR_DATA *ch, OBJ_DATA *obj, bool fReplace)
                         obj->short_descr,
                         capitalize_initial(get_obj_owner(obj)));
                 send_to_char(buf, ch);
+                return;
+        }
+
+        if (hold_wand_or_staff
+        &&  (obj->item_type == ITEM_WAND || obj->item_type == ITEM_STAFF))
+        {
+                if (ch->form && !form_wear_table[ch->form].can_wear[BIT_HOLD])
+                {
+                        send_to_char("You cannot hold that in your current form.\n\r", ch);
+                        return;
+                }
+                if (!remove_obj(ch, WEAR_HOLD, fReplace))
+                        return;
+                act("You hold $p in your hands.", ch, obj, NULL, TO_CHAR);
+                act("$n holds $p in $s hands.", ch, obj, NULL, TO_ROOM);
+                equip_char(ch, obj, WEAR_HOLD);
                 return;
         }
 
@@ -4424,7 +4471,12 @@ void wear_obj(CHAR_DATA *ch, OBJ_DATA *obj, bool fReplace)
                 send_to_char("You can't wear, wield, or hold that.\n\r", ch);
 }
 
-void do_wear(CHAR_DATA *ch, char *argument)
+void wear_obj(CHAR_DATA *ch, OBJ_DATA *obj, bool fReplace)
+{
+        wear_obj_internal(ch, obj, fReplace, FALSE);
+}
+
+static void wear_command(CHAR_DATA *ch, char *argument, bool hold_wand_or_staff)
 {
         OBJ_DATA *obj;
         char arg[MAX_INPUT_LENGTH];
@@ -4485,7 +4537,7 @@ void do_wear(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
-                wear_obj(ch, obj, TRUE);
+                wear_obj_internal(ch, obj, TRUE, hold_wand_or_staff);
         }
 
         /* Notify web clients of inventory and equipment update */
@@ -4498,6 +4550,16 @@ void do_wear(CHAR_DATA *ch, char *argument)
         }
 
         return;
+}
+
+void do_wear(CHAR_DATA *ch, char *argument)
+{
+        wear_command(ch, argument, FALSE);
+}
+
+void do_hold(CHAR_DATA *ch, char *argument)
+{
+        wear_command(ch, argument, TRUE);
 }
 
 void do_remove(CHAR_DATA *ch, char *argument)
@@ -5734,7 +5796,7 @@ static void do_smoke_activation(CHAR_DATA *ch, char *argument)
 
         pipe->value[0] = (pipe->value[0] - benefit_reduction);
 
-        if (pipe->value[0] < 0)
+        if (pipe->value[0] <= 0)
         {
                 send_to_char("When you finish smoking, you notice your pipe is completely blocked by resin.\n\r", ch);
                 pipe->value[0] = 0;

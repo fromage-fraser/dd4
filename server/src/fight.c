@@ -3463,17 +3463,19 @@ bool check_parry(CHAR_DATA *ch, CHAR_DATA *victim)
         }
 
 
+        if ((!IS_NPC(ch) && !ch->gag)
+        ||  (!IS_NPC(victim) && !victim->gag))
+                sound_combat_parry_sfx(ch, victim);
+
         if (victim->class == CLASS_BRAWLER)
         {
                 if (!IS_NPC(ch) && !ch->gag)
                 {
-                        sound_combat_parry_sfx( ch, victim );
                         act("<222>$C pre-empts your attack.<0>", ch, NULL, victim, TO_CHAR);
                 }
 
                 if (!IS_NPC(victim) && !victim->gag)
                 {
-                        sound_combat_parry_sfx( ch, victim );
                         act("<220>You pre-empt $n's attack.<0>", ch, NULL, victim, TO_VICT);
                 }
         }
@@ -3481,13 +3483,11 @@ bool check_parry(CHAR_DATA *ch, CHAR_DATA *victim)
         {
                 if (!IS_NPC(ch) && !ch->gag)
                 {
-                        sound_combat_parry_sfx( ch, victim );
                         act("<222>$C parries your attack.<0>", ch, NULL, victim, TO_CHAR);
                 }
 
                 if (!IS_NPC(victim) && !victim->gag)
                 {
-                        sound_combat_parry_sfx( ch, victim );
                         act("<220>You parry $n's attack.<0>", ch, NULL, victim, TO_VICT);
                 }
         }
@@ -3534,15 +3534,17 @@ bool check_shield_block(CHAR_DATA *ch, CHAR_DATA *victim)
         if (number_percent() >= chance)
                 return FALSE;
 
+        if ((!IS_NPC(ch) && !ch->gag)
+        ||  (!IS_NPC(victim) && !victim->gag))
+                sound_combat_shield_block_sfx(ch, victim);
+
         if (!IS_NPC(victim) && !victim->gag)
         {
-                sound_combat_shield_block_sfx( ch, victim );
                 act("<51>You block $n's attack with your shield.<0>", ch, NULL, victim, TO_VICT);
         }
 
         if (!IS_NPC(ch) && !ch->gag)
         {
-                sound_combat_shield_block_sfx( ch, victim );
                 act("<87>Your blow bounces off $N's shield.<0>", ch, NULL, victim, TO_CHAR);
         }
 
@@ -7624,10 +7626,10 @@ void do_berserk(CHAR_DATA *ch, char *argument)
 
         send_to_char("<88>A red mist comes over your vision!<0>\n\r", ch);
         send_to_char("The thrill of combat begins to drive you crazy!\n\r", ch);
-        arena_commentary("$n has gone berserk.", ch, ch);
 
         if (IS_NPC(ch) || number_percent() < ch->pcdata->learned[gsn_berserk])
         {
+                arena_commentary("$n has gone berserk.", ch, ch);
                 af.type = gsn_berserk;
                 af.duration = -1;
                 af.location = APPLY_HITROLL;

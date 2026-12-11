@@ -71,6 +71,13 @@ int get_age( CHAR_DATA *ch )
         /* 14400 assumes 30 second hours, 24 hours a day, 20 day - Kahn */
 }
 
+long long get_played_hours(CHAR_DATA *ch)
+{
+        long long seconds = (long long)ch->played + (current_time - ch->logon);
+
+        return UMAX(0, seconds) / 3600;
+}
+
 
 /*
  * Retrieve character's current stats........ - geoff.
@@ -5723,6 +5730,13 @@ char *extra_level_name (CHAR_DATA *ch)
         }
 }
 
+
+const char *character_form_name(CHAR_DATA *ch)
+{
+        if (ch->sub_class == SUB_CLASS_VAMPIRE && ch->form != FORM_BAT)
+                return is_affected(ch, gsn_mist_walk) ? "mist" : "normal";
+        return extra_form_name(ch->form);
+}
 
 char *extra_form_name (int form)
 {

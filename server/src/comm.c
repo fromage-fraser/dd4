@@ -1865,20 +1865,8 @@ void bust_a_prompt(DESCRIPTOR_DATA *d)
                         i = buf2;
                         break;
                 case 'f':
-                        if (ch->class == CLASS_SHAPE_SHIFTER)
-                        {
-                                if (ch->sub_class == SUB_CLASS_VAMPIRE)
-                                        sprintf(buf2, "%s",
-                                                is_affected(ch, gsn_mist_walk)
-                                                    ? "mist"
-                                                    : "normal");
-                                else
-                                        sprintf(buf2, "%s",
-                                                extra_form_name(ch->form));
-                        }
-                        else
-                                sprintf(buf2, " ");
-                        i = buf2;
+                        i = ch->class == CLASS_SHAPE_SHIFTER
+                            ? character_form_name(ch) : " ";
                         break;
                 case 'g':
                         sprintf(buf2, "%lld", (long long)total_coins_char(ch));
@@ -2531,7 +2519,7 @@ void nanny(DESCRIPTOR_DATA *d, char *argument)
                 default:
                         send_to_char("\n\r\n\r{W}bSelect a race{x\n\r\n\r", ch);
                         do_help(ch, "race");
-                        send_to_char("\n\r{cPlease choose a race for your character. {C[a-x]{x ", ch);
+                        send_to_char("\n\r{cPlease choose a race for your character. {C[a-y]{x ", ch);
                         d->connected = CON_GET_NEW_RACE;
                         return;
                 }

@@ -679,6 +679,12 @@ void talk_channel(CHAR_DATA *ch, char *argument, int channel, const char *verb)
         case CHANNEL_NEWBIE:
                 add_to_public_review_buffer(ch, REVIEW_NEWBIE, argument);
                 break;
+        case CHANNEL_IMMTALK:
+                add_to_public_review_buffer(ch, REVIEW_IMMTALK, argument);
+                break;
+        case CHANNEL_DIRTALK:
+                add_to_public_review_buffer(ch, REVIEW_DIRTALK, argument);
+                break;
         case CHANNEL_MUSIC:
                 add_to_public_review_buffer(ch, REVIEW_MUSIC, argument);
                 break;
@@ -782,11 +788,6 @@ void do_immtalk(CHAR_DATA *ch, char *argument)
         }
 
         talk_channel(ch, argument, CHANNEL_IMMTALK, "immtalk");
-        if (is_silenced(ch))
-        {
-                return;
-        }
-        add_to_public_review_buffer(ch, REVIEW_IMMTALK, argument);
 }
 
 void do_dirtalk(CHAR_DATA *ch, char *argument)
@@ -798,9 +799,6 @@ void do_dirtalk(CHAR_DATA *ch, char *argument)
         }
 
         talk_channel(ch, argument, CHANNEL_DIRTALK, "dirtalk");
-        if (is_silenced(ch))
-                return;
-        add_to_public_review_buffer(ch, REVIEW_DIRTALK, argument);
 }
 
 void do_info(CHAR_DATA *ch, char *argument)

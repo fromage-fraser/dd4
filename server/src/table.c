@@ -119,7 +119,7 @@ void check_fame_table (CHAR_DATA *ch)
         {
                 i = prev;
 
-                if (!prev && ch->pcdata->fame > fame_table[1].fame)
+                if (!prev && ch->pcdata->fame >= fame_table[1].fame)
                 {
                         fame_table[prev].fame = ch->pcdata->fame;
                         save_fame_table();
@@ -134,7 +134,7 @@ void check_fame_table (CHAR_DATA *ch)
                 }
 
                 if (prev == FAME_TABLE_LENGTH - 1
-                    && ch->pcdata->fame < fame_table[FAME_TABLE_LENGTH - 2].fame)
+                    && ch->pcdata->fame <= fame_table[FAME_TABLE_LENGTH - 2].fame)
                 {
                         fame_table[prev].fame = ch->pcdata->fame;
                         save_fame_table();
@@ -145,7 +145,6 @@ void check_fame_table (CHAR_DATA *ch)
                 {
                         fame_table_swap(FAME_TABLE_LENGTH - 1, FAME_TABLE_LENGTH - 2);
                         prev = FAME_TABLE_LENGTH - 2;
-                        i = FAME_TABLE_LENGTH;
                 }
 
                 while (prev && prev != FAME_TABLE_LENGTH - 1)
@@ -167,7 +166,7 @@ void check_fame_table (CHAR_DATA *ch)
                 fame_table[prev].fame = ch->pcdata->fame;
 
                 if (ch->desc && ch->desc->connected == CON_PLAYING
-                    && prev < FAME_TABLE_LENGTH_PRINT && ((i && i != prev) || !i))
+                    && prev < FAME_TABLE_LENGTH_PRINT && i != prev)
                 {
 
                         sprintf(buf, "You are now ranked %d%s amongst famous mortals.\n\r",

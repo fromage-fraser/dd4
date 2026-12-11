@@ -5210,6 +5210,7 @@ DECLARE_DO_FUN(do_visible);
 DECLARE_DO_FUN(do_wake);
 DECLARE_DO_FUN(do_warcry);
 DECLARE_DO_FUN(do_wear);
+DECLARE_DO_FUN(do_hold);
 DECLARE_DO_FUN(do_weather);
 DECLARE_DO_FUN(do_web); /* spider skill - Brutus */
 DECLARE_DO_FUN(do_west);
@@ -5763,6 +5764,7 @@ bool remove_bodypart(CHAR_DATA *ch, int iWear, bool fReplace);
 int get_dir args((char *txt));
 int get_trust args((CHAR_DATA * ch));
 int get_age args((CHAR_DATA * ch));
+long long get_played_hours(CHAR_DATA *ch);
 int get_curr_str args((CHAR_DATA * ch));
 int get_wield_limit_after_removals(CHAR_DATA *ch, OBJ_DATA *const *removed,
                                   int removed_count);
@@ -5886,6 +5888,7 @@ char *affect_bit_name_nice args((unsigned long int vector));
 char *act_bit_name args((unsigned long int vector));
 char *pact_bit_name args((unsigned long int vector));
 char *extra_form_name args((int form));
+const char *character_form_name(CHAR_DATA *ch);
 int extra_form_int(char *name);
 char *extra_bit_name args((unsigned long int extra_flags));
 char *body_form_name args((unsigned long int vector));

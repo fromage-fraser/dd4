@@ -457,10 +457,12 @@ void do_pardon(CHAR_DATA *ch, char *argument)
 
         if (!str_cmp(arg2, "hunted"))
         {
-                if (IS_SET(victim->status, PLR_HUNTED))
+                if (IS_SET(victim->status, PLR_HUNTED) || victim->pcdata->bounty)
                 {
                         REMOVE_BIT(victim->status, PLR_HUNTED);
                         victim->pcdata->bounty = 0;
+                        remove_from_wanted_table(victim->name);
+                        save_char_obj(victim);
                         send_to_char("<11>Hunted<0> flag removed.\n\r", ch);
                         send_to_char("You are no longer <11>HUNTED<0>.\n\r", victim);
                 }
