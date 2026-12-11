@@ -4496,7 +4496,7 @@ void install_crash_handler()
  */
 
 /* Keep a colour token together when wrapping. */
-static size_t paragraph_atom_size(const char *p, unsigned int *width)
+size_t paragraph_atom_size(const char *p, unsigned int *width)
 {
         size_t n;
 

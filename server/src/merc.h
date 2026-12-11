@@ -1465,7 +1465,7 @@ struct fame_data
 
 struct infamy_data
 {
-        char name[40];
+        char name[128];
         char loc[40];
         int kills;
         int vnum;
@@ -5629,6 +5629,7 @@ void send_to_all_char args((const char *text));
 void send_to_char args((const char *txt, CHAR_DATA *ch));
 bool send_to_char_paged args((const char *txt, CHAR_DATA *ch));
 bool send_to_char_paged_bw args((const char *txt, CHAR_DATA *ch));
+size_t paragraph_atom_size(const char *p, unsigned int *width);
 void send_paragraph_to_char(const char *text, CHAR_DATA *ch, unsigned int indent);
 void ansi_color args((const char *txt, CHAR_DATA *ch));
 void show_string args((DESCRIPTOR_DATA * d, char *input));
