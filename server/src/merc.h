@@ -45,9 +45,6 @@
 #define DECLARE_CONSTRUCT_FUN(fun) CONSTRUCT_FUN fun
 #endif
 
-/* System calls - for delete ( from ROM ) */
-int unlink();
-
 /*
  * Short scalar types.
  * Diavolo reports AIX compiler has bugs with short types.
@@ -2783,7 +2780,7 @@ struct loc_wear_struct
         int can_wear[ITEM_BIT_COUNT];
 };
 
-const int eq_slot_to_wear_bit[MAX_WEAR];
+extern const int eq_slot_to_wear_bit[MAX_WEAR];
 
 /* learned struct for practicers - geoff */
 struct learned_data
@@ -3220,7 +3217,7 @@ struct mob_prog_data
         char *comlist;
 };
 
-bool MOBtrigger;
+extern bool MOBtrigger;
 #define ERROR_PROG -1
 #define IN_FILE_PROG 0
 #define ACT_PROG 1
@@ -6376,7 +6373,7 @@ int roll_hoard_trap_type(int for_level);
 /* write_json.c */
 void json_write_status();
 void json_write_who();
-void json_write_events();
+void json_write_events(CHAR_DATA *ch, const char *message);
 void json_write_areas();
 void json_write_changes();
 void json_write_races();

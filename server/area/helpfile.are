@@ -173,20 +173,6 @@ of these player-subclass bonuses.
 A holy symbol helps a living wearer resist undead magic. Wear it around
 your neck, or hold it while turning undead.
 
-A neck symbol adds 5 points to the turning base; holding it adds 10.
-Your learned skill percentage still scales that base. At full skill,
-an ordinary equal-level undead target changes from 50% to 55% worn or
-60% held. Turn Undead and Chant of Turning both benefit. Existing
-limits and destruction chances remain.
-
-Either position also adds 5 points to existing spell saving throws
-against undead sources, alongside your other spell protections.
-
-Only your best equipped symbol contributes. Spares, cursed symbols and
-symbols in other slots give nothing. Undead receive no bonus, and simply
-carrying a symbol does not burn a vampire. A blessed weapon does not
-automatically count as a holy symbol.
-
 Midgaard's healer sells a wooden symbol for a base price of 25 gold.
 Normal shop discounts and restrictions still apply.
 ~
@@ -208,7 +194,7 @@ Ordinary healer services and prices remain. Some priests also offer:
  refill       Holy water              8 gold / 15 missing units
 
 Restoration removes Drained and shadow strength drain without refilling
-HP, mana or movement. If neither is present, you are not charged. See HELP RESTORATION.
+HP, mana or movement. See HELP RESTORATION.
 
 The protective spells keep their normal durations. An already active
 copy is refused before payment.
@@ -219,7 +205,6 @@ existing affects. Casting level is the lower of your level and the
 priest's. The price uses the weapon's level before it is blessed.
 
 Refills accept an empty clean container or top up clean holy water.
-They fill the remaining capacity, rounding the price up to whole gold.
 A 15-unit refill costs 8 gold; 30 units cost 16. Mixed or poisoned liquid
 and full containers are refused before payment.
 
@@ -227,19 +212,14 @@ Some dark healers also offer:
  mend         Restore up to 100 undead HP      15 gold
  greatermend  Restore up to 300 undead HP      35 gold
 
-Vampire players receive the full dark restoration. Normal HP and
-aggravated-wound limits still apply. These services restore no blood or
-mana, repair no aggravated damage, and do not change alignment. You are
-not charged if there is no healable HP missing.
-
 Midgaard's healer offers priest services and sells holy symbols and
-holy-water vials through LIST and BUY. Base prices are 25 and 10 gold.
-A full vial holds enough for three normal splashes; see HELP SPLASH.
-Saul in the Vampire Catacombs offers undead mending.
+holy-water vials through LIST and BUY. A full vial holds enough for three
+normal splashes; see HELP SPLASH. Saul in the Vampire Catacombs offers undead
+mending.
 
 Healers refuse spells that would harm their customer. Vampire holy HP
 healing still restores 75% of its usual amount; Regenerate works normally.
-Reputation restrictions still apply. You cannot buy services in combat.
+Reputation restrictions still apply.
 ~
 
 0 'TURN UNDEAD'~
@@ -274,12 +254,12 @@ normal PvP rules must allow the attempt.
 
 Turning a servant counts as a hostile attempt against its controller,
 even if it fails. Your own undead and your group's servants are left
-alone. Ridden or riding undead are not included yet.
+alone.
 
 Repelling a servant does not break its master's control.
 
 Clerics learn this skill early; Knights gain it later.
-A holy symbol can improve your chances; see HELP HOLY SYMBOL.
+A holy symbol can improve your chances of turning; see HELP HOLY SYMBOL.
 ~
 
 0 'DETECT UNDEAD'~
@@ -289,20 +269,8 @@ This spell reveals the undead nature of creatures and objects you can
 already see.
 
 LOOK room listings and SCAN mark visible undead creatures with <63>(Undead)<0>.
-Player vampires count as undead.
 
-Objects bearing ITEM_UNDEAD receive the same marker in ground listings,
-inventory and equipment displays. This includes visible equipment worn
-by others when you are normally permitted to inspect it.
-
-An undead object does not make its living carrier appear undead.
-
-The spell does not reveal invisible or hidden targets. It does not expose
-closed-container contents or bypass equipment-viewing permissions.
-It does not extend scanning range or reveal objects through SCAN.
-
-A visible vampire in mist form can be marked. Its concealed name remains
-concealed unless your other abilities normally reveal it.
+Objects bearing ITEM_UNDEAD receive the same marker.
 
 Clerics can learn this spell early. Knights gain access later.
 ~
@@ -707,7 +675,7 @@ Enter thy Name: ~
 
 -1 MOTD~
 {x
-    [27 July 2026]
+    [12 December 2026]
     ---------------------------------------------------------------------
     {WDragons Domain 4.0{x
 
@@ -720,13 +688,11 @@ Enter thy Name: ~
     We're also active on a Discord server at {Yhttps://discord.gg/aGzmAWmXYb{x
     if you'd like to jump in and say hi!
 
-    {WTARGETMODE{x: See HELP CONFIG--you can now toggle TARGETMODE to see unique
-    selectors for all visible mobiles and objects. No more "kill 4.goblin" or
-    "eat 7.pie"!
+    {WSPECIES AND ARCHETYPES{x: MASSIVE update. All mobs inherit qualities from
+    their species and archetypes, making them far more varied and interesting.
 
-    {WMUSIC{x: Music is now in and can be added on a per-area or per-room basis.
-    Exists on a separate layer from ambient environmental sound, and can be
-    manipulated with SCONFIG.
+    {WUNDEAD{x: Creatures and objects can now be undead, with many supporting
+    skills and spells added--see HELP UNDEAD.
 
 
 To Enter the Dragons Domain press <<Return>.
@@ -760,125 +726,6 @@ See 'HELP SUBCLASSES' for more information on subclasses.
 ~
 
 0 CHANGES~
-{WDecember 2026{x
-- Death messages and dropped body parts now use singular or plural wording.
-- Fixed roaming mobs attacking without a target and guards overlooking passes.
-- Fixed MobProg crashes when entry scripts expand missing characters.
-- Validate BOARD selection and keep arena equipment bonuses per bot.
-- Fix turret deployment, retraction and bulk firing target selection.
-- Keep vault claims from continuing after sleep, death or transport.
-- Keep mounts out of NO_MOUNT rooms and refund unready horse buyers.
-- Fix HOLD, crafting validation, FAME ties and pardoned bounties.
-- Correct staff history, race and form displays, and combat sound cues.
-- Clarify blindness cures, dragon breath, NEWBIE and recharging.
-- Correct status durations, play time and crafting and combat feedback.
-- Arena bots gained humanoid bodies and Balisarious gained vampire defences.
-- Underdark species, ranks, native powers, mouth targeting and trainer fixes.
-- Demondium species, anatomy, ranks and portal warnings updated.
-- Krondor mobs converted; anatomy, resets and horse sales fixed.
-- Mirror Realm mobs converted; horn targeting, urchin reset and local details fixed.
-- Ota'ar Dar Canals mobs converted; entry scripts and local details fixed.
-- City of Anon species added; ATM, phoenix form and local prose clarified.
-- Arcanum caterpillar now forces rest instead of the unavailable sit command.
-- Arcanum Castle species added; anatomy, Vorc replies and disintegrate corrected.
-- Vampyre Hive species added; disguises, anatomy and bat reformation corrected.
-- TenTusks species added; anatomy, statue message and mage sex corrected.
-- Plane Inn species/ranks added; quest replies, level warnings and descriptions fixed.
-- Hinterland species/ranks added; copper breath, anatomy and quest dialogue fixed.
-- Tabernacle species/ranks added; group password travel and encounter anatomy fixed.
-- Kerofk species/ranks added; anatomy, levitation and two item wear options corrected.
-- Auction leaders pay only the increase when raising their own bids.
-- Shops reject invalid wand and staff charge data when pricing items.
-- NOTELL blocks starting tells, not replies, and is separate from TELLMODE.
-- Changing clan membership clears pending LEAVE confirmation.
-- Scripted bribes refuse payment from players the recipient cannot see.
-- Full drinks display correctly; Brawlers cannot enable AutoWield via CONFIG.
-- Draagdim species/ranks added; equipment, healer orbs and ego-item authoring fixed.
-- Deathtrap Dungeon species/ranks added; trial rewards, scripts and equipment fixed.
-- Mount Doom creatures use species/ranks; missing inhabitants and equipment corrected.
-- Zyklor's Tower creatures now use species/ranks; realm resets and binding fixed.
-- Quake creatures now use species and ranks; silver dragons breathe cold or gas.
-- Descent to Hell creatures now use species and ranks; both shops work.
-- Galaxy creatures now have species and ranks; Leo blocks mundane weapons.
-- Ultima creatures now have species, abilities and encounter ranks.
-- Limbo creatures now have species. Wards bar spirit trap guardians.
-- Shop and pet-shop LIST use bounded, paged output.
-- CLIMB respects the underwater movement restriction for mist form.
-- RECALL SET and PAGELENGTH reject malformed numbers without changing settings.
-- CONSIDER reports equal health and avoids rounding positive health to zero.
-- Repair invalid liquids and handle invalid saved values consistently.
-- Clarify CONFIG options and report if VISIBLE leaves you concealed.
-- Mob quest creatures have new abilities. Failed trips leave no stray trophies.
-- Slog is an ogre. His quest portal skips rooms that forbid drops.
-- HEAL BLINDNESS no longer charges when it cannot cure your eyes.
-- Direct spells trigger iron golems' fire healing and lightning slowdown.
-- INFO and ARENA announcements respect existing channel settings and QUIET.
-- Failed MIST WALK attempts no longer change bat form or spend morph mana.
-- CLIMB shows the correct climber on arrival; HOME updates the fame table.
-- Tournament bounds must be numeric, and enough entrants must be ready.
-- BORROW reports clearly when you owe nothing and how your loan is repaid.
-- Convert Vampire Catacombs mobs and attach their natural weapons.
-- Convert Prince's Canton mobs; fix animated bodies and Flyer targeting.
-
-{WNovember 2026{x
-- Convert White Lotus mobs; fix statue handling and butterfly sword.
-- Convert Midgaard mobs; tidy guild descriptions and waiter flag.
-- Convert Tower of Sorcery mobs; add animated-hand targeting.
-- Convert Thoran mobs; fix resets and add rust/iron-golem powers.
-- Convert summoned mounts and demons; keep fire shields and add silver breath.
-- Convert Eakos creatures; keep ranks, fix imp claws and add aquatic regeneration.
-- Convert Bastion mobs; restore an assassin kit and refine creature anatomy.
-- Convert Swamp of Despair mobs; add confusing presence and draining breath.
-- Convert Kahsis mobs; correct steam, serpent attacks and anatomy.
-- Convert Argentium mobs; add werecats and correct anatomy and head injuries.
-- Convert City of Thieves mobs; fix undead anatomy and injured head attacks.
-- Convert Prince's Fortress mobs; fix ranks, Sundancer and pig head injuries.
-- Convert Market Canton mobs; fix anatomy, ranks and injured head attacks.
-- Convert Omu Central mobs; fix injured grung bites and two staff slots.
-- Convert Omu Sovereign mobs; fix injured grung bites and silver spear flags.
-- Convert Omu Canals mobs; add checked area/source conversion in both directions.
-- Convert DragonQuest mobs and restore Asverna\'s targetable foreclaws.
-- Convert the Portal mobs and correct the quest book and dragon scale.
-- Convert Three Trials mobs; fix Visigoth placement and final-choice doors.
-- Convert Vale mobs and repair horse reward and native weapon targeting.
-- EMPTY leaves items you cannot drop in their containers.
-- Patron messages safely skip characters without player data.
-- The driftwood wand in Sahuagin Market now casts Identify with ZAP.
-- Shop sales give the seller the odd copper after bank loan repayment.
-- CLEAN respects the named pipe; PUSH rejects invalid directions.
-- AFK toggles off when repeated, and unearthed hoards clear their hints.
-- Correct hunger and sobriety messages and clarify several help topics.
-- Convert Frozen Lands mobs and add the White Witch's healer services.
-- Convert Pirate Isles mobs and repair key, equipment and captive details.
-- Convert Pirate Seas mobs and make the sunken treasure pay out in coins.
-- Convert Shadowsea mobs and let all four jumbees reset.
-- Convert Arena/Jail mobs and fix arena keys, jail guards and aboleth speech.
-- Convert Military Fortress mobs; correct ray stings and grung bite trauma.
-- Convert Ota'ar Dar North mobs; correct the smith's greeting and missing-eye anatomy.
-- Convert Ota'ar Dar South residents and fish; retain the four-armed Baron and existing venom.
-- Convert Abyss creatures; add a flying mount and anatomical bloodsucker checks.
-- Convert Undersea creatures; retain dolphin reunion, repair guard script and potion.
-- Convert Yggdrasil creatures; add holy trumpet and sleep drone, correct breaths.
-- Convert Nirvana modrons; add limited paralysing gas and correct room text.
-- Convert Sewer creatures; add sleep venom and stiffening gaze, fix dragon gear.
-- Convert Astral Plane creatures; repair anatomy and mixed caster/breath roles.
-- Convert Ghost Town creatures; fix healer, chest key and symbol equipment.
-- Convert Olympus creatures; correct the spear, holdable fan and playable lute.
-- Convert Cyclops Caves creatures; fix head anatomy, injury checks and throne-door keys.
-- Convert Elemental Canyon creatures; correct their equipment and elemental powers.
-- Convert Hel's Tower creatures; fix Hel, shark teeth and the Soul Gem's defence.
-- Convert Valley of Dreams creatures and fix healer, gender, key and door details.
-- Convert Dragon Tower creatures and fix its priest, Tiamat and stone key resets.
-- Convert Ancalador creatures and give umber hulks a confusing gaze.
-- Convert Great Pyramid creatures, add sphinx roars and make its carpet rideable.
-- Convert Catacombs creatures, refine mummies and fix lock/monk scripts.
-- Convert Chapel Catacombs creatures and correct summoned guardian flags.
-- Convert Magic Garden creatures and correct fairy sexes and talon targeting.
-- Classify Purgatory spirits and correct the Reaper's anatomy and speech.
-- Convert Apocalypse Now creatures and correct the starving-man reset cap.
-- Convert Wyvern's Tower creatures; correct their gear and add native abilities.
-- Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
-
 {WMarch 2022{x
 
 We're back!
@@ -1193,7 +1040,6 @@ and undead objects on the ground, carried or worn.
   intrinsic mob effects according to their existing rules.
 - Status spells now recognise matching intrinsic NPC AFF flags as already
   active, preventing redundant timed copies and misleading gain messages.
-
 
 {WOctober 2026{x
 - Resist Toxin now protects against poison in food, drinks and fountains.
@@ -1515,7 +1361,7 @@ blocking unrelated directions.
 - ARENA now chooses an arrival room that permits the traveller and mount.
 - Mass Teleport checks NO_UNDEAD for all travellers, brings mounts,
   and limits destination searches.
-- Fixed Transport prayer losing its destination when targeting the caster's 
+- Fixed Transport prayer losing its destination when targeting the caster's
   mount.
 - Fixed weather ambience continuing to play when its effective volume rounds down to zero.
 - Pattern travel and the Transport prayer now check NO_UNDEAD and NO_MOUNT.
@@ -1639,35 +1485,25 @@ blocking unrelated directions.
 - SUCK handles eligible NPCs safely and grants blood only after real damage.
 - Scribe, builder guidance and mstat recognise the new properties.
 - Identify and Lore reveal bloodless and soulless item markers.
-
-
 - Holy symbols and priest supplies/services added; Saul offers undead mending.
 - Automatic support casters skip spells that would harm undead recipients.
-
 - Werewolves gain fear, drain and control defences in every form.
 - Saves and existing success rolls apply one bonus; silver weakness remains.
-
 - Energy Drain and Wither now apply bounded, recoverable Drained stacks.
 - Wither's Drained effect replaces its aggravated-damage component.
 - Drained survives relogging; Vitalize clears it before restoring resources.
 - Healing, prompts and combat rolls respect the temporary ceilings/penalties.
-
 - Restoration clears Drained; cleric paths and Knights can learn it.
 - Priests offer Restoration for 40 gold; Vitalize now costs 150 gold.
-
 - High-level Animate Dead now raises a dedicated ghost servant.
 - Turning stops if the caster dies during a triggered action.
 - Eyeless vampire mobiles cannot use their hypnotic gaze.
-
 - Dwarven Homestead gains dwarf archetypes; old mob flags corrected.
 - Dwarven melee training recognises converted creatures and player races.
-
 - Goblin Caves gains goblin/human archetypes; its wizard now casts.
 - Goblins gain infravision and a shared sunlight-sensitive mob trait.
-
 - Dwarven Kingdom gains creature archetypes and corrected legacy flags.
 - Reptile anatomy and descriptive mobile length added; doctor now assists.
-
 - Creature traits replace racial ACT bonuses; MSTAT shows strengths and origins.
 - Dwarven Catacombs gains creature archetypes and corrected anatomy/loot.
 - Echolocation, natural armour and curable shadow strength drain added.
@@ -1701,15 +1537,9 @@ blocking unrelated directions.
 {WNovember 2026{x
 
 - Convert Old Marsh mobs; place its shaman; add fading and vine grips.
-
 - Convert Sentinel Pass mobs; rebuild goat defaults; add sprite and elemental specials.
-
-- Convert Sentinel Pass mobs; rebuild goat defaults; add sprite and elemental specials.
-
 - Convert Dark Wood mobs; add crystal breath; correct dragon weapon reset.
-
 - Convert Mahn-Tor mobs; add horn gore and melee training; fix weapons.
-
 - Let direct elemental damage trigger flesh-golem reactions without
   hurting the golem.
 - Keep unread help pages intact when hunger and thirst notices appear.
@@ -1831,8 +1661,124 @@ blocking unrelated directions.
 - Interrupted tails no longer leave a phantom tail blocking STEAL.
 - FIRESTORM and METEOR SWARM skip targets removed by earlier spell hits.
 - RECITE respects rooms where magic is forbidden.
+- Convert White Lotus mobs; fix statue handling and butterfly sword.
+- Convert Midgaard mobs; tidy guild descriptions and waiter flag.
+- Convert Tower of Sorcery mobs; add animated-hand targeting.
+- Convert Thoran mobs; fix resets and add rust/iron-golem powers.
+- Convert summoned mounts and demons; keep fire shields and add silver breath.
+- Convert Eakos creatures; keep ranks, fix imp claws and add aquatic regeneration.
+- Convert Bastion mobs; restore an assassin kit and refine creature anatomy.
+- Convert Swamp of Despair mobs; add confusing presence and draining breath.
+- Convert Kahsis mobs; correct steam, serpent attacks and anatomy.
+- Convert Argentium mobs; add werecats and correct anatomy and head injuries.
+- Convert City of Thieves mobs; fix undead anatomy and injured head attacks.
+- Convert Prince's Fortress mobs; fix ranks, Sundancer and pig head injuries.
+- Convert Market Canton mobs; fix anatomy, ranks and injured head attacks.
+- Convert Omu Central mobs; fix injured grung bites and two staff slots.
+- Convert Omu Sovereign mobs; fix injured grung bites and silver spear flags.
+- Convert Omu Canals mobs; add checked area/source conversion in both directions.
+- Convert DragonQuest mobs and restore Asverna\'s targetable foreclaws.
+- Convert the Portal mobs and correct the quest book and dragon scale.
+- Convert Three Trials mobs; fix Visigoth placement and final-choice doors.
+- Convert Vale mobs and repair horse reward and native weapon targeting.
+- EMPTY leaves items you cannot drop in their containers.
+- Patron messages safely skip characters without player data.
+- The driftwood wand in Sahuagin Market now casts Identify with ZAP.
+- Shop sales give the seller the odd copper after bank loan repayment.
+- CLEAN respects the named pipe; PUSH rejects invalid directions.
+- AFK toggles off when repeated, and unearthed hoards clear their hints.
+- Correct hunger and sobriety messages and clarify several help topics.
+- Convert Frozen Lands mobs and add the White Witch's healer services.
+- Convert Pirate Isles mobs and repair key, equipment and captive details.
+- Convert Pirate Seas mobs and make the sunken treasure pay out in coins.
+- Convert Shadowsea mobs and let all four jumbees reset.
+- Convert Arena/Jail mobs and fix arena keys, jail guards and aboleth speech.
+- Convert Military Fortress mobs; correct ray stings and grung bite trauma.
+- Convert Ota'ar Dar North mobs; correct the smith's greeting and missing-eye anatomy.
+- Convert Ota'ar Dar South residents and fish; retain the four-armed Baron and existing venom.
+- Convert Abyss creatures; add a flying mount and anatomical bloodsucker checks.
+- Convert Undersea creatures; retain dolphin reunion, repair guard script and potion.
+- Convert Yggdrasil creatures; add holy trumpet and sleep drone, correct breaths.
+- Convert Nirvana modrons; add limited paralysing gas and correct room text.
+- Convert Sewer creatures; add sleep venom and stiffening gaze, fix dragon gear.
+- Convert Astral Plane creatures; repair anatomy and mixed caster/breath roles.
+- Convert Ghost Town creatures; fix healer, chest key and symbol equipment.
+- Convert Olympus creatures; correct the spear, holdable fan and playable lute.
+- Convert Cyclops Caves creatures; fix head anatomy, injury checks and throne-door keys.
+- Convert Elemental Canyon creatures; correct their equipment and elemental powers.
+- Convert Hel's Tower creatures; fix Hel, shark teeth and the Soul Gem's defence.
+- Convert Valley of Dreams creatures and fix healer, gender, key and door details.
+- Convert Dragon Tower creatures and fix its priest, Tiamat and stone key resets.
+- Convert Ancalador creatures and give umber hulks a confusing gaze.
+- Convert Great Pyramid creatures, add sphinx roars and make its carpet rideable.
+- Convert Catacombs creatures, refine mummies and fix lock/monk scripts.
+- Convert Chapel Catacombs creatures and correct summoned guardian flags.
+- Convert Magic Garden creatures and correct fairy sexes and talon targeting.
+- Classify Purgatory spirits and correct the Reaper's anatomy and speech.
+- Convert Apocalypse Now creatures and correct the starving-man reset cap.
+- Convert Wyvern's Tower creatures; correct their gear and add native abilities.
+- Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
-
+{WDecember 2026{x
+- Clarified immunity messages and fixed builds with GCC 15.
+- Death messages and dropped body parts now use singular or plural wording.
+- Fixed roaming mobs attacking without a target and guards overlooking passes.
+- Fixed MobProg crashes when entry scripts expand missing characters.
+- Validate BOARD selection and keep arena equipment bonuses per bot.
+- Fix turret deployment, retraction and bulk firing target selection.
+- Keep vault claims from continuing after sleep, death or transport.
+- Keep mounts out of NO_MOUNT rooms and refund unready horse buyers.
+- Fix HOLD, crafting validation, FAME ties and pardoned bounties.
+- Correct staff history, race and form displays, and combat sound cues.
+- Clarify blindness cures, dragon breath, NEWBIE and recharging.
+- Correct status durations, play time and crafting and combat feedback.
+- Arena bots gained humanoid bodies and Balisarious gained vampire defences.
+- Underdark species, ranks, native powers, mouth targeting and trainer fixes.
+- Demondium species, anatomy, ranks and portal warnings updated.
+- Krondor mobs converted; anatomy, resets and horse sales fixed.
+- Mirror Realm mobs converted; horn targeting, urchin reset and local details fixed.
+- Ota'ar Dar Canals mobs converted; entry scripts and local details fixed.
+- City of Anon species added; ATM, phoenix form and local prose clarified.
+- Arcanum caterpillar now forces rest instead of the unavailable sit command.
+- Arcanum Castle species added; anatomy, Vorc replies and disintegrate corrected.
+- Vampyre Hive species added; disguises, anatomy and bat reformation corrected.
+- TenTusks species added; anatomy, statue message and mage sex corrected.
+- Plane Inn species/ranks added; quest replies, level warnings and descriptions fixed.
+- Hinterland species/ranks added; copper breath, anatomy and quest dialogue fixed.
+- Tabernacle species/ranks added; group password travel and encounter anatomy fixed.
+- Kerofk species/ranks added; anatomy, levitation and two item wear options corrected.
+- Auction leaders pay only the increase when raising their own bids.
+- Shops reject invalid wand and staff charge data when pricing items.
+- NOTELL blocks starting tells, not replies, and is separate from TELLMODE.
+- Changing clan membership clears pending LEAVE confirmation.
+- Scripted bribes refuse payment from players the recipient cannot see.
+- Full drinks display correctly; Brawlers cannot enable AutoWield via CONFIG.
+- Draagdim species/ranks added; equipment, healer orbs and ego-item authoring fixed.
+- Deathtrap Dungeon species/ranks added; trial rewards, scripts and equipment fixed.
+- Mount Doom creatures use species/ranks; missing inhabitants and equipment corrected.
+- Zyklor's Tower creatures now use species/ranks; realm resets and binding fixed.
+- Quake creatures now use species and ranks; silver dragons breathe cold or gas.
+- Descent to Hell creatures now use species and ranks; both shops work.
+- Galaxy creatures now have species and ranks; Leo blocks mundane weapons.
+- Ultima creatures now have species, abilities and encounter ranks.
+- Limbo creatures now have species. Wards bar spirit trap guardians.
+- Shop and pet-shop LIST use bounded, paged output.
+- CLIMB respects the underwater movement restriction for mist form.
+- RECALL SET and PAGELENGTH reject malformed numbers without changing settings.
+- CONSIDER reports equal health and avoids rounding positive health to zero.
+- Repair invalid liquids and handle invalid saved values consistently.
+- Clarify CONFIG options and report if VISIBLE leaves you concealed.
+- Mob quest creatures have new abilities. Failed trips leave no stray trophies.
+- Slog is an ogre. His quest portal skips rooms that forbid drops.
+- HEAL BLINDNESS no longer charges when it cannot cure your eyes.
+- Direct spells trigger iron golems' fire healing and lightning slowdown.
+- INFO and ARENA announcements respect existing channel settings and QUIET.
+- Failed MIST WALK attempts no longer change bat form or spend morph mana.
+- CLIMB shows the correct climber on arrival; HOME updates the fame table.
+- Tournament bounds must be numeric, and enough entrants must be ready.
+- BORROW reports clearly when you owe nothing and how your loan is repaid.
+- Convert Vampire Catacombs mobs and attach their natural weapons.
+- Convert Prince's Canton mobs; fix animated bodies and Flyer targeting.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~

@@ -5,7 +5,7 @@ NOCRYPT =
 LINK    = -rdynamic
 O_FLAGS = -O2
 
-C_FLAGS = $(O_FLAGS) -pedantic-errors -Wall  \
+C_FLAGS = -std=gnu17 $(O_FLAGS) -pedantic-errors -Wall  \
           -Wno-trigraphs -Wno-unused-result -Wno-overlength-strings -Wno-overflow \
           -Wno-format-overflow -Wno-stringop-truncation -Wno-stringop-overflow \
           $(DEBUG) $(PROF) $(NOCRYPT) -Dlinux -Dunix
