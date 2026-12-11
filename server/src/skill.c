@@ -927,7 +927,8 @@ static const char *mount_refusal(CHAR_DATA *ch, CHAR_DATA *mount)
 
 bool can_mount_character(CHAR_DATA *rider, CHAR_DATA *mount)
 {
-        return mount && mount_refusal(rider, mount) == NULL;
+        return rider && rider->position >= POS_STANDING
+            && mount && mount_refusal(rider, mount) == NULL;
 }
 
 void do_mount(CHAR_DATA *ch, char *argument)
@@ -2970,7 +2971,7 @@ void do_reforge (CHAR_DATA *ch, char *argument)
         {
                 send_to_char("You slip while reforging your weapon and pound yourself!\n\r", ch);
                 damage(ch, ch, ch->level, gsn_forge, FALSE);
-                act ("$n pounds $mself while forging $s armour!", ch, NULL, NULL, TO_ROOM);
+                act("$n pounds $mself while reforging $s weapon!", ch, NULL, NULL, TO_ROOM);
                 return;
         }
 
@@ -3023,7 +3024,7 @@ void do_breathe (CHAR_DATA *ch, char *argument)
 
         if (ch->form == FORM_DRAGON && (arg[0] == '\0'))
         {
-                send_to_char("Breathe fire, lightning, acid, steam, or gas?\n\r", ch);
+                send_to_char("Breathe fire, lightning, acid, frost, steam, or gas?\n\r", ch);
                 return;
         }
 
@@ -3103,6 +3104,9 @@ void do_breathe (CHAR_DATA *ch, char *argument)
                         (*skill_table[sn].spell_fun) ( sn, ch->level, ch, victim );
                         return;
                 }
+
+                send_to_char("Breathe fire, lightning, acid, frost, steam, or gas?\n\r", ch);
+                return;
         }
 
         if (number_percent() > ch->pcdata->learned[gsn_breathe])
@@ -4584,7 +4588,8 @@ void do_carve (CHAR_DATA *ch, char *arg)
                 for( i=0; i < MAX_PIPES; i++ )
                 {
 
-                        if( is_full_name( arg1, pipe_table[i].name ) )
+                        if (!str_cmp(arg1, pipe_table[i].name)
+                        ||  is_full_name(arg1, pipe_table[i].name))
                         {
                                 if( ch->in_room->sector_type != pipe_table[i].sect_type )
                                 {
@@ -4608,6 +4613,12 @@ void do_carve (CHAR_DATA *ch, char *arg)
                                 break;
                         }
                 }
+        }
+
+        if (!random && pipe_type < 0)
+        {
+                send_to_char("You don't recognise that pipe material.\n\r", ch);
+                return;
         }
 
         if (ch->sub_class == SUB_CLASS_DRUID)
@@ -4644,10 +4655,7 @@ void do_carve (CHAR_DATA *ch, char *arg)
 
         if( pipe_type < 0 )
         {
-                if( random )
-                        send_to_char( "You are unable to find any pipe construction materials.\n\r", ch );
-                else
-                        send_to_char( "You search the area but cannot find the materials you need.\n\r", ch );
+                send_to_char("You are unable to find any pipe construction materials.\n\r", ch);
                 act( "$n searches for pipe construction materials, but comes up empty-handed.", ch, NULL,
                         NULL, TO_ROOM );
                 return;
@@ -5370,6 +5378,12 @@ void do_engrave (CHAR_DATA *ch, char *argument)
         if (!(obj = get_obj_carry(ch, arg)))
         {
                 send_to_char("You do not have that.\n\r", ch);
+                return;
+        }
+
+        if (obj->item_type != ITEM_ARMOR && obj->item_type != ITEM_WEAPON)
+        {
+                send_to_char("You can only engrave armour or weapons.\n\r", ch);
                 return;
         }
 
@@ -6298,6 +6312,11 @@ void do_trigger (CHAR_DATA *ch, char *argument)
         {
                 /* trigger  ' ALL.modules' */
                 OBJ_DATA *module_next;
+                ROOM_INDEX_DATA *room = ch->in_room;
+                int attacker_deaths = action_deaths(ch);
+                int target_deaths = 0;
+
+                victim = NULL;
 
                 for (module = turret->contains; module; module = module_next)
                 {
@@ -6390,23 +6409,27 @@ void do_trigger (CHAR_DATA *ch, char *argument)
                                 }
 
                                 /* If you have an offensive module */
-                                if (arg2[0] == '\0')
+                                if (!victim)
                                 {
-                                        send_to_char ("Who would you trigger an attack on?\n\r", ch);
-                                        return;
-                                }
+                                        if (arg2[0] == '\0')
+                                        {
+                                                send_to_char ("Who would you trigger an attack on?\n\r", ch);
+                                                return;
+                                        }
 
-                                if (!( victim = get_char_room( ch, arg2) ) )
-                                {
+                                        if (!( victim = get_char_room( ch, arg2) ) )
+                                        {
 
-                                        send_to_char ("They aren't here.\n\r", ch);
-                                        return;
-                                }
+                                                send_to_char ("They aren't here.\n\r", ch);
+                                                return;
+                                        }
 
-                                if (victim == ch)
-                                {
-                                        send_to_char("You cant target yourself.\n\r", ch);
-                                        return;
+                                        if (victim == ch)
+                                        {
+                                                send_to_char("You cant target yourself.\n\r", ch);
+                                                return;
+                                        }
+                                        target_deaths = action_deaths(victim);
                                 }
 
                                 if (is_safe(ch, victim))
@@ -6427,6 +6450,10 @@ void do_trigger (CHAR_DATA *ch, char *argument)
                                                 act("$n's $p is empty. It ejects itself from the turret.", ch, module, NULL, TO_ROOM);
                                                 extract_obj(module);
                                         }
+
+                                        if (!action_character_in_room(ch, room, attacker_deaths)
+                                        ||  !action_character_in_room(victim, room, target_deaths))
+                                                return;
                                 }
                                 else
                                 {

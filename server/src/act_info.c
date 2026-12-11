@@ -2195,10 +2195,6 @@ void do_cscore(CHAR_DATA *ch, char *argument)
 {
         char buf[MAX_STRING_LENGTH];
         char buf1[MAX_STRING_LENGTH];
-        int age_hours;
-
-        age_hours = (get_age(ch) - 17) * 4;
-
         ansi_color(NTEXT, ch);
 
         if (IS_NPC(ch))
@@ -2212,12 +2208,12 @@ void do_cscore(CHAR_DATA *ch, char *argument)
 
         buf1[0] = '\0';
 
-        sprintf(buf, "You are %s%s, level %d, %d years old (%d hours).\n\r",
+        sprintf(buf, "You are %s%s, level %d, %d years old (%lld hours).\n\r",
                 ch->name,
                 IS_NPC(ch) ? "" : ch->pcdata->title,
                 ch->level,
                 get_age(ch),
-                age_hours);
+                get_played_hours(ch));
         strcat(buf1, buf);
 
         sprintf(buf, "You belong to clan %s (%s).\n\r",
@@ -2346,8 +2342,8 @@ void do_score(CHAR_DATA *ch, char *argument)
                 ch->pcdata->killed == 1 ? "" : "s");
         strcat(buf1, buf);
 
-        sprintf(buf, "You are {W%d{x years old, after {W%d{x hours of playing time.\n\r",
-                get_age(ch), (get_age(ch) - 17) * 4);
+        sprintf(buf, "You are {W%d{x years old, after {W%lld{x hours of playing time.\n\r",
+                get_age(ch), get_played_hours(ch));
         strcat(buf1, buf);
 
         sprintf(buf, "Autoexit: %s  Autoloot: %s  Autocoin: %s\n\r",
@@ -2733,18 +2729,12 @@ void do_affects(CHAR_DATA *ch, char *argument)
                                             paf->duration);
                                         strcat(buf1, buf);
                                 }
-                                else if (paf->bitvector && (paf->bitvector == AFF_PRONE || paf->bitvector == AFF_DAZED))
+                                else if (paf->bitvector == AFF_PRONE || paf->bitvector == AFF_DAZED)
                                 {
-                                        if (paf->duration > 1)
-                                        {
-                                                sprintf(buf, " for {G%d{x min", paf->duration);
-                                                strcat(buf1, buf);
-                                        }
-                                        else
-                                        {
-                                                sprintf(buf, " for {G%d{x min", paf->duration);
-                                                strcat(buf1, buf);
-                                        }
+                                        snprintf(buf, sizeof(buf), " for up to {G%lld{x seconds",
+                                                 (long long)UMAX(1, paf->duration)
+                                                 * PULSE_STATE / PULSE_PER_SECOND);
+                                        strcat(buf1, buf);
                                 }
                                 else
                                 {
@@ -5276,6 +5266,11 @@ void do_channels(CHAR_DATA *ch, char *argument)
                                      ch);
                 }
 
+                send_to_char(!IS_SET(ch->deaf, CHANNEL_NEWBIE)
+                                 ? " +NEWBIE"
+                                 : " -newbie",
+                             ch);
+
                 send_to_char(!IS_SET(ch->deaf, CHANNEL_MUSIC)
                                  ? " +MUSIC"
                                  : " -music",
@@ -6386,11 +6381,7 @@ void print_player_status(CHAR_DATA *ch, char *buf)
 
         if (ch->class == CLASS_SHAPE_SHIFTER)
         {
-                if (ch->sub_class == SUB_CLASS_VAMPIRE && ch->form != FORM_BAT)
-                        sprintf(tmp, "      Form: {R%13s{x",
-                                is_affected(ch, gsn_mist_walk) ? "mist" : "normal");
-                else
-                        sprintf(tmp, "      Form: {R%13s{x", extra_form_name(ch->form));
+                sprintf(tmp, "      Form: {R%13s{x", character_form_name(ch));
                 strcat(buf, tmp);
         }
         strcat(buf, "\n\r");

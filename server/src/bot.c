@@ -497,7 +497,7 @@ void do_bot_enter (CHAR_DATA *ch, char *argument)
                 set_obj_owner(obj, bot->name);
                 REMOVE_BIT(obj->wear_flags, ITEM_TAKE);
 
-                for (paf = obj->pIndexData->affected; paf; paf = paf->next)
+                for (paf = obj->affected; paf; paf = paf->next)
                 {
                         if (paf->location == APPLY_HITROLL
                             || paf->location == APPLY_DAMROLL)

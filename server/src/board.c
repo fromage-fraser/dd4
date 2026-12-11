@@ -22,6 +22,7 @@
 #include <sys/types.h>
 #endif
 #include <ctype.h>
+#include <errno.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -900,14 +901,24 @@ void do_board (CHAR_DATA *ch, char *argument)
         /* Change board based on its number */
         if (is_number(argument))
         {
+                long selected;
+
+                errno = 0;
+                selected = strtol(argument, NULL, 10);
+                if (errno == ERANGE || selected < 1 || selected > MAX_BOARD)
+                {
+                        send_to_char("No such board.\n\r", ch);
+                        return;
+                }
+
                 count = 0;
-                number = atoi(argument);
+                number = (int)selected;
                 for (i = 0; i < MAX_BOARD; i++)
                         if (unread_notes(ch,&boards[i]) != BOARD_NOACCESS)
                                 if (++count == number)
                                         break;
 
-                if (count == number) /* found the board.. change to it */
+                if (i < MAX_BOARD) /* found the board; change to it */
                 {
                         ch->pcdata->board = &boards[i];
                         sprintf (buf, "Current board changed to '%s'. %s.\n\r",

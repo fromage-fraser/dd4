@@ -761,6 +761,14 @@ See 'HELP SUBCLASSES' for more information on subclasses.
 
 0 CHANGES~
 {WDecember 2026{x
+- Validate BOARD selection and keep arena equipment bonuses per bot.
+- Fix turret deployment, retraction and bulk firing target selection.
+- Keep vault claims from continuing after sleep, death or transport.
+- Keep mounts out of NO_MOUNT rooms and refund unready horse buyers.
+- Fix HOLD, crafting validation, FAME ties and pardoned bounties.
+- Correct staff history, race and form displays, and combat sound cues.
+- Clarify blindness cures, dragon breath, NEWBIE and recharging.
+- Correct status durations, play time and crafting and combat feedback.
 - Arena bots gained humanoid bodies and Balisarious gained vampire defences.
 - Underdark species, ranks, native powers, mouth targeting and trainer fixes.
 - Demondium species, anatomy, ranks and portal warnings updated.
@@ -2682,7 +2690,7 @@ create water        stone skin
 | A) Human      |  0  1  0  0  0 | Identify        Detect Evil     |   0   0   0 |
 | B) Elf        | -2  2  1  1 -1 | Infravision     Refresh         | -20  20  10 |
 | C) Wild-Elf   |  1 -1 -2  1  2 | Infravision     Forage          |  10 -10  10 |
-| D) Orc        |  2 -1 -1 -1  2 | Trip            Dirt Kick       |   0 -20  10 |
+| D) Orc        |  2 -1 -1 -1  2 | Trip            Dirt Kick       |  20 -20  10 |
 | E) Giant      |  3 -2 -2 -1  3 | Giant Strength  Bash            |  30 -30   0 |
 | F) Satyr      | -1 -1  2  2 -1 | Sleep           Sneak           | -10 -10  30 |
 | G) Ogre       |  3 -2 -2  0  2 | Kick            Stone Skin      |  20 -30  10 |
@@ -2691,11 +2699,11 @@ create water        stone skin
 | J) Halfling   | -2  0  1  3 -1 | Sneak           Blindness       | -20  10  30 |
 | K) Dwarf      |  2 -2  1 -1  1 | Grip            Armor           |  30 -20 -20 |
 | L) Centaur    |  1 -1 -1  2  0 | Kick            Shield          | -10  10  20 |
-| M) Drow       | -3  3  1  2 -2 | Sneak           Heighten Senses | -20  30 -20 |
+| M) Drow       | -3  3  1  2 -2 | Sneak           Heighten Senses | -30  30   0 |
 | N) Troll      |  2 -1 -2 -1  3 | Fast Healing    Cell Adjustment |  30 -30 -10 |
-| O) Alaghi     |  1 -1 -1 -1  3 | Berserk         Bash            |  20 -20  10 |
-| P) Hobgoblin  |  1 -1 -1  0  2 | Resist Magic    Teleport        |  10  10 -10 |
-| Q) Yuan-ti    |  1  0  0  1 -1 | Hide            Resist Toxin    | -10 -10  30 |
+| O) Alaghi     |  1 -1 -1 -1  3 | Berserk         Bash            |  30 -20  10 |
+| P) Hobgoblin  |  1 -1 -1  0  2 | Resist Magic    Teleport        |  10  10   0 |
+| Q) Yuan-ti    |  1  0  0  1 -1 | Hide            Resist Toxin    | -20   0  20 |
 | R) Fae        | -3  3  3  1 -3 | Faerie Fire     Fly             | -30  30  20 |
 | S) Sahuagin   |  2 -1 -1 -1  2 | Gouge           Dowse           |  20   0   0 |
 | T) Tiefling   |  0  1  0 -2  2 | Abyssal Hand    Resist Heat     |  20  10 -10 |
@@ -8496,8 +8504,10 @@ to back such an assertion has been brought to light.
 0 'RECHARGE ITEM'~
 Syntax: cast 'recharge item' <<stave or wand>
 
-This spell recharges any item or stave to its full potential.  Bear in
-mind that once an item is empty, it disappears.
+This spell adds one charge to a wand or staff. If the item's level is
+lower than half your casting level (rounded down), it adds two charges
+and raises the item's level by one. Exceeding its capacity can destroy
+the item. Spellcrafting can reduce that risk, but does not remove it.
 ~
 
 101 WIZBREW~
@@ -9975,7 +9985,7 @@ Generally as you progress in capability, the knowledge that you gain
 will allow you to reforge your currently constructed weapon to ensure
 you bring your best weapon to bear on your enemies.
 
-{WNOTE:{x You will need to find a FORGE for this. see HELP CRAFTING
+{WNOTE:{x You will need an anvil. See HELP CRAFTING.
 ~
 
 1 SMELT~
