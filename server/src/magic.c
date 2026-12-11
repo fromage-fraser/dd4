@@ -563,7 +563,7 @@ void say_spell(CHAR_DATA *ch, int sn)
         CHAR_DATA *rch;
         char *pName;
         char buf[MAX_STRING_LENGTH];
-        char buf2[MAX_STRING_LENGTH];
+        char buf2[sizeof(buf) + sizeof("$n utters the words, ''.")];
         int iSyl;
         int length;
 

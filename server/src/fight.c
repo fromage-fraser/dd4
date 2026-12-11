@@ -3166,8 +3166,8 @@ void lich_chill_touch_after_hit(CHAR_DATA *ch, CHAR_DATA *victim,
 void chat_killer(CHAR_DATA *ch, CHAR_DATA *victim)
 {
         DESCRIPTOR_DATA *d;
-        char buf[MAX_STRING_LENGTH];
         char chat_buf[MAX_STRING_LENGTH];
+        char buf[sizeof(chat_buf) + sizeof(color_table_8bit[0].act_code) + sizeof("$R")];
         CHAR_DATA *och;
         CHAR_DATA *vch;
         int position;
@@ -3188,7 +3188,7 @@ void chat_killer(CHAR_DATA *ch, CHAR_DATA *victim)
         if (IS_SET(ch->in_room->room_flags, ROOM_PLAYER_KILLER))
                 return;
 
-        sprintf(chat_buf, "%s: 'HELP!  I'm being attacked by %s!'", victim->name, ch->name);
+        snprintf(chat_buf, sizeof(chat_buf), "%s: 'HELP!  I'm being attacked by %s!'", victim->name, ch->name);
 
         for (d = descriptor_list; d; d = d->next)
         {

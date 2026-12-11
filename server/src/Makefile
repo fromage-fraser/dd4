@@ -5,14 +5,12 @@ NOCRYPT =
 LINK    = -rdynamic
 O_FLAGS = -O2
 
-C_FLAGS = -std=gnu17 $(O_FLAGS) -pedantic-errors -Wall  \
-          -Wno-trigraphs -Wno-unused-result -Wno-overlength-strings -Wno-overflow \
-          -Wno-format-overflow -Wno-stringop-truncation -Wno-stringop-overflow \
+C_FLAGS = -std=gnu17 $(O_FLAGS) -pedantic-errors -Wall -Werror \
           $(DEBUG) $(PROF) $(NOCRYPT) -Dlinux -Dunix
 
 C_FLAGS += -pthread
 
-L_FLAGS = $(LINK) $(DEBUG) $(PROF) -lcrypt -lm -lcrypto -ldl -pthread
+L_FLAGS = $(LINK) -Wl,--fatal-warnings $(DEBUG) $(PROF) -lcrypt -lm -lcrypto -ldl -pthread
 
 H_FILES = merc.h protocol.h sound.h rng.h
 
@@ -32,8 +30,8 @@ new: $(O_FILES)
 
 const.o: const.c pre_reqs/*.c $(H_FILES)
 
-%.o: %.c merc.h protocol.h webgate.h sound.h rng.h
+%.o: %.c merc.h protocol.h webgate.h sound.h rng.h Makefile
 	$(CC) -c $(C_FLAGS) $<
 
 clean:
-	-rm *.o dd4
+	rm -f *.o dd4

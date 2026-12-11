@@ -95,9 +95,9 @@ extern int malloc_verify args((void));
 #define STDOUT_FILENO 1
 #endif
 
-const char echo_off_str[] = {IAC, WILL, TELOPT_ECHO, '\0'};
-const char echo_on_str[] = {IAC, WONT, TELOPT_ECHO, '\0'};
-const char go_ahead_str[] = {IAC, GA, '\0'};
+const char echo_off_str[] = {(char)IAC, (char)WILL, (char)TELOPT_ECHO, '\0'};
+const char echo_on_str[] = {(char)IAC, (char)WONT, (char)TELOPT_ECHO, '\0'};
+const char go_ahead_str[] = {(char)IAC, (char)GA, '\0'};
 
 #define WNOHANG 1 /* Don't block waiting.  */
 
@@ -132,6 +132,24 @@ int kill args((pid_t pid, int sig));
 int pipe args((int filedes[2]));
 int dup2 args((int oldfd, int newfd));
 int execl args((const char *path, const char *arg, ...));
+
+/* A signal can interrupt a write to the lookup pipe or the crash log. */
+static bool write_all(int fd, const char *data, size_t remaining)
+{
+        while (remaining > 0)
+        {
+                ssize_t written = write(fd, data, remaining);
+
+                if (written < 0 && errno == EINTR)
+                        continue;
+                if (written <= 0)
+                        return FALSE;
+
+                data += written;
+                remaining -= (size_t)written;
+        }
+        return TRUE;
+}
 
 static bool resolve_hostname_timeout(
         const struct sockaddr_in *address,
@@ -906,14 +924,8 @@ static bool resolve_hostname_timeout(
 
                 if (result == 0 && child_host[0] != '\0')
                 {
-                        /*
-                         * The hostname is much smaller than a pipe buffer,
-                         * so this write cannot realistically block.
-                         */
-                        (void)write(
-                                fds[1],
-                                child_host,
-                                strlen(child_host) + 1);
+                        if (!write_all(fds[1], child_host, strlen(child_host) + 1))
+                                result = EAI_SYSTEM;
                 }
 
                 close(fds[1]);
@@ -3814,7 +3826,7 @@ void act_at_room(const char *format, CHAR_DATA *ch, const void *arg1,
                                 bug("Act: missing arg2 for code %d.", *str);
                                 sprintf(buf1, "Bad act string:  %s", format);
                                 bug(buf1, 0);
-                                i = " <???> ";
+                                i = " <??\?> ";
                         }
                         else
                         {
@@ -3824,7 +3836,7 @@ void act_at_room(const char *format, CHAR_DATA *ch, const void *arg1,
                                         bug("Act: bad code %d.", *str);
                                         sprintf(buf1, "Bad act string:  %s", format);
                                         bug(buf1, 0);
-                                        i = " <???> ";
+                                        i = " <??\?> ";
                                         break;
 
                                 case '1':
@@ -4082,7 +4094,7 @@ void act_move(const char *format, CHAR_DATA *ch, const void *arg1, const void *a
                                 bug("Act: missing arg2 for code %d.", *str);
                                 sprintf(buf1, "Bad act string:  %s", format);
                                 bug(buf1, 0);
-                                i = " <???> ";
+                                i = " <??\?> ";
                         }
                         else
                         {
@@ -4092,7 +4104,7 @@ void act_move(const char *format, CHAR_DATA *ch, const void *arg1, const void *a
                                         bug("Act: bad code %d.", *str);
                                         sprintf(buf1, "Bad act string:  %s", format);
                                         bug(buf1, 0);
-                                        i = " <???> ";
+                                        i = " <??\?> ";
                                         break;
 
                                 case '1':
@@ -4442,22 +4454,24 @@ void write_last_command()
                 return;
 
         time(&rawtime);
-        time_str = asctime(localtime(&rawtime));
-        write(fd, time_str, strlen(time_str));
+        time_str = ctime(&rawtime);
+        if ((time_str && !write_all(fd, time_str, strlen(time_str)))
+            || !write_all(fd, last_command, strlen(last_command)))
+                goto done;
 
-        write(fd, last_command, strlen(last_command));
+        if (last_function[0] != '\0'
+            && (!write_all(fd, "Function: ", 10)
+                || !write_all(fd, last_function, strlen(last_function))
+                || !write_all(fd, "\n", 1)))
+                goto done;
 
-        if (last_function[0] != '\0')
-        {
-                write(fd, "Function: ", 10);
-                write(fd, last_function, strlen(last_function));
-                write(fd, "\n", 1);
-        }
+        if (!write_all(fd, "Backtrace:\n", 11))
+                goto done;
 
-        write(fd, "Backtrace:\n", 11);
         frame_count = backtrace(frames, max_frames);
         backtrace_symbols_fd(frames, frame_count, fd);
-        write(fd, "\n", 1);
+
+done:
         close(fd);
         abort();
 }

@@ -1720,6 +1720,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed GMCP module removal and made compiler warnings stop the build.
 - Clarified immunity messages and fixed builds with GCC 15.
 - Death messages and dropped body parts now use singular or plural wording.
 - Fixed roaming mobs attacking without a target and guards overlooking passes.

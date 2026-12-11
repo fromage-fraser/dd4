@@ -25,17 +25,9 @@ extern  int     _filbuf         args( (FILE *) );
 
 void fame_table_swap (int one, int two)
 {
-        char buf [MAX_STRING_LENGTH];
-        int ibuf;
-
-        strncpy(buf, fame_table[one].name, sizeof(buf));
-        ibuf = fame_table[one].fame;
-
-        strncpy(fame_table[one].name, fame_table[two].name, sizeof(fame_table[one].name));
-        fame_table[one].fame = fame_table[two].fame;
-
-        strncpy(fame_table[two].name, buf, sizeof(fame_table[two].name));
-        fame_table[two].fame = ibuf;
+        FAME_TABLE temp = fame_table[one];
+        fame_table[one] = fame_table[two];
+        fame_table[two] = temp;
 }
 
 
@@ -69,8 +61,7 @@ void check_fame_table (CHAR_DATA *ch)
         {
                 for (i = FAME_TABLE_LENGTH - 1; (fame_table[i - 1].fame <= ch->pcdata->fame); i--)
                 {
-                        strncpy(fame_table[i].name, fame_table[i - 1].name, sizeof(fame_table[i].name));
-                        fame_table[i].fame = fame_table[i - 1].fame;
+                        fame_table[i] = fame_table[i - 1];
 
                         /*
                          * Shade 11.3.22
@@ -90,7 +81,7 @@ void check_fame_table (CHAR_DATA *ch)
                         }
                 }
 
-                strncpy(fame_table[i].name, ch->name, sizeof(fame_table[i].name));
+                snprintf(fame_table[i].name, sizeof(fame_table[i].name), "%s", ch->name);
                 fame_table[i].fame = ch->pcdata->fame;
 
                 /*
@@ -300,25 +291,9 @@ void save_infamy_totals(FILE *fp)
 
 void infamy_table_swap (int one, int two)
 {
-        char buf [MAX_STRING_LENGTH];
-        char buf1 [MAX_STRING_LENGTH];
-        int ibuf;
-        int vbuf;
-
-        strncpy(buf, infamy_table[one].name, sizeof(buf));
-        strncpy(buf1,infamy_table[one].loc, sizeof(buf1));
-        ibuf = infamy_table[one].kills;
-        vbuf = infamy_table[one].vnum;
-
-        strncpy(infamy_table[one].name, infamy_table[two].name, sizeof(infamy_table[one].name));
-        strncpy(infamy_table[one].loc, infamy_table[two].loc, sizeof(infamy_table[one].loc));
-        infamy_table[one].kills = infamy_table[two].kills;
-        infamy_table[one].vnum = infamy_table[two].vnum;
-
-        strncpy(infamy_table[two].name, buf, sizeof(infamy_table[two].name));
-        strncpy(infamy_table[two].loc, buf1, sizeof(infamy_table[two].loc));
-        infamy_table[two].kills = ibuf;
-        infamy_table[two].vnum = vbuf;
+        INFAMY_TABLE temp = infamy_table[one];
+        infamy_table[one] = infamy_table[two];
+        infamy_table[two] = temp;
 }
 
 
@@ -366,10 +341,7 @@ void check_infamy_table (CHAR_DATA *mob)
                 for (i = INFAMY_TABLE_LENGTH - 1;
                      i > 0 && infamy_table[i - 1].kills <= kills; i--)
                 {
-                        strncpy(infamy_table[i].name, infamy_table[i - 1].name, sizeof(infamy_table[i].name));
-                        strncpy(infamy_table[i].loc, infamy_table[i - 1].loc, sizeof(infamy_table[i].loc));
-                        infamy_table[i].kills = infamy_table[i - 1].kills;
-                        infamy_table[i].vnum = infamy_table[i - 1].vnum;
+                        infamy_table[i] = infamy_table[i - 1];
 
                         /*
                          * Shade 11.3.22
@@ -389,9 +361,10 @@ void check_infamy_table (CHAR_DATA *mob)
                         }
                 }
 
-                strncpy(infamy_table[i].name, mob->short_descr, sizeof(infamy_table[i].name));
-                strncpy(infamy_table[i].name, capitalize_initial(infamy_table[i].name), sizeof(infamy_table[i].name));
-                strncpy(infamy_table[i].loc, mob->in_room->area->name, sizeof(infamy_table[i].loc));
+                snprintf(infamy_table[i].name, sizeof(infamy_table[i].name), "%s",
+                         capitalize_initial(mob->short_descr));
+                snprintf(infamy_table[i].loc, sizeof(infamy_table[i].loc), "%s",
+                         mob->in_room->area->name);
                 infamy_table[i].kills = kills;
                 infamy_table[i].vnum = mob->pIndexData->vnum;
 
@@ -517,18 +490,9 @@ void print_infamy_table ( CHAR_DATA *ch, char *argument )
 
 void clan_pkill_table_swap (int clan, int one, int two)
 {
-        char buf[15];
-        int ibuf;
-
-        strncpy(buf, clan_pkill_table[clan][one].name, sizeof(buf));
-        ibuf = clan_pkill_table[clan][one].pkills;
-
-        strncpy(clan_pkill_table[clan][one].name, clan_pkill_table[clan][two].name,
-                sizeof(clan_pkill_table[clan][one].name));
-        clan_pkill_table[clan][one].pkills = clan_pkill_table[clan][two].pkills;
-
-        strncpy(clan_pkill_table[clan][two].name, buf, sizeof(clan_pkill_table[clan][two].name));
-        clan_pkill_table[clan][two].pkills = ibuf;
+        CLAN_PKILL_TABLE temp = clan_pkill_table[clan][one];
+        clan_pkill_table[clan][one] = clan_pkill_table[clan][two];
+        clan_pkill_table[clan][two] = temp;
 }
 
 
@@ -562,12 +526,10 @@ void check_clan_pkill_table (CHAR_DATA *ch)
                      (i != 0 && clan_pkill_table[clan][i - 1].pkills <= 1);
                      i--)
                 {
-                        strncpy(clan_pkill_table[clan][i].name, clan_pkill_table[clan][i - 1].name,
-                                sizeof(clan_pkill_table[clan][i].name));
-                        clan_pkill_table[clan][i].pkills = clan_pkill_table[clan][i - 1].pkills;
+                        clan_pkill_table[clan][i] = clan_pkill_table[clan][i - 1];
                 }
 
-                strncpy(clan_pkill_table[clan][i].name, ch->name, sizeof(clan_pkill_table[clan][i].name));
+                snprintf(clan_pkill_table[clan][i].name, sizeof(clan_pkill_table[clan][i].name), "%s", ch->name);
                 clan_pkill_table[clan][i].pkills = 1;
 
                 strncpy(buf, "Congratulations, you have now entered the pkiller ranks for your clan.\n\r", sizeof(buf));
@@ -700,17 +662,9 @@ void strip_clan_pkill_table (CHAR_DATA *ch)
 
 void clan_vanq_table_swap (int clan, int one, int two)
 {
-        char buf[15];
-        int ibuf;
-
-        strncpy(buf, clan_vanq_table[clan][one].name, sizeof(buf));
-        ibuf = clan_vanq_table[clan][one].killed;
-
-        strncpy(clan_vanq_table[clan][one].name, clan_vanq_table[clan][two].name, sizeof(clan_vanq_table[clan][one].name));
-        clan_vanq_table[clan][one].killed = clan_vanq_table[clan][two].killed;
-
-        strncpy(clan_vanq_table[clan][two].name, buf, sizeof(clan_vanq_table[clan][two].name));
-        clan_vanq_table[clan][two].killed = ibuf;
+        CLAN_VANQ_TABLE temp = clan_vanq_table[clan][one];
+        clan_vanq_table[clan][one] = clan_vanq_table[clan][two];
+        clan_vanq_table[clan][two] = temp;
 }
 
 
@@ -744,10 +698,9 @@ void check_clan_vanq_table ( CHAR_DATA *ch, CHAR_DATA *victim )
                      (i != 0 && clan_vanq_table[clan][i - 1].killed <= 1);
                      i--)
                 {
-                        strncpy(clan_vanq_table[clan][i].name, clan_vanq_table[clan][i - 1].name, sizeof(clan_vanq_table[clan][i].name));
-                        clan_vanq_table[clan][i].killed = clan_vanq_table[clan][i - 1].killed;
+                        clan_vanq_table[clan][i] = clan_vanq_table[clan][i - 1];
                 }
-                strncpy(clan_vanq_table[clan][i].name, victim->name, sizeof(clan_vanq_table[clan][i].name));
+                snprintf(clan_vanq_table[clan][i].name, sizeof(clan_vanq_table[clan][i].name), "%s", victim->name);
 
                 clan_vanq_table[clan][i].killed = 1;
 

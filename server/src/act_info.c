@@ -2273,7 +2273,7 @@ void do_score(CHAR_DATA *ch, char *argument)
                                  "<46>|<82>|<118>|<154>|<190|<226>|<220>|<214>|<208|<202>|<196>|<160>|<124>|<88>|<52>|";
         */
         int bar_length, bar_left, i, full_length = 30;
-        const char bar[] = "{m|{m|{m|{m|{m|{B|{B|{B|{B|{B|{C|{C|{C|{C|{C|"
+        char bar[] = "{m|{m|{m|{m|{m|{B|{B|{B|{B|{B|{C|{C|{C|{C|{C|"
                            "{G|{G|{G|{G|{G|{Y|{Y|{Y|{Y|{Y|{R|{R|{R|{R|{R|";
         const char empty[] = "{w:";
 
@@ -2392,18 +2392,12 @@ void do_score(CHAR_DATA *ch, char *argument)
 
                 bar_length = (full_length * (ch->exp - (level_table[ch->level - 1].exp_total))) / ((level_table[ch->level].exp_total) - (level_table[ch->level - 1].exp_total));
 
-                if (bar_length >= full_length)
-                {
-                        bar_length = full_length;
-                        bar_left = 0;
-                }
-                else if (bar_length < 1)
-                        bar_left = full_length;
-                else
-                        bar_left = full_length - bar_length;
+                bar_length = URANGE(0, bar_length, full_length);
+                bar_left = full_length - bar_length;
 
                 strcat(buf1, "Experience gained this level: {x{w[");
-                strncat(buf1, bar, bar_length * 3);
+                bar[bar_length * 3] = '\0';
+                strcat(buf1, bar);
                 strcat(buf1, "{x");
                 for (i = 0; i < bar_left; i++)
                         strcat(buf1, empty);
@@ -4020,7 +4014,7 @@ void do_title(CHAR_DATA *ch, char *argument)
 {
         int len, i, k;
         char buf[MAX_STRING_LENGTH];
-        char tidy[MAX_STRING_LENGTH];
+        char tidy[MAX_TITLE_LENGTH + 1];
 
         if (IS_NPC(ch))
                 return;
@@ -4118,7 +4112,8 @@ void do_report(CHAR_DATA *ch, char *argument)
          *  Redone by Gezhp 2000
          */
 
-        char buf[MAX_INPUT_LENGTH], stats[MAX_INPUT_LENGTH];
+        char stats[MAX_INPUT_LENGTH];
+        char buf[sizeof(stats) + sizeof("You report: .\n\r")];
 
         if (IS_NPC(ch))
                 return;
@@ -6296,8 +6291,8 @@ char *number_suffix(int num)
 
 void do_status(CHAR_DATA *ch, char *argument)
 {
-        char buf[MAX_STRING_LENGTH];
         char tmp[MAX_STRING_LENGTH];
+        char buf[sizeof(tmp) + MAX_INPUT_LENGTH];
 
         if (IS_NPC(ch))
                 return;

@@ -913,7 +913,7 @@ void SoundSend(descriptor_t *apDescriptor, const char *apTrigger);
 
 /* Sound implementation */
 
-void GMCPEmit(descriptor_t *d, const char *module, const char *json_body);
+bool_t GMCPEmit(descriptor_t *d, const char *module, const char *json_body);
 
 void GMCPJSONEscape(char *out,
                     const char *in,
@@ -927,7 +927,7 @@ void GMCPSendCommChannelText(descriptor_t *d,
 void GMCPSendChannelState(descriptor_t *d,
                           const char *json_body);
 
-void GMCP_Media_Default(descriptor_t *d, const char *base_url);
+bool_t GMCP_Media_Default(descriptor_t *d, const char *base_url);
 void GMCP_Media_Play(descriptor_t *d, const char *name, const char *opts_json);
 void GMCP_Media_Stop(descriptor_t *d, const char *criteria_json);
 void GMCP_Media_Default_Ensure(descriptor_t *d, const char *base_url);

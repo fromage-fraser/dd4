@@ -9064,18 +9064,12 @@ bool can_use_poison_weapon(CHAR_DATA *ch)
 
 char *get_obj_owner(OBJ_DATA *obj)
 {
-        if (!obj->owner)
-                return "";
-
         return obj->owner;
 }
 
 void set_obj_owner(OBJ_DATA *obj, char *owner)
 {
-        if (!owner)
-                obj->owner[0] = '\0';
-
-        strncpy(obj->owner, owner, 30);
+        snprintf(obj->owner, sizeof(obj->owner), "%.30s", owner ? owner : "");
 }
 
 /*
@@ -9083,7 +9077,7 @@ void set_obj_owner(OBJ_DATA *obj, char *owner)
  */
 bool is_obj_owner(OBJ_DATA *obj, CHAR_DATA *ch)
 {
-        if (!obj->owner || obj->owner[0] == '\0' || ch->level > LEVEL_HERO)
+        if (obj->owner[0] == '\0' || ch->level > LEVEL_HERO)
                 return TRUE;
 
         if (IS_NPC(ch))

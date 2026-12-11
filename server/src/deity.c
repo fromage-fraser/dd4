@@ -423,8 +423,8 @@ bool allow_deity_command (CHAR_DATA *ch)
 
 void log_deity (char *text)
 {
-        char buf [MAX_STRING_LENGTH];
-        sprintf(buf, "<<Deity>> %s", text);
+        char buf[MAX_STRING_LENGTH + sizeof("<<Deity>> ")];
+        snprintf(buf, sizeof(buf), "<<Deity>> %s", text);
         log_string(buf);
 }
 
@@ -868,7 +868,7 @@ void do_pantheoninfo (CHAR_DATA *ch, char *argument)
          */
 
         char            buf [MAX_STRING_LENGTH];
-        char            tmp [MAX_STRING_LENGTH];
+        char            tmp [MAX_INPUT_LENGTH];
         int             next;
 
         const char      *type [DEITY_NUMBER_TYPES] = { "Peaceful", "Warlike", "Death",
@@ -897,7 +897,7 @@ void do_pantheoninfo (CHAR_DATA *ch, char *argument)
 
         for (next = 0; next < NUMBER_DEITIES; next++)
         {
-                sprintf (tmp, "%2d %s, %s",
+                snprintf (tmp, sizeof(tmp), "%2d %s, %s",
                         next,
                         deity_info_table[next].name,
                         deity_info_table[next].title);

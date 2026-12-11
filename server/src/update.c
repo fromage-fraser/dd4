@@ -4559,6 +4559,8 @@ void gmcp_update(void)
                         char buf2[MAX_STRING_LENGTH];
                         char buf3[MAX_STRING_LENGTH];
                         char buf4[MAX_STRING_LENGTH];
+                        /* Leave room for the list's closing bracket, module name and Telnet bytes. */
+                        const size_t list_limit = sizeof(buf) - 32;
                         char exit_details[MAX_STRING_LENGTH];
                         char room_tags[MAX_INPUT_LENGTH];
                         char **prgpstrShow;
@@ -4931,42 +4933,35 @@ void gmcp_update(void)
                                                                 IS_NPC(enemy) ? enemy->description : "",
                                                                 MAX_STRING_LENGTH );
 
-                                                if (buf[0] == '\0')
-                                                {
-                                                        sprintf( buf, "[ { \"name\": \"%s\", \"level\": \"%d\", \"hp\": \"%d\", \"maxhp\": \"%d\", \"isnpc\": \"%d\", \"long_desc\": \"%s\", \"look_desc\": \"%s\" }",
-                                                                (IS_NPC(enemy) ? enemy->short_descr : enemy->name),
-                                                                enemy->level,
-                                                                enemy->hit,
-                                                                effective_max_hit(enemy),
-                                                                (IS_NPC(enemy) ? enemy->pIndexData->vnum : 0),
-                                                                (IS_NPC(enemy) ? enemy_long_desc : ""),
-                                                                (IS_NPC(enemy) ? enemy_look_desc : ""));
-                                                }
-                                                else
-                                                {
-                                                        sprintf( buf2, ", { \"name\": \"%s\", \"level\": \"%d\", \"hp\": \"%d\", \"maxhp\": \"%d\", \"isnpc\": \"%d\", \"long_desc\": \"%s\", \"look_desc\": \"%s\" }",
-                                                                (IS_NPC(enemy) ? enemy->short_descr : enemy->name),
-                                                                enemy->level,
-                                                                enemy->hit,
-                                                                effective_max_hit(enemy),
-                                                                (IS_NPC(enemy) ? enemy->pIndexData->vnum : 0),
-                                                                (IS_NPC(enemy) ? enemy_long_desc : ""),
-                                                                (IS_NPC(enemy) ? enemy_look_desc : ""));
-                                                        strcat(buf, buf2);
-                                                }
+                                                GMCPJSONEscape(buf2, IS_NPC(enemy) ? enemy->short_descr : enemy->name,
+                                                               sizeof(buf2));
 #else
-                                                if (buf[0] == '\0')
-                                                        sprintf(buf, "[ {{ \"name\": \"%s\", \"level\": \"%d\", \"hp\": \"%d\", \"maxhp\": \"%d\" }", enemy->name, enemy->level, enemy->hit, effective_max_hit(enemy));
-                                                else
-                                                {
-                                                        sprintf(buf2, ", {{ \"name\": \"%s\", \"level\": \"%d\", \"hp\": \"%d\", \"maxhp\": \"%d\" }", enemy->name, enemy->level, enemy->hit, effective_max_hit(enemy));
-                                                        strcat(buf, buf2);
-                                                }
+                                                GMCPJSONEscape(buf2, enemy->name, sizeof(buf2));
 #endif
+                                                size_t used = strlen(buf);
+                                                int written = snprintf(buf + used, list_limit - used,
+#ifndef COLOR_CODE_FIX
+                                                        "%s { \"name\": \"%s\", \"level\": \"%d\", \"hp\": \"%d\", \"maxhp\": \"%d\", "
+                                                        "\"isnpc\": \"%d\", \"long_desc\": \"%s\", \"look_desc\": \"%s\" }",
+                                                        used ? "," : "[", buf2, enemy->level, enemy->hit,
+                                                        effective_max_hit(enemy), IS_NPC(enemy) ? enemy->pIndexData->vnum : 0,
+                                                        enemy_long_desc, enemy_look_desc);
+#else
+                                                        "%s {{ \"name\": \"%s\", \"level\": \"%d\", \"hp\": \"%d\", \"maxhp\": \"%d\" }",
+                                                        used ? "," : "[", buf2, enemy->level, enemy->hit, effective_max_hit(enemy));
+#endif
+                                                if (written < 0 || (size_t)written >= list_limit - used)
+                                                {
+                                                        buf[used] = '\0';
+                                                        break;
+                                                }
                                         }
                                 }
 
-                                strcat(buf, " ]");
+                                if (buf[0] == '\0')
+                                        strcpy(buf, "[]");
+                                else
+                                        strcat(buf, " ]");
                                 UpdateGMCPString(d, GMCP_ENEMY, buf);
                         }
                         else
@@ -5122,50 +5117,22 @@ void gmcp_update(void)
                                 goto updated;
                         }
 
+                        bool full = FALSE;
                         for (iShow = 0; iShow < nShow; iShow++)
                         {
-
-                                if (IS_SET(d->character->act, PLR_COMBINE))
+                                if (!full)
                                 {
-                                        if (prgnShow[iShow] != 1)
-                                        {
-                                                colourconv_8bit(buf3, prgpstrShow[iShow], d->character);
+                                        size_t used = strlen(buf);
+                                        colourconv_8bit(buf3, prgpstrShow[iShow], d->character);
+                                        GMCPJSONEscape(buf2, buf3, sizeof(buf2));
+                                        int written = snprintf(buf + used, list_limit - used,
+                                                "%s { \"quan\": \"%d\", \"short_desc\": \"%s\" }",
+                                                used ? "," : "[", prgnShow[iShow], buf2);
 
-                                                if (buf[0] == '\0')
-                                                {
-                                                        sprintf(buf, "[ { \"quan\": \"%d\", \"short_desc\": \"%s\" }",
-                                                                prgnShow[iShow],
-                                                                buf3);
-                                                }
-                                                else
-                                                {
-                                                        sprintf(buf2, ", { \"quan\": \"%d\", \"short_desc\": \"%s\" }",
-                                                                prgnShow[iShow],
-                                                                buf3);
-
-                                                        strcat(buf, buf2);
-                                                }
-                                                buf3[0] = '\0';
-                                        }
-                                }
-                                if (!IS_SET(d->character->act, PLR_COMBINE) || prgnShow[iShow] == 1)
-                                {
-                                        if (buf[0] == '\0')
+                                        if (written < 0 || (size_t)written >= list_limit - used)
                                         {
-                                                colourconv_8bit(buf3, prgpstrShow[iShow], d->character);
-                                                sprintf(buf, "[ { \"quan\": \"%d\", \"short_desc\": \"%s\" }",
-                                                        1,
-                                                        buf3);
-                                                buf3[0] = '\0';
-                                        }
-                                        else
-                                        {
-                                                colourconv_8bit(buf3, prgpstrShow[iShow], d->character);
-                                                sprintf(buf2, ", { \"quan\": \"%d\", \"short_desc\": \"%s\" }",
-                                                        1,
-                                                        buf3);
-                                                strcat(buf, buf2);
-                                                buf3[0] = '\0';
+                                                buf[used] = '\0';
+                                                full = TRUE;
                                         }
                                 }
                                 free_string(prgpstrShow[iShow]);

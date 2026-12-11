@@ -1390,15 +1390,13 @@ void fread_char(CHAR_DATA *ch, FILE *fp)
                                 int value;
 
                                 value = fread_number( fp, &stat );
-                                strncpy(buf, fread_word(fp), sizeof(buf));
-                                sn = skill_lookup(buf);
+                                char *skill_name = fread_word(fp);
+                                sn = skill_lookup(skill_name);
 
                                 if (sn < 0)
                                 {
-                                        char buf2[256];
-                                        sprintf(buf2, "[*****] BUG: Fread_char: unknown skill: %s: %s (%d)",
-                                                ch->name, buf, value);
-                                        log_string (buf2);
+                                        log_stringf("[*****] BUG: Fread_char: unknown skill: %s: %s (%d)",
+                                                    ch->name, skill_name, value);
                                 }
                                 else
                                         ch->pcdata->learned[sn] = value;
@@ -1863,9 +1861,9 @@ void load_fame_table ()
                         if (!str_cmp(word, "#END"))
                                 break;
 
-                        strncpy(fame_table[iter].name, word, strlen(word));
+                        snprintf(fame_table[iter].name, sizeof(fame_table[iter].name), "%s", word);
                         word = fread_string(fp);
-                        strncpy(fame_table[iter].title, word, strlen(word));
+                        snprintf(fame_table[iter].title, sizeof(fame_table[iter].title), "%s", word);
                         fame_table[iter].fame = fread_number( fp, &stat );
                 }
 
@@ -1949,10 +1947,10 @@ void load_infamy_table ()
                         if (!str_cmp(word, "#END"))
                                 break;
 
-                        strncpy(infamy_table[iter].name, word, strlen(word));
+                        snprintf(infamy_table[iter].name, sizeof(infamy_table[iter].name), "%s", word);
 
                         word = fread_string(fp); /* location */
-                        strncpy(infamy_table[iter].loc, word, strlen(word));
+                        snprintf(infamy_table[iter].loc, sizeof(infamy_table[iter].loc), "%s", word);
 
                         infamy_table[iter].kills = fread_number( fp, &stat );
                         infamy_table[iter].vnum = fread_number( fp, &stat );
@@ -2065,7 +2063,7 @@ void load_vanq_table (int clan)
                          */
                         if (killed > 0)
                         {
-                                strncpy(clan_vanq_table[clan][pos].name, word, strlen(word));
+                                snprintf(clan_vanq_table[clan][pos].name, sizeof(clan_vanq_table[clan][pos].name), "%s", word);
                                 clan_vanq_table[clan][pos].killed = killed;
                                 pos++;
                         }
@@ -2158,7 +2156,7 @@ void load_pkill_table (int clan)
                          */
                         if (pkills > 0)
                         {
-                                strncpy(clan_pkill_table[clan][pos].name, word, strlen(word));
+                                snprintf(clan_pkill_table[clan][pos].name, sizeof(clan_pkill_table[clan][pos].name), "%s", word);
                                 clan_pkill_table[clan][pos].pkills = pkills;
                                 pos++;
                         }
@@ -2236,14 +2234,12 @@ void load_hero_table ()
 {
         HERO_DATA *hero;
         FILE      *fp;
-        char       hero_file [ MAX_STRING_LENGTH ];
+        const char hero_file[] = PLAYER_DIR "TABLES/hero.table";
         char buf [MAX_STRING_LENGTH];
 
         /* Set hero_first pointer to NULL */
         hero_first = NULL;
         hero = NULL;
-
-        sprintf(hero_file, "%s%s", PLAYER_DIR, "TABLES/hero.table");
 
         if (!(fp = fopen(hero_file, "r")))
         {

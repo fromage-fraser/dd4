@@ -950,9 +950,9 @@ void do_rstat(CHAR_DATA *ch, char *argument)
 
         /* --- Ambience (room + area + sector + effective) -------------------- */
         {
-                char full[MAX_STRING_LENGTH];
-                char full_sector[MAX_STRING_LENGTH];
-                char full_effective[MAX_STRING_LENGTH];
+                char full[2 * MAX_INPUT_LENGTH];
+                char full_sector[2 * MAX_INPUT_LENGTH];
+                char full_effective[2 * MAX_INPUT_LENGTH];
                 const char *base = "https://www.dragons-domain.org/main/gui/custom/audio/"; /* sane default */
 
                 /* ----- Room ambience ----- */
@@ -1090,8 +1090,8 @@ void do_rstat(CHAR_DATA *ch, char *argument)
 
         /* --- Music (room + area + effective) ---------------------------- */
         {
-                char        full_music[MAX_STRING_LENGTH];
-                char        full_effective_music[MAX_STRING_LENGTH];
+                char        full_music[2 * MAX_INPUT_LENGTH];
+                char        full_effective_music[2 * MAX_INPUT_LENGTH];
                 const char *base =
                         "https://www.dragons-domain.org/main/gui/custom/audio/";
 
@@ -1260,7 +1260,7 @@ void do_rstat(CHAR_DATA *ch, char *argument)
                 protocol_t *p = ch->desc->pProtocol;
                 if (p->MediaWeatherActive && p->MediaWeatherName && *p->MediaWeatherName)
                 {
-                        char full_weather[MAX_STRING_LENGTH];
+                        char full_weather[2 * MAX_INPUT_LENGTH];
                         const char *base = "https://www.dragons-domain.org/main/gui/custom/audio/";
                         if (strstr(p->MediaWeatherName, "://") != NULL)
                         {
@@ -9076,13 +9076,8 @@ void do_mcmp(CHAR_DATA *ch, char *argument)
         if (!str_cmp(arg1, "stop"))
         {
                 /* mcmp stop [all|area|room|sound|music] [fade [ms]] */
-                char target[MAX_INPUT_LENGTH] = {0};
-                int have_target = 0;
-                if (arg2[0] != '\0' && str_cmp(arg2, "fade") && str_cmp(arg2, "fadeaway"))
-                {
-                        strncpy(target, arg2, sizeof(target) - 1);
-                        have_target = 1;
-                }
+                const char *target = arg2;
+                bool have_target = *target && str_cmp(target, "fade") && str_cmp(target, "fadeaway");
 
                 /* parse optional fade */
                 int fadeout = -1;

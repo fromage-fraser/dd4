@@ -732,16 +732,13 @@ void do_bot_remove (CHAR_DATA *ch, char *argument)
 
 void log_bot (int num, char *text)
 {
-        char buf [MAX_STRING_LENGTH];
+        char buf[MAX_STRING_LENGTH + sizeof(bot_status_table[0].name) + 32];
 
         if (num < 0 || num >= BOT_MAX_ENTRANTS)
                 return;
 
-        sprintf(buf, "[Bot] (%d '%s') %s",
-                num,
-                bot_status_table[num].name,
-                text);
-        log_string (buf);
+        snprintf(buf, sizeof(buf), "[Bot] (%d '%s') %s", num, bot_status_table[num].name, text);
+        log_string(buf);
 }
 
 
