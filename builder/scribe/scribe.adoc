@@ -1447,8 +1447,8 @@ The effective body mask is `492581276128288`. `mstat` displays:
 no_speech head arms two_legs heart brains guts hands feet fingers ear eye bloodless analgic soulless
 ----
 
-Its death-part candidates are head, heart, arm, leg, brain, bundle of
-entrails, hand, foot, finger, ear and eye. Death-generated parts remain
+Its death-part candidates are head, heart, arm, leg, brain, entrails,
+hand, foot, finger, ear and eye. Death-generated parts remain
 random, decay normally and carry undead provenance. Soft parts generated
 as food remain food; the archetype does not force them to become trash.
 Ordinary death leaves an undead-tagged NPC corpse; the archetype supplies
@@ -3955,7 +3955,7 @@ numbers of limbs already lost in combat.
 | `two_legs`, `four_legs`, `many_legs` | Leg
 | `tail`, `tail_attack`; also legacy `has_tail` | Tail
 | `brains` | Brain
-| `guts` | Bundle of entrails
+| `guts` | Entrails
 | `hands` | Hand
 | `feet` | Foot
 | `fingers` | Finger
@@ -3966,7 +3966,7 @@ numbers of limbs already lost in combat.
 | `tentacles` | Tentacle
 | `fins` | Fin
 | `wings` | Wing
-| `scales`, `sharp_scales` | Patch of scales
+| `scales`, `sharp_scales` | Scales
 | `claws` | Claw
 | `fangs` | Fang
 | `horns` | Horn
@@ -3976,9 +3976,13 @@ numbers of limbs already lost in combat.
 | `hooves` | Hoof
 | `paws` | Paw
 | `forelegs` | Foreleg
-| `feathers` | Feather
+| `feathers` | Feathers
 | `husk_shell` | Shell fragment
 |===
+
+Entrails, scales and feathers each drop as one object. Players see “its scales
+are separated” when a drake dies and “The scales of a drake lie here” when
+they look in the room.
 
 Equivalent features in `atk` contribute the same kinds. Duplicate declarations
 across the two masks, or related quantity flags, do not give that kind extra
