@@ -148,6 +148,7 @@ DESCRIPTOR_DATA *descriptor_list; /* All open descriptors         */
 DESCRIPTOR_DATA *d_next;          /* Next descriptor in loop      */
 FILE *fpReserve;                  /* Reserved file handle         */
 bool merc_down;                   /* Shutdown                     */
+bool MOBtrigger;
 bool wizlock;                     /* Game is wizlocked            */
 int numlock = 0;                  /* Game is numlocked at <level> */
 char str_boot_time[MAX_INPUT_LENGTH];

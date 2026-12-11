@@ -5353,13 +5353,13 @@ void dam_message(CHAR_DATA *ch,
                                 sprintf(
                                     buf1,
                                     "{WYour %s connects with $N, but $E "
-                                    "is immune to it.{x",
+                                    "is immune to your attack.{x",
                                     attack);
 
                                 sprintf(
                                     buf2,
                                     "{W$c's %s connects with you, but you "
-                                    "are immune to it.{x",
+                                    "are immune to the attack.{x",
                                     attack);
 
                                 sprintf(
