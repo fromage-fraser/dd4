@@ -917,6 +917,36 @@ void load_down_time args((void));
 void fix_exits args((void));
 static void initialise_mob_specials args((void));
 
+/* The old field held 39 characters. Only restore a name if the saved
+ * text matches the start of this mob's longer name. */
+static void restore_infamy_names(void)
+{
+        const size_t old_limit = 39;
+
+        for (int i = 0; i < INFAMY_TABLE_LENGTH; i++)
+        {
+                INFAMY_TABLE *entry = &infamy_table[i];
+                MOB_INDEX_DATA *mob;
+                const char *name;
+                size_t length;
+
+                if (entry->vnum <= 0 || strlen(entry->name) != old_limit)
+                        continue;
+
+                mob = get_mob_index(entry->vnum);
+                if (!mob)
+                        continue;
+
+                length = strlen(mob->short_descr);
+                if (length <= old_limit || length >= sizeof(entry->name))
+                        continue;
+
+                name = capitalize_initial(mob->short_descr);
+                if (!strncmp(entry->name, name, old_limit))
+                        memcpy(entry->name, name, length + 1);
+        }
+}
+
 /*
  * Big mama top level function.
  */
@@ -1314,6 +1344,8 @@ void boot_db(void)
         {
                 fix_exits();
                 fBootDb = FALSE;
+                /* A retired mob can still have an entry in the table. */
+                restore_infamy_names();
                 area_update();
                 load_boards();
                 save_notes();

@@ -447,19 +447,86 @@ void check_infamy_table (CHAR_DATA *mob)
 }
 
 
+/* Count visible columns, keeping colour codes and whole words together. */
+static int infamy_line_bytes(const char *name, int width, int *columns)
+{
+        const char *p = name, *space = NULL, *title = NULL;
+        int before_space = 0, before_title = 0;
+
+        *columns = 0;
+        while (*p)
+        {
+                unsigned int visible;
+                size_t bytes = paragraph_atom_size(p, &visible);
+
+                if (*columns + (int)visible > width)
+                        break;
+                if (*p == ' ' && p != name)
+                {
+                        space = p;
+                        before_space = *columns;
+                        if (p[-1] == ',' && strlen(p + 1) <= (size_t)width)
+                        {
+                                title = p;
+                                before_title = *columns;
+                        }
+                }
+                *columns += visible;
+                p += bytes;
+        }
+
+        /* When the name wraps, keep the title together if it fits. */
+        if (*p && title)
+        {
+                *columns = before_title;
+                p = title;
+        }
+        else if (*p && *p != ' ' && space)
+        {
+                *columns = before_space;
+                p = space;
+        }
+        return p - name;
+}
+
 void print_infamy_table ( CHAR_DATA *ch, char *argument )
 {
         char buf  [ MAX_STRING_LENGTH ];
-        char tmpbuf  [ MAX_STRING_LENGTH ];
+        int name_width = 30, area_width = 0, kill_width = 2;
+        size_t used;
         int i;
-        char* colour;
+        const char *colour;
 
-        sprintf(buf, "Shade appears before you and speaks:\n\r"
+        used = snprintf(buf, sizeof(buf), "Shade appears before you and speaks:\n\r"
                 "\"The following are recognised as being\n\r"
                 "amongst the most infamous monsters...\"\n\r\n\r");
 
         for (i = 0; i < INFAMY_TABLE_LENGTH_PRINT; i++)
         {
+                const INFAMY_TABLE *entry = &infamy_table[i];
+                if (!entry->kills)
+                        continue;
+
+                name_width = UMAX(name_width, (int)strlen(entry->name));
+                area_width = UMAX(area_width, (int)strlen(entry->loc));
+                int digits = snprintf(NULL, 0, "%d", entry->kills);
+                kill_width = UMAX(kill_width, digits);
+        }
+
+        /* Keep the usual 74 columns when possible. The rank takes ten
+         * columns and the two gaps take one each. Wrap before column 79. */
+        name_width = UMIN(name_width, 78 - 12 - area_width - kill_width);
+        area_width = UMAX(area_width, 74 - 12 - name_width - kill_width);
+
+        for (i = 0; i < INFAMY_TABLE_LENGTH_PRINT; i++)
+        {
+                const INFAMY_TABLE *entry = &infamy_table[i];
+                const char *name = entry->name;
+                bool first = TRUE;
+
+                if (!entry->kills)
+                        continue;
+
                 if (i == 0)     colour = "{W";
                 else if (i < 2) colour = "{Y";
                 else if (i < 4) colour = "{G";
@@ -467,17 +534,29 @@ void print_infamy_table ( CHAR_DATA *ch, char *argument )
                 else if (i <12) colour = "{c";
                 else            colour = "{w";
 
-                if (infamy_table[i].kills != 0)
+                do
                 {
-                        sprintf(tmpbuf, "  %s%2d%s    %-30s %-30s %2d{x\n\r",
-                                colour,
-                                i+1,
-                                number_suffix (i+1),
-                                infamy_table[i].name,
-                                infamy_table[i].loc,
-                                infamy_table[i].kills);
-                        strcat(buf, tmpbuf);
-                }
+                        int columns, written;
+                        int bytes = infamy_line_bytes(name, name_width, &columns);
+
+                        if (first)
+                                written = snprintf(buf + used, sizeof(buf) - used,
+                                        "  %s%2d%s    %.*s%*s %-*s %*d{x\n\r",
+                                        colour, i + 1, number_suffix(i + 1),
+                                        bytes, name, name_width - columns, "",
+                                        area_width, entry->loc, kill_width, entry->kills);
+                        else
+                                written = snprintf(buf + used, sizeof(buf) - used,
+                                        "          %s%.*s{x\n\r", colour, bytes, name);
+
+                        if (written < 0 || (size_t)written >= sizeof(buf) - used)
+                                return;
+                        used += written;
+                        first = FALSE;
+                        name += bytes;
+                        while (*name == ' ')
+                                name++;
+                } while (*name);
         }
 
         send_to_char(buf, ch);
