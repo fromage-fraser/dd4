@@ -761,6 +761,7 @@ See 'HELP SUBCLASSES' for more information on subclasses.
 
 0 CHANGES~
 {WDecember 2026{x
+- Fixed MobProg crashes when entry scripts expand missing characters.
 - Validate BOARD selection and keep arena equipment bonuses per bot.
 - Fix turret deployment, retraction and bulk firing target selection.
 - Keep vault claims from continuing after sleep, death or transport.

@@ -1644,7 +1644,7 @@ void mprog_translate( char ch, char *t, CHAR_DATA *mob, CHAR_DATA *actor,
          if ( actor )
            if ( can_see( mob,actor ) )
              one_argument( actor->name, t );
-         if ( !IS_NPC( actor ) )
+         if ( actor && !IS_NPC( actor ) )
            *t = UPPER( *t );
       break;
 
@@ -1668,7 +1668,7 @@ void mprog_translate( char ch, char *t, CHAR_DATA *mob, CHAR_DATA *actor,
          if ( vict )
            if ( can_see( mob, vict ) )
              one_argument( vict->name, t );
-         if ( !IS_NPC( vict ) )
+         if ( vict && !IS_NPC( vict ) )
            *t = UPPER( *t );
          break;
 
@@ -1692,7 +1692,7 @@ void mprog_translate( char ch, char *t, CHAR_DATA *mob, CHAR_DATA *actor,
          if ( rndm )
            if ( can_see( mob, rndm ) )
              one_argument( rndm->name, t );
-         if ( !IS_NPC( rndm ) )
+         if ( rndm && !IS_NPC( rndm ) )
            *t = UPPER( *t );
       break;
 
