@@ -333,7 +333,9 @@ swallow $n
 mpkill $n
 ~
 >entry_prog 5~
-mpkill $n
+if ispc($r)
+    mpkill $r
+endif
 ~
 |
 < deinosuchus~ elite~
@@ -360,7 +362,9 @@ swallow $n
 mpkill $n
 ~
 >entry_prog 7~
-mpkill $n
+if ispc($r)
+    mpkill $r
+endif
 ~
 |
 < deinosuchus~ elite~
@@ -389,7 +393,9 @@ swallow $n
 mpkill $n
 ~
 >entry_prog 10~
-mpkill $n
+if ispc($r)
+    mpkill $r
+endif
 ~
 >fight_prog 10~
 flukeslap $n
@@ -426,7 +432,9 @@ understands what has found them.
 mpkill $n
 ~
 >entry_prog 15~
-mpkill $n
+if ispc($r)
+    mpkill $r
+endif
 ~
 >death_prog 100~
 mpoload 29248 83

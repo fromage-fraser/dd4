@@ -274,6 +274,12 @@ NOTE:  The opposite of a greet_prog. Whenever the mobile itself enters a new
     Only the first successful one of these is done so the mobile doesn't
     look stupid by repeating commands resulting from multiple MOBprograms.
 
+    The mobile enters on its own, so this trigger has no $n. To act on a
+    player already in the room, use 'if ispc($r)' before the commands that
+    need a target. The program picks one visible player below MAX_LEVEL - 5
+    and keeps that choice for the whole script. For example, carrying($r)
+    checks that player's inventory.
+
 Syntax:  give_prog <ARGUMENT>
 
     The argument is either the complete name of an object, or the word

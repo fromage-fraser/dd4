@@ -498,8 +498,10 @@ mpecho A <138>goliath grouper<0> lunges at you as you swim in!
 mpkill $n
 ~
 >entry_prog 10~
-mpecho A <138>goliath grouper<0> lunges at you, mouth open wide!
-mpkill $n
+if ispc($r)
+    mpecho A <138>goliath grouper<0> lunges at you, mouth open wide!
+    mpkill $r
+endif
 ~
 |
 < goliath_grouper~ common~

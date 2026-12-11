@@ -252,17 +252,16 @@ if carrying($n)!= 27499
 endif
 ~
 >entry_prog 100~
-if carrying($n)!= 27499
-    if carrying($n) != 27536
-        if carrying($n) != 27564
-            if carrying($n) != 27463
-                if carrying($n) != 27584
-                    yell Have at you! Save the Prince!
-                    mpkill $n
-                endif
-            endif
-        endif
-    endif
+if carrying($r) == 27499
+or carrying($r) == 27536
+or carrying($r) == 27564
+or carrying($r) == 27463
+or carrying($r) == 27584
+    break
+endif
+if ispc($r)
+    yell Have at you! Save the Prince!
+    mpkill $r
 endif
 ~
 |
@@ -295,17 +294,16 @@ if carrying($n)!= 27499
 endif
 ~
 >entry_prog 100~
-if carrying($n)!= 27499
-    if carrying($n) != 27536
-        if carrying($n) != 27564
-            if carrying($n) != 27463
-                if carrying($n) != 27584
-                    yell No one threatens the Prince on my watch!  Perish!
-                    mpkill $n
-                endif
-            endif
-        endif
-    endif
+if carrying($r) == 27499
+or carrying($r) == 27536
+or carrying($r) == 27564
+or carrying($r) == 27463
+or carrying($r) == 27584
+    break
+endif
+if ispc($r)
+    yell No one threatens the Prince on my watch!  Perish!
+    mpkill $r
 endif
 ~
 |
@@ -484,17 +482,16 @@ if carrying($n)!= 27499
 endif
 ~
 >entry_prog 100~
-if carrying($n)!= 27499
-    if carrying($n) != 27536
-        if carrying($n) != 27564
-            if carrying($n) != 27463
-                if carrying($n) != 27584
-                    yell None shall harm the Prince on my watch!  Perish, interloper!
-                    mpkill $n
-                endif
-            endif
-        endif
-    endif
+if carrying($r) == 27499
+or carrying($r) == 27536
+or carrying($r) == 27564
+or carrying($r) == 27463
+or carrying($r) == 27584
+    break
+endif
+if ispc($r)
+    yell None shall harm the Prince on my watch!  Perish, interloper!
+    mpkill $r
 endif
 ~
 |
@@ -1005,17 +1002,16 @@ if carrying($n)!= 27499
 endif
 ~
 >entry_prog 100~
-if carrying($n)!= 27499
-    if carrying($n) != 27536
-        if carrying($n) != 27564
-            if carrying($n) != 27463
-                if carrying($n) != 27584
-                    yell None shall harm the Prince's wives!  Perish!
-                    mpkill $n
-                endif
-            endif
-        endif
-    endif
+if carrying($r) == 27499
+or carrying($r) == 27536
+or carrying($r) == 27564
+or carrying($r) == 27463
+or carrying($r) == 27584
+    break
+endif
+if ispc($r)
+    yell None shall harm the Prince's wives!  Perish!
+    mpkill $r
 endif
 ~
 >hitprcnt_prog 40~
@@ -1090,17 +1086,16 @@ if carrying($n)!= 27499
 endif
 ~
 >entry_prog 100~
-if carrying($n)!= 27499
-    if carrying($n) != 27536
-        if carrying($n) != 27564
-            if carrying($n) != 27463
-                if carrying($n) != 27584
-                    yell Death to the prince's enemies!
-                    mpkill $n
-                endif
-            endif
-        endif
-    endif
+if carrying($r) == 27499
+or carrying($r) == 27536
+or carrying($r) == 27564
+or carrying($r) == 27463
+or carrying($r) == 27584
+    break
+endif
+if ispc($r)
+    yell Death to the prince's enemies!
+    mpkill $r
 endif
 ~
 |

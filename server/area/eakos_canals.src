@@ -376,7 +376,9 @@ mp  greet_prog 10
 mpkill $n
 ~
 mp  entry_prog 5
-mpkill $n
+if ispc($r)
+    mpkill $r
+endif
 ~
 archetype deinosuchus
 
@@ -406,7 +408,9 @@ mp  greet_prog 9
 mpkill $n
 ~
 mp  entry_prog 7
-mpkill $n
+if ispc($r)
+    mpkill $r
+endif
 ~
 archetype deinosuchus
 
@@ -438,7 +442,9 @@ mp  greet_prog 10
 mpkill $n
 ~
 mp  entry_prog 10
-mpkill $n
+if ispc($r)
+    mpkill $r
+endif
 ~
 mp  fight_prog 10
 flukeslap $n
@@ -478,7 +484,9 @@ mp  greet_prog 15
 mpkill $n
 ~
 mp  entry_prog 15
-mpkill $n
+if ispc($r)
+    mpkill $r
+endif
 ~
 mp  death_prog 100
 mpoload 29248 83

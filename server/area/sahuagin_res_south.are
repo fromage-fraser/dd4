@@ -82,8 +82,10 @@ mpecho A <187>lemon shark<0> lunges at you as you enter!
 mpkill $n
 ~
 >entry_prog 10~
-mpecho A <187>lemon shark<0> wheels suddenly and attacks you!
-mpkill $n
+if ispc($r)
+    mpecho A <187>lemon shark<0> wheels suddenly and attacks you!
+    mpkill $r
+endif
 ~
 |
 < lemon_shark~ common~
