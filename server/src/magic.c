@@ -1319,7 +1319,7 @@ static void do_cast_activation(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        sn = class_fireshield(ch, skill_lookup(arg1));
+        sn = skill_lookup(arg1);
 
         /*
                 Added below 23/09/18 to stop crashes caused by fake spellcasting
@@ -5422,7 +5422,7 @@ void spell_fireball(int sn, int level, CHAR_DATA *ch, void *vo)
                 damage(ch, victim, dam, sn, FALSE);
 }
 
-/* Old aliases and saved spells follow the class that actually learned them. */
+/* Use the class version for old saves, training and crafting. Cast uses the spell's own name. */
 int class_fireshield(CHAR_DATA *ch, int sn)
 {
         if (sn != gsn_fireshield || IS_NPC(ch))

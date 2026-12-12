@@ -724,9 +724,9 @@ void show_char_to_char_0(CHAR_DATA *victim, CHAR_DATA *ch)
         {
                 int shield = active_fireshield(victim);
                 if (shield == gsn_seraphic_mantle)
-                        strcat(buf, "<203>(Seraphic Mantle)<0> ");
+                        strcat(buf, "<203>(Flaming)<0> ");
                 else if (shield == gsn_malefic_immolation)
-                        strcat(buf, "<88>(Malefic Immolation)<0> ");
+                        strcat(buf, "<88>(Flaming)<0> ");
                 else
                         strcat(buf, "<196>(Flaming)<0> ");
         }
@@ -2783,12 +2783,7 @@ void do_affects(CHAR_DATA *ch, char *argument)
                                 printed = TRUE;
                         }
 
-                        const char *colour = "{W";
-                        if (paf->type == gsn_seraphic_mantle)
-                                colour = "<203>";
-                        else if (paf->type == gsn_malefic_immolation)
-                                colour = "<88>";
-                        sprintf(buf, "%s%-25s{x%s", colour, skill_table[paf->type].name,
+                        sprintf(buf, "{W%-25s{x%s", skill_table[paf->type].name,
                                 affect_source_display_suffix(paf));
                         strcat(buf1, buf);
 
