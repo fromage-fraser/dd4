@@ -5007,6 +5007,7 @@ DECLARE_DO_FUN(do_list);
 DECLARE_DO_FUN(do_lock);
 DECLARE_DO_FUN(do_log);
 DECLARE_DO_FUN(do_look);
+void report_object_inspection(CHAR_DATA *ch, OBJ_DATA *obj, const char *description);
 DECLARE_DO_FUN(do_lodge);      /* put items into vault */
 DECLARE_DO_FUN(do_lunge);      /* for VAMPS - Brutus */
 DECLARE_DO_FUN(do_maul);       /* tiger skill */

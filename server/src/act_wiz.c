@@ -1609,6 +1609,7 @@ void do_ostat(CHAR_DATA *ch, char *argument)
 
         pObjIndex = obj->pIndexData;
 
+        report_object_inspection(ch, obj, NULL);
         sprintf(buf, "Vnum: {G%d{x\n\r",
                 obj->pIndexData->vnum);
         strcat(buf1, buf);
