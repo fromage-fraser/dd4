@@ -4584,7 +4584,7 @@ static bool vampire_gaze(CHAR_DATA *ch, CHAR_DATA *victim)
                 return TRUE;
         }
 
-        act("For a moment, you can do nothing but stare into $n's eyes.",
+        act("{WFor a moment, you can do nothing but stare into $n's eyes.{x",
             ch, NULL, victim, TO_VICT);
 
         WAIT_STATE(victim, 2 * PULSE_VIOLENCE);
