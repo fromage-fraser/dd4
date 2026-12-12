@@ -987,7 +987,7 @@ silver sword~
 {wa shining silver sword{x~
 {wA shining silver sword has been discarded here.{x~
 ~
-5 64|128|4096 1|8192
+5 64|128|4096|8589934592 1|8192
 0~ 0~ 0~ 11~
 3 0 0
 A
