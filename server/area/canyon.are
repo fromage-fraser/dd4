@@ -789,6 +789,24 @@ A bolt of lightning whizzes about the room!~
 8 100 100
 A
 18 5
+#9233
+lantern~
+a hooded brass lantern~
+A hooded brass lantern has been left here.~
+~
+1 0 1|16384
+0~ 0~ 100~ 0~
+4 60 0
+E
+lantern~
+It is a large and robust but somewhat battered oil lantern made from brass,
+equipped with a handle to make it handy and a hood to protect its flame.
+Some letters have been scratched on its bottom.
+~
+E
+letters~
+They say, "Use 'hold lantern' to activate."
+~
 #0
 
 
@@ -1872,7 +1890,7 @@ G 1 9231 30
 M 0 9201 3 9203
 M 0 9238 1 9203
 G 1 9231 30
-E 1 3031 0 0
+E 1 9233 0 0
 M 0 9202 1 9204
 E 1 9213 10 10
 E 1 9214 10 7

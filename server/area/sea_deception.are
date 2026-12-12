@@ -168,6 +168,24 @@ A flash of gold catches the corner of your eye.~
 8 64 1|16384
 0~ 0~ 1~ 0~
 5 0 0
+#18805
+lantern~
+a hooded brass lantern~
+A hooded brass lantern has been left here.~
+~
+1 0 1|16384
+0~ 0~ 100~ 0~
+4 60 0
+E
+lantern~
+It is a large and robust but somewhat battered oil lantern made from brass,
+equipped with a handle to make it handy and a hood to protect its flame.
+Some letters have been scratched on its bottom.
+~
+E
+letters~
+They say, "Use 'hold lantern' to activate."
+~
 #0
 
 
@@ -1123,7 +1141,7 @@ R 1 18832 5                  ; Randomize Disorientated underwater
 M 1 18805 1 18830                      a small fish to Disorientated underwater
 *
 M 1 18806 1 18835                      Dahij the prophet to A circle of trees
-E 1 3031 0 0                give Dahij a light
+E 1 18805 0 0                give Dahij a light
 *
 O 1 18803 100 18826         an intricately carved gold coin to Exploring the ocean floor
 O 1 18804 100 18839                    a beautiful golden coin to The bottom of the mud pit
