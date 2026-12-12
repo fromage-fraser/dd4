@@ -2506,6 +2506,8 @@ struct spell_group_struct spell_group_table[MAX_SPELL_GROUP] =
         {&gsn_group_majorp, 0},
         {&gsn_globe, 0},
         {&gsn_fireshield, 0},
+        {&gsn_seraphic_mantle, 0},
+        {&gsn_malefic_immolation, 0},
         {&gsn_dragon_shield, 0},
 
         {&gsn_group_craft, 0},
@@ -5722,6 +5724,16 @@ const struct skill_type skill_table[MAX_SKILL] =
          TYPE_NULL, TAR_IGNORE, POS_DEAD, RES_NONMAGIC | RES_HOLD,
          spell_null, 0, 0,
          "tentacle grip", "The tentacles release you."},
+
+        {"seraphic mantle", &gsn_seraphic_mantle,
+         TYPE_INT, TAR_CHAR_SELF, POS_STANDING, RES_FIRE | RES_MAGIC,
+         spell_fireshield, 75, 18,
+         "<203>seraphic mantle<0>", "<203>The sacred flames of your mantle rise and fade.<0>"},
+
+        {"malefic immolation", &gsn_malefic_immolation,
+         TYPE_INT, TAR_CHAR_SELF, POS_STANDING, RES_FIRE | RES_MAGIC,
+         spell_fireshield, 75, 18,
+         "<88>malefic flames<0>", "<88>The black flames gutter and recede into your shadow.<0>"},
 
         /*
          *  Add new spells/skills at the end of the section just above.  NOWHERE ELSE.

@@ -9469,6 +9469,7 @@ typedef enum creature_trait_effect
         TRAIT_SUNLIGHT_BURN_PERCENT,
         TRAIT_DEFENSIVE_STENCH_PERCENT,
         TRAIT_DEATH_MESSAGE,
+        TRAIT_SACRED,
         TRAIT_EFFECT_COUNT
 } CREATURE_TRAIT_EFFECT;
 
@@ -9613,7 +9614,8 @@ static const CREATURE_TRAIT_DEFINITION creature_trait_definitions[] =
         {"mundane_weapon_immunity", TRAIT_MUNDANE_WEAPON_IMMUNITY, NULL},
         {"sunlight_burn_percent", TRAIT_SUNLIGHT_BURN_PERCENT, NULL},
         {"defensive_stench_percent", TRAIT_DEFENSIVE_STENCH_PERCENT, NULL},
-        {"death_message", TRAIT_DEATH_MESSAGE, NULL}
+        {"death_message", TRAIT_DEATH_MESSAGE, NULL},
+        {"sacred", TRAIT_SACRED, NULL}
 };
 
 /* These describe a death. They never decide what the creature leaves behind. */
@@ -9975,6 +9977,7 @@ static const CREATURE_TRAIT_CHANGE quasit_trait_changes[] =
 
 static const CREATURE_TRAIT_CHANGE ki_rin_trait_changes[] =
 {
+        {CREATURE_TRAIT_SACRED, SACRED_ALWAYS},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -25}
 };
 
@@ -10975,6 +10978,7 @@ static const CREATURE_TRAIT_CHANGE primus_manifestation_trait_changes[] =
 
 static const CREATURE_TRAIT_CHANGE hollyphant_trait_changes[] =
 {
+        {CREATURE_TRAIT_SACRED, SACRED_ALWAYS},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -14},
         {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1},
         {CREATURE_TRAIT_HOLY_TRUMPET_CHANCE, 25},
@@ -10983,10 +10987,12 @@ static const CREATURE_TRAIT_CHANGE hollyphant_trait_changes[] =
 };
 static const CREATURE_TRAIT_CHANGE planetar_trait_changes[] =
 {
+        {CREATURE_TRAIT_SACRED, SACRED_ALWAYS},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -17}
 };
 static const CREATURE_TRAIT_CHANGE lesser_shedu_trait_changes[] =
 {
+        {CREATURE_TRAIT_SACRED, SACRED_ALWAYS},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
 };
 static const CREATURE_TRAIT_CHANGE dretch_trait_changes[] =
@@ -11025,6 +11031,7 @@ static const CREATURE_TRAIT_CHANGE cloud_dragon_trait_changes[] =
 };
 static const CREATURE_TRAIT_CHANGE solar_trait_changes[] =
 {
+        {CREATURE_TRAIT_SACRED, SACRED_ALWAYS},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -20}
 };
 static const CREATURE_TRAIT_CHANGE wemic_trait_changes[] =
@@ -11250,6 +11257,7 @@ static const CREATURE_TRAIT_CHANGE cloud_giant_trait_changes[] =
 };
 static const CREATURE_TRAIT_CHANGE shedu_trait_changes[] =
 {
+        {CREATURE_TRAIT_SACRED, SACRED_ALWAYS},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
 };
 static const CREATURE_TRAIT_CHANGE naga_trait_changes[] =
@@ -11312,6 +11320,7 @@ static const CREATURE_TRAIT_CHANGE edimmu_trait_changes[] =
 
 static const CREATURE_TRAIT_CHANGE unicorn_trait_changes[] =
 {
+        {CREATURE_TRAIT_SACRED, SACRED_ALWAYS},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -8},
         {CREATURE_TRAIT_MAGICAL_NATURAL_ATTACKS, 1},
         {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1},
@@ -11549,6 +11558,7 @@ static const CREATURE_TRAIT_CHANGE shadow_dragon_trait_changes[] =
 
 static const CREATURE_TRAIT_CHANGE angel_trait_changes[] =
 {
+        {CREATURE_TRAIT_SACRED, SACRED_IF_GOOD},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -4}
 };
 static const CREATURE_TRAIT_CHANGE spectral_minion_trait_changes[] =
@@ -11874,6 +11884,7 @@ static const CREATURE_TRAIT_CHANGE demondium_absorbing_protoplasm_traits[] =
 };
 static const CREATURE_TRAIT_CHANGE demondium_sacred_tree_traits[] =
 {
+        {CREATURE_TRAIT_SACRED, SACRED_ALWAYS},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -8}
 };
 static const CREATURE_TRAIT_CHANGE demondium_dead_tree_traits[] =
@@ -11965,8 +11976,22 @@ static const CREATURE_TRAIT_CHANGE underdark_underdark_darkenbeast_traits[] =
         {CREATURE_TRAIT_NATURAL_ARMOUR, -6}
 };
 
+static const CREATURE_TRAIT_CHANGE fire_avatar_traits[] =
+{
+        {CREATURE_TRAIT_SACRED, SACRED_ALWAYS},
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_EXTINGUISH}
+};
+
+/* These bodies also cover shadows, maze dwellers and other secular figures. */
+static const CREATURE_TRAIT_CHANGE divine_avatar_traits[] =
+{
+        {CREATURE_TRAIT_SACRED, SACRED_IF_GOOD}
+};
+
 static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
 {
+        {"humanoid_avatar", NULL, divine_avatar_traits, TRAIT_ITEMS(divine_avatar_traits)},
+        {"planar_avatar", NULL, divine_avatar_traits, TRAIT_ITEMS(divine_avatar_traits)},
         {"animated_mirror", NULL, death_shatter_traits, TRAIT_ITEMS(death_shatter_traits)},
         {"animated_vase", NULL, death_shatter_traits, TRAIT_ITEMS(death_shatter_traits)},
         {"crystal_orb", NULL, death_shatter_traits, TRAIT_ITEMS(death_shatter_traits)},
@@ -11987,7 +12012,7 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"typhoon", NULL, death_dissipate_traits, TRAIT_ITEMS(death_dissipate_traits)},
         {"wind_vortex", NULL, death_dissipate_traits, TRAIT_ITEMS(death_dissipate_traits)},
         {"cleansing_flame", NULL, death_extinguish_traits, TRAIT_ITEMS(death_extinguish_traits)},
-        {"fire_avatar", NULL, death_extinguish_traits, TRAIT_ITEMS(death_extinguish_traits)},
+        {"fire_avatar", NULL, fire_avatar_traits, TRAIT_ITEMS(fire_avatar_traits)},
         {"fire_bat", NULL, death_extinguish_traits, TRAIT_ITEMS(death_extinguish_traits)},
         {"higue_fire_form", NULL, death_extinguish_traits, TRAIT_ITEMS(death_extinguish_traits)},
         {"animated_relic", NULL, death_disintegrate_traits, TRAIT_ITEMS(death_disintegrate_traits)},
@@ -12906,6 +12931,10 @@ static int validate_trait_profiles(const CREATURE_TRAIT_PROFILE *profiles,
                                     || effect == TRAIT_DEFENSIVE_STENCH_PERCENT)
                                 && (profile->changes[i].value < 0
                                     || profile->changes[i].value > 100))
+                                        issues++;
+                                if (effect == TRAIT_SACRED
+                                && (profile->changes[i].value < SACRED_NONE
+                                    || profile->changes[i].value > SACRED_IF_GOOD))
                                         issues++;
                                 if (effect == TRAIT_DEATH_MESSAGE
                                 && (profile->changes[i].value < DEATH_DEFAULT

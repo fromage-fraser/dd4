@@ -761,6 +761,10 @@ static void sound_make_spell_key( char *buf, int size, const char *phase, int sn
         int  i;
         int  j;
 
+        /* All three spells use the same cast and wear-off recordings. */
+        if (sn == gsn_seraphic_mantle || sn == gsn_malefic_immolation)
+                sn = gsn_fireshield;
+
         if ( sn < 0 || sn >= MAX_SKILL || !skill_table[sn].name )
         {
                 snprintf( buf, size, "sfx.spell.%s.generic", phase );

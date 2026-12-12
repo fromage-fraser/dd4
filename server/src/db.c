@@ -212,6 +212,8 @@ int gsn_detect_hidden;
 int gsn_detect_invis;
 int gsn_detect_sneak;
 int gsn_fireshield;
+int gsn_seraphic_mantle;
+int gsn_malefic_immolation;
 int gsn_fly;
 int gsn_infravision;
 int gsn_intimidate;

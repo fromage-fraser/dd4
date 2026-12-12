@@ -35,9 +35,9 @@
 {&gsn_detect_evil,              &gsn_group_divination,          85,     PRE_INFERNALIST},
 {&gsn_detect_evil,              &gsn_infernalist_base,          30,     PRE_INFERNALIST},
 
-{&gsn_fireshield,               &gsn_group_mentald,             80,     PRE_INFERNALIST},
-{&gsn_fireshield,               &gsn_control_flames,            75,     PRE_INFERNALIST},
-{&gsn_fireshield,               &gsn_infernalist_base,          30,     PRE_INFERNALIST},
+{&gsn_malefic_immolation,       &gsn_group_mentald,             80,     PRE_INFERNALIST},
+{&gsn_malefic_immolation,       &gsn_control_flames,            75,     PRE_INFERNALIST},
+{&gsn_malefic_immolation,       &gsn_infernalist_base,          30,     PRE_INFERNALIST},
 
 {&gsn_steal_soul,               &gsn_steal_strength,            95,     PRE_INFERNALIST},
 {&gsn_steal_soul,               &gsn_group_dark,                95,     PRE_INFERNALIST},

@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 46 bodies, 804 archetypes, 76 internal traits
+The current tables contain 46 bodies, 804 archetypes, 77 internal traits
 and 165 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -13547,7 +13547,7 @@ WINGED_REPTILE (7)
 
 APPENDIX C. COMPLETE CURRENT TRAIT REFERENCE
 ===========================================
-The named registry currently contains 76 traits. These are internal
+The named registry currently contains 77 traits. These are internal
 profile values, not Scribe fields. Zero disables an inherited value.
 The general validator uses-100..100 plus the effect-specific limits.
 Use named enum constants for natural damage rather than memorised numbers.
@@ -14014,6 +14014,25 @@ normally. No area field, Scribe trait command or individual override exists.
     The separate stone_death trait takes precedence. It turns a Baaz
     draconian to stone and prevents a corpse and random body parts.
     A rolling boulder is already stone, so use DEATH_STONE_SHATTER for it.
+
+76. sacred
+    Use this when the creature itself is holy or divine. A good alignment,
+    a priestly job or a holy symbol alone doesn't make a mob sacred.
+
+    SACRED_NONE     The default. Use the normal alignment adjustment.
+    SACRED_ALWAYS   The creature is sacred in its own right.
+    SACRED_IF_GOOD  Only good members of this mixed profile are sacred.
+
+    Add {CREATURE_TRAIT_SACRED, SACRED_ALWAYS} to the archetype's trait
+    changes in server/src/mob.c. The solar, planetar, hollyphant, ki_rin,
+    shedu, lesser_shedu, unicorn, sacred_tree and fire_avatar use this.
+    The angel, humanoid_avatar and planar_avatar use SACRED_IF_GOOD.
+    That leaves fallen angels and maze dwellers out.
+
+    MSTAT shows the trait value. It's internal, so leave the area masks
+    alone. To test it, have the mob hit someone with Malefic Immolation.
+    A sacred attacker takes an extra 10% of ordinary Fireshield damage
+    once, on top of the alignment adjustment. The trait grants no spells.
 
 APPENDIX D. SCRIBE FLAG AND MASK REFERENCE
 ==========================================

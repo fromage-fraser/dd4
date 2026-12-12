@@ -1875,8 +1875,11 @@ Its existing player behaviour is preserved. No additional saving throw
 is introduced, and a successful effect keeps its existing penalties
 and duration.
 
-Fireshield retaliation applies innate fire vulnerability to PC
-recipients once. No new player immunity is supplied.
+Fireshield, Seraphic Mantle and Malefic Immolation share AFF_FLAMING.
+Use the normal flaming flag for an ordinary built-in shield. The two
+class spells adjust retaliation for alignment and for undead or sacred
+attackers before fire defences. Apply innate PC fire vulnerability once.
+The sacred trait is described in species_archetypes_guide.txt.
 
 See the Scribe manual's "Transfix, Howl and Confusion" section.
 
@@ -4192,30 +4195,31 @@ and pills. Make sure the spell's targeting suits the item.
     lend health                 levitation
     lightning bolt              lightning breath
     locate object               lore
-    magic missile               mass heal
-    mass invis                  mass power heal
-    mass protection vs evil     mass protection vs good
-    mass sanctuary              mending rune
-    mental barrier              meteor storm
-    mind thrust                 moonray
-    nausea                      paralysis
-    parch                       pass door
-    poison                      possession
-    power heal                  prayer
-    prismatic spray             project force
-    protection                  protection vs evil
-    protection vs good          protection vs undead
-    psionic blast               psychic crush
-    psychic drain               psychic healing
-    psychometry                 pyro rune
-    recharge item               recharge mana
-    refresh                     regenerate
-    release                     remove curse
-    rend rune                   resist acid
-    resist cold                 resist heat
-    resist lightning            resist magic
-    restoration                 sanctuary
-    sense traps                 sense wisdom
+    magic missile               malefic immolation
+    mass heal                   mass invis
+    mass power heal             mass protection vs evil
+    mass protection vs good     mass sanctuary
+    mending rune                mental barrier
+    meteor storm                mind thrust
+    moonray                     nausea
+    paralysis                   parch
+    pass door                   poison
+    possession                  power heal
+    prayer                      prismatic spray
+    project force               protection
+    protection vs evil          protection vs good
+    protection vs undead        psionic blast
+    psychic crush               psychic drain
+    psychic healing             psychometry
+    pyro rune                   recharge item
+    recharge mana               refresh
+    regenerate                  release
+    remove curse                rend rune
+    resist acid                 resist cold
+    resist heat                 resist lightning
+    resist magic                restoration
+    sanctuary                   sense traps
+    sense wisdom                seraphic mantle
     share strength              shield
     shocking grasp              sleep
     slow                        sonic blast
