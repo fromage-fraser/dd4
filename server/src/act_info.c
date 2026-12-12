@@ -1485,6 +1485,50 @@ static void show_object_contents(CHAR_DATA *ch, OBJ_DATA *obj)
         }
 }
 
+/* Use the matched entry's first keyword, not the alias the player typed. */
+static const char *extra_keywords(EXTRA_DESCR_DATA *ed, const char *description)
+{
+        for (; ed && description; ed = ed->next)
+                if (ed->description == description)
+                        return ed->keyword;
+        return NULL;
+}
+
+static void report_inspection(CHAR_DATA *ch, const char *owner, int vnum, const char *keywords)
+{
+        char key[MAX_INPUT_LENGTH];
+        char body[MAX_INPUT_LENGTH + 96];
+        size_t n = 0;
+        if (!ch->desc || !ch->desc->pProtocol || !ch->desc->pProtocol->bGMCP)
+                return;
+        while (keywords && *keywords && isspace((unsigned char)*keywords))
+                ++keywords;
+        while (keywords && *keywords && !isspace((unsigned char)*keywords) && n + 1 < sizeof(key))
+        {
+                unsigned char c = (unsigned char)*keywords++;
+                if (c >= 'A' && c <= 'Z')
+                        c += 'a' - 'A';
+                key[n++] = ((c >= 'a' && c <= 'z') || (c >= '0' && c <= '9') || c == '-') ? c : '_';
+        }
+        key[n] = '\0';
+        /* GMCPEmit supplies the braces on COLOR_CODE_FIX builds. */
+#ifdef COLOR_CODE_FIX
+        const char *format = "\"owner\":\"%s\",\"vnum\":%d,\"detail\":\"%s\"";
+#else
+        const char *format = "{\"owner\":\"%s\",\"vnum\":%d,\"detail\":\"%s\"}";
+#endif
+        snprintf(body, sizeof(body), format, owner, vnum, key);
+        GMCPEmit(ch->desc, "Char.Inspection", body);
+}
+
+void report_object_inspection(CHAR_DATA *ch, OBJ_DATA *obj, const char *description)
+{
+        const char *key = extra_keywords(obj->extra_descr, description);
+        if (!key)
+                key = extra_keywords(obj->pIndexData->extra_descr, description);
+        report_inspection(ch, "item", obj->pIndexData->vnum, key);
+}
+
 void do_look(CHAR_DATA *ch, char *argument)
 {
         OBJ_DATA *obj;
@@ -1571,6 +1615,7 @@ void do_look(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
+                report_object_inspection(ch, obj, NULL);
                 show_object_contents(ch, obj);
                 return;
         }
@@ -1597,6 +1642,7 @@ void do_look(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
+                report_object_inspection(ch, obj, NULL);
                 send_to_char(obj->description, ch);
                 send_to_char("\n\r", ch);
 
@@ -1616,6 +1662,7 @@ void do_look(CHAR_DATA *ch, char *argument)
                         pdesc = get_extra_descr(arg1, obj->extra_descr);
                         if (pdesc)
                         {
+                                report_object_inspection(ch, obj, pdesc);
                                 send_to_char(pdesc, ch);
                                 if (obj->identified)
                                 {
@@ -1627,6 +1674,7 @@ void do_look(CHAR_DATA *ch, char *argument)
                         pdesc = get_extra_descr(arg1, obj->pIndexData->extra_descr);
                         if (pdesc)
                         {
+                                report_object_inspection(ch, obj, pdesc);
                                 send_to_char(pdesc, ch);
                                 if (obj->identified)
                                 {
@@ -1637,6 +1685,7 @@ void do_look(CHAR_DATA *ch, char *argument)
 
                         if (is_name(arg1, obj->name))
                         {
+                                report_object_inspection(ch, obj, NULL);
                                 send_to_char(obj->description, ch);
                                 send_to_char("\n\r", ch);
                                 if (obj->identified)
@@ -1656,6 +1705,7 @@ void do_look(CHAR_DATA *ch, char *argument)
                         pdesc = get_extra_descr(arg1, obj->extra_descr);
                         if (pdesc)
                         {
+                                report_object_inspection(ch, obj, pdesc);
                                 send_to_char(pdesc, ch);
                                 return;
                         }
@@ -1663,12 +1713,14 @@ void do_look(CHAR_DATA *ch, char *argument)
                         pdesc = get_extra_descr(arg1, obj->pIndexData->extra_descr);
                         if (pdesc)
                         {
+                                report_object_inspection(ch, obj, pdesc);
                                 send_to_char(pdesc, ch);
                                 return;
                         }
 
                         if (is_name(arg1, obj->name))
                         {
+                                report_object_inspection(ch, obj, NULL);
                                 send_to_char(obj->description, ch);
                                 send_to_char("\n\r", ch);
                                 return;
@@ -1679,6 +1731,7 @@ void do_look(CHAR_DATA *ch, char *argument)
         pdesc = get_extra_descr(arg1, ch->in_room->extra_descr);
         if (pdesc)
         {
+                report_inspection(ch, "room", ch->in_room->vnum, extra_keywords(ch->in_room->extra_descr, pdesc));
                 send_to_char(pdesc, ch);
                 return;
         }
@@ -1835,6 +1888,7 @@ void do_examine(CHAR_DATA *ch, char *argument)
 
         if ((obj = find_examine_object(ch, arg, &pdesc)))
         {
+                report_object_inspection(ch, obj, pdesc);
                 if ((ch->class == CLASS_SMITHY) && (ch->pcdata->learned[gsn_innate_knowledge] > obj->level) &&
                     (obj->item_type == ITEM_WEAPON || obj->item_type == ITEM_ARMOR || obj->item_type == ITEM_TURRET_MODULE || obj->item_type == ITEM_TURRET || obj->item_type == ITEM_DEFENSIVE_TURRET_MODULE))
                 {
@@ -2019,6 +2073,7 @@ void do_inspect(CHAR_DATA *ch, char *argument)
                 return;
         }
 
+        report_object_inspection(ch, obj, pdesc);
         if (ch->class == CLASS_SMITHY
         &&  ch->pcdata->learned[gsn_innate_knowledge] > obj->level
         && (obj->item_type == ITEM_WEAPON
