@@ -1,6 +1,15 @@
 #AREA  Owl~     Vampire Catacombs~
 25 40 0 100
 
+#AREA_SPECIAL
+reset_msg {RThe distant throb of music gives way to the sound of a beating heart.{x
+~
+reset_sound notify/area/vampire_catacombs_reset.mp3
+reset_sound_vol 55
+music music/area/vampire_catacombs.mp3
+music_vol 20
+$
+
 #MOBILES
 #9500
 dying man drunk naked~
