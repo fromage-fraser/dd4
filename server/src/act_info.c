@@ -3918,12 +3918,6 @@ void do_consider(CHAR_DATA *ch, char *argument)
                                 FALSE
                         },
                         {
-                                victim->body_form,
-                                "Body Form:{W",
-                                "{x\n\r",
-                                TRUE
-                        },
-                        {
                                 victim->attack_parts,
                                 "Attack Parts:{W",
                                 "{x\n\r",
