@@ -6877,13 +6877,15 @@ This removes its helmet armour and +5 HP from the live shark. Keep the
 reset maximum of 100 and all other equipment, treasure and reset caps.
 The two small-fish rows still share a maximum of one; no extra fish spawn.
 
-Dahij keeps his questmaster role, protections, source level 250, light
-3031 and spec_evil_evil_gezhp. This special was written for him and is
+Dahij carries his own brass lantern (18805). Keep the shop lantern
+(3031) off equipment resets so it stays level 0 for new players.
+Dahij keeps his questmaster role, protections, source level 250 and
+spec_evil_evil_gezhp. This special was written for him and is
 not redundant species data. Keep all 17 lessons and the quest recall to
 room 18835 for 500 points. His archetype line goes before the teacher
 list. He gains no healer or priest service.
 
-Keep all five objects, 47 room flags and sectors, exits and randomisation.
+Keep all six objects, 47 room flags and sectors, exits and randomisation.
 Correct only "keen an eye" to "keep an eye" in room 18800 and "to dark"
 to "too dark" in room 18833. There is no matching Scribe source. Initial
 and refill populations stay at twelve, with four carried objects, no
@@ -11113,8 +11115,9 @@ absolute replacements; specials and their selection vector are not XOR.
 Seven actual sex fields become male 1: cyclops 9202, rulers 9208-9212 and
 illusionist 9233. Their pronouns and existing portraits agree. Vendor 9238
 loses only undefined ACT value 16. Preserve his valid LOSE_FAME flag,
-level 130, shop 105/15, all-day hours, mage defence, lantern and original
-stock. Do not add No Quest, No Experience or a healer role. Existing
+level 130, shop 105/15, all-day hours, mage defence and original stock.
+Equip his own lantern (9233) so his level stays off the shop lantern (3031).
+Do not add No Quest, No Experience or a healer role. Existing
 invisibility elixir 9231 remains unchanged.
 
 Correct the alchemist's wand/staff resets from WIELD to HOLD. This really
