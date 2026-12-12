@@ -6123,8 +6123,18 @@ typedef enum creature_trait
         CREATURE_TRAIT_MUNDANE_WEAPON_IMMUNITY,
         CREATURE_TRAIT_SUNLIGHT_BURN_PERCENT,
         CREATURE_TRAIT_DEFENSIVE_STENCH_PERCENT,
+        CREATURE_TRAIT_DEATH_MESSAGE,
         CREATURE_TRAIT_COUNT
 } CREATURE_TRAIT;
+
+typedef struct creature_death_message
+{
+        const char *name;
+        const char *room;
+        const char *nearby;
+} CREATURE_DEATH_MESSAGE;
+const CREATURE_DEATH_MESSAGE *creature_death_message(CHAR_DATA *ch);
+
 /* Internal damage kinds keep trait strengths small and named. */
 typedef enum
 {

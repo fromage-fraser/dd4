@@ -1103,6 +1103,23 @@ training traits are shared this way. NPC anatomy, resistance and sunlight
 defaults are not imported wholesale into player races. ACT bits 34-36 are
 retired and reserved; they no longer grant or cancel these traits.
 
+[[scribe-creature-death-messages]]
+====== Choosing a death message
+
+Choose the archetype in Scribe as usual. For example,
+`archetype rolling_boulder` gives you a rock that splits apart with a
+loud crack. Someone one room away hears shattering stone. Use `mstat`
+to check the resolved `death_message` style and its source.
+
+The style comes from a species or archetype trait in `server/src/mob.c`.
+There is no extra field to add when converting between `.src` and `.are`.
+An archetype can inherit the style, replace it or select `DEATH_DEFAULT`.
+See Appendix C in `builder/species_archetypes_guide.txt` for the full list.
+
+The words don't decide whether a mob leaves a corpse. Check `NO_CORPSE`,
+body parts and equipment resets separately. The Baaz draconian's
+`stone_death` still handles its own death and takes precedence.
+
 [[scribe-goblin-human-archetypes]]
 ===== Goblins, humans and sunlight sensitivity
 
@@ -12575,7 +12592,8 @@ the existing natural_attack_type trait. It has no extra attack, physical
 immunity or magical-weapon requirement. Its defaults are 150cm high and
 long, 4000kg, Large without HUGE. These measurements are descriptive.
 Its XP modifier is zero. The four existing rock weapons in this area
-are now carried loot; their object properties have not changed.
+are still carried loot. Both rolling rocks use the stone_shatter death
+message. Any rock they carry drops on the ground as before.
 
 carnivorous_grass uses plant, retaining an organic, bloodless, ANALGIC
 body without animal organs, eyes, arms or speech. Its bulb has a

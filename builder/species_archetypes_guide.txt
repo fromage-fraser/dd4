@@ -3,8 +3,8 @@ SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
 Edition: 12 December 2026
-Based on master 9068b1ad80215cc72a8994048a7d8592b8a906b9 (PR #1078),
-with the accompanying death message changes.
+Based on master be8cca5460a69c1740e9c68ea10f3cedd9b5ca7f (PR #1082),
+with the new death_message trait.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -15,7 +15,7 @@ The examples teach the system. Names starting with tutorial_ are deliberately
 fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
 official checkout.
 
-The current tables contain 46 bodies, 804 archetypes, 75 internal traits
+The current tables contain 46 bodies, 804 archetypes, 76 internal traits
 and 165 Scribe special names. Earlier area notes sometimes record the
 counts at that step; use the current appendices when adding entries.
 
@@ -427,6 +427,38 @@ paired part, check the singles table in death_part_is_one_of(). Use the
 archetype and vnum 0 for every member, as with a cyclops's eye. Use the
 individual vnum for an exception like the one-handed prisoner. These entries
 only affect the words players see. Keep the part on the creature.
+
+Choosing a death message
+------------------------
+A rolling rock can shatter without leaving a corpse. A stone golem can
+crumble and still leave one. Choose the words with death_message and
+decide what stays on the ground with the usual body flags and resets.
+
+For a new rock, try the rolling_boulder archetype first. Kill it in a
+test area with a second character one room away. You'll see fragments
+of stone scatter. Your neighbour will hear stone shattering. A rock
+given to the mob by a G reset still lands on the ground. The message
+itself creates no fragments or other loot.
+
+To give a different archetype that sound and description, find its
+trait list in server/src/mob.c and add this entry inside the braces.
+
+    {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_STONE_SHATTER},
+
+If it shares a list, check every user of that list before editing it.
+Give the archetype its own list when its relatives should keep their
+current messages. If it has no profile yet, follow the trait example in
+Step 4 of the tutorial. You can also set a species default. For example,
+animal_swarm and insect_swarm both use DEATH_SCATTER. An archetype can
+replace that choice or use DEATH_DEFAULT to switch it off. Leave the
+area and Scribe fields alone. This choice doesn't use XOR.
+
+Rebuild and restart your test MUD. Check the death_message line in
+mstat for the style and where it came from. Try ordinary combat. Slay
+has its own text and skips the normal death cry. Check the room next
+door as well as the one you're in. Look at the ground afterwards to
+check the loot. If a body part dropped, the line also says what fell
+clear. Appendix C lists the available styles.
 
 BODY_NO_EYES is not the same as AFF_BLIND. Existing visibility code does not
 simply turn every eyeless creature blind, and an eyeless profile doesn't gain
@@ -13515,7 +13547,7 @@ WINGED_REPTILE (7)
 
 APPENDIX C. COMPLETE CURRENT TRAIT REFERENCE
 ===========================================
-The named registry currently contains 75 traits. These are internal
+The named registry currently contains 76 traits. These are internal
 profile values, not Scribe fields. Zero disables an inherited value.
 The general validator uses-100..100 plus the effect-specific limits.
 Use named enum constants for natural damage rather than memorised numbers.
@@ -13954,6 +13986,34 @@ normally. No area field, Scribe trait command or individual override exists.
     A short live timer emits until the next health tick. Existing stench
     saves, nonstacking -2 hitroll and departure/expiry recovery apply.
     Permanent AFF_STENCH and the creature's active specials are unchanged.
+
+75. death_message
+    Picks the room and neighbouring-room messages for an ordinary NPC
+    death. Use the named values in server/src/mob.c.
+
+    DEATH_DEFAULT        Use the normal body and corpse rules.
+    DEATH_STONE_SHATTER  A solid rock splits apart with a loud crack.
+    DEATH_SHATTER        Glass or crystal breaks into shards.
+    DEATH_CRUMBLE        Stone or clay crumbles into rubble.
+    DEATH_DISSIPATE      Air, smoke or mist disperses.
+    DEATH_EXTINGUISH     A flame goes out.
+    DEATH_DISINTEGRATE   A body breaks down into dust.
+    DEATH_WITHER         A plant withers.
+    DEATH_COLLAPSE       A dummy or construct falls apart.
+    DEATH_FADE           A spirit or apparition fades from sight.
+    DEATH_SCATTER        A swarm scatters.
+    DEATH_SPLASH         A liquid form breaks into droplets.
+    DEATH_SUBSIDE        A rock or chute hazard subsides.
+
+    To add a style, extend DEATH_MESSAGE_KIND before DEATH_MESSAGE_COUNT
+    and give it a matching entry in death_messages[] in mob.c. Supply a
+    short name, a room line and a nearby line. Use $c for a name at the
+    start of a sentence. Keep the nearby line anonymous. Try the words
+    with every short description that shares the style, including plurals.
+
+    The separate stone_death trait takes precedence. It turns a Baaz
+    draconian to stone and prevents a corpse and random body parts.
+    A rolling boulder is already stone, so use DEATH_STONE_SHATTER for it.
 
 APPENDIX D. SCRIBE FLAG AND MASK REFERENCE
 ==========================================
