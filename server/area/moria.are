@@ -621,7 +621,7 @@ dagger light silver~
 a light silver dagger~
 A light silver dagger is here.~
 ~
-5 1024 8193
+5 1024|8589934592 8193
 0~ 2~ 5~ 11~
 4 6000 2000
 E

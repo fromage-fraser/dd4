@@ -1130,6 +1130,30 @@ A long sword has been left here.~
 5 0 1|8192
 0~ 2~ 6~ 3~
 8 100 0
+#3023
+shortsword silver sword~
+a silver shortsword~
+A silver shortsword lies here.~
+~
+5 8589934592 1|8192
+0~ 0~ 0~ 3~
+3 0 25
+#3024
+broadsword silver sword~
+a silver broadsword~
+A silver broadsword lies here.~
+~
+5 8589934592 1|8192
+0~ 0~ 0~ 3~
+7 0 35
+#3025
+longsword silver sword~
+a silver longsword~
+A silver longsword lies here.~
+~
+5 8589934592 1|8192
+0~ 0~ 0~ 3~
+8 0 50
 #3030
 torch~
 a torch~
@@ -5357,6 +5381,9 @@ G 1 3044 500                            Give empty vial
 *
 M 1 3003 1 3011      The weaponsmith
 E 1 3022 100 16                            wields a longsword
+G 1 3025 100                               Silver longsword
+G 1 3024 100                               Silver broadsword
+G 1 3023 100                               Silver shortsword
 G 1 3020 100
 G 1 3021 100
 G 1 3022 100

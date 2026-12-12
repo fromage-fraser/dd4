@@ -1120,7 +1120,7 @@ sword shiny silver~
 a shiny silver sword~
 A shiny silver sword lies on the ground here.~
 ~
-5 64 1|8192
+5 64|8589934592 1|8192
 0~ 10~ 25~ 3~
 5 0 0
 #19004

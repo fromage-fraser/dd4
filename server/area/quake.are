@@ -911,7 +911,7 @@ sword silver small~
 a small silver sword~
 A small silver sword lies here.~
 ~
-5 0 8193
+5 8589934592 8193
 ~ 3~ 9~ 3~
 3 0 0
 A
@@ -921,7 +921,7 @@ sword silver long~
 a long silver sword~
 A long silver sword has been left here.~
 ~
-5 0 8193
+5 8589934592 8193
 ~ 4~ 11~ 3~
 8 0 0
 A
@@ -1013,7 +1013,7 @@ claymore sword silver~
 a silver claymore~
 A silver claymore has been left here.~
 ~
-5 0 8193
+5 8589934592 8193
 ~ 10~ 30~ 3~
 10 0 0
 A
