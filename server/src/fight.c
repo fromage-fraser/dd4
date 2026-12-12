@@ -4661,7 +4661,11 @@ void death_cry(CHAR_DATA *ch)
                 {
                         body_part = create_death_part(ch, part);
 
-                        if (body_part)
+                        if (body_part && part->flags == PART_FANGS)
+                        {
+                                strcpy(msg, "As $n perishes, one of $s fangs is separated from $s body.");
+                        }
+                        else if (body_part)
                         {
                                 snprintf(
                                     msg, sizeof(msg),
