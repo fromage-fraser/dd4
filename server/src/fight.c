@@ -4638,6 +4638,16 @@ static OBJ_DATA *create_death_part(
         return obj;
 }
 
+static void death_sound(CHAR_DATA *ch, ROOM_INDEX_DATA *room)
+{
+        if (!IS_NPC(ch))
+                return;
+        if (IS_INORGANIC(ch))
+                sound_mobdeath_room_key(room, "sfx.combat.mobdeath.2", 40);
+        else
+                sound_mobdeath_room(room, 40);
+}
+
 /*
  * Improved Death_cry contributed by Diavolo.
  * Modified to comply with mobile body_form value.  Gezhp 99.
@@ -4645,9 +4655,11 @@ static OBJ_DATA *create_death_part(
  */
 void death_cry(CHAR_DATA *ch)
 {
-        ROOM_INDEX_DATA *was_in_room;
+        const CREATURE_DEATH_MESSAGE *death;
         const DEATH_PART_DATA *part;
         OBJ_DATA *body_part = NULL;
+        const char *message;
+        const char *nearby;
         char msg[MAX_STRING_LENGTH];
         int door;
 
@@ -4656,43 +4668,50 @@ void death_cry(CHAR_DATA *ch)
         && creature_trait_value(ch, CREATURE_TRAIT_STONE_DEATH) > 0)
                 return;
 
-        /* Default messages */
-        if ((!IS_INORGANIC(ch) && !IS_SET(ch->act, ACT_OBJECT)) || (!IS_NPC(ch)))
-        {
-                if (!MAKES_CORPSE(ch))
-                        strcpy(msg, "$c withers and dissolves into nothing.");
-                else if (IS_HUGE(ch))
-                        strcpy(msg, "The huge body of $n convulses and falls still… DEAD.");
-                else
-                        strcpy(msg, "$c slumps before you... DEAD.");
-        }
+        death = creature_death_message(ch);
+        nearby = IS_NPC(ch) ? "You hear something's death cry."
+                            : "You hear someone's death cry.";
 
-        /* Default messages */
-        if ((IS_INORGANIC(ch) || IS_SET(ch->act, ACT_OBJECT)) && (IS_NPC(ch)))
+        if (death)
+        {
+                message = death->room;
+                nearby = death->nearby;
+        }
+        else if (IS_NPC(ch) && (IS_INORGANIC(ch) || IS_SET(ch->act, ACT_OBJECT)))
         {
                 if (!MAKES_CORPSE(ch))
-                        strcpy(msg, "$c withers and dissolves into nothing.");
+                {
+                        message = "Every trace of $n vanishes.";
+                        nearby = "You hear a faint sound, then silence.";
+                }
                 else if (IS_HUGE(ch))
-                        strcpy(msg, "The huge structure of $n crashes down around you... SHATTERED.");
+                        message = "The huge structure of $n crashes down around you... SHATTERED.";
                 else
-                        strcpy(msg, "$c falls to pieces in front of you... RUINED.");
+                        message = "$c falls to pieces in front of you... RUINED.";
         }
-        /* Random variations, including bits of bodies being dropped */
+        else if (!MAKES_CORPSE(ch))
+                message = "$c withers and dissolves into nothing.";
+        else if (IS_HUGE(ch))
+                message = "The huge body of $n convulses and falls still… DEAD.";
+        else
+                message = "$c slumps before you... DEAD.";
+
+        /* Keep the same chance of dropping a part, even with a custom message. */
         switch (number_bits(4))
         {
         case 0:
-                if (has_blood(ch) && MAKES_CORPSE(ch))
-                        strcpy(msg, "$c collapses, blood leaking from many horrible wounds.");
+                if (!death && has_blood(ch) && MAKES_CORPSE(ch))
+                        message = "$c collapses, blood leaking from many horrible wounds.";
                 break;
 
         case 1:
-                if (CAN_SPEAK(ch))
-                        strcpy(msg, "You hear a horrible death cry from $n.");
+                if (!death && CAN_SPEAK(ch))
+                        message = "You hear a horrible death cry from $n.";
                 break;
 
         case 2:
-                if (has_blood(ch) && MAKES_CORPSE(ch))
-                        strcpy(msg, "Hot blood from $n splatters your body.");
+                if (!death && has_blood(ch) && MAKES_CORPSE(ch))
+                        message = "Hot blood from $n splatters your body.";
                 break;
 
         case 3:
@@ -4722,71 +4741,50 @@ void death_cry(CHAR_DATA *ch)
                                         noun = "shell";
                                 }
 
-                                snprintf(
-                                    msg, sizeof(msg),
-                                    "As $n perishes, %s$s %s %s separated from $s body.",
-                                    prefix, noun, part->plural ? "are" : "is");
+                                if (death)
+                                        snprintf(msg, sizeof(msg),
+                                            "%s  You see %s$s %s fall clear.",
+                                            death->room, prefix, noun);
+                                else
+                                        snprintf(msg, sizeof(msg),
+                                            "As $n perishes, %s$s %s %s separated from $s body.",
+                                            prefix, noun, part->plural ? "are" : "is");
+                                message = msg;
                         }
                 }
                 break;
 
         case 8:
-                if (MAKES_CORPSE(ch)
+                if (!death && MAKES_CORPSE(ch)
                 &&  HAS_HEAD(ch)
                 &&  !IS_INORGANIC(ch)
                 &&  IS_SET(ch->body_form, PART_BRAINS))
                 {
                         if (IS_SET(ch->body_form, PART_MANY_HEAD))
-                                strcpy(msg, "One of $n's heads splits apart, revealing a brain.");
+                                message = "One of $n's heads splits apart, revealing a brain.";
                         else
-                                strcpy(msg, "The head of $n splits apart, revealing $s brain.");
+                                message = "The head of $n splits apart, revealing $s brain.";
                 }
                 break;
         }
-        act(msg, ch, NULL, NULL, TO_ROOM);
+        act(message, ch, NULL, NULL, TO_ROOM);
+        death_sound(ch, ch->in_room);
 
-        /* SFX: death cry (same room) */
-        if ( IS_NPC( ch ) && ( !IS_INORGANIC( ch ) ) )
-                sound_mobdeath_room( ch->in_room, 40 );
-
-        if ( IS_NPC( ch ) && ( IS_INORGANIC( ch ) ) )
-                sound_mobdeath_room_key( ch->in_room, "sfx.combat.mobdeath.2", 40 );
-
-        /* Place the already-created part after the death message. */
         if (body_part)
                 obj_to_room(body_part, ch->in_room);
 
-        /* Death cry heard in neighbouring locations */
-        if ( IS_NPC(ch) || CAN_SPEAK(ch) )
+        if (!IS_NPC(ch) && !CAN_SPEAK(ch))
+                return;
+
+        for (door = 0; door < 6; door++)
         {
-                if ( IS_NPC(ch) )
-                        strcpy(msg, "You hear something's death cry.");
-                else
-                        strcpy(msg, "You hear someone's death cry.");
+                EXIT_DATA *passage = ch->in_room->exit[door];
 
-                was_in_room = ch->in_room;
+                if (!passage || !passage->to_room || passage->to_room == ch->in_room)
+                        continue;
 
-                for ( door = 0; door < 6; door++ )
-                {
-                        EXIT_DATA *pexit;
-
-                        if ( (pexit = was_in_room->exit[door])
-                        && pexit->to_room
-                        && pexit->to_room != was_in_room )
-                        {
-                                ch->in_room = pexit->to_room;
-
-                                act( msg, ch, NULL, NULL, TO_ROOM );
-
-                                /* SFX: death cry heard next door too */
-                                if ( IS_NPC(ch) && !IS_INORGANIC(ch) )
-                                        sound_mobdeath_room( ch->in_room, 40 );
-                                else if ( IS_NPC(ch) && IS_INORGANIC(ch) )
-                                        sound_mobdeath_room_key( ch->in_room, "sfx.combat.mobdeath.2", 40 );
-                        }
-                }
-
-                ch->in_room = was_in_room;
+                act_at_room(nearby, ch, NULL, NULL, TO_ROOM, passage->to_room);
+                death_sound(ch, passage->to_room);
         }
 }
 
