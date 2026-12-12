@@ -1239,8 +1239,8 @@ therefore hurt a vampire and receives the normal silver vulnerability bonus.
 Holy attacks are especially effective against vampires. Water-based attacks
 use the vampire's water vulnerability.
 
-A blessed weapon gets the normal anti-undead bonus, but blessing alone does not
-make a mundane weapon magical.
+A blessed weapon can hit a vampire even without silver or magic. The
+usual anti-undead bonuses apply to uncursed weapons other than body parts.
 
 The template supplies spec_vampire.
 
@@ -1705,8 +1705,8 @@ not alter the ghost archetype or classify unrelated attacks as silver.
 
 The combined valid resistance mask is 16777215, covering bits 0 to 23.
 
-Named object-contact attacks now use the selected weapon or shield's
-ITEM_MAGIC, ITEM_SILVER and ITEM_COLD_IRON properties.
+Named attacks use the selected weapon or shield's magical status and
+its own ITEM_SILVER and ITEM_COLD_IRON flags.
 
 Supported weapon paths are backstab/double backstab, circle/second circle,
 thrust, joust, riposte, counterbalance strikes, armed whirlwind, weapon
@@ -2459,22 +2459,37 @@ Extra ITEM_ flags:
    present on an unrelated object. For ordinary players, the property is
    revealed when the object is identified.
 
-Blessed weapons and undead
---------------------------
+Magic and blessed weapons
+-------------------------
 
-ITEM_BLESS has a specific combat effect when present on the actual
-ITEM_WEAPON making an attack against a target satisfying IS_UNDEAD().
+ITEM_MAGIC always makes an item magical. Otherwise DD4 checks the applies
+on that individual item. A sword with +3 hit roll can just be well made.
+Give it +2 strength as well and it counts as magical.
 
-A blessed, non-cursed weapon receives +2 effective hitroll on ordinary
+These applies can come from workmanship or set membership alone.
+
+    APPLY_AC, APPLY_HITROLL, APPLY_DAMROLL, APPLY_BALANCE
+    APPLY_SET_UNCOMMON, APPLY_SET_RARE, APPLY_SET_EPIC, APPLY_SET_LEGENDARY
+    APPLY_STRENGTHEN, APPLY_ENGRAVED, APPLY_SERRATED, APPLY_INSCRIBED
+    APPLY_CRIT, APPLY_SWIFTNESS
+
+Other valid applies count with either a bonus or a penalty. APPLY_NONE
+and zero numeric changes do nothing. A power such as flight counts even
+with a zero modifier. DD4 leaves the saved flags alone. OSTAT shows when
+the applies make an item magical. DETECT MAGIC and IDENTIFY see it too.
+
+An ITEM_WEAPON with ITEM_BLESS gets through RES_NONMAGIC resistance and
+immunity, including the separate mundane_weapon_immunity trait. This
+works against living creatures too. A blessing alone adds neither
+RES_MAGIC nor RES_HOLY. Other defences, materials and phase rules still
+apply. The Bless Weapon spell also adds magical applies of its own.
+
+Against undead, a blessed, non-cursed weapon receives +2 hitroll on ordinary
 one_hit() weapon rolls and +10 percent positive weapon damage, with a
 minimum damage bonus of one point.
 
-Blessing does not make a weapon magical, does not add RES_HOLY, and
-does not bypass RES_NONMAGIC. ITEM_MAGIC, silver, cold iron and ghost
-phase remain independent properties.
-
-An object carrying both ITEM_BLESS and ITEM_CURSED receives no blessing
-combat bonus. Cursed weapons receive no new beneficial undead mechanic.
+A curse or ITEM_BODY_PART cancels those extra bonuses. The weapon can
+still get through nonmagical defences.
 
 The bonus follows the actual attacking weapon. Inventory items, the
 other hand, shields and ITEM_BODY_PART objects do not transfer it.
@@ -16128,8 +16143,8 @@ specials on the zodiac guardians, including Leo and Ursa Major.
 Nemean_lion shares lion anatomy and traits. Its internal
 mundane_weapon_immunity value of 1 blocks contact from an actual mundane
 weapon or shield used to attack. The delivering object decides this.
-Magical weapons, natural BODY_PART weapons, unarmed attacks and spells
-keep their existing damage rules. A sword in the caster's hand does not
+Blessed weapons, magical items, natural BODY_PART weapons, unarmed attacks
+and spells get past this trait. A sword in the caster's hand does not
 make a separate spell a weapon attack. Blocked contacts cannot apply
 weapon-based trauma or serrated damage. The trait appears in MSTAT and
 adds no ACT bit, area field or individual trait override.
@@ -16146,7 +16161,7 @@ Descent to Hell
 Descent to Hell uses 21 new archetypes on existing body species. The
 stone devil is conscious and has a soul. Its mundane_weapon_immunity
 blocks the actual mundane weapon or attacking shield, with the same
-magic, natural-body-weapon, unarmed and spell exceptions as Leo. Its
+blessing, magic, body part, unarmed and spell exceptions as Leo. Its
 wings are ornamental. The scaled demon has no granted wings or flight.
 Ice devil and stomach dragon use anatomical frost and acid breath.
 Killer penguin has teeth and can swim, but cannot fly.

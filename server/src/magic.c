@@ -781,6 +781,13 @@ RESISTANCE_RESULT get_resistance_result(
 RESISTANCE_RESULT get_contact_resistance_result(
     CHAR_DATA *ch, CHAR_DATA *victim, unsigned long int res_types)
 {
+        return get_object_contact_resistance_result(ch, victim, res_types, NULL);
+}
+
+RESISTANCE_RESULT get_object_contact_resistance_result(
+    CHAR_DATA *ch, CHAR_DATA *victim, unsigned long int res_types,
+    const OBJ_DATA *source)
+{
         GHOST_PHASE attacker_phase;
         GHOST_PHASE target_phase;
         RESISTANCE_RESULT result;
@@ -861,6 +868,13 @@ RESISTANCE_RESULT get_contact_resistance_result(
                         phase_material_exception = TRUE;
                 }
         }
+
+        /* A blessed weapon gets through nonmagical defences even if cursed.
+         * Keep the damage kind, material and any other defences intact. */
+        if ((res_types & RES_NONMAGIC) && IS_NPC(victim)
+            && ((victim->immunes | victim->resists) & RES_NONMAGIC)
+            && is_blessed_weapon(source))
+                res_types &= ~(unsigned long int)RES_NONMAGIC;
 
         result = get_resistance_result(victim, res_types);
 
@@ -5191,7 +5205,7 @@ void spell_enchant_weapon(int sn, int level, CHAR_DATA *ch, void *vo)
         }
 
         if (obj->wear_loc != WEAR_NONE || obj->item_type != ITEM_WEAPON
-            || IS_OBJ_STAT(obj, ITEM_MAGIC) || obj->affected)
+            || object_is_magical(obj) || obj->affected)
         {
                 send_to_char("That item cannot be enchanted.\n\r", ch);
                 return;
@@ -6263,7 +6277,8 @@ void spell_identify(int sn, int level, CHAR_DATA *ch, void *vo)
         i = 0;
         for (j = 0, k = 1; j < MAX_BITS; j++, k *= 2)
         {
-                if ((k & obj->extra_flags) && strcmp(extras[j], "?"))
+                if ((k == ITEM_MAGIC ? object_is_magical(obj) : (k & obj->extra_flags))
+                    && strcmp(extras[j], "?"))
                         list[i++] = j;
         }
         if (i)
@@ -9853,7 +9868,7 @@ void spell_enhance_armor(int sn, int level, CHAR_DATA *ch, void *vo)
         }
 
         if (obj->wear_loc != WEAR_NONE || obj->item_type != ITEM_ARMOR
-            || IS_OBJ_STAT(obj, ITEM_MAGIC) || obj->affected)
+            || object_is_magical(obj) || obj->affected)
         {
                 send_to_char("That item cannot be enhanced.\n\r", ch);
                 return;

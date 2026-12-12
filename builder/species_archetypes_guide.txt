@@ -530,6 +530,20 @@ universal guarantee that every script, direct HP change or untyped legacy
 ability has been routed through the typed system. New abilities must use
 the normal damage/effect paths and supply the right categories.
 
+ITEM_MAGIC always wins. Otherwise object_is_magical() in handler.c checks
+the actual item. A sword can gain hit roll through good workmanship. If
+it gives its owner extra strength as well, it counts as magical. AC, hit
+roll, damage roll, balance, all four set markers, strengthening, engraving,
+serration, inscription, crit and swiftness alone don't make an item magical.
+Test the copy you intend to use. Its rolls can differ from the prototype.
+
+Any blessed weapon can get past RES_NONMAGIC resistance and immunity,
+including the separate mundane_weapon_immunity trait. This applies to
+living creatures as well as undead. A curse or body part flag cancels the
+extra anti-undead hit and damage bonuses. The weapon still gets through.
+Blessing alone adds neither magic nor holy damage. A creature's other
+immunities and its phase can still prevent a hit.
+
 Silver and cold iron have their own contact rules. A silver vulnerability
 can both permit contact past ordinary nonmagical immunity and increase
 damage. The silver_bypasses_nonmagic trait can permit silver contact for a
@@ -9215,8 +9229,8 @@ specials on the zodiac guardians, including Leo and Ursa Major.
 Nemean_lion shares lion anatomy and traits. Its internal
 mundane_weapon_immunity value of 1 blocks contact from an actual mundane
 weapon or shield used to attack. The delivering object decides this.
-Magical weapons, natural BODY_PART weapons, unarmed attacks and spells
-keep their existing damage rules. A sword in the caster's hand does not
+Blessed weapons, magical items, natural BODY_PART weapons, unarmed attacks
+and spells get past this trait. A sword in the caster's hand does not
 make a separate spell a weapon attack. Blocked contacts cannot apply
 weapon-based trauma or serrated damage. The trait appears in MSTAT and
 adds no ACT bit, area field or individual trait override.
@@ -9233,7 +9247,7 @@ Descent to Hell
 Descent to Hell uses 21 new archetypes on existing body species. The
 stone devil is conscious and has a soul. Its mundane_weapon_immunity
 blocks the actual mundane weapon or attacking shield, with the same
-magic, natural-body-weapon, unarmed and spell exceptions as Leo. Its
+blessing, magic, body part, unarmed and spell exceptions as Leo. Its
 wings are ornamental. The scaled demon has no granted wings or flight.
 Ice devil and stomach dragon use anatomical frost and acid breath.
 Killer penguin has teeth and can swim, but cannot fly.
@@ -13920,8 +13934,8 @@ normally. No area field, Scribe trait command or individual override exists.
 
 72. mundane_weapon_immunity
     Values: 0 disables; 1 enables. Contact from an actual nonmagical
-    weapon or shield is immune. ITEM_MAGIC and ITEM_BODY_PART sources
-    remain eligible, as do unarmed attacks and independent spell damage.
+    weapon or shield is immune. Magical items, blessed weapons and
+    ITEM_BODY_PART sources get through, as do unarmed attacks and spells.
     Nemean_lion and stone_devil enable this trait. Nemean_lion also
     shares lion's other traits.
     Consumers: mundane_weapon_blocked, object_attack_is_immune and

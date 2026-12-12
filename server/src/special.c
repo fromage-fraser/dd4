@@ -10128,7 +10128,7 @@ static bool rust_equipment(const BOUNDED_POWER_CONTEXT *c, OBJ_DATA *obj)
                 return FALSE;
         /* Reserve before a save or message can re-enter combat. */
         ch->rust_corrosion_cooldown = 1;
-        saved = IS_OBJ_STAT(obj, ITEM_MAGIC) && saves_spell(ch, ch->level, owner);
+        saved = object_is_magical(obj) && saves_spell(ch, ch->level, owner);
         if (!rust_object_unchanged(c, obj, id))
                 return TRUE;
         if (saved)

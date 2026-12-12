@@ -876,22 +876,9 @@ void multi_hit(CHAR_DATA *ch, CHAR_DATA *victim, int dt)
 static bool blessed_weapon_vs_undead(
     OBJ_DATA *weapon, CHAR_DATA *victim)
 {
-        if (!weapon || weapon->deleted || !victim || victim->deleted)
-                return FALSE;
-
-        if (weapon->item_type != ITEM_WEAPON)
-                return FALSE;
-
-        if (IS_OBJ_STAT(weapon, ITEM_BODY_PART))
-                return FALSE;
-
-        if (!IS_OBJ_STAT(weapon, ITEM_BLESS))
-                return FALSE;
-
-        if (IS_OBJ_STAT(weapon, ITEM_CURSED))
-                return FALSE;
-
-        return IS_UNDEAD(victim);
+        return is_blessed_weapon(weapon) && victim && !victim->deleted
+            && !IS_OBJ_STAT(weapon, ITEM_BODY_PART | ITEM_CURSED)
+            && IS_UNDEAD(victim);
 }
 
 /*
@@ -944,8 +931,7 @@ static unsigned long int object_material_types(OBJ_DATA *source)
  * attacking weapon slot may instead supply a selected natural attack type.
  * Other generic unarmed attacks use type zero ("hit").
  *
- * ITEM_MAGIC weapons are magical. Objectless natural attacks and other
- * ordinary attacks without an ITEM_MAGIC weapon are nonmagical.
+ * The weapon's magic flag and its own applies determine its source category.
  */
 static unsigned long int ordinary_attack_resistance_types(int dt,
                                                           OBJ_DATA *weapon)
@@ -1004,7 +990,7 @@ static unsigned long int ordinary_attack_resistance_types(int dt,
                 break;
         }
 
-        if (weapon && IS_OBJ_STAT(weapon, ITEM_MAGIC))
+        if (object_is_magical(weapon))
                 res_types |= RES_MAGIC;
         else
                 res_types |= RES_NONMAGIC;
@@ -1089,7 +1075,7 @@ unsigned long int object_attack_resistance_types(int dt, OBJ_DATA *source)
 
         /* Exactly one source category; materials come from this object. */
         types &= ~(RES_MAGIC | RES_NONMAGIC | RES_COLD_IRON | RES_SILVER);
-        types |= IS_OBJ_STAT(source, ITEM_MAGIC) ? RES_MAGIC : RES_NONMAGIC;
+        types |= object_is_magical(source) ? RES_MAGIC : RES_NONMAGIC;
         types |= object_material_types(source);
 
         return types;
@@ -1101,9 +1087,10 @@ static bool mundane_weapon_blocked(CHAR_DATA *victim, const OBJ_DATA *weapon)
         return victim && weapon && !weapon->deleted
             && (weapon->item_type == ITEM_WEAPON
                 || IS_SET(weapon->wear_flags, ITEM_WEAR_SHIELD))
-            && !IS_OBJ_STAT(weapon, ITEM_MAGIC | ITEM_BODY_PART)
+            && !IS_OBJ_STAT(weapon, ITEM_BODY_PART)
             && creature_trait_value(victim,
-                CREATURE_TRAIT_MUNDANE_WEAPON_IMMUNITY) > 0;
+                CREATURE_TRAIT_MUNDANE_WEAPON_IMMUNITY) > 0
+            && !is_blessed_weapon(weapon) && !object_is_magical(weapon);
 }
 
 /*
@@ -1125,8 +1112,8 @@ bool object_attack_is_immune(CHAR_DATA *ch, CHAR_DATA *victim,
         if (mundane_weapon_blocked(victim, source))
                 return TRUE;
 
-        return get_contact_resistance_result(
-            ch, victim, object_attack_resistance_types(dt, source))
+        return get_object_contact_resistance_result(
+            ch, victim, object_attack_resistance_types(dt, source), source)
             == RES_RESULT_IMMUNE;
 }
 
@@ -2287,8 +2274,8 @@ static void damage_internal(CHAR_DATA *ch,
          */
         if (physical_contact)
         {
-                resistance_result = get_contact_resistance_result(
-                    ch, victim, res_types);
+                resistance_result = get_object_contact_resistance_result(
+                    ch, victim, res_types, contact_weapon);
         }
         else if (dam > 0 && res_types != 0)
         {
@@ -10001,7 +9988,7 @@ void do_stun(CHAR_DATA *ch, char *argument)
          * Resolve once, then adjust the existing success roll once.
          */
         chance = resistance_result_threshold(
-            get_contact_resistance_result(ch, victim, res_types),
+            get_object_contact_resistance_result(ch, victim, res_types, source),
             chance,
             95);
 
