@@ -6601,8 +6601,15 @@ Holy water participates in the general liquid-splash command:
 splash <container> <target>
 ----
 
-`splash` is not specific to holy water. Any current liquid in a carried
-`ITEM_DRINK_CON` can be splashed at another character.
+Players can use `splash` in or out of combat with any liquid in an
+`ITEM_DRINK_CON`. The command looks in inventory first, then equipment
+(including held and wielded items), then the open belt pouch worn at
+`WEAR_POUCH`. For example, `2.vial` selects the second matching vial across
+those locations. The bottle stays where it is.
+
+An `ITEM_CONTAINER` with `ITEM_WEAR_POUCH` can hold drink containers as well
+as potions, pills and paints. Its usual weight limit applies. Players need
+to pack it before combat.
 
 A valid splash consumes up to five units of the liquid, retains the
 container, costs one combat pulse of wait state, and identifies the actual

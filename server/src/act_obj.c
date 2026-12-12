@@ -1371,6 +1371,13 @@ void do_claim(CHAR_DATA *ch, char *argument)
         return;
 }
 
+/* PUT and LODGE use the same rule, even when moving a whole batch. */
+static bool pouch_accepts(const OBJ_DATA *obj)
+{
+        return obj->item_type == ITEM_POTION || obj->item_type == ITEM_PILL
+            || obj->item_type == ITEM_PAINT || obj->item_type == ITEM_DRINK_CON;
+}
+
 void do_put(CHAR_DATA *ch, char *argument)
 {
         OBJ_DATA *container;
@@ -1451,9 +1458,9 @@ void do_put(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
-                if ((IS_SET(container->wear_flags, ITEM_WEAR_POUCH)) && (obj->item_type != ITEM_POTION) && (obj->item_type != ITEM_PILL) && (obj->item_type != ITEM_PAINT))
+                if (IS_SET(container->wear_flags, ITEM_WEAR_POUCH) && !pouch_accepts(obj))
                 {
-                        send_to_char("You can only put potions, pills and paints into your pouch.\n\r", ch);
+                        send_to_char("Your pouch only holds potions, pills, paints and drink containers.\n\r", ch);
                         return;
                 }
 
@@ -1500,10 +1507,7 @@ void do_put(CHAR_DATA *ch, char *argument)
 
                         if ((arg1[3] == '\0' || is_name(&arg1[4], obj->name)) && can_see_obj(ch, obj) && obj->wear_loc == WEAR_NONE && obj != container && can_drop_obj(ch, obj) && ch->level >= obj->level && get_obj_weight(obj) + get_obj_weight(container) <= container->value[0])
                         {
-                                 if (IS_SET(container->wear_flags, ITEM_WEAR_POUCH)
-                                    && obj->item_type != ITEM_POTION
-                                    && obj->item_type != ITEM_PILL
-                                    && obj->item_type != ITEM_PAINT)
+                                if (IS_SET(container->wear_flags, ITEM_WEAR_POUCH) && !pouch_accepts(obj))
                                         continue;
 
                                 if (IS_SET(container->ego_flags, EGO_ITEM_TURRET)
@@ -1657,9 +1661,9 @@ void do_lodge(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
-                if ((IS_SET(container->wear_flags, ITEM_WEAR_POUCH)) && (obj->item_type != ITEM_POTION) && (obj->item_type != ITEM_PILL) && (obj->item_type != ITEM_PAINT))
+                if (IS_SET(container->wear_flags, ITEM_WEAR_POUCH) && !pouch_accepts(obj))
                 {
-                        send_to_char("You can only put potions, pills and paints into your pouch.\n\r", ch);
+                        send_to_char("Your pouch only holds potions, pills, paints and drink containers.\n\r", ch);
                         return;
                 }
 
@@ -1776,10 +1780,7 @@ void do_lodge(CHAR_DATA *ch, char *argument)
                                 if (max_obj_in_obj_level(obj) > ch->level + VAULT_LEVEL_BUFFER)
                                         continue;
 
-                                if (IS_SET(container->wear_flags, ITEM_WEAR_POUCH)
-                                    && obj->item_type != ITEM_POTION
-                                    && obj->item_type != ITEM_PILL
-                                    && obj->item_type != ITEM_PAINT)
+                                if (IS_SET(container->wear_flags, ITEM_WEAR_POUCH) && !pouch_accepts(obj))
                                         continue;
 
                                 if (IS_SET(container->ego_flags, EGO_ITEM_TURRET)
@@ -3368,6 +3369,53 @@ static void liquid_splash_effect(
         }
 }
 
+/* Count matching bottles across all three places so 2.vial works even
+ * when you carry the first vial loose and keep the second in your pouch. */
+static OBJ_DATA *splash_container(CHAR_DATA *ch, char *argument)
+{
+        enum { INVENTORY, EQUIPMENT, POUCH };
+        OBJ_DATA *pouch = get_eq_char(ch, WEAR_POUCH);
+        OBJ_DATA *obj;
+        char name[MAX_INPUT_LENGTH];
+        uint64_t id;
+        bool by_id = parse_target_id(argument, &id);
+        int number = by_id ? 1 : number_argument(argument, name);
+        int count = 0;
+        int place;
+
+        for (place = INVENTORY; place <= POUCH; place++)
+        {
+                if (place == POUCH)
+                {
+                        if (!pouch || pouch->item_type != ITEM_CONTAINER
+                            || IS_SET(pouch->value[1], CONT_CLOSED))
+                                break;
+                        obj = pouch->contains;
+                }
+                else
+                        obj = ch->carrying;
+
+                for (; obj; obj = obj->next_content)
+                {
+                        if (obj->deleted || obj->item_type != ITEM_DRINK_CON)
+                                continue;
+                        if (place == INVENTORY && obj->wear_loc != WEAR_NONE)
+                                continue;
+                        if (place == EQUIPMENT && obj->wear_loc == WEAR_NONE)
+                                continue;
+                        /* As with QUAFF, you can find things in your pouch by feel. */
+                        if (place != POUCH && !can_see_obj(ch, obj))
+                                continue;
+                        if (by_id ? obj->target_id == id : is_name(name, obj->name))
+                        {
+                                if (++count == number)
+                                        return obj;
+                        }
+                }
+        }
+        return NULL;
+}
+
 void do_splash(CHAR_DATA *ch, char *argument)
 {
         OBJ_DATA *obj;
@@ -3397,18 +3445,10 @@ void do_splash(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if (!(obj = get_obj_carry(ch, arg1)))
+        if (!(obj = splash_container(ch, arg1)))
         {
                 send_to_char(
-                    "You are not carrying that container.\n\r",
-                    ch);
-                return;
-        }
-
-        if (obj->item_type != ITEM_DRINK_CON)
-        {
-                send_to_char(
-                    "You can only splash liquid from a drink container.\n\r",
+                    "You don't have a drink container like that handy.\n\r",
                     ch);
                 return;
         }

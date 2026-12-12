@@ -1720,6 +1720,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- SPLASH works in combat with carried, equipped and pouched drinks.
 - Death messages now say "one of" for parts like eyes, fingers and claws.
 - INFAMY shows longer mob names and keeps areas and kill counts lined up.
 - Fixed GMCP module removal and made compiler warnings stop the build.
@@ -6377,20 +6378,16 @@ For information on the VAULT-related commands, please see HELP VAULT.
 
 0 POUCH BELTPOUCH~
 
-The POUCH is your MOST prized possession. The reason is that it is the
-ONLY way that you can use items when in combat.  When fighting, you will
-have no access to anything in your inventory or anything that you pick up
-when in combat, except for what is in your pouch.  The only exception to
-this rule is when you have the AUTOWIELD config option enabled, which will
-wield a weapon that is picked up while in combat (normal class item
-restrictions apply).
+Wear a belt pouch to keep POTIONS, PILLS and PAINTS handy in a fight.
+You can also keep drink containers in it for SPLASH. How much fits depends
+on the weight of the items and the capacity of the pouch.
 
-Your pouch can contain POTIONS, PILLS and PAINTS and is limited in how many
-it can carry.
+PUT items in your pouch before combat starts. You can't pack it during
+a fight. If you forget to pack your holy water, you can still SPLASH it
+straight from your inventory or equipment.
 
-To use items in combat, you must PUT them into your pouch BEFORE you enter
-combat.  You will not be able to add items to your pouch after combat has
-started.
+With AUTOWIELD on, you can also wield a weapon you pick up in combat if
+your class can use it.
 ~
 
 101 'PANTHEONRANK'~
@@ -8736,8 +8733,13 @@ SOAR can still cross NO_RECALL when its other requirements are met.
 0 SPLASH~
 Syntax: splash <<container> <<target>
 
-SPLASH throws some of the liquid from a carried drink container over another
-character.
+You can SPLASH another character in or out of combat. For example, try
+'splash vial anton' to throw holy water from a vial at Anton.
+
+SPLASH looks for drink containers in your inventory first, then among
+your equipment (including held and wielded items), then inside the open
+belt pouch you're wearing. Use 'splash 2.vial anton' to pick the second
+matching vial. You keep the container where it is.
 
 Any liquid may be splashed.  Most liquids currently have no special mechanical
 effect and simply produce the splash action while consuming some of the
@@ -8754,7 +8756,7 @@ A poisoned liquid can poison a suitable living, organic target when splashed.
 Normal poison immunity, resistance and saving effects apply.  Inorganic
 creatures cannot be poisoned by splashing.
 
-See also: DRINK FILL
+See also: DRINK FILL POUCH
 ~
 
 0 PATTERN~
