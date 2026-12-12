@@ -1531,11 +1531,11 @@ black iron cuisses leggings~
 This is a pair of kiln-burnt iron cuisses (thight protectors). They are heavily
 fluted and burnished.~
 #20659
-spear destiny black iron~
+spear destiny cold iron legendary~
 the Spear of Destiny~
-A black iron spear leans against a wall here.~
+A legendary cold iron spear leans against a wall here.~
 ~
-5 16|128|4096|134217728 1|8192
+5 16|128|4096|134217728|4294967296 1|8192
 0~ 0~ 0~ 11~
 5 0 0
 A
@@ -1543,9 +1543,9 @@ A
 A
 18 5
 E
-black iron spear destiny~
-The legendary spear of destiny! You can't imagine how you could have come
-into its possession.~
+cold iron spear destiny legendary~
+The legendary Spear of Destiny is forged from cold iron. You can't imagine
+how you could have come into its possession.~
 #20660
 black iron buckler~
 a black iron buckler~
