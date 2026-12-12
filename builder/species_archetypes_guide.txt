@@ -2,9 +2,9 @@ DRAGON'S DOMAIN
 SPECIES AND ARCHETYPES: A BUILDER'S HOW-TO
 =======================================
 
-Edition: 10 December 2026
-Based on master aba87cd69bc51ae7f000b713e78cf490c21a8178 (PR #1069),
-with the accompanying Arena Bots and Sets review.
+Edition: 12 December 2026
+Based on master 9068b1ad80215cc72a8994048a7d8592b8a906b9 (PR #1078),
+with the accompanying death message changes.
 
 This guide is for a builder who can describe and balance a creature, but
 doesn't spend their day writing C. You can use most of the system through
@@ -414,6 +414,19 @@ The basic presence checks deliberately support older definitions:
 So the absence of PART_HEAD alone doesn't prove headlessness. Use a coherent
 combination of negative restrictions and positive anatomy. A body that is
 deliberately mysterious may need explicit absence flags, not just zero bits.
+
+When a creature drops a claw, the room sees "one of its claws is separated
+from its body". There's still just one claw on the ground. In the death_parts
+table in server/src/fight.c, noun names the drop and one_of supplies the
+plural for that message. The plural switch is for drops like feathers that
+take "are" in the message and "lie" on the ground.
+
+MANY_HEAD also gives you "one of its heads" and the same wording for brains
+and long tongues when present. If your creature has just one of a normally
+paired part, check the singles table in death_part_is_one_of(). Use the
+archetype and vnum 0 for every member, as with a cyclops's eye. Use the
+individual vnum for an exception like the one-handed prisoner. These entries
+only affect the words players see. Keep the part on the creature.
 
 BODY_NO_EYES is not the same as AFF_BLIND. Existing visibility code does not
 simply turn every eyeless creature blind, and an eyeless profile doesn't gain

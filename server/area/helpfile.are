@@ -1720,7 +1720,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
-- Death messages now describe a single fang as one of the creature's fangs.
+- Death messages now say "one of" for parts like eyes, fingers and claws.
 - INFAMY shows longer mob names and keeps areas and kill counts lined up.
 - Fixed GMCP module removal and made compiler warnings stop the build.
 - Clarified immunity messages and fixed builds with GCC 15.
