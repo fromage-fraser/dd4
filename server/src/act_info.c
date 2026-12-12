@@ -895,6 +895,25 @@ void show_char_to_char_0(CHAR_DATA *victim, CHAR_DATA *ch)
         return;
 }
 
+static void report_mob_inspection(CHAR_DATA *ch, CHAR_DATA *victim, int maxhp)
+{
+        char name[MAX_INPUT_LENGTH], body[sizeof(name) + 160];
+        if (!IS_NPC(victim) || !victim->pIndexData || !ch->desc ||
+            !ch->desc->pProtocol || !ch->desc->pProtocol->bGMCP)
+                return;
+        GMCPJSONEscape(name, victim->short_descr, sizeof(name));
+        snprintf(body, sizeof(body),
+#ifndef COLOR_CODE_FIX
+                 "{"
+#endif
+                 "\"owner\":\"mob\",\"vnum\":%d,\"detail\":\"\",\"name\":\"%s\",\"hp\":%d,\"maxhp\":%d"
+#ifndef COLOR_CODE_FIX
+                 "}"
+#endif
+                 , victim->pIndexData->vnum, name, victim->hit, maxhp);
+        GMCPEmit(ch->desc, "Char.Inspection", body);
+}
+
 void show_char_to_char_1(CHAR_DATA *victim, CHAR_DATA *ch)
 {
         OBJ_DATA *obj;
@@ -920,8 +939,10 @@ void show_char_to_char_1(CHAR_DATA *victim, CHAR_DATA *ch)
         else
                 act("You see nothing special about $M.", ch, NULL, victim, TO_CHAR);
 
-        if (effective_max_hit(victim) > 0)
-                percent = (100 * victim->hit) / effective_max_hit(victim);
+        int maxhp = effective_max_hit(victim);
+        report_mob_inspection(ch, victim, maxhp);
+        if (maxhp > 0)
+                percent = (100LL * victim->hit) / maxhp;
         else
                 percent = -1;
 
