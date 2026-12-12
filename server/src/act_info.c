@@ -317,7 +317,7 @@ char *format_obj_to_char(OBJ_DATA *obj, CHAR_DATA *ch, bool fShort)
         if ((IS_AFFECTED(ch, AFF_DETECT_EVIL) || is_affected(ch, gsn_song_of_revelation)) && IS_OBJ_STAT(obj, ITEM_EVIL))
                 strcat(buf, "<88>(Red Aura)<0> ");
 
-        if (IS_AFFECTED(ch, AFF_DETECT_MAGIC) && IS_OBJ_STAT(obj, ITEM_MAGIC))
+        if (IS_AFFECTED(ch, AFF_DETECT_MAGIC) && object_is_magical(obj))
                 strcat(buf, "<27>(Magical)<0> ");
 
         if (can_detect_undead_obj(ch, obj))

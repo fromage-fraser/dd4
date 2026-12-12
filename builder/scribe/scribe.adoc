@@ -2173,9 +2173,8 @@ mobile is explicitly vulnerable to `RES_COLD_IRON`.
 
 Holy water and blessed weapons already recognise it as undead through
 `ACT_UNDEAD`; the holy vulnerability makes holy attacks particularly effective.
-Blessing alone does not make a mundane weapon magical, so a nonmagical blessed
-weapon is still blocked unless it is also silver. Water-based attacks use the
-separate water vulnerability.
+A blessed weapon can hit a vampire even without silver or magic.
+Water-based attacks use the separate water vulnerability.
 
 Vampires regenerate faster than ordinary mobiles.
 
@@ -2647,7 +2646,7 @@ Counterbalance strikes, armed Whirlwind, Smash, weapon Hurl and Decapitate.
 Existing body-part/objectless variants in that named dispatch remain physical
 contacts with their existing skill categories, not equipment-derived silver.
 
-The selected weapon or shield continues to supply material and magic flags.
+The selected weapon or shield supplies its own materials and magical status.
 Joust uses its selected lance; Hurl uses its selected object; Smash uses the
 shield. No inventory scan or primary-weapon guess is introduced. The object
 helpers now receive the attacker as well as the victim so a fully ethereal
@@ -6112,11 +6111,21 @@ its damage category:
 | `suction` | `RES_DRAIN`
 |===
 
-The source category is added separately. A weapon with `ex magic`
-(`ITEM_MAGIC`) produces `RES_MAGIC` ordinary attacks. Other ordinary weapons
-and generic unarmed attacks use `RES_NONMAGIC`. Having numerical `ap` bonuses
-is not the test used here; the object magic flag is. Primary and secondary
-weapons are classified using the actual weapon responsible for each hit.
+`ex magic` (`ITEM_MAGIC`) always makes an item magical. Without that flag,
+DD4 checks the applies on the individual item. For example, a sword with
++3 hit roll can just be well made. Add +2 strength and it counts as magical.
+
+AC, hit roll, damage roll, balance, set membership at any tier, strengthening,
+engraving, serration, inscription, crit and swiftness can all come from
+workmanship alone. Any other valid apply with a bonus or penalty makes
+the item magical. A power such as flight counts even with a zero modifier.
+An empty apply or a zero numeric change has no effect.
+
+Each strike uses the weapon that made it. Magical weapons supply
+`RES_MAGIC`. Other ordinary weapons and generic unarmed attacks supply
+`RES_NONMAGIC`. You don't need to rewrite area files or saved items.
+Detect Magic and Identify show the result. OSTAT keeps the original flags
+visible and tells you when the applies make the difference.
 
 `ex blessed` and `ex cursed` do not automatically change this ordinary attack
 mask into holy or dark damage.
@@ -6126,14 +6135,14 @@ bonus when the actual target satisfies `IS_UNDEAD()`: +2 effective
 hitroll on ordinary `one_hit()` weapon attack rolls and +10 percent
 positive weapon damage, with a minimum bonus of one point.
 
-This bonus does not add `RES_HOLY`, does not set `ITEM_MAGIC`, and does
-not itself bypass `RES_NONMAGIC`. Silver, cold iron, magical status and
-ghost phase continue to resolve independently through their existing
-contact rules.
+Even against living creatures, an `ITEM_WEAPON` with `ex blessed` gets
+past resistance or immunity to `RES_NONMAGIC` and the separate
+`mundane_weapon_immunity` trait. The flag alone adds neither `RES_MAGIC`
+nor `RES_HOLY`. The Bless Weapon spell also adds magical applies.
+Other defences, material bonuses and phase rules still apply.
 
-If an object carries both `ITEM_BLESS` and `ITEM_CURSED`, it receives
-no anti-undead blessing bonus. The cursed flag does not otherwise gain
-a new undead benefit.
+`ITEM_CURSED` and `ITEM_BODY_PART` rule out the extra anti-undead bonuses.
+The blessed weapon can still get through nonmagical defences.
 
 Only the actual attacking ITEM_WEAPON contributes the bonus. A blessed
 weapon elsewhere in inventory or in the other hand does not bless an
@@ -6333,8 +6342,8 @@ materialisation and spell-phase rules remain separate work.
 [[scribe-object-contact]]
 ===== Named weapon and shield contacts
 
-The following attacks use their actual weapon's ITEM_MAGIC,
-ITEM_SILVER and ITEM_COLD_IRON properties:
+The following attacks use the magical status, blessing, silver and cold
+iron properties of the actual weapon.
 
 * weapon backstab and its double-backstab repetition;
 * circle and second circle;
@@ -6355,7 +6364,7 @@ do not borrow material from unrelated equipment.
 
 A named attack keeps its explicitly declared damage kind. Where none is
 declared, a weapon supplies its attack kind and a shield supplies blunt.
-ITEM_MAGIC determines the single magic/nonmagic source category.
+The magic flag and the item's own applies determine its source category.
 Silver and cold iron are additional material categories.
 
 Damage resolves the complete mask once. Matching immunity wins.
@@ -20407,8 +20416,8 @@ specials on the zodiac guardians, including Leo and Ursa Major.
 Nemean_lion shares lion anatomy and traits. Its internal
 mundane_weapon_immunity value of 1 blocks contact from an actual mundane
 weapon or shield used to attack. The delivering object decides this.
-Magical weapons, natural BODY_PART weapons, unarmed attacks and spells
-keep their existing damage rules. A sword in the caster's hand does not
+Blessed weapons, magical items, natural BODY_PART weapons, unarmed attacks
+and spells get past this trait. A sword in the caster's hand does not
 make a separate spell a weapon attack. Blocked contacts cannot apply
 weapon-based trauma or serrated damage. The trait appears in MSTAT and
 adds no ACT bit, area field or individual trait override.
@@ -20425,7 +20434,7 @@ back onto the new species.
 Descent to Hell uses 21 new archetypes on existing body species. The
 stone devil is conscious and has a soul. Its mundane_weapon_immunity
 blocks the actual mundane weapon or attacking shield, with the same
-magic, natural-body-weapon, unarmed and spell exceptions as Leo. Its
+blessing, magic, body part, unarmed and spell exceptions as Leo. Its
 wings are ornamental. The scaled demon has no granted wings or flight.
 Ice devil and stomach dragon use anatomical frost and acid breath.
 Killer penguin has teeth and can swim, but cannot fly.

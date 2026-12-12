@@ -5862,6 +5862,8 @@ bool undead_can_spawn_in_room args((const MOB_INDEX_DATA *index,
 bool can_see args((CHAR_DATA * ch, CHAR_DATA *victim));
 bool can_see_obj args((CHAR_DATA * ch, OBJ_DATA *obj));
 bool can_drop_obj args((CHAR_DATA * ch, OBJ_DATA *obj));
+bool object_is_magical(const OBJ_DATA *obj);
+bool is_blessed_weapon(const OBJ_DATA *obj);
 bool can_craft args((CHAR_DATA * ch));
 bool can_spellcraft args((CHAR_DATA * ch));
 char *item_type_name args((OBJ_DATA * obj));
@@ -5979,6 +5981,9 @@ unsigned long int pc_innate_resists args((CHAR_DATA *ch));
 unsigned long int pc_innate_vulnerabilities args((CHAR_DATA *ch));
 RESISTANCE_RESULT get_resistance_result args((CHAR_DATA * victim, unsigned long int res_types));
 RESISTANCE_RESULT get_contact_resistance_result args((CHAR_DATA *ch, CHAR_DATA *victim, unsigned long int res_types));
+RESISTANCE_RESULT get_object_contact_resistance_result(
+    CHAR_DATA *ch, CHAR_DATA *victim, unsigned long int res_types,
+    const OBJ_DATA *source);
 int apply_resistance_result_to_damage args((int dam, RESISTANCE_RESULT result));
 int apply_resistance_to_damage args((CHAR_DATA * victim, int dam, unsigned long int res_types));
 bool is_immune_to args((CHAR_DATA * victim, unsigned long int dam_type));

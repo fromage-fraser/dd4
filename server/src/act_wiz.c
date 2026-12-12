@@ -1710,6 +1710,9 @@ void do_ostat(CHAR_DATA *ch, char *argument)
                 }
         }
 
+        if (!IS_OBJ_STAT(obj, ITEM_MAGIC) && object_is_magical(obj))
+                strcat(buf1, "This item is magical because of its applies.\n\r");
+
         sprintf(buf, "Wear bits: {W");
         strcat(buf1, buf);
 

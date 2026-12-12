@@ -4524,6 +4524,77 @@ bool can_see_obj( CHAR_DATA *ch, OBJ_DATA *obj )
 }
 
 
+/* A good smith can improve a blade's balance. Giving its owner extra
+ * strength takes magic, even if the blade has no magic flag. */
+static bool has_magical_apply(const AFFECT_DATA *paf)
+{
+        for (; paf; paf = paf->next)
+        {
+                switch (paf->location)
+                {
+                case APPLY_NONE:
+                case APPLY_AC:
+                case APPLY_HITROLL:
+                case APPLY_DAMROLL:
+                case APPLY_BALANCE:
+                case APPLY_SET_UNCOMMON:
+                case APPLY_SET_RARE:
+                case APPLY_SET_EPIC:
+                case APPLY_SET_LEGENDARY:
+                case APPLY_STRENGTHEN:
+                case APPLY_ENGRAVED:
+                case APPLY_SERRATED:
+                case APPLY_INSCRIBED:
+                case APPLY_CRIT:
+                case APPLY_SWIFTNESS:
+                        break;
+
+                /* These grant an effect even with a zero modifier. */
+                case APPLY_SANCTUARY:
+                case APPLY_SNEAK:
+                case APPLY_FLY:
+                case APPLY_INVIS:
+                case APPLY_DETECT_INVIS:
+                case APPLY_DETECT_HIDDEN:
+                case APPLY_FLAMING:
+                case APPLY_PROTECT:
+                case APPLY_PASS_DOOR:
+                case APPLY_GLOBE:
+                case APPLY_BREATHE_WATER:
+                        return TRUE;
+
+                default:
+                        if (paf->location > APPLY_NONE && paf->location <= APPLY_LAST
+                            && paf->modifier != 0)
+                                return TRUE;
+                        break;
+                }
+        }
+        return FALSE;
+}
+
+bool object_is_magical(const OBJ_DATA *obj)
+{
+        if (!obj)
+                return FALSE;
+        if (IS_OBJ_STAT(obj, ITEM_MAGIC))
+                return TRUE;
+
+        /* Match equip_char(). Newer items carry their own rolls. Only
+         * legacy items still use the prototype's applies directly. */
+        if ((!obj->how_created || obj->how_created == CREATED_PRE_DD5)
+            && obj->pIndexData && has_magical_apply(obj->pIndexData->affected))
+                return TRUE;
+
+        return has_magical_apply(obj->affected);
+}
+
+bool is_blessed_weapon(const OBJ_DATA *obj)
+{
+        return obj && !obj->deleted && obj->item_type == ITEM_WEAPON
+            && IS_OBJ_STAT(obj, ITEM_BLESS);
+}
+
 /*
  * True if char can drop obj.
  */

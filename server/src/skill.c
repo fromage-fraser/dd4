@@ -2628,7 +2628,7 @@ void do_forge (CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if (IS_OBJ_STAT(obj, ITEM_MAGIC))
+        if (object_is_magical(obj))
         {
                 send_to_char("The enchanted armour cannot be enhanced.\n\r", ch);
                 return;

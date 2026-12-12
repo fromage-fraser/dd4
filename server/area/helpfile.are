@@ -1720,6 +1720,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Blessed weapons bypass nonmagical defences. Magical bonuses count too.
 - SPLASH works in combat with carried, equipped and pouched drinks.
 - Death messages now say "one of" for parts like eyes, fingers and claws.
 - INFAMY shows longer mob names and keeps areas and kill counts lined up.
@@ -5004,9 +5005,16 @@ This spell renders the target character blind.
 0 'bless weapon'~
 Syntax: cast 'bless weapon' <<weapon>
 
-This spell can be used to add mana and save vs spell bonuses to a
-weapon that has not been previously blessed.  It will also imbue it
-with anti-alignment properties based on the alignment of the caster.
+This spell adds mana and saving throw bonuses to a weapon. It can also
+restrict who can wield it, depending on the caster's alignment.
+
+A blessed weapon gets past resistance and immunity to nonmagical hits,
+even against living creatures. Against undead, it also gets +2 to hit
+and 10% extra damage. A curse or a body part weapon rules out those
+extra bonuses, but the blessing still gets the weapon through.
+
+Blessing alone doesn't turn a hit into holy damage. Other defences still
+apply. See HELP DETECT MAGIC for what makes a weapon magical.
 ~
 
 0 'CALL LIGHTNING'~
@@ -5261,7 +5269,14 @@ This spell enables the caster to detect invisible objects and creatures.
 0 'DETECT MAGIC'~
 Syntax: cast 'detect magic'
 
-This spell enables the caster to detect magical objects.
+This spell lets you see which items are magical. An item marked magic
+always counts. So does one that gives you a power or changes a stat in
+a way that good workmanship alone can't explain.
+
+For example, a well-made sword can improve your hit roll. If it also
+gives you extra strength, it's magical. AC, hit roll, damage roll,
+balance, set membership, strengthening, engraving, serration,
+inscription, critical hits and swiftness alone don't count.
 ~
 
 
@@ -7641,7 +7656,8 @@ Syntax: forge   <<armor>
 
 SHARPEN will increase the deadliness of certain weapons.
 
-FORGE will increase the armor class on most items of armor.
+FORGE improves the armour class of nonmagical armour. Use DETECT MAGIC
+or IDENTIFY to check a piece before you start.
 
 NOTE: Sharpening a weapon or forging armor will cause it to deteriorate
 quicker, hence the life of the weapon is reduced greatly.  The '(Damaged)'
