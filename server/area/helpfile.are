@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 
 {WDecember 2026{x
 - Clerics get Seraphic Mantle and Infernalists get Malefic Immolation.
+- Cast each fire shield by name. All three now show as (Flaming).
 - LODGE works again when the first item in your vault isn't a container.
 - CONSIDER no longer shows body form. It still lists attack parts.
 - The Spear of Destiny now counts as cold iron.
@@ -2312,31 +2313,34 @@ their opponents, and DUAL WIELD weapons that they have POISONED.
 ~
 
 
-0 FIRESHIELD 'SERAPHIC MANTLE' 'MALEFIC IMMOLATION'~
+0 FIRESHIELD~
 Syntax: cast fireshield
-        cast 'seraphic mantle'
-        cast 'malefic immolation'
 
-Fireshield surrounds you with flames. An attacker who hits you in close
-combat normally takes half the damage back as fire. Spells and ranged
-shots don't trigger the flames. Fire defences still help.
+A shield of flame surrounds you, burning anyone who strikes you in
+close combat for half the damage they deal.
 
-Clerics learn Seraphic Mantle. Its sacred flames burn evil attackers 25%
-harder and good attackers 25% less. Undead attackers, including vampires,
-take another 10% of the ordinary shield's damage.
+You can have only one fire shield at a time.
+~
 
-Infernalists learn Malefic Immolation. Black flames rise from your shadow
-and burn good attackers 25% harder and evil attackers 25% less. Clerics,
-Templars and sacred creatures take another 10% of the ordinary amount.
-Druids get no extra penalty for their class.
 
-Neutral attackers get no alignment adjustment. The bonuses add together.
-If Fireshield would return 100 damage, a good Templar takes 135 from
-Malefic Immolation before fire defences.
+0 'SERAPHIC MANTLE'~
+Syntax: cast 'seraphic mantle'
 
-Only one shield can protect you at a time. Flames from equipment or a
-form also prevent a cast. You can keep using 'cast fireshield' to cast
-your class's version.
+A mantle of sacred flame surrounds the Cleric. It burns evil attackers
+more fiercely and good attackers less. The undead take extra damage.
+
+You can have only one fire shield at a time.
+~
+
+
+0 'MALEFIC IMMOLATION'~
+Syntax: cast 'malefic immolation'
+
+Black flames rise from the Infernalist's shadow to lash out at attackers.
+They burn the good more fiercely and the evil less. Clerics, Templars
+and holy creatures are especially vulnerable.
+
+You can have only one fire shield at a time.
 ~
 
 
