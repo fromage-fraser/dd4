@@ -5733,11 +5733,10 @@ swiftness sections show initial and live scores. Dimension and language
 sections show template, individual, prototype and live values. These are
 scalar diagnostics, not XOR removal reports.
 
-Advanced Consider uses live body-form and resistance masks in its existing
-archetype-information block. Its attack-part list also uses the live configured
-mask. It is not the new filtered `Eligible` mask. This is not a promise that
-Consider displays every new
-field for every untemplated mobile.
+For mobs with an archetype, `consider` can show the basic type, vulnerabilities,
+resistances, immunities and attack parts. The attack parts come from the mob’s
+current configuration, before the `Eligible` filter is applied. To see the full
+body form, use `mstat`.
 
 ===== Live resistance commands
 
