@@ -1494,10 +1494,11 @@ static const char *extra_keywords(EXTRA_DESCR_DATA *ed, const char *description)
         return NULL;
 }
 
-static void report_inspection(CHAR_DATA *ch, const char *owner, int vnum, const char *keywords)
+static void report_inspection(CHAR_DATA *ch, OBJ_DATA *obj, int vnum, const char *keywords)
 {
         char key[MAX_INPUT_LENGTH];
-        char body[MAX_INPUT_LENGTH + 96];
+        char name[MAX_INPUT_LENGTH], fields[MAX_INPUT_LENGTH + 192] = "";
+        char body[sizeof(key) + sizeof(fields) + 96];
         size_t n = 0;
         if (!ch->desc || !ch->desc->pProtocol || !ch->desc->pProtocol->bGMCP)
                 return;
@@ -1511,13 +1512,20 @@ static void report_inspection(CHAR_DATA *ch, const char *owner, int vnum, const 
                 key[n++] = ((c >= 'a' && c <= 'z') || (c >= '0' && c <= '9') || c == '-') ? c : '_';
         }
         key[n] = '\0';
+        if (obj)
+        {
+                GMCPJSONEscape(name, obj->short_descr, sizeof(name));
+                snprintf(fields, sizeof(fields),
+                         ",\"name\":\"%s\",\"type\":\"%s\",\"weight\":%d,\"value\":%d,\"level\":%d",
+                         name, item_type_name(obj), obj->weight, obj->cost, obj->level);
+        }
         /* GMCPEmit supplies the braces on COLOR_CODE_FIX builds. */
 #ifdef COLOR_CODE_FIX
-        const char *format = "\"owner\":\"%s\",\"vnum\":%d,\"detail\":\"%s\"";
+        const char *format = "\"owner\":\"%s\",\"vnum\":%d,\"detail\":\"%s\"%s";
 #else
-        const char *format = "{\"owner\":\"%s\",\"vnum\":%d,\"detail\":\"%s\"}";
+        const char *format = "{\"owner\":\"%s\",\"vnum\":%d,\"detail\":\"%s\"%s}";
 #endif
-        snprintf(body, sizeof(body), format, owner, vnum, key);
+        snprintf(body, sizeof(body), format, obj ? "item" : "room", vnum, key, fields);
         GMCPEmit(ch->desc, "Char.Inspection", body);
 }
 
@@ -1526,7 +1534,7 @@ void report_object_inspection(CHAR_DATA *ch, OBJ_DATA *obj, const char *descript
         const char *key = extra_keywords(obj->extra_descr, description);
         if (!key)
                 key = extra_keywords(obj->pIndexData->extra_descr, description);
-        report_inspection(ch, "item", obj->pIndexData->vnum, key);
+        report_inspection(ch, obj, obj->pIndexData->vnum, key);
 }
 
 void do_look(CHAR_DATA *ch, char *argument)
@@ -1731,7 +1739,7 @@ void do_look(CHAR_DATA *ch, char *argument)
         pdesc = get_extra_descr(arg1, ch->in_room->extra_descr);
         if (pdesc)
         {
-                report_inspection(ch, "room", ch->in_room->vnum, extra_keywords(ch->in_room->extra_descr, pdesc));
+                report_inspection(ch, NULL, ch->in_room->vnum, extra_keywords(ch->in_room->extra_descr, pdesc));
                 send_to_char(pdesc, ch);
                 return;
         }
