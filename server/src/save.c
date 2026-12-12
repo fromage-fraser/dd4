@@ -1456,6 +1456,27 @@ void fread_char(CHAR_DATA *ch, FILE *fp)
          */
         migrate_form_affect_sources(ch);
 
+        /* Read the entire player first. Class and skills can appear in either order. */
+        {
+                int shield = class_fireshield(ch, gsn_fireshield);
+                /* A later potion can still give an ordinary timed Fireshield. */
+                if (shield != gsn_fireshield && ch->pcdata->learned[gsn_fireshield] > 0)
+                {
+                        AFFECT_DATA *paf;
+                        int *learned = ch->pcdata->learned;
+
+                        learned[shield] = UMAX(learned[shield], learned[gsn_fireshield]);
+                        learned[gsn_fireshield] = 0;
+                        for (paf = ch->affected; paf; paf = paf->next)
+                        {
+                                if (!paf->deleted && paf->type == gsn_fireshield
+                                &&  paf->source_type == AFFECT_SOURCE_NONE
+                                &&  paf->duration >= 0 && paf->bitvector == AFF_FLAMING)
+                                        paf->type = shield;
+                        }
+                }
+        }
+
         /* A live creature grip cannot survive logout or a server restart. */
         release_creature_grips(ch);
 

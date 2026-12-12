@@ -7813,7 +7813,7 @@ void do_brew(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if ((sn = skill_lookup(arg)) < 0)
+        if ((sn = class_fireshield(ch, skill_lookup(arg))) < 0)
         {
                 send_to_char("You don't know any spells by that name.\n\r", ch);
                 return;
@@ -7896,7 +7896,7 @@ void do_scribe(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if ((sn = skill_lookup(arg)) < 0)
+        if ((sn = class_fireshield(ch, skill_lookup(arg))) < 0)
         {
                 send_to_char("You don't know any spells by that name.\n\r", ch);
                 return;

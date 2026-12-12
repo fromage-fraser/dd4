@@ -433,7 +433,9 @@ static bool spell_status_already_present(
         if (!victim || sn < 0 || !bit)
                 return FALSE;
 
-        if (!is_affected_source(
+        /* Any source of flame already protects this character. */
+        if (!(bit == AFF_FLAMING && active_fireshield(victim) >= 0)
+        &&  !is_affected_source(
                 victim,
                 sn,
                 AFFECT_SOURCE_NONE,
@@ -480,9 +482,11 @@ static bool self_cast_already_affected(CHAR_DATA *ch, int sn)
         if (spell == spell_prayer)
                 return FALSE;
 
+        if (spell == spell_fireshield)
+                return active_fireshield(ch) >= 0;
+
         if (spell == spell_detect_hidden
         ||  spell == spell_detect_invis
-        ||  spell == spell_fireshield
         ||  spell == spell_fly
         ||  spell == spell_infravision
         ||  spell == spell_invis
@@ -1315,7 +1319,7 @@ static void do_cast_activation(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        sn = skill_lookup(arg1);
+        sn = class_fireshield(ch, skill_lookup(arg1));
 
         /*
                 Added below 23/09/18 to stop crashes caused by fake spellcasting
@@ -1523,8 +1527,10 @@ static void do_cast_activation(CHAR_DATA *ch, char *argument)
 
                 if (self_cast_already_affected(ch, sn))
                 {
+                        int active = skill_table[sn].spell_fun == spell_fireshield
+                                   ? active_fireshield(ch) : sn;
                         sprintf(buf, "<193>You are already affected by '%s'.<0>\n\r",
-                                skill_table[sn].name);
+                                skill_table[active].name);
                         send_to_char(buf, ch);
                         sound_spell_sfx_delay( ch, sn, "wearoff", 2 );
                         return;
@@ -1583,7 +1589,7 @@ static void do_cast_activation(CHAR_DATA *ch, char *argument)
 
         WAIT_STATE(ch, skill_table[sn].beats);
 
-        if (!IS_NPC(ch) && ch->level <= LEVEL_HERO && number_percent() > (65 + (ch->pcdata->learned[sn] / 3)) && ((sn = skill_lookup(arg1)) >= 0) && ch->pcdata->learned[sn] > 0)
+        if (!IS_NPC(ch) && ch->level <= LEVEL_HERO && number_percent() > (65 + (ch->pcdata->learned[sn] / 3)) && ch->pcdata->learned[sn] > 0)
         {
                 if (!undead_helpful && (skill_table[sn].target == TAR_CHAR_OFFENSIVE
                 ||  skill_table[sn].target == TAR_CHAR_OFFENSIVE_SINGLE
@@ -4374,18 +4380,21 @@ static void apply_dispel_magic(int sn, int level, CHAR_DATA *ch, void *vo)
                                     "You feel a strange sensation.\n\r",
                                     victim);
 
-                                send_to_char(
-                                    skill_table[paf->type].msg_off,
-                                    victim);
+                                if (!fireshield_fades(victim, paf->type))
+                                {
+                                        send_to_char(
+                                            skill_table[paf->type].msg_off,
+                                            victim);
 
-                                send_to_char("\n\r", victim);
+                                        send_to_char("\n\r", victim);
 
-                                act(
-                                    "$n is no longer affected by '$t'.",
-                                    victim,
-                                    skill_table[paf->type].name,
-                                    NULL,
-                                    TO_ROOM);
+                                        act(
+                                            "$n is no longer affected by '$t'.",
+                                            victim,
+                                            skill_table[paf->type].name,
+                                            NULL,
+                                            TO_ROOM);
+                                }
 
                                 affect_strip(victim, paf->type);
                                 break;
@@ -4438,18 +4447,21 @@ static void apply_dispel_magic(int sn, int level, CHAR_DATA *ch, void *vo)
                 if (!saves_spell(ch, level, victim)
                 ||  IS_IMMORTAL(ch))
                 {
-                        send_to_char(
-                            skill_table[paf->type].msg_off,
-                            victim);
+                        if (!fireshield_fades(victim, paf->type))
+                        {
+                                send_to_char(
+                                    skill_table[paf->type].msg_off,
+                                    victim);
 
-                        send_to_char("\n\r", victim);
+                                send_to_char("\n\r", victim);
 
-                        act(
-                            "$n is no longer affected by '$t'.",
-                            victim,
-                            skill_table[paf->type].name,
-                            NULL,
-                            TO_ROOM);
+                                act(
+                                    "$n is no longer affected by '$t'.",
+                                    victim,
+                                    skill_table[paf->type].name,
+                                    NULL,
+                                    TO_ROOM);
+                        }
 
                         affect_strip(victim, paf->type);
                         return;
@@ -5410,20 +5422,82 @@ void spell_fireball(int sn, int level, CHAR_DATA *ch, void *vo)
                 damage(ch, victim, dam, sn, FALSE);
 }
 
+/* Old aliases and saved spells follow the class that actually learned them. */
+int class_fireshield(CHAR_DATA *ch, int sn)
+{
+        if (sn != gsn_fireshield || IS_NPC(ch))
+                return sn;
+
+        if (ch->sub_class == SUB_CLASS_INFERNALIST)
+                return gsn_malefic_immolation;
+
+        if (ch->class == CLASS_CLERIC && ch->sub_class == SUB_CLASS_NONE)
+                return gsn_seraphic_mantle;
+
+        return sn;
+}
+
+/*
+ * There is one flame shield. A later equipment or form provider stays
+ * attached to its source so it can take over when the cast spell ends.
+ */
+int active_fireshield(CHAR_DATA *ch)
+{
+        AFFECT_DATA *paf;
+
+        if (!IS_AFFECTED(ch, AFF_FLAMING))
+                return -1;
+
+        for (paf = ch->affected; paf; paf = paf->next)
+        {
+                if (paf->deleted || !(paf->bitvector & AFF_FLAMING))
+                        continue;
+                if (paf->type == gsn_seraphic_mantle || paf->type == gsn_malefic_immolation)
+                        return paf->type;
+        }
+
+        return gsn_fireshield;
+}
+
+bool fireshield_provider_hidden(CHAR_DATA *ch, AFFECT_DATA *paf)
+{
+        return paf->type == gsn_fireshield
+            && paf->source_type != AFFECT_SOURCE_NONE
+            && active_fireshield(ch) != gsn_fireshield;
+}
+
+const char *affect_status_name(CHAR_DATA *ch, AFFECT_DATA *paf)
+{
+        if (paf->type == gsn_seraphic_mantle || paf->type == gsn_malefic_immolation)
+                return skill_table[paf->type].name;
+
+        return affect_bit_name_nice(affect_effective_bits(ch, paf));
+}
+
+bool fireshield_fades(CHAR_DATA *ch, int sn)
+{
+        const char *room;
+
+        if (sn == gsn_seraphic_mantle)
+                room = "<203>The sacred flames around $n rise and fade.<0>";
+        else if (sn == gsn_malefic_immolation)
+                room = "<88>The flames surrounding $n slither back into $s shadow.<0>";
+        else
+                return FALSE;
+
+        send_to_char(skill_table[sn].msg_off, ch);
+        send_to_char("\n\r", ch);
+        act(room, ch, NULL, NULL, TO_ROOM);
+        return TRUE;
+}
+
 void spell_fireshield(int sn, int level, CHAR_DATA *ch, void *vo)
 {
         AFFECT_DATA af;
         CHAR_DATA *victim = (CHAR_DATA *)vo;
 
-        if (spell_status_already_present(
-                ch,
-                victim,
-                sn,
-                AFF_FLAMING,
-                TRUE))
-        {
+        if (spell_status_already_present(ch, victim, sn, AFF_FLAMING, TRUE))
                 return;
-        }
 
         af.type = sn;
         af.duration = number_fuzzy(level / 12);
@@ -5432,9 +5506,21 @@ void spell_fireshield(int sn, int level, CHAR_DATA *ch, void *vo)
         af.bitvector = AFF_FLAMING;
         affect_to_char(victim, &af);
 
-        send_to_char("<196>A flaming aura forms around you!<0>\n\r", victim);
-        act("<196>The air around $n's form bursts into flame!<0>", victim, NULL, NULL, TO_ROOM);
-        return;
+        if (sn == gsn_seraphic_mantle)
+        {
+                send_to_char("<203>A mantle of sacred flame descends upon you.<0>\n\r", victim);
+                act("<203>$c is wreathed in the sacred flames of the seraphim.<0>", victim, NULL, NULL, TO_ROOM);
+        }
+        else if (sn == gsn_malefic_immolation)
+        {
+                send_to_char("<88>Your shadow ignites, and writhing tendrils of black flame coil about your flesh.<0>\n\r", victim);
+                act("<88>$c's shadow erupts into black flames that hungrily envelop $m.<0>", victim, NULL, NULL, TO_ROOM);
+        }
+        else
+        {
+                send_to_char("<196>A flaming aura forms around you!<0>\n\r", victim);
+                act("<196>The air around $n's form bursts into flame!<0>", victim, NULL, NULL, TO_ROOM);
+        }
 }
 
 void spell_flamestrike(int sn, int level, CHAR_DATA *ch, void *vo)

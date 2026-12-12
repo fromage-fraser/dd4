@@ -1913,6 +1913,74 @@ void death_penalty(CHAR_DATA *ch, CHAR_DATA *victim)
         }
 }
 
+static bool sacred_attacker(CHAR_DATA *ch)
+{
+        if (IS_NPC(ch))
+        {
+                int kind = creature_trait_value(ch, CREATURE_TRAIT_SACRED);
+                return kind == SACRED_ALWAYS || (kind == SACRED_IF_GOOD && IS_GOOD(ch));
+        }
+
+        return ch->class == CLASS_CLERIC
+            && (ch->sub_class == SUB_CLASS_NONE || ch->sub_class == SUB_CLASS_TEMPLAR);
+}
+
+static int fireshield_damage(int shield, CHAR_DATA *attacker, int dam)
+{
+        int base = dam / 2;
+        int percent = 100;
+
+        if (shield == gsn_seraphic_mantle)
+        {
+                if (IS_EVIL(attacker))
+                        percent += 25;
+                else if (IS_GOOD(attacker))
+                        percent -= 25;
+
+                if (IS_UNDEAD(attacker))
+                        percent += 10;
+        }
+        else if (shield == gsn_malefic_immolation)
+        {
+                if (IS_GOOD(attacker))
+                        percent += 25;
+                else if (IS_EVIL(attacker))
+                        percent -= 25;
+
+                if (sacred_attacker(attacker))
+                        percent += 10;
+        }
+
+        return (int)((int64_t)base * percent / 100);
+}
+
+static void fireshield_message(CHAR_DATA *owner, CHAR_DATA *attacker, int shield, int dam)
+{
+        if (dam > 0 && shield == gsn_seraphic_mantle)
+        {
+                act("<203>Your seraphic mantle sears your assailant with divine fire!<0>",
+                    owner, NULL, attacker, TO_CHAR);
+                act("<203>$c's seraphic mantle sears you with divine fire!<0>",
+                    owner, NULL, attacker, TO_VICT);
+                act("<203>Sacred flames leap from $n's mantle and sear $N!<0>",
+                    owner, NULL, attacker, TO_NOTVICT);
+        }
+        else if (dam > 0 && shield == gsn_malefic_immolation)
+        {
+                act("<88>Your malefic flames lash out at your assailant!<0>",
+                    owner, NULL, attacker, TO_CHAR);
+                act("<88>$c's malefic flames leap forth and sear your flesh!<0>",
+                    owner, NULL, attacker, TO_VICT);
+                act("<88>$c's malefic flames lash out, engulfing $N in a brief inferno!<0>",
+                    owner, NULL, attacker, TO_NOTVICT);
+        }
+        else
+        {
+                /* A shield that did no damage still uses the usual miss message. */
+                dam_message(owner, attacker, dam, shield, FALSE, FALSE, RES_RESULT_NORMAL);
+        }
+}
+
 void damage(CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, bool poison)
 {
         damage_with_firebrand_component(ch, victim, dam, dt, poison, NULL, NULL);
@@ -2682,7 +2750,8 @@ static void damage_internal(CHAR_DATA *ch,
         /* Fireshield */
         if (!forced_fall && IS_AFFECTED(victim, AFF_FLAMING) && dam > 0 && (dt >= TYPE_HIT || !IS_SPELL(dt)) && dt != gsn_shoot && dt != gsn_kiai && dt != gsn_chant_of_pain && ch != victim)
         {
-                int firedam = dam / 2;
+                int shield = active_fireshield(victim);
+                int firedam = fireshield_damage(shield, ch, dam);
 
                 if (has_elemental_resistance(ch, gsn_resist_heat))
                         firedam *= 0.8;
@@ -2701,14 +2770,7 @@ static void damage_internal(CHAR_DATA *ch,
                             ch, firedam, RES_FIRE);
                 }
 
-                dam_message(
-                    victim,
-                    ch,
-                    firedam,
-                    gsn_fireshield,
-                    FALSE,
-                    FALSE,
-                    RES_RESULT_NORMAL);
+                fireshield_message(victim, ch, shield, firedam);
                 retaliation_hit_before = ch->hit;
                 ch->hit -= firedam;
 

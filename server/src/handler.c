@@ -1436,6 +1436,13 @@ void affect_remove( CHAR_DATA *ch, AFFECT_DATA *paf )
 }
 
 
+/* Generic Fireshield checks include its class spells. Named queries stay exact. */
+static bool matches_affect_type(const AFFECT_DATA *paf, int sn)
+{
+        return paf->type == sn || (sn == gsn_fireshield
+            && (paf->type == gsn_seraphic_mantle || paf->type == gsn_malefic_immolation));
+}
+
 void affect_strip( CHAR_DATA *ch, int sn )
 {
         AFFECT_DATA *paf;
@@ -1450,7 +1457,7 @@ void affect_strip( CHAR_DATA *ch, int sn )
                  * Form- and object-owned affects must be removed by their
                  * owning source.
                  */
-                if (paf->type == sn
+                if (matches_affect_type(paf, sn)
                 && (paf->source_type == AFFECT_SOURCE_NONE
                     /* Physical gas uses the ordinary paralysis cures. */
                     || (sn == gsn_paralysis && paf->duration >= 0
@@ -1495,7 +1502,7 @@ bool is_affected( CHAR_DATA *ch, int sn )
                 if ( paf->deleted )
                         continue;
 
-                if ( paf->type == sn )
+                if ( matches_affect_type(paf, sn) )
                         return TRUE;
         }
 
@@ -1645,7 +1652,7 @@ bool is_affected_source(CHAR_DATA *ch, int sn,
                 if (paf->deleted)
                         continue;
 
-                if (paf->type == sn
+                if (matches_affect_type(paf, sn)
                 &&  paf->source_type == source_type
                 &&  paf->source_id == source_id)
                 {

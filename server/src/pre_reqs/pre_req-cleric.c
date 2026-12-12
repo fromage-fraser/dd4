@@ -157,9 +157,9 @@
 {&gsn_mass_sanctuary,           &gsn_cleric_base,       60,     PRE_CLERIC},
 {&gsn_mass_sanctuary,           &gsn_sanctuary,         90,     PRE_CLERIC},
 
-{&gsn_fireshield,               &gsn_group_protection,  90,     PRE_CLERIC},
-{&gsn_fireshield,               &gsn_cleric_base,       60,     PRE_CLERIC},
-{&gsn_fireshield,               &gsn_flamestrike,       75,     PRE_CLERIC},
+{&gsn_seraphic_mantle,          &gsn_group_protection,  90,     PRE_CLERIC},
+{&gsn_seraphic_mantle,          &gsn_cleric_base,       60,     PRE_CLERIC},
+{&gsn_seraphic_mantle,          &gsn_flamestrike,       75,     PRE_CLERIC},
 
 {&gsn_globe,                    &gsn_group_protection,  100,    PRE_CLERIC},
 {&gsn_globe,                    &gsn_cleric_base,       60,     PRE_CLERIC},

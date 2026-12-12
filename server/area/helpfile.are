@@ -1720,6 +1720,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Clerics get Seraphic Mantle and Infernalists get Malefic Immolation.
 - LODGE works again when the first item in your vault isn't a container.
 - CONSIDER no longer shows body form. It still lists attack parts.
 - The Spear of Destiny now counts as cold iron.
@@ -2311,12 +2312,31 @@ their opponents, and DUAL WIELD weapons that they have POISONED.
 ~
 
 
-0 FIRESHIELD~
+0 FIRESHIELD 'SERAPHIC MANTLE' 'MALEFIC IMMOLATION'~
 Syntax: cast fireshield
+        cast 'seraphic mantle'
+        cast 'malefic immolation'
 
-Surround yourself with a protective shield of flame.  Any opponent close
-enough to inflict damage upon you will receive half of that damage back
-themselves due to the intense heat of the fire!
+Fireshield surrounds you with flames. An attacker who hits you in close
+combat normally takes half the damage back as fire. Spells and ranged
+shots don't trigger the flames. Fire defences still help.
+
+Clerics learn Seraphic Mantle. Its sacred flames burn evil attackers 25%
+harder and good attackers 25% less. Undead attackers, including vampires,
+take another 10% of the ordinary shield's damage.
+
+Infernalists learn Malefic Immolation. Black flames rise from your shadow
+and burn good attackers 25% harder and evil attackers 25% less. Clerics,
+Templars and sacred creatures take another 10% of the ordinary amount.
+Druids get no extra penalty for their class.
+
+Neutral attackers get no alignment adjustment. The bonuses add together.
+If Fireshield would return 100 damage, a good Templar takes 135 from
+Malefic Immolation before fire defences.
+
+Only one shield can protect you at a time. Flames from equipment or a
+form also prevent a cast. You can keep using 'cast fireshield' to cast
+your class's version.
 ~
 
 
@@ -7766,7 +7786,7 @@ learn these skills above level 30:
 dispel magic            mass heal               brew
 bless weapon            mass sanctuary          wrath of god
 complete healing        power heal              mass power heal
-fireshield              prayer                  globe of invulnerability
+seraphic mantle         prayer                  globe of invulnerability
 resist lightning        freedom                 resist cold
 resist heat             regenerate
 
@@ -8135,7 +8155,7 @@ Infernalist skills and spells{x
 
 steal strength          abyssal hand            globe of invulnerability
 steal soul              demon flames            infernal fury
-fireshield              detect good             summon demon
+malefic immolation      detect good             summon demon
 dark ritual             second attack           third spell
 hellfire                chaos blast             detect evil
 possession              release                 resist heat

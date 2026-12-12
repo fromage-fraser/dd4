@@ -5233,10 +5233,20 @@ vulnerabilities as well. Decapitate, Assassinate's level-based threshold and
 shield Hurl's daze threshold also consult these traits through their existing
 material helper; do not apply another separate PC multiplier at those sites.
 
-Fireshield retaliation is a separate direct-HP path. Its damage against a PC
-attacker explicitly applies the innate fire response once, after the existing
-Resist Heat adjustment. The NPC retaliation path and remaining Fireshield
-processing are unchanged.
+Fireshield, Seraphic Mantle and Malefic Immolation share one shield.
+Use `flaming` for ordinary built-in Fireshield. For an item that casts a
+specific spell, use `fireshield`, `seraphic mantle` or `malefic immolation`.
+There are no extra area flags. Equipment and forms also block a second cast.
+
+The shield returns half the damage from a qualifying hit. Seraphic Mantle
+adds 25% against evil attackers and subtracts 25% against good ones.
+Malefic Immolation reverses that. Neutral attackers get no alignment
+adjustment. Add 10% of the original retaliation once for undead attacking
+a mantle or for Clerics, Templars and sacred mobs attacking immolation.
+The `sacred` trait is set in the archetype. Druids get no class penalty.
+
+The flames take hit points directly. Apply Resist Heat and then the
+attacker's innate fire response as for ordinary Fireshield.
 
 
 

@@ -721,7 +721,15 @@ void show_char_to_char_0(CHAR_DATA *victim, CHAR_DATA *ch)
                 strcat(buf, "<243>(Silvery Glow)<0> ");
 
         if (IS_AFFECTED(victim, AFF_FLAMING))
-                strcat(buf, "<196>(Flaming)<0> ");
+        {
+                int shield = active_fireshield(victim);
+                if (shield == gsn_seraphic_mantle)
+                        strcat(buf, "<203>(Seraphic Mantle)<0> ");
+                else if (shield == gsn_malefic_immolation)
+                        strcat(buf, "<88>(Malefic Immolation)<0> ");
+                else
+                        strcat(buf, "<196>(Flaming)<0> ");
+        }
 
         if (IS_AFFECTED(victim, AFF_GLOBE) && (victim->sub_class == SUB_CLASS_INFERNALIST))
                 strcat(buf, "<166>(Globed)<0> ");
@@ -938,6 +946,14 @@ void show_char_to_char_1(CHAR_DATA *victim, CHAR_DATA *ch)
                 send_to_char(victim->description, ch);
         else
                 act("You see nothing special about $M.", ch, NULL, victim, TO_CHAR);
+
+        int shield = active_fireshield(victim);
+        if (shield == gsn_seraphic_mantle)
+                act("<203>$c is wreathed in the sacred flames of the seraphim.<0>",
+                    victim, NULL, ch, TO_VICT);
+        else if (shield == gsn_malefic_immolation)
+                act("<88>$c is wreathed in malevolent black flames.<0>",
+                    victim, NULL, ch, TO_VICT);
 
         int maxhp = effective_max_hit(victim);
         report_mob_inspection(ch, victim, maxhp);
@@ -2758,7 +2774,7 @@ void do_affects(CHAR_DATA *ch, char *argument)
         {
                 for (paf = ch->affected; paf; paf = paf->next)
                 {
-                        if (paf->deleted)
+                        if (paf->deleted || fireshield_provider_hidden(ch, paf))
                                 continue;
 
                         if (!printed)
@@ -2767,12 +2783,14 @@ void do_affects(CHAR_DATA *ch, char *argument)
                                 printed = TRUE;
                         }
 
-                        sprintf(
-                                buf,
-                                "{W%-25s{x%s",
-                                skill_table[paf->type].name,
+                        const char *colour = "{W";
+                        if (paf->type == gsn_seraphic_mantle)
+                                colour = "<203>";
+                        else if (paf->type == gsn_malefic_immolation)
+                                colour = "<88>";
+                        sprintf(buf, "%s%-25s{x%s", colour, skill_table[paf->type].name,
                                 affect_source_display_suffix(paf));
-                                strcat(buf1, buf);
+                        strcat(buf1, buf);
 
                         if (ch->level >= 20)
                         {
@@ -2783,12 +2801,10 @@ void do_affects(CHAR_DATA *ch, char *argument)
                                                 paf->modifier);
                                         strcat(buf1, buf);
                                 }
-                                else if (paf->bitvector && paf->bitvector == AFF_DAZED && paf->bitvector == AFF_PRONE)
-                                {
-                                        sprintf(buf, " ");
-                                        strcat(buf1, buf);
-                                }
-                                else if (paf->bitvector && paf->bitvector != AFF_HIDE && paf->bitvector != AFF_SNEAK && paf->bitvector != AFF_DAZED && paf->bitvector != AFF_PRONE)
+                                else if (paf->bitvector && paf->bitvector != AFF_HIDE
+                                    && paf->bitvector != AFF_SNEAK && paf->bitvector != AFF_DAZED
+                                    && paf->bitvector != AFF_PRONE && paf->type != gsn_seraphic_mantle
+                                    && paf->type != gsn_malefic_immolation)
                                 {
                                         sprintf(buf, " gives you {G%s{x",
                                                 affect_bit_name_nice(paf->bitvector));
@@ -4428,7 +4444,7 @@ void do_advice(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        sn = skill_lookup(argument);
+        sn = class_fireshield(ch, skill_lookup(argument));
 
         if (sn < 0)
         {
@@ -4601,7 +4617,7 @@ void do_practice(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        sn = skill_lookup(argument);
+        sn = class_fireshield(ch, skill_lookup(argument));
 
         if (sn < 0)
         {

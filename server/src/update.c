@@ -2675,8 +2675,11 @@ void char_update(void)
                                 if (paf->type > 0 && skill_table[paf->type].msg_off)
                                 {
                                         sound_spell_sfx( ch, paf->type, "wearoff" );
-                                        send_to_char(skill_table[paf->type].msg_off, ch);
-                                        send_to_char("\n\r", ch);
+                                        if (!fireshield_fades(ch, paf->type))
+                                        {
+                                                send_to_char(skill_table[paf->type].msg_off, ch);
+                                                send_to_char("\n\r", ch);
+                                        }
                                 }
                         }
 
@@ -4375,6 +4378,8 @@ void msdp_update(void)
                         for (paf = d->character->affected; paf; paf = paf->next)
                         {
                                 char skill_buf[MAX_STRING_LENGTH];
+                                if (paf->deleted || fireshield_provider_hidden(d->character, paf))
+                                        continue;
                                 sprintf(skill_buf, "%c%s%c%d",
                                         (char)MSDP_VAR, skill_table[paf->type].name,
                                         (char)MSDP_VAL, paf->duration);
@@ -4978,6 +4983,8 @@ void gmcp_update(void)
                         buf2[0] = '\0';
                         for (paf = d->character->affected; paf; paf = paf->next)
                         {
+                                if (paf->deleted || fireshield_provider_hidden(d->character, paf))
+                                        continue;
 
 #ifndef COLOR_CODE_FIX
 
@@ -4987,8 +4994,7 @@ void gmcp_update(void)
                                         {
                                                 sprintf(buf, "[ { \"name\": \"%s\", \"gives\": \"%s\", \"modifies\": \"%s\", \"mod_amount\": \"%d\", \"duration\": \"%d\" }",
                                                         skill_table[paf->type].name,
-                                                        affect_bit_name_nice(
-                                                            affect_effective_bits(d->character, paf)),
+                                                        affect_status_name(d->character, paf),
                                                         affect_loc_name(paf->location),
                                                         paf->modifier,
                                                         paf->duration);
@@ -4997,8 +5003,7 @@ void gmcp_update(void)
                                         {
                                                 sprintf(buf2, ", { \"name\": \"%s\", \"gives\": \"%s\", \"modifies\": \"%s\", \"mod_amount\": \"%d\", \"duration\": \"%d\" }",
                                                         skill_table[paf->type].name,
-                                                        affect_bit_name_nice(
-                                                            affect_effective_bits(d->character, paf)),
+                                                        affect_status_name(d->character, paf),
                                                         affect_loc_name(paf->location),
                                                         paf->modifier,
                                                         paf->duration);

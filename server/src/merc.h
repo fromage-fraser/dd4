@@ -424,9 +424,9 @@ bool has_tranquility(CHAR_DATA *ch);
 #define LEVEL_IMMORTAL L_BUI
 #define LEVEL_HERO (LEVEL_IMMORTAL - 1)
 
-#define MAX_SKILL 637           /* Includes the internal native-power conditions. */
+#define MAX_SKILL 639           /* Includes both class versions of Fireshield. */
 #define MAX_PRE_REQ 1612        /* Includes both Restoration learning paths. */
-#define MAX_SPELL_GROUP 483     /* Restoration belongs to Healing and Curative. */
+#define MAX_SPELL_GROUP 485     /* All three fire shields use Major Protective Magiks. */
 #define MAX_PREREQ_CHAIN_DEPTH 6 /* Maximum depth for prerequisite chain display */
 #define MAX_GROUPS 62            /* Includes the Illusion group boundary. */
 #define MAX_FORM_SKILL 74        /* 73 + 1 for 'swallow' | for form skill table */
@@ -4057,6 +4057,8 @@ extern int gsn_detect_invis;
 extern int gsn_detect_sneak;
 extern int gsn_entrapment;
 extern int gsn_fireshield;
+extern int gsn_seraphic_mantle;
+extern int gsn_malefic_immolation;
 extern int gsn_fly;
 extern int gsn_infravision;
 extern int gsn_intimidate;
@@ -5314,6 +5316,11 @@ DECLARE_SPELL_FUN(spell_faerie_fog);
 DECLARE_SPELL_FUN(spell_fear);
 DECLARE_SPELL_FUN(spell_fireball);
 DECLARE_SPELL_FUN(spell_fireshield);
+int class_fireshield(CHAR_DATA *ch, int sn);
+int active_fireshield(CHAR_DATA *ch);
+bool fireshield_provider_hidden(CHAR_DATA *ch, AFFECT_DATA *paf);
+const char *affect_status_name(CHAR_DATA *ch, AFFECT_DATA *paf);
+bool fireshield_fades(CHAR_DATA *ch, int sn);
 DECLARE_SPELL_FUN(spell_flamestrike);
 DECLARE_SPELL_FUN(spell_fly);
 DECLARE_SPELL_FUN(spell_gaias_warning);
@@ -6125,8 +6132,16 @@ typedef enum creature_trait
         CREATURE_TRAIT_SUNLIGHT_BURN_PERCENT,
         CREATURE_TRAIT_DEFENSIVE_STENCH_PERCENT,
         CREATURE_TRAIT_DEATH_MESSAGE,
+        CREATURE_TRAIT_SACRED,
         CREATURE_TRAIT_COUNT
 } CREATURE_TRAIT;
+
+typedef enum
+{
+        SACRED_NONE,
+        SACRED_ALWAYS,
+        SACRED_IF_GOOD
+} SACRED_KIND;
 
 typedef struct creature_death_message
 {
