@@ -4334,6 +4334,7 @@ typedef struct death_part_data
         int vnum;
         const char *keywords;
         const char *noun;
+        const char *one_of; /* We say "one of its feet", but drop a single foot. */
         bool plural;
         int food;
 } DEATH_PART_DATA;
@@ -4341,67 +4342,124 @@ typedef struct death_part_data
 static const DEATH_PART_DATA death_parts[] =
 {
         { PART_HEAD | PART_MANY_HEAD,
-          OBJ_VNUM_SEVERED_HEAD, "head", "head", FALSE, 0 },
+          OBJ_VNUM_SEVERED_HEAD, "head", "head", "heads", FALSE, 0 },
         { PART_HEART,
-          OBJ_VNUM_TORN_HEART, "heart", "heart", FALSE, 0 },
+          OBJ_VNUM_TORN_HEART, "heart", "heart", NULL, FALSE, 0 },
         { PART_ARMS | PART_MANY_ARMS,
-          OBJ_VNUM_SLICED_ARM, "arm", "arm", FALSE, 0 },
+          OBJ_VNUM_SLICED_ARM, "arm", "arm", "arms", FALSE, 0 },
         { PART_2_LEGS | PART_3_LEGS | PART_4_LEGS | PART_MANY_LEGS,
-          OBJ_VNUM_SLICED_LEG, "leg", "leg", FALSE, 0 },
+          OBJ_VNUM_SLICED_LEG, "leg", "leg", "legs", FALSE, 0 },
         { PART_TAIL | PART_TAILATTACK,
-          OBJ_VNUM_SLICED_TAIL, "tail", "tail", FALSE, 0 },
+          OBJ_VNUM_SLICED_TAIL, "tail", "tail", NULL, FALSE, 0 },
 
         { PART_BRAINS, OBJ_VNUM_GENERIC_BODY_PART,
-          "brain brains", "brain", FALSE, 5 },
+          "brain brains", "brain", "brains", FALSE, 5 },
         { PART_GUTS, OBJ_VNUM_GENERIC_BODY_PART,
-          "guts entrails viscera", "entrails", TRUE, 5 },
+          "guts entrails viscera", "entrails", NULL, TRUE, 5 },
         { PART_HANDS, OBJ_VNUM_GENERIC_BODY_PART,
-          "hand hands", "hand", FALSE, 5 },
+          "hand hands", "hand", "hands", FALSE, 5 },
         { PART_FEET, OBJ_VNUM_GENERIC_BODY_PART,
-          "foot feet", "foot", FALSE, 5 },
+          "foot feet", "foot", "feet", FALSE, 5 },
         { PART_FINGERS, OBJ_VNUM_GENERIC_BODY_PART,
-          "finger fingers", "finger", FALSE, 1 },
+          "finger fingers", "finger", "fingers", FALSE, 1 },
         { PART_EAR, OBJ_VNUM_GENERIC_BODY_PART,
-          "ear ears", "ear", FALSE, 1 },
+          "ear ears", "ear", "ears", FALSE, 1 },
         { PART_EYE, OBJ_VNUM_GENERIC_BODY_PART,
-          "eye eyes", "eye", FALSE, 1 },
+          "eye eyes", "eye", "eyes", FALSE, 1 },
         { PART_LONG_TONGUE, OBJ_VNUM_GENERIC_BODY_PART,
-          "tongue", "long tongue", FALSE, 3 },
+          "tongue", "long tongue", "long tongues", FALSE, 3 },
         { PART_EYESTALKS, OBJ_VNUM_GENERIC_BODY_PART,
-          "eyestalk eyestalks", "eyestalk", FALSE, 3 },
+          "eyestalk eyestalks", "eyestalk", "eyestalks", FALSE, 3 },
         { PART_TENTACLES, OBJ_VNUM_GENERIC_BODY_PART,
-          "tentacle tentacles", "tentacle", FALSE, 5 },
+          "tentacle tentacles", "tentacle", "tentacles", FALSE, 5 },
         { PART_FINS, OBJ_VNUM_GENERIC_BODY_PART,
-          "fin fins", "fin", FALSE, 2 },
+          "fin fins", "fin", "fins", FALSE, 2 },
         { PART_WINGS, OBJ_VNUM_GENERIC_BODY_PART,
-          "wing wings", "wing", FALSE, 5 },
+          "wing wings", "wing", "wings", FALSE, 5 },
         { PART_SCALES | PART_SHARPSCALES, OBJ_VNUM_GENERIC_BODY_PART,
-          "scale scales", "scales", TRUE, 0 },
+          "scale scales", "scales", NULL, TRUE, 0 },
         { PART_CLAWS, OBJ_VNUM_GENERIC_BODY_PART,
-          "claw claws", "claw", FALSE, 0 },
+          "claw claws", "claw", "claws", FALSE, 0 },
         { PART_FANGS, OBJ_VNUM_GENERIC_BODY_PART,
-          "fang fangs", "fang", FALSE, 0 },
+          "fang fangs", "fang", "fangs", FALSE, 0 },
         { PART_HORNS, OBJ_VNUM_GENERIC_BODY_PART,
-          "horn horns", "horn", FALSE, 0 },
+          "horn horns", "horn", "horns", FALSE, 0 },
         { PART_TUSKS, OBJ_VNUM_GENERIC_BODY_PART,
-          "tusk tusks", "tusk", FALSE, 0 },
+          "tusk tusks", "tusk", "tusks", FALSE, 0 },
         { PART_TRUNK, OBJ_VNUM_GENERIC_BODY_PART,
-          "trunk", "trunk", FALSE, 5 },
+          "trunk", "trunk", NULL, FALSE, 5 },
         { PART_BEAK, OBJ_VNUM_GENERIC_BODY_PART,
-          "beak", "beak", FALSE, 0 },
+          "beak", "beak", NULL, FALSE, 0 },
         { PART_HAUNCH, OBJ_VNUM_GENERIC_BODY_PART,
-          "haunch", "haunch", FALSE, 5 },
+          "haunch", "haunch", "haunches", FALSE, 5 },
         { PART_HOOVES, OBJ_VNUM_GENERIC_BODY_PART,
-          "hoof hooves", "hoof", FALSE, 0 },
+          "hoof hooves", "hoof", "hooves", FALSE, 0 },
         { PART_PAWS, OBJ_VNUM_GENERIC_BODY_PART,
-          "paw paws", "paw", FALSE, 5 },
+          "paw paws", "paw", "paws", FALSE, 5 },
         { PART_FORELEGS, OBJ_VNUM_GENERIC_BODY_PART,
-          "foreleg forelegs", "foreleg", FALSE, 5 },
+          "foreleg forelegs", "foreleg", "forelegs", FALSE, 5 },
         { PART_FEATHERS, OBJ_VNUM_GENERIC_BODY_PART,
-          "feather feathers", "feathers", TRUE, 0 },
+          "feather feathers", "feathers", NULL, TRUE, 0 },
         { PART_HUSK_SHELL, OBJ_VNUM_GENERIC_BODY_PART,
-          "husk shell fragment", "shell fragment", FALSE, 0 }
+          "husk shell fragment", "shell fragment", NULL, FALSE, 0 }
 };
+
+/*
+ * Most anatomy flags tell us a part exists, without saying how many.
+ * These exceptions only affect the wording. A zero vnum covers the whole
+ * archetype. A specific vnum covers someone like the one-handed prisoner.
+ */
+static bool death_part_is_one_of(const CHAR_DATA *ch, const DEATH_PART_DATA *part)
+{
+        static const struct
+        {
+                const char *archetype;
+                int vnum;
+                unsigned long int single_parts;
+        } singles[] =
+        {
+                { "cyclops",                   0, PART_EYE },
+                { "shelled_eye",               0, PART_EYE },
+                { "unicorn",                   0, PART_HORNS },
+                { "skeletal_unicorn",          0, PART_HORNS },
+                { "ki_rin",                    0, PART_HORNS },
+                { "babau",                     0, PART_HORNS },
+                { "animated_marble_arm",       0, PART_ARMS | PART_HANDS },
+                { "animated_severed_arm",      0, PART_ARMS | PART_HANDS },
+                { "animated_marble_leg",       0, PART_2_LEGS | PART_FEET },
+                { "animated_severed_foot",     0, PART_FEET },
+                { "goblin",                  102, PART_EYE },    /* Ushog */
+                { "humanoid_avatar",         914, PART_EYE },    /* Odin */
+                { "rhinoceros_beetle",     13600, PART_HORNS },  /* The mud beetle has several. */
+                { "human",                 17500, PART_EYE },    /* One-eye the lookout */
+                { "human",                 17744, PART_HANDS },  /* Prisoner */
+                { "demon",                 25444, PART_EYE | PART_HORNS }, /* One Tusk */
+                { "human",                 31217, PART_EYE }     /* Old sailor */
+        };
+        size_t i;
+
+        if (!part->one_of)
+                return FALSE;
+
+        if (part->flags & (PART_HEAD | PART_BRAINS | PART_LONG_TONGUE))
+                return IS_SET(ch->body_form, PART_MANY_HEAD) != 0;
+
+        if (!IS_NPC(ch) || !ch->mobspec)
+                return TRUE;
+
+        for (i = 0; i < sizeof(singles) / sizeof(singles[0]); i++)
+        {
+                if (!(part->flags & singles[i].single_parts))
+                        continue;
+                if (singles[i].vnum
+                && (!ch->pIndexData || ch->pIndexData->vnum != singles[i].vnum))
+                        continue;
+                if (!str_cmp(ch->mobspec, singles[i].archetype))
+                        return FALSE;
+        }
+
+        return TRUE;
+}
 
 /*
  * Use live, already-resolved anatomy. Natural attack parts can also name
@@ -4661,16 +4719,26 @@ void death_cry(CHAR_DATA *ch)
                 {
                         body_part = create_death_part(ch, part);
 
-                        if (body_part && part->flags == PART_FANGS)
+                        if (body_part)
                         {
-                                strcpy(msg, "As $n perishes, one of $s fangs is separated from $s body.");
-                        }
-                        else if (body_part)
-                        {
+                                const char *prefix = "";
+                                const char *noun = part->noun;
+
+                                if (death_part_is_one_of(ch, part))
+                                {
+                                        prefix = "one of ";
+                                        noun = part->one_of;
+                                }
+                                else if (part->flags == PART_HUSK_SHELL)
+                                {
+                                        prefix = "a fragment of ";
+                                        noun = "shell";
+                                }
+
                                 snprintf(
                                     msg, sizeof(msg),
-                                    "As $n perishes, $s %s %s separated from $s body.",
-                                    part->noun, part->plural ? "are" : "is");
+                                    "As $n perishes, %s$s %s %s separated from $s body.",
+                                    prefix, noun, part->plural ? "are" : "is");
                         }
                 }
                 break;
@@ -4681,9 +4749,10 @@ void death_cry(CHAR_DATA *ch)
                 &&  !IS_INORGANIC(ch)
                 &&  IS_SET(ch->body_form, PART_BRAINS))
                 {
-                        strcpy(
-                            msg,
-                            "The head of $n splits apart, revealing $s brain.");
+                        if (IS_SET(ch->body_form, PART_MANY_HEAD))
+                                strcpy(msg, "One of $n's heads splits apart, revealing a brain.");
+                        else
+                                strcpy(msg, "The head of $n splits apart, revealing $s brain.");
                 }
                 break;
         }
