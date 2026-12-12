@@ -1545,7 +1545,6 @@ void do_lodge(CHAR_DATA *ch, char *argument)
 
         argument = one_argument(argument, arg1);
         argument = one_argument(argument, arg2);
-        container = get_obj_vaulted(ch, arg2);
 
         if (!IS_SET(ch->in_room->room_flags, ROOM_VAULT))
         {
@@ -1571,6 +1570,8 @@ void do_lodge(CHAR_DATA *ch, char *argument)
                 return;
         }
 
+        /* Without a second argument, the item goes straight into the vault. */
+        container = arg2[0] != '\0' ? get_obj_vaulted(ch, arg2) : NULL;
         if (container == NULL && arg2[0] != '\0')
         {
                 act("I see no \"$T\" in your vault.", ch, NULL, arg2, TO_CHAR);
@@ -1641,14 +1642,6 @@ void do_lodge(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
-                /* 'put obj container' */
-                if (!(container = get_obj_vaulted(ch, arg2)))
-                {
-                        send_to_char("You don't have that item in your vault.\n\r", ch);
-                        return;
-                }
-
-                /* 'put obj container' */
                 if (!(obj = get_obj_carry(ch, arg1)))
                 {
                         send_to_char("You don't have that item on you.\n\r", ch);
@@ -1723,7 +1716,6 @@ void do_lodge(CHAR_DATA *ch, char *argument)
         if ((!str_cmp(arg1, "all") || !str_prefix("all.", arg1)) && (arg2[0] == '\0'))
         {
                 OBJ_DATA *obj_next;
-                container = NULL;
                 found = FALSE;
                 for (obj = ch->carrying; obj; obj = obj_next)
                 {
