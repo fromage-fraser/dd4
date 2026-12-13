@@ -2654,7 +2654,8 @@ void load_objects(FILE *fp)
                 value[3] = fread_string(fp);
                 pObjIndex->weight = fread_number(fp, &stat);
                 pObjIndex->cost = fread_number(fp, &stat);
-                pObjIndex->level = fread_number(fp, &stat);
+                pObjIndex->shop_level = fread_number(fp, &stat);
+                pObjIndex->level = pObjIndex->shop_level;
 
                 /*
                  * Check here for the redundancy of invisible light sources - Kahn
@@ -2905,7 +2906,7 @@ void load_resets(FILE *fp)
                         break;
                 case 'E':
                         pObjIndex = get_obj_index(pReset->arg1);
-                        /* need to set level here for the obj level to be approx the mob level for random affects -  Brutus*/
+                        /* Keep the equipment level for loot and quests. Leave shop_level alone. */
                         pObjIndex->level = last_mob_level;
                         break;
 
@@ -4318,13 +4319,12 @@ void reset_area(AREA_DATA *pArea)
 
                         if (mob->pIndexData->pShop)
                         {
+                                /* A keeper can sell and wear copies of the same item. */
+                                const int base_level = pReset->command == 'G'
+                                    ? pObjIndex->shop_level : pObjIndex->level;
                                 int olevel;
 
-                                /*
-                                 * Additions to allow items levels to be set in area files
-                                 * Tavolir
-                                 */
-                                if (pObjIndex->level == 0)
+                                if (base_level == 0)
                                 {
                                         switch (pObjIndex->item_type)
                                         {
@@ -4379,20 +4379,18 @@ void reset_area(AREA_DATA *pArea)
                                         ||  (IS_SET(pObjIndex->extra_flags, ITEM_FICKLE)
                                         &&   number_range(0, 2) == 0))
                                         {
-                                                olevel = pObjIndex->level;
+                                                olevel = base_level;
                                         }
                                         else
                                         {
-                                                olevel = number_fuzzy(pObjIndex->level);
+                                                olevel = number_fuzzy(base_level);
                                         }
 
-                                        if (pObjIndex->level >= LEVEL_HERO)
+                                        if (base_level >= LEVEL_HERO)
                                         {
                                                 olevel = LEVEL_HERO;
                                         }
                                 }
-
-                                /* End of item level additions */
 
                                 if (IS_SET(pObjIndex->extra_flags, ITEM_DONOT_RANDOMISE))
                                 {

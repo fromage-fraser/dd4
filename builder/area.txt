@@ -2534,9 +2534,14 @@ this section.
 The 'weight' of the object is just that.
 
 'Cost' is ignored.  An item's 'cost' is generated internally based on the level
-of the object. 'item-shop-level' is the level the item will be sold for if it is
-reset in a shopkeeper's inventory.  This number will be fuzzy unless you also
-add the ITEM_DONOT_RANDOMISE flag to the item.
+of the object. 'item-shop-level' sets the level of stock you give a shopkeeper
+with a G reset. You can use the same vnum in an E reset, even on the keeper.
+Equipping a mob never changes the shop level.
+
+Use 0 for the usual level for that item type. Lights sell at level 0, for
+example, and weapons and armour roll from 5 to 15. A positive shop level
+can vary by one unless you set ITEM_DONOT_RANDOMISE. Shop levels are
+capped at 100.
 
 The optional 'E,' 'A,' and 'M' sections come after the main data.  An 'E'
 section ('extra description') contains a keyword-list and a string associated
@@ -6877,8 +6882,8 @@ This removes its helmet armour and +5 HP from the live shark. Keep the
 reset maximum of 100 and all other equipment, treasure and reset caps.
 The two small-fish rows still share a maximum of one; no extra fish spawn.
 
-Dahij carries his own brass lantern (18805). Keep the shop lantern
-(3031) off equipment resets so it stays level 0 for new players.
+Dahij carries his own brass lantern (18805). Shops sell lantern 3031
+at level 0 for new players.
 Dahij keeps his questmaster role, protections, source level 250 and
 spec_evil_evil_gezhp. This special was written for him and is
 not redundant species data. Keep all 17 lessons and the quest recall to
@@ -11116,7 +11121,7 @@ Seven actual sex fields become male 1: cyclops 9202, rulers 9208-9212 and
 illusionist 9233. Their pronouns and existing portraits agree. Vendor 9238
 loses only undefined ACT value 16. Preserve his valid LOSE_FAME flag,
 level 130, shop 105/15, all-day hours, mage defence and original stock.
-Equip his own lantern (9233) so his level stays off the shop lantern (3031).
+He carries his own brass lantern (9233).
 Do not add No Quest, No Experience or a healer role. Existing
 invisibility elixir 9231 remains unchanged.
 
