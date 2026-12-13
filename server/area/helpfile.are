@@ -1720,6 +1720,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Equipping a mob no longer changes the level of the same item in shops.
 - Shops sell the hooded brass lantern at level 0 again.
 - Clerics get Seraphic Mantle and Infernalists get Malefic Immolation.
 - Cast each fire shield by name. All three now show as (Flaming).

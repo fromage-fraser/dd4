@@ -3394,6 +3394,7 @@ struct obj_index_data
         int count;
         int weight;
         int level;
+        int shop_level; /* Area file value for stock. Zero uses the item type's default. */
         int cost;
         int value[4];
         int trap_eff;

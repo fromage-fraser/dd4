@@ -7128,7 +7128,9 @@ The weight of the object in pounds.
 
 _Number: 0 or higher_
 
-This is the approximate level an item will be if loaded into a shopkeeper’s inventory. Defaults to 0 if not set, which will mean the game sets it using its own algorithm. Apply the ‘pure’ flag to the object if you want this number to be the exact level it loads in a shop at (with no random ‘wobble’).
+Use this to set the level of an item the shopkeeper sells. You can equip the same item on any mob, even the shopkeeper, without changing its shop level.
+
+If you leave out `osl` or set it to 0, the game uses the usual level for that item type. Lights sell at level 0, for example, and weapons and armour roll from 5 to 15. A positive level can vary by one. Add the `pure` flag to keep a positive level exact. Shop levels are capped at 100.
 
 *`ex` — Extra flags*
 
@@ -11251,8 +11253,8 @@ This removes its helmet armour and +5 HP from the live shark. Keep the
 reset maximum of 100 and all other equipment, treasure and reset caps.
 The two small-fish rows still share a maximum of one; no extra fish spawn.
 
-Dahij carries his own brass lantern (18805). Keep the shop lantern
-(3031) off equipment resets so it stays level 0 for new players.
+Dahij carries his own brass lantern (18805). Shops sell lantern 3031
+at level 0 for new players.
 Dahij keeps his questmaster role, protections, source level 250 and
 spec_evil_evil_gezhp. This special was written for him and is
 not redundant species data. Keep all 17 lessons and the quest recall to
@@ -15491,7 +15493,7 @@ Seven actual sex fields become male 1: cyclops 9202, rulers 9208-9212 and
 illusionist 9233. Their pronouns and existing portraits agree. Vendor 9238
 loses only undefined ACT value 16. Preserve his valid LOSE_FAME flag,
 level 130, shop 105/15, all-day hours, mage defence and original stock.
-Equip his own lantern (9233) so his level stays off the shop lantern (3031).
+He carries his own brass lantern (9233).
 Do not add No Quest, No Experience or a healer role. Existing
 invisibility elixir 9231 remains unchanged.
 
