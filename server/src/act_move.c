@@ -129,7 +129,10 @@ void do_scan(CHAR_DATA *ch, char *argument)
 
                 act("$n scans intensely $T.", ch, NULL, dir_desc[dir], TO_ROOM);
 
-                if (!ch->in_room->exit[dir])
+                pexit = ch->in_room->exit[dir];
+                if (!pexit || !pexit->to_room
+                ||  (IS_SET(pexit->exit_info, EX_SECRET)
+                     && !is_affected(ch, gsn_clairvoyance)))
                 {
                         send_to_char("There is no exit in that direction!\n\r", ch);
                         return;
@@ -2899,6 +2902,13 @@ static bool recall_destination_allowed(CHAR_DATA *ch,
 {
         if (!location || !mounted_travel_ready(ch))
                 return FALSE;
+
+        if ((ch->mount || ch->rider)
+        &&  IS_SET(location->room_flags, ROOM_NO_MOUNT))
+        {
+                send_to_char("You cannot enter that room while mounted.\n\r", ch);
+                return FALSE;
+        }
 
         if (!undead_can_travel_to_room(ch, location))
         {

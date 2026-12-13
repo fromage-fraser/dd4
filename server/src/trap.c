@@ -51,6 +51,12 @@ void do_disable(CHAR_DATA *ch, char *argument)
         if ( IS_NPC( ch ) )
                 return;
 
+        if (!CAN_DO(ch, gsn_disable))
+        {
+                send_to_char("You do not know how to disable traps.\n\r", ch);
+                return;
+        }
+
         argument = one_argument(argument, arg1);
 
         if ( ( obj = get_obj_here(ch, arg1) ) == NULL) {
