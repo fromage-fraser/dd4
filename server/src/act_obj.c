@@ -4529,7 +4529,9 @@ static void wear_command(CHAR_DATA *ch, char *argument, bool hold_wand_or_staff)
 
         if (!str_cmp(arg, "all"))
         {
-                OBJ_DATA *obj_next;
+                OBJ_DATA **items;
+                size_t count = 0;
+                size_t i = 0;
 
                 if (ch->fighting)
                 {
@@ -4537,13 +4539,28 @@ static void wear_command(CHAR_DATA *ch, char *argument, bool hold_wand_or_staff)
                         return;
                 }
 
-                for (obj = ch->carrying; obj; obj = obj_next)
-                {
-                        obj_next = obj->next_content;
+                /* Equipping an item can drop other gear and relink the list. */
+                for (obj = ch->carrying; obj; obj = obj->next_content)
+                        count++;
 
-                        if (obj->wear_loc == WEAR_NONE && can_see_obj(ch, obj))
+                items = count ? calloc(count, sizeof(*items)) : NULL;
+                if (count && !items)
+                {
+                        send_to_char("You can't sort through your gear right now.\n\r", ch);
+                        return;
+                }
+
+                for (obj = ch->carrying; obj; obj = obj->next_content)
+                        items[i++] = obj;
+
+                for (i = 0; i < count; i++)
+                {
+                        obj = items[i];
+                        if (!obj->deleted && obj->carried_by == ch
+                        &&  obj->wear_loc == WEAR_NONE && can_see_obj(ch, obj))
                                 wear_obj(ch, obj, FALSE);
                 }
+                free(items);
                 /* After wear all, notify web clients of inventory and equipment update */
                 if (!IS_NPC(ch) && ch->desc)
                 {

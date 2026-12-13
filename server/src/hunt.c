@@ -441,8 +441,6 @@ void do_hunt( CHAR_DATA *ch, char *argument )
         CHAR_DATA *victim;
         int direction;
         bool fArea = 0;
-        bool no_exits = TRUE;
-        bool exit_exists[6];
 
         if ( !IS_NPC( ch ) && !CAN_DO(ch, gsn_hunt) )
         {
@@ -478,17 +476,6 @@ void do_hunt( CHAR_DATA *ch, char *argument )
                 return;
         }
 
-        for (direction = 0; direction < 6; direction++)
-        {
-                if (ch->in_room->exit[direction] && ch->in_room->exit[direction]->to_room)
-                {
-                        no_exits = FALSE;
-                        exit_exists[direction] = TRUE;
-                }
-                else
-                        exit_exists[direction] = FALSE;
-        }
-
         /*
          * Deduct some movement.
          */
@@ -512,26 +499,11 @@ void do_hunt( CHAR_DATA *ch, char *argument )
         WAIT_STATE( ch, skill_table[gsn_hunt].beats );
         direction = find_path( ch->in_room->vnum, victim->in_room->vnum, ch, -40000, fArea );
 
-        if( direction == -1)
+        if (direction == -1)
         {
-                if (no_exits)
-                {
-                        act("You couldn't find a path to $N from here.",
-                            ch, NULL, victim, TO_CHAR);
-                        return;
-                }
-
-                while (TRUE)
-                {
-                        direction = number_range(0, 5);
-
-                        if (exit_exists[direction])
-                        {
-                                sprintf( buf, "$N is %s from here.", directions[direction].name );
-                                act( buf, ch, NULL, victim, TO_CHAR );
-                                return;
-                        }
-                }
+                act("You couldn't find a path to $N from here.",
+                    ch, NULL, victim, TO_CHAR);
+                return;
         }
 
         if( direction < 0 || direction > 5 )
