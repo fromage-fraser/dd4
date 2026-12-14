@@ -2326,7 +2326,7 @@ light crossbow~
 a light crossbow~
 A light crossbow has been left here.~
 ~
-5 1073741824 1|131072
+5 1073741824 1|8192|131072
 0~ 0~ 0~ 11~
 2 0 30
 A
@@ -2364,7 +2364,7 @@ veteran's heavy crossbow~
 a veteran's heavy crossbow~
 A veteran's heavy crossbow has been left here.~
 ~
-5 1073741824 1|131072
+5 1073741824 1|8192|131072
 0~ 0~ 0~ 11~
 5 0 35
 A

@@ -2178,6 +2178,7 @@ ex  lance sharp steady
 we  take wield
 ap  damroll 10
 ap  hitroll 8
+osl 45
 
 
 $obj
