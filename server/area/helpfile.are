@@ -1720,6 +1720,8 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Rangers can ready the light and veteran's heavy crossbows.
+- Eyes of the Eagle cast Detect Hidden. Omu's crude spear sells around level 45.
 - HUNT no longer reports a direction when there is no path to the target.
 - RECALL and HOME respect rooms that do not allow mounts.
 - DISABLE requires the skill before you can attempt to disarm a trap.
