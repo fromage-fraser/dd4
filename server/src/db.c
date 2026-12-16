@@ -864,7 +864,7 @@ void load_mob_spec(FILE *fp, MOB_INDEX_DATA *pMobIndex);
  * Increase MAX_STRING if you have to.
  * Tune the others only if you understand what you're doing.
  */
-#define MAX_STRING 6000000 /* 5000000 */
+#define MAX_STRING 8000000 /* Shared by area text and live tables at boot. */
 
 #if defined(machintosh)
 #define MAX_PERM_BLOCK 131072
