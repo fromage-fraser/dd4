@@ -1722,6 +1722,8 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- HELP GUI lists Mudlet's DD GUI commands and shortcuts.
+- Smoothed out the ringing you hear while deaf.
 - Added Deafness, Cure Deafness and a hearing potion at Midgaard's wizard shop.
 - Deafness muffles game audio. Use SCONFIG TINNITUS to adjust the ringing.
 - Quest times and cooldowns count elapsed minutes.
@@ -3624,6 +3626,64 @@ your own clan are not shown.
     {WShade{x      {wArbitrary Rule Maker and Bringer of Furious Wrath{x
     {WGezhp{x      {wBorn-again DD Code-Base Bug-Creationist{x
     {WOwl{x        {wJust Pathetically Happy to be Included{x
+~
+
+0 GUI 'DD GUI' DD_GUI~
+{WDragon's Domain GUI for Mudlet{x
+
+Type these at the Mudlet prompt as shown. Use HELP GUI to get back here.
+
+{WEveryday commands{x
+  ddguiversion       Show your installed GUI version.
+  gcc                Check for new or changed pictures and sounds.
+  lua bootstrap()    Refresh the panels and check media without reinstalling.
+  layoutgui          Toggle editing. Drag the red edges to resize panels.
+  layoutgui on       Start editing.
+  layoutgui off      Save your layout and stop editing.
+  resetgui           Restore the default layout. Your map stays intact.
+
+{WMap and travel{x
+  ddmap on           Turn the DD mapper on.
+  ddmap off          Turn it off and stop any active route.
+  ddmap fit          Fit the current area in the map window.
+  ddmap info         Show the saved details for your current room.
+  ddmap room         Same as ddmap info.
+  ddmap audit        List overlaps, unnamed rooms and broken exits.
+  ddmap safe         Wait for the game to confirm each step.
+  ddmap fast         Send the route without waiting for confirmation.
+
+Click a reachable room to walk there. To erase an area's map, right-click
+a room and choose DD_GUI, then "Reset selected area's rooms". Check the
+area name first. Type RESET if a dialog opens. At the Mudlet prompt you
+can use these commands while the request is pending (60 seconds).
+
+  ddmap reset        Confirm deletion of the selected area's mapped rooms.
+  ddmap cancel       Keep the area and cancel the request.
+
+{WRepairs and installation{x
+  ddmap cleanup      Remove the conflicting generic_mapper package.
+  ignores            Old mapper only. Ignore the portal travel message.
+  reinstallgui       Download and reinstall the published GUI.
+  ugui               Uninstall the GUI.
+
+If the GUI didn't install when you connected, paste this into Mudlet.
+lua installPackage("https://www.dragons-domain.org/main/gui/DD_GUI.mpackage")
+
+If a panel stays blank, these show room data and the last GUI errors.
+  lua display(gmcp.Room.Info)
+  lua display(DD_GUI.last_bootstrap_error)
+  lua display(DD_GUI.last_data_refresh_error)
+
+{WKeypad shortcuts{x
+  7 Equipment    8 North    9 Up
+  4 West         5 Look     6 East
+  1 Scan         2 South    3 Down
+
+With Num Lock off, use the arrows to move and PgUp/PgDn for up/down.
+Home shows equipment, Clear looks and End or Insert scans.
+Ctrl+Shift+Alt+C clears the main text window.
+
+See also HELP SCONFIG for game sound settings.
 ~
 
 0 'SOUND CONFIG' 'SCONFIG' 'SOUNDCONFIG' 'SOUND'~

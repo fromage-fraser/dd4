@@ -3102,9 +3102,23 @@ void do_help(CHAR_DATA *ch, char *argument)
 {
         HELP_DATA *pHelp;
         char buf[MAX_STRING_LENGTH];
+        char topic[MAX_INPUT_LENGTH];
 
         if (argument[0] == '\0')
                 argument = "summary";
+
+        /* Let players quote a help topic the way they quote a spell name. */
+        if (argument[0] == '\'' || argument[0] == '"')
+        {
+                size_t len = strlen(argument);
+
+                if (len > 2 && len - 2 < sizeof(topic) && argument[len - 1] == argument[0])
+                {
+                        memcpy(topic, argument + 1, len - 2);
+                        topic[len - 2] = '\0';
+                        argument = topic;
+                }
+        }
 
         /* First, attempt to find an entry with the exact name */
         for (pHelp = help_first; pHelp; pHelp = pHelp->next)

@@ -399,6 +399,7 @@ protocol_t *ProtocolCreate(void)
    pProtocol->MediaAmbientActive = false;
    pProtocol->MediaDeaf = FALSE;
    pProtocol->MediaTinnitusVol = 0;
+   pProtocol->MediaTinnitusStart = 0;
    pProtocol->MediaTinnitusAfter = 0;
    pProtocol->MediaSuppress = FALSE;
 
