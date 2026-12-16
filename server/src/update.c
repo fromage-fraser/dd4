@@ -1626,17 +1626,20 @@ int hit_gain(CHAR_DATA *ch)
                 amt = (int)UMIN((long long)INT_MAX,
                     (long long)UMAX(0, ch->pcdata->learned[gsn_song_of_rejuvenation])
                     * UMAX(0, ch->level) / 100);
-                if (amt > 0)
-                        repair_aggravated_damage(ch, UMAX(1, amt / 10));
-                gain = (int)UMIN((long long)INT_MAX, (long long)gain + amt);
-                send_to_char("{YYour song fills you with warmth; you feel rejuvenated.\n\r{x", ch);
+                if (can_hear(ch))
+                {
+                        if (amt > 0)
+                                repair_aggravated_damage(ch, UMAX(1, amt / 10));
+                        gain = (int)UMIN((long long)INT_MAX, (long long)gain + amt);
+                        send_to_char("{YYour song fills you with warmth; you feel rejuvenated.\n\r{x", ch);
+                }
 
                 for (gch = char_list; gch; gch = gch->next)
                 {
                         if (gch->deleted)
                                 continue;
 
-                        if (ch == gch)
+                        if (ch == gch || !can_hear(gch))
                                 continue;
 
                         if ((is_same_group(gch, ch)) && (ch->in_room == gch->in_room)
@@ -1760,14 +1763,15 @@ int mana_gain(CHAR_DATA *ch)
         if (is_affected(ch, gsn_song_of_rejuvenation))
         {
                 amt = ch->pcdata->learned[gsn_song_of_rejuvenation] * ch->level / 100;
-                gain += amt;
+                if (can_hear(ch))
+                        gain += amt;
 
                 for (gch = char_list; gch; gch = gch->next)
                 {
                         if (gch->deleted)
                                 continue;
 
-                        if (ch == gch)
+                        if (ch == gch || !can_hear(gch))
                                 continue;
 
                         if (is_same_group(gch, ch) && ch->in_room == gch->in_room)
@@ -2622,7 +2626,8 @@ void char_update(void)
                         for (gch = ch->in_room->people; gch; gch = gch->next_in_room)
                         {
                                 if (ch->sub_class != SUB_CLASS_VAMPIRE
-                                &&  !IS_NPC(gch) && is_same_group(gch, ch) && is_affected(gch, gsn_song_of_sustenance))
+                                &&  can_hear(ch) && !IS_NPC(gch) && is_same_group(gch, ch)
+                                &&  is_affected(gch, gsn_song_of_sustenance))
                                 {
                                         send_to_char("{BThe song of sustenance restores you.\n\r{x", ch);
                                         ch->pcdata->condition[COND_FULL] =
@@ -2646,7 +2651,7 @@ void char_update(void)
                                 continue;
 
                         /* This duration is maintained on combat pulses. */
-                        if (is_contact_paralysis(paf))
+                        if (is_contact_paralysis(paf) || deafness_is_brief(paf))
                                 continue;
 
                         /* These durations are maintained by state_update(). */
@@ -2832,7 +2837,8 @@ void char_update(void)
                                                         if (paf->type >= 0
                                                         &&  !str_cmp(skill_table[paf->type].name, "sonic blast"))
                                                         {
-                                                                sound_condition_sfx( ch, "sfx.condition.tinnitus" );
+                                                                if (can_hear(ch))
+                                                                        sound_condition_sfx( ch, "sfx.condition.tinnitus" );
                                                                 send_to_char("<39>Your ears ring agonisingly as the lingering sonic vibrations tear through you.<0>\n\r", ch);
                                                                 act("<39>$n winces as lingering sonic vibrations tear through $m.<0>", ch, NULL, NULL, TO_ROOM);
                                                                 damage(ch, ch, paf->modifier, TYPE_UNDEFINED, FALSE);
@@ -3476,13 +3482,13 @@ void aggr_update()
                                 tmp = number_percent();
                                 if (tmp < 25)
                                 {
-                                        act("{R$c screams 'The cursed must be DESTROYED!'{x", mch, NULL, victim, TO_NOTVICT);
-                                        act("{R$c screams 'The cursed must be DESTROYED!'{x", mch, NULL, victim, TO_VICT);
+                                        act("{R$c screams 'The cursed must be DESTROYED!'{x", mch, NULL, victim, TO_NOTVICT | TO_HEARING);
+                                        act("{R$c screams 'The cursed must be DESTROYED!'{x", mch, NULL, victim, TO_VICT | TO_HEARING);
                                 }
                                 else if (tmp < 50)
                                 {
-                                        act("{R$c screams 'DIE, foul cursed creature!'{x", mch, NULL, victim, TO_NOTVICT);
-                                        act("{R$c screams 'DIE, foul cursed creature!'{x", mch, NULL, victim, TO_VICT);
+                                        act("{R$c screams 'DIE, foul cursed creature!'{x", mch, NULL, victim, TO_NOTVICT | TO_HEARING);
+                                        act("{R$c screams 'DIE, foul cursed creature!'{x", mch, NULL, victim, TO_VICT | TO_HEARING);
                                 }
                                 else if (tmp < 75)
                                 {
@@ -3491,8 +3497,8 @@ void aggr_update()
                                 }
                                 else
                                 {
-                                        act("{R$c yells 'Prepare for DEATH, accursed one!'{x", mch, NULL, victim, TO_NOTVICT);
-                                        act("{R$c yells 'Prepare for DEATH, accursed one!'{x", mch, NULL, victim, TO_VICT);
+                                        act("{R$c yells 'Prepare for DEATH, accursed one!'{x", mch, NULL, victim, TO_NOTVICT | TO_HEARING);
+                                        act("{R$c yells 'Prepare for DEATH, accursed one!'{x", mch, NULL, victim, TO_VICT | TO_HEARING);
                                 }
                         }
                         multi_hit(mch, victim, TYPE_UNDEFINED);
@@ -4561,6 +4567,49 @@ static void gmcp_update_quest(DESCRIPTOR_DATA *d)
                          shortfall);
 }
 
+/* A short bout of ringing uses rounds. A spell uses game hours. */
+static void format_char_affects(CHAR_DATA *ch, char *buf, size_t size)
+{
+        size_t used = 1;
+        bool show_deaf = !can_hear(ch);
+        AFFECT_DATA *paf;
+
+        buf[0] = '[';
+        for (paf = ch->affected; paf; paf = paf->next)
+        {
+                int written;
+                const char *status;
+
+                if (paf->deleted || fireshield_provider_hidden(ch, paf))
+                        continue;
+                status = affect_status_name(ch, paf);
+                written = snprintf(buf + used, size - used,
+                    "%s{ \"name\": \"%s\", \"gives\": \"%s\", \"modifies\": \"%s\", "
+                    "\"mod_amount\": \"%d\", \"duration\": \"%d\"%s }",
+                    used == 1 ? "" : ", ", skill_table[paf->type].name,
+                    status, affect_loc_name(paf->location), paf->modifier, paf->duration,
+                    deafness_is_brief(paf) ? ", \"unit\": \"rounds\"" : "");
+                if (written < 0 || (size_t)written + 2 > size - used)
+                        break;
+                used += written;
+                if (paf->type == gsn_deafness || !str_cmp(status, "deafness"))
+                        show_deaf = FALSE;
+        }
+
+        /* Equipment or a form may supply the bit without a named spell. */
+        if (show_deaf)
+        {
+                int written = snprintf(buf + used, size - used,
+                    "%s{ \"name\": \"deafness\", \"gives\": \"deafness\", "
+                    "\"modifies\": \"none\", \"mod_amount\": \"0\", \"duration\": \"-1\" }",
+                    used == 1 ? "" : ", ");
+                if (written > 0 && (size_t)written + 2 <= size - used)
+                        used += written;
+        }
+        buf[used++] = ']';
+        buf[used] = '\0';
+}
+
 void gmcp_update(void)
 {
         DESCRIPTOR_DATA *d;
@@ -4571,7 +4620,6 @@ void gmcp_update(void)
                 {
                         ROOM_INDEX_DATA *room = d->character->in_room;
                         CHAR_DATA *enemy = d->character->fighting;
-                        AFFECT_DATA *paf;
                         OBJ_DATA *obj;
                         char buf[MAX_STRING_LENGTH];
                         char buf2[MAX_STRING_LENGTH];
@@ -4990,56 +5038,7 @@ void gmcp_update(void)
                         /* Send enemy status to web clients */
                         webgate_send_char_enemies_for_desc(d);
 
-                        buf4[0] = '\0';
-
-                        buf[0] = '\0';
-                        buf2[0] = '\0';
-                        for (paf = d->character->affected; paf; paf = paf->next)
-                        {
-                                if (paf->deleted || fireshield_provider_hidden(d->character, paf))
-                                        continue;
-
-#ifndef COLOR_CODE_FIX
-
-                                if (paf->deleted != 1)
-                                {
-                                        if (buf[0] == '\0')
-                                        {
-                                                sprintf(buf, "[ { \"name\": \"%s\", \"gives\": \"%s\", \"modifies\": \"%s\", \"mod_amount\": \"%d\", \"duration\": \"%d\" }",
-                                                        skill_table[paf->type].name,
-                                                        affect_status_name(d->character, paf),
-                                                        affect_loc_name(paf->location),
-                                                        paf->modifier,
-                                                        paf->duration);
-                                        }
-                                        else
-                                        {
-                                                sprintf(buf2, ", { \"name\": \"%s\", \"gives\": \"%s\", \"modifies\": \"%s\", \"mod_amount\": \"%d\", \"duration\": \"%d\" }",
-                                                        skill_table[paf->type].name,
-                                                        affect_status_name(d->character, paf),
-                                                        affect_loc_name(paf->location),
-                                                        paf->modifier,
-                                                        paf->duration);
-
-                                                strcat(buf, buf2);
-                                        }
-                                }
-#else
-                                if (buf[0] == '\0')
-                                        sprintf(buf, "[ {{ \"name\": \"%s\", \"duration\": \"%d\" }", skill_table[paf->type].name, paf->duration);
-                                else
-                                {
-                                        sprintf(buf2, ", {{ \"name\": \"%s\", \"duration\": \"%d\" }", skill_table[paf->type].name, paf->duration);
-                                        strcat(buf, buf2);
-                                }
-#endif
-                        }
-
-                        if (buf[0] == '\0')
-                                sprintf(buf, "[]");
-                        else
-                                strcat(buf, " ]");
-
+                        format_char_affects(d->character, buf, list_limit);
                         UpdateGMCPString(d, GMCP_AFFECT, buf);
 
                         /*

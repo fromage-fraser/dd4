@@ -205,6 +205,7 @@ int gsn_sharpen;
 int gsn_riposte;
 int gsn_destrier;
 int gsn_blindness;
+int gsn_deafness;
 int gsn_brew;
 int gsn_charm_person;
 int gsn_curse;
@@ -479,6 +480,7 @@ int gsn_cause_serious;
 int gsn_cause_critical;
 int gsn_change_sex;
 int gsn_cure_blindness;
+int gsn_cure_deafness;
 int gsn_cure_critical;
 int gsn_cure_light;
 int gsn_cure_poison;
@@ -4000,7 +4002,7 @@ void area_update(void)
                                 {
                                         if (pArea->reset_message && pArea->reset_message[0] != '\0')
                                                 send_to_char(pArea->reset_message, pch);
-                                        else
+                                        else if (can_hear(pch))
                                                 send_to_char("You hear the patter of little feet.\n\r", pch);
 
                                         media_notify_area_reset(pch, pArea);

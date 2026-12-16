@@ -14,6 +14,7 @@
 #define SND_DEF_MUSIC           100    /* music (boss/combat/etc.) scale 0..100 */
 #define SND_DEF_FOLEY           100    /* mob/player foley scale 0..100 */
 #define SND_DEF_SFX             100    /* combat/item/UI SFX scale 0..100 */
+#define SND_DEF_TINNITUS        60     /* ringing, relative to the SFX slider */
 #define SND_DEF_NOTIFY          100    /* notifications scale 0..100 */
 #define SND_DEF_UI              100    /* UI scale 0..100 */
 #define DOOR_LABEL              "door"  /* human category */
@@ -57,6 +58,9 @@ typedef enum consume_action_t {
 const sound_event_def *sound_event_lookup(const char *key);
 
 /* Sound-related function decs */
+int             media_hearing_volume            (const CHAR_DATA *ch, int volume);
+void            media_hearing_refresh           (DESCRIPTOR_DATA *d);
+void            media_tinnitus_stop             (DESCRIPTOR_DATA *d);
 void            media_env_refresh               ( CHAR_DATA *ch, ROOM_INDEX_DATA *room, bool force );
 void            media_music_refresh             ( CHAR_DATA *ch, ROOM_INDEX_DATA *room, bool force );
 void            sound_emit_char                 ( CHAR_DATA *ch, const char *event_key, int vol_override ); /* -1 to use default */

@@ -40,9 +40,17 @@ extern int media_apply_volume( int base, CHAR_DATA *ch, const char *cat, const c
 #define MEDIA_HEARTBEAT_INTERVAL_SECONDS 2
 #define MEDIA_HEARTBEAT_GRACE_SECONDS    30
 
-/*
- * Delay heartbeat reassertion after a genuine media change.
- */
+/* Mix at playback time so queued hits follow the listener's hearing too.
+ * Keep the saved sliders and cached track levels at their original values. */
+int media_hearing_volume(const CHAR_DATA *ch, int volume)
+{
+        if (!ch || can_hear(ch) || volume <= 0)
+                return volume;
+
+        return UMAX(1, (volume * 8 + 50) / 100);
+}
+
+/* Give new tracks time to download and fade in. */
 static void media_heartbeat_arm(protocol_t *proto)
 {
         if (!proto)
@@ -983,7 +991,7 @@ void update_weather_for_char( CHAR_DATA *ch )
             char opts[256];
             snprintf(opts, sizeof(opts),
                 "\"type\":\"music\",\"tag\":\"environment\",\"key\":\"" KEY_WEATHER "\","
-                "\"volume\":%d,\"loops\":-1,\"continue\":true,\"fadein\":1200", vol);
+                "\"volume\":%d,\"loops\":-1,\"continue\":true,\"fadein\":1200", media_hearing_volume(ch, vol));
             GMCP_Media_Play(ch->desc, ev->files[0], opts);
             media_heartbeat_arm(p);
         }
@@ -1223,7 +1231,7 @@ void sound_play_room_file( ROOM_INDEX_DATA *room,
                 "\"volume\":%d,\"loops\":1,\"priority\":50,\"replace\":true",
                 unique_id,
                 (tag && *tag) ? tag : "sfx",
-                vol);
+                media_hearing_volume(vch, vol));
 
         GMCP_Media_Play(vch->desc, file, opts);
 
@@ -1309,7 +1317,7 @@ static bool media_heartbeat_play(CHAR_DATA *ch,
                  "\"volume\":%d,\"loops\":-1,\"continue\":true",
                  tag,
                  key,
-                 URANGE(1, volume, 100));
+                 media_hearing_volume(ch, URANGE(1, volume, 100)));
 
         GMCP_Media_Play(ch->desc, name, opts);
 
@@ -1633,6 +1641,78 @@ static bool media_heartbeat_weather(CHAR_DATA *ch)
 }
 
 
+#define TINNITUS_KEY  "dd.condition.tinnitus"
+#define TINNITUS_FILE "sfx/condition/tinnitus/deafness.1.mp3"
+
+void media_tinnitus_stop(DESCRIPTOR_DATA *d)
+{
+        if (!d || !d->pProtocol || !d->pProtocol->MediaTinnitusVol)
+                return;
+
+        GMCP_Media_Stop(d, "\"type\":\"music\",\"key\":\"" TINNITUS_KEY "\","
+                           "\"fadeaway\":true,\"fadeout\":180");
+        d->pProtocol->MediaTinnitusVol = 0;
+        d->pProtocol->MediaTinnitusAfter = 0;
+}
+
+void media_hearing_refresh(DESCRIPTOR_DATA *d)
+{
+        CHAR_DATA *ch;
+        protocol_t *p;
+        int volume = 0;
+        char opts[192];
+        bool deaf;
+
+        if (!d || !(p = d->pProtocol))
+                return;
+
+        ch = d->character;
+        if (!ch || IS_NPC(ch) || !ch->pcdata || ch->deleted
+            || !p->bGMCP || !p->bGMCPSupport[GMCP_SUPPORT_CLIENT_MEDIA])
+        {
+                media_tinnitus_stop(d);
+                p->MediaDeaf = FALSE;
+                return;
+        }
+
+        if (!ch->in_room || p->MediaSuppress)
+                return;
+
+        deaf = !can_hear(ch);
+        if (p->MediaDeaf != deaf)
+        {
+                p->MediaDeaf = deaf;
+                /* Keep each track at its current position and change its volume. */
+                if (ch->pcdata->snd_enabled && ch->pcdata->snd_master > 0)
+                {
+                        media_heartbeat_ambient(ch);
+                        media_heartbeat_music(ch);
+                        media_heartbeat_weather(ch);
+                }
+        }
+
+        if (deaf && ch->pcdata->snd_tinnitus > 0)
+                volume = media_apply_volume(ch->pcdata->snd_tinnitus, ch, "sfx", "sound");
+        if (!volume)
+        {
+                media_tinnitus_stop(d);
+                return;
+        }
+
+        if (p->MediaTinnitusVol == volume && current_time < p->MediaTinnitusAfter)
+                return;
+
+        /* Mudlet can continue music on its own key. Renew two short plays
+         * while deaf so even a lost connection can't leave an endless tone. */
+        GMCP_Media_Default_Ensure(d, "https://www.dragons-domain.org/main/gui/custom/audio/");
+        snprintf(opts, sizeof(opts),
+                 "\"type\":\"music\",\"tag\":\"tinnitus\",\"key\":\"" TINNITUS_KEY "\","
+                 "\"volume\":%d,\"loops\":2,\"continue\":true", volume);
+        GMCP_Media_Play(d, TINNITUS_FILE, opts);
+        p->MediaTinnitusVol = volume;
+        p->MediaTinnitusAfter = (long)current_time + 3;
+}
+
 /*
  * Reassert all persistent media for connected playing characters.
  */
@@ -1715,6 +1795,10 @@ void sound_sfx_update( void )
                 if ( !d->pProtocol )
                         continue;
 
+                if (d->connected == CON_PLAYING
+                    && (d->pProtocol->MediaDeaf || (d->character && !can_hear(d->character))))
+                        media_hearing_refresh(d);
+
                 if ( !owner || !owner->pcdata || !owner->pcdata->snd_enabled
                 ||   owner->pcdata->snd_master <= 0 )
                 {
@@ -1735,26 +1819,9 @@ void sound_sfx_update( void )
 
                 e = &d->sfx_q[d->sfx_head];
 
-                /*snprintf( opts, sizeof(opts),
-                          "\"id\":\"%s\",\"type\":\"sound\",\"tag\":\"%s\","
-                          "\"volume\":%d,\"loops\":1,\"priority\":50,\"replace\":false",
-                          e->id, e->tag, e->volume );
-                snprintf( opts, sizeof(opts),
-                            "\"channel\":\"%s\",\"volume\":%d",
-                            e->id, e->volume ); */
-
-                if ( !str_cmp( e->tag, "combat" ) )
-                {
-                        snprintf( opts, sizeof(opts),
-                                  "\"channel\":\"dd.sfx.combat\",\"volume\":%d",
-                                  e->volume );
-                }
-                else
-                {
-                        snprintf( opts, sizeof(opts),
-                                  "\"channel\":\"%s\",\"volume\":%d",
-                                  e->id, e->volume );
-                }
+                snprintf(opts, sizeof(opts), "\"channel\":\"%s\",\"volume\":%d",
+                         !str_cmp(e->tag, "combat") ? "dd.sfx.combat" : e->id,
+                         media_hearing_volume(d->character, e->volume));
 
                 GMCP_Media_Default( d, "https://www.dragons-domain.org/main/gui/custom/audio/" );
 
@@ -2095,7 +2162,8 @@ static void sound_play_to_desc(DESCRIPTOR_DATA *d, const sound_event_def *def, i
        for mutually-exclusive effects you can add a key later per event. */
     snprintf(opts, sizeof(opts),
              "\"type\":\"sound\",\"tag\":\"%s\",\"volume\":%d,\"loops\":%d",
-             def->tag ? def->tag : "fx", vol, (def->loops > 0 ? def->loops : 1));
+             def->tag ? def->tag : "fx", media_hearing_volume(d->character, vol),
+             (def->loops > 0 ? def->loops : 1));
 
     GMCP_Media_Play(d, name, opts);
 }
@@ -2189,7 +2257,7 @@ void media_notify_area_reset(CHAR_DATA *ch, AREA_DATA *area)
         snprintf(opts, sizeof(opts),
                  "\"type\":\"sound\",\"tag\":\"notify\","
                  "\"volume\":%d,\"loops\":1",
-                 volume);
+                 media_hearing_volume(ch, volume));
 
         GMCP_Media_Play(ch->desc, file, opts);
 }
@@ -2308,7 +2376,7 @@ void media_env_refresh( CHAR_DATA *ch, ROOM_INDEX_DATA *room, bool force )
                         snprintf( opts, sizeof(opts),
                                   "\"type\":\"music\",\"tag\":\"environment\",\"key\":\"%s\","
                                   "\"volume\":%d,\"loops\":-1,\"continue\":true,\"fadein\":%d",
-                                  new_key, room_vol, AMBIENT_FADE );
+                                  new_key, media_hearing_volume(ch, room_vol), AMBIENT_FADE );
                         GMCP_Media_Play( ch->desc, room_name, opts );
                         media_heartbeat_arm(proto);
 
@@ -2372,7 +2440,7 @@ void media_env_refresh( CHAR_DATA *ch, ROOM_INDEX_DATA *room, bool force )
                         snprintf( opts, sizeof(opts),
                                   "\"type\":\"music\",\"tag\":\"environment\",\"key\":\"%s\","
                                   "\"volume\":%d,\"loops\":-1,\"continue\":true,\"fadein\":%d",
-                                  new_key, area_vol, AMBIENT_FADE );
+                                  new_key, media_hearing_volume(ch, area_vol), AMBIENT_FADE );
                         GMCP_Media_Play( ch->desc, area_name, opts );
                         media_heartbeat_arm(proto);
 
@@ -2434,7 +2502,7 @@ void media_env_refresh( CHAR_DATA *ch, ROOM_INDEX_DATA *room, bool force )
                         snprintf( opts, sizeof(opts),
                                   "\"type\":\"music\",\"tag\":\"environment\",\"key\":\"%s\","
                                   "\"volume\":%d,\"loops\":-1,\"continue\":true,\"fadein\":%d",
-                                  new_key, sect_vol, AMBIENT_FADE );
+                                  new_key, media_hearing_volume(ch, sect_vol), AMBIENT_FADE );
                         GMCP_Media_Play( ch->desc, sect_name, opts );
                         media_heartbeat_arm(proto);
 
@@ -2662,7 +2730,7 @@ void media_music_refresh(CHAR_DATA *ch, ROOM_INDEX_DATA *room, bool force)
                  "\"volume\":%d,\"loops\":-1,\"continue\":true,"
                  "\"fadein\":%d",
                  new_key,
-                 music_vol,
+                 media_hearing_volume(ch, music_vol),
                  MEDIA_MUSIC_FADE);
 
         if (SND_LOG_ENABLED ) {
@@ -2753,7 +2821,7 @@ void media_notify_levelup( CHAR_DATA *who )
         && !who->desc->pProtocol->MediaSuppress
         && who->pcdata && who->pcdata->snd_enabled)
     {
-        int vol = media_apply_master_volume( ev->default_volume, who );
+        int vol = media_hearing_volume(who, media_apply_master_volume(ev->default_volume, who));
         if (vol > 0) {
             GMCP_Media_Default(who->desc, "https://www.dragons-domain.org/main/gui/custom/audio/");
             /* one-shot sound; tag is ev->tag (e.g., "notify") */
@@ -2785,7 +2853,7 @@ void media_notify_levelup( CHAR_DATA *who )
             if (!vch->pcdata || !vch->pcdata->snd_enabled)         continue;
 
             {
-                int vol = media_apply_master_volume( ev->default_volume, vch );
+                int vol = media_hearing_volume(vch, media_apply_master_volume(ev->default_volume, vch));
                 if (vol <= 0) continue;
 
                 GMCP_Media_Default(d, "https://www.dragons-domain.org/main/gui/custom/audio/");
@@ -2802,7 +2870,7 @@ void media_notify_levelup( CHAR_DATA *who )
 
 
 /* Player sound configuration (sconfig) */
-void do_sconfig( CHAR_DATA *ch, char *argument )
+static void set_sound_options(CHAR_DATA *ch, char *argument)
 {
     char arg1[MAX_INPUT_LENGTH], arg2[MAX_INPUT_LENGTH];
 
@@ -2869,6 +2937,12 @@ void do_sconfig( CHAR_DATA *ch, char *argument )
             sprintf(line, "<6>[<196>-<0><246>sfx<0>      <6>]<0> SFX is off.\n\r");
         send_to_char(line, ch);
 
+        if (on_sfx && ch->pcdata->snd_tinnitus > 0)
+            sprintf(line, "<6>[<40>+<0><556>TINNITUS<0> <6>]<0> Ringing volume:     {W%3d{x\n\r", ch->pcdata->snd_tinnitus);
+        else
+            sprintf(line, "<6>[<196>-<0><246>tinnitus<0> <6>]<0> Ringing is off.\n\r");
+        send_to_char(line, ch);
+
         if (on_ui)
             sprintf(line, "<6>[<40>+<0><556>UI<0>       <6>]<0> UI volume:          {W%3d{x\n\r", v_ui);
         else
@@ -2881,8 +2955,8 @@ void do_sconfig( CHAR_DATA *ch, char *argument )
             sprintf(line, "<6>[<196>-<0><246>notify<0>   <6>]<0> Notification sounds are off.\n\r");
         send_to_char(line, ch);
 
-        send_to_char("\n\rShortcuts: +sound/-sound, +ambient/-ambient, +music/-music, +sfx/-sfx, +foley/-foley, +notify/-notify\n\r", ch);
-        send_to_char("Setters:   master/ambient/music/foley/sfx/ui/notify <<0..100>\n\r", ch);
+        send_to_char("\n\rShortcuts: +sound/-sound, +ambient/-ambient, +music/-music, +sfx/-sfx, +tinnitus/-tinnitus, +foley/-foley, +notify/-notify\n\r", ch);
+        send_to_char("Setters:   master/ambient/music/foley/sfx/tinnitus/ui/notify <<0..100>\n\r", ch);
         return;
     }
 
@@ -3093,6 +3167,16 @@ void do_sconfig( CHAR_DATA *ch, char *argument )
             }
             return;
         }
+        else if (!str_cmp(arg1+1, "tinnitus"))
+        {
+            if (!set)
+                ch->pcdata->snd_tinnitus = 0;
+            else if (!ch->pcdata->snd_tinnitus)
+                ch->pcdata->snd_tinnitus = SND_DEF_TINNITUS;
+            send_to_char(set ? "Ringing is enabled when sound and SFX are on.\n\r"
+                             : "Ringing is off. Other sounds still fade when you go deaf.\n\r", ch);
+            return;
+        }
         else if (!str_cmp(arg1+1, "foley"))
         {
             if (set)
@@ -3116,7 +3200,7 @@ void do_sconfig( CHAR_DATA *ch, char *argument )
             return;
         }
 
-        send_to_char("Use +sound/-sound, +ambient/-ambient, +music/-music, +sfx/-sfx, +foley/-foley or +notify/-notify.\n\r", ch);
+        send_to_char("Use +sound/-sound, +ambient/-ambient, +music/-music, +sfx/-sfx, +tinnitus/-tinnitus, +foley/-foley or +notify/-notify.\n\r", ch);
         return;
     }
 
@@ -3130,6 +3214,7 @@ void do_sconfig( CHAR_DATA *ch, char *argument )
         else if (!str_cmp(arg1, "music"))    slot = &ch->pcdata->snd_music;
         else if (!str_cmp(arg1, "foley"))    slot = &ch->pcdata->snd_foley;
         else if (!str_cmp(arg1, "sfx"))      slot = &ch->pcdata->snd_sfx;
+        else if (!str_cmp(arg1, "tinnitus")) slot = &ch->pcdata->snd_tinnitus;
         else if (!str_cmp(arg1, "ui"))       slot = &ch->pcdata->snd_ui;
         else if (!str_cmp(arg1, "notify"))   slot = &ch->pcdata->snd_notify;
 
@@ -3142,8 +3227,9 @@ void do_sconfig( CHAR_DATA *ch, char *argument )
             send_to_char("  +music   | -music\n\r", ch);
             send_to_char("  +notify  | -notify\n\r", ch);
             send_to_char("  +foley   | -foley\n\r", ch);
+            send_to_char("  +tinnitus | -tinnitus\n\r", ch);
             send_to_char("  +sfx     | -sfx\n\r", ch);
-            send_to_char("  master/ambient/music/foley/sfx/ui/notify <<0..100>\n\r", ch);
+            send_to_char("  master/ambient/music/foley/sfx/tinnitus/ui/notify <<0..100>\n\r", ch);
             return;
         }
 
@@ -3269,6 +3355,13 @@ void do_sconfig( CHAR_DATA *ch, char *argument )
             update_weather_for_char(ch);
         }
     }
+}
+
+void do_sconfig(CHAR_DATA *ch, char *argument)
+{
+        set_sound_options(ch, argument);
+        if (!IS_NPC(ch))
+                media_hearing_refresh(ch->desc);
 }
 
 enum combat_sfx_audience

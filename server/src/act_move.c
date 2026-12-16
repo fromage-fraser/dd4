@@ -2146,7 +2146,9 @@ void do_pick(CHAR_DATA *ch, char *argument)
                         sprintf(sLockpickBroken, "a broken lockpick");
                         free_string(wobj->short_descr);
                         wobj->short_descr = str_dup(sLockpickBroken);
-                        send_to_char("You hear a tortured metallic sound. You have rendered your lockpick useless.\n\r", ch);
+                        send_to_char(can_hear(ch)
+                            ? "You hear a tortured metallic sound. You have rendered your lockpick useless.\n\r"
+                            : "You feel your lockpick snap.\n\r", ch);
                         return;
                 }
 
@@ -2214,7 +2216,9 @@ void do_pick(CHAR_DATA *ch, char *argument)
                         sprintf(sLockpickBroken, "a broken lockpick");
                         free_string(wobj->short_descr);
                         wobj->short_descr = str_dup(sLockpickBroken);
-                        send_to_char("You hear a tortured metallic sound. You have rendered your lockpick useless.\n\r", ch);
+                        send_to_char(can_hear(ch)
+                            ? "You hear a tortured metallic sound. You have rendered your lockpick useless.\n\r"
+                            : "You feel your lockpick snap.\n\r", ch);
                         return;
                 }
 
@@ -2877,8 +2881,8 @@ void do_kiai(CHAR_DATA *ch, char *argument)
 
         if (number_percent() < ch->pcdata->learned[gsn_kiai])
         {
-                damage(ch, victim, number_range(5 * ch->level, 8 * ch->level),
-                       gsn_kiai, FALSE);
+                concussive_damage(ch, victim, number_range(5 * ch->level, 8 * ch->level),
+                       gsn_kiai, 10);
                 arena_commentary("$n hits $N with a force ball.", ch, victim);
         }
         else
@@ -3413,7 +3417,7 @@ void do_arena(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        act("$n screams out to be portalled to the Arena!", ch, NULL, NULL, TO_ROOM);
+        act("$n screams out to be portalled to the Arena!", ch, NULL, NULL, TO_ROOM | TO_HEARING);
         act("A giant hand reaches from out of the heavens and drags $n away!",
             ch, NULL, NULL, TO_ROOM);
         send_to_char("\n\r{RA giant hand grabs you and places you in the Arena!{x\n\r\n\r", ch);

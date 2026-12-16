@@ -10,7 +10,8 @@ pockets, so watch your coins. Destroyed toys drop their belongings.
 
 0 ECHOLOCATION~
 Some creatures locate nearby physical creatures through sound. Darkness
-and ordinary visual blindness do not stop this sense. It cannot locate
+and ordinary visual blindness do not stop this sense. Deafness does.
+It cannot locate
 administrator-hidden or nonphysical creatures, see into other rooms or
 reveal object details. The converted Catacombs bats have this trait.
 ~
@@ -184,6 +185,7 @@ Syntax: heal blessweapon <carried weapon>
 Syntax: heal refill <carried drink container>
 
 HEAL lists the services available from the healers in your room.
+HEAL DEAFNESS costs five gold, just like HEAL BLINDNESS.
 Ordinary healer services and prices remain. Some priests also offer:
 
  restoration  Clear Drained                   40 gold
@@ -1720,6 +1722,8 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Added Deafness, Cure Deafness and a hearing potion at Midgaard's wizard shop.
+- Deafness muffles game audio. Use SCONFIG TINNITUS to adjust the ringing.
 - Quest times and cooldowns count elapsed minutes.
 - Hawk SPY shows the distant room without moving the hawk.
 - Portals respect rooms that do not allow mounts.
@@ -2491,7 +2495,7 @@ can then ANIMATE DEAD to torment the living.
 0 KIAI~
 Syntax: kiai <<target>
 
-Project a force ball at your opponent to inflict horrible damage.
+Project a force ball at your opponent. A hard hit can leave their ears ringing.
 ~
 
 0 SCRIBE~
@@ -3072,6 +3076,9 @@ perform permitted commands.  The command may have arguments.  You are
 responsible for the actions of your followers, and others who attack your
 followers will incur the same penalty as if they attacked you directly.
 
+A deaf follower can't hear your orders.  Other followers can still obey
+ORDER ALL while you find a cure.
+
 Most charmed creatures lose their aggressive nature (while charmed).
 
 If your charmed creature engages in combat, that will break the charm, and
@@ -3629,11 +3636,17 @@ Syntax:
   sconfig music N         Music volume scale (boss/combat etc.)
   sconfig foley N         Foley volume scale (mobs/players)
   sconfig sfx N           SFX volume scale (combat/items)
+  sconfig tinnitus N      Ringing while deaf (0..100, default 60)
+  sconfig -tinnitus       Turn off just the ringing
+  sconfig +tinnitus       Turn the ringing back on
   sconfig ui N            UI/alerts volume scale
 
 Notes:
 - "ambient/music/foley/sfx/ui" scales multiply with each trackâ€™s own volume.
 - Setting master to 0 or "-sound" fades out all currently playing media.
+- When you're deaf, the world sounds distant. The ringing follows your
+  master and SFX settings. Turning off the ringing keeps the other sounds
+  quiet until your hearing returns. Your character remembers this choice.
 - More options to come as the DD sound system implementation proceeds.
 ~
 
@@ -5038,6 +5051,37 @@ vampire players receive the same penalties. Healers and friendly blessing
 specials will not accidentally bless an undead customer.
 
 See 'HELP PRAY' for information on praying to deities.
+~
+
+0 DEAFNESS DEAF DEAFENED 'CAUSE DEAFNESS'~
+Syntax: cast deafness <<victim>
+
+A high ringing drowns out the world.  You can still speak, but you miss
+nearby speech, shouts, yells and spell words.  Tells and chat still work.
+
+Watch your back.  It's harder to catch someone sneaking up on you or dodge
+a blow you can't see coming.  You may stumble over a spoken spell.  You
+can still play for others, but you'll miss the benefits of songs you need
+to hear.  On the bright side, a siren won't be able to charm you by song.
+
+A spell can keep you deaf for hours.  A blast or a roar may leave your ears
+ringing for just a few rounds.  Check AFFECTS to see how long you have left.
+
+If you have sound on, you'll hear a high ringing over the muffled sounds
+around you. Turn it down with SCONFIG TINNITUS 20 or switch it off with
+SCONFIG -TINNITUS. Your hearing still has to recover.
+
+See also CURE DEAFNESS, SONIC BLAST, ECHOLOCATION and SCONFIG.
+~
+
+0 'CURE DEAFNESS'~
+Syntax: cast 'cure deafness' <<character>
+        heal deafness
+
+Restores hearing lost to a spell or a sudden blast.  A healer charges five
+gold.  Adepts can help too, and Midgaard's wizard shop sells an amber potion
+you can carry with you.  Vitalize also restores hearing.  Dispel Magic can
+lift the spell.  None of these cures changes a creature born deaf.
 ~
 
 0 BLINDNESS~
@@ -6813,6 +6857,7 @@ self the strength of giants, or magically unlocking a door by simply
 knocking on it are some examples.
 
 Spells in alteration magiks include:
+    deafness
     continual light
     invis
     fly
@@ -6915,6 +6960,7 @@ victim with a form of disease and can cause serious affects.
 
 Spells in disease magiks include:
     blindness
+    deafness
     curse
     hex
 ~
@@ -6928,6 +6974,7 @@ Magiks can aid such a person afflicted by these diseases.
 Spells in curative magiks include:
     cure poison
     cure blindness
+    cure deafness
     remove curse
     restoration
 ~
@@ -6960,9 +7007,9 @@ combined effects of a mages most powerful magik.
 0 'SONIC BLAST'~
 Syntax: cast 'sonic blast' <<target>
 
-This spell does only modest damage to its target, but induces nausea, confusion,
-and has some lingering effects due to its impact on the equilibrium and auditory
-system of its victim.
+The blast can leave you nauseous and keep hurting after the first impact.
+If you fail your save, it may also confuse you or leave your ears ringing
+for a few rounds.  Being deaf won't protect you from the shock wave.
 ~
 
 0 'INNER FIRE'~
@@ -7798,6 +7845,7 @@ create spring           control weather         detect curse
 sense wisdom            turn undead             detect undead
 protection vs evil      mass protection vs evil protection vs undead
 ward against undead     restoration
+deafness                cure deafness
 
 True clerics (those that don't change to templars or druids) may also
 learn these skills above level 30:
@@ -7884,7 +7932,7 @@ fireball                mass invis              sense traps
 acid blast              pass door               dispel magic
 second spell            detect evil             detect good
 pattern                 breathe water           detect curse
-sense wisdom
+sense wisdom            deafness
 
 True mages (those who don't change to warlocks or necromancers) may also
 learn these skills above level 30:
@@ -8156,6 +8204,7 @@ cure blindness          refresh                 remove curse
 second attack           stabilise               resist acid
 fleshrot                nausea                  resist cold
 protection vs good      mass protection vs good
+deafness                cure deafness
 ~
 
 -1 SNINJA~
@@ -9038,6 +9087,8 @@ Syntax: sing
 A bard, instrument in hand, can sing songs for protection, peace, or many
 other positive affects.  Entering 'sing' without a song name will end a
 song.  A bard may only sing one song at a time.
+You can still play while deaf.  Anyone who can't hear misses the benefits
+of your music, including you.  The Song of Flight keeps you aloft.
 
 The songs a bard can learn are:
 

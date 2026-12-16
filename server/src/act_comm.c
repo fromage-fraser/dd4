@@ -627,6 +627,9 @@ void talk_channel(CHAR_DATA *ch, char *argument, int channel, const char *verb)
                                 continue;
                         if (channel == CHANNEL_CLAN && !is_same_clan(vch, ch))
                                 continue;
+                        if ((channel == CHANNEL_YELL || channel == CHANNEL_SHOUT)
+                            && !can_hear(vch))
+                                continue;
                         if (channel == CHANNEL_YELL && vch->in_room->area != ch->in_room->area)
                                 continue;
                         if (channel == CHANNEL_NEWBIE && och->level > 4 && och->level < LEVEL_HERO && !IS_SET(och->act, PLR_GUIDE))
@@ -888,6 +891,13 @@ void do_say(CHAR_DATA *ch, char *argument)
 
                 if (mob != ch && mob->desc != NULL)
                 {
+                        if (!can_hear(mob))
+                        {
+                                if (can_see(mob, ch))
+                                        act("$n says something, but you can't hear $m.",
+                                            ch, NULL, mob, TO_VICT);
+                                continue;
+                        }
                         act(buf, mob, argument, NULL, TO_CHAR);
 
                         if (IS_AWAKE(mob))
@@ -1822,6 +1832,7 @@ void do_order(CHAR_DATA *ch, char *argument)
         char arg2[MAX_INPUT_LENGTH];
         bool found;
         bool fAll;
+        bool unheard = FALSE;
 
         argument = one_argument(argument, arg);
         one_argument(argument, arg2);
@@ -1884,6 +1895,12 @@ void do_order(CHAR_DATA *ch, char *argument)
 
                 if (och->master == ch && (fAll || och == victim))
                 {
+                        if (!can_hear(och))
+                        {
+                                act("$N can't hear your order.", ch, NULL, och, TO_CHAR);
+                                unheard = TRUE;
+                                continue;
+                        }
                         found = TRUE;
                         act("$n orders you to '$t'.", ch, argument, och, TO_VICT);
                         if (!och->rider)
@@ -1893,7 +1910,7 @@ void do_order(CHAR_DATA *ch, char *argument)
 
         if (found)
                 send_to_char("Ok.\n\r", ch);
-        else
+        else if (!unheard)
                 send_to_char("You have no followers here.\n\r", ch);
 
         return;
@@ -2528,6 +2545,11 @@ void do_review(CHAR_DATA *ch, char *argument)
                 if (!is_name(arg, (char *)channels[i]))
                         continue;
 
+                if (i == REVIEW_SHOUT && !can_hear(ch))
+                {
+                        send_to_char("You can't hear anyone shouting.\n\r", ch);
+                        return;
+                }
                 if ((i == REVIEW_IMMTALK && ch->pcdata->learned[gsn_immtalk] < 100) || (i == REVIEW_DIRTALK && ch->pcdata->learned[gsn_dirtalk] < 100) || (i == REVIEW_NEWBIE && ch->level > 4 && ch->level < 100 && !IS_SET(ch->act, PLR_GUIDE)))
                 {
                         send_to_char("You're not authorized to review that channel.\n\r", ch);

@@ -3863,7 +3863,7 @@ void do_chant(CHAR_DATA *ch, char *arg)
 
                 chance = URANGE( 5, ch->pcdata->learned[gsn_chant_of_enfeeblement],95 );
 
-                if( is_affected( victim, gsn_chant_of_enfeeblement )
+                if( !can_hear(victim) || is_affected( victim, gsn_chant_of_enfeeblement )
                    || saves_supernatural_effect(
                        ch, ch->level, victim, 0, SUPERNATURAL_DRAIN ) || number_percent() > chance )
                 {
@@ -3918,7 +3918,7 @@ void do_chant(CHAR_DATA *ch, char *arg)
 
                 chance = URANGE( 5, ch->pcdata->learned[gsn_chant_of_pain], 95 );
 
-                if( number_percent() > chance )
+                if( !can_hear(victim) || number_percent() > chance )
                 {
                         send_to_char( "Your chant of pain has no effect.\n\r", ch );
                         return;
@@ -3949,6 +3949,9 @@ void do_chant(CHAR_DATA *ch, char *arg)
 bool has_tranquility(CHAR_DATA *ch)
 {
         CHAR_DATA *gch;
+
+        if (!can_hear(ch))
+                return FALSE;
 
         for (gch = ch->in_room->people;gch;gch = gch->next_in_room)
         {

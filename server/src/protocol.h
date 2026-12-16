@@ -633,6 +633,9 @@ typedef struct
     */
    long MediaHeartbeatAfter;
 
+   bool_t MediaDeaf;
+   int MediaTinnitusVol;
+   long MediaTinnitusAfter;
    bool_t MediaSuppress;
    /*************** END GMCP ***************/
 

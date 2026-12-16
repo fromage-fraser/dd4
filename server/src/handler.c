@@ -1087,6 +1087,8 @@ static void affect_modify_source(CHAR_DATA *ch, AFFECT_DATA *paf,
         char buf [MAX_STRING_LENGTH];
         int mod;
 
+        bool heard_before = can_hear(ch);
+
         affect_update_depth++;
         mod = source_type == AFFECT_SOURCE_NONE
             ? undead_boon_stat_delta(ch, paf) : paf->modifier;
@@ -1104,6 +1106,9 @@ static void affect_modify_source(CHAR_DATA *ch, AFFECT_DATA *paf,
                 restore_shared_affect_bits(ch, paf);
                 mod = 0 - mod;
         }
+
+        if (heard_before != can_hear(ch) && ch->desc)
+                media_hearing_refresh(ch->desc);
 
         switch ( paf->location )
         {
@@ -2928,7 +2933,7 @@ void extract_char( CHAR_DATA *ch, bool fPull )
                                         snprintf(opts, sizeof(opts),
                                                  "\"type\":\"music\",\"tag\":\"environment\",\"key\":\"%s\","
                                                  "\"volume\":%d,\"loops\":-1,\"continue\":true,\"fadein\":800",
-                                                 want_key, want_vol);
+                                                 want_key, media_hearing_volume(ch, want_vol));
                                         GMCP_Media_Play(ch->desc, want_name, opts);
 
                                         /* Update cache so subsequent moves behave idempotently. */
@@ -4410,7 +4415,7 @@ bool can_see (CHAR_DATA *ch, CHAR_DATA *victim)
         if (IS_NPC(victim) && IS_SET(victim->act, ACT_WIZINVIS_MOB))
                 return FALSE;
 
-        if (!IS_NPC(ch) && is_affected(ch, gsn_song_of_revelation))
+        if (can_hear(ch) && !IS_NPC(ch) && is_affected(ch, gsn_song_of_revelation))
         {
                 chance = ch->pcdata->learned[gsn_song_of_revelation];
                 chance += (ch->level - victim->level) * 2;
@@ -4448,7 +4453,7 @@ bool can_see (CHAR_DATA *ch, CHAR_DATA *victim)
                 }
         }
 
-        if (!IS_NPC(victim) && is_affected(victim, gsn_song_of_shadows))
+        if (can_hear(victim) && !IS_NPC(victim) && is_affected(victim, gsn_song_of_shadows))
         {
                 chance = victim->pcdata->learned[gsn_song_of_shadows];
                 chance += (victim->level - ch->level) * 3;
@@ -4470,7 +4475,7 @@ bool can_see (CHAR_DATA *ch, CHAR_DATA *victim)
             && !IS_NPC(victim)
             && IS_AFFECTED(victim, AFF_SNEAK)
             && !IS_AFFECTED(ch, AFF_DETECT_SNEAK) && !echo
-            && number_percent() < (50 + (victim->level - ch->level) * 5))
+            && number_percent() < (50 + (can_hear(ch) ? 0 : 10) + (victim->level - ch->level) * 5))
                 return FALSE;
 
         if (IS_AFFECTED(victim, AFF_INVISIBLE) && !IS_AFFECTED(ch, AFF_DETECT_INVIS) && !echo)
@@ -4516,7 +4521,7 @@ bool can_see_obj( CHAR_DATA *ch, OBJ_DATA *obj )
         if ( obj->item_type == ITEM_LIGHT && obj->value[2] != 0 )
                 return TRUE;
 
-        if (!IS_NPC(ch) && is_affected(ch, gsn_song_of_revelation))
+        if (can_hear(ch) && !IS_NPC(ch) && is_affected(ch, gsn_song_of_revelation))
                 return TRUE;
 
         if ( room_is_dark( ch->in_room ) && ch->sub_class != SUB_CLASS_VAMPIRE
@@ -5020,6 +5025,7 @@ bool reject_mindless_target(CHAR_DATA *ch, CHAR_DATA *victim)
 char *affect_bit_name (unsigned long int vector)
 {
         if ( vector & AFF_BLIND             ) return "blind";
+        if ( vector & AFF_DEAF              ) return "deaf";
         if ( vector & AFF_INVISIBLE         ) return "invisible";
         if ( vector & AFF_DETECT_EVIL       ) return "detect_evil";
         if ( vector & AFF_DETECT_INVIS      ) return "detect_invis";
@@ -5081,6 +5087,7 @@ char *affect_bit_name (unsigned long int vector)
 char* affect_bit_name_nice (unsigned long int vector)
 {
         if ( vector & AFF_BLIND             ) return "blindness";
+        if ( vector & AFF_DEAF              ) return "deafness";
         if ( vector & AFF_INVISIBLE         ) return "invisibility";
         if ( vector & AFF_DETECT_EVIL       ) return "detect evil";
         if ( vector & AFF_DETECT_INVIS      ) return "detect invisibility";

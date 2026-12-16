@@ -13490,7 +13490,7 @@ bool creature_echo_locates(CHAR_DATA *ch, CHAR_DATA *victim)
 {
         if (!ch || !victim || ch->deleted || victim->deleted
         || !ch->in_room || ch->in_room != victim->in_room || !IS_AWAKE(ch)
-        || !HAS_HEAD(ch) || !(ch->body_form & PART_EAR)
+        || !can_hear(ch) || !HAS_HEAD(ch) || !(ch->body_form & PART_EAR)
         || creature_trait_value(ch, CREATURE_TRAIT_ECHOLOCATION) <= 0)
                 return FALSE;
         if ((IS_NPC(victim) && IS_SET(victim->act, ACT_WIZINVIS_MOB))
@@ -13501,7 +13501,6 @@ bool creature_echo_locates(CHAR_DATA *ch, CHAR_DATA *victim)
         || IS_AFFECTED(victim, AFF_NON_CORPOREAL)
         || (IS_NPC(victim) && victim->ghost_phase != GHOST_PHASE_NONE))
                 return FALSE;
-        /* The existing deaf/channel and silence settings are communication controls. */
         return TRUE;
 }
 

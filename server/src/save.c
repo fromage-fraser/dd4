@@ -364,6 +364,8 @@ void fwrite_char (CHAR_DATA *ch, FILE *fp)
                 ch->pcdata->snd_sfx,
                 ch->pcdata->snd_ui,
                 ch->pcdata->snd_notify);
+        if (ch->pcdata->snd_tinnitus != SND_DEF_TINNITUS)
+                fprintf(fp, "SndRing     %d\n", ch->pcdata->snd_tinnitus);
 
         fprintf(fp, "CurRecall   %d\n", ch->pcdata->current_recall);
         fprintf(fp, "SpellAttk   %d\n", ch->pcdata->spell_attacks);
@@ -717,6 +719,7 @@ bool load_char_obj (DESCRIPTOR_DATA *d, char *name)
         ch->pcdata->snd_sfx     = SND_DEF_SFX;
         ch->pcdata->snd_ui      = SND_DEF_UI;
         ch->pcdata->snd_notify  = SND_DEF_NOTIFY;
+        ch->pcdata->snd_tinnitus = SND_DEF_TINNITUS;
 
         for (next = 0; next < NUMBER_DEITIES; next++)
                 ch->pcdata->deity_favour[next] = -1;
@@ -1337,6 +1340,7 @@ void fread_char(CHAR_DATA *ch, FILE *fp)
                         KEY("SbCla", ch->sub_class, fread_number( fp, &stat ));
                         KEY("Slept", ch->pcdata->slept, fread_number( fp, &stat ));
 
+                        KEY("SndRing", ch->pcdata->snd_tinnitus, fread_number(fp, &stat));
                         if (!str_cmp(word, "SndCfg"))
                         {
                                 ch->pcdata->snd_enabled = fread_number(fp, &stat);

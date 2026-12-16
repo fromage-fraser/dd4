@@ -46,6 +46,7 @@ static const struct healer_spell healer_services[] =
         {"heal", "heal", 15, 0, HEALER_SPELL, 0},
         {"power", "power heal", 35, 0, HEALER_SPELL, 0},
         {"blindness", "cure blindness", 5, 0, HEALER_SPELL, 0},
+        {"deafness", "cure deafness", 5, 0, HEALER_SPELL, 0},
         {"poison", "cure poison", 5, 0, HEALER_SPELL, 0},
         {"stabilise", "stabilise", 5, 0, HEALER_SPELL, 0},
         {"regenerate", "regenerate", 35, 0, HEALER_SPELL, 0},
@@ -279,6 +280,15 @@ void do_heal(CHAR_DATA *ch, char *argument)
                 if (!healer_can_mend_undead(ch))
                 {
                         send_to_char("The dark energy cannot restore any more of your strength.\n\r", ch);
+                        return;
+                }
+        }
+        else if (service->kind == HEALER_SPELL && sn == gsn_cure_deafness)
+        {
+                if (!hearing_can_be_restored(ch))
+                {
+                        send_to_char(can_hear(ch) ? "You can already hear.\n\r"
+                            : "The healer can't restore your hearing.\n\r", ch);
                         return;
                 }
         }

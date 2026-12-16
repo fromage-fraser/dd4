@@ -1171,6 +1171,7 @@ void close_socket(DESCRIPTOR_DATA *dclose)
         extern void webgate_cleanup_mud_descriptor(DESCRIPTOR_DATA * mud_desc);
         webgate_cleanup_mud_descriptor(dclose);
 
+        media_tinnitus_stop(dclose);
         if (dclose->outtop > 0)
                 process_output(dclose, FALSE);
 
@@ -3744,6 +3745,7 @@ void act_at_room(const char *format, CHAR_DATA *ch, const void *arg1,
 {
         OBJ_DATA *obj1 = (OBJ_DATA *)arg1;
         OBJ_DATA *obj2 = (OBJ_DATA *)arg2;
+        bool audible_only = (type & TO_HEARING) != 0;
         CHAR_DATA *to;
         CHAR_DATA *vch = (CHAR_DATA *)arg2;
         static char *const he_she[] = {"it", "he", "she"};
@@ -3770,6 +3772,7 @@ void act_at_room(const char *format, CHAR_DATA *ch, const void *arg1,
         if (ch->deleted)
                 return;
 
+        type &= ~TO_HEARING;
         to = room->people;
         if (type == TO_VICT)
         {
@@ -3800,6 +3803,8 @@ void act_at_room(const char *format, CHAR_DATA *ch, const void *arg1,
                 {
                         continue;
                 }
+                if (audible_only && !can_hear(to))
+                        continue;
                 if (type == TO_ROOM && to == ch)
                 {
                         continue;

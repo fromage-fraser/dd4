@@ -2501,7 +2501,7 @@ void do_mstat(CHAR_DATA *ch, char *argument)
                         {
                                 strcat(buf1, " while exposed");
                         }
-                        else if (is_contact_paralysis(paf))
+                        else if (is_contact_paralysis(paf) || deafness_is_brief(paf))
                         {
                                 snprintf(
                                     buf, sizeof(buf),
@@ -2803,7 +2803,7 @@ void do_mstat(CHAR_DATA *ch, char *argument)
                         {
                                 strcat(buf1, " while exposed");
                         }
-                        else if (is_contact_paralysis(paf))
+                        else if (is_contact_paralysis(paf) || deafness_is_brief(paf))
                         {
                                 snprintf(
                                     buf, sizeof(buf),
@@ -8479,7 +8479,7 @@ void do_reset(CHAR_DATA *ch, char *argument)
                 {
                         if (area->reset_message && area->reset_message[0] != '\0')
                                 send_to_char(area->reset_message, pch);
-                        else
+                        else if (can_hear(pch))
                                 send_to_char("You hear the patter of little feet.\n\r", pch);
 
                         media_notify_area_reset(pch, area);
@@ -8801,7 +8801,7 @@ void do_aambient(CHAR_DATA *ch, char *argument)
                         snprintf(opts, sizeof(opts),
                                  "\"type\":\"music\",\"tag\":\"environment\",\"key\":\"" KEY_AREA "\","
                                  "\"volume\":%d,\"loops\":-1,\"continue\":true,\"fadein\":1200",
-                                 volume);
+                                 media_hearing_volume(ch, volume));
                         GMCP_Media_Play(ch->desc, ch->in_room->area->ambient_sound, opts);
                 }
 
@@ -8888,7 +8888,7 @@ void do_rambient(CHAR_DATA *ch, char *argument)
                                         snprintf(opts, sizeof(opts),
                                                  "\"type\":\"music\",\"tag\":\"environment\",\"key\":\"" KEY_AREA "\","
                                                  "\"volume\":%d,\"loops\":-1,\"continue\":true,\"fadein\":1200",
-                                                 URANGE(1, ch->in_room->area->ambient_volume, 100));
+                                                 media_hearing_volume(ch, URANGE(1, ch->in_room->area->ambient_volume, 100)));
                                         GMCP_Media_Play(ch->desc, ch->in_room->area->ambient_sound, opts);
                                 }
 
@@ -8944,7 +8944,7 @@ void do_rambient(CHAR_DATA *ch, char *argument)
                         snprintf(opts, sizeof(opts),
                                  "\"type\":\"music\",\"tag\":\"environment\",\"key\":\"" KEY_ROOM "\","
                                  "\"volume\":%d,\"loops\":-1,\"continue\":true,\"fadein\":1200",
-                                 volume);
+                                 media_hearing_volume(ch, volume));
                         GMCP_Media_Play(ch->desc, ch->in_room->ambient_sound, opts);
                 }
 

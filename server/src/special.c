@@ -783,10 +783,15 @@ bool spec_cast_adept( CHAR_DATA *ch )
         if ( !victim || IS_NPC( victim ) )
                 return FALSE;
 
-        switch ( number_range( 0, 8 ) )
+        /* All the adept spells below have a spoken word. */
+        if (mispronounced_spell(ch, -1))
+                return TRUE;
+
+        /* Give either sensory cure the same chance, even while asleep. */
+        switch ( number_range( 0, 9 ) )
         {
             case 0:
-                act( "$n utters the word 'Edahs'.", ch, NULL, NULL, TO_ROOM );
+                act( "$n utters the word 'Edahs'.", ch, NULL, NULL, TO_HEARING );
                 if( victim->position > POS_SLEEPING ) { sound_spell_sfx( ch, skill_lookup( "armor" ), "cast" ); }
                 cast_native_spell(spell_armor,  skill_lookup( "armor" ), ch->level, ch, victim );
                 return TRUE;
@@ -794,13 +799,23 @@ bool spec_cast_adept( CHAR_DATA *ch )
             case 1:
                 if (helpful_spell_harms_target(gsn_bless, ch, victim))
                     return FALSE;
-                act( "$n utters the word 'Lwo'.",    ch, NULL, NULL, TO_ROOM );
+                act( "$n utters the word 'Lwo'.",    ch, NULL, NULL, TO_HEARING );
                 if( victim->position > POS_SLEEPING ) { sound_spell_sfx( ch, skill_lookup( "bless" ), "cast" ); }
                 cast_native_spell(spell_bless,  skill_lookup( "bless" ), ch->level, ch, victim );
                 return TRUE;
 
+            case 9:
+                if (!hearing_can_be_restored(victim))
+                        return FALSE;
+                act("$n utters the word 'Resona'.", ch, NULL, NULL, TO_HEARING);
+                if (IS_AWAKE(victim))
+                        sound_spell_sfx(ch, gsn_cure_deafness, "cast");
+                cast_native_spell(spell_cure_deafness, gsn_cure_deafness,
+                    ch->level, ch, victim);
+                return TRUE;
+
             case 2:
-                act( "$n utters the word 'Phzeg'.",   ch, NULL, NULL, TO_ROOM );
+                act( "$n utters the word 'Phzeg'.",   ch, NULL, NULL, TO_HEARING );
                 if( victim->position > POS_SLEEPING ) { sound_spell_sfx( ch, skill_lookup( "cure blindness" ), "cast" ); }
                 cast_native_spell(spell_cure_blindness,  skill_lookup( "cure blindness" ),
                                      ch->level, ch, victim );
@@ -809,19 +824,19 @@ bool spec_cast_adept( CHAR_DATA *ch )
             case 3:
                 if (helpful_spell_harms_target(gsn_cure_light, ch, victim))
                     return FALSE;
-                act( "$n utters the word 'Nixmas'.",    ch, NULL, NULL, TO_ROOM );
+                act( "$n utters the word 'Nixmas'.",    ch, NULL, NULL, TO_HEARING );
                 if( victim->position > POS_SLEEPING ) { sound_spell_sfx( ch, skill_lookup( "cure light" ), "cast" ); }
                 cast_native_spell(spell_cure_light,  skill_lookup( "cure light" ), ch->level, ch, victim );
                 return TRUE;
 
             case 4:
-                act( "$n utters the word 'Suturb'.",  ch, NULL, NULL, TO_ROOM );
+                act( "$n utters the word 'Suturb'.",  ch, NULL, NULL, TO_HEARING );
                 if( victim->position > POS_SLEEPING ) { sound_spell_sfx( ch, skill_lookup( "cure poison" ), "cast" ); }
                 cast_native_spell(spell_cure_poison,  skill_lookup( "cure poison" ), ch->level, ch, victim );
                 return TRUE;
 
             case 5:
-                act( "$n utters the word 'Aitseh'.", ch, NULL, NULL, TO_ROOM );
+                act( "$n utters the word 'Aitseh'.", ch, NULL, NULL, TO_HEARING );
                 if( victim->position > POS_SLEEPING ) { sound_spell_sfx( ch, skill_lookup( "refresh" ), "cast" ); }
                 cast_native_spell(spell_refresh,  skill_lookup( "refresh" ), ch->level, ch, victim );
                 return TRUE;
@@ -829,13 +844,13 @@ bool spec_cast_adept( CHAR_DATA *ch )
             case 6:
                 if (helpful_spell_harms_target(gsn_cure_serious, ch, victim))
                     return FALSE;
-                act("$n says the word 'Tnemrot'.",ch,NULL,NULL,TO_ROOM);
+                act("$n says the word 'Tnemrot'.", ch, NULL, NULL, TO_HEARING);
                 if( victim->position > POS_SLEEPING ) { sound_spell_sfx( ch, skill_lookup( "cure serious" ), "cast" ); }
                 cast_native_spell(spell_cure_serious,  skill_lookup( "cure serious" ), ch->level, ch, victim );
                 return TRUE;
 
             case 7:
-                act("$n utters the word 'Enroht'.", ch, NULL, NULL, TO_ROOM );
+                act("$n utters the word 'Enroht'.", ch, NULL, NULL, TO_HEARING );
                 if( victim->position > POS_SLEEPING ) { sound_spell_sfx( ch, skill_lookup( "cure mana" ), "cast" ); }
                 cast_native_spell(spell_cure_mana,  skill_lookup( "cure mana" ), ch->level, ch, victim );
                 return TRUE;
@@ -845,7 +860,7 @@ bool spec_cast_adept( CHAR_DATA *ch )
                     return FALSE;
                 if (number_percent() < 20)
                 {
-                    act("$n utters the word 'Sifircas'.", ch, NULL, NULL, TO_ROOM );
+                    act("$n utters the word 'Sifircas'.", ch, NULL, NULL, TO_HEARING );
                     if( victim->position > POS_SLEEPING ) { sound_spell_sfx( ch, skill_lookup( "regenerate" ), "cast" ); }
                     cast_native_spell(spell_regenerate,  skill_lookup( "regenerate" ), ch->level, ch, victim );
                 }
@@ -889,8 +904,10 @@ bool spec_cast_hooker(CHAR_DATA *ch)
 
             case 2:
                 act("$n gently caresses your face.", ch, NULL, NULL, TO_ROOM);
-                cast_native_spell(spell_cure_blindness, skill_lookup("cure blindness"), ch->level, ch,
-                                     victim);
+                if (!IS_AFFECTED(victim, AFF_BLIND) && hearing_can_be_restored(victim))
+                    cast_native_spell(spell_cure_deafness, gsn_cure_deafness, ch->level, ch, victim);
+                else
+                    cast_native_spell(spell_cure_blindness, gsn_cure_blindness, ch->level, ch, victim);
                 return TRUE;
 
             case 3:
@@ -911,13 +928,13 @@ bool spec_cast_hooker(CHAR_DATA *ch)
             case 6:
                 if (helpful_spell_harms_target(gsn_cure_serious, ch, victim))
                     return FALSE;
-                if ( CAN_SPEAK(ch) ) { act("$n says, 'Hey baby, want a date?'", ch, NULL, NULL, TO_ROOM); }
+                if ( CAN_SPEAK(ch) ) { act("$n says, 'Hey baby, want a date?'", ch, NULL, NULL, TO_ROOM | TO_HEARING); }
                 cast_native_spell(spell_cure_serious, skill_lookup("cure serious"), ch->level, ch, victim);
                 return TRUE;
 
             case 7:
                 if ( CAN_SPEAK(ch) ) { act("$n says, 'I go all the way for 500 coins.'", ch, NULL, NULL,
-                    TO_ROOM); }
+                    TO_ROOM | TO_HEARING); }
                 cast_native_spell(spell_cure_mana, skill_lookup("cure mana"), ch->level, ch, victim);
                 return TRUE;
 
@@ -951,7 +968,7 @@ bool spec_cast_cleric( CHAR_DATA *ch )
 
                 switch ( number_bits( 4 ) )
                 {
-                    case  0: min_level =  0; spell = "blindness";      break;
+                    case  0: min_level =  0; spell = number_bits(1) ? "blindness" : "deafness";      break;
                     case  1: min_level =  3; spell = "cause serious";  break;
                     case  2: min_level =  7; spell = "earthquake";     break;
                     case  3: min_level =  9; spell = "cause critical"; break;
@@ -976,6 +993,8 @@ bool spec_cast_cleric( CHAR_DATA *ch )
                 return try_undead_support_spell(sn, ch);
 
 
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         sound_spell_sfx( ch, sn, "cast" );
         cast_native_spell(skill_table[sn].spell_fun,  sn, ch->level, ch, victim );
 
@@ -1059,7 +1078,7 @@ bool spec_cast_mage( CHAR_DATA *ch )
 
                 switch ( number_bits( 4 ) )
                 {
-                    case  0: min_level =  0; spell = "blindness";      break;
+                    case  0: min_level =  0; spell = number_bits(1) ? "blindness" : "deafness";      break;
                     case  1: min_level =  3; spell = "chill touch";    break;
                     case  2: min_level =  7; spell = "weaken";         break;
                     case  3:
@@ -1081,6 +1100,8 @@ bool spec_cast_mage( CHAR_DATA *ch )
         if (spell_benefits_undead(sn, victim))
                 return try_undead_support_spell(sn, ch);
 
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,  sn, ch->level, ch, victim );
 
         return TRUE;
@@ -1173,6 +1194,8 @@ bool spec_cast_druid( CHAR_DATA *ch )
                 act ("$c gestures towards you.", ch, NULL, victim, TO_VICT);
         }
 
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,  sn, ch->level, ch, target_self ? ch : victim );
 
         return TRUE;
@@ -1280,6 +1303,8 @@ bool spec_cast_water_sprite( CHAR_DATA *ch )
                 act ("$c gestures towards you.", ch, NULL, victim, TO_VICT);
         }
 
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,  sn, ch->level, ch, target_self ? ch : victim );
 
         return TRUE;
@@ -1332,6 +1357,8 @@ bool spec_cast_undead( CHAR_DATA *ch )
         if (spell_benefits_undead(sn, victim))
                 return try_undead_support_spell(sn, ch);
 
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,  sn, ch->level, ch, victim );
 
         return TRUE;
@@ -1978,7 +2005,7 @@ bool spec_banshee(CHAR_DATA *ch)
         ||  victim->in_room != ch->in_room
         ||  victim->hit <= 0
         ||  victim->position == POS_DEAD
-        ||  is_mindless(victim)
+        ||  !can_hear(victim) || is_mindless(victim)
         ||  (IS_NPC(victim) && IS_SET(victim->act, ACT_OBJECT)))
         {
                 return FALSE;
@@ -2017,6 +2044,8 @@ bool spec_banshee(CHAR_DATA *ch)
             "Terror seizes you at the sound of $n's wail!",
             ch, NULL, victim, TO_VICT);
 
+        if (number_percent() <= 25)
+                deafen_briefly(victim);
         do_flee(victim, "Fear");
 
         return TRUE;
@@ -2120,6 +2149,8 @@ bool spec_death_knight(CHAR_DATA *ch)
         if (spell_benefits_undead(sn, victim))
                 return try_undead_support_spell(sn, ch);
 
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,
             sn,
             ch->level,
@@ -2201,6 +2232,8 @@ bool spec_lich(CHAR_DATA *ch)
         if (spell_benefits_undead(sn, victim))
                 return try_undead_support_spell(sn, ch);
 
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,
             sn,
             ch->level,
@@ -2612,7 +2645,7 @@ bool is_contact_paralysis(const AFFECT_DATA *paf)
 }
 
 /* Called once per combat pulse, before any attacks in that pulse. */
-void update_contact_paralysis(void)
+void update_combat_affects(void)
 {
         CHAR_DATA *ch;
         AFFECT_DATA *paf;
@@ -2627,6 +2660,17 @@ void update_contact_paralysis(void)
                 for (paf = ch->affected; paf; paf = next)
                 {
                         next = paf->next;
+
+                        if (deafness_is_brief(paf))
+                        {
+                                if (--paf->duration <= 0)
+                                {
+                                        affect_remove(ch, paf);
+                                        if (can_hear(ch))
+                                                send_to_char("The ringing fades and you can hear again.\n\r", ch);
+                                }
+                                continue;
+                        }
 
                         if (!is_contact_paralysis(paf))
                                 continue;
@@ -2831,8 +2875,8 @@ bool spec_guard( CHAR_DATA *ch )
                 {
                         if( CAN_SPEAK(ch))
                         {
-                                act( "{Y$c screams, '$C must DIE!'{x", ch, NULL, ech, TO_NOTVICT );
-                                act( "{Y$c screams, 'You must DIE!'{x", ch, NULL, ech, TO_VICT );
+                                act( "{Y$c screams, '$C must DIE!'{x", ch, NULL, ech, TO_NOTVICT | TO_HEARING );
+                                act( "{Y$c screams, 'You must DIE!'{x", ch, NULL, ech, TO_VICT | TO_HEARING );
                         }
                         else
                         {
@@ -3999,11 +4043,11 @@ bool spec_grail (CHAR_DATA *ch)
                     case 1:
                     case 2:
                         act("$c says 'I must atone, I must repay my debt...'", ch, NULL, NULL,
-                            TO_ROOM );
+                            TO_ROOM | TO_HEARING );
                         return TRUE;
 
                     case 3:
-                        act("$c says 'I must hunt elsewhere!'", ch, NULL, NULL, TO_ROOM );
+                        act("$c says 'I must hunt elsewhere!'", ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         if( IS_SET( ch->in_room->room_flags, ROOM_NO_RECALL )
                            || IS_SET( ch->in_room->room_flags, ROOM_CONE_OF_SILENCE ) ) {
                                 act( "$c's form shimmers and slowly fades to nothing.",
@@ -4024,20 +4068,20 @@ bool spec_grail (CHAR_DATA *ch)
                         if (helpful_spell_harms_target(gsn_heal, ch, victim))
                             return FALSE;
                         act("$c tells you, 'Fear me, for I am the cruellest of this realm...'",
-                            ch, NULL, NULL, TO_ROOM );
+                            ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         cast_native_spell(spell_heal,  skill_lookup( "heal" ), ch->level, ch, victim );
                         return TRUE;
 
                     case 1:
                         act("$c says, 'Blood, I must shed more blood for my masters...'", ch,
-                            NULL, NULL, TO_ROOM);
+                            NULL, NULL, TO_ROOM | TO_HEARING);
                         cast_native_spell(spell_combat_mind,  skill_lookup( "combat mind" ), ch->level,
                                           ch, victim );
                         return TRUE;
 
                     case 2:
                         act("$c asks you 'Be vigilant.  There are many agents of evil in this plane.'",
-                            ch, NULL, NULL, TO_ROOM );
+                            ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         cast_native_spell(spell_detect_evil,  skill_lookup( "detect evil" ), ch->level,
                                           ch, victim );
                         return TRUE;
@@ -4046,26 +4090,26 @@ bool spec_grail (CHAR_DATA *ch)
                         if (helpful_spell_harms_target(gsn_bless, ch, victim))
                             return FALSE;
                         act("$c tells you 'May you walk with the gods, and fear them...'",
-                            ch, NULL, NULL, TO_ROOM );
+                            ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         cast_native_spell(spell_bless,  skill_lookup( "bless" ), ch->level, ch, victim );
                         return TRUE;
 
 
                     case 4:
                         act("$c tells you 'I may never rest, I must hunt forever...'",
-                            ch, NULL, NULL, TO_ROOM );
+                            ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         cast_native_spell(spell_shield,  skill_lookup( "shield" ), ch->level, ch, victim );
                         return TRUE;
 
                     case 5:
                         act("$c says 'My steel thirsts for sinners' blood!'",
-                            ch, NULL, NULL, TO_ROOM );
+                            ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         cast_native_spell(spell_sanctuary,  skill_lookup( "sanctuary" ), ch->level, ch, victim );
                         return TRUE;
 
                     case 6:
                         act("$c says 'My master, I must leave this sinful place...'",
-                            ch, NULL, NULL, TO_ROOM );
+                            ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         if( IS_SET( ch->in_room->room_flags, ROOM_NO_RECALL )
                            || IS_SET( ch->in_room->room_flags, ROOM_CONE_OF_SILENCE ) )
                         {
@@ -4081,7 +4125,7 @@ bool spec_grail (CHAR_DATA *ch)
                         if (helpful_spell_harms_target(gsn_regenerate, ch, victim))
                             return FALSE;
                         act("$c says 'Be restored, stranger, and of good cheer...'",
-                            ch, NULL, NULL, TO_ROOM );
+                            ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         cast_native_spell(spell_regenerate,  skill_lookup( "regenerate" ), ch->level, ch, victim );
                         return TRUE;
                 }
@@ -4142,11 +4186,11 @@ bool spec_bounty (CHAR_DATA *ch)
                     case 1:
                     case 2:
                         act("$c says 'I must atone, I must repay my debt...'", ch, NULL, NULL,
-                            TO_ROOM );
+                            TO_ROOM | TO_HEARING );
                         return TRUE;
 
                     case 3:
-                        act("$c says 'I must hunt elsewhere!'", ch, NULL, NULL, TO_ROOM );
+                        act("$c says 'I must hunt elsewhere!'", ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         if( IS_SET( ch->in_room->room_flags, ROOM_NO_RECALL )
                            || IS_SET( ch->in_room->room_flags, ROOM_CONE_OF_SILENCE ) ) {
                                 act( "$c's form shimmers and slowly fades to nothing.",
@@ -4166,20 +4210,20 @@ bool spec_bounty (CHAR_DATA *ch)
                         if (helpful_spell_harms_target(gsn_heal, ch, victim))
                             return FALSE;
                         act("$c tells you 'Fear me, for I am the cruelest of this realm...'",
-                            ch, NULL, NULL, TO_ROOM );
+                            ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         cast_native_spell(spell_heal,  skill_lookup( "heal" ), ch->level, ch, victim );
                         return TRUE;
 
                     case 1:
                         act("$c says 'Blood, I must shed more blood for my masters...'", ch,
-                            NULL, NULL, TO_ROOM);
+                            NULL, NULL, TO_ROOM | TO_HEARING);
                         cast_native_spell(spell_combat_mind,  skill_lookup( "combat mind" ), ch->level,
                                           ch, victim );
                         return TRUE;
 
                     case 2:
                         act("$c asks you 'Be vigilant.  There are many agents of evil in this plane.'",
-                            ch, NULL, NULL, TO_ROOM );
+                            ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         cast_native_spell(spell_detect_evil,  skill_lookup( "detect evil" ), ch->level,
                                           ch, victim );
                         return TRUE;
@@ -4188,26 +4232,26 @@ bool spec_bounty (CHAR_DATA *ch)
                         if (helpful_spell_harms_target(gsn_bless, ch, victim))
                             return FALSE;
                         act("$c tells you 'May you walk with the gods, and fear them...'",
-                            ch, NULL, NULL, TO_ROOM );
+                            ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         cast_native_spell(spell_bless,  skill_lookup( "bless" ), ch->level, ch, victim );
                         return TRUE;
 
 
                     case 4:
                         act("$c tells you 'I may never rest, I must hunt forever...'",
-                            ch, NULL, NULL, TO_ROOM );
+                            ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         cast_native_spell(spell_shield,  skill_lookup( "shield" ), ch->level, ch, victim );
                         return TRUE;
 
                     case 5:
                         act("$c says 'My steel thirsts for sinners' blood!'",
-                            ch, NULL, NULL, TO_ROOM );
+                            ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         cast_native_spell(spell_sanctuary,  skill_lookup( "sanctuary" ), ch->level, ch, victim );
                         return TRUE;
 
                     case 6:
                         act("$c says 'My master, I must leave this sinful place...'",
-                            ch, NULL, NULL, TO_ROOM );
+                            ch, NULL, NULL, TO_ROOM | TO_HEARING );
                         if( IS_SET( ch->in_room->room_flags, ROOM_NO_RECALL )
                            || IS_SET( ch->in_room->room_flags, ROOM_CONE_OF_SILENCE ) )
                         {
@@ -4241,6 +4285,14 @@ bool spec_cast_orb( CHAR_DATA *ch )
 
         if ( !victim || IS_NPC( victim ) )
                 return FALSE;
+
+        if (hearing_can_be_restored(victim) && number_percent() <= 10)
+        {
+                act("$n pulses briefly.", ch, NULL, NULL, TO_ROOM);
+                cast_native_spell(spell_cure_deafness, gsn_cure_deafness,
+                    ch->level, ch, victim);
+                return TRUE;
+        }
 
         switch ( number_range( 0, 8 ) )
         {
@@ -4737,6 +4789,8 @@ bool spec_cast_archmage (CHAR_DATA *ch)
 
         do_say(ch,buf);
 
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,  sn, ch->level, ch, victim );
         return TRUE;
 }
@@ -4820,6 +4874,8 @@ bool spec_cast_priestess (CHAR_DATA *ch)
 
 
         do_say(ch,buf);
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,  sn, ch->level, ch, victim );
 
         return TRUE;
@@ -4900,7 +4956,7 @@ bool spec_mast_vampire(CHAR_DATA *ch)
                 if (CAN_SPEAK(ch))
                 {
                         act("$n screams, 'The streets will run red with your {Rblood{x!'",
-                            ch, NULL, NULL, TO_ROOM);
+                            ch, NULL, NULL, TO_ROOM | TO_HEARING);
                 }
 
                 if (!vampire_suck_attack(ch, victim))
@@ -6432,7 +6488,7 @@ static bool roar_opponent_unchanged(CHAR_DATA *ch, CHAR_DATA *victim,
             && !IS_SET(room->room_flags, ROOM_CONE_OF_SILENCE)
             && !IS_SET(room->room_flags, ROOM_SAFE)
             && !(room->area && IS_SET(room->area->area_flags, AREA_FLAG_SAFE))
-            && !is_mindless(victim)
+            && can_hear(victim) && !is_mindless(victim)
             && !(IS_NPC(victim) && IS_SET(victim->act, ACT_OBJECT));
 }
 
@@ -6475,7 +6531,10 @@ bool spec_terrifying_roar(CHAR_DATA *ch)
 
         act("Terror grips you at the sound of $n's roar!", ch, NULL, victim, TO_VICT);
         if (roar_opponent_unchanged(ch, victim, room, source_deaths, target_deaths))
+        {
+                deafen_briefly(victim);
                 do_flee(victim, "Fear");
+        }
         return TRUE;
 }
 
@@ -8285,8 +8344,8 @@ bool spec_sahuagin_guard (CHAR_DATA *ch)
                 {
                         if( CAN_SPEAK(ch))
                         {
-                                act( "{Y$c screams, '$C must DIE!'{x", ch, NULL, ech, TO_NOTVICT );
-                                act( "{Y$c screams, 'You must DIE!'{x", ch, NULL, ech, TO_VICT );
+                                act( "{Y$c screams, '$C must DIE!'{x", ch, NULL, ech, TO_NOTVICT | TO_HEARING );
+                                act( "{Y$c screams, 'You must DIE!'{x", ch, NULL, ech, TO_VICT | TO_HEARING );
                         }
                         else
                         {
@@ -8378,6 +8437,8 @@ bool spec_sahuagin_cleric (CHAR_DATA *ch)
                 return try_undead_support_spell(sn, ch);
 
 
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,  sn, ch->level, ch, victim );
 
         return TRUE;
@@ -8458,6 +8519,8 @@ bool spec_sahuagin_high_cleric (CHAR_DATA *ch)
 
 
         do_say(ch,buf);
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,  sn, ch->level, ch, victim );
 
         return TRUE;
@@ -8783,6 +8846,8 @@ bool spec_red_grung (CHAR_DATA *ch)
 
         do_say(ch,buf);
 
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,  sn, ch->level, ch, victim );
 
 
@@ -8924,6 +8989,8 @@ bool spec_blue_grung (CHAR_DATA *ch)
                 act ("$c claws at you with $s blue, webbed hands.", ch, NULL, victim, TO_VICT);
         }
 
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,  sn, ch->level, ch, target_self ? ch : victim );
 
         return TRUE;
@@ -9098,6 +9165,8 @@ bool spec_purple_grung (CHAR_DATA *ch)
                 act ("$c claws at you with $s purple, webbed hands.", ch, NULL, victim, TO_VICT);
         }
 
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,  sn, ch->level, ch, target_self ? ch : victim );
 
         return TRUE;
@@ -9228,6 +9297,8 @@ bool spec_orange_grung (CHAR_DATA *ch)
                 act ("$c claws at you with $s orange, webbed hands.", ch, NULL, victim, TO_VICT);
         }
 
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,  sn, ch->level, ch, target_self ? ch : victim );
 
         return TRUE;
@@ -9374,6 +9445,8 @@ bool spec_gold_grung (CHAR_DATA *ch)
                 act ("$c rubs you with $s gold, webbed hands.", ch, NULL, victim, TO_VICT);
         }
 
+        if (mispronounced_spell(ch, sn))
+                return TRUE;
         cast_native_spell(skill_table[sn].spell_fun,  sn, ch->level, ch, target_self ? ch : victim );
 
         return TRUE;
@@ -9490,14 +9563,15 @@ static bool bounded_power_unchanged(const BOUNDED_POWER_CONTEXT *c)
                         return FALSE;
                 if (c->kind == BOUNDED_SIREN_SONG)
                         return CAN_SPEAK(ch) && IS_AWAKE(victim)
-                            && (victim->body_form & PART_EAR) && !is_mindless(victim)
+                            && (victim->body_form & PART_EAR) && can_hear(victim)
+                            && !is_mindless(victim)
                             && !(IS_NPC(victim) && IS_SET(victim->act, ACT_OBJECT))
                             && get_resistance_result(victim, RES_CHARM | RES_PSYCHIC) != RES_RESULT_IMMUNE;
                 if (c->kind == BOUNDED_HOLY_TRUMPET)
                         return (ch->body_form & PART_TRUNK)
                             && get_resistance_result(victim,
                                 RES_MAGIC | RES_HOLY) != RES_RESULT_IMMUNE;
-                return gsn_sleep > 0 && (ch->body_form & PART_WINGS)
+                return gsn_sleep > 0 && can_hear(victim) && (ch->body_form & PART_WINGS)
                     && IS_AWAKE(victim) && !is_mindless(victim)
                     && !IS_AFFECTED(victim, AFF_SLEEP)
                     && !is_affected(victim, gsn_sleep)
@@ -10427,8 +10501,12 @@ bool spec_holy_trumpet(CHAR_DATA *ch)
         dam = UMAX(1, ch->level / 2);
         if (saved)
                 dam /= 2;
+        int before = c.victim->hit;
         damage_with_resistance_types(ch, c.victim, dam, TYPE_UNDEFINED,
             FALSE, RES_MAGIC | RES_HOLY);
+        if (!saved && bounded_power_unchanged(&c) && c.victim->hit < before
+            && number_percent() <= 20)
+                deafen_briefly(c.victim);
 done:
         if (magic_started)
                 end_magic_activation(&activation);
@@ -10588,7 +10666,7 @@ static bool unnerving_mouths(CHAR_DATA *ch, bool cloaker)
                 mouther_flash(&c);
                 goto magic_done;
         }
-        if (is_mindless(c.victim) || (IS_NPC(c.victim) && IS_SET(c.victim->act, ACT_OBJECT)))
+        if (!can_hear(c.victim) || is_mindless(c.victim) || (IS_NPC(c.victim) && IS_SET(c.victim->act, ACT_OBJECT)))
                 goto magic_done;
         if (cloaker && choice)
         {
