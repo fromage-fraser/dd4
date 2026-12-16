@@ -5968,6 +5968,28 @@ bool authorized (CHAR_DATA *ch, int gsn)
 }
 
 
+bool settle_shutdown_auction(void)
+{
+        CHAR_DATA *seller;
+        CHAR_DATA *buyer;
+
+        if (!auction || !auction->item)
+                return TRUE;
+
+        seller = auction->seller;
+        buyer = auction->buyer;
+        if (!cancel_auction("the game is shutting down", TRUE, NULL))
+                return FALSE;
+
+        /* Save both parties, including linkdead characters. */
+        if (seller && !seller->deleted)
+                save_char_obj(seller);
+        if (buyer && buyer != seller && !buyer->deleted)
+                save_char_obj(buyer);
+
+        return TRUE;
+}
+
 void end_of_game( void )
 {
         DESCRIPTOR_DATA *d;

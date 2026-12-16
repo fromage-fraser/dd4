@@ -197,6 +197,7 @@ void do_deny(CHAR_DATA *ch, char *argument)
 {
         CHAR_DATA *rch;
         CHAR_DATA *victim;
+        DESCRIPTOR_DATA *d;
         char arg[MAX_INPUT_LENGTH];
 
         rch = get_char(ch);
@@ -230,9 +231,24 @@ void do_deny(CHAR_DATA *ch, char *argument)
         }
 
         SET_BIT(victim->act, PLR_DENY);
-        send_to_char("You are denied access.\n\r", victim);
+        for (d = descriptor_list; d; d = d->next)
+        {
+                if (d->original == victim)
+                {
+                        do_return(d->character, "");
+                        break;
+                }
+                if (d->character == victim)
+                        break;
+        }
+
+        save_char_obj(victim);
+        if (d)
+        {
+                send_to_char("You are denied access.\n\r", victim);
+                close_socket(d);
+        }
         send_to_char("OK.\n\r", ch);
-        do_quit(victim, "");
 
         return;
 }
@@ -4396,6 +4412,12 @@ void do_reboot(CHAR_DATA *ch, char *argument)
         if (!authorized(rch, gsn_reboot))
                 return;
 
+        if (!settle_shutdown_auction())
+        {
+                send_to_char("Cannot stop the game until the auction is settled.\n\r", ch);
+                return;
+        }
+
         sprintf(buf, "Reboot by %s.", ch->name);
         do_echo(ch, buf);
 
@@ -4428,6 +4450,12 @@ void do_shutdown(CHAR_DATA *ch, char *argument)
 
         if (!authorized(rch, gsn_shutdown))
                 return;
+
+        if (!settle_shutdown_auction())
+        {
+                send_to_char("Cannot stop the game until the auction is settled.\n\r", ch);
+                return;
+        }
 
         sprintf(buf, "Shutdown by %s.", ch->name);
         append_file(ch, SHUTDOWN_FILE, buf);
@@ -7190,6 +7218,7 @@ void do_mset(CHAR_DATA *ch, char *argument)
                 }
 
                 victim->pcdata->nextquest = value;
+                victim->pcdata->quest_clock = current_time;
                 return;
         }
 

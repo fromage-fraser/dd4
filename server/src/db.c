@@ -1039,13 +1039,12 @@ void boot_db(void)
          *  Auctioning
          */
         {
-                auction = (AUCTION_DATA *)malloc(sizeof(AUCTION_DATA));
+                auction = (AUCTION_DATA *)calloc(1, sizeof(AUCTION_DATA));
                 if (!auction)
                 {
                         bug("malloc'ing AUCTION_DATA didn't give %d bytes", sizeof(AUCTION_DATA));
                         exit(1);
                 }
-                auction->item = NULL;
         }
 
         /*

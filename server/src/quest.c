@@ -38,6 +38,7 @@
 ***************************************************************************/
 
 
+#include <limits.h>
 #include <sys/types.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -321,6 +322,7 @@ void do_quest (CHAR_DATA *ch, char *argument)
                 ch->pcdata->questroom = NULL;
                 ch->pcdata->questarea = NULL;
                 ch->pcdata->nextquest = QUEST_ABORT_DELAY;
+                ch->pcdata->quest_clock = current_time;
                 send_to_char ("You abandon your quest.\n\r", ch);
                 return;
         }
@@ -498,6 +500,7 @@ void do_quest (CHAR_DATA *ch, char *argument)
                 {
                         ch->pcdata->quest_giver_vnum = giver_vnum;
                         ch->pcdata->countdown = number_range(10,30);
+                        ch->pcdata->quest_clock = current_time;
                         SET_BIT(ch->act, PLR_QUESTOR);
                         sprintf(buf, "$N says 'You have %d minutes to complete this quest.'",ch->pcdata->countdown);
                         act(buf, ch, NULL, questman, TO_CHAR);
@@ -577,6 +580,7 @@ void do_quest (CHAR_DATA *ch, char *argument)
                                 ch->pcdata->questroom = NULL;
                                 ch->pcdata->questarea = NULL;
                                 ch->pcdata->nextquest = QUEST_MAX_DELAY;
+                                ch->pcdata->quest_clock = current_time;
                                 ch->pcdata->questpoints += pointreward;
                                 ch->pcdata->totalqp += pointreward;
 
@@ -641,6 +645,7 @@ void do_quest (CHAR_DATA *ch, char *argument)
                                         ch->pcdata->questroom = NULL;
                                         ch->pcdata->questarea = NULL;
                                         ch->pcdata->nextquest = QUEST_MAX_DELAY;
+                                        ch->pcdata->quest_clock = current_time;
                                         ch->pcdata->questpoints += pointreward;
                                         ch->pcdata->totalqp += pointreward;
                                         extract_obj(obj);
@@ -756,6 +761,7 @@ void generate_quest(CHAR_DATA *ch, CHAR_DATA *questman)
                 sprintf(buf, "$N says 'Try again later.'");
                 act(buf, ch, NULL, questman, TO_CHAR);
                 ch->pcdata->nextquest = QUEST_UNAVAILABLE_DELAY;
+                ch->pcdata->quest_clock = current_time;
                 return;
         }
 
@@ -777,6 +783,7 @@ void generate_quest(CHAR_DATA *ch, CHAR_DATA *questman)
                 sprintf(buf, "$N says 'Try again later.'");
                 act(buf, ch, NULL, questman, TO_CHAR);
                 ch->pcdata->nextquest = QUEST_UNAVAILABLE_DELAY;
+                ch->pcdata->quest_clock = current_time;
                 return;
         }
 
@@ -805,6 +812,7 @@ void generate_quest(CHAR_DATA *ch, CHAR_DATA *questman)
                         sprintf(buf, "$N says 'Try again later.'");
                         act(buf, ch, NULL, questman, TO_CHAR);
                         ch->pcdata->nextquest = QUEST_UNAVAILABLE_DELAY;
+                        ch->pcdata->quest_clock = current_time;
                         return;
                     }
                 }
@@ -1207,14 +1215,34 @@ void quest_update ()
 
         for (ch = char_list; ch != NULL; ch = ch_next)
         {
+                int elapsed;
+                time_t *clock;
+
                 ch_next = ch->next;
 
                 if (IS_NPC(ch) || ch->deleted)
                         continue;
 
+                clock = &ch->pcdata->quest_clock;
+                if (ch->pcdata->nextquest <= 0
+                &&  !IS_SET(ch->act, PLR_QUESTOR))
+                {
+                        *clock = 0;
+                        continue;
+                }
+
+                if (*clock == 0 || current_time < *clock)
+                        *clock = current_time;
+                if (current_time - *clock < 60)
+                        continue;
+
+                elapsed = UMIN((time_t)INT_MAX, (current_time - *clock) / 60);
+                *clock += (time_t) elapsed * 60;
+
                 if (ch->pcdata->nextquest > 0)
                 {
-                        ch->pcdata->nextquest--;
+                        ch->pcdata->nextquest =
+                            UMAX(0, ch->pcdata->nextquest - elapsed);
 
                         if (ch->pcdata->nextquest == 0)
                         {
@@ -1224,9 +1252,11 @@ void quest_update ()
                 }
                 else if (IS_SET(ch->act,PLR_QUESTOR))
                 {
-                        if (--ch->pcdata->countdown <= 0)
+                        ch->pcdata->countdown -= elapsed;
+                        if (ch->pcdata->countdown <= 0)
                         {
                                 ch->pcdata->nextquest = QUEST_MAX_DELAY;
+                                ch->pcdata->quest_clock = current_time;
                                 sprintf (buf, "You have run out of time for your quest!\n\r"
                                         "You may quest again in %d minutes.\n\r",
                                         ch->pcdata->nextquest);

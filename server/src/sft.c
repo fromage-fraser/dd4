@@ -256,10 +256,7 @@ void do_morph_chameleon (CHAR_DATA *ch, bool to_form)
 
 void do_spy (CHAR_DATA *ch, char *argument)
 {
-        CHAR_DATA       *wch;
         CHAR_DATA       *victim;
-        ROOM_INDEX_DATA *location;
-        ROOM_INDEX_DATA *original;
         char             arg [ MAX_INPUT_LENGTH ];
 
         argument = one_argument( argument, arg );
@@ -289,7 +286,8 @@ void do_spy (CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if ( !( victim = get_char_world( ch, arg ) ) || !victim->desc )
+        if ( !( victim = get_char_world( ch, arg ) ) || !victim->desc
+        || !victim->in_room )
         {
                 send_to_char( "They are not currently in the domain.\n\r", ch );
                 return;
@@ -315,31 +313,13 @@ void do_spy (CHAR_DATA *ch, char *argument)
 
         if ( !IS_OUTSIDE( victim ) )
         {
-                act( "You can't surveil $N; they must be indoors.", ch, NULL, victim, TO_CHAR );
+                act( "You can't surveil $N; they must be outdoors.", ch, NULL, victim, TO_CHAR );
                 return;
         }
 
-        /*
-           Do the spying. basically check victim is in same area and force look output
-           You can also surveil mobs.
-        */
-        location = find_location( ch, arg );
-
-        original = ch->in_room;
-        char_from_room( ch );
-        char_to_room( ch, location );
-        act( "{YWith your keen hawk senses you track down $N--you see what they see!{x\n\r", ch, NULL, victim, TO_CHAR );
-        interpret( ch, "look" );
-
-        for ( wch = char_list; wch; wch = wch->next )
-        {
-                if ( wch == ch )
-                {
-                        char_from_room( ch );
-                        char_to_room( ch, original );
-                        break;
-                }
-        }
+        act( "{YWith your keen hawk senses you track down $N--you see what they see!{x\n\r",
+             ch, NULL, victim, TO_CHAR );
+        look_into_room(ch, victim->in_room);
 }
 
 void do_soar(CHAR_DATA* ch, char* argument)
