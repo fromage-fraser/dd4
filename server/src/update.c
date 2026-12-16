@@ -2137,7 +2137,13 @@ void mobile_update(void)
                         continue;
 
                 if (ch->in_room->area->nplayer > 0)
+                {
+                        ROOM_INDEX_DATA *room = ch->in_room;
+
                         mprog_random_trigger(ch);
+                        if (ch->deleted || ch->in_room != room)
+                                continue;
+                }
 
                 if (ch->position < POS_STANDING)
                         continue;
@@ -3523,6 +3529,8 @@ void time_update()
 
         if (!str_infix(down_time, curr_time))
         {
+                if (!settle_shutdown_auction())
+                        return;
                 send_to_all_char("Shutdown by system.\n\r");
                 log_string("Shutdown by system.");
                 end_of_game();
@@ -3784,6 +3792,7 @@ void update_handler()
         static int pulse_state; /* for prone and dazed state initially - Brutus */
         static int pulse_msdp;  /* <--- GCMP */
         static int pulse_drained;
+        static time_t quest_update_time;
         static int json_tick = 0;
 
         sprintf(last_function, "entering update_hander");
@@ -3793,7 +3802,11 @@ void update_handler()
                 pulse_area = number_range(PULSE_AREA / 2, 3 * PULSE_AREA / 2);
                 sprintf(last_function, "update_hander: calling area_update");
                 area_update();
-                sprintf(last_function, "update_hander: calling quest_update");
+        }
+
+        if (quest_update_time != current_time)
+        {
+                quest_update_time = current_time;
                 quest_update();
         }
 

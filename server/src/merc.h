@@ -3300,6 +3300,7 @@ struct pc_data
         int questpoints;
         int nextquest;
         int countdown;
+        time_t quest_clock;
         int questobj;
         uint64_t quest_target_id; /* Runtime identity of this assignment token. */
         int questmob;
@@ -4692,7 +4693,9 @@ extern int gsn_prayer_plague;
         (IS_SET(obj->wear_flags, part) && (IS_NPC(ch) || (loc_wear_table[class].can_wear[loc] && form_wear_table[cur_form].can_wear[loc] && wear_table[class].can_wear[obj->item_type])))
 
 #define IS_OBJ_STAT(obj, stat) (IS_SET((obj)->extra_flags, (stat)))
-#define IS_SPELL(skill) (skill_table[skill].spell_fun != spell_null)
+#define IS_SPELL(skill) ((skill) >= 0 && (skill) < MAX_SKILL \
+        && skill_table[(skill)].spell_fun != NULL \
+        && skill_table[(skill)].spell_fun != spell_null)
 #define CAN_DO(ch, sn) ((ch->pcdata->learned[sn] > 0) && (form_skill_allow(ch, sn)))
 
 /*
@@ -5920,6 +5923,7 @@ char *extra_level_name(CHAR_DATA *ch);
 CD *get_char args((CHAR_DATA * ch));
 bool longstring args((CHAR_DATA * ch, char *argument));
 bool authorized args((CHAR_DATA * ch, int gsn));
+bool settle_shutdown_auction(void);
 void end_of_game args((void));
 int form_skill_allow args((CHAR_DATA * ch, int sn));
 int form_skill_allow_in_form args((CHAR_DATA *ch, int sn, int form));
@@ -6333,6 +6337,7 @@ void gain_condition args((CHAR_DATA * ch, int iCond, int value));
 void update_handler args((void));
 void auction_update args((void));
 bool refund_auction_bid args((void));
+void look_into_room(CHAR_DATA *ch, ROOM_INDEX_DATA *room);
 bool cancel_auction args((const char *reason, bool return_item,
                          CHAR_DATA *leaving));
 void form_equipment_update(CHAR_DATA *ch);

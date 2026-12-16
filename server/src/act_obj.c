@@ -3587,6 +3587,12 @@ static void enter_portal(CHAR_DATA *ch, OBJ_DATA *obj, MOB_INDEX_DATA *quarry)
                 return;
         }
 
+        if (ch->mount && IS_SET(room->room_flags, ROOM_NO_MOUNT))
+        {
+                send_to_char("Your mount cannot go through that portal.\n\r", ch);
+                return;
+        }
+
         if (!undead_can_travel_to_room(ch, room))
         {
                 send_to_char("That room will not let you through.\n\r", ch);

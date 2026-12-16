@@ -1574,12 +1574,70 @@ void report_object_inspection(CHAR_DATA *ch, OBJ_DATA *obj, const char *descript
         report_inspection(ch, obj, obj->pIndexData->vnum, key);
 }
 
+static void show_room_view(CHAR_DATA *ch, bool automatic)
+{
+        char buf[MAX_STRING_LENGTH];
+
+        /* 'look' or 'look auto' */
+        ansi_color(GREY, ch);
+        ansi_color(BOLD, ch);
+
+        send_to_char(ch->in_room->name, ch);
+        send_to_char("\n\r", ch);
+
+        ansi_color(NTEXT, ch);
+        ansi_color(GREEN, ch);
+
+        if (!IS_NPC(ch) && IS_SET(ch->act, PLR_AUTOEXIT))
+                do_exits(ch, "auto");
+
+        ansi_color(NTEXT, ch);
+        ansi_color(GREY, ch);
+
+        if (!automatic || (!IS_NPC(ch) && !IS_SET(ch->act, PLR_BRIEF)))
+                send_to_char(ch->in_room->description, ch);
+
+        ansi_color(NTEXT, ch);
+
+        if (room_has_undead_ward(ch->in_room))
+                send_to_char("A ward against undead surrounds this room.\n\r", ch);
+
+        /* Insert "crafting room" messages here. --Owl 4/5/22 */
+        if (!IS_NPC(ch) && can_craft(ch) && IS_SET(ch->in_room->room_flags, ROOM_CRAFT))
+        {
+                sprintf(buf, "{CYou see tools and a workspace here for superior crafting.{x\n\r");
+                send_to_char(buf, ch);
+        }
+
+        if (!IS_NPC(ch) && can_spellcraft(ch) && IS_SET(ch->in_room->room_flags, ROOM_SPELLCRAFT))
+        {
+                sprintf(buf, "{MYou have everything you need here to do magical crafting.{x\n\r");
+                send_to_char(buf, ch);
+        }
+
+        show_list_to_char(ch->in_room->contents, ch, FALSE, FALSE, FALSE);
+        show_char_to_char(ch->in_room->people, ch);
+
+        ansi_color(NTEXT, ch);
+
+}
+
+void look_into_room(CHAR_DATA *ch, ROOM_INDEX_DATA *room)
+{
+        ROOM_INDEX_DATA *original = ch->in_room;
+
+        /* Visibility helpers read in_room; never relink or announce movement. */
+        ch->in_room = room;
+        if (can_look(ch))
+                show_room_view(ch, FALSE);
+        ch->in_room = original;
+}
+
 void do_look(CHAR_DATA *ch, char *argument)
 {
         OBJ_DATA *obj;
         CHAR_DATA *victim;
         EXIT_DATA *pexit;
-        char buf[MAX_STRING_LENGTH];
         char arg1[MAX_INPUT_LENGTH];
         char arg2[MAX_INPUT_LENGTH];
         char *pdesc;
@@ -1600,48 +1658,7 @@ void do_look(CHAR_DATA *ch, char *argument)
 
         if (arg1[0] == '\0' || !str_cmp(arg1, "auto"))
         {
-                /* 'look' or 'look auto' */
-                ansi_color(GREY, ch);
-                ansi_color(BOLD, ch);
-
-                send_to_char(ch->in_room->name, ch);
-                send_to_char("\n\r", ch);
-
-                ansi_color(NTEXT, ch);
-                ansi_color(GREEN, ch);
-
-                if (!IS_NPC(ch) && IS_SET(ch->act, PLR_AUTOEXIT))
-                        do_exits(ch, "auto");
-
-                ansi_color(NTEXT, ch);
-                ansi_color(GREY, ch);
-
-                if (arg1[0] == '\0' || (!IS_NPC(ch) && !IS_SET(ch->act, PLR_BRIEF)))
-                        send_to_char(ch->in_room->description, ch);
-
-                ansi_color(NTEXT, ch);
-
-                if (room_has_undead_ward(ch->in_room))
-                        send_to_char("A ward against undead surrounds this room.\n\r", ch);
-
-                /* Insert "crafting room" messages here. --Owl 4/5/22 */
-                if (!IS_NPC(ch) && can_craft(ch) && IS_SET(ch->in_room->room_flags, ROOM_CRAFT))
-                {
-                        sprintf(buf, "{CYou see tools and a workspace here for superior crafting.{x\n\r");
-                        send_to_char(buf, ch);
-                }
-
-                if (!IS_NPC(ch) && can_spellcraft(ch) && IS_SET(ch->in_room->room_flags, ROOM_SPELLCRAFT))
-                {
-                        sprintf(buf, "{MYou have everything you need here to do magical crafting.{x\n\r");
-                        send_to_char(buf, ch);
-                }
-
-                show_list_to_char(ch->in_room->contents, ch, FALSE, FALSE, FALSE);
-                show_char_to_char(ch->in_room->people, ch);
-
-                ansi_color(NTEXT, ch);
-
+                show_room_view(ch, arg1[0] != '\0');
                 return;
         }
 

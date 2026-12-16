@@ -3609,7 +3609,7 @@ bool check_arrestor_unit(CHAR_DATA *ch, CHAR_DATA *victim, int dt)
 
         for (turret_unit = ch->in_room->contents; turret_unit; turret_unit = turret_unit->next_content)
         {
-                if (turret_unit->item_type == ITEM_ARRESTOR_UNIT)
+                if (!turret_unit->deleted && turret_unit->item_type == ITEM_ARRESTOR_UNIT)
                         break;
         }
 
@@ -3625,7 +3625,7 @@ bool check_arrestor_unit(CHAR_DATA *ch, CHAR_DATA *victim, int dt)
                         act("<87>$N's spell is grounded by the $p.<0>", ch, turret_unit, victim, TO_CHAR);
 
                 act("Your $p <316><102><562>M E L T S<563><0> from the overload.<0>", ch, turret_unit, victim, TO_VICT);
-                obj_from_room(turret_unit);
+                extract_obj(turret_unit);
                 return TRUE;
         }
         return FALSE;
@@ -4869,6 +4869,8 @@ void raw_kill(CHAR_DATA *ch, CHAR_DATA *victim, bool corpse)
 
         if (ch != victim)
                 mprog_death_trigger(victim);
+        if (victim->deleted || !victim->in_room)
+                return;
 
         /* This is a death property, independent of a mob's active specials. */
         if (IS_NPC(victim) && !victim->deleted && victim->in_room
