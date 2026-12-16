@@ -635,6 +635,7 @@ typedef struct
 
    bool_t MediaDeaf;
    int MediaTinnitusVol;
+   long MediaTinnitusStart;
    long MediaTinnitusAfter;
    bool_t MediaSuppress;
    /*************** END GMCP ***************/

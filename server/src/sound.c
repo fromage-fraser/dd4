@@ -1642,7 +1642,8 @@ static bool media_heartbeat_weather(CHAR_DATA *ch)
 
 
 #define TINNITUS_KEY  "dd.condition.tinnitus"
-#define TINNITUS_FILE "sfx/condition/tinnitus/deafness.1.mp3"
+#define TINNITUS_FILE "sfx/condition/tinnitus/deafness.2.mp3"
+#define TINNITUS_SECONDS 210L
 
 void media_tinnitus_stop(DESCRIPTOR_DATA *d)
 {
@@ -1652,6 +1653,7 @@ void media_tinnitus_stop(DESCRIPTOR_DATA *d)
         GMCP_Media_Stop(d, "\"type\":\"music\",\"key\":\"" TINNITUS_KEY "\","
                            "\"fadeaway\":true,\"fadeout\":180");
         d->pProtocol->MediaTinnitusVol = 0;
+        d->pProtocol->MediaTinnitusStart = 0;
         d->pProtocol->MediaTinnitusAfter = 0;
 }
 
@@ -1660,6 +1662,7 @@ void media_hearing_refresh(DESCRIPTOR_DATA *d)
         CHAR_DATA *ch;
         protocol_t *p;
         int volume = 0;
+        long now = (long)current_time, finish_ms;
         char opts[192];
         bool deaf;
 
@@ -1699,18 +1702,25 @@ void media_hearing_refresh(DESCRIPTOR_DATA *d)
                 return;
         }
 
-        if (p->MediaTinnitusVol == volume && current_time < p->MediaTinnitusAfter)
+        if (p->MediaTinnitusVol == volume && now >= p->MediaTinnitusStart
+            && now < p->MediaTinnitusAfter)
                 return;
 
-        /* Mudlet can continue music on its own key. Renew two short plays
-         * while deaf so even a lost connection can't leave an endless tone. */
+        /* One recording covers the whole spell. Mudlet measures finish from
+         * the start of the track. Keep it ten seconds ahead so the ringing
+         * stops on its own if the connection drops. */
+        if (!p->MediaTinnitusVol || now < p->MediaTinnitusStart
+            || now - p->MediaTinnitusStart >= TINNITUS_SECONDS)
+                p->MediaTinnitusStart = now;
+        finish_ms = UMIN(now - p->MediaTinnitusStart + 10, TINNITUS_SECONDS) * 1000;
+
         GMCP_Media_Default_Ensure(d, "https://www.dragons-domain.org/main/gui/custom/audio/");
         snprintf(opts, sizeof(opts),
                  "\"type\":\"music\",\"tag\":\"tinnitus\",\"key\":\"" TINNITUS_KEY "\","
-                 "\"volume\":%d,\"loops\":2,\"continue\":true", volume);
+                 "\"volume\":%d,\"loops\":1,\"continue\":true,\"finish\":%ld", volume, finish_ms);
         GMCP_Media_Play(d, TINNITUS_FILE, opts);
         p->MediaTinnitusVol = volume;
-        p->MediaTinnitusAfter = (long)current_time + 3;
+        p->MediaTinnitusAfter = now + 3;
 }
 
 /*
