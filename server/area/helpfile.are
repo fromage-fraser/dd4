@@ -1721,7 +1721,7 @@ blocking unrelated directions.
 
 {WDecember 2026{x
 - Quest times and cooldowns count elapsed minutes.
-- Hawk SURVEIL shows the distant room without moving the hawk.
+- Hawk SPY shows the distant room without moving the hawk.
 - Portals respect rooms that do not allow mounts.
 - DENY saves the restriction and disconnects the player.
 - In-game shutdown and reboot settle the active auction before closing.

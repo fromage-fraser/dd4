@@ -261,14 +261,14 @@ void do_spy (CHAR_DATA *ch, char *argument)
 
         argument = one_argument( argument, arg );
 
-        /* swap do_spy, gsn_spy etc  out for surveil once it's working */
         if ( IS_NPC( ch ) )
                 return;
 
         if ( !IS_AWAKE( ch ) || !check_blind( ch ) )
                 return;
 
-        if ( !IS_NPC( ch ) && !CAN_DO( ch, gsn_spy ) )
+        /* SPY has its own explicit, hawk-only form check below. */
+        if (ch->pcdata->learned[gsn_spy] <= 0)
         {
                 send_to_char("You do not have that ability.\n\r", ch);
                 return;
