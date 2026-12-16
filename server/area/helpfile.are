@@ -1722,6 +1722,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed the Discord invite sent to MUD directories and clients.
 - HELP GUI lists Mudlet's DD GUI commands and shortcuts.
 - Smoothed out the ringing you hear while deaf.
 - Added Deafness, Cure Deafness and a hearing potion at Midgaard's wizard shop.

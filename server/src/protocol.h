@@ -93,7 +93,7 @@ typedef struct descriptor_data descriptor_t;
 /* These constants are used to send Discord information to the client, set appropriately.
 https://wiki.mudlet.org/w/Standards:Discord_GMCP */
 
-#define DISCORD_INVITE_URL "https://discord.gg/EjYUwSq4"
+#define DISCORD_INVITE_URL "https://discord.gg/aGzmAWmXYb"
 #define DISCORD_APPLICACTION_ID ""
 #define DISCORD_ICON_1 ""
 #define DISCORD_ICON_2 ""
