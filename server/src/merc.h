@@ -424,9 +424,9 @@ bool has_tranquility(CHAR_DATA *ch);
 #define LEVEL_IMMORTAL L_BUI
 #define LEVEL_HERO (LEVEL_IMMORTAL - 1)
 
-#define MAX_SKILL 639           /* Includes both class versions of Fireshield. */
-#define MAX_PRE_REQ 1612        /* Includes both Restoration learning paths. */
-#define MAX_SPELL_GROUP 485     /* All three fire shields use Major Protective Magiks. */
+#define MAX_SKILL 641
+#define MAX_PRE_REQ 1617
+#define MAX_SPELL_GROUP 488
 #define MAX_PREREQ_CHAIN_DEPTH 6 /* Maximum depth for prerequisite chain display */
 #define MAX_GROUPS 62            /* Includes the Illusion group boundary. */
 #define MAX_FORM_SKILL 74        /* 73 + 1 for 'swallow' | for form skill table */
@@ -1046,6 +1046,7 @@ struct con_app_type
 #define TO_NOTVICT 1
 #define TO_VICT 2
 #define TO_CHAR 3
+#define TO_HEARING 4 /* Combine with an act() audience for sound-only messages. */
 
 /*
  * Help table types.
@@ -2083,6 +2084,7 @@ extern WANTED_DATA *wanted_list_last;
 #define AFF_BONUS_INITIATE BIT_48   /* Gives bonus damage to "initiation" attacks--backstab, lunge etc */
 #define AFF_MINDLESS BIT_49         /* Lacks a mind */
 #define AFF_STENCH BIT_50           /* Emits carrion stench */
+#define AFF_DEAF BIT_51             /* Cannot hear the world around you */
 #define AFF_SLOW BIT_63             /* last */
 
 /* forms - Brutus */
@@ -3332,6 +3334,7 @@ struct pc_data
         int snd_sfx;      /* 0..100 combat/item SFX scale */
         int snd_ui;       /* 0..100 UI scale */
         int snd_notify;   /* 0..100 notifications scale */
+        int snd_tinnitus; /* Ringing volume, 0 switches it off */
 };
 
 /*
@@ -4051,6 +4054,7 @@ extern int gsn_howl;
 extern int gsn_mount;
 extern int gsn_dismount;
 extern int gsn_blindness;
+extern int gsn_deafness;
 extern int gsn_brew;
 extern int gsn_charm_person;
 extern int gsn_curse;
@@ -4346,6 +4350,7 @@ extern int gsn_cause_serious;
 extern int gsn_cause_critical;
 extern int gsn_change_sex;
 extern int gsn_cure_blindness;
+extern int gsn_cure_deafness;
 extern int gsn_cure_critical;
 extern int gsn_cure_light;
 extern int gsn_cure_poison;
@@ -5277,6 +5282,7 @@ DECLARE_SPELL_FUN(spell_astral_vortex);
 DECLARE_SPELL_FUN(spell_bless);
 DECLARE_SPELL_FUN(spell_breathe_water); /* Gezhp 2000 */
 DECLARE_SPELL_FUN(spell_blindness);
+DECLARE_SPELL_FUN(spell_deafness);
 DECLARE_SPELL_FUN(spell_burning_hands);
 DECLARE_SPELL_FUN(spell_dragon_shield);
 DECLARE_SPELL_FUN(spell_call_lightning);
@@ -5294,6 +5300,7 @@ DECLARE_SPELL_FUN(spell_create_food);
 DECLARE_SPELL_FUN(spell_create_spring);
 DECLARE_SPELL_FUN(spell_create_water);
 DECLARE_SPELL_FUN(spell_cure_blindness);
+DECLARE_SPELL_FUN(spell_cure_deafness);
 DECLARE_SPELL_FUN(spell_cure_critical);
 DECLARE_SPELL_FUN(spell_cure_light);
 DECLARE_SPELL_FUN(spell_cure_mana);
@@ -6258,7 +6265,13 @@ int mob_specials_exp_bonus args((const MOB_SPECIAL_DATA *set));
 const char *mob_special_name args((SPEC_FUN *special));
 /* Natural-contact creature effects and combat-round timing. */
 bool is_contact_paralysis args((const AFFECT_DATA *paf));
-void update_contact_paralysis args((void));
+bool can_hear(const CHAR_DATA *ch);
+bool deafness_is_brief(const AFFECT_DATA *af);
+bool hearing_can_be_restored(CHAR_DATA *ch);
+void deafen_briefly(CHAR_DATA *victim);
+void concussive_damage(CHAR_DATA *ch, CHAR_DATA *victim, int dam, int sn, int chance);
+bool mispronounced_spell(CHAR_DATA *ch, int sn);
+void update_combat_affects args((void));
 void ghoul_touch_after_hit args((CHAR_DATA *ch, CHAR_DATA *victim, int dt));
 void lich_chill_touch_after_hit args((CHAR_DATA *ch, CHAR_DATA *victim,
                                     int dt, int actual_damage));

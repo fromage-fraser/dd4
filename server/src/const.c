@@ -2328,12 +2328,14 @@ struct spell_group_struct spell_group_table[MAX_SPELL_GROUP] =
         {&gsn_group_curative, 0},
         {&gsn_refresh, 0},
         {&gsn_cure_blindness, 0},
+        {&gsn_cure_deafness, 0},
         {&gsn_cure_poison, 0},
         {&gsn_remove_curse, 0},
         {&gsn_restoration, 0},
 
         {&gsn_group_disease, 0},
         {&gsn_blindness, 0},
+        {&gsn_deafness, 0},
         {&gsn_poison, 0},
         {&gsn_curse, 0},
         {&gsn_hex, 0},
@@ -2382,6 +2384,7 @@ struct spell_group_struct spell_group_table[MAX_SPELL_GROUP] =
         {&gsn_frenzy, 0},
 
         {&gsn_group_alteration, 0},
+        {&gsn_deafness, 0},
         {&gsn_continual_light, 0},
         {&gsn_invis, 0},
         {&gsn_mass_invis, 0},
@@ -5734,6 +5737,16 @@ const struct skill_type skill_table[MAX_SKILL] =
          TYPE_INT, TAR_CHAR_SELF, POS_STANDING, RES_FIRE | RES_MAGIC,
          spell_fireshield, 75, 18,
          "<88>malefic flames<0>", "<88>The black flames gutter and recede into your shadow.<0>"},
+
+        {"deafness", &gsn_deafness,
+         TYPE_INT, TAR_CHAR_OFFENSIVE_SINGLE, POS_FIGHTING, RES_MAGIC | RES_SONIC,
+         spell_deafness, 10, 12,
+         "", "The sounds of the world return to you."},
+
+        {"cure deafness", &gsn_cure_deafness,
+         TYPE_INT, TAR_CHAR_DEFENSIVE, POS_FIGHTING, RES_MAGIC | RES_HOLY,
+         spell_cure_deafness, 5, 12,
+         "", "!Cure Deafness!"},
 
         /*
          *  Add new spells/skills at the end of the section just above.  NOWHERE ELSE.

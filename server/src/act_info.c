@@ -314,7 +314,7 @@ char *format_obj_to_char(OBJ_DATA *obj, CHAR_DATA *ch, bool fShort)
         if (IS_OBJ_STAT(obj, ITEM_INVIS))
                 strcat(buf, "<39>(Invis)<0> ");
 
-        if ((IS_AFFECTED(ch, AFF_DETECT_EVIL) || is_affected(ch, gsn_song_of_revelation)) && IS_OBJ_STAT(obj, ITEM_EVIL))
+        if ((IS_AFFECTED(ch, AFF_DETECT_EVIL) || (can_hear(ch) && is_affected(ch, gsn_song_of_revelation))) && IS_OBJ_STAT(obj, ITEM_EVIL))
                 strcat(buf, "<88>(Red Aura)<0> ");
 
         if (IS_AFFECTED(ch, AFF_DETECT_MAGIC) && object_is_magical(obj))
@@ -702,7 +702,7 @@ void show_char_to_char_0(CHAR_DATA *victim, CHAR_DATA *ch)
         if (IS_AFFECTED(victim, AFF_SWALLOWED))
                 strcat(buf, "<132>(Swallowed)<0> ");
 
-        if (IS_EVIL(victim) && !IS_SET(victim->act, ACT_OBJECT) && (IS_AFFECTED(ch, AFF_DETECT_EVIL) || is_affected(ch, gsn_song_of_revelation)))
+        if (IS_EVIL(victim) && !IS_SET(victim->act, ACT_OBJECT) && (IS_AFFECTED(ch, AFF_DETECT_EVIL) || (can_hear(ch) && is_affected(ch, gsn_song_of_revelation))))
                 strcat(buf, "<88>(Red Aura)<0> ");
 
         if ((IS_NPC(victim) && IS_SET(victim->act, ACT_PRACTICE)) && (is_affected(ch, gsn_sense_wisdom)))
@@ -711,7 +711,7 @@ void show_char_to_char_0(CHAR_DATA *victim, CHAR_DATA *ch)
         if (IS_AFFECTED(ch, AFF_DETECT_CURSE) && is_cursed(victim))
                 strcat(buf, "<19>(Cursed)<0> ");
 
-        if (IS_GOOD(victim) && !IS_SET(victim->act, ACT_OBJECT) && (IS_AFFECTED(ch, AFF_DETECT_GOOD) || is_affected(ch, gsn_song_of_revelation)))
+        if (IS_GOOD(victim) && !IS_SET(victim->act, ACT_OBJECT) && (IS_AFFECTED(ch, AFF_DETECT_GOOD) || (can_hear(ch) && is_affected(ch, gsn_song_of_revelation))))
                 strcat(buf, "<190>(Yellow Aura)<0> ");
 
         if (IS_AFFECTED(victim, AFF_SANCTUARY))
@@ -2827,7 +2827,7 @@ void do_affects(CHAR_DATA *ch, char *argument)
                                 {
                                         strcat(buf1, " while exposed");
                                 }
-                                else if (is_contact_paralysis(paf))
+                                else if (is_contact_paralysis(paf) || deafness_is_brief(paf))
                                 {
                                         snprintf(
                                             buf, sizeof(buf),
@@ -4265,7 +4265,10 @@ int has_groups(CHAR_DATA *ch, int sn)
                         learned[iter] = ch->pcdata->learned[iter];
         }
 
-        /* Restoration can be learned or taught through either school. */
+        /* A teacher from either school can teach the shared spell. */
+        if (sn == gsn_deafness)
+                return UMAX(learned[gsn_group_disease], learned[gsn_group_alteration]);
+
         if (sn == gsn_restoration)
                 return UMAX(learned[gsn_group_healing],
                             learned[gsn_group_curative]);

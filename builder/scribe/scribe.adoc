@@ -3179,6 +3179,7 @@ dazed   can’t do anything
 confusion   is confused; may wander despite sentinel
 mindless    lacks a mind; see the mind-dependent effect list below
 stench      emits carrion stench; see the exposure rules below
+deaf        cannot hear speech, songs or other sounds
 slow    has been slowed (many negative effects)
 
 E.g.    aff sneak hide invis infrared
@@ -3624,6 +3625,28 @@ functions, reduce INT/WIS, grant poison/sleep/paralysis immunity, prevent all
 movement or flight, or change speech permissions. Physiology and the
 skeleton immunity package remain separate.
 
+
+[[scribe-mobile-hearing]]
+==== Hearing
+
+Use `aff deaf` for a mob whose deafness is part of its description. This is
+AFF_DEAF, bit 51 in the affect field (2251799813685248). Check what the
+archetype already supplies. Like other affect flags, it toggles the inherited
+value. Isaac (4300) in the Abandoned Cathedral keeps his old affect bit and
+adds deafness with `8|2251799813685248`. A healer can't remove that flag.
+
+A deaf mob can speak. It misses spoken keywords and won't hear orders
+from its master. Check its speech programs before you give it this flag.
+Losing hearing also stops echolocation and protects the listener from
+a siren's song, a lulling drone and fear caused by a howl or roar.
+Keep the flag separate from NoSpeech, visible ears and chat settings.
+A creature may hear quite well without external ears.
+
+Use deafness or cure deafness for a spell slot on a potion, pill or scroll.
+A failed save against Deafness costs one to three game hours of hearing.
+A concussive effect lasts two combat rounds, one with sonic resistance
+or three with sonic vulnerability. Sonic immunity prevents it entirely.
+Repeated hits don't extend it. Deafness alone won't stop sonic damage.
 
 [[scribe-mobile-stench]]
 ==== Carrion stench
@@ -8737,7 +8760,8 @@ Echolocation is an internal trait for the two bat archetypes. It locates
 same-room corporeal creatures despite darkness or ordinary visual blindness.
 It does not reveal administrator-hidden or nonphysical creatures, distant
 rooms or object details. Existing channel mute/silence settings are not
-physical deafness. No player race or form gains this trait automatically.
+physical deafness. The bat needs to hear to use echolocation. No player
+race or form gains this trait automatically.
 
 Shadow is intelligent undead with no ordinary organs, blood or corpse. It
 has cold/poison/sleep/charm/hold/drain/nonmagic immunity, dark resistance and
@@ -8943,8 +8967,8 @@ Wyrenthoth 4305 and Erich are boss rank. Esmerelda, giant zombie 4307 and
 Mother Superior 4313 are rare; the other creatures stay common. Rank affects
 normal generated HP and existing loot generation: rare doubles base HP,
 boss multiplies it by seven. These are individual encounter choices.
-Isaac 4300 has individual height 180 cm and weight 100 kg. His deafness is
-descriptive; the character channel-muting field is not a hearing mechanic.
+Isaac 4300 has individual height 180 cm and weight 100 kg. His individual
+AFF_DEAF flag makes him deaf even after magical cures.
 
 Wights have anatomical/natural claws and immunity to cold, charm, hold,
 paralysis and ordinary weapons, alongside their earlier defences. Silver
@@ -14655,9 +14679,9 @@ saving uses RES_SONIC|RES_PSYCHIC, including current fear protections and
 werewolf defences. A successful save has no effect; failure attempts
 normal fleeing, which still obeys movement and escape restrictions.
 
-The roar deals no direct HP damage, adds no persistent condition and does
-not change deaf/chat settings. It has no three-stage daily counter or
-permanent deafness. Messages and saves can run other actions, so recheck
+The roar deals no direct HP damage. A failed save also deafens the
+opponent for one to three rounds. A deaf opponent can't hear the roar.
+Messages and saves can run other actions, so recheck
 source/victim death identity, room, current opponent, action/head/silence
 and permissions before continuing. No bystander is targeted. It adds+5
 percentage points through the existing weighted special XP calculation.
@@ -16724,8 +16748,9 @@ a five-combat-round cooldown. It deals max(1, level/2) Magic/Holy damage
 to the current opponent; a successful save halves it. It requires a usable
 head and trunk. Magical Silence, applicable silence restrictions, cone of
 silence, NO_MAGIC and antimagic block it. NoSpeech alone does not. There
-is no area damage, deafness or extra action. An ineligible or antimagic-
-blocked attempt spends no daily use; an actual resisted release does.
+is a 20% chance of brief deafness after a failed save and positive damage.
+An ineligible or antimagic-blocked attempt spends no daily use. An actual
+resisted release does.
 
 The trumpet's parameters are code-only holy_trumpet_chance,
 holy_trumpet_daily_uses and holy_trumpet_cooldown. Chance/daily uses accept
@@ -16740,7 +16765,7 @@ stacking or refreshing. Normal saves, immunity, cures, wake restrictions
 and damage wake-up apply. It targets the current awake opponent and needs
 a usable head and fly wings. Silence/cone of silence/NO_MAGIC/antimagic
 and normal combat safety still apply. No conversational language is needed.
-The communication-channel deaf setting is not physical hearing immunity.
+A deaf opponent can't hear the drone. Muting chat has no effect on hearing.
 Code-only lulling_drone_chance and lulling_drone_cooldown follow the same
 chance/cooldown limits as the trumpet; there is no daily supply limit.
 

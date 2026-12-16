@@ -1196,6 +1196,18 @@ A small box.~
 15 0 1
 10~ 0~ 0~ 0~
 5 50 0
+#3036
+potion hearing deafness amber~
+an amber potion of hearing~
+An amber potion rests here in a little stoppered bottle.~
+~
+10 64|137438953472 1|16384
+5~ cure deafness~ ~ ~
+1 100 1
+E
+hearing label~
+A tiny silver bell hangs from the neck. The label reads 'Cure Deafness'.
+~
 #3040
 scroll identify~
 a scroll of identify~
@@ -5373,6 +5385,7 @@ O 1 3010 1 3054                       Donation pit
 M 1 3000 1 3033      The Wizard Shop Keeper
 G 1 3040 500                                   Give identify scroll.
 G 1 3041 500                                   Give potion of see invisible.
+G 1 3036 500                            Potion of hearing
 G 1 3389 500                            Potion of breathe water
 G 1 3384 500                            Give fly potion
 G 1 3385 500                            Give auction ticket

@@ -657,8 +657,12 @@ void say_spell(CHAR_DATA *ch, int sn)
         {
                 for (rch = ch->in_room->people; rch; rch = rch->next_in_room)
                 {
-                        if (rch != ch)
+                        if (rch == ch)
+                                continue;
+                        if (can_hear(rch))
                                 act(ch->class == rch->class ? buf : buf2, ch, NULL, rch, TO_VICT);
+                        else if (can_see(rch, ch))
+                                act("$n appears to be casting a spell.", ch, NULL, rch, TO_VICT);
                 }
         }
 }
@@ -1270,6 +1274,22 @@ static void cast_immune_elemental_packet(int sn, int level, CHAR_DATA *ch,
 }
 
 static void do_cast_activation(CHAR_DATA *ch, char *argument);
+/* Roll once for spoken casting, before any extra spell attacks.
+ * Psionic powers and the two silent voice illusions have no recitation.
+ * Item activations and innate monster powers don't call this check. */
+bool mispronounced_spell(CHAR_DATA *ch, int sn)
+{
+        if (can_hear(ch) || !CAN_SPEAK(ch)
+            || (!IS_NPC(ch) && (ch->level > LEVEL_HERO || ch->class == CLASS_PSIONICIST))
+            || sn == gsn_ventriloquate || sn == gsn_create_sound
+            || (sn >= 0 && sn < MAX_SKILL && skill_table[sn].res_type == RES_PSYCHIC)
+            || number_percent() > 10)
+                return FALSE;
+
+        send_to_char("Unable to hear your own voice, you stumble over the words of the spell.\n\r", ch);
+        return TRUE;
+}
+
 void do_cast(CHAR_DATA *ch, char *argument)
 {
         MAGIC_ACTIVATION_DATA activation;
@@ -1288,6 +1308,7 @@ static void do_cast_activation(CHAR_DATA *ch, char *argument)
         int mana;
         int sn;
         int drunk_random;
+        bool miscast;
         bool undead_helpful = FALSE;
         bool undead_harmful = FALSE;
         ROOM_INDEX_DATA *cast_room;
@@ -1581,21 +1602,23 @@ static void do_cast_activation(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if (str_cmp(skill_table[sn].name, "ventriloquate")
-        &&  str_cmp(skill_table[sn].name, "create sound"))
+        miscast = mispronounced_spell(ch, sn);
+        if (!miscast && sn != gsn_ventriloquate && sn != gsn_create_sound)
         {
                 say_spell(ch, sn);
         }
 
         WAIT_STATE(ch, skill_table[sn].beats);
 
-        if (!IS_NPC(ch) && ch->level <= LEVEL_HERO && number_percent() > (65 + (ch->pcdata->learned[sn] / 3)) && ch->pcdata->learned[sn] > 0)
+        if (miscast || (!IS_NPC(ch) && ch->level <= LEVEL_HERO
+            && number_percent() > (65 + (ch->pcdata->learned[sn] / 3))
+            && ch->pcdata->learned[sn] > 0))
         {
                 if (!undead_helpful && (skill_table[sn].target == TAR_CHAR_OFFENSIVE
                 ||  skill_table[sn].target == TAR_CHAR_OFFENSIVE_SINGLE
                 ||  undead_harmful))
                         damage(ch, victim, 0, sn, FALSE);
-                else
+                else if (!miscast)
                         send_to_char("You fail to correctly recite the spell!\n\r", ch);
 
                 if (!action_character_alive(ch, caster_deaths))
@@ -1827,7 +1850,7 @@ static void do_cast_activation(CHAR_DATA *ch, char *argument)
         } /* End successful cast */
 
         if (!undead_helpful
-        &&  (skill_table[sn].target == TAR_CHAR_OFFENSIVE || undead_harmful)
+        &&  (skill_table[sn].target == TAR_CHAR_OFFENSIVE || sn == gsn_deafness || undead_harmful)
         &&  action_character_in_room(ch, cast_room, caster_deaths)
         &&  action_character_in_room(victim, cast_room, victim_deaths)
         &&  victim->master != ch && victim != ch && IS_AWAKE(victim) && !victim->fighting)
@@ -1977,7 +2000,7 @@ void obj_cast_spell(int sn, int level, CHAR_DATA *ch, CHAR_DATA *victim, OBJ_DAT
         sound_spell_sfx_delay( ch, sn, "cast", 15 );
 
         if (!undead_helpful
-        &&  (skill_table[sn].target == TAR_CHAR_OFFENSIVE || undead_harmful)
+        &&  (skill_table[sn].target == TAR_CHAR_OFFENSIVE || sn == gsn_deafness || undead_harmful)
         &&  action_character_in_room(ch, cast_room, caster_deaths)
         &&  action_character_in_room(victim, cast_room, victim_deaths)
         &&  victim->master != ch && ch != victim)
@@ -2381,6 +2404,148 @@ void spell_bless(int sn, int level, CHAR_DATA *ch, void *vo)
         return;
 }
 
+/* Hearing is independent of speech, visible ears and channel preferences. */
+bool can_hear(const CHAR_DATA *ch)
+{
+        return ch && !IS_AFFECTED(ch, AFF_DEAF);
+}
+
+/* A concussive blast wears off in rounds. The spell lasts for ticks. */
+bool deafness_is_brief(const AFFECT_DATA *af)
+{
+        return af && !af->deleted && af->type == gsn_deafness
+            && af->source_type == AFFECT_SOURCE_CREATURE
+            && af->duration >= 0 && af->bitvector == AFF_DEAF;
+}
+
+static bool curable_deafness(const AFFECT_DATA *af)
+{
+        return deafness_is_brief(af)
+            || (!af->deleted && af->type == gsn_deafness
+                && af->duration >= 0 && af->source_type == AFFECT_SOURCE_NONE
+                && af->bitvector == AFF_DEAF);
+}
+
+bool hearing_can_be_restored(CHAR_DATA *ch)
+{
+        AFFECT_DATA *af;
+
+        if (!ch || can_hear(ch) || (IS_NPC(ch) && IS_SET(ch->intrinsic_affected_by, AFF_DEAF)))
+                return FALSE;
+        bool found = FALSE;
+        for (af = ch->affected; af; af = af->next)
+        {
+                if (af->deleted || !(affect_effective_bits(ch, af) & AFF_DEAF))
+                        continue;
+                if (!curable_deafness(af))
+                        return FALSE;
+                found = TRUE;
+        }
+        return found;
+}
+
+static void restore_hearing(CHAR_DATA *ch)
+{
+        AFFECT_DATA *af, *next;
+
+        for (af = ch->affected; af; af = next)
+        {
+                next = af->next;
+                if (curable_deafness(af))
+                        affect_remove(ch, af);
+        }
+        if (can_hear(ch))
+                send_to_char("The sounds of the world return to you.\n\r", ch);
+}
+
+static bool susceptible_to_deafness(CHAR_DATA *victim)
+{
+        return can_hear(victim) && !victim->deleted
+            && !(IS_NPC(victim) && IS_SET(victim->act, ACT_OBJECT));
+}
+
+static void lose_hearing(CHAR_DATA *victim, int duration, int source)
+{
+        AFFECT_DATA af = {0};
+
+        af.type = gsn_deafness;
+        af.duration = duration;
+        af.location = APPLY_NONE;
+        af.bitvector = AFF_DEAF;
+        affect_to_char_source(victim, &af, source, 0);
+        send_to_char("A high ringing fills your ears and drowns out the world.\n\r", victim);
+}
+
+void deafen_briefly(CHAR_DATA *victim)
+{
+        int rounds = 2;
+
+        if (!susceptible_to_deafness(victim))
+                return;
+        switch (get_resistance_result(victim, RES_SONIC))
+        {
+        case RES_RESULT_IMMUNE:     return;
+        case RES_RESULT_RESISTANT:  rounds = 1; break;
+        case RES_RESULT_VULNERABLE: rounds = 3; break;
+        default: break;
+        }
+        lose_hearing(victim, rounds, AFFECT_SOURCE_CREATURE);
+}
+
+/* A blocked impact or a fresh life after death must never leave ringing ears. */
+void concussive_damage(CHAR_DATA *ch, CHAR_DATA *victim, int dam, int sn, int chance)
+{
+        int before = victim->hit;
+        int deaths = action_deaths(victim);
+        ROOM_INDEX_DATA *room = victim->in_room;
+
+        damage(ch, victim, dam, sn, FALSE);
+        if (chance > 0 && action_character_in_room(victim, room, deaths)
+            && victim->hit < before && number_percent() <= chance)
+                deafen_briefly(victim);
+}
+
+void spell_deafness(int sn, int level, CHAR_DATA *ch, void *vo)
+{
+        CHAR_DATA *victim = vo;
+
+        if (!susceptible_to_deafness(victim))
+        {
+                send_to_char("Your spell finds no hearing to dull.\n\r", ch);
+                return;
+        }
+        if (saves_resistance_effect(ch, level, victim, skill_table[sn].res_type))
+        {
+                send_to_char("The ringing in your ears quickly subsides.\n\r", victim);
+                if (ch != victim)
+                        act("$N resists your spell.", ch, NULL, victim, TO_CHAR);
+                return;
+        }
+        lose_hearing(victim, URANGE(1, 1 + level / 40, 3), AFFECT_SOURCE_NONE);
+        if (ch != victim)
+                act("$N suddenly looks bewildered as the sounds around $M fade.", ch, NULL, victim, TO_CHAR);
+}
+
+void spell_cure_deafness(int sn, int level, CHAR_DATA *ch, void *vo)
+{
+        CHAR_DATA *victim = vo;
+
+        if (!hearing_can_be_restored(victim))
+        {
+                if (victim == ch && can_hear(victim))
+                        return;
+                send_to_char(can_hear(victim) ? "There is no deafness to cure.\n\r"
+                    : "This spell can't restore that hearing.\n\r", ch);
+                return;
+        }
+        restore_hearing(victim);
+        if (ch != victim && can_hear(victim))
+        {
+                act("You restore $N's hearing.", ch, NULL, victim, TO_CHAR);
+                credit_group_support(ch, victim);
+        }
+}
+
 void spell_blindness(int sn, int level, CHAR_DATA *ch, void *vo)
 {
         CHAR_DATA *victim = (CHAR_DATA *)vo;
@@ -2475,10 +2640,9 @@ void spell_call_lightning(int sn, int level, CHAR_DATA *ch, void *vo)
                 {
                         dam = dice(level, 8);
 
-                        if (has_elemental_resistance(vch, gsn_resist_lightning) || saves_spell(ch, level, vch))
-                                dam /= 2;
-
-                        damage(ch, vch, dam, sn, FALSE);
+                        bool saved = has_elemental_resistance(vch, gsn_resist_lightning)
+                            || saves_spell(ch, level, vch);
+                        concussive_damage(ch, vch, saved ? dam / 2 : dam, sn, saved ? 0 : 10);
                         continue;
                 }
 
@@ -6210,10 +6374,8 @@ void spell_high_explosive(int sn, int level, CHAR_DATA *ch, void *vo)
 
         dam = dice(level, 6);
 
-        if (saves_spell(ch, level, victim))
-                dam /= 2;
-
-        damage(ch, victim, dam, sn, FALSE);
+        bool saved = saves_spell(ch, level, victim);
+        concussive_damage(ch, victim, saved ? dam / 2 : dam, sn, saved ? 0 : 15);
         return;
 }
 
@@ -8573,7 +8735,7 @@ void spell_ventriloquate(int sn, int level, CHAR_DATA *ch, void *vo)
         for (vch = ch->in_room->people; vch; vch = vch->next_in_room)
         {
                 /* if ( !is_name( speaker, vch->name ) ) */
-                if (vch != ch)
+                if (vch != ch && can_hear(vch))
                         send_to_char(
                             (creature_trait_value(vch, CREATURE_TRAIT_ILLUSION_IMMUNITY) > 0
                              || saves_spell(ch, level, vch)) ? buf2 : buf1, vch);
@@ -9362,6 +9524,8 @@ void spell_vitalize(int sn, int level, CHAR_DATA *ch, void *vo)
                 send_to_char("Your life force feels whole again.\n\r", victim);
         clear_drained_condition(victim);
         clear_strength_drain(victim);
+        if (hearing_can_be_restored(victim))
+                restore_hearing(victim);
 
         if (victim->hit < aggravated_healing_limit(victim))
                 victim->hit = aggravated_healing_limit(victim);
@@ -9525,7 +9689,7 @@ void spell_create_sound(int sn, int level, CHAR_DATA *ch, void *vo)
 
         for (vch = ch->in_room->people; vch; vch = vch->next_in_room)
         {
-                if (!is_name(speaker, vch->name))
+                if (can_hear(vch) && !is_name(speaker, vch->name))
                         send_to_char(saves_spell(ch, level, vch) ? buf2 : buf1, vch);
         }
         return;
@@ -14132,6 +14296,14 @@ static void spell_sonic_blast_victim(int sn, int level, CHAR_DATA *ch, CHAR_DATA
                 return;
         }
 
+        /* Use the existing save. A blast can rattle hearing or confuse. */
+        bool deafened = FALSE;
+        if (susceptible_to_deafness(victim) && number_bits(1) == 0)
+        {
+                deafen_briefly(victim);
+                deafened = !can_hear(victim);
+        }
+
         can_affect = has_organic_body(victim);
 
         if ( !can_affect )
@@ -14167,7 +14339,7 @@ static void spell_sonic_blast_victim(int sn, int level, CHAR_DATA *ch, CHAR_DATA
                 send_to_char("<39>Painful vibrations continue to tear through your body.<0>\n\r", victim);
         }
 
-        if ( !is_affected(victim, gsn_confusion)
+        if ( !deafened && !is_affected(victim, gsn_confusion)
         &&   !IS_AFFECTED(victim, AFF_CONFUSION) )
         {
                 confusion_duration = URANGE(1, level / 30, 3);

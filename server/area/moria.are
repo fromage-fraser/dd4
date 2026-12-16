@@ -480,7 +480,7 @@ a purple potion~
 A purple potion is here.~
 ~
 10 0 16385
-17~ cure blindness~ sanctuary~ ~
+17~ cure blindness~ sanctuary~ cure deafness~
 1 500 200
 E
 potion purple~

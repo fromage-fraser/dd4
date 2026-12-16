@@ -579,7 +579,7 @@ void hunt_victim( CHAR_DATA *ch )
 
         if( dir < 0 || dir > 5 )
         {
-                act( "$n says 'Damn!  Lost $M!'", ch, NULL, ch->hunting, TO_ROOM );
+                act( "$n says 'Damn!  Lost $M!'", ch, NULL, ch->hunting, TO_ROOM | TO_HEARING );
                 ch->hunting = NULL;
                 return;
         }

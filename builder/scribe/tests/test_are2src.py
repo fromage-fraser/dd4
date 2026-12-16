@@ -44,7 +44,7 @@ lv 60
 al 0
 sx female
 act 0
-aff 0
+aff deaf
 bf 32
 archetype kopru
 rnk common
@@ -58,6 +58,7 @@ spchance 70 30 0
         original = self.rebuild(source)
         converted, retained = are2src.convert(original, SCRIBE)
         self.assertIn("$mob\n", converted)
+        self.assertIn("aff 2251799813685248\n", converted)
         self.assertIn("bf 32\n", converted)
         self.assertIn("atk 17179869184\n", converted)
         self.assertIn("archetype kopru\n", converted)

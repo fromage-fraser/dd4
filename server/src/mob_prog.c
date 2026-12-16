@@ -2349,7 +2349,8 @@ void mprog_speech_trigger( char *txt, CHAR_DATA *mob )
   CHAR_DATA *vmob;
 
   for ( vmob = mob->in_room->people; vmob != NULL; vmob = vmob->next_in_room )
-    if ( IS_NPC( vmob ) && ( vmob->pIndexData->progtypes & SPEECH_PROG ) )
+    if ( IS_NPC( vmob ) && can_hear(vmob)
+                && ( vmob->pIndexData->progtypes & SPEECH_PROG ) )
       mprog_wordlist_check( txt, vmob, mob, NULL, NULL, SPEECH_PROG );
 
   return;

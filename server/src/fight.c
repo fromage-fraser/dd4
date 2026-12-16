@@ -250,7 +250,7 @@ void violence_update(void)
 
         /* Update these durations once globally, including idle victims. */
         update_bounded_creature_powers();
-        update_contact_paralysis();
+        update_combat_affects();
 
         /* Reconcile passive room exposure before this pulse's attacks. */
         update_stench();
@@ -398,8 +398,8 @@ void violence_update(void)
                                         }
                                         else
                                         {
-                                                act("{Y$c screams 'I demand that $N unhand my comrade!'{x", ch, NULL, victim, TO_NOTVICT);
-                                                act("{Y$c screams 'Unhand my comrade, fiend!'{x", ch, NULL, victim, TO_VICT);
+                                                act("{Y$c screams 'I demand that $N unhand my comrade!'{x", ch, NULL, victim, TO_NOTVICT | TO_HEARING);
+                                                act("{Y$c screams 'Unhand my comrade, fiend!'{x", ch, NULL, victim, TO_VICT | TO_HEARING);
                                         }
                                 }
                                 else
@@ -476,8 +476,8 @@ void violence_update(void)
                 {
                         if (tmp < 33)
                         {
-                                act("{Y$c screams '$N must DIE!'{x", ch, NULL, victim, TO_NOTVICT);
-                                act("{Y$c screams 'You must DIE!'{x", ch, NULL, victim, TO_VICT);
+                                act("{Y$c screams '$N must DIE!'{x", ch, NULL, victim, TO_NOTVICT | TO_HEARING);
+                                act("{Y$c screams 'You must DIE!'{x", ch, NULL, victim, TO_VICT | TO_HEARING);
                         }
                         else if (tmp < 66)
                         {
@@ -486,8 +486,8 @@ void violence_update(void)
                         }
                         else
                         {
-                                act("{Y$c yells '$C, prepare for DEATH!'{x", ch, NULL, victim, TO_NOTVICT);
-                                act("{Y$c yells 'Prepare for DEATH!'{x", ch, NULL, victim, TO_VICT);
+                                act("{Y$c yells '$C, prepare for DEATH!'{x", ch, NULL, victim, TO_NOTVICT | TO_HEARING);
+                                act("{Y$c yells 'Prepare for DEATH!'{x", ch, NULL, victim, TO_VICT | TO_HEARING);
                         }
                 }
                 else
@@ -1434,7 +1434,7 @@ static bool one_hit_internal(CHAR_DATA *ch, CHAR_DATA *victim, int dt,
                         victim_ac += ((GET_AC(victim) + 150) / 30);
 
                 if (!can_see(ch, victim))
-                        victim_ac -= 4;
+                        victim_ac -= can_hear(ch) ? 4 : 5;
 
                 /*
                  * These bonuses belong to this opponent, not to the
@@ -3800,6 +3800,9 @@ bool check_dodge(CHAR_DATA *ch, CHAR_DATA *victim)
         if (IS_AFFECTED(victim, AFF_BLIND))
                 chance /= 2;
 
+        if (!can_hear(victim) && !can_see(victim, ch))
+                chance = chance * 3 / 4;
+
         if (IS_AFFECTED(victim, AFF_LEG_TRAUMA))
                 chance /= 2;
 
@@ -4724,6 +4727,7 @@ void death_cry(CHAR_DATA *ch)
         const char *nearby;
         char msg[MAX_STRING_LENGTH];
         int door;
+        bool audible_only = FALSE;
 
         /* The shared death hook owns stone collapse, without blood or body parts. */
         if (IS_NPC(ch)
@@ -4768,7 +4772,10 @@ void death_cry(CHAR_DATA *ch)
 
         case 1:
                 if (!death && CAN_SPEAK(ch))
+                {
                         message = "You hear a horrible death cry from $n.";
+                        audible_only = TRUE;
+                }
                 break;
 
         case 2:
@@ -4829,7 +4836,7 @@ void death_cry(CHAR_DATA *ch)
                 }
                 break;
         }
-        act(message, ch, NULL, NULL, TO_ROOM);
+        act(message, ch, NULL, NULL, audible_only ? TO_HEARING : TO_ROOM);
         death_sound(ch, ch->in_room);
 
         if (body_part)
@@ -4845,7 +4852,7 @@ void death_cry(CHAR_DATA *ch)
                 if (!passage || !passage->to_room || passage->to_room == ch->in_room)
                         continue;
 
-                act_at_room(nearby, ch, NULL, NULL, TO_ROOM, passage->to_room);
+                act_at_room(nearby, ch, NULL, NULL, TO_HEARING, passage->to_room);
                 death_sound(ch, passage->to_room);
         }
 }
@@ -7416,7 +7423,8 @@ void do_backstab(CHAR_DATA *ch, char *argument)
             assas_chance,
             101);
 
-        if (((!IS_NPC(ch) && number_percent() < ch->pcdata->learned[gsn_backstab]) || !IS_AWAKE(victim) || IS_AFFECTED(victim, AFF_HOLD) || IS_NPC(ch) || ch->form == FORM_SCORPION) && victim->backstab == 0)
+        if (((!IS_NPC(ch) && number_percent() < ch->pcdata->learned[gsn_backstab]
+            + (can_hear(victim) ? 0 : 5)) || !IS_AWAKE(victim) || IS_AFFECTED(victim, AFF_HOLD) || IS_NPC(ch) || ch->form == FORM_SCORPION) && victim->backstab == 0)
         {
                 victim->backstab = 5;
 
@@ -9062,6 +9070,12 @@ void do_howl(CHAR_DATA *ch, char *argument)
                 return;
 
         WAIT_STATE(ch, skill_table[gsn_howl].beats);
+
+        if (!can_hear(victim))
+        {
+                act("$N can't hear your howl.", ch, NULL, victim, TO_CHAR);
+                return;
+        }
 
         chance = ch->pcdata->learned[gsn_howl];
         chance += (ch->level - victim->level) * 2;

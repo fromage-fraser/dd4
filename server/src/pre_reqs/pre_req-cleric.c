@@ -84,6 +84,9 @@
 {&gsn_cure_blindness,           &gsn_group_curative,    30,     PRE_CLERIC},
 {&gsn_cure_blindness,           &gsn_blindness,         30,     PRE_CLERIC},
 
+{&gsn_cure_deafness,            &gsn_group_curative,    30,     PRE_CLERIC},
+{&gsn_cure_deafness,            &gsn_deafness,          30,     PRE_CLERIC},
+
 {&gsn_cure_poison,              &gsn_group_curative,    40,     PRE_CLERIC},
 {&gsn_cure_poison,              &gsn_poison,            30,     PRE_CLERIC},
 
@@ -95,6 +98,8 @@
 {&gsn_restoration,              &gsn_cleric_base,       30,     PRE_CLERIC},
 
 {&gsn_blindness,                &gsn_group_disease,     20,     PRE_CLERIC},
+
+{&gsn_deafness,                 &gsn_group_disease,     20,     PRE_CLERIC},
 {&gsn_poison,                   &gsn_group_disease,     35,     PRE_CLERIC},
 {&gsn_curse,                    &gsn_group_disease,     50,     PRE_CLERIC},
 
