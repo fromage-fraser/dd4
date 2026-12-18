@@ -49,15 +49,11 @@ typedef struct descriptor_data descriptor_t;
 */
 
 /******************************************************************************
- If you offer a Mudlet GUI for autoinstallation, put the path/filename here.
+ DD_GUI publishes the version after checking the files players download.
  ******************************************************************************/
 
-#define MUDLET_PACKAGE "0.0.137\nhttps://www.dragons-domain.org/main/gui/DD_GUI.mpackage"
-
-/*
-#define GMCP_GUI_VERSION        "0.0.2"
-#define GMCP_GUI_URL            "https://www.dragons-domain.org/main/gui/DD_GUI.mpackage"
-*/
+#define MUDLET_GUI_URL "https://www.dragons-domain.org/main/gui/DD_GUI.mpackage"
+#define MUDLET_GUI_VERSION_FILE "/var/www/smihilist.com/dd4/web/main/gui/DD_GUI.version"
 
 /******************************************************************************
  Symbolic constants.
@@ -561,6 +557,8 @@ typedef struct
 
    /*************** START GMCP ***************/
    bool_t bGMCP;                                /* The client supports GMCP */
+   bool_t bGMCPDeclined;                        /* Wait for DONT before falling back to ATCP */
+   bool_t bGUIOffered;                          /* One package offer per connection */
    bool_t bSGA;                                 /* The client supports SGA */
    bool_t bGMCPSupport[GMCP_SUPPORT_MAX];       /* The client supports specific modules */
    bool_t bGMCPUpdatePackage[GMCP_PACKAGE_MAX]; /* Send these packages to the client. */
