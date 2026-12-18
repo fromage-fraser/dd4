@@ -8,6 +8,7 @@
 .vscode/
 ~$*
 
+/server/DD_GUI.version
 /server/src/envy
 /server/api/changes.json
 /server/api/events.json

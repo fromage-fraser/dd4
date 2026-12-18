@@ -240,9 +240,7 @@ static void ParseMSDP(descriptor_t *apDescriptor, const char *apData);
 static void ExecuteMSDPPair(descriptor_t *apDescriptor, const char *apVariable, const char *apValue);
 
 static void ParseATCP(descriptor_t *apDescriptor, const char *apData);
-#if defined(MUDLET_PACKAGE)
-static void SendATCP(descriptor_t *apDescriptor, const char *apVariable, const char *apValue);
-#endif /* MUDLET_PACKAGE */
+static void OfferMudletGUI(descriptor_t *d);
 
 static void SendMSSP(descriptor_t *apDescriptor);
 
@@ -368,6 +366,8 @@ protocol_t *ProtocolCreate(void)
 
    /*************** START GMCP ***************/
    pProtocol->bGMCP = false;
+   pProtocol->bGMCPDeclined = false;
+   pProtocol->bGUIOffered = false;
    pProtocol->bSGA = false;
 
    for (i = 0; i < GMCP_SUPPORT_MAX; i++)
@@ -2122,15 +2122,6 @@ static void PerformHandshake(descriptor_t *apDescriptor, char aCmd, char aProtoc
       break;
 
    case (char)TELOPT_ATCP:
-#if defined(MUDLET_PACKAGE)
-      /* Send the Mudlet GUI package to the user. */
-      if (MatchString("Mudlet",
-                      pProtocol->pVariables[eMSDP_CLIENT_ID]->pValueString))
-      {
-         SendATCP(apDescriptor, "Client.GUI", MUDLET_PACKAGE);
-      }
-
-#endif /*MUDLET_PACKAGE*/
       if (aCmd == (char)WILL)
       {
          ConfirmNegotiation(apDescriptor, eNEGOTIATED_ATCP, true, true);
@@ -2142,6 +2133,7 @@ static void PerformHandshake(descriptor_t *apDescriptor, char aCmd, char aProtoc
             /* Identify the mud to the client. */
             MSDPSendPair(apDescriptor, "SERVER_ID", MUD_NAME);
          }
+         OfferMudletGUI(apDescriptor);
       }
       else if (aCmd == (char)WONT)
       {
@@ -2174,11 +2166,15 @@ static void PerformHandshake(descriptor_t *apDescriptor, char aCmd, char aProtoc
       {
          ConfirmNegotiation(apDescriptor, eNEGOTIATED_GMCP, false, pProtocol->bGMCP);
          pProtocol->bGMCP = false;
+         pProtocol->bGMCPDeclined = true;
+         OfferMudletGUI(apDescriptor);
       }
       else if (aCmd == (char)DO)
       {
          ConfirmNegotiation(apDescriptor, eNEGOTIATED_GMCP, true, true);
          pProtocol->bGMCP = true;
+         pProtocol->bGMCPDeclined = false;
+         OfferMudletGUI(apDescriptor);
       }
       else if (aCmd == (char)WILL)
       {
@@ -2358,6 +2354,7 @@ static void PerformSubnegotiation(descriptor_t *apDescriptor, char aCmd, char *a
             /* We know for certain that this client does not have support */
             pProtocol->b256Support = eNO;
          }
+         OfferMudletGUI(apDescriptor);
       }
       break;
 
@@ -2790,51 +2787,76 @@ static void ParseATCP(descriptor_t *apDescriptor, const char *apData)
    }
 }
 
-#if defined(MUDLET_PACKAGE)
-static void SendATCP(descriptor_t *apDescriptor, const char *apVariable, const char *apValue)
+/* Mudlet treats any different version as an update. If the publisher's
+ * file is missing or incomplete, leave the player's installation alone. */
+static bool_t ReadMudletVersion(char *version, size_t capacity)
 {
-   char ATCPBuffer[MAX_VARIABLE_LENGTH + 1] = {'\0'};
+   FILE *fp = fopen(MUDLET_GUI_VERSION_FILE, "rb");
+   size_t length, i;
+   int dots = 0;
 
-   if (apVariable != NULL && apValue != NULL)
+   /* A development server can keep a copy beside its area directory. */
+   if (!fp)
+      fp = fopen("../DD_GUI.version", "rb");
+   if (!fp)
+      return false;
+
+   length = fread(version, 1, capacity, fp);
+   if (ferror(fp) || length == capacity)
+      length = 0;
+   fclose(fp);
+
+   if (length && version[length - 1] == '\n')
+      --length;
+   if (length && version[length - 1] == '\r')
+      --length;
+   if (!length || length > 31)
+      return false;
+
+   for (i = 0; i < length; ++i)
    {
-      /* protocol_t *pProtocol = apDescriptor ? apDescriptor->pProtocol : NULL; */
-      /* Should really be replaced with a dynamic buffer */
-      int RequiredBuffer = strlen(apVariable) + strlen(apValue) + 12;
+      if (version[i] >= '0' && version[i] <= '9')
+         continue;
+      if (version[i] != '.' || !i || version[i - 1] == '.' || i + 1 == length)
+         return false;
+      ++dots;
+   }
+   version[length] = '\0';
+   return dots == 2;
+}
 
-      if (RequiredBuffer >= MAX_VARIABLE_LENGTH)
-      {
-         log_string("RequiredBuffer too long");
-         if (RequiredBuffer - strlen(apValue) < MAX_VARIABLE_LENGTH)
-         {
-            sprintf(ATCPBuffer,
-                    "SendATCP: %s %d bytes (exceeds MAX_VARIABLE_LENGTH of %d).\n",
-                    apVariable, RequiredBuffer, MAX_VARIABLE_LENGTH);
-         }
-         else /* The variable name itself is too long */
-         {
-            sprintf(ATCPBuffer,
-                    "SendATCP: Variable name has a length of %d bytes (exceeds MAX_VARIABLE_LENGTH of %d).\n",
-                    RequiredBuffer, MAX_VARIABLE_LENGTH);
-         }
+/* Terminal type, Core.Hello and protocol replies can arrive in any order. */
+static void OfferMudletGUI(descriptor_t *d)
+{
+   protocol_t *p = d->pProtocol;
+   const char *client = p->GMCPVariable[GMCP_CLIENT];
+   char version[34];
+   char message[sizeof(MUDLET_GUI_URL) + sizeof(version) + 48];
 
-         ReportBug(ATCPBuffer);
-         ATCPBuffer[0] = '\0';
-      }
-      /*else if ( pProtocol->bATCP )*/
-      else
-      {
-         sprintf(ATCPBuffer, "%c%c%c%s %s%c%c",
-                 IAC, SB, TELOPT_ATCP, apVariable, apValue, IAC, SE);
-      }
+   if (p->bGUIOffered || (!p->bGMCP && !(p->bGMCPDeclined && p->bATCP)))
+      return;
+   if (!*client)
+      client = p->pVariables[eMSDP_CLIENT_ID]->pValueString;
+   if (!MatchString("Mudlet", client))
+      return;
 
-      /* Just in case someone calls this function without checking ATCP */
-      if (ATCPBuffer[0] != '\0')
-      {
-         Write(apDescriptor, ATCPBuffer);
-      }
+   p->bGUIOffered = true;
+   if (!ReadMudletVersion(version, sizeof(version)))
+      return;
+
+   if (p->bGMCP)
+   {
+      snprintf(message, sizeof(message),
+               "{\"version\":\"%s\",\"url\":\"" MUDLET_GUI_URL "\"}", version);
+      GMCPEmit(d, "Client.GUI", message);
+   }
+   else
+   {
+      snprintf(message, sizeof(message), "%c%c%cClient.GUI %s\n" MUDLET_GUI_URL "%c%c",
+               IAC, SB, TELOPT_ATCP, version, IAC, SE);
+      Write(d, message);
    }
 }
-#endif /*MUDLET_PACKAGE*/
 
 /******************************************************************************
  Local MSSP functions.
@@ -3799,6 +3821,7 @@ void ParseGMCP(descriptor_t *apDescriptor, char *string)
             else
                break;
          }
+         OfferMudletGUI(apDescriptor);
       }
       break;
 

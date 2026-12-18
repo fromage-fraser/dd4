@@ -1722,6 +1722,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Mudlet now checks for DD GUI updates when you connect.
 - Fixed the Discord invite sent to MUD directories and clients.
 - HELP GUI lists Mudlet's DD GUI commands and shortcuts.
 - Smoothed out the ringing you hear while deaf.
@@ -3666,6 +3667,10 @@ can use these commands while the request is pending (60 seconds).
   ignores            Old mapper only. Ignore the portal travel message.
   reinstallgui       Download and reinstall the published GUI.
   ugui               Uninstall the GUI.
+
+Mudlet checks for GUI updates when you connect. To turn automatic installs
+and updates off, untick "Allow server to install script packages" in Mudlet's
+General preferences.
 
 If the GUI didn't install when you connected, paste this into Mudlet.
 lua installPackage("https://www.dragons-domain.org/main/gui/DD_GUI.mpackage")
