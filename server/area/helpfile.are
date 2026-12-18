@@ -697,8 +697,7 @@ Enter thy Name: ~
     skills and spells added--see HELP UNDEAD.
 
 
-To Enter the Dragons Domain press <<Return>.
-~
+To enter the Dragons Domain, press <<Return>. ~
 
 0 CHANGE~
 Syntax: change <<subclass abbreviation>
@@ -1722,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Mudlet now recognises login, game and page prompts without double triggers.
 - Mudlet now checks for DD GUI updates when you connect.
 - Fixed the Discord invite sent to MUD directories and clients.
 - HELP GUI lists Mudlet's DD GUI commands and shortcuts.
@@ -3744,7 +3744,7 @@ Options that CONFIG + or - can change:
     TARGETMODE You see exact [#number] selectors for mobiles and objects.
     PROMPT     You have a prompt.
     ANSI       You receive colour.
-    TELNETGA   You receive a telnet GA sequence.
+    TELNETGA   Your client gets a Telnet GA marker at the end of each prompt.
 
 CONFIG also shows GAG, QUIET, ALLOWEQ and TELL status. To change those
 settings, use GAG, QUIET, ALLOWEQ or TELLMODE directly.

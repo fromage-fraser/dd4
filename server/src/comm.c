@@ -97,7 +97,6 @@ extern int malloc_verify args((void));
 
 const char echo_off_str[] = {(char)IAC, (char)WILL, (char)TELOPT_ECHO, '\0'};
 const char echo_on_str[] = {(char)IAC, (char)WONT, (char)TELOPT_ECHO, '\0'};
-const char go_ahead_str[] = {(char)IAC, (char)GA, '\0'};
 
 #define WNOHANG 1 /* Don't block waiting.  */
 
@@ -1157,6 +1156,9 @@ void new_descriptor(int control)
                         write_to_buffer(dnew, help_greeting + 1, 0);
                 else
                         write_to_buffer(dnew, help_greeting, 0);
+
+                /* The sound tick can flush the greeting before the first command. */
+                write_to_buffer_raw(dnew, GoAheadStr, 2);
         }
 
         return;
@@ -1427,6 +1429,9 @@ void read_from_buffer(DESCRIPTOR_DATA *d)
 bool process_output(DESCRIPTOR_DATA *d, bool fPrompt)
 {
         extern bool merc_down;
+        CHAR_DATA *ch = CH(d);
+        bool mark_prompt = fPrompt && !merc_down
+                        && (!d->pProtocol || !d->pProtocol->WriteOOB);
 
         /*
          * Snoop only ordinary game output that was already queued when
@@ -1447,13 +1452,8 @@ bool process_output(DESCRIPTOR_DATA *d, bool fPrompt)
                 write_to_buffer( d->snoop_by, d->outbuf, d->outtop );
         }
 
-        /*
-         * Bust a prompt.
-         */
-
-        if (d->pProtocol->WriteOOB) /* <-- Add this, and the ";" and "else" */
-                ;                   /* The last sent data was OOB, so do NOT draw the prompt */
-        else if (fPrompt && !merc_down
+        /* Login and the note editor write their own prompts. */
+        if (mark_prompt
         && (d->connected == CON_PLAYING
             || (d->showstr_point && d->showstr_raw
                 && (d->connected == CON_NOTE_TEXT
@@ -1465,10 +1465,7 @@ bool process_output(DESCRIPTOR_DATA *d, bool fPrompt)
                 }
                 else
                 {
-                        CHAR_DATA *ch;
                         CHAR_DATA *victim;
-
-                        ch = d->original ? d->original : d->character;
 
                         /* battle prompt */
                         if ((victim = ch->fighting) != NULL)
@@ -1540,16 +1537,18 @@ bool process_output(DESCRIPTOR_DATA *d, bool fPrompt)
                         if (IS_SET(ch->act, PLR_BLANK))
                                 write_to_buffer(d, "\n\r", 2);
 
-                        if (IS_SET(ch->act, PLR_PROMPT))
+                        mark_prompt = IS_SET(ch->act, PLR_PROMPT) != 0;
+                        if (mark_prompt)
                                 bust_a_prompt(d);
-
-                        if (!d->pProtocol->bSGA) /* <- GCMP */
-                                write_to_buffer(d, GoAheadStr, 0);
-
-                        if (IS_SET(ch->act, PLR_TELNET_GA))
-                                write_to_buffer(d, go_ahead_str, 0);
                 }
         }
+
+        /* The client's WILL SGA applies to what it sends us. Our end of
+         * the connection uses TELNETGA, with one marker per prompt. */
+        if (mark_prompt && d->outtop > 0
+        && (d->connected == CON_PLAYING || d->fcommand)
+        && (!ch || IS_SET(ch->act, PLR_TELNET_GA)))
+                write_to_buffer_raw(d, GoAheadStr, 2);
 
         /*
          * Short-circuit if nothing to write.
@@ -2757,10 +2756,9 @@ void nanny(DESCRIPTOR_DATA *d, char *argument)
                 }
 
                 send_to_char("\n\r{WCharacter generation complete.{x\n\r\n\r"
-                             "You are now ready to enter the Dragons Domain and begin your training!\n\r\n\r",
+                             "Press [Enter] to begin your training in the Dragons Domain. ",
                              ch);
                 SET_BIT(ch->act, PLR_AUTOLEVEL);
-                SET_BIT(ch->act, PLR_TELNET_GA);
                 ch->pcdata->pagelen = 100;
                 d->connected = CON_READ_MOTD;
                 break;
