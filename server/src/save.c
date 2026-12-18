@@ -682,7 +682,8 @@ bool load_char_obj (DESCRIPTOR_DATA *d, char *name)
         ch->name = str_dup(name);
         ch->prompt = str_dup("<%hhp %mm %vmv> ");
         ch->last_note = 0;
-        ch->act = PLR_BLANK | PLR_COMBINE | PLR_PROMPT;
+        /* Use GA during creation too. A returning player's saved Act takes over below. */
+        ch->act = PLR_BLANK | PLR_COMBINE | PLR_PROMPT | PLR_TELNET_GA;
         ch->gag = 0;
         ch->backstab = 0;
         ch->silent_mode = 0;

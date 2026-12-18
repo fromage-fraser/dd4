@@ -19,7 +19,7 @@ HELLO = b'\xff\xfa\xc9Core.Hello {"client":"Mudlet","version":"5.1.2"}\xff\xf0'
 URL = "https://www.dragons-domain.org/main/gui/DD_GUI.mpackage"
 
 
-def collect(sock, duration):
+def collect(sock, duration, until=None):
     end = monotonic() + duration
     data = bytearray()
     while monotonic() < end:
@@ -30,18 +30,22 @@ def collect(sock, duration):
             break
         assert packet, "Server closed during negotiation"
         data.extend(packet)
+        if until and until in data:
+            break
     return bytes(data)
 
 
 def check(port, version, name, messages, expected):
     with socket.create_connection(("127.0.0.1", port), 4) as sock:
-        result = collect(sock, 0.35)
+        result = collect(sock, 4, b"Enter thy Name: \xff\xf9")
         assert b"\xff\xfd\x18" in result, "Expected DO TTYPE"
         sock.sendall(TTYPE)
-        result += collect(sock, 0.4)
+        result += collect(sock, 4, b"\xff\xfb\xc9")
         assert b"\xff\xfb\xc9" in result, "Expected WILL GMCP"
         sock.sendall(messages)
-        result += collect(sock, 0.55)
+        result += collect(sock, 1.5)
+        assert b"Enter thy Name: \xff\xf9" in result, "Missing GA on the name prompt"
+        assert result.count(b"\xff\xf9") == 1, "Unexpected GA during negotiation"
 
     offers = re.findall(rb"\xff\xfa(.)Client\.GUI (.*?)\xff\xf0", result, re.S)
     assert result.count(b"Client.GUI") == len(offers) == int(expected is not None), (name, offers)
