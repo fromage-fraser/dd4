@@ -1,8 +1,9 @@
 # Loading private area drawings
 
-DD4 reads Builder's DDMAP 1 and 2 files at startup. This step supplies
-drawing data only. Walking, exits, GMCP, the old mapper and player saves
-continue to work as before.
+DD4 reads Builder's DDMAP 1 and 2 files at startup. Approved rooms
+can now collect [character exploration](character-exploration.md).
+The drawings don't change movement permissions, GMCP exits or the old
+mapper. Immortals can try a route with MAPTEST.
 
 ## Where the files go
 

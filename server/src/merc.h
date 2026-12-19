@@ -3245,6 +3245,8 @@ struct pc_data
         char char_id[33]; /* Permanent identity, independent of the login name. */
         bool entered_world, id_saved, map_blocked;
         struct exploration *history;
+        struct exploration *test_history; /* Private to this login, never saved. */
+        ROOM_INDEX_DATA *unseen_arrival;
         char *pwd;
         char *bamfin;
         char *bamfout;
@@ -5081,6 +5083,7 @@ DECLARE_DO_FUN(do_oclanitem);
 DECLARE_DO_FUN(do_mist_walk);
 DECLARE_DO_FUN(do_bitsum);
 DECLARE_DO_FUN(do_mcmp);
+DECLARE_DO_FUN(do_maptest);
 DECLARE_DO_FUN(do_mstat);
 DECLARE_DO_FUN(do_mwhere);
 DECLARE_DO_FUN(do_murde);

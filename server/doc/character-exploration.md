@@ -2,8 +2,9 @@
 
 DD4 keeps the character's identity in the pfile. The character can change
 names or use a different client without having to discover the world again.
-This release provides storage only. Walking doesn't record visits yet.
-No player map is uploaded, replaced or sent to the client.
+Once a room has an approved layout, the server remembers visits for
+text and GMCP players alike. This doesn't upload, change or replace
+anyone's existing client map. No exploration data is sent to clients yet.
 
 ## What happens when you play
 
@@ -49,6 +50,62 @@ checkpoint after 60 seconds. Each second the game processes up to one
 due character. An ordinary save also writes pending changes. A successful
 pfile save must establish the ID before any map can be published.
 A hard stop can lose changes since the last successful save.
+
+## When a room counts
+
+Arriving counts as a visit. Seeing the surroundings makes the room
+observed. If you're blind, asleep, stunned, link-dead or in pitch
+darkness, the visit still counts. Once you can see again in that room,
+a look, reconnection or the next one-second check finishes the observation.
+You keep what you knew before. Infrared alone doesn't let you see a dark
+room. Vampires, Fly form and HOLYLIGHT use the ordinary LOOK exceptions.
+
+A successful crossing teaches one direction when you could see at both
+ends. Walking, following, riding, fleeing, being pushed, climbing and
+falling through successive rooms all qualify. This includes crossing a
+secret passage. Seeing it temporarily doesn't teach it. Recovering your
+sight later doesn't fill in a missed route. An exit still needs to be
+usable whenever you try it. A known drop can be dangerous.
+
+Recall, portals, teleportation, confused movement, Soar, scripted transfers
+and tournament placement can reveal the arrival room without a route.
+If a greeting sends you straight on, you can learn both the room you
+entered and the room where you ended up. A mobile's own movements don't
+count for you.
+
+The server checks your actual starting room at login and your final
+destination after death. It ignores idle Limbo, administrative moves,
+switched bodies, failed moves, scans and remote looks. When adding new
+travel code, use `exploration_move()` for the actual crossing after the
+usual travel checks. Leave temporary placement on the low-level room
+functions. For a multi-step internal placement, call `exploration_arrive()`
+once at the end. Don't infer a journey from a client message.
+
+## Trying a route as an immortal
+
+Immortals leave no trail by default. See `help maptest` in game. Try the
+following with the Mud School layout installed and permission to use GOTO.
+
+```text
+goto 3700
+maptest on
+down
+maptest status
+maptest reset
+maptest off
+```
+
+With normal vision the status should show two visited rooms, two observed
+rooms and one directed link. Status also lists known routes out of your
+current room. Type `maptest` on its own for the same report. Turning it on
+again keeps your test map. Reset starts fresh where you're standing.
+Use ordinary travel to test routes. Administrative commands such as AT,
+GOTO, FORCE and TRANSFER don't earn discoveries. Your normal immortal
+abilities still apply, so check HOLYLIGHT when testing darkness.
+
+Only your test character sees this temporary history. It survives a
+link loss while the character stays in the game. Turning it off or
+quitting discards it. Saving never writes it to your permanent history.
 
 ## Recovering after a failed save
 
@@ -138,7 +195,11 @@ temporary Builder exports for the maximum-size exercise.
 make -C server/src -B
 python3 server/tests/exploration.py /private/pilots
 python3 server/tests/exploration.py /private/pilots /private/all
+python3 server/tests/arrivals.py /private/pilots /private/all
 ```
+
+The arrival checks also run with just the pilots. The optional full
+world adds scripted transfers in Arika's Bed & Breakfast and player deaths.
 
 The tests boot disposable worlds, simulate interrupted writes and compare
 saved identities, items and connections across new processes. They also

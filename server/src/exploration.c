@@ -52,7 +52,9 @@ static void release(HISTORY *h)
 void exploration_free(PC_DATA *pc)
 {
         release(pc->history);
-        pc->history = NULL;
+        release(pc->test_history);
+        pc->history = pc->test_history = NULL;
+        pc->unseen_arrival = NULL;
 }
 
 static bool valid_id(const char *id)
@@ -151,14 +153,28 @@ static bool eligible(const CHAR_DATA *ch)
             && ch->pcdata->entered_world && !ch->pcdata->map_blocked;
 }
 
+/* The writer and the checkpoint timer always use the permanent history. */
+static HISTORY *current_history(const PC_DATA *pc)
+{
+        return pc->test_history ? pc->test_history : pc->history;
+}
+
+static bool recording(CHAR_DATA *ch)
+{
+        if (!eligible(ch) || ch->pcdata->switched || (ch->desc && ch->desc->original))
+                return FALSE;
+        return IS_IMMORTAL(ch) ? ch->pcdata->test_history != NULL
+                               : ch->pcdata->test_history == NULL;
+}
+
 static ENTRY *entry(const CHAR_DATA *ch, const ROOM_INDEX_DATA *room, bool add)
 {
         const MAP_ROOM *r = room_layout(room);
-        if (!eligible(ch) || !r || r->exclusion || !ch->pcdata->history)
+        if (!eligible(ch) || !r || r->exclusion || !current_history(ch->pcdata))
                 return NULL;
         ENTRY key = {.vnum = r->vnum, .generation = r->generation};
         strcpy(key.area, room->area->layout_key);
-        return lookup(ch->pcdata->history, &key, add);
+        return lookup(current_history(ch->pcdata), &key, add);
 }
 
 static void changed(HISTORY *h)
@@ -171,7 +187,8 @@ static void changed(HISTORY *h)
 
 uint64_t exploration_revision(const CHAR_DATA *ch)
 {
-        return eligible(ch) && ch->pcdata->history ? ch->pcdata->history->revision : 0;
+        HISTORY *h = eligible(ch) ? current_history(ch->pcdata) : NULL;
+        return h ? h->revision : 0;
 }
 
 unsigned exploration_known(const CHAR_DATA *ch, const ROOM_INDEX_DATA *room)
@@ -182,15 +199,15 @@ unsigned exploration_known(const CHAR_DATA *ch, const ROOM_INDEX_DATA *room)
 
 bool exploration_note(CHAR_DATA *ch, const ROOM_INDEX_DATA *room, unsigned flags)
 {
-        if (!eligible(ch) || !flags || (flags & ~ALL_FLAGS))
+        if (!recording(ch) || !flags || (flags & ~ALL_FLAGS))
                 return FALSE;
-        if (!ch->pcdata->history)
+        if (!current_history(ch->pcdata))
                 ch->pcdata->history = calloc(1, sizeof(HISTORY));
         ENTRY *e = entry(ch, room, TRUE);
         if (!e || !(flags & ~e->flags))
                 return FALSE;
         e->flags |= flags;
-        changed(ch->pcdata->history);
+        changed(current_history(ch->pcdata));
         return TRUE;
 }
 
@@ -216,11 +233,171 @@ bool exploration_connect(CHAR_DATA *ch, const ROOM_INDEX_DATA *room, int dir)
 {
         ENTRY *to = destination(ch, room, dir);
         ENTRY *from = entry(ch, room, FALSE);
-        if (!to || !from || from->links[dir] == to)
+        if (!recording(ch) || !to || !from || from->links[dir] == to)
                 return FALSE;
         from->links[dir] = to;
-        changed(ch->pcdata->history);
+        changed(current_history(ch->pcdata));
         return TRUE;
+}
+
+/* AT and FORCE can run another command, including one that removes its
+ * caller. Scope this to the synchronous command stack, never a saved PC. */
+static unsigned admin_depth;
+
+void admin_interpret(CHAR_DATA *ch, char *command)
+{
+        ++admin_depth;
+        interpret(ch, command);
+        --admin_depth;
+}
+
+/* We can finish observing a genuine arrival later. A remote LOOK never
+ * starts a visit, and recovered sight doesn't fill in a missed route. */
+void exploration_observe(CHAR_DATA *ch)
+{
+        if (admin_depth || !recording(ch) || !ch->in_room
+            || ch->pcdata->unseen_arrival != ch->in_room || !can_observe_room(ch))
+                return;
+        if (exploration_note(ch, ch->in_room, EXPL_OBSERVED)
+            || (exploration_known(ch, ch->in_room) & EXPL_OBSERVED))
+                ch->pcdata->unseen_arrival = NULL;
+}
+
+void exploration_arrive(CHAR_DATA *ch, TRAVEL_REASON reason)
+{
+        if (!ch || !ch->pcdata || IS_NPC(ch))
+                return;
+        ch->pcdata->unseen_arrival = NULL;
+        if (admin_depth || reason == TRIP_ADMIN || !recording(ch)
+            || !ch->in_room || ch->in_room->vnum == ROOM_VNUM_LIMBO)
+                return;
+        const MAP_ROOM *r = room_layout(ch->in_room);
+        if (!r || r->exclusion)
+                return;
+        bool visible = can_observe_room(ch);
+        exploration_note(ch, ch->in_room, EXPL_VISITED | (visible ? EXPL_OBSERVED : 0));
+        if (!visible && !(exploration_known(ch, ch->in_room) & EXPL_OBSERVED))
+                ch->pcdata->unseen_arrival = ch->in_room;
+}
+
+static bool learns_direction(TRAVEL_REASON reason, int dir)
+{
+        return reason == TRIP_WALK || reason == TRIP_FOLLOW || reason == TRIP_CLIMB
+            || reason == TRIP_FLEE || reason == TRIP_PUSH
+            || (reason == TRIP_FALL && dir == DIR_DOWN);
+}
+
+void exploration_move(CHAR_DATA *ch, ROOM_INDEX_DATA *to, TRAVEL_REASON reason, int dir)
+{
+        ROOM_INDEX_DATA *from = ch->in_room;
+        bool route = from && to && from != to && !admin_depth && recording(ch)
+            && learns_direction(reason, dir) && dir >= 0 && dir < MAX_DIR
+            && from->exit[dir] && from->exit[dir]->to_room == to && can_observe_room(ch);
+        if (route)
+                exploration_observe(ch);
+
+        char_from_room(ch);
+        char_to_room(ch, to);
+
+        /* Record precisely this crossing before followers and greeting
+         * scripts run. A later transfer gets its own arrival. */
+        if (from == to || ch->deleted || !to || ch->in_room != to)
+                return;
+        exploration_arrive(ch, reason);
+        if (route && can_observe_room(ch)
+            && (exploration_known(ch, from) & EXPL_OBSERVED)
+            && (exploration_known(ch, to) & EXPL_OBSERVED))
+                exploration_connect(ch, from, dir);
+}
+
+static void show_test(CHAR_DATA *ch)
+{
+        const HISTORY *h = ch->pcdata->test_history;
+        if (!h)
+        {
+                send_to_char("Map testing is off. See HELP MAPTEST to get started.\n\r", ch);
+                return;
+        }
+        unsigned visited = 0, observed = 0, links = 0;
+        for (unsigned i = 0; i < h->count; i++)
+        {
+                const ENTRY *e = h->rooms[i];
+                visited += !!(e->flags & EXPL_VISITED);
+                observed += !!(e->flags & EXPL_OBSERVED);
+                for (int d = 0; d < MAX_DIR; d++)
+                        links += e->links[d] != NULL;
+        }
+        char buf[256];
+        snprintf(buf, sizeof buf, "Map testing is on. Visited %u, observed %u, directed links %u.\n\r",
+                 visited, observed, links);
+        send_to_char(buf, ch);
+        const MAP_ROOM *r = room_layout(ch->in_room);
+        if (!r || r->exclusion || r->vnum == ROOM_VNUM_LIMBO)
+        {
+                send_to_char("This room has no eligible layout. Nothing is recorded here.\n\r", ch);
+                return;
+        }
+        unsigned known = exploration_known(ch, ch->in_room);
+        snprintf(buf, sizeof buf, "Room %d is %s in your test map.\n\r", r->vnum,
+                 (known & EXPL_OBSERVED) ? "observed" : (known & EXPL_VISITED) ? "visited but unseen" : "unknown");
+        send_to_char(buf, ch);
+        for (int d = 0; d < MAX_DIR; d++)
+                if (exploration_linked(ch, ch->in_room, d))
+                {
+                        snprintf(buf, sizeof buf, "  %s leads to %d.\n\r",
+                                 directions[d].name, ch->in_room->exit[d]->to_room->vnum);
+                        send_to_char(buf, ch);
+                }
+}
+
+void do_maptest(CHAR_DATA *ch, char *argument)
+{
+        if (!eligible(ch) || !IS_IMMORTAL(ch) || ch->pcdata->switched
+            || !ch->desc || ch->desc->original || admin_depth)
+        {
+                send_to_char("Map testing is unavailable here.\n\r", ch);
+                return;
+        }
+        PC_DATA *pc = ch->pcdata;
+        char arg[MAX_INPUT_LENGTH];
+        argument = one_argument(argument, arg);
+        if (!*argument && (!*arg || !str_cmp(arg, "status")))
+        {
+                exploration_observe(ch);
+                show_test(ch);
+                return;
+        }
+        if (!*argument && !str_cmp(arg, "off"))
+        {
+                release(pc->test_history);
+                pc->test_history = NULL;
+                pc->unseen_arrival = NULL;
+                send_to_char("Map testing is off. Your temporary map has been discarded.\n\r", ch);
+                return;
+        }
+        if (*argument || (str_cmp(arg, "on") && str_cmp(arg, "reset")))
+        {
+                send_to_char("Use MAPTEST ON, STATUS, RESET or OFF. See HELP MAPTEST.\n\r", ch);
+                return;
+        }
+        if (!str_cmp(arg, "reset") && !pc->test_history)
+        {
+                show_test(ch);
+                return;
+        }
+        if (!pc->test_history || !str_cmp(arg, "reset"))
+        {
+                HISTORY *fresh = calloc(1, sizeof *fresh);
+                if (!fresh)
+                {
+                        send_to_char("Couldn't start a new test map.\n\r", ch);
+                        return;
+                }
+                release(pc->test_history);
+                pc->test_history = fresh;
+                exploration_arrive(ch, TRIP_LOGIN);
+        }
+        show_test(ch);
 }
 
 /* Format 1 uses big-endian integers. All links point into this snapshot's
@@ -506,9 +683,12 @@ bool exploration_save(CHAR_DATA *ch)
 
 void exploration_tick(void)
 {
+        bool wrote = FALSE;
         for (CHAR_DATA *ch = char_list; ch; ch = ch->next)
         {
-                if (!eligible(ch) || ch->level < 2)
+                if (ch->pcdata && ch->pcdata->unseen_arrival)
+                        exploration_observe(ch);
+                if (wrote || !eligible(ch) || ch->level < 2)
                         continue;
                 HISTORY *h = ch->pcdata->history;
                 if (!h || !h->dirty || h->checkpoint > current_time)
@@ -518,7 +698,7 @@ void exploration_tick(void)
                         exploration_save(ch);
                 else
                         save_char_obj(ch);
-                break; /* Spread simultaneous checkpoints over successive seconds. */
+                wrote = TRUE; /* Spread checkpoints over successive seconds. */
         }
 }
 

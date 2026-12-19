@@ -28,6 +28,7 @@
 #include <string.h>
 #include <time.h>
 #include "merc.h"
+#include "exploration.h"
 #include "protocol.h"
 #include "sound.h"
 
@@ -674,8 +675,7 @@ void do_transfer(CHAR_DATA *ch, char *argument)
                 -1,
                 "immortal");
 
-        char_from_room(victim);
-        char_to_room(victim, location);
+        exploration_move(victim, location, TRIP_ADMIN, -1);
         act("$n arrives in a puff of smoke.", victim, NULL, NULL, TO_ROOM);
         if (ch != victim)
                 act("$n has transferred you.", ch, NULL, victim, TO_VICT);
@@ -721,6 +721,7 @@ void do_at(CHAR_DATA *ch, char *argument)
 
         original = ch->in_room;
 
+        ROOM_INDEX_DATA *pending = ch->pcdata ? ch->pcdata->unseen_arrival : NULL;
         /* Only the caller visits; its rider or mount stays behind. */
         if (location != original && !undead_can_enter_room(ch, location))
         {
@@ -730,7 +731,7 @@ void do_at(CHAR_DATA *ch, char *argument)
 
         char_from_room(ch);
         char_to_room(ch, location);
-        interpret(ch, argument);
+        admin_interpret(ch, argument);
 
         /* A command can remove its caller, so find a live character first. */
         for (wch = char_list; wch; wch = wch->next)
@@ -740,6 +741,8 @@ void do_at(CHAR_DATA *ch, char *argument)
                         char_from_room(ch);
                         /* Returning to the starting room is not a new entry. */
                         char_to_room(ch, original);
+                        if (ch->pcdata)
+                                ch->pcdata->unseen_arrival = pending;
                         break;
                 }
         }
@@ -858,8 +861,7 @@ void do_goto(CHAR_DATA *ch, char *argument)
                                "immortal");
 
         /* Move each traveller once, after the departure messages. */
-        char_from_room(ch);
-        char_to_room(ch, location);
+        exploration_move(ch, location, TRIP_ADMIN, -1);
 
         if (mount)
         {
@@ -7958,7 +7960,7 @@ void do_force(CHAR_DATA *ch, char *argument)
                         if (!IS_NPC(vch) && get_trust(vch) < get_trust(ch))
                         {
                                 act("$n forces you to '$t'.", ch, argument, vch, TO_VICT);
-                                interpret(vch, argument);
+                                admin_interpret(vch, argument);
                         }
                 }
         }
@@ -7985,7 +7987,7 @@ void do_force(CHAR_DATA *ch, char *argument)
                 }
 
                 act("$n forces you to '$t'.", ch, argument, victim, TO_VICT);
-                interpret(victim, argument);
+                admin_interpret(victim, argument);
         }
 
         send_to_char("Ok.\n\r", ch);

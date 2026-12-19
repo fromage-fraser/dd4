@@ -31,6 +31,7 @@
 #include <string.h>
 #include <time.h>
 #include "merc.h"
+#include "exploration.h"
 #include "webgate.h"
 #include "sound.h"
 
@@ -57,7 +58,6 @@ bool has_key args((CHAR_DATA * ch, int key));
 int find_wall args((CHAR_DATA * ch, char *arg));
 void scan args((CHAR_DATA * ch, int door));
 OBJ_DATA *get_haskey_obj args((CHAR_DATA * ch, int key));
-static void move_char_internal(CHAR_DATA *ch, int door, bool fleeing);
 
 /*
  * Scan command.
@@ -338,14 +338,14 @@ void scan(CHAR_DATA *ch, int door)
 
 void move_char(CHAR_DATA *ch, int door)
 {
-        move_char_internal(ch, door, FALSE);
+        move_char_reason(ch, door, TRIP_WALK);
 }
 
 /* Failed escape attempts must retain combat until departure is possible. */
 void move_char_flee(CHAR_DATA *ch, int door)
 {
         ch->flee_attempt = TRUE;
-        move_char_internal(ch, door, TRUE);
+        move_char_reason(ch, door, TRIP_FLEE);
         ch->flee_attempt = FALSE;
 }
 
@@ -361,8 +361,9 @@ static bool mist_can_enter_room(CHAR_DATA *ch, const ROOM_INDEX_DATA *room)
         return FALSE;
 }
 
-static void move_char_internal(CHAR_DATA *ch, int door, bool fleeing)
+void move_char_reason(CHAR_DATA *ch, int door, TRAVEL_REASON reason)
 {
+        bool fleeing = reason == TRIP_FLEE;
         CHAR_DATA *fch;
         EXIT_DATA *pexit;
         ROOM_INDEX_DATA *in_room;
@@ -794,8 +795,7 @@ static void move_char_internal(CHAR_DATA *ch, int door, bool fleeing)
                 ch->flee_attempt = FALSE;
         }
 
-        char_from_room(ch);
-        char_to_room(ch, to_room);
+        exploration_move(ch, to_room, reason, door);
 
         sound_footstep_sfx( ch, in_room, to_room, to_room, NULL );
 
@@ -862,7 +862,7 @@ static void move_char_internal(CHAR_DATA *ch, int door, bool fleeing)
                                 continue;
 
                         if (fch->rider == ch)
-                                move_char_internal(fch, door, fleeing);
+                                move_char_reason(fch, door, reason);
 
                         else if (fch->master == ch)
                         {
@@ -884,7 +884,7 @@ static void move_char_internal(CHAR_DATA *ch, int door, bool fleeing)
                                 }
 
                                 act("You follow $N.\n\r", fch, NULL, ch, TO_CHAR);
-                                move_char(fch, door);
+                                move_char_reason(fch, door, TRIP_FOLLOW);
                         }
                 }
         }
@@ -1531,8 +1531,7 @@ void do_climb(CHAR_DATA *ch, char *argument)
 
                 act("You use your climbing expertise to scale the $d.",
                     ch, NULL, pexit->keyword, TO_CHAR);
-                char_from_room(ch);
-                char_to_room(ch, to_room);
+                exploration_move(ch, to_room, TRIP_CLIMB, wall);
                 do_look(ch, "auto");
 
                 pexit_rev = to_room->exit[directions[wall].reverse];
@@ -3098,8 +3097,7 @@ void do_recall(CHAR_DATA *ch, char *argument)
                        location->vnum,
                        -1,
                        "recall");
-                char_from_room(ch);
-                char_to_room(ch, location);
+                exploration_move(ch, location, TRIP_RECALL, -1);
 
                 if (ch->mount)
                 {
@@ -3326,8 +3324,7 @@ void do_home(CHAR_DATA *ch, char *argument)
 
         ch->move /= 2;
         act_move("$n disappears.", ch, NULL, NULL, TO_ROOM);
-        char_from_room(ch);
-        char_to_room(ch, location);
+        exploration_move(ch, location, TRIP_RECALL, -1);
 
         if (ch->mount)
         {
@@ -3435,8 +3432,7 @@ void do_arena(CHAR_DATA *ch, char *argument)
                        -1,
                        "arena");
 
-        char_from_room(ch);
-        char_to_room(ch, location);
+        exploration_move(ch, location, TRIP_TELEPORT, -1);
 
         if (mount)
         {
@@ -4429,8 +4425,7 @@ void do_pattern(CHAR_DATA *ch, char *argument)
                        -1,
                        "pattern");
 
-        char_from_room(ch);
-        char_to_room(ch, location);
+        exploration_move(ch, location, TRIP_TELEPORT, -1);
 
         if (mount)
         {

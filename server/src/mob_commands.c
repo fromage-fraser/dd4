@@ -31,6 +31,7 @@
 #include <string.h>
 #include <stdlib.h>
 #include "merc.h"
+#include "exploration.h"
 
 /*
  * Local functions.
@@ -766,8 +767,7 @@ void do_mpgoto( CHAR_DATA *ch, char *argument )
                        -1,
                        "forced");
 
-        char_from_room(traveller);
-        char_to_room(traveller, location);
+        exploration_move(traveller, location, TRIP_SCRIPT, -1);
     }
 
     mptravel_free_plan(plan);
@@ -982,8 +982,7 @@ void do_mptransfer (CHAR_DATA *ch, char *argument)
                                -1,
                                "forced");
 
-                char_from_room(vch);
-                char_to_room(vch, location);
+                exploration_move(vch, location, TRIP_SCRIPT, -1);
         }
 
         mptravel_free_plan(plan);

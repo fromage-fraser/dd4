@@ -16,16 +16,17 @@ server = Path(__file__).resolve().parents[1]
 src = server / 'src'
 
 
-def build(base):
+def build(base, harness='exploration.c'):
     comm = base / 'comm_test.o'
     exe = base / 'test'
     subprocess.run(['objcopy', '--redefine-sym', 'main=dd4_main', src / 'comm.o', comm], check=True)
     objects = subprocess.check_output(['make', '-s', '-f', '-', 'list'], cwd=src,
         input='include Makefile\nlist:\n\t@echo $(O_FILES)\n', text=True).split()
     subprocess.run(['gcc', '-std=gnu17', '-O2', '-pedantic-errors', '-Wall', '-Werror',
-                    '-Dlinux', '-Dunix', '-pthread', '-I.', '../tests/exploration.c', comm,
+                    '-Dlinux', '-Dunix', '-pthread', '-I.', f'../tests/{harness}', comm,
                     *(o for o in objects if o != 'comm.o'), '-lcrypt', '-lm', '-lcrypto',
-                    '-ldl', '-Wl,--wrap=rename', '-o', exe], cwd=src, check=True)
+                    '-ldl', *(['-Wl,--wrap=rename'] if harness == 'exploration.c' else []),
+                    '-o', exe], cwd=src, check=True)
     return exe
 
 

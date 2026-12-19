@@ -1,0 +1,336 @@
+/* Only run via arrivals.py. Characters and world edits belong to this process. */
+#include <assert.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <time.h>
+#include "exploration.h"
+#include "layout.h"
+
+#define SEEN (EXPL_VISITED | EXPL_OBSERVED)
+#define room(v) get_room_index(v)
+#define known(c,v) exploration_known(c, room(v))
+#define linked(c,v,d) exploration_linked(c, room(v), d)
+
+static CHAR_DATA *player(char *name, int level, int vnum)
+{
+        DESCRIPTOR_DATA *d = calloc(1, sizeof *d);
+        assert(d);
+        d->outsize = 2000;
+        d->outbuf = alloc_mem(d->outsize);
+        d->pProtocol = ProtocolCreate();
+        d->connected = CON_PLAYING;
+        assert(!load_char_obj(d, name));
+        CHAR_DATA *ch = d->character;
+        assert(ch && ch->desc == d);
+        ch->level = level;
+        ch->position = POS_STANDING;
+        ch->class = CLASS_THIEF;
+        ch->hit = ch->max_hit = 200;
+        ch->move = ch->max_move = 500;
+        PC_DATA *pc = ch->pcdata;
+        pc->perm_str = pc->perm_int = pc->perm_wis = pc->perm_dex = pc->perm_con = 15;
+        ch->next = char_list;
+        char_list = ch;
+        exploration_start(ch);
+        char_to_room(ch, room(vnum));
+        exploration_arrive(ch, TRIP_LOGIN);
+        return ch;
+}
+
+static void paths(void)
+{
+        CHAR_DATA *ch = player("Beryl", 1, 3700);
+        assert(known(ch, 3700) == SEEN && exploration_revision(ch) == 1);
+        look_into_room(ch, room(3701));
+        do_look(ch, "auto");
+        do_look(ch, "down");
+        move_char(ch, DIR_NORTH);
+        assert(ch->in_room == room(3700) && !known(ch, 3701));
+        EXIT_DATA *ex = ch->in_room->exit[DIR_DOWN];
+        int flags = ex->exit_info;
+        SET_BIT(ex->exit_info, EX_CLOSED | EX_SECRET);
+        move_char(ch, DIR_DOWN);
+        assert(ch->in_room == room(3700) && exploration_revision(ch) == 1);
+        SET_BIT(ch->affected_by, AFF_PASS_DOOR | AFF_DEAF | AFF_INVISIBLE);
+        move_char(ch, DIR_DOWN);
+        ex->exit_info = flags;
+        assert(ch->in_room == room(3701) && known(ch, 3701) == SEEN);
+        assert(linked(ch, 3700, DIR_DOWN) && !linked(ch, 3701, DIR_UP));
+        exploration_arrive(ch, TRIP_LOGIN);
+        do_look(ch, "auto");
+        assert(exploration_revision(ch) == 3 && !save_char_obj(ch));
+        puts("PASS login, level one, remote views, rejection, secret door, pass door, repeated updates");
+
+        CHAR_DATA *leader = player("Carmen", 20, 3725);
+        CHAR_DATA *follower = player("Duncan", 20, 3725);
+        follower->desc->pProtocol->bGMCP = TRUE;
+        follower->master = leader;
+        move_char(leader, DIR_EAST);
+        assert(leader->in_room == room(3726) && follower->in_room == room(3726));
+        assert(exploration_revision(leader) == 3 && exploration_revision(follower) == 3);
+        assert(linked(leader, 3725, DIR_EAST) && linked(follower, 3725, DIR_EAST));
+        assert(!linked(leader, 3726, DIR_WEST) && !linked(follower, 3726, DIR_WEST));
+        follower->master = NULL;
+        move_char_flee(leader, DIR_WEST);
+        assert(linked(leader, 3726, DIR_WEST) && !linked(follower, 3726, DIR_WEST));
+        move_char_reason(follower, DIR_WEST, TRIP_CONFUSION);
+        assert(follower->in_room == room(3725) && !linked(follower, 3726, DIR_WEST));
+        move_char(leader, DIR_EAST);
+        assert(exploration_revision(leader) == 4);
+        puts("PASS independent text and GMCP followers, one-way links, fleeing, confusion, revisits");
+}
+
+static void sight(void)
+{
+        CHAR_DATA *ch = player("Eleanor", 20, 3700);
+        SET_BIT(ch->affected_by, AFF_BLIND);
+        move_char(ch, DIR_DOWN);
+        assert(known(ch, 3701) == EXPL_VISITED && !linked(ch, 3700, DIR_DOWN));
+        REMOVE_BIT(ch->affected_by, AFF_BLIND);
+        look_into_room(ch, room(3702));
+        assert(known(ch, 3701) == EXPL_VISITED && !known(ch, 3702));
+        do_look(ch, "");
+        assert(known(ch, 3701) == SEEN && !linked(ch, 3700, DIR_DOWN));
+
+        ROOM_INDEX_DATA *dark = room(3702);
+        SET_BIT(dark->room_flags, ROOM_DARK);
+        dark->light = 0;
+        SET_BIT(ch->affected_by, AFF_INFRARED | AFF_FLYING);
+        move_char(ch, DIR_DOWN);
+        assert(known(ch, 3702) == EXPL_VISITED && !can_observe_room(ch));
+        ch->form = FORM_FLY;
+        assert(can_observe_room(ch));
+        ch->form = 0;
+        ch->sub_class = SUB_CLASS_VAMPIRE;
+        assert(can_observe_room(ch));
+        ch->sub_class = 0;
+        SET_BIT(ch->act, PLR_HOLYLIGHT);
+        assert(can_observe_room(ch));
+        REMOVE_BIT(ch->act, PLR_HOLYLIGHT);
+        dark->light = 1;
+        exploration_tick();
+        assert(known(ch, 3702) == SEEN && !linked(ch, 3701, DIR_DOWN));
+        dark->light = 0;
+        assert(!can_observe_room(ch) && known(ch, 3702) == SEEN);
+        REMOVE_BIT(dark->room_flags, ROOM_DARK);
+
+        ch->position = POS_SLEEPING;
+        exploration_move(ch, room(3703), TRIP_TELEPORT, -1);
+        assert(known(ch, 3703) == EXPL_VISITED);
+        ch->position = POS_STUNNED;
+        exploration_tick();
+        assert(known(ch, 3703) == EXPL_VISITED);
+        DESCRIPTOR_DATA *d = ch->desc;
+        ch->desc = NULL;
+        ch->position = POS_STANDING;
+        exploration_move(ch, room(3704), TRIP_SCRIPT, -1);
+        assert(known(ch, 3704) == EXPL_VISITED);
+        ch->desc = d;
+        exploration_observe(ch);
+        assert(known(ch, 3704) == SEEN && known(ch, 3703) == EXPL_VISITED);
+        puts("PASS blindness, darkness, forms, sight recovery, sleep, stun, link loss, no invented route");
+}
+
+static void transport(void)
+{
+        CHAR_DATA *ch = player("Falcon", 20, 3700);
+        TRAVEL_REASON jumps[] = {TRIP_PORTAL, TRIP_RECALL, TRIP_TELEPORT, TRIP_SOAR,
+                                 TRIP_SCRIPT, TRIP_TOURNAMENT, TRIP_RESPAWN, TRIP_CONFUSION};
+        for (size_t i = 0; i < sizeof jumps / sizeof *jumps; ++i)
+        {
+                exploration_move(ch, room(3701), jumps[i], DIR_DOWN);
+                assert(known(ch, 3701) == SEEN && !linked(ch, 3700, DIR_DOWN));
+                exploration_move(ch, room(3700), TRIP_RECALL, -1);
+        }
+        assert(exploration_revision(ch) == 2);
+        exploration_move(ch, room(3701), TRIP_FALL, DIR_DOWN);
+        assert(linked(ch, 3700, DIR_DOWN));
+        move_char_reason(ch, DIR_DOWN, TRIP_PUSH);
+        assert(linked(ch, 3701, DIR_DOWN));
+        char_from_room(ch);
+        char_to_room(ch, room(3703));
+        do_look(ch, "auto");
+        assert(!known(ch, 3703));
+        ch->pcdata->switched = TRUE;
+        exploration_move(ch, room(3704), TRIP_TELEPORT, -1);
+        ch->pcdata->switched = FALSE;
+        assert(!known(ch, 3704));
+        exploration_move(ch, room(ROOM_VNUM_LIMBO), TRIP_TELEPORT, -1);
+        assert(!known(ch, ROOM_VNUM_LIMBO));
+        ROOM_INDEX_DATA *abyss = room(7519);
+        const MAP_ROOM *layout = room_layout(abyss);
+        assert(layout);
+        int d = 0;
+        while (d < MAX_DIR && (!layout->shuffle[d] || !abyss->exit[d]))
+                ++d;
+        assert(d < MAX_DIR);
+        exploration_move(ch, abyss, TRIP_PORTAL, -1);
+        ROOM_INDEX_DATA *to = abyss->exit[d]->to_room;
+        exploration_move(ch, to, TRIP_WALK, d);
+        assert((exploration_known(ch, to) & EXPL_VISITED) && !exploration_linked(ch, abyss, d));
+        puts("PASS destination-only travel, gravity, push, probes, switch, Limbo, shuffled Abyss");
+}
+
+static void staff(void)
+{
+        CHAR_DATA *imm = player("Galen", LEVEL_IMMORTAL, 3700);
+        CHAR_DATA *pc = player("Helen", LEVEL_HERO, 3700);
+        assert(!exploration_revision(imm));
+        interpret(pc, "maptest on");
+        assert(!pc->pcdata->test_history);
+        interpret(imm, "maptest on");
+        assert(imm->pcdata->test_history && known(imm, 3700) == SEEN);
+        move_char(imm, DIR_DOWN);
+        interpret(imm, "maptest on");
+        assert(linked(imm, 3700, DIR_DOWN) && exploration_revision(imm) == 3);
+        imm->pcdata->learned[gsn_at] = imm->pcdata->learned[gsn_goto] = 100;
+        imm->pcdata->learned[gsn_force] = imm->pcdata->learned[gsn_transfer] = 100;
+        SET_BIT(imm->affected_by, AFF_BLIND);
+        do_maptest(imm, "reset");
+        assert(known(imm, 3701) == EXPL_VISITED);
+        do_at(imm, "3702 down");
+        REMOVE_BIT(imm->affected_by, AFF_BLIND);
+        exploration_tick();
+        assert(known(imm, 3701) == SEEN);
+        assert(imm->in_room == room(3701) && !known(imm, 3702) && !known(imm, 3703));
+        do_goto(imm, "3702");
+        do_look(imm, "");
+        assert(imm->in_room == room(3702) && !known(imm, 3702));
+        do_force(imm, "Helen down");
+        assert(pc->in_room == room(3701) && !known(pc, 3701));
+        do_transfer(imm, "Helen 3702");
+        assert(pc->in_room == room(3702) && !known(pc, 3702));
+        assert(exploration_revision(imm) == 2 && exploration_revision(pc) == 1);
+        interpret(imm, "maptest reset");
+        assert(known(imm, 3702) == SEEN && exploration_revision(imm) == 1);
+        assert(!known(imm, 3700) && !linked(imm, 3700, DIR_DOWN));
+        interpret(imm, "maptest off");
+        assert(!imm->pcdata->test_history && !imm->pcdata->history);
+        move_char(imm, DIR_DOWN);
+        assert(imm->in_room == room(3703) && !imm->pcdata->history);
+        pc->level = LEVEL_IMMORTAL;
+        do_maptest(pc, "on");
+        move_char(pc, DIR_DOWN);
+        assert(exploration_revision(pc) == 3);
+        do_maptest(pc, "off");
+        assert(known(pc, 3700) == SEEN && exploration_revision(pc) == 1);
+        puts("PASS immortal threshold, on, repeat, reset, off, existing history, AT, GOTO, FORCE, TRANSFER");
+}
+
+static void travel_commands(void)
+{
+        CHAR_DATA *climber = player("Joan", 20, 3725);
+        EXIT_DATA *wall = room(3725)->exit[DIR_EAST];
+        int old = wall->exit_info;
+        SET_BIT(wall->exit_info, EX_WALL);
+        do_climb(climber, "east");
+        assert(climber->in_room == room(3725) && !known(climber, 3726));
+        climber->pcdata->learned[gsn_climb] = 100;
+        do_climb(climber, "east");
+        assert(climber->in_room == room(3726) && linked(climber, 3725, DIR_EAST));
+        wall->exit_info = old;
+        CHAR_DATA *ch = player("Kara", 20, 3700);
+        ch->pcdata->current_recall = 1;
+        ch->pcdata->recall_points[1] = 3701;
+        do_recall(ch, "");
+        assert(ch->in_room == room(3700) && !known(ch, 3701));
+        REMOVE_BIT(room(3700)->room_flags, ROOM_NO_RECALL);
+        do_recall(ch, "");
+        SET_BIT(room(3700)->room_flags, ROOM_NO_RECALL);
+        assert(ch->in_room == room(3701) && known(ch, 3701) == SEEN);
+        assert(!linked(ch, 3700, DIR_DOWN));
+        puts("PASS failed and successful wall climbs, recall to an adjacent room");
+}
+
+extern void aggr_update(void);
+
+static void falling(void)
+{
+        CHAR_DATA *ch = player("Petra", 20, 3700);
+        assert(!descriptor_list);
+        descriptor_list = ch->desc;
+        for (int i = 3700; i <= 3702; i++)
+                room(i)->sector_type = SECT_AIR;
+        for (int i = 0; i < 30; ++i)
+                aggr_update();
+        descriptor_list = NULL;
+        assert(ch->in_room == room(3702));
+        assert(linked(ch, 3700, DIR_DOWN) && linked(ch, 3701, DIR_DOWN));
+        assert(exploration_revision(ch) == 5);
+        puts("PASS two consecutive gravity drops reveal only the downward links");
+}
+
+static void deaths(void)
+{
+        CHAR_DATA *ch = player("Lilian", 20, 3700);
+        raw_kill(ch, ch, FALSE);
+        assert(ch->in_room == room(401) && (known(ch, 401) & EXPL_VISITED));
+        assert(!known(ch, 2) && !known(ch, 427));
+        puts("PASS normal death reaches Purgatory without discovering Limbo");
+
+        ROOM_INDEX_DATA *arena = room(3725);
+        SET_BIT(arena->room_flags, ROOM_PLAYER_KILLER);
+        REMOVE_BIT(arena->room_flags, ROOM_SAFE);
+        CHAR_DATA *victim = player("Mira", 20, 3725);
+        victim->hit = 1;
+        damage(victim, victim, 150, TYPE_UNDEFINED, FALSE);
+        assert(victim->in_room == room(427) && (known(victim, 427) & EXPL_VISITED));
+        assert(!known(victim, 2) && !known(victim, 401));
+        puts("PASS lethal arena damage reaches graveyard only");
+
+        CHAR_DATA *thief = player("Nico", 100, 3725);
+        CHAR_DATA *target = player("Orin", 20, 3725);
+        thief->pcdata->learned[gsn_assassinate] = 101;
+        thief->pcdata->learned[gsn_backstab] = 101;
+        OBJ_DATA *dagger = create_object(get_obj_index(OBJ_VNUM_SCHOOL_DAGGER), 1,
+                                         "common", CREATED_NO_RANDOMISER);
+        obj_to_char(dagger, thief);
+        equip_char(thief, dagger, WEAR_WIELD);
+        do_backstab(thief, "Orin");
+        assert(target->in_room == room(427) && (known(target, 427) & EXPL_VISITED));
+        assert(!known(target, 2) && !known(target, 401));
+        puts("PASS arena assassination reaches graveyard only");
+}
+
+static void full_world(void)
+{
+        CHAR_DATA *ch = player("Ivan", 20, 28346);
+        move_char(ch, DIR_NORTH);
+        assert(ch->in_room == room(28310));
+        assert(linked(ch, 28346, DIR_NORTH) && known(ch, 28347) == SEEN);
+        assert(known(ch, 28310) == SEEN && !known(ch, 28345));
+        assert(exploration_revision(ch) == 4);
+        puts("PASS chef greeter, actual kitchen visit, scripted redirect, no NPC-only detour");
+}
+
+int main(int argc, char **argv)
+{
+        assert(argc == 2);
+        setbuf(stdout, NULL);
+        boot_time = current_time = time(NULL);
+        fpReserve = fopen(NULL_FILE, "r");
+        assert(fpReserve);
+        boot_db();
+        weather_info.sunlight = SUN_LIGHT;
+        if (!strcmp(argv[1], "none"))
+        {
+                CHAR_DATA *ch = player("Ada", 20, 3700);
+                move_char(ch, DIR_DOWN);
+                assert(ch->in_room == room(3701) && !ch->pcdata->history);
+                puts("PASS no layouts, ordinary movement, no history");
+                return 0;
+        }
+        paths();
+        sight();
+        transport();
+        staff();
+        travel_commands();
+        falling();
+        if (!strcmp(argv[1], "full"))
+        {
+                full_world();
+                deaths();
+        }
+        return 0;
+}

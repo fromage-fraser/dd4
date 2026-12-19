@@ -30,6 +30,7 @@
 #include <string.h>
 #include <time.h>
 #include "merc.h"
+#include "exploration.h"
 
 /* An activation owns one decision, even when it applies several spell effects. */
 static MAGIC_ACTIVATION_DATA *magic_activation;
@@ -2345,8 +2346,7 @@ void spell_astral_vortex(int sn, int level, CHAR_DATA *ch, void *vo)
                        -1,
                        "astral_vortex");
 
-        char_from_room(ch);
-        char_to_room(ch, location);
+        exploration_move(ch, location, TRIP_TELEPORT, -1);
 
         if (mount)
         {
@@ -8187,8 +8187,7 @@ void spell_summon(int sn, int level, CHAR_DATA *ch, void *vo)
                        ch->in_room->vnum,
                        -1,
                        "summon");
-        char_from_room(victim);
-        char_to_room(victim, ch->in_room);
+        exploration_move(victim, ch->in_room, TRIP_TELEPORT, -1);
         act("$c arrives suddenly.", victim, NULL, NULL, TO_ROOM);
         arena_commentary("$N is summoned by $n.", ch, victim);
 
@@ -8538,8 +8537,7 @@ void spell_teleport(int sn, int level, CHAR_DATA *ch, void *vo)
                 check_for_tournament_winner();
         }
 
-        char_from_room(victim);
-        char_to_room(victim, pRoomIndex);
+        exploration_move(victim, pRoomIndex, TRIP_TELEPORT, -1);
 
         if (mount)
         {
@@ -8681,13 +8679,11 @@ void spell_banish(int sn, int level, CHAR_DATA *ch, void *vo)
                 -1,
                 "banish");
 
-        char_from_room(victim);
-        char_to_room(victim, room);
+        exploration_move(victim, room, TRIP_TELEPORT, -1);
 
         if (companion)
         {
-                char_from_room(companion);
-                char_to_room(companion, room);
+                exploration_move(companion, room, TRIP_TELEPORT, -1);
         }
 
         act("{C$c is hurled into being.{x", victim, NULL, NULL, TO_ROOM);
@@ -13034,8 +13030,7 @@ void spell_mass_teleport(int sn, int level, CHAR_DATA *ch, void *vo)
                                -1,
                                "mass_teleport");
 
-                char_from_room(vch);
-                char_to_room(vch, destination);
+                exploration_move(vch, destination, TRIP_TELEPORT, -1);
 
                 if (mount)
                 {

@@ -466,6 +466,7 @@ const struct cmd_type cmd_table[] =
         {"bamfin", do_bamfin, POS_DEAD, L_BUI, LOG_NORMAL},
         {"bamfout", do_bamfout, POS_DEAD, L_BUI, LOG_NORMAL},
         {"goto", do_goto, POS_DEAD, L_BUI, LOG_NORMAL},
+        {"maptest", do_maptest, POS_DEAD, LEVEL_IMMORTAL, LOG_NORMAL},
         {"mstat", do_mstat, POS_DEAD, L_BUI, LOG_NORMAL},
         {"mwhere", do_mwhere, POS_DEAD, L_BUI, LOG_NORMAL},
         {"ostat", do_ostat, POS_DEAD, L_BUI, LOG_NORMAL},

@@ -30,6 +30,7 @@
 #include <errno.h>
 #include <time.h>
 #include "merc.h"
+#include "exploration.h"
 #include "webgate.h"
 #include "sound.h"
 
@@ -3622,8 +3623,7 @@ static void enter_portal(CHAR_DATA *ch, OBJ_DATA *obj, MOB_INDEX_DATA *quarry)
                        -1,
                        "portal");
 
-        char_from_room(ch);
-        char_to_room(ch, room);
+        exploration_move(ch, room, TRIP_PORTAL, -1);
 
         sound_portal_exit_sfx(ch);
 
