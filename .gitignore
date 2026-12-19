@@ -18,6 +18,8 @@
 /server/src/shutdown.txt
 /server/area/bugs.txt
 /server/player/
+# Complete offline layouts contain unexplored rooms. Keep them out of Pages.
+/server/area/layouts/
 
 # Snyk Security Extension - AI Rules (auto-generated)
 .github/instructions/snyk_rules.instructions.md

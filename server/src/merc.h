@@ -3520,6 +3520,8 @@ struct reset_data
  */
 struct area_data
 {
+        char layout_key[65];
+        const struct area_layout *layout;
         AREA_DATA *next;
         AREA_DATA *next_sort;
         RESET_DATA *reset_first;

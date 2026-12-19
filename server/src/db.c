@@ -31,6 +31,7 @@
 #include <stdarg.h>
 #include "merc.h"
 #include "sound.h"
+#include "layout.h"
 
 #if !defined(macintosh)
 extern int _filbuf args((FILE *));
@@ -1346,6 +1347,8 @@ void boot_db(void)
          */
         {
                 fix_exits();
+                /* Compare the drawing with the original exits before the first R reset. */
+                load_area_layouts(area_first, room_index_hash);
                 fBootDb = FALSE;
                 /* A retired mob can still have an entry in the table. */
                 restore_infamy_names();
@@ -1630,6 +1633,7 @@ void load_area(FILE *fp)
         int stat;
 
         pArea = alloc_perm(sizeof(*pArea));
+        layout_area_key(pArea, strArea);
         pArea->reset_first = NULL;
         pArea->reset_last = NULL;
         pArea->author = fread_string(fp);
