@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Map clients can now receive new discoveries and recover missed updates.
 - Fixed split GMCP messages and added support for sending explored maps.
 - Exits and DD GUI now respect sight, hidden passages and known routes.
 - Started tracking explored rooms on the server. Added MAPTEST for imms.

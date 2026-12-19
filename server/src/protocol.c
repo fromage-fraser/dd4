@@ -3314,6 +3314,7 @@ const struct gmcp_support_struct bGMCPSupportTable[GMCP_SUPPORT_MAX + 1] =
         {GMCP_SUPPORT_ROOM, "Room"},
         {GMCP_SUPPORT_CLIENT_MEDIA, "Client.Media"},
         {GMCP_SUPPORT_DDMAP, "DDMap"},
+        {GMCP_SUPPORT_DDMAP_DELTA, "DDMap.Delta"},
         {GMCP_SUPPORT_MAX, NULL}
 
 };
@@ -3855,7 +3856,8 @@ static void subscriptions(protocol_t *p, int command, const char *s)
          const char *module = bGMCPSupportTable[j].name;
          if (strlen(module) == n && !memcmp(module, name, n))
          {
-            next[j] = !remove && (j == GMCP_SUPPORT_DDMAP ? version == 1 : version > 0);
+            next[j] = !remove && ((j == GMCP_SUPPORT_DDMAP || j == GMCP_SUPPORT_DDMAP_DELTA)
+                                 ? version == 1 : version > 0);
             if (j == GMCP_SUPPORT_ROOM)
                refresh_room = next[j];
          }
@@ -3865,7 +3867,7 @@ static void subscriptions(protocol_t *p, int command, const char *s)
       return;
    if (refresh_room)
       p->bGMCPUpdatePackage[GMCP_ROOM] = true;
-   if (!next[GMCP_SUPPORT_DDMAP])
+   if (!next[GMCP_SUPPORT_DDMAP] || next[GMCP_SUPPORT_DDMAP_DELTA] != p->bGMCPSupport[GMCP_SUPPORT_DDMAP_DELTA])
       map_disconnect(p);
    memcpy(p->bGMCPSupport, next, sizeof next);
 }

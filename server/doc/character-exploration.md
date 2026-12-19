@@ -6,7 +6,10 @@ Once a room has an approved layout, the server remembers visits for
 text and GMCP players alike. This doesn't upload, change or replace
 anyone's existing client map. Clients receive the current view as usual.
 A client that opts into [DDMap 1](map-sync.md) can also request the part
-of an area this character knows.
+of an area this character knows. With `DDMap.Delta 1` as well, the client
+can receive just the new rooms and directions. A missed change can be
+repaired one area at a time. Receipts only last for the session. They
+don't change the pfile, vault or saved discovery format.
 
 ## What happens when you play
 

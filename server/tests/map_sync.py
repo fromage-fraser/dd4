@@ -68,6 +68,79 @@ def check(path, label):
           'links,', pages, 'pages, largest', peak, 'pages')
 
 
+def check_updates(area):
+    def frames(name):
+        for raw in (area / name).read_bytes().splitlines():
+            assert len(raw) + 5 <= 3072
+            module, payload = raw.split(b' ', 1)
+            yield module[6:].decode(), json.loads(payload)
+
+    def rows(data):
+        return [json.loads(line) for line in data.splitlines()]
+
+    def check_sum(msg, data, delta):
+        fields = ('area', 'base') if delta else ('kind', 'area')
+        fields = ('session', 'id', *fields, 'layout', 'revision')
+        header = '|'.join(msg[k] for k in fields) + '\n'
+        assert zlib.adler32((header + data).encode('ascii')) == msg['checksum']
+
+    def copies():
+        for verb, msg in frames('oracle.txt'):
+            if verb == 'Begin':
+                data = ''
+            elif verb == 'Page':
+                data += msg['data']
+            else:
+                assert verb == 'End'
+                check_sum(msg, data, False)
+                yield msg, rows(data)
+
+    def index(row):
+        return (row[1], row[2] if row[0] in ('e', 'd') else '')
+
+    refs = copies()
+    views, confirmed, seen = {}, {}, {}
+    retries = 0
+    for verb, msg in frames('updates.txt'):
+        if verb == 'Ready':
+            sid = msg['session']
+            continue
+        assert msg['session'] == sid
+        if verb == 'Begin':
+            data = ''
+            continue
+        if verb == 'Page':
+            data += msg['data']
+            continue
+        assert verb in ('Delta', 'End')
+        key, ident = msg['area'], msg['id']
+        if ident in seen:
+            assert seen[ident] == msg and ident == confirmed[key]
+            retries += 1
+            continue
+        if verb == 'Delta':
+            assert confirmed[key] == msg['base']
+            data = msg['data']
+        else:
+            views[key] = {}
+        check_sum(msg, data, verb == 'Delta')
+        for row in rows(data):
+            k = index(row)
+            if row[0] in ('x', 'd'):
+                old = views[key].pop(k)
+                assert row[0] != 'x' or row[2] == old[2]
+            else:
+                assert row[0] in ('r', 'e')
+                views[key][k] = row
+        exact, expected = next(refs)
+        assert all(exact[k] == msg[k] for k in ('area', 'layout', 'revision'))
+        assert sorted(views[key].values()) == sorted(expected)
+        confirmed[key] = ident
+        seen[ident] = msg
+    assert next(refs, None) is None and retries == 2 and len(seen) >= 13
+    print('PASS', len(seen), 'copies match every filtered row and checksum,', retries, 'exact retries')
+
+
 def exercise(base, args):
     exe = build(base, 'map_sync.c')
     area = base / 'area'
@@ -90,11 +163,14 @@ def exercise(base, args):
         if directory:
             check(area / 'frames.txt', label)
             check(area / 'stress.txt', 'stress')
+            check_updates(area)
             if args.capture:
                 args.capture.mkdir(exist_ok=True)
                 shutil.copy(area / 'frames.txt', args.capture / (label + '.txt'))
                 shutil.copy(area / 'stress.txt', args.capture / 'stress.txt')
                 shutil.copy(area / 'socket.txt', args.capture / 'socket.txt')
+                for name in ('updates.txt', 'oracle.txt'):
+                    shutil.copy(area / name, args.capture / name)
             shutil.rmtree(area / 'layouts')
 
 

@@ -3530,6 +3530,7 @@ struct area_data
 {
         char layout_key[65];
         const struct area_layout *layout;
+        unsigned layout_slot; /* Assigned at boot for map subscriptions. */
         AREA_DATA *next;
         AREA_DATA *next_sort;
         RESET_DATA *reset_first;

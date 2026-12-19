@@ -204,9 +204,11 @@ bool exploration_note(CHAR_DATA *ch, const ROOM_INDEX_DATA *room, unsigned flags
         ENTRY *e = entry(ch, room, TRUE);
         if (!e || !(flags & ~e->flags))
                 return FALSE;
+        bool observed = (flags & ~e->flags & EXPL_OBSERVED) != 0;
         e->flags |= flags;
         changed(current_history(ch->pcdata));
-        map_changed(ch, room->area);
+        if (observed && room->vnum != ROOM_VNUM_LIMBO)
+                map_changed(ch, room, -1);
         return TRUE;
 }
 
@@ -236,7 +238,7 @@ bool exploration_connect(CHAR_DATA *ch, const ROOM_INDEX_DATA *room, int dir)
                 return FALSE;
         from->links[dir] = to;
         changed(current_history(ch->pcdata));
-        map_changed(ch, room->area);
+        map_changed(ch, room, dir);
         return TRUE;
 }
 
@@ -255,6 +257,47 @@ bool exploration_mapped(const CHAR_DATA *ch, const ROOM_INDEX_DATA *room)
         const MAP_ROOM *r = room_layout(room);
         return r && !r->exclusion && room->vnum != ROOM_VNUM_LIMBO
             && (starter_room(room) || (exploration_known(ch, room) & EXPL_OBSERVED));
+}
+
+/* Search the sorted history once per drawing. A long run of imported or
+ * retired records can wait for the next slice. Zero means still looking. */
+int exploration_area_known(const CHAR_DATA *ch, AREA_DATA *area, unsigned *cursor)
+{
+        if (!strcmp(area->layout_key, "school"))
+                for (int vnum = 3700; vnum <= 3737; ++vnum)
+                {
+                        ROOM_INDEX_DATA *room = get_room_index(vnum);
+                        if (room && room->area == area && exploration_mapped(ch, room))
+                                return 1;
+                }
+        HISTORY *h = eligible(ch) ? current_history(ch->pcdata) : NULL;
+        if (!h)
+                return -1;
+        if (!*cursor)
+        {
+                unsigned high = h->count;
+                while (*cursor < high)
+                {
+                        unsigned mid = *cursor + (high - *cursor)/2;
+                        if (strcmp(h->rooms[mid]->area, area->layout_key) < 0)
+                                *cursor = mid + 1;
+                        else
+                                high = mid;
+                }
+        }
+        for (int i = 0; i < 16 && *cursor < h->count; ++i)
+        {
+                ENTRY *e = h->rooms[(*cursor)++];
+                if (strcmp(e->area, area->layout_key))
+                        return -1;
+                if (!(e->flags & EXPL_OBSERVED))
+                        continue;
+                ROOM_INDEX_DATA *room = get_room_index(e->vnum);
+                if (room && room->area == area && entry(ch, room, FALSE) == e
+                    && e->vnum != ROOM_VNUM_LIMBO)
+                        return 1;
+        }
+        return *cursor == h->count ? -1 : 0;
 }
 
 bool exploration_identifies(CHAR_DATA *ch, ROOM_INDEX_DATA *room)

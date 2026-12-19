@@ -4,6 +4,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <inttypes.h>
+#include <time.h>
 #include <openssl/rand.h>
 #include "exploration.h"
 #include "layout.h"
@@ -27,6 +28,7 @@ void map_release(MAP_SNAPSHOT *s)
                 return;
         for (unsigned i = 0; i < s->count; ++i)
                 free(s->pages[i]);
+        free(s->view.mask);
         free(s);
 }
 
@@ -219,64 +221,245 @@ static bool area_row(MAP_SNAPSHOT *s, MAP_DIRECTORY *directory, AREA_DATA *area)
             && append(&row, ",\"%s\"", directory->items[i].id) && pack(s, &row);
 }
 
-static bool collect(MAP_SNAPSHOT *s, CHAR_DATA *ch, AREA_DATA *area, MAP_DIRECTORY *directory)
+uint64_t map_clock(void)
 {
-        const AREA_LAYOUT *map = area->layout;
-        if (!map)
-                return TRUE;
-        for (int i = 0; i < map->count; ++i)
-        {
-                const MAP_ROOM *r = &map->rooms[i];
-                ROOM_INDEX_DATA *room = get_room_index(r->vnum);
-                if (!room || room->area != area || !exploration_mapped(ch, room))
-                        continue;
-                if (!s->area)
-                        return area_row(s, directory, area);
-                if (!room_row(s, room, r))
-                        return FALSE;
-                for (int d = 0; d < MAX_DIR; ++d)
-                        if (exploration_mapped_way(ch, room, d) && !link_row(s, room, r, d))
-                                return FALSE;
-        }
-        return TRUE;
+        struct timespec now;
+        clock_gettime(CLOCK_MONOTONIC, &now);
+        return (uint64_t)now.tv_sec * 1000000 + now.tv_nsec / 1000;
 }
 
-MAP_SNAPSHOT *map_snapshot(CHAR_DATA *ch, AREA_DATA *area, const char *session,
-                           MAP_DIRECTORY *directory)
+MAP_SNAPSHOT *map_begin(AREA_DATA *area, const MAP_VIEW *base, const MAP_WORK *changes)
 {
         MAP_SNAPSHOT *s = calloc(1, sizeof *s);
         if (!s)
                 return NULL;
-        if (!map_token(s->id) || (area && !area->layout))
+        if (!map_token(s->id))
                 goto failed;
         s->area = area;
-        const char *key = area ? area->layout_key : "";
-        const char *kind = area ? "area" : "list";
-        int layout = area ? area->layout->revision : 0;
-        uint64_t revision = exploration_revision(ch);
-        snprintf(s->header, sizeof s->header, "%s|%s|%s|%s|%d|%" PRIu64 "\n",
-                 session, s->id, kind, key, layout, revision);
-        s->checksum = adler(1, s->header);
-        if (area)
+        if (!area)
         {
-                if (!collect(s, ch, area, directory) || !s->rooms)
-                        goto failed;
+                s->listing = area_first;
+                return s;
+        }
+        const AREA_LAYOUT *map = area->layout;
+        if (!map || map->count <= 0)
+                goto failed;
+        s->view.drawing = map;
+        s->view.layout = map->revision;
+        s->view.size = map->count;
+        s->view.mask = calloc(map->count, 1);
+        if (!s->view.mask)
+                goto failed;
+        strcpy(s->view.id, s->id);
+        if (base && changes && !changes->full && base->mask && base->drawing == map
+            && base->size == map->count && base->layout <= map->revision)
+        {
+                s->delta = TRUE;
+                s->changes = *changes;
+                memcpy(s->view.mask, base->mask, map->count);
+        }
+        return s;
+failed:
+        map_release(s);
+        return NULL;
+}
+
+static unsigned char permitted(CHAR_DATA *ch, AREA_DATA *area, ROOM_INDEX_DATA *room)
+{
+        if (!room || room->area != area || !exploration_mapped(ch, room))
+                return 0;
+        unsigned char bits = 1;
+        for (int d = 0; d < MAX_DIR; ++d)
+                if (room->exit[d] && exploration_mapped_way(ch, room, d))
+                        bits |= 2u << d;
+        return bits;
+}
+
+/* During a long capture a player might already have walked through a
+ * room we scanned. Revisit just those sources before sealing the view. */
+static void capture(MAP_SNAPSHOT *s, CHAR_DATA *ch, const MAP_CHANGE *change)
+{
+        ROOM_INDEX_DATA *room = get_room_index(change->vnum);
+        const MAP_ROOM *r = room_layout(room);
+        if (r && room->area == s->area)
+                s->view.mask[r - s->view.drawing->rooms] = permitted(ch, s->area, room);
+}
+
+static void seal(MAP_SNAPSHOT *s, CHAR_DATA *ch, const char *session, const MAP_VIEW *base)
+{
+        s->revision = exploration_revision(ch);
+        const char *key = s->area ? s->area->layout_key : "";
+        const char *kind = s->area ? "area" : "list";
+        snprintf(s->header, sizeof s->header, "%s|%s|%s|%s|%d|%" PRIu64 "\n",
+                 session, s->id, s->delta ? key : kind, s->delta ? base->id : key,
+                 s->view.layout, s->revision);
+        s->checksum = adler(1, s->header);
+        s->cursor = 0;
+        s->frozen = TRUE;
+}
+
+/* For a redraw, the previous generation came from the server. Never
+ * emit a deletion for a room or direction this copy didn't contain. */
+static bool difference(MAP_SNAPSHOT *s, const MAP_VIEW *base, unsigned index, int previous)
+{
+        const MAP_ROOM *r = &s->view.drawing->rooms[index];
+        unsigned old = base ? base->mask[index] : 0, now = s->view.mask[index];
+        if (old && now && previous && previous != r->generation)
+                return FALSE; /* Replace both generations atomically with a fresh copy. */
+        for (int d = 0; d < MAX_DIR; ++d)
+                if ((old & ~now) & (2u << d))
+                {
+                        BUFFER row = {0};
+                        if (!append(&row, "[\"d\",%d,\"%c\"", r->vnum, "neswud"[d]) || !pack(s, &row))
+                                return FALSE;
+                }
+        if (old && !now)
+        {
+                BUFFER row = {0};
+                return append(&row, "[\"x\",%d,%d", r->vnum, previous ? previous : r->generation)
+                    && pack(s, &row);
+        }
+        if (!now || (old == now && !previous))
+                return TRUE;
+        ROOM_INDEX_DATA *room = get_room_index(r->vnum);
+        if (!room || room->area != s->area || ((!old || previous) && !room_row(s, room, r)))
+                return FALSE;
+        for (int d = 0; d < MAX_DIR; ++d)
+                if (((previous ? now : now & ~old) & (2u << d))
+                    && (!room->exit[d] || !room_layout(room->exit[d]->to_room) || !link_row(s, room, r, d)))
+                        return FALSE;
+        return TRUE;
+}
+
+static MAP_RESULT complete(MAP_SNAPSHOT *s, const char *session, const MAP_VIEW *base)
+{
+        int n;
+        if (s->delta)
+        {
+                if (!s->count)
+                        return UNCHANGED;
+                if (s->count > 1)
+                        return REPLACE;
+                n = snprintf(s->header, sizeof s->header,
+                             "\"session\":\"%s\",\"id\":\"%s\",\"area\":\"%s\",\"base\":\"%s\","
+                             "\"layout\":\"%d\",\"revision\":\"%" PRIu64 "\"",
+                             session, s->id, s->area->layout_key, base->id, s->view.layout, s->revision);
+                int length = snprintf(NULL, 0, "%sDDMap.Delta {%s,\"data\":\"%s\",\"checksum\":%u}%s",
+                                      iac_sb_gmcp, s->header, s->pages[0], s->checksum, iac_se);
+                if (length <= 0 || length > MAP_FRAME_MAX)
+                        return REPLACE;
         }
         else
         {
-                for (AREA_DATA *a = area_first; a; a = a->next)
-                        if (!collect(s, ch, a, directory))
-                                goto failed;
+                if (s->area && !s->rooms)
+                        return FAILED;
+                n = snprintf(s->header, sizeof s->header,
+                             "\"session\":\"%s\",\"id\":\"%s\",\"kind\":\"%s\",\"area\":\"%s\","
+                             "\"layout\":\"%d\",\"revision\":\"%" PRIu64 "\",\"pages\":%u,"
+                             "\"rooms\":%u,\"links\":%u,\"areas\":%u,\"bytes\":%u",
+                             session, s->id, s->area ? "area" : "list", s->area ? s->area->layout_key : "",
+                             s->view.layout, s->revision, s->count, s->rooms, s->links, s->areas, s->bytes);
         }
-        int n = snprintf(s->header, sizeof s->header,
-                         "\"session\":\"%s\",\"id\":\"%s\",\"kind\":\"%s\",\"area\":\"%s\","
-                         "\"layout\":\"%d\",\"revision\":\"%" PRIu64 "\",\"pages\":%u,"
-                         "\"rooms\":%u,\"links\":%u,\"areas\":%u,\"bytes\":%u",
-                         session, s->id, kind, key, layout, revision, s->count,
-                         s->rooms, s->links, s->areas, s->bytes);
-        if (n > 0 && (size_t)n < sizeof s->header)
+        s->prepared = TRUE;
+        return n > 0 && (size_t)n < sizeof s->header ? COMPLETE : FAILED;
+}
+
+MAP_RESULT map_prepare(MAP_SNAPSHOT *s, CHAR_DATA *ch, const char *session, MAP_DIRECTORY *directory,
+                       const MAP_VIEW *base, uint64_t stop)
+{
+        if (!s->area)
+        {
+                if (!directory)
+                        return FAILED;
+                if (!s->frozen)
+                        seal(s, ch, session, NULL);
+                while (s->listing)
+                {
+                        AREA_DATA *area = s->listing;
+                        if (area->layout)
+                        {
+                                if (area->layout_slot >= MAP_MAX_AREAS)
+                                        return FAILED;
+                                signed char *known = &directory->known[area->layout_slot];
+                                if (!*known)
+                                        *known = exploration_area_known(ch, area, &s->search);
+                                if (!*known)
+                                {
+                                        if (stop && map_clock() >= stop)
+                                                return MORE_WORK;
+                                        continue;
+                                }
+                                if (*known > 0 && !area_row(s, directory, area))
+                                        return FAILED;
+                        }
+                        s->search = 0;
+                        s->listing = area->next;
+                        if (stop && map_clock() >= stop)
+                                return MORE_WORK;
+                }
+                return complete(s, session, NULL);
+        }
+
+        const AREA_LAYOUT *map = s->view.drawing;
+        MAP_WORK *work = &s->changes;
+        bool sparse = s->delta && !work->sweep;
+        if (!s->frozen)
+        {
+                if (!sparse)
+                        while (s->cursor < s->view.size)
+                        {
+                                unsigned i = s->cursor++;
+                                s->view.mask[i] = permitted(ch, s->area, get_room_index(map->rooms[i].vnum));
+                                if (stop && !(s->cursor % 4) && map_clock() >= stop)
+                                        return MORE_WORK;
+                        }
+                if (work->full)
+                        return REPLACE;
+                for (unsigned i = 0; i < work->count; ++i)
+                        capture(s, ch, &work->items[i]);
+                seal(s, ch, session, base);
+        }
+        unsigned count = sparse ? work->count : (unsigned)s->view.size;
+        while (s->cursor < count)
+        {
+                unsigned i = s->cursor++;
+                int previous = 0;
+                if (sparse)
+                {
+                        previous = work->items[i].previous;
+                        ROOM_INDEX_DATA *room = get_room_index(work->items[i].vnum);
+                        const MAP_ROOM *r = room_layout(room);
+                        if (!r || room->area != s->area)
+                                return REPLACE;
+                        i = r - map->rooms;
+                }
+                else if (s->delta)
+                        for (unsigned j = 0; j < work->count; ++j)
+                                if (work->items[j].vnum == map->rooms[i].vnum)
+                                        previous = work->items[j].previous;
+                if (!difference(s, s->delta ? base : NULL, i, previous))
+                        return s->delta ? REPLACE : FAILED;
+                if (s->delta && s->count > 1)
+                        return REPLACE;
+                if (stop && map_clock() >= stop)
+                        return MORE_WORK;
+        }
+        return complete(s, session, base);
+}
+
+/* Offline checks use the very same producer without a game-loop deadline. */
+MAP_SNAPSHOT *map_snapshot(CHAR_DATA *ch, AREA_DATA *area, const char *session,
+                           MAP_DIRECTORY *directory)
+{
+        MAP_SNAPSHOT *s = map_begin(area, NULL, NULL);
+        if (!s)
+                return NULL;
+        MAP_RESULT result;
+        do
+                result = map_prepare(s, ch, session, directory, NULL, 0);
+        while (result == MORE_WORK);
+        if (result == COMPLETE)
                 return s;
-failed:
         map_release(s);
         return NULL;
 }

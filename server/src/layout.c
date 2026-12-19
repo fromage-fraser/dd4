@@ -583,7 +583,7 @@ void load_area_layouts(AREA_DATA *areas, ROOM_INDEX_DATA **rooms)
                                 }
                 if (!count)
                         continue;
-                groups++;
+                area->layout_slot = groups++;
                 total += count;
                 if (!*area->layout_key)
                         continue;

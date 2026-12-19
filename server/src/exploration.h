@@ -38,6 +38,7 @@ void admin_interpret(CHAR_DATA *ch, char *command);
 bool can_observe_room(CHAR_DATA *ch);
 bool can_observe_location(CHAR_DATA *ch, ROOM_INDEX_DATA *room);
 bool exploration_mapped(const CHAR_DATA *ch, const ROOM_INDEX_DATA *room);
+int exploration_area_known(const CHAR_DATA *ch, AREA_DATA *area, unsigned *cursor);
 bool exploration_mapped_way(const CHAR_DATA *ch, ROOM_INDEX_DATA *room, int dir);
 bool exploration_identifies(CHAR_DATA *ch, ROOM_INDEX_DATA *room);
 
