@@ -2708,9 +2708,10 @@ S
 #3005
 The Temple Square~
 You are standing on the temple square.  Huge marble steps lead up to the
-temple gate.  The entrance to the Clerics Guild is to the west, and the old
-Midgaard Bank and Adventures Guild, are to the east.  Just south of here you
-see the market square, the center of Midgaard.
+temple gate.  The entrance to the Clerics' Guild is to the west.  To the
+east is the entrance to Dragonhoard Bank, with stairs leading up to the
+Adventurer's Guild.  Just south of here you see the market square, the
+center of Midgaard.
 ~
 0 1024 1
 D0
@@ -2719,7 +2720,7 @@ You see the temple.
 ~
 0 -1 3001
 D1
-You see the good old Grunting Boar Inn.
+You see the entrance to Dragonhoard Bank and the Adventurer's Guild.
 ~
 ~
 0 -1 3006
@@ -2797,8 +2798,8 @@ poems about beer, and small beer-mugs.
 S
 #3008
 The Defunct Reception~
-You are standing in a dusty, defunct reception.  The staircase leads
-down to the entrance hall.
+You are standing in a dusty, defunct reception.  The staircase to the
+old entrance hall has been boarded up.
 ~
 0 8 0
 S
@@ -3778,9 +3779,9 @@ You see the alley.
 S
 #3051
 On the Bridge~
-You are standing on the stone bridge crosses the river.  The bridge is
-built out from the western city wall and the river flows west through an
-opening in the wall ten feet below the bridge.
+You are standing on the stone bridge that crosses the river.  The bridge
+is built out from the western city wall and the river flows west through
+an opening in the wall ten feet below the bridge.
 ~
 0 4|1024 1
 D0
