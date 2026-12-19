@@ -1415,18 +1415,22 @@ static void show_drink_contents(CHAR_DATA *ch, OBJ_DATA *obj)
 }
 
 /* Characters can sense creatures in the dark without seeing the room. */
-static bool can_see_surroundings(CHAR_DATA *ch)
+static bool can_see_surroundings(CHAR_DATA *ch, ROOM_INDEX_DATA *room)
 {
         return IS_SET(ch->act, PLR_HOLYLIGHT)
             || ch->sub_class == SUB_CLASS_VAMPIRE || ch->form == FORM_FLY
-            || !room_is_dark(ch->in_room);
+            || !room_is_dark(room);
 }
 
-/* This check has no messages. It can be used when light or sight returns. */
+bool can_observe_location(CHAR_DATA *ch, ROOM_INDEX_DATA *room)
+{
+        return ch && room && ch->desc && ch->position > POS_SLEEPING
+            && !IS_AFFECTED(ch, AFF_BLIND) && can_see_surroundings(ch, room);
+}
+
 bool can_observe_room(CHAR_DATA *ch)
 {
-        return ch && ch->in_room && ch->desc && ch->position > POS_SLEEPING
-            && !IS_AFFECTED(ch, AFF_BLIND) && can_see_surroundings(ch);
+        return ch && can_observe_location(ch, ch->in_room);
 }
 
 /* LOOK and EXAMINE must apply the same visibility restrictions. */
@@ -1450,7 +1454,7 @@ static bool can_look(CHAR_DATA *ch)
         if (!check_blind(ch))
                 return FALSE;
 
-        if (!IS_NPC(ch) && !can_see_surroundings(ch))
+        if (!IS_NPC(ch) && !can_see_surroundings(ch, ch->in_room))
         {
                 send_to_char("It is pitch black... \n\r", ch);
                 show_char_to_char(ch->in_room->people, ch);
@@ -1833,8 +1837,14 @@ void do_look(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        /* 'look direction' */
-        if (!(pexit = ch->in_room->exit[door]))
+        /* A guessed direction doesn't identify a hidden mechanism. */
+        WAY_VIEW view = exit_view(ch, ch->in_room, door);
+        if (view == WAY_SENSED)
+        {
+                send_to_char("You sense a hidden way in that direction.\n\r", ch);
+                return;
+        }
+        if (view == WAY_HIDDEN || !(pexit = ch->in_room->exit[door]))
         {
                 send_to_char("Nothing special there.\n\r", ch);
                 return;
@@ -2264,65 +2274,54 @@ void do_inspect(CHAR_DATA *ch, char *argument)
  */
 void do_exits(CHAR_DATA *ch, char *argument)
 {
-        EXIT_DATA *pexit;
         char buf[MAX_STRING_LENGTH];
-        int door;
-        bool found;
-        bool fAuto;
-
-        buf[0] = '\0';
-        fAuto = !str_cmp(argument, "auto");
-
-        if (!check_blind(ch))
-                return;
-
-        strcpy(buf, fAuto ? "[Exits:" : "Obvious exits:\n\r");
-
-        found = FALSE;
-        for (door = 0; door <= 5; door++)
+        bool automatic = !str_cmp(argument, "auto");
+        if (!can_observe_room(ch))
         {
-                if ((pexit = ch->in_room->exit[door]) && pexit->to_room && !IS_SET(pexit->exit_info, EX_SECRET))
-                {
-                        found = TRUE;
-                        if (fAuto)
-                        {
-                                if ((IS_SET(pexit->exit_info, EX_CLOSED)) && (!IS_SET(pexit->exit_info, EX_LOCKED)))
-                                {
-                                        strcat(buf, " (");
-                                        strcat(buf, directions[door].name);
-                                        strcat(buf, ")");
-                                }
-                                else if ((IS_SET(pexit->exit_info, EX_CLOSED)) && (IS_SET(pexit->exit_info, EX_LOCKED)))
-                                {
-                                        strcat(buf, " [");
-                                        strcat(buf, directions[door].name);
-                                        strcat(buf, "]");
-                                }
-                                else
-                                {
-                                        strcat(buf, " ");
-                                        strcat(buf, directions[door].name);
-                                }
-                        }
-                        else
-                        {
-                                sprintf(buf + strlen(buf), "%-5s - %s\n\r",
-                                        capitalize(directions[door].name),
-                                        room_is_dark(pexit->to_room)
-                                            ? "Too dark to tell"
-                                            : pexit->to_room->name);
-                        }
-                }
+                if (check_blind(ch))
+                        send_to_char("You can't see the exits here.\n\r", ch);
+                return;
         }
 
+        strcpy(buf, automatic ? "[Exits:" : "Obvious exits:\n\r");
+        bool found = FALSE;
+        for (int d = 0; d < MAX_DIR; ++d)
+        {
+                WAY_VIEW view = exit_view(ch, ch->in_room, d);
+                if (view == WAY_HIDDEN)
+                        continue;
+                EXIT_DATA *ex = ch->in_room->exit[d];
+                const char *dir = directions[d].name;
+                bool wall = IS_SET(ex->exit_info, EX_WALL) != 0;
+                bool locked = IS_SET(ex->exit_info, EX_LOCKED) != 0;
+                bool closed = IS_SET(ex->exit_info, EX_CLOSED) != 0;
+                found = TRUE;
+                if (automatic)
+                {
+                        const char *fmt = view == WAY_SENSED ? " ?%s" : wall ? " !%s"
+                                        : locked ? " [%s]" : closed ? " (%s)" : " %s";
+                        snprintf(buf + strlen(buf), sizeof(buf) - strlen(buf), fmt, dir);
+                        continue;
+                }
+                const char *name = "Unexplored", *suffix = "";
+                if (view == WAY_SENSED)
+                        name = "Hidden passage";
+                else if (view == WAY_KNOWN)
+                {
+                        name = can_observe_location(ch, ex->to_room)
+                             ? ex->to_room->name : "Too dark to tell";
+                        suffix = wall ? " (wall)" : locked ? " (locked)" : closed ? " (closed)" : "";
+                }
+                else if (wall || closed || locked)
+                        name = wall ? "Wall" : locked ? "Locked door" : "Closed door";
+                snprintf(buf + strlen(buf), sizeof(buf) - strlen(buf),
+                         "%-5s - %s%s\n\r", capitalize(dir), name, suffix);
+        }
         if (!found)
-                strcat(buf, fAuto ? " none" : "None.\n\r");
-
-        if (fAuto)
+                strcat(buf, automatic ? " none" : "None.\n\r");
+        if (automatic)
                 strcat(buf, "]{x\n\r");
-
         send_to_char(buf, ch);
-        return;
 }
 
 void do_cscore(CHAR_DATA *ch, char *argument)

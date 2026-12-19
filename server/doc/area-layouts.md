@@ -2,8 +2,10 @@
 
 DD4 reads Builder's DDMAP 1 and 2 files at startup. Approved rooms
 can now collect [character exploration](character-exploration.md).
-The drawings don't change movement permissions, GMCP exits or the old
-mapper. Immortals can try a route with MAPTEST.
+The drawings don't change movement permissions. EXITS and GMCP use
+the character's own discoveries to name destinations. Without a layout,
+ordinary sighted crossings can still teach a client map a direction.
+Immortals can try a route with MAPTEST.
 
 ## Where the files go
 

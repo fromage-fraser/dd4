@@ -100,25 +100,28 @@ static bool digest_matches(const unsigned char *digest, const char *text)
 
 /* An R reset can be authored in another file. Match it to the room that
  * owns the exits and keep the last applicable rule for each slot. */
-static void mark_shuffles(AREA_LAYOUT *map, AREA_DATA *areas)
+static void mark_shuffles(AREA_DATA *areas, ROOM_INDEX_DATA **rooms)
 {
         for (AREA_DATA *a = areas; a; a = a->next)
                 for (RESET_DATA *r = a->reset_first; r; r = r->next)
                 {
                         if (r->command != 'R' || r->arg2 < -6 || r->arg2 > 6)
                                 continue;
-                        MAP_ROOM *entry = find_room(map, r->arg1);
-                        if (!entry)
+                        if (r->arg1 <= 0)
+                                continue;
+                        ROOM_INDEX_DATA *room = rooms[r->arg1 % MAX_KEY_HASH];
+                        while (room && room->vnum != r->arg1)
+                                room = room->next;
+                        if (!room)
                                 continue;
                         int limit = abs(r->arg2), occupied = 0;
-                        ROOM_INDEX_DATA *room = get_room_index(entry->vnum);
                         for (int d = 0; d < limit; d++)
                                 occupied += room->exit[d] != NULL;
                         if (limit < 2 || (r->arg2 < 0 && occupied < 2))
                                 continue;
                         for (int d = 0; d < limit; d++)
                                 if (r->arg2 > 0 || room->exit[d])
-                                        entry->shuffle[d] = r->arg2;
+                                        room->shuffle[d] = r->arg2;
                 }
 }
 
@@ -530,7 +533,7 @@ static bool read_layout(INPUT *in, FILE *fp, AREA_LAYOUT *map)
         return ok;
 }
 
-static void load_one(AREA_DATA *area, AREA_DATA *areas, ROOM_INDEX_DATA **rooms, int count, FILE *fp)
+static void load_one(AREA_DATA *area, ROOM_INDEX_DATA **rooms, int count, FILE *fp)
 {
         INPUT in = {.key = area->layout_key, .line = 0};
         AREA_LAYOUT *map = calloc(1, sizeof *map);
@@ -543,9 +546,13 @@ static void load_one(AREA_DATA *area, AREA_DATA *areas, ROOM_INDEX_DATA **rooms,
         for (int i = 0; i < MAX_KEY_HASH; ++i)
                 for (ROOM_INDEX_DATA *r = rooms[i]; r; r = r->next)
                         if (r->area == area)
-                                map->rooms[map->count++].vnum = r->vnum;
+                                {
+                                        MAP_ROOM *entry = &map->rooms[map->count++];
+                                        entry->vnum = r->vnum;
+                                        for (int d = 0; d < MAX_DIR; ++d)
+                                                entry->shuffle[d] = r->shuffle[d];
+                                }
         qsort(map->rooms, count, sizeof *map->rooms, compare_vnum);
-        mark_shuffles(map, areas);
         if (!read_layout(&in, fp, map))
         {
                 discard(map);
@@ -557,6 +564,7 @@ static void load_one(AREA_DATA *area, AREA_DATA *areas, ROOM_INDEX_DATA **rooms,
 
 void load_area_layouts(AREA_DATA *areas, ROOM_INDEX_DATA **rooms)
 {
+        mark_shuffles(areas, rooms);
         int total = 0, slots = 0, missing = 0, groups = 0, loaded = 0;
         for (AREA_DATA *area = areas; area; area = area->next)
         {
@@ -597,7 +605,7 @@ void load_area_layouts(AREA_DATA *areas, ROOM_INDEX_DATA **rooms)
                         log_stringf("Layout %s line 0: expected a regular file. Using ordinary mapping.", area->layout_key);
                         continue;
                 }
-                load_one(area, areas, rooms, count, fp);
+                load_one(area, rooms, count, fp);
                 fclose(fp);
                 if (area->layout)
                         loaded++;

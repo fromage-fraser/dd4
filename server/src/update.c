@@ -295,81 +295,43 @@ static int gmcp_exit_cost(CHAR_DATA *ch,
 }
 
 
-static void gmcp_build_exit_details(CHAR_DATA *ch,
-                                    ROOM_INDEX_DATA *room,
-                                    char *out,
-                                    int out_size)
+static void gmcp_room_exits(DESCRIPTOR_DATA *d, ROOM_INDEX_DATA *room)
 {
-        EXIT_DATA *pexit;
-        const char *direction;
-        const char *state;
-        char door_escaped[MAX_INPUT_LENGTH * 2];
-        int used;
-        int written;
-        int door;
-        bool first;
+        CHAR_DATA *ch = d->character;
+        char exits[256] = "", details[1536] = "";
 
-        if (!out || out_size <= 0)
-                return;
-
-        out[0] = '\0';
-
-        if (!ch || !room)
-                return;
-
-        used = 0;
-        first = TRUE;
-
-        for (door = DIR_NORTH;
-             door <= DIR_DOWN;
-             door++)
+        for (int i = DIR_NORTH; i <= DIR_DOWN; ++i)
         {
-                pexit = room->exit[door];
-
-                if (!pexit || !pexit->to_room)
+                WAY_VIEW view = exit_view(ch, room, i);
+                if (view == WAY_HIDDEN)
                         continue;
+                EXIT_DATA *ex = room->exit[i];
+                const char *dir = gmcp_direction_short(i);
+                char target[80] = "";
 
-                direction = gmcp_direction_short(door);
-                state = gmcp_exit_state(pexit);
-
-                gmcp_json_escape(
-                        door_escaped,
-                        pexit->keyword
-                                ? pexit->keyword
-                                : "",
-                        sizeof(door_escaped));
-
-                written = snprintf(
-                        out + used,
-                        out_size - used,
-                        "%s"
-                        "\"%s\":{"
-                        "\"to\":%d,"
-                        "\"state\":\"%s\","
-                        "\"door\":\"%s\","
-                        "\"cost\":%d"
-                        "}",
-                        first ? "" : ",",
-                        direction,
-                        pexit->to_room->vnum,
-                        state,
-                        door_escaped,
-                        gmcp_exit_cost(ch,
-                                       room,
-                                       pexit->to_room));
-
-                if (written < 0
-                ||  written >= out_size - used)
+                /* Older clients only understand direction-to-room pairs. */
+                if (view == WAY_KNOWN)
                 {
-                        bug("Gmcp_build_exit_details: "
-                            "exit JSON was truncated.",
-                            0);
-                        break;
+                        size_t used = strlen(exits);
+                        snprintf(exits + used, sizeof(exits) - used, "%s\"%s\":\"%d\"",
+                            used ? "," : "", dir, ex->to_room->vnum);
+                        snprintf(target, sizeof(target), ",\"to\":%d,\"cost\":%d",
+                            ex->to_room->vnum, gmcp_exit_cost(ch, room, ex->to_room));
                 }
 
-                used += written;
-                first = FALSE;
+                size_t used = strlen(details);
+                bool sensed = view == WAY_SENSED;
+                snprintf(details + used, sizeof(details) - used,
+                    "%s\"%s\":{\"state\":\"%s\"%s%s%s%s}",
+                    used ? "," : "", dir, sensed ? "sensed" : gmcp_exit_state(ex), target,
+                    sensed ? ",\"temporary\":true" :
+                        IS_SET(ex->exit_info, EX_ISDOOR) ? ",\"door\":\"door\"" : "",
+                    !sensed && room->shuffle[i] ? ",\"unstable\":true" : "",
+                    !sensed && IS_SET(ex->exit_info, EX_WALL) && can_fly_over_wall(ch)
+                        ? ",\"fly\":true" : "");
         }
+        UpdateGMCPString(d, GMCP_ROOM_EXITS, exits);
+        UpdateGMCPString(d, GMCP_ROOM_EXIT_DETAILS, details);
 }
 
 
@@ -572,119 +534,42 @@ static void gmcp_clear_pending_arrival(protocol_t *protocol)
 }
 
 
-static void gmcp_update_room_arrival(DESCRIPTOR_DATA *d,
-                                     ROOM_INDEX_DATA *room)
+static void gmcp_update_room_arrival(DESCRIPTOR_DATA *d, ROOM_INDEX_DATA *room)
 {
-        protocol_t *protocol;
-        ROOM_INDEX_DATA *from_room;
-        EXIT_DATA *pexit;
-        const char *direction_name;
-        const char *kind;
+        protocol_t *p = d->pProtocol;
+        int old = atoi(p->GMCPVariable[GMCP_ROOM_VNUM]);
+        const char *kind = old > 0 ? "transfer" : "login";
+        const char *direction = NULL;
         char arrival[MAX_INPUT_LENGTH];
-        int old_vnum;
-        int from_vnum;
-        int direction;
-        int door;
 
-        if (!d || !d->pProtocol || !room)
-                return;
-
-        protocol = d->pProtocol;
-        old_vnum = atoi(protocol->GMCPVariable[GMCP_ROOM_VNUM]);
-
-        if (old_vnum == room->vnum)
+        if (old == room->vnum)
         {
-                /*
-                 * Discard an annotation for a transition which ultimately
-                 * left the character in the same room.
-                 */
-                if (protocol->GMCPArrivalPending
-                &&  protocol->GMCPArrivalTo == room->vnum)
-                {
-                        gmcp_clear_pending_arrival(protocol);
-                }
-
+                gmcp_clear_pending_arrival(p);
                 return;
         }
 
-        from_vnum = old_vnum;
-        direction = -1;
-        kind = old_vnum > 0
-                ? "other"
-                : "login";
-
-        if (protocol->GMCPArrivalPending
-        &&  protocol->GMCPArrivalTo == room->vnum)
+        /* Two consecutive updates can span several moves or a teleport.
+         * Only a confirmed crossing can join them. */
+        if (old > 0 && p->GMCPArrivalPending && p->GMCPArrivalFrom == old
+            && p->GMCPArrivalTo == room->vnum)
         {
-                from_vnum = protocol->GMCPArrivalFrom;
-                direction = protocol->GMCPArrivalDirection;
-                kind = protocol->GMCPArrivalKind[0] != '\0'
-                        ? protocol->GMCPArrivalKind
-                        : "other";
-        }
-        else if (old_vnum > 0)
-        {
-                /*
-                 * Fallback for any ordinary move which has not been
-                 * explicitly annotated. This scans the old room's outbound
-                 * exits, so one-way exits are handled correctly.
-                 */
-                from_room = get_room_index(old_vnum);
-
-                if (from_room)
+                if (!strcmp(p->GMCPArrivalKind, "walk") || !strcmp(p->GMCPArrivalKind, "climb"))
                 {
-                        for (door = DIR_NORTH;
-                             door <= DIR_DOWN;
-                             door++)
-                        {
-                                pexit = from_room->exit[door];
-
-                                if (!pexit || !pexit->to_room)
-                                        continue;
-
-                                if (pexit->to_room->vnum
-                                ==  room->vnum)
-                                {
-                                        direction = door;
-                                        kind = "walk";
-                                        break;
-                                }
-                        }
+                        direction = gmcp_direction_short(p->GMCPArrivalDirection);
+                        if (direction)
+                                kind = p->GMCPArrivalKind;
                 }
+                else if (p->GMCPArrivalDirection < 0 && p->GMCPArrivalKind[0]
+                         && strcmp(p->GMCPArrivalKind, "other"))
+                        kind = p->GMCPArrivalKind;
         }
-
-        direction_name =
-                gmcp_direction_short(direction);
-
-        if (direction_name)
-        {
-                snprintf(
-                        arrival,
-                        sizeof(arrival),
-                        "\"from\":%d,"
-                        "\"direction\":\"%s\","
-                        "\"kind\":\"%s\"",
-                        from_vnum,
-                        direction_name,
-                        kind);
-        }
+        if (direction)
+                snprintf(arrival, sizeof(arrival), "\"from\":%d,\"direction\":\"%s\",\"kind\":\"%s\"",
+                    old, direction, kind);
         else
-        {
-                snprintf(
-                        arrival,
-                        sizeof(arrival),
-                        "\"from\":%d,"
-                        "\"direction\":null,"
-                        "\"kind\":\"%s\"",
-                        from_vnum,
-                        kind);
-        }
-
-        UpdateGMCPString(d,
-                         GMCP_ROOM_ARRIVAL,
-                         arrival);
-
-        gmcp_clear_pending_arrival(protocol);
+                snprintf(arrival, sizeof(arrival), "\"from\":0,\"direction\":null,\"kind\":\"%s\"", kind);
+        UpdateGMCPString(d, GMCP_ROOM_ARRIVAL, arrival);
+        gmcp_clear_pending_arrival(p);
 }
 
 /*
@@ -4358,38 +4243,27 @@ void msdp_update(void)
                                 MSDPSetString(d, eMSDP_OPPONENT_NAME, "");
                         }
 
-                        /* Only update room stuff if they've changed room */
-                        if (pRoom && pRoom->vnum != d->pProtocol->pVariables[eMSDP_ROOM_VNUM]->ValueInt)
+                        /* Sight and doors can change while we stand still. */
+                        bool visible = pRoom && pRoom->vnum != ROOM_VNUM_LIMBO
+                            && can_observe_room(d->character);
+                        buf[0] = '\0';
+                        for (int i = DIR_NORTH; visible && i <= DIR_DOWN; ++i)
                         {
-                                int i; /* Loop counter */
-                                buf[0] = '\0';
-
-                                for (i = DIR_NORTH; i <= DIR_DOWN; ++i)
-                                {
-                                        if (pRoom->exit[i] != NULL)
-                                        {
-                                                const char MsdpVar[] = {(char)MSDP_VAR, '\0'};
-                                                const char MsdpVal[] = {(char)MSDP_VAL, '\0'};
-                                                /*     extern char *const dir_name[]; */
-
-                                                strcat(buf, MsdpVar);
-                                                /*strcat( buf, dir_name[i] ); */
-                                                strcat(buf, MsdpVal);
-
-                                                if (IS_SET(pRoom->exit[i]->exit_info, EX_CLOSED))
-                                                        strcat(buf, "C");
-                                                else /* The exit is open */
-                                                        strcat(buf, "O");
-                                        }
-                                }
-
-                                if (pRoom->area != NULL)
-                                        MSDPSetString(d, eMSDP_AREA_NAME, pRoom->area->name);
-
-                                MSDPSetString(d, eMSDP_ROOM_NAME, pRoom->name);
-                                MSDPSetTable(d, eMSDP_ROOM_EXITS, buf);
-                                MSDPSetNumber(d, eMSDP_ROOM_VNUM, pRoom->vnum);
+                                WAY_VIEW view = exit_view(d->character, pRoom, i);
+                                if (view == WAY_HIDDEN)
+                                        continue;
+                                EXIT_DATA *ex = pRoom->exit[i];
+                                char state = view == WAY_SENSED ? '?' :
+                                    IS_SET(ex->exit_info, EX_WALL) ? 'W' :
+                                    IS_SET(ex->exit_info, EX_CLOSED | EX_LOCKED) ? 'C' : 'O';
+                                size_t used = strlen(buf);
+                                snprintf(buf + used, sizeof(buf) - used, "%c%s%c%c",
+                                    MSDP_VAR, gmcp_direction_short(i), MSDP_VAL, state);
                         }
+                        MSDPSetString(d, eMSDP_AREA_NAME, visible && pRoom->area ? pRoom->area->name : "");
+                        MSDPSetString(d, eMSDP_ROOM_NAME, visible ? pRoom->name : "");
+                        MSDPSetTable(d, eMSDP_ROOM_EXITS, buf);
+                        MSDPSetNumber(d, eMSDP_ROOM_VNUM, visible ? pRoom->vnum : 0);
                         /*
                                     MSDPSetNumber( d, eMSDP_WORLD_TIME, d->character-> );
                         */
@@ -4468,7 +4342,7 @@ static void gmcp_update_quest(DESCRIPTOR_DATA *d)
         mob_vnum = active ? ch->pcdata->questmob : 0;
         object_vnum = active ? ch->pcdata->questobj : 0;
         complete = 0;
-        room_vnum = questroom ? questroom->vnum : 0;
+        room_vnum = questroom && exploration_identifies(ch, questroom) ? questroom->vnum : 0;
 
         status = "available";
         type = "none";
@@ -4485,7 +4359,7 @@ static void gmcp_update_quest(DESCRIPTOR_DATA *d)
                 ? questarea->name
                 : "";
 
-        area_id = questarea
+        area_id = questarea && room_vnum
         ? (questarea->low_r_vnum > 0
             ? questarea->low_r_vnum
             : room_vnum)
@@ -4611,6 +4485,47 @@ static void format_char_affects(CHAR_DATA *ch, char *buf, size_t size)
         buf[used] = '\0';
 }
 
+static void gmcp_room_view(DESCRIPTOR_DATA *d, ROOM_INDEX_DATA *room)
+{
+        CHAR_DATA *ch = d->character;
+        char flat[MAX_STRING_LENGTH], flags[MAX_STRING_LENGTH], tags[MAX_INPUT_LENGTH];
+
+        if (!room || room->vnum == ROOM_VNUM_LIMBO || !can_observe_room(ch))
+        {
+                /* Forget the last location as well. Regaining sight is a fresh fix. */
+                for (int i = GMCP_AREA; i < GMCP_ROOM_VISIBILITY; ++i)
+                        UpdateGMCPString(d, i, "");
+                gmcp_clear_pending_arrival(d->pProtocol);
+                UpdateGMCPString(d, GMCP_ROOM_VISIBILITY, "hidden");
+                return;
+        }
+
+        gmcp_update_room_arrival(d, room);
+        UpdateGMCPString(d, GMCP_ROOM_VISIBILITY, "visible");
+        UpdateGMCPString(d, GMCP_AREA, room->area->name);
+        UpdateGMCPNumber(d, GMCP_AREA_ID, gmcp_area_id(room));
+        UpdateGMCPString(d, GMCP_ROOM_NAME, room->name);
+        UpdateGMCPNumber(d, GMCP_ROOM_SECT, room->sector_type);
+        UpdateGMCPString(d, GMCP_ROOM_SECT_TXT, sector_name(room->sector_type));
+        gmcp_flatten_text(flat, room->description, sizeof(flat));
+        UpdateGMCPString(d, GMCP_ROOM_DESC, flat);
+        UpdateGMCPNumber(d, GMCP_ROOM_VNUM, room->vnum);
+
+        flags[0] = '\0';
+        for (int bit = 1; bit <= BIT_25; bit *= 2)
+        {
+                if (!IS_SET(room->room_flags, bit))
+                        continue;
+                if (flags[0])
+                        strcat(flags, " ");
+                strcat(flags, room_flag_name(bit));
+        }
+        UpdateGMCPString(d, GMCP_ROOM_FLAGS, flags);
+        gmcp_build_room_tags(ch, room, tags, sizeof(tags));
+        UpdateGMCPString(d, GMCP_ROOM_TAGS, tags);
+        gmcp_room_exits(d, room);
+}
+
 void gmcp_update(void)
 {
         DESCRIPTOR_DATA *d;
@@ -4625,19 +4540,14 @@ void gmcp_update(void)
                         char buf[MAX_STRING_LENGTH];
                         char buf2[MAX_STRING_LENGTH];
                         char buf3[MAX_STRING_LENGTH];
-                        char buf4[MAX_STRING_LENGTH];
                         /* Leave room for the list's closing bracket, module name and Telnet bytes. */
                         const size_t list_limit = sizeof(buf) - 32;
-                        char exit_details[MAX_STRING_LENGTH];
-                        char room_tags[MAX_INPUT_LENGTH];
                         char **prgpstrShow;
                         char *pstrShow;
                         int *prgnShow;
                         int obj_count;
                         int nShow;
                         int iShow;
-                        int rNext;
-                        int rSetcount;
 
                         bool fShort;
                         bool fShowNothing;
@@ -4645,8 +4555,6 @@ void gmcp_update(void)
 
                         obj_count = 0;
                         nShow = 0;
-                        rNext = 0;
-                        rSetcount = 0;
                         fShort = TRUE;
                         fShowNothing = TRUE;
 
@@ -4855,118 +4763,7 @@ void gmcp_update(void)
                         UpdateGMCPNumber(d, GMCP_ELECTRUM, d->character->smelted_electrum);
                         UpdateGMCPNumber(d, GMCP_STARMETAL, d->character->smelted_starmetal);
                         gmcp_update_quest(d);
-                        gmcp_update_room_arrival(d, room);
-
-                        UpdateGMCPString(
-                                d,
-                                GMCP_AREA,
-                                room->area->name);
-
-                        UpdateGMCPNumber(
-                                d,
-                                GMCP_AREA_ID,
-                                gmcp_area_id(room));
-
-                        UpdateGMCPString(
-                                d,
-                                GMCP_ROOM_NAME,
-                                room->name);
-
-                        UpdateGMCPNumber(d, GMCP_ROOM_SECT, d->character->in_room->sector_type);
-                        UpdateGMCPString(d, GMCP_ROOM_SECT_TXT, sector_name( d->character->in_room->sector_type ));
-                        char room_desc_flat [ MAX_STRING_LENGTH ];
-
-                        /* Room descriptions follow LOOK's visual restrictions. */
-                        room_desc_flat[0] = '\0';
-                        if (can_observe_room(d->character))
-                        {
-                                gmcp_flatten_text( room_desc_flat,
-                                                   room->description,
-                                                   MAX_STRING_LENGTH );
-                        }
-
-                        UpdateGMCPString( d, GMCP_ROOM_DESC, room_desc_flat );
-                        UpdateGMCPNumber(d, GMCP_ROOM_FLAGS, d->character->in_room->room_flags);
-                        UpdateGMCPNumber(d, GMCP_ROOM_VNUM, d->character->in_room->vnum);
-
-                        buf4[0] = '\0';
-                        if (d->character->in_room->room_flags)
-                        {
-                                for (rNext = 1; rNext > 0 && rNext <= BIT_25; rNext *= 2)
-                                {
-                                        if (IS_SET(d->character->in_room->room_flags, rNext))
-                                        {
-                                                rSetcount++;
-
-                                                if (rSetcount != 1)
-                                                        strcat(buf4, " ");
-
-                                                strcat(buf4, room_flag_name(rNext));
-                                        }
-                                }
-                        }
-                        rSetcount = 0;
-
-                        UpdateGMCPString(d, GMCP_ROOM_FLAGS, buf4);
-                        gmcp_build_room_tags(
-                                d->character,
-                                room,
-                                room_tags,
-                                sizeof(room_tags));
-
-                        UpdateGMCPString(
-                                d,
-                                GMCP_ROOM_TAGS,
-                                room_tags);
-
-                        sprintf(buf, "%d", d->character->in_room->vnum);
-
-                        if (room && !strcmp(buf, d->pProtocol->GMCPVariable[GMCP_ROOM_VNUM]))
-                        {
-                                static const char *exit[] = {"n", "e", "s", "w", "u", "d"};
-                                int i;
-                                /*UpdateGMCPString( d, GMCP_AREA, d->character->in_room->area->name );
-                                UpdateGMCPString( d, GMCP_ROOM_NAME, d->character->in_room->name );
-                                UpdateGMCPNumber( d, GMCP_ROOM_VNUM, d->character->in_room->vnum );*/
-                                buf[0] = '\0';
-                                buf2[0] = '\0';
-
-                                for (i = DIR_NORTH; i <= DIR_DOWN; i++)
-                                {
-                                        if (!room->exit[i])
-                                                continue;
-
-                                        if (!room->exit[i]->to_room)
-                                                continue;
-
-                                        if (buf[0] == '\0')
-                                        {
-#ifndef COLOR_CODE_FIX
-
-                                                sprintf(buf, "\"%s\": \"%d\"", exit[i], room->exit[i]->to_room->vnum);
-#else
-                                                sprintf(buf, "\"%s\": \"%d\"", exit[i], room->exit[i]->to_room->vnum);
-#endif
-                                        }
-                                        else
-                                        {
-                                                sprintf(buf2, ", \"%s\": \"%d\"", exit[i], room->exit[i]->to_room->vnum);
-                                                strcat(buf, buf2);
-                                        }
-                                }
-
-                                UpdateGMCPString(d, GMCP_ROOM_EXITS, buf);
-                                gmcp_build_exit_details(
-                                        d->character,
-                                        room,
-                                        exit_details,
-                                        sizeof(exit_details));
-
-                                UpdateGMCPString(
-                                        d,
-                                        GMCP_ROOM_EXIT_DETAILS,
-                                        exit_details);
-                        }
+                        gmcp_room_view(d, room);
 
                         if (enemy)
                         {

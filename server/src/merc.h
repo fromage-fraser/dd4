@@ -3591,6 +3591,7 @@ struct room_index_data
         EXTRA_DESCR_DATA *extra_descr;
         AREA_DATA *area;
         EXIT_DATA *exit[6];
+        signed char shuffle[6]; /* R resets apply even without a drawing. */
 
         char *name;
         char *description;

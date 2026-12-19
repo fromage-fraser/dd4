@@ -304,6 +304,155 @@ static void full_world(void)
         puts("PASS chef greeter, actual kitchen visit, scripted redirect, no NPC-only detour");
 }
 
+extern void gmcp_update(void);
+extern void msdp_update(void);
+
+/* Exercise the same packet builders used by the game loop. No socket needed. */
+static void visibility(bool full)
+{
+        CHAR_DATA *ch = player("Hester", 20, 471);
+        DESCRIPTOR_DATA *d = ch->desc;
+        protocol_t *p = d->pProtocol;
+        char **v = p->GMCPVariable;
+        descriptor_list = d;
+        p->bGMCP = TRUE;
+        p->bGMCPSupport[GMCP_SUPPORT_ROOM] = 1;
+        assert(exit_view(ch, room(471), DIR_UP) == WAY_HIDDEN);
+        assert(!scan_through_exit(ch, room(471), DIR_UP));
+        gmcp_update();
+        msdp_update();
+        assert(!strcmp(v[GMCP_ROOM_VISIBILITY], "visible"));
+        assert(!strstr(v[GMCP_ROOM_EXIT_DETAILS], "\"u\""));
+        assert(!strstr(v[GMCP_ROOM_EXIT_DETAILS], "\"to\""));
+        assert(!strstr(v[GMCP_ROOM_EXIT_DETAILS], "cost"));
+        int start = d->outtop;
+        do_scan(ch, "up");
+        do_look(ch, "up");
+        do_exits(ch, "auto");
+        assert(strstr(d->outbuf + start, "There is no exit"));
+        assert(strstr(d->outbuf + start, "Nothing special there."));
+        assert(!strstr(d->outbuf + start, "torch"));
+        assert(!v[GMCP_ROOM_EXITS][0]);
+        int before = d->outtop;
+        SET_BIT(ch->act, PLR_QUESTOR);
+        ch->pcdata->questroom = room(473);
+        gmcp_update();
+        assert(!strcmp(v[GMCP_QUEST_ROOM_NAME], room(473)->name));
+        assert(!atoi(v[GMCP_QUEST_ROOM_VNUM]) && !atoi(v[GMCP_QUEST_AREA_ID]));
+        ch->pcdata->questroom = room(3722);
+        gmcp_update();
+        assert(atoi(v[GMCP_QUEST_ROOM_VNUM]) == 3722 && atoi(v[GMCP_QUEST_AREA_ID]));
+        REMOVE_BIT(ch->act, PLR_QUESTOR);
+        ch->pcdata->questroom = NULL;
+        gmcp_update();
+        assert(d->outtop == before);
+        AFFECT_DATA af = { .type = gsn_clairvoyance, .duration = 1 };
+        affect_to_char(ch, &af);
+        assert(scan_through_exit(ch, room(471), DIR_UP));
+        assert(exit_view(ch, room(471), DIR_UP) == WAY_SENSED);
+        gmcp_update();
+        assert(strstr(v[GMCP_ROOM_EXIT_DETAILS], "\"temporary\":true"));
+        assert(!strstr(v[GMCP_ROOM_EXIT_DETAILS], "torch"));
+        assert(!strstr(v[GMCP_ROOM_EXIT_DETAILS], "473"));
+        assert(!v[GMCP_ROOM_EXITS][0]);
+        affect_strip(ch, gsn_clairvoyance);
+        gmcp_update();
+        assert(!strstr(v[GMCP_ROOM_EXIT_DETAILS], "\"u\""));
+        assert(!linked(ch, 471, DIR_UP));
+        puts("PASS hidden door, idle packets, temporary detection and expiry in place");
+
+        SET_BIT(ch->act, PLR_HOLYLIGHT);
+        SET_BIT(ch->affected_by, AFF_BLIND);
+        gmcp_update();
+        msdp_update();
+        assert(!strcmp(v[GMCP_ROOM_VISIBILITY], "hidden"));
+        assert(p->pVariables[eMSDP_ROOM_VNUM]->ValueInt == 0);
+        for (int i = GMCP_AREA; i < GMCP_ROOM_VISIBILITY; ++i)
+                assert(!v[i][0]);
+        exploration_move(ch, room(473), TRIP_WALK, DIR_UP);
+        REMOVE_BIT(ch->affected_by, AFF_BLIND);
+        exploration_observe(ch);
+        gmcp_update();
+        assert(!strstr(v[GMCP_ROOM_ARRIVAL], "471"));
+        assert(!linked(ch, 471, DIR_UP));
+        exploration_move(ch, room(471), TRIP_TELEPORT, -1);
+        gmcp_update();
+        assert(!strstr(v[GMCP_ROOM_ARRIVAL], "walk"));
+        assert(exit_view(ch, room(471), DIR_UP) == WAY_HIDDEN);
+        exploration_move(ch, room(473), TRIP_WALK, DIR_UP);
+        gmcp_update();
+        assert(exit_view(ch, room(473), DIR_DOWN) == WAY_HIDDEN);
+        assert((strstr(v[GMCP_ROOM_ARRIVAL], "walk") != NULL) == full);
+        exploration_move(ch, room(471), TRIP_TELEPORT, -1);
+        gmcp_update();
+        assert((exit_view(ch, room(471), DIR_UP) == WAY_KNOWN) == full);
+        assert((strstr(v[GMCP_ROOM_EXITS], "473") != NULL) == full);
+        assert(!linked(ch, 473, DIR_DOWN));
+        puts("PASS blind relocation, adjacent teleport, independent endpoints and directed discovery");
+
+        exploration_move(ch, room(39010), TRIP_TELEPORT, -1);
+        assert(!IS_SET(room(39010)->exit[DIR_SOUTH]->exit_info, EX_ISDOOR));
+        assert(exit_view(ch, room(39010), DIR_SOUTH) == WAY_HIDDEN);
+        exploration_move(ch, room(14912), TRIP_TELEPORT, -1);
+        gmcp_update();
+        assert(strstr(v[GMCP_ROOM_EXIT_DETAILS], "wall"));
+        assert(!strstr(v[GMCP_ROOM_EXIT_DETAILS], "14914"));
+        assert(!strstr(v[GMCP_ROOM_EXIT_DETAILS], "fly"));
+        int offset = d->outtop;
+        do_scan(ch, "up");
+        assert(strstr(d->outbuf + offset, "wall blocks your view"));
+        SET_BIT(ch->affected_by, AFF_FLYING);
+        gmcp_update();
+        assert(strstr(v[GMCP_ROOM_EXIT_DETAILS], "\"fly\":true"));
+        CHAR_DATA *mount = player("Imogen", 20, 14912);
+        ch->mount = mount;
+        assert(!can_fly_over_wall(ch));
+        SET_BIT(mount->affected_by, AFF_FLYING);
+        REMOVE_BIT(ch->affected_by, AFF_FLYING);
+        assert(can_fly_over_wall(ch));
+        ch->mount = NULL;
+        exploration_move(ch, room(7519), TRIP_TELEPORT, -1);
+        gmcp_update();
+        assert(room(7519)->shuffle[DIR_DOWN]);
+        assert(strstr(v[GMCP_ROOM_EXIT_DETAILS], "\"unstable\":true"));
+        exploration_move(ch, ch->in_room->exit[DIR_DOWN]->to_room, TRIP_WALK, DIR_DOWN);
+        gmcp_update();
+        assert(!linked(ch, 7519, DIR_DOWN));
+        assert(!strstr(v[GMCP_ROOM_ARRIVAL], "walk"));
+        puts("PASS non-door secret, wall, flight and shuffled crossing");
+
+        exploration_move(ch, room(3722), TRIP_TELEPORT, -1);
+        gmcp_update();
+        assert(strstr(v[GMCP_ROOM_EXITS], "3723"));
+        int flags = room(3722)->exit[DIR_NORTH]->exit_info;
+        assert(strstr(v[GMCP_ROOM_EXIT_DETAILS], "locked"));
+        REMOVE_BIT(room(3722)->exit[DIR_NORTH]->exit_info, EX_LOCKED | EX_CLOSED);
+        gmcp_update();
+        assert(!strstr(v[GMCP_ROOM_EXIT_DETAILS], "locked"));
+        room(3722)->exit[DIR_NORTH]->exit_info = flags;
+        exploration_move(ch, room(3725), TRIP_PORTAL, -1);
+        gmcp_update();
+        assert(!strstr(v[GMCP_ROOM_ARRIVAL], "walk"));
+        assert(exit_view(ch, room(3725), DIR_DOWN) == WAY_VISIBLE);
+        assert(!strstr(v[GMCP_ROOM_EXITS], "\"d\""));
+        ch->position = POS_SLEEPING;
+        gmcp_update();
+        assert(!strcmp(v[GMCP_ROOM_VISIBILITY], "hidden"));
+        ch->position = POS_STANDING;
+        gmcp_update();
+        assert(!strcmp(v[GMCP_ROOM_VISIBILITY], "visible"));
+        assert(!strstr(v[GMCP_ROOM_ARRIVAL], "walk"));
+        exploration_move(ch, room(3700), TRIP_TELEPORT, -1);
+        gmcp_update();
+        move_char(ch, DIR_DOWN);
+        gmcp_update();
+        assert(strstr(v[GMCP_ROOM_ARRIVAL], "walk"));
+        assert(strstr(v[GMCP_ROOM_ARRIVAL], "\"from\":3700"));
+        assert(strstr(v[GMCP_ROOM_ARRIVAL], "\"direction\":\"d\""));
+        descriptor_list = NULL;
+        puts("PASS starter doors, changing locks, portal, external exit, sleep and wake");
+}
+
 int main(int argc, char **argv)
 {
         assert(argc == 2);
@@ -313,6 +462,7 @@ int main(int argc, char **argv)
         assert(fpReserve);
         boot_db();
         weather_info.sunlight = SUN_LIGHT;
+        visibility(!strcmp(argv[1], "full"));
         if (!strcmp(argv[1], "none"))
         {
                 CHAR_DATA *ch = player("Ada", 20, 3700);

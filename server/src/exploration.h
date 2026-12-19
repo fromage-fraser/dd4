@@ -32,6 +32,14 @@ void exploration_arrive(CHAR_DATA *ch, TRAVEL_REASON reason);
 void exploration_observe(CHAR_DATA *ch);
 void admin_interpret(CHAR_DATA *ch, char *command);
 bool can_observe_room(CHAR_DATA *ch);
+bool can_observe_location(CHAR_DATA *ch, ROOM_INDEX_DATA *room);
+bool exploration_identifies(CHAR_DATA *ch, ROOM_INDEX_DATA *room);
+
+typedef enum { WAY_HIDDEN, WAY_SENSED, WAY_VISIBLE, WAY_KNOWN } WAY_VIEW;
+WAY_VIEW exit_view(CHAR_DATA *ch, ROOM_INDEX_DATA *room, int dir);
+bool scan_through_exit(CHAR_DATA *ch, ROOM_INDEX_DATA *room, int dir);
+bool can_fly_over_wall(CHAR_DATA *ch);
+
 
 /* Only a trusted server decision may grant knowledge.
  * Return true for a change, false for a repeat or an ineligible request. */

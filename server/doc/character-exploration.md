@@ -4,7 +4,7 @@ DD4 keeps the character's identity in the pfile. The character can change
 names or use a different client without having to discover the world again.
 Once a room has an approved layout, the server remembers visits for
 text and GMCP players alike. This doesn't upload, change or replace
-anyone's existing client map. No exploration data is sent to clients yet.
+anyone's existing client map. Clients receive only the current view.
 
 ## What happens when you play
 
@@ -80,6 +80,38 @@ travel code, use `exploration_move()` for the actual crossing after the
 usual travel checks. Leave temporary placement on the low-level room
 functions. For a multi-step internal placement, call `exploration_arrive()`
 once at the end. Don't infer a journey from a client message.
+
+## Which exits can I see?
+
+Use `can_observe_room()` for the character's surroundings and
+`exit_view()` for each direction. Both are read-only. Keep the checks
+for movement, spotting a creature and reading the room separate.
+
+* A hidden way is absent. Deliberately trying it still works as usual.
+* Clairvoyance can reveal a direction while the room is visible. It
+  doesn't give away the mechanism or create a permanent connection.
+* You can see an ordinary way out and any obvious obstacle. DD4 withholds
+  the destination until you know that stable direction and its far end.
+  The Mud School's internal starter routes are public.
+* Shuffled directions stay temporary even without a drawing. A confirmed
+  ordinary crossing without layouts can help a local mapper, but there's
+  no permanent server trail until both endpoints have approved identities.
+
+With sight, GMCP sends `Room.Info` with `visibility` set to `visible`.
+Use `exit_details` as the full list. Only known destinations have `to`
+and `cost` and appear in the older `exits` pairs. Never infer a return
+route. Ignore temporary and unstable directions when updating a map.
+The only directional arrival kinds are `walk` and `climb`. An arrival
+describes the transition into this room and can recur on a door update.
+
+When the view goes away, `Room.Visibility` sends `{"visible":false}`
+instead of a room. Stop the route and clear the live display. Leave the
+saved map alone. Resume on the next valid `Room.Info`. Older clients
+may keep displaying the last room. MSDP uses an empty name and exit
+table and zero for the withheld room number. Its direction values are
+O for open, C for closed or locked, W for a wall and ? for a sensed way.
+Quest clues stay in the text. A missing target ID is no invitation to
+guess a map marker from the name.
 
 ## Trying a route as an immortal
 
@@ -198,7 +230,8 @@ python3 server/tests/exploration.py /private/pilots /private/all
 python3 server/tests/arrivals.py /private/pilots /private/all
 ```
 
-The arrival checks also run with just the pilots. The optional full
+The arrival checks cover text and protocol visibility with no layouts,
+with the pilots and with the optional full export. The optional full
 world adds scripted transfers in Arika's Bed & Breakfast and player deaths.
 
 The tests boot disposable worlds, simulate interrupted writes and compare

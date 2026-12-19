@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Exits and DD GUI now respect sight, hidden passages and known routes.
 - Started tracking explored rooms on the server. Added MAPTEST for imms.
 - Added server support for loading area maps.
 - Mudlet now recognises login, game and page prompts without double triggers.
@@ -2743,7 +2744,8 @@ must use a pounding weapon if you want to be able to stun.
 Syntax: scan
 Syntax: scan <<direction>
 
-Look briefly about you to account for the exits and creatures nearby.
+Look for creatures nearby. Infrared or Clairvoyance may help you spot
+someone in the dark. Scanning doesn't put a route on your map.
 ~
 
 0 GRIP~
@@ -2884,11 +2886,14 @@ See also the help sections for individual spells.
 0 EXITS~
 Syntax: exits
 
-Tells you the visible exits of the room you are in.  Not all exits are
-visible.  You can use the 'bump' technique to find hidden exits (try to
-walk in a certain direction and see what you bump into).  If you have
-AUTOEXIT set, you will automatically see the visible exits whenever you
-walk into a room.
+EXITS shows the ways out you can see. Unexplored means you can see a
+way out but don't know where it leads. A closed or locked door can
+still be in your way even if you know what's on the other side.
+
+Try the 'bump' technique for hidden exits. Walk in a direction and
+see what you bump into. Where the game has a map, crossing with sight
+at both ends teaches you that direction. The way back is up to you.
+The Mud School gives you a head start. See also AUTOEXIT and SCAN.
 ~
 
 0 EMPTY~
@@ -3654,7 +3659,10 @@ Type these at the Mudlet prompt as shown. Use HELP GUI to get back here.
   ddmap room         Same as ddmap info.
   ddmap audit        List overlaps, unnamed rooms and broken exits.
   ddmap safe         Wait for the game to confirm each step.
-  ddmap fast         Send the route without waiting for confirmation.
+  ddmap fast         Request fast travel on older servers.
+
+DD4 checks each step now. If you lose sight or the next step can't
+be confirmed, walking stops. You can still try a direction yourself.
 
 Click a reachable room to walk there. To erase an area's map, right-click
 a room and choose DD_GUI, then "Reset selected area's rooms". Check the
@@ -3766,8 +3774,9 @@ See CONFIG to find out which toggle is on and which is off.
 0 AUTOEXIT~
 Syntax: autoexit
 
-AUTOEXIT toggles your ability to automatically see exits as you enter a
-room.
+AUTOEXIT turns the exit line on or off when you enter a room.
+(east) means closed, [east] means locked and !east means a wall.
+?east means you sense a hidden way. Try EXITS for more detail.
 
 See CONFIG to find out which toggle is on and which is off.
 ~
@@ -4393,9 +4402,9 @@ regeneration rate.
 0 CLAIRVOYANCE~
 Syntax: cast clairvoyance
 
-This spell increases the caster's awareness to an extrasensory level, allowing
-him to see through walls and doors, and to still be aware of others even in
-total darkness.
+You can scan through walls and doors and sense others in total darkness.
+When you can see the room, you can also sense hidden ways out. That
+hint fades with the spell unless you've learnt the route yourself.
 ~
 
 0 POSSESSION~
@@ -5076,6 +5085,10 @@ A visit means you got there. You need to see the room to observe it.
 If you arrive blind, try looking again once you can see. That won't
 fill in the route you missed. Remember that HOLYLIGHT lets you see
 in the dark. GOTO, AT, TRANSFER and FORCE don't earn discoveries.
+
+Try EXITS before and after crossing a secret passage. Knowing both
+rooms alone won't reveal the connection. When you can't see, MAPTEST
+still gives you totals but leaves out this room and its exits.
 
 Only rooms with a loaded map can count. Saving won't keep a test map
 or change anyone's permanent exploration. Use MAPTEST OFF when done.

@@ -3379,6 +3379,7 @@ const struct gmcp_variable_struct GMCPVariableTable[GMCP_MAX + 1] =
         {GMCP_ROOM_EXIT_DETAILS, GMCP_ROOM, "exit_details", GMCP_OBJECT},
         {GMCP_ROOM_ARRIVAL, GMCP_ROOM, "arrival", GMCP_OBJECT},
         {GMCP_ROOM_TAGS, GMCP_ROOM, "tags", GMCP_MEMBER_ARRAY},
+        {GMCP_ROOM_VISIBILITY, GMCP_ROOM, "visibility", GMCP_STRING},
 
         {GMCP_QUEST_ACTIVE, GMCP_QUEST, "active", GMCP_NUMBER},
         {GMCP_QUEST_STATUS, GMCP_QUEST, "status", GMCP_STRING},
@@ -3849,6 +3850,8 @@ void ParseGMCP(descriptor_t *apDescriptor, char *string)
             if (!strcmp(name, bGMCPSupportTable[j].name))
             {
                apDescriptor->pProtocol->bGMCPSupport[j] = remove ? false : atoi(version);
+               if (!remove && j == GMCP_SUPPORT_ROOM)
+                  apDescriptor->pProtocol->bGMCPUpdatePackage[GMCP_ROOM] = true;
                break;
             }
          }
@@ -3908,6 +3911,18 @@ void ParseGMCP(descriptor_t *apDescriptor, char *string)
 
 void WriteGMCP(descriptor_t *apDescriptor, GMCP_PACKAGE package)
 {
+   /* Older mappers would treat an empty Room.Info as a move into room zero. */
+   if (package == GMCP_ROOM
+       && !strcmp(apDescriptor->pProtocol->GMCPVariable[GMCP_ROOM_VISIBILITY], "hidden"))
+   {
+#ifdef COLOR_CODE_FIX
+      GMCPEmit(apDescriptor, "Room.Visibility", "\"visible\":false");
+#else
+      GMCPEmit(apDescriptor, "Room.Visibility", "{\"visible\":false}");
+#endif
+      return;
+   }
+
    char buf[MAX_PROTOCOL_BUFFER], buf2[MAX_PROTOCOL_BUFFER];
    int i, first = 0;
 

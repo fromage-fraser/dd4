@@ -56,7 +56,7 @@ const int movement_loss[SECT_MAX] =
 int find_door args((CHAR_DATA * ch, char *arg));
 bool has_key args((CHAR_DATA * ch, int key));
 int find_wall args((CHAR_DATA * ch, char *arg));
-void scan args((CHAR_DATA * ch, int door));
+static bool scan(CHAR_DATA *ch, int door, bool quiet);
 OBJ_DATA *get_haskey_obj args((CHAR_DATA * ch, int key));
 
 /*
@@ -67,7 +67,6 @@ void do_scan(CHAR_DATA *ch, char *argument)
 {
         int dir;
         bool found;
-        EXIT_DATA *pexit;
 
         char *const dir_desc[] =
             {
@@ -85,26 +84,22 @@ void do_scan(CHAR_DATA *ch, char *argument)
         {
                 act("$n scans intently all around.", ch, NULL, NULL, TO_ROOM);
 
+                bool dark = !can_observe_room(ch);
                 found = FALSE;
-
-                for (dir = 0; dir <= 5; dir++)
+                for (dir = 0; dir < MAX_DIR; dir++)
                 {
-                        if ((pexit = ch->in_room->exit[dir]) && pexit->to_room)
+                        if (scan_through_exit(ch, ch->in_room, dir))
                         {
-                                if (IS_SET(pexit->exit_info, EX_SECRET) && !is_affected(ch, gsn_clairvoyance))
-                                        continue;
-
-                                /* Can't scan through walls, Clark Kent. --Owl 27/8/22 */
-                                if (IS_SET(pexit->exit_info, EX_WALL) && !is_affected(ch, gsn_clairvoyance))
-                                        continue;
-
-                                scan(ch, dir);
-                                found = TRUE;
+                                if (scan(ch, dir, dark) || !dark)
+                                        found = TRUE;
                         }
+                        else if (exit_view(ch, ch->in_room, dir) != WAY_HIDDEN)
+                                found = TRUE;
                 }
 
                 if (!found)
-                        send_to_char("There are no exits here!\n\r", ch);
+                        send_to_char(can_observe_room(ch) ? "There are no exits here!\n\r"
+                            : "You can't see anything nearby.\n\r", ch);
         }
         else
         {
@@ -129,16 +124,14 @@ void do_scan(CHAR_DATA *ch, char *argument)
 
                 act("$n scans intensely $T.", ch, NULL, dir_desc[dir], TO_ROOM);
 
-                pexit = ch->in_room->exit[dir];
-                if (!pexit || !pexit->to_room
-                ||  (IS_SET(pexit->exit_info, EX_SECRET)
-                     && !is_affected(ch, gsn_clairvoyance)))
+                if (can_observe_room(ch) && !scan_through_exit(ch, ch->in_room, dir))
                 {
-                        send_to_char("There is no exit in that direction!\n\r", ch);
+                        send_to_char(exit_view(ch, ch->in_room, dir) == WAY_HIDDEN
+                            ? "There is no exit in that direction!\n\r" : "A wall blocks your view.\n\r", ch);
                         return;
                 }
 
-                scan(ch, dir);
+                scan(ch, dir, FALSE);
         }
 }
 
@@ -167,7 +160,7 @@ char *const dir_desc[] =
         "upwards",
         "downwards"};
 
-void scan(CHAR_DATA *ch, int door)
+static bool scan(CHAR_DATA *ch, int door, bool quiet)
 {
         char buf[MAX_STRING_LENGTH];
         int distance, visibility, sky_penalty;
@@ -238,16 +231,14 @@ void scan(CHAR_DATA *ch, int door)
 
                 if ((pexit = ch->in_room->exit[door]) != NULL && pexit->to_room != NULL && pexit->to_room != was_in_room)
                 {
-                        if (IS_SET(pexit->exit_info, EX_SECRET) && !is_affected(ch, gsn_clairvoyance))
-                                break;
-
-                        /* Can't scan through walls --Owl 27/8/22 */
-                        if (IS_SET(pexit->exit_info, EX_WALL) && !is_affected(ch, gsn_clairvoyance))
+                        if (!scan_through_exit(ch, ch->in_room, door))
                                 break;
 
                         if (IS_SET(pexit->exit_info, EX_CLOSED) && !is_affected(ch, gsn_clairvoyance))
                         {
-                                char door_name[80];
+                                char door_name[MAX_INPUT_LENGTH];
+                                if (!can_observe_location(ch, was_in_room) || !can_observe_room(ch))
+                                        break;
                                 one_argument(pexit->keyword, door_name);
                                 if (door_name[0] == '\0')
                                         strcat(door_name, "door");
@@ -324,14 +315,14 @@ void scan(CHAR_DATA *ch, int door)
 
         ch->in_room = was_in_room;
 
-        if (!found)
+        if (!found && !quiet)
         {
                 sprintf(buf, "{cYou can't see anything %s.{x\n\r",
                         dir_desc[door]);
                 send_to_char(buf, ch);
         }
 
-        return;
+        return found;
 }
 
 /* Modified 23/10/99 to reduce branches and include mapping funcs - Tavolir */
@@ -436,7 +427,7 @@ void move_char_reason(CHAR_DATA *ch, int door, TRAVEL_REASON reason)
         }
 
         if (IS_SET(pexit->exit_info, EX_WALL)
-        &&  !IS_AFFECTED(ch->mount ? ch->mount : ch, AFF_FLYING))
+        &&  !can_fly_over_wall(ch))
         {
                 act("You cannot proceed, as a $d blocks your way.",
                     ch, NULL, pexit->keyword, TO_CHAR);
