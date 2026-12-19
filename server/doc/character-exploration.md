@@ -1,0 +1,146 @@
+# Character saves and exploration
+
+DD4 keeps the character's identity in the pfile. The character can change
+names or use a different client without having to discover the world again.
+This release provides storage only. Walking doesn't record visits yet.
+No player map is uploaded, replaced or sent to the client.
+
+## What happens when you play
+
+An existing character gets a random 128-bit ID on the first successful
+save after entering the game. Look for a single `*CharId` line under
+`#PLAYER`. The ID is an internal identifier. Keep it private. A new player
+can accumulate knowledge in memory at level one. Nothing persists until
+they're eligible to save at level two. NPCs don't get IDs.
+
+Before the password check DD4 reads the ordinary character data. It waits
+until the character enters the game to open their history. A reconnect
+returns to the same in-memory character. Its discoveries can be newer than
+the disk copy. Never copy an ID to make a second character. DD4 blocks
+map access for a duplicate that logs in while the original is present.
+Offline copies still need to be checked by the administrator.
+
+If the ID starts with `a7`, look in `player/exploration/a7/`. The full ID
+followed by `.map` is the current snapshot. Its predecessor ends in
+`.map.bak`. Empty histories cost no file. The game creates the private
+directories on demand. Give the game user write access under `player/`.
+Use a local Linux filesystem with hard links, atomic rename and file and
+directory sync. Run one writer for each player tree.
+
+## What DD4 remembers
+
+A room is identified by the area key, vnum and generation in the approved
+layout. Redrawing it doesn't lose discoveries. A missing drawing, an
+excluded room or a new generation leaves old records dormant. Keep the
+original generations and retirement history available for reconciliation
+when room identities change.
+
+Four independent bits record visits, observations, accepted imports and
+starter knowledge. Imported knowledge alone conveys no visit credit.
+An exit is a separate directed fact. Both endpoints have to be known.
+The game checks the destination against the current stable exit before
+returning a match. Reverses aren't implied. Shuffling exits are excluded.
+Callers still have to decide what the character can see or learn. A
+recorded connection doesn't grant passage or reveal a currently hidden
+exit.
+
+Repeated discoveries don't advance the revision. A change schedules a
+checkpoint after 60 seconds. Each second the game processes up to one
+due character. An ordinary save also writes pending changes. A successful
+pfile save must establish the ID before any map can be published.
+A hard stop can lose changes since the last successful save.
+
+## Recovering after a failed save
+
+DD4 stages the character and vault together in the character's letter
+directory. It finishes both files, syncs them and keeps the previous
+versions as `.bak` and `.vault.bak`. A durable `.pending` marker authorises
+publishing the staged files. If the game stops between the two renames,
+the next load or save finishes the pair before using it. A `.next` file
+without the marker never becomes active on its own. Leave these files
+together. Don't compress individual files while the game is running.
+
+A failed character save reports the problem. Check permissions, free space
+and the logs. If the game can't finish a pending pair, resolve the storage
+issue and retry using the same server version. If a file is incomplete
+or a vault has no character, restore a consistent pair in an isolated copy
+first. DD4 never automatically logs someone in using a backup password.
+A character and a vault may each be gzip compressed. Keep only one active
+form of each file. A compressed and uncompressed copy at once is ambiguous.
+
+Map saves use a separate staged write, sync, byte comparison and atomic
+rename. A missing or checksum-damaged snapshot with a valid backup
+recovers that backup. The next save repairs the active file without
+replacing the good backup with damaged bytes. Incompatible versions,
+foreign owners or worlds, invalid structures and unreadable files are
+preserved for investigation. When recovery isn't possible, ordinary play
+continues with exploration disabled for that session. Check the server
+log before restoring anything.
+
+## Administrator checklist
+
+1. **Back up the whole player tree.** Use a consistent filesystem snapshot
+   or a stopped game. Include all letter directories, vaults, tables,
+   pending files, the exploration tree and its backups. Make a private
+   test extraction and verify it before release. Check the actual scheduled
+   player archive includes these files. The pre-deployment archive covers
+   the game software and published data. It doesn't contain player files.
+   Keep player backup retention independent of release backup rotation.
+2. **Rename a character offline.** Finish any pending save first. Move the
+   pfile, vault and their backups to the new letter directory using the
+   new capitalised name. Update the pfile's `Nm` line. Keep the same
+   `*CharId`. Leave the exploration files in place. Review any other
+   gameplay records keyed by name separately.
+3. **Delete and recreate.** A confirmed in-game deletion removes the
+   pfile, vault and local pair backups. The map files get a `.retired`
+   suffix. A replacement gets a fresh ID. Retired files are private
+   recovery copies. Review them under the player backup retention policy.
+4. **Restore the original character.** Stop writes, preserve current files
+   and verify which character owns the name. Recover the matching pfile and
+   vault from one backup. Check the ID against the original. Keep any
+   newer verified history belonging to that ID. To recover retired
+   snapshots remove only the final `.retired` suffix after checking the
+   active names are free. If a replacement already exists, resolve its
+   name and identity separately. Don't combine the characters.
+5. **Roll back the executable.** First finish pending saves, back up the
+   whole player tree and record the identities privately. Older DD4 builds
+   read `*CharId` as a comment and discard it on their next save. They
+   leave the exploration files alone. During a rollback keep track of
+   renames, creations and deletions. Before returning to this build, with
+   the game stopped, restore only the single missing `*CharId` line under
+   `#PLAYER` from a verified backup of the same character. Preserve the
+   newer pfile contents and vault. Never infer ownership from a name alone.
+   If the identity is uncertain or a different ID is present, preserve
+   both histories for review. Rehearse this in a private copy first.
+
+## Snapshot format and tests
+
+Version 1 starts with the eight bytes `DD4EXP 00 01` (the last two are
+binary), a 32-bit world ID, 32 ASCII hex characters for the owner, a
+64-bit discovery revision and two 32-bit counts for rooms and areas.
+The default `DD4_WORLD_ID` is 1. Assign distinct, stable build-time IDs to
+independent worlds before collecting discoveries. A test clone must always
+use a separate player directory.
+
+Each sorted area has a byte-length key and a 32-bit room count. Each room
+has two 32-bit values for vnum and generation, a byte for knowledge flags
+and a byte for known directions. Each set direction bit has a 32-bit
+destination index into this snapshot's own room table, in direction order.
+Integers are big-endian. A SHA-256 digest covers everything preceding it.
+The loader bounds the file and accepts up to 65,536 unique records. Client
+data never goes directly into this format.
+
+Run these checks on Linux from the repository root. Supply the five
+private layouts. The optional second directory contains the full set of
+temporary Builder exports for the maximum-size exercise.
+
+```sh
+make -C server/src -B
+python3 server/tests/exploration.py /private/pilots
+python3 server/tests/exploration.py /private/pilots /private/all
+```
+
+The tests boot disposable worlds, simulate interrupted writes and compare
+saved identities, items and connections across new processes. They also
+report local elapsed save times. Treat the timings as comparisons on the
+machine running the test.

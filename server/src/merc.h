@@ -3242,6 +3242,9 @@ extern bool MOBtrigger;
 struct pc_data
 {
         PC_DATA *next;
+        char char_id[33]; /* Permanent identity, independent of the login name. */
+        bool entered_world, id_saved, map_blocked;
+        struct exploration *history;
         char *pwd;
         char *bamfin;
         char *bamfout;
@@ -6317,7 +6320,7 @@ bool mprog_move_trigger args((CHAR_DATA * ch, int door));
 void mprog_speech_trigger args((char *txt, CHAR_DATA *mob));
 
 /* save.c */
-void save_char_obj args((CHAR_DATA * ch));
+bool save_char_obj args((CHAR_DATA * ch));
 bool load_char_obj args((DESCRIPTOR_DATA * d, char *name));
 void save_fame_table();
 void load_fame_table();

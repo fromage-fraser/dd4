@@ -24,18 +24,19 @@
 #include <sys/types.h>
 #endif
 #include <ctype.h>
+#include <errno.h>
+#include <stdlib.h>
+#include <sys/stat.h>
 #include <stdio.h>
 #include <string.h>
 #include <time.h>
 #include "merc.h"
+#include "exploration.h"
+#include "save_files.h"
 #include "sound.h"
 
 #if !defined(macintosh)
 extern  int     _filbuf         args((FILE *));
-#endif
-
-#if defined(ultrix) || defined(sequent) || defined (SunOS) || defined (linux)
-void    system          args((char *string));
 #endif
 
 /*
@@ -107,74 +108,52 @@ static bool build_player_path(char *path, size_t path_size,
         return TRUE;
 }
 
-/*
- * Save a character and inventory.
- * Would be cool to save NPC's too for quest purposes,
- * some of the infrastructure is provided.
- */
-void save_char_obj (CHAR_DATA *ch)
+static void write_player_file(FILE *fp, CHAR_DATA *ch, bool vault)
 {
-        FILE *fp;
-        FILE *vp;
-        char  buf           [ MAX_STRING_LENGTH ];
-        char  strsave       [ MAX_INPUT_LENGTH  ];
-        char  strvaultsave  [ MAX_INPUT_LENGTH  ];
-
-        if (IS_NPC(ch) || ch->level < 2)
-                return;
-
-        if (ch->desc && ch->desc->original)
-                ch = ch->desc->original;
-
-        if (!build_player_path(strsave, sizeof(strsave), ch->name, "")
-        ||  !build_player_path(strvaultsave, sizeof(strvaultsave), ch->name, ".vault"))
+        if (vault)
         {
-                bug("Save_char_obj: unsafe or overlong player name.", 0);
-                return;
-        }
-
-        ch->save_time = current_time;
-        fclose(fpReserve);
-
-        if (!(fp = fopen(strsave, "w")))
-        {
-                sprintf(buf, "Save_char_obj: fopen %s: ", ch->name);
-                bug(buf, 0);
-                perror(strsave);
+                if (ch->pcdata->vault)
+                        fwrite_obj(ch, ch->pcdata->vault, fp, 0, TRUE);
         }
         else
         {
                 fwrite_char(ch, fp);
-
                 if (ch->carrying)
                         fwrite_obj(ch, ch->carrying, fp, 0, FALSE);
-
-                fprintf(fp, "#END\n");
-                fclose(fp);
         }
-
-        /* For vault file - Owl 23/2/22 */
-
-        if (!(vp = fopen(strvaultsave, "w")))
-        {
-                sprintf(buf, "Save_char_obj: fopen %s.vault: ", ch->name);
-                bug(buf, 0);
-                perror(strvaultsave);
-        }
-        else
-        {
-                if (ch->pcdata->vault)
-                {
-                        fwrite_obj(ch, ch->pcdata->vault, vp, 0, TRUE);
-                }
-
-                fprintf(vp, "#END\n");
-                fclose(vp);
-        }
-
-        fpReserve = fopen(NULL_FILE, "r");
+        fprintf(fp, "#END\n");
 }
 
+bool save_char_obj(CHAR_DATA *ch)
+{
+        char path[MAX_INPUT_LENGTH];
+        if (ch->desc && ch->desc->original)
+                ch = ch->desc->original;
+
+        /* A socket can drop while the password prompt is still on screen. */
+        if (IS_NPC(ch) || ch->level < 2 || !ch->pcdata || !ch->pcdata->entered_world)
+                return FALSE;
+        if (!build_player_path(path, sizeof path, ch->name, ""))
+                return FALSE;
+
+        time_t previous = ch->save_time;
+        ch->save_time = current_time;
+        exploration_prepare_id(ch->pcdata);
+        if (fpReserve)
+                fclose(fpReserve);
+        bool saved = store_player(path, ch, write_player_file);
+        fpReserve = fopen(NULL_FILE, "r");
+        if (!saved)
+        {
+                ch->save_time = previous;
+                log_stringf("Unable to complete player and vault save for %s.", ch->name);
+                return FALSE;
+        }
+        ch->pcdata->id_saved = *ch->pcdata->char_id != '\0';
+        if (!exploration_save(ch))
+                send_to_char("Your character was saved, but your latest map changes couldn't be saved.\n\r", ch);
+        return TRUE;
+}
 
 /*
  * Write the char.
@@ -238,6 +217,8 @@ void fwrite_char (CHAR_DATA *ch, FILE *fp)
         }
 
         fprintf(fp, "#PLAYER\n");
+        if (*ch->pcdata->char_id)
+                fprintf(fp, "*CharId     %s\n", ch->pcdata->char_id);
         fwrite_drained_condition(ch, fp);
         fprintf(fp, "Nm          %s~\n", ch->name);
         fprintf(fp, "ShtDsc      %s~\n", ch->short_descr);
@@ -629,18 +610,57 @@ void fwrite_obj (CHAR_DATA *ch, OBJ_DATA *obj, FILE *fp, int iNest, bool vault)
 }
 
 
-/*
- * Load a char and inventory into a new ch structure.
- */
+/* Never let an unreadable save, a stale compressed copy or an orphaned
+ * vault turn into a new character with the same name. */
+static bool ready_file(const char *path, const char *gz, bool *exists)
+{
+        struct stat st;
+        if (lstat(gz, &st) == 0)
+        {
+                char command[MAX_STRING_LENGTH];
+                if (!S_ISREG(st.st_mode) || lstat(path, &st) == 0 || errno != ENOENT)
+                        return FALSE;
+                int n = snprintf(command, sizeof command, "gzip -dq -- %s", gz);
+                if (n < 0 || (size_t)n >= sizeof command || system(command) != 0)
+                        return FALSE;
+        }
+        else if (errno != ENOENT)
+                return FALSE;
+        *exists = lstat(path, &st) == 0;
+        if (!*exists)
+                return errno == ENOENT;
+        if (!S_ISREG(st.st_mode) || st.st_size < 4)
+                return FALSE;
+
+        /* Catch incomplete legacy writes before invoking the text parser.
+         * A backup may be older than the password, so never log in from it. */
+        FILE *fp = fopen(path, "rb");
+        if (!fp)
+                return FALSE;
+        off_t pos = st.st_size;
+        int c;
+        do
+        {
+                if (!pos || fseeko(fp, --pos, SEEK_SET) != 0)
+                {
+                        fclose(fp);
+                        return FALSE;
+                }
+                c = fgetc(fp);
+        } while (isspace(c));
+        char tail[4];
+        bool ok = pos >= 3 && fseeko(fp, pos-3, SEEK_SET) == 0
+               && fread(tail, 1, 4, fp) == 4 && tail[0] == '#'
+               && UPPER(tail[1]) == 'E' && UPPER(tail[2]) == 'N' && UPPER(tail[3]) == 'D';
+        return fclose(fp) == 0 && ok;
+}
+
 bool load_char_obj (DESCRIPTOR_DATA *d, char *name)
 {
         FILE      *fp;
         FILE      *vp;
         static PC_DATA    pcdata_zero;
         CHAR_DATA *ch;
-#if !defined(MSDOS)
-        char       buf          [ MAX_STRING_LENGTH ];
-#endif
         char       strsave         [ MAX_INPUT_LENGTH ];
         char       strsave_gz      [ MAX_INPUT_LENGTH ];
         char       strvaultsave    [ MAX_INPUT_LENGTH ];
@@ -654,6 +674,16 @@ bool load_char_obj (DESCRIPTOR_DATA *d, char *name)
         ||  !build_player_path(strvaultsave_gz, sizeof(strvaultsave_gz), name, ".vault.gz"))
         {
                 bug("Load_char_obj: unsafe or overlong player name.", 0);
+                return FALSE;
+        }
+
+        bool player_exists, vault_exists;
+        if (!finish_player_save(strsave)
+            || !ready_file(strsave, strsave_gz, &player_exists)
+            || !ready_file(strvaultsave, strvaultsave_gz, &vault_exists)
+            || (vault_exists && !player_exists))
+        {
+                log_stringf("Unable to open or recover the player files for %s.", name);
                 return FALSE;
         }
 
@@ -763,24 +793,8 @@ bool load_char_obj (DESCRIPTOR_DATA *d, char *name)
                         ch->pcdata->recall_points[next] = -1;
 
         found = FALSE;
-        fclose(fpReserve);
-
-        /* Decompress the ordinary player file if a .gz copy exists. */
-#if !defined(macintosh) && !defined(MSDOS)
-        if ((fp = fopen(strsave_gz, "r")))
-        {
-                int written;
-
-                fclose(fp);
-                written = snprintf(buf, sizeof(buf),
-                                   "gzip -dfq -- %s", strsave_gz);
-
-                if (written < 0 || (size_t)written >= sizeof(buf))
-                        bug("Load_char_obj: gzip command too long.", 0);
-                else
-                        system(buf);
-        }
-#endif
+        if (fpReserve)
+                fclose(fpReserve);
 
         if ((fp = fopen(strsave, "r")))
         {
@@ -827,23 +841,8 @@ bool load_char_obj (DESCRIPTOR_DATA *d, char *name)
 
                 fclose(fp);
         }
-
-        /* Decompress the vault file if a .vault.gz copy exists. */
-#if !defined(macintosh) && !defined(MSDOS)
-        if ((vp = fopen(strvaultsave_gz, "r")))
-        {
-                int written;
-
-                fclose(vp);
-                written = snprintf(buf, sizeof(buf),
-                                   "gzip -dfq -- %s", strvaultsave_gz);
-
-                if (written < 0 || (size_t)written >= sizeof(buf))
-                        bug("Load_char_obj: vault gzip command too long.", 0);
-                else
-                        system(buf);
-        }
-#endif
+        else if (player_exists || errno != ENOENT)
+                goto fail;
 
         if ((vp = fopen(strvaultsave, "r")))
         {
@@ -888,6 +887,8 @@ bool load_char_obj (DESCRIPTOR_DATA *d, char *name)
 
                 fclose(vp);
         }
+        else if (vault_exists || errno != ENOENT)
+                goto fail;
 
         if (ch->sub_class == SUB_CLASS_VAMPIRE)
         {
@@ -900,6 +901,14 @@ bool load_char_obj (DESCRIPTOR_DATA *d, char *name)
         update_drained_condition(ch, current_time, TRUE);
         fpReserve = fopen(NULL_FILE, "r");
         return found;
+
+fail:
+        fpReserve = fopen(NULL_FILE, "r");
+        log_stringf("Cannot read player or vault for %s.", name);
+        ch->pcdata->has_quit = TRUE;
+        free_char(ch);
+        d->character = NULL;
+        return FALSE;
 }
 
 
@@ -937,7 +946,10 @@ void fread_char(CHAR_DATA *ch, FILE *fp)
                 {
                     case '*':
                         fMatch = TRUE;
-                        fread_to_eol(fp);
+                        if (!str_cmp(word, "*CharId"))
+                                exploration_read_id(ch->pcdata, fp);
+                        else
+                                fread_to_eol(fp);
                         break;
 
                     case 'A':
