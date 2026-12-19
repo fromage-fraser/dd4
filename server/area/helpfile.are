@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Added server support for loading area maps. Player mapping is unchanged.
 - Mudlet now recognises login, game and page prompts without double triggers.
 - Mudlet now checks for DD GUI updates when you connect.
 - Fixed the Discord invite sent to MUD directories and clients.
