@@ -52,6 +52,7 @@
 #include <time.h>
 #include <execinfo.h>
 #include "merc.h"
+#include "exploration.h"
 #include "sound.h"
 #include "protocol.h"
 #include "webgate.h"
@@ -2764,6 +2765,8 @@ void nanny(DESCRIPTOR_DATA *d, char *argument)
                 break;
 
         case CON_READ_MOTD:
+                /* A reconnect keeps the existing character and its unsaved history. */
+                exploration_start(ch);
                 ch->next = char_list;
                 char_list = ch;
                 d->connected = CON_PLAYING;

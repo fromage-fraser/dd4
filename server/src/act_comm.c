@@ -30,6 +30,8 @@
 #include <string.h>
 #include <time.h>
 #include "merc.h"
+#include "exploration.h"
+#include "save_files.h"
 #include "sound.h"
 
 /*
@@ -42,7 +44,7 @@ void talk_channel args((CHAR_DATA * ch, char *argument, int channel, const char 
 
 static CHAR_DATA *comm_identity(CHAR_DATA *ch);
 static CHAR_DATA *comm_body(CHAR_DATA *ch);
-static bool quit_char(CHAR_DATA *ch);
+static bool quit_char(CHAR_DATA *ch, char *deleting_id);
 static void deliver_tell(CHAR_DATA *ch, CHAR_DATA *speaker,
                          CHAR_DATA *victim, CHAR_DATA *body,
                          char *argument, bool show_afk);
@@ -1466,7 +1468,7 @@ void do_delet(CHAR_DATA *ch, char *argument)
 void do_delete(CHAR_DATA *ch, char *argument)
 {
         char strsave[MAX_INPUT_LENGTH];
-        char vault[sizeof(strsave) + sizeof(".vault")];
+        char id[33];
 
         if (IS_NPC(ch))
         {
@@ -1497,14 +1499,13 @@ void do_delete(CHAR_DATA *ch, char *argument)
                                 return;
                         }
 
-                        snprintf(vault, sizeof(vault), "%s.vault", strsave);
-                        if (!quit_char(ch))
+                        if (!quit_char(ch, id))
                                 return;
 
-                        if (unlink(vault) != 0 && errno != ENOENT)
-                                perror(vault);
-                        if (unlink(strsave) != 0)
-                                perror(strsave);
+                        if (retire_player_file(strsave))
+                                exploration_retire(id);
+                        else
+                                log_stringf("Unable to remove player files at %s.", strsave);
                         return;
                 }
         }
@@ -1535,11 +1536,11 @@ void do_qui(CHAR_DATA *ch, char *argument)
 
 void do_quit(CHAR_DATA *ch, char *argument)
 {
-        quit_char(ch);
+        quit_char(ch, NULL);
 }
 
 /* Report logout success without accessing the character after extraction. */
-static bool quit_char(CHAR_DATA *ch)
+static bool quit_char(CHAR_DATA *ch, char *deleting_id)
 {
         DESCRIPTOR_DATA *d;
         char buf[MAX_STRING_LENGTH];
@@ -1623,6 +1624,14 @@ static bool quit_char(CHAR_DATA *ch)
         if (ch->mount)
                 do_dismount(ch, "");
 
+        if (ch->level >= 2 && !save_char_obj(ch))
+        {
+                send_to_char("Your character couldn't be saved. Please try quitting again.\n\r", ch);
+                return FALSE;
+        }
+        if (deleting_id)
+                strcpy(deleting_id, ch->pcdata->map_blocked ? "" : ch->pcdata->char_id);
+
         send_to_char("You bid farewell to the Dragons Domain.\n\r", ch);
         send_to_char("{RDon't worry though, they'll be here, plotting their revenge...\n\r\n\r{x", ch);
 
@@ -1638,9 +1647,6 @@ static bool quit_char(CHAR_DATA *ch)
 
         sprintf(log_buf, "%s has quit.", ch->name);
         log_string(log_buf);
-
-        /* after extract_char the ch is no longer valid! */
-        save_char_obj(ch);
 
         /* Free note that might be there somehow */
         if (ch->pcdata->in_progress)
@@ -1672,8 +1678,10 @@ void do_save(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        save_char_obj(ch);
-        send_to_char("Ok.\n\r", ch);
+        if (save_char_obj(ch))
+                send_to_char("Ok.\n\r", ch);
+        else
+                send_to_char("Your character couldn't be saved. Please try again.\n\r", ch);
         return;
 }
 

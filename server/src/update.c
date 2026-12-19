@@ -29,6 +29,7 @@
 #include <time.h>
 #include <limits.h>
 #include "merc.h"
+#include "exploration.h"
 #include "webgate.h"
 #include "sound.h"
 /*
@@ -3813,6 +3814,7 @@ void update_handler()
         if (quest_update_time != current_time)
         {
                 quest_update_time = current_time;
+                exploration_tick();
                 quest_update();
         }
 

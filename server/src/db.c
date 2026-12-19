@@ -30,6 +30,7 @@
 #include <time.h>
 #include <stdarg.h>
 #include "merc.h"
+#include "exploration.h"
 #include "sound.h"
 #include "layout.h"
 
@@ -5374,6 +5375,7 @@ void free_char(CHAR_DATA *ch)
                 free_string(ch->pcdata->bamfin);
                 free_string(ch->pcdata->bamfout);
                 free_string(ch->pcdata->title);
+                exploration_free(ch->pcdata);
                 ch->pcdata->next = pcdata_free;
                 pcdata_free = ch->pcdata;
         }
