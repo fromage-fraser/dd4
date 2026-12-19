@@ -7,4 +7,5 @@ void map_pulse(void);
 void map_request(DESCRIPTOR_DATA *d, const char *message);
 void map_disconnect(protocol_t *p);
 void map_invalidate(CHAR_DATA *ch);
-void map_changed(CHAR_DATA *ch, AREA_DATA *area);
+void map_changed(CHAR_DATA *ch, const ROOM_INDEX_DATA *room, int direction);
+void map_redraw(ROOM_INDEX_DATA *room, int previous_generation);

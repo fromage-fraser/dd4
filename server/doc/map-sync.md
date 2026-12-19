@@ -124,8 +124,93 @@ Temporary hints, current obstacles and live costs don't become history.
 The server sends at most one frame per client per pulse and shares eight
 slots in rotation. Each frame fits 3,072 bytes including Telnet framing.
 A snapshot has up to 128 pages and a directory up to 512 areas. If a row
-can't fit, DD4 refuses the copy. A character who learns more about an area
-during a transfer gets a fresh copy after acknowledging the first.
+can't fit, DD4 refuses the copy. With plain DDMap 1, a discovery during
+an area transfer triggers a fresh copy after acknowledgement.
+
+## Keeping each area up to date
+
+Clients that can stage and save changes should advertise **both**
+`DDMap 1` and `DDMap.Delta 1`. For example, send
+`Core.Supports.Add ["DDMap 1","DDMap.Delta 1"]`. Adding or removing
+the extension starts a fresh session. The first copy of an area still
+uses Begin, Page and End. Without the extension, DD4 keeps the original
+snapshot behaviour and sends no Delta or repeat.
+
+Once you've saved a copy and acknowledged it, remember its ID for that
+world, character, session and area. A change fits in **one** frame.
+
+```text
+DDMap.Delta {"session":"...","id":"...","area":"midgaard","base":"...","layout":"2","revision":"4","data":"[\"e\",3005,\"n\",3001,1,\"\"]\n","checksum":...}
+```
+
+Here the character has learnt the way back from Temple Square. The row
+adds only the northward link. Walking that way again usually needs no
+map traffic. You still get the ordinary live room information.
+
+1. Check the session and area. The `base` must match the last stored ID for
+   that area. The new `id` must be fresh. The layout and discovery revisions
+   may stay the same or increase. A jump in discovery revision is normal.
+   Other areas and even a blind visit advance that counter.
+2. Verify Adler-32 over the ASCII header
+   `session|id|area|base|layout|revision`, one LF and the decoded row
+   bytes, including their final LF. The header order differs from Begin.
+3. Work on a staged layer. A complete `r` or `e` row adds or replaces its
+   entry. A room uses its vnum and generation. A direction uses its
+   source and direction letter. `["d",3001,"s"]` removes that direction.
+   `["x",3005,1]` removes generation 1 of room 3005. Reject unknown
+   removals, duplicate edits, generation conflicts and dangling links.
+   Resolve removals of links before rooms and additions of rooms before
+   links, regardless of wire order.
+4. A crossing can update two areas. Hold the outgoing direction until the
+   far room is confirmed in this session with the right generation.
+   Recheck both ends when either area changes or becomes unavailable.
+   Keep uncertain routes out of automatic walking.
+5. Save the whole staged result before replacing the active layer. Send
+   `DDMap.Ack` with the new ID only after success. If the same End or Delta
+   arrives again, acknowledge the identical bytes without applying them
+   twice. Reject different data that reuses an ID.
+
+### Recovering a gap
+
+On missing data, a wrong base, a bad checksum or a failed save, retain the
+last good copy. Suspend routing through the area and send
+`DDMap.Repair {"session":"...","id":"..."}` once. Use the active transfer
+ID or the area's last confirmed ID. DD4 checks ownership and sends a
+fresh permitted copy of just that area. If that also fails, stop and use
+Get when ready to try again. Plain DDMap 1 clients can use Cancel and Get.
+A withdrawn, previously confirmed layer can be named by `area` on
+Unavailable for extension clients. Unknown requests disclose no area.
+
+A missed Ack gets one identical End or Delta after twelve writable turns
+(about three seconds at normal load). The repeat doesn't extend the
+45-second timeout. If a new area needs its first copy, DD4 can cancel a
+background transfer and return to it afterwards. Keep the last complete
+copy when discarding staging. Repeated List requests are limited to once
+per second. A running full copy already satisfies a Get for that area.
+
+A reconnect or reboot starts a new session. Fetch a fresh copy of the
+current area and use List and Get for others. An authenticated full copy
+in a new session can have an older revision after a server backup was
+restored. Preserve the displaced copy separately and accept the verified
+replacement. Never use a Delta to roll back history or upload discoveries.
+
+### Keeping movement fast
+
+Movement records the source and the observed destination independently.
+DD4 queues at most 32 changed rooms per area and coalesces all six ways
+from a source. Too many changes or a Delta over 3,072 bytes falls back
+to one area copy. The directory checks the sorted history lazily and
+caches availability. Only one transfer owns page data per connection.
+The server keeps a byte of visibility bits per room in each confirmed
+drawing. Receipts and queues disappear with the session.
+
+Live output and prompts go first. Map work shares a two-millisecond
+target per game pulse across clients. Capture and encoding can pause
+between rooms. DD4 seals the permitted room and direction masks before
+paging and queues later discoveries separately. Layouts still load at
+boot. The server-side redraw hook exercises corrections against a fixed
+room roster. There is no live drawing editor or client command to change
+the world.
 
 ## Reproducing the checks
 
@@ -143,4 +228,8 @@ lua5.1 server/tests/map_receiver.lua /tmp/dd4-test-frames/*.txt
 The Lua check needs Mudlet's `yajl` library. Its input is synthetic. The
 socket fixture uses the game's output path with a test writer. It includes
 the public starter copy, a mid-transfer discovery and retry tests.
+Keep updates.txt and oracle.txt together. Python and Lua compare each
+accepted change with an independently requested full snapshot. The
+optional rollback.txt fixture contains two synthetic logins for the same
+saved identity, first at revision 3 and then at revision 1.
 Keep captures outside Git. No real pfiles or drawn maps belong in a PR.

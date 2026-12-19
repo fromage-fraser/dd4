@@ -6,34 +6,64 @@
 #include <unistd.h>
 #include <openssl/evp.h>
 #include "exploration.h"
+#include "layout.h"
 #include "map_snapshot.h"
 
 #define REQUEST_MAX 192
 #define FRAME_BUDGET 8
 #define TIMEOUT 45
 
+#define PREP_US 2000
+#define RETRY_PULSES (3 * PULSE_PER_SECOND)
+
+typedef struct
+{
+        AREA_DATA *area;
+        MAP_VIEW confirmed;
+        MAP_WORK pending;
+        bool uncertain, repairing;
+} TRACK;
+
 typedef enum { IDLE, LIST, GET, UNAVAILABLE } REQUEST;
 typedef struct map_session
 {
         CHAR_DATA *owner;
         char id[33], cache[33], world[33], expired[33];
-        bool test, temporary, ready, invalid, dirty, waiting;
+        bool test, temporary, ready, invalid, revoked, dirty, waiting;
+        bool incremental, repeated, pending, obsolete, failed;
         MAP_DIRECTORY directory;
         MAP_SNAPSHOT *active;
-        unsigned next;
-        time_t deadline;
+        TRACK *areas[MAP_MAX_AREAS], *sending;
+        AREA_DATA *introduced[MAP_MAX_AREAS], *withdrawn;
+        unsigned next, cursor, waited;
+        time_t deadline, next_list;
         AREA_DATA *last, *arrival, *refresh;
         REQUEST request;
         AREA_DATA *requested;
 } SESSION;
+
+static void discard(SESSION *s)
+{
+        free(s->directory.items);
+        s->directory = (MAP_DIRECTORY){0};
+        map_release(s->active);
+        s->active = NULL;
+        s->sending = NULL;
+        for (unsigned i = 0; i < MAP_MAX_AREAS; ++i)
+                if (s->areas[i])
+                {
+                        free(s->areas[i]->confirmed.mask);
+                        free(s->areas[i]);
+                        s->areas[i] = NULL;
+                }
+}
 
 void map_disconnect(protocol_t *p)
 {
         SESSION *s = p->maps;
         if (s)
         {
-                free(s->directory.items);
-                map_release(s->active);
+                discard(s);
                 free(s);
                 p->maps = NULL;
         }
@@ -52,13 +82,98 @@ void map_invalidate(CHAR_DATA *ch)
                 s->invalid = TRUE;
 }
 
-/* Discovery only marks a pending copy for refresh. Never walk a layout
- * or call the socket code from a movement or observation hook. */
-void map_changed(CHAR_DATA *ch, AREA_DATA *area)
+/* A room and all its outgoing directions share one queue entry. */
+static void remember(MAP_WORK *work, const ROOM_INDEX_DATA *room, int previous)
+{
+        if (work->full)
+                return;
+        for (unsigned i = 0; i < work->count; ++i)
+                if (work->items[i].vnum == room->vnum)
+                {
+                        if (!work->items[i].previous)
+                                work->items[i].previous = previous;
+                        return;
+                }
+        if (work->count == MAP_MAX_CHANGES)
+                work->full = TRUE;
+        else
+                work->items[work->count++] = (MAP_CHANGE){room->vnum, previous};
+}
+
+void map_changed(CHAR_DATA *ch, const ROOM_INDEX_DATA *room, int direction)
 {
         SESSION *s = session_of(ch);
-        if (s && s->active && s->active->area == area)
-                s->dirty = TRUE;
+        if (!s || !s->ready || s->invalid || s->owner != ch)
+                return;
+        AREA_DATA *area = room->area;
+        unsigned slot = area->layout_slot;
+        if (slot >= MAP_MAX_AREAS)
+                return;
+        /* A direction can't make a new area visible in the directory. */
+        if (direction < 0)
+                s->directory.known[slot] = 1;
+        /* A second move can leave this area before the first writable
+         * pulse. Keep its name in the work queue even without a receipt. */
+        if (s->incremental && !s->areas[slot])
+        {
+                s->introduced[slot] = area;
+                s->pending = TRUE;
+        }
+        if (s->active && s->active->area == area)
+        {
+                if (!s->active->frozen)
+                {
+                        remember(&s->active->changes, room, 0);
+                        return;
+                }
+                if (!s->incremental)
+                        s->dirty = TRUE;
+        }
+        TRACK *t = s->areas[slot];
+        if (t)
+        {
+                if (t->uncertain && s->sending != t)
+                        t->pending.full = TRUE;
+                else
+                        remember(&t->pending, room, 0);
+                s->pending = TRUE;
+        }
+}
+
+/* Server-side drawing corrections only. The indexed room roster stays
+ * fixed until reboot. An identity change can also remove incoming ways
+ * from other drawings. Leave those checks to the background worker. */
+void map_redraw(ROOM_INDEX_DATA *room, int previous_generation)
+{
+        const MAP_ROOM *r = room_layout(room);
+        bool identity_changed = !r || r->exclusion || previous_generation != r->generation;
+        for (DESCRIPTOR_DATA *d = descriptor_list; d; d = d->next)
+        {
+                SESSION *s = d->pProtocol ? d->pProtocol->maps : NULL;
+                if (!s || s->invalid)
+                        continue;
+                unsigned slot = room->area->layout_slot;
+                if (slot < MAP_MAX_AREAS)
+                        s->directory.known[slot] = 0;
+                if (s->active && (!s->active->area || s->active->area == room->area || identity_changed))
+                        s->obsolete = TRUE;
+                for (unsigned i = 0; i < MAP_MAX_AREAS; ++i)
+                {
+                        TRACK *t = s->areas[i];
+                        if (!t || (t->area != room->area && !identity_changed))
+                                continue;
+                        if (t->area == room->area)
+                        {
+                                if (!r || previous_generation <= 0)
+                                        t->pending.full = TRUE;
+                                else
+                                        remember(&t->pending, room, previous_generation);
+                        }
+                        if (identity_changed)
+                                t->pending.sweep = TRUE;
+                        s->pending = TRUE;
+                }
+        }
 }
 
 static bool eligible(DESCRIPTOR_DATA *d)
@@ -125,12 +240,48 @@ static bool identity(SESSION *s, CHAR_DATA *ch)
 
 static void finish(SESSION *s, bool accepted)
 {
-        if (accepted && s->dirty)
+        TRACK *t = s->sending;
+        if (accepted && t)
+        {
+                free(t->confirmed.mask);
+                t->confirmed = s->active->view;
+                s->active->view.mask = NULL;
+                t->uncertain = t->repairing = FALSE;
+        }
+        else if (t)
+                t->uncertain = TRUE;
+        else if (accepted && s->dirty)
                 s->refresh = s->active->area;
         map_release(s->active);
         s->active = NULL;
-        s->dirty = s->waiting = FALSE;
-        s->next = 0;
+        s->sending = NULL;
+        s->dirty = s->waiting = s->repeated = s->obsolete = FALSE;
+        s->next = s->waited = 0;
+}
+
+/* A receipt identifies only an area the server already offered. A bad
+ * replacement needs an explicit Get, never an automatic repair loop. */
+static void repair(SESSION *s, const char *id)
+{
+        TRACK *t = NULL;
+        if (s->active && s->sending && !strcmp(id, s->active->id))
+        {
+                t = s->sending;
+                finish(s, FALSE);
+        }
+        else
+                for (unsigned i = 0; i < MAP_MAX_AREAS; ++i)
+                        if (s->areas[i] && !strcmp(id, s->areas[i]->confirmed.id))
+                        {
+                                t = s->areas[i];
+                                break;
+                        }
+        if (t && !t->repairing)
+        {
+                t->repairing = t->pending.full = s->pending = TRUE;
+                if (t == s->sending)
+                        s->obsolete = TRUE;
+        }
 }
 
 /* Requests are small flat JSON objects. Accept either field order and
@@ -199,18 +350,27 @@ void map_request(DESCRIPTOR_DATA *d, const char *message)
                 return;
         if (*id)
         {
+                if (s->incremental && !*handle && n == 12 && !strncmp(message, "DDMap.Repair", n))
+                {
+                        repair(s, id);
+                        return;
+                }
                 if (!s->active || *handle || current_time >= s->deadline || strcmp(id, s->active->id))
                         return;
                 if (n == 12 && !strncmp(message, "DDMap.Cancel", n))
                         finish(s, FALSE);
-                else if (n == 9 && !strncmp(message, "DDMap.Ack", n) && s->waiting)
+                else if (n == 9 && !strncmp(message, "DDMap.Ack", n) && s->waiting && !s->obsolete)
                         finish(s, TRUE);
                 return;
         }
         if (s->request != IDLE)
                 return;
-        if (n == 10 && !strncmp(message, "DDMap.List", n) && !*handle)
+        if (n == 10 && !strncmp(message, "DDMap.List", n) && !*handle
+            && current_time >= s->next_list && (!s->active || s->active->area))
+        {
+                s->next_list = current_time + 1;
                 s->request = LIST;
+        }
         if (n == 9 && !strncmp(message, "DDMap.Get", n))
         {
                 s->request = GET;
@@ -223,6 +383,8 @@ void map_request(DESCRIPTOR_DATA *d, const char *message)
                                         s->requested = s->directory.items[i].area;
                 if (!s->requested)
                         s->request = UNAVAILABLE;
+                else if (s->active && !s->active->delta && s->active->area == s->requested)
+                        s->request = IDLE;
         }
 }
 
@@ -231,8 +393,176 @@ static bool send_frame(DESCRIPTOR_DATA *d, const char *frame, int n)
         return n > 0 && n <= MAP_FRAME_MAX && write_map_frame(d, frame, n);
 }
 
+static bool work_due(const TRACK *t)
+{
+        return t && (t->pending.full || t->pending.sweep || t->pending.count);
+}
+
+static AREA_DATA *background(SESSION *s)
+{
+        if (s->pending)
+        {
+                for (unsigned i = 0; i < MAP_MAX_AREAS; ++i)
+                {
+                        unsigned slot = s->cursor;
+                        s->cursor = (slot + 1) % MAP_MAX_AREAS;
+                        if (s->introduced[slot])
+                                return s->introduced[slot];
+                        if (work_due(s->areas[slot]))
+                                return s->areas[slot]->area;
+                }
+                s->pending = FALSE;
+        }
+        return NULL;
+}
+
+static bool start_transfer(SESSION *s, AREA_DATA *area, bool force)
+{
+        TRACK *t = NULL;
+        if (area && s->incremental)
+        {
+                unsigned i = area->layout_slot;
+                if (i >= MAP_MAX_AREAS)
+                        return FALSE;
+                s->introduced[i] = NULL;
+                t = s->areas[i];
+                if (!t)
+                {
+                        t = calloc(1, sizeof *t);
+                        if (!t)
+                                return FALSE;
+                        s->areas[i] = t;
+                        t->area = area;
+                }
+                if (force || t->uncertain)
+                        t->pending.full = TRUE;
+        }
+        s->active = map_begin(area, t ? &t->confirmed : NULL, t ? &t->pending : NULL);
+        if (t)
+                t->pending = (MAP_WORK){0};
+        if (!s->active)
+        {
+                if (t)
+                        t->uncertain = TRUE;
+                if (t && t->confirmed.mask)
+                        s->withdrawn = t->area;
+                return FALSE;
+        }
+        s->sending = t;
+        s->deadline = current_time + TIMEOUT;
+        return TRUE;
+}
+
+/* Stop queuing old pages before starting the area the player needs.
+ * If its End crossed an Ack in transit, either copy might be on disk. */
+static void interrupt(SESSION *s, bool resume)
+{
+        if (s->next)
+                strcpy(s->expired, s->active->id);
+        if (resume)
+        {
+                if (s->sending)
+                        s->sending->pending.full = s->pending = TRUE;
+                else if (s->active->area)
+                        s->refresh = s->active->area;
+                else if (!s->request)
+                        s->request = LIST;
+        }
+        finish(s, FALSE);
+}
+
+static bool unavailable(SESSION *s, DESCRIPTOR_DATA *d)
+{
+        char frame[MAP_FRAME_MAX + 1];
+        int n;
+        if (s->withdrawn)
+                n = snprintf(frame, sizeof frame, "%sDDMap.Unavailable {\"session\":\"%s\",\"area\":\"%s\"}%s",
+                             iac_sb_gmcp, s->id, s->withdrawn->layout_key, iac_se);
+        else
+                n = snprintf(frame, sizeof frame, "%sDDMap.Unavailable {\"session\":\"%s\"}%s",
+                             iac_sb_gmcp, s->id, iac_se);
+        if (send_frame(d, frame, n))
+        {
+                s->failed = FALSE;
+                s->withdrawn = NULL;
+        }
+        return TRUE;
+}
+
+static bool schedule(SESSION *s, TRACK *current)
+{
+        AREA_DATA *area;
+        bool force = FALSE;
+        if (s->incremental && (s->arrival || work_due(current)))
+        {
+                area = s->arrival ? s->arrival : current->area;
+                if (s->request == GET && s->requested == area)
+                {
+                        s->request = IDLE;
+                        force = TRUE;
+                }
+        }
+        else if (s->request)
+        {
+                area = s->request == LIST ? NULL : s->requested;
+                s->request = IDLE;
+                force = TRUE;
+        }
+        else if (s->refresh || s->arrival)
+                area = s->refresh ? s->refresh : s->arrival;
+        else
+        {
+                area = background(s);
+                if (!area)
+                        return FALSE;
+        }
+        if (area == s->arrival)
+                s->arrival = NULL;
+        if (area == s->refresh)
+                s->refresh = NULL;
+        if (!start_transfer(s, area, force))
+                s->failed = TRUE;
+        return TRUE;
+}
+
+static bool transmit(SESSION *s, DESCRIPTOR_DATA *d)
+{
+        MAP_SNAPSHOT *a = s->active;
+        char frame[MAP_FRAME_MAX + 1];
+        int n;
+        if (a->delta)
+                n = snprintf(frame, sizeof frame, "%sDDMap.Delta {%s,\"data\":\"%s\",\"checksum\":%u}%s",
+                             iac_sb_gmcp, a->header, a->pages[0], a->checksum, iac_se);
+        else if (!s->next)
+                n = snprintf(frame, sizeof frame, "%sDDMap.Begin {%s}%s", iac_sb_gmcp, a->header, iac_se);
+        else if (s->next <= a->count)
+        {
+                if (!map_page(frame, a, s->id, s->next))
+                {
+                        s->invalid = TRUE;
+                        return TRUE;
+                }
+                n = strlen(frame);
+        }
+        else
+                n = snprintf(frame, sizeof frame, "%sDDMap.End {%s,\"checksum\":%u}%s",
+                             iac_sb_gmcp, a->header, a->checksum, iac_se);
+        if (send_frame(d, frame, n))
+        {
+                if (s->waiting)
+                        s->repeated = TRUE;
+                else
+                {
+                        s->deadline = current_time + TIMEOUT;
+                        ++s->next;
+                        s->waiting = a->delta || s->next > a->count + 1;
+                }
+        }
+        return TRUE;
+}
+
 /* Spend one slot even when a socket stalls or building a copy fails. */
-static bool serve(DESCRIPTOR_DATA *d)
+static bool serve(DESCRIPTOR_DATA *d, uint64_t stop)
 {
         protocol_t *p = d->pProtocol;
         if (!p || !p->bGMCP || !p->bGMCPSupport[GMCP_SUPPORT_DDMAP])
@@ -246,12 +576,10 @@ static bool serve(DESCRIPTOR_DATA *d)
                 if (!s)
                         return FALSE;
                 /* Revoke immediately. Hold only the old ID for notification. */
-                if (!s->invalid || s->active || s->directory.items)
+                if (!s->revoked)
                 {
-                        finish(s, FALSE);
-                        free(s->directory.items);
-                        s->directory = (MAP_DIRECTORY){0};
-                        s->invalid = TRUE;
+                        discard(s);
+                        s->invalid = s->revoked = TRUE;
                 }
                 if (s->ready && d->connected == CON_PLAYING && (d->character == s->owner || d->original == s->owner))
                 {
@@ -269,8 +597,7 @@ static bool serve(DESCRIPTOR_DATA *d)
         {
                 /* A silent client must not start another full copy every
                  * 45 seconds. Free the bytes even if it still can't read. */
-                strcpy(s->expired, s->active->id);
-                finish(s, FALSE);
+                interrupt(s, FALSE);
         }
         if (!d->map_writable || d->pending_output || d->outtop || d->write_failed)
                 return FALSE;
@@ -282,6 +609,7 @@ static bool serve(DESCRIPTOR_DATA *d)
                         free(s);
                         return TRUE;
                 }
+                s->incremental = p->bGMCPSupport[GMCP_SUPPORT_DDMAP_DELTA];
                 p->maps = s;
         }
         if (!s->ready)
@@ -295,6 +623,30 @@ static bool serve(DESCRIPTOR_DATA *d)
                 return TRUE;
         }
 
+        AREA_DATA *here = ch->in_room->area;
+        TRACK *current = here->layout_slot < MAP_MAX_AREAS ? s->areas[here->layout_slot] : NULL;
+        if (here != s->last)
+        {
+                s->arrival = s->last = NULL;
+                if (exploration_mapped(ch, ch->in_room))
+                {
+                        s->last = here;
+                        if ((!s->active || s->active->area != here) &&
+                            (!current || current->uncertain || !current->confirmed.mask))
+                                s->arrival = here;
+                }
+        }
+        if (s->active)
+        {
+                AREA_DATA *area = s->active->area;
+                MAP_VIEW *view = &s->active->view;
+                bool replaced = area && (!area->layout || area->layout != view->drawing
+                                         || area->layout->revision != view->layout);
+                bool urgent = s->incremental && area != here && (s->arrival ||
+                              (s->waiting && s->repeated && work_due(current)));
+                if (s->obsolete || replaced || urgent)
+                        interrupt(s, TRUE);
+        }
         if (*s->expired)
         {
                 n = snprintf(frame, sizeof frame, "%sDDMap.Cancel {\"session\":\"%s\",\"id\":\"%s\"}%s",
@@ -303,69 +655,55 @@ static bool serve(DESCRIPTOR_DATA *d)
                         *s->expired = 0;
                 return TRUE;
         }
-
-        AREA_DATA *here = ch->in_room->area;
-        if (here != s->last)
-        {
-                s->arrival = NULL;
-                s->last = NULL;
-                if (exploration_mapped(ch, ch->in_room))
-                {
-                        s->last = here;
-                        if (!s->active || s->active->area != here)
-                                s->arrival = here;
-                }
-        }
         if (s->waiting)
-                return FALSE;
+        {
+                if (!s->incremental || s->repeated || ++s->waited < RETRY_PULSES)
+                        return FALSE;
+                return transmit(s, d);
+        }
         if (!s->active)
         {
-                if (!s->request && !s->refresh && !s->arrival)
+                if (s->request == UNAVAILABLE)
+                {
+                        s->request = IDLE;
+                        s->failed = TRUE;
+                }
+                if (s->failed)
+                        return unavailable(s, d);
+                if (!schedule(s, current))
                         return FALSE;
-                if (s->request != UNAVAILABLE)
-                {
-                        AREA_DATA *area = s->request == LIST ? NULL : s->request == GET ? s->requested
-                                        : s->refresh ? s->refresh : s->arrival;
-                        if (area == s->arrival)
-                                s->arrival = NULL;
-                        if (area == s->refresh)
-                                s->refresh = NULL;
-                        s->active = map_snapshot(ch, area, s->id, &s->directory);
-                        s->request = s->active ? IDLE : UNAVAILABLE;
-                        s->deadline = current_time + TIMEOUT;
-                }
                 if (!s->active)
+                        return unavailable(s, d);
+        }
+        if (!s->active->prepared)
+        {
+                TRACK *t = s->sending;
+                MAP_RESULT result = map_prepare(s->active, ch, s->id, &s->directory,
+                                                t ? &t->confirmed : NULL, stop);
+                if (result == MORE_WORK)
+                        return TRUE;
+                if (result == UNCHANGED)
                 {
-                        n = snprintf(frame, sizeof frame, "%sDDMap.Unavailable {\"session\":\"%s\"}%s",
-                                     iac_sb_gmcp, s->id, iac_se);
-                        if (send_frame(d, frame, n))
-                                s->request = IDLE;
+                        /* Hidden edits and public walks need no new receipt. */
+                        s->sending = NULL;
+                        finish(s, FALSE);
                         return TRUE;
                 }
-        }
-
-        MAP_SNAPSHOT *a = s->active;
-        if (!s->next)
-                n = snprintf(frame, sizeof frame, "%sDDMap.Begin {%s}%s", iac_sb_gmcp, a->header, iac_se);
-        else if (s->next <= a->count)
-        {
-                if (!map_page(frame, a, s->id, s->next))
+                if (result == REPLACE)
                 {
-                        s->invalid = TRUE;
+                        interrupt(s, TRUE);
                         return TRUE;
                 }
-                n = strlen(frame);
+                if (result == FAILED)
+                {
+                        if (t && t->confirmed.mask)
+                                s->withdrawn = t->area;
+                        finish(s, FALSE);
+                        s->failed = TRUE;
+                        return unavailable(s, d);
+                }
         }
-        else
-                n = snprintf(frame, sizeof frame, "%sDDMap.End {%s,\"checksum\":%u}%s",
-                             iac_sb_gmcp, a->header, a->checksum, iac_se);
-        if (send_frame(d, frame, n))
-        {
-                s->deadline = current_time + TIMEOUT;
-                if (s->next++ > a->count)
-                        s->waiting = TRUE;
-        }
-        return TRUE;
+        return transmit(s, d);
 }
 
 void map_pulse(void)
@@ -381,13 +719,14 @@ void map_pulse(void)
                 }
         if (!first)
                 return;
+        uint64_t stop = map_clock() + PREP_US;
         unsigned slots = FRAME_BUDGET;
         DESCRIPTOR_DATA *d = first;
         do
         {
-                if (serve(d))
+                if (serve(d, stop))
                         --slots;
                 d = d->next ? d->next : descriptor_list;
-        } while (d != first && slots);
+        } while (d != first && slots && map_clock() < stop);
         cursor = d->descriptor;
 }
