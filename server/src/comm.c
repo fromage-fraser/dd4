@@ -53,6 +53,7 @@
 #include <execinfo.h>
 #include "merc.h"
 #include "exploration.h"
+#include "map_sync.h"
 #include "sound.h"
 #include "protocol.h"
 #include "webgate.h"
@@ -61,7 +62,6 @@
 static void colourconv_8bit_sized(char *buffer, size_t capacity,
                                 const char *txt, CHAR_DATA *ch,
                                 bool keep_escaped_braces);
-static void write_to_buffer_raw(DESCRIPTOR_DATA *d, const char *txt, int length);
 static void page_to_char(const char *txt, CHAR_DATA *ch);
 static char *rendered_atom_end(char *point);
 
@@ -795,17 +795,22 @@ void game_loop_unix(int control, int wizPort)
                 {
                         d_next = d->next;
 
-                        if ((d->fcommand || d->outtop > 0) && FD_ISSET(d->descriptor, &out_set))
+                        d->map_writable = FALSE;
+                        if (!d->write_failed && !FD_ISSET(d->descriptor, &out_set))
+                                continue;
+                        if (d->write_failed || ((d->pending_output || d->fcommand || d->outtop > 0)
+                            && !process_output(d, d->fcommand || d->outtop > 0)))
                         {
-                                if (!process_output(d, TRUE))
-                                {
-                                        if (d->character)
-                                                save_char_obj(d->character);
-                                        d->outtop = 0;
-                                        close_socket(d);
-                                }
+                                if (d->character)
+                                        save_char_obj(d->character);
+                                d->outtop = 0;
+                                close_socket(d);
+                                continue;
                         }
+                        d->map_writable = !d->pending_output && !d->outtop;
                 }
+                /* Let live updates, ordinary text and prompts go first. */
+                map_pulse();
 
                 /*
                  * Synchronize to a clock.
@@ -1235,6 +1240,7 @@ void close_socket(DESCRIPTOR_DATA *dclose)
 
         /* RT socket leak fix */
         free_mem(dclose->outbuf, dclose->outsize);
+        free(dclose->pending_output);
         ProtocolDestroy(dclose->pProtocol); /* <--- GCMP */
         dclose->next = descriptor_free;
         descriptor_free = dclose;
@@ -1262,7 +1268,7 @@ bool read_from_descriptor(DESCRIPTOR_DATA *d)
         {
                 sprintf(log_buf, "%s input overflow!", d->host);
                 log_string(log_buf);
-                write_to_descriptor(d->descriptor,
+                write_to_buffer(d,
                                     "\n\r*** PUT A LID ON IT!!! ***\n\r", 0);
                 return FALSE;
         }
@@ -1300,6 +1306,8 @@ bool read_from_descriptor(DESCRIPTOR_DATA *d)
                                  if (d->inbuf[iStart-1] == '\n' || d->inbuf[iStart-1] == '\r')
                                          break;
                          } */
+                if (iStart >= (int)sizeof read_buf - 10)
+                        break;
                 nRead = read(d->descriptor, read_buf + iStart,
                              sizeof(read_buf) - 10 - iStart);
                 if (nRead > 0)
@@ -1322,8 +1330,7 @@ bool read_from_descriptor(DESCRIPTOR_DATA *d)
         /*   d->inbuf[iStart] = '\0';
            return TRUE; */
         read_buf[iStart] = '\0';
-        ProtocolInput(d, read_buf, iStart, d->inbuf);
-        return TRUE;
+        return ProtocolInput(d, read_buf, iStart, d->inbuf);
 }
 
 /*
@@ -1357,7 +1364,7 @@ void read_from_buffer(DESCRIPTOR_DATA *d)
         {
                 if (k >= MAX_INPUT_LENGTH - 2)
                 {
-                        write_to_descriptor(d->descriptor, "Line too long.\n\r", 0);
+                        write_to_buffer(d, "Line too long.\n\r", 0);
 
                         /* skip the rest of the line */
                         for (; d->inbuf[i] != '\0'; i++)
@@ -1398,7 +1405,7 @@ void read_from_buffer(DESCRIPTOR_DATA *d)
                         {
                                 sprintf(log_buf, "%s input spamming!", d->host);
                                 log_string(log_buf);
-                                write_to_descriptor(d->descriptor,
+                                write_to_buffer(d,
                                                     "\n\r*** PUT A LID ON IT!!! ***\n\r", 0);
                                 strcpy(d->incomm, "quit");
                         }
@@ -1424,11 +1431,92 @@ void read_from_buffer(DESCRIPTOR_DATA *d)
         return;
 }
 
-/*
- * Low level output function.
- */
+/* Plain text and Telnet subnegotiations often share a flush.
+ * Only forward the text. */
+static void snoop_text(DESCRIPTOR_DATA *d)
+{
+        const char *cursor = d->outbuf;
+        bool started = FALSE;
+        while (*cursor)
+        {
+                const char *start = strstr(cursor, "\xff\xfa");
+                int n = start ? start - cursor : strlen(cursor);
+                if (n)
+                {
+                        if (!started)
+                                write_to_buffer(d->snoop_by, "% ", 2);
+                        write_to_buffer_raw(d->snoop_by, cursor, n);
+                        started = TRUE;
+                }
+                if (!start || !(cursor = strstr(start + 2, iac_se)))
+                        break;
+                cursor += 2;
+        }
+}
+
+/* Yield on a full socket. Only an unstarted map frame can be retried
+ * from scratch. Everything else must finish before the next write. */
+static bool send_bytes(DESCRIPTOR_DATA *d, int fd, const char *data, int length, bool map)
+{
+        int sent = 0;
+        while (sent < length)
+        {
+                ssize_t n = write(fd, data + sent, UMIN(4096, length - sent));
+                if (n < 0 && (errno == EWOULDBLOCK || errno == EAGAIN || errno == EINTR))
+                {
+                        if (!d || (map && !sent))
+                                return FALSE;
+                        if (d->pending_output)
+                        {
+                                d->pending_offset += sent;
+                                return TRUE;
+                        }
+                        d->pending_size = length - sent;
+                        d->pending_output = malloc(d->pending_size);
+                        if (!d->pending_output)
+                        {
+                                d->write_failed = TRUE;
+                                return FALSE;
+                        }
+                        memcpy(d->pending_output, data + sent, d->pending_size);
+                        return TRUE;
+                }
+                if (n <= 0)
+                {
+                        if (d)
+                                d->write_failed = TRUE;
+                        return FALSE;
+                }
+                sent += n;
+        }
+        if (d && d->pending_output)
+        {
+                free(d->pending_output);
+                d->pending_output = NULL;
+                d->pending_offset = d->pending_size = 0;
+        }
+        return TRUE;
+}
+
+static bool flush_pending(DESCRIPTOR_DATA *d)
+{
+        return !d->pending_output
+            || send_bytes(d, d->descriptor, d->pending_output + d->pending_offset,
+                          d->pending_size - d->pending_offset, FALSE);
+}
+
+bool write_map_frame(DESCRIPTOR_DATA *d, const char *frame, int length)
+{
+        return d->map_writable && !d->pending_output && !d->outtop && !d->write_failed
+            && length > 0 && length <= MAP_FRAME_MAX && send_bytes(d, d->descriptor, frame, length, TRUE);
+}
+
 bool process_output(DESCRIPTOR_DATA *d, bool fPrompt)
 {
+        if (d->write_failed || !flush_pending(d))
+                return FALSE;
+        if (d->pending_output)
+                return TRUE;
         extern bool merc_down;
         CHAR_DATA *ch = CH(d);
         bool mark_prompt = fPrompt && !merc_down
@@ -1449,8 +1537,7 @@ bool process_output(DESCRIPTOR_DATA *d, bool fPrompt)
         &&   d->outtop > 0
         &&   ( !d->pProtocol || d->pProtocol->WriteOOB == 0 ) )
         {
-                write_to_buffer( d->snoop_by, "% ", 2 );
-                write_to_buffer( d->snoop_by, d->outbuf, d->outtop );
+                snoop_text(d);
         }
 
         /* Login and the note editor write their own prompts. */
@@ -1569,16 +1656,9 @@ bool process_output(DESCRIPTOR_DATA *d, bool fPrompt)
                 return TRUE;
         }
 
-        if (!write_to_descriptor(d->descriptor, d->outbuf, d->outtop))
-        {
-                d->outtop = 0;
-                return FALSE;
-        }
-        else
-        {
-                d->outtop = 0;
-                return TRUE;
-        }
+        bool ok = send_bytes(d, d->descriptor, d->outbuf, d->outtop, FALSE);
+        d->outtop = 0;
+        return ok;
 }
 
 /*
@@ -2006,7 +2086,7 @@ void write_to_buffer(DESCRIPTOR_DATA *d, const char *txt, int length)
 }
 
 /* Append already protocol-rendered text without interpreting it a second time. */
-static void write_to_buffer_raw(DESCRIPTOR_DATA *d, const char *txt, int length)
+void write_to_buffer_raw(DESCRIPTOR_DATA *d, const char *txt, int length)
 {
         if (d->pProtocol && d->pProtocol->WriteOOB > 0)
                 --d->pProtocol->WriteOOB;
@@ -2031,15 +2111,21 @@ static void write_to_buffer_raw(DESCRIPTOR_DATA *d, const char *txt, int length)
         /*
          * Expand the buffer as needed.
          */
+        if (length >= 131072 - d->outtop)
+        {
+                d->write_failed = TRUE;
+                return;
+        }
         while (d->outtop + length >= d->outsize)
         {
                 char *outbuf;
 
-                outbuf = alloc_mem(2 * d->outsize);
-                strncpy(outbuf, d->outbuf, d->outtop);
+                int larger = UMIN(2 * d->outsize, 131072);
+                outbuf = alloc_mem(larger);
+                memcpy(outbuf, d->outbuf, d->outtop);
                 free_mem(d->outbuf, d->outsize);
                 d->outbuf = outbuf;
-                d->outsize *= 2;
+                d->outsize = larger;
         }
 
         /*
@@ -2059,39 +2145,8 @@ static void write_to_buffer_raw(DESCRIPTOR_DATA *d, const char *txt, int length)
  */
 bool write_to_descriptor(int desc, char *txt, int length)
 {
-        int iStart;
-        int nWrite;
-        int nBlock;
-        int i;
-
-        if (length <= 0)
-                length = strlen(txt);
-
-        for (iStart = 0; iStart < length; iStart += nWrite)
-        {
-                nBlock = UMIN(length - iStart, 4096);
-
-                /* Added some voodoo to prevent dropping connections due to blocking behaviour; Gezhp 2007 */
-                for (i = 0; i < 1024; i++)
-                {
-                        if ((nWrite = write(desc, txt + iStart, nBlock)) < 0)
-                        {
-                                if (errno == EWOULDBLOCK || errno == EAGAIN)
-                                {
-                                        continue;
-                                }
-
-                                perror("Write_to_descriptor");
-                                return FALSE;
-                        }
-                        else
-                        {
-                                break;
-                        }
-                }
-        }
-
-        return TRUE;
+        /* Only final notices before a connection is admitted. */
+        return send_bytes(NULL, desc, txt, length > 0 ? length : strlen(txt), FALSE);
 }
 
 static bool player_filename_safe(const char *name)

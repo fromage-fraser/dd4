@@ -33,6 +33,7 @@
  ******************************************************************************/
 
 #include "merc.h"
+#include "map_sync.h"
 
 static void Write(descriptor_t *apDescriptor, const char *apData)
 {
@@ -44,7 +45,10 @@ static void Write(descriptor_t *apDescriptor, const char *apData)
          apDescriptor->pProtocol->WriteOOB = 2;
       }
    }
-   write_to_buffer(apDescriptor, apData, 0);
+   if (!strncmp(apData, iac_sb_gmcp, 3))
+      write_to_buffer_raw(apDescriptor, apData, 0);
+   else
+      write_to_buffer(apDescriptor, apData, 0);
 }
 
 static void ReportBug(const char *apText)
@@ -82,7 +86,6 @@ static void CompressEnd(descriptor_t *apDescriptor)
 
 /*************** START GMCP ***************/
 static void ParseGMCP(descriptor_t *apDescriptor, char *string);
-static char *OneArg(char *fStr, char *bStr);
 static char *GMCPStrip(char *text);
 static void WriteGMCP(descriptor_t *apDescriptor, GMCP_PACKAGE package);
 static jsmntok_t *jsmn_alloc_token(jsmn_parser *parser, jsmntok_t *tokens, const size_t num_tokens);
@@ -315,11 +318,10 @@ protocol_t *ProtocolCreate(void)
       }
    }
 
-   pProtocol = malloc(sizeof(protocol_t));
+   pProtocol = calloc(1, sizeof(protocol_t));
    pProtocol->WriteOOB = 0;
    for (i = eNEGOTIATED_TTYPE; i < eNEGOTIATED_MAX; ++i)
       pProtocol->Negotiated[i] = false;
-   pProtocol->bIACMode = false;
    pProtocol->bNegotiated = false;
    pProtocol->bRenegotiate = false;
    pProtocol->bNeedMXPVersion = false;
@@ -457,6 +459,7 @@ void ProtocolDestroy(protocol_t *apProtocol)
       free(apProtocol->pVariables[i]);
    }
 
+   map_disconnect(apProtocol);
    free(apProtocol->pVariables);
    free(apProtocol->pLastTTYPE);
    free(apProtocol->pMXPVersion);
@@ -506,166 +509,181 @@ void ProtocolDestroy(protocol_t *apProtocol)
    free(apProtocol);
 }
 
-void ProtocolInput(descriptor_t *apDescriptor, char *apData, int aSize, char *apOut)
+static void read_mxp(descriptor_t *apDescriptor, char *MXPBuffer)
 {
-   static char CmdBuf[MAX_PROTOCOL_BUFFER + 1];
-   static char IacBuf[MAX_PROTOCOL_BUFFER + 1];
-   int CmdIndex = 0;
-   int IacIndex = 0;
-   int Index;
-
-   protocol_t *pProtocol = apDescriptor ? apDescriptor->pProtocol : NULL;
-
-   for (Index = 0; Index < aSize; ++Index)
+   protocol_t *pProtocol = apDescriptor->pProtocol;
+   char *pMXPTag;
+   if ((pMXPTag = GetMxpTag("CLIENT=", MXPBuffer)) != NULL)
    {
-      /* If we'd overflow the buffer, we just ignore the input */
-      if (CmdIndex >= MAX_PROTOCOL_BUFFER || IacIndex >= MAX_PROTOCOL_BUFFER)
+      /* Overwrite the previous client name - this is harder to fake */
+      free(pProtocol->pVariables[eMSDP_CLIENT_ID]->pValueString);
+      pProtocol->pVariables[eMSDP_CLIENT_ID]->pValueString = AllocString(pMXPTag);
+   }
+
+   if ((pMXPTag = GetMxpTag("VERSION=", MXPBuffer)) != NULL)
+   {
+      const char *pClientName = pProtocol->pVariables[eMSDP_CLIENT_ID]->pValueString;
+
+      free(pProtocol->pVariables[eMSDP_CLIENT_VERSION]->pValueString);
+      pProtocol->pVariables[eMSDP_CLIENT_VERSION]->pValueString = AllocString(pMXPTag);
+
+      if (MatchString("MUSHCLIENT", pClientName))
       {
-         ReportBug("ProtocolInput: Too much incoming data to store in the buffer.\n");
-         return;
+         /* MUSHclient 4.02 and later supports 256 colours. */
+         if (strcmp(pMXPTag, "4.02") >= 0)
+         {
+            pProtocol->pVariables[eMSDP_XTERM_256_COLORS]->ValueInt = 1;
+            pProtocol->b256Support = eYES;
+         }
+         else /* We know for sure that 256 colours are not supported */
+            pProtocol->b256Support = eNO;
       }
-
-      /* IAC IAC is treated as a single value of 255 */
-      if (apData[Index] == (char)IAC && apData[Index + 1] == (char)IAC)
+      else if (MatchString("CMUD", pClientName))
       {
-         if (pProtocol->bIACMode)
-            IacBuf[IacIndex++] = (char)IAC;
-         else /* In-band command */
-            CmdBuf[CmdIndex++] = (char)IAC;
-         Index++;
+         /* CMUD 3.04 and later supports 256 colours. */
+         if (strcmp(pMXPTag, "3.04") >= 0)
+         {
+            pProtocol->pVariables[eMSDP_XTERM_256_COLORS]->ValueInt = 1;
+            pProtocol->b256Support = eYES;
+         }
+         else /* We know for sure that 256 colours are not supported */
+            pProtocol->b256Support = eNO;
       }
-      else if (pProtocol->bIACMode)
+      else if (MatchString("ATLANTIS", pClientName))
       {
-         /* End subnegotiation. */
-         if (apData[Index] == (char)IAC && apData[Index + 1] == (char)SE)
-         {
-            Index++;
-            pProtocol->bIACMode = false;
-            IacBuf[IacIndex] = '\0';
-            if (IacIndex >= 2)
-               PerformSubnegotiation(apDescriptor, IacBuf[0], &IacBuf[1], IacIndex - 1);
-            IacIndex = 0;
-         }
-         else
-            IacBuf[IacIndex++] = apData[Index];
-      }
-      else if (apData[Index] == (char)27 && apData[Index + 1] == '[' &&
-               isdigit(apData[Index + 2]) && apData[Index + 3] == 'z')
-      {
-         char MXPBuffer[1024];
-         char *pMXPTag = NULL;
-         int i = 0; /* Loop counter */
-
-         Index += 4; /* Skip to the start of the MXP sequence. */
-
-         while (Index < aSize && apData[Index] != '>' && i < 1000)
-         {
-            MXPBuffer[i++] = apData[Index++];
-         }
-         MXPBuffer[i++] = '>';
-         MXPBuffer[i] = '\0';
-
-         if ((pMXPTag = GetMxpTag("CLIENT=", MXPBuffer)) != NULL)
-         {
-            /* Overwrite the previous client name - this is harder to fake */
-            free(pProtocol->pVariables[eMSDP_CLIENT_ID]->pValueString);
-            pProtocol->pVariables[eMSDP_CLIENT_ID]->pValueString = AllocString(pMXPTag);
-         }
-
-         if ((pMXPTag = GetMxpTag("VERSION=", MXPBuffer)) != NULL)
-         {
-            const char *pClientName = pProtocol->pVariables[eMSDP_CLIENT_ID]->pValueString;
-
-            free(pProtocol->pVariables[eMSDP_CLIENT_VERSION]->pValueString);
-            pProtocol->pVariables[eMSDP_CLIENT_VERSION]->pValueString = AllocString(pMXPTag);
-
-            if (MatchString("MUSHCLIENT", pClientName))
-            {
-               /* MUSHclient 4.02 and later supports 256 colours. */
-               if (strcmp(pMXPTag, "4.02") >= 0)
-               {
-                  pProtocol->pVariables[eMSDP_XTERM_256_COLORS]->ValueInt = 1;
-                  pProtocol->b256Support = eYES;
-               }
-               else /* We know for sure that 256 colours are not supported */
-                  pProtocol->b256Support = eNO;
-            }
-            else if (MatchString("CMUD", pClientName))
-            {
-               /* CMUD 3.04 and later supports 256 colours. */
-               if (strcmp(pMXPTag, "3.04") >= 0)
-               {
-                  pProtocol->pVariables[eMSDP_XTERM_256_COLORS]->ValueInt = 1;
-                  pProtocol->b256Support = eYES;
-               }
-               else /* We know for sure that 256 colours are not supported */
-                  pProtocol->b256Support = eNO;
-            }
-            else if (MatchString("ATLANTIS", pClientName))
-            {
-               /* Atlantis 0.9.9.0 supports XTerm 256 colours, but it doesn't
-                * yet have MXP.  However MXP is planned, so once it responds
-                * to a <VERSION> tag we'll know we can use 256 colours.
-                */
-               pProtocol->pVariables[eMSDP_XTERM_256_COLORS]->ValueInt = 1;
-               pProtocol->b256Support = eYES;
-            }
-         }
-
-         if ((pMXPTag = GetMxpTag("MXP=", MXPBuffer)) != NULL)
-         {
-            free(pProtocol->pMXPVersion);
-            pProtocol->pMXPVersion = AllocString(pMXPTag);
-         }
-
-         if (strcmp(pProtocol->pMXPVersion, "Unknown"))
-         {
-            Write(apDescriptor, "\n");
-            sprintf(MXPBuffer, "MXP version %s detected and enabled.\r\n",
-                    pProtocol->pMXPVersion);
-            InfoMessage(apDescriptor, MXPBuffer);
-         }
-      }
-      else /* In-band command */
-      {
-         if (apData[Index] == (char)IAC)
-         {
-            switch (apData[Index + 1])
-            {
-            case (char)SB: /* Begin subnegotiation. */
-               Index++;
-               pProtocol->bIACMode = true;
-               break;
-
-            case (char)DO: /* Handshake. */
-            case (char)DONT:
-            case (char)WILL:
-            case (char)WONT:
-               PerformHandshake(apDescriptor, apData[Index + 1], apData[Index + 2]);
-               Index += 2;
-               break;
-
-            case (char)IAC: /* Two IACs count as one. */
-               CmdBuf[CmdIndex++] = (char)IAC;
-               Index++;
-               break;
-
-            default: /* Skip it. */
-               Index++;
-               break;
-            }
-         }
-         else
-            CmdBuf[CmdIndex++] = apData[Index];
+         /* Atlantis 0.9.9.0 supports XTerm 256 colours, but it doesn't
+          * yet have MXP.  However MXP is planned, so once it responds
+          * to a <VERSION> tag we'll know we can use 256 colours.
+          */
+         pProtocol->pVariables[eMSDP_XTERM_256_COLORS]->ValueInt = 1;
+         pProtocol->b256Support = eYES;
       }
    }
 
-   /* Terminate the two buffers */
-   IacBuf[IacIndex] = '\0';
-   CmdBuf[CmdIndex] = '\0';
+   if ((pMXPTag = GetMxpTag("MXP=", MXPBuffer)) != NULL)
+   {
+      free(pProtocol->pMXPVersion);
+      pProtocol->pMXPVersion = AllocString(pMXPTag);
+   }
 
-   /* Copy the input buffer back to the player. */
-   strcat(apOut, CmdBuf);
+   if (strcmp(pProtocol->pMXPVersion, "Unknown"))
+   {
+      Write(apDescriptor, "\n");
+      snprintf(MXPBuffer, 1020, "MXP version %s detected and enabled.\r\n",
+              pProtocol->pMXPVersion);
+      InfoMessage(apDescriptor, MXPBuffer);
+   }
+}
+
+static bool_t input_text(char *out, size_t *used, char c)
+{
+   if (!c)
+      return true;
+   if (*used >= sizeof(((descriptor_t *)0)->inbuf) - 1)
+      return false;
+   out[(*used)++] = c;
+   out[*used] = '\0';
+   return true;
+}
+
+bool_t ProtocolInput(descriptor_t *d, char *data, int size, char *out)
+{
+   protocol_t *p = d->pProtocol;
+   size_t used = strlen(out);
+   for (int i = 0; i < size; ++i)
+   {
+      unsigned char c = data[i];
+      switch (p->input)
+      {
+      case RX_IAC:
+         p->input = RX_TEXT;
+         if (c == SB)
+         {
+            p->input = RX_SB;
+            p->frame_len = 0;
+         }
+         else if (c == DO || c == DONT || c == WILL || c == WONT)
+         {
+            p->option = c;
+            p->input = RX_OPTION;
+         }
+         else if (c == IAC && !input_text(out, &used, c))
+            return false;
+         break;
+
+      case RX_OPTION:
+         p->input = RX_TEXT;
+         PerformHandshake(d, p->option, c);
+         break;
+
+      case RX_SB:
+      case RX_SB_IAC:
+         if (p->input == RX_SB && c == IAC)
+         {
+            p->input = RX_SB_IAC;
+            break;
+         }
+         if (p->input == RX_SB_IAC && c == SE)
+         {
+            p->input = RX_TEXT;
+            if (p->frame_len >= 2 && p->frame_len <= MAX_PROTOCOL_BUFFER)
+            {
+               p->frame[p->frame_len] = '\0';
+               PerformSubnegotiation(d, p->frame[0], p->frame + 1, p->frame_len - 1);
+            }
+            p->frame_len = 0;
+            break;
+         }
+         /* Discard a broken or oversized frame right through its terminator. */
+         if (p->input == RX_SB_IAC && c != IAC)
+            p->frame_len = MAX_PROTOCOL_BUFFER + 1;
+         p->input = RX_SB;
+         if (p->frame_len <= MAX_PROTOCOL_BUFFER)
+            p->frame[p->frame_len++] = c;
+         break;
+
+      case RX_TEXT:
+         if (c == IAC)
+         {
+            p->input = RX_IAC;
+            break;
+         }
+         if (p->mxp_len >= 4)
+         {
+            if (c == '>' || c == '\n' || c == '\r')
+            {
+               if (c == '>' && p->mxp_len < sizeof p->mxp - 1)
+               {
+                  p->mxp[p->mxp_len++] = c;
+                  p->mxp[p->mxp_len] = '\0';
+                  read_mxp(d, p->mxp + 4);
+               }
+               p->mxp_len = 0;
+               if (c != '>' && !input_text(out, &used, c))
+                  return false;
+            }
+            else if (p->mxp_len < sizeof p->mxp - 1)
+               p->mxp[p->mxp_len++] = c;
+            break;
+         }
+         if ((p->mxp_len == 1 && c == '[') || (p->mxp_len == 2 && isdigit(c))
+             || (p->mxp_len == 3 && c == 'z'))
+         {
+            p->mxp[p->mxp_len++] = c;
+            break;
+         }
+         for (unsigned j = 0; j < p->mxp_len; ++j)
+            if (!input_text(out, &used, p->mxp[j]))
+               return false;
+         p->mxp_len = 0;
+         if (c == 27)
+            p->mxp[p->mxp_len++] = c;
+         else if (!input_text(out, &used, c))
+            return false;
+         break;
+      }
+   }
+   return true;
 }
 
 const char *ProtocolOutput(descriptor_t *apDescriptor, const char *apData, int *apLength)
@@ -2167,6 +2185,8 @@ static void PerformHandshake(descriptor_t *apDescriptor, char aCmd, char aProtoc
          ConfirmNegotiation(apDescriptor, eNEGOTIATED_GMCP, false, pProtocol->bGMCP);
          pProtocol->bGMCP = false;
          pProtocol->bGMCPDeclined = true;
+         memset(pProtocol->bGMCPSupport, 0, sizeof pProtocol->bGMCPSupport);
+         map_disconnect(pProtocol);
          OfferMudletGUI(apDescriptor);
       }
       else if (aCmd == (char)DO)
@@ -2218,6 +2238,8 @@ static void PerformSubnegotiation(descriptor_t *apDescriptor, char aCmd, char *a
 {
    protocol_t *pProtocol = apDescriptor->pProtocol;
 
+   if (aCmd == (char)TELOPT_NAWS && aSize != 4)
+      return;
    switch (aCmd)
    {
    case (char)TELOPT_TTYPE:
@@ -2403,7 +2425,7 @@ static void PerformSubnegotiation(descriptor_t *apDescriptor, char aCmd, char *a
 
    /*************** START GMCP ***************/
    case (char)TELOPT_GMCP:
-      if (pProtocol->bGMCP)
+      if (pProtocol->bGMCP && !memchr(apData, 0, aSize))
          ParseGMCP(apDescriptor, apData);
       break;
       /*************** END GMCP ***************/
@@ -3291,6 +3313,7 @@ const struct gmcp_support_struct bGMCPSupportTable[GMCP_SUPPORT_MAX + 1] =
         {GMCP_SUPPORT_CHAR, "Char"},
         {GMCP_SUPPORT_ROOM, "Room"},
         {GMCP_SUPPORT_CLIENT_MEDIA, "Client.Media"},
+        {GMCP_SUPPORT_DDMAP, "DDMap"},
         {GMCP_SUPPORT_MAX, NULL}
 
 };
@@ -3773,27 +3796,113 @@ char *PullJSONString(int start, int end, const char *string)
    return buf;
 }
 
+/* A Supports message replaces or edits the entire subscription in one
+ * operation. A bad tail must never leave half a Set in effect. */
+static const char *skip_space(const char *s)
+{
+   return s + strspn(s, " \r\n\t");
+}
+
+static void subscriptions(protocol_t *p, int command, const char *s)
+{
+   bool_t next[GMCP_SUPPORT_MAX] = {0};
+   bool_t remove = command == GMCP_CORE_SUPPORTS_REMOVE;
+   bool_t refresh_room = false;
+   if (command != GMCP_CORE_SUPPORTS_SET)
+      memcpy(next, p->bGMCPSupport, sizeof next);
+
+   s = skip_space(s);
+   if (*s++ != '[')
+      return;
+   s = skip_space(s);
+   for (int count = 0; *s != ']'; ++count)
+   {
+      if (count >= 256)
+         return;
+      if (count)
+      {
+         if (*s++ != ',')
+            return;
+         s = skip_space(s);
+      }
+      if (*s++ != '"')
+         return;
+      size_t n = strcspn(s, " \"\\\r\n\t");
+      if (!n || n > 128)
+         return;
+      const char *name = s;
+      for (size_t i = 0; i < n; ++i)
+         if ((unsigned char)s[i] < 32)
+            return;
+      s += n;
+      unsigned version = 0;
+      if (*s == ' ')
+      {
+         s += strspn(s, " ");
+         size_t digits = strspn(s, "0123456789");
+         if (!digits || digits > 6)
+            return;
+         version = strtoul(s, NULL, 10);
+         s += digits;
+      }
+      else if (!remove)
+         return;
+      if (*s++ != '"')
+         return;
+      s = skip_space(s);
+      for (int j = 0; j < GMCP_SUPPORT_MAX; ++j)
+      {
+         const char *module = bGMCPSupportTable[j].name;
+         if (strlen(module) == n && !memcmp(module, name, n))
+         {
+            next[j] = !remove && (j == GMCP_SUPPORT_DDMAP ? version == 1 : version > 0);
+            if (j == GMCP_SUPPORT_ROOM)
+               refresh_room = next[j];
+         }
+      }
+   }
+   if (*skip_space(s + 1))
+      return;
+   if (refresh_room)
+      p->bGMCPUpdatePackage[GMCP_ROOM] = true;
+   if (!next[GMCP_SUPPORT_DDMAP])
+      map_disconnect(p);
+   memcpy(p->bGMCPSupport, next, sizeof next);
+}
+
 void ParseGMCP(descriptor_t *apDescriptor, char *string)
 {
    int i, tokens = 0;
    jsmn_parser p;
    jsmntok_t t[24];
-   char *module, *key;
+   const char *module;
+   char *key;
+
+   size_t n = strcspn(string, " \r\n\t");
+   if (!strncmp(string, "DDMap.", 6))
+   {
+      map_request(apDescriptor, string);
+      return;
+   }
+   for (i = 0; GMCPReceiveTable[i].module != GMCP_RECEIVE_MAX; ++i)
+   {
+      module = GMCPReceiveTable[i].string;
+      if (strlen(module) == n && !memcmp(string, module, n))
+         break;
+   }
+   int command = GMCPReceiveTable[i].module;
+   if (command == GMCP_RECEIVE_MAX)
+      return;
+   if (command == GMCP_CORE_SUPPORTS_SET || command == GMCP_CORE_SUPPORTS_ADD
+       || command == GMCP_CORE_SUPPORTS_REMOVE)
+   {
+      subscriptions(apDescriptor->pProtocol, command, string + n);
+      return;
+   }
 
    jsmn_init(&p);
    if ((tokens = jsmn_parse(&p, string, strlen(string), t, 24)) < 1)
       return;
-
-   module = PullJSONString(t[0].start, t[0].end, string);
-
-   for (i = 0; GMCPReceiveTable[i].module != GMCP_RECEIVE_MAX; i++)
-   {
-      if (!strcmp(module, GMCPReceiveTable[i].string))
-         break;
-   }
-
-   if (GMCPReceiveTable[i].module == GMCP_RECEIVE_MAX)
-      return; /* No module found with this string */
 
    switch (GMCPReceiveTable[i].module)
    {
@@ -3825,39 +3934,6 @@ void ParseGMCP(descriptor_t *apDescriptor, char *string)
          OfferMudletGUI(apDescriptor);
       }
       break;
-
-   case GMCP_CORE_SUPPORTS_SET:
-   case GMCP_CORE_SUPPORTS_ADD:
-   case GMCP_CORE_SUPPORTS_REMOVE:
-   {
-      char name[MAX_PROTOCOL_BUFFER];
-      bool_t remove = GMCPReceiveTable[i].module == GMCP_CORE_SUPPORTS_REMOVE;
-
-      if (tokens < 2 || t[1].type != JSMN_ARRAY || t[1].size != tokens - 2)
-         break;
-
-      for (i = 2; i < tokens; i++)
-      {
-         if (t[i].type != JSMN_STRING)
-            continue;
-
-         /* Remove can name a module with or without a version number. */
-         module = PullJSONString(t[i].start, t[i].end, string);
-         char *version = OneArg(module, name);
-
-         for (int j = 0; bGMCPSupportTable[j].module != GMCP_SUPPORT_MAX; j++)
-         {
-            if (!strcmp(name, bGMCPSupportTable[j].name))
-            {
-               apDescriptor->pProtocol->bGMCPSupport[j] = remove ? false : atoi(version);
-               if (!remove && j == GMCP_SUPPORT_ROOM)
-                  apDescriptor->pProtocol->bGMCPUpdatePackage[GMCP_ROOM] = true;
-               break;
-            }
-         }
-      }
-      break;
-   }
 
    case GMCP_EXTERNAL_DISCORD_HELLO:
    {
@@ -4419,38 +4495,6 @@ void UpdateGMCPNumber(descriptor_t *apDescriptor, GMCP_VARIABLE var, const long 
    apDescriptor->pProtocol->bGMCPUpdatePackage[GMCPVariableTable[var].package] = 1;
 
    return;
-}
-
-static char *OneArg(char *fStr, char *bStr)
-{
-   char argEnd = ' ';
-
-   while (isspace(*fStr))
-      fStr++;
-
-   if (*fStr == '\'')
-   {
-      argEnd = *fStr;
-      fStr++;
-   }
-
-   while (*fStr != '\0')
-   {
-      if (*fStr == argEnd)
-      {
-         fStr++;
-         break;
-      }
-
-      *bStr++ = *fStr++;
-   }
-
-   *bStr = '\0';
-
-   while (isspace(*fStr))
-      fStr++;
-
-   return fStr;
 }
 
 char *GMCPStrip(char *text)

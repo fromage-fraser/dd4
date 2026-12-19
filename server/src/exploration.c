@@ -8,6 +8,7 @@
 #include <openssl/evp.h>
 #include <openssl/rand.h>
 #include "exploration.h"
+#include "map_sync.h"
 #include "layout.h"
 #include "save_files.h"
 
@@ -17,9 +18,6 @@
 #define MAX_BYTES (HEADER + MAX_RECORDS * (69 + 10 + 4 * MAX_DIR) + DIGEST)
 #define ALL_FLAGS (EXPL_VISITED | EXPL_OBSERVED | EXPL_IMPORTED | EXPL_STARTER)
 #define ROOT PLAYER_DIR "exploration"
-#ifndef DD4_WORLD_ID
-#define DD4_WORLD_ID 1
-#endif
 
 typedef struct discovery
 {
@@ -208,6 +206,7 @@ bool exploration_note(CHAR_DATA *ch, const ROOM_INDEX_DATA *room, unsigned flags
                 return FALSE;
         e->flags |= flags;
         changed(current_history(ch->pcdata));
+        map_changed(ch, room->area);
         return TRUE;
 }
 
@@ -237,6 +236,7 @@ bool exploration_connect(CHAR_DATA *ch, const ROOM_INDEX_DATA *room, int dir)
                 return FALSE;
         from->links[dir] = to;
         changed(current_history(ch->pcdata));
+        map_changed(ch, room->area);
         return TRUE;
 }
 
@@ -246,6 +246,15 @@ static bool starter_room(const ROOM_INDEX_DATA *room)
 {
         return room && room->area && !strcmp(room->area->layout_key, "school")
             && room->vnum >= 3700 && room->vnum <= 3737 && room->vnum != 3727;
+}
+
+/* A remote snapshot doesn't borrow the viewer's current location, light
+ * or temporary detection. Imports stay out until migration is enabled. */
+bool exploration_mapped(const CHAR_DATA *ch, const ROOM_INDEX_DATA *room)
+{
+        const MAP_ROOM *r = room_layout(room);
+        return r && !r->exclusion && room->vnum != ROOM_VNUM_LIMBO
+            && (starter_room(room) || (exploration_known(ch, room) & EXPL_OBSERVED));
 }
 
 bool exploration_identifies(CHAR_DATA *ch, ROOM_INDEX_DATA *room)
@@ -261,6 +270,21 @@ static bool stable_exit(ROOM_INDEX_DATA *room, int dir)
         return ex && ex->to_room && !room->shuffle[dir] && ex->vnum == ex->to_room->vnum;
 }
 
+static bool public_way(ROOM_INDEX_DATA *room, int dir)
+{
+        EXIT_DATA *ex = room->exit[dir];
+        return starter_room(room) && starter_room(ex->to_room)
+            && !IS_SET(ex->exit_info, EX_SECRET | EX_WALL);
+}
+
+bool exploration_mapped_way(const CHAR_DATA *ch, ROOM_INDEX_DATA *room, int dir)
+{
+        return dir >= 0 && dir < MAX_DIR && exploration_mapped(ch, room)
+            && stable_exit(room, dir) && !room_layout(room)->shuffle[dir]
+            && exploration_mapped(ch, room->exit[dir]->to_room)
+            && (public_way(room, dir) || exploration_linked(ch, room, dir));
+}
+
 /* Seeing a way out and knowing where it leads are different facts. */
 WAY_VIEW exit_view(CHAR_DATA *ch, ROOM_INDEX_DATA *room, int dir)
 {
@@ -270,10 +294,8 @@ WAY_VIEW exit_view(CHAR_DATA *ch, ROOM_INDEX_DATA *room, int dir)
         if (!ex || !ex->to_room)
                 return WAY_HIDDEN;
         bool secret = IS_SET(ex->exit_info, EX_SECRET) != 0;
-        bool public_way = !secret && !IS_SET(ex->exit_info, EX_WALL)
-                       && starter_room(room) && starter_room(ex->to_room);
         if (stable_exit(room, dir)
-            && (public_way || (exploration_linked(ch, room, dir)
+            && (public_way(room, dir) || (exploration_linked(ch, room, dir)
                             && exploration_identifies(ch, ex->to_room))))
                 return WAY_KNOWN;
         if (secret)
@@ -449,6 +471,7 @@ void do_maptest(CHAR_DATA *ch, char *argument)
         }
         if (!*argument && !str_cmp(arg, "off"))
         {
+                map_invalidate(ch);
                 release(pc->test_history);
                 pc->test_history = NULL;
                 pc->unseen_arrival = NULL;
@@ -473,6 +496,7 @@ void do_maptest(CHAR_DATA *ch, char *argument)
                         send_to_char("Couldn't start a new test map.\n\r", ch);
                         return;
                 }
+                map_invalidate(ch);
                 release(pc->test_history);
                 pc->test_history = fresh;
                 exploration_arrive(ch, TRIP_LOGIN);

@@ -300,6 +300,7 @@ typedef enum
    GMCP_SUPPORT_CHAR,
    GMCP_SUPPORT_ROOM,
    GMCP_SUPPORT_CLIENT_MEDIA,
+   GMCP_SUPPORT_DDMAP,
    GMCP_SUPPORT_MAX
 } GMCP_SUPPORT;
 
@@ -534,7 +535,11 @@ typedef struct
 {
    int WriteOOB; /* Used internally to indicate OOB data */
    bool_t Negotiated[eNEGOTIATED_MAX];
-   bool_t bIACMode;        /* Current mode - deals with broken packets */
+   /* Neither Telnet commands nor their contents respect read boundaries. */
+   enum { RX_TEXT, RX_IAC, RX_OPTION, RX_SB, RX_SB_IAC } input;
+   char option, frame[MAX_PROTOCOL_BUFFER + 1], mxp[1024];
+   unsigned frame_len, mxp_len;
+   struct map_session *maps;
    bool_t bNegotiated;     /* Indicates client successfully negotiated */
    bool_t bRenegotiate;    /* Workaround for clients that autoconnect */
    bool_t bNeedMXPVersion; /* Workaround for clients that autoconnect */
@@ -680,8 +685,9 @@ void ProtocolNoEcho(descriptor_t *apDescriptor, bool_t abOn);
  * Extracts any negotiation sequences from the input buffer, and passes back
  * whatever is left for the mud to parse normally.  Call this after data has
  * been read into the input buffer, before it is used for anything else.
+ * Pass the descriptor's inbuf as apOut. False means the command buffer filled.
  */
-void ProtocolInput(descriptor_t *apDescriptor, char *apData, int aSize, char *apOut);
+bool_t ProtocolInput(descriptor_t *apDescriptor, char *apData, int aSize, char *apOut);
 
 /* Function: ProtocolOutput
  *

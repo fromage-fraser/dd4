@@ -4,7 +4,9 @@ DD4 keeps the character's identity in the pfile. The character can change
 names or use a different client without having to discover the world again.
 Once a room has an approved layout, the server remembers visits for
 text and GMCP players alike. This doesn't upload, change or replace
-anyone's existing client map. Clients receive only the current view.
+anyone's existing client map. Clients receive the current view as usual.
+A client that opts into [DDMap 1](map-sync.md) can also request the part
+of an area this character knows.
 
 ## What happens when you play
 

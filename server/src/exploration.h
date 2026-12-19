@@ -2,6 +2,10 @@
 #include <stdio.h>
 #include "merc.h"
 
+#ifndef DD4_WORLD_ID
+#define DD4_WORLD_ID 1
+#endif
+
 /* Independent facts, so an imported room can also be visited later. */
 enum { EXPL_VISITED = 1, EXPL_OBSERVED = 2, EXPL_IMPORTED = 4, EXPL_STARTER = 8 };
 
@@ -33,6 +37,8 @@ void exploration_observe(CHAR_DATA *ch);
 void admin_interpret(CHAR_DATA *ch, char *command);
 bool can_observe_room(CHAR_DATA *ch);
 bool can_observe_location(CHAR_DATA *ch, ROOM_INDEX_DATA *room);
+bool exploration_mapped(const CHAR_DATA *ch, const ROOM_INDEX_DATA *room);
+bool exploration_mapped_way(const CHAR_DATA *ch, ROOM_INDEX_DATA *room, int dir);
 bool exploration_identifies(CHAR_DATA *ch, ROOM_INDEX_DATA *room);
 
 typedef enum { WAY_HIDDEN, WAY_SENSED, WAY_VISIBLE, WAY_KNOWN } WAY_VIEW;
