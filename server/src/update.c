@@ -2742,7 +2742,7 @@ void char_update(void)
                                 {
                                         send_to_char("You stumble about clumsily.\n\r\n\r", ch);
                                         act("$c staggers about in confusion.", ch, NULL, NULL, TO_ROOM);
-                                        move_char(ch, door);
+                                        move_char_reason(ch, door, TRIP_CONFUSION);
                                         act("$c looks very confused and uncertain.", ch, NULL, NULL, TO_ROOM);
                                 }
 
@@ -3247,8 +3247,7 @@ void aggr_update()
 
                                         {
                                                 uint64_t source = ch->fall_source_id;
-                                                char_from_room(ch);
-                                                char_to_room(ch, to_room);
+                                                exploration_move(ch, to_room, TRIP_FALL, DIR_DOWN);
                                                 ch->fall_source_id = source;
                                                 if (source)
                                                         ch->fall_room_vnum = ch->in_room->vnum;
@@ -3278,12 +3277,12 @@ void aggr_update()
                                                         continue;
 
                                                 if (fch->rider == ch && fch->position == POS_STANDING && ch->in_room != fch->in_room)
-                                                        move_char(fch, 5);
+                                                        move_char_reason(fch, DIR_DOWN, TRIP_FOLLOW);
 
                                                 else if (fch->master == ch && fch->position == POS_STANDING && ch->in_room != fch->in_room)
                                                 {
                                                         act("You follow $N.\n\r", fch, NULL, ch, TO_CHAR);
-                                                        move_char(fch, 5);
+                                                        move_char_reason(fch, DIR_DOWN, TRIP_FOLLOW);
                                                 }
                                         }
 
@@ -4879,12 +4878,7 @@ void gmcp_update(void)
 
                         /* Room descriptions follow LOOK's visual restrictions. */
                         room_desc_flat[0] = '\0';
-                        if (d->character->position > POS_SLEEPING
-                        &&  !IS_AFFECTED(d->character, AFF_BLIND)
-                        &&  (IS_SET(d->character->act, PLR_HOLYLIGHT)
-                            || d->character->sub_class == SUB_CLASS_VAMPIRE
-                            || d->character->form == FORM_FLY
-                            || !room_is_dark(room)))
+                        if (can_observe_room(d->character))
                         {
                                 gmcp_flatten_text( room_desc_flat,
                                                    room->description,

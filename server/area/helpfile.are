@@ -1721,7 +1721,8 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
-- Added server support for loading area maps. Player mapping is unchanged.
+- Started tracking explored rooms on the server. Added MAPTEST for imms.
+- Added server support for loading area maps.
 - Mudlet now recognises login, game and page prompts without double triggers.
 - Mudlet now checks for DD GUI updates when you connect.
 - Fixed the Discord invite sent to MUD directories and clients.
@@ -5049,6 +5050,35 @@ The standard messages for GOTO are 'arrives in a swirling mist' and
 'leaves in a swirling mist'.  You can replace these messages with messages
 of your own choosing using the BAMFIN and BAMFOUT commands.  Without
 arguments, these reset the messages to their defaults.
+~
+
+101 MAPTEST~
+Immortals normally leave no trail on the map. Use MAPTEST to try a route
+with a fresh, private map. You can do this from any client.
+
+  maptest on       Start here. If it's already on, keep your progress.
+  maptest          Show your totals and what you've learnt in this room.
+  maptest status   Same as MAPTEST.
+  maptest reset    Clear the test map and start again here.
+  maptest off      Throw the test map away. Quitting does this too.
+
+Try this in the Mud School when its map is loaded.
+
+  goto 3700
+  maptest on
+  down
+  maptest status
+
+If you could see both rooms, you should have two visits, two observed
+rooms and one directed link. You went down. You haven't been back up.
+
+A visit means you got there. You need to see the room to observe it.
+If you arrive blind, try looking again once you can see. That won't
+fill in the route you missed. Remember that HOLYLIGHT lets you see
+in the dark. GOTO, AT, TRANSFER and FORCE don't earn discoveries.
+
+Only rooms with a loaded map can count. Saving won't keep a test map
+or change anyone's permanent exploration. Use MAPTEST OFF when done.
 ~
 
 101 GOTO~

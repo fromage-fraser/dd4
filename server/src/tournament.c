@@ -12,6 +12,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include "merc.h"
+#include "exploration.h"
 
 
 /*
@@ -1072,8 +1073,7 @@ void transfer_entrants ()
                                -1,
                                "tournament");
 
-                char_from_room(ch);
-                char_to_room(ch, destinations[i]);
+                exploration_move(ch, destinations[i], TRIP_TOURNAMENT, -1);
 
                 if (mount)
                 {

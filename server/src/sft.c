@@ -8,6 +8,7 @@
 #include <string.h>
 #include <time.h>
 #include "merc.h"
+#include "exploration.h"
 #include "sound.h"
 
 /*
@@ -549,8 +550,7 @@ void do_soar(CHAR_DATA* ch, char* argument)
                 GMCPSetArrival(mount->desc, mount->in_room->vnum,
                                location->vnum, -1, "soar");
 
-        char_from_room(ch);
-        char_to_room(ch, location);
+        exploration_move(ch, location, TRIP_SOAR, -1);
 
         if (mount)
         {

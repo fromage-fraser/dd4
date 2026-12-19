@@ -4,6 +4,7 @@
 #include <string.h>
 #include <time.h>
 #include "merc.h"
+#include "exploration.h"
 
 /*
  *  trap.c
@@ -730,12 +731,10 @@ static void teleport_trap_victim(CHAR_DATA *victim, bool room_trap,
         if (companion)
                 GMCPSetArrival(companion->desc, source->vnum, destination->vnum, -1, "forced");
 
-        char_from_room(victim);
-        char_to_room(victim, destination);
+        exploration_move(victim, destination, TRIP_TELEPORT, -1);
         if (companion)
         {
-                char_from_room(companion);
-                char_to_room(companion, destination);
+                exploration_move(companion, destination, TRIP_TELEPORT, -1);
         }
 
         act("$n slowly fades into existence.", victim, NULL, NULL, TO_ROOM);

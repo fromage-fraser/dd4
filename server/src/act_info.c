@@ -31,6 +31,7 @@
 #include <string.h>
 #include <time.h>
 #include "merc.h"
+#include "exploration.h"
 #include "webgate.h"
 #include "sound.h"
 
@@ -1413,6 +1414,21 @@ static void show_drink_contents(CHAR_DATA *ch, OBJ_DATA *obj)
         send_to_char(buf, ch);
 }
 
+/* Characters can sense creatures in the dark without seeing the room. */
+static bool can_see_surroundings(CHAR_DATA *ch)
+{
+        return IS_SET(ch->act, PLR_HOLYLIGHT)
+            || ch->sub_class == SUB_CLASS_VAMPIRE || ch->form == FORM_FLY
+            || !room_is_dark(ch->in_room);
+}
+
+/* This check has no messages. It can be used when light or sight returns. */
+bool can_observe_room(CHAR_DATA *ch)
+{
+        return ch && ch->in_room && ch->desc && ch->position > POS_SLEEPING
+            && !IS_AFFECTED(ch, AFF_BLIND) && can_see_surroundings(ch);
+}
+
 /* LOOK and EXAMINE must apply the same visibility restrictions. */
 static bool can_look(CHAR_DATA *ch)
 {
@@ -1434,7 +1450,7 @@ static bool can_look(CHAR_DATA *ch)
         if (!check_blind(ch))
                 return FALSE;
 
-        if (!IS_NPC(ch) && !IS_SET(ch->act, PLR_HOLYLIGHT) && ch->sub_class != SUB_CLASS_VAMPIRE && ch->form != FORM_FLY && room_is_dark(ch->in_room))
+        if (!IS_NPC(ch) && !can_see_surroundings(ch))
         {
                 send_to_char("It is pitch black... \n\r", ch);
                 show_char_to_char(ch->in_room->people, ch);
@@ -1658,6 +1674,7 @@ void do_look(CHAR_DATA *ch, char *argument)
 
         if (arg1[0] == '\0' || !str_cmp(arg1, "auto"))
         {
+                exploration_observe(ch);
                 show_room_view(ch, arg1[0] != '\0');
                 return;
         }

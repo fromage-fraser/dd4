@@ -27,6 +27,7 @@
 #include <string.h>
 #include <time.h>
 #include "merc.h"
+#include "exploration.h"
 #include "sound.h"
 
 /*
@@ -66,6 +67,7 @@ bool check_parry args((CHAR_DATA * ch, CHAR_DATA *victim));
 void dam_message args((CHAR_DATA * ch, CHAR_DATA *victim, int dam, int dt, bool poison, bool crit, RESISTANCE_RESULT resistance_result));
 bool check_shield_block args((CHAR_DATA * ch, CHAR_DATA *victim));
 void death_cry args((CHAR_DATA * ch));
+static void raw_kill_internal(CHAR_DATA *ch, CHAR_DATA *victim, bool corpse, bool arena);
 void group_gain args((CHAR_DATA * ch, CHAR_DATA *victim, bool mob_called));
 int xp_compute args((CHAR_DATA * gch, CHAR_DATA *victim));
 void make_corpse args((CHAR_DATA * ch));
@@ -3083,11 +3085,7 @@ static void damage_internal(CHAR_DATA *ch,
                         /* Straight to the Reaper after Arena death; no penalties */
                         if (!IS_NPC(fighter) && IS_SET(fighter->in_room->room_flags, ROOM_PLAYER_KILLER))
                         {
-                                raw_kill(opponent, fighter, TRUE);
-                                if (fighter->fighting)
-                                        stop_fighting(fighter, TRUE);
-                                char_from_room(fighter);
-                                char_to_room(fighter, get_room_index(ROOM_VNUM_GRAVEYARD_A));
+                                raw_kill_internal(opponent, fighter, TRUE, TRUE);
                         }
 
                         /* otherwise death penalty */
@@ -4859,6 +4857,12 @@ void death_cry(CHAR_DATA *ch)
 
 void raw_kill(CHAR_DATA *ch, CHAR_DATA *victim, bool corpse)
 {
+        raw_kill_internal(ch, victim, corpse, FALSE);
+}
+
+/* Arena deaths pass through Purgatory on the way to the graveyard. */
+static void raw_kill_internal(CHAR_DATA *ch, CHAR_DATA *victim, bool corpse, bool arena)
+{
         AFFECT_DATA prayers[100];
         AFFECT_DATA *paf;
         int prayer_count = 0;
@@ -4928,6 +4932,15 @@ void raw_kill(CHAR_DATA *ch, CHAR_DATA *victim, bool corpse)
                 affect_to_char(victim, &prayers[--prayer_count]);
 
         victim->pcdata->killed += 1;
+        /* Save the same final room that the player actually reaches. */
+        if (arena)
+        {
+                if (victim->fighting)
+                        stop_fighting(victim, TRUE);
+                exploration_move(victim, get_room_index(ROOM_VNUM_GRAVEYARD_A), TRIP_RESPAWN, -1);
+        }
+        else
+                exploration_arrive(victim, TRIP_RESPAWN);
         save_char_obj(victim);
 }
 
@@ -7455,9 +7468,7 @@ void do_backstab(CHAR_DATA *ch, char *argument)
                          */
                         if (!IS_NPC(victim) && IS_SET(victim->in_room->room_flags, ROOM_PLAYER_KILLER))
                         {
-                                raw_kill(ch, victim, TRUE);
-                                char_from_room(victim);
-                                char_to_room(victim, get_room_index(ROOM_VNUM_GRAVEYARD_A));
+                                raw_kill_internal(ch, victim, TRUE, TRUE);
                         }
                         else
                         {
@@ -7837,8 +7848,7 @@ static void escape_rejoin_partner(CHAR_DATA *ch, ROOM_INDEX_DATA *source)
                 stop_fighting(partner, TRUE);
                 GMCPSetArrival(partner->desc, source->vnum,
                                ch->in_room->vnum, -1, "forced");
-                char_from_room(partner);
-                char_to_room(partner, ch->in_room);
+                exploration_move(partner, ch->in_room, TRIP_TELEPORT, -1);
                 return;
         }
 

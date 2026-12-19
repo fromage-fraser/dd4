@@ -2872,6 +2872,7 @@ void nanny(DESCRIPTOR_DATA *d, char *argument)
                         char_to_room(ch, get_room_index(DEFAULT_RECALL));
                 }
 
+                exploration_arrive(ch, TRIP_LOGIN);
                 if (ch->level == 1)
                 {
                         sprintf(buf, "%s, a %s of the %s race, is born unto the Domain.",
@@ -3224,6 +3225,7 @@ bool check_reconnect(DESCRIPTOR_DATA *d, char *name, bool fConn)
                                 d->connected = CON_PLAYING;
                                 MXPSendTag(d, "<VERSION>");
                                 ch->pcdata->has_quit = FALSE;
+                                exploration_observe(ch);
                                 /*
                                  *  Reconnection must not be able to be used to
                                  *  avoid entry lag; Gez 2000

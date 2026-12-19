@@ -10,6 +10,7 @@
 #include <string.h>
 #include <time.h>
 #include "merc.h"
+#include "exploration.h"
 #include "sound.h"
 
 void atemi              args((CHAR_DATA *ch, CHAR_DATA *victim));
@@ -2070,7 +2071,7 @@ void do_push (CHAR_DATA *ch, char *argument)
 
         act ("You shove $N.", ch, NULL, victim, TO_CHAR);
         act ("$n shoves you.", ch, NULL, victim, TO_VICT);
-        move_char(victim, exit_dir);
+        move_char_reason(victim, exit_dir, TRIP_PUSH);
 
         if (!(victim->position == POS_DEAD || ch->in_room != victim->in_room))
                 victim->position = POS_STANDING;

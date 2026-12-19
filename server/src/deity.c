@@ -15,6 +15,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include "merc.h"
+#include "exploration.h"
 
 
 /*
@@ -3081,8 +3082,7 @@ void prayer_rescue (CHAR_DATA *ch)
                        -1,
                        "prayer_rescue");
 
-        char_from_room(ch);
-        char_to_room(ch, room);
+        exploration_move(ch, room, TRIP_TELEPORT, -1);
         act("{W$c appears in a flash of holy light!{x", ch, NULL, NULL, TO_ROOM);
 
         do_look(ch, "");
@@ -3317,8 +3317,7 @@ static void prayer_chaos_teleport(CHAR_DATA *victim)
                        -1,
                        "prayer_chaos");
 
-        char_from_room(victim);
-        char_to_room(victim, room);
+        exploration_move(victim, room, TRIP_TELEPORT, -1);
 
         if (mount)
         {
@@ -3513,8 +3512,7 @@ void prayer_transport (CHAR_DATA *ch, char *text)
                        -1,
                        "prayer_transport");
 
-        char_from_room(ch);
-        char_to_room(ch, room);
+        exploration_move(ch, room, TRIP_TELEPORT, -1);
 
         if (mount)
         {
