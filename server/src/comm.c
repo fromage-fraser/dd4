@@ -1731,7 +1731,8 @@ void bust_a_prompt(DESCRIPTOR_DATA *d)
                         i = buf2;
                         break;
                 case 'R':
-                        if (ch->level > LEVEL_HERO && ch->in_room)
+                        if (ch->level > LEVEL_HERO && ch->in_room
+                            && (!ch->pcdata || !ch->pcdata->test_history || can_observe_room(ch)))
                                 sprintf(buf2, "%d", ch->in_room->vnum);
                         else
                                 sprintf(buf2, " ");
@@ -1920,7 +1921,7 @@ void bust_a_prompt(DESCRIPTOR_DATA *d)
                         i = buf2;
                         break;
                 case 'r':
-                        if (ch->in_room)
+                        if (can_observe_room(ch))
                                 sprintf(buf2, "%s", ch->in_room->name);
                         else
                                 sprintf(buf2, " ");
@@ -1972,7 +1973,7 @@ void bust_a_prompt(DESCRIPTOR_DATA *d)
                         i = buf2;
                         break;
                 case 'z':
-                        if (ch->in_room)
+                        if (can_observe_room(ch))
                                 sprintf(buf2, "%s",
                                         ch->in_room
                                             ->area->name);

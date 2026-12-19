@@ -240,6 +240,64 @@ bool exploration_connect(CHAR_DATA *ch, const ROOM_INDEX_DATA *room, int dir)
         return TRUE;
 }
 
+/* The supplied Mud School map is public. Its boundary exits, secret
+ * doors and other areas don't inherit that exception. */
+static bool starter_room(const ROOM_INDEX_DATA *room)
+{
+        return room && room->area && !strcmp(room->area->layout_key, "school")
+            && room->vnum >= 3700 && room->vnum <= 3737 && room->vnum != 3727;
+}
+
+bool exploration_identifies(CHAR_DATA *ch, ROOM_INDEX_DATA *room)
+{
+        return starter_room(room)
+            || (exploration_known(ch, room) & (EXPL_OBSERVED | EXPL_IMPORTED | EXPL_STARTER))
+            || (room && ch->in_room == room && can_observe_room(ch));
+}
+
+static bool stable_exit(ROOM_INDEX_DATA *room, int dir)
+{
+        EXIT_DATA *ex = room->exit[dir];
+        return ex && ex->to_room && !room->shuffle[dir] && ex->vnum == ex->to_room->vnum;
+}
+
+/* Seeing a way out and knowing where it leads are different facts. */
+WAY_VIEW exit_view(CHAR_DATA *ch, ROOM_INDEX_DATA *room, int dir)
+{
+        if (!room || dir < 0 || dir >= MAX_DIR || !can_observe_location(ch, room))
+                return WAY_HIDDEN;
+        EXIT_DATA *ex = room->exit[dir];
+        if (!ex || !ex->to_room)
+                return WAY_HIDDEN;
+        bool secret = IS_SET(ex->exit_info, EX_SECRET) != 0;
+        bool public_way = !secret && !IS_SET(ex->exit_info, EX_WALL)
+                       && starter_room(room) && starter_room(ex->to_room);
+        if (stable_exit(room, dir)
+            && (public_way || (exploration_linked(ch, room, dir)
+                            && exploration_identifies(ch, ex->to_room))))
+                return WAY_KNOWN;
+        if (secret)
+                return is_affected(ch, gsn_clairvoyance) ? WAY_SENSED : WAY_HIDDEN;
+        return WAY_VISIBLE;
+}
+
+/* SCAN can pick up creatures in darkness without revealing geography. */
+bool scan_through_exit(CHAR_DATA *ch, ROOM_INDEX_DATA *room, int dir)
+{
+        EXIT_DATA *ex = room->exit[dir];
+        if (!ex || !ex->to_room)
+                return FALSE;
+        if (is_affected(ch, gsn_clairvoyance))
+                return TRUE;
+        return !IS_SET(ex->exit_info, EX_WALL)
+            && (!IS_SET(ex->exit_info, EX_SECRET) || exit_view(ch, room, dir) == WAY_KNOWN);
+}
+
+bool can_fly_over_wall(CHAR_DATA *ch)
+{
+        return IS_AFFECTED(ch->mount ? ch->mount : ch, AFF_FLYING) != 0;
+}
+
 /* AT and FORCE can run another command, including one that removes its
  * caller. Scope this to the synchronous command stack, never a saved PC. */
 static unsigned admin_depth;
@@ -290,9 +348,10 @@ static bool learns_direction(TRAVEL_REASON reason, int dir)
 void exploration_move(CHAR_DATA *ch, ROOM_INDEX_DATA *to, TRAVEL_REASON reason, int dir)
 {
         ROOM_INDEX_DATA *from = ch->in_room;
-        bool route = from && to && from != to && !admin_depth && recording(ch)
+        bool route = from && to && from != to && !admin_depth && eligible(ch)
+            && !ch->pcdata->switched && ch->desc && !ch->desc->original
             && learns_direction(reason, dir) && dir >= 0 && dir < MAX_DIR
-            && from->exit[dir] && from->exit[dir]->to_room == to && can_observe_room(ch);
+            && stable_exit(from, dir) && from->exit[dir]->to_room == to && can_observe_room(ch);
         if (route)
                 exploration_observe(ch);
 
@@ -308,6 +367,21 @@ void exploration_move(CHAR_DATA *ch, ROOM_INDEX_DATA *to, TRAVEL_REASON reason, 
             && (exploration_known(ch, from) & EXPL_OBSERVED)
             && (exploration_known(ch, to) & EXPL_OBSERVED))
                 exploration_connect(ch, from, dir);
+
+        /* Annotate this crossing before any greeting moves the player again.
+         * An ordinary visible walk still works without an installed map. */
+        if (ch->desc && !IS_NPC(ch) && from)
+        {
+                protocol_t *p = ch->desc->pProtocol;
+                if (route && can_observe_room(ch)
+                    && (!IS_SET(from->exit[dir]->exit_info, EX_SECRET)
+                        || exploration_linked(ch, from, dir)))
+                        GMCPSetArrival(ch->desc, from->vnum, to->vnum, dir,
+                                       reason == TRIP_CLIMB ? "climb" : "walk");
+                else if (!p || !p->GMCPArrivalPending || p->GMCPArrivalFrom != from->vnum
+                         || p->GMCPArrivalTo != to->vnum || p->GMCPArrivalDirection >= 0)
+                        GMCPSetArrival(ch->desc, from->vnum, to->vnum, -1, "transfer");
+        }
 }
 
 static void show_test(CHAR_DATA *ch)
@@ -331,6 +405,11 @@ static void show_test(CHAR_DATA *ch)
         snprintf(buf, sizeof buf, "Map testing is on. Visited %u, observed %u, directed links %u.\n\r",
                  visited, observed, links);
         send_to_char(buf, ch);
+        if (!can_observe_room(ch))
+        {
+                send_to_char("You can't see this room. Your visit still counts if it has a map.\n\r", ch);
+                return;
+        }
         const MAP_ROOM *r = room_layout(ch->in_room);
         if (!r || r->exclusion || r->vnum == ROOM_VNUM_LIMBO)
         {
@@ -342,7 +421,8 @@ static void show_test(CHAR_DATA *ch)
                  (known & EXPL_OBSERVED) ? "observed" : (known & EXPL_VISITED) ? "visited but unseen" : "unknown");
         send_to_char(buf, ch);
         for (int d = 0; d < MAX_DIR; d++)
-                if (exploration_linked(ch, ch->in_room, d))
+                if (exploration_linked(ch, ch->in_room, d)
+                    && exit_view(ch, ch->in_room, d) == WAY_KNOWN)
                 {
                         snprintf(buf, sizeof buf, "  %s leads to %d.\n\r",
                                  directions[d].name, ch->in_room->exit[d]->to_room->vnum);
