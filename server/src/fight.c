@@ -4140,11 +4140,12 @@ static void stop_fighting_internal(CHAR_DATA *ch, bool fBoth, bool preserve_unar
                 {
                         release_body_wraps(fch);
                         fch->rescue_retaliation = NULL;
+                        /* Stand combatants knocked down to resting, not sleepers. */
+                        if (fch->position == POS_FIGHTING
+                        ||  (fch->position == POS_RESTING && fch->fighting))
+                                fch->position = POS_STANDING;
                         fch->fighting = NULL;
                         fch->fear_aura_checked = FALSE;
-                        /* Ending combat must not wake a sleeping character. */
-                        if (fch->position == POS_FIGHTING)
-                                fch->position = POS_STANDING;
 
                         if (is_affected(fch, gsn_berserk))
                                 affect_strip(fch, gsn_berserk);
