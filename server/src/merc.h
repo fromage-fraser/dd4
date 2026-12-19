@@ -914,6 +914,9 @@ struct descriptor_data
         char *outbuf;
         int outsize;
         int outtop;
+        char *pending_output;
+        int pending_offset, pending_size;
+        bool map_writable, write_failed;
         protocol_t *pProtocol; /* <--- GMCP */
 
         /* ident stuff */
@@ -5653,6 +5656,8 @@ ROOM_INDEX_DATA *find_qlocation args((CHAR_DATA * ch, char *arg, int vnum));
 /* comm.c */
 void close_socket args((DESCRIPTOR_DATA * dclose));
 void write_to_buffer args((DESCRIPTOR_DATA * d, const char *txt, int length));
+void write_to_buffer_raw(DESCRIPTOR_DATA *d, const char *txt, int length);
+bool write_map_frame(DESCRIPTOR_DATA *d, const char *frame, int length);
 void send_to_all_char args((const char *text));
 void send_to_char args((const char *txt, CHAR_DATA *ch));
 bool send_to_char_paged args((const char *txt, CHAR_DATA *ch));

@@ -29,6 +29,7 @@
 #include <time.h>
 #include "merc.h"
 #include "exploration.h"
+#include "map_sync.h"
 #include "protocol.h"
 #include "sound.h"
 
@@ -4594,6 +4595,7 @@ void do_switch(CHAR_DATA *ch, char *argument)
                 return;
         }
 
+        map_invalidate(ch);
         ch->pcdata->switched = TRUE;
         ch->desc->character = victim;
         ch->desc->original = ch;
