@@ -4419,6 +4419,7 @@ void GMCPSetArrival(descriptor_t *d,
 
         protocol = d->pProtocol;
 
+        protocol->GMCPArrivalCause = NULL;
         protocol->GMCPArrivalPending = true;
         protocol->GMCPArrivalFrom = from_vnum;
         protocol->GMCPArrivalTo = to_vnum;

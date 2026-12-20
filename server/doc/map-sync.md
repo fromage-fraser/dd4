@@ -29,6 +29,22 @@ an older server gives no authority to replace a personal room or reopen
 a previously withdrawn drawing. A slow transfer says nothing about where
 the player is. Only a real arrival can change that.
 
+## Confirming a walk
+
+For visible directional crossings, Room.Info includes the reason in
+arrival.cause. For instance, a push can produce a walk from 3700 in
+direction d with cause push. The existing kind stays walk for walk,
+push, follow, flee and fall. A climb has both kind and cause climb.
+Learning a reliable link works the same way for all these crossings.
+
+A speedwalk should advance only after it sends a direction and receives
+the expected source, direction and destination with kind walk and cause
+walk. Older servers can omit cause. They cannot distinguish a push from
+an ordinary walk on the same link. A repeated room packet may just be a
+door update. Check for an actual change of room. Portals have kind portal
+with no direction. Match the issued command and its known endpoints.
+Hidden, ambiguous and non-directional arrivals disclose no cause.
+
 ## Getting started
 
 Register the handlers before advertising support. Keep the usual Room

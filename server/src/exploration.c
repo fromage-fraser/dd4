@@ -403,19 +403,29 @@ void exploration_arrive(CHAR_DATA *ch, TRAVEL_REASON reason)
                 ch->pcdata->unseen_arrival = ch->in_room;
 }
 
-static bool learns_direction(TRAVEL_REASON reason, int dir)
+/* A character can learn a passage while being pushed through it.
+ * Tell the mapper why they moved before it tries the next step. */
+static const char *crossing_cause(TRAVEL_REASON reason, int dir)
 {
-        return reason == TRIP_WALK || reason == TRIP_FOLLOW || reason == TRIP_CLIMB
-            || reason == TRIP_FLEE || reason == TRIP_PUSH
-            || (reason == TRIP_FALL && dir == DIR_DOWN);
+        switch (reason)
+        {
+        case TRIP_WALK:   return "walk";
+        case TRIP_FOLLOW: return "follow";
+        case TRIP_CLIMB:  return "climb";
+        case TRIP_FLEE:   return "flee";
+        case TRIP_PUSH:   return "push";
+        case TRIP_FALL:   return dir == DIR_DOWN ? "fall" : NULL;
+        default:          return NULL;
+        }
 }
 
 void exploration_move(CHAR_DATA *ch, ROOM_INDEX_DATA *to, TRAVEL_REASON reason, int dir)
 {
         ROOM_INDEX_DATA *from = ch->in_room;
+        const char *cause = crossing_cause(reason, dir);
         bool route = from && to && from != to && !admin_depth && eligible(ch)
             && !ch->pcdata->switched && ch->desc && !ch->desc->original
-            && learns_direction(reason, dir) && dir >= 0 && dir < MAX_DIR
+            && cause && dir >= 0 && dir < MAX_DIR
             && stable_exit(from, dir) && from->exit[dir]->to_room == to && can_observe_room(ch);
         if (route)
                 exploration_observe(ch);
@@ -441,8 +451,12 @@ void exploration_move(CHAR_DATA *ch, ROOM_INDEX_DATA *to, TRAVEL_REASON reason, 
                 if (route && can_observe_room(ch)
                     && (!IS_SET(from->exit[dir]->exit_info, EX_SECRET)
                         || exploration_linked(ch, from, dir)))
+                {
                         GMCPSetArrival(ch->desc, from->vnum, to->vnum, dir,
                                        reason == TRIP_CLIMB ? "climb" : "walk");
+                        if (p)
+                                p->GMCPArrivalCause = cause;
+                }
                 else if (!p || !p->GMCPArrivalPending || p->GMCPArrivalFrom != from->vnum
                          || p->GMCPArrivalTo != to->vnum || p->GMCPArrivalDirection >= 0)
                         GMCPSetArrival(ch->desc, from->vnum, to->vnum, -1, "transfer");

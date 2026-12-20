@@ -453,6 +453,48 @@ static void visibility(bool full)
         puts("PASS starter doors, changing locks, portal, external exit, sleep and wake");
 }
 
+static void movement_causes(void)
+{
+        static const struct { TRAVEL_REASON reason; const char *cause; } cases[] = {
+                { TRIP_WALK, "walk" }, { TRIP_FOLLOW, "follow" }, { TRIP_PUSH, "push" },
+                { TRIP_FLEE, "flee" }, { TRIP_FALL, "fall" }, { TRIP_CLIMB, "climb" }
+        };
+        CHAR_DATA *ch = player("Fenel", 6, 3700);
+        DESCRIPTOR_DATA *d = descriptor_list = ch->desc;
+        d->pProtocol->bGMCP = TRUE;
+        d->pProtocol->bGMCPSupport[GMCP_SUPPORT_ROOM] = 1;
+        char **v = d->pProtocol->GMCPVariable;
+        gmcp_update();
+        for (size_t i = 0; i < sizeof cases / sizeof cases[0]; ++i)
+        {
+                char expected[128];
+                exploration_move(ch, room(3701), cases[i].reason, DIR_DOWN);
+                gmcp_update();
+                snprintf(expected, sizeof expected,
+                         "\"from\":3700,\"direction\":\"d\",\"kind\":\"%s\",\"cause\":\"%s\"",
+                         cases[i].reason == TRIP_CLIMB ? "climb" : "walk", cases[i].cause);
+                assert(!strcmp(v[GMCP_ROOM_ARRIVAL], expected));
+                assert(!d->pProtocol->GMCPArrivalCause);
+                exploration_move(ch, room(3700), TRIP_TELEPORT, -1);
+                gmcp_update();
+                assert(!strstr(v[GMCP_ROOM_ARRIVAL], "cause"));
+        }
+        exploration_move(ch, room(3701), TRIP_PUSH, DIR_DOWN);
+        GMCPSetArrival(d, 3701, 3702, -1, "portal");
+        exploration_move(ch, room(3702), TRIP_PORTAL, -1);
+        gmcp_update();
+        assert(!strstr(v[GMCP_ROOM_ARRIVAL], "cause"));
+        exploration_move(ch, room(3703), TRIP_WALK, DIR_DOWN);
+        ch->position = POS_SLEEPING;
+        gmcp_update();
+        assert(!*v[GMCP_ROOM_ARRIVAL] && !d->pProtocol->GMCPArrivalCause);
+        ch->position = POS_STANDING;
+        gmcp_update();
+        assert(!strstr(v[GMCP_ROOM_ARRIVAL], "cause"));
+        descriptor_list = NULL;
+        puts("PASS six directional causes, coalesced transfer, hidden movement and wake");
+}
+
 int main(int argc, char **argv)
 {
         assert(argc == 2);
@@ -463,6 +505,7 @@ int main(int argc, char **argv)
         boot_db();
         weather_info.sunlight = SUN_LIGHT;
         visibility(!strcmp(argv[1], "full"));
+        movement_causes();
         if (!strcmp(argv[1], "none"))
         {
                 CHAR_DATA *ch = player("Ada", 20, 3700);

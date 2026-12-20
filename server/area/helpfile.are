@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- DD GUI waits for doors, honours Avoid and lets you stop a walk.
 - Map clients can now receive new discoveries and recover missed updates.
 - Fixed split GMCP messages and added support for sending explored maps.
 - Exits and DD GUI now respect sight, hidden passages and known routes.
@@ -3660,11 +3661,17 @@ Type these at the Mudlet prompt as shown. Use HELP GUI to get back here.
   ddmap info         Show the saved details for your current room.
   ddmap room         Same as ddmap info.
   ddmap audit        List overlaps, unnamed rooms and broken exits.
+  ddmap stop         Stop your walk or cancel a pending door sequence.
   ddmap safe         Wait for the game to confirm each step.
   ddmap fast         Request fast travel on older servers.
 
-DD4 checks each step now. If you lose sight or the next step can't
-be confirmed, walking stops. You can still try a direction yourself.
+The compass waits for each door to unlock and open. Move manually to
+take over. Speedwalking stops if you lose sight or arrive unexpectedly.
+Choose Avoid on the map to keep automatic walks out of a room. Choose
+Allow to use it again. You can still walk there yourself.
+
+On the compass, (N) means closed, [N] locked, ?N sensed, !N a wall and
+a wavy mark before N means the way can change.
 
 Click a reachable room to walk there. To erase an area's map, right-click
 a room and choose DD_GUI, then "Reset selected area's rooms". Check the
