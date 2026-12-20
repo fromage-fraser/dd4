@@ -278,10 +278,14 @@ static bool read_rooms(INPUT *in, AREA_LAYOUT *map, CELL *cells, int placed)
         for (int i = 0; i < map->count; i++)
         {
                 MAP_ROOM *room = &map->rooms[i];
+                int expected = room->generation;
                 int id;
                 if (!read_row(in) || in->fields < 4 || !positive(f[1], &id) || id != room->vnum
                     || !positive(f[2], &room->generation))
                         return reject(in, "check room ownership, order and generation");
+                if (expected && (room->generation != abs(expected)
+                    || (expected < 0) != !strcmp(f[0], "EXCLUDE")))
+                        return reject(in, "drawing disagrees with map-identities.txt");
                 if (!strcmp(f[0], "EXCLUDE") && in->fields == 4)
                 {
                         for (int j = 0; j < 3; j++)
@@ -549,6 +553,7 @@ static void load_one(AREA_DATA *area, ROOM_INDEX_DATA **rooms, int count, FILE *
                                 {
                                         MAP_ROOM *entry = &map->rooms[map->count++];
                                         entry->vnum = r->vnum;
+                                        entry->generation = r->map_generation;
                                         for (int d = 0; d < MAX_DIR; ++d)
                                                 entry->shuffle[d] = r->shuffle[d];
                                 }
@@ -562,9 +567,58 @@ static void load_one(AREA_DATA *area, ROOM_INDEX_DATA **rooms, int count, FILE *
         log_stringf("Layout %s r%d: %d rooms (DDMAP %d).", in.key, map->revision, count, map->version);
 }
 
+/* Vnums start at generation one. Keep exceptions with the world, so
+ * replacing or withdrawing a drawing can't revive an old discovery. */
+int room_generation(const ROOM_INDEX_DATA *room)
+{
+        if (!room || !room->area || !room->area->layout_key[0] || room->vnum == ROOM_VNUM_LIMBO
+            || room->map_generation <= 0)
+                return 0;
+        const MAP_ROOM *r = room_layout(room);
+        return r ? (r->exclusion ? 0 : r->generation) : room->map_generation;
+}
+
+static bool read_identities(ROOM_INDEX_DATA **rooms)
+{
+        FILE *file = fopen("map-identities.txt", "r");
+        if (!file)
+                return errno == ENOENT;
+        char line[192], key[65], id[16], gen[16], mode[12], extra;
+        bool ok = TRUE;
+        while (fgets(line, sizeof line, file))
+        {
+                if (line[0] == '#' || line[0] == '\n' || line[0] == '\r')
+                        continue;
+                int vnum, generation;
+                if (!strchr(line, '\n')
+                    || sscanf(line, "%64s %15s %15s %11s %c", key, id, gen, mode, &extra) != 4
+                    || !positive(id, &vnum) || !positive(gen, &generation)
+                    || (strcmp(mode, "exclude") && strcmp(mode, "room")))
+                {
+                        ok = FALSE;
+                        break;
+                }
+                ROOM_INDEX_DATA *r = rooms[vnum % MAX_KEY_HASH];
+                while (r && r->vnum != vnum)
+                        r = r->next;
+                if (!r || !r->area || strcmp(r->area->layout_key, key) || r->map_generation)
+                {
+                        ok = FALSE;
+                        break;
+                }
+                r->map_generation = !strcmp(mode, "exclude") ? -generation : generation;
+        }
+        ok = ok && !ferror(file);
+        fclose(file);
+        return ok;
+}
+
 void load_area_layouts(AREA_DATA *areas, ROOM_INDEX_DATA **rooms)
 {
         mark_shuffles(areas, rooms);
+        bool valid = read_identities(rooms);
+        if (!valid)
+                log_string("Invalid map-identities.txt. Discovery paused until the file is repaired.");
         int total = 0, slots = 0, missing = 0, groups = 0, loaded = 0;
         for (AREA_DATA *area = areas; area; area = area->next)
         {
@@ -610,6 +664,11 @@ void load_area_layouts(AREA_DATA *areas, ROOM_INDEX_DATA **rooms)
                 if (area->layout)
                         loaded++;
         }
+        /* While reading a drawing, zero means there is no explicit override. */
+        for (int i = 0; i < MAX_KEY_HASH; ++i)
+                for (ROOM_INDEX_DATA *r = rooms[i]; r; r = r->next)
+                        if (!valid || !r->map_generation)
+                                r->map_generation = valid ? 1 : 0;
         log_stringf("Layouts: %d loaded, %d areas, %d rooms, %d exit slots, %d without a destination.",
                     loaded, groups, total, slots, missing);
 }

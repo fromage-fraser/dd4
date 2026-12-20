@@ -5071,7 +5071,7 @@ static void apply_dispel_magic(int sn, int level, CHAR_DATA *ch, void *vo)
                 level,
                 AFF_INFRARED,
                 TRUE,
-                "You no longer see in the dark.\n\r",
+                "<197>You no longer see in the dark.<0>\n\r",
                 "$n can no longer see in the dark."))
         {
                 return;

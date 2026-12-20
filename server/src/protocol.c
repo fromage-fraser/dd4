@@ -3991,13 +3991,14 @@ void ParseGMCP(descriptor_t *apDescriptor, char *string)
 void WriteGMCP(descriptor_t *apDescriptor, GMCP_PACKAGE package)
 {
    /* Older mappers would treat an empty Room.Info as a move into room zero. */
-   if (package == GMCP_ROOM
-       && !strcmp(apDescriptor->pProtocol->GMCPVariable[GMCP_ROOM_VISIBILITY], "hidden"))
+   const char *visibility = apDescriptor->pProtocol->GMCPVariable[GMCP_ROOM_VISIBILITY];
+   if (package == GMCP_ROOM && (!strcmp(visibility, "hidden") || !strcmp(visibility, "camp")))
    {
+      bool camp = !strcmp(visibility, "camp");
 #ifdef COLOR_CODE_FIX
-      GMCPEmit(apDescriptor, "Room.Visibility", "\"visible\":false");
+      GMCPEmit(apDescriptor, "Room.Visibility", camp ? "\"visible\":false,\"camp\":true" : "\"visible\":false");
 #else
-      GMCPEmit(apDescriptor, "Room.Visibility", "{\"visible\":false}");
+      GMCPEmit(apDescriptor, "Room.Visibility", camp ? "{\"visible\":false,\"camp\":true}" : "{\"visible\":false}");
 #endif
       return;
    }

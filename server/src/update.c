@@ -4501,7 +4501,11 @@ static void gmcp_room_view(DESCRIPTOR_DATA *d, ROOM_INDEX_DATA *room)
                 for (int i = GMCP_AREA; i < GMCP_ROOM_VISIBILITY; ++i)
                         UpdateGMCPString(d, i, "");
                 gmcp_clear_pending_arrival(d->pProtocol);
-                UpdateGMCPString(d, GMCP_ROOM_VISIBILITY, "hidden");
+                /* Meditation shares the sleeping position. Magic never lights a campfire. */
+                bool camp = room && room->vnum != ROOM_VNUM_LIMBO
+                    && ch->position == POS_SLEEPING && !IS_AFFECTED(ch, AFF_SLEEP)
+                    && !is_affected(ch, gsn_sleep);
+                UpdateGMCPString(d, GMCP_ROOM_VISIBILITY, camp ? "camp" : "hidden");
                 return;
         }
 

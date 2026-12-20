@@ -1721,6 +1721,8 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Ordinary walks now teach routes even in areas without a published map.
+- DD GUI shows a campfire while you sleep naturally or meditate.
 - DD GUI waits for doors, honours Avoid and lets you stop a walk.
 - Map clients can now receive new discoveries and recover missed updates.
 - Fixed split GMCP messages and added support for sending explored maps.
@@ -3665,6 +3667,10 @@ Type these at the Mudlet prompt as shown. Use HELP GUI to get back here.
   ddmap safe         Wait for the game to confirm each step.
   ddmap fast         Request fast travel on older servers.
 
+Walk each direction yourself to teach the map a new route. You can do
+this even before the area has a drawing. The Mud School comes mapped.
+In the server map trial, imms can use DDMAP SHOWALL. See HELP MAPTEST.
+
 The compass waits for each door to unlock and open. Move manually to
 take over. Speedwalking stops if you lose sight or arrive unexpectedly.
 Choose Avoid on the map to keep automatic walks out of a room. Choose
@@ -5071,8 +5077,8 @@ arguments, these reset the messages to their defaults.
 ~
 
 101 MAPTEST~
-Immortals normally leave no trail on the map. Use MAPTEST to try a route
-with a fresh, private map. You can do this from any client.
+Ordinary walks add to your permanent map, just as they do for mortals.
+Use MAPTEST to try a route with a fresh, private map from any client.
 
   maptest on       Start here. If it's already on, keep your progress.
   maptest          Show your totals and what you've learnt in this room.
@@ -5099,8 +5105,19 @@ Try EXITS before and after crossing a secret passage. Knowing both
 rooms alone won't reveal the connection. When you can't see, MAPTEST
 still gives you totals but leaves out this room and its exits.
 
-Only rooms with a loaded map can count. Saving won't keep a test map
-or change anyone's permanent exploration. Use MAPTEST OFF when done.
+You can learn routes before an area has a drawing. Saving won't keep
+your test map. Use MAPTEST OFF to return to your permanent map.
+
+In the DD GUI server map trial, turn MAPTEST off before using these.
+
+  ddmap showall          Preview the current published area.
+  ddmap showall status   Check whether the preview is on.
+  ddmap list             List available drawings.
+  ddmap get midgaard     View a drawing by its key.
+  ddmap showall off      Return to your own map.
+
+Looking at a preview earns no discoveries. You'll still need to walk
+a route before you can speedwalk it. Your ordinary walks still count.
 ~
 
 101 GOTO~

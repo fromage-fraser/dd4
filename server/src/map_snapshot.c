@@ -174,12 +174,12 @@ static bool room_row(MAP_SNAPSHOT *s, const ROOM_INDEX_DATA *room, const MAP_ROO
             && quoted(&row, r->landmark) && pack(s, &row);
 }
 
-static bool link_row(MAP_SNAPSHOT *s, ROOM_INDEX_DATA *room, const MAP_ROOM *r, int dir)
+static bool link_row(MAP_SNAPSHOT *s, ROOM_INDEX_DATA *room, const MAP_ROOM *r, int dir, bool preview)
 {
         ROOM_INDEX_DATA *to = room->exit[dir]->to_room;
         BUFFER row = {0};
-        if (!append(&row, "[\"e\",%d,\"%c\",%d,%d,\"%s\"", r->vnum, "neswud"[dir],
-                    to->vnum, room_layout(to)->generation,
+        if (!append(&row, "[\"%c\",%d,\"%c\",%d,%d,\"%s\"", preview ? 'p' : 'e', r->vnum, "neswud"[dir],
+                    to->vnum, room_generation(to),
                     to->area == room->area ? "" : to->area->layout_key))
                 return FALSE;
         const MAP_LINE *line = r->lines[dir];
@@ -247,7 +247,7 @@ MAP_SNAPSHOT *map_begin(AREA_DATA *area, const MAP_VIEW *base, const MAP_WORK *c
         s->view.drawing = map;
         s->view.layout = map->revision;
         s->view.size = map->count;
-        s->view.mask = calloc(map->count, 1);
+        s->view.mask = calloc(map->count, sizeof *s->view.mask);
         if (!s->view.mask)
                 goto failed;
         strcpy(s->view.id, s->id);
@@ -256,7 +256,7 @@ MAP_SNAPSHOT *map_begin(AREA_DATA *area, const MAP_VIEW *base, const MAP_WORK *c
         {
                 s->delta = TRUE;
                 s->changes = *changes;
-                memcpy(s->view.mask, base->mask, map->count);
+                memcpy(s->view.mask, base->mask, map->count * sizeof *s->view.mask);
         }
         return s;
 failed:
@@ -266,12 +266,18 @@ failed:
 
 static unsigned char permitted(CHAR_DATA *ch, AREA_DATA *area, ROOM_INDEX_DATA *room)
 {
-        if (!room || room->area != area || !exploration_mapped(ch, room))
+        bool preview = map_previewing(ch);
+        if (!room || room->area != area || !room_layout(room) || !room_generation(room)
+            || (!preview && !exploration_mapped(ch, room)))
                 return 0;
-        unsigned char bits = 1;
+        unsigned bits = 1;
         for (int d = 0; d < MAX_DIR; ++d)
+        {
                 if (room->exit[d] && exploration_mapped_way(ch, room, d))
                         bits |= 2u << d;
+                else if (preview && preview_way(room, d))
+                        bits |= 128u << d;
+        }
         return bits;
 }
 
@@ -307,7 +313,7 @@ static bool difference(MAP_SNAPSHOT *s, const MAP_VIEW *base, unsigned index, in
         if (old && now && previous && previous != r->generation)
                 return FALSE; /* Replace both generations atomically with a fresh copy. */
         for (int d = 0; d < MAX_DIR; ++d)
-                if ((old & ~now) & (2u << d))
+                if ((old & (130u << d)) && !(now & (130u << d)))
                 {
                         BUFFER row = {0};
                         if (!append(&row, "[\"d\",%d,\"%c\"", r->vnum, "neswud"[d]) || !pack(s, &row))
@@ -325,8 +331,9 @@ static bool difference(MAP_SNAPSHOT *s, const MAP_VIEW *base, unsigned index, in
         if (!room || room->area != s->area || ((!old || previous) && !room_row(s, room, r)))
                 return FALSE;
         for (int d = 0; d < MAX_DIR; ++d)
-                if (((previous ? now : now & ~old) & (2u << d))
-                    && (!room->exit[d] || !room_layout(room->exit[d]->to_room) || !link_row(s, room, r, d)))
+                if (((previous ? now : now & ~old) & (130u << d))
+                    && (!room->exit[d] || !room_generation(room->exit[d]->to_room)
+                        || !link_row(s, room, r, d, (now & (128u << d)) != 0)))
                         return FALSE;
         return TRUE;
 }

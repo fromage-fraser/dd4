@@ -53,6 +53,12 @@ def exercise(base, source):
     for key in ("abyss", "midgaard", "school", "gloomy", "lemmings"):
         shutil.copyfile(source / (key + ".map"), layouts / (key + ".map"))
     run("five pilots and reset checks", 5)
+    identities = area / "map-identities.txt"
+    original_ids = identities.read_bytes()
+    for override in ("2 room", "1 exclude"):
+        identities.write_text("abyss 7500 " + override + "\n")
+        run("reject stale drawing " + override, 4, "map-identities")
+    identities.write_bytes(original_ids)
     path = layouts / "abyss.map"
     original = path.read_bytes()
     path.unlink()

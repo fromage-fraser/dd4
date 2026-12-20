@@ -1,0 +1,5 @@
+# Room identities that differ from the default generation 1.
+# Keep these exceptions when withdrawing a drawing. One row per current room.
+# area_key vnum generation room|exclude
+# Increment the generation before reusing a room number for a different place.
+# The published drawing must agree with the generation and exclusion.

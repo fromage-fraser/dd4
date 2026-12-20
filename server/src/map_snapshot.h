@@ -24,7 +24,7 @@ typedef struct
         char id[33];
         const struct area_layout *drawing;
         int layout, size;
-        unsigned char *mask; /* One membership bit and six outgoing directions. */
+        uint16_t *mask; /* Room membership, six learned exits and six preview exits. */
 } MAP_VIEW;
 
 typedef enum { MORE_WORK, COMPLETE, UNCHANGED, REPLACE, FAILED } MAP_RESULT;

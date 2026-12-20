@@ -3232,13 +3232,13 @@ static void set_sound_options(CHAR_DATA *ch, char *argument)
         {
             send_to_char("Syntax:\n\r", ch);
             send_to_char("  sconfig status\n\r", ch);
-            send_to_char("  +sound   | -sound\n\r", ch);
-            send_to_char("  +ambient | -ambient\n\r", ch);
-            send_to_char("  +music   | -music\n\r", ch);
-            send_to_char("  +notify  | -notify\n\r", ch);
-            send_to_char("  +foley   | -foley\n\r", ch);
+            send_to_char("  +sound    | -sound\n\r", ch);
+            send_to_char("  +ambient  | -ambient\n\r", ch);
+            send_to_char("  +music    | -music\n\r", ch);
+            send_to_char("  +notify   | -notify\n\r", ch);
+            send_to_char("  +foley    | -foley\n\r", ch);
             send_to_char("  +tinnitus | -tinnitus\n\r", ch);
-            send_to_char("  +sfx     | -sfx\n\r", ch);
+            send_to_char("  +sfx      | -sfx\n\r", ch);
             send_to_char("  master/ambient/music/foley/sfx/tinnitus/ui/notify <<0..100>\n\r", ch);
             return;
         }

@@ -29,6 +29,7 @@ typedef struct map_session
 {
         CHAR_DATA *owner;
         char id[33], cache[33], world[33], expired[33];
+        bool preview, start_preview;
         bool test, temporary, ready, invalid, revoked, dirty, waiting;
         bool incremental, repeated, pending, obsolete, failed;
         MAP_DIRECTORY directory;
@@ -79,7 +80,10 @@ void map_invalidate(CHAR_DATA *ch)
 {
         SESSION *s = session_of(ch);
         if (s)
+        {
+                s->start_preview = FALSE;
                 s->invalid = TRUE;
+        }
 }
 
 /* A room and all its outgoing directions share one queue entry. */
@@ -107,7 +111,7 @@ void map_changed(CHAR_DATA *ch, const ROOM_INDEX_DATA *room, int direction)
                 return;
         AREA_DATA *area = room->area;
         unsigned slot = area->layout_slot;
-        if (slot >= MAP_MAX_AREAS)
+        if (!area->layout || slot >= MAP_MAX_AREAS)
                 return;
         /* A direction can't make a new area visible in the directory. */
         if (direction < 0)
@@ -185,7 +189,15 @@ static bool eligible(DESCRIPTOR_DATA *d)
                 return FALSE;
         PC_DATA *pc = ch->pcdata;
         return pc->entered_world && !pc->map_blocked && !pc->switched
-            && (!!IS_IMMORTAL(ch) == !!pc->test_history) && can_observe_room(ch);
+            && (IS_IMMORTAL(ch) || !pc->test_history) && can_observe_room(ch);
+}
+
+bool map_previewing(const CHAR_DATA *ch)
+{
+        DESCRIPTOR_DATA *d = ch ? ch->desc : NULL;
+        SESSION *s = d && d->pProtocol ? d->pProtocol->maps : NULL;
+        return s && s->preview && !s->invalid && s->owner == ch && d->character == ch
+            && eligible(d) && IS_IMMORTAL(d->character) && !ch->pcdata->test_history;
 }
 
 /* Only describe the visible room. A silent map stream can also mean
@@ -202,9 +214,13 @@ void map_room_hint(DESCRIPTOR_DATA *d)
         if (eligible(d))
         {
                 ROOM_INDEX_DATA *room = d->character->in_room;
-                if (!room->area->layout)
-                        value = "\"mode\":\"local\"";
-                else if (exploration_mapped(d->character, room))
+                if (!room->area->layout && room_generation(room))
+                {
+                        snprintf(fields, sizeof fields, "\"mode\":\"local\",\"area\":\"%s\",\"generation\":%d",
+                                 room->area->layout_key, room_generation(room));
+                        value = fields;
+                }
+                else if (exploration_mapped(d->character, room) || (map_previewing(d->character) && room_generation(room)))
                 {
                         snprintf(fields, sizeof fields,
                                  "\"mode\":\"managed\",\"area\":\"%s\",\"generation\":%d",
@@ -218,7 +234,8 @@ void map_room_hint(DESCRIPTOR_DATA *d)
 static bool matches(SESSION *s, CHAR_DATA *ch)
 {
         return !s->invalid && s->owner == ch && s->test == !!ch->pcdata->test_history
-            && s->temporary == (s->test || !ch->pcdata->id_saved);
+            && (!s->preview || (IS_IMMORTAL(ch) && !s->test))
+            && s->temporary == (s->preview || s->test || !ch->pcdata->id_saved);
 }
 
 static bool digest(char out[33], const char *prefix, const char *name)
@@ -255,7 +272,7 @@ static bool identity(SESSION *s, CHAR_DATA *ch)
         snprintf(prefix, sizeof prefix, "DDMap/world/%u", (unsigned)DD4_WORLD_ID);
         s->owner = ch;
         s->test = ch->pcdata->test_history != NULL;
-        s->temporary = s->test || !ch->pcdata->id_saved;
+        s->temporary = s->test || s->preview || !ch->pcdata->id_saved;
         if (!map_token(s->id) || !digest(s->world, prefix, instance))
                 return FALSE;
         if (s->temporary)
@@ -376,6 +393,25 @@ void map_request(DESCRIPTOR_DATA *d, const char *message)
         }
         if (strcmp(session, s->id))
                 return;
+        bool show = n == 13 && !strncmp(message, "DDMap.ShowAll", n);
+        bool hide = n == 13 && !strncmp(message, "DDMap.HideAll", n);
+        if ((show || hide) && !*id && !*handle)
+        {
+                CHAR_DATA *ch = d->character;
+                if (!IS_IMMORTAL(ch) || s->test)
+                {
+                        send_to_char("Show All is for immortals outside MAPTEST.\n\r", ch);
+                        return;
+                }
+                if (show != s->preview)
+                {
+                        /* Retire the old view before issuing any new pages. */
+                        s->start_preview = show;
+                        s->invalid = TRUE;
+                        p->bGMCPUpdatePackage[GMCP_ROOM] = true;
+                }
+                return;
+        }
         if (*id)
         {
                 if (s->incremental && !*handle && n == 12 && !strncmp(message, "DDMap.Repair", n))
@@ -618,7 +654,23 @@ static bool serve(DESCRIPTOR_DATA *d, uint64_t stop)
                         if (!send_frame(d, frame, n))
                                 return TRUE;
                 }
+                bool preview = s->start_preview && s->owner == ch && eligible(d)
+                    && IS_IMMORTAL(ch) && !ch->pcdata->test_history;
                 map_disconnect(p);
+                if (preview)
+                {
+                        SESSION *fresh = calloc(1, sizeof *fresh);
+                        if (fresh)
+                        {
+                                fresh->preview = TRUE;
+                                fresh->incremental = p->bGMCPSupport[GMCP_SUPPORT_DDMAP_DELTA];
+                                if (identity(fresh, ch))
+                                        p->maps = fresh;
+                                else
+                                        free(fresh);
+                        }
+                }
+                p->bGMCPUpdatePackage[GMCP_ROOM] = true;
                 return TRUE;
         }
         if (s && s->active && current_time >= s->deadline)
@@ -645,7 +697,7 @@ static bool serve(DESCRIPTOR_DATA *d, uint64_t stop)
                 n = snprintf(frame, sizeof frame,
                              "%sDDMap.Ready {\"version\":1,\"world\":\"%s\",\"character\":\"%s\","
                              "\"session\":\"%s\",\"mode\":\"%s\",\"temporary\":%s}%s",
-                             iac_sb_gmcp, s->world, s->cache, s->id, s->test ? "test" : "player",
+                             iac_sb_gmcp, s->world, s->cache, s->id, s->preview ? "preview" : s->test ? "test" : "player",
                              s->temporary ? "true" : "false", iac_se);
                 s->ready = send_frame(d, frame, n);
                 return TRUE;
@@ -656,7 +708,7 @@ static bool serve(DESCRIPTOR_DATA *d, uint64_t stop)
         if (here != s->last)
         {
                 s->arrival = s->last = NULL;
-                if (exploration_mapped(ch, ch->in_room))
+                if (exploration_mapped(ch, ch->in_room) || (s->preview && room_layout(ch->in_room) && room_generation(ch->in_room)))
                 {
                         s->last = here;
                         if ((!s->active || s->active->area != here) &&
