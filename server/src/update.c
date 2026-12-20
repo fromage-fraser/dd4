@@ -527,6 +527,7 @@ static void gmcp_clear_pending_arrival(protocol_t *protocol)
         if (!protocol)
                 return;
 
+        protocol->GMCPArrivalCause = NULL;
         protocol->GMCPArrivalPending = false;
         protocol->GMCPArrivalFrom = 0;
         protocol->GMCPArrivalTo = 0;
@@ -564,7 +565,10 @@ static void gmcp_update_room_arrival(DESCRIPTOR_DATA *d, ROOM_INDEX_DATA *room)
                          && strcmp(p->GMCPArrivalKind, "other"))
                         kind = p->GMCPArrivalKind;
         }
-        if (direction)
+        if (direction && p->GMCPArrivalCause)
+                snprintf(arrival, sizeof(arrival), "\"from\":%d,\"direction\":\"%s\",\"kind\":\"%s\",\"cause\":\"%s\"",
+                         old, direction, kind, p->GMCPArrivalCause);
+        else if (direction)
                 snprintf(arrival, sizeof(arrival), "\"from\":%d,\"direction\":\"%s\",\"kind\":\"%s\"",
                     old, direction, kind);
         else

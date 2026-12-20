@@ -593,6 +593,7 @@ typedef struct
    int GMCPArrivalTo;
    int GMCPArrivalDirection;
    char GMCPArrivalKind[32];
+   const char *GMCPArrivalCause; /* Static name of a confirmed crossing. */
 
    bool_t bClientMediaDefaultSent;
    /* --- MCMP: per-descriptor ambient state (for key="room-ambient") --- */
