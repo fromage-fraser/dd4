@@ -161,7 +161,7 @@ static bool recording(CHAR_DATA *ch)
 {
         if (!eligible(ch) || ch->pcdata->switched || (ch->desc && ch->desc->original))
                 return FALSE;
-        return IS_IMMORTAL(ch) || !ch->pcdata->test_history;
+        return ch->pcdata->test_history ? IS_IMMORTAL(ch) : map_recording();
 }
 
 static ENTRY *entry(const CHAR_DATA *ch, const ROOM_INDEX_DATA *room, bool add)
@@ -848,6 +848,7 @@ bool exploration_save(CHAR_DATA *ch)
                 h->dirty = h->recovered = FALSE;
         else
         {
+                map_checkpoint_error();
                 log_stringf("Exploration save failed for %s. Keeping previous history.", ch->name);
                 h->checkpoint = current_time + 60;
         }

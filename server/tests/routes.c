@@ -100,6 +100,9 @@ int main(int argc, char **argv)
     pc->perm_str=pc->perm_dex=pc->perm_wis=pc->perm_con=pc->perm_int=17;
     strcpy(pc->char_id,staff?"a1111111111111111111111111111111":"b2222222222222222222222222222222");
     pc->id_saved=TRUE;
+    control(ch,"area midgaard on");
+    control(ch,"area school on");
+    enrol(ch);
     if(repeat || !strcmp(argv[2],"replacement")) {
         exploration_free(pc);
         pc->entered_world=FALSE;
@@ -144,7 +147,7 @@ int main(int argc, char **argv)
         printf("CAPTURE %.*s\n",(int)(end-start)-3,start+3);
         if(j<7) move_char(ch,DIR_SOUTH);
     }
-    if (repeat && room_layout(room(3505))) {
+    if (repeat && map_available(room(3505)->area)) {
         d->outtop=0;
         stream("far.txt");
     }

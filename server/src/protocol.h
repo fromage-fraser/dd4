@@ -302,6 +302,7 @@ typedef enum
    GMCP_SUPPORT_CLIENT_MEDIA,
    GMCP_SUPPORT_DDMAP,
    GMCP_SUPPORT_DDMAP_DELTA,
+   GMCP_SUPPORT_DDMAP_PILOT,
    GMCP_SUPPORT_MAX
 } GMCP_SUPPORT;
 
@@ -542,6 +543,9 @@ typedef struct
    char option, frame[MAX_PROTOCOL_BUFFER + 1], mxp[1024];
    unsigned frame_len, mxp_len;
    struct map_session *maps;
+   char pilot_owner[33], pilot_offer[33];
+   long long pilot_until;
+   bool_t pilot_active;
    bool_t bNegotiated;     /* Indicates client successfully negotiated */
    bool_t bRenegotiate;    /* Workaround for clients that autoconnect */
    bool_t bNeedMXPVersion; /* Workaround for clients that autoconnect */

@@ -2186,7 +2186,7 @@ static void PerformHandshake(descriptor_t *apDescriptor, char aCmd, char aProtoc
          pProtocol->bGMCP = false;
          pProtocol->bGMCPDeclined = true;
          memset(pProtocol->bGMCPSupport, 0, sizeof pProtocol->bGMCPSupport);
-         map_disconnect(pProtocol);
+         map_signoff(pProtocol);
          OfferMudletGUI(apDescriptor);
       }
       else if (aCmd == (char)DO)
@@ -3315,6 +3315,7 @@ const struct gmcp_support_struct bGMCPSupportTable[GMCP_SUPPORT_MAX + 1] =
         {GMCP_SUPPORT_CLIENT_MEDIA, "Client.Media"},
         {GMCP_SUPPORT_DDMAP, "DDMap"},
         {GMCP_SUPPORT_DDMAP_DELTA, "DDMap.Delta"},
+   {GMCP_SUPPORT_DDMAP_PILOT, "DDMap.Pilot"},
         {GMCP_SUPPORT_MAX, NULL}
 
 };
@@ -3857,7 +3858,7 @@ static void subscriptions(protocol_t *p, int command, const char *s)
          const char *module = bGMCPSupportTable[j].name;
          if (strlen(module) == n && !memcmp(module, name, n))
          {
-            next[j] = !remove && ((j == GMCP_SUPPORT_DDMAP || j == GMCP_SUPPORT_DDMAP_DELTA)
+            next[j] = !remove && ((j == GMCP_SUPPORT_DDMAP || j == GMCP_SUPPORT_DDMAP_DELTA || j == GMCP_SUPPORT_DDMAP_PILOT)
                                  ? version == 1 : version > 0);
             if (j == GMCP_SUPPORT_ROOM)
                refresh_room = next[j];
@@ -3868,7 +3869,10 @@ static void subscriptions(protocol_t *p, int command, const char *s)
       return;
    if (refresh_room || next[GMCP_SUPPORT_DDMAP] != p->bGMCPSupport[GMCP_SUPPORT_DDMAP])
       p->bGMCPUpdatePackage[GMCP_ROOM] = true;
-   if (!next[GMCP_SUPPORT_DDMAP] || next[GMCP_SUPPORT_DDMAP_DELTA] != p->bGMCPSupport[GMCP_SUPPORT_DDMAP_DELTA])
+   if ((!next[GMCP_SUPPORT_DDMAP_PILOT] && *p->pilot_owner)
+       || (!next[GMCP_SUPPORT_DDMAP] && p->pilot_active))
+      map_signoff(p);
+   else if (next[GMCP_SUPPORT_DDMAP_DELTA] != p->bGMCPSupport[GMCP_SUPPORT_DDMAP_DELTA])
       map_disconnect(p);
    memcpy(p->bGMCPSupport, next, sizeof next);
 }
@@ -3992,6 +3996,10 @@ void WriteGMCP(descriptor_t *apDescriptor, GMCP_PACKAGE package)
 {
    /* Older mappers would treat an empty Room.Info as a move into room zero. */
    const char *visibility = apDescriptor->pProtocol->GMCPVariable[GMCP_ROOM_VISIBILITY];
+   /* At the login prompt there is no room yet. Older clients plot room zero. */
+   if (package == GMCP_ROOM && !*visibility &&
+       atoi(apDescriptor->pProtocol->GMCPVariable[GMCP_ROOM_VNUM]) <= 0)
+      return;
    if (package == GMCP_ROOM && (!strcmp(visibility, "hidden") || !strcmp(visibility, "camp")))
    {
       bool camp = !strcmp(visibility, "camp");
@@ -4018,7 +4026,7 @@ void WriteGMCP(descriptor_t *apDescriptor, GMCP_PACKAGE package)
 
       if (GMCPVariableTable[i].package != package)
          continue;
-      if (i == GMCP_ROOM_MAP && !apDescriptor->pProtocol->bGMCPSupport[GMCP_SUPPORT_DDMAP])
+      if (i == GMCP_ROOM_MAP && !map_authorized(apDescriptor))
          continue;
 
       if (!first)

@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Added an opt-in map pilot and staff controls for individual drawings.
 - Ordinary walks now teach routes even in areas without a published map.
 - DD GUI shows a campfire while you sleep naturally or meditate.
 - DD GUI waits for doors, honours Avoid and lets you stop a walk.
@@ -3669,7 +3670,16 @@ Type these at the Mudlet prompt as shown. Use HELP GUI to get back here.
 
 Walk each direction yourself to teach the map a new route. You can do
 this even before the area has a drawing. The Mud School comes mapped.
-In the server map trial, imms can use DDMAP SHOWALL. See HELP MAPTEST.
+If you've been invited to the map trial, use a separate profile.
+  ddmap pilot status   Check access without changing your map.
+  ddmap pilot on       Read how the switch works.
+  ddmap pilot confirm  Start for this login.
+  ddmap pilot off      Cancel or pause the pilot and stop walking.
+
+You'll start with Mud School and places DD4 remembers you exploring.
+Walk other paths again to learn them. Your old local shortcuts, notes
+and Avoid choices won't carry over. You can pause without losing your
+new discoveries. Imms can use DDMAP SHOWALL. See HELP MAPTEST.
 
 The compass waits for each door to unlock and open. Move manually to
 take over. Speedwalking stops if you lose sight or arrive unexpectedly.
@@ -5074,6 +5084,32 @@ The standard messages for GOTO are 'arrives in a swirling mist' and
 'leaves in a swirling mist'.  You can replace these messages with messages
 of your own choosing using the BAMFIN and BAMFOUT commands.  Without
 arguments, these reset the messages to their defaults.
+~
+
+104 MAPCONTROL~
+Use this logged command to run a small map trial.
+
+  mapcontrol status
+  mapcontrol record on
+  mapcontrol record off
+  mapcontrol delivery pilot
+  mapcontrol delivery off
+  mapcontrol allow <character>
+  mapcontrol revoke <character>
+  mapcontrol area <key> on
+  mapcontrol area <key> off
+
+The keys are school, midgaard, gloomy, lemmings and abyss. A revision
+of zero means the drawing didn't load. You can switch one drawing off
+while people keep playing. Their automatic walks will stop.
+
+ALLOW needs a connected character who has already saved normally. Use
+the listed name to revoke access, even after logout. The player still
+has to opt in each login. See HELP GUI and HELP MAPTEST.
+
+Delivery starts off. Turn it off again to end all pilot sessions.
+Recording usually stays on for everyone. Pausing it leaves gaps that
+people will need to walk again. It doesn't erase old discoveries.
 ~
 
 101 MAPTEST~

@@ -5089,6 +5089,7 @@ DECLARE_DO_FUN(do_oclanitem);
 DECLARE_DO_FUN(do_mist_walk);
 DECLARE_DO_FUN(do_bitsum);
 DECLARE_DO_FUN(do_mcmp);
+DECLARE_DO_FUN(do_mapcontrol);
 DECLARE_DO_FUN(do_maptest);
 DECLARE_DO_FUN(do_mstat);
 DECLARE_DO_FUN(do_mwhere);

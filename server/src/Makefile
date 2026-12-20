@@ -16,7 +16,7 @@ H_FILES = merc.h protocol.h sound.h rng.h layout.h exploration.h save_files.h ma
 
 O_FILES = act_comm.o act_info.o act_move.o act_obj.o act_wiz.o board.o comm.o const.o \
           healer.o hunt.o db.o layout.o fight.o gamble.o handler.o interp.o magic.o mob_commands.o \
-          mob_prog.o save.o save_files.o exploration.o map_sync.o map_snapshot.o special.o update.o quest.o trap.o skill.o sft.o table.o \
+          mob_prog.o save.o save_files.o exploration.o map_pilot.o map_sync.o map_snapshot.o special.o update.o quest.o trap.o skill.o sft.o table.o \
           deity.o tournament.o bot.o rng.o protocol.o mob.o write_json.o webgate.o \
           prereq_cache.o sound.o sound_const.o
 
