@@ -3022,7 +3022,7 @@ const struct skill_type skill_table[MAX_SKILL] =
         {"infravision", &gsn_infravision,
          TYPE_INT, TAR_CHAR_SELF, POS_STANDING, RES_MAGIC,
          spell_infravision, 5, 1,
-         "", "You no longer see in the dark."},
+         "", "<197>You no longer see in the dark.<0>"},
 
         {"intimidate", &gsn_intimidate,
          TYPE_STR, TAR_CHAR_SELF, POS_STANDING, RES_NONMAGIC | RES_PSYCHIC,

@@ -176,7 +176,7 @@ static void staff(void)
 {
         CHAR_DATA *imm = player("Galen", LEVEL_IMMORTAL, 3700);
         CHAR_DATA *pc = player("Helen", LEVEL_HERO, 3700);
-        assert(!exploration_revision(imm));
+        assert(known(imm, 3700) == SEEN && exploration_revision(imm) == 1);
         interpret(pc, "maptest on");
         assert(!pc->pcdata->test_history);
         interpret(imm, "maptest on");
@@ -206,9 +206,9 @@ static void staff(void)
         assert(known(imm, 3702) == SEEN && exploration_revision(imm) == 1);
         assert(!known(imm, 3700) && !linked(imm, 3700, DIR_DOWN));
         interpret(imm, "maptest off");
-        assert(!imm->pcdata->test_history && !imm->pcdata->history);
+        assert(!imm->pcdata->test_history && known(imm, 3700) == SEEN && !known(imm, 3702));
         move_char(imm, DIR_DOWN);
-        assert(imm->in_room == room(3703) && !imm->pcdata->history);
+        assert(imm->in_room == room(3703) && known(imm, 3703) == SEEN && !linked(imm, 3702, DIR_DOWN));
         pc->level = LEVEL_IMMORTAL;
         do_maptest(pc, "on");
         move_char(pc, DIR_DOWN);
@@ -308,7 +308,7 @@ extern void gmcp_update(void);
 extern void msdp_update(void);
 
 /* Exercise the same packet builders used by the game loop. No socket needed. */
-static void visibility(bool full)
+static void visibility(void)
 {
         CHAR_DATA *ch = player("Hester", 20, 471);
         DESCRIPTOR_DATA *d = ch->desc;
@@ -382,11 +382,11 @@ static void visibility(bool full)
         exploration_move(ch, room(473), TRIP_WALK, DIR_UP);
         gmcp_update();
         assert(exit_view(ch, room(473), DIR_DOWN) == WAY_HIDDEN);
-        assert((strstr(v[GMCP_ROOM_ARRIVAL], "walk") != NULL) == full);
+        assert((strstr(v[GMCP_ROOM_ARRIVAL], "walk") != NULL));
         exploration_move(ch, room(471), TRIP_TELEPORT, -1);
         gmcp_update();
-        assert((exit_view(ch, room(471), DIR_UP) == WAY_KNOWN) == full);
-        assert((strstr(v[GMCP_ROOM_EXITS], "473") != NULL) == full);
+        assert((exit_view(ch, room(471), DIR_UP) == WAY_KNOWN));
+        assert((strstr(v[GMCP_ROOM_EXITS], "473") != NULL));
         assert(!linked(ch, 473, DIR_DOWN));
         puts("PASS blind relocation, adjacent teleport, independent endpoints and directed discovery");
 
@@ -436,8 +436,22 @@ static void visibility(bool full)
         assert(exit_view(ch, room(3725), DIR_DOWN) == WAY_VISIBLE);
         assert(!strstr(v[GMCP_ROOM_EXITS], "\"d\""));
         ch->position = POS_SLEEPING;
+        d->outtop = 0;
+        gmcp_update();
+        assert(!strcmp(v[GMCP_ROOM_VISIBILITY], "camp"));
+        assert(strstr(d->outbuf, "Room.Visibility {\"visible\":false,\"camp\":true}"));
+        assert(!strstr(d->outbuf, "Room.Info "));
+        SET_BIT(ch->affected_by, AFF_MEDITATE);
+        gmcp_update();
+        assert(!strcmp(v[GMCP_ROOM_VISIBILITY], "camp"));
+        SET_BIT(ch->affected_by, AFF_SLEEP);
+        d->outtop = 0;
         gmcp_update();
         assert(!strcmp(v[GMCP_ROOM_VISIBILITY], "hidden"));
+        assert(strstr(d->outbuf, "Room.Visibility {\"visible\":false}"));
+        assert(!strstr(d->outbuf, "\"camp\""));
+        REMOVE_BIT(ch->affected_by, AFF_SLEEP | AFF_MEDITATE);
+        puts("PASS natural sleep, meditation, magical sleep and no location in the rest packet");
         ch->position = POS_STANDING;
         gmcp_update();
         assert(!strcmp(v[GMCP_ROOM_VISIBILITY], "visible"));
@@ -504,14 +518,14 @@ int main(int argc, char **argv)
         assert(fpReserve);
         boot_db();
         weather_info.sunlight = SUN_LIGHT;
-        visibility(!strcmp(argv[1], "full"));
+        visibility();
         movement_causes();
         if (!strcmp(argv[1], "none"))
         {
                 CHAR_DATA *ch = player("Ada", 20, 3700);
                 move_char(ch, DIR_DOWN);
-                assert(ch->in_room == room(3701) && !ch->pcdata->history);
-                puts("PASS no layouts, ordinary movement, no history");
+                assert(ch->in_room == room(3701) && linked(ch, 3700, DIR_DOWN) && known(ch, 3701) == SEEN);
+                puts("PASS no layouts, ordinary movement and permanent exploration");
                 return 0;
         }
         paths();

@@ -210,7 +210,7 @@ static void location_hint(bool layouts)
         capture_room(d, out);
         const char *expected = layouts
             ? "\"mode\":\"managed\",\"area\":\"school\",\"generation\":1"
-            : "\"mode\":\"local\"";
+            : "\"mode\":\"local\",\"area\":\"school\",\"generation\":1";
         assert(!strcmp(v[GMCP_ROOM_MAP], expected));
         assert(strstr(d->outbuf, "Room.Info") && strstr(d->outbuf, expected));
         if (layouts)
@@ -321,8 +321,10 @@ static void session_tests(bool layouts)
 
         CHAR_DATA *imm = new_player("Elvi", 106, 3700);
         d = descriptor_list = imm->desc;
-        pulse(NULL);
+        pulse("\"mode\":\"player\"");
         do_maptest(imm, "on");
+        d->outtop = 0;
+        pulse("DDMap.Reset");
         d->outtop = 0;
         pulse("\"mode\":\"test\"");
         field("\"session\":\"", sid);
@@ -340,8 +342,8 @@ static void session_tests(bool layouts)
         do_maptest(imm, "off");
         d->outtop = 0;
         pulse("DDMap.Reset");
-        pulse(NULL);
-        assert(!imm->pcdata->history);
+        pulse("\"mode\":\"player\"");
+        assert(imm->pcdata->history && !imm->pcdata->test_history);
         puts("PASS staff opt-in, MAPTEST reset, switching and off");
 
         descriptor_list = NULL;

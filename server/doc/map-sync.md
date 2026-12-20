@@ -18,8 +18,9 @@ When the client subscribes to both Room and DDMap, a visible
 * `{"mode":"managed","area":"school","generation":1}` identifies a
   permitted drawing. Wait for a checked row with the same key, vnum and
   generation before placing the marker. The numeric area ID can change.
-* `{"mode":"local"}` means there is no published drawing here. Ordinary
-  local placement can continue.
+* `{"mode":"local","area":"midennir","generation":1}` means there is
+  no published drawing here. Keep the key and generation for matching a
+  learned crossing and for switching to a future drawing.
 * `{"mode":"excluded"}` keeps this arrival off the saved map. It reveals
   no key or generation.
 
@@ -70,6 +71,15 @@ disposable view for that session only. Level-one and other unsaved
 characters start this way. A first successful save changes the identity
 and triggers a fresh session. Immortals get a disposable `test` session
 only while MAPTEST is on.
+
+An immortal outside MAPTEST can send `DDMap.ShowAll` with the current
+`session`. `DDMap.HideAll` returns to ordinary mapping. Each change resets
+the previous session. The preview has `mode:"preview"`, `temporary:true`
+and a disposable character key. Discard it on reset. The server checks
+permissions, character and session again while sending. In preview, the
+directory covers published areas. Unpublished areas still use local
+mapping. Ordinary walks continue to count. The preview itself never
+writes to exploration history or changes the compass.
 
 For a permanent installation set a stable, unique `DD4_MAP_INSTANCE`
 in the server environment. Use a different value on a test clone.
@@ -144,12 +154,17 @@ objects with plain string values and a 192-byte limit including the module.
 | `r` | Room vnum, generation, east, north, floor, sector number, title, shaded (0/1), landmark |
 | `e` | Source vnum, direction (`n e s w u d`), destination vnum, destination generation, far area key (empty for local) |
 
+Preview sessions alone can send a `p` row with the same fields as `e`.
+It shows a stable, ordinary way on the drawing. Never route over it.
+Use an earned `e` row in its place after a confirmed walk. Unlearned
+secret passages and walls are omitted.
+
 A drawn direction may append three 0/1 fields for off-page, above and bold,
 then up to 64 pairs of east and north bend coordinates. Keep a cross-area
 direction pending until the matching remote room and generation exist.
 Never infer the return direction.
 
-Only observed, placed rooms and the public Mud School starter are eligible.
+Outside preview, only observed, placed rooms and the public Mud School starter are eligible.
 Blind visits, imported-only records, Limbo and excluded rooms stay out.
 A direction requires both endpoints and a stable learned crossing. School's
 ordinary internal directions are public. The crossing to Midgaard still

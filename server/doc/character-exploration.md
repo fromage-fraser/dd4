@@ -2,9 +2,9 @@
 
 DD4 keeps the character's identity in the pfile. The character can change
 names or use a different client without having to discover the world again.
-Once a room has an approved layout, the server remembers visits for
-text and GMCP players alike. This doesn't upload, change or replace
-anyone's existing client map. Clients receive the current view as usual.
+The server remembers ordinary visits for text and GMCP players even
+before a drawing is available. Discoveries belong to the character.
+The client decides how to store and display its own map.
 A client that opts into [DDMap 1](map-sync.md) can also request the part
 of an area this character knows. With `DDMap.Delta 1` as well, the client
 can receive just the new rooms and directions. A missed change can be
@@ -35,11 +35,15 @@ directory sync. Run one writer for each player tree.
 
 ## What DD4 remembers
 
-A room is identified by the area key, vnum and generation in the approved
-layout. Redrawing it doesn't lose discoveries. A missing drawing, an
-excluded room or a new generation leaves old records dormant. Keep the
-original generations and retirement history available for reconciliation
-when room identities change.
+A room has an area key, vnum and generation. The default generation is
+1. Keep exceptions in `area/map-identities.txt` so they survive taking
+down a drawing. For example, `midennir 3504 2 room` would mark a new
+room replacing the old 3504. Use `exclude` in the last column to keep a
+room off the map. These are examples only. Publish any changes with
+matching generations and exclusions in the drawing. A conflicting
+drawing is refused. Invalid identity data suspends discovery. Keep
+retirement history for reconciliation. Redrawing a room doesn't change
+its identity.
 
 Four independent bits record visits, observations, accepted imports and
 starter knowledge. Imported knowledge alone conveys no visit credit.
@@ -98,9 +102,9 @@ for movement, spotting a creature and reading the room separate.
 * You can see an ordinary way out and any obvious obstacle. DD4 withholds
   the destination until you know that stable direction and its far end.
   The Mud School's internal starter routes are public.
-* Shuffled directions stay temporary even without a drawing. A confirmed
-  ordinary crossing without layouts can help a local mapper, but there's
-  no permanent server trail until both endpoints have approved identities.
+* Shuffled directions stay temporary. Walking across a boundary where
+  only one area has a drawing can teach the crossing. A matching drawing
+  can use what the character learned earlier.
 
 With sight, GMCP sends `Room.Info` with `visibility` set to `visible`.
 Use `exit_details` as the full list. Only known destinations have `to`
@@ -110,7 +114,9 @@ The only directional arrival kinds are `walk` and `climb`. An arrival
 describes the transition into this room and can recur on a door update.
 
 When the view goes away, `Room.Visibility` sends `{"visible":false}`
-instead of a room. Stop the route and clear the live display. Leave the
+instead of a room. Natural sleep and meditation add `"camp":true`.
+A sleep spell leaves the screen black. Neither message carries a room
+name, location or exits. Stop the route and clear the live display. Leave the
 saved map alone. Resume on the next valid `Room.Info`. Older clients
 may keep displaying the last room. MSDP uses an empty name and exit
 table and zero for the withheld room number. Its direction values are
@@ -120,7 +126,8 @@ guess a map marker from the name.
 
 ## Trying a route as an immortal
 
-Immortals leave no trail by default. See `help maptest` in game. Try the
+Ordinary walks count permanently for immortals too. Use `help maptest`
+to try a route with a clean, temporary history. Try the
 following with the Mud School layout installed and permission to use GOTO.
 
 ```text

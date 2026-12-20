@@ -39,7 +39,7 @@ static void measure(CHAR_DATA *ch, const char *scenario, int limit)
         for (int i = 0; i < MAX_KEY_HASH; i++)
                 for (ROOM_INDEX_DATA *r = room_index_hash[i]; r; r = r->next)
                 {
-                        if (!room_layout(r) || (limit && rooms >= limit))
+                        if (!room_layout(r) || r->vnum == ROOM_VNUM_LIMBO || (limit && rooms >= limit))
                                 continue;
                         assert(exploration_note(ch, r, EXPL_VISITED | EXPL_OBSERVED));
                         if (rooms < 10)
@@ -74,7 +74,7 @@ static void check_all(CHAR_DATA *ch)
                 for (ROOM_INDEX_DATA *r = room_index_hash[i]; r; r = r->next)
                 {
                         const MAP_ROOM *m = room_layout(r);
-                        if (!m || m->exclusion)
+                        if (!m || m->exclusion || r->vnum == ROOM_VNUM_LIMBO)
                                 continue;
                         assert(exploration_known(ch, r) & EXPL_VISITED);
                         ++rooms;
@@ -82,7 +82,7 @@ static void check_all(CHAR_DATA *ch)
                         {
                                 EXIT_DATA *ex = r->exit[d];
                                 const MAP_ROOM *to = ex ? room_layout(ex->to_room) : NULL;
-                                bool stable = to && !to->exclusion && !m->shuffle[d];
+                                bool stable = to && to->vnum != ROOM_VNUM_LIMBO && !to->exclusion && !m->shuffle[d];
                                 assert(exploration_linked(ch, r, d) == stable);
                                 links += stable;
                         }
@@ -222,7 +222,7 @@ int main(int argc, char **argv)
         }
         else if (!strcmp(mode, "dormant"))
         {
-                assert(old && !room_layout(a) && !exploration_known(ch, a));
+                assert(old && !room_layout(a) && exploration_known(ch, a) == (EXPL_IMPORTED | EXPL_VISITED | EXPL_STARTER));
                 assert(exploration_revision(ch) == 4 && save_char_obj(ch));
         }
         else if (!strcmp(mode, "empty"))

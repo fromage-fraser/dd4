@@ -49,3 +49,5 @@ typedef struct area_layout
 void layout_area_key(AREA_DATA *area, const char *filename);
 void load_area_layouts(AREA_DATA *areas, ROOM_INDEX_DATA **rooms);
 const MAP_ROOM *room_layout(const ROOM_INDEX_DATA *room);
+
+int room_generation(const ROOM_INDEX_DATA *room);

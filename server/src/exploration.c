@@ -161,16 +161,15 @@ static bool recording(CHAR_DATA *ch)
 {
         if (!eligible(ch) || ch->pcdata->switched || (ch->desc && ch->desc->original))
                 return FALSE;
-        return IS_IMMORTAL(ch) ? ch->pcdata->test_history != NULL
-                               : ch->pcdata->test_history == NULL;
+        return IS_IMMORTAL(ch) || !ch->pcdata->test_history;
 }
 
 static ENTRY *entry(const CHAR_DATA *ch, const ROOM_INDEX_DATA *room, bool add)
 {
-        const MAP_ROOM *r = room_layout(room);
-        if (!eligible(ch) || !r || r->exclusion || !current_history(ch->pcdata))
+        int generation = room_generation(room);
+        if (!eligible(ch) || !generation || !current_history(ch->pcdata))
                 return NULL;
-        ENTRY key = {.vnum = r->vnum, .generation = r->generation};
+        ENTRY key = {.vnum = room->vnum, .generation = generation};
         strcpy(key.area, room->area->layout_key);
         return lookup(current_history(ch->pcdata), &key, add);
 }
@@ -215,7 +214,7 @@ bool exploration_note(CHAR_DATA *ch, const ROOM_INDEX_DATA *room, unsigned flags
 static ENTRY *destination(const CHAR_DATA *ch, const ROOM_INDEX_DATA *room, int dir)
 {
         const MAP_ROOM *r = room_layout(room);
-        if (!r || dir < 0 || dir >= MAX_DIR || r->shuffle[dir])
+        if (!room || dir < 0 || dir >= MAX_DIR || room->shuffle[dir] || (r && r->shuffle[dir]))
                 return NULL;
         const EXIT_DATA *ex = room->exit[dir];
         if (!ex || !ex->to_room || ex->vnum != ex->to_room->vnum)
@@ -255,7 +254,7 @@ static bool starter_room(const ROOM_INDEX_DATA *room)
 bool exploration_mapped(const CHAR_DATA *ch, const ROOM_INDEX_DATA *room)
 {
         const MAP_ROOM *r = room_layout(room);
-        return r && !r->exclusion && room->vnum != ROOM_VNUM_LIMBO
+        return r && room_generation(room)
             && (starter_room(room) || (exploration_known(ch, room) & EXPL_OBSERVED));
 }
 
@@ -263,6 +262,8 @@ bool exploration_mapped(const CHAR_DATA *ch, const ROOM_INDEX_DATA *room)
  * retired records can wait for the next slice. Zero means still looking. */
 int exploration_area_known(const CHAR_DATA *ch, AREA_DATA *area, unsigned *cursor)
 {
+        if (map_previewing(ch))
+                return 1;
         if (!strcmp(area->layout_key, "school"))
                 for (int vnum = 3700; vnum <= 3737; ++vnum)
                 {
@@ -324,8 +325,21 @@ bool exploration_mapped_way(const CHAR_DATA *ch, ROOM_INDEX_DATA *room, int dir)
 {
         return dir >= 0 && dir < MAX_DIR && exploration_mapped(ch, room)
             && stable_exit(room, dir) && !room_layout(room)->shuffle[dir]
-            && exploration_mapped(ch, room->exit[dir]->to_room)
+            && (exploration_mapped(ch, room->exit[dir]->to_room)
+                || (!room->exit[dir]->to_room->area->layout
+                    && (exploration_known(ch, room->exit[dir]->to_room) & EXPL_OBSERVED)))
             && (public_way(room, dir) || exploration_linked(ch, room, dir));
+}
+
+/* A staff drawing is a view, never evidence for the compass or travel. */
+bool preview_way(ROOM_INDEX_DATA *room, int dir)
+{
+        if (!room_generation(room) || !room_layout(room) || dir < 0 || dir >= MAX_DIR
+            || !stable_exit(room, dir) || room_layout(room)->shuffle[dir])
+                return FALSE;
+        EXIT_DATA *ex = room->exit[dir];
+        return !IS_SET(ex->exit_info, EX_SECRET | EX_WALL)
+            && room_layout(ex->to_room) && room_generation(ex->to_room);
 }
 
 /* Seeing a way out and knowing where it leads are different facts. */
@@ -394,8 +408,7 @@ void exploration_arrive(CHAR_DATA *ch, TRAVEL_REASON reason)
         if (admin_depth || reason == TRIP_ADMIN || !recording(ch)
             || !ch->in_room || ch->in_room->vnum == ROOM_VNUM_LIMBO)
                 return;
-        const MAP_ROOM *r = room_layout(ch->in_room);
-        if (!r || r->exclusion)
+        if (!room_generation(ch->in_room))
                 return;
         bool visible = can_observe_room(ch);
         exploration_note(ch, ch->in_room, EXPL_VISITED | (visible ? EXPL_OBSERVED : 0));
@@ -486,17 +499,16 @@ static void show_test(CHAR_DATA *ch)
         send_to_char(buf, ch);
         if (!can_observe_room(ch))
         {
-                send_to_char("You can't see this room. Your visit still counts if it has a map.\n\r", ch);
+                send_to_char("You can't see this room. Your visit still counts in eligible rooms.\n\r", ch);
                 return;
         }
-        const MAP_ROOM *r = room_layout(ch->in_room);
-        if (!r || r->exclusion || r->vnum == ROOM_VNUM_LIMBO)
+        if (!room_generation(ch->in_room))
         {
-                send_to_char("This room has no eligible layout. Nothing is recorded here.\n\r", ch);
+                send_to_char("This room is excluded. Nothing is recorded here.\n\r", ch);
                 return;
         }
         unsigned known = exploration_known(ch, ch->in_room);
-        snprintf(buf, sizeof buf, "Room %d is %s in your test map.\n\r", r->vnum,
+        snprintf(buf, sizeof buf, "Room %d is %s in your test map.\n\r", ch->in_room->vnum,
                  (known & EXPL_OBSERVED) ? "observed" : (known & EXPL_VISITED) ? "visited but unseen" : "unknown");
         send_to_char(buf, ch);
         for (int d = 0; d < MAX_DIR; d++)

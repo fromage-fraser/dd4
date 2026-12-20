@@ -52,3 +52,5 @@ bool can_fly_over_wall(CHAR_DATA *ch);
  * Return true for a change, false for a repeat or an ineligible request. */
 bool exploration_note(CHAR_DATA *ch, const ROOM_INDEX_DATA *room, unsigned flags);
 bool exploration_connect(CHAR_DATA *ch, const ROOM_INDEX_DATA *room, int dir);
+
+bool preview_way(ROOM_INDEX_DATA *room, int dir);
