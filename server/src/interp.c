@@ -425,6 +425,7 @@ const struct cmd_type cmd_table[] =
         {"reset", do_reset, POS_DEAD, L_SEN, LOG_NORMAL},
         {"restore", do_restore, POS_DEAD, L_SEN, LOG_ALWAYS},
         {"shutdow", do_shutdow, POS_DEAD, L_SEN, LOG_NORMAL},
+        {"mapcontrol", do_mapcontrol, POS_DEAD, L_SEN, LOG_ALWAYS},
         {"shutdown", do_shutdown, POS_DEAD, L_SEN, LOG_ALWAYS},
         {"silence", do_silence, POS_DEAD, L_SEN, LOG_NORMAL},
         {"sla", do_sla, POS_DEAD, L_SEN, LOG_NORMAL},

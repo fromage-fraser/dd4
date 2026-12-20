@@ -65,6 +65,44 @@ static void input(DESCRIPTOR_DATA *d, char *frame)
         assert(ProtocolInput(d, frame, strlen(frame), d->inbuf));
 }
 
+static void control(CHAR_DATA *ch, char *cmd)
+{
+        int level = ch->level;
+        ch->level = MAX_LEVEL;
+        do_mapcontrol(ch, cmd);
+        ch->level = level;
+        ch->desc->outtop = 0;
+}
+
+static void activate(CHAR_DATA *ch)
+{
+        DESCRIPTOR_DATA *d = ch->desc;
+        input(d, GMCP("Core.Supports.Add [\"DDMap.Pilot 1\",\"DDMap 1\"]"));
+        input(d, GMCP("DDMap.Pilot \"on\""));
+        assert(*d->pProtocol->pilot_offer && !map_authorized(d));
+        char cmd[128];
+        snprintf(cmd, sizeof cmd, GMCP("DDMap.Pilot \"%s\""), d->pProtocol->pilot_offer);
+        input(d, cmd);
+        assert(map_authorized(d));
+        d->outtop = 0;
+}
+
+static void enrol(CHAR_DATA *ch)
+{
+        DESCRIPTOR_DATA *old = descriptor_list;
+        descriptor_list = ch->desc;
+        char cmd[100];
+        snprintf(cmd, sizeof cmd, "revoke %s", ch->name);
+        control(ch, cmd);
+        snprintf(cmd, sizeof cmd, "allow %s", ch->name);
+        control(ch, cmd);
+        if (!map_admitted(ch->desc))
+                control(ch, "delivery pilot");
+        assert(map_admitted(ch->desc));
+        activate(ch);
+        descriptor_list = old;
+}
+
 static CHAR_DATA *new_player(char *name, int level, int vnum)
 {
         DESCRIPTOR_DATA *d = client();
@@ -80,6 +118,12 @@ static CHAR_DATA *new_player(char *name, int level, int vnum)
         exploration_arrive(ch, TRIP_LOGIN);
         input(d, OPT);
         d->outtop = 0;
+        if (strcmp(name, "Nela") && strcmp(name, "Datura"))
+        {
+                exploration_prepare_id(ch->pcdata);
+                ch->pcdata->id_saved = TRUE;
+                enrol(ch);
+        }
         return ch;
 }
 
@@ -87,6 +131,13 @@ static void transport(void)
 {
         DESCRIPTOR_DATA *a = client(), *b = client();
         protocol_t *p = a->pProtocol;
+        /* Mudlet can subscribe before a character has entered the world. */
+        p->bGMCPSupport[GMCP_SUPPORT_ROOM] = TRUE;
+        p->bGMCPUpdatePackage[GMCP_ROOM] = TRUE;
+        SendUpdatedGMCP(a);
+        assert(a->outtop == 0);
+        p->bGMCPSupport[GMCP_SUPPORT_ROOM] = FALSE;
+        puts("PASS room subscription before login sends no room zero");
         char frame[] = "\xff\xfd\xc9" OPT;
         for (int i = 0; i <= (int)strlen(frame); ++i)
         {
@@ -199,6 +250,108 @@ static void capture_room(DESCRIPTOR_DATA *d, FILE *out)
         fprintf(out, "%.*s\n", (int)(end - start), start);
 }
 
+static void controls(bool layouts)
+{
+        CHAR_DATA *ch = new_player("Nela", 1, 3700);
+        DESCRIPTOR_DATA *d = descriptor_list = ch->desc;
+        protocol_t *p = d->pProtocol;
+        assert(map_recording() && !map_admitted(d));
+        control(ch, "allow Nela");
+        assert(!ch->pcdata->id_saved);
+        control(ch, "delivery pilot");
+        input(d, GMCP("Core.Supports.Add [\"DDMap.Pilot 1\",\"DDMap.Delta 1\"]"));
+        input(d, GMCP("DDMap.Pilot \"on\""));
+        assert(!*p->pilot_offer && !map_admitted(d));
+        ch->level = 22;
+        exploration_prepare_id(ch->pcdata);
+        ch->pcdata->id_saved = TRUE;
+        do_mapcontrol(ch, "allow Nela");
+        assert(!map_admitted(d));
+        for (size_t i = 0; i < 8; ++i)
+        {
+                char *ops[] = {"Hello","Get","List","ShowAll","HideAll","Ack","Cancel","Repair"};
+                char buf[180];
+                snprintf(buf, sizeof buf, GMCP("DDMap.%s {}"), ops[i]);
+                input(d, buf);
+        }
+        map_room_hint(d);
+        assert(!*p->GMCPVariable[GMCP_ROOM_MAP]);
+        d->outtop = 0;
+        pulse(NULL);
+        assert(!p->maps);
+        puts("PASS unsaved and nonparticipant clients denied, no room hints or queued requests");
+        control(ch, "allow Nela");
+        input(d, GMCP("DDMap.Pilot \"status\""));
+        assert(!map_authorized(d) && !*p->pilot_offer);
+        input(d, GMCP("DDMap.Pilot \"on\""));
+        char stale[100];
+        snprintf(stale, sizeof stale, GMCP("DDMap.Pilot \"%s\""), p->pilot_offer);
+        current_time += 61;
+        input(d, stale);
+        assert(!map_authorized(d));
+        control(ch, "area school on");
+        control(ch, "area midgaard on");
+        control(ch, "area gloomy on");
+        control(ch, "area lemmings on");
+        control(ch, "area abyss on");
+        activate(ch);
+        pulse("DDMap.Ready");
+        if (layouts)
+        {
+                assert(!map_withdrawals());
+                pulse("DDMap.Begin");
+                control(ch, "area school off");
+                assert(!p->maps && map_restricted(ch->in_room->area));
+                pulse("\"withdrawn\":1");
+                pulse(NULL);
+                control(ch, "area school on");
+                pulse("\"withdrawn\":0");
+                pulse("DDMap.Begin");
+        }
+        control(ch, "revoke Nela");
+        assert(!p->maps && !map_authorized(d) && !*p->pilot_owner);
+        pulse(NULL);
+        puts("PASS explicit confirmation, expiry, withdrawal and immediate revocation");
+        control(ch, "allow Nela");
+        char *id = ch->pcdata->char_id;
+        char first = id[0];
+        id[0] = first == 'a' ? 'b' : 'a';
+        assert(!map_admitted(d));
+        id[0] = first;
+        ch->pcdata->unseen_arrival = ch->in_room;
+        control(ch, "record off");
+        map_policy_load();
+        assert(!map_recording() && !ch->pcdata->unseen_arrival && map_admitted(d));
+        assert(!exploration_note(ch, room(3001), EXPL_OBSERVED));
+        assert(exploration_known(ch, room(3700)));
+        setenv("DD4_MAP_DELIVERY_OFF", "1", 1);
+        map_policy_load();
+        assert(!map_admitted(d) && !map_recording());
+        unsetenv("DD4_MAP_DELIVERY_OFF");
+        map_policy_load();
+        control(ch, "record on");
+        assert(map_recording() && !exploration_known(ch, room(3001)));
+        control(ch, "delivery off");
+        map_policy_load();
+        assert(map_recording() && !map_admitted(d));
+        control(ch, "delivery pilot");
+        assert(map_admitted(d));
+        control(ch, "revoke Nela");
+        assert(!rename("../map-pilot.conf", "../map-pilot.saved"));
+        FILE *bad = fopen("../map-pilot.conf", "w");
+        assert(bad && fputs("DDMAP1 1 1 1 31 1\nNela broken\n", bad) >= 0 && !fclose(bad));
+        map_policy_load();
+        assert(!map_recording() && !map_admitted(d));
+        control(ch, "record on");
+        assert(!map_recording());
+        assert(!rename("../map-pilot.saved", "../map-pilot.conf"));
+        map_policy_load();
+        assert(map_recording() && !map_admitted(d));
+        puts("PASS persistent delivery stop, broken policy closes safely and resists replacement");
+        descriptor_list = NULL;
+        puts("PASS recording persists independently, old observations readable, ID reuse and emergency override");
+}
+
 static void location_hint(bool layouts)
 {
         CHAR_DATA *ch = new_player("Tavin", 8, 3700);
@@ -210,7 +363,7 @@ static void location_hint(bool layouts)
         capture_room(d, out);
         const char *expected = layouts
             ? "\"mode\":\"managed\",\"area\":\"school\",\"generation\":1"
-            : "\"mode\":\"local\",\"area\":\"school\",\"generation\":1";
+            : "\"mode\":\"excluded\"";
         assert(!strcmp(v[GMCP_ROOM_MAP], expected));
         assert(strstr(d->outbuf, "Room.Info") && strstr(d->outbuf, expected));
         if (layouts)
@@ -231,6 +384,7 @@ static void location_hint(bool layouts)
         capture_room(d, out);
         assert(strstr(d->outbuf, "Room.Info") && !strstr(d->outbuf, "\"map\""));
         input(d, OPT);
+        activate(ch);
         capture_room(d, out);
         assert(!strcmp(v[GMCP_ROOM_MAP], expected));
         assert(!fclose(out));
@@ -248,8 +402,9 @@ static void session_tests(bool layouts)
         ch->pcdata->map_blocked = TRUE;
         pulse(NULL);
         ch->pcdata->map_blocked = FALSE;
+        activate(ch);
         pulse("DDMap.Ready");
-        assert(strstr(wire, "\"temporary\":true"));
+        assert(strstr(wire, "\"temporary\":false"));
         char sid[33], id[33], msg[300];
         field("\"session\":\"", sid);
         if (!layouts)
@@ -335,9 +490,16 @@ static void session_tests(bool layouts)
         pulse("DDMap.Ready");
         assert(!strstr(wire, sid));
         imm->pcdata->switched = TRUE;
-        pulse("DDMap.Reset");
+        pulse(NULL);
+        assert(!d->pProtocol->maps);
         pulse(NULL);
         imm->pcdata->switched = FALSE;
+        do_maptest(imm, "off");
+        activate(imm);
+        pulse("DDMap.Ready");
+        do_maptest(imm, "on");
+        d->outtop = 0;
+        pulse("DDMap.Reset");
         pulse("DDMap.Ready");
         do_maptest(imm, "off");
         d->outtop = 0;
@@ -725,6 +887,7 @@ static void recovery_tests(void)
         input(d, GMCP("Core.Supports.Set [\"Room 1\",\"DDMap.Delta 1\"]"));
         pulse(NULL);
         input(d, OPT);
+        activate(ch);
         ready(ch);
         next_frame("DDMap.Begin");
         char stale[33], old_session[33];
@@ -797,6 +960,7 @@ int main(int argc, char **argv)
         weather_info.sunlight = SUN_LIGHT;
         bool layouts = strcmp(argv[1], "none") != 0;
         transport();
+        controls(layouts);
         location_hint(layouts);
         session_tests(layouts);
         if (layouts)

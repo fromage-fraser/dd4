@@ -18,6 +18,8 @@
 /server/src/shutdown.txt
 /server/area/bugs.txt
 /server/player/
+# Private pilot grants and atomic policy backups.
+/server/map-pilot.conf*
 # Complete offline layouts contain unexplored rooms. Keep them out of Pages.
 /server/area/layouts/
 

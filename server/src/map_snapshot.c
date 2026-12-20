@@ -242,7 +242,7 @@ MAP_SNAPSHOT *map_begin(AREA_DATA *area, const MAP_VIEW *base, const MAP_WORK *c
                 return s;
         }
         const AREA_LAYOUT *map = area->layout;
-        if (!map || map->count <= 0)
+        if (!map_available(area) || !map || map->count <= 0)
                 goto failed;
         s->view.drawing = map;
         s->view.layout = map->revision;
@@ -273,6 +273,8 @@ static unsigned char permitted(CHAR_DATA *ch, AREA_DATA *area, ROOM_INDEX_DATA *
         unsigned bits = 1;
         for (int d = 0; d < MAX_DIR; ++d)
         {
+                if (room->exit[d] && room->exit[d]->to_room && map_restricted(room->exit[d]->to_room->area))
+                        continue;
                 if (room->exit[d] && exploration_mapped_way(ch, room, d))
                         bits |= 2u << d;
                 else if (preview && preview_way(room, d))
@@ -374,6 +376,8 @@ static MAP_RESULT complete(MAP_SNAPSHOT *s, const char *session, const MAP_VIEW 
 MAP_RESULT map_prepare(MAP_SNAPSHOT *s, CHAR_DATA *ch, const char *session, MAP_DIRECTORY *directory,
                        const MAP_VIEW *base, uint64_t stop)
 {
+        if (!ch->desc || !map_authorized(ch->desc) || (s->area && !map_available(s->area)))
+                return FAILED;
         if (!s->area)
         {
                 if (!directory)
@@ -383,7 +387,7 @@ MAP_RESULT map_prepare(MAP_SNAPSHOT *s, CHAR_DATA *ch, const char *session, MAP_
                 while (s->listing)
                 {
                         AREA_DATA *area = s->listing;
-                        if (area->layout)
+                        if (map_available(area))
                         {
                                 if (area->layout_slot >= MAP_MAX_AREAS)
                                         return FAILED;

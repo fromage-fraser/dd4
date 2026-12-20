@@ -58,8 +58,10 @@ def check(path, label):
         assert any(len(e) == 137 for _, e in links)
         return
     assert len(set(directory.values())) == len(directory)
-    assert (len(directory), len(rooms)) == ((5, 296) if label == 'pilots' else (155, 13052))
-    assert len(links) == (515 if label == 'pilots' else 30216), len(links)
+    # Even loading the entire builder sweep may only serve the approved five.
+    assert set(directory) == {'school', 'midgaard', 'gloomy', 'lemmings', 'abyss'}
+    assert len(rooms) == 296
+    assert len(links) == 515, len(links)
     assert len({(e[1], e[2]) for _, e in links}) == len(links)
     for key, e in links:
         assert key in directory and rooms[e[1]][0] == key
@@ -143,7 +145,7 @@ def check_updates(area):
 
 def check_hints(file, label):
     packets = [line.split(' ', 1) for line in file.read_bytes().decode('latin1').splitlines()]
-    start = {'mode': 'local', 'area': 'school', 'generation': 1} if label == 'none' else {'mode': 'managed', 'area': 'school', 'generation': 1}
+    start = {'mode': 'excluded'} if label == 'none' else {'mode': 'managed', 'area': 'school', 'generation': 1}
     expected = [start] + ([] if label == 'none' else [{'mode': 'excluded'}]) + [False, None, start]
     assert len(packets) == len(expected)
     for (topic, raw), hint in zip(packets, expected):

@@ -111,7 +111,7 @@ void map_changed(CHAR_DATA *ch, const ROOM_INDEX_DATA *room, int direction)
                 return;
         AREA_DATA *area = room->area;
         unsigned slot = area->layout_slot;
-        if (!area->layout || slot >= MAP_MAX_AREAS)
+        if (!map_available(area) || slot >= MAP_MAX_AREAS)
                 return;
         /* A direction can't make a new area visible in the directory. */
         if (direction < 0)
@@ -180,6 +180,64 @@ void map_redraw(ROOM_INDEX_DATA *room, int previous_generation)
         }
 }
 
+bool map_authorized(const DESCRIPTOR_DATA *d)
+{
+        const protocol_t *p = d->pProtocol;
+        return p && p->bGMCP && p->bGMCPSupport[GMCP_SUPPORT_DDMAP]
+            && p->bGMCPSupport[GMCP_SUPPORT_DDMAP_PILOT] && p->pilot_active
+            && map_admitted(d) && !strcmp(p->pilot_owner, d->character->pcdata->char_id);
+}
+
+void map_signoff(protocol_t *p)
+{
+        map_disconnect(p);
+        p->pilot_active = FALSE;
+        *p->pilot_owner = *p->pilot_offer = 0;
+        p->bGMCPUpdatePackage[GMCP_ROOM] = true;
+}
+
+static void pilot_reply(DESCRIPTOR_DATA *d, const char *state)
+{
+        char body[120];
+        snprintf(body, sizeof body, "{\"state\":\"%s\"}", state);
+        GMCPEmit(d, "DDMap.Pilot", body);
+}
+
+static void stop_pilot(DESCRIPTOR_DATA *d)
+{
+        protocol_t *p = d->pProtocol;
+        SESSION *s = p->maps;
+        if (s && s->ready)
+        {
+                char body[80];
+                snprintf(body, sizeof body, "{\"session\":\"%s\"}", s->id);
+                GMCPEmit(d, "DDMap.Reset", body);
+        }
+        map_signoff(p);
+        UpdateGMCPString(d, GMCP_ROOM_MAP, "");
+        pilot_reply(d, "stopped");
+}
+
+void map_policy_changed(bool redraw)
+{
+        for (DESCRIPTOR_DATA *d = descriptor_list; d; d = d->next)
+        {
+                protocol_t *p = d->pProtocol;
+                if (!p || !*p->pilot_owner)
+                        continue;
+                if (!map_admitted(d) || strcmp(d->character->pcdata->char_id, p->pilot_owner))
+                        stop_pilot(d);
+                else if (redraw && p->pilot_active)
+                {
+                        /* Stop travel immediately, even behind a slow snapshot. */
+                        pilot_reply(d, "refresh");
+                        map_disconnect(p);
+                        UpdateGMCPString(d, GMCP_ROOM_MAP, "");
+                        p->bGMCPUpdatePackage[GMCP_ROOM] = true;
+                }
+        }
+}
+
 static bool eligible(DESCRIPTOR_DATA *d)
 {
         CHAR_DATA *ch = d->character;
@@ -197,21 +255,21 @@ bool map_previewing(const CHAR_DATA *ch)
         DESCRIPTOR_DATA *d = ch ? ch->desc : NULL;
         SESSION *s = d && d->pProtocol ? d->pProtocol->maps : NULL;
         return s && s->preview && !s->invalid && s->owner == ch && d->character == ch
-            && eligible(d) && IS_IMMORTAL(d->character) && !ch->pcdata->test_history;
+            && map_authorized(d) && eligible(d) && IS_IMMORTAL(d->character) && !ch->pcdata->test_history;
 }
 
 /* Only describe the visible room. A silent map stream can also mean
  * that the current drawing is still waiting its turn. */
 void map_room_hint(DESCRIPTOR_DATA *d)
 {
-        if (!d->pProtocol->bGMCPSupport[GMCP_SUPPORT_DDMAP])
+        if (!map_authorized(d))
         {
                 UpdateGMCPString(d, GMCP_ROOM_MAP, "");
                 return;
         }
         const char *value = "\"mode\":\"excluded\"";
         char fields[160];
-        if (eligible(d))
+        if (eligible(d) && !map_restricted(d->character->in_room->area))
         {
                 ROOM_INDEX_DATA *room = d->character->in_room;
                 if (!room->area->layout && room_generation(room))
@@ -373,11 +431,72 @@ static bool fields(const char *p, char session[33], char id[33], char handle[65]
         return !*space(p + 1);
 }
 
+/* Advertising DDMap never starts a migration. An offer belongs to one
+ * saved character on this connection and expires without opening a slot. */
+static void pilot_request(DESCRIPTOR_DATA *d, const char *request)
+{
+        protocol_t *p = d->pProtocol;
+        if (!p->bGMCP || !p->bGMCPSupport[GMCP_SUPPORT_DDMAP_PILOT])
+                return;
+        if (!strcmp(request, "\"off\""))
+        {
+                stop_pilot(d);
+                return;
+        }
+        if (!map_admitted(d) || (*p->pilot_owner && strcmp(p->pilot_owner, d->character->pcdata->char_id)))
+        {
+                if (*p->pilot_owner)
+                        stop_pilot(d);
+                else
+                        pilot_reply(d, "denied");
+                return;
+        }
+        if (!strcmp(request, "\"status\""))
+        {
+                pilot_reply(d, map_authorized(d) ? "active" : "eligible");
+                return;
+        }
+        if (!strcmp(request, "\"on\"") && !p->pilot_active && eligible(d)
+            && !d->character->pcdata->test_history)
+        {
+                SESSION offer = {0};
+                if (!identity(&offer, d->character))
+                        return;
+                strcpy(p->pilot_owner, d->character->pcdata->char_id);
+                strcpy(p->pilot_offer, offer.id);
+                p->pilot_until = current_time + 60;
+                char body[224];
+                snprintf(body, sizeof body, "{\"state\":\"offer\",\"world\":\"%s\",\"character\":\"%s\",\"token\":\"%s\"}",
+                         offer.world, offer.cache, offer.id);
+                GMCPEmit(d, "DDMap.Pilot", body);
+                return;
+        }
+        char token[36];
+        snprintf(token, sizeof token, "\"%s\"", p->pilot_offer);
+        if (!p->pilot_active && *p->pilot_offer && !strcmp(request, token)
+            && current_time < p->pilot_until && eligible(d) && !d->character->pcdata->test_history
+            && !strcmp(p->pilot_owner, d->character->pcdata->char_id)
+            && p->bGMCPSupport[GMCP_SUPPORT_DDMAP])
+        {
+                *p->pilot_offer = 0;
+                p->pilot_active = TRUE;
+                p->bGMCPUpdatePackage[GMCP_ROOM] = true;
+                pilot_reply(d, "started");
+        }
+        else
+                pilot_reply(d, "denied");
+}
+
 void map_request(DESCRIPTOR_DATA *d, const char *message)
 {
         protocol_t *p = d->pProtocol;
         SESSION *s = p->maps;
-        if (!p->bGMCP || !p->bGMCPSupport[GMCP_SUPPORT_DDMAP]
+        if (!strncmp(message, "DDMap.Pilot ", 12) && strlen(message) <= REQUEST_MAX)
+        {
+                pilot_request(d, message + 12);
+                return;
+        }
+        if (!map_authorized(d)
             || !s || !s->ready || strlen(message) > REQUEST_MAX
             || !eligible(d) || !matches(s, d->character))
                 return;
@@ -445,7 +564,7 @@ void map_request(DESCRIPTOR_DATA *d, const char *message)
                         for (unsigned i = 0; i < s->directory.count; ++i)
                                 if (!strcmp(s->directory.items[i].id, handle))
                                         s->requested = s->directory.items[i].area;
-                if (!s->requested)
+                if (!map_available(s->requested))
                         s->request = UNAVAILABLE;
                 else if (s->active && !s->active->delta && s->active->area == s->requested)
                         s->request = IDLE;
@@ -629,8 +748,12 @@ static bool transmit(SESSION *s, DESCRIPTOR_DATA *d)
 static bool serve(DESCRIPTOR_DATA *d, uint64_t stop)
 {
         protocol_t *p = d->pProtocol;
-        if (!p || !p->bGMCP || !p->bGMCPSupport[GMCP_SUPPORT_DDMAP])
+        if (!map_authorized(d))
+        {
+                if (p && p->pilot_active)
+                        stop_pilot(d);
                 return FALSE;
+        }
         SESSION *s = p->maps;
         CHAR_DATA *ch = d->character;
         char frame[MAP_FRAME_MAX + 1];
@@ -696,9 +819,9 @@ static bool serve(DESCRIPTOR_DATA *d, uint64_t stop)
         {
                 n = snprintf(frame, sizeof frame,
                              "%sDDMap.Ready {\"version\":1,\"world\":\"%s\",\"character\":\"%s\","
-                             "\"session\":\"%s\",\"mode\":\"%s\",\"temporary\":%s}%s",
+                             "\"session\":\"%s\",\"mode\":\"%s\",\"temporary\":%s,\"withdrawn\":%u}%s",
                              iac_sb_gmcp, s->world, s->cache, s->id, s->preview ? "preview" : s->test ? "test" : "player",
-                             s->temporary ? "true" : "false", iac_se);
+                             s->temporary ? "true" : "false", map_withdrawals(), iac_se);
                 s->ready = send_frame(d, frame, n);
                 return TRUE;
         }
@@ -708,7 +831,7 @@ static bool serve(DESCRIPTOR_DATA *d, uint64_t stop)
         if (here != s->last)
         {
                 s->arrival = s->last = NULL;
-                if (exploration_mapped(ch, ch->in_room) || (s->preview && room_layout(ch->in_room) && room_generation(ch->in_room)))
+                if (map_available(here) && (exploration_mapped(ch, ch->in_room) || (s->preview && room_layout(ch->in_room) && room_generation(ch->in_room))))
                 {
                         s->last = here;
                         if ((!s->active || s->active->area != here) &&

@@ -33,6 +33,7 @@
 #include "exploration.h"
 #include "sound.h"
 #include "layout.h"
+#include "map_sync.h"
 
 #if !defined(macintosh)
 extern int _filbuf args((FILE *));
@@ -1350,6 +1351,7 @@ void boot_db(void)
                 fix_exits();
                 /* Compare the drawing with the original exits before the first R reset. */
                 load_area_layouts(area_first, room_index_hash);
+        map_policy_load();
                 fBootDb = FALSE;
                 /* A retired mob can still have an entry in the table. */
                 restore_infamy_names();
