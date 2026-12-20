@@ -3403,6 +3403,7 @@ const struct gmcp_variable_struct GMCPVariableTable[GMCP_MAX + 1] =
         {GMCP_ROOM_EXIT_DETAILS, GMCP_ROOM, "exit_details", GMCP_OBJECT},
         {GMCP_ROOM_ARRIVAL, GMCP_ROOM, "arrival", GMCP_OBJECT},
         {GMCP_ROOM_TAGS, GMCP_ROOM, "tags", GMCP_MEMBER_ARRAY},
+        {GMCP_ROOM_MAP, GMCP_ROOM, "map", GMCP_OBJECT},
         {GMCP_ROOM_VISIBILITY, GMCP_ROOM, "visibility", GMCP_STRING},
 
         {GMCP_QUEST_ACTIVE, GMCP_QUEST, "active", GMCP_NUMBER},
@@ -3865,7 +3866,7 @@ static void subscriptions(protocol_t *p, int command, const char *s)
    }
    if (*skip_space(s + 1))
       return;
-   if (refresh_room)
+   if (refresh_room || next[GMCP_SUPPORT_DDMAP] != p->bGMCPSupport[GMCP_SUPPORT_DDMAP])
       p->bGMCPUpdatePackage[GMCP_ROOM] = true;
    if (!next[GMCP_SUPPORT_DDMAP] || next[GMCP_SUPPORT_DDMAP_DELTA] != p->bGMCPSupport[GMCP_SUPPORT_DDMAP_DELTA])
       map_disconnect(p);
@@ -4016,6 +4017,8 @@ void WriteGMCP(descriptor_t *apDescriptor, GMCP_PACKAGE package)
 
       if (GMCPVariableTable[i].package != package)
          continue;
+      if (i == GMCP_ROOM_MAP && !apDescriptor->pProtocol->bGMCPSupport[GMCP_SUPPORT_DDMAP])
+         continue;
 
       if (!first)
       {
@@ -4098,6 +4101,11 @@ void WriteGMCP(descriptor_t *apDescriptor, GMCP_PACKAGE package)
          }
       }
 
+      if (strlen(buf) + strlen(buf2) + 2 + strlen((char *)iac_se) >= sizeof buf)
+      {
+         ReportBug("WriteGMCP: package does not fit in the protocol buffer.\n");
+         return;
+      }
       strcat(buf, buf2);
    }
 

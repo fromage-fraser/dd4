@@ -10,6 +10,25 @@ DD4 supplies the server and a disposable Lua test receiver here. Existing
 DD-GUI installations continue to use their own maps. No client uploads a
 map or gains a discovery through these requests.
 
+## Which drawing covers this room?
+
+When the client subscribes to both Room and DDMap, a visible
+`Room.Info` includes a `map` object for the current room.
+
+* `{"mode":"managed","area":"school","generation":1}` identifies a
+  permitted drawing. Wait for a checked row with the same key, vnum and
+  generation before placing the marker. The numeric area ID can change.
+* `{"mode":"local"}` means there is no published drawing here. Ordinary
+  local placement can continue.
+* `{"mode":"excluded"}` keeps this arrival off the saved map. It reveals
+  no key or generation.
+
+A hidden location still sends just `Room.Visibility` with `visible:false`.
+Clients without DDMap keep the earlier packet shape. An absent field on
+an older server gives no authority to replace a personal room or reopen
+a previously withdrawn drawing. A slow transfer says nothing about where
+the player is. Only a real arrival can change that.
+
 ## Getting started
 
 Register the handlers before advertising support. Keep the usual Room

@@ -30,6 +30,7 @@
 #include <limits.h>
 #include "merc.h"
 #include "exploration.h"
+#include "map_sync.h"
 #include "webgate.h"
 #include "sound.h"
 /*
@@ -4501,6 +4502,7 @@ static void gmcp_room_view(DESCRIPTOR_DATA *d, ROOM_INDEX_DATA *room)
         }
 
         gmcp_update_room_arrival(d, room);
+        map_room_hint(d);
         UpdateGMCPString(d, GMCP_ROOM_VISIBILITY, "visible");
         UpdateGMCPString(d, GMCP_AREA, room->area->name);
         UpdateGMCPNumber(d, GMCP_AREA_ID, gmcp_area_id(room));

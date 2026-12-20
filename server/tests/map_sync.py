@@ -141,6 +141,20 @@ def check_updates(area):
     print('PASS', len(seen), 'copies match every filtered row and checksum,', retries, 'exact retries')
 
 
+def check_hints(file, label):
+    packets = [line.split(' ', 1) for line in file.read_bytes().decode('latin1').splitlines()]
+    start = {'mode': 'local'} if label == 'none' else {'mode': 'managed', 'area': 'school', 'generation': 1}
+    expected = [start] + ([] if label == 'none' else [{'mode': 'excluded'}]) + [False, None, start]
+    assert len(packets) == len(expected)
+    for (topic, raw), hint in zip(packets, expected):
+        room = json.loads(raw)
+        if hint is False:
+            assert topic == 'Room.Visibility' and room == {'visible': False}
+        else:
+            assert topic == 'Room.Info' and int(room['vnum']) == 3700
+            assert (room['map'] == hint) if hint else ('map' not in room)
+
+
 def exercise(base, args):
     exe = build(base, 'map_sync.c')
     area = base / 'area'
@@ -159,6 +173,10 @@ def exercise(base, args):
                            stderr=subprocess.STDOUT, timeout=60)
         log = p.stdout.decode(errors='replace')
         assert p.returncode == 0 and 'runtime error:' not in log, (label, p.returncode, log[-1100:])
+        check_hints(area / 'room-hints.txt', label)
+        if args.capture:
+            args.capture.mkdir(parents=True, exist_ok=True)
+            shutil.copy(area / 'room-hints.txt', args.capture / (label + '-rooms.txt'))
         print(label, *[s for s in log.splitlines() if s.startswith('PASS ')], sep='\n', flush=True)
         if directory:
             check(area / 'frames.txt', label)

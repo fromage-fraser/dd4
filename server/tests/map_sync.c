@@ -184,6 +184,60 @@ static void record(FILE *fp)
         fprintf(fp, "%.*s\n", used - 5, wire + 3);
 }
 
+extern void gmcp_update(void);
+
+static void capture_room(DESCRIPTOR_DATA *d, FILE *out)
+{
+        d->outtop = 0;
+        d->outbuf[0] = '\0';
+        gmcp_update();
+        const char *start = strstr(d->outbuf, "\xff\xfa\xc9Room.");
+        assert(start);
+        start += 3;
+        const char *end = strstr(start, "\xff\xf0");
+        assert(end && !strstr(end, "\xff\xfa\xc9Room."));
+        fprintf(out, "%.*s\n", (int)(end - start), start);
+}
+
+static void location_hint(bool layouts)
+{
+        CHAR_DATA *ch = new_player("Tavin", 8, 3700);
+        DESCRIPTOR_DATA *d = descriptor_list = ch->desc;
+        protocol_t *p = d->pProtocol;
+        FILE *out = fopen("room-hints.txt", "w");
+        assert(out);
+        char **v = p->GMCPVariable;
+        capture_room(d, out);
+        const char *expected = layouts
+            ? "\"mode\":\"managed\",\"area\":\"school\",\"generation\":1"
+            : "\"mode\":\"local\"";
+        assert(!strcmp(v[GMCP_ROOM_MAP], expected));
+        assert(strstr(d->outbuf, "Room.Info") && strstr(d->outbuf, expected));
+        if (layouts)
+        {
+                MAP_ROOM *r = (MAP_ROOM *)room_layout(ch->in_room);
+                assert(r && !r->exclusion);
+                r->exclusion = "private";
+                capture_room(d, out);
+                assert(!strcmp(v[GMCP_ROOM_MAP], "\"mode\":\"excluded\""));
+                r->exclusion = NULL;
+        }
+        SET_BIT(ch->affected_by, AFF_BLIND);
+        capture_room(d, out);
+        assert(!*v[GMCP_ROOM_MAP]);
+        assert(strstr(d->outbuf, "Room.Visibility") && !strstr(d->outbuf, "generation"));
+        REMOVE_BIT(ch->affected_by, AFF_BLIND);
+        input(d, GMCP("Core.Supports.Remove [\"DDMap\"]"));
+        capture_room(d, out);
+        assert(strstr(d->outbuf, "Room.Info") && !strstr(d->outbuf, "\"map\""));
+        input(d, OPT);
+        capture_room(d, out);
+        assert(!strcmp(v[GMCP_ROOM_MAP], expected));
+        assert(!fclose(out));
+        descriptor_list = NULL;
+        puts("PASS visible map hint, opt out, blindness and resubscription");
+}
+
 static void session_tests(bool layouts)
 {
         CHAR_DATA *ch = new_player("Berin", 1, 3700);
@@ -741,6 +795,7 @@ int main(int argc, char **argv)
         weather_info.sunlight = SUN_LIGHT;
         bool layouts = strcmp(argv[1], "none") != 0;
         transport();
+        location_hint(layouts);
         session_tests(layouts);
         if (layouts)
         {
