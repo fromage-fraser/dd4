@@ -188,6 +188,33 @@ static bool eligible(DESCRIPTOR_DATA *d)
             && (!!IS_IMMORTAL(ch) == !!pc->test_history) && can_observe_room(ch);
 }
 
+/* Only describe the visible room. A silent map stream can also mean
+ * that the current drawing is still waiting its turn. */
+void map_room_hint(DESCRIPTOR_DATA *d)
+{
+        if (!d->pProtocol->bGMCPSupport[GMCP_SUPPORT_DDMAP])
+        {
+                UpdateGMCPString(d, GMCP_ROOM_MAP, "");
+                return;
+        }
+        const char *value = "\"mode\":\"excluded\"";
+        char fields[160];
+        if (eligible(d))
+        {
+                ROOM_INDEX_DATA *room = d->character->in_room;
+                if (!room->area->layout)
+                        value = "\"mode\":\"local\"";
+                else if (exploration_mapped(d->character, room))
+                {
+                        snprintf(fields, sizeof fields,
+                                 "\"mode\":\"managed\",\"area\":\"%s\",\"generation\":%d",
+                                 room->area->layout_key, room_layout(room)->generation);
+                        value = fields;
+                }
+        }
+        UpdateGMCPString(d, GMCP_ROOM_MAP, value);
+}
+
 static bool matches(SESSION *s, CHAR_DATA *ch)
 {
         return !s->invalid && s->owner == ch && s->test == !!ch->pcdata->test_history
@@ -344,6 +371,7 @@ void map_request(DESCRIPTOR_DATA *d, const char *message)
         if (n == 11 && !strncmp(message, "DDMap.Hello", n) && !*session && !*id && !*handle)
         {
                 map_disconnect(p);
+                p->bGMCPUpdatePackage[GMCP_ROOM] = true;
                 return;
         }
         if (strcmp(session, s->id))
