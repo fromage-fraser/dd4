@@ -100,8 +100,8 @@ int main(int argc, char **argv)
     pc->perm_str=pc->perm_dex=pc->perm_wis=pc->perm_con=pc->perm_int=17;
     strcpy(pc->char_id,staff?"a1111111111111111111111111111111":"b2222222222222222222222222222222");
     pc->id_saved=TRUE;
-    control(ch,"area midgaard on");
-    control(ch,"area school on");
+    control(ch,"publish midgaard 2");
+    control(ch,"publish school 2");
     enrol(ch);
     if(repeat || !strcmp(argv[2],"replacement")) {
         exploration_free(pc);

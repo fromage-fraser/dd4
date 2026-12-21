@@ -40,7 +40,7 @@ def exercise(base, source):
                               stderr=subprocess.STDOUT, timeout=40)
         output = proc.stdout.decode(errors="replace")
         summary = f"Layouts: {count} loaded, 155 areas, 13053 rooms, 31809 exit slots, 32 without a destination."
-        messages = [s for s in output.splitlines() if "ordinary mapping" in s]
+        messages = [s for s in output.splitlines() if "Drawing not loaded" in s]
         assert proc.returncode == 0 and summary in output, (name, messages, output[-900:])
         assert len(messages) == int(expected is not None), (name, messages)
         if expected:

@@ -2187,6 +2187,7 @@ static void PerformHandshake(descriptor_t *apDescriptor, char aCmd, char aProtoc
          pProtocol->bGMCPDeclined = true;
          memset(pProtocol->bGMCPSupport, 0, sizeof pProtocol->bGMCPSupport);
          map_signoff(pProtocol);
+         *pProtocol->auto_probe = 0;
          OfferMudletGUI(apDescriptor);
       }
       else if (aCmd == (char)DO)
@@ -3316,6 +3317,8 @@ const struct gmcp_support_struct bGMCPSupportTable[GMCP_SUPPORT_MAX + 1] =
         {GMCP_SUPPORT_DDMAP, "DDMap"},
         {GMCP_SUPPORT_DDMAP_DELTA, "DDMap.Delta"},
    {GMCP_SUPPORT_DDMAP_PILOT, "DDMap.Pilot"},
+   {GMCP_SUPPORT_DDMAP_ACCESS, "DDMap.Access"},
+   {GMCP_SUPPORT_DDMAP_AUTO, "DDMap.Auto"},
         {GMCP_SUPPORT_MAX, NULL}
 
 };
@@ -3858,7 +3861,7 @@ static void subscriptions(protocol_t *p, int command, const char *s)
          const char *module = bGMCPSupportTable[j].name;
          if (strlen(module) == n && !memcmp(module, name, n))
          {
-            next[j] = !remove && ((j == GMCP_SUPPORT_DDMAP || j == GMCP_SUPPORT_DDMAP_DELTA || j == GMCP_SUPPORT_DDMAP_PILOT)
+            next[j] = !remove && ((j == GMCP_SUPPORT_DDMAP || j == GMCP_SUPPORT_DDMAP_DELTA || j == GMCP_SUPPORT_DDMAP_PILOT || j == GMCP_SUPPORT_DDMAP_ACCESS || j == GMCP_SUPPORT_DDMAP_AUTO)
                                  ? version == 1 : version > 0);
             if (j == GMCP_SUPPORT_ROOM)
                refresh_room = next[j];
@@ -3869,10 +3872,17 @@ static void subscriptions(protocol_t *p, int command, const char *s)
       return;
    if (refresh_room || next[GMCP_SUPPORT_DDMAP] != p->bGMCPSupport[GMCP_SUPPORT_DDMAP])
       p->bGMCPUpdatePackage[GMCP_ROOM] = true;
+   if (!next[GMCP_SUPPORT_DDMAP_AUTO])
+   {
+      *p->auto_probe = 0;
+      p->auto_state = 0;
+      if (p->auto_active) map_signoff(p);
+   }
    if ((!next[GMCP_SUPPORT_DDMAP_PILOT] && *p->pilot_owner)
        || (!next[GMCP_SUPPORT_DDMAP] && p->pilot_active))
       map_signoff(p);
-   else if (next[GMCP_SUPPORT_DDMAP_DELTA] != p->bGMCPSupport[GMCP_SUPPORT_DDMAP_DELTA])
+   else if (next[GMCP_SUPPORT_DDMAP_ACCESS] != p->bGMCPSupport[GMCP_SUPPORT_DDMAP_ACCESS]
+            || next[GMCP_SUPPORT_DDMAP_DELTA] != p->bGMCPSupport[GMCP_SUPPORT_DDMAP_DELTA])
       map_disconnect(p);
    memcpy(p->bGMCPSupport, next, sizeof next);
 }

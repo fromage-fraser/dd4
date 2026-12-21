@@ -262,7 +262,7 @@ bool exploration_mapped(const CHAR_DATA *ch, const ROOM_INDEX_DATA *room)
  * retired records can wait for the next slice. Zero means still looking. */
 int exploration_area_known(const CHAR_DATA *ch, AREA_DATA *area, unsigned *cursor)
 {
-        if (map_previewing(ch))
+        if (map_previewing(ch) && map_available(area))
                 return 1;
         if (!strcmp(area->layout_key, "school"))
                 for (int vnum = 3700; vnum <= 3737; ++vnum)

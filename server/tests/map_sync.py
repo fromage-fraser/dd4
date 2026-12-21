@@ -145,7 +145,7 @@ def check_updates(area):
 
 def check_hints(file, label):
     packets = [line.split(' ', 1) for line in file.read_bytes().decode('latin1').splitlines()]
-    start = {'mode': 'excluded'} if label == 'none' else {'mode': 'managed', 'area': 'school', 'generation': 1}
+    start = {'mode': 'local', 'area': 'school', 'generation': 1} if label == 'none' else {'mode': 'managed', 'area': 'school', 'generation': 1}
     expected = [start] + ([] if label == 'none' else [{'mode': 'excluded'}]) + [False, None, start]
     assert len(packets) == len(expected)
     for (topic, raw), hint in zip(packets, expected):

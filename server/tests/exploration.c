@@ -100,6 +100,10 @@ int main(int argc, char **argv)
         fpReserve = fopen(NULL_FILE, "r");
         assert(fpReserve);
         boot_db();
+        /* Loader tests exercise the supplied drawings independently of publication. */
+        extern AREA_DATA *area_first;
+        for (AREA_DATA *a = area_first; a; a = a->next)
+                a->layout = a->installed;
         DESCRIPTOR_DATA desc = {0};
         double start = now();
         bool old = load_char_obj(&desc, name);

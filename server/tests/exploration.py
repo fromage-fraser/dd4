@@ -26,7 +26,7 @@ def build(base, harness='exploration.c'):
                     '-Dlinux', '-Dunix', '-pthread', '-I.', f'../tests/{harness}', comm,
                     *(o for o in objects if o != 'comm.o'), '-lcrypt', '-lm', '-lcrypto',
                     '-ldl', *(['-Wl,--wrap=rename'] if harness == 'exploration.c' else []),
-                    *(['-Wl,--wrap=write'] if harness in ('map_sync.c', 'routes.c') else []),
+                    *(['-Wl,--wrap=write'] if harness in ('map_sync.c', 'routes.c', 'map_access.c') else []),
                     '-o', exe], cwd=src, check=True)
     return exe
 

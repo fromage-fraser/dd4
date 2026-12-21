@@ -64,6 +64,10 @@ int main(int argc, char **argv)
         fpReserve = fopen(NULL_FILE, "r");
         assert(fpReserve);
         boot_db();
+        /* Loader tests exercise the supplied drawings independently of publication. */
+        extern AREA_DATA *area_first;
+        for (AREA_DATA *a = area_first; a; a = a->next)
+                a->layout = a->installed;
         int count = 0;
         for (AREA_DATA *a = area_first; a; a = a->next)
                 if (a->layout)
