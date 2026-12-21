@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- In DD GUI, use ddmap go <room number> to walk a known route.
 - DD GUI can open the right character map after the first save.
 - Fixed shared map saves on long Windows profile paths.
 - DD GUI can list, restore and roll back a character's saved maps.
@@ -3669,6 +3670,7 @@ Type these at the Mudlet prompt as shown. Use HELP GUI to get back here.
   ddmap info         Show the saved details for your current room.
   ddmap room         Same as ddmap info.
   ddmap audit        List overlaps, unnamed rooms and broken exits.
+  ddmap go <number>  Walk to a mapped room along a known route.
   ddmap stop         Stop your walk or cancel a pending door sequence.
   ddmap safe         Wait for the game to confirm each step.
   ddmap fast         Request fast travel on older servers.
@@ -3711,10 +3713,14 @@ Allow to use it again. You can still walk there yourself.
 On the compass, (N) means closed, [N] locked, ?N sensed, !N a wall and
 a wavy mark before N means the way can change.
 
-Click a reachable room to walk there. To erase an area's map, right-click
-a room and choose DD_GUI, then "Reset selected area's rooms". Check the
-area name first. Type RESET if a dialog opens. At the Mudlet prompt you
-can use these commands while the request is pending (60 seconds).
+To walk to a room, double-click it or type ddmap go and its number.
+For example, from Sanctuary in Mud School, ddmap go 3713 takes you
+north, then east. You need a known route. Use ddmap stop to stop early.
+
+To erase an area's map, right-click a room and choose DD_GUI, then
+"Reset selected area's rooms". Check the area name first. Type RESET if
+a dialog opens. At the Mudlet prompt you can use these commands while
+the request is pending (60 seconds).
 
   ddmap reset        Confirm deletion of the selected area's mapped rooms.
   ddmap cancel       Keep the area and cancel the request.
