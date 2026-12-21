@@ -254,9 +254,8 @@ protection when you fasten it around your neck.
 Entrance to the Adventurer's Guild~
 You are at the entrance to the majestic Adventurer's Guild, which offers
 great fame and rewards for the services of hardy adventurers.  The tall
-marble building opens to the east, with an expansive terrace leading
-westwards back to the main road.  A large SIGN has been bolted to the
-wall.
+marble building opens to the east.  Broad steps lead down to the entrance
+of Dragonhoard Bank.  A large SIGN has been bolted to the wall.
 ~
 0 4|8|1024 0
 D1
@@ -265,7 +264,7 @@ The Guild Lobby lies directly ahead.
 ~
 0 -1 25301
 D5
-The Grunting Boar inn is down from here.
+The steps lead down to the entrance shared by the Guild and Dragonhoard Bank.
 ~
 ~
 0 -1 3006
@@ -306,6 +305,7 @@ The Office for Senior Quests lies south.
 ~
 0 -1 25304
 D3
+The entrance to the Guild lies to the west.
 ~
 ~
 0 -1 25300
@@ -319,7 +319,7 @@ O==========================================O
 | Officer for Senior Quests:         South |
 |                                          |
 |      For further information please      |
-|     ask for HELP at the Central Desk     |
+|       SAY HELP at the central desk       |
 O==========================================O
 ~
 S
@@ -332,10 +332,13 @@ of the desk.
 ~
 0 8|1024 0
 D2
+The busy lobby is just to the south.
 ~
 ~
 0 -1 25301
 D5
+The stairs lead down to a dark corridor.  The guard turns away anyone over
+level 25.  Better take a light.
 ~
 ~
 0 -1 25305
@@ -348,8 +351,9 @@ O=============================O
 |  2. Legend of Xerces        |
 |  3. The Scourge Yevaud      |
 |                             |
-|  For more quests please     |
-|    use the stairs down      |
+|  More quests downstairs     |
+|  Level 25 or below only     |
+|  Bring a light!             |
 O=============================O
 ~
 S
@@ -361,6 +365,7 @@ handwriting.
 ~
 0 8|1024 0
 D3
+The lobby lies to the west.
 ~
 ~
 0 -1 25301
@@ -379,12 +384,13 @@ O=============================O
 S
 #25304
 Xiao Tsu's Office~
-Stuffed heads and a selection of cruel and evil looking weapons hang on
+Stuffed heads and a selection of cruel and evil-looking weapons hang on
 the walls of this room, which contains no furniture except for a modest
 desk and a large SIGN on the wall.
 ~
 0 8|1024 0
 D0
+The lobby lies to the north.
 ~
 ~
 0 -1 25301
@@ -405,24 +411,26 @@ looking at you.   You feel the urge to move on.
 ~
 0 1|4|8|512|1024|8192 0
 D4
+The stairs lead up to Lord Kurbistraht's office.
 ~
 ~
 0 -1 25302
 D5
+The stairs lead down to the Questmaster's home.
 ~
 ~
 0 -1 25306
 S
 #25306
 The Questmaster's Home~
-This room is very untidy and looks as if the owner of this room hasn't
-lifted a finger to do anything about it.  You see a long table with
-empty bottles of ale and half eaten loaves of bread. The smell of the
-ale and the stale bread starts to make you feel queasy and you notice a
-rat hiding in the corner.
+It looks as if the Questmaster hasn't lifted a finger to tidy up in
+weeks.  Empty ale bottles and half-eaten loaves of bread litter a long
+table.  The smell of sour ale and stale bread makes you feel queasy.
+A rat hides in the corner.
 ~
 0 4|8|1024|8192 0
 D4
+The stairs climb to a cramped, dark corridor.
 ~
 ~
 0 -1 25305

@@ -5,9 +5,14 @@
 >speech_prog help quests quest task how where quest? task? mission~
         look $n
         if level($n) < 10
-                mpecho 'You look a little inexperienced,' the Secretary notes.
-                mpecho 'Come back when you're a little stronger.'
-        else
+                say Try Suturb for a quest. Go north, then down twice.
+                say Take a light with you. It's dark on the stairs!
+                break
+        endif
+        if level($n) > 65
+                say I'm afraid we have no missions posted for your level.
+                break
+        endif
         if level($n) < 26
                 say I suggest you see Lord Kurbistraht to the north
         else
@@ -17,7 +22,6 @@
         else
                 mpecho 'Xiao Tsu handles our most experienced adventurers.
                 mpecho Her office is south from here.'
-        endif
         endif
         endif
 ~
