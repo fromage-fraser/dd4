@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Added Troll Den to the explorer map and corrected the bedroom terrain.
 - Added Haon Dor to the explorer map and fixed its doors and trail clues.
 - In DD GUI, use ddmap go <room number> to walk a known route.
 - DD GUI can open the right character map after the first save.

@@ -239,7 +239,7 @@ You find the stench is stronger inside.
 ~
 0 0 2803
 D0
-You reach civilization again.
+A gap between the roots leads back into the dark forest.
 ~
 ~
 0 0 6124
@@ -265,7 +265,7 @@ the stench bears down on you once more.
 0 0 2803
 E
 Half-eaten body rotting corpse~
-YUCK!  You find worms crawling in and out this poor unfortunate former human.
+YUCK!  You find worms crawling in and out of this poor unfortunate former human.
 ~
 S
 #2803
@@ -293,7 +293,7 @@ of this bad smell.
 0 0 2805
 D3
 You puke as you watch worms crawl between this room and the room west of here
-as they bore new holes into a corpse laying on the far wall of the west room.
+as they bore new holes into a corpse lying against the far wall of the west room.
 ~
 ~
 0 0 2802
@@ -325,7 +325,7 @@ orcs, (and humans?) strewn across the floor.  There is a larger, more
 prominent pile of rotten parts over in a corner.  It seems to have been
 flattened by something.
 ~
-28 1|4|8 5
+28 1|4|8 0
 D0
 You welcome the fresh breeze coming from the north, but wrinkle your nose when
 the stench bears down on you once more.
