@@ -3529,7 +3529,9 @@ struct reset_data
 struct area_data
 {
         char layout_key[65];
-        const struct area_layout *layout;
+        const struct area_layout *layout; /* Approved and matching only. */
+        const struct area_layout *installed, *candidate;
+        bool layout_error, candidate_error, layout_held;
         unsigned layout_slot; /* Assigned at boot for map subscriptions. */
         AREA_DATA *next;
         AREA_DATA *next_sort;

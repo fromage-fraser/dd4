@@ -289,11 +289,11 @@ static void controls(bool layouts)
         current_time += 61;
         input(d, stale);
         assert(!map_authorized(d));
-        control(ch, "area school on");
-        control(ch, "area midgaard on");
-        control(ch, "area gloomy on");
-        control(ch, "area lemmings on");
-        control(ch, "area abyss on");
+        control(ch, "publish school 2");
+        control(ch, "publish midgaard 2");
+        control(ch, "publish gloomy 2");
+        control(ch, "publish lemmings 2");
+        control(ch, "publish abyss 2");
         activate(ch);
         pulse("DDMap.Ready");
         if (layouts)
@@ -363,7 +363,7 @@ static void location_hint(bool layouts)
         capture_room(d, out);
         const char *expected = layouts
             ? "\"mode\":\"managed\",\"area\":\"school\",\"generation\":1"
-            : "\"mode\":\"excluded\"";
+            : "\"mode\":\"local\",\"area\":\"school\",\"generation\":1";
         assert(!strcmp(v[GMCP_ROOM_MAP], expected));
         assert(strstr(d->outbuf, "Room.Info") && strstr(d->outbuf, expected));
         if (layouts)
@@ -530,8 +530,36 @@ static void session_tests(bool layouts)
         assert(delivered >= 12);
         for (d = descriptor_list; d; d = d->next)
                 assert(d->pProtocol->maps);
+        for (d = descriptor_list; d; d = d->next)
+                input(d,GMCP("Core.Supports.Add [\"DDMap.Access 1\"]"));
+        descriptor_list->map_writable = FALSE;
+        unsigned ends = 0;
+        uint64_t peak = 0;
+        int pulses = 0;
+        while (ends < 11 && ++pulses <= 100)
+        {
+                clear();
+                uint64_t begin = map_clock();
+                map_pulse();
+                uint64_t elapsed = map_clock()-begin;
+                if (elapsed > peak)
+                        peak = elapsed;
+                assert(calls <= 8);
+                for (char *p = wire; (p = strstr(p,"DDMap.End")); ++p)
+                        ++ends;
+        }
+        assert(ends == 11 && !descriptor_list->pProtocol->maps);
+        descriptor_list->map_writable = TRUE;
+        for (int i=0; i<8 && !descriptor_list->pProtocol->maps; ++i)
+        {
+                clear();
+                map_pulse();
+                assert(calls <= 8);
+        }
+        assert(descriptor_list->pProtocol->maps);
         descriptor_list = NULL;
-        puts("PASS twelve simultaneous clients share eight slots in rotation");
+        printf("PASS twelve simultaneous clients share eight slots in rotation. 11 access lists, one stall, %d pulses, peak %llu us\n",
+               pulses,(unsigned long long)peak);
 }
 
 static const char session[] = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa";
@@ -865,7 +893,7 @@ static void delta_tests(void)
         mid->layout = NULL;
         map_redraw(room(3001), 1);
         next_frame("DDMap.Unavailable");
-        assert(strstr(wire, mid->layout_key));
+        assert(!strstr(wire, mid->layout_key));
         mid->layout = drawing;
         layout->revision = version;
         input(ch->desc, GMCP("Core.Supports.Remove [\"DDMap.Delta\"]"));

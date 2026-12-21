@@ -10,6 +10,7 @@
 #include <iconv.h>
 #include <openssl/evp.h>
 #include "layout.h"
+#include "map_snapshot.h"
 
 #define MAX_MAP_BYTES (8 * 1024 * 1024)
 #define MAX_COORD 1000000
@@ -29,14 +30,15 @@ typedef struct
 
 static bool reject(const INPUT *in, const char *why)
 {
-        log_stringf("Layout %s line %d: %s. Using ordinary mapping.", in->key, in->line, why);
+        log_stringf("Layout %s line %d: %s. Drawing not loaded.", in->key, in->line, why);
         return FALSE;
 }
 
 void layout_area_key(AREA_DATA *area, const char *filename)
 {
         size_t n = strlen(filename);
-        area->layout = NULL;
+        area->installed = area->candidate = area->layout = NULL;
+        area->layout_held = area->candidate_error = area->layout_error = FALSE;
         area->layout_key[0] = '\0';
         if (n < 5 || n - 4 >= sizeof area->layout_key || strcmp(filename + n - 4, ".are"))
                 return;
@@ -533,11 +535,19 @@ static bool read_layout(INPUT *in, FILE *fp, AREA_LAYOUT *map)
         in->end = in->start + bytes;
         bool ok = fread(in->start, 1, bytes, fp) == (size_t)bytes && getc(fp) == EOF && !ferror(fp);
         ok = ok ? decode(in, map) : reject(in, "cannot read whole file");
+        unsigned char digest[32];
+        if (ok && EVP_Digest(in->start, bytes, digest, NULL, EVP_sha256(), NULL))
+        {
+                for (int i = 0; i < 32; ++i)
+                        snprintf(map->fingerprint + 2*i, 3, "%02x", digest[i]);
+        }
+        else if (ok)
+                ok = reject(in, "cannot fingerprint drawing");
         free(in->start);
         return ok;
 }
 
-static void load_one(AREA_DATA *area, ROOM_INDEX_DATA **rooms, int count, FILE *fp)
+static AREA_LAYOUT *load_one(AREA_DATA *area, ROOM_INDEX_DATA **rooms, int count, FILE *fp)
 {
         INPUT in = {.key = area->layout_key, .line = 0};
         AREA_LAYOUT *map = calloc(1, sizeof *map);
@@ -545,7 +555,7 @@ static void load_one(AREA_DATA *area, ROOM_INDEX_DATA **rooms, int count, FILE *
         {
                 discard(map);
                 reject(&in, "cannot allocate drawing");
-                return;
+                return NULL;
         }
         for (int i = 0; i < MAX_KEY_HASH; ++i)
                 for (ROOM_INDEX_DATA *r = rooms[i]; r; r = r->next)
@@ -561,10 +571,10 @@ static void load_one(AREA_DATA *area, ROOM_INDEX_DATA **rooms, int count, FILE *
         if (!read_layout(&in, fp, map))
         {
                 discard(map);
-                return;
+                return NULL;
         }
-        area->layout = map;
         log_stringf("Layout %s r%d: %d rooms (DDMAP %d).", in.key, map->revision, count, map->version);
+        return map;
 }
 
 /* Vnums start at generation one. Keep exceptions with the world, so
@@ -613,12 +623,50 @@ static bool read_identities(ROOM_INDEX_DATA **rooms)
         return ok;
 }
 
+static const AREA_LAYOUT *read_candidate(AREA_DATA *area, ROOM_INDEX_DATA **rooms,
+                                         int count, const char *folder, bool *error)
+{
+        char path[96];
+        snprintf(path, sizeof path, "%s/%s.map", folder, area->layout_key);
+        int fd = open(path, O_RDONLY | O_NONBLOCK | O_NOFOLLOW);
+        if (fd < 0)
+        {
+                if (errno != ENOENT)
+                {
+                        *error = TRUE;
+                        log_stringf("Layout %s line 0: %s. Drawing not loaded.", path, strerror(errno));
+                }
+                return NULL;
+        }
+        struct stat st;
+        FILE *fp;
+        if (fstat(fd, &st) || !S_ISREG(st.st_mode) || !(fp = fdopen(fd, "rb")))
+        {
+                *error = TRUE;
+                close(fd);
+                log_stringf("Layout %s line 0: expected a regular file. Drawing not loaded.", path);
+                return NULL;
+        }
+        const AREA_LAYOUT *result = load_one(area, rooms, count, fp);
+        fclose(fp);
+        *error = !result;
+        return result;
+}
+
+static bool catalog_ready;
+
+bool layout_catalog_ready(void)
+{
+        return catalog_ready;
+}
+
 void load_area_layouts(AREA_DATA *areas, ROOM_INDEX_DATA **rooms)
 {
         mark_shuffles(areas, rooms);
         bool valid = read_identities(rooms);
         if (!valid)
                 log_string("Invalid map-identities.txt. Discovery paused until the file is repaired.");
+        catalog_ready = valid;
         int total = 0, slots = 0, missing = 0, groups = 0, loaded = 0;
         for (AREA_DATA *area = areas; area; area = area->next)
         {
@@ -635,33 +683,22 @@ void load_area_layouts(AREA_DATA *areas, ROOM_INDEX_DATA **rooms)
                                                         missing += r->exit[d]->vnum <= 0;
                                                 }
                                 }
+                area->layout_slot = MAP_MAX_AREAS;
                 if (!count)
                         continue;
                 area->layout_slot = groups++;
+                if (!*area->layout_key || area->layout_slot >= MAP_MAX_AREAS)
+                        catalog_ready = FALSE;
+                for (AREA_DATA *prev = areas; prev != area; prev = prev->next)
+                        if (prev->layout_slot < MAP_MAX_AREAS && !strcmp(prev->layout_key,area->layout_key))
+                                catalog_ready = FALSE;
                 total += count;
                 if (!*area->layout_key)
                         continue;
-                char path[96];
-                snprintf(path, sizeof path, "layouts/%s.map", area->layout_key);
-                /* A pipe or device in place of a map must never hold up boot. */
-                int fd = open(path, O_RDONLY | O_NONBLOCK | O_NOFOLLOW);
-                if (fd < 0)
-                {
-                        if (errno != ENOENT)
-                                log_stringf("Layout %s line 0: %s. Using ordinary mapping.", area->layout_key, strerror(errno));
-                        continue;
-                }
-                struct stat st;
-                FILE *fp;
-                if (fstat(fd, &st) || !S_ISREG(st.st_mode) || !(fp = fdopen(fd, "rb")))
-                {
-                        close(fd);
-                        log_stringf("Layout %s line 0: expected a regular file. Using ordinary mapping.", area->layout_key);
-                        continue;
-                }
-                load_one(area, rooms, count, fp);
-                fclose(fp);
-                if (area->layout)
+                area->installed = read_candidate(area, rooms, count, "layouts", &area->layout_error);
+                area->candidate = read_candidate(area, rooms, count, "layout-staging", &area->candidate_error);
+                /* Policy binds the active pointer before the first reset. */
+                if (area->installed)
                         loaded++;
         }
         /* While reading a drawing, zero means there is no explicit override. */

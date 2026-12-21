@@ -303,6 +303,8 @@ typedef enum
    GMCP_SUPPORT_DDMAP,
    GMCP_SUPPORT_DDMAP_DELTA,
    GMCP_SUPPORT_DDMAP_PILOT,
+   GMCP_SUPPORT_DDMAP_ACCESS,
+   GMCP_SUPPORT_DDMAP_AUTO,
    GMCP_SUPPORT_MAX
 } GMCP_SUPPORT;
 
@@ -546,6 +548,10 @@ typedef struct
    char pilot_owner[33], pilot_offer[33];
    long long pilot_until;
    bool_t pilot_active;
+   char auto_probe[33], auto_ticket[33], auto_owner[33];
+   unsigned auto_state;
+   long long auto_until;
+   bool_t auto_active;
    bool_t bNegotiated;     /* Indicates client successfully negotiated */
    bool_t bRenegotiate;    /* Workaround for clients that autoconnect */
    bool_t bNeedMXPVersion; /* Workaround for clients that autoconnect */

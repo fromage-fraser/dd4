@@ -42,10 +42,12 @@ typedef struct
 typedef struct area_layout
 {
         int version, revision, count, retired_count;
+        char fingerprint[65];
         MAP_ROOM *rooms;
         MAP_RETIREMENT *retired;
 } AREA_LAYOUT;
 
+bool layout_catalog_ready(void);
 void layout_area_key(AREA_DATA *area, const char *filename);
 void load_area_layouts(AREA_DATA *areas, ROOM_INDEX_DATA **rooms);
 const MAP_ROOM *room_layout(const ROOM_INDEX_DATA *room);

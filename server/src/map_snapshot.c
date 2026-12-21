@@ -297,7 +297,7 @@ static void seal(MAP_SNAPSHOT *s, CHAR_DATA *ch, const char *session, const MAP_
 {
         s->revision = exploration_revision(ch);
         const char *key = s->area ? s->area->layout_key : "";
-        const char *kind = s->area ? "area" : "list";
+        const char *kind = s->area ? "area" : s->access ? "access" : "list";
         snprintf(s->header, sizeof s->header, "%s|%s|%s|%s|%d|%" PRIu64 "\n",
                  session, s->id, s->delta ? key : kind, s->delta ? base->id : key,
                  s->view.layout, s->revision);
@@ -366,7 +366,7 @@ static MAP_RESULT complete(MAP_SNAPSHOT *s, const char *session, const MAP_VIEW 
                              "\"session\":\"%s\",\"id\":\"%s\",\"kind\":\"%s\",\"area\":\"%s\","
                              "\"layout\":\"%d\",\"revision\":\"%" PRIu64 "\",\"pages\":%u,"
                              "\"rooms\":%u,\"links\":%u,\"areas\":%u,\"bytes\":%u",
-                             session, s->id, s->area ? "area" : "list", s->area ? s->area->layout_key : "",
+                             session, s->id, s->area ? "area" : s->access ? "access" : "list", s->area ? s->area->layout_key : "",
                              s->view.layout, s->revision, s->count, s->rooms, s->links, s->areas, s->bytes);
         }
         s->prepared = TRUE;
@@ -387,11 +387,12 @@ MAP_RESULT map_prepare(MAP_SNAPSHOT *s, CHAR_DATA *ch, const char *session, MAP_
                 while (s->listing)
                 {
                         AREA_DATA *area = s->listing;
-                        if (map_available(area))
+                        if (map_available(area) || (s->access && !map_restricted(area)
+                                && *area->layout_key && area->layout_slot < MAP_MAX_AREAS))
                         {
                                 if (area->layout_slot >= MAP_MAX_AREAS)
                                         return FAILED;
-                                signed char *known = &directory->known[area->layout_slot];
+                                signed char *known = s->access ? &s->membership[area->layout_slot] : &directory->known[area->layout_slot];
                                 if (!*known)
                                         *known = exploration_area_known(ch, area, &s->search);
                                 if (!*known)
@@ -400,7 +401,16 @@ MAP_RESULT map_prepare(MAP_SNAPSHOT *s, CHAR_DATA *ch, const char *session, MAP_
                                                 return MORE_WORK;
                                         continue;
                                 }
-                                if (*known > 0 && !area_row(s, directory, area))
+                                if (*known > 0 && s->access)
+                                {
+                                        BUFFER row = {0};
+                                        if (!append(&row, "[\"%c\",\"%s\",\"%d\"", area->layout ? 'm' : 'l',
+                                                    area->layout_key, area->layout ? area->layout->revision : 0)
+                                            || !pack(s, &row))
+                                                return FAILED;
+                                        ++s->areas;
+                                }
+                                else if (*known > 0 && !area_row(s, directory, area))
                                         return FAILED;
                         }
                         s->search = 0;

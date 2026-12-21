@@ -1721,6 +1721,10 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- DD GUI can open the right character map after the first save.
+- Fixed shared map saves on long Windows profile paths.
+- DD GUI can list, restore and roll back a character's saved maps.
+- Staff can publish, withdraw and check individual maps during the pilot.
 - Added an opt-in map pilot and staff controls for individual drawings.
 - Ordinary walks now teach routes even in areas without a published map.
 - DD GUI shows a campfire while you sleep naturally or meditate.
@@ -3658,8 +3662,9 @@ Type these at the Mudlet prompt as shown. Use HELP GUI to get back here.
   resetgui           Restore the default layout. Your map stays intact.
 
 {WMap and travel{x
-  ddmap on           Turn the DD mapper on.
-  ddmap off          Turn it off and stop any active route.
+  ddmap status       See what's happening with your map.
+  ddmap on           Ask DD4 to open your map again.
+  ddmap off          Save your map and stop walking.
   ddmap fit          Fit the current area in the map window.
   ddmap info         Show the saved details for your current room.
   ddmap room         Same as ddmap info.
@@ -3670,11 +3675,28 @@ Type these at the Mudlet prompt as shown. Use HELP GUI to get back here.
 
 Walk each direction yourself to teach the map a new route. You can do
 this even before the area has a drawing. The Mud School comes mapped.
-If you've been invited to the map trial, use a separate profile.
+If automatic maps are available, your map opens after your first
+successful save. You can save from level 2. Each character gets a
+separate map in this profile. If you turn it off, it stays off here
+for that character until you use DDMAP ON. Before DD4 knows who you
+are, OFF lasts for this login. It doesn't change server recording.
+
+If you're testing the manual pilot, use a separate profile.
   ddmap pilot status   Check access without changing your map.
   ddmap pilot on       Read how the switch works.
   ddmap pilot confirm  Start for this login.
   ddmap pilot off      Cancel or pause the pilot and stop walking.
+
+If your character map pauses, leave Mudlet open.
+  ddmap refresh        Request a missing drawing or access list.
+  ddmap retry          Try again once you've fixed the problem.
+  ddmap backups        List this character's saved maps.
+  ddmap restore 00000003   Open a save and catch up on later updates.
+  ddmap recover 00000003   Offer to roll back to that save instead.
+
+Use a number from your own list. Rollback skips later edits and asks
+for confirmation. DD4 remembers discoveries. Keep your own backup
+of any notes and drawings you'd hate to lose.
 
 You'll start with Mud School and places DD4 remembers you exploring.
 Walk other paths again to learn them. Your old local shortcuts, notes
@@ -5087,29 +5109,53 @@ arguments, these reset the messages to their defaults.
 ~
 
 104 MAPCONTROL~
-Use this logged command to run a small map trial.
+Use this logged command to run the map pilot.
 
   mapcontrol status
-  mapcontrol record on
-  mapcontrol record off
-  mapcontrol delivery pilot
-  mapcontrol delivery off
+  mapcontrol roster
+  mapcontrol record on | off
+  mapcontrol delivery off | pilot | auto | general
   mapcontrol allow <character>
   mapcontrol revoke <character>
-  mapcontrol area <key> on
-  mapcontrol area <key> off
+  mapcontrol areas [state or part of a key] [page]
+  mapcontrol area <key>
+  mapcontrol publish <key> <revision>
+  mapcontrol area <key> on | off
+  mapcontrol stats [key]
 
-The keys are school, midgaard, gloomy, lemmings and abyss. A revision
-of zero means the drawing didn't load. You can switch one drawing off
-while people keep playing. Their automatic walks will stop.
+Try MAPCONTROL AREAS LOCAL or MAPCONTROL AREAS ENABLED 2. You can
+also look for WITHDRAWN or UNAVAILABLE. Inspect a key to compare
+the approved drawing with the one validated at startup. A revision
+of zero means there is no drawing in that slot.
 
-ALLOW needs a connected character who has already saved normally. Use
-the listed name to revoke access, even after logout. The player still
-has to opt in each login. See HELP GUI and HELP MAPTEST.
+PUBLISH approves the exact candidate shown for the given revision
+and enables it. Check the fingerprint first. A changed drawing must
+have a higher revision. ON resumes the previously approved copy.
+OFF stops automatic travel through that area and keeps discoveries.
+A missing or altered approved file leaves the area closed. An area
+that has never been published still maps normally.
 
-Delivery starts off. Turn it off again to end all pilot sessions.
-Recording usually stays on for everyone. Pausing it leaves gaps that
-people will need to walk again. It doesn't erase old discoveries.
+A change refreshes active maps and stops automatic walks. Players
+can start another walk once both ends have loaded. An older GUI
+can use the original five drawings. It needs an update when you
+publish another area, even if you later turn that area off.
+
+ALLOW needs a connected character who has already saved normally.
+Use the listed name to revoke a grant, even after logout.
+PILOT asks listed players to confirm each login. AUTO lets their
+updated GUI open the map for them. GENERAL extends automatic access
+to all saved characters. It needs DD4_MAP_ALLOW_GENERAL=1 at startup.
+Revoking a grant won't exclude someone from GENERAL. Switch to AUTO
+to go back to the list. See HELP GUI and HELP MAPTEST.
+
+Delivery starts off. Turn it off again to end all map sessions.
+Recording usually stays on for everyone. Pausing it leaves gaps
+people will need to walk again. It keeps their earlier discoveries.
+
+STATS shows totals since boot and the current and previous five
+minutes. Ack counts completed transfers. Queued bytes include retries.
+The timing figures are in microseconds. P50 and P95 give the upper
+bounds for half and 95 percent of the samples.
 ~
 
 101 MAPTEST~

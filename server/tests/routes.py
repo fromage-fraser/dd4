@@ -45,16 +45,15 @@ with tempfile.TemporaryDirectory(dir=server.parent) as tmp:
                 if cycle=='reload' and v!='no-layouts':
                     prefix = 'full-' if v == 'full' else ''
                     learned=(a/'area'/'learned.txt').read_text()
-                    # A loaded, unapproved drawing is withdrawn at both ends.
-                    # With only the pilot files, Miden'nir is an ordinary local area.
-                    assert (crossing in links(learned)) == (v != 'full')
+                    # Miden'nir stays local even with a draft in the loader.
+                    assert (crossing in links(learned))
                     assert not any(row[0]=='p' for row in links(learned))
                     (capture/(prefix+role+'-learned.txt')).write_text(learned)
                     if v=='full':
                         assert not (a/'area'/'far.txt').exists()
                     if role=='staff':
                         preview=(a/'area'/'preview.txt').read_text()
-                        assert (crossing in links(preview)) == (v != 'full')
+                        assert (crossing in links(preview))
                         assert any(row[0]=='p' for row in links(preview))
                         (capture/(prefix+'staff-preview.txt')).write_text(preview)
                 print(v,next(l for l in data if l.startswith("CENSUS")),data[-1],"GMCP 7/7")

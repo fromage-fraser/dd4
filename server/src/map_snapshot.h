@@ -53,7 +53,8 @@ typedef struct
         uint64_t revision;
         unsigned cursor, search;
         AREA_DATA *listing;
-        bool frozen, prepared, delta;
+        bool frozen, prepared, delta, access;
+        signed char membership[MAP_MAX_AREAS];
         MAP_WORK changes;
 } MAP_SNAPSHOT;
 
