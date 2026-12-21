@@ -32,6 +32,11 @@
         endif
 ~
 >give_prog knuckles brass~
+        if level($n) < 10
+                say Come back at level 10, $n. Here, take this back.
+                give knuckles $n
+                break
+        endif
         if level($n) > 25
                 say That mission was for someone a little less experienced.
                 give brass $n
@@ -47,6 +52,7 @@
                 say Sorry $n, I only accept the genuine article.
                 give knuckles $n
         endif
+        endif
 ~
 >speech_prog 2 two second~
         if level($n) > 25
@@ -60,7 +66,7 @@
                 mpecho It is believed that the ancient hero Xerces travelled to this continent after
                 mpecho the conclusion of the Serpentine War, although there is scant evidence physical
                 mpecho or otherwise to confirm this. The historian believes Xerces settled in the
-                mpecho Eastern Reaches, and wants you to search for evidence of his existance. He is
+                mpecho Eastern Reaches, and wants you to search for evidence of his existence. He is
                 mpecho prepared to exchange a substantial reward for any artefact or relic belonging
                 mpecho to the hero, and offers gold for any useful information. You are to hand in any
                 mpecho evidence to me and must discuss your activities or findings with no one.'
@@ -81,10 +87,17 @@
                 mpecho Midgaard. Yevaud is often seen in flight over the forests west of the city,
                 mpecho and we believe he has a lair in that area. You must destroy him and return
                 mpecho any hoarded items to myself as evidence of his death.' Kurbistraht looks grave.
-                mpecho 'Your task will be very dangerous. Good luck.'
+                mpecho 'One last thing. Some of Yevaud's treasures are invisible.
+                mpecho Make sure you can see what you're bringing back. Good luck.'
+        endif
         endif
 ~
 >give_prog visor black knight's~
+        if level($n) < 15
+                say Come back at level 15, $n. Here, take this back.
+                give visor $n
+                break
+        endif
         if level($n) > 25
                 say That mission was for someone a little less experienced.
                 give visor $n
@@ -100,8 +113,14 @@
                 say Sorry $n, I only accept the genuine article.
                 give visor $n
         endif
+        endif
 ~
 >give_prog sword xerces~
+        if level($n) < 15
+                say Come back at level 15, $n. Here, take this back.
+                give xerces $n
+                break
+        endif
         if level($n) > 25
                 say That mission was for someone a little less experienced.
                 give sword $n
@@ -116,6 +135,7 @@
                 mpecho $I examines $O closely.
                 say Sorry $n, I only accept the genuine article.
                 give xerces $n
+        endif
         endif
 ~
 |

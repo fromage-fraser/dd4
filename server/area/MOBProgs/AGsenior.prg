@@ -41,6 +41,11 @@
           endif
 ~
 >give_prog ruby~
+        if level($n) > 65
+                say You've outgrown this mission, $n. Take your ruby back.
+                give ruby $n
+                break
+        endif
         if level($n) < 55
                 say Sorry $n, but you don't qualify for that mission.
                 give ruby $n

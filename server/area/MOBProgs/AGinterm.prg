@@ -27,10 +27,11 @@
           else
                 mpecho 'In ancient times the city of Solace was the frequent victim of attack by
                 mpecho dragons. In recent years dragons have mysteriously abandoned their attacks on
-                mpecho this city: for some reason dragon's avoid Solace, and we fear Midgaard may be
+                mpecho this city. For some reason dragons avoid Solace, and we fear Midgaard may be
                 mpecho targeted in its place. Intelligence reports tell us that the Solace guard
                 mpecho have a special weapon that has been the bane of many dragons. Your mission is
-                mpecho to find this weapon and deliver it to me.'
+                mpecho to find this weapon and deliver it to me. They say the blade is invisible,
+                mpecho so take something that lets you see it.'
           endif
           endif
 ~
@@ -38,13 +39,13 @@
           if level ($n) < 25
                 say I'm sorry $n, that one's far too dangerous for you.
           else
-          if level ($n) > 40
+          if level ($n) > 45
                 say $n, I'd better let someone of lower level do that mission.
           else
                 mpecho 'Midgaard and the Good Cities have traditionally kept a strong alliance with
                 mpecho the Elven settlements on the continent,' begins Justinian. 'I have received
                 mpecho several communications from the Silvan Elves settled north of the city. They
-                mpecho have suffered constant harrassment from Drow raiders that plunder their lush
+                mpecho have suffered constant harassment from Drow raiders that plunder their lush
                 mpecho valleys: they ask that Midgaard provide assistance in their efforts to curb
                 mpecho Dark Elf surface activity. We are bound by treaty to help them, and the timing
                 mpecho for such action is good for our ends, as the Drow are a plague that must be
@@ -161,7 +162,7 @@
                 say That mission was for someone a little less experienced.
                 give orb $n
         else
-        if level($n) < 50
+        if level($n) < 45
                 say Sorry $n, you don't qualify for that mission.
                 give orb $n
         else
