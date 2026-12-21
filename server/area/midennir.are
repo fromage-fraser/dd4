@@ -133,7 +133,7 @@ The path looks rather bewildered and is not the kind of path to lead to
 anywhere significant or important but it seems to have made up its mind to
 enter the hills far away north.
 ~
-30 0 1
+30 0 2
 D0
 ~
 ~
@@ -268,8 +268,9 @@ The Woodsman's Inn.
 S
 #3506
 The Miden'nir~
-     You are in a dark forest. To the east, mountains block passage. From
-here, only the lighter forest to the west or south offer a way to travel.
+     You are in a dark forest. A path leads east to the foot of the
+mountains. The trees thin out to the west, and the forest grows darker to
+the south.
 ~
 35 0 3
 D1
@@ -375,9 +376,8 @@ There is an especially dark section of forest this way.
 S
 #3511
 The Trail~
-     You are on a north-south trail through the woods. To the west, impassable
-mountains glare at you, and the thick woods and undergrowth prevent any
-movement westward.
+     You are on a north-south trail through the woods. Impassable mountains
+loom to the west, and thick undergrowth bars your way to the east.
 ~
 35 0 3
 D0
@@ -394,8 +394,8 @@ S
 #3512
 The Miden'nir~
      The trees of Miden'nir are lush and green, hiding the evil that lurks
-in these woods. You can go north toward the mountains, or west to the
-forest, but the steep mountains prevent any movement east.
+in these woods. You can go north towards the mountains, west into the
+forest or south between the trees. The steep slopes block your way east.
 ~
 35 0 3
 D0
@@ -485,8 +485,8 @@ S
 #3516
 Muddy Ground~
      The ground is quite muddy here and puddles are all around. Your boots
-make a disgusting SQUISH as you walk here. You can go in any of the
-four cardinal directions from here. Hopefully, it will be dryer.
+make a disgusting SQUISH as you walk here. You can go in any of the four
+cardinal directions from here. Hopefully, it will be drier.
 ~
 35 0 11
 D0
@@ -547,9 +547,9 @@ Dark forests.
 S
 #3519
 The Dark Path~
-     You are hemmed in by trees on either side of you.  The path
-continues north and south, and while is much to thick to explore west,
-you can head off into the woods to the west.
+     You are hemmed in by trees on either side of you. The path continues
+north and south. The undergrowth is much too thick to the west, but you can
+make your way east through the trees.
 ~
 35 0 3
 D0
@@ -570,11 +570,11 @@ There is a strong stench coming from this direction.
 S
 #3520
 The Dark Forest~
-     You stomp your way through the underbrush.  The dark forest of Miden'nir
-get pretty thick here, and the branches high above your head are so thick that
-they block out all direct sunlight.  While it is much too thick to go
-further east, you might be able to make your way though the forest to the
-south and west.
+     You stomp your way through the underbrush. The dark forest of
+Miden'nir gets pretty thick here, and the branches high above your head are
+so thick that they block out all direct sunlight. While it is much too
+thick to go further east, you might be able to make your way through the
+forest to the south and west.
 ~
 35 0 3
 D2
@@ -662,9 +662,9 @@ The sky becomes lighter in this direction.
 S
 #3550
 At The Foot of The Mountains~
-     You find yourself at the foot of the mountains, where it is much to steep
-to continue north or east.  You see the lush, green forest of Miden'nir to the
-south and west.
+     You find yourself at the foot of the mountains, where it is much too
+steep to continue north or east. You see the lush, green forest of
+Miden'nir to the south and west.
 ~
 35 0 5
 D2
@@ -701,7 +701,7 @@ A Tunnel in the Mountains~
 this forest.  The floor is well worn, and continues south, into the
 mountain, or back north out into the forest.
 ~
-35 1 1
+35 1|8 0
 D0
 Outside, you see the forest of Miden'nir.
 ~
@@ -719,7 +719,7 @@ A Tunnel in the Mountains~
 the south the passage gets smaller and smaller.  A small alcove has been
 carved into the east wall.
 ~
-35 1 1
+35 1|8 0
 D0
 The tunnel gets wider in this direction.
 ~
@@ -741,14 +741,14 @@ A Small Alcove~
      A small alcove has been carved out here.  There are a bunch of twigs
 and leaves thrown into a pile here, probably serving as a bed.
 ~
-35 1 1
+35 1|8 0
 D3
 You see the main passageway.
 ~
 ~
 0 -1 3553
 E
-twigs leaves bead~
+twigs leaves bed bead~
      The twigs and leaves have all been piled together as a makeshift bed for
 some small humanoid.
 ~
@@ -759,7 +759,7 @@ A Tunnel in the Mountains~
 smaller to the south.  You almost have to hunch over to make your way thru
 this area.  A small archway to the south leads into a large chamber.
 ~
-35 1 1
+35 1|8 0
 D0
 The tunnel continues north.
 ~
@@ -774,11 +774,11 @@ S
 #3556
 The Goblin Headquarters~
      The tunnel widens into a large (well, large for goblins) cavern that
-serves as the living quarters for the goblins of Miden'nir.  The bones of
-numbers woodland creatures are strewn about the room, the remanents of a
+serves as the living quarters for the goblins of Miden'nir. The bones of
+numerous woodland creatures are strewn about the room, the remnants of a
 recent meal.
 ~
-35 1 1
+35 1|8 0
 D0
 The tunnel heads north.
 ~
@@ -832,9 +832,8 @@ S
 #3571
 North of the Inn~
      You are standing north of the inn. Things don't look much different
-from this angle.  The air here is filled with smells of smoke and cooking.
-South, the front porch is waiting for you... or you can see if there is
-a back door.
+from this angle. The air here is filled with the smells of smoke and
+cooking. The only way back to the front porch is south.
 ~
 4 0 3
 D2
@@ -845,9 +844,9 @@ You see the front of the Inn.
 S
 #3572
 South of the Inn~
-     You are standing south of the inn.  You could easily go north and enter
-through the front door, or west and to the rear of the establishment.  You
-here some muffled cries from a tiny trail leading south of here.
+     You are standing south of the inn. You could easily go north and enter
+through the front door, or west and to the rear of the establishment. You
+hear some muffled cries from a tiny trail leading south of here.
 ~
 4 0 3
 D0
@@ -868,11 +867,10 @@ This way leads to the back of the inn.
 S
 #3573
 Behind the Inn~
-     You now stand behind the inn. The smell here is not so pleasant as
+     You now stand behind the inn. The smell here is not so pleasant, as
 the keeper and his help throw a good deal of garbage here. A couple of
-piles of rubbish are to the west, but you will smell the worse for
-meddling there. As a clean alternative, you can go north or east around
-the inn.
+piles of rubbish lie to the west, but you will smell the worse for meddling
+there. For a cleaner way out, head east around the inn.
 ~
 4 0 3
 D1
@@ -888,13 +886,14 @@ Only rats and fool adventurers play in garbage.
 S
 #3574
 The Woodsman Inn~
-    You are in the common room of the Woodsman Inn. A thin haze of smoke sits
-in the air here. The Inn is often empty, as the forest has become overrun by
-goblins as of late, and it is no longer safe in these parts. The bar is just
-north of here. If you'd rather have your own table, one is empty to the
-south.
+     You are in the common room of the Woodsman Inn. A thin haze of smoke
+sits in the air here. The inn is often empty, as the forest has become
+overrun by goblins of late, and it is no longer safe in these parts. The
+bar is just north of here, and the Bard's Table stands in a dim corner to
+the west. If you'd rather have your own table, one is empty to the south.
+The porch is to the east.
 ~
-4 12 1
+4 12 0
 D0
 The bar is here, manned by the innkeeper.
 ~
@@ -917,10 +916,11 @@ D3
 S
 #3575
 The Ambush Point~
-     This is a overgrown foot-trail south of the inn. It leads west, but you
-would be hard pressed to follow it far. A number of bushes are trampled on
-and some medium sized branches have been knocked down.  Obviously there has
-been a battle here rather recently.
+     This is an overgrown foot-trail south of the inn. You can head north
+towards the inn or follow the trail west, though you would be hard pressed
+to follow it far. A number of bushes are trampled and some medium-sized
+branches have been knocked down. Obviously there has been a battle here
+rather recently.
 ~
 4 0 3
 D0
@@ -936,12 +936,12 @@ A trail thru the woods.
 S
 #3576
 The Bar~
-     This is where people use to come and enjoy the food, drink and hospitality
-of the innkeeper, but as of late, he only serves the few adventurers that
-manage to survive a trip thru the forest. You can leave south and return to the
-common room.
+     This is where people used to come and enjoy the food, drink and
+hospitality of the innkeeper, but as of late, he only serves the few
+adventurers that manage to survive a trip thru the forest. You can leave
+south and return to the common room.
 ~
-4 8 1
+4 8 0
 D2
 You may retreat south back to the common room.
 ~
@@ -954,7 +954,7 @@ The Bard's Table~
 wooden chairs sits here.  There is a large stain on the table, the remnants
 of a spilled drink.
 ~
-4 8|1024 1
+4 8|1024 0
 D1
 You see the main floor of the Inn to the east.
 ~
@@ -975,8 +975,8 @@ You can return to cleaner lands this way.
 S
 #3579
 A Quieter Section of the Inn~
-There seems to be no one in this end of the Woodsman, probably a safe place
-to rest and lick your wounds ...
+     There seems to be no one in this end of the Woodsman. It's a quiet
+place to sit and lick your wounds, if you can spare a moment.
 ~
 4 8 0
 D0
@@ -987,8 +987,9 @@ You see the common room.
 S
 #3581
 On the Trail of the Horsemen~
-  The path continues east and west of here.  You notice fresh tracks in
-the soft ground that show the horsemen fled to the west.
+     The path continues east and west of here. A side trail leads south to
+the highway. You notice fresh tracks in the soft ground that show the
+horsemen fled to the west.
 ~
 4 0 3
 D1
@@ -1025,8 +1026,8 @@ The tracks lead south.
 S
 #3583
 On the Trail of the Horsemen~
-  The trail of the horsemen continues east and north along this path through
-the forest.  The tracks are still fresh, so they must be near.
+     The trail of the horsemen continues west and north along this path
+through the forest. The tracks are still fresh, so they must be near.
 ~
 4 0 3
 D0
@@ -1035,20 +1036,20 @@ The trail continues.
 ~
 0 -1 3582
 D3
-The tracks lead east.
+The tracks lead west.
 ~
 ~
 0 -1 3584
 S
 #3584
 A Dead End Trail~
-  The path narrows somewhat to the west, as the trees close around you and
-make any further exploration difficult.  Fresh tracks cover the ground, and
-end right here.  The horsemen must be nearby.
+     The tracks of the horsemen end here in a confusion of hoofprints. The
+horsemen must be nearby. A narrow path continues west between the trees,
+where the branches close in overhead.
 ~
 4 0 3
 D1
-Back to along the trail.
+Back along the trail.
 ~
 ~
 0 0 3583
