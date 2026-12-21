@@ -224,15 +224,17 @@ D2
 ~
 0 -1 19201
 D4
-You can see light coming from trees above you. It looks like they can be cleared away.~
+Light filters through a tangle of branches overhead.  You could cut
+a way up through them with a woodcutter's axe.
+~
 tree~
 8 19203 19208
 S
 #19201
 A tight spot~
-You are in a very small enclosure, so tight that you can't turn around to go back.
-You are finding it hard to breathe and are starting to feel light in the head; you
-concentrate--you think you can hear something! Or maybe you just imagined it...
+The rock presses against your ribs as you squeeze along the passage.
+Heat rolls out of a cavern to the north in slow, regular waves.  Each
+one smells of brimstone.  To the south the passage bends out of sight.
 ~
 0 1|8|512|8192|16384 0
 D0
@@ -246,9 +248,9 @@ D2
 S
 #19202
 A tight spot~
-You are in a very small enclosure, so tight that you can't turn around to go back.
-You are finding it hard to breathe and are starting to feel light in the head; you
-concentrate--you think you can hear something! Or maybe you just imagined it...
+Here the passage turns between the east and the north.  A narrow crack
+runs up the wall at the bend.  You press your face to it, hoping for a
+breath of fresh air, and get a mouthful of hot dust for your trouble.
 ~
 0 1|8|512|8192 0
 D0
@@ -262,9 +264,9 @@ D1
 S
 #19203
 A tight spot~
-You are in a very small enclosure, so tight that you can't turn around to go back.
-You are finding it hard to breathe and are starting to feel light in the head; you
-concentrate--you think you can hear something! Or maybe you just imagined it...
+A shelf of stone juts out at just the right height to catch you on the
+forehead.  Judging by the chips along its edge, you wouldn't be the
+first.  You can duck under it to the west or squeeze past it to the south.
 ~
 0 1|8|512|8192 0
 D2
@@ -278,9 +280,9 @@ D3
 S
 #19204
 A tight spot~
-You are in a very small enclosure, so tight that you can't turn around to go back.
-You are finding it hard to breathe and are starting to feel light in the head; you
-concentrate--you think you can hear something! Or maybe you just imagined it...
+The floor dips into a shallow pool at the bend.  You have to turn
+sideways to follow the narrow ledge round it.  The ledge runs west
+towards a tangle of roots and north into the dark.
 ~
 0 1|8|512|8192 0
 D0
@@ -294,9 +296,9 @@ D3
 S
 #19205
 A tight spot~
-You are in a very small enclosure, so tight that you can't turn around to go back.
-You are finding it hard to breathe and are starting to feel light in the head; you
-concentrate--you think you can hear something! Or maybe you just imagined it...
+Behind you, the branches have sprung back into place.  You push at
+them, but from this side they only bind more tightly together.  There
+is no going back.  A gap between the roots leads east.
 ~
 0 1|8|512|8192 0
 D1
@@ -306,17 +308,20 @@ D1
 S
 #19206
 A small clearing~
-You are standing in a small clearing--very small, in fact! You are finding it hard to
-move without scratching yourself on the surrounding tree branches. The overgrowth here
-is amazing and cuts the view of the sky out, almost as if there is a kind of energy
-here giving the surrounding trees and shrubs the life they need.
+There's barely room for one person in this little clearing.  Branches
+snag your clothes at every turn and the leaves overhead blot out the
+sky.  To the east, young trees have grown across the mouth of a cave.
+Their trunks are bent like drawn bows.  Once you squeeze through, they'll
+spring shut behind you.  Take the woodcutter's axe and keep it with you.
+You'll need it to get out, and you can't recall from inside the cave.
 ~
 0 1|4|8|2048 3
 D1
-A thick overgrowth of trees covers the obvious entrance to some sort of cave, you think you
-might be able to clear it away.~
+The trees lean inwards.  Even if the way is open, you won't get back
+through from inside.  Keep the woodcutter's axe with you for the way out.
+~
 overgrown entranceway~
-1 19203 19205
+8 19203 19205
 D2
 ~
 ~
@@ -330,19 +335,23 @@ of mist float in the air before you.
 ~
 0 1 3
 D0
+The path narrows to a gap between the trees.  You can just make out
+a tiny clearing beyond.
 ~
 ~
 0 -1 19206
 D2
+The path winds south into the mists of Gloomy Forest.
 ~
 ~
 0 -1 283
 S
 #19208
 Top of the Trees~
-You have climbed your way out of Asverna's lair; you can smell the fresh air of the realm. As
-you take a deep breath in, you know that while it is great to be alive and in one piece you
-also know that time is wasting, so you should move on.
+You haul yourself onto a broad branch and take a long, grateful breath
+of fresh air.  Far below, the mist curls through the forest.  The
+branches have closed over the lair and there's no way to climb down.
+If you can recall, this is the place to do it.
 ~
 0 4|1024 3
 S
@@ -350,7 +359,7 @@ S
 
 
 #RESETS
-D 1 19206 1 1           ; A small clearing Close East
+D 1 19206 1 2           ; A small clearing Lock East
 D 1 19200 4 2           ; Asvernas Lair Lock Up
 *
 M 1 19200 1 19200           Asverna to Asvernas Lair
