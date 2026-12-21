@@ -1905,7 +1905,6 @@ R 0 3449 4
 *
 M 0 3405 1 3405       Load Priest in Chapel.
 G 1 3430 99
-D 0 3405 0 2          Close Chapel door from inside
 D 0 3405 5 2          Close alter door down at chap.
 O 0 3400 1 3405       Candlestick in Chapel
 *

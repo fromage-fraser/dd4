@@ -306,7 +306,8 @@ S
 #3604
 In front of the Chapel~
   You are on an open space before a small chapel.  A gravel road leads north
-through the graveyard and the chapel entrance is to the south.
+through the graveyard and the chapel entrance is to the south.  Narrow gravel
+paths lead east and west between the evergreens.
 ~
 36 0 2
 D0
@@ -333,7 +334,7 @@ S
 #3606
 A Gravel Path on the Graveyard~
   You are on a gravel path winding its way between dark evergreen trees on
-the graveyard.  An old tomb is here.
+the graveyard.  The path leads east and south.  An old tomb is here.
 ~
 36 0 2
 D1
@@ -358,10 +359,10 @@ up in the ground.  The name has been erased by the ravages of time.
 S
 #3607
 In a dusty Tomb~
-  You are in a dark burial chamber beneath a large tomb stone.
+  You are in a dark burial chamber beneath a large tombstone.
 The only exit appears to be up.
 ~
-36 9 1
+36 9 0
 D4
 ~
 tomb stone~
@@ -395,10 +396,10 @@ up in the ground.  The name has been erased by the ravages of time.
 S
 #3609
 In a dusty Tomb~
-  You are in a dark burial chamber beneath a large tomb stone.
+  You are in a dark burial chamber beneath a large tombstone.
 The only exit appears to be up.
 ~
-36 9 1
+36 9 0
 D4
 ~
 tomb stone~
@@ -432,10 +433,10 @@ up in the ground.  The name has been erased by the ravages of time.
 S
 #3611
 In a dusty Tomb~
-  You are in a dark burial chamber beneath a large tomb stone.
+  You are in a dark burial chamber beneath a large tombstone.
 The only exit appears to be up.
 ~
-36 9 1
+36 9 0
 D4
 ~
 tomb stone~
@@ -468,7 +469,7 @@ In a shed on the Graveyard~
   You are in a small shed that looks as if it is used to store all sorts of
 gardening equipment.  The only exit appears to be through a door to the east.
 ~
-36 8 1
+36 8 0
 D1
 ~
 door~
@@ -502,10 +503,10 @@ up in the ground.  The name has been erased by the ravages of time.
 S
 #3615
 In a dusty Tomb~
-  You are in a dark burial chamber beneath a large tomb stone.
+  You are in a dark burial chamber beneath a large tombstone.
 The only exit appears to be up.
 ~
-36 9 1
+36 9 0
 D4
 ~
 tomb stone~
@@ -539,10 +540,10 @@ up in the ground.  The name has been erased by the ravages of time.
 S
 #3617
 In a dusty Tomb~
-  You are in a dark burial chamber beneath a large tomb stone.
+  You are in a dark burial chamber beneath a large tombstone.
 The only exit appears to be up.
 ~
-36 9 1
+36 9 0
 D4
 ~
 tomb stone~
@@ -576,10 +577,10 @@ up in the ground.  The name has been erased by the ravages of time.
 S
 #3619
 In a dusty Tomb~
-  You are in a dark burial chamber beneath a large tomb stone.
+  You are in a dark burial chamber beneath a large tombstone.
 The only exit appears to be up.
 ~
-36 9 1
+36 9 0
 D4
 ~
 tomb stone~
@@ -613,10 +614,10 @@ up in the ground.  The name has been erased by the ravages of time.
 S
 #3639
 In a dusty Tomb~
-  You are in a dark burial chamber beneath a large tomb stone.
+  You are in a dark burial chamber beneath a large tombstone.
 The only exit appears to be up.
 ~
-36 9 1
+36 9 0
 D4
 ~
 tomb stone~
@@ -650,10 +651,10 @@ up in the ground.  The name has been erased by the ravages of time.
 S
 #3641
 In a dusty Tomb~
-  You are in a dark burial chamber beneath a large tomb stone.
+  You are in a dark burial chamber beneath a large tombstone.
 The only exit appears to be up.
 ~
-36 9 1
+36 9 0
 D4
 ~
 tomb stone~
@@ -687,10 +688,10 @@ up in the ground.  The name has been erased by the ravages of time.
 S
 #3643
 In a dusty Tomb~
-  You are in a dark burial chamber beneath a large tomb stone.
+  You are in a dark burial chamber beneath a large tombstone.
 The only exit appears to be up.
 ~
-36 9 1
+36 9 0
 D4
 ~
 tomb stone~
@@ -724,10 +725,10 @@ up in the ground.  The name has been erased by the ravages of time.
 S
 #3645
 In a dusty Tomb~
-  You are in a dark burial chamber beneath a large tomb stone.
+  You are in a dark burial chamber beneath a large tombstone.
 The only exit appears to be up.
 ~
-36 9 1
+36 9 0
 D4
 ~
 tomb stone~
@@ -761,10 +762,10 @@ up in the ground.  The name has been erased by the ravages of time.
 S
 #3647
 In a dusty Tomb~
-  You are in a dark burial chamber beneath a large tomb stone.
+  You are in a dark burial chamber beneath a large tombstone.
 The only exit appears to be up.
 ~
-36 9 1
+36 9 0
 D4
 ~
 tomb stone~
@@ -798,10 +799,10 @@ up in the ground.  The name has been erased by the ravages of time.
 S
 #3649
 In a dusty Tomb~
-  You are in a dark burial chamber beneath a large tomb stone.
+  You are in a dark burial chamber beneath a large tombstone.
 The only exit appears to be up.
 ~
-36 9 1
+36 9 0
 D4
 ~
 tomb stone~
@@ -835,10 +836,10 @@ up in the ground.  The name has been erased by the ravages of time.
 S
 #3651
 In a dusty Tomb~
-  You are in a dark burial chamber beneath a large tomb stone.
+  You are in a dark burial chamber beneath a large tombstone.
 The only exit appears to be up.
 ~
-36 9 1
+36 9 0
 D4
 ~
 tomb stone~
@@ -853,6 +854,7 @@ S
 D 0 3129 2 2          Lock graveyard from outside
 D 0 3600 0 2          Lock graveyard from inside
 D 0 3604 2 1          Close Chapel door from outside
+D 0 3405 0 1          Close Chapel door from inside
 *
 D 0 3606 5 1          Close Tomb 3607 from outside
 D 0 3607 4 1          Close Tomb 3607 from inside
