@@ -1165,7 +1165,7 @@ S
 A narrow trail through the deep, dark forest~
 You are on a narrow trail winding its way between the enormous, grey trunks.
 The crowns of the trees must be very dense, as they leave the forest floor in
-utter darkness. A faint path leads to the north. The trail leads east and west.
+utter darkness.  The trail leads east and west.
 ~
 61 1 3
 D1
@@ -1192,7 +1192,7 @@ S
 #6101
 A narrow trail through the deep, dark forest~
 You are on a dusty trail winding its way east-west between huge, ancient trees
-whose grey trunks remind you of ancient pillars in a enormous, deserted hall.
+whose grey trunks remind you of ancient pillars in an enormous, deserted hall.
 To the south, a frail path leads away from the trail.
 ~
 61 1 3
@@ -1264,7 +1264,7 @@ S
 A narrow trail through the deep, dark forest~
 You are where the dusty trail bends, as to avoid conflict with a colossal
 trunk to the west.  Not a sound is to be heard - everything is ominously quiet.
-The trail leads east and south.
+The trail leads east and south.  A faint path leads to the north.
 ~
 68 1 3
 D0
@@ -1685,7 +1685,7 @@ S
 #6117
 A junction in the deep, dark forest~
 You are by a junction where three paths meet.  Ancient, grey trees seem to
-observe you silently you from all sides.  Paths lead north, east and west.
+observe you silently from all sides.  Paths lead north, east and west.
 ~
 61 1 3
 D0
@@ -1853,7 +1853,7 @@ S
 #6123
 A junction on the river bank in the deep, dark forest~
 You are by a junction where three paths meet.  Ancient, grey trees seem to
-observe you silently you from all around.  To the south a dark river flows from
+observe you silently from all around.  To the south a dark river flows from
 east to west through the forest.  Paths lead north, east and west.
 ~
 61 1 3
@@ -1891,7 +1891,8 @@ S
 A dead end path in the deep, dark forest~
 You are on a narrow path leading through the deep, dark forest.  The ancient
 trees stand so close that the path disappears between the dusty roots.  To the
-south a dark river flows from east to west.  The only exit appears to be west.
+south a dark river flows from east to west.  The only exit appears to be west,
+but a sour draught seeps through a gap in the roots to the south.
 ~
 61 1 3
 D3
@@ -2097,6 +2098,7 @@ It does not look as if you can go further without getting caught in it.
 ~
 0 -1 6131
 D4
+Thick, sticky strands run up the trunk.  You could climb them to the web above.
 ~
 ~
 0 -1 6132
@@ -2373,8 +2375,8 @@ in a single blow.
 S
 #6150
 The narrow trail.~
-This trail looks much spookier than any other thats you have seen.  The usual
-animal claw marks and bites on the trees are getting far and few between. The
+This trail looks much spookier than any other you have seen.  The usual
+animal claw marks and bites on the trees are getting few and far between. The
 trail continues north.
 ~
 61 1 3
@@ -2392,7 +2394,7 @@ S
 #6151
 The narrow trail.~
 This area of the trail is also very peculiar.  You can see no signs of animal
-life what so ever.  The structure of the surrounding trees forces the path to
+life whatsoever.  The structure of the surrounding trees forces the path to
 make a sharp turn to the east.
 ~
 61 1 3
@@ -2423,7 +2425,7 @@ D3
 the bend on the trail.
 ~
 ~
-1 -1 6151
+0 -1 6151
 S
 #6153
 Inside the great tree.~
@@ -2432,7 +2434,7 @@ darkness or you can exit the tree by going west.
 ~
 61 9 3
 D5
-The steps look appear like they will hold your weight.
+The steps look sturdy enough to bear your weight.
 ~
 ~
 0 -1 6154
@@ -2452,7 +2454,7 @@ D4
 the steps appear like they will hold your weight.
 ~
 ~
-1 -1 6153
+0 -1 6153
 D2
 the hallway looks quite grand.
 ~
@@ -2490,6 +2492,7 @@ E 1 6000 10 16     axe Equipped (WIELD)
 E 1 6001 10 5      shirt Equipped (BODY)
 E 1 6002 10 8      boots Equipped (FEET)
 D 0 6009 0 1     Cabin door must be closed
+D 0 6010 2 1     Close the cabin door from inside too
 M 0 309 5 6012  Rabbit 1
 E 1 313 0 16  equip rabbit teeth
 M 0 309 5 6015         2
