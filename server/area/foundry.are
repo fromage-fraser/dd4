@@ -394,12 +394,9 @@ You reach the end of this empty road.  Wrecked dwellings line the
 eastern side of the street, while a steep wall runs along its western
 edge.  Directly north stands a large brick building; its windowless
 southern wall joins the western wall and the edge of the northmost
-house to the east, turning the street into a sealed cul-de-sac.  Your
-journey north would normally have ended here, if not for the terrible
-condition of the northern wall: in several places the bricks have
-been dislodged and lay fallen to the ground, and quite near to street
-level you notice a hole large enough for you to haul yourself through
-into the building.
+house to the east.  At first glance the street seems to end here.
+Then you notice a pile of fallen bricks at the foot of the northern
+wall.  Just behind it is a hole big enough to crawl through.
      Hammered further up the northern wall is a faded wooden sign.
 You can clear away the largest pieces of rubble and worm yourself
 through the crumbling wall to the north, or head back south to leave
@@ -457,15 +454,13 @@ S
 #105
 The Foundry~
 The eastern end of the foundry is just as cluttered with rubbish and
-machinery and the opposite.  A large door in the middle of the eastern
-wall leads from the building, but immovable metal beams and plates
-stacked against it make access to it impossible.  A large well sits
-in the centre of the floor; pipes of various sizes jut from the walls
-and ground, emptying into it.  Water no longer flows from these pipes,
-and after peering over the edge, you see that the well is filled with
-rubble and trash, but is completely dry.
-     You can head back east to the other end of the foundry, or
-investigate the well more closely.
+machinery as the other end.  A great door stands in the eastern wall,
+but it would take a team of men to shift the iron beams and plates
+stacked against it.  Pipes jut from the walls and floor, their mouths
+hanging over a large, dry well.  Someone has tipped a good deal of
+rubble down it.
+     You can head west through the foundry or climb down into the
+well.  Take a light if you go down.  There's no climbing back up.
 ~
 0 8 0
 D3
@@ -474,7 +469,8 @@ The foundry stretches westwards.
 ~
 0 -1 104
 D5
-Rubble forms a tight stair into the silent well.
+There's just room to squeeze down between the iron bars.  Beyond
+them the rubble gives way to a sheer drop.
 ~
 ~
 0 -1 106
@@ -489,15 +485,12 @@ you considered climbing down...
 S
 #106
 The Foundry Well~
-You climb awkwardly through the rubbish piled into the well, slowly
-forcing your way down to the bottom.  It quickly becomes dark, and you
-grope unsteadily in the gloom.  Further downwards, you slip and find
-yourself hanging, clinging desperately to a metal bar, unable to get a
-foothold on anything below.  After trying unsuccesfully to haul
-yourself back up through the rubble, you make a dangerous decision.
-     You let go of the bar and drop to the bottom of the well!  You
-brace yourself for a terrible injury, but fall about ten feet before
-landing painlessly in soft muck...
+You squeeze between the iron bars and wriggle down through the rubble.
+Suddenly a brick rolls out from under your foot.  You grab a metal bar
+and hang there, kicking at empty air.
+     You try unsuccessfully to haul yourself back up.  Somewhere below
+you a drop of water lands with a soft plop.  Your fingers are starting
+to slip.  The only way left is down.
 ~
 0 8|512|8192 0
 D5
@@ -508,12 +501,12 @@ Somewhere below lies the bottom of this well.
 S
 #107
 Bottom of the Foundry Well~
-Thick mud covers the floor of the well, metal rods and masonry poking
-through the surface in many places.  A cool breeze blows through here,
-as the walls of the well have been excavated: archways have been more
-or less smashed through the brickwork in every direction.
-     You can head in any direction through the holes in the well;
-climbing back up the well would be impossible.
+It's a good ten feet from the lowest bar to the bottom of the well.
+Fortunately the deep, soft muck makes for a painless landing.  Metal
+rods and broken masonry poke through the mud in places.  A cool breeze
+blows through four rough archways smashed into the brickwork.
+     You can head north, east, south or west.  The bar is well out of
+reach, but down here you can try to recall if you want to go home.
 ~
 0 1|4 0
 D0
@@ -553,7 +546,7 @@ The muddy tunnel works its way north through the rock.
 tunnel~
 0 -1 109
 D2
-A archway against the southern wall returns you to the well.
+An archway against the southern wall returns you to the well.
 ~
 archway~
 0 -1 107
@@ -567,7 +560,7 @@ opens eastwards from here.
 0 1 0
 D1
 A wooden door stands eastwards.  Crude scrawlings have been made on
-its panelling, the horrible text unintelligable.
+its panelling, the horrible text unintelligible.
 ~
 door wooden~
 1 -1 110
@@ -591,7 +584,7 @@ smell lurks about its edge.
      You can jump down into the pit, or head out of the western door
 into the tunnel.
 ~
-0 1|1048576 11
+0 1|8|1048576 11
 D3
 A wooden door opens west into the tunnel.
 ~
@@ -648,16 +641,11 @@ door reinforced wooden~
 S
 #113
 Goblin Holes~
-You enter a wild network of caves and tunnels that house a troop of
-unruly goblinkind.  Dirty straw pellets and stinking rags lay strewn
-about the floor, with piles of rotting vegetables and goblin dung
-decorating the corners of rooms.  Bits of metal and rubble scavenged
-from the foundry high above have been hauled here and arranged into
-chaotic heaps.  Rats and small reptiles enjoy the company of the
-goblins and their terrible habits.  The air is so stale and wretched
-that you breathe in gasps and begin to reel.
-     From here you can head west through an archway into the well, or
-travel east or south through the complex of goblin holes.
+Beyond the archway the tunnel opens into a warren of goblin holes.
+A heap of scrap iron from the foundry towers over a row of filthy
+straw pallets.  The air is so foul that you have to stop for breath.
+     The archway to the west leads back to the well.  More holes
+open to the east and south.
 ~
 0 1|1048576 0
 D1
@@ -678,14 +666,10 @@ archway~
 S
 #114
 Goblin Holes~
-You enter a wild network of caves and tunnels that house a troop of
-unruly goblinkind.  Dirty straw pellets and stinking rags lay strewn
-about the floor, with piles of rotting vegetables and goblin dung
-decorating the corners of rooms.  Bits of metal and rubble scavenged
-from the foundry high above have been hauled here and arranged into
-chaotic heaps.  Rats and small reptiles enjoy the company of the
-goblins and their terrible habits.  The air is so stale and wretched
-that you breathe in gasps and begin to reel.
+Rats have made a nest in a heap of rags between two straw pallets.
+They watch you with mild interest as they gnaw on the remains of the
+goblins' supper.  The stench of rotting vegetables and goblin dung
+makes your head swim.
      The holes continue north and west from here.
 ~
 0 1|1048576 0
@@ -702,16 +686,11 @@ Goblin holes lie directly west.
 S
 #115
 Goblin Holes~
-You enter a wild network of caves and tunnels that house a troop of
-unruly goblinkind.  Dirty straw pellets and stinking rags lay strewn
-about the floor, with piles of rotting vegetables and goblin dung
-decorating the corners of rooms.  Bits of metal and rubble scavenged
-from the foundry high above have been hauled here and arranged into
-chaotic heaps.  Rats and small reptiles enjoy the company of the
-goblins and their terrible habits.  The air is so stale and wretched
-that you breathe in gasps and begin to reel.
-     An archway to the north takes you to the well, while the network
-of goblin holes worms its way east.
+A draught from the well stirs the dirty straw at your feet, doing
+little to clear the foul air.  A small lizard basks on a rusted iron
+plate that the goblins have propped against the wall.
+     An archway to the north leads back to the well.  The goblin
+holes continue east.
 ~
 0 1|1048576 0
 D0
@@ -720,22 +699,18 @@ An archway heads north into the well.
 archway~
 0 -1 107
 D1
-More holes lay to the east.
+More holes lie to the east.
 ~
 ~
 0 -1 114
 S
 #116
 Goblin Holes~
-You enter a wild network of caves and tunnels that house a troop of
-unruly goblinkind.  Dirty straw pellets and stinking rags lay strewn
-about the floor, with piles of rotting vegetables and goblin dung
-decorating the corners of rooms.  Bits of metal and rubble scavenged
-from the foundry high above have been hauled here and arranged into
-chaotic heaps.  Rats and small reptiles enjoy the company of the
-goblins and their terrible habits.  The air is so stale and wretched
-that you breathe in gasps and begin to reel.
-     More holes lay west from here.
+The goblins have dragged a pile of broken masonry and twisted iron
+into this last little cave.  A few filthy rags wedged between the
+scraps seem to serve as bedding.  The air is so stale and foul that
+you begin to reel.
+     The other holes lie to the west.
 ~
 0 1|1048576 0
 D3
@@ -786,12 +761,11 @@ hole~
 S
 #119
 Lower Chamber~
-Water dribbles down the rocks walls of this large chamber, which serves
-as some sort of storeroom.  Wicker baskets and sodden burlap sacks lay
-tossed against the walls, their spoilt contents crawling with maggots
-or covered in mould.  Bizarrely shaped scraps of metal lay in rusting
-piles, industriously arranged by the goblins.  The air is musty and
-unpleasant.
+Water dribbles down the rock walls of this large storeroom.  Wicker
+baskets and sodden burlap sacks lie against the walls, their spoilt
+contents crawling with maggots or covered in mould.  The goblins have
+sorted oddly shaped scraps of metal into neat piles.  Everything is
+rusting.  The air is musty and unpleasant.
      You can head east to the far end of this chamber, or climb back up
 the makeshift ladder to the tunnel above.
 ~
@@ -863,8 +837,11 @@ S
 
 #RESETS
 D 1 109 1 1                 close door to pit room
+D 1 110 3 1                 close pit room door from inside
 D 1 111 2 1                 close door to Ushog's quarters
+D 1 112 0 1                 close door from Ushog's quarters
 D 1 120 1 1                 close curtain to slave pit
+D 1 121 3 1                 close curtain from slave pen
 M 1 101 2 103               dog to the street
 M 1 101 2 102               dog to the street
 M 1 102 1 112               Ushog to his quarters (sentinel)
