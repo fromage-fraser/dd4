@@ -342,7 +342,7 @@ A scroll is crumpled here.~
 #130
 Entrance to the Gremlin Lair~
 Small claw marks and tattered bits of various objects are scattered
-around this cave mouth...you think you hear shuffling and eery cackling
+around this cave mouth...you think you hear shuffling and eerie cackling
 from farther into the cave.
 ~
 0 1|4 1
@@ -359,7 +359,7 @@ S
 Farther into the Gremlin Lair~
 The claw marks and bits of destroyed items increase as you make your
 way farther down into the cave. The little devils appear to have
-hollowed out room like spaces from the tunnels.
+hollowed out room-like spaces from the tunnels.
 ~
 0 8 1
 D4
@@ -393,7 +393,8 @@ S
 #133
 Babies!~
 A cute, adorable and extremely {revil{w looking Baby Gremlin sits here
-playing with a dead rat.
+playing with a dead rat.  Every time something smashes in the room
+to the west, the little darling claps the rat's paws together.
 ~
 0 8 1
 D1
@@ -408,7 +409,8 @@ S
 #134
 Babies!~
 A cute, adorable and extremely {revil{w looking Baby Gremlin sits here
-playing with a dead rat.
+playing with a dead rat.  It's picking tufts of stuffing out of the
+rat's fur.  A trail of the stuff leads east.
 ~
 0 8 1
 D1
@@ -442,7 +444,7 @@ D2
 S
 #136
 The Play Ground.~
-You see many many destroyed children's play things scattered about.
+Countless broken toys lie scattered about the room.
 Among the remains you spot the {gsevered{w head of a teddy bear.
 ~
 0 8 1
@@ -453,10 +455,9 @@ D3
 S
 #137
 A crevice~
-As you step into this room you are momentarily blinded by the
-{ysunlight{w making its way through the crevice that open up to the
-sky in the ceiling. After your vision returns you notice a mighty
-knight that appears to be preparing for battle.
+High overhead a crevice in the ceiling opens to the sky.  By day
+the {ysunlight{w pouring through it is almost blinding.  A mighty
+knight stands beneath the opening, preparing for battle.
 ~
 0 4 5
 D0
@@ -482,10 +483,9 @@ D3
 S
 #139
 The "stairwell"~
-You enter this room and meet the reason why the baby's seem to avoid
-the prior room and obviously this room too. A larger gremlin stands
-at the foot of a hole that leads deeper into the tunnels..must be a
-guard.
+Now you see why the babies give this place and the room to the east
+such a wide berth.  A much larger gremlin stands guard at the top
+of a hole.  A few crude steps lead down into the tunnels below.
 ~
 0 1|4|8 1
 D1
@@ -500,8 +500,8 @@ S
 #140
 The 2nd level~
 As you climb/slide down the primitive stairs you arrive at this place.
-The gremlins here appear to be slightly larger then the ones above.
-looks like they feel the babies can take care of themselves (and
+The gremlins here appear to be slightly larger than the ones above.
+Looks like they feel the babies can take care of themselves (and
 hopefully any intruders).
 ~
 0 1|4|8 1
@@ -531,8 +531,8 @@ S
 #142
 {rAAAAAAHHHHHHHHHHHH{W!!!!!!!!!!!!!{x~
 As you make your way into this room, the air is suddenly filled with
-a echo of what sounds like a human crying out in extreme pain. After
-the bone chilling cry subsides, you check to make sure your weapon is
+an echo of what sounds like a human crying out in extreme pain. After
+the bone-chilling cry subsides, you check to make sure your weapon is
 at the ready.
 ~
 0 1|8 1
@@ -547,7 +547,7 @@ D3
 S
 #143
 A draft of wind....~
-A draft of wind that somehow made it's way down to this place softly
+A draft of wind that somehow made its way down to this place softly
 brushes by you, raising goose bumps along your flesh.
 ~
 0 1|8 1
@@ -613,7 +613,7 @@ S
 You come upon a room with a frayed banner hanging from the roof that
 proclaims this place "Jer3rnI@HZ room". What appears to be a {ygolden{w
 throne sits in the middle of the room with what must be Jeremiah himself
-on top it.
+on top of it.
 ~
 0 1|8 1
 D1
@@ -645,7 +645,7 @@ S
 tiny~
 This room is barely tall enough for you to stand in, though the gremlins
 don't seem to suffer from this problem..of course, they're a lot smaller
-then you..most of them anyway.
+than you..most of them anyway.
 ~
 0 1|8 1
 D1
@@ -661,7 +661,7 @@ S
 BIG~
 This room, in contrast to the last, is unusually large. Many gremlins
 must gather here as there seems to be an even more abundant amount of
-mess in here then elsewhere.
+mess in here than elsewhere.
 ~
 0 1|8 1
 D0
@@ -680,7 +680,7 @@ S
 #151
 The 3rd "stairwell"~
 You come upon the 3rd stairwell and a sense of something...
-amiss fills you. At first you cant quite tell why then it hits
+amiss fills you. At first you can't quite tell why then it hits
 you... this stairwell, unlike the others, is unguarded. It seems
 the other gremlins avoid the next lower level without the need of
 a "helper". The question is though, WHY?
@@ -697,11 +697,11 @@ D5
 S
 #152
 Empty, Coins and Trash~
-This room appears very similar to the others you've been through,
-mostly empty, trash and bits of carcass...but a few things
-{yg{wl{yi{wt{yt{we{yr{w in your torch light and they turn out to be
-coins. They seem to run in the 4 directions of the 4 doors to each
-side....
+At first all you can see is the usual rubbish and bits of carcass.
+Then something {yg{wl{yi{wt{yt{we{yr{ws in the mess at your feet.  Coins!
+Four thin trails of them lead away, one to a door in the north wall
+and the others into passages to the east, south and west.  Beneath
+your feet is another door.  The stairs lead back up.
 ~
 0 1|4|8 1
 D0
@@ -739,7 +739,7 @@ Boos. "{rKILL! KILL!{w" he bellows as he spots you.
 D2
 ~
 ~
-0 -1 152
+1 -1 152
 S
 #154
 Boose's room~
@@ -769,7 +769,7 @@ D3
 S
 #156
 Booz's room~
-X's and o's of {rblood{w adorn the walls of this room. Every where you
+X's and o's of {rblood{w adorn the walls of this room. Everywhere you
 look is covered in {rblood{w. {bDeath{w is rampant in this room.
 Darkness wraps its icy fingers around your heart and you tremble.
 In the corner, refuse is piled up to your chest. Covered in vile
@@ -836,7 +836,7 @@ King Boo's residence~
 You're in {WKing Boo's{x {wplace. This is made evident by the amount of
 money, trash and just about everything else you've seen while in this
 place being in extreme abundance compared to the rest of the rooms you've
-been in. The fact the King Boo himself is standing here is a big clue too.
+been in. The fact that King Boo himself is here is a big clue too.
 ~
 0 1|8 1
 D0
@@ -970,6 +970,7 @@ D 1 150 0 1                     ; BIG Close North
 D 1 159 2 1                     ; Closed doors Close South
 D 1 160 0 1                     ; King Boo's residence Close North
 P 1 140 100 142                 a page of a journal #1 to container Jeremiah's throne
+D 1 157 4 1                     ; King Boo passage Close Up
 D 1 152 5 1                     ; Empty, Coins and Trash Close Down
 *
 M 1 133 5 148                   a Female {gGremlin{x to {rKLANG! THUD! KLANG! THUD! KLANG! THUD! KLANG! THUD!{x
