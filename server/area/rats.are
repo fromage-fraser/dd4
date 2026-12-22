@@ -635,9 +635,9 @@ by Hatchet 4/4/94
 #ROOMS
 #3801
 Below a Dark Stairway~
-You are beneath a dark stairway.  Little light filters through from above,
-allowing you to see only a dim passage leading to the south.  You see around
-you decaying wood, and a musty smell assails your nostrils.  You look down and
+A dark stairway leads up to a grate in the streets of Midgaard.  Just enough
+light filters through the bars to reveal a dim passage to the south.  The
+musty smell of decaying wood assails your nostrils.  You look down and
 realize you are stepping on some type of feces.
 ~
 38 12 0
@@ -704,10 +704,10 @@ door~
 S
 #3804
 A Dim Hallway Above the Stairway~
-You are at the end of the dim hallway.  Below you are some old wooden stairs.
-You can see that what's available of the light from the north can not penetrate
-the lower floor.  A room is to the west and to the east.  Hanging on the walls
-are some torches that look serviceable.
+An old wooden stairway leads down from the end of the hall.  The faint light
+from the north fades to darkness at the foot of the stairs.  A door stands
+on either side of the hall.  Some of the torches on the walls still look
+serviceable.
 ~
 38 8 0
 D0
@@ -1043,7 +1043,7 @@ high.  A light smoke fills the air, and you see burn marks all around you.  A
 steel door is to the east, another is to the west, and tunnels lead north and
 south.
 ~
-38 1|4|9 0
+38 12 0
 D0
 ~
 ~
@@ -1103,9 +1103,8 @@ D2
 S
 #3830
 A T-Intersection in the Tunnels~
-You are in an intersection in the tunnels.  A lit lantern casts a orange light
-in this tunnel, showing cages to the west, and side branches leading north and
-east.
+A lantern casts an orange light over the junction.  A single cage stands
+to the west.  Tunnels lead north and east.
 ~
 38 8 0
 D0
@@ -1124,7 +1123,7 @@ cage~
 S
 #3831
 A Large Cage~
-You are in a large, unlit cage.  It smells bad here, and you here squishing
+You are in a large, unlit cage.  It smells bad here, and you hear squishing
 sounds as you tread around in this room.  The exit is to the east.
 ~
 38 9 0
@@ -1149,9 +1148,9 @@ D3
 0 0 3830
 S
 #3833
-A T-Intersection in the Tunnels~
-You are in a T-intersection in the tunnels.  A lantern shows exits in the
-cardinal directions.
+A Four-Way Intersection in the Tunnels~
+A lantern hangs where two tunnels cross.  Its light reaches a short way
+down each passage to the north, east, south and west.
 ~
 38 8 0
 D0
@@ -1286,8 +1285,9 @@ and atlantium rise high to the ceilings.  Paintings, tapestries, and other
 beautiful objects of art merge into the walls, as if they are part of the
 walls themselves.  Two large thrones are in the center of this room.  A large
 door wrought from a platinum-like metal is to the north, and an equally large
-door wrought from a gold-like metal is to the south.  The other exit from this
-room is the hallway to the east, and a mysterious portal to the west.
+door wrought from a gold-like metal is to the south.  A hallway leads east.
+A mysterious portal fills the western wall, but you can see no way through
+it.
 ~
 38 8 0
 D0
