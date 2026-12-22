@@ -50,7 +50,7 @@ a huge treasure~
 a huge treasure is lying here, looking very valuable.~
 ~
 20 0 1
-235~ 179~ 38~ 14~
+34~ 24~ 7~ 2~
 0 0 0
 E
 treasure~
@@ -199,7 +199,7 @@ river pour in from the east and go through Midgaard in the middle.
 ~
 E
 chairs leather arm-chairs~
-These two chair are exactly alike one another. They look incredibly
+These two chairs are exactly alike. They look incredibly
 comfortable. They're both made from old leather, and yet they seem so worn
 that they can be nothing but a perfect place for a long needed rest.
 ~
@@ -224,17 +224,16 @@ Grand Sea on the West-coast of the land.
 S
 #7903
 The Artifact room of Naris~
-This is gloomy and dark room with only a faint light radiating from the
-walls. A bunch of funny-looking items fill the center of the room. There are
-no furniture here what-so-ever. The only way out seems to be west, through
-the low steel door.
+A faint light seeps from the walls of this gloomy room. A jumble of
+curious objects fills the centre of the floor. There isn't a stick of
+furniture here. The only way out is west, through the low steel door.
 ~
 79 524 0
 D3
 You see only the back of a safe's steel door.
 ~
-~
-0 -1 -1
+safe steel~
+8 7911 7910
 S
 #7904
 The Northern end of the hall~
@@ -353,17 +352,23 @@ S
 #7910
 The Treasure room~
 This place is gloomy.  The only visible exit is west, through the oak door.
+A thin line of light shows beneath the panelling on the east wall.
 ~
 79 524 0
 D1
+A narrow steel door is set into the east wall.
 ~
 safe steel~
-0 -1 -1
+11 7911 7903
 D3
 You see a tall oak door.
 ~
 door oak tall~
 2 -1 7901
+E
+panelling panel line light wall~
+Behind the panel you find a steel safe with a little brass keyhole.
+~
 S
 #7911
 Redferne's Bedroom~
@@ -376,7 +381,7 @@ broad balcony to the south.
 ~
 79 524 0
 D2
-The sun seems to shine out there, warmly and comforting.
+The sunshine on the balcony looks warm and inviting.
 ~
 doors~
 1 -1 7912
@@ -387,9 +392,9 @@ D5
 S
 #7912
 The Balcony of Redferne's Residence~
-You see a splendid view of the most of this world. The valleys stretch as far as
-the eye reaches to the south from here. Down below you can see the entrance
-of this magnificent building. To the north are the doors to Redferne's Bedroom.
+The valleys stretch as far south as the eye can see. Far below you lies
+the entrance to this magnificent building. To the north are the doors to
+Redferne's bedroom.
 ~
 79 516 0
 D0
@@ -397,13 +402,12 @@ You see the comfortable bedroom of Naris, the mansion of Redferne the Greater
 God.
 ~
 doors~
-2 -1 7911
-D5
-You see the ground on which this castle is set. Funnily it seems to you that
-it's no more than clouds.
+1 -1 7911
+E
+down d below ground clouds~
+You look down at the ground beneath the castle. Strangely enough, it seems
+to be made entirely of clouds.
 ~
-~
-0 -1 -1
 S
 #7913
 The Monster Pen~
@@ -421,10 +425,10 @@ door cage metal pen~
 S
 #7914
 On the Huge Chain~
-This place has quite a good view over Midgaard. Your possibilities of movement
-seems to extend only to up and down. Unless you want to let go of the secure
-and seemingly unmoveable chain, then those are the directions you should take
-from here.
+From here you have a fine view of Midgaard. Unless you fancy letting go of
+the great iron chain, your only choices are up and down.
+The links above vanish into mist. If you climb any higher, you may find
+that you can't climb back down.
 ~
 79 4 5
 D4
@@ -440,10 +444,9 @@ Down below you see the huge chain anchored to the ground in the Road Crossing.
 S
 #7916
 On the Great Chain of Naris~
-You are approximately on the middle of the treacherous Chain. One false step
-and death will come and collect you quickly. The chain leads upwards and down.
-No way are you going to descend now ... you've only just begun your climb.
-Besides it could cost you your life.  Look down and you'll see why.
+You're halfway up the treacherous chain. One false step and death will
+come to collect you. You've only just begun your climb, but already
+there's no turning back. Look down and you'll see why.
 ~
 79 4 5
 D4
@@ -451,10 +454,14 @@ There seems to be only one way from here and that's up.
 ~
 ~
 0 -1 7918
+E
+down d below chain~
+The links below you vanish into the mist. There is no way back down.
+~
 S
 #7918
 The Mighty Chain of Naris~
-This place offers a splendid view of the WHOLE COUNTRY SIDE!!! A magnificent
+This place offers a splendid view of the WHOLE COUNTRYSIDE!!! A magnificent
 light shines upon you and the way up through the clouds is opened. Up there
 you can now see the Mansion of Naris, Residence of the Greater God Redferne.
 The chain beneath you seems to evaporate in the mustering clouds that
@@ -473,6 +480,8 @@ S
 
 
 #RESETS
+D 0 7910 1 2     Lock the hidden safe
+D 0 7903 3 2     Lock the safe from inside
 D 0 7900 0 1     Close the Grand Gate to the Mansion of Redferne
 D 0 7901 2 1     Close the same from the inside
 D 0 7902 1 1     Close the Ashen door from the Library to the Hallway
@@ -483,12 +492,12 @@ D 0 7904 1 1     Close the Steel door to the monster Pen
 D 0 7913 3 1     Close the Steel door from the inside of the monster Pen
 D 0 7911 2 1     Close the Balcony doors
 D 0 7912 0 1     Close the Balcony doors from the outside
-D 0 7904 3 1     Close the Elm door to the Sittingroom
-D 0 7905 1 1     Close ---- || ---- from the inside
-D 0 7906 1 1     Close the Larder
-D 0 7908 3 1     Close the Larder from the inside
-D 0 7906 0 1     Close the Fridge
-D 0 7907 2 1     ------ || ------ from the inside
+D 0 7904 3 1     Close the aspen door to the sitting room
+D 0 7905 1 1     Close the aspen door from the sitting room
+D 0 7906 1 1     Close the fridge
+D 0 7908 3 1     Close the fridge from the inside
+D 0 7906 0 1     Close the larder
+D 0 7907 2 1     Close the larder from the inside
 M 0 7900 1 7900         The Grand Knight of Paladins
 E 1 7900 99 16          Equip longsword of the Rose on Knight
 E 1 7217 99 5           Equip Breast-Plate on Knight
