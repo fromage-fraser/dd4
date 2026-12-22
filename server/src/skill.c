@@ -6239,8 +6239,8 @@ void do_trigger (CHAR_DATA *ch, char *argument)
                         }
                         else
                         {
-                                act("The triggering mechanism fails for the $p. Nothing happens.", ch, turret, NULL ,TO_CHAR);
-                                act("$n triggers $m $p, but nothing happens.", ch, turret, NULL, TO_ROOM);
+                                act("Your turret fails to fire.", ch, turret, NULL, TO_CHAR);
+                                act("$n triggers $s turret, but nothing happens.", ch, turret, NULL, TO_ROOM);
                                 if (--module->value[2] <= 0)
                                 {
                                         act("Your $p is empty. It ejects itself from the turret.", ch, module, NULL, TO_CHAR);
@@ -6289,8 +6289,8 @@ void do_trigger (CHAR_DATA *ch, char *argument)
                 if (( number_percent() < ch->pcdata->learned[gsn_trigger]) && (glookup > 1))
                 {
                         /* moght do a case here depending on type of module      */
-                        act("You trigger your $p.", ch, turret, NULL ,TO_CHAR);
-                        act("$n triggers $m $p.", ch, turret, NULL, TO_ROOM);
+                        act("You trigger your turret.", ch, turret, NULL, TO_CHAR);
+                        act("$n triggers $s turret.", ch, turret, NULL, TO_ROOM);
                         damage(ch, victim, number_range(module->value[0],module->value[1]), glookup, FALSE);
                         if (--module->value[2] <= 0)
                         {
@@ -6301,8 +6301,8 @@ void do_trigger (CHAR_DATA *ch, char *argument)
                 }
                 else
                 {
-                        act("The triggering mechanism fails for the $p. Nothing happens.", ch, turret, NULL ,TO_CHAR);
-                        act("$n triggers $m $p, but nothing happens.", ch, turret, NULL, TO_ROOM);
+                        act("Your turret fails to fire.", ch, turret, NULL, TO_CHAR);
+                        act("$n triggers $s turret, but nothing happens.", ch, turret, NULL, TO_ROOM);
                         if (--module->value[2] <= 0)
                         {
                                 act("Your $p is empty. It ejects itself from the turret.", ch, module, NULL, TO_CHAR);
@@ -6394,8 +6394,8 @@ void do_trigger (CHAR_DATA *ch, char *argument)
                                         }
                                         else
                                         {
-                                                act("The triggering mechanism fails for the $p. Nothing happens.", ch, turret, NULL ,TO_CHAR);
-                                                act("$n triggers $m $p, but nothing happens.", ch, turret, NULL, TO_ROOM);
+                                                act("Your turret fails to fire.", ch, turret, NULL, TO_CHAR);
+                                                act("$n triggers $s turret, but nothing happens.", ch, turret, NULL, TO_ROOM);
                                                 if (--module->value[2] <= 0)
                                                 {
                                                         act("Your $p is empty. It ejects itself from the turret.", ch, module, NULL, TO_CHAR);
@@ -6462,7 +6462,7 @@ void do_trigger (CHAR_DATA *ch, char *argument)
                                 else
                                 {
                                         act("The triggering mechanism fails for the $p. Nothing happens.", ch, module, NULL ,TO_CHAR);
-                                        act("$n triggers $m $p, but nothing happens.", ch, turret, NULL, TO_ROOM);
+                                        act("$n triggers $s turret, but nothing happens.", ch, turret, NULL, TO_ROOM);
                                         if (--module->value[2] <= 0)
                                         {
                                                 act("Your $p is empty. It ejects itself from the turret.", ch, module, NULL, TO_CHAR);
