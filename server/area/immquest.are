@@ -78,7 +78,11 @@ To start a 'find the pieces and then turn them in for fabulous prizes' type
 128 0
 0 0 1
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -155,7 +159,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -232,7 +240,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -309,7 +321,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -386,7 +402,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -463,7 +483,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -540,7 +564,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -617,7 +645,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -694,7 +726,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -771,7 +807,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -848,7 +888,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -925,7 +969,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -1002,7 +1050,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -1079,7 +1131,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -1156,7 +1212,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -1233,7 +1293,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -1310,7 +1374,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -1387,7 +1455,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -1464,7 +1536,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
@@ -1541,7 +1617,11 @@ get /
 endif
 ~
 >speech_prog p Start a quest.~
+if isimmort($n)
 enter portal
+else
+break
+endif
 if inroom($i) == 372
 break
 endif
