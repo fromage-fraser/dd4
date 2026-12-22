@@ -1721,6 +1721,8 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Mapped Sets. Both treasure and mob hunts now skip its Void.
+- Fixed dart and arrow modules. Each now fires ten shots.
 - Mapped Immquest 2. Only immortals can start a mob hunt.
 - Mapped Immquest. Only immortals can start Slog's treasure hunts.
 - Mapped the White Void. All six exits now shuffle at reset.

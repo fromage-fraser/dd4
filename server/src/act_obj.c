@@ -3568,6 +3568,12 @@ static void enter_portal(CHAR_DATA *ch, OBJ_DATA *obj, MOB_INDEX_DATA *quarry)
                 for (i = 0; i < 100; i++)
                 {
                         room = get_room_index(number_range(obj->value[0], obj->value[1]));
+                        /* Nobody can walk to the Sets room to collect a hunt prize. */
+                        if (room && room->vnum == ROOM_VNUM_SETS_VOID && IS_NPC(ch)
+                        && ((obj->pIndexData->vnum == OBJECT_VNUM_IMMQUEST_PORTAL
+                             && ch->pIndexData->vnum == MOB_VNUM_SLOG)
+                         || (obj->pIndexData->vnum == OBJECT_VNUM_MOBQUEST_PORTAL && quarry)))
+                                room = NULL;
                         /* Slog needs somewhere he can drop the quest piece. */
                         if (room && obj->pIndexData->vnum == OBJECT_VNUM_IMMQUEST_PORTAL
                         &&  IS_SET(room->room_flags, ROOM_NO_DROP))
