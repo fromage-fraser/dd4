@@ -30,6 +30,10 @@ To scatter mobs, say "Start a mob quest."
 128 0
 0 0 1
 >speech_prog p Start a mob quest.~
+if isimmort($n)
+else
+break
+endif
 if rand(10)
 mpscatter 756 754
 mpgoto 755
@@ -91,6 +95,10 @@ mpgoto 755
 endif
 ~
 >speech_prog p Start a mob quest.~
+if isimmort($n)
+else
+break
+endif
 if rand(10)
 mpscatter 756 754
 mpgoto 755
@@ -152,6 +160,10 @@ mpgoto 755
 endif
 ~
 >speech_prog p Start a mob quest.~
+if isimmort($n)
+else
+break
+endif
 if rand(10)
 mpscatter 756 754
 mpgoto 755
@@ -213,6 +225,10 @@ mpgoto 755
 endif
 ~
 >speech_prog p Start a mob quest.~
+if isimmort($n)
+else
+break
+endif
 if rand(10)
 mpscatter 756 754
 mpgoto 755
@@ -274,6 +290,10 @@ mpgoto 755
 endif
 ~
 >speech_prog p Start a mob quest.~
+if isimmort($n)
+else
+break
+endif
 if rand(10)
 mpscatter 756 754
 mpgoto 755
@@ -335,6 +355,10 @@ mpgoto 755
 endif
 ~
 >speech_prog p Start a mob quest.~
+if isimmort($n)
+else
+break
+endif
 if rand(10)
 mpscatter 756 754
 mpgoto 755
@@ -396,6 +420,10 @@ mpgoto 755
 endif
 ~
 >speech_prog p Start a mob quest.~
+if isimmort($n)
+else
+break
+endif
 if rand(10)
 mpscatter 756 754
 mpgoto 755
@@ -457,6 +485,10 @@ mpgoto 755
 endif
 ~
 >speech_prog p Start a mob quest.~
+if isimmort($n)
+else
+break
+endif
 if rand(10)
 mpscatter 756 754
 mpgoto 755
@@ -518,6 +550,10 @@ mpgoto 755
 endif
 ~
 >speech_prog p Start a mob quest.~
+if isimmort($n)
+else
+break
+endif
 if rand(10)
 mpscatter 756 754
 mpgoto 755
@@ -579,6 +615,10 @@ mpgoto 755
 endif
 ~
 >speech_prog p Start a mob quest.~
+if isimmort($n)
+else
+break
+endif
 if rand(10)
 mpscatter 756 754
 mpgoto 755
