@@ -1415,7 +1415,7 @@ south the forest is made mainly of oaks and other hardwoods.
 ~
 E
 map~
-You look at the map on the way-station wall. It shows a east west road
+You look at the map on the way-station wall. It shows an east-west road
 to the north forking south, then going through a westerly bend before
 going south into town.
 ~
@@ -1423,7 +1423,7 @@ S
 #4503
 On the highway to town~
 You stand in a region of heavy forest. About you are signs of the
-road crews efforts to clear the road. Trees are chopped back from
+road crews' efforts to clear the road. Trees are chopped back from
 the road, and a large brush pile lies next to the road. The road seems
 to be in better repair here.
 ~
@@ -1452,10 +1452,10 @@ layer about 6" thick with twine.
 S
 #4504
 In a forest clearing~
-You stand under the open sky of a clearing. Stumps  and
-fallen trees lie in the mud. Smoke rises in a black column,
-obscuring your vision. You hear screaming and the rustling
-of brush about you.
+The last few cobbles of the highway disappear into the mud. Ahead of you
+a column of black smoke rises through a gap in the trees. Somewhere
+beyond the stumps and fallen timber you hear screaming. The brush beside
+you rustles.
 ~
 0 1 3
 D0
@@ -1503,10 +1503,9 @@ in the smoke. You think it is goblin sized.
 S
 #4505
 In a forest clearing~
-You stand under the open sky of a clearing. Stumps  and
-fallen trees lie in the mud. Smoke rises in a black column,
-obscuring your vision. You hear screaming and the rustling
-of brush about you.
+Broken branches hang by strips of bark at the northeastern edge of the
+clearing. Black smoke catches in the leaves, then sweeps down across the
+stumps. You hear a scream above the rustling of the brush.
 ~
 0 1 3
 D2
@@ -1546,10 +1545,9 @@ in the smoke. You think it is goblin sized.
 S
 #4506
 In a forest clearing~
-You stand under the open sky of a clearing. Stumps  and
-fallen trees lie in the mud. Smoke rises in a black column,
-obscuring your vision. You hear screaming and the rustling
-of brush about you.
+Pale axe marks stand out on the stumps in this corner of the clearing.
+The fallen trees lie half buried in mud. A gust of black smoke stings
+your eyes, and through it you hear screaming and a rustle in the brush.
 ~
 0 1 3
 D1
@@ -1589,10 +1587,9 @@ in the smoke. You think it is goblin sized.
 S
 #4507
 In a forest clearing~
-You stand under the open sky of a clearing. Stumps  and
-fallen trees lie in the mud. Smoke rises in a black column,
-obscuring your vision. You hear screaming and the rustling
-of brush about you.
+The mud on the western edge of the clearing has been churned into a
+thick brown soup. Smoke boils up to the east, hiding the source of the
+screams. Something stirs in the brush behind the fallen trees.
 ~
 0 1 3
 D0
@@ -1641,10 +1638,9 @@ in the smoke. You think it is goblin sized.
 S
 #4508
 In a forest clearing~
-You stand in the center of the clearing. Here in the thick
-swirling smoke is a  burning wagon. Above you
-you hear horrible screaming in one of the burning wagons.
-About you lie many fallen mercenaries.
+A wagon burns in the center of the clearing. Thick black smoke swirls
+about you. A horrible scream comes from inside the wagon, just above
+your head. Fallen mercenaries lie all around you.
 ~
 0 1 3
 D0
@@ -1684,10 +1680,10 @@ wagon. They wear riding boots, but there is no sign of horses.
 S
 #4509
 In a forest clearing~
-You stand under the open sky of a clearing. Stumps  and
-fallen trees lie in the mud. Smoke rises in a black column,
-obscuring your vision. You hear screaming and the rustling
-of brush about you.
+Through a break in the smoke you catch a glimpse of a wagon wheel
+wreathed in flame to the west. Then the smoke closes in again. You can
+still hear the screaming, and much closer, the rustle of brush among the
+fallen trees.
 ~
 0 1 3
 D0
@@ -1731,10 +1727,9 @@ in the smoke. You think it is goblin sized.
 S
 #4510
 In a forest clearing~
-You stand under the open sky of a clearing. Stumps  and
-fallen trees lie in the mud. Smoke rises in a black column,
-obscuring your vision. You hear screaming and the rustling
-of brush about you.
+Along the southwestern edge of the clearing the brush has been trampled
+flat against the fallen trees. Black smoke drifts between the stumps. A
+scream dies away and you hear the brush rustling again.
 ~
 0 1 3
 D0
@@ -1753,6 +1748,8 @@ E
 stumps trees fallen~
 You examine the fallen trees of the clearing. They have been
 cut down with axes. They seem to form a pattern.
+A few branches give under your hand. You might be able to press through
+the brush to the south.
 ~
 E
 pattern~
@@ -1778,10 +1775,9 @@ in the smoke. You think it is goblin sized.
 S
 #4511
 In a forest clearing~
-You stand under the open sky of a clearing. Stumps  and
-fallen trees lie in the mud. Smoke rises in a black column,
-obscuring your vision. You hear screaming and the rustling
-of brush about you.
+A huge log blocks the way south. Beyond it you can just make out an old
+oak through the brush. A fresh cloud of smoke rolls over you from the
+north, carrying the sound of screams from the burning wagon.
 ~
 0 1 3
 D0
@@ -1825,10 +1821,9 @@ in the smoke. You think it is goblin sized.
 S
 #4512
 In a forest clearing~
-You stand under the open sky of a clearing. Stumps  and
-fallen trees lie in the mud. Smoke rises in a black column,
-obscuring your vision. You hear screaming and the rustling
-of brush about you.
+Among the stumps at the southeastern edge of the clearing you notice
+fresh cuts in the brush. Smoke hangs low over the fallen trees. You hear
+screaming from the clearing and a rustle in the brush nearby.
 ~
 0 1 3
 D0
@@ -1851,6 +1846,8 @@ E
 stumps trees fallen~
 You examine the fallen trees of the clearing. They have been
 cut down with axes. They seem to form a pattern.
+Someone has cut the lower branches away in two places. You might be able
+to squeeze through the brush to the east or to the south.
 ~
 E
 pattern~
@@ -2055,7 +2052,7 @@ the path. The canopy above you blots out the sky.
 D2
 On a small trail~
 ~
-1 -1 4519
+0 -1 4519
 D3
 On a small trail~
 ~
@@ -2112,8 +2109,9 @@ The thicket is made up of thorny, impassable bushes.
 S
 #4520
 On a small trail~
-You are on a small trail winding its way through the heavy brush. The trail has only
-been cleared to a height of 5', and you walk through a thorny tunnel.
+A narrow trail leads south through the heavy brush. Two long furrows run
+through the mud between the boot prints. The thorny branches meet barely
+five feet above the trail, forming a low tunnel.
 ~
 0 0 2
 D1
@@ -2146,8 +2144,9 @@ The tunnel appears to have been hacked directly out of a thick brush.
 S
 #4521
 On a small trail~
-You are on a small trail winding its way through the heavy brush. The trail has only
-been cleared to a height of 5', and you walk through a thorny tunnel.
+The thorny tunnel bends sharply here. The drag marks in the mud turn
+west towards a wall of solid rock. To the north the trail disappears
+into the brush.
 ~
 0 0 2
 D0
@@ -2375,7 +2374,7 @@ S
 Barracks~
 You are in a room which is obviously a barracks. About the room
 are several low cots with trunks. There are armor posts, and weapon
-racks on the walls. The room is illuminated by a gutting torch in a
+racks on the walls. The room is illuminated by a guttering torch in a
 sconce. A door is to the west.
 ~
 0 8 0
@@ -2427,7 +2426,7 @@ ascends and descends.
 0 8 4
 D2
 Through the door~
-door north~
+door south~
 1 4560 4531
 D3
 A shadowy tunnel~
@@ -2543,7 +2542,7 @@ S
 #4535
 In a pit beneath the brush pile~
 You are in a 6' deep pit beneath a pile of brush. There is a
-long , hollow tube with pieces of metal in it. Rungs lead up
+long, hollow tube with pieces of metal in it. Rungs lead up
 and out of the pit. An empty cage is here.
 ~
 0 1|8|512 0
@@ -2565,8 +2564,9 @@ The cage is made of wood, and has a wooden perch in it. It is about
 S
 #4536
 Inside the burning wagon~
-You choke and gag inside the smoke and flame filled burning wagon.
-Everything of value is burnt beyond recognition.
+You choke on the smoke inside the burning wagon. Everything of value has
+burnt beyond recognition. To the south the floorboards sag beneath a gap
+in the roof. You can climb back down into the clearing here.
 ~
 0 1|8 0
 D2
@@ -2580,9 +2580,9 @@ Out of the wagon~
 S
 #4537
 Inside the burning wagon~
-You choke and gag inside the smoke and flame filled burning wagon.
-Everything of value is burnt beyond recognition. Your feet creak upon
-the weakened boards.
+The weakened boards creak under your feet. Flames lick at the sides of
+the wagon and smoke pours through a ragged hole overhead. You could pull
+yourself up onto the roof, if the boards hold out.
 ~
 0 1|8 0
 D0
@@ -2596,7 +2596,7 @@ On top of the wagon~
 S
 #4538
 On top of the burning wagon~
-You stand atop of the burning wagon. Smoke belches forth from the wagon
+You stand atop the burning wagon. Smoke belches forth from the wagon
 to choke you with its fumes. Around you is the devastation. Bodies lie sprawled
 in broken heaps.
 ~
