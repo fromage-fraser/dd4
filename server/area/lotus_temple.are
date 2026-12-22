@@ -2128,7 +2128,7 @@ Walkway Around Temple~
 A polished wooden walkway leads around the temple. As you look out
 across the railing to the south, you can see the temple arena area.
 To the northeast you see a large garden.
-Well polished wooden decks lead off to the north and east.
+Well-polished wooden decks lead off to the north and west.
 ~
 0 0 1
 D0
@@ -2304,6 +2304,11 @@ You see more of the practice yard.
 ~
 yard~
 0 -1 10734
+D2
+You see more of the practice yard.
+~
+yard~
+0 -1 10735
 S
 #10728
 Practice Yard~
@@ -2347,6 +2352,11 @@ You see more of the practice yard.
 ~
 yard~
 0 -1 10735
+D0
+You see more of the practice yard.
+~
+yard~
+0 -1 10728
 S
 #10730
 Practice Yard~
@@ -2432,6 +2442,11 @@ You see a bamboo bridge.
 ~
 bridge~
 0 -1 10736
+D2
+You see more of the practice yard.
+~
+yard~
+0 -1 10732
 S
 #10734
 Practice Yard~
@@ -2874,7 +2889,7 @@ S
 #10753
 Stone Path~
 This is a small stone path that leads to the temple garden. It seems to wind
-around to the south and then back north as it disappears in to some very
+around to the south and then back north as it disappears into some very
 dense vegetation. To the west of you are the wooden steps that lead up to
 the temple.
 ~
@@ -2893,7 +2908,7 @@ S
 #10754
 Path of the Mantis~
 This is a small stone path that leads to the temple garden. It continues south
-and then winds back to the north before it disappears in to the thick garden
+and then winds back to the north before it disappears into the thick garden
 area. The path is named after the famous Mantis style of the gardener
 Xiang Fung.
 ~
@@ -2912,7 +2927,7 @@ S
 #10755
 Path of the Mantis~
 This is a small stone path that leads to the temple garden. It continues east
-and then winds back to the north before it disappears in to the thick garden
+and then winds back to the north before it disappears into the thick garden
 area. Xiang Fung was once a the peaceful gardener of the temple. He was
 well known for his skill in the Mantis style of kung fu.
 ~
@@ -2986,13 +3001,11 @@ path~
 S
 #10759
 Path of the Mantis~
-This is a small stone path that leads to the temple garden. The garden here
-is so dense that it blocks out the sky. Rays of light break through the
-canopy and light the pathway. Something seems to be wrong here. The
-flowers seem to be wilted and and shrubs dying. From the outside this
-would appear to be a beautiful paradise of a garden. From the inside it
-is seems to be dying. Almost as if the very heart of the garden were
-poisoned. The path continues to the west.
+The stone path winds beneath a canopy so dense that you can barely see the
+sky. A few shafts of light fall across the path. From outside, the garden
+looked like paradise. Here the flowers have wilted and the shrubs are
+dying, as if the very heart of the garden had been poisoned.
+The path leads west and south.
 ~
 0 0 1
 D2
@@ -3034,7 +3047,7 @@ As you enter this part of the garden you see a large clan symbol burned
 into the ground. You recognize it as the symbol of the Poison clan. There
 have been rumors that recently some of the poison clan has taken up
 residence at the Temple. Now you know what has been killing the beautiful
-gardens. A path leads to the north and to the east.
+gardens. Dirt paths lead north and east. The stone path leads south.
 ~
 0 0 1
 D0
@@ -3047,6 +3060,11 @@ You see a dirt path.
 ~
 path~
 0 -1 10762
+D2
+You see the stone path.
+~
+path~
+0 -1 10760
 S
 #10762
 Garden Path~
@@ -3210,7 +3228,9 @@ S
 #10770
 Garden Path~
 You walk on a small dirt path that winds through the now decaying garden.
-Every couple of feet a dead branch or shrubbery blocks the path.
+Dead branches snag at you every few steps. The path forks here. To the
+east lies the Lizard's training room. The western path winds towards the
+Scorpion's training grounds. Another path leads south.
 ~
 0 0 1
 D1
@@ -3678,7 +3698,7 @@ This is a long wooden hallway covered with the emblems of the White
 Lotus Clan. The smooth wooden floors are well polished and the sounds
 of conversation can be heard from either direction down the hall. The hall
 splits here and a smaller hall leads off to the east.
-The hall continues to the north,east and south.
+The main hall runs north and south. The mess hall is to the west.
 ~
 0 8 0
 D0
@@ -3697,7 +3717,7 @@ You see a long wooden hall.
 hall~
 0 -1 10791
 D3
-You see a large room with benches and barrels..
+You see a large room with benches and barrels.
 ~
 room~
 0 -1 10795
@@ -3754,6 +3774,11 @@ You see a wooden hall.
 ~
 hall~
 0 -1 10799
+D3
+You see a wooden hall.
+~
+hall~
+0 -1 10796
 S
 #10798
 Armoury~
@@ -3806,11 +3831,11 @@ door wooden~
 S
 #10801
 Wooden Hall~
-You are in a large wooden hall that runs north south. Here there are various
+You are in a large wooden hall that runs north and south. Here there are various
 stories of dragons, wars and temples carved into the polished wooden walls.
 To the north and to the west you hear loud sounds of voices.
 The hall continues to the north and south.
-There are rooms to either side of you.
+The weapons room lies to the east and the barracks to the west.
 ~
 0 8 0
 D0
@@ -3839,7 +3864,7 @@ Weapons Room~
 This is a large room filled with weapons for the militia. Many different
 carvings depicting battles atop of the mountain at the temple of the White
 Lotus clan span the walls.
-The only exit is too the west.
+The only exit is to the west.
 ~
 0 8 0
 D3
@@ -3850,11 +3875,11 @@ hall~
 S
 #10803
 Barracks~
-These are the barrack for the temple guard. Many beds and tables fill the
+These are the barracks for the temple guard. Many beds and tables fill the
 room. This is where the militia spends most of its time, since few people
 ever are stupid enough to attack the temple and anger the White Lotus
 Chief.
-The only exit is too the east.
+The only exit is to the east.
 ~
 0 8 0
 D1
@@ -3890,11 +3915,11 @@ room~
 S
 #10805
 Barracks~
-These are the barrack for the temple guard. Many beds and tables fill the
+These are the barracks for the temple guard. Many beds and tables fill the
 room. This is where the militia spends most of its time, since few people
 ever are stupid enough to attack the temple and anger the White Lotus
 Chief.
-The only exit is too the west.
+The only exit is to the west.
 ~
 0 8 0
 D3
@@ -3905,11 +3930,11 @@ hall~
 S
 #10806
 Barracks~
-These are the barrack for the temple guard. Many beds and tables fill the
+These are the barracks for the temple guard. Many beds and tables fill the
 room. This is where the militia spends most of its time, since few people
 ever are stupid enough to attack the temple and anger the White Lotus
 Chief.
-The only exit is too the east.
+The only exit is to the east.
 ~
 0 8 0
 D1
@@ -4098,13 +4123,13 @@ hall hallway~
 S
 #10815
 Hall of the Dragon.~
-This is a very dark wooden hallway. This hall is drastically different from
-that of the main hall. It has no carvings, no dragons, and basically has no
-decorations at all. the wooden panelled walls are adorn only with small candles.
-You see here a large wooden arch. The arch is covered with different chinese
-characters depicting the 36 basic styles of the clan.
+Unlike the main hall, this dark passage has no carvings or dragons. Small
+candles are the only decoration on the wooden panels. Beneath a great
+wooden arch, broad stone steps lead down into the darkness. Chinese
+characters on the arch depict the 36 basic styles of the clan.
+As you watch, the lowest steps fade from sight, one by one. You wonder
+whether the stairs will still be there if you turn back.
 The hall continues to the east.
-You see a large stone steps that lead down into the darkness.
 ~
 0 8 0
 D1
@@ -4113,7 +4138,7 @@ You see a hallway.
 hall hallway~
 0 -1 10814
 D5
-You see stone steps leading down in to the darkness.
+You see stone steps leading down into the darkness.
 ~
 steps darkness~
 0 -1 10837
@@ -4442,9 +4467,8 @@ Meditation Chamber~
 This room is filled with long scrolls that hang on the walls. The scrolls
 recite many teachings of Buddha. Small incense burners sit in each corner
 of the room. A small knee high table stands in the middle of the room. The
-White Lotus Chief often comes here to pray and meditate. Except for the
-the day of the Dragon Boat festival, on that day he relaxes and spends his
-day in the steaming pool.
+White Lotus Chief often comes here to pray and meditate. On the day of the
+Dragon Boat Festival, he spends the day relaxing in the steaming pool.
 There are exits in all directions.
 ~
 0 8|4194304 0
@@ -4467,7 +4491,7 @@ D3
 You see a room.
 ~
 ~
-0 -1 10836
+1 -1 10836
 S
 #10832
 Library~
@@ -4477,7 +4501,7 @@ The only exit is to the north.
 ~
 0 8 0
 D0
-You see a shrine in the room to the north.
+You see the Meditation Chamber to the north.
 ~
 ~
 0 -1 10831
@@ -4597,10 +4621,10 @@ S
 3rd Chamber of the White Lotus~
 This cold stone room is completely bare except for a door on the east wall.
 It is here that the higher monks and students come to test their skills. This is
-the chamber of the Whirlwind Kick technique. It is a a more difficult
+the chamber of the Whirlwind Kick technique. It is a more difficult
 chamber than the two previous ones. From here on, your skills are tested
 against the masters of the temple.
-And to lose from this chamber on..is to lose ones life....
+From this chamber on, to lose is to lose your life.
 The only exit is to the east.
 ~
 0 8|512 0
@@ -4793,11 +4817,11 @@ D1
 S
 #10855
 18th Chamber of the White Lotus~
-This cold stone room is completely bare except for a door on the south wall.
-It is here that the higher monks and students come to test their skills. This
-is the chamber of mediation. This room is a room to rest and consider what you
-have accomplished. You are half way to the end of the chambers. No one has
-every completed all 36 chambers.....
+This cold stone room is a place for meditation. Water trickles into a
+fountain.
+Here the higher monks and students rest and consider what they have
+accomplished. You're halfway through the trials. No one has ever completed
+all 36 chambers...
 The only exit is to the south.
 ~
 0 8|512 0
@@ -4823,7 +4847,7 @@ S
 20th Chamber of the White Lotus~
 This cold stone room is completely bare except for a door on the west wall.
 It is here that the higher monks and students come to test their skills. This
-is the chamber of the Lightning Punch.
+is the chamber of the Lightning Strike.
 The only exit is to the west.
 ~
 0 8|512 0
@@ -4836,7 +4860,7 @@ S
 21st Chamber of the White Lotus~
 This cold stone room is completely bare except for a door on the west wall.
 It is here that the higher monks and students come to test their skills. This
-is the chamber of the Poison touch.
+is the chamber of the Iron Skin technique.
 The only exit is to the west.
 ~
 0 8|512 0
@@ -5020,9 +5044,9 @@ S
 35th Chamber of the White Lotus~
 This is a room of meditation and rest. You may drink deeply from the fountain
 and eat to fill your body. Ahead is the 36th chamber. From there you will have
-graduated from the Temple and sent out to explore the lands. Know well that
+graduated from the Temple and been sent out to explore the lands. Know that
 the last chamber will truly test your skills and stamina. Focus your mind, and
-rest your body......and may you be enlightened....
+rest your body... and may you be enlightened.
 The only exit is to the west.
 ~
 0 8|512 0
@@ -5061,8 +5085,8 @@ D 1 10788 1 2               Close Cell  doors from Outside
 D 1 10793 1 2               Close Cell doors from Inside
 D 1 10791 3 2               Close Cell  doors from Outside
 *
-D 1 10800 0 1               Close General Chao's doors from Inside
-D 1 10799 2 1               Close General Chao's  doors from Outside
+D 1 10800 0 1               Close General Chow's doors from inside
+D 1 10799 2 1               Close General Chow's doors from outside
 *
 D 1 10837 1 2               Close 1st chamber door from Outside
 *
@@ -5526,7 +5550,7 @@ E 1 10756 99 16         Quivering Palm Style
 E 1 10753 99 17         Key to the 17th chamber
 *
 M 1 10753 1 10854       Teacher of the Five Pace Palm Style
-E 1 10756 99 16         Quivering Palm Style
+E 1 10788 99 16         Five Pace Palm Style
 E 1 10755 99 17         Key to the 18th chamber
 *
 M 1 10754 1 10855       Healing monk
@@ -5538,7 +5562,7 @@ E 1 10760 99 16         Weightless Boxing
 E 1 10757 99 17         Key to the 20th chamber
 *
 M 1 10756 1 10857       Teacher of the Lightning Strike
-E 1 10760 99 16         Lightning Strike
+E 1 10762 99 16         Lightning Strike
 E 1 10758 99 17         Key to the 21st chamber
 *
 M 1 10757 1 10858       Teacher of the Iron skin
