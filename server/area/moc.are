@@ -53,7 +53,7 @@ than that - totally ordinary.
 0 0 1
 >all_greet_prog 100~
    say Nice to see you, $n. Dark in here, no?
-   say Probably a good thing - this way you wont see your blood all over the place.
+   say Probably a good thing - this way you won't see your blood all over the place.
    mpecho The bat seems to grin at you and flex its little claws.
 ~
 |
@@ -267,7 +267,7 @@ The walls of this cave have been worn smooth by many years of use. Neat
 shelves are cut into the walls and a doorway has been set into the north
 wall.
 ~
-0 1|8 0
+0 8 0
 D 0
 ~
 ~
@@ -302,7 +302,7 @@ Softly lit~
 You emerge into a softly lit part of the cave. Swords, gold, and various
 other things of interest are scattered about.
 ~
-0 1|8 0
+0 8 0
 D 0
 ~
 ~
@@ -334,14 +334,14 @@ S
 Inspector~
 A silent man with a keen eye toys with various items of apparent value.
 ~
-0 1|8 0
+0 8 0
 D 1
 ~
 ~
 0 -1 362
 E
 items item~
-Sword, lances, sheathes, cups, rocks, all sorts of objects are collected by
+Swords, lances, sheaths, cups, rocks, all sorts of objects are collected by
 this man it seems.
 ~
 S
