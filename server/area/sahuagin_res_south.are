@@ -971,7 +971,7 @@ Very filling, if a bit tough.
 singing bundle~
 a singing bundle~
 This odd item is made of conchs and shells supported by sinew and bone; when
-you rattle it it makes strange sounds reminiscent of the sahuagin language.~
+you rattle it, it makes strange sounds reminiscent of the sahuagin language.~
 ~
 36 0 1|16384
 0~ 0~ 0~ 0~
@@ -1046,7 +1046,7 @@ A
 E
 damaged singing bundle~
 This odd item is made of conchs and shells supported by sinew and bone; when
-you rattle it it makes strange sounds reminiscent of the sahuagin language.
+you rattle it, it makes strange sounds reminiscent of the sahuagin language.
 Some of the conchs and shells are cracked, and several connecting strands of
 sinew have perished.
 ~
@@ -1327,12 +1327,11 @@ to function as a symbol of rulership.
 #27368
 Malana Bridge Road, Lower~
 {CYou stand at the western end of a short east-west road on the sandy ocean
-floor, amongst the inhabited ruins of a great, ancient city. Huge, locked gates
-loom to the east, sealing off this canton, which seems dominated by sahuagin
-dwellings of a purely residential nature. You may travel north to the eastern
-end of Ebberon Avenue, east through the great gates that lead out of this canton
-and into the Ota'ar Dar canals, or you can swim up, towards a huge, looming area
-of darkness in the water above. {x
+floor, amongst the inhabited ruins of a great, ancient city. Huge gates loom
+to the east, marking the entrance to a canton of sahuagin dwellings. You may
+travel north to the eastern end of Ebberon Avenue, east through the gates
+onto Malana Bridge, or swim up towards a huge, looming area of darkness in
+the water above.{x
 ~
 0 0 12
 D0
@@ -1566,10 +1565,10 @@ S
 Ebberon Avenue West, Lower~
 {CYou stand on a sandy street on Ebberon Avenue, amongst the inhabited ruins
 of a great, ancient underwater city. Massive, locked gates lie to your
-immediate west; you see no way of getting through them. The entrance to
-sahuagin residential dwellings lies north and south of here, while Ebberon
-Avenue continues east. You may also head upwards, towards a huge,
-looming area of darkness in the water above. {x
+immediate west; you see no way of getting through them. Entrances to
+sahuagin dwellings lie north and south of here. Ebberon Avenue continues
+east. You may also head upwards, towards a huge, looming area of darkness
+in the water above.{x
 ~
 0 0 12
 D0
@@ -1620,7 +1619,7 @@ S
 Intersection of Ebberon Avenue and Ipheknisk Close, Lower~
 {CYou stand on a sandy street at the intersection of Ebberon Avenue and
 Ipheknisk Close, amongst the inhabited ruins of a great, ancient underwater
-city. Ipheknisk Close continues to to the south, while Ebberon Avenue
+city. Ipheknisk Close continues to the south, while Ebberon Avenue
 continues to the west and east. To the north lies the southern end of the
 bridge road to the northern residential canton. You may also head upwards,
 towards a huge, looming area of darkness in the water above. {x
@@ -1732,7 +1731,7 @@ and numerous species of seaweed growing from fissures in the ancient stone walls
 
 You suspect a family brood of sahuagin live here, as you see many items that
 seem too small to be used by adult sahuagin, and there are a number of
-(currently unoccupied) egg incubators laying about. From here you can travel
+(currently unoccupied) egg incubators lying about. From here you can travel
 south, out to Ebberon Avenue, or up, to the top level of the dwelling.{x
 ~
 0 8|262144 12
@@ -1820,14 +1819,12 @@ S
 #27668
 Malana Bridge Road, Upper~
 {cYou are at the western end of a short east-west road, about 4 metres above
-the ocean floor, amongst the inhabited ruins of a great, ancient city. Huge,
-locked gates loom to the east, sealing off this canton, which seems dominated
-by sahuagin residential dwellings.
+the ocean floor, amongst the inhabited ruins of a great, ancient city. Huge
+gates loom to the east, marking the entrance to a canton of sahuagin dwellings.
 
 You may travel north to the upper eastern end of Ebberon Avenue, east through
-the great gates that lead out of this canton and into the Ota'ar Dar canal
-system, or you can swim up, towards a huge, looming area of darkness in the
-water above.{x
+the gates onto Malana Bridge, or swim up towards a huge, looming area of
+darkness in the water above.{x
 ~
 0 0 8
 D0
@@ -2111,10 +2108,10 @@ S
 Intersection of Ebberon Avenue and Ipheknisk Close, Upper~
 {cYou are at the intersection of Ebberon Avenue and Ipheknisk Close, about 4
 metres above the ocean floor, amongst the inhabited ruins of a great, ancient
-city, in Ota'ar Dar's southern residential canton. Ebberon Avenue continues from
-here to the east and west, you can see gates leading out of the canton to the
-north, Ipheknisk Close continues to your south. You can also head upwards,
-towards a huge, looming area of darkness in the water above.{x
+city, in Ota'ar Dar's southern residential canton. Ebberon Avenue runs east
+and west. The gates lie to the north, and Ipheknisk Close runs south. You
+can swim down to the sandy street or up towards a huge, looming area of
+darkness in the water above.{x
 ~
 0 0 8
 D0
@@ -2133,6 +2130,10 @@ D3
 ~
 ~
 0 -1 27679
+D4
+~
+~
+0 -1 27136
 D5
 ~
 ~
