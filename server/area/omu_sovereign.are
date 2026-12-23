@@ -1329,7 +1329,7 @@ A fat bag of coins lies here.~
 #28731
 scroll pictorial illustrated~
 pictorial scrolls~
-A collection of illustrated scrolls lie here.~
+A collection of illustrated scrolls lies here.~
 ~
 13 0 1|16384
 ~ ~ ~ ~
@@ -1430,7 +1430,7 @@ S
 
 #28407
 Chief's Boudoir~
-<214>In the southeast corner of the quarters, nestled within a curved alcove of
+<214>In the southwest corner of the quarters, nestled within a curved alcove of
 ancient stone, lies the chief’s bed—a raised platform of coral-woven reeds and
 <208>softened eelgrass, framed by arching strands of pearl-studded kelp that drift
 like curtains in the water. The bedding glows faintly with trapped
@@ -1455,12 +1455,12 @@ S
 #28707
 Chief's Dwelling - Greeting Rooms~
 <130>The space is wide but low-ceilinged, its floor uneven with remnants of the
-place's original tiles—-mottled mosaics veiled beneath centuries of sediment and
+place's original tiles—mottled mosaics veiled beneath centuries of sediment and
 <136>barnacle growth. Petitioners and dignitaries wait here, hoping to eventually be
 escorted into the chief's presence by one of the orange warrior grung who patrol
 <137>the area.
 
-From here you can explore the greeting rooms further to the east or south.<0>
+From here you can explore the greeting rooms further to the east or north.<0>
 ~
 0 0 12
 D 0
@@ -1481,7 +1481,7 @@ chief’s personal refuge. The stone walls are softened by thick veils of gently
 a serene luminescence that shimmers across the room like moonlight on water.
 <202>Woven sea-grass cushions and ceremonial relics rest in niches along the walls.
 
-A large iron door lies east of here; you can also travel north and west.<0>
+An iron-bound oak door leads east. You can also travel north or west.<0>
 ~
 0 4 12
 D 0
@@ -1501,7 +1501,7 @@ S
 #28708
 Chief's Dwelling - Greeting Rooms~
 <130>The space is wide but low-ceilinged, its floor uneven with remnants of the
-place's original tiles—-mottled mosaics veiled beneath centuries of sediment and
+place's original tiles—mottled mosaics veiled beneath centuries of sediment and
 <136>barnacle growth. Petitioners and dignitaries wait here, hoping to eventually be
 escorted into the chief's presence by one of the orange warrior grung who patrol
 <137>the area.
@@ -1527,8 +1527,7 @@ below the waves, reclaimed and repurposed by the grung chief. Carved from dark,
 jelly-lanterns hanging from the high, arched ceiling. Coral creeps through
 <202>cracks in the masonry, mingling with the gilded remains of once-regal carvings.
 
-A very solid-looking oak door lies west, and you can also travel north, south,
-or east from here.<0>
+An iron-bound oak door leads west. You can also travel north, south or east.<0>
 ~
 0 0 12
 D 0
@@ -1641,7 +1640,7 @@ S
 #28713
 Chief's Dwelling - Greeting Rooms~
 <130>The space is wide but low-ceilinged, its floor uneven with remnants of the
-place's original tiles—-mottled mosaics veiled beneath centuries of sediment and
+place's original tiles—mottled mosaics veiled beneath centuries of sediment and
 <136>barnacle growth. Petitioners and dignitaries wait here, hoping to eventually be
 escorted into the chief's presence by one of the orange warrior grung who patrol
 <137>the area.
@@ -1689,14 +1688,14 @@ fungi cluster around their bases, casting a slow, pulsating light that fills
 <137>the room with a dreamlike green glow.
 
 The space is wide but low-ceilinged, its floor uneven with remnants of the
-<138>place's original tiles—-mottled mosaics veiled beneath centuries of sediment and
+<138>place's original tiles—mottled mosaics veiled beneath centuries of sediment and
 barnacle growth. Petitioners and dignitaries wait here, hoping to eventually be
 <139>escorted into the chief's presence by one of the orange warrior grung who patrol
 the area.
 
-<140>From here you can travel through the northen gates to the bridge, south or east
-to explore the greeting room further, or through the large oak door to the east,
-<141>providing you have a way to enter through it.<0>
+<140>The northern gates lead out onto the bridge. You can explore the greeting
+rooms to the south and west. A large oak door bars the way east unless you
+<141>have the key.<0>
 ~
 0 0 12
 D 0
@@ -1924,7 +1923,7 @@ Dwelling from the Chiefsguard station in the grung city of Omu's Sovereign
 Some distance away to the north you see the great gate leading into the heart of
 <113>the Chiefsguard station, while over your head runs a wide but totally enclosed
 wooden bridge, which cannot be accessed from here. G'Diehn Way, meanwhile,
-<112>continues west.
+<112>continues west.<0>
 ~
 0 0 12
 D 0
@@ -2008,7 +2007,7 @@ below the waves, reclaimed and repurposed by the grung chief. Carved from dark,
 jelly-lanterns hanging from the high, arched ceiling. Coral creeps through
 <202>cracks in the masonry, mingling with the gilded remains of once-regal carvings.
 
-You can travel south or west from here.<0>
+An oak door leads north. You can also travel south or west.<0>
 ~
 0 4 12
 D 0
@@ -2162,7 +2161,7 @@ Chiefsguard Station - Mess~
 <130>The dim, murky glow of bioluminescent fungi clings to the crumbling stone walls,
 casting eerie green light across the cavernous hall. Long, barnacle-encrusted
 <136>stone tables stretch before you, their surfaces littered with strange,
-glistening sea creatures—-some half-eaten, others still writhing. This is the
+glistening sea creatures—some half-eaten, others still writhing. This is the
 <137>mess hall of the chiefsguard, where the chief's soldiers gather to eat, make
 sport, and socialise.
 
@@ -2267,9 +2266,8 @@ S
 Sovereign Quarter - G'Diehn Way - Upper~
 <22>You are floating about 4 metres above the ground in G'Diehn Way, which separates
 the Chief's Dwelling from the Chiefsguard station in the grung city of Omu's
-<28>Sovereign Quarter, deep under the sea.  To the west you see a sturdy wooden
-bridge connects the two parts of the quarter, but cannot gain access to it from
-here.
+<28>Sovereign Quarter, deep under the sea.  To the west, a sturdy wooden bridge
+connects the two parts of the quarter. You can’t reach it from here.
 
 <34>From this spot you can head north, towards the Sovereign Quarter's northern
 gate, swim down to the sea floor, or make your way up, into the huge, looming
@@ -2403,7 +2401,7 @@ Rough-hewn stone walls, worn smooth by centuries of salt and silt, enclose the
 <136>chiefsguard barracks in a dim, green-tinted half-light. Algae slicks the
 crumbling surfaces.
 
-<137>Rows of sponge-padded stone slabs line the walls—-primitive bed platforms where
+<137>Rows of sponge-padded stone slabs line the walls—primitive bed platforms where
 the chiefsguard warriors rest. Barnacles and bioluminescent polyps have
 <138>colonized the crevices between them, casting a soft pulsating glow that barely
 outlines the silhouettes of slumbering sentries.
@@ -2436,7 +2434,7 @@ protecting the Chief, her family, and advisors.
 
 From here you can head out the southern gates to G'Diehn Way, which separates
 the Chiefsguard Station from the Chief's Dwelling, or travel west to explore the
-station further.
+station further.<0>
 ~
 0 0 12
 D 2
@@ -2459,7 +2457,7 @@ scavenged wood and various artefacts.  Various mostly-orange grung patrol the
 protecting the Chief, her family, and advisors.
 
 <138>From here you can head out the upper southern gates to Ries-rhohrin bridge,
-which will take you to the Chief's Dwelling, or travel west to the barracks.
+which will take you to the Chief's Dwelling, or travel west to the barracks.<0>
 ~
 0 0 12
 D 2
@@ -2633,7 +2631,6 @@ E 0 28706 0 6                       equip a rock helm (head)
 E 0 28704 0 16                      equip a long silver spear (wield)
 E 0 28704 0 18                      equip a long silver spear (dual)
 G 0 28718 0                         carry [out-of-area item]
-M 0 28716 3 28435               add an octopus to Chiefsguard Armoury
 M 0 28716 3 28435               add an octopus to Chiefsguard Armoury
 M 0 28716 3 28728               add an octopus to Chiefsguard Station - Mess
 G 0 28732 0                         carry a purple ink sac
