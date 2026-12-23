@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Climb or fly up the giant sunflower. Climbing respects room occupancy.
 - Fixed inspection images for details with identical descriptions.
 - Fixed Eerie Woods directions and the garden gate. The bard holds his lute.
 - Fixed a one-sided courtyard door and directions in the Keep of the Warlock.
@@ -2627,7 +2628,8 @@ Syntax: climb <<object or direction>
 
 Climb over an obstacle that blocks your way.  If you do not have the CLIMB
 skill, then you will need some climbing gear for any chance of success.
-You must dismount before climbing.
+You must dismount before climbing. If you can fly, you can go straight
+over the obstacle by moving in that direction.
 ~
 
 0 'CHAIN LIGHTNING'~

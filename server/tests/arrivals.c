@@ -626,6 +626,48 @@ static void check_detail(CHAR_DATA *ch, DO_FUN *command, char *arg, const char *
                 assert(strstr(d->outbuf, "Shared text."));
 }
 
+static void sunflower(void)
+{
+        CHAR_DATA *ch = player("Zinnia", 90, 11315);
+        ROOM_INDEX_DATA *stalk = room(11404);
+        ROOM_INDEX_DATA *top = room(11405);
+        assert(IS_SET(stalk->room_flags, ROOM_SOLITARY));
+        assert(IS_SET(top->room_flags, ROOM_NO_RECALL));
+        assert(exit_view(ch, ch->in_room, DIR_UP) == WAY_HIDDEN);
+        ch->pcdata->learned[gsn_climb] = 100;
+        move_char(ch, DIR_UP);
+        assert(ch->in_room == room(11315));
+        do_climb(ch, "sunflower");
+        assert(ch->in_room == stalk && linked(ch, 11315, DIR_UP));
+        assert(stalk->sector_type != SECT_AIR);
+
+        CHAR_DATA *other = player("Briar", 90, 11315);
+        other->pcdata->learned[gsn_climb] = 100;
+        do_climb(other, "up");
+        assert(other->in_room == room(11315) && !known(other, 11404));
+        SET_BIT(other->affected_by, AFF_FLYING);
+        move_char(other, DIR_UP);
+        assert(other->in_room == room(11315) && !known(other, 11404));
+
+        do_climb(ch, "up");
+        assert(ch->in_room == top && linked(ch, 11404, DIR_UP));
+        move_char(other, DIR_UP);
+        assert(other->in_room == stalk);
+        move_char(other, DIR_UP);
+        assert(other->in_room == top);
+        REMOVE_BIT(other->affected_by, AFF_FLYING);
+        for (int i = 0; i < 2; ++i)
+        {
+                CHAR_DATA *visitor = i ? ch : other;
+                visitor->pcdata->learned[gsn_climb] = 0;
+                move_char(visitor, DIR_DOWN);
+                assert(visitor->in_room == stalk);
+                move_char(visitor, DIR_DOWN);
+                assert(visitor->in_room == room(11315));
+        }
+        puts("PASS hidden sunflower, climbing, flight, solitary room and descent after flight ends");
+}
+
 static void inspection_details(void)
 {
         CHAR_DATA *ch = player("Senna", 50, 3007);
@@ -699,6 +741,7 @@ int main(int argc, char **argv)
                 stone_urchins();
                 deaths();
                 inspection_details();
+                sunflower();
         }
         return 0;
 }

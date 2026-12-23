@@ -666,7 +666,7 @@ my @exit_lo = qw/
         none                door        pick            bash
         pick_bash           pass        pick_pass       bash_pass
         pick_bash_pass      wall        door_secret     door_secret_pbp
-        secret
+        secret              secret_wall
 /;
 
 my %exit_lookup = (
@@ -2024,7 +2024,8 @@ foreach (0 .. $#rooms) {
                 else {
                     if ($room{$exit . 'lo'} eq 0
                             || $room{$exit . 'lo'} eq 9
-                            || $room{$exit . 'lo'} eq 12) {
+                            || $room{$exit . 'lo'} eq 12
+                            || $room{$exit . 'lo'} eq 13) {
                         print "$err field '", $exit, "ds' ignored: exit '$exit' is not a door\n";
                         next;
                     }

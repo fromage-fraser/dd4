@@ -887,7 +887,7 @@ In the garden~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the west a thick hedge blocks your path while to the north and east the
+A thick hedge blocks your way west and south. To the north and east the
 garden continues.
 ~
 0 0 2
@@ -1174,10 +1174,10 @@ D2
 S
 #11315
 Under the giant sunflower~
-You are standing in the shadow of the biggest sunflower you have ever seen,
-looking towards the sky you can barely make out the top of it. The stalk of the
-giant flower is easily as big as a tree trunk. You decide that should you need
-to rest it may be safer off the ground. Maybe you could climb it...
+You stand in the shadow of the biggest sunflower you have ever seen. Its stalk
+is as thick as a tree trunk. High above you, the petals are barely visible
+against the sky. The broad leaves look strong enough to take your weight.
+Perhaps you could climb the stalk...
 ~
 0 0 2
 D0
@@ -1198,12 +1198,12 @@ D3
 0 -1 11305
 D4
 ~
-~
-10 -1 11404
+stalk sunflower stem~
+13 -1 11404
 S
 #11316
 A sunflower patch~
-You are standing in a patch of very large sunflowers, even the smallest ones are
+You are standing in a patch of very large sunflowers. Even the smallest ones are
 way over your head. You wonder how they could have grown so big and suspect the
 answer must be magic.
 
@@ -1309,7 +1309,7 @@ Beside the river~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the east the ground drops away steeply to the river far below. while to the
+To the east the ground drops away steeply to the river far below, while to the
 north, west and south the garden continues.
 ~
 0 0 2
@@ -1331,7 +1331,7 @@ Beside the river~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the north and east the ground drops away steeply to the river far below.
+To the north and east the ground drops away steeply to the river far below,
 while to the west and south the garden continues.
 ~
 0 0 2
@@ -1346,11 +1346,11 @@ D3
 S
 #11322
 A sunflower patch~
-You are standing in a patch of very large sunflowers, even the smallest ones are
+You are standing in a patch of very large sunflowers. Even the smallest ones are
 way over your head. You wonder how they could have grown so big and suspect the
 answer must be magic.
 
-To the west is you see a sunflower that is much bigger than all the rest. To the
+To the west you see a sunflower that is much bigger than all the rest. To the
 north you see more sunflowers and to the east and south the garden continues.
 ~
 0 0 2
@@ -1373,7 +1373,7 @@ D3
 S
 #11323
 A sunflower patch~
-You are standing in a patch of very large sunflowers, even the smallest ones are
+You are standing in a patch of very large sunflowers. Even the smallest ones are
 way over your head. You wonder how they could have grown so big and suspect the
 answer must be magic.
 
@@ -1429,8 +1429,8 @@ In the garden~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the north, west and east the garden continues. To the south you can see a
-patch of particularly large sunflowers.
+The garden continues in all directions. Farther south, a patch of enormous
+sunflowers towers over the other plants.
 ~
 0 0 2
 D0
@@ -1455,7 +1455,7 @@ Beside the river~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the north and east the ground drops away steeply to the river far below.
+To the north and east the ground drops away steeply to the river far below,
 while to the west and south the garden continues.
 ~
 0 0 2
@@ -1474,7 +1474,7 @@ You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
 To the east the ground drops away steeply to the river far below. To the west
-you can see a patch of particularly large sunflowers. while to the north and
+you can see a patch of particularly large sunflowers, while to the north and
 south the garden continues.
 ~
 0 0 2
@@ -1497,7 +1497,7 @@ You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
 To the east the ground drops away steeply to the river far below. To the west
-you can see a patch of particularly large sunflowers. while to the north and
+you can see a patch of particularly large sunflowers, while to the north and
 south the garden continues.
 ~
 0 0 2
@@ -1519,9 +1519,8 @@ Before the bridge~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the east is a wooden bridge arcing across the river. The bank looks as tho
-you may be able to descend it here. while to the north, west and south the
-garden continues.
+A wooden bridge arches across the river to the east. Beside it, a path leads
+down the bank beneath the bridge. The garden continues north, west and south.
 ~
 0 0 2
 D0
@@ -1550,7 +1549,7 @@ Beside the river~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the north and east the ground drops away steeply to the river far below.
+To the north and east the ground drops away steeply to the river far below,
 while to the west and south the garden continues.
 ~
 0 0 2
@@ -1586,7 +1585,7 @@ plants and flowers.
 
 To the north a thick hedge blocks your path. To the west you can see a mighty
 waterfall cascading down to the river. To the south the ground drops away
-steeply to the river far below. while to the east the garden continues.
+steeply to the river far below, while to the east the garden continues.
 ~
 0 0 2
 D1
@@ -1621,7 +1620,7 @@ Beside the river~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the west the ground drops away steeply to the river far below. while to the
+To the west the ground drops away steeply to the river far below, while to the
 north, east and south the garden continues.
 ~
 0 0 2
@@ -1643,7 +1642,7 @@ Beside the river~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the west and south the ground drops away steeply to the river far below.
+To the west and south the ground drops away steeply to the river far below,
 while to the north and east the garden continues.
 ~
 0 0 2
@@ -1733,7 +1732,7 @@ Beside the river~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the west and south the ground drops away steeply to the river far below.
+To the west and south the ground drops away steeply to the river far below,
 while to the north and east the garden continues.
 ~
 0 0 2
@@ -1848,7 +1847,7 @@ Beside the river~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the west the ground drops away steeply to the river far below. while to the
+To the west the ground drops away steeply to the river far below, while to the
 north, east and south the garden continues.
 ~
 0 0 2
@@ -1870,7 +1869,7 @@ Beside the river~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the west the ground drops away steeply to the river far below. while to the
+To the west the ground drops away steeply to the river far below, while to the
 north, east and south the garden continues.
 ~
 0 0 2
@@ -1892,9 +1891,8 @@ Before the bridge~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the west is a wooden bridge arcing across the river. The bank looks as tho
-you may be able to descend it here, while to the north, east and south the
-garden continues.
+A wooden bridge arches across the river to the west. Beside it, a path leads
+down the bank beneath the bridge. The garden continues north, east and south.
 ~
 0 0 2
 D0
@@ -1923,7 +1921,7 @@ Beside the river~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the west and south the ground drops away steeply to the river far below.
+To the west and south the ground drops away steeply to the river far below,
 while to the north and east the garden continues.
 ~
 0 0 2
@@ -2044,7 +2042,7 @@ In the garden~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-The garden sprawls out in all directions..
+The garden sprawls out in all directions.
 ~
 0 0 2
 D0
@@ -2144,7 +2142,7 @@ Beside the river~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the west and south the ground drops away steeply to the river far below.
+To the west and south the ground drops away steeply to the river far below,
 while to the north and east the garden continues.
 ~
 0 0 2
@@ -2360,7 +2358,7 @@ Beside the river~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the south the ground drops away steeply to the river far below. while to the
+To the south the ground drops away steeply to the river far below, while to the
 north, west and east the garden continues.
 ~
 0 0 2
@@ -2430,7 +2428,7 @@ In the garden~
 You stand in a vast hedged garden with carefully tended lawns and beds of exotic
 plants and flowers.
 
-To the north you see a marble fountain. while to the west, east and south the
+To the north you see a marble fountain, while to the west, east and south the
 garden continues.
 ~
 0 0 2
@@ -2581,7 +2579,7 @@ Beside the river~
 You stand in a vast hedged garden with carefully tended lawns
 and beds of exotic plants and flowers.
 
-To the south the ground drops away steeply to the river far below. while to the
+To the south the ground drops away steeply to the river far below, while to the
 north, west and east the garden continues.
 ~
 0 0 2
@@ -2810,8 +2808,8 @@ In the river~
 The river is writhing and churning around you in a very unnatural manner and you
 don't seem to be able to see beneath the surface.
 
-To the west and east it looks as tho you might be able to climb the bank while
-to the north and south the river winds out of sight.
+You can reach the bank beneath the bridge to the west or east. To the north
+and south the river winds out of sight.
 ~
 0 0 7
 D0
@@ -3141,9 +3139,9 @@ In the river~
 The river is writhing and churning around you in a very unnatural manner and you
 don't seem to be able to see beneath the surface.
 
-To the north and south the bank ascends steeply preventing travel while to the
-west the river winds out of sight. To the east the river drops away suddenly and
-you can hear the distinctive roar of a waterfall. Better not get to close...
+The banks rise steeply to the north and south. To the west the river winds
+out of sight. To the east the water plunges over the edge of a roaring
+waterfall. If you get too close, there may be no way back.
 ~
 0 0 7
 D1
@@ -3157,40 +3155,43 @@ D3
 S
 #11404
 Climbing the giant sunflower~
-As you are climbing up the stalk of the giant sunflower you look around and
-realize that the view is amazing from up here. You see the garden sprawled out
-beneath you in all its glory and know that beauty such as this must have been
-created by magical means.
+You pause beside the giant stalk. A broad leaf bends a little beneath you.
+The garden spreads out far below in all its glory. Surely only magic could
+have created such beauty.
+
+The stalk rises through a canopy of golden petals. Below you, overlapping
+leaves form steps all the way down to the ground.
 ~
-0 4|2048 9
+0 4|2048 4
 D4
 ~
-~
-0 -1 11405
+stalk sunflower stem~
+9 -1 11405
 D5
 ~
-~
+stalk~
 0 -1 11315
 S
 #11405
 On top of the sunflower~
-At last you have reached the top of the mighty flower, looking down the ground
-seems very far away. Sitting in the center of the sunflower is a delicate
-crystal throne  intricately carved and inlaid with tiny flecks of gold that
-sparkle in the magical light that surrounds you. The mysterious light fills you
-with a sense of peace and sanctuary.
+At last you have reached the top of the mighty flower. The ground seems very
+far away. A delicate crystal throne sits in the centre of the sunflower.
+Tiny flecks of gold inlaid in the intricate carvings sparkle in the magical
+light. A sense of peace and sanctuary settles over you.
+
+Broad leaves lead back down the stalk.
 ~
 0 1024|8192|65536|4194304 2
 D5
 ~
-~
+stalk~
 0 -1 11404
 S
 #11406
 Clinging to a rock~
-You are dangling precariously from a slippery rock that is jutting out at the
-top of a waterfall. Looking down all you see is water, it seems to drop away for
-miles below you.
+You cling to a slippery rock jutting out over the waterfall. Water thunders
+past you and drops away for what seems like miles. The current cuts you off
+from the river to the west. There is no way back along the rock.
 ~
 0 4 9
 D3

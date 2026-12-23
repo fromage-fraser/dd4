@@ -1468,6 +1468,12 @@ void do_climb(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
+                if (room_is_private(to_room))
+                {
+                        send_to_char("That room is private right now.\n\r", ch);
+                        return;
+                }
+
                 if (!mist_can_enter_room(ch, to_room))
                         return;
 

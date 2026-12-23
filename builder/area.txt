@@ -3560,6 +3560,13 @@ value and how the door will be set for each acceptable value:
         10     yes        no         no         no        no      yes
         11     yes       yes        yes        yes        no      yes
         12      no        no         no         no        no      yes
+        13      no        no         no         no       yes      yes
+
+Use 9 for a visible climb or 13 for a hidden climb (secret_wall in Scribe).
+Give the exit keywords such as "stalk sunflower" so players can climb by
+name or direction. Flyers can cross either kind with a normal move.
+For a safe descent, give the return exit code 0 and a solid landing.
+A climber can fall from an air sector.
 
 
 The 'key' value is the vnum of an object which locks and unlocks the door.
