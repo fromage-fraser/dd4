@@ -175,7 +175,7 @@ The cave beast was sleeping, but now you have woken him!
 #9925
 old washer~
 a huge white washer~
-A old washer sits here once used, long ago.~
+An old washer sits here, unused for years.~
 ~
 13 0 0
 0~ 0~ 0~ 0~
@@ -265,9 +265,9 @@ A
 #9935
 candy~
 a small piece of candy~
-A small half eaten piece of candy sits here.~
+A small, half-eaten piece of candy sits here.~
 ~
-19 0 1
+19 0 1|16384
 5~ 0~ 0~ 4~
 1 0 0
 #9936
@@ -319,8 +319,8 @@ D3
 S
 #9926
 The ruins~
-The stench of decaying corpses rise about the floor as a deep green mist.
-There are scratch marks on the walls made by some unknown creature.
+The stench of decaying corpses rises from a deep green mist that hangs
+over the floor.  Something has left long scratches on the walls.
 ~
 0 0 2
 D1
@@ -334,8 +334,8 @@ D3
 S
 #9927
 The ruins~
-There are many destroyed structures on the ground made by some
-force of destruction.
+Broken walls and heaps of rubble are all that remain of the buildings
+that once stood here.
 ~
 0 0 2
 D1
@@ -358,7 +358,7 @@ The door to the east is made of sturdy oak.
 It seems that termites have eaten away most
 of it.
 ~
-~
+door oak~
 1 -1 9929
 D3
 ~
@@ -372,15 +372,14 @@ like there might be refuge inside.
 ~
 0 525 1
 D1
-This door was a makeshift, possibly created
-by creatures who were taking refuge from some
-dangerous being.
+Someone seems to have put this makeshift door together in a hurry,
+perhaps to keep something out.
 ~
-~
+door makeshift~
 1 -1 9930
 D3
 ~
-~
+door oak~
 1 -1 9928
 S
 #9930
@@ -404,7 +403,7 @@ D2
 0 -1 9932
 D3
 ~
-~
+door makeshift~
 1 -1 9929
 S
 #9931
@@ -447,9 +446,8 @@ D3
 S
 #9934
 Stairwell~
-A huge spiral stairwell leads in two directions.  You could either
-go up to the second floor or down to the basement it is your choice,
-but your fate is already sealed.
+A huge spiral staircase winds up to the second floor and down to the
+basement.  The choice is yours, but your fate is already sealed.
 ~
 0 13 0
 D0
@@ -467,14 +465,15 @@ D5
 S
 #9935
 Top of the stairwell~
-There is a small door at the top of this stair well.  It seems like
-the owners of this house must have been small.
+A small door stands at the top of the stairwell.  The people who lived
+here must have been tiny.
 ~
 0 13 0
 D3
-This door is made of cast iron and
-only the greatest lock smith could open it~
+The little door is made of solid cast iron.  You'll have to put your
+shoulder to it.
 ~
+door iron~
 1 -1 9936
 D5
 ~
@@ -483,13 +482,13 @@ D5
 S
 #9936
 A Hallway~
-The isle is narrow and the walls are tiny.  It looks like this hallway
-continues for quite a long ways.
+The aisle is narrow and the walls are low.  The hallway stretches a long
+way to the west.
 ~
 0 9 0
 D1
 ~
-~
+door iron~
 1 -1 9935
 D3
 ~
@@ -498,8 +497,7 @@ D3
 S
 #9937
 The Hall~
-The hall continues for a while longer it seems like there is another
-door on the other side.
+The hall continues west.  You can just make out a door in the distance.
 ~
 0 9 0
 D1
@@ -513,8 +511,8 @@ D3
 S
 #9938
 The Hall~
-The hall continues for a while longer it seems like there is another
-door on the other side.
+The hall stretches on.  You can see the distant door a little more
+clearly now.
 ~
 0 9 0
 D1
@@ -528,8 +526,7 @@ D3
 S
 #9939
 The Hallway~
-The hall continues for a while longer it seems like there is another
-door on the other side.
+The door draws closer as you follow the hall west.
 ~
 0 9 0
 D1
@@ -558,8 +555,8 @@ D2
 S
 #9941
 A Bend in the Hall~
-You come to a corner in the hall you are now uncertain where it leads,
-but you still can see the door.
+The hall bends here.  You're no longer sure where it leads, but you can
+still see the door.
 ~
 0 9 0
 D0
@@ -573,15 +570,15 @@ D1
 S
 #9942
 The Hall~
-A huge door lies ahead.  An enormous light is emanating from underneath.
-The light rises up and juts out from beneath the door.
+A huge wooden door stands to the east.  A brilliant shaft of light
+spills out from underneath it.
 ~
 0 9 0
 D1
-The door is made of a sturdy wood, only one
-tree in the jungle can produce such a wood.
+Only one tree in the jungle yields wood sturdy enough for a door like
+this.
 ~
-~
+door wooden~
 1 -1 9943
 D3
 ~
@@ -590,19 +587,19 @@ D3
 S
 #9943
 The Bathroom~
-You are depressed by your discovery of the bathroom,
-but discouraged you still continue forward.
+All that light, and it's a bathroom.  Somewhat discouraged, you notice
+another door to the south.
 ~
 0 9 0
 D2
 ~
-~
+door bedroom~
 1 -1 9944
 D3
-The door is made of a sturdy wood, only one
-tree in the jungle can produce such a wood.
+Only one tree in the jungle yields wood sturdy enough for a door like
+this.
 ~
-~
+door wooden~
 1 -1 9942
 S
 #9944
@@ -613,7 +610,7 @@ one has slept within them for centuries.
 0 9 0
 D0
 ~
-~
+door bedroom~
 1 -1 9943
 S
 #9945
@@ -653,7 +650,7 @@ D2
 D3
 A screen door made of a wire mesh, wood and scrap.
 ~
-~
+door screen~
 1 -1 9947
 S
 #9947
@@ -665,14 +662,13 @@ It is a beautiful sight that only some get to see.
 D1
 A screen door made of a wire mesh, wood and scrap.
 ~
-~
+door screen~
 1 -1 9946
 S
 #9948
 A Crypt~
-There are many coffins in this area, it must be the family tomb.
-You sense the family is disturbed by your intrusion and
-must protect their house.
+Rows of coffins fill the family tomb.  You sense that your intrusion has
+disturbed the family.  Even in death they guard their home.
 ~
 0 9 0
 D0
@@ -712,7 +708,7 @@ D3
 S
 #9951
 A Cave~
-This room is lighted by a red glow, it seems to get brighter farther in.
+A red glow lights the cave.  It grows brighter to the east.
 ~
 0 9 0
 D1
@@ -726,8 +722,8 @@ D3
 S
 #9952
 Dragon Cave~
-You are in a huge Dragon's cave, but there is no dragon? Perhaps deeper
-in the cave..
+You're in a huge dragon's cave.  Where's the dragon?  Perhaps you'll
+find it down in the lair below.
 ~
 0 9 0
 D3
@@ -756,8 +752,8 @@ D4
 S
 #9954
 Dragons Lair~
-The lair is larger than you've ever seen, it is at least a mile long,
-but you sense that you are coming ever so close to the dragon.
+The lair is larger than any you've ever seen.  It must be at least a
+mile long, but you sense you're getting very close to the dragon.
 ~
 0 9 0
 D2
@@ -786,8 +782,8 @@ S
 D 1 9928 1 1                    ; The ruins Close East
 D 1 9929 3 1                    ; A Shelter Close West
 D 1 9929 1 1                    ; A Shelter Close East
-D 1 9930 3 1                    ; The SHack Close West
-D 1 9935 3 1                    ; Top of the stair well Close West
+D 1 9930 3 1                    ; The Shack Close West
+D 1 9935 3 1                    ; Top of the stairwell Close West
 D 1 9936 1 1                    ; The Hallway close east
 D 1 9942 1 1                    ; The Hall Close East
 D 1 9943 3 1                    ; The Bathroom Close West
@@ -836,7 +832,7 @@ O 1 9926 100 9928               Ruins of a forgotten building. to The ruins
 *
 M 1 9933 1 9933                 A large knife to The Kitchen
 *
-M 1 9930 4 9934                 A black bat to Stair Well
+M 1 9930 4 9934                 A black bat to Stairwell
 *
 M 1 9931 3 9937                 An Elf Maid to The Hall
 *
@@ -852,8 +848,8 @@ M 1 9936 1 9951                 A cave beast to A Cave
 O 1 9927 100 9943                       A marble sink to The Bathroom
 O 1 9930 100 9931                       A large painting to The Entertainment Room
 O 1 9929 100 9928                       A tall pillar to The ruins
-O 1 9928 100 9931                       A large couch to The Entertainment Room
-O 1 9931 100 9947                       A small checker board to The Porch
+O 1 9928 100 9931                       A large sofa to The Entertainment Room
+O 1 9931 100 9947                       A small chess board to The Porch
 O 1 9932 100 9929                       A welcoming mat to A Shelter
 *
 S
