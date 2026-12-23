@@ -1721,6 +1721,8 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- You can recognise the words of spells you've learned.
+- Fixed directions in Undersea and added clues to both cave entrances.
 - Climb or fly up the giant sunflower. Climbing respects room occupancy.
 - Fixed inspection images for details with identical descriptions.
 - Fixed Eerie Woods directions and the garden gate. The bard holds his lute.
@@ -2931,6 +2933,10 @@ appropriate default target, especially during combat.
 If the spell name is more than one word, then you must quote the spell
 name.  E.g. CAST 'CURE CRITICAL' FRAG.  Quoting is optional for
 single-word spells.  You can abbreviate the spell name.
+
+When you hear someone cast a spell you've learned, you recognise its
+name. Other spells sound like a string of strange words. You might still
+work out what a spell does from its effects.
 
 When you cast an offensive spell, the victim usually gets a saving throw.
 The effect of the spell is reduced or eliminated if the victim makes the

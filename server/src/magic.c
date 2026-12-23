@@ -567,8 +567,8 @@ void say_spell(CHAR_DATA *ch, int sn)
 {
         CHAR_DATA *rch;
         char *pName;
-        char buf[MAX_STRING_LENGTH];
-        char buf2[sizeof(buf) + sizeof("$n utters the words, ''.")];
+        char words[MAX_STRING_LENGTH];
+        char incantation[sizeof(words) + sizeof("$n utters the words, ''.")];
         int iSyl;
         int length;
 
@@ -630,7 +630,7 @@ void say_spell(CHAR_DATA *ch, int sn)
                 {"z", "k"},
                 {"", ""}};
 
-        buf[0] = '\0';
+        words[0] = '\0';
 
         for (pName = skill_table[sn].name; *pName != '\0'; pName += length)
         {
@@ -641,7 +641,7 @@ void say_spell(CHAR_DATA *ch, int sn)
 
                         if (!str_prefix(syl_table[iSyl].old, pName))
                         {
-                                strcat(buf, syl_table[iSyl].new);
+                                strcat(words, syl_table[iSyl].new);
                                 break;
                         }
                 }
@@ -650,8 +650,8 @@ void say_spell(CHAR_DATA *ch, int sn)
                         length = 1;
         }
 
-        sprintf(buf2, "$n utters the words, '%s'.", buf);
-        sprintf(buf, "$n utters the words, '%s'.", skill_table[sn].name);
+        sprintf(incantation, "$n utters the words, '%s'.", words);
+        sprintf(words, "$n utters the words, '%s'.", skill_table[sn].name);
 
         /* Wisinvis and non-talking mobs shouldn't audibly cast --Owl 6/10/23 */
         if (!IS_SET(ch->act, ACT_WIZINVIS_MOB) && CAN_SPEAK(ch))
@@ -661,7 +661,11 @@ void say_spell(CHAR_DATA *ch, int sn)
                         if (rch == ch)
                                 continue;
                         if (can_hear(rch))
-                                act(ch->class == rch->class ? buf : buf2, ch, NULL, rch, TO_VICT);
+                        {
+                                /* You can recognise a spell even if your current form can't cast it. */
+                                bool known = !IS_NPC(rch) && rch->pcdata && rch->pcdata->learned[sn] > 0;
+                                act(known ? words : incantation, ch, NULL, rch, TO_VICT);
+                        }
                         else if (can_see(rch, ch))
                                 act("$n appears to be casting a spell.", ch, NULL, rch, TO_VICT);
                 }
