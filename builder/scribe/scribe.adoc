@@ -3334,6 +3334,20 @@ _Multi-line text block_
 
 _Mob programs_ (_mob progs_, _mprogs_) are scripts that add special functionality to mobs. What mob progs are available and what syntax they use is not discussed here, but up to date documentation is distributed with the MUD’s source, and can be read online https://dragons-domain.org/main/building/mobprogram.txt[here].
 
+For creatures that react to touch, give the percentage and the message the
+visitor should see. Here's a stone urchin with a 10% chance to strike.
+
+[source,text]
+----
+mp contact_prog 10
+{WYou accidentally step on a stone urchin!{x
+~
+----
+
+The creature warns and attacks the visitor directly, even if it can't see
+them. Write the warning itself, with colours if you like. Leave out commands
+and variable substitutions. Use this in place of a greeting on that mob.
+
 For speech aliases that should perform one action, use `speech_prog any`:
 
 [source,text]

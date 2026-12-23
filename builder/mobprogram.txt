@@ -264,6 +264,21 @@ NOTE:  Like greet_prog, but it can be triggered even if the mobile didn't
 
     **NOTE: neither greet_prog is activated if the mobile is fighting.**
 
+Syntax:  contact_prog <NUMBER>
+
+    Use this for a creature that attacks when someone brushes against it.
+    Give it a percentage and write the private warning as the body.
+
+    >contact_prog 10~
+    {WYou accidentally step on a stone urchin!{x
+    ~
+
+    On a successful roll the creature warns and attacks the entrant, even
+    in darkness or when blind. The warning is plain text with colour codes.
+    Leave out commands and $n. The creature already knows who touched it.
+    Use this instead of a greeting on that mob. A normal greeting takes
+    precedence. Safe locations and staff invisibility still apply.
+
 Syntax:  entry_prog <NUMBER>
 
     Again a percentage argument.
@@ -769,6 +784,7 @@ give_prog       FULL OBJECT NAME or ALL to match when obj given to mobile
 greet_prog      PERCENT chance to check if visible char enters mobile's room
 all_greet_prog  PERCENT chance to check when any char enters mobile's room
 fight_prog      PERCENT chance to check at fight_pulse if mobile is fighting
+contact_prog    PERCENT chance to warn and attack the entrant on contact
 move_prog       PERCENT chance to check movement in DIRECTION by PC
 hitprcnt_prog   PERCENT lower than mobiles hit/max_hit if mobile is fighting
 death_prog      PERCENT chance to check after mobile has been slain

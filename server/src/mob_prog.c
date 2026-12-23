@@ -2311,6 +2311,41 @@ void mprog_give_trigger( CHAR_DATA *mob, CHAR_DATA *ch, OBJ_DATA *obj )
 
 }
 
+/* A swimmer can brush against a hidden creature that can't see them.
+ * Warn and attack the entrant directly. Looking up a name would need sight
+ * and could pick the wrong swimmer if two of them share a name. */
+static void mprog_contact(CHAR_DATA *mob, CHAR_DATA *entrant)
+{
+        ROOM_INDEX_DATA *room = mob->in_room;
+
+        if (!room || mob == entrant || entrant->in_room != room
+            || mob->deleted || entrant->deleted || mob->desc || mob->fighting
+            || !IS_AWAKE(mob) || mob->position == POS_FIGHTING
+            || IS_AFFECTED(mob, AFF_CHARM | AFF_NON_CORPOREAL)
+            || IS_AFFECTED(entrant, AFF_NON_CORPOREAL)
+            || IS_SET(room->room_flags, ROOM_SAFE)
+            || IS_SET(room->area->area_flags, AREA_FLAG_SAFE))
+                return;
+
+        if (IS_NPC(entrant) ? IS_SET(entrant->act, ACT_WIZINVIS_MOB)
+                            : (IS_SET(entrant->act, PLR_WIZINVIS)
+                               && get_trust(mob) < get_trust(entrant)))
+                return;
+
+        for (MPROG_DATA *prog = mob->pIndexData->mobprogs; prog; prog = prog->next)
+        {
+                if (prog->type != CONTACT_PROG || number_percent() > atoi(prog->arglist))
+                        continue;
+
+                if (!is_safe(mob, entrant))
+                {
+                        send_to_char(prog->comlist, entrant);
+                        multi_hit(mob, entrant, TYPE_UNDEFINED);
+                }
+                return;
+        }
+}
+
 void mprog_greet_trigger( CHAR_DATA *ch )
 {
 
@@ -2330,6 +2365,12 @@ void mprog_greet_trigger( CHAR_DATA *ch )
          && IS_AWAKE( vmob )
          && ( vmob->pIndexData->progtypes & ALL_GREET_PROG ) )
        mprog_percent_check(vmob,ch,NULL,NULL,ALL_GREET_PROG);
+     else if ( IS_NPC( vmob ) && ( vmob->pIndexData->progtypes & CONTACT_PROG ) )
+     {
+       mprog_contact(vmob, ch);
+       if (ch->deleted || !ch->in_room || vmob->deleted || vmob->in_room != ch->in_room)
+         return;
+     }
 
  return;
 

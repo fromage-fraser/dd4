@@ -1398,6 +1398,8 @@ int mprog_name_to_type(char *name)
                 return BRIBE_PROG;
         if (!str_cmp(name, "move_prog"))
                 return MOVE_PROG;
+        if (!str_cmp(name, "contact_prog"))
+                return CONTACT_PROG;
 
         return (ERROR_PROG);
 }

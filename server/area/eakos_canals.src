@@ -739,7 +739,7 @@ $mob
 vn  29221
 nm  stone urchin sea-urchin
 sh  a stone urchin
-lo  <238>A stone sea-urchin clings to the side of the tunnel walls.<0>
+lo  <238>A stone sea-urchin lies half-buried in the tunnel floor.<0>
 de
 The stone urchin clings motionless to the tunnel floor, half-buried among silt 
 and broken shell as though it were only a jagged black rock. Long, mineral-hard 
@@ -753,9 +753,8 @@ al  0
 act 66
 aff 65537
 bf 0
-mp  all_greet_prog 10
-mpechoat $n {WYou accidentally step on a stone urchin!{x
-mpkill $n
+mp  contact_prog 10
+{WYou accidentally step on a stone urchin!{x
 ~
 mp  death_prog 100
 mpoload 29228
@@ -768,9 +767,9 @@ $mob
 vn  29222
 nm  stone urchin sea-urchin
 sh  a stone urchin
-lo  <238>A stone sea-urchin clings to the side of the chamber wall.<0>
+lo  <238>A stone sea-urchin lies half-buried in the chamber floor.<0>
 de
-The stone urchin clings motionless to the tunnel floor, half-buried among silt 
+The stone urchin clings motionless to the chamber floor, half-buried among silt
 and broken shell as though it were only a jagged black rock. Long, mineral-hard 
 spines radiate from its rounded body, each one dark at the base and pale at the 
 tip with a faint venomous sheen. When the current shifts too near, the spines 
@@ -782,9 +781,8 @@ al  0
 act 66
 aff 65537
 bf 0
-mp  all_greet_prog 10
-mpechoat $n {WYou accidentally step on a stone urchin!{x
-mpkill $n
+mp  contact_prog 10
+{WYou accidentally step on a stone urchin!{x
 ~
 mp  death_prog 100
 mpoload 29228
@@ -2312,7 +2310,7 @@ de
 <248>You are at the bottom of the ocean floor, in a deep canal between the 
 <250>Commander's Pavilion and Eakos City.  High canal walls prevent travel south or 
 <252>east, but you may travel north, deeper into the Eakos canal system, west, to
-<254>the bridge that connects Easkos City to the Commander's Pavilion, or upwards, 
+<254>the bridge that connects Eakos City to the Commander's Pavilion, or upwards,
 towards the huge, looming area of darkness in the water above. A very thick 
 patch of seaweed lies directly below you.<0>
 ~
@@ -2335,7 +2333,7 @@ de
 <248>You are at the bottom of the ocean floor, in a deep canal between Eakos's
 <250>residential area and central city.  Eakos's walls prevent travel west or south,
 <252>but you may travel north, deeper into the Eakos canal system, east, towards a 
-<254>glittering bridge connecting Eakos CIty and its residential area, or upwards, 
+<254>glittering bridge connecting Eakos City and its residential area, or upwards,
 towards the huge, looming area of darkness in the water above.<0>
 ~
 st  underwater_ground
@@ -2390,7 +2388,7 @@ de
 <248>You are at the bottom of the ocean floor, in a deep canal between Eakos's
 <250>residential area and central city.  Eakos's walls prevent travel north or south,
 <252>but you may travel east, deeper into the Eakos canal system, west, towards a 
-<254>glittering bridge connecting Eakos CIty and its residential area, or upwards, 
+<254>glittering bridge connecting Eakos City and its residential area, or upwards,
 towards the huge, looming area of darkness in the water above.<0>
 ~
 st  underwater_ground
@@ -2745,12 +2743,12 @@ $room
 vn  29235
 nm  Ota'ar Dar / Eakos Northern Bridge, Lower
 de
-<14>You stand at the western end of the northern bridge connecting Eakos City's
+<14>You stand at the eastern end of the northern bridge connecting Eakos City's
 <87>residential area to Ota'ar Dar's military canton. Eakos's glittering gates lie 
 <123>far to the west, while Ota'ar Dar's imposing and heavily fortified gates are
 <159>right before you, to the east. To the north and south you can venture into the 
 deep canal system which separates Eakos and Ota'ar Dar from each other, or you can 
-head upwards, towards the huge, looming area of darkness in the water above.
+head upwards, towards the huge, looming area of darkness in the water above.<0>
 ~
 st  underwater_ground
 rf  none
@@ -3157,7 +3155,7 @@ vn  29258
 nm  Northern end of Vur'gath Bridge, Lower
 de
 <14>You stand at the northern end of the scintillant bridge that connects Eakos City 
-<87>to the Commander's Pavilion. An huge and very imposing, glittering gate, made of 
+<87>to the Commander's Pavilion. A huge and very imposing, glittering gate, made of
 <123>rough-hewn yet skilfully polished ancient stone lies directly north, while to
 <159>the west a huge iron grate prevents travel out into the open ocean.  From here 
 you may travel east, deeper into the Eakos canal system, south, to the end of the
@@ -3190,9 +3188,9 @@ vn  29259
 nm  Southern end of Vur'gath Bridge, Lower
 de
 <14>You stand at the southern end of the scintillant bridge that connects Eakos City 
-<87>to the Commander's Pavilion. An huge and very imposing, glittering gate, made of 
+<87>to the Commander's Pavilion. A huge and very imposing, glittering gate, made of
 <123>rough-hewn yet skilfully polished ancient stone lies directly east, while to
-<159>the west and south huge iron grates prevents travel out into the open ocean.  
+<159>the west and south huge iron grates prevent travel out into the open ocean.
 From here you may travel north, to the end of the bridge that connects to the 
 Commander's Pavilion, or upwards, towards the huge, looming area of darkness in the 
 water above. 
@@ -3370,8 +3368,8 @@ vn  29306
 nm  Ota'ar Dar / Eakos Southern Bridge, Upper
 de
 <21>You float about 4 metres above the western end of the southern bridge connecting
-<27>Ota'ar Dar to Eakos City. The upper portion of Eakos's glittering city gates lie
-<33to the west, while the corresponding portions of Ota'ar Dar's imposing canton
+<27>Ota'ar Dar to Eakos City. The upper portion of Eakos's glittering city gates lies
+<33>to the west, while the corresponding portions of Ota'ar Dar's imposing canton
 <39>gates can be seen in the distance to the east. To the north and south you may
 <45>venture into the deep canal system which separates Eakos and Ota'ar Dar from
 each other, you may travel downwards, towards the ocean floor, or you can swim 
@@ -3406,7 +3404,7 @@ nm  Ota'ar Dar / Eakos Southern Bridge, Upper
 de
 <21>You float about 4 metres above the eastern end of the southern bridge connecting
 <27>Ota'ar Dar's Arena / Prison canton to Eakos City.  The upper portion of Ota'ar
-<33>Dar's huge steel gates lie to the east, while the corresponding portion of Eakos
+<33>Dar's huge steel gates lies to the east, while the corresponding portion of Eakos
 <39>City's glittering gates can be seen in the distance to the west. To the north
 <45>and south you may venture into the deep canal system which separates Ota'ar Dar
 and Eakos from each other, you may travel downwards, towards the ocean floor, or 
@@ -3946,7 +3944,7 @@ nm  Ota'ar Dar / Eakos Northern Bridge, Upper
 de
 <21>You float about 4 metres above the western end of the northern bridge connecting
 <27>Ota'ar Dar's military canton to Eakos City's residential area. The upper portion 
-<33>of Eakos's glittering gates lie to the west, while the corresponding portions
+<33>of Eakos's glittering gates lies to the west, while the corresponding portions
 <39>of Ota'ar Dar's imposing steel gates can be seen in the distance to the east. 
 <45>To the north and south you may venture into the deep canal system which 
 separates Eakos and Ota'ar Dar from each other, you may travel downwards, towards 
@@ -3983,12 +3981,12 @@ nm  Ota'ar Dar / Eakos Northern Bridge, Upper
 de
 <21>You float about 4 metres above the eastern end of the northern bridge connecting
 <27>Ota'ar Dar's military canton to Eakos City's residential area. The upper portion 
-<33>of Eakos's glittering gates lie far to the west, while the corresponding 
+<33>of Eakos's glittering gates lies far to the west, while the corresponding
 <39>portions of Ota'ar Dar's imposing steel gates lie immediately here to the east. 
 <45>To the north and south you may venture into the deep canal system which 
 separates Eakos and Ota'ar Dar from each other, you may travel downwards, towards 
 the ocean floor, or you can swim upwards, directly into the huge, looming area of 
-dark water above your head.
+dark water above your head.<0>
 ~
 st  underwater
 rf  none
@@ -4342,8 +4340,8 @@ de
 <27>Pavilion to Yrythelmyn. The upper portions of the gates to both cantons lie
 <33>immediately east and west. To the north and south you may venture further into
 <39>the canal system, you may travel downwards, towards the ocean floor, or you can
-<45>swim upwards, directly into the looming area of dark water above your head.<0>
- 
+<45>swim upwards, directly into the looming area of dark water above your head.
+Large <21>SIGNS<45> hang on the gates at both ends of the bridge.<0>
 ~
 st  underwater
 rf  no_mob
@@ -4432,11 +4430,11 @@ nm  Northern end of Vur'gath Bridge, Upper
 de
 <21>You float about 4 metres above the northern end of the bridge connecting Eakos
 <27>City and the Commander's Pavilion. The upper portion of the Pavilion's majestic,
-<33>glittering gates lie to the immediate north, while the corresponding portions
+<33>glittering gates lies to the immediate north, while the corresponding portions
 <39>of Eakos City's gates can be seen in the distance to the southeast. To the east
-<45>you may venture into the deep canal system which separates Eakos City and the 
-Pavilion, you may travel south, towards the Eakos City end of the bridge, or you can 
-swim upwards, directly into the huge, looming area of dark water above your head.
+<45>you can explore the canals between Eakos City and the Pavilion. You can also
+swim south towards the city end of the bridge, down to the ocean floor or up
+into the looming darkness above your head.
 Huge steel grates prevent movement west, in the direction of the open ocean.
 
 A large <21>SIGN<45> has been fastened to the Commander's Pavilion gates.<0>
@@ -4467,13 +4465,13 @@ nm  Southern end of Vur'gath Bridge, Upper
 de
 <21>You float about 4 metres above the southern end of the bridge connecting Eakos
 <27>City and the Commander's Pavilion. The upper portion of Eakos City's rough-hewn,
-<33>glittering gates lie to your immediate east, while the corresponding portions
+<33>glittering gates lies to your immediate east, while the corresponding portions
 <39>of the Pavilion gates can be seen in the distance to the north. You may travel 
-<45>north, towards the Pavilion end of the bridge, or you can swim upwards, directly 
-into the huge, looming area of dark water above your head.  Huge steel grates
-prevent movement west and south, towards the open ocean.
+<45>north towards the Pavilion end of the bridge, down to the ocean floor or up
+into the looming darkness above your head. Huge steel grates prevent movement
+west and south, towards the open ocean.
 
-A large <21>SIGN<45> has been fastened to the Commander's Pavilion gates.<0>
+A large <21>SIGN<45> has been fastened to the Eakos City gates.<0>
 ~
 st  underwater
 rf  none
@@ -4622,7 +4620,8 @@ nm  An Underwater Chamber
 de
 <144>The water in the chamber here deepens into a darker hue, and you can see where 
 <145>strands of white seaweed trail from cracks in the stone. Something has scraped 
-<146>long, deep marks across the walls, leaving raw grooves in its mineral crust.<0>
+<146>long, deep marks across the walls, leaving raw grooves in its mineral crust.
+The chamber opens out to the north and east.<0>
 ~
 st  underwater_ground
 rf  none
@@ -4637,7 +4636,8 @@ de
 <144>Smoothed stone arches above your head in this part of the undersea chamber, 
 <145>veined with pearl-white mineral streaks and faintly pulsating blue light. Broken 
 <146>shells and polished fragments of bone lie scattered across the cavern's floor, 
-<147>shaped into small ridges by the steady current.<0>
+<147>shaped into small ridges by the steady current.
+The chamber continues to the south and west.<0>
 ~
 st  underwater_ground
 rf  none
@@ -4656,6 +4656,7 @@ de
 <153>sliding over the treasure pile, as if the moon itself were casting its gentle 
 beams down here, deep beneath the sea's surface.
 
+The chamber stretches away to the north and west.
 A patch of ground here looks to have been recently disturbed.<0>
 ~
 st  underwater_ground
