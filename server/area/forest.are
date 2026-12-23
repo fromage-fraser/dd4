@@ -843,9 +843,8 @@ S
 #18041
 Dying Forest~
 You just about puke as the smell of rotting flesh and decomposing foliage
-hits your nostrils.  A large stag is here with great holes punctured into
-his mighty body he has died, but put up a good fight.  Evil markings have
-been carved into its body.
+hits your nostrils.  A great stag lies here, its body pierced by deep wounds.
+It put up a good fight.  Someone has carved evil markings into its hide.
 ~
 0 0 1
 D0
@@ -853,8 +852,8 @@ D0
 ~
 0 -1 18040
 D1
-~
 You see a huge tree that radiates evil.
+~
 ~
 0 -1 9900
 D2
