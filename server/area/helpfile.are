@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Mapped the Wastelands. Fixed directions at the edge of the desert.
 - Mapped COB HQ. Open gates now show as open. Fixed shopkeeper pronouns.
 - Mapped the Aesir Clanhall. The stables now block recall too.
 - Mapped SOM Headquarters and made both secret door clues easier to follow.
