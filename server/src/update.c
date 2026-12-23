@@ -216,13 +216,11 @@ static const char *gmcp_exit_state(EXIT_DATA *pexit)
         if (IS_SET(pexit->exit_info, EX_WALL))
                 return "wall";
 
-        if (IS_SET(pexit->exit_info, EX_LOCKED))
-                return "locked";
+        /* A gate opened from inside can still lock when it swings shut. */
+        if (!IS_SET(pexit->exit_info, EX_CLOSED))
+                return "open";
 
-        if (IS_SET(pexit->exit_info, EX_CLOSED))
-                return "closed";
-
-        return "open";
+        return IS_SET(pexit->exit_info, EX_LOCKED) ? "locked" : "closed";
 }
 
 
@@ -4260,7 +4258,7 @@ void msdp_update(void)
                                 EXIT_DATA *ex = pRoom->exit[i];
                                 char state = view == WAY_SENSED ? '?' :
                                     IS_SET(ex->exit_info, EX_WALL) ? 'W' :
-                                    IS_SET(ex->exit_info, EX_CLOSED | EX_LOCKED) ? 'C' : 'O';
+                                    IS_SET(ex->exit_info, EX_CLOSED) ? 'C' : 'O';
                                 size_t used = strlen(buf);
                                 snprintf(buf + used, sizeof(buf) - used, "%c%s%c%c",
                                     MSDP_VAR, gmcp_direction_short(i), MSDP_VAL, state);

@@ -322,11 +322,11 @@ A
 #ROOMS
 #480
 Through the Hidden Tunnels...~
-Several empty tunnels are revealed behind recently collapsed earth. The walls
-are filled with un-mined ore. A deep mist has settled among the fungus on the
-floor, obscuring vision. When you reach a certain point, a dark figure emerges
-from the shadows, eyes glowing through the darkness. Behind the figure rests
-an ancient doorway which is inscribed with countless arcane symbols.
+Several empty tunnels lie behind a recent collapse. Veins of ore run through
+the walls. A thick mist hangs over the fungus on the floor, obscuring your
+view. As you approach, a dark figure emerges from the shadows, eyes glowing
+in the gloom. Behind the figure stands an ancient doorway inscribed with
+countless arcane symbols.
 ~
 0 4|8 0
 D 0
@@ -363,11 +363,11 @@ S
 
 #482
 In the Lich's Lair~
-The sarcophagus leads to a secret tunnel, and then to a large open cavern. No
-fungus grows here and the ground is hard. In the back rests a skeletal figure,
-robed and adorned. Thick shadows conceal the north wall. You realize this to
-be a lich, a feared and ancient undead mage. He stands idle against the wall,
-giving no recognition of your intrusion.
+Beyond the sarcophagus, a secret tunnel opens into a large cavern. No fungus
+grows here and the ground is hard. Thick shadows conceal the north wall.
+Against it stands a skeletal figure in ornate robes. You recognise a lich, a
+feared and ancient undead mage. He gives no sign that he has noticed your
+intrusion.
 ~
 0 8 0
 D 0
@@ -382,11 +382,10 @@ S
 
 #483
 A Narrow Tunnel~
-Upon closer inspection of the northern wall in the lich's lair, you
-discovered a narrow tunnel leading into the blackness. For some reason you
-decided to see where it led. To your dismay, you discover that the fungi and
-insects have returned now to discomfort you as you squeeze through this
-unknown tunnel.
+A closer look at the northern wall of the lich's lair revealed a narrow
+tunnel leading into the blackness. For some reason you decided to see where
+it led. To your dismay, the fungi and insects are back to torment you as you
+squeeze through the passage.
 ~
 0 8 0
 D 0
@@ -401,10 +400,9 @@ S
 
 #484
 The Anatomist's Cavern~
-The anatomist administers to the wounded in this small cavern. Cots and large
-blankets substitute as beds for those resting under the aid of the anatomist.
-The rodents, insects, fungus, and other minor inconveniences are held at bay
-by magical warding.
+The Anatomist tends to the wounded in this small cavern. His patients rest
+on cots under large blankets. Magical wards keep the rodents, insects,
+fungus and other minor nuisances at bay.
 ~
 0 8 0
 D 2
@@ -419,10 +417,10 @@ S
 
 #485
 A Secret Tunnel~
-A narrow hallway that was hidden among the pattern in the east wall of the
-room leads to the west. A dim light illuminates the way westward. The walls
-are stone, although run-down, and the ceiling is low. The ground is soft and
-spongy.
+The short tunnel leads east to the Anatomist's cavern. From there, its
+entrance blends into the pattern of the stone wall. A dim light falls across
+a wooden door to the west. The walls are crumbling, the ceiling is low and
+the ground feels soft and spongy.
 ~
 0 8 0
 D 1
@@ -437,10 +435,10 @@ S
 
 #486
 End of the Hallway~
-A cave-in seals the north end of this musty hallway. Doors lead east and
-west, while a corridor continues south. No light escapes from the cracks of
-the crude wooden door to the east. The stones that make up the western wall
-seem to shift slightly as you progress down the hallway.
+A cave-in seals the north end of this musty hallway. A corridor continues
+south. No light escapes through the cracks of the crude wooden door to the
+east. To the west, the stones seem to shift as you approach. A closer look
+reveals a door cunningly disguised as part of the wall.
 ~
 0 8 0
 D 2
@@ -485,14 +483,12 @@ S
 
 #488
 The Coven House~
-A furnished stone structure built into the mysterious caverns houses the
-ancient Coven of Bone. It is run-down and appears as if it could collapse at
-any moment. Most passages branching from this room have collapsed. The
-surviving routes lead north into a musty corridor and east into a misty
-cavern. The ancient witch, Nroba, makes her home in this solitary
-room. The majority of her time is spent in contemplation or meditation. Rags
-upon the floor serve as a bed and the rodents and fungus growing about are a
-source of food.
+A furnished stone house built into the caverns is home to the ancient Coven
+of Bone. It looks ready to collapse at any moment. Most of the passages
+leading out of this room have already fallen in. A musty corridor leads
+north and a misty cavern lies to the east. Nroba, the ancient witch, spends
+most of her time here in contemplation or meditation. Rags on the floor
+serve as a bed, and she lives on the rodents and fungus she finds here.
 ~
 0 8 0
 D 0
@@ -507,11 +503,11 @@ S
 
 #489
 The Library~
-This is a very large room, with rows upon rows of tattered and aged tomes and
-scrolls. The topics of the books range from 'History of Solace' to spell
-scrolls labeled 'Spiritwrack'. You eventually become lost among the towering
-shelves and vast knowledge held within a single room.  A crude wooden door
-to the east leads back into the hallway.
+Rows of shelves tower above you, crammed with tattered books and scrolls.
+Their subjects range from the 'History of Solace' to spells such as
+'Spiritwrack'. You could easily lose yourself among the shelves. A crude
+wooden door to the east leads back to the hallway. From the other side it
+looks just like stone.
 ~
 0 8 0
 D 1
@@ -536,10 +532,9 @@ S
 
 #491
 Storage~
-Although the coven is indeed a messy place, covered with rubble and near
-collapsing, this room by far is the worst. There is no apparent floor under
-the endless clutter. Anything and everything that coven members don't want on
-themselves is kept in this small room.
+Even by the standards of the coven, this room is a mess. The floor has
+disappeared beneath the clutter. Anything the coven members would rather
+leave behind ends up here.
 ~
 0 8 0
 D 3

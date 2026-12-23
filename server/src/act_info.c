@@ -2293,8 +2293,8 @@ void do_exits(CHAR_DATA *ch, char *argument)
                 EXIT_DATA *ex = ch->in_room->exit[d];
                 const char *dir = directions[d].name;
                 bool wall = IS_SET(ex->exit_info, EX_WALL) != 0;
-                bool locked = IS_SET(ex->exit_info, EX_LOCKED) != 0;
                 bool closed = IS_SET(ex->exit_info, EX_CLOSED) != 0;
+                bool locked = closed && IS_SET(ex->exit_info, EX_LOCKED);
                 found = TRUE;
                 if (automatic)
                 {
