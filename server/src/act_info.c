@@ -1542,13 +1542,11 @@ static void show_object_contents(CHAR_DATA *ch, OBJ_DATA *obj)
         }
 }
 
-/* Use the matched entry's first keyword, not the alias the player typed. */
-static const char *extra_keywords(EXTRA_DESCR_DATA *ed, const char *description)
+/* Two directions can share the same text. Keep the entry we actually matched. */
+static const EXTRA_DESCR_DATA *object_extra(const OBJ_DATA *obj, const char *name)
 {
-        for (; ed && description; ed = ed->next)
-                if (ed->description == description)
-                        return ed->keyword;
-        return NULL;
+        const EXTRA_DESCR_DATA *extra = get_extra_descr(name, obj->extra_descr);
+        return extra ? extra : get_extra_descr(name, obj->pIndexData->extra_descr);
 }
 
 static void report_inspection(CHAR_DATA *ch, OBJ_DATA *obj, int vnum, const char *keywords)
@@ -1586,12 +1584,9 @@ static void report_inspection(CHAR_DATA *ch, OBJ_DATA *obj, int vnum, const char
         GMCPEmit(ch->desc, "Char.Inspection", body);
 }
 
-void report_object_inspection(CHAR_DATA *ch, OBJ_DATA *obj, const char *description)
+void report_object_inspection(CHAR_DATA *ch, OBJ_DATA *obj, const EXTRA_DESCR_DATA *extra)
 {
-        const char *key = extra_keywords(obj->extra_descr, description);
-        if (!key)
-                key = extra_keywords(obj->pIndexData->extra_descr, description);
-        report_inspection(ch, obj, obj->pIndexData->vnum, key);
+        report_inspection(ch, obj, obj->pIndexData->vnum, extra ? extra->keyword : NULL);
 }
 
 static void show_room_view(CHAR_DATA *ch, bool automatic)
@@ -1660,7 +1655,7 @@ void do_look(CHAR_DATA *ch, char *argument)
         EXIT_DATA *pexit;
         char arg1[MAX_INPUT_LENGTH];
         char arg2[MAX_INPUT_LENGTH];
-        char *pdesc;
+        const EXTRA_DESCR_DATA *extra;
         int door;
         uint64_t target_id;
 
@@ -1742,23 +1737,11 @@ void do_look(CHAR_DATA *ch, char *argument)
         {
                 if (can_see_obj(ch, obj))
                 {
-                        pdesc = get_extra_descr(arg1, obj->extra_descr);
-                        if (pdesc)
+                        extra = object_extra(obj, arg1);
+                        if (extra)
                         {
-                                report_object_inspection(ch, obj, pdesc);
-                                send_to_char(pdesc, ch);
-                                if (obj->identified)
-                                {
-                                        spell_identify(1, 1, ch, obj);
-                                }
-                                return;
-                        }
-
-                        pdesc = get_extra_descr(arg1, obj->pIndexData->extra_descr);
-                        if (pdesc)
-                        {
-                                report_object_inspection(ch, obj, pdesc);
-                                send_to_char(pdesc, ch);
+                                report_object_inspection(ch, obj, extra);
+                                send_to_char(extra->description, ch);
                                 if (obj->identified)
                                 {
                                         spell_identify(1, 1, ch, obj);
@@ -1785,19 +1768,11 @@ void do_look(CHAR_DATA *ch, char *argument)
         {
                 if (can_see_obj(ch, obj))
                 {
-                        pdesc = get_extra_descr(arg1, obj->extra_descr);
-                        if (pdesc)
+                        extra = object_extra(obj, arg1);
+                        if (extra)
                         {
-                                report_object_inspection(ch, obj, pdesc);
-                                send_to_char(pdesc, ch);
-                                return;
-                        }
-
-                        pdesc = get_extra_descr(arg1, obj->pIndexData->extra_descr);
-                        if (pdesc)
-                        {
-                                report_object_inspection(ch, obj, pdesc);
-                                send_to_char(pdesc, ch);
+                                report_object_inspection(ch, obj, extra);
+                                send_to_char(extra->description, ch);
                                 return;
                         }
 
@@ -1811,11 +1786,11 @@ void do_look(CHAR_DATA *ch, char *argument)
                 }
         }
 
-        pdesc = get_extra_descr(arg1, ch->in_room->extra_descr);
-        if (pdesc)
+        extra = get_extra_descr(arg1, ch->in_room->extra_descr);
+        if (extra)
         {
-                report_inspection(ch, NULL, ch->in_room->vnum, extra_keywords(ch->in_room->extra_descr, pdesc));
-                send_to_char(pdesc, ch);
+                report_inspection(ch, NULL, ch->in_room->vnum, extra->keyword);
+                send_to_char(extra->description, ch);
                 return;
         }
 
@@ -1907,17 +1882,17 @@ void do_look(CHAR_DATA *ch, char *argument)
 }
 
 /* Match LOOK's carried-first descriptions, but retain one numbered target. */
-static OBJ_DATA *find_examine_object(CHAR_DATA *ch, char *argument, char **pdesc)
+static OBJ_DATA *find_examine_object(CHAR_DATA *ch, char *argument, const EXTRA_DESCR_DATA **extra)
 {
         OBJ_DATA *obj;
         char name[MAX_INPUT_LENGTH];
-        char *description;
+        const EXTRA_DESCR_DATA *match;
         uint64_t target_id;
         int number;
         int count = 0;
         int list;
 
-        *pdesc = NULL;
+        *extra = NULL;
         if (parse_target_id(argument, &target_id))
                 return get_obj_here(ch, argument);
 
@@ -1930,16 +1905,14 @@ static OBJ_DATA *find_examine_object(CHAR_DATA *ch, char *argument, char **pdesc
                         if (obj->deleted || !can_see_obj(ch, obj))
                                 continue;
 
-                        description = get_extra_descr(name, obj->extra_descr);
-                        if (!description)
-                                description = get_extra_descr(name, obj->pIndexData->extra_descr);
+                        match = object_extra(obj, name);
 
-                        if (!description && !is_name(name, obj->name))
+                        if (!match && !is_name(name, obj->name))
                                 continue;
 
                         if (++count == number)
                         {
-                                *pdesc = description;
+                                *extra = match;
                                 return obj;
                         }
                 }
@@ -1953,7 +1926,7 @@ void do_examine(CHAR_DATA *ch, char *argument)
         char buf[MAX_STRING_LENGTH];
         char tmp[MAX_STRING_LENGTH];
         char arg[MAX_INPUT_LENGTH];
-        char *pdesc;
+        const EXTRA_DESCR_DATA *extra;
         int i;
         bool found;
 
@@ -1975,9 +1948,9 @@ void do_examine(CHAR_DATA *ch, char *argument)
         if (!can_look(ch))
                 return;
 
-        if ((obj = find_examine_object(ch, arg, &pdesc)))
+        if ((obj = find_examine_object(ch, arg, &extra)))
         {
-                report_object_inspection(ch, obj, pdesc);
+                report_object_inspection(ch, obj, extra);
                 if ((ch->class == CLASS_SMITHY) && (ch->pcdata->learned[gsn_innate_knowledge] > obj->level) &&
                     (obj->item_type == ITEM_WEAPON || obj->item_type == ITEM_ARMOR || obj->item_type == ITEM_TURRET_MODULE || obj->item_type == ITEM_TURRET || obj->item_type == ITEM_DEFENSIVE_TURRET_MODULE))
                 {
@@ -1985,8 +1958,8 @@ void do_examine(CHAR_DATA *ch, char *argument)
                         obj->identified = TRUE;
                 }
 
-                if (pdesc)
-                        send_to_char(pdesc, ch);
+                if (extra)
+                        send_to_char(extra->description, ch);
                 else
                 {
                         send_to_char(obj->description, ch);
@@ -2081,7 +2054,7 @@ void do_inspect(CHAR_DATA *ch, char *argument)
         OBJ_DATA *obj;
         OBJ_DATA *scan;
         char arg[MAX_INPUT_LENGTH];
-        char *pdesc;
+        const EXTRA_DESCR_DATA *extra;
         uint64_t target_id;
         bool by_target_id;
 
@@ -2105,7 +2078,7 @@ void do_inspect(CHAR_DATA *ch, char *argument)
         }
 
         by_target_id = parse_target_id(arg, &target_id);
-        pdesc = NULL;
+        extra = NULL;
 
         obj = get_obj_herevault(ch, arg);
 
@@ -2122,18 +2095,9 @@ void do_inspect(CHAR_DATA *ch, char *argument)
                         if (!can_see_obj(ch, scan))
                                 continue;
 
-                        pdesc = get_extra_descr(
-                                arg,
-                                scan->extra_descr);
+                        extra = object_extra(scan, arg);
 
-                        if (!pdesc)
-                        {
-                                pdesc = get_extra_descr(
-                                        arg,
-                                        scan->pIndexData->extra_descr);
-                        }
-
-                        if (pdesc)
+                        if (extra)
                         {
                                 obj = scan;
                                 break;
@@ -2142,16 +2106,7 @@ void do_inspect(CHAR_DATA *ch, char *argument)
         }
         else if (obj && !by_target_id)
         {
-                pdesc = get_extra_descr(
-                        arg,
-                        obj->extra_descr);
-
-                if (!pdesc)
-                {
-                        pdesc = get_extra_descr(
-                                arg,
-                                obj->pIndexData->extra_descr);
-                }
+                extra = object_extra(obj, arg);
         }
 
         if (!obj)
@@ -2162,7 +2117,7 @@ void do_inspect(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        report_object_inspection(ch, obj, pdesc);
+        report_object_inspection(ch, obj, extra);
         if (ch->class == CLASS_SMITHY
         &&  ch->pcdata->learned[gsn_innate_knowledge] > obj->level
         && (obj->item_type == ITEM_WEAPON
@@ -2177,8 +2132,8 @@ void do_inspect(CHAR_DATA *ch, char *argument)
                 obj->identified = TRUE;
         }
 
-        if (pdesc)
-                send_to_char(pdesc, ch);
+        if (extra)
+                send_to_char(extra->description, ch);
         else
                 send_to_char(obj->description, ch);
 

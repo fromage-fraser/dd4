@@ -5036,7 +5036,7 @@ DECLARE_DO_FUN(do_list);
 DECLARE_DO_FUN(do_lock);
 DECLARE_DO_FUN(do_log);
 DECLARE_DO_FUN(do_look);
-void report_object_inspection(CHAR_DATA *ch, OBJ_DATA *obj, const char *description);
+void report_object_inspection(CHAR_DATA *ch, OBJ_DATA *obj, const EXTRA_DESCR_DATA *extra);
 DECLARE_DO_FUN(do_lodge);      /* put items into vault */
 DECLARE_DO_FUN(do_lunge);      /* for VAMPS - Brutus */
 DECLARE_DO_FUN(do_maul);       /* tiger skill */
@@ -5697,7 +5697,7 @@ CD *create_mobile_as args((MOB_INDEX_DATA *index, const char *archetype));
 OD *create_object args((OBJ_INDEX_DATA * pObjIndex, int level, char *rank, int randomise));
 void clear_char args((CHAR_DATA * ch));
 void free_char args((CHAR_DATA * ch));
-char *get_extra_descr args((const char *name, EXTRA_DESCR_DATA *ed));
+const EXTRA_DESCR_DATA *get_extra_descr args((const char *name, const EXTRA_DESCR_DATA *ed));
 MID *get_mob_index args((int vnum));
 OID *get_obj_index args((int vnum));
 RID *get_room_index args((int vnum));
