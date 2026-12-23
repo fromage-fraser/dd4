@@ -6833,7 +6833,7 @@ void do_buy(CHAR_DATA *ch, char *argument)
                 }
 
                 if (ch->pcdata->fame < 200 || discount == 0)
-                        act("$n places the coins in his purse.", keeper, NULL, ch, TO_VICT);
+                        act("$n places the coins in $s purse.", keeper, NULL, ch, TO_VICT);
 
                 else if (ch->pcdata->fame < 500)
                 {
