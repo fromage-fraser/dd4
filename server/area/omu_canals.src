@@ -243,7 +243,7 @@ vn  28418
 nm  Omu / Yrythelmyn Southern Bridge, Lower
 de
 <14>You stand at the western end of the southern bridge connecting Omu's sovereign
-<87>quarter to Yrythelmyn. Yythelmyn's gleaming, majestic gates lie to the west,
+<87>quarter to Yrythelmyn. Yrythelmyn's gleaming, majestic gates lie to the west,
 <123>while Omu's crude hardwood gates can be seen in the distance to the east. To
 <159>the north and south you can venture into the deep canal system which separates
 Omu and Yrythelmyn from each other, or you can head upwards, towards the huge,
@@ -276,8 +276,8 @@ vn  28718
 nm  <252>Omu / Yrythelmyn Southern Bridge, Upper<0>
 de
 <21>You float about 4 metres above the western end of the southern bridge connecting
-<27>Omu's sovereign quarter to Yrythelmyn.  The upper portion of Yythelmyn's
-<33>gleaming, majestic gates lie to the west, while the corresponding portions of
+<27>Omu's sovereign quarter to Yrythelmyn.  The upper portion of Yrythelmyn's
+<33>gleaming, majestic gates lies to the west, while the corresponding portions of
 <39>Omu's crude hardwood gates can be seen in the distance to the east. To the north
 <45>and south you may venture into the deep canal system which separates Omu and
 Yrythelmyn from each other, you may travel downwards, towards the ocean floor, or
@@ -297,7 +297,7 @@ o--------------------------------------------------------------o
 {x
 ~
 n   28726
-w   28809
+w   28813
 wnm gates
 wlo 8
 wke -1
@@ -353,10 +353,10 @@ nm  Omu / Yrythelmyn Southern Bridge, Lower
 de
 <14>You stand at the eastern end of the southern bridge connecting Omu's sovereign
 <87>quarter to Yrythelmyn. Omu sovereign quarter's crude hardwood gates lie just
-<123>east, while Yythelmyn's gleaming, majestic gates can be seen in the distance to
+<123>east, while Yrythelmyn's gleaming, majestic gates can be seen in the distance to
 <159>the west. To the north and south you can venture into the deep canal system
 which separates Omu and Yrythelmyn from each other, or you can head upwards, towards
-the huge, looming area of darkness in the water above.
+the huge, looming area of darkness in the water above.<0>
 ~
 st  underwater_ground
 rf  none
@@ -376,7 +376,7 @@ nm  <252>Omu / Yrythelmyn Southern Bridge, Upper<0>
 de
 <21>You float about 4 metres above the eastern end of the southern bridge connecting
 <27>Omu's sovereign quarter to Yrythelmyn.  The upper portion of Omu's crude,
-<33>hardwood gates lie to the east, while the corresponding portion of Yrythelmyn's
+<33>hardwood gates lies to the east, while the corresponding portion of Yrythelmyn's
 <39>gleaming, majestic gates can be seen in the distance to the west. To the north
 <45>and south you may venture into the deep canal system which separates Omu and
 Yrythelmyn from each other, you may travel downwards, towards the ocean floor, or
@@ -758,7 +758,7 @@ de
 <123>central's even cruder ones lie immediately north.  To the east and west you can
 <159>venture into the deep canal system which separates Omu's two areas from each
 other, or you can head upwards, towards the huge, looming area of darkness in the
-water above.
+water above.<0>
 ~
 st  underwater_ground
 rf  none
@@ -988,7 +988,7 @@ vn  28479
 nm  Omu / Yrythelmyn Northern Bridge, Lower
 de
 <14>You stand at the western end of the northern bridge connecting central Omu to
-<87>Yrythelmyn. Yythelmyn's gleaming, majestic gates lie to the west, while Omu's
+<87>Yrythelmyn. Yrythelmyn's gleaming, majestic gates lie to the west, while Omu's
 <123>crude hardwood gates can be seen in the distance to the east. To the north and
 <159>south you can venture into the deep canal system which separates Omu and
 Yrythelmyn from each other, or you can head upwards, towards the huge, looming area
@@ -1021,8 +1021,8 @@ vn  28779
 nm  <252>Omu / Yrythelmyn Northern Bridge, Upper<0>
 de
 <21>You float about 4 metres above the western end of the northern bridge connecting
-<27>Omu's central area to Yrythelmyn.  The upper portion of Yythelmyn's gleaming,
-<33>majestic gates lie to the west, while the corresponding portions of Omu's crude
+<27>Omu's central area to Yrythelmyn.  The upper portion of Yrythelmyn's gleaming,
+<33>majestic gates lies to the west, while the corresponding portions of Omu's crude
 <39>hardwood gates can be seen in the distance to the east. To the north and south
 <45>you may venture into the deep canal system which separates Omu and Yrythelmyn
 from each other, you may travel downwards, towards the ocean floor, or you can swim
@@ -1041,7 +1041,7 @@ o--------------------------------------------------------------o
 {x
 ~
 n   28790
-w   28810
+w   28814
 wnm gates
 wlo 8
 wke -1
@@ -1058,10 +1058,10 @@ nm  Omu / Yrythelmyn Northern Bridge, Lower
 de
 <14>You stand at the eastern end of the northern bridge connecting Omu's sovereign
 <87>quarter to Yrythelmyn. Central Omu's crude hardwood gates lie just east, while
-<123>Yythelmyn's gleaming, majestic gates can be seen in the distance to the west.
+<123>Yrythelmyn's gleaming, majestic gates can be seen in the distance to the west.
 <159>To the north and south you can venture into the deep canal system which
 separates Omu and Yrythelmyn from each other, or you can head upwards, towards the
-huge, looming area of darkness in the water above.
+huge, looming area of darkness in the water above.<0>
 ~
 st  underwater_ground
 rf  none
@@ -1081,7 +1081,7 @@ nm  <252>Omu / Yrythelmyn Northern Bridge, Upper<0>
 de
 <21>You float about 4 metres above the eastern end of the northern bridge connecting
 <27>Omu's central area to Yrythelmyn.  The upper portion of Omu's crude, hardwood
-<33>gates lie to the east, while the corresponding portion of Yrythelmyn's gleaming,
+<33>gates lies to the east, while the corresponding portion of Yrythelmyn's gleaming,
 <39>majestic gates can be seen in the distance to the west. To the north and south
 <45>you may venture into the deep canal system which separates Omu and Yrythelmyn
 from each other, you may travel downwards, towards the ocean floor, or you can swim
@@ -1288,7 +1288,7 @@ de
 <250>Omu and the eastern fortifications of Yrythelmyn.  Omu's walls prevent travel
 <252>east, but you may travel south or west through the canal system, or upwards,
 <254>towards the huge, looming area of darkness in the water above.  To the immediate
-north a huge iron grate has been installed to block access to the open ocean.
+north a huge iron grate has been installed to block access to the open ocean.<0>
 ~
 st  underwater_ground
 rf  none
@@ -1302,7 +1302,7 @@ nm  <252>Omu / Yrythelmyn Canal, Upper<0>
 de
 <237>You float about 4 metres above the ocean floor, in a deep canal between central
 <238>Omu and the eastern fortifications of Yrythelmyn. The high canal walls prevent
-<241>access from here to either area, but you may travel south or east, further along
+<241>access from here to either area, but you may travel south or west, further along
 <244>the canal system, down to the ocean floor, or upwards, directly into the huge,
 <246>looming area of dark water above your head. To the immediate north a huge iron
 grate has been installed to block access to the open ocean.<0>
