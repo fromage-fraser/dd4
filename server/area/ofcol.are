@@ -15,56 +15,53 @@
 #ROOMS
 #5550
 Village street~
-   You stand at the small village street in Ofcol.
-From here you see small houses and only few people.
-North of here the village street continues up to the small
-square where some people are gathered as always.
+   Small houses line the village street.  Only a few people are about,
+but there's always a knot of villagers in the square to the north.
+To the south, the street widens into the road out of Ofcol.
 ~
 51 0 1
 D0
-You look up the village street noticing nothing special at all.
+The street leads north between the houses towards the square.
 ~
 ~
 0 -1 5551
 D2
-The wide road leads south here towards the T-crossing.
+The road leads south towards the T-junction.
 ~
 ~
 0 -1 314
 S
 #5551
 Village street~
-   You are standing on the village street of Ofcol.
-East from here is a small alley and north you enter the village
-square. Towards the south you can leave Ofcol.
+   The village street leads north to the square and south to the road
+out of Ofcol.  A narrow alley runs east between the houses.
 ~
 51 0 1
 D0
-The village square is as usual not overcrowded.
+A few villagers are chatting in the square.
 ~
 ~
 0 -1 5552
 D1
-The small alley looks relative peaceful.
+The small alley looks relatively peaceful.
 ~
 ~
 0 -1 5553
 D2
-You see the village street eventually becoming the wide road.
+The street widens into the road out of Ofcol.
 ~
 ~
 0 -1 5550
 S
 #5552
 Village square~
-   The village square is a place where inhabitants of Ofcol gather
-to talk, trade and sell items and just have a good time.
-You see a small shop to the west and the local inn to the north.
-If you leave south you go to village street.
+   The people of Ofcol gather here to trade, catch up on gossip and
+generally enjoy themselves.  Luxan's shop stands to the west and the
+Local Inn to the north.  The village street leads south.
 ~
 51 0 1
 D0
-You see a local inn called 'The Ofcol Local Inn'. Looks nice.
+A sign above the door reads "The Local Inn".
 ~
 ~
 0 -1 5556
@@ -74,19 +71,20 @@ You see the village street of Ofcol.
 ~
 0 -1 5551
 D3
-A small shop with the sign 'Luxan's Mixed goods' hanging in front of it.
+A sign outside the little shop reads "Luxan's Mixed Shop".
 ~
 ~
 0 -1 5555
 S
 #5553
 The small alley~
-   You are in a small, quiet alley.  From here you see the village street
-to the west and a small room lies to the south.
+   This quiet alley runs west to the village street.  A small room lies
+to the south.  To the east, the alley opens onto the busy junction of
+Raff Way and Impy Way in New Ofcol.
 ~
 51 0 1
 D1
-You see a big intersection.
+Raff Way meets Impy Way just across the boundary in New Ofcol.
 ~
 ~
 0 0 601
@@ -106,7 +104,7 @@ The future training room~
    This is the future site of a training room.  The only exit is north
 leading to the small alley.
 ~
-51 8 1
+51 8 0
 D0
 You are able to see the small alley, really not very interesting.
 ~
@@ -117,26 +115,24 @@ S
 Luxan's mixed shop~
    You are standing in a small shop, filled with all kinds of goods.
 Here you might be able to find just the thing you're looking for.
-The only exit is east to village square.
+The only exit leads east to the village square.
 ~
-51 8 1
+51 8 0
 D1
-The village square is as usual not overcrowded.
+A few villagers are chatting in the square.
 ~
 ~
 0 -1 5552
 S
 #5556
 The Local Inn~
-   You are in the local inn, where the peaceful citizens of Ofcol
-gather to have a drink or 5 if they have dry throats.
-You can't help thinking that Ofcol is a dry city, when you see the
-many people here.
-The only exit is south to the village square.
+   The peaceful citizens of Ofcol gather here for a drink, or five if
+their throats are dry.  Judging by the crowd at the bar, Ofcol must
+be a very dry place indeed.  The only exit leads south to the square.
 ~
-51 8 1
+51 8 0
 D2
-The village square is as usual not overcrowded.
+A few villagers are chatting in the square.
 ~
 ~
 0 -1 5552
