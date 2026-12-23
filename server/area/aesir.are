@@ -357,7 +357,7 @@ A small spotted mushroom grows here.~
 5 0 0
 E
 mushroom~
-On closer inspection the mushroom appears to be Amantia Muscaria,
+On closer inspection the mushroom appears to be Amanita muscaria,
 commonly known as Fly Agaric.  This mushroom supposedly induces
 a frenzied, bloodthirsty state if consumed in small quantities.
 ~
@@ -427,7 +427,7 @@ This round wooden shield has a reinforced rim and a sturdy handgrip.
 #960
 The yard.~
 You are standing in the yard outside a great wooden building whose entrance
-can be seen to the north. Looking to your right you see an old oak tree from
+can be seen to the north. Looking to your right, you see an old oak tree from
 which the bodies of men, women, children and an ox hang. High in the air
 above, you notice the dark shapes of ravens moving around in circles silently.
 ~
@@ -447,7 +447,7 @@ close eye on you.~
 E
 oak~
 You take a few steps closer to the oak and suddenly wish you had not. From its
-lower branches hangs the bodies of a man, woman and two children as well as an
+lower branches hang the bodies of a man, woman and two children as well as an
 ox. You guess they are a family of thralls that have been sacrificed to some
 bloodthirsty god.~
 E
@@ -456,14 +456,13 @@ The ox has had its throat cut and is bled totally dry.~
 S
 #962
 Inside the wooden hall.~
-You are standing in the southern end of a dark wooden hall lit up only by a
-fireplace in the middle and a few torches around the walls. Shadows dance
-across the floor and the three large oak tables and benches that occupy this
-large room, and by the walls you can see pelts from various animals lying on
-the floor that people seem to sleep on. At the far end you can see the shape
-of a large stone statue and to your left and right there are doors leading to
-what you think might be the stables and the kitchen. To the south the large
-wooden doors lead out into the yard.
+You stand at the southern end of a dark wooden hall. A fire in the middle of
+the hall and a few torches along the walls cast dancing shadows across three
+large oak tables and their benches. Pelts lie along the walls where people
+seem to sleep. A little farther north, doors on either side of the hall lead
+to what look like the stables and the kitchen. You can just make out a large
+stone statue at the far end. The great wooden doors to the south lead out
+into the yard.
 ~
 0 8|8192 0
 D0
@@ -477,12 +476,12 @@ door~
 S
 #963
 Inside the wooden hall.~
-You are standing in the middle of the dark wooden hall. You can feel the heat
-from the fireplace and the smell of sweat and men. The tables here are covered
-in the leftovers of roast boar and empty horns that once contained golden
-mead.
-You hear men talking close by and also what might be snoring coming from a dark
-shape lying close to the western wall.
+In the middle of the dark wooden hall you feel the heat of the fireplace and
+smell the sweat of the men gathered here. The tables are littered with the
+remains of roast boar and empty horns that once held golden mead. A door to
+the west leads to the stables and another to the east opens into the
+kitchen. You hear men talking nearby and what might be snoring from a dark
+shape lying against the western wall.
 ~
 0 8|8192 0
 D0
@@ -506,8 +505,7 @@ S
 Approaching the seat.~
 You are standing in the northern end of the hall. Looking south you realise
 this is the last table in line, and to your immediate north there is a large
-empty space before a platform where two thrones rest on each side of a giant
-statue of Odin.
+empty space before a platform where two thrones flank a giant statue of Odin.
 ~
 0 8|8192 0
 D0
@@ -525,7 +523,7 @@ You are standing before a large stone statue of Odin the Allfather. There is a
 large seat on each side of it, both covered in the hides of wolves and other
 wild animals.
 ~
-0 8192|4194304 0
+0 8|8192|4194304 0
 D1
 ~
 ~
@@ -541,15 +539,14 @@ D3
 S
 #966
 The stables and the Thralls quarters.~
-As you enter the stables you hear someone snoring nearby. Straw covers the
-floor here and the air smells of horses. At the far end of room, a ladder
-can be seen going up to the loft, some thralls are obviously sleeping up
-there, and by the giggles a pair or two are less disciplined. A great war
-horse and a mare are being saddled by a young stable boy, probably for a
-scouting mission. The only visible way out is the door to the east from
-which you came.
+As you enter the stables, you hear someone snoring nearby. Straw covers the
+floor and the air smells of horses. At the far end of the room, a ladder
+leads up to the loft. Some of the thralls are sleeping up there, though the
+giggles suggest a few are still awake. A young stable boy is saddling a
+great warhorse and a mare, probably for a scouting mission. The only visible
+way out is the door to the east through which you came.
 ~
-0 8 0
+0 8|8192 0
 D1
 ~
 ~
@@ -557,8 +554,8 @@ D1
 S
 #967
 By a great fireplace.~
-You are standing in room lit up by a gigantic fire bed. Above the hot fireplace
-is a roasted boar staked, being rolled slowly by magiks.
+A gigantic fire lights the room. Above the flames a boar roasts on a spit,
+turning slowly by magiks.
 ~
 0 8|8192 0
 D3
@@ -568,16 +565,14 @@ D3
 S
 #968
 A treasure chamber.~
-You start to wonder what sort of people these northern men are, as you look
-around you can see gilded equipment and weapons that must have been collected
-from a widely-travelled world, probably on some crusade. At the far end of the
-room a throne stands, decorated with emeralds and other jewellery and a sturdy
-thing by the look of it. Behind it you can see two crossed broadswords hanging
-on the wall, below the skull of some great beast. The room is so filled with
-both gold and weapons it is hard to judge if it is a treasure room or a weapon
-storage room.... though  by the look of it, these weapons and equipments seem
-to hum and emanate an eerie glow that should not be mistaken for mere peasant
-weapons.
+You start to wonder what sort of people these northern men are. Gilded
+equipment and weapons from all over the world surround you, perhaps
+collected on some crusade. At the far end of the room stands a sturdy throne
+set with emeralds and other jewels. Behind it, two crossed broadswords hang
+beneath the skull of some great beast. There is so much gold and weaponry
+here that you can hardly tell whether this is a treasury or an armoury. The
+weapons and equipment seem to hum and give off an eerie glow. You could
+never mistake them for ordinary peasant weapons.
 ~
 0 8|8192 0
 D1
@@ -587,10 +582,9 @@ D1
 S
 #969
 Shrine of the greater gods.~
-This room is lit up only by two torches and you can see several stone statues
-standing about the walls. There seems to be one statue representing each of
-the greater gods of the Aesir, there is even a statue of Hel, the goddess of
-death.
+Two torches light the stone statues lining the walls. There seems to be one
+for each of the greater gods of the Aesir. There is even a statue of Hel,
+the goddess of death.
 ~
 0 8|8192|4194304 0
 D3
@@ -599,71 +593,70 @@ D3
 1 -1 965
 E
 aegir~
-Aegir, the ruler of the oceans is one of the Vanir and of giant origin. His
-father is Mistarblindi and his brothers Logi and Kari. With his wife Ran he
-begat nine daughters who are the waves.~
+Aegir, ruler of the oceans, is one of the Vanir and of giant origin. His
+father is Mistarblindi and his brothers are Logi and Kari. With his wife Ran
+he begat nine daughters who are the waves.~
 E
 balder~
-Balder, the son of Odin and Frigg. A god of light and peace. Balder was
-believed to be immortal but Loki tricked Hod, one of Balder's brothers, into
-killing him with an arrow from a mistletoe. It is said that after Ragnarok,
-Balder will return from the dead.~
+Balder, son of Odin and Frigg, is a god of light and peace. He was believed
+to be immortal, but Loki tricked Hod, one of Balder's brothers, into killing
+him with an arrow made of mistletoe. It is said that after Ragnarok, Balder
+will return from the dead.~
 E
 bragi~
-Bragi was the son of Odin and the giantess Gunlod, he is married to Idun.
-He is the chief poet of Odin and is said to be very wise and to have runes
-cut on his tongue.~
-E
-frey~
-Frey, one of the Vanir, the god of weather and fertility and the ruler of
-Alfheim. He is the son of Njord and Njords sister Ingun, Freya is his sister.
-Frey is the owner of the dwarven built ship Skidbladnir.~
+Bragi is the son of Odin and the giantess Gunlod. He is married to Idun. He
+is Odin's chief poet and is said to be very wise and to have runes cut on
+his tongue.~
 E
 freya~
 Freya, one of the Vanir, is a goddess of sex, fertility, war and wealth. She
-is the daugther os Njord and Frey is her brother, her daughters, by Od are
-Hnoss and Gersemi. Her chariot is drawn by male cats, she owns the precious
-Brisings necklace and a feather coat that she uses to fly between the worlds.~
+is the daughter of Njord and the sister of Frey. Her daughters by Od are
+Hnoss and Gersemi. Male cats draw her chariot. She owns the precious
+Brisings necklace and a feather coat that she uses to fly between the
+worlds.~
+E
+frey~
+Frey, one of the Vanir, is the god of weather and fertility and the ruler of
+Alfheim. He is the son of Njord and Njord's sister Ingun. Freya is his
+sister. Frey owns the ship Skidbladnir, built by dwarves.~
 E
 frigg~
-Frigg, the goddess of marriage. She is married to Odin who always cheats on
-her.~
+Frigg is the goddess of marriage. She is married to Odin, who always cheats
+on her.~
 E
 heimdall~
-Heimdall, the watcher of Bifrost, the rainbow bridge that lead between the
+Heimdall watches over Bifrost, the rainbow bridge that leads between the
 nine worlds. At Ragnarok his horn Gjallar will sound and warn the Aesir of
-the frost giants. As Rig he begets Tral(Thrall), Karl(Carl) and Jarl(Earl),
-representing the three classes of man.~
+the frost giants. As Rig he begets Tral (Thrall), Karl (Carl) and Jarl
+(Earl), representing the three classes of man.~
 E
 hel~
-Hel, the goddess of the underworld. She is the daugther of Loki and the
-giant Angurboda and she is the sister of Fenrir and Jormungand. Her realm
-is Niflheim where she rules from her hall Elvidnir. Some say she is half
-white and half black.~
+Hel is the goddess of the underworld. She is the daughter of Loki and the
+giant Angurboda and the sister of Fenrir and Jormungand. Her realm is
+Niflheim, where she rules from her hall Elvidnir. Some say she is half white
+and half black.~
 E
 hermod~
-Hermod is the messenger of the gods. He rode to Niflheim to try and convince
-Hel of letting Balder come back from the dead after he was killed.~
+Hermod is the messenger of the gods. After Balder was killed, Hermod rode to
+Niflheim to try to persuade Hel to let him return from the dead.~
 E
 hod~
-Hod, the blind god of winter. He is one of Odin's many sons who Loki tricked
-nto killing Balder. Vali, another son of Odin avenged Balder's death by
-killing
-Hod.~
+Hod, the blind god of winter, is one of Odin's many sons. Loki tricked him
+into killing Balder. Vali, another son of Odin, avenged Balder's death by
+killing Hod.~
 E
 idun~
-Idun, the goddess of youth. She is married to Bragi and is the keeper of the
-apples which keep the gods eternally young.~
+Idun is the goddess of youth. She is married to Bragi and keeps the apples
+that give the gods eternal youth.~
 E
 kvasir~
-Kvasir is said to be the wisest being. He was created when the Aesir and Vanir
-mix their spit in a peace making ritual.~
+Kvasir is said to be the wisest being. He was created when the Aesir and
+Vanir mixed their spit in a peacemaking ritual.~
 E
 loki~
-Loki, the very cunning god of mischief. He is a giant who became a member of
-the Aesir when Odin made him his blood brother. After causing the death of
-Balder, he was bound by the gods until the Ragnarok, at which time, he will
-be freed.~
+Loki, the cunning god of mischief, is a giant who became a member of the
+Aesir when Odin made him his blood brother. After he caused Balder's death,
+the gods bound him. At Ragnarok he will be freed.~
 E
 mimir~
 Mimir is said to be a very wise being. He was sent as a hostage by the Aesir
@@ -671,40 +664,39 @@ to the Vanir. The Vanir became mad and cut his head off. Odin preserved his
 head so he could seek wisdom from it and placed it next to Mimir's well. ~
 E
 nanna~
-Nanna, the moon goddess. Wife of Balder and mother of Forseti. She dies of
-heartache after Balder's death and is burned with him on his funeral boat --
-along with his chopped up horse and an unfortunate dwarf who Thor kicked
-in at the last minute.~
+Nanna, the moon goddess, is the wife of Balder and mother of Forseti. She
+dies of heartache after Balder's death and is burned with him on his funeral
+boat, along with his chopped-up horse and an unfortunate dwarf whom Thor
+kicked in at the last minute.~
 E
 njord~
-Njord, the god of the wind and sea, father of Frey and Freya. He is a member
-of the Vanir and his home is Noatun. His wife was the giantess Skadi. ~
+Njord, the god of wind and sea, is the father of Frey and Freya. He is a
+member of the Vanir and his home is Noatun. His wife was the giantess Skadi.~
 E
 ran~
-Ran, the sea goddess of storms. She is the wife of Aegir and collects drowned
-people in her net.~
+Ran is the sea goddess of storms. She is the wife of Aegir and collects
+drowned people in her net.~
 E
 sif~
-Sif, the goddess of crops and fertility. She is married to Thor. At one point,
-Loki stole her hair and had to replace it. He went to the dwarves and had them
-make her a new set of hair out of gold.~
+Sif is the goddess of crops and fertility. She is married to Thor. At one
+point Loki stole her hair and had to replace it. He went to the dwarves and
+had them make her a new set of hair out of gold.~
 E
 thor~
-Thor, the god of thunder. He is the son of Odin and a member of the Aesir. His
-main enemy are the giants and he use to smash their heads in with his mighty
-hammer Mjollnir. To wield this awesome weapon he needs iron gloves and a belt
-of strength. He is foremost of the gods to the common man, who will call on
-him
-to ensure fertility, and is widely worshipped. ~
+Thor, the god of thunder, is the son of Odin and a member of the Aesir. His
+chief enemies are the giants, whose heads he smashes with his mighty hammer
+Mjollnir. To wield it he needs iron gloves and a belt of strength. He is
+widely worshipped, foremost among the gods to the common folk who call on
+him to ensure fertility.~
 E
 tyr~
-Tyr, the god of war. He was the only god brave enough to put his hand in the
-Fenrir wolf's mouth so the gods could bind it. The wolf bit off his right
+Tyr is the god of war. He alone was brave enough to put his hand in the wolf
+Fenrir's mouth so that the gods could bind it. The wolf bit off his right
 hand.~
 E
 ull~
-Ull, the god of archery and the hunt. He is called upon for help in duels and
-it is believed that at one time he was one of the highest gods. ~
+Ull is the god of archery and the hunt. He is called upon for help in duels
+and is believed to have once been one of the highest gods.~
 S
 #0
 
