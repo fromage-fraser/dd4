@@ -73,6 +73,28 @@ static void preview(CHAR_DATA *ch, bool staff)
     assert(exploration_linked(ch,room(3054),DIR_SOUTH));
 }
 
+/* Make the shuffled way out point south, directly opposite Filleg's lock. */
+static void shuffled_door(CHAR_DATA *ch)
+{
+    ROOM_INDEX_DATA *maze = room(361);
+    EXIT_DATA *front = room(360)->exit[DIR_NORTH];
+    int back = 0;
+    while (back < 4 && maze->exit[back]->to_room != room(360))
+        back++;
+    assert(back < 4 && maze->shuffle[DIR_SOUTH]);
+    EXIT_DATA *way_out = maze->exit[back];
+    maze->exit[back] = maze->exit[DIR_SOUTH];
+    maze->exit[DIR_SOUTH] = way_out;
+
+    char_from_room(ch);
+    char_to_room(ch, maze);
+    assert(IS_SET(way_out->exit_info, EX_CLOSED));
+    do_open(ch, "south");
+    assert(!IS_SET(way_out->exit_info, EX_CLOSED));
+    assert(IS_SET(front->exit_info, EX_LOCKED));
+    assert(IS_SET(front->exit_info, EX_CLOSED));
+}
+
 int main(int argc, char **argv)
 {
     setbuf(stdout,NULL);
@@ -184,6 +206,7 @@ int main(int argc, char **argv)
         assert(!exploration_known(ch,room(3700)));
         assert(exploration_revision(ch)==revision);
     }
+    shuffled_door(ch);
     printf("PASS %s %s mode=player regular round trips, 7 south, 7 north, directed confirmations%s\n",argv[1],argv[2],staff?", MAPTEST on/off, admin jump excluded":"");
     return 0;
 }

@@ -1349,8 +1349,13 @@ void do_open(CHAR_DATA *ch, char *argument)
                 act("$n opens the $d.", ch, NULL, pexit->keyword, TO_ROOM);
                 send_to_char("Ok.\n\r", ch);
 
-                /* open the other side */
-                if ((to_room = pexit->to_room) && (pexit_rev = to_room->exit[directions[door].reverse]) && pexit_rev->to_room == ch->in_room)
+                /* A shuffled exit can line up with a separately locked door. */
+                int reverse = directions[door].reverse;
+                if ((to_room = pexit->to_room)
+                    && (pexit_rev = to_room->exit[reverse])
+                    && pexit_rev->to_room == ch->in_room
+                    && !(IS_SET(pexit_rev->exit_info, EX_LOCKED)
+                         && (ch->in_room->shuffle[door] || to_room->shuffle[reverse])))
                 {
                         CHAR_DATA *rch;
 
