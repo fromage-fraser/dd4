@@ -886,14 +886,53 @@ void do_goto(CHAR_DATA *ch, char *argument)
         return;
 }
 
+/* Show the live exit bits. Opening a door can change them between calls. */
+static void rstat_exit_flags(char *text, size_t size, unsigned int flags)
+{
+        static const struct
+        {
+                unsigned int bit;
+                const char *name;
+        } names[] = {
+                { EX_ISDOOR,    "door"      },
+                { EX_CLOSED,    "closed"    },
+                { EX_LOCKED,    "locked"    },
+                { EX_BASHED,    "bashed"    },
+                { EX_BASHPROOF, "bashproof" },
+                { EX_PICKPROOF, "pickproof" },
+                { EX_PASSPROOF, "passproof" },
+                { EX_WALL,      "wall"      },
+                { EX_SECRET,    "secret"    }
+        };
+        size_t used = 0;
+
+        for (size_t i = 0; i < sizeof(names) / sizeof(names[0]); ++i)
+        {
+                if (!IS_SET(flags, names[i].bit))
+                        continue;
+
+                int n = snprintf(text + used, size - used, "%s%s",
+                                 used ? " " : "", names[i].name);
+                if (n < 0 || (size_t)n >= size - used)
+                        return;
+                used += n;
+                flags &= ~names[i].bit;
+        }
+
+        if (flags)
+                snprintf(text + used, size - used, "%sunknown(0x%x)", used ? " " : "", flags);
+        else if (!used)
+                snprintf(text, size, "none");
+}
+
 void do_rstat(CHAR_DATA *ch, char *argument)
 {
         OBJ_DATA *obj;
         CHAR_DATA *rch;
         ROOM_INDEX_DATA *location;
         char buf[MAX_STRING_LENGTH];
-        char buf1[MAX_STRING_LENGTH];
-        /*char                    buf2 [ MAX_STRING_LENGTH ];*/
+        char exit_flags[128];
+        char buf1[MAX_STRING_LENGTH + 6 * sizeof(exit_flags)];
         char arg[MAX_INPUT_LENGTH];
         int door;
         unsigned long int next;
@@ -1397,7 +1436,8 @@ void do_rstat(CHAR_DATA *ch, char *argument)
                 }
         }
 
-        buf1[strlen(buf1) - 1] = 0; /* Deletes last char of buffer (a comma)... remember this one. */
+        if (location->people)
+                buf1[strlen(buf1) - 1] = '\0';
         strcat(buf1, "{x\n\r");
 
         if ((obj = location->contents))
@@ -1424,10 +1464,9 @@ void do_rstat(CHAR_DATA *ch, char *argument)
                         break;
                 }
         }
-        buf1[strlen(buf1) - 1] = 0;
-
-        if ((obj = location->contents))
+        if (location->contents)
         {
+                buf1[strlen(buf1) - 1] = '\0';
                 strcat(buf1, "\n\r");
         }
 
@@ -1438,14 +1477,15 @@ void do_rstat(CHAR_DATA *ch, char *argument)
                 if (pexit == NULL)
                         continue;
 
-                /* Basic exit info */
-                sprintf(buf,
-                        "Door: {W%d{x [{G%-5s{x] To: {R%-5d{x Key: {Y%-5d{x Exit flags: {W%d{x\n\r",
-                        door,
-                        directions[door].name,
-                        pexit->to_room ? pexit->to_room->vnum : 0,
-                        pexit->key,
-                        pexit->exit_info);
+                rstat_exit_flags(exit_flags, sizeof(exit_flags), pexit->exit_info);
+                /* Keep longer flag lists together on an 80-column display. */
+                snprintf(buf, sizeof(buf),
+                         "Door: {W%d{x [{G%-5s{x] To: {R%-5d{x Key: {Y%-5d{x%s"
+                         "Exit flags: {W%d{x ({R%s{x)\n\r",
+                         door, directions[door].name,
+                         pexit->to_room ? pexit->to_room->vnum : 0,
+                         pexit->key, strlen(exit_flags) > 24 ? "\n\r  " : " ",
+                         pexit->exit_info, exit_flags);
                 strcat(buf1, buf);
 
                 if (pexit->keyword[0] != '\0' && pexit->description[0] != '\0')
@@ -1482,7 +1522,7 @@ void do_rstat(CHAR_DATA *ch, char *argument)
                         else
                         {
                                 sprintf(buf,
-                                        "Door SFX: {Rnone{x → effective open={W%s{x @ {W%d{x, close={W%s{x @ {W%d{x}\n\r",
+                                        "Door SFX: {Rnone{x → effective open={W%s{x @ {W%d{x, close={W%s{x @ {W%d{x\n\r",
                                         "sfx.door.open.generic", 60,
                                         "sfx.door.close.generic", 55);
                                 strcat(buf1, buf);
@@ -1507,13 +1547,13 @@ void do_rstat(CHAR_DATA *ch, char *argument)
                                                 int eff_mclose_vol = (prev->sfx_close_vol > 0) ? prev->sfx_close_vol : 55;
 
                                                 sprintf(buf,
-                                                        "\n\rMirror SFX (open):  {G%s{x  vol: {W%d{x\n\r",
+                                                        "Mirror SFX (open):  {G%s{x  vol: {W%d{x\n\r",
                                                         m_open ? m_open : "none",
                                                         eff_mopen_vol);
                                                 strcat(buf1, buf);
 
                                                 sprintf(buf,
-                                                        "\n\rMirror SFX (close): {G%s{x  vol: {W%d{x\n\r",
+                                                        "Mirror SFX (close): {G%s{x  vol: {W%d{x\n\r",
                                                         m_close ? m_close : "none",
                                                         eff_mclose_vol);
                                                 strcat(buf1, buf);
@@ -1521,7 +1561,7 @@ void do_rstat(CHAR_DATA *ch, char *argument)
                                         else
                                         {
                                                 sprintf(buf,
-                                                        "\n\rMirror SFX: {Rnone{x → effective open={W%s{x @ {W%d{x, close={W%s{x @ {W%d{x}\n\r",
+                                                        "Mirror SFX: {Rnone{x → effective open={W%s{x @ {W%d{x, close={W%s{x @ {W%d{x\n\r",
                                                         "sfx.door.open.generic", 60,
                                                         "sfx.door.close.generic", 55);
                                                 strcat(buf1, buf);
