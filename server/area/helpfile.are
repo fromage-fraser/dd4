@@ -1721,6 +1721,8 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed inspection images for details with identical descriptions.
+- Fixed Eerie Woods directions and the garden gate. The bard holds his lute.
 - Fixed a one-sided courtyard door and directions in the Keep of the Warlock.
 - Fixed the stone urchin ambushes and directions in the Eakos Canals.
 - Fixed a recall escape, a missing swim up and directions in Ota'ar Dar Arena.

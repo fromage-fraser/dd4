@@ -379,7 +379,7 @@ lute~
 a lute~
 A well crafted lute has been left here.~
 ~
-36 64 1|16384
+36 64|137438953472 1|16384
 0~ 0~ 0~ 0~
 3 0 0
 A
@@ -506,9 +506,9 @@ M 1
 #ROOMS
 #29000
 Entering the Eerie Woods~
-You are at the beginning of a small trail leading into the woods, it is very dark
+You are at the beginning of a small trail leading into the woods. It is very dark
 under the canopy and you can't make anything out as you peer down the trail. A
-fell silence lies over the woods, it seems a place that the gods themselves would
+fell silence lies over the woods. It seems a place that the gods themselves would
 shun.
 
 To the north the bustle and noise of Draagdim can still be heard, while to the
@@ -528,13 +528,13 @@ south~
 Nothing but darkness.~
 E
 north~
-The south gate of dragdim.~
+The south gate of Draagdim.~
 S
 #29001
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west and east the undergrowth is too dense to breach, while to the north
@@ -551,7 +551,7 @@ D2
 0 -1 29002
 E
 north~
-A small patch of light maybe it's a way out.~
+A small patch of light. Maybe it's a way out.~
 E
 south~
 Nothing but darkness.~
@@ -564,9 +564,9 @@ Brambles and dense undergrowth.~
 S
 #29002
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the east you hear a loud buzzing. To the west the undergrowth is too dense to
@@ -626,9 +626,9 @@ Nothing but darkness.~
 S
 #29004
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west and east the undergrowth is too dense to breach, while to the north
@@ -658,9 +658,9 @@ Nothing but darkness.~
 S
 #29005
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the south the undergrowth is too dense to breach, while to the north, west and
@@ -694,9 +694,9 @@ Nothing but darkness.~
 S
 #29006
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the north and south the undergrowth is too dense to breach, while to the west
@@ -726,9 +726,9 @@ Brambles and dense undergrowth.~
 S
 #29007
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west the undergrowth is too dense to breach, while to the north, east and
@@ -762,9 +762,9 @@ Nothing but darkness.~
 S
 #29008
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the north and east the undergrowth is too dense to breach, while to the west
@@ -794,9 +794,9 @@ Brambles and dense undergrowth.~
 S
 #29009
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the north, west and south the undergrowth is too dense to breach, while to
@@ -826,9 +826,9 @@ Brambles and dense undergrowth.~
 S
 #29010
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the north and south the undergrowth is too dense to breach, while to the west
@@ -858,9 +858,9 @@ Nothing but darkness.~
 S
 #29011
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the north and south the undergrowth is too dense to breach, while to the west
@@ -890,9 +890,9 @@ Nothing but darkness.~
 S
 #29012
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 The trail disappears into darkness in all directions.
@@ -929,9 +929,9 @@ Nothing but darkness.~
 S
 #29013
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west and east the undergrowth is too dense to breach, while to the north
@@ -961,9 +961,9 @@ Nothing but darkness.~
 S
 #29014
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the north, west and east the undergrowth is too dense to breach, while to the
@@ -996,9 +996,9 @@ Brambles and dense undergrowth.~
 S
 #29015
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the north and south the undergrowth is too dense to breach, while to the west
@@ -1028,9 +1028,9 @@ Nothing but darkness.~
 S
 #29016
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the north and east the undergrowth is too dense to breach, while to the west
@@ -1060,9 +1060,9 @@ Nothing but darkness.~
 S
 #29017
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west and east the undergrowth is too dense to breach, while to the north
@@ -1092,9 +1092,9 @@ Nothing but darkness.~
 S
 #29018
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west, east and south the undergrowth is too dense to breach, while to the
@@ -1127,9 +1127,9 @@ A small hut nestled in the tree top.~
 S
 #29019
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west and east the undergrowth is too dense to breach, while to the north
@@ -1159,9 +1159,9 @@ Nothing but darkness.~
 S
 #29020
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the east and south the undergrowth is too dense to breach, while to the north
@@ -1191,12 +1191,12 @@ Nothing but darkness.~
 S
 #29021
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
-To the north the undergrowth is too dense to breach, while to the west east and
+To the north the undergrowth is too dense to breach, while to the west, east and
 south the trail disappears into darkness.
 ~
 0 1|8|8192 3
@@ -1227,9 +1227,9 @@ Nothing but darkness.~
 S
 #29022
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the north and south the undergrowth is too dense to breach, while to the west
@@ -1259,9 +1259,9 @@ Nothing but darkness.~
 S
 #29023
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the north the undergrowth is too dense to breach, while to the west, east and
@@ -1295,9 +1295,9 @@ Nothing but darkness.~
 S
 #29024
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the north and south the undergrowth is too dense to breach, while to the west
@@ -1327,12 +1327,12 @@ Brambles and dense undergrowth.~
 S
 #29025
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
-To the south the undergrowth is too dense to breach, while to north, west and
+To the south the undergrowth is too dense to breach, while to the north, west and
 east the trail disappears into darkness.
 ~
 0 1|8|8192 3
@@ -1363,10 +1363,10 @@ Nothing but darkness.~
 S
 #29026
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are suddenly very cold,
-glancing above you the reason becomes apparent the canopy is shutting out any
-light from the sun making it impossible to tell if it is day or night.
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are suddenly very cold.
+Glancing up, you see why. The canopy blocks out the sun, making it impossible
+to tell if it is day or night.
 
 To the west and east the undergrowth is too dense to breach, while to the north
 and south the trail disappears into darkness.
@@ -1395,10 +1395,10 @@ Nothing but darkness.~
 S
 #29027
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are suddenly very cold,
-glancing above you the reason becomes apparent the canopy is shutting out any
-light from the sun making it impossible to tell if it is day or night.
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are suddenly very cold.
+Glancing up, you see why. The canopy blocks out the sun, making it impossible
+to tell if it is day or night.
 
 To the north and south the undergrowth is too dense to breach, while to the west
 and east the trail disappears into darkness.
@@ -1427,10 +1427,10 @@ Brambles and dense undergrowth.~
 S
 #29028
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are suddenly very cold,
-glancing above you the reason becomes apparent the canopy is shutting out any
-light from the sun making it impossible to tell if it is day or night.
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are suddenly very cold.
+Glancing up, you see why. The canopy blocks out the sun, making it impossible
+to tell if it is day or night.
 
 To the north and west the undergrowth is too dense to breach, while to the east
 and south the trail disappears into darkness.
@@ -1459,10 +1459,10 @@ Brambles and dense undergrowth.~
 S
 #29029
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are suddenly very cold,
-glancing above you the reason becomes apparent the canopy is shutting out any
-light from the sun making it impossible to tell if it is day or night.
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are suddenly very cold.
+Glancing up, you see why. The canopy blocks out the sun, making it impossible
+to tell if it is day or night.
 
 To the west and east the undergrowth is too dense to breach, while to the north
 and south the trail disappears into darkness.
@@ -1491,9 +1491,9 @@ Brambles and dense undergrowth.~
 S
 #29030
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the east the undergrowth is too dense to breach, while to the north and south
@@ -1520,16 +1520,16 @@ south~
 Nothing but darkness.~
 E
 west~
-Brambles and dense undergrowth.~
+A narrow path winds west through the brambles.~
 E
 east~
 Brambles and dense undergrowth.~
 S
 #29031
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west and south the undergrowth is too dense to breach, while to the north
@@ -1559,9 +1559,9 @@ Brambles and dense undergrowth.~
 S
 #29032
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the north, east and south the undergrowth is too dense to breach, while to
@@ -1594,9 +1594,9 @@ Nothing but darkness.~
 S
 #29033
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west and east the undergrowth is too dense to breach, while to the north
@@ -1620,12 +1620,12 @@ Brambles and dense undergrowth.~
 S
 #29034
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are suddenly very cold,
-glancing above you the reason becomes apparent the canopy is shutting out any
-light from the sun making it impossible to tell if it is day or night.
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are suddenly very cold.
+Glancing up, you see why. The canopy blocks out the sun, making it impossible
+to tell if it is day or night.
 
-To the south the undergrowth is too dense to breach, while to the north west and
+To the south the undergrowth is too dense to breach, while to the north, west and
 east the trail disappears into darkness.
 ~
 0 1|8|8192 3
@@ -1647,12 +1647,12 @@ Brambles and dense undergrowth.~
 S
 #29035
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are suddenly very cold,
-glancing above you the reason becomes apparent the canopy is shutting out any
-light from the sun making it impossible to tell if it is day or night.
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are suddenly very cold.
+Glancing up, you see why. The canopy blocks out the sun, making it impossible
+to tell if it is day or night.
 
-To the north the undergrowth is too dense to breach, while to the west east and
+To the north the undergrowth is too dense to breach, while to the west, east and
 south the trail disappears into darkness.
 ~
 0 1|8|8192 3
@@ -1683,12 +1683,12 @@ Nothing but darkness.~
 S
 #29036
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are suddenly very cold,
-glancing above you the reason becomes apparent the canopy is shutting out any
-light from the sun making it impossible to tell if it is day or night.
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are suddenly very cold.
+Glancing up, you see why. The canopy blocks out the sun, making it impossible
+to tell if it is day or night.
 
-To the south the undergrowth is too dense to breach, while to the north west and
+To the south the undergrowth is too dense to breach, while to the north, west and
 east the trail disappears into darkness.
 ~
 0 1|8|8192 3
@@ -1719,10 +1719,10 @@ Nothing but darkness.~
 S
 #29037
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are suddenly very cold,
-glancing above you the reason becomes apparent the canopy is shutting out any
-light from the sun making it impossible to tell if it is day or night.
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are suddenly very cold.
+Glancing up, you see why. The canopy blocks out the sun, making it impossible
+to tell if it is day or night.
 
 To the west and east the undergrowth is too dense to breach, while to the north
 and south the trail disappears into darkness.
@@ -1751,9 +1751,9 @@ Nothing but darkness.~
 S
 #29038
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night. High above you can
 be seen a small hut nestled in the tree top.
 
@@ -1787,9 +1787,9 @@ Nothing but darkness.~
 S
 #29039
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night. You can see a small
 opening in the side of a large tree to your immediate west and soft scuffling
 noises issue from it.
@@ -1821,9 +1821,9 @@ south~
 Nothing but darkness.~
 S
 #29040
-A wolves den~
+A wolf's den~
 You are crouched inside the cramped interior of the tree and from what you can
-see in the darkness, it appears to be have been recently inhabited by wild
+see in the darkness, it appears to have been recently inhabited by wild
 animals. An earthen burrow has been dug down into the ground at your feet and
 the scuffling noises have grown louder.
 ~
@@ -1839,9 +1839,9 @@ D5
 S
 #29041
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west and east the undergrowth is too dense to breach, while to the north
@@ -1871,9 +1871,9 @@ Nothing but darkness.~
 S
 #29042
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west and south the undergrowth is too dense to breach, while to the north
@@ -1903,13 +1903,13 @@ Nothing but darkness.~
 S
 #29043
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
-To the north and south the undergrowth is too dense to breach, while to the west
-and east the trail disappears into darkness.
+Dense undergrowth blocks the way north. The trail disappears into darkness to
+the west, east and south.
 ~
 0 1|8|8192 3
 D1
@@ -1939,9 +1939,9 @@ Nothing but darkness.~
 S
 #29044
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the east and south the undergrowth is too dense to breach, while to
@@ -1971,9 +1971,9 @@ Nothing but darkness.~
 S
 #29045
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west and east the undergrowth is too dense to breach, while to the north
@@ -2003,9 +2003,9 @@ Nothing but darkness.~
 S
 #29046
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west and east the undergrowth is too dense to breach, while to the north
@@ -2035,9 +2035,9 @@ Nothing but darkness.~
 S
 #29047
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west and south the undergrowth is too dense to breach, while to the north
@@ -2067,9 +2067,9 @@ Nothing but darkness.~
 S
 #29048
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the north and east the undergrowth is too dense to breach, while to
@@ -2099,14 +2099,14 @@ Nothing but darkness.~
 S
 #29049
 Wandering in the woods~
-It's unnaturally quiet in these woods, you listen intently but can't even hear
-the sound of a cricket. You also become aware that you are very cold - glancing
-above you the reason becomes apparent. The canopy is shutting out any light from
+It's unnaturally quiet in these woods. You listen intently but can't even hear
+the sound of a cricket. You also become aware that you are very cold. Glancing
+up, you see why. The canopy is shutting out any light from
 the sun, making it impossible to tell if it is day or night.
 
 To the west and east the undergrowth is too dense to breach, while to the north
 the trail disappears into darkness. To the south you can see a small patch of
-light, maybe it's a way out...
+light. Maybe it's a way out...
 ~
 0 1|8|8192 3
 D0
@@ -2125,7 +2125,7 @@ east~
 Brambles and dense undergrowth.~
 E
 south~
-A small patch of light maybe it's a way out.~
+A small patch of light. Maybe it's a way out.~
 E
 north~
 Nothing but darkness.~
@@ -2133,7 +2133,7 @@ S
 #29050
 Before a wrought-iron gate~
 You stand in a light clearing in the forest directly before a pair of tall iron
-gates to the south. Daylight and warmth streams into the area from above, in
+gates to the south. Daylight and warmth stream into the area from above, in
 stark contrast to the cold and forbidding forest to the north.
 
 To the west tall cliffs loom, while to the east the undergrowth is too dense to
@@ -2153,7 +2153,7 @@ east~
 Brambles and dense undergrowth.~
 D2
 gate~
-~
+gate iron~
 1 -1 11348
 E
 south iron gate~
@@ -2161,8 +2161,8 @@ The tall gate swings easily on its hinges.~
 S
 #29051
 In a hut~
-You are inside a neatly kept hut that is perched in the top of a tree. There is
-a wooden table and chairs and a neatly arranged book case.
+You are inside a neatly kept hut that is perched in the top of a tree. A
+wooden table and chairs stand beside a neatly arranged bookcase.
 ~
 0 1|4|8 0
 D5
@@ -2175,9 +2175,9 @@ Nothing but darkness.~
 S
 #29052
 In a hut~
-You are inside a neatly kept hut that is perched in the top of a tree. There is
-a wooden table and chairs and hanging in the corner of the room is a comfortable
-looking hammock, perhaps this would be a good place to take a nap.
+You are inside a neatly kept hut that is perched in the top of a tree. A
+wooden table and chairs stand beside a comfortable-looking hammock in the
+corner. Perhaps this would be a good place to take a nap.
 ~
 0 1|8|1024|8192|65536 0
 D5
@@ -2202,8 +2202,8 @@ D4
 S
 #29054
 In a hut~
-You are inside a neatly kept hut that is perched in the top of a tree. There is
-a wooden table and chairs and a small chest is in the corner of the room.~
+You are inside a neatly kept hut that is perched in the top of a tree. A
+small chest sits in the corner beside a wooden table and chairs.~
 0 1|4|8 0
 D5
 ~
@@ -2215,8 +2215,8 @@ Nothing but darkness.~
 S
 #29055
 In a hut~
-You are inside a neatly kept hut that is perched in the top of a tree. There is
-a wooden table and chairs and a neatly arranged book case.
+You are inside a neatly kept hut that is perched in the top of a tree. A
+wooden table and chairs stand beside a neatly arranged bookcase.
 ~
 0 1|8 0
 D5
@@ -2229,9 +2229,9 @@ Nothing but darkness.~
 S
 #29056
 In a hut~
-You are inside a neatly kept hut that is perched in the top of a tree. There is
-a wooden table and chairs and a comfortable looking hammock is hanging in the
-corner of the room.
+You are inside a neatly kept hut that is perched in the top of a tree. A
+comfortable-looking hammock hangs in the corner beside a wooden table and
+chairs.
 ~
 0 1|4|8|512 0
 D5
@@ -2289,6 +2289,7 @@ E 1 29007 100 6
 *
 M 1 29011 1 29001           the elven bard to Wandering in the woods
 E 1 29014 100 12
+E 1 29010 100 17
 G 1 29018 100
 *
 M 1 29012 1 29051           the female elf to In a hut

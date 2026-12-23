@@ -613,6 +613,56 @@ static void movement_causes(void)
         puts("PASS six directional causes, coalesced transfer, hidden movement and wake");
 }
 
+static void check_detail(CHAR_DATA *ch, DO_FUN *command, char *arg, const char *detail)
+{
+        char expected[128];
+        DESCRIPTOR_DATA *d = ch->desc;
+        d->outtop = 0;
+        command(ch, arg);
+        d->outbuf[d->outtop] = '\0';
+        snprintf(expected, sizeof expected, "\"detail\":\"%s\"", detail);
+        assert(strstr(d->outbuf, "Char.Inspection") && strstr(d->outbuf, expected));
+        if (*detail)
+                assert(strstr(d->outbuf, "Shared text."));
+}
+
+static void inspection_details(void)
+{
+        CHAR_DATA *ch = player("Senna", 50, 3007);
+        OBJ_DATA *obj = create_object(get_obj_index(29010), 50, "common", CREATED_NO_RANDOMISER);
+        char text[] = "Shared text.";
+        EXTRA_DESCR_DATA b = {.keyword = "buckle clasp", .description = text};
+        EXTRA_DESCR_DATA a = {.next = &b, .keyword = "strap", .description = text};
+        EXTRA_DESCR_DATA c = {.keyword = "strings wires", .description = text};
+        EXTRA_DESCR_DATA *old_room = ch->in_room->extra_descr;
+        EXTRA_DESCR_DATA *old_index = obj->pIndexData->extra_descr;
+
+        ch->desc->pProtocol->bGMCP = TRUE;
+        ch->in_room->extra_descr = &a;
+        check_detail(ch, do_look, "clasp", "buckle");
+        ch->in_room->extra_descr = old_room;
+
+        /* An instance and its prototype can share text too. */
+        obj->extra_descr = &a;
+        obj->pIndexData->extra_descr = &c;
+        obj_to_char(obj, ch);
+        check_detail(ch, do_look, "clasp", "buckle");
+        check_detail(ch, do_examine, "wires", "strings");
+        check_detail(ch, do_examine, "lute", "");
+        obj_from_char(obj);
+        obj_to_room(obj, ch->in_room);
+        check_detail(ch, do_look, "wires", "strings");
+        check_detail(ch, do_examine, "clasp", "buckle");
+        obj_from_room(obj);
+        obj_to_charvault(obj, ch);
+        check_detail(ch, do_inspect, "clasp", "buckle");
+        check_detail(ch, do_inspect, "wires", "strings");
+        check_detail(ch, do_inspect, "lute", "");
+        obj->extra_descr = NULL;
+        obj->pIndexData->extra_descr = old_index;
+        puts("PASS shared room and item text, aliases, inventory, floor and vault inspection");
+}
+
 int main(int argc, char **argv)
 {
         assert(argc == 2);
@@ -648,6 +698,7 @@ int main(int argc, char **argv)
                 tower_greeting();
                 stone_urchins();
                 deaths();
+                inspection_details();
         }
         return 0;
 }
