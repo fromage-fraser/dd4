@@ -293,6 +293,36 @@ static void deaths(void)
         puts("PASS arena assassination reaches graveyard only");
 }
 
+/* The guard can die or leave while the Fleshmonger is still here. */
+static void tower_greeting(void)
+{
+        CHAR_DATA *ch = player("Nessa", 14, 9418);
+        ch->hit = ch->max_hit = 5000;
+        do_open(ch, "trapdoor");
+        move_char(ch, DIR_UP);
+        assert(ch->in_room == room(9419));
+        CHAR_DATA *guard = get_char_room(ch, "senior");
+        CHAR_DATA *mage = get_char_room(ch, "fleshmonger");
+        assert(mage && guard && guard->fighting == ch);
+        stop_fighting(ch, TRUE);
+
+        /* A player with the same keyword must never get the orders. */
+        CHAR_DATA *other = player("Senior", 14, 9419);
+        assert(get_char_room(mage, "senior") == other);
+        ch->desc->outtop = 0;
+        mprog_greet_trigger(ch);
+        assert(!ch->fighting && !other->fighting && !ch->desc->outtop);
+        char_from_room(other);
+        char_to_room(other, room(9418));
+
+        char_from_room(guard);
+        char_to_room(guard, room(9418));
+        ch->desc->outtop = 0;
+        mprog_greet_trigger(ch);
+        assert(!ch->fighting && !ch->desc->outtop);
+        puts("PASS tower orders require the visible senior guard");
+}
+
 static void full_world(void)
 {
         CHAR_DATA *ch = player("Ivan", 20, 28346);
@@ -564,6 +594,7 @@ int main(int argc, char **argv)
         if (!strcmp(argv[1], "full"))
         {
                 full_world();
+                tower_greeting();
                 deaths();
         }
         return 0;

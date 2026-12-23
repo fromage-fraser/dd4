@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Mapped Fleshmonger's Tower. Fixed two doors and the guard orders.
 - Mapped the Gypsy Camp. Tent routes remember the way back to the fire.
 - Mapped the Wastelands. Fixed directions at the edge of the desert.
 - Mapped COB HQ. Open gates now show as open. Fixed shopkeeper pronouns.

@@ -30,6 +30,8 @@
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>
+#include <limits.h>
+#include <errno.h>
 #include <ctype.h>
 #include "merc.h"
 
@@ -269,6 +271,25 @@ bool mprog_do_ifchck( char *ifchck, CHAR_DATA *mob, CHAR_DATA *actor,
   if ( !str_cmp( buf, "rand" ) )
     {
       return ( number_percent() <= atoi(arg) );
+    }
+
+  /* Check the same target that MPFORCE would pick, including visibility. */
+  if (!str_cmp(buf, "mobhere"))
+    {
+      if (!mob->in_room || !*arg || str_cmp(opr, "==") || !isdigit((unsigned char)*val))
+        return FALSE;
+
+      char *end;
+      errno = 0;
+      long vnum = strtol(val, &end, 10);
+      while (isspace((unsigned char)*end))
+        end++;
+      if (errno == ERANGE || *end || vnum <= 0 || vnum > INT_MAX)
+        return FALSE;
+
+      CHAR_DATA *target = get_char_room(mob, arg);
+      return target && !target->deleted && IS_NPC(target)
+          && target->pIndexData && target->pIndexData->vnum == vnum;
     }
 
   /* Read-only: can this character ride the named mount here right now? */

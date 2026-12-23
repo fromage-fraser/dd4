@@ -521,6 +521,7 @@ affspell  ($*)  == integer  Is $* affected by spell <integer> (sn value)
 hitprcnt  ($*)  == percent  Is the hit/max_hit of $* equal to percent
 inroom	  ($*)  == integer  Is the room of $* equal to integer
                             (person only)
+mobhere   (name) == vnum    Does this name pick a visible NPC of this vnum here?
 insect    ($*)  == integer  Is $*->in_room->sector_type equal to integer
 inrflag   ($*)  == integer  Is it true that $*->in_room->room_flags contains
                             integer (a bit_value)
@@ -811,7 +812,23 @@ goldamt($*)   == integer    Does $* have a gold total equal to integer
 objtype($*)   == integer    Is the type of $* equal to integer (armor,boat,etc)
 objval#($*)   == integer    Is $*->value[#] equal to integer (# from 0-3)
 number($*)    == integer    Is the vnum of $* equal to integer
+mobhere(name) == vnum       Does this name pick a visible NPC of this vnum here?
 name($*)      == string     Is the name of $* equal to string
+
+    Use mobhere before giving an order to a named helper. For example,
+    the Fleshmonger only calls for the senior guard while he can see him.
+
+        if mobhere(senior) == 9412
+            say Guard! Seize the intruder!
+            mpforce senior scowl $n
+            mpforce senior mpkill $n
+        endif
+
+    Use the same single keyword or numbered name as the command, such
+    as senior or 2.guard. Give the mobile vnum after ==. This is the
+    only comparison mobhere accepts. If that name picks a player, a
+    different mobile or nobody, the test fails. It won't search past a
+    different match for a guard further down the list.
 
 MOBcommand	argument_list		MOBcommand	argument_list
 -----------------------------------------------------------------------------
