@@ -795,9 +795,8 @@ D3
 S
 #15901
 Before the Keep~
-You are standing outside the massive bronze-bound oak portals that bar the
-way into the keep. They currently stand open, though, as if the warlock
-were expecting visitors...
+Massive bronze-bound oak gates guard the western entrance to the keep.
+No guard steps forward to challenge you.
 ~
 0 1 1
 D1
@@ -830,7 +829,7 @@ The Roof of the Tower~
 You emerge onto the roof of the tower. From here you can see far across the
 plains of Past Anon. The ancient city of Thalos, ruined in your own time,
 lies far to the south, while to the east lie the jagged peaks of the first
-mountain range of Anon. It is rumored that the gods temselves reside at their
+mountain range of Anon. It is rumored that the gods themselves reside at their
 lofty peaks. Beyond them, you can see the peak of Mount Doom, whereupon
 the castle of the dread Lord Krogthar is located.
 ~
@@ -883,7 +882,7 @@ S
 #15906
 Barracks~
 This room quarters some of the guards of the Keep. There are several bunks
-littered with dirty underwear and frayed tunics- evidently the warlock is
+littered with dirty underwear and frayed tunics. Evidently the warlock is
 not a stickler for discipline.
 ~
 0 1|8 0
@@ -895,7 +894,7 @@ S
 #15907
 The Inner Courtyard~
 You have passed into the inner courtyard, which lies before the stark black
-walls of the inner keep, wherein resides Baragar and his consort Alara.
+walls of the inner keep, where Baragar and his consort Alara live.
 Guards occasionally stroll past, as does the occasional servant. The
 servants appear to be rather lifeless and cold...
 ~
@@ -920,7 +919,7 @@ S
 #15908
 The Inner Courtyard~
 You have passed into the inner courtyard, which lies before the stark black
-walls of the inner keep, wherein resides Baragar and his consort Alara.
+walls of the inner keep, where Baragar and his consort Alara live.
 Guards occasionally stroll past, as does the occasional servant. The
 servants appear to be rather lifeless and cold...
 ~
@@ -941,7 +940,7 @@ S
 #15909
 The Inner Courtyard~
 You have passed into the inner courtyard, which lies before the stark black
-walls of the inner keep, wherein resides Baragar and his consort Alara.
+walls of the inner keep, where Baragar and his consort Alara live.
 Guards occasionally stroll past, as does the occasional servant. The
 servants appear to be rather lifeless and cold...
 ~
@@ -962,7 +961,7 @@ S
 #15910
 The Inner Courtyard~
 You have passed into the inner courtyard, which lies before the stark black
-walls of the inner keep, wherein resides Baragar and his consort Alara.
+walls of the inner keep, where Baragar and his consort Alara live.
 Guards occasionally stroll past, as does the occasional servant. The
 servants appear to be rather lifeless and cold...
 
@@ -989,7 +988,7 @@ S
 #15911
 The Inner Courtyard~
 You have passed into the inner courtyard, which lies before the stark black
-walls of the inner keep, wherein resides Baragar and his consort Alara.
+walls of the inner keep, where Baragar and his consort Alara live.
 Guards occasionally stroll past, as does the occasional servant. The
 servants appear to be rather lifeless and cold...
 ~
@@ -1010,7 +1009,7 @@ S
 #15912
 The Inner Courtyard~
 You have passed into the inner courtyard, which lies before the stark black
-walls of the inner keep, wherein resides Baragar and his consort Alara.
+walls of the inner keep, where Baragar and his consort Alara live.
 Guards occasionally stroll past, as does the occasional servant. The
 servants appear to be rather lifeless and cold...
 ~
@@ -1022,7 +1021,7 @@ D0
 D1
 ~
 ~
-1 0 15909
+0 -1 15909
 D5
 ~
 ~
@@ -1076,7 +1075,7 @@ D3
 S
 #15916
 Guard Room~
-here some of the Trollish guards of the inner keep reside. They dislike
+Here some of the Trollish guards of the inner keep reside. They dislike
 intruders, though they are under orders from Baragar not to slay any, for
 he is intensely curious as to the nature of any visitors, welcome or not.
 ~
@@ -1088,7 +1087,7 @@ D2
 S
 #15917
 Guard Room~
-here some of the Trollish guards of the inner keep reside. They dislike
+Here some of the Trollish guards of the inner keep reside. They dislike
 intruders, though they are under orders from Baragar not to slay any, for
 he is intensely curious as to the nature of any visitors, welcome or not.
 ~
@@ -1119,8 +1118,9 @@ D5
 S
 #15919
 A Stairwell~
-These steps lead up into the upper levels of the keep, or down into the
-dungeons. You can hear sounds of construction coming from below.
+A door to the east opens into a small antechamber. The stairs continue up
+to the next landing and down to the ground floor. The sound of construction
+echoes up the stairwell from far below.
 ~
 0 1|8 0
 D1
@@ -1228,8 +1228,9 @@ D0
 S
 #15926
 A Stairwell~
-These steps lead up into the upper levels of the keep, or down into the
-dungeons. You can hear sounds of construction coming from below.
+A draught stirs the dust on the last flight of steps leading up to the
+roof. A door to the east leads into an antechamber. Below you, the stairs
+wind back down to the first floor.
 ~
 0 1|8 0
 D1
@@ -1316,8 +1317,8 @@ S
 A Junction~
 You are at a rather busy junction in the dungeons. To the north runs a dark
 passage, while to the south lies a door. To the west lies the source of
-the noises you heard earlier. it is obvious that a team of workers is
-excavating down here. Perhaps Baraga wishes to unearth the treasures
+the noises you heard earlier. It is obvious that a team of workers is
+excavating down here. Perhaps Baragar wishes to unearth the treasures
 rumored to lie in the ancient caverns beneath his keep...?
 ~
 0 1|4|8 0
@@ -1341,7 +1342,7 @@ S
 #15932
 The Entryway to the Mines~
 Here there is a crude elevator which you can use to lower yourself into
-the lower caverns, wherein the excavation is occuring. But also down there
+the lower caverns, wherein the excavation is occurring. But also down there
 lies the entryway to the ancient caverns, where no one dares travel.
 ~
 0 1|8 0
@@ -1398,7 +1399,7 @@ S
 #15936
 The Roof of the Inner Keep~
 You are standing on the roof, atop the highest point of the whole keep.
-The lands of Past Anon lay spread out before you, and from this windswept
+The lands of Past Anon lie spread out before you, and from this windswept
 position you can see for miles. You hear the cry of some bird, and look
 above to see several vultures slowly winging their way toward the desolate
 deserts to the south. In those deserts there is rumored to be a fantastic
@@ -1636,7 +1637,6 @@ M 1 15912 1 15929                    loads mimic
 O 1 15923 1 15929
 *
 M 1 15913 4 15914                    loads crocs
-O 1 15923 1 15929
 *
 M 1 15914 6 15941                    loads dogs
 E 1 15924 1 3
