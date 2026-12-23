@@ -529,7 +529,7 @@ D0
 0 -1 20501
 D3
 ~
-~
+door front~
 1 -1 18021
 S
 #20501
@@ -623,8 +623,9 @@ leads east and west.
 ~
 0 8 0
 D0
-door~
+Laughter and lively chatter carry through the party room door.
 ~
+door party~
 1 -1 20506
 D1
 ~
@@ -648,8 +649,9 @@ D0
 ~
 0 -1 20507
 D2
-door~
+The door leads back to the bright hallway.
 ~
+door party~
 1 -1 20505
 S
 #20507
@@ -678,7 +680,7 @@ D3
 S
 #20508
 The Kitchen~
-This is the kitchen of the house, connected conviniently next to the
+This is the kitchen of the house, conveniently situated next to the
 party room.  Servants and cooks work hard to keep the food going into the
 party room where the hungry guests await.  East leads back into the party
 room.
@@ -691,7 +693,7 @@ D1
 S
 #20509
 The Storage Room~
-This is where the guests of the party come to put all of their valuable
+This is where the guests of the party come to put all of their valuables
 and coats for the night.  Jewelry lies everywhere upon table tops and
 chairs, quite an invitation to a thief.  West leads back into the party
 room.
@@ -704,9 +706,9 @@ D3
 S
 #20510
 The Host's Room~
-This is where the host of the party takes people to have private
-conversations with.  The only furniture in the room is a lone desk with
-chairs on either side of it.  South leads back into party room.
+The host brings guests here for private conversations.  The only furniture
+in the room is a lone desk with chairs on either side of it.  South leads
+back into the party room.
 ~
 0 8 0
 D2
@@ -719,7 +721,7 @@ In the Bright Hallway~
 The hallway here is getting dimmer, and continues dimming to the east.
 Here you see an opening leading off to the south, with the entertainment
 room beyond it.  The sound of singing can be heard to the south, and the
-sound of many people talking can be h eard to the west.
+sound of many people talking can be heard to the west.
 ~
 0 8 0
 D1
@@ -780,7 +782,7 @@ S
 The Bard's Room~
 This is where the bard of the household comes to play his lute and to
 make merry music.  People dance and sing along with his popular tunes as he
-playes his magical lute to create extraordinary music.  North leads back
+plays his magical lute to create extraordinary music.  North leads back
 into the entertainment room.
 ~
 0 4|8|1024 0
@@ -817,7 +819,7 @@ S
 The Dark Hallway~
 The hallway here is so dark that you can barely see.  As your eyes adjust
 to the darkness, you can make out the outline of the walls as they head to
-the north, where you can see a light glowing.  There is also another stature
+the north, where you can see a light glowing.  There is also another statue
 here.
 ~
 0 8 0
@@ -937,7 +939,7 @@ the north.  There is another statue here.
 0 8 0
 D0
 ~
-door~
+door mistress~
 1 -1 20525
 D2
 ~
@@ -945,7 +947,7 @@ D2
 0 -1 20517
 E
 statue sculpture~
-This time the statue has grown one poity ear.  If it wasn't for the one ear
+This time the statue has grown one pointy ear.  If it wasn't for the one ear
 that is missing, this would be a perfect rendition of a vampire.
 ~
 S
@@ -958,8 +960,8 @@ keeping the household together.  South leads back into the hallway.
 0 8 0
 D2
 ~
-door~
-0 -1 20524
+door mistress~
+1 -1 20524
 S
 #20526
 Dead End at the Brick Hallway~
@@ -1009,7 +1011,7 @@ S
 #20529
 The Game Room~
 The game room is full of many different types of games.  There are board
-games, balls if different sizes and materials, and many other pieces of
+games, balls of different sizes and materials, and many other pieces of
 gaming equipment.  Exits lead in all directions.
 ~
 0 8 0
@@ -1033,7 +1035,7 @@ S
 #20530
 The Chess Room~
 Chess boards and chess pieces are strewn about all over the room from the
-last chess tournament held here.  Various people are sitting at small table
+last chess tournament held here.  Various people are sitting at small tables
 playing chess with one another.  North leads back to the game room.
 ~
 0 8 0
@@ -1119,13 +1121,13 @@ D2
 S
 #20536
 End of the Brick Hallway~
-The fine brick hallway ends here, with a door to the north.  The hallway
-leads back to the south, and there is a door to your north.
+The fine brick hallway ends at a door to the north.  The hallway leads back
+to the south.
 ~
 0 8 0
 D0
 ~
-~
+door master~
 1 -1 20537
 D2
 ~
@@ -1141,13 +1143,15 @@ candles in the corners of the room.  South leads back to the hallway.
 0 8 0
 D2
 ~
-~
+door master~
 1 -1 20536
 S
 #0
 
 
 #RESETS
+* Reset both sides of the front door together.
+D 1 18021 1 1
 D 1 20500 3 1
 M 1 20519 8 20500
 E 1 20519 0 16
@@ -1186,7 +1190,7 @@ E 1 20520 0 17
 M 1 20510 1 20515
 E 1 20516 0 12
 M 1 20511 1 20516
-E 1 20510 0 12
+E 1 20510 0 5
 M 1 20519 8 20517
 E 1 20519 0 16
 E 1 20520 0 17

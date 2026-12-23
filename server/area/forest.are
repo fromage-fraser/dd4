@@ -532,7 +532,7 @@ D0
 0 -1 18022
 D1
 ~
-~
+door front~
 1 -1 20500
 D2
 ~
@@ -1091,7 +1091,7 @@ M 1 18006 2 18007           A Small Robin to Heavy Forest.
 *
 M 1 18008 1 18023           the lynx to Intersection.
 *
-D 1 18021 1 1
+* Dwarven Homestead resets both sides of the front door.
 S
 
 
