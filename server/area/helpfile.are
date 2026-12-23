@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed Arena directions and the terrain in the southeast corner of the field.
 - You can recognise the words of spells you've learned.
 - Fixed directions in Undersea and added clues to both cave entrances.
 - Climb or fly up the giant sunflower. Climbing respects room occupancy.
@@ -3401,8 +3402,9 @@ Your mount comes with you. NO_UNDEAD rooms reject undead NPC mounts;
 NO_MOUNT rooms reject mounted travellers. The command fails if no
 suitable arrival room is available.
 
-The ARENA can also be accessed by heading west from the Midgaard healer.
-Note that the only way out is by death or by recalling.
+ARENA drops you into a random room. Bring a light for the dark halls
+and the Pit. There's no way out on foot, so use RECALL to leave.
+Recalling during a tournament disqualifies you.
 
 The spell DISINTEGRATE will not function in the Arena.  Breath weapons
 will not destroy equipment either, although they inflict the usual amount

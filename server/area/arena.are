@@ -45,10 +45,10 @@ S
 #14202
 Hall of the Magi~
 You stand in a red hallway.  On both sides of the hall there is a picture
-depicting a battle scene.  Looking closer you see a mage conjure a fireball
-and hurl it at a gigantic warrior, whose scorched body lies before the mage.
-The mural has many slashes and claw marks on it from obviously angry
-warriors who feel outrage at this site.
+depicting a battle scene.  Looking closer you see a mage conjure a
+fireball and hurl it at a gigantic warrior, whose scorched body lies
+before the mage. The mural has many slashes and claw marks on it from
+obviously angry warriors who feel outrage at this sight.
 ~
 0 8|32768 0
 D0
@@ -65,10 +65,10 @@ S
 #14203
 Hall of the Magi~
 You stand in a red hallway.  On both sides of the hall there is a picture
-depicting a battle scene.  Looking closer you see a mage conjure a fireball
-and hurl it at a gigantic warrior, whose scorched body lies before the mage.
-The mural has many slashes and claw marks on it from obviously angry
-warriors who feel outrage at this site.
+depicting a battle scene.  Looking closer you see a mage conjure a
+fireball and hurl it at a gigantic warrior, whose scorched body lies
+before the mage. The mural has many slashes and claw marks on it from
+obviously angry warriors who feel outrage at this sight.
 ~
 0 8|32768 0
 D0
@@ -104,11 +104,11 @@ S
 #14205
 Hallway of the Holy~
 This hall seems to commemorate the victories of the most holy of clerics.
-A painting is etched here on the wall.  It depicts a fight between the great
-Cleric Vyana and a huge giant warrior. T he warrior is surrounded by a pink
-aura, and the cleric by a white aura.  The giant seems scorched , probably
-by a column of flame called to earth by the cleric.  Vyana with her huge
-mace is now finishing off the giant with a strike to the crotch.
+A painting is etched here on the wall.  It depicts a fight between the
+great Cleric Vyana and a huge giant warrior.  The warrior is surrounded by
+a pink aura, and the cleric by a white aura.  The giant seems scorched,
+probably by a column of flame called to earth by the cleric.  Vyana with
+her huge mace is now finishing off the giant with a strike to the crotch.
 ~
 0 8|32768 0
 D1
@@ -126,11 +126,11 @@ S
 #14206
 Hallway of the Holy~
 This hall seems to commemorate the victories of the most holy of clerics.
-A painting is etched here on the wall.  It depicts a fight between the great
-Cleric Vyana and a huge giant warrior. T he warrior is surrounded by a pink
-aura, and the cleric by a white aura.  The giant seems scorched , probably
-by a column of flame called to earth by the cleric.  Vyana with her huge
-mace is now finishing off the giant with a strike to the crotch.
+A painting is etched here on the wall.  It depicts a fight between the
+great Cleric Vyana and a huge giant warrior.  The warrior is surrounded by
+a pink aura, and the cleric by a white aura.  The giant seems scorched,
+probably by a column of flame called to earth by the cleric.  Vyana with
+her huge mace is now finishing off the giant with a strike to the crotch.
 ~
 0 8|32768 0
 D1
@@ -276,10 +276,9 @@ An intersection
 S
 #14213
 Four-way Junction~
-An entrance-way leads to a bridge just to the west.  The bridge runs over a
-moat of acid that surrounds a square battlefield.  You can head west across
-the bridge or west-east along a blue hallway.  To the east a tunnel leads
-out of this hell-hole.
+The blue hallway runs north and south.  To the west, a wooden bridge
+crosses the acid moat to the battlefield.  A dark tunnel leads east to the
+sign at the Arena entrance.
 ~
 0 8|32768 0
 D0
@@ -428,12 +427,12 @@ D3
 S
 #14220
 Hallway of the Cunning~
-You are standing in a pitch-black hallway dedicated to the great thieves who
-have triumphed in this castle.  Casting your light upon the walls you see a
-large mural of how Jonty the Sly, triumphed over two magic-users by swiftly
-placing his twin daggers in their backs simultaneously.  The detail of the
-painting is exquisite, and you take note of the pain shown in both the magic
-user's faces.
+You are standing in a pitch-black hallway dedicated to the great thieves
+who have triumphed in this castle.  Casting your light upon the walls you
+see a large mural of how Jonty the Sly triumphed over two magic-users by
+swiftly placing his twin daggers in their backs simultaneously.  The
+detail of the painting is exquisite, and you take note of the pain shown
+on both magic-users' faces.
 ~
 0 1|8|32768 0
 D1
@@ -447,12 +446,12 @@ D3
 S
 #14221
 Hallway of the Cunning~
-You are standing in a pitch-black hallway dedicated to the great thieves who
-have triumphed in this castle.  Casting your light upon the walls you see a
-large mural of how Jonty the Sly, triumphed over two magic-users by swiftly
-placing his twin daggers in their backs simultaneously.  The detail of the
-painting is exquisite, and you take note of the pain shown in both the magic
-user's faces.
+You are standing in a pitch-black hallway dedicated to the great thieves
+who have triumphed in this castle.  Casting your light upon the walls you
+see a large mural of how Jonty the Sly triumphed over two magic-users by
+swiftly placing his twin daggers in their backs simultaneously.  The
+detail of the painting is exquisite, and you take note of the pain shown
+on both magic-users' faces.
 ~
 0 1|8|32768 0
 D1
@@ -467,10 +466,10 @@ A corner
 S
 #14222
 The Corner~
-You stand on a corner in the Castle of Death.  Looking both south and east,
-the hall extends as far as you can see.  You sense another presence here, and
-hear death cries echo through the castle.  The only way out is to kill or be
-killed.
+You stand on a corner in the Castle of Death.  Looking both north and
+east, the hall extends as far as you can see.  You sense another presence
+here, and hear death cries echo through the castle.  The only way out is
+to kill or be killed.
 ~
 0 8|32768 0
 D0
@@ -486,12 +485,12 @@ S
 #14223
 Hall of the Magi~
 You stand in a red hallway.  A tremendous multicoloured picture is spread
-across the wall here and just to the south.  It depicts a battle between two
-magic-users, one a cleric, the other a mage.  The mage's hands are spread
-wide and from them issues a spray of many colours, which strikes the cleric,
-sending him sprawling onto the ground.  The clerics eyes are black, blinded
-by the powerful mage, who seems to be enjoying the pain he is inflicting
-upon the cleric.
+across the wall here and just to the south.  It depicts a battle between
+two magic-users, one a cleric, the other a mage.  The mage's hands are
+spread wide and from them issues a spray of many colours, which strikes
+the cleric, sending him sprawling onto the ground.  The cleric's eyes are
+black, blinded by the powerful mage, who seems to be enjoying the pain he
+is inflicting upon the cleric.
 ~
 0 8|32768 0
 D0
@@ -508,12 +507,12 @@ S
 #14224
 Hall of the Magi~
 You stand in a red hallway.  A tremendous multicoloured picture is spread
-across the wall here and just to the south.  It depicts a battle between two
-magic-users, one a cleric, the other a mage.  The mage's hands are spread
-wide and from them issues a spray of many colours, which strikes the cleric,
-sending him sprawling onto the ground.  The clerics eyes are black, blinded
-by the powerful mage, who seems to be enjoying the pain he is inflicting
-upon the cleric.
+across the wall here and just to the south.  It depicts a battle between
+two magic-users, one a cleric, the other a mage.  The mage's hands are
+spread wide and from them issues a spray of many colours, which strikes
+the cleric, sending him sprawling onto the ground.  The cleric's eyes are
+black, blinded by the powerful mage, who seems to be enjoying the pain he
+is inflicting upon the cleric.
 ~
 0 8|32768 0
 D0
@@ -529,12 +528,12 @@ A red hallway.
 S
 #14225
 Wooden Bridge~
-You stand on a wooden bridge.  It runs over a stream of acid that completely
-encircles an open square battle field to the west.  Looking down, you notice
-the thick green acid, slowly consuming a corpse.  The acid hisses and a
-lucid green smoke rises from the corpse, burning your eyes and throat.  You
-can proceed to the east to meet your maker, or back to the junction to the
-west.
+You stand on a wooden bridge.  It runs over a stream of acid that
+completely encircles a square battlefield to the east.  Looking down, you
+notice the thick green acid slowly consuming a corpse.  The acid hisses
+and a cloud of green smoke rises from the corpse, burning your eyes and
+throat.  You can proceed to the east to meet your maker, or back to the
+junction to the west.
 ~
 0 32768 1
 D1
@@ -550,11 +549,11 @@ An intersection.
 S
 #14226
 The Arena~
-You stand in the arena of this mighty castle.  Many a battle has been fought
-on this very ground.  Looking around the dirt beneath your feet has been
-stained a dark red, and many bones lie scattered around.  The odd weapon can
-be seen as well as many corpses and limbs...  Just before you lies the
-smoking remains of a warrior, burnt to a crisp by a magic-user's fireball.
+You stand in the arena of this mighty castle.  Many a battle has been
+fought on this very ground.  The dirt beneath your feet is stained dark
+red and littered with bones.  The odd weapon can be seen as well as many
+corpses and limbs...  Just before you lie the smoking remains of a
+warrior, burnt to a crisp by a magic-user's fireball.
 ~
 0 32768 2
 D0
@@ -563,7 +562,7 @@ The Arena.
 ~
 0 -1 14237
 D1
-The center of the Arena.
+The centre of the Arena.
 ~
 ~
 0 -1 14227
@@ -580,13 +579,12 @@ A wooden bridge
 S
 #14227
 Centre of the Arena~
-You stand in the arena of this mighty castle.  Many a battle has been fought
-on this very ground.  Looking around the dirt beneath your feet has been
-stained a dark red, and many bones lie scattered around.  The odd weapon can
-be seen as well as many corpses and limbs...  Lying in front of you you see
-two halves of a body which has been sliced in two by someone of immense
-strength.  In the centre of this arena you see a ladder leading down into a
-dark hole.
+You stand in the arena of this mighty castle.  Many a battle has been
+fought on this very ground.  The dirt beneath your feet is stained dark
+red and littered with bones.  The odd weapon can be seen as well as many
+corpses and limbs...  In front of you lie the two halves of a body cleaved
+apart by a blow of immense strength.  In the centre of this arena you see
+a ladder leading down into a dark hole.
 ~
 0 32768 2
 D0
@@ -640,17 +638,18 @@ The Arena.
 ~
 0 -1 14235
 D3
-The center of the arena.
+The centre of the arena.
 ~
 ~
 0 -1 14227
 S
 #14229
 Wooden Bridge~
-You stand on a wooden bridge.  It runs over a stream of acid that completely
-encircles an open square battle field to the west.  Looking down, you notice
-a human skull bobbing up and down in the green liquid.  You can proceed to
-the west to meet your maker, of back to the junction to the east.
+You stand on a wooden bridge.  It runs over a stream of acid that
+completely encircles a square battlefield to the west.  Looking down, you
+notice a human skull bobbing up and down in the green liquid.  You can
+proceed to the west to meet your maker, or back to the junction to the
+east.
 ~
 0 32768 1
 D1
@@ -666,10 +665,10 @@ The Arena.
 S
 #14230
 Wooden Bridge~
-You stand on a wooden bridge.  It runs over a stream of acid that completely
-encircles an open square battle field to the west.  Looking down, you notice
-the blade of a long sword float by.  You can proceed to the south to meet
-your maker, or back to the junction to the north.
+You stand on a wooden bridge.  It runs over a stream of acid that
+completely encircles a square battlefield to the south.  Looking down, you
+see the blade of a long sword float by.  You can proceed to the south to
+meet your maker, or back to the junction to the north.
 ~
 0 32768 1
 D0
@@ -685,11 +684,11 @@ The Arena.
 S
 #14231
 The Arena~
-You stand in the arena of this mighty castle.  Many a battle has been fought
-on this very ground.  Looking around the dirt beneath your feet has been
-stained a dark red, and many bones lie scattered around.  The odd weapon can
-be seen as well as many corpses and limbs...  You feel your stomach moves as
-you trip over a body, half of which has been eaten away by a blast of acid.
+You stand in the arena of this mighty castle.  Many a battle has been
+fought on this very ground.  The dirt beneath your feet is stained dark
+red and littered with bones.  The odd weapon can be seen as well as many
+corpses and limbs...  Your stomach turns as you trip over a body, half of
+which has been eaten away by a blast of acid.
 ~
 0 32768 2
 D0
@@ -703,7 +702,7 @@ The Arena.
 ~
 0 -1 14236
 D2
-The center of the arena.
+The centre of the arena.
 ~
 ~
 0 -1 14227
@@ -746,9 +745,9 @@ The Arena.
 S
 #14233
 Wooden Bridge~
-You stand on a wooden bridge.  It runs over a stream of acid that completely
-encircles an open square battle field to the west.  Looking down, you notice
-the robes of a magic-user slowly submerse in the think green acid.  You can
+You stand on a wooden bridge.  It runs over a stream of acid that
+completely encircles a square battlefield to the north.  Looking down, you
+watch the robes of a magic-user sink into the thick green acid.  You can
 proceed to the north to meet your maker, or back to the junction to the
 south.
 ~
@@ -793,7 +792,7 @@ stained a dark red, and many bones lie scattered around. The odd weapon can
 be seen as well as many corpses and limbs...  Your foot kicks someone's
 decapitated shrivelled head--you think it would make a great soccer ball.
 ~
-0 32768 1
+0 32768 2
 D0
 The Arena.
 ~
@@ -827,12 +826,11 @@ The Arena.
 S
 #14237
 The Arena~
-You stand in the arena of this mighty castle.  Many a battle has been fought
-on this very ground.  Looking around the dirt beneath your feet has been
-stained a dark red, and many bones lie scattered around.  The odd weapon can
-be seen as well as many corpses and limbs...  Some thief went berserk here,
-judging by the amount of puncture wounds in the back of the mage lying at
-your feet.
+You stand in the arena of this mighty castle.  Many a battle has been
+fought on this very ground.  The dirt beneath your feet is stained dark
+red and littered with bones.  The odd weapon can be seen as well as many
+corpses and limbs...  Some thief went berserk here, judging by the number
+of puncture wounds in the back of the mage lying at your feet.
 ~
 0 32768 2
 D1
@@ -999,19 +997,19 @@ D3
 S
 #14246
 Entrance-way~
-You stand at the entrance to the building.  To the west a small passage
-leads to the Arena itself.  Now might be a good time to turn back.  There
-is a large sign attached to the side of the building.
+A large sign hangs on the black wall of the Arena.  The only way back to
+the fight is through the narrow tunnel to the west.
 ~
 0 4|32768 1
 D3
+A narrow tunnel leads back to the Arena.
 ~
 ~
 0 -1 14247
 E
 sign~
 {x                      Welcome to the Arena
-                In these four walls , anything goes.
+                In these four walls, anything goes.
                  Here your friends are your enemies.
                    Complaining is frowned upon
                             And lastly:
@@ -1020,13 +1018,13 @@ sign~
 S
 #14247
 Tunnel to the Arena~
-You are standing in a small black tunnel.  You see nothing except a light
-from either end.  Looking east, you see a stone path. To the west an
-intersection.
+A sliver of light spills into this black tunnel from either end.  To the
+east you can make out the sign at the entrance.  To the west the tunnel
+opens onto a blue hallway and a bridge across the moat.
 ~
 0 4|32768 1
 D1
-A small path
+A large sign hangs by the entrance.
 ~
 ~
 0 -1 14246
