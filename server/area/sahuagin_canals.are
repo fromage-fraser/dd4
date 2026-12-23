@@ -4128,7 +4128,7 @@ D4
 ~
 0 -1 27765
 E
-seaweed disturbed structure support eas~
+seaweed disturbed structure support east~
 The mass of seaweed covers a huge cavemouth at the bottom of the bridge. It
 would be easy enough to clear it away and enter the cave.
 ~
@@ -4258,7 +4258,7 @@ A large SIGN has been nailed to the arena canton gates.<0>
 0 0 8
 D0
 ~
-gate~
+gate military~
 8 -1 27584
 D1
 ~
@@ -4266,7 +4266,7 @@ D1
 0 -1 27548
 D2
 ~
-~
+gate arena~
 8 -1 27535
 D3
 ~
@@ -6968,7 +6968,7 @@ D1
 0 -1 27811
 D4
 ~
-~
+puddle mud~
 1 -1 27426
 S
 #27811
@@ -7308,8 +7308,8 @@ S
 lot of time, if you can help it. <0><23>You notice the earth here has been recently
 disturbed.<0><22>
 
-The 'island' is surround by what looks like a 'moat,' which you can travel to
-via any cardinal direction.<0>
+The 'island' is surrounded by what looks like a moat. You can reach the water
+by going north, east, south or west.<0>
 ~
 0 4|8 5
 D0
@@ -7380,7 +7380,7 @@ S
 <25>the 'moat' to the west or east, or head into the tunnel to your north, to exit
 the chamber.<0>
 ~
-0 0 6
+0 8 6
 D0
 ~
 ~
@@ -7576,9 +7576,9 @@ S
 #27843
 <161>In an Underground Shaft, Floating in the Air<0>~
 <53>You float in the air, in a rocky underground shaft that runs some distance
-<54>up and down. The bottom of the shaft isn't too far down below you, and you
-<55>also spy a large rocky ledge only a few metres above you you think you could fly
-<56>to without too much trouble.<0>
+<54>up and down. The bottom of the shaft isn't too far below you.
+<55>A large rocky ledge juts out a few metres above you. You think you could
+<56>fly up to it without too much trouble.<0>
 ~
 0 1|8 9
 D4
