@@ -256,13 +256,13 @@ S
 
 #471
 The Great Hall~
-You enter a great and grand hall, that extends back farther then you would
+You enter a great and grand hall that extends back farther than you would
 have imagined. The room opens up now, about thirty feet wide and about three
 hundred feet back. The center of the hall is lined with pillars; upon closer
 inspection you notice in the pillars are carved Giant Angels, their wings
 turned up, and their faces looking skyward, calling a heavenly plea for all
-eternity. You notice a dais further on, and a door east.  Along the walls,
-torches are evenly placed, except for one.
+eternity. You notice a dais further on and a door to the east. The torches
+are evenly spaced along the walls. One sits crooked in its sconce.
 ~
 0 8|4194304 0
 D 0
@@ -282,7 +282,7 @@ door east~
 8 -1 472
 D 4
 ~
-torch~
+torch sconce~
 11 -1 473
 S
 
@@ -292,7 +292,7 @@ You enter a grand meeting room. A long table is here, from the olden days of
 when SOM had over fifty knights. The table is aged and refined, it looks to be
 from some very rich wood. You notice a side table here, with some assorted
 foods. Tapestries line the wall here, showing monsters and legendary beasts
-that SOM has slayed in the past.
+that SOM has slain in the past.
 ~
 0 8 0
 D 3
@@ -308,9 +308,9 @@ You step up into the room and your breath leaves you, as you notice the many
 types of flowers and plants here, as many colors as you can imagine. The walls
 are lined with tapestries that look so real you'd swear they were so, they
 depict waterfalls and rivers, is it your imagination...or are they flowing? Oh
-well, must be the air. You notice a large painting over a fire place, showing
+well, must be the air. You notice a large painting over a fireplace, showing
 six very powerful looking knights on the wall here. The floor is black and
-white tile, all along this room. A very large bed lays against the west wall.
+white tile, all along this room. A very large bed lies against the west wall.
 ~
 0 8 0
 D 5
@@ -322,19 +322,19 @@ S
 
 #474
 The Great Hall, Dais~
-As you continue along the pillared walk way, you come upon a dais. As your
-gaze slowly wanders up you look upon a young looking knight, sitting in a
-chair here. He sits on a large gilded chair, decorated with Dragon designs all
-over it. A giant tapestry hangs behind the chair, Showing a Sword, with a
-Leviathan wrapped around it, The Ancient Symbol of Clehrl. A giant rug below
+As you continue along the pillared walkway, you come upon a dais. As your
+gaze slowly wanders up you look upon a young-looking knight, sitting in a
+chair here. He sits on a large gilded chair, decorated with dragon designs all
+over it. A giant tapestry hangs behind the chair, showing a sword with a
+Leviathan wrapped around it, the ancient symbol of Clehrl. A giant rug below
 your feet shows a scene of night, with a full moon high in its sky, and
-shadows among a few trees - The Shadows of Midnight. You notice an out of
-color step on the dais.
+shadows among a few trees - The Shadows of Midnight. You notice one
+discolored step on the dais.
 ~
 0 8 0
 D 0
 ~
-dais~
+dais step~
 11 -1 477
 D 2
 The Great Hall continues to the south.
@@ -357,10 +357,10 @@ S
 Xeno's Office~
 As you walk into the room you are struck by the fact that this room is much
 different than the rest of them. You see tapestries of mighty warriors all
-along the wall. A giant Statue of Hurin catches your interest, and you also
-pick out a few skulls laying about the room, one of them seeming to be a large
-dragon skull. A human skull adorns a giant oak desk here, a piece of paper
-also catches your attention. Quickly scanning the paper you relize it is a
+along the wall. A giant statue of Hurin catches your interest, and you also
+pick out a few skulls lying about the room, one of them seeming to be a large
+dragon skull. A human skull adorns a giant oak desk here. A piece of paper
+also catches your attention. Quickly scanning the paper you realize it is a
 list of names. As realization hits you, you see your name at the bottom, and
 every other name crossed off......
 ~
@@ -391,10 +391,10 @@ S
 
 #477
 The Vaults~
-This is where SOM keeps their supplies and weapons, various tools and items
-are laying around here, tapestries and scrolls piled up to your eye level.
+This is where SOM keeps their supplies and weapons. Various tools and items
+are lying around here, with tapestries and scrolls piled up to your eye level.
 Various things hum and make weird metallic sounds, making you wonder what
-they're used for. As you wonder what these various items do, You think you
+they're used for. As you wonder what these various items do, you think you
 hear the distinct sound of a vault door closing behind you...
 ~
 0 1|8 0
