@@ -1615,7 +1615,7 @@ static void show_room_view(CHAR_DATA *ch, bool automatic)
         ansi_color(NTEXT, ch);
 
         if (room_has_undead_ward(ch->in_room))
-                send_to_char("A ward against undead surrounds this room.\n\r", ch);
+                send_to_char("<75>A ward against the undead has been placed here.<0>\n\r", ch);
 
         /* Insert "crafting room" messages here. --Owl 4/5/22 */
         if (!IS_NPC(ch) && can_craft(ch) && IS_SET(ch->in_room->room_flags, ROOM_CRAFT))

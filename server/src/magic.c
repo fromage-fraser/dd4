@@ -7759,20 +7759,20 @@ void spell_ward_against_undead(int sn, int level, CHAR_DATA *ch, void *vo)
 
         if (room->undead_ward_ticks >= duration)
         {
-                send_to_char("The room's ward already lasts at least that long.\n\r", ch);
+                send_to_char("This region's ward already lasts at least that long.\n\r", ch);
         }
         else
         {
                 if (room_has_undead_ward(room))
                 {
-                        send_to_char("You renew the room's ward against undead.\n\r", ch);
-                        act("$n renews the room's ward against undead.",
+                        send_to_char("<75>You renew this area's ward against the undead.<0>\n\r", ch);
+                        act("$n renews this area's ward against the undead.",
                             ch, NULL, NULL, TO_ROOM);
                 }
                 else
                 {
-                        send_to_char("You settle a ward against undead over the room.\n\r", ch);
-                        act("$n settles a ward against undead over the room.",
+                        send_to_char("<75>You create a ward against the undead here.<0>\n\r", ch);
+                        act("$n wards this area against the undead.",
                             ch, NULL, NULL, TO_ROOM);
                 }
 
