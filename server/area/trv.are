@@ -9,7 +9,7 @@ The Travellers (Clan TRV)
 The Travellers are a fellowship of wayfarers, wanderers, explorers and
 hunters who roam the great expanses of the 'Domain.  The libraries of the
 Travellers are vast and they are always looking for new maps, new magical
-items, and wonderous creations of magic and nature. They maintain centres
+items, and wondrous creations of magic and nature. They maintain centres
 of learning throughout the domain, and members freely pass on their
 knowledge in their areas of expertise.
 
@@ -181,7 +181,7 @@ A
 #532
 trv gypsy brightly charms~
 some brightly coloured gypsy charms~
-Beautiful, brightly coloured gypsy charms lay here.~
+Beautiful, brightly coloured gypsy charms lie here.~
 ~
 9 0 1|256
 ~ ~ ~ ~
@@ -225,9 +225,9 @@ A
 18 50
 
 #536
-hatchett~
-a small hatchett~
-You see a small hatchett on the ground.~
+hatchet hatchett~
+a small hatchet~
+You see a small hatchet on the ground.~
 ~
 18 0 1|16384
 530~ ~ ~ ~
@@ -321,7 +321,7 @@ S
 
 #534
 Inside the Gypsy's Tent~
-Small unkempt children lay asleep under brightly woven blankets, the dying
+Small unkempt children lie asleep under brightly woven blankets, the dying
 embers of a small fire casting a gentle heat throughout the tent.  An old
 gypsy woman sits quietly, watching over them.  Her keen eyes glance over
 you as you enter; her gaze is deep and steady.  You can leave through the
@@ -388,7 +388,7 @@ M 0 530 1 533                   add Lyanka the Gypsy Witch to Inside the Gypsy's
 M 0 531 1 530                   add Bidshika the Gypsy Rogue to Approaching the Gypsy Encampment
 E 0 535 0 16                        equip a sharp steel dagger (wield)
 E 0 535 0 18                        equip a sharp steel dagger (dual)
-G 0 536 0                           carry a small hatchett
+G 0 536 0                           carry a small hatchet
 M 0 532 1 535                   add Brishen the Gypsy Loremaster to Inside the Gypsy's Tent
 M 0 534 1 531                   add TRV transfer guy to Gypsy Encampment
 M 0 533 1 533                   add TRV wizinvis guy to Inside the Gypsy's Tent
