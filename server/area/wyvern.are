@@ -641,10 +641,10 @@ The road continues.
 S
 #1604
 West Side of Moat~
-You stand on the west side of a moat that encircles two towers, each
-over 50 feet high. You will need a boat to go east across the moat. A
-rugged path heads west, and another one heads north to a cluster of low
-buildings.
+You stand on the west bank of a moat that encircles two towers, each over
+fifty feet high. A landing lies directly east across the water. You could
+reach it by boat or fly across. A rugged path heads west, and another leads
+north to a cluster of low buildings.
 ~
 16 0 2
 D0
@@ -658,7 +658,7 @@ The Towers loom directly over you, just beyond the moat.
 ~
 0 0 1620
 D3
-An old ill-kept roads leads away to the west.
+An old, ill-kept road leads away to the west.
 ~
 ~
 0 0 1603
@@ -682,9 +682,9 @@ The path ends west of the moat.
 S
 #1606
 Cluster of Buildings~
-You are in the middle of a cluster of small buildings. There is a building
-to the north, east, and west.  A sign over the eastern building says
-'House of Pancakes'.
+Small buildings crowd around you to the north, east and west. A sign over
+the eastern door reads 'House of Pancakes'. Someone has scratched a warning
+beneath it. 'Mind your head!'
 ~
 16 0 1
 D0
@@ -693,7 +693,8 @@ There is an entrance to a building.
 ~
 0 0 1609
 D1
-A sign over the door reads 'House of Pancakes'.
+The sign reads 'House of Pancakes'. Beneath it, in a less practised hand,
+someone has added 'Mind your head!'
 ~
 ~
 0 0 1607
@@ -710,10 +711,12 @@ There is an entrance to a building here.
 S
 #1607
 House of Pancakes~
-The moment you enter this room, the ceiling descends and crushes you
-into a pancake.  Don't you hate it when that happens?
+The moment you step inside, the ceiling comes crashing down. It jams with an
+inch to spare. So THAT'S how they make the pancakes!
+
+The doorway has vanished. You may have to recall to get out of here.
 ~
-16 2 0
+16 8 0
 S
 #1608
 Old Store Room~
@@ -755,9 +758,8 @@ D4
 S
 #1620
 Western Moat~
-You are in the middle of the moat, on the west side of the tower.  There is a
-landing on both sides of the moat.  Deep throated 'ribbids' come from the
-water all around you.
+You are in the moat on the west side of the towers. A landing faces you on
+either bank. Deep-throated ribbits rise from the water all around you.
 ~
 16 0 7
 D0
@@ -779,9 +781,8 @@ D3
 S
 #1621
 Northern Moat~
-You are in the middle of the moat, on the north side of the tower.  There is
-no place to land here.  Deep throated 'ribbids' come from the water all
-around you.
+You are in the moat on the north side of the towers. There is no place to
+land here. Deep-throated ribbits rise from the water all around you.
 ~
 16 0 7
 D2
@@ -791,9 +792,8 @@ D2
 S
 #1622
 Southern Moat~
-You are in the middle of the moat, on the south side of the tower.  There is
-no place to land here.  Deep throated 'ribbids' come from the water all
-around you.
+You are in the moat on the south side of the towers. There is no place to
+land here. Deep-throated ribbits rise from the water all around you.
 ~
 16 0 7
 D0
@@ -803,9 +803,9 @@ D0
 S
 #1623
 Tower Foyer~
-You are on a foyer on the west side of the structure. The moat is west of
-here. There is also a large door eastward into the structure.  You notice that
-the walls are ornately decorated with very life-like stone gargoyles.
+You stand in a foyer overlooking the moat to the west. A broad doorway opens
+east into the grand lobby. Ornate stone gargoyles peer down at you from the
+walls. They look almost alive.
 ~
 16 9 0
 D1
@@ -819,11 +819,10 @@ D3
 S
 #1624
 The Grand Lobby~
-You have entered a vast lobby. This lobby appears to have once been very
-ornately furnished, but now everything is decayed and moldering.  A highly
-ornate balcony surrounds the lobby. To the east, below the balcony, is an
-opening. The door leading out is west.  You notice that the balcony is
-covered in highly ornate and life-like stone gargoyles.
+You have entered a vast lobby. The remains of once splendid furnishings lie
+mouldering beneath an ornate balcony. Lifelike stone gargoyles lean over the
+balustrade. A passage runs east under the balcony, and a broad doorway leads
+west to the foyer.
 ~
 16 9 0
 D1
@@ -839,7 +838,8 @@ S
 Base of the Western Tower~
 You stand in the center of the Western tower's base. Torch brackets occupy
 the four corners of this huge room. Above each torch is a lifelike ornate
-stone gargoyle.  There are doors north and south, and passages east and west.
+stone gargoyle. Open doorways lead north and south. Passages run east and
+west.
 ~
 16 8 0
 D0
@@ -931,11 +931,10 @@ D0
 S
 #1631
 Base of the Eastern Tower~
-You stand in the center of the Eastern tower's base. Torch brackets occupy the
-four corners of this huge room.  Above each torch is a lifelike ornate stone
-gargoyle.  There are open doors to the north and south, and passages east
-and west.  In addition, a spiral staircase leads up to the next level of this
-tower.
+You stand at the base of the eastern tower. Torch brackets occupy the four
+corners of this huge room. A lifelike stone gargoyle crouches above each
+torch. Open doorways lead north and south, and a passage runs west. A spiral
+staircase leads up to the next level of the tower.
 ~
 16 8 1
 D0
@@ -958,9 +957,9 @@ You see a spiral staircase leading up.
 S
 #1632
 The Common Room~
-You are in what must once have been a common room for all residents of the
-tower. There is a huge fire pit with a chimney in the center, and the smashed
-remains of a great many tables and chairs.  The exit is south.
+Smashed tables and chairs litter what must once have been the tower's common
+room. A huge fire pit lies beneath the chimney in the middle of the room. A
+cold draught stirs the ashes from below. A doorway leads south.
 ~
 16 8 0
 D2
@@ -968,9 +967,10 @@ D2
 ~
 0 0 1631
 D5
-You notice a grate in the bottom of the fire pit.  Maybe it's an opening ...
+Beneath the ashes at the bottom of the fire pit you can make out an iron
+grate.
 ~
-~
+grate~
 1 -1 1634
 S
 #1633
@@ -993,8 +993,9 @@ furniture looms obliquely about the room.
 ~
 16 9 1
 D4
+An iron grate overhead leads up into the fire pit.
 ~
-~
+grate~
 1 -1 1632
 S
 #1635
@@ -1032,8 +1033,8 @@ S
 The Elegant Hall~
 You are in what was once an elegant hall, although everything is moldering now.
 The rotted remains of a plush carpet cover the floor, while several moldy
-tapestries adorn each side of the hall.  There are doors north and south,
-and openings east and west.
+tapestries adorn each side of the hall. Open doorways lead north and south,
+and passages run east and west.
 ~
 16 9 0
 D0
@@ -1079,10 +1080,9 @@ D0
 S
 #1640
 Second Level of the Western Tower~
-You are in the center of the western tower's second floor.  A large spiral
-staircase of 29 steps connects this level with the third.  There are doors
-to the east and west.  Except for a torch bracket in each corner, the
-room is barren.
+You are in the centre of the western tower's second floor. A spiral
+staircase of 29 steps leads up to the third floor. Open doorways lead east
+and west. Except for a torch bracket in each corner, the room is barren.
 ~
 16 8 1
 D1
@@ -1202,9 +1202,9 @@ D3
 ~
 1 -1 1644
 D4
-The hatchway appears securely fastened.  In it is a strange keyhole.
+A strange keyhole is set into the hatchway. The latch turns freely.
 ~
-~
+hatch hatchway~
 1 -1 1648
 S
 #1648
@@ -1221,8 +1221,10 @@ There is a small opening this way.
 ~
 0 0 1649
 D5
+An old hatchway in the floor leads down to the ladder. The latch turns
+freely.
 ~
-~
+hatch hatchway~
 1 -1 1647
 S
 #1649
@@ -1265,42 +1267,48 @@ A mirror-like portal glimmers in this wall.
 S
 #1651
 On the Other Side~
-You are outdoors on a catwalk between the turrets of the Eastern and Western
-towers.  There is no opening into the western tower of any kind.  You have a
-fabulous view of your surroundings, a murky city partially obscured by strange
-smoke that creeps along the ground instead of rising. The city stretches as far
-as the eye can see under the conditions.
+You are back on the catwalk between the two turrets. Below you, a murky city
+stretches as far as you can see. Strange smoke creeps along the ground
+instead of rising.
+
+To the east, the air shimmers like silvered glass. The western tower
+presents a solid wall, yet the shadow of the catwalk runs straight through
+it.
 ~
 16 0 3
 D1
+Beyond the shimmer you catch a glimpse of the turret you left behind.
 ~
 ~
 0 0 1650
 D3
+A wisp of smoke slips through the stone without so much as a swirl.
 ~
 ~
 0 0 1652
 S
 #1652
 The Chamber~
-You are in a small carpeted chamber. The chamber is empty except for a single
-chair facing a mirror on the wall.
+You are in a small carpeted chamber. A single chair faces a mirror on the
+eastern wall. In the glass, instead of your reflection, you see the catwalk
+hanging above the murky city.
 ~
 16 0 0
 D1
+Smoke drifts across the face of the mirror. The catwalk lies just beyond.
 ~
 ~
 0 0 1651
 S
 #1701
 Main Eastern Road~
-You are on the old Eastern Road.  The crossroads to the east joins ANOTHER
-northern route to this road, which continues east.  South of the crossroads is
-an old building.  The area around here is lightly timbered.
+You are on the old Eastern Road in lightly timbered country. At the
+crossroads just ahead, a trail branches north and the road continues east.
+An old building stands south of the crossroads.
 ~
 17 0 3
 D1
-You see a cross roads and an old building.
+You see a crossroads and an old building.
 ~
 ~
 0 0 1702
@@ -1311,11 +1319,9 @@ D3
 S
 #1702
 Crossroads to the Wilderness~
-You are at a crossroads to the wilderness areas east and north of here,
-and the more civilized areas to the west. The main road is west, an
-older road continues east, and a simple trail heads north.  To the south,
-an old ram-shackle building is being used as a trading post for the
-surrounding wilderness.
+The main road heads west towards more civilised country. The old Eastern
+Road continues east into the wilderness, and a simple trail heads north. A
+ramshackle building to the south serves as a trading post.
 ~
 17 4 3
 D0
@@ -1324,12 +1330,12 @@ You see a trail leading north.
 ~
 0 0 1704
 D1
-The old Eastern road continues this way.
+The old Eastern Road continues this way.
 ~
 ~
 0 0 1601
 D2
-An old, ram-shackle building serves as a trading post here.
+A ramshackle building serves as a trading post here.
 ~
 ~
 0 0 1703
@@ -1346,20 +1352,19 @@ barter goods.
 ~
 17 8 0
 D0
-The door opens out on the crossroads.
+The doorway opens onto the crossroads.
 ~
 ~
 0 0 1702
 S
 #1704
 Trail north of crossroads~
-You are on a primitive north-south trail. South of here is a major cross-
-roads and an old building. To the north the trail continues toward a
-deep, dark forest.
+You are on a rough north-south trail. The crossroads and an old building lie
+to the south. To the north the trail continues towards a deep, dark forest.
 ~
 17 0 3
 D0
-The trail continues toward a deep, dark, forest.
+The trail continues towards a deep, dark forest.
 ~
 ~
 0 0 1705
@@ -1371,8 +1376,8 @@ A major crossroads and a building lie in this direction.
 S
 #1705
 Trail south of forest~
-You are on a primitive north-south trail.  Just north of here looms the
-entrance to a deep, dark forest. To the south the trail continues.
+A dark forest looms just north of here. The rough trail continues south
+towards the crossroads.
 ~
 17 0 3
 D0
@@ -1388,9 +1393,8 @@ The trail continues.
 S
 #1706
 Entrance to the forest~
-You are at the entrance to dark forest comprised mostly of huge black oak
-and towering firs.  A trail from the south continues north on into the
-woods at this point.
+You stand at the entrance to a dark forest of huge black oaks and towering
+firs. The trail from the south continues north into the woods.
 ~
 17 0 3
 D0
@@ -1399,17 +1403,16 @@ You see the trail continuing into the forest.
 ~
 0 0 1707
 D2
-You see the trail head back on south.
+The trail leads back south out of the forest.
 ~
 ~
 0 0 1705
 S
 #1707
 Trail in Dark Oak Forest~
-The trail here passes through groves of closely knit Black Oak. Some of
-these trees are of enormous size.  Rustling and other low noises come
-from the forest on either side of the trail.  The trail continues on north
-and south.
+The trail runs north and south through dense groves of black oak. Some of
+these trees are enormous. You hear rustling and other low noises in the
+undergrowth on either side of the trail.
 ~
 17 0 4
 D0
@@ -1425,8 +1428,8 @@ The edge of the forest is visible in this direction.
 S
 #1708
 Junction in Dark Forest~
-You are in the midst of a deep dark forest of huge oak trees.  There is a
-junction of trails here, with paths leading south, west and east.
+The trail from the south forks here, deep in a dark forest of huge oaks. One
+path leads west and the other east.
 ~
 17 0 4
 D1
@@ -1440,7 +1443,7 @@ A path disappears into thick forest.
 ~
 0 0 1707
 D3
-You see the path to the Centaur village.
+You see the path to the centaur village.
 ~
 ~
 0 0 1709
@@ -1628,7 +1631,6 @@ S
 * D 0 1624 4 1
 * D 0 1633 5 1          ;Close grate
 * D 0 1634 4 1
-R 0 1644 0 4            ;Maze the dark room
 O 0 1652 2 1608         ;Put barrel in storeroom
 O 0 1601 2 1627         ;Load rusty cleaver
 O 0 1651 1 1645         ;Load chest in Armory
