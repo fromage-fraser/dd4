@@ -202,7 +202,7 @@ mpasound {gYou hear loud squelching and wriggling sounds issue from nearby.{x
 ~
 >all_greet_prog 100~
 if race($n) == 19
-	say Greetings, $n. Might I ask your business here?.
+	say Greetings, $n. Might I ask your business here?
 else
 	yell Die, foreign scum! To arms!
     mpkill $n
@@ -715,13 +715,10 @@ upward-facing mouth in a large head. Their usual habit is to bury themselves
 in sand, and leap upwards to ambush prey that pass overhead. Some species
 have a worm-shaped lure growing out of the floors of their mouths, which they
 can wiggle to attract prey's attention.
-
-Curiously, this fish has been blinded--at some point its eyes have been
-neatly cut out with a sharp implement.
 ~
-2|64|128 98859 0 S
+2|64|128 98858 0 S
 54 0 0 0d0+0 0d0+0
-33554434 0
+0 0
 8 8 1
 >all_greet_prog 10~
 mpecho {RSharp teeth erupt from the ocean floor!{x
@@ -1262,7 +1259,7 @@ seaweed growing in cultivated nooks of the ancient stone walls.
 
 You suspect a family brood of sahuagin live here, as you see many items that
 are too small to be used by adult sahuagin, and there are a number of
-(currently unoccupied) egg incubators laying about. From here you can travel
+(currently unoccupied) egg incubators lying about. From here you can travel
 north, out to Shargon Avenue, or up, to the top level of the dwelling.{x
 ~
 0 8|262144 12
@@ -1311,7 +1308,7 @@ impressive weapons and pieces of armour (all informed by similar aesthetic
 taste) are displayed hanging from brass hooks set about the dwelling. A
 medium-sized but quite capable-looking forge is also set into the eastern wall.
 
-From here you can travel west, out to the southern end of Residential Bridge
+From here you can travel west, out to the northern end of Residential Bridge
 Road, or up, to the top level of the building.{x
 ~
 0 8|128 12
@@ -1405,7 +1402,7 @@ S
 Intersection of Shargon Avenue and Koywxy Close, Lower~
 {CYou stand on a well-maintained sandy street at the intersection of Shargon
 Avenue and Koywxy Close, amongst the inhabited ruins of a great, ancient
-underwater city. Koywxy Close continues to to the south, while Shargon Avenue
+underwater city. Koywxy Close continues to the north, while Shargon Avenue
 continues to the west and east. To the south lies the northern end of the
 bridge road to the southern residential canton. You may also head upwards,
 towards a huge, looming area of darkness in the water above. {x
@@ -1494,7 +1491,7 @@ deep-sea corals, painted whale-hide mats, bioluminescent globes of many hues,
 eye-catching decorative ornaments and treasures, and numerous species of rare
 seaweed growing in cultivated nooks of the ancient stone walls.
 
-The dwelling is, however, an absolute state of disrepair, with objects strewn
+The dwelling is in an absolute state of disrepair, with objects strewn
 everywhere and strong (and pungent) evidence of terrible housekeeping. From
 here you may travel south, out to Shargon Avenue, or up, to the top level of
 the dwelling.{x
@@ -1513,7 +1510,7 @@ S
 Sahuagin Living Quarters, Ground Level~
 {GThis is an upmarket sahuagin residential dwelling, equipped with all the
 necessities and many of the luxuries of sahuagin life.  Looking about, you
-notice finely-crafted furniture made of repurposes marble pillars and rare
+notice finely-crafted furniture made of repurposed marble pillars and rare
 deep-sea sponges, kelp mats, many gleaming bioluminescent globes hung about
 for light, various high-quality decorative ornaments and treasures, and
 numerous species of seaweed cultivated in fissures in the ancient stone
@@ -1565,7 +1562,7 @@ S
 Sahuagin Living Quarters, Ground Level~
 {GThis is an upmarket sahuagin residential dwelling, equipped with all the
 necessities and many of the luxuries of sahuagin life.  Looking about, you
-notice finely-crafted furniture made of repurposes marble pillars and rare
+notice finely-crafted furniture made of repurposed marble pillars and rare
 deep-sea sponges, kelp mats, many gleaming bioluminescent globes hung about
 for light, various high-quality decorative ornaments and treasures, and
 numerous species of seaweed cultivated in fissures in the ancient stone
@@ -1588,7 +1585,7 @@ S
 #27412
 Stately Way Bridge Road, Lower~
 {CYou stand at the western end of a short east-west road on the sandy ocean
-floor, amongst the inhabited ruins of a great, ancient city. Huge, locked gates
+floor, amongst the inhabited ruins of a great, ancient city. Great gates
 loom to the east, sealing off this canton, which seems dominated by upmarket
 sahuagin dwellings of a residential nature. You may travel south to the eastern
 end of Shargon Avenue, east through the great gates that lead out of this canton
@@ -1613,7 +1610,7 @@ S
 Sahuagin Living Quarters, Ground Level~
 {GThis is an upmarket sahuagin residential dwelling, equipped with all the
 necessities and many of the luxuries of sahuagin life.  Looking about, you
-notice finely-crafted furniture made of repurposes marble pillars and rare
+notice finely-crafted furniture made of repurposed marble pillars and rare
 deep-sea sponges, kelp mats, many gleaming bioluminescent globes hung about
 for light, various high-quality decorative ornaments and treasures, and
 numerous species of seaweed cultivated in fissures in the ancient stone
@@ -1796,10 +1793,6 @@ From here you can travel down, to the entrance of the hatchery, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
 0 8|262144 12
-D0
-~
-~
-0 -1 27703
 D4
 ~
 ~
@@ -2086,8 +2079,8 @@ S
 #27712
 Stately Way Bridge Road, Upper~
 {cYou are at the western end of a short east-west road, about 4 metres above
-the ocean floor, amongst the inhabited ruins of a great, ancient city. Huge,
-locked gates loom to the east, sealing off this canton, which seems dominated
+the ocean floor, amongst the inhabited ruins of a great, ancient city. Great
+gates loom to the east, sealing off this canton, which seems dominated
 by upper-class sahuagin residential dwellings.
 
 You may travel south to the upper eastern end of Shargon Avenue, east through
@@ -2364,7 +2357,7 @@ P 1 27247 100 27552     ; put drinks in cabinet
 P 1 27248 100 27552
 P 1 27249 100 27552
 *
-M 1 27446 1 27409       ; Bri'hr Evin'r to her bedroom in Sahuagin Living Quarters, Upper Level.  Note: she wanders.
+M 1 27446 1 27409       ; Bri'hr Evin'r starts downstairs in her living quarters. She wanders.
 E 1 27430 100 12        ; wear purple hooded cloak
 E 1 27553 100 16        ; wield 4-bladed dagger
 *
@@ -2381,7 +2374,7 @@ E 1 27559 100 3         ; equip a lieutenant's spiked pauldron
 E 1 27231 100 13        ; equip a purple loincloth
 E 1 27561 100 6         ; equip lieutenant's crest
 *
-O 1 27557 100 27711     ; a steel trunk to to Sahuagin Living Quarters, Upper Level
+O 1 27557 100 27711     ; a steel trunk to Sahuagin Living Quarters, Upper Level
 P 1 27560 100 27557     ; put an elite trident in trunk
 P 1 27558 100 27557     ; put a long spear in trunk
 *
