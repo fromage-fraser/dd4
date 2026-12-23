@@ -323,6 +323,57 @@ static void tower_greeting(void)
         puts("PASS tower orders require the visible senior guard");
 }
 
+static void stone_urchins(void)
+{
+        for (int i = 0; i < 2; ++i)
+        {
+                int start = i ? 29366 : 29363;
+                ROOM_INDEX_DATA *dest = room(i ? 29367 : 29364);
+                CHAR_DATA *ch = player(i ? "Pella" : "Corin", 80, start);
+                CHAR_DATA *other = player(i ? "Pellam" : "Corina", 80, dest->vnum);
+                CHAR_DATA *urchin = dest->people;
+                while (urchin && (!IS_NPC(urchin) || urchin->pIndexData->vnum != 29221 + i))
+                        urchin = urchin->next_in_room;
+                assert(urchin && IS_AFFECTED(urchin, AFF_BLIND) && IS_AFFECTED(urchin, AFF_HIDE));
+                assert(!HAS_EYES(urchin) && !urchin->fighting);
+                MPROG_DATA *prog = urchin->pIndexData->mobprogs;
+                while (prog && prog->type != CONTACT_PROG)
+                        prog = prog->next;
+                assert(prog && !strcmp(prog->arglist, "10"));
+
+                /* Force both outcomes without making the test depend on luck. */
+                char *chance = prog->arglist;
+                prog->arglist = "0";
+                ch->race = RACE_SAHUAGIN;
+                ch->hit = ch->max_hit = 25000;
+                move_char(ch, DIR_SOUTH);
+                assert(ch->in_room == dest && !can_see(urchin, ch) && !urchin->fighting);
+                prog->arglist = "100";
+                ch->desc->outtop = 0;
+                SET_BIT(ch->affected_by, AFF_NON_CORPOREAL);
+                mprog_greet_trigger(ch);
+                REMOVE_BIT(ch->affected_by, AFF_NON_CORPOREAL);
+                assert(!urchin->fighting && !ch->desc->outtop);
+                assert(!IS_SET(dest->room_flags, ROOM_SAFE));
+                SET_BIT(dest->room_flags, ROOM_SAFE);
+                mprog_greet_trigger(ch);
+                REMOVE_BIT(dest->room_flags, ROOM_SAFE);
+                assert(!urchin->fighting && !ch->desc->outtop);
+
+                char_from_room(ch);
+                char_to_room(ch, room(start));
+                SET_BIT(ch->affected_by, AFF_INVISIBLE);
+                move_char(ch, DIR_SOUTH);
+                prog->arglist = chance;
+                assert(ch->in_room == dest && urchin->fighting == ch && !other->fighting);
+                assert(strstr(ch->desc->outbuf, "You accidentally step on a stone urchin!"));
+                assert(!other->desc->outtop || !strstr(other->desc->outbuf, "You accidentally step on a stone urchin!"));
+                assert(IS_AFFECTED(urchin, AFF_BLIND) && !HAS_EYES(urchin));
+                stop_fighting(ch, TRUE);
+        }
+        puts("PASS both blind stone urchins warn and attack only the entrant");
+}
+
 static void full_world(void)
 {
         CHAR_DATA *ch = player("Ivan", 20, 28346);
@@ -595,6 +646,7 @@ int main(int argc, char **argv)
         {
                 full_world();
                 tower_greeting();
+                stone_urchins();
                 deaths();
         }
         return 0;

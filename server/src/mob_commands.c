@@ -61,6 +61,7 @@ char *mprog_type_to_name( int type )
     case GIVE_PROG:             return "give_prog";
     case BRIBE_PROG:            return "bribe_prog";
     case MOVE_PROG:             return "move_prog";
+    case CONTACT_PROG:          return "contact_prog";
     default:                    return "ERROR_PROG";
     }
 }

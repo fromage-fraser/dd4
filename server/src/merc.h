@@ -3239,6 +3239,7 @@ extern bool MOBtrigger;
 #define GIVE_PROG 512
 #define BRIBE_PROG 1024
 #define MOVE_PROG 2048
+#define CONTACT_PROG 4096
 
 /*
  * Data which only PCs have.

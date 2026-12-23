@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed the stone urchin ambushes and directions in the Eakos Canals.
 - Fixed a recall escape, a missing swim up and directions in Ota'ar Dar Arena.
 - Fixed directions and an octopus reset in Omu's Sovereign Quarter.
 - Corrected two sealed gates and directions in the Omu Canals.
