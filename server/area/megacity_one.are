@@ -240,7 +240,7 @@ high explosive ammunition.
 #8004
 safe~
 the magnetically shielded safe~
-A indestructible, immobile safe is here.~
+An indestructible, immobile safe is here.~
 ~
 15 2 0
 1005~ 13~ 8005~ 0~
@@ -464,9 +464,8 @@ S
 #8005
 Mahmount Allesh Megway~
 The Megway continues north and south.  On the off-ramps here you see
-many of the citizens of Mega-City One doing nothing.  You see of
-every hundred citizens, it can be guaranteed that 87 of them will
-be totally unemployed, and that a further five will not work more
+many of the citizens of Mega-City One doing nothing.  Of every
+hundred citizens, 87 are out of work and another five work no more
 than ten hours a week.  To the east there is a dark alley and to the
 west is Rietzik's Shuggy Hall.
 ~
@@ -592,14 +591,14 @@ There is construction ahead.
 ~
 0 0 8020
 D3
-Ziggi Piggi's Home the Semi-Stiff is ahead.
+Ziggi Piggi's Home for the Semi-Stiff is ahead.
 ~
 ~
 0 0 8025
 S
 #8010
 Junket Way~
-Junket Way a small Skedway continues east and west.
+Junket Way, a small Skedway, continues east and west.
 ~
 80 0 1
 D1
@@ -667,7 +666,7 @@ S
 Construction site of the Harold Finkelbaum Block.~
 A Mega-City One City Block is being constructed at this site.  A
 typical block is from 100 to 1000 stories high with hundreds of
-thousands inhabitants.
+thousands of inhabitants.
 ~
 80 0 1
 D3
@@ -678,7 +677,7 @@ An intersection is ahead.
 S
 #8015
 Corner of Junket Way and Threep Lane~
-There is a second-hand kneepad stall is doing a brisk business with a
+A second-hand kneepad stall is doing a brisk business with a
 group of juves on their way to school.  Junket Way goes west and Threep
 Lane travels south.
 ~
@@ -742,7 +741,7 @@ A dark alley is west.
 0 0 8011
 S
 #8018
-Corner of Max Jaffa Blvd and Threep Way~
+Corner of Max Jaffa Blvd and Threep Lane~
 A proprietor of Uncle Sumpty's Ugly Emporium meanders by.  Threep Lane
 continues north and south while Max Jaffa Boulevard goes west.
 ~
@@ -881,7 +880,7 @@ S
 #8027
 Stockroom of Throt & Gleep's Megger Store~
 Many useless items stock the shelves of this stockroom.  A door leads
-south and large vault door is to the north.
+south and a large vault door is to the north.
 ~
 80 8 0
 D0
@@ -965,7 +964,7 @@ E 0 8006 40 16			bat
 G 0 8002 10 0			gland
 G 0 8013 5 0                    key card
 *
-M 0 8010 1 8007			Eckersley
+M 0 8010 1 8007			Eckersely
 E 0 8011 40 16			club
 G 0 8003 20 0			lawgiver
 *
