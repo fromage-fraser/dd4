@@ -1673,7 +1673,7 @@ S
 The dwarf forest~
 You see more stunted trees here.  It looks almost as if this place was cursed
 by a god to be short and dry.  The trail leads north and south.  There is a
-small tower to the east, overgrown with ivy.
+small tower to the east, with ivy growing around its door.
 ~
 52 0 3
 D0
@@ -1682,9 +1682,9 @@ You see the trail continue north.
 ~
 0 0 5261
 D1
-You see a small, overgrown tower.
+Ivy frames the door of a small tower.
 ~
-~
+door east~
 1 -1 9400
 D2
 You see the trail continue south.

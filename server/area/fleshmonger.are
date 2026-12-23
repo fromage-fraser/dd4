@@ -225,9 +225,11 @@ he is barely recognisable as such.
 0 0
 0 0 1
 >greet_prog 100~
-    say Guard! Seize the intruder!
-    mpforce senior scowl $n
-    mpforce senior mpkill $n
+    if mobhere(senior) == 9412
+        say Guard! Seize the intruder!
+        mpforce senior scowl $n
+        mpforce senior mpkill $n
+    endif
 ~
 |
 
@@ -838,7 +840,7 @@ You find yourself in a large, round tower room.  The entire wall is lined with
 curving bookshelves, floor to ceiling.  There are no gaps for windows.  A
 wooden ladder on wheels stands against one shelf.  A spiral staircase winds up
 through the ceiling and down through the floor in the centre of the room.
-Around the staircase are arranged four small sidetables, curved to fit neatly.
+Around the staircase are arranged four small side tables, curved to fit neatly.
 Some of the tables have books lying on them, both open and closed.
 ~
 0 8 0
@@ -898,7 +900,6 @@ S
 
 #9419
 The Laboratory~
-
 You find yourself in a large, round tower room.  A desk runs all the way
 around the room.  It is a mess.  There are dirty cages with small animals in
 them under the desk, all around the room.  On the surface of the desk, you see
@@ -913,7 +914,7 @@ D 5
 The stairwell is made of iron, and the stairs wind down through a trapdoor
 into the tower.
 ~
-stairs down stairwell~
+stairs down stairwell trapdoor~
 1 -1 9418
 E
 desk~
@@ -1002,7 +1003,7 @@ E 0 9401 0 6                        equip a dented pothelm (head)
 E 0 9403 0 7                        equip some dirty leg bindings (legs)
 E 0 9402 0 10                       equip some dirty arm bindings (arms)
 E 0 9405 0 16                       equip a notched scimitar (wield)
-G 0 9400 0                          carry a  cell key
+G 0 9400 0                          carry a cell key
 M 0 9406 2 9407                 add a hybrid prisoner to A Cell
 M 0 9406 2 9409                 add a hybrid prisoner to A Cell
 M 0 9407 2 9408                 add a hybrid prisoner to A Cell

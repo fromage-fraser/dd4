@@ -719,7 +719,8 @@ e.g.
 The "mobprog_trigger_type" and associated information describe the format of
 mobprogs, simple mobile-specific programs written in the MUD's pseudo-scripting
 Mobprog language.  Their description is out of scope of this document, but read
-mobprogs.txt for full details.
+mobprogram.txt for full details, including how to use mobhere to check a
+helper before giving it an order.
 
 The optional mobile selection line names an archetype and rank:
 
