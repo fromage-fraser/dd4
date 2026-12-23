@@ -1449,8 +1449,8 @@ Ota'ar Dar Air-Breather Jail Cell, Lower~
 Curiously, this cell has been filled with air, to enable the sahuagin to hold
 surface-dwelling prisoners. The walls are crumbling and filthy, and the bars
 of the cell are rusty, but it is robust and intact, and quite capable of
-containing and restraining its inhabitants.  The cell continues upwards, and
-its exit west.{x
+containing and restraining its inhabitants.  The cell continues upwards.
+The door is to the west.{x
 ~
 0 8 0
 D3
@@ -1470,8 +1470,8 @@ view of the action is poor, as it is blocked out by the cubiculum, where the
 canton's baron and his entourage sit whilst games are being held.  The entrance
 to the cubiculum is just north, while the entrance to Ota'ar Dar's jail
 (conveniently located as to grease the prisoner-to-arena-death pipeline) lies
-just to your south. You can also ascend, to the upper tier of spectator seating
-above you.{x
+just to your south. The seats continue east, or you can swim up to the
+upper tier.{x
 ~
 0 8 12
 D0
@@ -1637,7 +1637,7 @@ Ota'ar Dar Arena Southern Spectator Seating, Lower~
 of the Ota'ar Dar arena. The arena lies directly to the northwest, though there
 seems to be some peculiar invisible force that stops you from proceeding far in
 that direction. From here you can wander through the lower seating area to the
-east and north, and you can also ascend, to the tier of spectator seating above.{x
+north and west, or swim up to the tier above.{x
 ~
 0 0 12
 D0
@@ -2347,12 +2347,11 @@ S
 Ota'ar Dar Arena Floor Entrance/Exit~
 <190>You are standing on the floor of a vast undersea arena, of the sort built
 for the enjoyment of hideous spectacles of violence and carnage. Immediately to
-your north lies the huge, heavy doors of the arena, through which combatants and
-beasts pass in and out. It is, so far as you can see, the only entry and exit to
-the arena floor. A large brass SIGN has been placed above it that you should
-probably familiarise yourself with.
+your north stand the huge, heavy doors through which combatants and beasts
+enter and leave the arena. They seem to be the only way on or off the arena
+floor. You should probably read the large brass SIGN above them.
 
-You can travel west, east, south, and up from this spot.
+You can travel west, east, south, and up from this spot.<0>
 ~
 0 8192 12
 D0
@@ -2455,7 +2454,7 @@ S
 #27243
 Ota'ar Dar Arena, Eastern Entrance, Lower~
 {GYou stand before the eastern entrance to the Ota'ar Dar arena canton, in the
-ruins of a great underwater city. The enormous gates leading out to to Ota'ar
+ruins of a great underwater city. The enormous gates leading out to Ota'ar
 Dar's canal system loom to the north, while you can also travel west, into
 the arena's antechamber, or up, to the top part of the gates.{x
 ~
@@ -2530,8 +2529,8 @@ S
 Ota'ar Dar Arena, Staging Zone~
 <81>You stand in the middle of the Ota'ar Dar arena's staging zone, where
 combatants and beasts are made ready before entering the arena itself.
-You see a wall of cages full of exotic creatures to the north and upwards,
-while the western entrance to the staging zone lies not far to the west.
+Cages full of exotic creatures line the north wall. You can swim up to the
+upper staging area or head west towards the spectator seating.
 A wide corridor leads east, heading in the direction of the arena's eastern
 entrance. The huge gate to the arena itself lies south.<0>
 ~
@@ -2562,8 +2561,8 @@ S
 Ota'ar Dar Arena, Staging Zone~
 <81>You stand towards the east of the Ota'ar Dar arena's staging zone, where
 combatants and beasts are made ready before entering the arena itself.
-You see a wall of cages full of exotic creatures to the north and upwards,
-while the western entrance to the staging zone lies off a distance to the west.
+Cages full of exotic creatures line the north wall. You can swim up to the
+upper staging area or head west towards the spectator seating.
 A wide corridor leads east, heading in the direction of the arena's eastern
 entrance.<0>
 ~
@@ -2591,8 +2590,8 @@ Ota'ar Dar Arena, Staging Zone~
 <81>You stand in the far east of the Ota'ar Dar arena's staging zone, where
 combatants and beasts are made ready before entering the arena itself.
 Beast cages and the western exit lie to the west, while a wide corridor leads
-south, heading in the direction of the arena's eastern entrance. Above you you
-see the rooms where the gladiators prepare before entering the arena.<0>
+south, heading in the direction of the arena's eastern entrance. Above you are
+the rooms where the gladiators prepare before entering the arena.<0>
 ~
 0 4 12
 D2
@@ -2639,8 +2638,8 @@ Ota'ar Dar Jail Cell~
 {GYou are standing inside a medium-sized prison cell in Ota'ar Dar's jail, deep
 underwater. The walls are crumbling and filthy, and its bars rusty, but it is
 robust and intact, and quite capable of containing and restraining anyone
-unfortunate enough to find themselves locked in it. The cell continues to the
-north, and the only exit also appears to be in that direction also.{x
+unfortunate enough to find themselves locked in it. The cell continues north.
+That seems to be the only way out.{x
 ~
 0 8 12
 D0
@@ -2653,8 +2652,8 @@ Ota'ar Dar Jail Cell~
 {GYou are standing inside a medium-sized prison cell in Ota'ar Dar's jail, deep
 underwater. The walls are crumbling and filthy, and its bars rusty, but it is
 robust and intact, and quite capable of containing and restraining anyone
-unfortunate enough to find themselves locked in it. The cell continues to the
-north, and the only exit also appears to be in that direction also.{x
+unfortunate enough to find themselves locked in it. The cell continues north.
+That seems to be the only way out.{x
 ~
 0 8 12
 D0
@@ -2668,7 +2667,7 @@ Ota'ar Dar Jail Cell~
 underwater. The walls are crumbling and filthy, and its bars rusty, but it is
 robust and intact, and quite capable of containing and restraining anyone
 unfortunate enough to find themselves locked in it. The cell continues south,
-but the only exit is north.{x
+but the only way out is through the door below you.{x
 ~
 0 4|8 12
 D2
@@ -2686,7 +2685,7 @@ Ota'ar Dar Jail Cell~
 underwater. The walls are crumbling and filthy, and its bars rusty, but it is
 robust and intact, and quite capable of containing and restraining anyone
 unfortunate enough to find themselves locked in it. The cell continues south,
-but the only exit is north.{x
+but the only way out is through the door below you.{x
 ~
 0 4|8 12
 D2
@@ -2731,9 +2730,9 @@ Ota'ar Dar Arena Southern Spectator Seating, Upper~
 {gYou are in the upper tier of spectator seating in the southern part of the
 Ota'ar Dar arena. In this far westerly portion of the southern arena your
 view of the action is poor, as it is blocked out by the cubiculum, where the
-canton's baron and his entourage sit whilst games are being held.  The entrance
-to the cubiculum and the entrance to Ota'ar Dar's jail (conveniently located
-as to grease the prisoner-to-arena-death pipeline) lies just down from here.
+canton's baron and his entourage sit whilst games are being held.  The entrances
+to the cubiculum and Ota'ar Dar's jail lie just below you. The jail is
+conveniently placed to grease the prisoner-to-arena-death pipeline.
 
 You may also swim east, continuing through the spectator seating, or directly
 up, into the huge, looming area of dark water above you.{x
@@ -2971,7 +2970,7 @@ is present.  It is resplendently decorated, and dominated by a huge, ornate thro
 in the center.
 
 A tier of seating lies below you, and more seating lies in the upper seating
-section to the north.<0>
+section to the north. You can also swim up into the dark water overhead.<0>
 ~
 0 0 12
 D0
@@ -3105,7 +3104,7 @@ box of some sort a distance to the west.  Invisible barriers of force (presumabl
 magical) prevent your exit south, east or up, but you can move north, west or
 directly down from your current location.<0>
 ~
-0 0 8
+0 8192 8
 D0
 ~
 ~
@@ -3236,7 +3235,7 @@ representative of the Sekolah temple, in order to maintain the barrier around
 the arena that prevents combatants from escaping and spectators from entering.
 
 A tier of seating lies below you, and the baron's throne lies in the section to
-the south.<0>
+the south. You can also swim up into the dark water overhead.<0>
 ~
 0 0 12
 D2
@@ -3552,6 +3551,10 @@ D3
 ~
 ~
 0 -1 27533
+D4
+~
+~
+0 -1 27145
 D5
 ~
 ~
@@ -3671,7 +3674,7 @@ tiers of seating lie to the north and south.  Invisible barriers of force
 (presumably magical) prevent your exit north, west or up, but you can move south,
 east, or directly down from your current location.<0>
 ~
-0 8192 12
+0 8192 8
 D1
 ~
 ~
@@ -3691,7 +3694,7 @@ Ota'ar Dar Arena Floor, Upper~
 built for the enjoyment of hideous spectacles of violence and carnage. Huge
 tiers of seating lie to the north and south.  Invisible barriers of force
 (presumably magical) prevent your exit north, or up, but you can move south,
-west, east, or directly down from your current location. Below you you see
+west, east, or directly down from your current location. Below you are
 the mighty arena gates, the only obvious way into or out of the arena.<0>
 ~
 0 8192 8
@@ -3739,8 +3742,8 @@ Ota'ar Dar Arena, Combatant Training Room~
 <67>You stand inside a relatively comfortable and well-appointed (if roughly
 constructed) room built to allow gladiators who are awaiting their summons to
 the arena to practice their skills against each other and the various pieces
-of training equipment that are here. You can also ascend upwards, into the
-dark, ominous body of water that lies above your head.<0>
+of training equipment that are here. The waiting room lies to the north.
+You can also swim up into the dark water overhead.<0>
 ~
 0 0 12
 D0
@@ -3851,8 +3854,8 @@ Ota'ar Dar Arena, Staging Zone, Upper~
 <81>You stand in the upper part of the middle of the Ota'ar Dar arena's staging
 zone, where combatants and beasts are made ready before entering the arena
 itself. You see a wall of cages full of exotic creatures to the north, while the
-lower central part of the staging zone is a short way down from here. You may also
-ascend, into the huge, looming area of dark water that lies above you.<0>
+lower central part of the staging zone lies just below you. The upper staging
+area continues east. You can also swim up into the dark water overhead.<0>
 ~
 0 0 8
 D0
@@ -3878,8 +3881,8 @@ Ota'ar Dar Arena, Staging Zone, Upper~
 <81>You stand in the upper part of the middle of the Ota'ar Dar arena's staging
 zone, where combatants and beasts are made ready before entering the arena
 itself. You see a wall of cages full of exotic creatures to the north, while the
-lower eastern part of the staging zone is a short way down from here. You may also
-ascend, into the huge, looming area of dark water that lies above you.<0>
+lower eastern part of the staging zone lies just below you. The upper staging
+area continues west. You can also swim up into the dark water overhead.<0>
 ~
 0 0 8
 D0
@@ -3988,7 +3991,6 @@ D 1 27503 5 2   ; Prison Cell Lock Down
 D 1 27504 5 2   ; Prison Cell Lock Down
 D 1 27505 5 2   ; Prison Cell Lock Down
 D 1 27535 0 1   ; Northern Arena Seating, Upper Close North
-D 1 27243 0 1   ; Main Arena Entrance Close North
 D 1 27543 0 1   ; Main Arena Entrance, Upper Close North
 D 1 27577 5 2   ; Beast Cage Lock Down
 D 1 27578 0 2   ; Staging Zone Lock North
