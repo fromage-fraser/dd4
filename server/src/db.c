@@ -3221,6 +3221,10 @@ void load_rooms(FILE *fp)
                                 case 12:
                                         pexit->exit_info = EX_SECRET;
                                         break;
+
+                                case 13:
+                                        pexit->exit_info = EX_WALL | EX_SECRET;
+                                        break;
                                 }
 
                                 pRoomIndex->exit[door] = pexit;

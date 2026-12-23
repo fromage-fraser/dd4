@@ -23,6 +23,44 @@ class RoundTrips(unittest.TestCase):
     def rebuild(self, source):
         return are2src.compile_source(source, SCRIBE, self.folder)
 
+    def test_hidden_climb(self):
+        source = """$area
+au Builder
+ti Sunflower
+ls 1
+us 100
+le 0
+ue 100
+bv 0
+$room
+vn 99001
+nm Under the sunflower
+de
+The stalk rises above you.
+~
+rf 0
+st 2
+u 99002
+unm stalk sunflower
+ulo secret_wall
+$room
+vn 99002
+nm Above the garden
+de
+You stand on a broad leaf.
+~
+rf 0
+st 4
+d 99001
+"""
+        original = self.rebuild(source)
+        self.assertIn("13 -1 99002", original)
+        converted, retained = are2src.convert(original, SCRIBE)
+        self.assertNotIn("ROOMS", retained)
+        self.assertIn("ulo 13", converted)
+        self.assertIn("unm stalk sunflower", converted)
+        self.assertIn("13 -1 99002", self.rebuild(converted))
+
     def test_editable_fields_and_weighted_specials(self):
         source = """$area
 au Builder

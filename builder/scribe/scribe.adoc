@@ -8180,7 +8180,7 @@ E.g.    wde
 
 _Keyword_
 
-This value is used to indicate whether an exit is a door, and whether the door can be forced open if locked or passed through if closed. It can also be used to indicate whether an exit is a wall or if it is secret (doesn't show up on _SCAN_ etc). Due to the way the _locks_ value is read by the server, the keywords used by this field are rather awkward. You may enter one of the following keywords; you can also use the relevant number between 0 and 12.
+This value is used to indicate whether an exit is a door, and whether the door can be forced open if locked or passed through if closed. It can also be used to indicate whether an exit is a wall or if it is secret (doesn't show up on _SCAN_ etc). Due to the way the _locks_ value is read by the server, the keywords used by this field are rather awkward. You may enter one of the following keywords; you can also use the relevant number between 0 and 13.
 
 [source, text]
 ----
@@ -8197,9 +8197,26 @@ This value is used to indicate whether an exit is a door, and whether the door c
 10  door_secret     hidden door
 11  door_secret_pbp pick-, bash-, pass-proof hidden door
 12  secret      hidden exit (not a door)
+13  secret_wall hidden obstacle that you can climb or fly over
 ----
 
-Door resets will be ignored if you fail to indicate that the exit is a door with one of these flags (all are doors except for `none`, `wall` and `secret`).
+Use door resets only with codes 1 to 8, 10 and 11.
+
+Use _wall_ for a visible climb or _secret_wall_ to hide the way until the player discovers it.
+Give the obstacle a short name followed by any aliases.
+For example, the giant sunflower in the Magic Garden uses these fields at its base.
+
+[source, text]
+----
+u 11404
+unm stalk sunflower stem
+ulo secret_wall
+----
+
+Players can type _climb stalk_, _climb sunflower_ or _climb up_.
+A flying character can go straight up.
+Choose a solid landing if climbers should be able to stay there without flying.
+Give the return exit its own code. An ordinary way down lets visitors leave even if their flight wears off.
 
 *`?ke` — Exit key*
 
