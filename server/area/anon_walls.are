@@ -49,7 +49,7 @@ of evil forces.
 < human~ common~
 #31203
 west wall guard~
-an west wall guard~
+a west wall guard~
 A west wall guard patrols the battlements, ever alert for approaching enemies.
 ~
 These dedicated guards are among the elite of the guards of the city,
@@ -820,7 +820,7 @@ You are standing inside the southern guard tower at the west gate. This
 tower is a circular affair approximately twenty feet in diameter and forty
 feet high. Straw has been scattered across the stone floor, and some plain
 but functional wooden furniture has been arranged about the room for off-
-duty guards. A set of dominos and a small pile of silver pieces suggest that
+duty guards. A set of dominoes and a small pile of silver pieces suggest that
 a friendly game between some guards was recently in progress. It seems the
 guards were called away in a hurry, for they left their winnings behind. A
 spiral staircase winds its way up to the next floor in one corner.
@@ -861,7 +861,7 @@ D5
 S
 #31203
 Inside the Western City Wall~
-You are making you way along a narrow corridor that runs through the
+You are making your way along a narrow corridor that runs through the
 center of the massive walls of the city of Anon. Crossbow slits at regular
 intervals allow you to look out upon the western plains that lie beyond
 the city. Crossbowmen walk back and forth, talking and joking but ever alert
@@ -882,7 +882,7 @@ D2
 S
 #31204
 Inside the Western City Wall~
-You are making you way along a narrow corridor that runs through the
+You are making your way along a narrow corridor that runs through the
 center of the massive walls of the city of Anon. Crossbow slits at regular
 intervals allow you to look out upon the western plains that lie beyond
 the city. Crossbowmen walk back and forth, talking and joking but ever alert
@@ -901,7 +901,7 @@ D2
 S
 #31205
 Inside the Western City Wall~
-You are making you way along a narrow corridor that runs through the
+You are making your way along a narrow corridor that runs through the
 center of the massive walls of the city of Anon. Crossbow slits at regular
 intervals allow you to look out upon the western plains that lie beyond
 the city. Crossbowmen walk back and forth, talking and joking but ever alert
@@ -950,10 +950,11 @@ D5
 S
 #31207
 Inside the South Tower, West Gatehouse~
-You are standing inside the north tower at the west gatehouse. Doors lead
-north into the passages that run through the city walls, and south into the
-gatehouse proper. A staircase winds its way up to the next floor. A pile of
-old weapons lies in one corner, waiting to me removed.
+You are standing inside the south tower at the west gatehouse. A door to
+the north opens into the gatehouse proper. The south door leads into the
+passage that runs through the city wall. A spiral staircase winds up to
+the battlements and down to the guardroom. A pile of old weapons lies in
+one corner, waiting to be removed.
 ~
 0 8 0
 D0
@@ -975,7 +976,7 @@ D5
 S
 #31208
 Inside the Western City Wall~
-You are making you way along a narrow corridor that runs through the
+You are making your way along a narrow corridor that runs through the
 center of the massive walls of the city of Anon. Crossbow slits at regular
 intervals allow you to look out upon the western plains that lie beyond
 the city. Crossbowmen walk back and forth, talking and joking but ever alert
@@ -996,7 +997,7 @@ D2
 S
 #31209
 Inside the Western City Wall~
-You are making you way along a narrow corridor that runs through the
+You are making your way along a narrow corridor that runs through the
 center of the massive walls of the city of Anon. Crossbow slits at regular
 intervals allow you to look out upon the western plains that lie beyond
 the city. Crossbowmen walk back and forth, talking and joking but ever alert
@@ -1015,14 +1016,14 @@ D2
 S
 #31210
 Inside the Western City Wall~
-You are making you way along a narrow corridor that runs through the
+You are making your way along a narrow corridor that runs through the
 center of the massive walls of the city of Anon. Crossbow slits at regular
 intervals allow you to look out upon the western plains that lie beyond
 the city. Crossbowmen walk back and forth, talking and joking but ever alert
 for any signs of attack. After a while you begin to feel slightly
 claustrophobic.
 
-A door leads south into the northwest tower.
+A door leads south into the southwest tower.
 ~
 0 8 0
 D0
@@ -1213,7 +1214,7 @@ D2
 S
 #31218
 Inside the Eastern City Wall~
-You are making you way along a narrow corridor that runs through the
+You are making your way along a narrow corridor that runs through the
 center of the massive walls of the City of Anon. Crossbow slits at regular
 intervals allow you to look out upon the sea that lies not far beyond
 the city. Crossbowmen walk back and forth, talking and joking but ever alert
@@ -1234,7 +1235,7 @@ D2
 S
 #31219
 Inside the Eastern City Wall~
-You are making you way along a narrow corridor that runs through the
+You are making your way along a narrow corridor that runs through the
 center of the massive walls of the City of Anon. Crossbow slits at regular
 intervals allow you to look out upon the sea that lies not far beyond
 the city. Crossbowmen walk back and forth, talking and joking but ever alert
@@ -1253,7 +1254,7 @@ D2
 S
 #31220
 Inside the Eastern City Wall~
-You are making you way along a narrow corridor that runs through the
+You are making your way along a narrow corridor that runs through the
 center of the massive walls of the City of Anon. Crossbow slits at regular
 intervals allow you to look out upon the sea that lies not far beyond
 the city. Crossbowmen walk back and forth, talking and joking but ever alert
@@ -1302,14 +1303,14 @@ D5
 S
 #31222
 Inside the Eastern City Wall~
-You are making you way along a narrow corridor that runs through the
+You are making your way along a narrow corridor that runs through the
 center of the massive walls of the city of Anon. Crossbow slits at regular
 intervals allow you to look out upon the sea that lies not far beyond
 the city. Crossbowmen walk back and forth, talking and joking but ever alert
 for any signs of attack. After a while you begin to feel slightly
 claustrophobic.
 
-A door leads south into the north tower, east gatehouse.
+A door leads north into the south tower of the east gatehouse.
 ~
 0 8 0
 D0
@@ -1323,7 +1324,7 @@ D2
 S
 #31223
 Inside the Eastern City Wall~
-You are making you way along a narrow corridor that runs through the
+You are making your way along a narrow corridor that runs through the
 center of the massive walls of the city of Anon. Crossbow slits at regular
 intervals allow you to look out upon the sea that lies not far beyond
 the city. Crossbowmen walk back and forth, talking and joking but ever alert
@@ -1342,7 +1343,7 @@ D2
 S
 #31224
 Inside the Eastern City Wall~
-You are making you way along a narrow corridor that runs through the
+You are making your way along a narrow corridor that runs through the
 center of the massive walls of the city of Anon. Crossbow slits at regular
 intervals allow you to look out upon the sea that lies not far beyond
 the city. Crossbowmen walk back and forth, talking and joking but ever alert
@@ -1363,7 +1364,7 @@ D2
 S
 #31225
 Southeast Tower~
-This massive circular tower rises at the southwest corner of the city walls.
+This massive circular tower rises at the southeast corner of the city walls.
 It is sixty feet tall, and thirty feet in diameter, making it just about the
 largest tower you've ever seen. Guards march back and forth past you,
 barely sparing you a second glance as they busily go about their duty. Doors
@@ -1908,7 +1909,7 @@ S
 #31255
 Base of Southeast Tower~
 This room is full of boxes, each box loaded with preserved food
-to be used in case of a seige. It smells rather pungent in here,
+to be used in case of a siege. It smells rather pungent in here,
 but a lot of the odor goes out the narrow windows along the wall.
 ~
 0 1|4|8 0
@@ -1943,8 +1944,8 @@ D5
 S
 #31257
 Northeast Tower~
-You are inside the northwest tower of the walls of Anon. From the look of it
-it hasn't been cleaned in ages. A bolted iron trapdoor blocks the staircase
+You are inside the northeast tower of the walls of Anon. It looks as if
+nobody has cleaned it in ages. A bolted iron trapdoor blocks the staircase
 leading up. How odd...
 ~
 0 1|4|8 0
@@ -2019,12 +2020,12 @@ North Tower, West Gatehouse~
 Guards nod briefly at you, with slight curiosity as you advance up into
 this guard tower. This level appears to be the quarters of many of them,
 judging by the neatly-made beds and clothes racks. A trapdoor in the ceiling
-leads up the the roof of the tower.
+leads up to the roof of the tower.
 ~
 0 8 0
 D4
 ~
-~
+trapdoor door~
 1 0 31264
 D5
 ~
@@ -2036,12 +2037,12 @@ South Tower, West Gatehouse~
 Guards nod briefly at you, with slight curiosity as you advance up into
 this guard tower. This level appears to be the quarters of many of them,
 judging by the neatly-made beds and clothes racks. A trapdoor in the ceiling
-leads up the the roof of the tower.
+leads up to the roof of the tower.
 ~
 0 8 0
 D4
 ~
-~
+trapdoor door~
 1 0 31265
 D5
 ~
@@ -2053,12 +2054,12 @@ North Tower, East Gatehouse~
 Guards nod briefly at you, with slight curiosity as you advance up into
 this guard tower. This level appears to be the quarters of many of them,
 judging by the neatly-made beds and clothes racks. A trapdoor in the ceiling
-leads up the the roof of the tower.
+leads up to the roof of the tower.
 ~
 0 8 0
 D4
 ~
-~
+trapdoor door~
 1 0 31267
 D5
 ~
@@ -2070,12 +2071,12 @@ South Tower, East Gatehouse~
 Guards nod briefly at you, with slight curiosity as you advance up into
 this guard tower. This level appears to be the quarters of many of them,
 judging by the neatly-made beds and clothes racks. A trapdoor in the ceiling
-leads up the the roof of the tower.
+leads up to the roof of the tower.
 ~
 0 8 0
 D4
 ~
-~
+trapdoor door~
 1 0 31266
 D5
 ~
@@ -2089,11 +2090,12 @@ sprawl of Anon to the east, the roof of the temple dominating the scene in
 the mid-center. To the west you can see the vast plains that stretch for
 miles to the distant mountain ranges, where few have dared to travel. To
 the southwest lies more fields, leading down to the seas of the pirate lords.
+A trapdoor leads back down into the tower.
 ~
 0 0 1
 D5
 ~
-~
+trapdoor door~
 1 0 31260
 S
 #31265
@@ -2103,11 +2105,12 @@ sprawl of Anon to the east, the roof of the temple dominating the scene in
 the mid-center. To the west you can see the vast plains that stretch for
 miles to the distant mountain ranges, where few have dared to travel. To
 the south lies more fields, leading down to the seas of the pirate lords.
+A trapdoor leads back down into the tower.
 ~
 0 0 1
 D5
 ~
-~
+trapdoor door~
 1 0 31261
 S
 #31266
@@ -2118,11 +2121,12 @@ the mid-center. To the east you can see the sea that stretches between
 Anon and the Haon Dor to the east, and Midgaard beyond. To the north you
 can see the edge of the Dark Desert, and to the south you see Freeport
 in the distance.
+A trapdoor leads back down into the tower.
 ~
 0 0 1
 D5
 ~
-~
+trapdoor door~
 1 0 31263
 S
 #31267
@@ -2133,11 +2137,12 @@ the mid-center. To the east you can see the sea that stretches between
 Anon and the Haon Dor to the east, and Midgaard beyond. To the north you
 can see the edge of the Dark Desert, and to the south you see Freeport
 in the distance.
+A trapdoor leads back down into the tower.
 ~
 0 0 1
 D5
 ~
-~
+trapdoor door~
 1 0 31262
 S
 #31268
@@ -2213,7 +2218,7 @@ Heading Along the Battlements~
 You are heading along the northern half of the battlements on the eastern
 wall. To the east you see the seas of the pirate lords, and far across you
 think you can see the edge of the Haon Dor. To the southeast you can
-see the city of Freeport in the distance
+see the city of Freeport in the distance.
 
 A door to the south leads into the northern tower, eastern gatehouse.
 ~
@@ -2266,7 +2271,9 @@ The Anon Docks~
 This collection of buildings serves as the dock for the city by which a
 number of vessels from Freeport transport their goods, when they can avoid
 the pirates that ravage these seas. As most of the city's trade comes in by
-caravan, the docks are not not very large.
+caravan, the docks are not very large.
+Circuit Road lies to the north. The warehouses are west of here, and a
+pier stretches out into the water to the south.
 ~
 0 0 1
 D0
@@ -2311,7 +2318,7 @@ their work.
 D0
 ~
 ~
-1 0 31271
+0 -1 31271
 D2
 ~
 ~
@@ -2322,6 +2329,7 @@ The Pier~
 Several small punts and a couple of larger scows are moored at the jetty
 here. A couple of burly laborers work at moving several heavy barrels onto
 one of the scows. They grunt in greeting as you watch.
+The pier runs north to the docks. The shallows lie just to the south.
 ~
 0 0 1
 D0
@@ -2373,6 +2381,7 @@ S
 Warehouses~
 You are standing outside several warehouses. Most of them are boarded up and
 empty. However, there is one to the south that appears to be still in use.
+A lane leads east between the buildings to the docks.
 ~
 0 0 1
 D1
@@ -2424,6 +2433,7 @@ A Warehouse~
 This warehouse is filled with general goods such as coils of rope, piles of
 cheap cloth, barrels of ale and wine, lanterns, flasks of oil, jars of
 spices and dried meats. There is a sweet aroma in the air.
+A broad door in the north wall leads back outside.
 ~
 0 1|8 0
 D0
@@ -2437,7 +2447,7 @@ You are heading along the northern half of the battlements on the eastern
 wall. To the far east you can see the edge of the Haon Dor across the seas
 of the pirate lords.
 
-A door to the north leads into northwest tower. There is a sign tacked to it.
+A door to the north leads into the northeast tower. A sign is tacked to it.
 ~
 0 0 1
 D0
@@ -2910,6 +2920,8 @@ This room has an evil feel to it. The smashed furniture, bloodstains and
 broken bones are bad enough, but in addition there is a definite evil aura
 to this fell domain, as if some foul deed has been perpetrated here. You
 get the distinct feeling that this place is haunted.
+An iron trapdoor at your feet leads back down to the battlements. Dust
+lies thick on the stairs that climb to the next floor.
 ~
 0 1|8|8192 0
 D4
@@ -2918,7 +2930,7 @@ D4
 0 -1 31318
 D5
 ~
-~
+door trapdoor down~
 1 31224 31257
 S
 #31312
@@ -2927,11 +2939,12 @@ This room is the quarters of the Guards Provost-Marshal. He is a rather
 senile old veteran of more wars than he could possibly count. The room
 is littered with memorabilia, probably worth a fortune to a collector,
 but useless to you. Then again, maybe not...
+A short flight of steps leads up to a trapdoor in the ceiling.
 ~
 0 8 0
 D4
 ~
-~
+trapdoor door~
 1 0 31313
 D5
 ~
@@ -2944,11 +2957,12 @@ The Marshal uses this area as a relaxation area. There is a deckchair and
 a small table, for use on sunny days- the Marshal sports a very healthy
 tan. An umbrella lies folded up next to a bookcase with several tattered
 magazines.
+A trapdoor leads back down into the tower.
 ~
 0 0 1
 D5
 ~
-~
+trapdoor door~
 1 0 31312
 S
 #31314
@@ -2957,11 +2971,12 @@ Here reside the battlemages currently in the employ of the City. As they
 spend little free time doing anything but meditating or learning new spells,
 this room has little of interest. There is a bookcase full of scrolls, but
 none of them are magical.
+A short flight of steps leads up to a trapdoor in the ceiling.
 ~
 0 8 0
 D4
 ~
-~
+trapdoor door~
 1 0 31315
 D5
 ~
@@ -2974,11 +2989,12 @@ This roof is totally featureless. Peering through the crenelations, you
 get a good view of southwestern Anon, though. Due south lies the sea,
 and to the southwest you see a few small islands and the sea of chaos
 far in the distance.
+A trapdoor leads back down into the tower.
 ~
 0 0 1
 D5
 ~
-~
+trapdoor door~
 1 0 31314
 S
 #31316
@@ -2986,11 +3002,12 @@ The Healing Chambers~
 In this room, generous priests and priestesses of Anon give up their time
 to tend to the illnesses of the city guards. They will tend to others'
 injuries as well, for a fee. Such is the way of Anon.
+A short flight of steps leads up to a trapdoor in the ceiling.
 ~
 0 8|4194304 0
 D4
 ~
-~
+trapdoor door~
 1 0 31317
 D5
 ~
@@ -3003,11 +3020,12 @@ This roof has been recently swept clean, and a stone altar erected to the
 Gods. The sun is caught by a reflecting crystal so that it shines directly
 onto the altar at all times during the day. The effect is quite splendid.
 You feel totally at ease in this place.
+A trapdoor leads back down into the tower.
 ~
 0 1024|4194304 0
 D5
 ~
-~
+trapdoor door~
 1 0 31316
 S
 #31318
@@ -3016,16 +3034,18 @@ This room has an evil feel to it. The smashed furniture, bloodstains and
 broken bones are bad enough, but in addition there is a definite evil aura
 to this fell domain, as if some foul deed has been perpetrated here. You
 get the distinct feeling that this place is haunted.
+The stairs descend to another dusty chamber. Above you, a trapdoor
+leads out onto the roof.
 ~
 0 1|8|8192 0
 D4
 ~
-~
+trapdoor door~
 1 31224 31319
 D5
 ~
 ~
-1 31224 31311
+0 -1 31311
 S
 #31319
 The Roof of the Cursed Northeast Tower~
@@ -3037,7 +3057,7 @@ is truly a cursed place.
 0 1|8192 1
 D5
 ~
-~
+trapdoor door~
 1 31224 31318
 S
 #0
@@ -3337,6 +3357,7 @@ O 1 31229 1 31316           ; solace tapestry
 O 1 31230 1 31318           ; freeport tapestry
 *
 D 1 31257 4 2               ; lock up northeast tower
+D 1 31311 5 1               ; close the trapdoor from above
 *
 D 1 31256 2 1               ; close south door of northwest tower from inside
 D 1 31276 0 1               ; close south door of northwest tower from outside
@@ -3364,14 +3385,22 @@ D 1 31213 0 1               ; close east southern gatehouse north
 D 1 31212 2 1               ; close east northern gatehouse south
 *
 D 1 31260 4 1               ; close north tower west gatehouse up
+D 1 31264 5 1               ; close the trapdoor from above
 D 1 31261 4 1               ; close south tower west gatehouse up
+D 1 31265 5 1               ; close the trapdoor from above
 D 1 31262 4 1               ; close north tower east gatehouse up
+D 1 31267 5 1               ; close the trapdoor from above
 D 1 31263 4 1               ; close south tower east gatehouse up
+D 1 31266 5 1               ; close the trapdoor from above
 *
 D 1 31312 4 1               ; close northwest tower's roof
+D 1 31313 5 1               ; close the trapdoor from above
 D 1 31314 4 1               ; close southwest tower's roof
+D 1 31315 5 1               ; close the trapdoor from above
 D 1 31316 4 1               ; close southeast tower's roof
+D 1 31317 5 1               ; close the trapdoor from above
 D 1 31318 4 1               ; close northeast tower's roof
+D 1 31319 5 1               ; close the trapdoor from above
 *
 D 1 31284 0 1               ; lock up the warehouse muhahaaahahh
 D 1 31281 2 2               ; close it from the inside
@@ -3382,7 +3411,7 @@ S
 M  31200 spec_guard         an east wall guard
 M  31201 spec_guard         a south wall guard
 M  31202 spec_guard         a north wall guard
-M  31203 spec_guard         an west wall guard
+M  31203 spec_guard         a west wall guard
 M  31204 spec_guard         the east wall guard captain
 M  31205 spec_guard         the south wall guard captain
 M  31206 spec_guard         the north wall guard captain
