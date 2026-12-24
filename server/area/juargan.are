@@ -186,10 +186,10 @@ A
 #4705
 coins large pile~
 a large pile of coins~
-A large pile of coins are piled here.~
+A large pile of silver coins lies here.~
 ~
 20 0 1
-5000~ 0~ 0~ 0~
+0~ 500~ 0~ 0~
 0 0 0
 #4706
 dwarven battle axe~
@@ -251,7 +251,7 @@ you--it looks like it may be an exit from this route.  Alternatively, you may
 proceed towards the cave opening to your west, into the mountain itself, or
 start the trek back down to the mountain's base, far below.
 ~
-47 0 1
+47 8 1
 D3
 ~
 ~
@@ -267,11 +267,10 @@ D5
 S
 #4701
 Mines~
-  A small glint of the burning torches is all that lights the way here.  Spots
-along the jagged wall show that these mines are rich as gold and silver glitters
-all around you.
+  Flickering torches light the way east and west. Veins of gold and silver
+glitter in the jagged walls.
 ~
-47 0 1
+47 8 1
 D1
 ~
 ~
@@ -283,11 +282,10 @@ D3
 S
 #4702
 Mines~
-  This small dark tunnel continues to the north where to light no longer allows
-normal sight.  To the east the small mine leads a a better lit area and you can
-smell a brisk fresh air.
+  The torchlight fades to the north, where the tunnel disappears into
+darkness. A cool draught blows in from the better-lit passage to the east.
 ~
-47 0 1
+47 8 1
 D0
 ~
 ~
@@ -360,9 +358,8 @@ D3
 S
 #4707
 Turn in the Mine~
-  The small shaft travels east and south here, the masterful mining skills that
-made this turn possible are evidently by the smooth cuts in the walls.  Almost
-as if a hot knife made its way through some warm butter.
+  The shaft turns here, running east and south. The dwarven miners cut through
+the stone as smoothly as a hot knife through butter.
 ~
 47 9 1
 D1
@@ -436,8 +433,8 @@ D2
 S
 #4711
 Dwarven mine~
-  The small shaft ends abruptly at a jewel encrusted wall.  To the north the
-small shaft continues some past some small rocks.
+  The shaft ends abruptly at a jewel-encrusted wall. A few small rocks lie
+scattered along the passage north.
 ~
 47 9 1
 D0
@@ -477,9 +474,8 @@ D2
 S
 #4714
 Dwarven mines~
-  This section of the small shafts is a intersection of three separate tunnels.
-They lead north, east, and west.  A faint glow is within the walls of this
-small intersection.
+  Three narrow shafts meet here. A faint glow comes from the walls of the
+tunnels leading north, east and west.
 ~
 47 9 1
 D0
@@ -497,8 +493,8 @@ D3
 S
 #4715
 Dwarven mines~
-  The small shaft of glittering gold and silver travels east and south here.
-The faint glow from within the walls give you a sense of safety.
+  The shaft runs east and south, its walls glittering with gold and silver.
+Their faint glow gives you a sense of safety.
 ~
 47 9 1
 D1
@@ -542,9 +538,9 @@ D3
 S
 #4718
 End of the mine~
-  The south section of the small tunnel is covered in a blue light, and also
-radiating a aura of heat.  The eastern and western walls also glow but not as
-fierce as the southern section.
+  An intense blue light shines from the south wall, which radiates a fierce
+heat. The eastern and western walls give off a fainter glow. The tunnel leads
+back north.
 ~
 47 12 1
 D0
@@ -574,8 +570,8 @@ D3
 S
 #4720
 Unfinished shaft~
-  The walls here are jagged and unfinished in there cuts, leaving sharp and
-jagged edges at every turn.  The only exit appears to be to the north.
+  The miners left this shaft unfinished. Jagged edges jut from the walls at
+every turn. The only way out is north.
 ~
 47 9 1
 D0
@@ -616,9 +612,8 @@ D2
 S
 #4723
 Unfinished mine~
-  The southern wall of this mine has been left uncarved and unfinished as you
-can see that the amount of metals in the walls have decreased slightly here.
-The tunnel leads to the north out of this dead end.
+  The miners stopped cutting into the south wall where the veins of metal
+began to thin. The tunnel leads back north.
 ~
 47 9 1
 D0
@@ -704,9 +699,9 @@ D3
 S
 #4729
 Dwarven mines~
-  This intersection combines three tunnels, the western tunnel leading up.  To
-the south is darkness, but there is a disgusting stench emanating from a very
-large cavern.
+  Three tunnels meet here. The western tunnel slopes up and the southern one
+disappears into darkness. A revolting stench drifts from a large cavern to the
+north.
 ~
 47 9 1
 D0
@@ -739,8 +734,8 @@ D2
 S
 #4731
 Dwarven mines~
-  This small shaft ends abruptly at the southern wall.  There is a faint blue
-glow to the southern wall but no metals of jewels are present.
+  The shaft ends abruptly at a wall that glows faintly blue. There is no sign
+of metal or jewels here. The only way back is north.
 ~
 47 9 1
 D0
@@ -841,8 +836,9 @@ D3
 S
 #4738
 Carved Tunnel~
-  The walls here are red and smooth as they have been carved into perfection.
-The floor has been worm smooth with use and clear of any rubble.
+  The walls are carved from smooth red stone. Countless feet have worn the
+floor smooth, and not a scrap of rubble remains. The tunnel turns south and
+east.
 ~
 47 9 1
 D1
@@ -856,9 +852,9 @@ D2
 S
 #4739
 Stone Gates~
-  Two monstrous pillars of stone support a great stone gate that leads south
-into a gigantic cavern with a small city inside.  The redden rock of the of
-mountain gives this small gate and cavern within a slight reddish glow.
+  Two massive pillars support the stone gate to the south. Beyond it lies a
+small city in an enormous cavern. The red rock of the mountain lends a ruddy
+glow to the gate and the cavern beyond.
 ~
 47 8 1
 D0
@@ -913,8 +909,8 @@ D3
 S
 #4742
 Rock Garden~
-  A small path works its way south and west from this section of a enormously
-large, yet beautiful conglomeration of rocks and boulders.
+  A narrow path winds south and west amongst the enormous, brightly coloured
+boulders.
 ~
 47 8 1
 D2
@@ -944,8 +940,8 @@ D2
 S
 #4744
 Rock Garden~
-  A small path works its way to the north and to the west as the many different
-colored boulders and rocks perform a array of beauty before you.
+  The path winds north and west through a striking array of coloured rocks and
+boulders.
 ~
 47 8 1
 D0
@@ -1025,10 +1021,10 @@ D2
 S
 #4749
 Temple of Juargan~
-  This large building is circular in shape and open on all sides, as the ceiling
-is supported by pillars made of the deep red stone from the heart of the
-Dra-Korrin.
-  In the center there is rests a large throne, formed of red rock.
+  Pillars of deep red stone from the heart of the Dra-Korrin support the roof
+of this circular temple. The sides are open to the rock garden. A large throne
+carved from the same red stone stands in the centre. A smooth path leads
+south.
 ~
 47 8 1
 D2
@@ -1076,9 +1072,9 @@ D3
 S
 #4752
 Blacksmith's Home~
-  A large black forge lies in the center of this small house pushing waves of
-heat into your face, barley allowing you to stand within the entranceway.  A
-large trough of water and several anvils are resting here as well.
+  Waves of heat roll from the large black forge in the centre of the house.
+You can barely stand in the doorway. Several anvils stand beside a large
+trough of water.
 ~
 47 8|128 1
 D1
@@ -1174,10 +1170,9 @@ D1
 S
 #4758
 Path in the Rock~
-  A small and unused path travels over boulders and by many large hole as it
-makes its way to the west.  To the east the small path ends in the larger walk-
-way of the city.  To the south a path leads to a small hut perched on top of a
-large boulder.
+  The little-used path winds west over boulders and past several large holes.
+To the east it joins the broader city walkway. A path to the south leads to a
+small hut perched on a boulder.
 ~
 47 8 1
 D1
@@ -1195,8 +1190,8 @@ D3
 S
 #4759
 Walkway~
-  A stone walkway travels north and south through this section of this rocky
-city.  To the west you can see a uncarved and hug mound of rock and boulder.
+  A stone walkway runs north and south through the city. A huge mound of uncut
+rock and boulders rises to the west.
 ~
 47 8 1
 D0
@@ -1302,9 +1297,9 @@ D0
 S
 #4766
 Guard Barrack~
-  Many small cots line the walls of this large building as it serves for the
-homes of many brave Dwarven men who pledge their lives to the suppression of
-their Duergar enemies.  A small archway leads south to a lower level.
+  Rows of small cots line the walls of the barracks. The dwarven guards who
+sleep here defend the city against the duergar. The walkway leads west, and a
+small archway opens onto a passage sloping down to the south.
 ~
 47 8 1
 D3
@@ -1349,10 +1344,9 @@ D1
 S
 #4769
 Ancients Tomb~
-  Two large stone sarcophagus's lie stagnant in the center of this small tomb.
-The walls are lined with holes that contain many coffers containing, no doubt,
-the remains of some ancient dwarf.
-  A great stone door leads to the west, it has many inscriptions upon it.
+  Two great stone sarcophagi stand in the centre of the tomb. The walls are
+honeycombed with niches, each holding a coffer of ancient dwarven remains.
+Inscriptions cover the great stone door to the west. An archway leads south.
 ~
 47 13 1
 D2
@@ -1366,9 +1360,9 @@ tomb vault door~
 S
 #4770
 Ancients Vault~
-  This is more of a small alcove than anything else.  The ceiling is covered
-with many descriptive carvings, as are the walls and floor.  Where it not for
-the years of decay and no upkeep, this would be a glamorous chamber.
+  This small vault is little more than an alcove. Intricate carvings cover the
+walls, floor and ceiling. Were it not for years of neglect, this would be a
+magnificent chamber. The stone door leads east.
 ~
 47 9 1
 D1
@@ -1408,9 +1402,9 @@ stone stones rock rocks~
 S
 #4773
 Beneath the waterfall~
-  As you wring your clothes, you see sunlight reflect beautifully off the
-waterfall, forming at rainbow.  With the sparkling illumination, you think you
-see a cave to the south.
+  As you wring out your clothes, sunlight catches the spray of the waterfall,
+forming a rainbow. Through the mist you can make out a cave to the south. The
+falls continue to the west.
 ~
 47 12 4
 D2
@@ -1436,7 +1430,7 @@ D1
 You see fish falling down the waterfall.
 ~
 ~
-0 0 4773
+0 -1 4773
 S
 #4775
 At the Bottom of the Spiral Stair~
@@ -1474,7 +1468,7 @@ Approaching the Top of the Spiral Stair~
 mountain's face--you're getting close to the top now, and are a fair way inside
 the mountain.  You can travel up or down the staircase from here.
 ~
-47 0 1
+47 8 1
 D4
 ~
 ~
