@@ -2497,15 +2497,11 @@ D3
 seas~
 ~
 0 -1 17112
-D5
-~
-~
-1 -1 -1
 S
 #17114
 Freeport Harbor~
 You are in the bay of the isle of Freeport. Wharves line the bay to the
-where dockworkers load and unload crates. High on a hill overlooking the
+south, where dockworkers load and unload crates. High on a hill overlooking the
 harbor is the city of Freeport, mercantile center of the world. You see
 a small buoy floating in the harbor.
 ~
@@ -2529,7 +2525,7 @@ shallows~
 D5
 A secret tunnel~
 grate~
-0 -1 29175
+1 -1 29175
 E
 buoy~
 {8 53} Lok      Freeport
@@ -3705,7 +3701,6 @@ M 1 17099 1 17141  The jahmen
 E 1 17099 0 6  Wearing dreadlocks
 G 1 17098 0  a spliff
 G 1 17097 0  a banana boat
-D 1 17113 5 1  Closes hidden harbor grate
 S
 
 
