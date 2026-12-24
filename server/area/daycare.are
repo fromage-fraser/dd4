@@ -230,7 +230,7 @@ D0
 You see the drop off.
 ~
 ~
-0 -1 6601
+1 -1 6601
 D3
 You see a large room full of noisy brats.
 ~
@@ -416,7 +416,7 @@ Entrance to the Mini-Maze~
 You stand in the entrance to a small, but confusing maze.  You really hope
 that you don't get lost.
 ~
-66 13 2
+66 13 0
 D1
 ~
 ~
@@ -431,7 +431,7 @@ S
 Mini-Maze~
 You are in a small passage that looks just like every other one.
 ~
-66 9 2
+66 9 0
 D3
 ~
 ~
@@ -449,7 +449,7 @@ S
 Mini-Maze~
 You are in a small passage that looks just like every other one.
 ~
-66 9 2
+66 9 0
 D2
 ~
 ~
@@ -463,7 +463,7 @@ S
 Mini-Maze~
 You are in a small passage that looks just like every other one.
 ~
-66 9 2
+66 9 0
 D0
 ~
 ~
@@ -477,7 +477,7 @@ S
 Mini-Maze~
 You are in a small passage that looks just like every other one.
 ~
-66 9 2
+66 9 0
 D3
 ~
 ~
@@ -496,7 +496,7 @@ End of the Mini-Maze~
 You stand at the end of your journey.  There is a big sign here and you had
 better read it!
 ~
-66 9 2
+66 9 0
 D0
 ~
 ~
@@ -525,10 +525,10 @@ You see a large room full of noisy brats.
 S
 #6631
 The End?~
-You have reached the final lair.  It is dominated by a huge five headed
+You have reached the final lair.  It is dominated by a huge five-headed
 dragon (actually an overgrown brat with a Halloween mask).
 ~
-66 9 2
+66 9 0
 D0
 ~
 ~
@@ -546,56 +546,56 @@ R 0 6616 4
 *
 M 0 6607 1 6624
 M 0 6608 1 6631
-M 0 6600 3 6602
+M 0 6600 7 6602
 E 1 6600 10 16
 M 0 6601 2 6602
-M 0 6602 2 6602
+M 0 6602 3 6602
 M 0 6606 2 6602
 G 1 6646 20
 G 1 6644 20
 E 1 6621 20 12
 *
-M 0 6600 3 6603
+M 0 6600 7 6603
 E 1 6600 10 16
 *
-M 0 6600 3 6604
+M 0 6600 7 6604
 E 1 6600 10 16
-M 0 6602 2 6604
+M 0 6602 3 6604
 M 0 6606 2 6604
 G 1 6646 20
-M 0 6605 2 6604
+M 0 6605 4 6604
 *
-M 0 6600 3 6605
+M 0 6600 7 6605
 E 1 6600 10 16
-M 0 6602 2 6605
+M 0 6602 3 6605
 G 1 6645 20
-M 0 6605 2 6605
+M 0 6605 4 6605
 E 1 6601 20 1
 *
-M 0 6600 2 6608
-M 0 6603 3 6608
+M 0 6600 7 6608
+M 0 6603 6 6608
 E 1 6647 10 16
 *
-M 0 6600 2 6609
+M 0 6600 7 6609
 M 0 6604 3 6609
-M 0 6603 3 6609
+M 0 6603 6 6609
 E 1 6647 10 16
-M 0 6603 3 6609
+M 0 6603 6 6609
 E 1 6647 10 16
 *
-M 0 6600 2 6610
+M 0 6600 7 6610
 M 0 6604 3 6610
-M 0 6603 3 6610
+M 0 6603 6 6610
 E 1 6647 10 16
-M 0 6605 2 6610
+M 0 6605 4 6610
 *
 M 0 6604 3 6611
-M 0 6603 3 6611
+M 0 6603 6 6611
 E 1 6647 10 16
-M 0 6603 3 6611
+M 0 6603 6 6611
 E 1 6647 10 16
 *
-M 0 6605 3 6606
+M 0 6605 4 6606
 M 0 6601 3 6606
 S
 
