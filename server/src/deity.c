@@ -3286,6 +3286,7 @@ static void prayer_chaos_teleport(CHAR_DATA *victim)
                 room = get_room_index(number_range(0, 65535));
 
                 if (!room
+                ||  IS_SET(room->area->area_flags, AREA_FLAG_NO_TELEPORT)
                 ||  IS_SET(room->room_flags, ROOM_PRIVATE)
                 ||  IS_SET(room->room_flags, ROOM_NO_RECALL)
                 ||  IS_SET(room->room_flags, ROOM_PLAYER_KILLER)
