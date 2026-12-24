@@ -865,10 +865,9 @@ D2
 S
 #24002
 The marble tiled corridor~
-Solid stone walls line this large corridor.  Exquisite marble
-tiles are fitted so tightly that you can barely detect any seams in
-them.  The corridor leads north.  There is a thick oaken door set
-into the south wall.
+Solid stone walls line this large corridor. Exquisite marble tiles are
+fitted so tightly that you can barely detect any seams in them. The corridor
+leads north. There is a silver door set into the south wall.
 ~
 0 1|8 0
 D0
@@ -904,7 +903,7 @@ marble door~
 1 -1 24006
 D2
 ~
-~
+wooden door~
 1 -1 24008
 D3
 You think that you can detect a sliding panel.
@@ -946,9 +945,9 @@ D1
 S
 #24006
 The stone corridor~
-You are standing in a smooth stone corridor.  Like the rest of the
-town, it is usually kept dark.  A wooden door lies set in the west
-wall, and you can see a small room off to the east.
+You are standing in a smooth stone corridor. Like the rest of the town, it
+is usually kept dark. A marble door is set in the west wall, and you can see
+a small room off to the east.
 ~
 0 1|8 0
 D1
@@ -988,7 +987,7 @@ wooden door~
 1 -1 24003
 D2
 ~
-~
+mithril gate~
 1 -1 24010
 D3
 ~
@@ -1080,10 +1079,10 @@ D3
 S
 #24014
 Granite Road~
-The floor of this giant cavern has been smoothed to form this road
-leading through Cobresh.  Citizens scatter at your approach, almost
-as if you scared them away.  Few if any outsiders it seems, ever
-come here.  The road runs north and south.
+The floor of this giant cavern has been smoothed to form this road leading
+through Cobresh. Citizens scatter at your approach, almost as if you scared
+them away. Few outsiders, it seems, ever come here. The road runs north and
+south.
 ~
 0 1|8 1
 D0
@@ -1097,12 +1096,12 @@ D2
 S
 #24015
 The Ruby Square~
-You are standing in Ruby Square, the town square of Cobresh.It is
-obviously named for the large fountain of a dragon spitting water
-into the air that has been hewn from one enormous ruby.  Roads run
-in each direction from here.  The road north leads to the palace of
-King Guntharson.  To the east lies the heart of the city.  The
-mines are off to the west.  South, the road leads out of Cobresh.
+You are standing in Ruby Square, the town square of Cobresh.  It is
+obviously named for the large fountain of a dragon spitting water into the
+air that has been hewn from one enormous ruby. Roads run in each direction
+from here. The road north leads to the palace of King Guntharson. To the
+east lies the heart of the city. The mines are off to the west. South, the
+road leads out of Cobresh.
 ~
 0 1|8 1
 D0
@@ -1172,9 +1171,9 @@ D3
 S
 #24019
 The split in the path~
-You have reached a split in the path.  Going east down the path
-will take you back to town.  Off to the north, you believe the
-mines lay.  Down the path to the south, you can hear a loud roar.
+You have reached a split in the path. Going east down the path will take you
+back to town. Off to the north, you believe the mines lie. Down the path to
+the south, you can hear a loud roar.
 ~
 0 1|8 1
 D0
@@ -1192,9 +1191,9 @@ D2
 S
 #24020
 The stone path~
-You are walking down a stone path that runs north and east.  Going
-north will take you back in the direction of town, while the roar
-is even louder to the west.
+You are walking down a stone path that runs north and west. Going north will
+take you back in the direction of town, while the roar is even louder to the
+west.
 ~
 0 1|8 1
 D0
@@ -1262,10 +1261,9 @@ D2
 S
 #24025
 The entrance to the mines~
-A large gaping hole opens to the west.  Or at least it did until
-someone rolled a large boulder in front of it to seal it up.  A
-large barricade that bears the words "KEEP OUT!  CAVE-IN DANGER!"
-sits in front of the boulder.
+A large boulder seals the shaft leading down into the mines. A large
+barricade that bears the words "KEEP OUT! CAVE-IN DANGER!" sits in front of
+the boulder.
 ~
 0 1|8 1
 D1
@@ -1619,9 +1617,9 @@ D3
 S
 #24045
 Slate Street~
-You are standing upon a worn stone path that winds its way through
-the cavern.  A large house sits off of the path to the east.  The
-stone path leads north and south.
+You are standing upon a worn stone path that winds its way through the
+cavern. A large house sits off of the path to the west. The stone path leads
+north and south.
 ~
 0 1|8 1
 D0
@@ -1664,10 +1662,9 @@ D3
 S
 #24048
 Olaf's House~
-This grizzly old warrior's home is sparsely furnished.  The bed
-seems as if it hasn't been used in weeks.  Looking through the
-house, you notice no food in the cupboards.  You wonder what is
-making Olaf so sleepless.
+This grizzled old warrior's home is sparsely furnished. The bed seems as if
+it hasn't been used in weeks. Looking through the house, you notice no food
+in the cupboards. You wonder what is making Olaf so sleepless.
 ~
 0 1|8 0
 D1
@@ -1677,11 +1674,10 @@ D1
 S
 #24049
 Stain's House~
-Oddly, this is the only lighted room that you have seen in the
-whole city.  You also notice that the furniture is made to a
-slightly larger scale.  As a matter of fact, the two beds in the
-room are human sized.  You notice something scratched in one of the
-bed frames.
+Oddly, this house is brightly lit. You also notice that the furniture is
+made to a slightly larger scale. As a matter of fact, the two beds in the
+room are human sized. You notice something scratched in one of the bed
+frames.
 ~
 0 1|8 0
 D3
@@ -1781,7 +1777,7 @@ upward is no longer possible.  Pebbles tumble by you, as you stand
 on the mountainside.  Your only options are the cave or down the
 mountain.
 ~
-0 1|8 5
+0 0 5
 D1
 ~
 ~
@@ -1793,13 +1789,13 @@ D5
 S
 #24056
 The base of the mountain~
-You are standing at the foot of a tremendously large mountain.  The
-snow-capped peak reaches high into the sky.  Piles of rubble and
-some large boulders lie at the foot of the mountain--they look
-climbable. You also see a spiral staircase carved into the mountain
-to the east.
+You are standing at the foot of a tremendously large mountain. The snow-
+capped peak reaches high into the sky. Piles of rubble and some large
+boulders lie at the foot of the mountain--they look climbable. You also see
+a spiral staircase carved into the mountain to the east. A grassy path leads
+south towards the plains.
 ~
-0 1|8 5
+0 0 5
 D1
 ~
 ~
@@ -1899,7 +1895,7 @@ S
 The mines~
 You have entered the large Yitrite mines of Cobresh.  From these
 mines, the dwarves gather the red metal and forge it into all sorts
-of items.  You see no signs of the alleged cave in.
+of items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D3
@@ -1915,7 +1911,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -1931,7 +1927,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -1947,7 +1943,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D2
@@ -1963,7 +1959,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -1979,7 +1975,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -1995,7 +1991,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2011,7 +2007,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D2
@@ -2027,7 +2023,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2043,7 +2039,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2059,7 +2055,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2075,9 +2071,9 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
-0 8 5
+0 1|8 5
 D0
 ~
 ~
@@ -2095,7 +2091,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2111,7 +2107,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D2
@@ -2127,7 +2123,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2143,7 +2139,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D0
@@ -2163,7 +2159,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2179,7 +2175,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D2
@@ -2195,7 +2191,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2211,7 +2207,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D0
@@ -2227,7 +2223,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2243,7 +2239,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2263,7 +2259,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2279,7 +2275,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2295,7 +2291,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2315,7 +2311,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2331,7 +2327,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2347,7 +2343,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2363,7 +2359,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2379,7 +2375,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D0
@@ -2395,7 +2391,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2411,7 +2407,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2427,7 +2423,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2445,9 +2441,9 @@ D3
 S
 #24095
 The mines~
-You are in the large Yitrite mines of Cobresh.  From these mines,
-the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+You are in the large Yitrite mines of Cobresh. From these mines, the dwarves
+gather the red metal and forge it into all sorts of items. You see no signs
+of the alleged cave-in. A shaft leads down into the deeper workings.
 ~
 0 1|8 5
 D0
@@ -2467,7 +2463,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2483,7 +2479,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2499,7 +2495,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2515,7 +2511,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D0
@@ -2535,7 +2531,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2551,7 +2547,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D0
@@ -2567,7 +2563,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2583,7 +2579,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2603,7 +2599,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2619,7 +2615,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2635,7 +2631,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2651,7 +2647,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2671,7 +2667,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2687,7 +2683,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2703,7 +2699,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D0
@@ -2719,7 +2715,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2735,7 +2731,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D2
@@ -2751,7 +2747,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D0
@@ -2767,7 +2763,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2783,7 +2779,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2799,7 +2795,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2815,7 +2811,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2835,7 +2831,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2851,7 +2847,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2867,7 +2863,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2887,7 +2883,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -2907,7 +2903,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2923,7 +2919,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2939,7 +2935,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D2
@@ -2955,7 +2951,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2971,7 +2967,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -2987,7 +2983,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3003,7 +2999,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3019,7 +3015,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3035,7 +3031,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3051,7 +3047,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3067,7 +3063,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3083,7 +3079,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D2
@@ -3099,7 +3095,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3115,7 +3111,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3131,7 +3127,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3147,7 +3143,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D2
@@ -3163,7 +3159,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3179,7 +3175,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3195,7 +3191,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3211,7 +3207,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3231,7 +3227,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3247,7 +3243,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D2
@@ -3263,7 +3259,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3279,7 +3275,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D0
@@ -3299,7 +3295,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3315,7 +3311,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D2
@@ -3349,7 +3345,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D0
@@ -3365,7 +3361,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3381,7 +3377,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3401,7 +3397,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3417,7 +3413,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3433,7 +3429,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3453,7 +3449,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3467,9 +3463,9 @@ D3
 S
 #24156
 The mines~
-You are in the large Yitrite mines of Cobresh.  From these mines,
-the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+You are in the large Yitrite mines of Cobresh. From these mines, the dwarves
+gather the red metal and forge it into all sorts of items. You see no signs
+of the alleged cave-in. A shaft leads back up to the upper workings.
 ~
 0 1|4|8 5
 D3
@@ -3521,7 +3517,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D0
@@ -3537,7 +3533,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3553,7 +3549,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3569,7 +3565,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3661,7 +3657,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D0
@@ -3681,7 +3677,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3697,7 +3693,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D0
@@ -3771,7 +3767,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3787,7 +3783,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3803,7 +3799,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3823,7 +3819,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3839,7 +3835,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3855,7 +3851,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D0
@@ -3871,7 +3867,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3887,9 +3883,9 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
-0 1 5
+0 1|8 5
 D2
 ~
 ~
@@ -3903,7 +3899,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|4|8 5
 D0
@@ -3919,7 +3915,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3935,7 +3931,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3951,7 +3947,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -3967,7 +3963,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -3987,7 +3983,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -4003,7 +3999,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -4019,7 +4015,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -4039,7 +4035,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -4059,7 +4055,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -4075,7 +4071,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D2
@@ -4091,7 +4087,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -4107,7 +4103,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -4123,7 +4119,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -4139,7 +4135,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D1
@@ -4155,7 +4151,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -4171,7 +4167,7 @@ S
 The mines~
 You are in the large Yitrite mines of Cobresh.  From these mines,
 the dwarves gather the red metal and forge it into all sorts of
-items.  You see no signs of the alleged cave in.
+items.  You see no signs of the alleged cave-in.
 ~
 0 1|8 5
 D0
@@ -4200,6 +4196,13 @@ D 1 24010 0 1             ; The palace gates. Close North
 D 1 24008 0 1             ; Inside the palace. Close North
 D 1 24003 3 1             ; The council chamber. Close West
 D 1 24001 0 1             ; At the golden doors. Close North
+D 1 24059 2 1
+D 1 24061 3 1
+D 1 24060 0 1
+D 1 24008 2 1
+D 1 24003 2 1
+D 1 24004 1 1
+D 1 24000 2 1
 D 1 24025 5 2             ; The entrance to the mines. Lock Down
 D 1 24062 4 2             ; The mines. Lock Up
 *
