@@ -2899,6 +2899,22 @@ static int default_recall_vnum(const CHAR_DATA *ch)
         return DEFAULT_RECALL;
 }
 
+/* Give the traveller immediate feedback, even with combat sounds queued. */
+static void recall_sfx(CHAR_DATA *ch, bool arrived)
+{
+        if (IS_NPC(ch) || ch->deleted || !ch->desc || !ch->desc->pProtocol
+        ||  ch->desc->pProtocol->MediaSuppress)
+                return;
+
+        sound_emit_char(ch, arrived ? "sfx.recall.success" : "sfx.recall.fail", -1);
+}
+
+static void recall_failed(CHAR_DATA *ch, const char *message)
+{
+        send_to_char(message, ch);
+        recall_sfx(ch, FALSE);
+}
+
 /*
  * Recall and clan Home have already chosen their destination.
  */
@@ -2923,6 +2939,7 @@ static bool recall_destination_allowed(CHAR_DATA *ch,
 
         return TRUE;
 }
+
 void do_recall(CHAR_DATA *ch, char *argument)
 {
         CHAR_DATA *victim;
@@ -2947,6 +2964,8 @@ void do_recall(CHAR_DATA *ch, char *argument)
         if (IS_AFFECTED(ch, AFF_NON_CORPOREAL))
         {
                 send_to_char("Not in your current form.\n\r", ch);
+                if (arg[0] == '\0')
+                        recall_sfx(ch, FALSE);
                 return;
         }
 
@@ -2956,7 +2975,7 @@ void do_recall(CHAR_DATA *ch, char *argument)
 
                 if (place == DEFAULT_RECALL && ch->level > 40 && ch->level < LEVEL_IMMORTAL && ch->clan && !ch->pcdata->current_recall)
                 {
-                        send_to_char("You are too powerful to rely on the gods for help.\n\r", ch);
+                        recall_failed(ch, "You are too powerful to rely on the gods for help.\n\r");
                         return;
                 }
 
@@ -2973,7 +2992,7 @@ void do_recall(CHAR_DATA *ch, char *argument)
 
                 if (!(location = get_room_index(place)))
                 {
-                        send_to_char("You are completely lost.\n\r", ch);
+                        recall_failed(ch, "You are completely lost.\n\r");
                         return;
                 }
 
@@ -2981,11 +3000,14 @@ void do_recall(CHAR_DATA *ch, char *argument)
                         return;
 
                 if (!recall_destination_allowed(ch, location))
+                {
+                        recall_sfx(ch, FALSE);
                         return;
+                }
 
                 if ((IS_SET(ch->in_room->room_flags, ROOM_NO_RECALL) || IS_AFFECTED(ch, AFF_CURSE) || IS_AFFECTED(ch, AFF_NO_RECALL)) && !IS_SET(ch->in_room->room_flags, ROOM_PLAYER_KILLER))
                 {
-                        send_to_char("God has forsaken you.\n\r", ch);
+                        recall_failed(ch, "God has forsaken you.\n\r");
                         return;
                 }
 
@@ -3002,8 +3024,7 @@ void do_recall(CHAR_DATA *ch, char *argument)
 
                         if (obj_contains_cursed_item(pobj))
                         {
-                                sprintf(buf, "The gods will not assist carriers of cursed items.\n\r");
-                                send_to_char(buf, ch);
+                                recall_failed(ch, "The gods will not assist carriers of cursed items.\n\r");
                                 return;
                         }
                 }
@@ -3014,7 +3035,7 @@ void do_recall(CHAR_DATA *ch, char *argument)
 
                         if (has_ego_item_effect(ch, EGO_ITEM_BLOODLUST) && !has_ego_item_effect(ch, EGO_ITEM_BATTLE_TERROR))
                         {
-                                send_to_char("You must not recall: your enemy must die!\n\r", ch);
+                                recall_failed(ch, "You must not recall: your enemy must die!\n\r");
                                 return;
                         }
 
@@ -3027,7 +3048,7 @@ void do_recall(CHAR_DATA *ch, char *argument)
                                         sprintf(buf, "You failed!  You lose %d experience points.\n\r", lose);
                                 else
                                         sprintf(buf, "You failed!\n\r");
-                                send_to_char(buf, ch);
+                                recall_failed(ch, buf);
                                 return;
                         }
 
@@ -3100,6 +3121,7 @@ void do_recall(CHAR_DATA *ch, char *argument)
                        -1,
                        "recall");
                 exploration_move(ch, location, TRIP_RECALL, -1);
+                recall_sfx(ch, ch->in_room == location);
 
                 if (ch->mount)
                 {
@@ -3243,7 +3265,7 @@ void do_home(CHAR_DATA *ch, char *argument)
 
         if (IS_AFFECTED(ch, AFF_NON_CORPOREAL))
         {
-                send_to_char("Not in your current form.\n\r", ch);
+                recall_failed(ch, "Not in your current form.\n\r");
                 return;
         }
 
@@ -3253,7 +3275,7 @@ void do_home(CHAR_DATA *ch, char *argument)
 
         if (!(location = get_room_index(place)))
         {
-                send_to_char("You are completely lost.\n\r", ch);
+                recall_failed(ch, "You are completely lost.\n\r");
                 return;
         }
 
@@ -3261,11 +3283,14 @@ void do_home(CHAR_DATA *ch, char *argument)
                 return;
 
         if (!recall_destination_allowed(ch, location))
+        {
+                recall_sfx(ch, FALSE);
                 return;
+        }
 
         if (IS_SET(ch->in_room->room_flags, ROOM_NO_RECALL) || IS_AFFECTED(ch, AFF_CURSE) || IS_AFFECTED(ch, AFF_NO_RECALL))
         {
-                send_to_char("God has forsaken you.\n\r", ch);
+                recall_failed(ch, "God has forsaken you.\n\r");
                 return;
         }
 
@@ -3276,7 +3301,7 @@ void do_home(CHAR_DATA *ch, char *argument)
 
                 if (obj_contains_cursed_item(pobj))
                 {
-                        send_to_char("The gods will not assist carriers of cursed items.\n\r", ch);
+                        recall_failed(ch, "The gods will not assist carriers of cursed items.\n\r");
                         return;
                 }
         }
@@ -3287,7 +3312,7 @@ void do_home(CHAR_DATA *ch, char *argument)
 
                 if (has_ego_item_effect(ch, EGO_ITEM_BLOODLUST) && !has_ego_item_effect(ch, EGO_ITEM_BATTLE_TERROR))
                 {
-                        send_to_char("You must not recall: your enemy must die!\n\r", ch);
+                        recall_failed(ch, "You must not recall: your enemy must die!\n\r");
                         return;
                 }
 
@@ -3300,7 +3325,7 @@ void do_home(CHAR_DATA *ch, char *argument)
                                 sprintf(buf, "You failed!  You lose %d exps.\n\r", lose);
                         else
                                 sprintf(buf, "You failed!\n\r");
-                        send_to_char(buf, ch);
+                        recall_failed(ch, buf);
                         return;
                 }
 
@@ -3327,6 +3352,7 @@ void do_home(CHAR_DATA *ch, char *argument)
         ch->move /= 2;
         act_move("$n disappears.", ch, NULL, NULL, TO_ROOM);
         exploration_move(ch, location, TRIP_RECALL, -1);
+        recall_sfx(ch, ch->in_room == location);
 
         if (ch->mount)
         {
