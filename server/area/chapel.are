@@ -508,8 +508,8 @@ The key to the coffin is lying here.~
 3 0 50000
 E
 key~
-   Neat you have the key to the coffin...is is a soft orange color
-and burns in your hand a bit.
+   Neat!  You have the key to the coffin.  It's a soft orange color and
+burns your hand a bit.
 ~
 #3420
 rathcor~
@@ -675,9 +675,9 @@ for the altar...
 #3405
 Inside the Chapel~
    You are in a small, dark chapel.  The dark brown glass in the tiny windows
-do not let much light through.  A few rows of worn wooden benches stand here.
+does not let much light through.  A few rows of worn wooden benches stand here.
 ~
-34 0|4194304 1
+34 8|4194304 0
 D0
 The chapel door is made of dark wood.
 ~
@@ -782,7 +782,7 @@ The Shrine of Shohan~
 BLOOD EVERYWHERE!
 The walls are coated with blood, bits of bloody flesh lie at your feet,
 and torn clothing is scattered about.  It wouldn't disturb you in the least
-except that it is all FRESH!  What ever used to pass as an altar here,
+except that it is all FRESH!  Whatever used to pass as an altar here
 lies overturned and smashed.  Doors lead to the south and to the north.
 ~
 34 9 0
@@ -840,7 +840,7 @@ S
 #3416
 Entrance to the Lower Chambers~
 You can tell that this area wasn't a part of the original construction.
-The walls have been hewn by a mighty force look as though they were CLAWED.
+It looks as though something mighty CLAWED its way through these walls.
 The passage slopes upward here and also continues to the north.
 ~
 34 1|8|8192 0
@@ -970,9 +970,8 @@ for an equally queerly shaped pole to fit inside.  If only you had it!
 E
 tapestry tapestries~
 The tapestries were woven into beautiful and exciting scenes of battles
-long ago.  One on the left your shows the historic battle between Jubal the
-Benevolent and Hroth Kragen's forces that eventually Jubal's army won (of
-course).
+long ago.  The one on your left shows the historic battle between Jubal the
+Benevolent and Hroth Kragen.  Jubal's army won, of course.
 ~
 E
 staircase stairs~
@@ -1084,7 +1083,7 @@ D1
 S
 #3427
 The Grand Hall of Kings~
-You are in the western part of the Grand Hall of Kings.  To the south is a
+You are in the eastern part of the Grand Hall of Kings.  To the south is a
 door and to the east and west the hall continues.
 ~
 34 9 0
@@ -1205,6 +1204,7 @@ S
 The Tomb of Frath~
 UGH!  The sarcophagus is opened up and the mummified body lies out in the
 open, ripped to pieces.  Gnawed pieces of flesh and bone are strewn here.
+Through a hole in the floor you can see the tomb below.
 ~
 34 9 0
 D5
@@ -1250,7 +1250,7 @@ D3
 S
 #3437
 The Grand Hall of Kings~
-You are at the western end of the Grand Hall of Kings.  There is a
+You are at the eastern end of the Grand Hall of Kings.  There is a
 door leading north and the hallway continues west.
 ~
 34 9 0
@@ -1284,6 +1284,7 @@ The Tomb of Jubal~
 The smell coming off of the opened sarcophagus is nauseating.  The floor is
 slightly crumpled and walls are raked ... but the worst part is the mummy ...
 Jubal the Benevolent is missing his head!
+An opening overhead leads up to another tomb.
 ~
 34 9 0
 D0
@@ -1628,7 +1629,7 @@ S
 #3460
 Den of the Vampire~
 Your mind whirls in the hideous madness of this place.  The stench
-is horrendous and dead bodies, sucked of life, lay all over.  One coffin
+is horrendous and bodies drained of life lie everywhere.  One coffin
 lies in the center of the room ... waiting for YOU!
 ~
 34 1|8 0
@@ -1805,7 +1806,7 @@ S
 The Gilded Hallway~
 Ancient etchings and writing in intricate gold and silver designs fill these
 walls.  You are tempted to linger and examine them closely.  Your light source
-flickers off the walls showing you exits north.
+flickers off the walls, revealing an exit to the north.
 ~
 34 9 0
 D0
@@ -1829,7 +1830,7 @@ Too dark to tell.
 ~
 0 0 3471
 E
-east secret door~
+east secret door west~
 The door closed on you so softly that you didn't even notice!
 ~
 S
@@ -1905,7 +1906,7 @@ R 0 3449 4
 *
 M 0 3405 1 3405       Load Priest in Chapel.
 G 1 3430 99
-D 0 3405 5 2          Close alter door down at chap.
+D 0 3405 5 2          Close the altar door in the chapel.
 O 0 3400 1 3405       Candlestick in Chapel
 *
 M 0 3400 8 3441       load skeleton in tombs.
