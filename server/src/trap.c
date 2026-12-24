@@ -696,12 +696,13 @@ static void teleport_trap_victim(CHAR_DATA *victim, bool room_trap,
         ||  (companion && !IS_NPC(companion) && companion->fighting))
                 goto failed;
 
-        /* Keep the old destination rules, but give the search a limit. */
+        /* Give up if none of the rooms we try can take the traveller. */
         for (attempts = 0; attempts < 10000; attempts++)
         {
                 destination = get_room_index(number_range(0, 65535));
 
                 if (!destination
+                ||  IS_SET(destination->area->area_flags, AREA_FLAG_NO_TELEPORT)
                 ||  IS_SET(destination->room_flags, ROOM_PRIVATE)
                 ||  IS_SET(destination->room_flags, ROOM_SOLITARY))
                         continue;

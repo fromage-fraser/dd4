@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Teleport traps and chaos prayers now respect areas that block teleporting.
 - Fixed Arena directions and the terrain in the southeast corner of the field.
 - You can recognise the words of spells you've learned.
 - Fixed directions in Undersea and added clues to both cave entrances.
