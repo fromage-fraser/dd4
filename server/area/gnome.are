@@ -599,8 +599,9 @@ You see a path.
 S
 #1503
 A Road in the Village~
-This road runs north and south through the center of the village.  There
-are a few people moving around, but not many.
+A dusty path crosses the main road here in the center of the village.  A few
+gnomes go about their business along the road to the north and south.  The
+path runs east and west.
 ~
 15 0 1
 D0
@@ -724,8 +725,9 @@ You see a shop.
 S
 #1508
 A Road in the Village~
-This road runs north and south through the center of the village.  There
-are a few people moving around, but not many.
+Small shops face each other across the road to the east and west.  The road
+runs north through the village.  To the south, it narrows to a path beside a
+stream.
 ~
 15 0 1
 D0
@@ -873,9 +875,9 @@ The stream is pretty small, but it looks too cold to swim.
 S
 #1518
 Path by a Stream~
-You are on a small east-west path.  The path shows new grass, as if it
-has stopped being used sometime in the recent past.  A river is to the south,
-and a small hut is to the west.
+Fresh grass is springing up along this little path.  It looks as though
+people stopped using it quite recently.  A small hut stands to the west.
+The path continues east along the north bank of the stream.
 ~
 15 0 2
 D1
@@ -923,8 +925,9 @@ except by time.
 S
 #1520
 On the Stream~
-The stream is cold and frigid, yet it supports plenty of life beneath its
-surface.  The current trickles west and there is a field to the south.
+The water is bitterly cold, yet there's plenty of life beneath the surface.
+The current runs west.  A path follows the north bank, and a grassy field
+lies to the south.
 ~
 15 0 7
 D0
@@ -945,8 +948,8 @@ You see a small stream.
 S
 #1521
 On the Stream~
-The current here flows from the east, but a logjam blocks you from
-continuing onward.
+The current flows in from the east, but a logjam blocks the stream to the
+west.  You can see a little path on the north bank.
 ~
 15 0 7
 D0
@@ -982,7 +985,7 @@ The Dark Cave~
 The cave gleams as your light reflects off of it.  As you squint your eyes
 and try to look ahead, you think you see something move.
 ~
-15 1 3
+15 1|8 0
 D0
 ~
 ~
@@ -998,7 +1001,7 @@ Darker Cave~
 The cave gets even darker as your terror grows stronger.  You fear for your
 life as something emerges out of the shadows.
 ~
-15 1 3
+15 1|8 0
 D2
 ~
 ~
@@ -1102,7 +1105,7 @@ S
 #1530
 The Barracks~
 You now stand in the sleeping quarters of the gnome guards.  Every bed is
-made perfectly, and not single article of clothing is on the floor.  There
+made perfectly, and not a single article of clothing is on the floor.  There
 is a small storage room to the east.
 ~
 15 8 0
@@ -1131,8 +1134,8 @@ You see the barracks.
 S
 #1532
 A Small Storage Room~
-This is where the gnomes store all their spare weapons.  A door leads off
-to the east.
+This is where the gnomes store all their spare weapons.  A passage leads
+east to another storeroom.
 ~
 15 8 0
 D0
@@ -1193,7 +1196,7 @@ You stand in a small room in an unused section of the fortress.  The whole
 room is coated with dust and cobwebs.  The ladder leads back up, and
 a rusty door is to the east.
 ~
-15 9 1
+15 9 0
 D1
 You see a rusty door.
 ~
@@ -1208,10 +1211,10 @@ S
 #1537
 Dark Hallway~
 You find yourself in a very old section of the fortress.  You must be the
-first person to pass through here in years.  The hallway continues south
-and a door leads off to the east.
+first person to pass through here in years.  The hallway continues south,
+and a passage leads off to the east.  The rusty door is to the west.
 ~
-15 9 2
+15 9 0
 D1
 ~
 ~
@@ -1231,7 +1234,7 @@ Torture Chamber~
 This is a room that was once used to extract lies out of helpless victims.
 The machines look unused, but could still work.
 ~
-15 9 2
+15 9 0
 D3
 ~
 ~
@@ -1244,10 +1247,10 @@ almost feel them pulling your arms out of their sockets.
 S
 #1539
 Dark Hallway~
-The hall continues in a north-south direction.  The floor is coated with
-some kind of molded slime.  Doors lead east and west.
+The hall runs north and south.  A thin layer of mouldy slime coats the floor
+and trails into the open cells to the east and west.
 ~
-15 9 2
+15 9 0
 D0
 ~
 ~
@@ -1267,10 +1270,10 @@ D3
 S
 #1540
 Dark Hallway~
-The hall continues in a north-south direction.  The floor is coated with
-some kind of molded slime.  Doors lead east and west.
+The slimy hallway turns here, running north and west.  Open cells lie to the
+east and south.
 ~
-15 9 2
+15 9 0
 D0
 ~
 ~
@@ -1293,7 +1296,7 @@ Prison Cell~
 You are in a dark and nasty prison cell.  Bodies lying on the floor give off
 an unbearable stench.
 ~
-15 9 2
+15 9 0
 D1
 ~
 ~
@@ -1304,7 +1307,7 @@ Prison Cell~
 You are in a dark and nasty prison cell.  Bodies lying on the floor give off
 an unbearable stench.
 ~
-15 9 2
+15 9 0
 D3
 ~
 ~
@@ -1315,7 +1318,7 @@ Prison Cell~
 You are in a dark and nasty prison cell.  Bodies lying on the floor give off
 an unbearable stench.
 ~
-15 9 2
+15 9 0
 D0
 ~
 ~
@@ -1326,7 +1329,7 @@ Prison Cell~
 You are in a dark and nasty prison cell.  Bodies lying on the floor give off
 an unbearable stench.
 ~
-15 9 2
+15 9 0
 D3
 ~
 ~
@@ -1337,7 +1340,7 @@ End of the Dark Hallway~
 You have reached the end of the dark hallway and maybe the end of your puny
 life.  Something lumbers its way out of the shadows.
 ~
-15 9 2
+15 9 0
 D1
 ~
 ~
@@ -1350,9 +1353,10 @@ door~
 S
 #1546
 A Ladder~
-You have come into a vertical tunnel with a ladder.
+A ladder leads down into the darkness of a narrow shaft.  A decaying door
+leads east.
 ~
-15 9 3
+15 9 0
 D1
 You see a decaying door.
 ~
@@ -1365,10 +1369,11 @@ D5
 S
 #1547
 Lair~
-You have entered a new lair in the fortress.  Anything could be lurking
-around the corner.
+You have entered a new lair in the fortress.  A ladder leads back up the
+shaft.  The passage bends out of sight to the south.  Anything could be
+lurking around the corner.
 ~
-15 9 2
+15 9 0
 D2
 ~
 ~
@@ -1383,7 +1388,7 @@ A Damp Hallway~
 You are wandering in a dark, damp, twisting hallway.  The temperature
 seems to be greater here, as well as your fear.
 ~
-15 1|8|8192 2
+15 1|8|8192 0
 D0
 ~
 ~
@@ -1402,7 +1407,7 @@ A Damp Hallway~
 You are wandering in a dark, damp, twisting hallway.  The temperature
 seems to be greater here, as well as your fear.
 ~
-15 1|8|8192 2
+15 1|8|8192 0
 D2
 ~
 ~
@@ -1417,7 +1422,7 @@ A Damp Hallway~
 You are wandering in a dark, damp, twisting hallway.  The temperature
 seems to be greater here, as well as your fear.
 ~
-15 1|8|8192 2
+15 1|8|8192 0
 D0
 ~
 ~
@@ -1432,7 +1437,7 @@ A Damp Hallway~
 You are wandering in a dark, damp, twisting hallway.  The temperature
 seems to be greater here, as well as your fear.
 ~
-15 1|8|8192 2
+15 1|8|8192 0
 D1
 ~
 ~
@@ -1447,7 +1452,7 @@ A Damp Hallway~
 You are wandering in a dark, damp, twisting hallway.  The temperature
 seems to be greater here, as well as your fear.
 ~
-15 1|8|8192 2
+15 1|8|8192 0
 D0
 ~
 ~
@@ -1462,7 +1467,7 @@ A Damp Hallway~
 You are wandering in a dark, damp, twisting hallway.  The temperature
 seems to be greater here, as well as your fear.
 ~
-15 1|8|8192 2
+15 1|8|8192 0
 D0
 ~
 ~
@@ -1477,7 +1482,7 @@ A Damp Hallway~
 You are wandering in a dark, damp, twisting hallway.  The temperature
 seems to be greater here, as well as your fear.
 ~
-15 1|8|8192 2
+15 1|8|8192 0
 D0
 ~
 ~
@@ -1496,7 +1501,7 @@ A Damp Hallway~
 You are wandering in a dark, damp, twisting hallway.  The temperature
 seems to be greater here, as well as your fear.
 ~
-15 1|8|8192 2
+15 1|8|8192 0
 D0
 ~
 ~
@@ -1508,10 +1513,10 @@ D3
 S
 #1556
 The End of the Hallway~
-You make your way out of the hallway, just to find yourself in greater
-danger.  Before you looms the source of the great heat.
+The twisting hallway ends here.  You can go back south or take the passage
+to the east.  Before you looms the source of the great heat.
 ~
-15 1|8|8192 2
+15 1|8|8192 0
 D1
 ~
 ~
@@ -1526,7 +1531,7 @@ The Altar~
 You finally reach the end of the maze.  There is a great altar here in the
 shape of a bat.  A passageway leads off to the west.
 ~
-15 1|8|8192 2
+15 1|8|8192 0
 D3
 ~
 ~
@@ -1601,7 +1606,7 @@ Entrance to the Mine Shaft~
 As you enter the mine shaft, you get a sudden fear of the walls closing
 in on you.  You are surprised to notice that you don't need a light.
 ~
-15 8 2
+15 8 0
 D1
 You see the shaft.
 ~
@@ -1618,7 +1623,7 @@ Mine Shaft~
 This mine shaft looks stable, at least in this area.  The wooden supports are
 thick and strong.  Torches line the walls.  Exits lead in all directions.
 ~
-15 8 2
+15 8 0
 D0
 You see a small mine shaft.
 ~
@@ -1645,7 +1650,7 @@ Mine Shaft~
 This mine shaft looks stable, at least in this area.  The wooden supports are
 thick and strong.  Torches line the walls.  Exits lead in all directions.
 ~
-15 8 2
+15 8 0
 D0
 You see a large room.
 ~
@@ -1673,7 +1678,7 @@ This mine shaft looks stable, at least in this area.  The wooden supports are
 thick and strong.  Torches line the walls.  Exits lead in all directions
 except north.
 ~
-15 8 2
+15 8 0
 D1
 You see the walkway.
 ~
@@ -1696,7 +1701,7 @@ You are on a well built path in the middle of a mountain.  You sense something
 great up ahead, considering the hard work that must have gone into creating
 this passage.
 ~
-15 8 1
+15 8 0
 D2
 You see the walkway.
 ~
@@ -1714,7 +1719,7 @@ You are on a well built path in the middle of a mountain.  You sense something
 great up ahead, considering the hard work that must have gone into creating
 this passage.
 ~
-15 8 1
+15 8 0
 D0
 You see the walkway.
 ~
@@ -1746,8 +1751,8 @@ You see a large room.
 S
 #1569
 The Throne Room~
-This is large bright room filled with Hobgoblins.  To the south there is
-a large golden throne against the wall.
+This is a large, bright room filled with hobgoblins.  A great golden throne
+stands against the south wall.
 ~
 15 8 0
 D0
@@ -1773,7 +1778,7 @@ Guarded Room~
 You are inside a well guarded room.  The place is slightly better built than
 the mine shafts, and is lit by lanterns.
 ~
-15 8 1
+15 8 0
 D0
 You see a large room.
 ~
@@ -1790,7 +1795,7 @@ Guarded Room~
 You are inside a well guarded room.  The place is slightly better built than
 the mine shafts, and is lit by lanterns.
 ~
-15 8 1
+15 8 0
 D0
 You see a large room.
 ~
@@ -1804,10 +1809,11 @@ You see a large room.
 S
 #1573
 Hobgoblin Armory~
-The guards store their spare weapons and armor here.  There are rusty swords
-on rotting shelves, and armor hanging from hooks or laying on the floor.
+The guards store their spare weapons and armor here.  Rusty swords rest on
+rotting shelves.  Some of the armor hangs from hooks and the rest lies on
+the floor.
 ~
-15 8 1
+15 8 0
 D0
 You see the shaft.
 ~
@@ -1820,7 +1826,7 @@ You enter a part of the mine shaft where the torches have grown dim
 and are almost ready to go out.  From what you can see, there are plenty
 of cobwebs on the walls and rats at your feet.
 ~
-15 8 2
+15 8 0
 D0
 You see the shaft.
 ~
@@ -1838,7 +1844,7 @@ The floor dips slightly as you walk into this dark and nasty place.  Your
 skin crawls as you look at the filth on the walls and see it move.  Most
 of the exits lead into jail cells.
 ~
-15 8 2
+15 8 0
 D0
 You see the shaft.
 ~
@@ -1866,7 +1872,7 @@ You are in the deepest and darkest part of the mine shafts.  The light from
 the torches barely reaches to where you are.  Most directions from here
 lead to jail cells.
 ~
-15 8 2
+15 8 0
 D0
 You see a dark and nasty room.
 ~
@@ -1893,7 +1899,7 @@ A Jail Cell~
 You are in a musty, dark jail cell.  Wet and dirty straw covers the floor.
 The walls glisten with slime.  You see something stir in the straw.
 ~
-15 8 2
+15 8 0
 D3
 You see a dark and nasty room.
 ~
@@ -1905,7 +1911,7 @@ The Jail Cell~
 You are in a musty, dark jail cell.  Wet and dirty straw covers the floor.
 The walls glisten with slime.  You see something stir in the straw.
 ~
-15 8 2
+15 8 0
 D3
 You see a dark and nasty room.
 ~
@@ -1917,7 +1923,7 @@ The Jail Cell~
 You are in a musty, dark jail cell.  Wet and dirty straw covers the floor.
 The walls glisten with slime.  You see something stir in the straw.
 ~
-15 8 2
+15 8 0
 D0
 You see a dark and nasty room.
 ~
@@ -1929,7 +1935,7 @@ The Jail Cell~
 You are in a musty, dark jail cell.  Wet and dirty straw covers the floor.
 The walls glisten with slime.  You see something stir in the straw.
 ~
-15 8 2
+15 8 0
 D1
 You see a dark and nasty room.
 ~
@@ -1941,7 +1947,7 @@ The Jail Cell~
 You are in a musty, dark jail cell.  Wet and dirty straw covers the floor.
 The walls glisten with slime.  You see something stir in the straw.
 ~
-15 8 2
+15 8 0
 D1
 You see a dark and nasty room.
 ~
@@ -1953,7 +1959,7 @@ Small Mine Shaft~
 You are in a small extension of the mine shaft.  The dust on the floor is
 undisturbed by footprints.
 ~
-15 8 2
+15 8 0
 D0
 You see a small mine shaft.
 ~
@@ -1971,7 +1977,7 @@ You are suddenly surrounded by a small army of hobgoblin guards.  The room
 itself is a mess with clothes and armor everywhere.  The beds are unmade and
 stained.
 ~
-15 8 2
+15 8 0
 D0
 You see a large room.
 ~
@@ -1993,7 +1999,7 @@ Hobgoblin Barracks~
 Yech!  As you continue forward, the smell just keeps getting worse.
 What are you DOING here?
 ~
-15 8 2
+15 8 0
 D2
 You see a large room~
 ~
@@ -2005,7 +2011,7 @@ You stand in the hobgoblin eating area.  There are a few rotting tables
 and many broken dishes scattered around the room.  You almost slip on a
 rotten piece of meat, but catch yourself just in time.
 ~
-15 8 2
+15 8 0
 D0
 You see a small room.
 ~
@@ -2026,7 +2032,7 @@ S
 A Store Room~
 You stand in a small room filled with flour, grain, fruit, and bat droppings.
 ~
-15 8 1
+15 8 0
 D2
 You see the mess hall.
 ~
@@ -2035,11 +2041,11 @@ You see the mess hall.
 S
 #1587
 The Kitchen~
-This kitchen hasn't been cleaned since the creation of humans.  The trash and
-spoiled food laying on the floor reach up to your knees.  Off to the side a
+This kitchen hasn't been cleaned since the creation of humans.  The trash
+and spoiled food on the floor reach up to your knees.  Off to one side, a
 pot is boiling over.  A human hand floats in it.
 ~
-15 8 2
+15 8 0
 D3
 You see the mess hall.
 ~
@@ -2051,7 +2057,7 @@ A Small Mine Shaft~
 You come to a place in the mine shaft where a tunnel leads down.  The
 small passage continues north and south.
 ~
-15 8 2
+15 8 0
 D0
 You see an almost caved in area.
 ~
@@ -2074,7 +2080,7 @@ You are in a small section where the mine wall has collapsed to reveal a
 tiny one-room cave.  The area is barely lit, but you can make out something
 moving towards you.
 ~
-15 8 2
+15 8 0
 D2
 You see a small mine shaft.
 ~
@@ -2085,7 +2091,7 @@ S
 A Hole~
 You are in a hole.
 ~
-15 8 3
+15 8 0
 D4
 You see a small mine shaft.
 ~
