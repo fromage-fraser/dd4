@@ -2137,7 +2137,7 @@ S
 Undergrowth~
 You pass by ancient footworn trails in the dense undergrowth. Gloom and mist
 surround you about and you fear you might never escape the dread of these woods.
-To the north the undergrowth is unusally thickened, almost as if a blockade
+To the north the undergrowth is unusually thickened, almost as if a blockade
 had been made of it.
 ~
 0 1|8|8192 3
@@ -2290,7 +2290,7 @@ S
 Undergrowth~
 You pass by ancient footworn trails in the dense undergrowth. Gloom and mist
 surround you about and you fear you might never escape the dread of these woods.
-To the east the thicket unpassably dense. A dilapidated caravan pokes out
+To the east the thicket is impassably dense. A dilapidated caravan pokes out
 of the brush to the northwest, from here its entrance cannot be seen.
 ~
 0 1|8|8192 3
@@ -2311,7 +2311,7 @@ S
 Undergrowth~
 You pass by ancient footworn trails in the dense undergrowth. Gloom and mist
 surround you about and you fear you might never escape the dread of these
-woods. The undergrowth is too dense to make further progress north or east of here.
+woods. The undergrowth blocks the paths north and west.
 ~
 0 1|8|8192 3
 D1
@@ -2469,7 +2469,7 @@ Inside a Caravan~
 You stand inside a dilapidated gypsy caravan. The bolts of rotten fabric
 spilled across the floor lead you to believe it was once a shop of some sort,
 but that must have been years ago now. The smell of must lies heavy in the
-air and all furnishing are covered by thick layers of dust and grime.
+air and all furnishings are covered by thick layers of dust and grime.
 ~
 0 1|4|8|8192 0
 D0
@@ -2937,7 +2937,7 @@ D2
 0 -1 20646
 D5
 ~
-stump~
+stump trunk~
 1 -1 20710
 E
 dark hills~
@@ -3529,8 +3529,8 @@ Bog~
 You are in a pool of filthy bog that washes rhythmically over your head and
 shoulders. The stench of refuse is overpowering. To the west you see the sewer
 outlet pumping a steady stream of effluent into the bog in which you now float.
-The stoney hill ranges join together far above you, barring movement in all
-directions but south.
+The stony hills meet high above the bog. The trail leads south through the
+mud.
 ~
 0 1|8|8192|1048576 11
 D2
@@ -3550,8 +3550,8 @@ S
 Undergrowth~
 You pass by ancient footworn trails in the dense undergrowth. Gloom and mist
 surround you about and you fear you might never escape the dread of these woods.
-Thick vegetation prevent further movement north and a huge oak tree towers high
-above the forest to the the south.
+Thick vegetation prevents further movement north and a huge oak tree towers high
+above the forest to the south.
 ~
 0 1|8|8192 3
 D1
@@ -3567,7 +3567,7 @@ S
 Undergrowth~
 You pass by ancient footworn trails in the dense undergrowth. Gloom and mist
 surround you about and you fear you might never escape the dread of these woods.
-Thick vegetation prevent further movement north.
+Thick vegetation prevents further movement north.
 ~
 0 1|8|8192 3
 D1
@@ -3607,7 +3607,7 @@ S
 Inside the great oak~
 You stand inside the hollowed-out trunk of an ancient great oak. Footholes
 gouged into the bark will allow you to climb up towards the large wooden
-platform in the tree's upper brances.
+platform in the tree's upper branches.
 ~
 0 1|4|8|8192 0
 D3
@@ -3624,7 +3624,7 @@ Undergrowth~
 You pass by ancient footworn trails in the dense undergrowth. Gloom and mist
 surround you about and you fear you might never escape the dread of these woods.
 Here the dark hills and tough scrub hem you in, forbidding further travel to
-the north or south. A small collection of buildings can been seen over the
+the north or south. A small collection of buildings can be seen over the
 scrubtops to the south.
 ~
 0 1|8|8192 3
@@ -3641,7 +3641,7 @@ S
 Undergrowth~
 You pass by ancient footworn trails in the dense undergrowth. Gloom and mist
 surround you about and you fear you might never escape the dread of these woods.
-Here the dark hills hem you in, forbidding travel to the north and south. A
+Here the dark hills hem you in, forbidding travel to the north and west. A
 small collection of buildings lies to the southeast.
 ~
 0 1|8|8192 3
@@ -3763,13 +3763,13 @@ S
 Female slave dormitory~
 Thin straw mattresses lie about the walls of this room, you stand now in the
 sleeping quarters of the enslaved female population of this valley. A feeling
-of despondancy and hopelessness weighs heavy in the air. A swing door leads
+of despondency and hopelessness weighs heavy in the air. A swing door leads
 east to the male dormitory.
 ~
 0 1|8|8192 0
 D1
 ~
-~
+swingdoor~
 1 -1 20688
 S
 #20690
@@ -3975,7 +3975,7 @@ D5
 S
 #20702
 Inside a fissure~
-The descent ends and the fissure lets upon a small stone room. Great double
+The descent ends and the fissure opens into a small stone room. Great double
 doors of polished marble lie to the north.
 ~
 0 1|4|8192 0
@@ -3991,7 +3991,7 @@ S
 #20703
 Ilyana's Lair~
 You stand amongst the gruesome remains of Ilyana's victims in her underground
-lair. Not content to merely consume the blood of her victims Ilyana has taking
+lair. Not content to merely consume the blood of her victims Ilyana has taken
 to using their body parts to decorate her walls. An emerald green coffin sits
 upon a platform of steel.
 ~
@@ -4120,7 +4120,7 @@ inside the hollow of an old tree stump.
 0 1|4|8|2048|8192 0
 D4
 ~
-trunk~
+trunk stump~
 1 -1 20647
 D5
 ~
@@ -4328,12 +4328,12 @@ Yeah it sucks, but hey, GOTTA BREATHE IT.~
 S
 #20724
 Top of the Battlement Tower~
-From the top of this stone turrent you can look out across all the woods.
+From the top of this stone turret you can look out across all the woods.
 You see the forest lies in a deep bowled valley within a high northern hill
 range. Northward you spy a few huts clustered together near a steep incline
 and to the northeast the valley narrows and leads deeper into hill country.
 ~
-0 8192 3
+0 8192 1
 D5
 ~
 ~
@@ -4348,7 +4348,7 @@ the coffin's soft satin floor.
 0 1|4|8|512|8192 0
 D2
 ~
-~
+lid~
 1 -1 20653
 E
 soft satin floor~
@@ -4613,8 +4613,7 @@ Faraq's Chambers~
 You stand inside the personal dwelling quarters of Faraq, Wamphyri overlord
 of this dark vale. The air is heavy with evil and the spectre of looming menace.
 Dark stone doorways lie to your immediate east and west, yet so utter is the
-darkness of this room that you cannot discern the contents of theirs from
-your current position.
+darkness of this room that you cannot see what lies beyond either doorway.
 ~
 0 1|8|8192 0
 D1
@@ -4703,7 +4702,7 @@ G 1 20602 100
 D 1 20695 1 1           ; Zelda's cabin Close East
 D 1 20624 2 1           ; Undergrowth Close South
 *
-M 1 20601 1 20625           the gypsy woman to Inside a Caravan
+M 1 20601 2 20625           the gypsy woman to Inside a Caravan
 E 1 20604 100 13
 E 1 20603 100 5
 D 1 20625 5 2           ; Inside a Caravan Lock Down
@@ -4870,7 +4869,7 @@ E 1 20635 100 16
 E 1 20601 100 5
 G 1 20636 100
 *
-M 1 20601 1 20661           the gypsy woman to Feeding room
+M 1 20601 2 20661           the gypsy woman to Feeding room
 E 1 20603 100 5
 E 1 20604 100 13
 *
