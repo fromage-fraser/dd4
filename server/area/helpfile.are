@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed the north exit in Shadowsea and clarified map loops and bends in DD-GUI.
 - Fixed a temple door and clarified directions in the Hinterland of Dole.
 - Fixed Mount Doom's gates, sealed Jher's stair and filled the hydra's chest.
 - Fixed Freeport's gates, harbour grate and directions around the wharves.
