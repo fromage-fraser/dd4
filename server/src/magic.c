@@ -9502,7 +9502,7 @@ void spell_restoration(int sn, int level, CHAR_DATA *ch, void *vo)
         /* The ceilings return, but current HP, mana and movement stay put. */
         clear_drained_condition(victim);
         clear_strength_drain(victim);
-        send_to_char("Your life force feels whole again.\n\r", victim);
+        send_to_char("Your life force is fully restored.\n\r", victim);
         if (ch != victim)
         {
                 act("You restore $N's life force.", ch, NULL, victim, TO_CHAR);
@@ -9521,7 +9521,7 @@ void spell_vitalize(int sn, int level, CHAR_DATA *ch, void *vo)
                 return;
 
         if (drained_stack_count(victim) > 0)
-                send_to_char("Your life force feels whole again.\n\r", victim);
+                send_to_char("Your life force is fully restored.\n\r", victim);
         clear_drained_condition(victim);
         clear_strength_drain(victim);
         if (hearing_can_be_restored(victim))

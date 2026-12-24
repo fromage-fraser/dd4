@@ -607,8 +607,8 @@ D1
 S
 #20406
 In the Street~
-This is the main street in the settlement, all of the huts branch of from here.
-To the east is a store, and a hut lies to the west.
+The huts of the settlement branch off Main Street, which runs north and south
+here. The general store lies to the east and a hut to the west.
 ~
 0 0 1
 D0
@@ -630,10 +630,9 @@ D3
 S
 #20407
 The General Store~
-The general is a very popular gathering place for the citizens of this
-settlement, for it has all of the necessities for these people. The store is
-well kept and clean, and has many items for sale on shelves along the walls.
-West leads back to the street.
+The general store is a popular gathering place for the golems. Its shelves are
+lined with all the necessities of life in the settlement. West leads back to
+Main Street.
 ~
 0 8 0
 D3
@@ -688,9 +687,8 @@ D2
 S
 #20411
 Main Street~
-Workers mill about here, on either side of the street are workplaces of
-different types. To the east is a construction site, and to the west is a mill
-of some kind. Main Street continues north and south.
+Workers mill about on Main Street between the construction site to the east
+and the lumber mill to the west. The street continues north and south.
 ~
 0 0 1
 D0
@@ -712,10 +710,8 @@ D3
 S
 #20412
 The Lumber Mill~
-This is where all of the wood for the huts comes first to be shaped into
-appropriate pieces. Workers work hard everywhere, preparing the wood for the
-different huts which are being built around the settlement. East leads back to
-the street.
+Workers cut and shape timber for the huts being built around the settlement.
+East leads back to Main Street.
 ~
 0 8 0
 D1
@@ -737,11 +733,10 @@ D3
 S
 #20414
 Before the Temple~
-The hut which serves as the temple for the golems lies to the north. It is
-larger than the rest of the huts, and looks to be better made. The straw walls
-are more tightly woven, and the roof is made of wood instead of just leaves.
-Main Street leads south, west street lies to the west, east street lies to the
-east, and the temple lies to the north.
+The golems' temple stands just north of this junction. Its straw walls are
+more tightly woven than those of the other huts, and its roof is made of wood
+instead of leaves. Main Street leads south. West Street and East Street meet
+here.
 ~
 0 0 1
 D0
@@ -776,10 +771,10 @@ D2
 S
 #20416
 Beginning of West Street~
-West street is composed mainly of small, dirty shacks, and filthy streets. This
-is where the poorer golems come to live, since they can't afford the nicer huts
-on Main Street or East Street. To the east is a temple, shacks lie to the north
-and south, and West Street continues west.
+Small, dirty shacks line West Street. The poorer golems live here because they
+can't afford the finer huts on Main Street or East Street. The junction in
+front of the temple lies to the east. Shacks stand north and south, and West
+Street continues west.
 ~
 0 0 1
 D0
@@ -827,8 +822,8 @@ D0
 S
 #20419
 West Street~
-West street is a small, filthy street. Rats and other small rodents scamper
-around the trash. West Street heads east and west.
+Rats and other small rodents scamper through the rubbish on this narrow,
+filthy stretch of West Street. The street runs east and west.
 ~
 0 0 1
 D1
@@ -842,9 +837,8 @@ D3
 S
 #20420
 West Street~
-West street is extremely dirty here, with rodents running about everywhere. A
-small shack lies to the north, an abandoned hut lies to the south, and West
-Street heads east and west.
+Rodents scurry through the filth here. A small shack lies to the north and an
+abandoned store to the south. West Street continues east and west.
 ~
 0 0 1
 D0
@@ -903,9 +897,8 @@ S
 #20423
 End of West Street~
 You have reached the end of West Street, the dirtiest part of the settlement.
-The west wall is covered with writing, and the center is made of a different
-colored bricks. Abandoned shacks lie to the north and south, and West Street
-heads back to the east.
+Writing covers the west wall. The bricks in its centre are a different colour.
+Abandoned shacks lie to the north and south, and West Street leads back east.
 ~
 0 0 1
 D0
@@ -947,10 +940,9 @@ D0
 S
 #20426
 Beginning of East Street~
-East street is where the wealthy golems come to live. These golems have mostly
-made their fortunes from selling their wares to the adventurers who come through
-the settlement. To the west lies a temple, and East street continues to the
-east.
+The wealthy golems of East Street have made their fortunes selling wares to
+passing adventurers. The junction in front of the temple lies to the west, and
+East Street continues east.
 ~
 0 0 1
 D1
@@ -964,10 +956,10 @@ D3
 S
 #20427
 East Street~
-East Street is very well kept, with fine huts and plants lining the road. This
-is the only road in the settlement to have a cobblestone road, due to the rich
-occupants. A large hut lies to the north, a residence lies to the south, and
-East Street continues east and west.
+The wealthy residents of East Street have paved it with cobblestones, the only
+street in the settlement so favoured. Fine huts and plants line the road.
+Dorak's supplies are sold in a large hut to the north. A residence lies to the
+south. East Street continues east and west.
 ~
 0 0 1
 D0
@@ -1012,10 +1004,9 @@ D0
 S
 #20430
 East Street~
-East Street is very clean and well kept, with no litter anywhere. The
-cobblestones in the street are fairly new, with not many chips on them. The
-plants lining the street are green and well watered. East street heads east and
-west.
+The cobblestones here are new and barely chipped. The plants lining the street
+are green and well watered, and there isn't a scrap of litter in sight. East
+Street runs east and west.
 ~
 0 0 1
 D1
@@ -1029,8 +1020,8 @@ D3
 S
 #20431
 End of East Street~
-This is the end of East Street. The dead end is as well kept as the rest of the
-street, it has no writing on it, only fine brick. East street continues west.
+East Street ends here. The wall is as well kept as the rest of the street.
+There is no writing on it, only fine brickwork. East Street leads back west.
 ~
 0 0 1
 D1
@@ -1044,9 +1035,9 @@ D3
 S
 #20432
 The Secret Chamber~
-You have entered the secret chamber of the master golem. This is where the
-master golem resides and does his work, where he runs the settlement from.
-It is very dark, but still well kept and furnished beautifully.
+The master golem lives and works in this secret chamber, running the
+settlement from here. It is very dark, but the furnishings are beautiful and
+well kept.
 ~
 0 1|8|8192 0
 D3

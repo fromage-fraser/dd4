@@ -5245,7 +5245,7 @@ void update_drained_condition(CHAR_DATA *ch, time_t now, bool offline)
         if (recovered > 0 && !offline)
         {
                 if (ch->drained_stacks == 0)
-                        send_to_char("Your life force feels whole again.\n\r", ch);
+                        send_to_char("Your life force is fully restored.\n\r", ch);
                 else
                         send_to_char("Some of your drained strength returns.\n\r", ch);
         }
