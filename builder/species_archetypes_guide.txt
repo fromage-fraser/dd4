@@ -12,8 +12,8 @@ Scribe and area files. Creating a reusable species or archetype does mean
 editing a few tables in the server, so those steps are explained as well.
 
 The examples teach the system. Names starting with tutorial_ are deliberately
-fictional examples, not proposals to add creatures to the live game. The examples were checked in a separate working copy outside the
-official checkout.
+fictional examples, not proposals to add creatures to the live game. The
+examples were checked in a separate working copy outside the official checkout.
 
 The current tables contain 46 bodies, 804 archetypes, 77 internal traits
 and 165 Scribe special names. Earlier area notes sometimes record the
@@ -2023,10 +2023,10 @@ Mahn-Tor Keep
 -------------
 
 The Mahn-Tor step brought the catalogue to219 archetypes,34 body species,
-48internal traits,116Scribe special names and637skill rows. Its six archetypes append at
-213-218: treant, beaked_cave_beast, mistling, yeti, ice_worm and minotaur.
-Existing IDs, body rows, flags and player-race trait opt-ins stay unchanged.
-These profiles use the existing plant, humanoid, mysterious_being and
+48internal traits,116Scribe special names and637skill rows. Its six archetypes
+append at 213-218: treant, beaked_cave_beast, mistling, yeti, ice_worm and
+minotaur. Existing IDs, body rows, flags and player-race trait opt-ins stay
+unchanged. These profiles use the existing plant, humanoid, mysterious_being and
 limbless_invertebrate bodies; the rock toad reuses giant_frog on the
 quadrupedal_amphibian body. No area columns or ACT markers are added.
 
@@ -2139,12 +2139,11 @@ The other32 portraits stay; image publication is independent of Git.
 Dark Wood
 ---------
 
-The Dark Wood step brought the catalogue to 227 archetypes, 34 body species,
-48 internal traits, 117 Scribe special names and 637 skill rows. Its entries occupy
-219-226: mist_hazard, rock_hazard, enchanted_chamber,
-adult_crystal_dragon, forest_giant, tiger, decaying_demon and morepork.
-Existing IDs, body rows, traits, player opt-ins and area fields stay
-unchanged.
+The Dark Wood step brought the catalogue to 227 archetypes, 34 body species, 48
+internal traits, 117 Scribe special names and 637 skill rows. Its entries occupy
+219-226: mist_hazard, rock_hazard, enchanted_chamber, adult_crystal_dragon,
+forest_giant, tiger, decaying_demon and morepork. Existing IDs, body rows,
+traits, player opt-ins and area fields stay unchanged.
 
 The three environmental archetypes use environmental_hazard. These are
 scripted scenery: mindless, inorganic, soulless, without creature organs,
@@ -2259,12 +2258,12 @@ was found.
 Sentinel Pass
 -------------
 
-The Sentinel Pass step brought the catalogue to 231 archetypes, 34 body
-species, 48 internal traits, 119 Scribe special names and 637 skill rows. Four archetypes
-append at IDs 227-230: giant_land_crab, sasquatch, boulder_beast and
-sprite. Goat keeps its existing ID 1 but is completely rewritten as a real
-animal. There are no new area fields, body species, trait IDs, ACT bits or
-player race opt-ins. Existing entry numbers stay stable.
+The Sentinel Pass step brought the catalogue to 231 archetypes, 34 body species,
+48 internal traits, 119 Scribe special names and 637 skill rows. Four archetypes
+append at IDs 227-230: giant_land_crab, sasquatch, boulder_beast and sprite.
+Goat keeps its existing ID 1 but is completely rewritten as a real animal. There
+are no new area fields, body species, trait IDs, ACT bits or player race
+opt-ins. Existing entry numbers stay stable.
 
 Goat now uses quadrupedal_mammal, with ordinary organs, four legs,
 forelegs, horns, hooves and tail, but no arms or speech. Its ordinary
@@ -2379,13 +2378,13 @@ publication remains separate from applying this code patch.
 Old Marsh
 ---------
 
-The Old Marsh step brought the catalogue to 238 archetypes, 34 body
-species, 48 internal traits, 121 Scribe special names and 637 skill rows. The seven new entries
-at IDs 231-237 are swamp_thing, small_beast, will_o_wisp,
-death_slaad_humanoid, shambling_mound, marsh_giant and gargoyle. Existing
-rows, body species, trait IDs and player race opt-ins stay unchanged. No
-area field or player skill is added. All 17 local mobs remain Common; the
-Swamp Thing has no rank promotion or extra HP multiplier.
+The Old Marsh step brought the catalogue to 238 archetypes, 34 body species, 48
+internal traits, 121 Scribe special names and 637 skill rows. The seven new
+entries at IDs 231-237 are swamp_thing, small_beast, will_o_wisp,
+death_slaad_humanoid, shambling_mound, marsh_giant and gargoyle. Existing rows,
+body species, trait IDs and player race opt-ins stay unchanged. No area field or
+player skill is added. All 17 local mobs remain Common; the Swamp Thing has no
+rank promotion or extra HP multiplier.
 
 swamp_thing uses plant anatomy, with a head, eyes, ears, arms, legs, hands
 and feet restored through its archetype XOR mask. It is conscious,
@@ -2586,12 +2585,12 @@ exists. Both mob portraits and all 50 room images stay unchanged.
 Wyvern's Tower
 --------------
 
-The catalogue at this step had 245 archetypes, 35 basic body species, 50 internal
-traits, 124 Scribe special names and 637 skill rows. The new body is
+The catalogue at this step had 245 archetypes, 35 basic body species, 50
+internal traits, 124 Scribe special names and 637 skill rows. The new body is
 hexapodal_mammal at index 34. The five archetypes append at 238-242:
 killer_frog, giant_flytrap, black_pudding, clay_golem and displacer_beast.
-Existing indices, body profiles, trait values and player opt-ins stay. No
-ACT bit, area field, player spell or individual trait override is added.
+Existing indices, body profiles, trait values and player opt-ins stay. No ACT
+bit, area field, player spell or individual trait override is added.
 
 killer_frog uses quadrupedal_amphibian with fangs and front claws. Either
 is one ordinary attack candidate; this does not add attacks. Defaults are
@@ -2877,12 +2876,12 @@ retained; no image generation or publication accompanies this step.
 The Magic Garden
 ----------------
 
-The catalogue at this step had 249 archetypes, 35 basic body species, 50 internal
-traits, 124 Scribe special names and 637 skill rows. water_drake,
-water_spirit, animated_vine and pixie append at indices 245 through 248.
-Earlier indices, shared profiles, body defaults and player opt-ins stay.
-These additions use existing traits and specials. No new area field, trait
-command, body flag or special-function implementation is needed.
+The catalogue at this step had 249 archetypes, 35 basic body species, 50
+internal traits, 124 Scribe special names and 637 skill rows. water_drake,
+water_spirit, animated_vine and pixie append at indices 245 through 248. Earlier
+indices, shared profiles, body defaults and player opt-ins stay. These additions
+use existing traits and specials. No new area field, trait command, body flag or
+special-function implementation is needed.
 
 water_drake uses quadrupedal_reptile: a living head, senses, heart,
 brains, guts, four legs, scales and tail, without humanoid arms or speech.
@@ -3001,16 +3000,15 @@ retained; no image generation accompanies this patch.
 Chapel Catacombs
 ----------------
 
-The catalogue at this step had 255 archetypes, 35 basic body species, 50 internal
-traits, 124 Scribe special names and 637 skill rows. Six profiles append
-at 249-254: mi_go, nightgaunt, hunting_horror, infernal_servitor,
-rock_slug and djinni. Earlier indices stay. Existing trait and special
-mechanics are reused; no new body, flag, area field or individual trait
-command is added. One reviewed shared change gives air_elemental
-BODY_ANALGIC. Wind is insensible to physical pain. Inorganic already
-prevents usable blood, so no redundant Bloodless flag is needed. This also
-applies to Harpy Haven's ghostly air elemental 9103; its other defaults
-stay.
+The catalogue at this step had 255 archetypes, 35 basic body species, 50
+internal traits, 124 Scribe special names and 637 skill rows. Six profiles
+append at 249-254: mi_go, nightgaunt, hunting_horror, infernal_servitor,
+rock_slug and djinni. Earlier indices stay. Existing trait and special mechanics
+are reused; no new body, flag, area field or individual trait command is added.
+One reviewed shared change gives air_elemental BODY_ANALGIC. Wind is insensible
+to physical pain. Inorganic already prevents usable blood, so no redundant
+Bloodless flag is needed. This also applies to Harpy Haven's ghostly air
+elemental 9103; its other defaults stay.
 
 mi_go uses fungoid for a conscious, organic, Bloodless fungus. It keeps No
 Eyes, No Heart and No Speech, without becoming Mindless, Soulless,
@@ -3620,13 +3618,12 @@ exact Eakos regeneration. Artwork replacements are separate staged assets.
 The Dragon Tower
 ----------------
 
-The catalogue at this step had 279 archetypes, 35 body species, 50 internal traits,
-126 Scribe special names and 637 skill rows. Six profiles append at IDs
-273-278: draconian, undead_draconian, adult_black_dragon,
-ancient_green_dragon, phase_dragon and tiamat_avatar. All 273 earlier
-profiles and all body species stay unchanged. There are no new area
-fields, trait commands, registry traits, special callbacks or player
-skills.
+The catalogue at this step had 279 archetypes, 35 body species, 50 internal
+traits, 126 Scribe special names and 637 skill rows. Six profiles append at IDs
+273-278: draconian, undead_draconian, adult_black_dragon, ancient_green_dragon,
+phase_dragon and tiamat_avatar. All 273 earlier profiles and all body species
+stay unchanged. There are no new area fields, trait commands, registry traits,
+special callbacks or player skills.
 
 draconian is the Tower's living humanoid dragonfolk. It has ordinary
 organs, arms, hands and legs, plus scales, wings, tail, horns, claws and
@@ -3734,12 +3731,12 @@ nonsexual court clothing.
 The Valley of Dreams
 --------------------
 
-The catalogue at this step had 286 archetypes, 35 body species, 50 internal traits,
-127 Scribe special names and 637 skill rows. Seven profiles append at
+The catalogue at this step had 286 archetypes, 35 body species, 50 internal
+traits, 127 Scribe special names and 637 skill rows. Seven profiles append at
 279-285: rhinoceros_beetle, bulette, jaguar, humanoid_gargantua, rakshasa,
-black_phasebeast and great_ape. All 279 earlier profiles and all bodies
-stay unchanged. These creatures use existing traits and area fields. All
-seven have zero HP/damage/critical/haste modifiers. Ranks stay individual.
+black_phasebeast and great_ape. All 279 earlier profiles and all bodies stay
+unchanged. These creatures use existing traits and area fields. All seven have
+zero HP/damage/critical/haste modifiers. Ranks stay individual.
 
 rhinoceros_beetle is a living six-legged insect with ordinary organs,
 head, eyes, shell, horn and fanged mandibles. No Arms and No Speech are
@@ -4514,12 +4511,12 @@ applying this source patch; these notes make no publication claim.
 Olympus
 -------
 
-The catalogue at this step had 319 archetypes, 37 body species, 51 internal traits,
-131 Scribe special names and 637 skill rows, including reserved rows where
-applicable. Three profiles append at indices 316-318: golden_handmaid,
+The catalogue at this step had 319 archetypes, 37 body species, 51 internal
+traits, 131 Scribe special names and 637 skill rows, including reserved rows
+where applicable. Three profiles append at indices 316-318: golden_handmaid,
 chimera and pegasus. All earlier profiles, bodies and trait IDs remain
-unchanged. Scribe gains only these three archetype names. There is no new
-body, trait, flag, special function, player ability or area-file format.
+unchanged. Scribe gains only these three archetype names. There is no new body,
+trait, flag, special function, player ability or area-file format.
 
 The Olympian figures use the existing humanoid_avatar, retaining living
 humanoid organs, blood, pain, mind, soul, speech and ordinary remains. A
@@ -4963,11 +4960,11 @@ separate from applying this source patch.
 The Astral Plane
 ----------------
 
-The catalogue at this earlier step had 341 archetypes, 37 body species, 51 internal
-traits, 135 Scribe special names and 637 skill rows. The seven new
-profiles use existing bodies. There are no new area fields, body-part
-flags, trait IDs, player skills or special-function names. Earlier
-profiles and player trait choices stay unchanged.
+The catalogue at this earlier step had 341 archetypes, 37 body species, 51
+internal traits, 135 Scribe special names and 637 skill rows. The seven new
+profiles use existing bodies. There are no new area fields, body-part flags,
+trait IDs, player skills or special-function names. Earlier profiles and player
+trait choices stay unchanged.
 
 The seven profiles are astral_manifestation, githyanki, githzerai,
 night_hag, invisible_stalker, mind_flayer and small_red_dragon. Use the
@@ -5113,13 +5110,12 @@ source patch.
 The Sewer
 ---------
 
-The catalogue at this step had 350 archetypes, 38 body species, 51 internal traits,
-137 Scribe special names and 637 skill rows. The new body is
-multipedal_reptile, index 37. It represents a living reptile with more
-than four legs, using the existing ManyLegs flag. An eight-legged basilisk
-is neither an arachnid nor a quadruped. No new body-part flag or area
-field is needed. All earlier indices and player trait choices stay
-unchanged.
+The catalogue at this step had 350 archetypes, 38 body species, 51 internal
+traits, 137 Scribe special names and 637 skill rows. The new body is
+multipedal_reptile, index 37. It represents a living reptile with more than four
+legs, using the existing ManyLegs flag. An eight-legged basilisk is neither an
+arachnid nor a quadruped. No new body-part flag or area field is needed. All
+earlier indices and player trait choices stay unchanged.
 
 Nine profiles append at 341-349: giant_ground_beetle, giant_maggot,
 homunculus, chreffn, sea_hag, guardian_naga, basilisk, lemure and ettin.
@@ -7667,14 +7663,14 @@ Weed snakes remain harmless, and the existing venom roles use their
 fang-dependent wrapper. Keep the crocodiles' and snakes' Wimpy/passive
 settings and the three NoQuest flags. No population caps are changed.
 
-Crocodile gains stored fangs to match its existing fang attack. Bat,
-crocodile and constrictor_snake now use the existing head-injury trait.
-Bat descendants inherit it. A head injury pauses head-dependent attacks,
-while stored anatomy, usable claws and valid weapons retain their rules.
-Regenerate restores eligibility by curing the injury on creatures it
-can heal; the existing holy-healing rules still apply to undead NPCs.
-All previous armour and echolocation values stay. Nineteen earlier definitions across
-twelve areas use affected profiles; giant_sea_python already had the gate.
+Crocodile gains stored fangs to match its existing fang attack. Bat, crocodile
+and constrictor_snake now use the existing head-injury trait. Bat descendants
+inherit it. A head injury pauses head-dependent attacks, while stored anatomy,
+usable claws and valid weapons retain their rules. Regenerate restores
+eligibility by curing the injury on creatures it can heal; the existing
+holy-healing rules still apply to undead NPCs. All previous armour and
+echolocation values stay. Nineteen earlier definitions across twelve areas use
+affected profiles; giant_sea_python already had the gate.
 
 Pain and Anguish become Elite; Makis and Burbis become Rare. Keep the
 existing Elite Seht/Agony, Boss human Queen and Rare serpent Queen.
@@ -8115,115 +8111,183 @@ Creature measurements and individual decisions
 -2; Blunt immunity; keep the programmed mucus spit, Slow and Regenerator.
 
 29201 marple / fish; common; H/W/L ?/5/60; Small.
-Ordinary living fish; no extra elemental resistance; keep both bubble programs and protection/senses.
+Ordinary living fish; no extra elemental resistance; keep both bubble programs
+and protection/senses.
 
 29202 marple / fish; common; H/W/L ?/5/60; Small.
-Ordinary living fish; no extra elemental resistance; keep both bubble programs and protection/senses.
+Ordinary living fish; no extra elemental resistance; keep both bubble programs
+and protection/senses.
 
 29203 ingkludd / limbless_invertebrate; common; H/W/L 60/90/150; Medium.
--6 shell armour; genuinely headless/eyeless; retain Blind, Slow, protection and its sonic shriek.
+-6 shell armour; genuinely headless/eyeless; retain Blind, Slow, protection and
+its sonic shriek.
 
 29204 deepsea_harpy / humanoid; common; H/W/L 175/60/?; Medium.
--3; taloned hands, fins and ordinary humanoid limbs. Retain authored Flying and NoSpeech; a wordless song need not mean articulate speech.
+-3; taloned hands, fins and ordinary humanoid limbs. Retain authored Flying and
+NoSpeech; a wordless song need not mean articulate speech.
 
 29205 water_giant / humanoid; common; H/W/L 600/1800/?; Large.
--6; giant family; HUGE; keep the trident and blizzard program. No new rock throwing or elemental immunity.
+-6; giant family; HUGE; keep the trident and blizzard program. No new rock
+throwing or elemental immunity.
 
 29206 water_giant / humanoid; elite; H/W/L 550/1400/?; Large.
-Same giant profile; individual slimmer dimensions reflect the explicit svelte description; keep her net and Fury of Nature.
+Same giant profile; individual slimmer dimensions reflect the explicit svelte
+description; keep her net and Fury of Nature.
 
 29207 lorwyn_merrow / humanoid; common; H/W/L ?/80/210; Medium.
--3; merfolk-style tail/fins/scales replace legs. Keep speech, authored senses, banter, targets and psychic magic. Not the ogre-family merrow.
+-3; merfolk-style tail/fins/scales replace legs. Keep speech, authored senses,
+banter, targets and psychic magic. Not the ogre-family merrow.
 
 29208 lorwyn_merrow / humanoid; common; H/W/L ?/80/210; Medium.
--3; merfolk-style tail/fins/scales replace legs. Keep speech, authored senses, banter, targets and psychic magic. Not the ogre-family merrow.
+-3; merfolk-style tail/fins/scales replace legs. Keep speech, authored senses,
+banter, targets and psychic magic. Not the ogre-family merrow.
 
 29209 deinosuchus / quadrupedal_reptile; elite; H/W/L 100/5000/1000; Large.
--8; HUGE, scales, fangs, tail and four legs. Preserve jaw weapons, Regenerator and all swallow/aggression programs.
+-8; HUGE, scales, fangs, tail and four legs. Preserve jaw weapons, Regenerator
+and all swallow/aggression programs.
 
 29210 deinosuchus / quadrupedal_reptile; elite; H/W/L 100/5000/1000; Large.
--8; HUGE, scales, fangs, tail and four legs. Preserve jaw weapons, Regenerator and all swallow/aggression programs.
+-8; HUGE, scales, fangs, tail and four legs. Preserve jaw weapons, Regenerator
+and all swallow/aggression programs.
 
 29211 mosasaur / marine_reptile; rare; H/W/L ?/7000/1200; Large.
--8; HUGE, head/eyes/organs, four flippers, scales, fangs and tail. No walking legs, hands or arms; keep flukeslap, swallow and toy drop.
+-8; HUGE, head/eyes/organs, four flippers, scales, fangs and tail. No walking
+legs, hands or arms; keep flukeslap, swallow and toy drop.
 
 29212 wretchglow / quadrupedal_reptile; boss; H/W/L 300/7000/1500; Large.
--10; HUGE, scales, claws/fangs/tail; preserve Regenerator, lure, Steam Breath and all attack/greaves programs.
+-10; HUGE, scales, claws/fangs/tail; preserve Regenerator, lure, Steam Breath
+and all attack/greaves programs.
 
 29213 deep_scion / humanoid; common; H/W/L 180/80/?; Medium.
--4; scales/claws/fangs; living thinking humanoids. Keep NoCorpse and each sex-matched human-corpse death program, plus Synaptic Blast.
+-4; scales/claws/fangs; living thinking humanoids. Keep NoCorpse and each
+sex-matched human-corpse death program, plus Synaptic Blast.
 
 29214 deep_scion / humanoid; common; H/W/L 180/80/?; Medium.
--4; scales/claws/fangs; living thinking humanoids. Keep NoCorpse and each sex-matched human-corpse death program, plus Synaptic Blast.
+-4; scales/claws/fangs; living thinking humanoids. Keep NoCorpse and each
+sex-matched human-corpse death program, plus Synaptic Blast.
 
 29215 water_weird / elemental_being; elite; H/W/L 180/250/305; Large.
-Reuse armour -6, Fire/Pierce/Slash resistance, Poison/Drain immunity, magical water contact and bounded wrap. Individually restore the described upper body/head/eyes/arms and add a coiling tail; retain no animal organs/blood/pain/corpse and keep all four original spells.
+Reuse armour -6, Fire/Pierce/Slash resistance, Poison/Drain immunity, magical
+water contact and bounded wrap. Individually restore the described upper
+body/head/eyes/arms and add a coiling tail; retain no animal
+organs/blood/pain/corpse and keep all four original spells.
 
 29216 anguillian / humanoid; rare; H/W/L ?/70/183; Medium.
--4; genuine NoEyes/Blind; short legs, arm pincers, mouth fangs and tail. Native spec_bloodsucker_bite keeps the old bloodsucking payload with a usable-mouth guard; equipment and broods stay.
+-4; genuine NoEyes/Blind; short legs, arm pincers, mouth fangs and tail. Native
+spec_bloodsucker_bite keeps the old bloodsucking payload with a usable-mouth
+guard; equipment and broods stay.
 
 29217 anguillian / humanoid; rare; H/W/L ?/70/183; Medium.
--4; genuine NoEyes/Blind; short legs, arm pincers, mouth fangs and tail. Native spec_bloodsucker_bite keeps the old bloodsucking payload with a usable-mouth guard; equipment and broods stay.
+-4; genuine NoEyes/Blind; short legs, arm pincers, mouth fangs and tail. Native
+spec_bloodsucker_bite keeps the old bloodsucking payload with a usable-mouth
+guard; equipment and broods stay.
 
 29218 ocean_strider / humanoid; elite; H/W/L 610/1800/?; Large.
--10; HUGE, fangs and real tail; Magic resistance. Keep their separate Warrior/Priestess roles, equipped jaws/sword/wand, NoSpeech and corpse-looting retaliation.
+-10; HUGE, fangs and real tail; Magic resistance. Keep their separate
+Warrior/Priestess roles, equipped jaws/sword/wand, NoSpeech and corpse-looting
+retaliation.
 
 29219 ocean_strider / humanoid; elite; H/W/L 610/1800/?; Large.
--10; HUGE, fangs and real tail; Magic resistance. Keep their separate Warrior/Priestess roles, equipped jaws/sword/wand, NoSpeech and corpse-looting retaliation.
+-10; HUGE, fangs and real tail; Magic resistance. Keep their separate
+Warrior/Priestess roles, equipped jaws/sword/wand, NoSpeech and corpse-looting
+retaliation.
 
 29220 pearl_dragon / dragon; common; H/W/L 300/6000/1800; Large.
--8; HUGE, wings/claws/fangs/tail; Magic resistance and native anatomical Steam Breath. Keep flight, speech, charming flee program, hoard, digging response and every death drop.
+-8; HUGE, wings/claws/fangs/tail; Magic resistance and native anatomical Steam
+Breath. Keep flight, speech, charming flee program, hoard, digging response and
+every death drop.
 
 29221 stone_urchin / radial_invertebrate; common; H/W/L 60/35/90; Medium.
--6 shell armour; headless/eyeless/heartless and without arm limbs; ordinary living flesh with the radial body blood rule. Retain Blind/Hide and existing poisoned torso-category spine weapons. No extra poison proc.
+-6 shell armour; headless/eyeless/heartless and without arm limbs; ordinary
+living flesh with the radial body blood rule. Retain Blind/Hide and existing
+poisoned torso-category spine weapons. No extra poison proc.
 
 29222 stone_urchin / radial_invertebrate; common; H/W/L 60/35/90; Medium.
--6 shell armour; headless/eyeless/heartless and without arm limbs; ordinary living flesh with the radial body blood rule. Retain Blind/Hide and existing poisoned torso-category spine weapons. No extra poison proc.
+-6 shell armour; headless/eyeless/heartless and without arm limbs; ordinary
+living flesh with the radial body blood rule. Retain Blind/Hide and existing
+poisoned torso-category spine weapons. No extra poison proc.
 
 29223 scrag / humanoid; common; H/W/L 305/300/?; Large.
--17; troll family, scales/claws/fangs. Reuse troll timed regeneration and trauma recovery, fire/acid suppression and +10 XP adjustment; only in water. Disable inherited rock throwing; replace the old Regenerator bit rather than stack two systems. Keep NoSpeech, all attacks and flesh/coin drops.
+-17; troll family, scales/claws/fangs. Reuse troll timed regeneration and trauma
+recovery, fire/acid suppression and +10 XP adjustment; only in water. Disable
+inherited rock throwing; replace the old Regenerator bit rather than stack two
+systems. Keep NoSpeech, all attacks and flesh/coin drops.
 
 29224 scrag / humanoid; common; H/W/L 305/300/?; Large.
--17; troll family, scales/claws/fangs. Reuse troll timed regeneration and trauma recovery, fire/acid suppression and +10 XP adjustment; only in water. Disable inherited rock throwing; replace the old Regenerator bit rather than stack two systems. Keep NoSpeech, all attacks and flesh/coin drops.
+-17; troll family, scales/claws/fangs. Reuse troll timed regeneration and trauma
+recovery, fire/acid suppression and +10 XP adjustment; only in water. Disable
+inherited rock throwing; replace the old Regenerator bit rather than stack two
+systems. Keep NoSpeech, all attacks and flesh/coin drops.
 
 29225 ashiera / humanoid; common; H/W/L 168/85/?; Medium.
--6; innate wingless flight and swimming; Fire vulnerability, as in the 2e entry. Existing glaciation/chill-touch programs supply the local coldfire adaptation; retain vampire guards and gear. No Cold immunity inferred from using cold magic.
+-6; innate wingless flight and swimming; Fire vulnerability, as in the 2e entry.
+Existing glaciation/chill-touch programs supply the local coldfire adaptation;
+retain vampire guards and gear. No Cold immunity inferred from using cold magic.
 
 29226 ashiera / humanoid; common; H/W/L 168/85/?; Medium.
--6; innate wingless flight and swimming; Fire vulnerability, as in the 2e entry. Existing glaciation/chill-touch programs supply the local coldfire adaptation; retain vampire guards and gear. No Cold immunity inferred from using cold magic.
+-6; innate wingless flight and swimming; Fire vulnerability, as in the 2e entry.
+Existing glaciation/chill-touch programs supply the local coldfire adaptation;
+retain vampire guards and gear. No Cold immunity inferred from using cold magic.
 
 29227 ocean_sprite / humanoid; common; H/W/L 61/4/?; Small.
--4; wingless aquatic fey, ordinary living organs and speech; native spec_cast_water_sprite. Preserve authored magical Flying, invisibility, passivity/Wimpy, equipment and two different flesh-drop chances.
+-4; wingless aquatic fey, ordinary living organs and speech; native
+spec_cast_water_sprite. Preserve authored magical Flying, invisibility,
+passivity/Wimpy, equipment and two different flesh-drop chances.
 
 29228 ocean_sprite / humanoid; common; H/W/L 61/4/?; Small.
--4; wingless aquatic fey, ordinary living organs and speech; native spec_cast_water_sprite. Preserve authored magical Flying, invisibility, passivity/Wimpy, equipment and two different flesh-drop chances.
+-4; wingless aquatic fey, ordinary living organs and speech; native
+spec_cast_water_sprite. Preserve authored magical Flying, invisibility,
+passivity/Wimpy, equipment and two different flesh-drop chances.
 
 29229 giant_seahorse / fish; common; H/W/L 180/250/300; Large.
--6 bony plating; fins, tail and a suction mouth, without limbs or speech. Retain Mount, bubble attacks and the father-only six birth checks. No HUGE.
+-6 bony plating; fins, tail and a suction mouth, without limbs or speech. Retain
+Mount, bubble attacks and the father-only six birth checks. No HUGE.
 
 29230 giant_seahorse / fish; common; H/W/L 180/250/300; Large.
--6 bony plating; fins, tail and a suction mouth, without limbs or speech. Retain Mount, bubble attacks and the father-only six birth checks. No HUGE.
+-6 bony plating; fins, tail and a suction mouth, without limbs or speech. Retain
+Mount, bubble attacks and the father-only six birth checks. No HUGE.
 
 29231 newborn_giant_seahorse / fish; common; H/W/L 10/?/15; Small.
-Soft newborn armour: no armour bonus. Weight is unspecified, not a fractional or zero-mass claim. Remove Mount; preserve authored PassDoor, level80, bubble attack and scripted birth-only population.
+Soft newborn armour: no armour bonus. Weight is unspecified, not a fractional or
+zero-mass claim. Remove Mount; preserve authored PassDoor, level80, bubble
+attack and scripted birth-only population.
 
 29232 vapour_imp / humanoid; rare; H/W/L 61/12/?; Small.
--6; claw/fang/horn/tail anatomy; Cold/Poison/Sleep/Charm/Hold/Paralysis/Nonmagic immunity and magical cold unarmed contact. These are living fiends, with mind/blood/pain/soul, and authored NoCorpse. Retain Regenerator, Flying/PassDoor, separate Undead-caster/Demon roles and female NoSpeech. No new permanent noncorporeality, clones or form-switching system.
+-6; claw/fang/horn/tail anatomy; Cold/Poison/Sleep/Charm/Hold/Paralysis/Nonmagic
+immunity and magical cold unarmed contact. These are living fiends, with
+mind/blood/pain/soul, and authored NoCorpse. Retain Regenerator,
+Flying/PassDoor, separate Undead-caster/Demon roles and female NoSpeech. No new
+permanent noncorporeality, clones or form-switching system.
 
 29233 vapour_imp / humanoid; rare; H/W/L 61/12/?; Small.
--6; claw/fang/horn/tail anatomy; Cold/Poison/Sleep/Charm/Hold/Paralysis/Nonmagic immunity and magical cold unarmed contact. These are living fiends, with mind/blood/pain/soul, and authored NoCorpse. Retain Regenerator, Flying/PassDoor, separate Undead-caster/Demon roles and female NoSpeech. No new permanent noncorporeality, clones or form-switching system.
+-6; claw/fang/horn/tail anatomy; Cold/Poison/Sleep/Charm/Hold/Paralysis/Nonmagic
+immunity and magical cold unarmed contact. These are living fiends, with
+mind/blood/pain/soul, and authored NoCorpse. Retain Regenerator,
+Flying/PassDoor, separate Undead-caster/Demon roles and female NoSpeech. No new
+permanent noncorporeality, clones or form-switching system.
 
 29234 sea_wyrm / serpentine_reptile; elite; H/W/L ?/900/760; Large.
--6; HUGE, wingless/limbless dragon-shaped serpent with scales/fangs/tail; native anatomical Gas Breath. Preserve all swallow/egg programs and authored senses/NoCharm/NoSummon.
+-6; HUGE, wingless/limbless dragon-shaped serpent with scales/fangs/tail; native
+anatomical Gas Breath. Preserve all swallow/egg programs and authored
+senses/NoCharm/NoSummon.
 
 29235 myrmyxicus / humanoid; boss; H/W/L ?/2200/760; Large.
--10; HUGE, four arms represented by existing many_arms, horns, fangs, claws, six tentacles, tail and no legs. Fire/Cold/Acid/Magic resistance, Electricity/Poison immunity, magical natural attacks and native anatomical Gas Breath; keep scythe, existing acid/nausea/hex scripts and shield drop. No automatic extra attacks from the arm count.
+-10; HUGE, four arms represented by existing many_arms, horns, fangs, claws, six
+tentacles, tail and no legs. Fire/Cold/Acid/Magic resistance, Electricity/Poison
+immunity, magical natural attacks and native anatomical Gas Breath; keep scythe,
+existing acid/nausea/hex scripts and shield drop. No automatic extra attacks
+from the arm count.
 
 29236 venomous_spider / arachnid; common; H/W/L 90/120/180; Large.
-Reuse -6 armour, fangs/leg anatomy and the existing guarded poison bite, with individual aquatic dimensions and existing Swim. Preserve her mind, hiding, ambush and gland drop; remove the redundant old spec_poison override.
+Reuse -6 armour, fangs/leg anatomy and the existing guarded poison bite, with
+individual aquatic dimensions and existing Swim. Preserve her mind, hiding,
+ambush and gland drop; remove the redundant old spec_poison override.
 
 29237 sea_anemone / radial_invertebrate; common; H/W/L 300/2000/600; Large.
-Reuse tentacle anatomy and sting wording, with individual HUGE/dimensions. Tentacles use the existing arm targeting region, including its trauma gate. Keep rooted Hold/Sentinel, the original spec_poison and paralysis/swallow programs; no second poison special.
+Reuse tentacle anatomy and sting wording, with individual HUGE/dimensions.
+Tentacles use the existing arm targeting region, including its trauma gate. Keep
+rooted Hold/Sentinel, the original spec_poison and paralysis/swallow programs;
+no second poison special.
 
 
 Summoned mounts and demons
@@ -8604,16 +8668,16 @@ contact is blunt, with Slash resistance, Cold vulnerability and immunity
 to Poison/Drain/Sleep/Charm/Hold/Paralysis. It is not undead. This is a
 floating paired adaptation inspired by the second-edition crawling claw.
 
-spec_strangling_hands has a 15% opportunity to briefly squeeze the
-current opponent's throat. Damage is2d(max(1,(level+1)/2)), bounded by the
-server's level range and resolved as ordinary Nonmagic/Blunt contact. It does not
-apply Hold, repeated suffocation or an execution rule. Target size must be
+spec_strangling_hands has a 15% opportunity to briefly squeeze the current
+opponent's throat. Damage is2d(max(1,(level+1)/2)), bounded by the server's
+level range and resolved as ordinary Nonmagic/Blunt contact. It does not apply
+Hold, repeated suffocation or an execution rule. Target size must be
 Small/Medium, with a head and without HUGE. Native action/status, ownership,
-SAFE, phase and contact defences apply. It works physically in NoMagic.
-It uses the shared bounded-power guard: after messages, actors must still
-have the same identities, generations, room and combat relationship.
-Re-entrant calls cannot squeeze again inside the same activation. The
-ordinary special XP rating is+5, matching spec_constrictor.
+SAFE, phase and contact defences apply. It works physically in NoMagic. It uses
+the shared bounded-power guard: after messages, actors must still have the same
+identities, generations, room and combat relationship. Re-entrant calls cannot
+squeeze again inside the same activation. The ordinary special XP rating is+5,
+matching spec_constrictor.
 
 Arm trauma stops grasping. A creature with PART_HANDS but no arms accepts
 TARGET HAND or TARGET HANDS, using existing arm trauma and Regenerate
@@ -8716,10 +8780,10 @@ remain descriptive here. No new automatic NPC morphing power is supplied.
 
 Mammals
 
-Fido 3062 uses dog,40 cm at the shoulder/12 kg/70 cm long. The half-starved alley
-cat 3066 uses domestic_cat,30/3/50. Both keep their aggressive/wimpy behaviour
-and individual spec_fido corpse-eating routine. A rotten-meat diet does not
-turn Fido into undead or add venom.
+Fido 3062 uses dog,40 cm at the shoulder/12 kg/70 cm long. The half-starved
+alley cat 3066 uses domestic_cat,30/3/50. Both keep their aggressive/wimpy
+behaviour and individual spec_fido corpse-eating routine. A rotten-meat diet
+does not turn Fido into undead or add venom.
 
 The five pet-shop creatures keep the shop's normal purchase, following and
 charm behaviour. Kitten 3090 uses domestic_cat,20/1/30; puppy 3091 uses dog,
@@ -9676,11 +9740,11 @@ levels, aggression/passivity, WIMPY, caps and room flags. Use anatomical
 wrappers for the two deliberate human breathers. Boss Aurak's HP-based
 breath scales with the approved rank; rank HP applies once.
 
-Three unplaced definitions now have cap 1 loads: palace butler 28000 in
-28188, hotel janitor 28003 in 28132 and court jester 28050 in 28189. Thasei 28058
-remains script-only. The eight gate guards wield their battleaxes and wear
-their jerkins on the body. Ring 28024 gains FINGER and Eyes 28011 gains HEAD;
-both keep HOLD, charged staff type, spells and all existing statistics.
+Three unplaced definitions now have cap 1 loads: palace butler 28000 in 28188,
+hotel janitor 28003 in 28132 and court jester 28050 in 28189. Thasei 28058
+remains script-only. The eight gate guards wield their battleaxes and wear their
+jerkins on the body. Ring 28024 gains FINGER and Eyes 28011 gains HEAD; both
+keep HOLD, charged staff type, spells and all existing statistics.
 
 Ego-item authoring
 ------------------
@@ -10798,12 +10862,12 @@ The seventh portal deliberately returns the player and keeps the fee.
 Its two warnings now run through mpat $n mpechoat $n because the recipient
 has already moved to another room. No new refund or destination was added.
 
-Ranks are 78 Common, 12 Rare, nine Elite and three Boss. Existing special ranks remain;
-leaders/rulers/commander become Elite and individual guardians Rare.
-Rank HP factors apply once. Existing levels/combat inputs stay except
-the proven rat correction. Measurements are whole cm/kg/cm estimates;
-zero means unknown/no ordinary mass or unspecified length. Size Large
-and HUGE remain separate decisions.
+Ranks are 78 Common, 12 Rare, nine Elite and three Boss. Existing special ranks
+remain; leaders/rulers/commander become Elite and individual guardians Rare.
+Rank HP factors apply once. Existing levels/combat inputs stay except the
+proven rat correction. Measurements are whole cm/kg/cm estimates; zero means
+unknown/no ordinary mass or unspecified length. Size Large and HUGE remain
+separate decisions.
 
 All original caps, placements, aggression/passivity, other equipment,
 services, 451 room flags/exits and unplaced definitions remain. Portrait
@@ -10822,7 +10886,8 @@ On Linux use python3 where appropriate; Perl syntax is unchanged.
 
 After verified merge, coverage is 150/153 areas (98.0%) and 3,997/4,131
 definitions (96.8%). Before that verification, completed coverage stays
-149/153 areas (97.4%) and 3,895/4,131 definitions (94.3%). Underdark, bot_data and Sets remain.
+149/153 areas (97.4%) and 3,895/4,131 definitions (94.3%). Underdark, bot_data
+and Sets remain.
 
 Underdark
 ---------
@@ -10859,78 +10924,136 @@ Area combat inputs, alignment and authored behaviour remain individual.
 
 shelled_eye (detached_body_parts)
   100/60/100, Medium; XP +0 percent.
-  Organic, conscious, soulful floating eye with a physical shell; eye but no separate head, arms, legs, heart, brain or gut. Normal blood/pain and corpse; no automatic Mindless, Inorganic, SoulLess or eye rays. No natural armour bonus: original worn scale armour stays.
-  No inherited active power. Keep 16004 full mage; add existing spec_thief only to the explicitly thieving 16002.
+  Organic, conscious, soulful floating eye with a physical shell; eye but no
+  separate head, arms, legs, heart, brain or gut. Normal blood/pain and corpse;
+  no automatic Mindless, Inorganic, SoulLess or eye rays. No natural armour
+  bonus: original worn scale armour stays.
+  No inherited active power. Keep 16004 full mage; add existing spec_thief only
+  to the explicitly thieving 16002.
 
 svirfneblin (humanoid)
   90/30/0, Small; XP +5 percent.
-  Inherit current gnome training (+1 versus kobolds/goblins and -4 giant defence), infrared, RES_MAGIC; add RES_POISON, Sneak and existing illusion-immunity trait. Keep mind, blood, pain and soul.
-  Passive package only; preserve Snarombaâ€™s full mage and every authored role. Do not add daily illusion/blindness spells or new equipment.
+  Inherit current gnome training (+1 versus kobolds/goblins and -4 giant
+  defence), infrared, RES_MAGIC; add RES_POISON, Sneak and existing
+  illusion-immunity trait. Keep mind, blood, pain and soul.
+  Passive package only; preserve Snarombaâ€™s full mage and every authored role.
+  Do not add daily illusion/blindness spells or new equipment.
 
 behir (multipedal_reptile)
   180/3000/1220, Large; XP +10 percent.
-  Living reptile with twelve clawed legs, crocodilian head, scales, tail, organs and non-attacking preening horns; HUGE. Immune electricity/poison.
-  New spec_behir: mix existing anatomical lightning, level-scaled constriction and swallow; lightning at most once per ten violence pulses. Use existing size/trauma/save/Safe rules, no instant digestion.
+  Living reptile with twelve clawed legs, crocodilian head, scales, tail, organs
+  and non-attacking preening horns; HUGE. Immune electricity/poison.
+  New spec_behir: mix existing anatomical lightning, level-scaled constriction
+  and swallow; lightning at most once per ten violence pulses. Use existing
+  size/trauma/save/Safe rules, no instant digestion.
 
 jermlaine (humanoid)
   30/2/0, Small; XP +5 percent.
-  Tiny living humanoid with thick nails, head/limbs/organs; Sneak/Hide. Jinxkin and jermlaine use the same profile; preserve their different clothes and original pin/branch/dart loot.
+  Tiny living humanoid with thick nails, head/limbs/organs; Sneak/Hide. Jinxkin
+  and jermlaine use the same profile; preserve their different clothes and
+  original pin/branch/dart loot.
   Keep existing spec_thief; no elder magic-item draining or scripted traps.
 
 bodak (humanoid)
   183/85/0, Medium; XP +15 percent.
-  Corporeal undead, Bloodless/ANALGIC/NoHeart but conscious and soulful for DD4. Infrared; resist ordinary weapons/fire/cold, immune electricity/poison/sleep/charm/hold; cold-iron weakness using existing authored tags. Direct clear sunlight burns 1% max HP per native update.
-  Replace broad spec_demon with spec_bodak_gaze: 20% combat opportunity uses existing Energy Drain/Drained rules after eye/sight checks. No instant death, corpse conversion or summoning.
+  Corporeal undead, Bloodless/ANALGIC/NoHeart but conscious and soulful for DD4.
+  Infrared; resist ordinary weapons/fire/cold, immune
+  electricity/poison/sleep/charm/hold; cold-iron weakness using existing
+  authored tags. Direct clear sunlight burns 1% max HP per native update.
+  Replace broad spec_demon with spec_bodak_gaze: 20% combat opportunity uses
+  existing Energy Drain/Drained rules after eye/sight checks. No instant death,
+  corpse conversion or summoning.
 
 gibbering_mouther (amorphous_organism)
   120/120/180, Medium; XP +10 percent.
-  Headless organic body with distributed eyes, actual mouths/teeth, internal brain and gut; no limbs/heart. Bloodless/ANALGIC yet minded/soulful. Mouth anatomy supports biting without inventing a head.
-  New spec_gibbering_mouther: 25% opportunity, choose short Confusion or one-tick flash blindness on current opponent. Respect mind/sight/resistance and Cone of Silence. No permanent HP growth, map changes or gear destruction.
+  Headless organic body with distributed eyes, actual mouths/teeth, internal
+  brain and gut; no limbs/heart. Bloodless/ANALGIC yet minded/soulful. Mouth
+  anatomy supports biting without inventing a head.
+  New spec_gibbering_mouther: 25% opportunity, choose short Confusion or
+  one-tick flash blindness on current opponent. Respect mind/sight/resistance
+  and Cone of Silence. No permanent HP growth, map changes or gear destruction.
 
 platinum_golem (bipedal_construct)
   350/6000/0, Large; XP +10 percent.
-  HUGE animated platinum humanoid; inorganic/Bloodless/ANALGIC/SoulLess/Mindless, normal construct anatomy and no organic internal organs. RES_MAGIC/RES_NONMAGIC; immune poison/drain/sleep/charm/hold/paralysis.
-  Preserve full existing spec_cast_cleric. No copied iron gas, fire healing, electricity slowdown or stone Slow.
+  HUGE animated platinum humanoid;
+  inorganic/Bloodless/ANALGIC/SoulLess/Mindless, normal construct anatomy and no
+  organic internal organs. RES_MAGIC/RES_NONMAGIC; immune
+  poison/drain/sleep/charm/hold/paralysis.
+  Preserve full existing spec_cast_cleric. No copied iron gas, fire healing,
+  electricity slowdown or stone Slow.
 
 skyzorrn (humanoid)
   183/75/0, Medium; XP +5 percent.
-  Living insectoid humanoid: four arms, two legs, shell, compound eyes, mandibles and hearing holes rather than external ears. Infrared; resist poison/fire/cold/slash/pierce/paralysis. No blanket magical-paralysis immunity.
-  Keep full spec_assassin and this individualâ€™s authored NoSpeech. No extra poison attack or new fourth-arm equipment slots.
+  Living insectoid humanoid: four arms, two legs, shell, compound eyes,
+  mandibles and hearing holes rather than external ears. Infrared; resist
+  poison/fire/cold/slash/pierce/paralysis. No blanket magical-paralysis
+  immunity.
+  Keep full spec_assassin and this individualâ€™s authored NoSpeech. No extra
+  poison attack or new fourth-arm equipment slots.
 
 xaren (tripodal_organism)
   122/300/122, Medium; XP +10 percent.
-  Three legs, three clawed arms, distributed eyes and a top mouth; no separate head. Propose inorganic/Bloodless/ANALGIC but minded/soulful earth-being with no organic organs. Immune fire/cold; resist electricity/slash.
-  Ordinary claw/bite anatomy, no generic caster. No automatic item destruction or blanket PassDoor; earth-burrowing is not a licence to bypass every wooden/metal door.
+  Three legs, three clawed arms, distributed eyes and a top mouth; no separate
+  head. Propose inorganic/Bloodless/ANALGIC but minded/soulful earth-being with
+  no organic organs. Immune fire/cold; resist electricity/slash.
+  Ordinary claw/bite anatomy, no generic caster. No automatic item destruction
+  or blanket PassDoor; earth-burrowing is not a licence to bypass every
+  wooden/metal door.
 
 cloaker (winged_flat_organism)
   120/45/244, Large; XP +10 percent.
-  Fixed, foldable cloak/manta-like body, two clawed wing margins using arm trauma, tail, mouth and eyes; organic organs, blood/pain/mind/soul. Flying; Large, not HUGE. No separate head or legs.
-  Replace broad spec_cast_mage with spec_cloaker: 25% combat opportunity chooses existing Fear or short Confusion against current opponent; Cone of Silence and mind/resistance checks, no bystander aura or random Fireballs.
+  Fixed, foldable cloak/manta-like body, two clawed wing margins using arm
+  trauma, tail, mouth and eyes; organic organs, blood/pain/mind/soul. Flying;
+  Large, not HUGE. No separate head or legs.
+  Replace broad spec_cast_mage with spec_cloaker: 25% combat opportunity chooses
+  existing Fear or short Confusion against current opponent; Cone of Silence and
+  mind/resistance checks, no bystander aura or random Fireballs.
 
 hezron (humanoid)
   183/150/0, Medium; XP +0 percent.
-  Authored green/red, broad spiked demon with claws. Reuse demon fire/cold resistance and electricity/poison immunity; living minded/soulful physiology. Do not rename or force a toad-shaped hezrou interpretation.
-  Preserve full spec_demon. No newly invented wings, flight, stench, summoning or poison.
+  Authored green/red, broad spiked demon with claws. Reuse demon fire/cold
+  resistance and electricity/poison immunity; living minded/soulful physiology.
+  Do not rename or force a toad-shaped hezrou interpretation.
+  Preserve full spec_demon. No newly invented wings, flight, stench,
+  summoning or poison.
 
 eye_of_fear_and_flame (humanoid)
   175/35/0, Medium; XP +10 percent.
-  Conscious, soulful skeletal undead concealed by its hood; Bloodless/ANALGIC/NoHeart, eyes/gems, cold immunity, slash/pierce resistance. Propose existing turn-immunity trait as an explicit DD4 adaptation.
-  New spec_eye_of_fear_and_flame: 25% combat opportunity, choose existing Fear/Fireball; Fireball at most once per three violence pulses. Eye/head trauma gates; no added ethereal movement or vision-spell reflection.
+  Conscious, soulful skeletal undead concealed by its hood;
+  Bloodless/ANALGIC/NoHeart, eyes/gems, cold immunity, slash/pierce resistance.
+  Propose existing turn-immunity trait as an explicit DD4 adaptation.
+  New spec_eye_of_fear_and_flame: 25% combat opportunity, choose existing
+  Fear/Fireball; Fireball at most once per three violence pulses. Eye/head
+  trauma gates; no added ethereal movement or vision-spell reflection.
 
 corporeal_revenant (humanoid)
   175/65/0, Medium; XP +10 percent.
-  Physical undead corpse with mind/soul, Bloodless/ANALGIC/NoHeart; no phasing or mundane-weapon immunity. Immune acid/poison/sleep/charm/hold/paralysis, fire weakness; existing turn/holy-water immunity.
-  Native healing max(3, level/5) HP every 3 seconds; ordinary hits do not delay, fire suppresses for 9 seconds; one trauma repair per12 active healing seconds. No target-hunting script, new aggression, instant resurrection or missing-item recreation.
+  Physical undead corpse with mind/soul, Bloodless/ANALGIC/NoHeart; no phasing
+  or mundane-weapon immunity. Immune acid/poison/sleep/charm/hold/paralysis,
+  fire weakness; existing turn/holy-water immunity.
+  Native healing max(3, level/5) HP every 3 seconds; ordinary hits do not
+  delay, fire suppresses for 9 seconds; one trauma repair per12 active healing
+  seconds. No target-hunting script, new aggression, instant resurrection or
+  missing-item recreation.
 
 eye_killer (serpentine_reptile)
   100/80/300, Large; XP +5 percent.
-  Bat upper body and snake lower body, large eyes, stunted wings and tail. Living ordinary organs/heart restored; NoArms/NoLegs/NoSpeech; grounded, not HUGE. No owl beak or invented poison.
-  New spec_eye_killer: in a lit room, 20% chance of finite 2d(level) energy/magic gaze, save for half, six-violence-pulse cooldown; otherwise existing level-scaled constrictor. No instant death, holy damage or automatic fleeing.
+  Bat upper body and snake lower body, large eyes, stunted wings and tail.
+  Living ordinary organs/heart restored; NoArms/NoLegs/NoSpeech; grounded, not
+  HUGE. No owl beak or invented poison.
+  New spec_eye_killer: in a lit room, 20% chance of finite 2d(level)
+  energy/magic gaze, save for half, six-violence-pulse cooldown; otherwise
+  existing level-scaled constrictor. No instant death, holy damage or
+  automatic fleeing.
 
 underdark_darkenbeast (winged_mammal)
   152/50/180, Medium; XP +5 percent.
-  Authored bat/weasel variant, organic furred body, two legs, wing forelimbs, tail/claws/fangs and Flying; not reptilian scales. Preserve charm immunity and sunlight -1; textâ€™s wingspan is 305cm, not body length.
-  Ordinary natural attacks only. Keep the shared darkenbeast and Dwarven Catacombs boss completely unchanged; this is a new local variant, not a rewrite.
+  Authored bat/weasel variant, organic furred body, two legs, wing forelimbs,
+  tail/claws/fangs and Flying; not reptilian scales. Preserve charm immunity and
+  sunlight -1; textâ€™s wingspan is 305cm, not body length.
+  Ordinary natural attacks only. Keep the shared darkenbeast and Dwarven
+  Catacombs boss completely unchanged; this is a new local variant, not a
+  rewrite.
 
 Svirfneblin inherit current gnome training and magic resistance. They add
 poison resistance, infrared, Sneak and illusion immunity, not extra daily
@@ -10963,15 +11086,15 @@ Mouther/cloaker sounds respect Cone of Silence without requiring language.
 The eye-killer's gaze uses finite typed energy damage, not instant death.
 
 The physical revenant uses native recovery, not an added ordinary regenerator
-flag. It recovers max(3,level/5) HP per 3 seconds, fire suppresses recovery for 9 seconds,
-and one trauma heals per 12 active healing seconds. It does not phase through
-weapons, seek a killer, acquire aggression or recreate missing equipment.
-Undead wards still reject undead spawns and movement normally.
+flag. It recovers max(3,level/5) HP per 3 seconds, fire suppresses recovery for
+9 seconds, and one trauma heals per 12 active healing seconds. It does not phase
+through weapons, seek a killer, acquire aggression or recreate missing
+equipment. Undead wards still reject undead spawns and movement normally.
 
-Ranks are 114 Common, 12 Rare and 6 Elite, with no Boss. Preserve existing Rare 16005;
-leaders and selected exceptional individuals receive the approved promotions.
-Rank HP factors apply once; do not increase the authored base stats as well.
-The iron/stone/platinum golems and both purple worms are HUGE. Cloaker,
+Ranks are 114 Common, 12 Rare and 6 Elite, with no Boss. Preserve existing Rare
+16005; leaders and selected exceptional individuals receive the approved
+promotions. Rank HP factors apply once; do not increase the authored base stats
+as well. The iron/stone/platinum golems and both purple worms are HUGE. Cloaker,
 eye-killer and the larger beholder are Large without being HUGE.
 
 The Bodak's old helm16008 belongs onHEAD6, notWIELD16; existing sword16041
@@ -12406,7 +12529,8 @@ HUMANOID (236)
         specials none; policy auto
   [470] medusa: h/w/l 205 / 70 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
-        specials 1:spec_stiffening_gaze; 2:spec_medusa_snake_bite; policy 60/40/0
+        specials 1:spec_stiffening_gaze; 2:spec_medusa_snake_bite;
+            policy 60/40/0
   [474] kuo_toa: h/w/l 150 / 70 / ?; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+5; phase none
         specials none; policy auto
@@ -13247,7 +13371,8 @@ QUADRUPEDAL_MAMMAL (87)
         specials 1:spec_cast_psionicist; policy auto
   [373] gorgimera: h/w/l 150 / 500 / 350; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_fire_anatomical; 2:spec_paralysing_gas; policy 50/50/0
+        specials 1:spec_breath_fire_anatomical; 2:spec_paralysing_gas;
+            policy 50/50/0
   [374] giant_squirrel: h/w/l 100 / 80 / 240; Medium; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials none; policy auto
@@ -13474,7 +13599,8 @@ SERPENTINE_REPTILE (19)
         specials 1:spec_poison_bite; policy auto
   [519] serpent_avatar: h/w/l ? / 1500 / 1200; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
-        specials 1:spec_breath_fire_anatomical; 2:spec_poison_bite; policy 70/30/0
+        specials 1:spec_breath_fire_anatomical; 2:spec_poison_bite;
+            policy 70/30/0
   [552] sea_wyrm: h/w/l ? / 900 / 760; Large; family none
         HP+0 dam+0 crit+0 swift+0 XP+0; phase none
         specials 1:spec_breath_gas_anatomical; policy auto
@@ -13585,72 +13711,74 @@ A listed parameter needs its existing consumer and any capability/special gate.
 
  0. goblinoid_training
     Value: signed melee hitroll points
-    Bonus against the configured orc/half-orc/goblin/hobgoblin families; ordinary dwarf
-    value +1. Not stored hitroll or extra damage.
+    Bonus against the configured orc/half-orc/goblin/hobgoblin families;
+    ordinary dwarf value +1. Not stored hitroll or extra damage.
 
  1. giant_defence
     Value: signed opponent melee hitroll points
-    Penalty applied to the configured giant-kin attacker against this defender; ordinary
-    dwarf value -4. Family matching, not a racial ACT flag.
+    Penalty applied to the configured giant-kin attacker against this defender;
+    ordinary dwarf value -4. Family matching, not a racial ACT flag.
 
  2. sunlight_sensitive
     Value: signed accuracy adjustment
-    Direct bright sunlight changes effective attack accuracy; goblin-1 and duergar-2 are
-    existing uses. Stored hitroll is unchanged; it is not burning damage.
+    Direct bright sunlight changes effective attack accuracy; goblin-1 and
+    duergar-2 are existing uses. Stored hitroll is unchanged; it is not
+    burning damage.
 
  3. echolocation
     Value: positive enables; normally 1
     Short-range physical-target location with the existing
-    head/ear/awake/phase/visibility restrictions. It is not universal sight through all
-    barriers.
+    head/ear/awake/phase/visibility restrictions. It is not universal sight
+    through all barriers.
 
  4. strength_drain_touch
     Value: positive strength-drain increment
-    Existing shadow-style successful-contact hook; its own25% chance, save, exclusions,
-    cap3 and four-tick strength effect remain. Distinct from the general Drained
-    condition.
+    Existing shadow-style successful-contact hook; its own25% chance, save,
+    exclusions, cap3 and four-tick strength effect remain. Distinct from the
+    general Drained condition.
 
  5. natural_armour
     Value: signed AC adjustment
-    Negative improves the ordinary natural defence. Does not change stored rank, body
-    size, damage modifier or equipped armour objects.
+    Negative improves the ordinary natural defence. Does not change stored rank,
+    body size, damage modifier or equipped armour objects.
 
  6. silver_bypasses_nonmagic
     Value: positive enables; normally 1
-    Allows suitable corporeal silver contact through nonmagical-weapon immunity without
-    adding silver vulnerability/bonus damage.
+    Allows suitable corporeal silver contact through nonmagical-weapon immunity
+    without adding silver vulnerability/bonus damage.
 
  7. sleep_resistance_pct
     Value: 0..100 percent
     Additional status-rejection percentage for supported sleep paths. A mixed
-    sleep/charm effect uses the stronger percentage once; ordinary typed saves still
-    have their own role.
+    sleep/charm effect uses the stronger percentage once; ordinary typed saves
+    still have their own role.
 
  8. charm_resistance_pct
     Value: 0..100 percent
-    As above, for supported charm/control paths. It is not the same as setting AFF_CHARM
-    or ACT_NOCHARM.
+    As above, for supported charm/control paths. It is not the same as setting
+    AFF_CHARM or ACT_NOCHARM.
 
  9. ghoul_touch_immunity
     Value: 0/1
-    Specific ghoul-touch exclusion used by the existing contact mechanic. Do not assume
-    it supplies blanket paralysis immunity against every source.
+    Specific ghoul-touch exclusion used by the existing contact mechanic. Do not
+    assume it supplies blanket paralysis immunity against every source.
 
 10. illusion_immunity
     Value: 0/1
-    Opts into supported illusion-effect exclusions. Only consumers which consult it are
-    affected.
+    Opts into supported illusion-effect exclusions. Only consumers which consult
+    it are affected.
 
 11. lich_chill_touch
     Value: 0..100 percent
-    Chance of the existing cold follow-up after a real eligible unarmed hit; includes
-    arm, living-target, cold-damage and paralysis-save gates. It is independent of the
-    selected caster slot.
+    Chance of the existing cold follow-up after a real eligible unarmed hit;
+    includes arm, living-target, cold-damage and paralysis-save gates. It is
+    independent of the selected caster slot.
 
 12. natural_attack_type
     Value: 0 disabled;1..19 verb number
-    Fallback native ordinary attack verb when no eligible configured part is selected.
-    This changes the description/base physical kind, not an attack count.
+    Fallback native ordinary attack verb when no eligible configured part
+    is selected. This changes the description/base physical kind, not an
+    attack count.
 
 13. sunlight_powerless
     Value: 0/1
@@ -13659,13 +13787,13 @@ A listed parameter needs its existing consumer and any capability/special gate.
 
 14. tail_spike_volley
     Value: 0..100 percent
-    Native volley chance consumed by the existing manticore routine. Needs its active
-    mechanic, body/action checks and ammunition rules.
+    Native volley chance consumed by the existing manticore routine. Needs its
+    active mechanic, body/action checks and ammunition rules.
 
 15. turn_immunity
     Value: 0/1
-    Excludes the creature from supported Turn Undead resolution. It does not itself make
-    the creature undead.
+    Excludes the creature from supported Turn Undead resolution. It does not
+    itself make the creature undead.
 
 16. holy_water_immunity
     Value: 0/1
@@ -13673,18 +13801,18 @@ A listed parameter needs its existing consumer and any capability/special gate.
 
 17. psionic_casting_pct
     Value: 0..100 percent
-    Internal psionic/magical mix used by spec_alhoon; distinct from the three outer
-    special-slot percentages.
+    Internal psionic/magical mix used by spec_alhoon; distinct from the three
+    outer special-slot percentages.
 
 18. rock_throw_pct
     Value: 0..100 percent
-    Combat-pulse throw chance for the existing spec_giant capability, with eligible
-    body/action/target checks.
+    Combat-pulse throw chance for the existing spec_giant capability, with
+    eligible body/action/target checks.
 
 19. rock_damage_dice
     Value: 0..100 dice
-    Number of rock damage dice; the current giant formula also adds max(1,level/2).
-    Needs the rest of the rock configuration.
+    Number of rock damage dice; the current giant formula also adds
+    max(1,level/2). Needs the rest of the rock configuration.
 
 20. rock_damage_sides
     Value: 0..100 sides
@@ -13692,27 +13820,29 @@ A listed parameter needs its existing consumer and any capability/special gate.
 
 21. rock_daily_ammo
     Value: 0..100 throws
-    Per-mob daily throw supply in existing game-calendar reset logic. No physical stone
-    object is automatically authored by this trait.
+    Per-mob daily throw supply in existing game-calendar reset logic. No
+    physical stone object is automatically authored by this trait.
 
 22. rock_catch_pct
     Value: 0..100 percent
-    Existing native rock-catching chance. No immunity to all ranged attacks is implied.
+    Existing native rock-catching chance. No immunity to all ranged
+    attacks is implied.
 
 23. native_regen_min_hp
     Value: 0..100 HP;positive enables physiology
-    Minimum HP gain per native regeneration pulse. It replaces the ordinary positive NPC
-    tick stream for that physiology rather than stacking blindly with it.
+    Minimum HP gain per native regeneration pulse. It replaces the ordinary
+    positive NPC tick stream for that physiology rather than stacking
+    blindly with it.
 
 24. native_regen_level_divisor
     Value: 0..100 divisor
-    Gain is max(minimum,level/divisor), with the existing minimum-divisor guard. Use a
-    positive reviewed divisor.
+    Gain is max(minimum,level/divisor), with the existing minimum-divisor guard.
+    Use a positive reviewed divisor.
 
 25. native_regen_interval
     Value: 0..100 real seconds
-    Interval between native healing opportunities. Existing minimum interval is one
-    second; stalls do not bank a catch-up healing loop.
+    Interval between native healing opportunities. Existing minimum interval is
+    one second; stalls do not bank a catch-up healing loop.
 
 26. native_regen_delay
     Value: 0..100 real seconds
@@ -13720,34 +13850,34 @@ A listed parameter needs its existing consumer and any capability/special gate.
 
 27. native_regen_suppression
     Value: 0..100 real seconds
-    Pause restarted by actual eligible fire/acid damage, not a damage-type bitmask.
-    Immune or zero-damage contacts do not restart it.
+    Pause restarted by actual eligible fire/acid damage, not a damage-type
+    bitmask. Immune or zero-damage contacts do not restart it.
 
 28. native_regen_trauma_interval
     Value: 0..100 eligible seconds
-    Time of eligible native regeneration progress before repairing an injury. Zero
-    disables this trauma-repair configuration; it is not object regrowth.
+    Time of eligible native regeneration progress before repairing an injury.
+    Zero disables this trauma-repair configuration; it is not object regrowth.
 
 29. gnome_training
     Value: signed melee hitroll points
-    Training against configured goblin/kobold targets; existing value +1. Different
-    target list from dwarf goblinoid training.
+    Training against configured goblin/kobold targets; existing value +1.
+    Different target list from dwarf goblinoid training.
 
 30. gnome_giant_defence
     Value: signed opponent melee hitroll points
-    Gnome defensive matching includes its explicit gnoll/bugbear/ogre/troll/giant-class
-    list; existing value -4.
+    Gnome defensive matching includes its explicit
+    gnoll/bugbear/ogre/troll/giant-class list; existing value -4.
 
 31. fire_breath_daily_casts
     Value: 0..100 uses
-    Native fire-breath supply consumed by the existing firedrake routine. Merely adding
-    the value does not replace or create a breath special.
+    Native fire-breath supply consumed by the existing firedrake routine. Merely
+    adding the value does not replace or create a breath special.
 
 32. burning_blood_sides
     Value: 0..100 maximum damage roll
     Existing burning-blood reaction rolls1..value on eligible damaging close
-    cutting/piercing or feeding contact, with its own save/resistance rules. Not a
-    universal damage shield.
+    cutting/piercing or feeding contact, with its own save/resistance rules. Not
+    a universal damage shield.
 
 33. fear_immunity
     Value: 0/1
@@ -13761,13 +13891,14 @@ A listed parameter needs its existing consumer and any capability/special gate.
 
 35. body_weapon_loot
     Value: positive enables;normally 1
-    Approved TAKE/WEAPON/BODY_PART objects can detach into ordinary death loot, clearing
-    BODY_PART and the attached region. Not intended for every native weapon.
+    Approved TAKE/WEAPON/BODY_PART objects can detach into ordinary death
+    loot, clearing BODY_PART and the attached region. Not intended for every
+    native weapon.
 
 36. bear_hug_dice
     Value: 0..100 dice
-    Selects the existing spec_bear hug damage dice. Other proc, contact, action and
-    target gates remain in that routine.
+    Selects the existing spec_bear hug damage dice. Other proc, contact, action
+    and target gates remain in that routine.
 
 37. stone_death
     Value: 0/1
@@ -13776,32 +13907,33 @@ A listed parameter needs its existing consumer and any capability/special gate.
 
 38. bow_accuracy
     Value: 0..100 hitroll points
-    NPC bow accuracy for the supported Shoot/Snap Shot helper and a real bow source; not
-    a general melee bonus or player race opt-in.
+    NPC bow accuracy for the supported Shoot/Snap Shot helper and a real bow
+    source; not a general melee bonus or player race opt-in.
 
 39. natural_damage_type
     Value: NATURAL_DAMAGE_* enum
-    Replaces the damage kind of ordinary unarmed NPC contact. Existing choices: none/fir
-    e/cold/electricity/energy/blunt/pierce/slash/acid/poison/drain/psychic/holy/dark/son
-    ic/water.
+    Replaces the damage kind of ordinary unarmed NPC contact.
+    Existing choices: none/fire/cold/electricity/energy/blunt/pierce/slash/
+    acid/poison/drain/psychic/holy/dark/sonic/water.
 
 40. shadow_light_response
     Value: 0/1
-    Existing dynamic light policy: darkness gives +2 melee,-8 armour,50% incoming damage;
-    ordinary light+1/-4/100%; bright light0/0/200%. Current light classification is
-    handled by the engine.
+    Existing dynamic light policy: darkness gives +2 melee,-8 armour,50%
+    incoming damage; ordinary light+1/-4/100%; bright light0/0/200%. Current
+    light classification is handled by the engine.
 
 41. magical_natural_attacks
     Value: 0/1
-    Ordinary unarmed NPC hits become magical contact. Weapons, explicit skills, spells
-    and players retain their own categories. Does not add a damage hit or make held
-    objects magical.
+    Ordinary unarmed NPC hits become magical contact. Weapons, explicit skills,
+    spells and players retain their own categories. Does not add a damage hit or
+    make held objects magical.
 
 42. antimagic_gaze_pct
     Value: 0..100 percent
-    One focused counterspell decision per magical activation by the visible current
-    opponent. Live head/eye/action/phase/safety gates apply; strongest eligible source
-    once. No room cone, passive-effect suppression or pure nonmagical psionic block.
+    One focused counterspell decision per magical activation by the visible
+    current opponent. Live head/eye/action/phase/safety gates apply; strongest
+    eligible source once. No room cone, passive-effect suppression or pure
+    nonmagical psionic block.
 
 43. melee_accuracy
     Value: signed melee hitroll points (-100..100)
@@ -13820,9 +13952,10 @@ A listed parameter needs its existing consumer and any capability/special gate.
 
 46. fire_cold_slow_ticks
     Value: 0..100 updates
-    Positive fire/cold contact briefly slows the opted-in creature. Existing
-    Slow is not refreshed; Haste/Quicken is cancelled first. A value of 1
-    expires on the next condition update (AFFECT duration 0). Flesh golem uses 1.
+    Positive fire/cold contact briefly slows the opted-in creature.
+    Existing Slow is not refreshed; Haste/Quicken is cancelled first. A
+    value of 1 expires on the next condition update (AFFECT duration 0).
+    Flesh golem uses 1.
 
 47. armed_melee_damage
     Value: signed flat damage points (-100..100)
