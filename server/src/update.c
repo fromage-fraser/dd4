@@ -2420,10 +2420,10 @@ void char_update(void)
                                 int ward_burn = number_range(30, 60);
 
                                 send_to_char(
-                                    "The room's ward burns you!\n\r",
+                                    "The room's ward <208>burns<0> you!\n\r",
                                     ch);
                                 act(
-                                    "$n burns in the room's ward!",
+                                    "$n <208>burns<0> in the room's ward!",
                                     ch, NULL, NULL, TO_ROOM);
 
                                 /*

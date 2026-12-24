@@ -161,9 +161,10 @@ Gold coins~
 #ROOMS
 #18000
 Shadow Vale~
-Giant trees tower above you,  deep shadow is cast from the heavy foliage
-growing among the branches.  The pathway is worn from travellers' boots as they
-warily wind their way through.  To the north you can just make out ...
+Giant trees tower above you, their heavy foliage casting deep shadows
+across the path. The boots of wary travellers have worn a track through
+the vale. To the north you can just make out a rough trail through the
+brush.
 ~
 0 0 3
 D0
@@ -193,9 +194,8 @@ D2
 S
 #18002
 Heavy Forest~
-Strong tall trees going straight up surround you, the feeling of being
-insignificant overcomes you, small animals scuttle around in the
-under-growth.
+The trees rise straight up around you, so tall you feel quite
+insignificant. Small animals scuttle through the undergrowth.
 ~
 0 0 3
 D0
@@ -211,7 +211,7 @@ S
 Heavy Forest~
 You are in a dark thickly forested area, with undergrowth wound heavily
 throughout the base of the tree.  The pathway is faint as little light is
-available to you.  Spider webs hand delicately down from low branches.
+available to you.  Spider webs hang delicately down from low branches.
 ~
 0 0 3
 D0
@@ -267,7 +267,7 @@ S
 Heavy Forest~
 You are in a dark thickly forested area, with undergrowth wound heavily
 throughout the base of the tree.  The pathway is faint as little light is
-available to you.  Your feet make small puffs is the dust as you walk.
+available to you.  Your feet kick up little puffs of dust as you walk.
 ~
 0 0 3
 D1
@@ -315,8 +315,8 @@ S
 Heavy Forest~
 You are in a dark thickly forested area, with undergrowth wound heavily
 throughout the base of the trees.  The pathway is faint as little light is
-available to you.  A log has fallen here across the path you will have to
-crawl under it to proceed further.
+available to you.  A log has fallen across the path. You'll have to crawl
+under it to get past.
 ~
 0 0 3
 D0
@@ -331,7 +331,7 @@ S
 #18010
 Heavy Forest~
 The forest floor here is matted with a thick blanket of leaves.  The
-undergrowth, has wound itself heavily throughout the base of the trees.
+undergrowth has wound itself heavily throughout the base of the trees.
 The pathway is faint as little light is available to you.
 ~
 0 0 3
@@ -398,9 +398,8 @@ D2
 S
 #18014
 Light Forest~
-The growth here is mostly young saplings but a few older trees are
-prominent as well. A tree here is twisted and gnarled from a twister, that
-has changed its appearance for good. Vines hang from above, sweeping down
+Most of the trees here are young saplings. A few older trees stand among
+them, one twisted and gnarled where a twister caught it. Vines sweep down
 like hair from the branches.
 ~
 0 0 3
@@ -415,11 +414,11 @@ D2
 S
 #18015
 Low Foothills~
-Branches and deadfall litter the ground around your feet, it looks as if a
-storm has ravished the area recently.  The ground here is sloped quite
-steeply. Small rivulets from water run-off scar the trail.
+Branches and deadfall litter the ground at your feet. It looks as if a
+storm has ravaged the area recently. Little rivulets of rainwater have cut
+deep grooves in the steep trail.
 ~
-0 0 3
+0 0 4
 D0
 ~
 ~
@@ -436,7 +435,7 @@ difficult for the unprepared.  Tread warily so you don't fall as it is a
 bumpy ride to the bottom. The pathway is split here in a three-way
 intersection.
 ~
-0 0 3
+0 0 4
 D0
 ~
 ~
@@ -452,9 +451,8 @@ D3
 S
 #18017
 Thick Oaks~
-Giant oak trees stand here in all their glory. Making a magnificent sight
-for your eyes to behold.  Below the mighty giants are the new generation
-to stand when the older ones perish.
+Giant oak trees stand here in all their glory. Beneath them grow the young
+oaks that will take their place when the older ones perish.
 ~
 0 0 3
 D1
@@ -468,11 +466,11 @@ D3
 S
 #18018
 Thick Oaks~
-The oaks trees around you seem to have scars on them as if a big battle
+The oak trees around you seem to have scars on them as if a big battle
 was fought here that has now been long since forgotten. In the undergrowth
 you can see the remains of old rusted weaponry.
 ~
-0 0 1
+0 0 3
 D1
 ~
 ~
@@ -484,11 +482,11 @@ D3
 S
 #18019
 Thick Oaks~
-The oaks trees around you seem to have scars on them as if a big battle
+The oak trees around you seem to have scars on them as if a big battle
 was fought here that has now been long since forgotten. In the undergrowth
 you can see the remains of old rusted weaponry.
 ~
-0 0 1
+0 0 3
 D1
 ~
 ~
@@ -500,12 +498,12 @@ D3
 S
 #18020
 Thick Oaks~
-Toadstool are growing alongside the trail here, taking your eyes away from
+Toadstools are growing alongside the trail here, taking your eyes away from
 the massive oaks, which tower above.  Squirrels dart from branch to branch
 collecting the acorns, storing them away for the approach of the colder
 months.
 ~
-0 0 1
+0 0 3
 D0
 ~
 ~
@@ -525,7 +523,7 @@ To the east you see a wooden homestead set amongst the trees. The door
 is quite small, probably only 5 feet high. You cannot see any windows to
 look inside.
 ~
-0 0 1
+0 0 3
 D0
 ~
 ~
@@ -546,7 +544,7 @@ like one huge tree. Over the years they have grown closer together and
 some have even grafted themselves in different places to one another.  A
 few squirrels are cheekily chattering away above you.
 ~
-0 0 1
+0 0 3
 D0
 ~
 ~
@@ -558,9 +556,9 @@ D2
 S
 #18023
 Intersection~
-You are standing in the middle of a four-way intersection, of a game trail.
-exits lead in all compass directions.  The forest here has made the trails
-quite narrow. Game makes its way along here regularly.
+You are standing at a four-way intersection. The trees crowd in on the
+narrow trails, but the ground is well trodden. Game comes through here
+regularly.
 ~
 0 0 3
 D0
@@ -568,6 +566,8 @@ D0
 ~
 0 -1 18024
 D1
+The trail tips sharply away over a lip of wet moss. Loose stones rattle
+down the slope and out of sight.
 ~
 ~
 0 -1 18027
@@ -582,9 +582,8 @@ D3
 S
 #18024
 Dead End~
-Dead end.  The trails just stops here for some unknown reason, trees and
-scrub are very thick here making going anywhere but south impossible.  The
-ground is covered in a thick blanket of leaves.
+Dead end. The trail just stops here. The trees and scrub are so thick that
+the only way out is south. A thick blanket of leaves covers the ground.
 ~
 0 0 3
 D2
@@ -594,9 +593,9 @@ D2
 S
 #18025
 Forest~
-Sycamore vines are entangled in amongst the tree of the forest with small
-white flowers they make quite a pretty sight.  Seedlings try and make
-their presence know as the wind their way toward the sun.
+Vines bearing small white flowers wind among the sycamores. They make
+quite a pretty sight. Seedlings struggle up through the tangle towards the
+sun.
 ~
 0 0 3
 D1
@@ -610,9 +609,9 @@ D3
 S
 #18026
 Forest~
-A small carcass has been left here making the area immediately surrounding
-smell quite unpleasant. A hollowed out log here would make a wonderful
-home for a giant Kodiak bear. Maybe that's his kill you see.
+A small carcass lies here, giving off a thoroughly unpleasant smell. A
+hollow log nearby would make a wonderful home for a giant Kodiak bear.
+Maybe that's his kill you see.
 ~
 0 0 3
 D1
@@ -622,12 +621,12 @@ D1
 S
 #18027
 Forest~
-Down, down down you go, you have stepped onto a mossy slope and just slid
-down.  There is no way you're going to get back up there again you'll have
-to keep going.  Watch your step next time.  You just missed some sharp
-rocks that have collected at the bottom of the slope.
+Down, down, down you go! One step onto the wet moss and you've slid all
+the way to the bottom of the slope, just missing a pile of sharp rocks.
+There's no way you're going to climb back up there. Watch your step next
+time!
 ~
-0 0 1
+0 0 4
 D2
 ~
 ~
@@ -635,9 +634,9 @@ D2
 S
 #18028
 River bed~
-An old river bed, empty now except for little pools of rain water that
-have collected here, they are full of mosquitoes, watch out as you might
-get malaria.  Better get the little beggars before they get you.
+The old river bed is dry except for a few pools of rainwater teeming with
+mosquitoes. Watch out or you might get malaria. Better get the little
+beggars before they get you.
 ~
 0 0 4
 D0
@@ -668,9 +667,10 @@ D2
 S
 #18030
 River bed~
-The river bed you are standing in disappears underground here under solid
-rock. There is no way you can squeeze into that narrow shute the water
-used to race down. You had better go back the way you came.
+The river bed disappears beneath a shelf of solid rock. There's no way you
+can squeeze down the narrow chute the water once raced through. The path
+north leads back to the foot of that slippery slope. It's far too steep to
+climb.
 ~
 0 0 4
 D0
@@ -680,12 +680,11 @@ D0
 S
 #18031
 Winding River~
-A small river flows past here; it comes down from a steeply-sloped valley
-from the north, and turns easterly. The stones are slick with moss and
-lichen.  The water is quite deep and moves very swiftly; there doesn't
-seem to be anyway across here.
+A small river rushes down a steep valley from the north and turns east.
+The stones along the bank are slick with moss and lichen. The water is
+deep and swift, and there doesn't seem to be any way across here.
 ~
-0 0 1
+0 0 3
 D1
 ~
 ~
@@ -697,11 +696,10 @@ D3
 S
 #18032
 Winding River~
-The sound of swiftly moving water is just loud enough to drown out sounds
-of the forest all around you.  The small stones make walking a little
-different here, you watch carefully as you place your feet.
+The rush of water almost drowns out the sounds of the forest. Small stones
+roll underfoot as you pick your way along the riverbank.
 ~
-0 0 1
+0 0 3
 D1
 ~
 ~
@@ -713,11 +711,10 @@ D3
 S
 #18033
 Winding River~
-A small ford is here that makes an easy crossing of a river that is
-flowing quite swiftly. The water is crystal clear you can see the small
-stones on the bottom, as the tumble gently along.
+A shallow ford makes it easy to cross the swift little river here. The
+water is so clear you can see small stones tumbling along the bottom.
 ~
-0 0 1
+0 0 3
 D1
 ~
 ~
@@ -733,7 +730,7 @@ You are in a dark archway made of heavy foliage, with undergrowth wound
 heavily throughout the base of the trees.  The pathway is faint as little
 light is available to you.
 ~
-0 0 1
+0 0 3
 D0
 ~
 ~
@@ -749,7 +746,7 @@ With undergrowth very thick throughout the forest floor and the trees so
 thick above you, it's not clear where the exits are.  The pathway is faint
 as little light is available to you.
 ~
-0 0 1
+0 0 3
 D0
 ~
 ~
@@ -765,7 +762,7 @@ You are in a dark naturally made canopy, with undergrowth wound heavily
 throughout the base of the trees.  The pathway is faint as little light is
 available to you.
 ~
-0 0 1
+0 0 3
 D0
 ~
 ~
@@ -777,12 +774,10 @@ D2
 S
 #18037
 Dark Forest~
-You are in a dark thickly forested walkway, with undergrowth wound heavily
-throughout the base of the trees.  The pathway is dark and made of rotting
-leaves faint as the little light is you can just make the prints of a
-large stag.
+The trees arch over the path, shutting out almost all the light. In the
+rotting leaves underfoot you can just make out the tracks of a large stag.
 ~
-0 0 1
+0 0 3
 D0
 ~
 ~
@@ -798,7 +793,7 @@ You are in a dark thickly forested area, the undergrowth is wound heavily
 throughout the base of the trees, making leaving the path impossible. The
 pathway is faint as little light is available to you.
 ~
-0 0 1
+0 0 3
 D1
 ~
 ~
@@ -810,11 +805,11 @@ D3
 S
 #18039
 Dark forest~
-The trees here look very old and are wilting from some kind of disease,
-this place feels creepy and seems to reek of death.  There is a stench
-from the decomposing leaves all around you.
+The trees here look very old and seem to be wilting from some disease. The
+stench of decomposing leaves hangs in the air. The whole place gives you
+the creeps.
 ~
-0 0 1
+0 0 3
 D2
 ~
 ~
@@ -826,11 +821,11 @@ D3
 S
 #18040
 Dying Forest~
-Death just hangs in the air here small game carcasses are here, rotting
-most of the trees are dead but still standing. Something weird is killing
+Death hangs in the air here. The carcasses of small game rot among the
+trees, most of them dead but still standing. Something weird is killing
 everything that comes here.
 ~
-0 0 1
+0 0 3
 D0
 ~
 ~
@@ -845,8 +840,9 @@ Dying Forest~
 You just about puke as the smell of rotting flesh and decomposing foliage
 hits your nostrils.  A great stag lies here, its body pierced by deep wounds.
 It put up a good fight.  Someone has carved evil markings into its hide.
+The World Ash looms to the east. A small cave opens to the south.
 ~
-0 0 1
+0 0 3
 D0
 ~
 ~
@@ -883,7 +879,7 @@ You are in a thickly forested area, with undergrowth wound heavily
 throughout the base of the trees.  The pathway is faint as little light is
 available to you.
 ~
-0 0 1
+0 0 3
 D1
 ~
 ~
@@ -899,7 +895,7 @@ You are in a thickly forested area, with vines and creepers wound heavily
 throughout the base of the trees.  The pathway is faint as little light is
 available to you.  Small wisps of mist sway in the air before you.
 ~
-0 0 1
+0 0 3
 D0
 ~
 ~
@@ -911,11 +907,11 @@ D1
 S
 #18045
 Forest~
-A large Oak towers before you here huge branches shoot of at right angles.
+A large oak towers before you. Huge branches shoot off at right angles.
 The sound of birds floats down from the branches above.  The tree is so
 high you can't see the top.
 ~
-0 0 1
+0 0 3
 D2
 ~
 ~
@@ -927,11 +923,10 @@ D3
 S
 #18046
 Forest~
-There is only one exit from here to the east A massive deadfall has
-blocked anyway there ever used to be to get past.  Someone has made use of
-the plentiful dead brush that is scattered about.
+A massive deadfall blocks the old trail. The only way out is east. Someone
+has been making good use of the dry brush scattered about here.
 ~
-0 0 1
+0 0 3
 D1
 ~
 ~
@@ -989,13 +984,13 @@ The road to  .........
 to rest their feet,
 ...  ...  ......  .... ...
 fastest way
----------->
+<----------
 ~
 S
 #18050
 Light Forest~
 You stumble over the pile of rocks someone has placed right in the middle
-of the trail here. The are half hidden under moss and grass that is
+of the trail here. They are half hidden under moss and grass that is
 growing steadily up the sides.
 ~
 0 0 3
@@ -1026,9 +1021,9 @@ D2
 S
 #18052
 Light Forest~
-Small Conifer trees grow in abundance here, the forest has a calm
-sensation about it. With the birds quietly singing away to each other.  A
-centipede has made its home, in a log that is rotting away here.
+Small conifers grow in abundance here. Birds sing quietly to one another,
+and the forest feels peaceful. A centipede has made its home in a rotting
+log.
 ~
 0 0 3
 D0
@@ -1042,9 +1037,9 @@ D3
 S
 #18053
 Light Forest~
-A small stand of kowhai trees has grown here.  Flowers all bright and
-yellow. Blackberry is thick here making it very painful to go anywhere but
-east or west.  To the south the plains seem to end abruptly.
+A small stand of kowhai trees is bright with yellow flowers. Blackberry
+thickets hem you in on two sides. The forest trail leads east, and a path
+to the south opens onto a rocky outcropping above Crystalmir Lake.
 ~
 0 0 3
 D1
@@ -1058,11 +1053,11 @@ D2
 S
 #18054
 Cliff face~
-A sheer cliff face rises straight up from here about 400 feet; there is
-no way past here. Rocks have cascaded down from about over the years,
-making quite a pile of stone.
+A sheer cliff rises some four hundred feet above you. Rocks have tumbled
+down the face over the years, forming quite a pile at its foot. There's no
+way past here.
 ~
-0 0 1
+0 0 4
 D3
 ~
 ~
