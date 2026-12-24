@@ -114,7 +114,7 @@ a treasure chest~
 A large chest is here.~
 ~
 15 0 0
-1000~ 8~ 18104~ 11~
+1000~ 0~ -1~ 11~
 5 0 0
 #18104
 key~
@@ -140,6 +140,14 @@ A well-made pair of boots is here on the ground.~
 9 0 1|64
 3~ 1~ 6~ 11~
 5 0 0
+#18107
+spring water pool fountain oasis~
+a clear spring~
+Cool water bubbles up from a spring beneath the palms.~
+~
+25 0 0
+0~ 1~ 0~ 0~
+1000 0 0
 #0
 
 
@@ -161,8 +169,8 @@ D3
 S
 #18101
 Desert~
-Shifting sands are whipped up by the winds that blow gently around here.  The shape of
-the land is constantly changing.
+Even the lightest breeze lifts the sand here. The dunes are forever
+changing shape.
 ~
 0 0 10
 D0
@@ -176,8 +184,8 @@ D3
 S
 #18102
 Desert~
-Shifting sands are whipped up by the winds that blow gently around here.
-The shape of the land is constantly changing.
+Even the lightest breeze lifts the sand here. The dunes are forever
+changing shape.
 ~
 0 0 10
 D0
@@ -191,8 +199,8 @@ D2
 S
 #18103
 Desert~
-Shifting sands are whipped up by the winds that blow gently around here.
-The shape of the land is constantly changing.
+Even the lightest breeze lifts the sand here. The dunes are forever
+changing shape.
 ~
 0 0 10
 D1
@@ -206,9 +214,8 @@ D2
 S
 #18104
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
 D2
@@ -222,9 +229,8 @@ D3
 S
 #18105
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
 D0
@@ -238,9 +244,8 @@ D1
 S
 #18106
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
 D0
@@ -254,9 +259,8 @@ D3
 S
 #18107
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
 D0
@@ -270,10 +274,9 @@ D2
 S
 #18108
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.  A small adobe hut has been built here, you can see
-broken furniture inside.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still. To the east
+you can see broken furniture through the doorway of a little adobe hut.
 ~
 0 0 10
 D1
@@ -291,9 +294,8 @@ D3
 S
 #18109
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
 D0
@@ -307,9 +309,8 @@ D1
 S
 #18110
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
 D0
@@ -323,9 +324,8 @@ D2
 S
 #18111
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
 D0
@@ -339,9 +339,8 @@ D2
 S
 #18112
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
 D0
@@ -359,9 +358,8 @@ D2
 S
 #18113
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
 D2
@@ -375,9 +373,8 @@ D3
 S
 #18114
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
 D0
@@ -391,9 +388,8 @@ D1
 S
 #18115
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
 D0
@@ -407,9 +403,8 @@ D3
 S
 #18116
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
 D0
@@ -423,9 +418,9 @@ D2
 S
 #18117
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.  Not very far away is a small pyramid.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still. A pyramid
+rises out of the sand a short way to the east.
 ~
 0 0 10
 D1
@@ -439,10 +434,10 @@ D2
 S
 #18118
 Pyramid in desert~
-Sand has half buried the once huge pyramid that rests before your very
-eyes. Inside lay's great treasure according to legend, but beware of evil
-spirits, that haunt the long hallways.  If only you could see the
-entrance, maybe the gods are hiding it from you.
+The sand has half buried this huge pyramid. Legend has it that great
+treasure lies inside, guarded by the evil spirits that haunt its long
+halls. If only you could find the entrance! Perhaps the gods have hidden
+it from you. The trail turns here, running west and south.
 ~
 0 0 10
 D2
@@ -456,9 +451,9 @@ D3
 S
 #18119
 Desert~
-Shifting sands wash over your feet as the wind steadily erodes away the
-high dunes above you.  To the north you can make out through the haze a
-pyramid, with huge blocks cemented together.
+Sand swirls about your feet as the wind eats away at the high dunes.
+Through the haze to the north you can make out the great stone blocks of a
+pyramid.
 ~
 0 0 10
 D0
@@ -472,9 +467,8 @@ D2
 S
 #18120
 Desert~
-Wandering around with sand everywhere, you are disoriented.  The land is
-made up of dunes that all look the same--only the odd rock makes it seem like
-you're moving at all.
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
 D0
@@ -492,9 +486,9 @@ D3
 S
 #18121
 Desert~
-There doesn't seem to be anyway out of this desert.  You could probably
-wander around here for 40 years and never see the exits.  Your thirst
-becomes a major priority here. You could kill for a cool drink of water.
+There doesn't seem to be any way out of this desert. You could wander
+around here for forty years and never find the way out. Right now you'd
+kill for a cool drink of water.
 ~
 0 0 10
 D1
@@ -508,9 +502,9 @@ D3
 S
 #18122
 Desert~
-You stumble as your feet tough a soft patch of sand, the heat of this
-place is astounding. Can anything live here?  To the south as you look
-around you can just make out a Bedouin camp.
+You stumble as your feet sink into a patch of soft sand. The heat is
+astounding. Can anything live here? Through the shimmer to the south, you
+can just make out a Bedouin camp.
 ~
 0 0 10
 D1
@@ -524,9 +518,8 @@ D2
 S
 #18123
 Outside a Bedouin camp~
-Immediately to the south is a large Bedouin camp.  Water is available
-there, and maybe something to eat.  Sand puffs up from your feet as you
-walk.
+A large Bedouin camp lies just to the south. You'll find water there, and
+perhaps something to eat. Little puffs of sand rise with every step.
 ~
 0 0 10
 D0
@@ -540,8 +533,8 @@ D2
 S
 #18124
 Bedouin camp~
-This is a Tent village basically sort of a main street with tents off to
-either side, all carry weapons as intruders are common here.  You check to
+Tents line both sides of the street, which runs east into the camp.
+Intruders are common here and everyone seems to be armed. You check to
 make sure your wallet is still with you.
 ~
 0 0 10
@@ -556,9 +549,9 @@ D1
 S
 #18125
 Bedouin camp~
-To the north you see a woman preparing food, the food is basic but
-nourishing, to the south is an oasis with cool running water and palm
-trees hanging to provide shelter from the beating sun.
+The street runs east and west through the camp. A woman is cooking in the
+tent to the north. It's simple fare, but it smells wonderful. To the
+south, palms shade the cool waters of an oasis.
 ~
 0 0 10
 D0
@@ -580,9 +573,9 @@ D3
 S
 #18126
 Bedouin camp~
-People brush past as they go about their business.  Although you are a
-stranger you are treated with respect.  The street goes North and West
-from here, with the edge of the camp leading off into the desert.
+People brush past as they go about their business. Though you're a
+stranger, they treat you with respect. The street runs west into the camp
+and turns north here towards the desert.
 ~
 0 0 10
 D0
@@ -596,10 +589,9 @@ D3
 S
 #18127
 Edge of a Bedouin camp~
-Just outside a small Bedouin camp you look and see quite a few people
-wandering about, the shade of the tent's looks like a welcome relief from
-the hot sun.  The smell of camel dug hangs in the air, what have you stood
-in?
+Just to the south, people bustle about the Bedouin camp. The shade of
+those tents looks awfully inviting after the heat of the desert. The smell
+of camel dung hangs in the air. What have you just stepped in?
 ~
 0 0 10
 D0
@@ -613,11 +605,11 @@ D2
 S
 #18128
 Adobe hut~
-This is a one room hut made of adobe.  Furniture once used long ago lies
-discarded here, a broken table and chairs.  With old shelves that once
-contained food.
+A broken table and a few battered chairs lie abandoned in this one-room
+adobe hut. The shelves where food was once stored are bare. The doorway
+opens onto the dunes to the west.
 ~
-0 0 1
+0 8 0
 D3
 ~
 ~
@@ -625,11 +617,11 @@ D3
 S
 #18129
 Bedouin tent~
-You stand quietly as you watch the Bedouin woman cook waiting patiently
-for her to finish.  The noise from the street behind you is quite loud as
-there are lot's of people for such a small camp.
+You stand quietly watching the Bedouin woman cook, waiting patiently for
+her to finish. For such a small camp, there are an awful lot of people
+making an awful lot of noise out on the street to the south.
 ~
-0 0 10
+0 8 0
 D2
 ~
 ~
@@ -637,9 +629,9 @@ D2
 S
 #18130
 Oasis~
-Shade, aaahh the sun beating down mercilessly gives you a pounding
-headache, with the palm tree's overhead you sit down and relax, cool water
-gushes over your feet as you slip them into the spring.
+Shade, at last! The sun has given you a pounding headache. You sit back
+under the palms and slip your feet into the spring. Cool water rushes over
+your toes.
 ~
 0 0 10
 D0
@@ -653,9 +645,8 @@ D5
 S
 #18131
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
 D0
@@ -669,9 +660,8 @@ D2
 S
 #18132
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
 D0
@@ -685,9 +675,8 @@ D2
 S
 #18133
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
 D1
@@ -705,9 +694,8 @@ D3
 S
 #18134
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
 D1
@@ -721,9 +709,8 @@ D3
 S
 #18135
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
 D0
@@ -737,9 +724,8 @@ D3
 S
 #18136
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
 D1
@@ -753,9 +739,8 @@ D2
 S
 #18137
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 4 10
 D0
@@ -769,9 +754,8 @@ D3
 S
 #18138
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
 D1
@@ -789,10 +773,9 @@ D3
 S
 #18139
 Break in the sand dunes~
-The size of the sand dunes, and the severity of the winds lessen the
-further you head north.  Soon you have reached the edge of the desert;
-grim, deserted plains spread north.  You can head northwards into the
-plains along a small overgrown trail, or head east back into the sand.
+The dunes dwindle and the wind dies away as you reach the edge of the
+desert. A narrow, overgrown trail leads north across the bleak plains. To
+the east lie the sands.
 ~
 0 0 10
 D0
@@ -806,10 +789,10 @@ D1
 S
 #18140
 Secret pool~
-Above you is an Oasis pool.  You look around and absorb the surroundings,
-a small tunnel is carved into the solid Rock beneath the Desert.
+The pool at the oasis is just above you. A narrow tunnel cut through the
+solid rock runs east beneath the desert.
 ~
-0 0 0
+0 8 0
 D1
 ~
 ~
@@ -821,11 +804,10 @@ D4
 S
 #18141
 Secret~
-Treasure!  Money, Gold, Gems, your hopes soar as you see sparkling
-treasures mount up around the walls.  A large chest is up against the
-wall.
+Treasure! Gold and gems glitter in heaps along the walls. A large chest
+rests against the far wall. The tunnel leads back west.
 ~
-0 0 0
+0 8 0
 D3
 ~
 ~
@@ -833,9 +815,8 @@ D3
 S
 #18142
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
 D2
@@ -849,10 +830,9 @@ D3
 S
 #18143
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here. Strewn rocks litter the landscape. You
-see an opening in the rocks to the south.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down. Rocks
+litter the ground here. An opening between them leads south.
 ~
 0 0 10
 D0
@@ -866,9 +846,8 @@ D2
 S
 #18144
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
 D1
@@ -882,9 +861,8 @@ D2
 S
 #18145
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
 D0
@@ -894,9 +872,8 @@ D0
 S
 #18146
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
 D2
@@ -910,9 +887,8 @@ D3
 S
 #18147
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
 D0
@@ -926,9 +902,8 @@ D3
 S
 #18148
 Desert~
-Wind howls as it sweeps across the giant sand dunes above you, down the
-long slopes shifting and moving the land shape in its way.  Small pockets
-of soft sand slow your passage here.
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
 D1
@@ -940,9 +915,9 @@ S
 
 
 #RESETS
+O 0 18107 1 18130          spring at the oasis
 D 1 18130 5 1           ; Oasis. Close Down
 O 1 18103 100 18141         a treasure chest to Secret.
-P 1 18102 100 18103         gold coins to container chest treasure
 P 1 18102 100 18103         gold coins to container chest treasure
 *
 M 1 18100 6 18124           A Bedouin man. to Bedouin camp.
