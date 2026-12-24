@@ -55,6 +55,9 @@ const sector_ambience_t *sector_ambience_for(int sector)
 #define FOOTSTEP_BASE(gait) \
     { "sfx.foley.step." #gait ".generic", { "sfx/foley/step/" #gait "_generic.1.mp3", NULL }, { 0 }, 45, "foley", 1 }
 
+#define MOB_DEATH_SOUND(style) \
+    { "sfx.combat.mobdeath." #style, { "sfx/combat/mobdeath/" #style ".mp3", NULL }, { 0 }, 70, "sfx", 1 }
+
 static const sound_event_def sound_events[] = {
     /* Notifications */
     { "notify.levelup",          { "notify/levelup1.mp3",         NULL }, { 0,0 }, 70, "notify", 1 },
@@ -1109,6 +1112,20 @@ static const sound_event_def sound_events[] = {
 
     { "sfx.combat.mobdeath.1",     { "sfx/combat/mobdeath/1.mp3", NULL }, { 0,0 }, 70, "sfx", 1 },
     { "sfx.combat.mobdeath.2",     { "sfx/combat/mobdeath/2.mp3", NULL }, { 0,0 }, 70, "sfx", 1 },
+
+    /* Only register death_message styles with an approved recording. */
+    MOB_DEATH_SOUND(stone_shatter),
+    MOB_DEATH_SOUND(shatter),
+    MOB_DEATH_SOUND(crumble),
+    MOB_DEATH_SOUND(dissipate),
+    MOB_DEATH_SOUND(extinguish),
+    MOB_DEATH_SOUND(disintegrate),
+    MOB_DEATH_SOUND(wither),
+    MOB_DEATH_SOUND(collapse),
+    MOB_DEATH_SOUND(fade),
+    MOB_DEATH_SOUND(scatter),
+    MOB_DEATH_SOUND(splash),
+    MOB_DEATH_SOUND(subside),
 
     { "sfx.spell.cast.generic",
         {

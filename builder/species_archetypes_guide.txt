@@ -14027,6 +14027,14 @@ normally. No area field, Scribe trait command or individual override exists.
     DEATH_SPLASH         A liquid form breaks into droplets.
     DEATH_SUBSIDE        A rock or chute hazard subsides.
 
+    Listeners in the room and one exit away hear the sound for the
+    resolved style. Register an approved clip with MOB_DEATH_SOUND(style)
+    in server/src/sound_const.c and publish sfx/combat/mobdeath/style.mp3
+    under the GUI audio directory. Use the short name in place of style.
+    DEATH_DEFAULT and styles without a registered clip use 1.mp3 for
+    organic bodies and 2.mp3 for inorganic bodies. The separate
+    stone_death trait plays 2.mp3 in the death room only.
+
     To add a style, extend DEATH_MESSAGE_KIND before DEATH_MESSAGE_COUNT
     and give it a matching entry in death_messages[] in mob.c. Supply a
     short name, a room line and a nearby line. Use $c for a name at the

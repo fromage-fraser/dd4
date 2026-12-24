@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Hear 12 new death sounds, from shattering stone to a swarm scattering.
 - Fixed the west exit on the River map and clarified the way out to sea.
 - Fixed Forest terrain and directions. LOOK EAST warns of the mossy slide.
 - Teleport traps and chaos prayers now respect areas that block teleporting.

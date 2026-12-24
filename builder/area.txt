@@ -7391,7 +7391,8 @@ An equipped weapon keeps precedence over its ordinary claw/bite fallback.
 Wings do not grant powered flight; actual gliding remains future work.
 
 Its code-only `stone_death` trait makes it turn to stone and crumble at
-death. It leaves no biological corpse or death-part drops; normal gear
+death. Only listeners in the room hear the inorganic death sound.
+It leaves no biological corpse or death-part drops; normal gear
 and coins fall to the floor. This works independently of active specials.
 MSTAT shows the trait and origin. Do not mark the living creature undead,
 inorganic, bloodless, soulless or analgic. The brief statue interval and

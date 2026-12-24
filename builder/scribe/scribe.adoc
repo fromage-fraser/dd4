@@ -1111,6 +1111,11 @@ Choose the archetype in Scribe as usual. For example,
 loud crack. Someone one room away hears shattering stone. Use `mstat`
 to check the resolved `death_message` style and its source.
 
+The same style selects the death sound in both rooms. If the style has
+no registered sound, listeners hear the usual organic or inorganic cue.
+Use normal combat to check it in game. The `slay` command skips the
+ordinary death cry.
+
 The style comes from a species or archetype trait in `server/src/mob.c`.
 There is no extra field to add when converting between `.src` and `.are`.
 An archetype can inherit the style, replace it or select `DEATH_DEFAULT`.

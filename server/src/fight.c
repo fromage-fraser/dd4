@@ -4702,14 +4702,24 @@ static OBJ_DATA *create_death_part(
         return obj;
 }
 
-static void death_sound(CHAR_DATA *ch, ROOM_INDEX_DATA *room)
+/* Resolve once so the death room and its neighbours hear the same cue. */
+static const char *death_sound_key(CHAR_DATA *ch, const CREATURE_DEATH_MESSAGE *death)
 {
         if (!IS_NPC(ch))
-                return;
-        if (IS_INORGANIC(ch))
-                sound_mobdeath_room_key(room, "sfx.combat.mobdeath.2", 40);
-        else
-                sound_mobdeath_room(room, 40);
+                return NULL;
+
+        if (death)
+        {
+                char key[MAX_INPUT_LENGTH];
+                const sound_event_def *event;
+
+                snprintf(key, sizeof(key), "sfx.combat.mobdeath.%s", death->name);
+                event = sound_event_lookup(key);
+                if (event && event->files[0] && event->files[0][0])
+                        return event->key;
+        }
+
+        return IS_INORGANIC(ch) ? "sfx.combat.mobdeath.2" : "sfx.combat.mobdeath.1";
 }
 
 /*
@@ -4720,6 +4730,7 @@ static void death_sound(CHAR_DATA *ch, ROOM_INDEX_DATA *room)
 void death_cry(CHAR_DATA *ch)
 {
         const CREATURE_DEATH_MESSAGE *death;
+        const char *sound_key;
         const DEATH_PART_DATA *part;
         OBJ_DATA *body_part = NULL;
         const char *message;
@@ -4734,6 +4745,7 @@ void death_cry(CHAR_DATA *ch)
                 return;
 
         death = creature_death_message(ch);
+        sound_key = death_sound_key(ch, death);
         nearby = IS_NPC(ch) ? "You hear something's death cry."
                             : "You hear someone's death cry.";
 
@@ -4836,7 +4848,8 @@ void death_cry(CHAR_DATA *ch)
                 break;
         }
         act(message, ch, NULL, NULL, audible_only ? TO_HEARING : TO_ROOM);
-        death_sound(ch, ch->in_room);
+        if (sound_key)
+                sound_mobdeath_room_key(ch->in_room, sound_key, 40);
 
         if (body_part)
                 obj_to_room(body_part, ch->in_room);
@@ -4852,7 +4865,8 @@ void death_cry(CHAR_DATA *ch)
                         continue;
 
                 act_at_room(nearby, ch, NULL, NULL, TO_HEARING, passage->to_room);
-                death_sound(ch, passage->to_room);
+                if (sound_key)
+                        sound_mobdeath_room_key(passage->to_room, sound_key, 40);
         }
 }
 
