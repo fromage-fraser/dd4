@@ -1340,7 +1340,7 @@ a small key on a tag~
 A small key on a tag has been dropped here.~
 ~
 18 0 1|16384
-0~ 0~ 0~ 0~
+28330~ 0~ 0~ 0~
 1 0 0
 E
 key tag~
@@ -1454,7 +1454,7 @@ The large bed has a black wrought-iron frame with tall spikes that form the head
 and foot ends. There are small iron cups containing lit candles attached at
 differing heights on the outside of some of them. The bed has white satin sheets
 with matching pillowcases and a quilt made from dark blue velvet, embroidered with
-a fleur de leas pattern in silver thread.
+a fleur-de-lis pattern in silver thread.
 ~
 #28371
 feather duster~
@@ -1912,7 +1912,7 @@ S
 at the counter~
 You are standing before a beautifully handcrafted wooden counter that has an
 intricate design embedded into the surface. The counter is covered with pastries
-and deserts on silver plates that are covered with clear crystal domes.
+and desserts on silver plates that are covered with clear crystal domes.
 Everything looks so delicious that you want to try it all. You can see into the
 kitchen from here. The kitchen staff are all busy baking and preparing for the
 evening's meals. There is a sign on the wall that says, 'If you wish to place an
@@ -1931,14 +1931,14 @@ E
 counter~
 The beautifully handcrafted wooden counter has an intricate design of trailing
 vines embedded into the surface. There are neatly-arranged silver platters laden
-with delicious-looking pastries and deserts.
+with delicious-looking pastries and desserts.
 ~
 S
 #28307
 at the counter~
 You are standing before a beautifully handcrafted wooden counter that has an
 intricate design embedded into the surface. The counter is covered with pastries
-and deserts on silver plates that are covered with clear crystal domes.
+and desserts on silver plates that are covered with clear crystal domes.
 Everything looks so delicious that you want to try it all.
 ~
 0 8 0
@@ -1958,7 +1958,7 @@ E
 counter~
 The beautifully handcrafted wooden counter has an intricate design of trailing
 vines embedded into the surface. There are neatly-arranged silver platters laden
-with delicious-looking pastries and deserts.
+with delicious-looking pastries and desserts.
 ~
 S
 #28308
@@ -2503,7 +2503,7 @@ brightly burning lantern hanging from its clenched jaws.
 S
 #28324
 A large bathroom~
-You are in large bathroom that is covered with white tiles. Fresh towels hang on
+You are in a large bathroom that is covered with white tiles. Fresh towels hang on
 brass rails along most of the walls and there are a few hand basins with mirrors
 over them. In the centre of the room a large mineral pool is sunken into the
 floor. There is steam rising from the surface of the water, they must be piping
@@ -2512,7 +2512,6 @@ private bath cubicle.
 ~
 0 8 0
 D0
-north door~
 There is a sign affixed to the solid wooden door.
                 ---------------
                 |             |
@@ -2520,6 +2519,7 @@ There is a sign affixed to the solid wooden door.
                 |             |
                 ---------------
 ~
+door north laundry~
 7 28379 28325
 D1
 ~
@@ -2528,11 +2528,11 @@ cubicle private~
 D2
 ~
 ~
-1 -1 28339
+3 -1 28339
 D3
 ~
 ~
-1 -1 28311
+3 -1 28311
 E
 basins~
 There is a small crystal dish containing a bar of scented soap on top of each of
@@ -2566,7 +2566,7 @@ The large wicker basket is filled with sheets and towels waiting to be washed.
 S
 #28326
 top of the stairs~
-You are at the top of a flight of stairs that lead  down to the floor below.
+You are at the top of a flight of stairs that lead down to the floor below.
 There is a strip of plush red carpet running down the centre of the polished
 wooden stairway. Small stone gargoyles emerge from the walls on either
 side of you with burning lanterns clenched in their jaws.
@@ -2721,7 +2721,7 @@ D1
 D2
 ~
 ~
-8 28361 28332
+8 28362 28332
 D3
 ~
 ~
@@ -2760,7 +2760,7 @@ D2
 8 28361 28330
 E
 window drapes~
-The long velvet drapes are dark blue with a fleur de leas pattern embroidered in
+The long velvet drapes are dark blue with a fleur-de-lis pattern embroidered in
 silver. The window they are obscuring is caked with dust and you are unable to
 see anything beyond.
 ~
@@ -2790,10 +2790,10 @@ Heavy velvet drapes obscure a small window on the south wall.
 D0
 ~
 ~
-8 28361 28330
+8 28362 28330
 E
 window drapes~
-The long velvet drapes are soft pink with a fleur de leas pattern embroidered in
+The long velvet drapes are soft pink with a fleur-de-lis pattern embroidered in
 silver. The window they are obscuring is caked with dust and you are unable to
 see anything beyond.
 ~
@@ -2863,7 +2863,7 @@ a guest room~
 This spacious room has been decorated in shades of black, red and gold. The
 walls are adorned with beautiful oil paintings and the room is filled with
 antique furniture.
-Heavy velvet drapes obscure a small window on the north wall.
+Heavy velvet drapes obscure a small window on the south wall.
 ~
 0 8 0
 D0
@@ -2883,7 +2883,7 @@ This one is of a spooky-looking house surrounded by dead trees.
 S
 #28336
 a large bathroom~
-You are in large bathroom that is covered with white tiles. Fresh towels hang on
+You are in a large bathroom that is covered with white tiles. Fresh towels hang on
 brass rails along most of the walls and there are a few hand basins with mirrors
 over them. In the centre of the room a large mineral pool is sunken into the
 floor. There is steam rising from the surface of the water, they must be piping
@@ -2897,8 +2897,9 @@ There is a sign affixed to the solid wooden door.
                 |             |
                 |   Laundry   |
                 |             |
-                ---------------~
-north door~
+                ---------------
+~
+door north laundry~
 7 28379 28337
 D1
 ~
@@ -3110,8 +3111,8 @@ S
 #28345
 behind the counter~
 You are standing behind the counter used to serve the hungry patrons. It is
-covered with pastries and deserts on silver plates that are covered with clear
-crystal domes. You hear a clatter of pots and pans through the east wall and
+covered with pastries and desserts on silver plates that are covered with clear
+crystal domes. You hear a clatter of pots and pans through the north wall and
 realize it probably wouldn't be wise to get caught back here.
 ~
 0 8 0
@@ -3127,7 +3128,7 @@ S
 #28346
 behind the counter~
 You are standing behind the counter used to serve the hungry patrons. It is
-covered with pastries and deserts on silver plates that are covered with clear
+covered with pastries and desserts on silver plates that are covered with clear
 crystal domes. You can see into the kitchen from here, the staff are rushing
 about preparing for the evening's meals. You hear a clatter of pots and pans from
 further back in the kitchen.
@@ -3167,7 +3168,7 @@ S
 in the kitchen~
 You are in a tidy, well-organized kitchen. There are several shelves on the far
 wall that have pots and pans stacked in orderly piles. A long bench is laden
-with fresh fruits and vegetables. On the wall behind it is large spice rack that
+with fresh fruits and vegetables. On the wall behind it is a large spice rack that
 is full of jars containing herbs and spices for flavouring food.
 ~
 0 8 0
@@ -3191,7 +3192,7 @@ Pots and pans stacked in orderly piles along the shelves.
 S
 #28349
 a dusty wine cellar~
-You are in dusty cellar and the only exit appears to be a narrow stairway
+You are in a dusty cellar and the only exit appears to be a narrow stairway
 leading up to a trap door in the roof. The cellar is lined with shelves
 containing wine bottles draped in cobwebs. The labels on some of the wine
 bottles near you bear very old dates and the wines must be worth a lot of money.
@@ -3200,7 +3201,7 @@ There are also several large barrels which probably contain beer.
 0 8 0
 D4
 ~
-trap door~
+trap door trapdoor~
 1 -1 28348
 E
 shelves~
@@ -3350,7 +3351,7 @@ You are in some kind of crazy time storm. The air is charged with static electri
 and your hair is beginning to stand on end. Surging and swirling around you,
 brightly coloured energy-trails spark and collide. It is an amazing display of raw power.
 At the centre of the disturbance a large building can be seen. A building that wasn't
-here before!. This is really weird.
+here before! This is really weird.
 ~
 0 8 0
 D0
