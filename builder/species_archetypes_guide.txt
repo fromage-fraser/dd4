@@ -474,6 +474,13 @@ animal_swarm and insect_swarm both use DEATH_SCATTER. An archetype can
 replace that choice or use DEATH_DEFAULT to switch it off. Leave the
 area and Scribe fields alone. This choice doesn't use XOR.
 
+Choose the style for the creature's actual body. A treant withers, a
+dead tree collapses and a tree spirit fades. The drifting colony of siph
+scatters. All four use the plant species. Likewise, green ooze splashes
+but a mimic keeps its ordinary death despite sharing the same species.
+Set these differences on the archetype so other species members keep
+their own messages and sounds.
+
 Rebuild and restart your test MUD. Check the death_message line in
 mstat for the style and where it came from. Try ordinary combat. Slay
 has its own text and skips the normal death cry. Check the room next
