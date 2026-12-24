@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed the iron gate, terrain and trail directions in Sentinel Pass.
 - Shops use larger coins first. Bankers can exchange coins on request.
 - Wagers accept platinum, gold, silver or copper.
 - Fixed the gates, terrain and directions at the Witch's Tower.
