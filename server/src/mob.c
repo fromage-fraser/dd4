@@ -10045,6 +10045,7 @@ static const CREATURE_TRAIT_CHANGE bee_trait_changes[] =
 };
 static const CREATURE_TRAIT_CHANGE enchanted_oak_trait_changes[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_WITHER},
         {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 7}
 };
 static const CREATURE_TRAIT_CHANGE leprechaun_trait_changes[] =
@@ -10322,6 +10323,7 @@ static const CREATURE_TRAIT_CHANGE ogre_trait_changes[] =
 
 static const CREATURE_TRAIT_CHANGE treant_trait_changes[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_WITHER},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -10},
         {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 7}
 };
@@ -10383,6 +10385,7 @@ static const CREATURE_TRAIT_CHANGE sprite_trait_changes[] =
 
 static const CREATURE_TRAIT_CHANGE swamp_thing_trait_changes[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_WITHER},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -5},
         {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 7}
 };
@@ -10403,6 +10406,7 @@ static const CREATURE_TRAIT_CHANGE death_slaad_humanoid_trait_changes[] =
 };
 static const CREATURE_TRAIT_CHANGE shambling_mound_trait_changes[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_WITHER},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -10},
         {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 8},
         {CREATURE_TRAIT_ELECTRICITY_HEALING_PERCENT, 20}
@@ -10427,6 +10431,7 @@ static const CREATURE_TRAIT_CHANGE giant_flytrap_trait_changes[] =
 };
 static const CREATURE_TRAIT_CHANGE black_pudding_trait_changes[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_SPLASH},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -4},
         {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 12},
         {CREATURE_TRAIT_NATURAL_DAMAGE_TYPE, NATURAL_DAMAGE_ACID}
@@ -10507,6 +10512,7 @@ static const CREATURE_TRAIT_CHANGE undead_riding_beetle_trait_changes[] =
 };
 static const CREATURE_TRAIT_CHANGE green_slime_trait_changes[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_SPLASH},
         {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 7},
         {CREATURE_TRAIT_NATURAL_DAMAGE_TYPE, NATURAL_DAMAGE_ACID}
 };
@@ -10521,6 +10527,7 @@ static const CREATURE_TRAIT_CHANGE umber_hulk_trait_changes[] =
 };
 static const CREATURE_TRAIT_CHANGE ochre_jelly_trait_changes[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_SPLASH},
         {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 7},
         {CREATURE_TRAIT_NATURAL_DAMAGE_TYPE, NATURAL_DAMAGE_ACID}
 };
@@ -10792,6 +10799,7 @@ static const CREATURE_TRAIT_CHANGE succubus_trait_changes[] =
 };
 static const CREATURE_TRAIT_CHANGE gray_ooze_trait_changes[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_SPLASH},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -2},
         {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 7},
         {CREATURE_TRAIT_NATURAL_DAMAGE_TYPE, NATURAL_DAMAGE_ACID}
@@ -10821,11 +10829,13 @@ static const CREATURE_TRAIT_CHANGE water_weird_trait_changes[] =
 };
 static const CREATURE_TRAIT_CHANGE kampflut_trait_changes[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_WITHER},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -5},
         {CREATURE_TRAIT_HEAD_TRAUMA_BLOCKS_ATTACKS, 1}
 };
 static const CREATURE_TRAIT_CHANGE animated_evil_tree_trait_changes[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_WITHER},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -5},
         {CREATURE_TRAIT_NATURAL_ATTACK_TYPE, 7},
         {CREATURE_TRAIT_NATURAL_DAMAGE_TYPE, NATURAL_DAMAGE_BLUNT}
@@ -11134,6 +11144,7 @@ static const CREATURE_TRAIT_CHANGE triton_trait_changes[] =
 
 static const CREATURE_TRAIT_CHANGE stone_devil_trait_changes[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_CRUMBLE},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -6},
         {CREATURE_TRAIT_MUNDANE_WEAPON_IMMUNITY, 1}
 };
@@ -11508,6 +11519,7 @@ static const CREATURE_TRAIT_CHANGE weretiger_trait_changes[] =
 
 static const CREATURE_TRAIT_CHANGE enchanted_guardian_trait_changes[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_COLLAPSE},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -5}
 };
 static const CREATURE_TRAIT_CHANGE snakeman_trait_changes[] =
@@ -11880,15 +11892,18 @@ static const CREATURE_TRAIT_CHANGE demondium_sandgorgon_traits[] =
 };
 static const CREATURE_TRAIT_CHANGE demondium_absorbing_protoplasm_traits[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_SPLASH},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -4}
 };
 static const CREATURE_TRAIT_CHANGE demondium_sacred_tree_traits[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_WITHER},
         {CREATURE_TRAIT_SACRED, SACRED_ALWAYS},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -8}
 };
 static const CREATURE_TRAIT_CHANGE demondium_dead_tree_traits[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_COLLAPSE},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -4}
 };
 static const CREATURE_TRAIT_CHANGE demondium_jaguar_body_weapon_traits[] =
@@ -11937,6 +11952,7 @@ static const CREATURE_TRAIT_CHANGE underdark_skyzorrn_traits[] =
 };
 static const CREATURE_TRAIT_CHANGE underdark_xaren_traits[] =
 {
+        {CREATURE_TRAIT_DEATH_MESSAGE, DEATH_CRUMBLE},
         {CREATURE_TRAIT_NATURAL_ARMOUR, -9}
 };
 static const CREATURE_TRAIT_CHANGE underdark_cloaker_traits[] =
@@ -12017,6 +12033,7 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"higue_fire_form", NULL, death_extinguish_traits, TRAIT_ITEMS(death_extinguish_traits)},
         {"animated_relic", NULL, death_disintegrate_traits, TRAIT_ITEMS(death_disintegrate_traits)},
         {"animated_soft_toy", NULL, death_disintegrate_traits, TRAIT_ITEMS(death_disintegrate_traits)},
+        {"animated_stuffed_bird", NULL, death_disintegrate_traits, TRAIT_ITEMS(death_disintegrate_traits)},
         {"animated_toy_head", NULL, death_disintegrate_traits, TRAIT_ITEMS(death_disintegrate_traits)},
         {"enchanted_fabric_blob", NULL, death_disintegrate_traits, TRAIT_ITEMS(death_disintegrate_traits)},
         {"enchanted_portrait", NULL, death_disintegrate_traits, TRAIT_ITEMS(death_disintegrate_traits)},
@@ -12028,6 +12045,7 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"carnivorous_grass", NULL, death_wither_traits, TRAIT_ITEMS(death_wither_traits)},
         {"giant_green_plant", NULL, death_wither_traits, TRAIT_ITEMS(death_wither_traits)},
         {"hell_weed", NULL, death_wither_traits, TRAIT_ITEMS(death_wither_traits)},
+        {"reaper", NULL, death_wither_traits, TRAIT_ITEMS(death_wither_traits)},
         {"animated_armour", NULL, death_collapse_traits, TRAIT_ITEMS(death_collapse_traits)},
         {"animated_broom", NULL, death_collapse_traits, TRAIT_ITEMS(death_collapse_traits)},
         {"animated_statue", NULL, death_collapse_traits, TRAIT_ITEMS(death_collapse_traits)},
@@ -12037,6 +12055,7 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"bone_golem", NULL, death_collapse_traits, TRAIT_ITEMS(death_collapse_traits)},
         {"bone_heap", NULL, death_collapse_traits, TRAIT_ITEMS(death_collapse_traits)},
         {"featureless_servitor", NULL, death_collapse_traits, TRAIT_ITEMS(death_collapse_traits)},
+        {"forged_lava_worm", NULL, death_collapse_traits, TRAIT_ITEMS(death_collapse_traits)},
         {"gilded_icon", NULL, death_collapse_traits, TRAIT_ITEMS(death_collapse_traits)},
         {"headless_training_dummy", NULL, death_collapse_traits, TRAIT_ITEMS(death_collapse_traits)},
         {"training_dummy", NULL, death_collapse_traits, TRAIT_ITEMS(death_collapse_traits)},
@@ -12050,6 +12069,8 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"ethereal_servitor", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
         {"frost_spirit_avatar", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
         {"ghost", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
+        {"ghost_ship", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
+        {"guardian_manifestation", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
         {"humanoid_projection", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
         {"information_wisp", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
         {"living_darkness", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
@@ -12059,13 +12080,20 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"radiant_light", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
         {"radiation_hazard", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
         {"rolling_calf", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
+        {"shadow_serpent", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
         {"stellar_being", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
         {"three_legged_spirit_horse", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
         {"tree_spirit", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
+        {"water_spirit_avatar", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
         {"wraith", NULL, death_fade_traits, TRAIT_ITEMS(death_fade_traits)},
+        {"siph", NULL, death_scatter_traits, TRAIT_ITEMS(death_scatter_traits)},
         {"animated_blood", NULL, death_splash_traits, TRAIT_ITEMS(death_splash_traits)},
         {"boiling_water", NULL, death_splash_traits, TRAIT_ITEMS(death_splash_traits)},
+        {"green_ooze", NULL, death_splash_traits, TRAIT_ITEMS(death_splash_traits)},
         {"living_whirlpool", NULL, death_splash_traits, TRAIT_ITEMS(death_splash_traits)},
+        {"ooze_beast", NULL, death_splash_traits, TRAIT_ITEMS(death_splash_traits)},
+        {"photophore", NULL, death_splash_traits, TRAIT_ITEMS(death_splash_traits)},
+        {"reekmurk", NULL, death_splash_traits, TRAIT_ITEMS(death_splash_traits)},
         {"rock_hazard", NULL, death_subside_traits, TRAIT_ITEMS(death_subside_traits)},
         {"scarren", NULL, scarren_trait_changes, TRAIT_ITEMS(scarren_trait_changes)},
         {"mormogol", NULL, mormogol_trait_changes, TRAIT_ITEMS(mormogol_trait_changes)},

@@ -60,6 +60,25 @@ int main(void)
                 {4510, "dissipate"}, {4508, "extinguish"}, {140, "disintegrate"},
                 {1606, "wither"}, {1311, "collapse"}, {28028, "fade"},
                 {19041, "scatter"}, {9212, "splash"}, {11201, "subside"},
+
+                /* Trees, rooted plants and the drifting colony of siph. */
+                {11319, "wither"}, {2301, "wither"}, {8318, "wither"},
+                {8304, "wither"}, {8825, "wither"}, {8821, "wither"},
+                {21589, "wither"}, {2447, "wither"}, {7506, "scatter"},
+                {21601, "collapse"}, /* Already dead wood. */
+
+                /* Liquid bodies, including the jelly-like photophore. */
+                {1614, "splash"}, {8824, "splash"}, {8823, "splash"},
+                {16814, "splash"}, {21576, "splash"}, {3817, "splash"},
+                {25425, "splash"}, {7500, "splash"}, {27313, "splash"},
+
+                /* Constructs, stone bodies and manifestations. */
+                {25000, "collapse"}, {17025, "collapse"}, {17707, "disintegrate"},
+                {10401, "crumble"}, {16108, "crumble"}, {17006, "fade"},
+                {2456, "fade"}, {56058, "fade"}, {27108, "fade"},
+
+                /* Mimic, flesh golem and ordinary ship share broad body types. */
+                {5203, "1"}, {1344, "1"}, {17002, "2"},
                 {141, "1"}, {3603, "2"}
         };
         boot_time = current_time = time(NULL);

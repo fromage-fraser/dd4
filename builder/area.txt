@@ -649,6 +649,9 @@ Use mstat's effective blood/pain/soul row alongside its raw flags.
 These additions do not add a new area record or convert existing mobiles
 to species types. That content migration remains a later task.
 
+Use MSTAT to check the death_message trait on a particular archetype.
+For example, green_ooze splashes while mimic keeps the ordinary death
+sound. Both use amorphous_organism. No area flag selects a death sound.
 
 Example:
         #101

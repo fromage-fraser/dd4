@@ -1119,6 +1119,8 @@ ordinary death cry.
 The style comes from a species or archetype trait in `server/src/mob.c`.
 There is no extra field to add when converting between `.src` and `.are`.
 An archetype can inherit the style, replace it or select `DEATH_DEFAULT`.
+For example, `treant` withers, `dead_tree` collapses and `tree_spirit`
+fades. All three use the same plant species.
 See Appendix C in `builder/species_archetypes_guide.txt` for the full list.
 
 The words don't decide whether a mob leaves a corpse. Check `NO_CORPSE`,
