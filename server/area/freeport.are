@@ -974,9 +974,9 @@ A mattock forged by forest rangers has been placed here.~
 #ROOMS
 #29101
 Dusk's Edge~
-You have reached the easternmost point of Freeport isle, a place locals
-call Dusk's edge. There is an ivory statue of a dolphin entering the
-water from a great leap is here.
+You have reached the westernmost point of Freeport Isle, a place locals call
+Dusk's Edge. An ivory statue of a dolphin dives back into the water at the
+end of a great leap.
 ~
 0 0 5
 D1
@@ -988,7 +988,7 @@ statue~
 The statue shows the Dolphin as it is entering the water. The inscription
 reads `When Dolphin was created at the dawn of time, she leaped forth from
 the water with great joy, and the water which fell from her back became the
-isle of Freeport.
+isle of Freeport.'
 ~
 S
 #29102
@@ -1045,9 +1045,8 @@ Wharf road~
 S
 #29105
 Wharf Road~
-You are on the stone paved wharf road. To your south is a rock jetty upon
-which the waves crash. Traffic from the warehouse to the west travels to
-the wharf via wharf road.
+Wharf Road ends here at the foot of the rock jetty. Waves break against the
+stones to the north. Carts rattle in from the warehouse to the east.
 ~
 0 0 1
 D0
@@ -1081,9 +1080,8 @@ On the jetty~
 S
 #29107
 Wharf Road~
-You are on the stone paved wharf road. To your south is a rock jetty upon
-which the waves crash. Traffic from the warehouse to the west travels to
-the wharf via wharf road.
+Carts from the warehouse to the east rumble over the paving stones of Wharf
+Road. The wharf lies just north of here.
 ~
 0 0 1
 D0
@@ -1095,7 +1093,7 @@ Wharf road~
 ~
 0 -1 29109
 D3
-You see the wharf~
+Wharf Road~
 ~
 0 -1 29105
 S
@@ -1115,15 +1113,15 @@ Wharf road~
 ~
 0 -1 29109
 D3
-On the jetty~
+On the wharf~
 ~
 0 -1 29106
 S
 #29109
 Wharf Road~
-You are on the stone paved wharf road. To your south is a rock jetty upon
-which the waves crash. Traffic from the warehouse to the west travels to
-the wharf via wharf road.
+Carts from the warehouse to the east crowd the stone paving of Wharf Road. A
+rock jetty stretches south, with waves breaking over its sides. The wharf is
+to the north.
 ~
 0 0 1
 D0
@@ -1201,9 +1199,9 @@ On the wharf~
 S
 #29113
 Wharf Road~
-You are on the stone paved wharf road. To your south is a rock jetty upon
-which the waves crash. Traffic from the warehouse to the west travels to
-the wharf via wharf road.
+Wharf Road runs east towards the warehouse and west along the docks. To the
+south, waves crash against the rock jetty. To the north, dockhands hurry
+about the wharf.
 ~
 0 0 1
 D0
@@ -1267,7 +1265,7 @@ Freeport harbor~
 ~
 0 -1 17114
 D1
-On the wharf~
+Wharf Road~
 ~
 0 -1 29121
 D2
@@ -1301,9 +1299,8 @@ On the wharf~
 S
 #29118
 Wharf Road~
-You are on the stone paved wharf road. Here you see a ship being hauled up
-to dry dock for repairs. Traffic from the warehouse to the west travels to
-the wharf via wharf road.
+Wharf Road bends here. On the wharf to the west, a ship is being hauled into
+dry dock for repairs. Carts come down from the warehouse to the east.
 ~
 0 0 1
 D0
@@ -1325,9 +1322,9 @@ On the wharf~
 S
 #29119
 Wharf Road~
-You are on the stone paved wharf road. To your south is a rock jetty upon
-which the waves crash. Traffic from the warehouse to the west travels to
-the wharf via wharf road.
+Wharf Road turns north here. To the west it follows the docks, busy with
+carts from the warehouse. The first houses of Freeport Village stand to the
+east.
 ~
 0 0 1
 D0
@@ -1361,9 +1358,9 @@ Wharf road~
 S
 #29121
 Wharf Road~
-You are on the stone paved wharf road. Traffic from the warehouse to the
-west travels to the wharf via wharf road. To your immediate east is the
-shipyards, where you can hear the sounds of construction.
+The ring of hammers carries across Wharf Road from the shipyards to the
+east. Carts from the warehouse come up from the south and turn onto the
+wharf.
 ~
 0 0 1
 D0
@@ -1385,9 +1382,9 @@ On the wharf~
 S
 #29122
 Wharf Road~
-You are on the stone paved wharf road. Traffic from the warehouse to the
-west travels to the wharf via wharf road. To your immediate east you see
-the road to the city of Freeport.
+The uphill road to Freeport City branches east off the paving stones of
+Wharf Road. Carts from the warehouse come up from the south and turn west
+onto the wharf.
 ~
 0 0 1
 D0
@@ -1409,9 +1406,9 @@ On the wharf~
 S
 #29123
 Wharf Road~
-You are on the stone paved wharf road. Traffic from the warehouse to the west travels to
-the wharf via wharf road. Immediately to the east you see the mercantile
-warehouse, where crates of goods are in temporary storage for shipping.
+Carts roll out of the Mercantile Warehouse to the east, piled high with
+crates bound for the wharf. Wharf Road runs west and north from here. The
+village lies to the south.
 ~
 0 0 1
 D0
@@ -1433,12 +1430,10 @@ Wharf road~
 S
 #29124
 Freeport Village~
-You stand in the burrows of Freeport, where all the sailors and merchants
-families live. The houses are made of the local stone and have slate roofs.
-The closer the houses are to the city, the more beautiful and grandiose they
-become. Down next to the jetty where flooding is likely, live the poorest
-families, in temporary shacks which are prone to flooding. A small road leads
-east into the village.
+This is where Freeport's sailors and merchants raise their families. Stone
+houses with slate roofs grow grander as the road climbs towards the city.
+Down by the jetty, the poorest families live in shacks that flood at high
+tide. A small road leads east into the village.
 ~
 0 0 4
 D0
@@ -1500,8 +1495,8 @@ You are in the shipyards of Freeport. About you in dry storage are many
 vessels either in repair or in the process of being developed. Of particular
 interest is the deep-keeled prototype vessel currently under construction.
 You get the sense that sailing as you know it is about to change. Many of
-the islanders are employed here, and ages range from the youthful 12 year
-old apprentice, to the grizzled old shipwrights.
+the islanders are employed here, and they range from a twelve-year-old
+apprentice to grizzled old shipwrights.
 ~
 0 0 0
 D0
@@ -1513,7 +1508,7 @@ On the rock jetty~
 ~
 0 -1 29131
 D2
-On the rode to Freeport city~
+On the road to Freeport City~
 ~
 0 -1 29128
 D3
@@ -1620,12 +1615,10 @@ Shipyards~
 S
 #29132
 Freeport village~
-You stand in the burrows of Freeport, where all the sailors and merchants
-families live. The houses are made of the local stone and have slate roofs.
-The closer the houses are to the city, the more beautiful and grandiose they
-become. Down next to the jetty where flooding is likely, live the poorest
-families, in temporary shacks which are prone to flooding. The road to the
-city of Freeport is to your west.
+This is where Freeport's sailors and merchants raise their families. Stone
+houses with slate roofs grow grander as the road climbs towards the city.
+Down by the jetty, the poorest families live in shacks that flood at high
+tide. The road to Freeport City lies to the west.
 ~
 0 0 4
 D0
@@ -1803,12 +1796,10 @@ On the rock jetty~
 S
 #29143
 Freeport Village~
-You stand in the burrows of Freeport, where all the sailors and merchants
-families live. The houses are made of the local stone and have slate roofs.
-The closer the houses are to the city, the more beautiful and grandiose they
-become. Down next to the jetty where flooding is likely, live the poorest
-families, in temporary shacks which are prone to flooding. To the north is
-the mercantile warehouse.
+This is where Freeport's sailors and merchants raise their families. Stone
+houses with slate roofs grow grander as the road climbs towards the city.
+Down by the jetty, the poorest families live in shacks that flood at high
+tide. The Mercantile Warehouse stands to the north.
 ~
 0 0 4
 D0
@@ -1826,10 +1817,9 @@ Freeport village~
 S
 #29144
 Freeport Village~
-You have reached the heart of Freeport village. Sailors wives wave at
-you and ask you to join them for tea. Children run along the main street
-playing sailors and pirates. There is a small church here at the point
-on the shore.
+You have reached the heart of Freeport Village. Sailors' wives wave and
+invite you to join them for tea. Children run along the main street playing
+sailors and pirates. A small church stands on the point by the shore.
 ~
 0 0 4
 D0
@@ -1843,12 +1833,10 @@ Freeport village~
 S
 #29145
 Freeport Village~
-You stand in the burrows of Freeport, where all the sailors and merchants
-families live. The houses are made of the local stone and have slate roofs.
-The closer the houses are to the city, the more beautiful and grandiose they
-become. Down next to the jetty where flooding is likely, live the poorest
-families, in temporary shacks which are prone to flooding. To the west is
-the mercantile warehouse.
+This is where Freeport's sailors and merchants raise their families. Stone
+houses with slate roofs grow grander as the road climbs towards the city.
+Down by the jetty, the poorest families live in shacks that flood at high
+tide. The Mercantile Warehouse stands to the west.
 ~
 0 0 4
 D0
@@ -1867,15 +1855,14 @@ S
 #29146
 The Gates of Freeport~
 You stand at the famed bronze gates of Freeport, built on the thriving
-commerce of the city. From here you have a commanding view of the island
-and the harbor. You stop and rest, watching the Liola Lew hoist anchor
-and sail off with her cargo into the seas. Yes, you think you could get
-used to life here on Freeport. Commerce lane goes south through the city
-gates.
+commerce of the city. From here you have a commanding view of the island and
+the harbor. You stop and rest, watching the Liola Lew hoist anchor and sail
+off with her cargo into the seas. Yes, you think you could get used to life
+here on Freeport. Commerce Street goes south through the city gates.
 ~
 0 0 1
 D2
-Commerce lane~
+Commerce Street~
 gates bronze~
 1 -1 29147
 D5
@@ -1894,8 +1881,8 @@ south.
 0 0 1
 D0
 The gates of Freeport~
-~
-0 -1 29146
+gates bronze~
+1 -1 29146
 D1
 The Sunken Pirate~
 ~
@@ -1966,11 +1953,10 @@ The Mystic Eye~
 S
 #29151
 The Bronze Scabbard~
-The Bronze Scabbard is actually a front store for the blacksmith the
-metalworkers of Freeport. The bulk of the commissions come from the
-Captains guild and the shipyards, where most of the arms of Freeport
-are made. In their spare time the metalworkers make various trinkets
-for the local citizenry and tourists.
+The Bronze Scabbard is the storefront for Freeport's smiths and
+metalworkers. Most of their commissions come from the Captains' Guild and
+the shipyards, where they make the bulk of Freeport's arms. In their spare
+time they turn out trinkets for the townspeople and tourists.
 ~
 0 8|128 0
 D3
@@ -2047,9 +2033,8 @@ Town square~
 S
 #29155
 Shipper's Lane~
-You walk Shippers lane. Two story houses press closely to the to the
-street and people bustle back and forth. To the south is the bank of
-Freeport, while a sign above a shop north reads 'Seadog's Smokeables'.
+Two-storey houses crowd Shipper's Lane. People bustle past the bank to the
+south. A sign over the shop to the north reads 'Seadog's Smokeables'.
 ~
 0 0 1
 D0
@@ -2127,9 +2112,8 @@ Shipper's lane~
 S
 #29159
 Shipper's Lane~
-You walk Shippers lane. Two story houses press closely to the to the
-street and people bustle back and forth. To the north is the mercantile
-school, and to the south is the merchant's guild.
+Two-storey houses crowd Shipper's Lane. People bustle between the Mercantile
+School to the north and the Merchants' Guild to the south.
 ~
 0 0 1
 D0
@@ -2147,11 +2131,11 @@ The merchant's guild~
 S
 #29160
 The Mercantile School~
-You stand in the courtyard of the mercantile school of Freeport. It is
-here that young boys master the subtleties of profit and trade. Scribes
-record the latest buy and sell rates of commodities around the world upon
-the rolls of the school. This school is one of the main reasons for the
-economic dominance of Freeport of world trade.
+You stand in the courtyard of the mercantile school of Freeport. It is here
+that young boys master the subtleties of profit and trade. Scribes record
+the latest buy and sell rates of commodities around the world upon the rolls
+of the school. This school is one of the main reasons for Freeport's
+dominance of world trade.
 ~
 0 8 0
 D2
@@ -2164,12 +2148,12 @@ The Merchant's Guild~
 You have entered the grand arch of the merchants guild of Freeport. It is
 here that the master traders conduct their business of contracting with
 captains for the transport of cargo to remote destinations. Each member of
-the merchant's guild tithes to the guild, money which is used to not
-only maintain the guild proper, but also to open new markets in foreign
-lands. The guild masters command much respect, wealth, and power throughout
-the world. Guild matters are decided by a vote, scaled by the wealth of
-each master. The 5 richest masters make up the council of 5, and argue on
-the guilds behalf in contractual negotiations in town meetings. It has been
+the merchant's guild tithes to the guild, money which is used to not only
+maintain the guild proper, but also to open new markets in foreign lands.
+The guild masters command much respect, wealth, and power throughout the
+world. Guild matters are decided by a vote, scaled by the wealth of each
+master. The 5 richest masters make up the council of 5, and argue on the
+guild's behalf in contractual negotiations in town meetings. It has been
 said that the council of 5 collectively owns one quarter of the world's
 wealth.
 ~
@@ -2182,11 +2166,11 @@ S
 #29162
 The Naval Academy~
 You stand on the grounds of the renowned naval academy of Freeport, the
-training grounds for the worlds captains. Young boys are taught for a
-period of 8 years the art of sailing, and finish their apprenticeship onboard
-actual military vessels. The academy has a long tradition of turning out
-fine sailors. Most cadets eventually become captains of their own vessels
-and under contract to the Merchants guild.
+training grounds for the world's captains. Young boys are taught for a
+period of 8 years the art of sailing, and finish their apprenticeship aboard
+military vessels. The academy has a long tradition of turning out fine
+sailors. Most cadets eventually become captains of their own vessels and
+sail under contract to the Merchants' Guild.
 ~
 0 8 0
 D2
@@ -2196,14 +2180,14 @@ Naval Street~
 S
 #29163
 The Captains Guild~
-Here in the halls of the Captains guild, the worlds shipping begins and
+Here in the halls of the Captains guild, the world's shipping begins and
 ends. The guild was founded over 300 years ago to represent the collective
-interests of the ship owners. To be a member, one must demonstrate the
-clear title to at least one vessel. Ahead of you is the great hall where
-the guild holds its meetings. Votes in the guild are based weighted by
-the number of vessels the captain has. The richest men with the most ships
-fill the 9 seats of honor in the guild, and are called the Admirals. It has
-been said that they control one third of the world's shipping.
+interests of the ship owners. To be a member, one must demonstrate clear
+title to at least one vessel. Ahead of you is the great hall where the guild
+holds its meetings. Votes in the guild are weighted by the number of vessels
+the captain has. The richest men with the most ships fill the 9 seats of
+honor in the guild, and are called the Admirals. It has been said that they
+control one third of the world's shipping.
 ~
 0 8 0
 D0
@@ -2430,7 +2414,7 @@ You can dock in any cardinal direction except south, where the harbor
 turns into a dark tunnel which bends around to the west. There is a small
 buoy floating here.
 ~
-0 0 7
+0 8 7
 D0
 On the docks~
 ~
@@ -2570,7 +2554,7 @@ G 1 29118 0    Elven chain sleeves
 G 1 29119 0    Elven chain leggings
 M 1 29120 1 29160           Apprentice merchant
 M 1 29121 1 29161           Ceres in merchant guild
-G 1 29121 0    A very heavy purse
+G 1 29121 0    Glass of Freeport chablis
 M 1 29122 1 29158           Elken in Bank of Freeport
 M 1 29124 1 29162           Cadet in academy
 M 1 29125 1 29163           Whitecap in Captains Guild
@@ -2619,8 +2603,10 @@ O 1 29124 0 29120           moored ship
 O 1 29124 0 29175           moored ship
 D 1 29156 5 2              ; Town Hall Lock Down
 D 1 29164 4 2              ; On a Secret Staircase Lock Up
-D 1 29175 4 1             ; On the Hidden Harbor Close South
+D 1 29175 4 1             ; On the Hidden Harbor Close Up
+D 1 17114 5 1             ; Freeport Harbor Close Down
 D 1 29169 0 1              ; In the Hidden Cavern Close North
+D 1 29170 2 1              ; Pirate Lord Close South
 M 1 29134 1 29153           Stathog
 M 1 29135 1 29177           Heralt to Tinkery
 M 1 29136 1 29178           Grindle to Seadog's Smokeables
