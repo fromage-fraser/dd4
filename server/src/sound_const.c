@@ -95,6 +95,9 @@ static const sound_event_def sound_events[] = {
         }, { 0 }, 35, "sfx", 1 },
     { "sfx.consume.smear",       { "sfx/misc/smear_generic.mp3",  NULL }, { 0,0 }, 35, "sfx"   , 1 },
 
+    { "sfx.recall.success", { "sfx/misc/recall_generic.mp3",      NULL }, { 0 }, 70, "sfx", 1 },
+    { "sfx.recall.fail",    { "sfx/misc/recall_fail_generic.mp3", NULL }, { 0 }, 70, "sfx", 1 },
+
     /* SFX - Combat */
 
     {

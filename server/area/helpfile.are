@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- RECALL and clan HOME play different sounds for success and failure.
 - Fixed directions, the battlement and a missing woman in Vale of the Vampyre.
 - Restored the way back from Thoran's dungeon and fixed castle directions.
 - Fixed room six's key, laundry doors and cellar hatch at Arika's.
@@ -4663,6 +4664,9 @@ shortcut key for RECALL.
 
 If you are in a clan, you can recall to your clan headquarters by typing
 HOME.
+
+Only you hear the sound of your recall succeeding or failing. Use
+SCONFIG SFX 50 for half volume. Listing or setting points makes no sound.
 
 Type 'RECALL LIST' for a list of what recalls you may use, and which
 recall is set as your current destination.  You gain extra recall points
