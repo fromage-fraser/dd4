@@ -441,7 +441,7 @@ You stand in the shadows of a small cave.  The air is still and you can
 almost feel the walls of the cave bearing down on you.  A shape moves in
 the darkness in front of you.
 ~
-0 0 0
+0 8 0
 D 2
 Outside a Small Cave
 ~
@@ -582,7 +582,7 @@ south an overgrown path leads through the woods.
 D 0
 A Black Tower
 ~
-~
+gate gates~
 1 -1 10130
 D 2
 An Overgrown Path
@@ -597,7 +597,7 @@ You move along an overgrown woodland path.  Tree roots and low hanging
 branches make your passage slow but steady.  To the east the path opens
 to a small woodland clearing, to the west the path continues into the woods.
 ~
-0 0 0
+0 0 3
 D 1
 A Woodland Clearing
 ~
@@ -922,8 +922,8 @@ A Narrow Corridor
 D 2
 Tower Gates
 ~
-~
-0 -1 10114
+gate gates~
+1 -1 10114
 D 1
 A Narrow Corridor
 ~
@@ -951,7 +951,7 @@ S
 #10131
 A Narrow Corridor~
 You stand in a narrow corridor within the tower.  The torches on the walls
-have long since burned out, and the walls are floor are dusty and dirty.  To
+have long since burned out, and the walls and floor are dusty and dirty.  To
 the west the corridor opens into the entrance foyer, to the east the
 corridor opens into a small room.
 ~
@@ -970,7 +970,7 @@ S
 
 #10132
 A Library~
-You stand in small library.  Reference books line the walls and there is a
+You stand in a small library.  Reference books line the walls and there is a
 small desk in the south eastern corner.  Most of the room is covered in
 dust, evidence perhaps that the tower's occupants are not interested in
 literary pursuits.  Corridors exit to the north and west.
@@ -1127,10 +1127,9 @@ S
 A Lounge~
 You stand in an open lounge area.  A large fireplace dominates the northern
 wall, but it shows little sign of recent use and the mantelpiece is badly
-damaged.  The remains of couches and seats line the other three walls, all
-are moth eaten and dirty.  In the south eastern corner is what remains of a
-drinks cabinet, a lot of broken glass litters the floor around it.  Exits
-lead out of the room to the north, east and west.
+damaged.  The remains of moth-eaten couches and seats line the other three
+walls.  Broken glass litters the floor around the remains of a drinks
+cabinet in the southeastern corner.  Exits lead south, east and west.
 ~
 0 1|8 0
 D 2
@@ -1193,10 +1192,10 @@ S
 #10140
 A Grand Stairway~
 You stand at the base of a magnificent marble stairway.  Time has taken its
-toll but it is still an impressive structure, the hand rails sweep
-majestically upwards and covered by carvings and designs.  The floor here is
-mainly devoid of dust although its far from being clean.  Exits lead from
-the room in all cardinal directions.
+toll, but the stairway is still impressive.  Elaborately carved handrails
+sweep upwards to the landing above.  The floor here is mostly free of dust,
+although it's far from clean.  You can climb the stairs or leave to the
+north, south, east or west.
 ~
 0 1|8 0
 D 0
@@ -1679,6 +1678,7 @@ A Narrow Corridor
 ~
 0 -1 10158
 D 3
+A Narrow Corridor
 ~
 ~
 0 -1 10160
@@ -1735,6 +1735,7 @@ A Narrow Corridor
 ~
 0 -1 10162
 D 1
+A Narrow Corridor
 ~
 ~
 0 -1 10160
@@ -1885,7 +1886,7 @@ S
 A Study~
 You stand in a small study.  The room is dominated by an elaborate writing
 desk against the western wall.  A small bookshelf stands against the
-northern wall, atop it is a small candelabra.  The scent of evil is strong
+northern wall.  A small candelabrum sits on top.  The scent of evil is strong
 in the air here and you feel the hairs on the back of your neck twitching.
 Exits lead out to the south and east.
 ~
@@ -1916,7 +1917,7 @@ a language that you do not understand but you can feel the wrongness of the
 text and quickly put them down.
 ~
 E
-candelabra~
+candelabra candelabrum~
 The candles show semi-recent signs of use, certainly within the last few
 days but none are currently lit.
 ~
@@ -1946,6 +1947,7 @@ S
 #RESETS
 O 1 10108 100 10148             magical bench to A Laboratory
 D 0 10114 0 1                   close north in Tower Gates
+D 0 10130 2 1                   close south in Entrance Foyer
 M 0 10102 3 10102               add a brown bear to A Woody Path
 E 0 10103 0 16                      equip teeth (wield)
 M 0 10102 3 10110               add a brown bear to A Woodland Clearing
