@@ -4312,10 +4312,11 @@ An iron-pronged rake rimmed in brushed steel has been abandoned here.~
 #ROOMS
 #27308
 Sekolah Way South, Lower~
-{CYou stand in the middle of a pedestrian throughfare on the sandy ocean floor,
-amongst the inhabited ruins of a great, ancient city.  To the south a huge gate
-looms, cutting off access to this canton from the rest of the city.  To the east
-you see the entrance to a shop.  The sign above it reads "Pheskak's Maps".
+{CYou stand in the middle of a pedestrian thoroughfare on the sandy ocean
+floor, amongst the inhabited ruins of a great, ancient city.  To the south a
+huge gate looms, cutting off access to this canton from the rest of the
+city.  To the east you see the entrance to a shop.  The sign above it reads
+"Pheskak's Maps".
 
 The road continues north, and you may also swim upwards, towards a huge, ominous
 area of darkness in the water above. You notice, however, that the canton wall to
@@ -4383,12 +4384,12 @@ D4
 S
 #27311
 Sekolah Way, Lower~
-{CYou stand in the middle of a pedestrian throughfare on the sandy ocean floor,
-amongst the inhabited ruins of a great, ancient city.  Some distance to the
-south you see a huge gate, cutting off access to this canton from the rest of
-the city.  To the west you see the entrance to a shop.  The sign above it reads
-"Fautap's Fixit".  There's also a tobacconist(!) to the east.  The sign above
-the tobacconist reads "Gresnyk's".
+{CYou stand in the middle of a pedestrian thoroughfare on the sandy ocean
+floor, amongst the inhabited ruins of a great, ancient city.  Some distance
+to the south you see a huge gate, cutting off access to this canton from the
+rest of the city.  To the west you see the entrance to a shop.  The sign
+above it reads "Fautap's Fixit".  There's also a tobacconist(!) to the east.
+The sign above the tobacconist reads "Gresnyk's".
 
 The road continues north and south, and you may also swim upwards, towards a
 huge, looming area of darkness in the water above. {x
@@ -4566,7 +4567,7 @@ Sharks'n'Rays~
 {GYou stand inside the lower floor of a large two-storey building, deep under
 the sea.  It has been converted into a sahuagin mount shop by Kianar, the
 proprietor, who sells mountable underwater steeds of various kinds to local
-sahuagin and foreigners passing through the city. A wide, major throughfare
+sahuagin and foreigners passing through the city. A wide, major thoroughfare
 running north and south can be seen to the west.{x
 ~
 0 8|4096 12
@@ -4696,7 +4697,7 @@ S
 Corner of Aquan Avenue East and Kaliah Alley, Lower~
 {CYou stand on the sandy ocean floor at the corner of Aquan Avenue and
 Kaliah Alley, amongst the inhabited ruins of a great, ancient city. Aquan
-Avenue Street continues to the west, and Kaliah Alley runs south, towards
+Avenue continues to the west, and Kaliah Alley runs south, towards
 several commercial buildings. To the north is Ota'ar Dar's notorious slave
 market, while an entrance to the Reavers' Guild lies to your immediate east.
 You can also swim straight upwards from here, towards a huge, looming area
@@ -4836,14 +4837,14 @@ Mother's Ruin Slavemarket, Lower Level~
 "Mother's Ruin". Some sort of magic is in effect here that keeps the ocean's
 water at bay, despite being so far below the sea's surface.
 
-All around you you see evidence of the misery of the Domain's sentient
+All around you is evidence of the misery of the Domain's sentient
 species, and the cruel joy of their unscrupulous captors.  Shackled slaves
 are lined up on wooden platforms while their owners stand nearby, making
 exaggerated claims regarding their quality and abilities and haggling with
 prospective buyers.
 
-You may exit west to Dae'as Street, swim up to the second level of the slave
-market, or enter Ota'ar Dar's Brawlarium, to the east.{x
+Dae'as Street lies to the west, Aquan Avenue to the south and the Brawlarium
+to the east. You can also go up to the second level of the market.{x
 ~
 0 8 0
 D1
@@ -4953,11 +4954,12 @@ D4
 S
 #27334
 Pillagers' Arms~
-{GYou stand inside the lower floor of a medium-sized two-storey building, deep
-under the sea.  It has been converted into a weapons store named "Pillager's
-Arms" by the proprietor, Ahomar; the weapons that are for sale cover the
-walls and display areas within the shop. You can leave north, out to Ilr'ta
-Close, east to a large forge, or swim up to the second floor of the building.{x
+{GYou stand inside the lower floor of a medium-sized two-storey building,
+deep under the sea.  It has been converted into a weapons store named
+"Pillagers' Arms" by the proprietor, Ahomar; the weapons that are for sale
+cover the walls and display areas within the shop. You can leave north, out
+to Ilr'ta Close, east to a large forge, or swim up to the second floor of
+the building.{x
 ~
 0 8 12
 D0
@@ -5027,10 +5029,11 @@ D4
 S
 #27337
 Intersection of Dae'as Street North and Malana Bridge Road, Lower~
-{CYou stand at the intersection of Dae'as Street North and Malana Bridge Road on
-the sandy ocean floor, amongst the inhabited ruins of a great, ancient city.
-From here you can travel further north or south, or up, towards a huge, looming
-area of darkness in the water above. {x
+{CYou stand at the intersection of Dae'as Street North and Malana Bridge
+Road on the sandy ocean floor, amongst the inhabited ruins of a great,
+ancient city. Dae'as Street continues north and south. Malana Bridge Road
+leads west to the bridge. You can also swim up towards the darkness looming
+over the city.{x
 ~
 0 0 12
 D0
@@ -5072,12 +5075,12 @@ D4
 S
 #27339
 Ilr'ta Close, Lower~
-{CYou stand in the middle of Ilr'ta Close, on the sandy ocean floor, amongst the
-inhabited ruins of a great, ancient city. To the south you see the entrance to
-"Pillager's Arms," Ota'ar Dar's weaponsmith, while to the east is the
-"Surface-dwellers' Emporium," where you can buy goods useful for visitors to the
-city. You can also swim upwards, towards a huge, looming area of darkness in the
-water above. {x
+{CYou stand in the middle of Ilr'ta Close, on the sandy ocean floor, amongst
+the inhabited ruins of a great, ancient city. The close runs north to Teth
+Avenue. To the south is the entrance to "Pillagers' Arms," Ota'ar Dar's
+weaponsmith. The "Surface-dwellers' Emporium" lies to the east and stocks
+goods for visitors to the city. You can also swim up towards the dark water
+above.{x
 ~
 0 0 12
 D0
@@ -5376,11 +5379,11 @@ S
 #27349
 Prince's Cross, Lower~
 {CYou stand before the northern gates of Prince's Cross on the sandy ocean
-floor, amongst the inhabited ruins of a great, ancient city. While the
-northern gates to the Prince's canton are currently sealed and impassable,
-you may travel south from here to the intersection of Teth Avenue and
-Prince's Cross, or can head upwards, towards a huge, looming area of
-darkness in the water above. {x
+floor, amongst the inhabited ruins of a great, ancient city.
+
+You can open the gates to the north and cross the bridge towards the
+Prince's canton. To the south, Prince's Cross meets Teth Avenue. You can
+also swim up into the dark water above.{x
 ~
 0 0 12
 D0
@@ -5496,13 +5499,14 @@ D4
 S
 #27608
 Sekolah Way South, Upper~
-{cYou stand in the middle of a pedestrian throughfare about 4 metres above the
-sandy ocean floor, amongst the inhabited ruins of a great, ancient city.
-To the south a huge gate looms, cutting off access to this canton from the rest
-of the city.  The road continues north, and you may also swim upwards, into the
-huge, looming area of darkness in the water just above your head, or head
-straight down towards the ocean floor. The canton wall to your west seems a
-little lower than usual--perhaps you could fly or climb over it from here?{x
+{cYou stand in the middle of a pedestrian thoroughfare about 4 metres above
+the sandy ocean floor, amongst the inhabited ruins of a great, ancient city.
+To the south a huge gate looms, cutting off access to this canton from the
+rest of the city.  The road continues north, and you may also swim upwards,
+into the huge, looming area of darkness in the water just above your head,
+or head straight down towards the ocean floor. The canton wall to your west
+seems a little lower than usual--perhaps you could fly or climb over it from
+here?{x
 ~
 0 0 8
 D0
@@ -5564,12 +5568,13 @@ D5
 S
 #27611
 Sekolah Way, Upper~
-{cYou stand in the middle of a pedestrian throughfare about 4 metres above the
-sandy ocean floor, amongst the inhabited ruins of a great, ancient city.  Some
-distance to the south you see a huge gate, which cuts off access to this canton
-from the rest of the city.  The throughfare continues north and south, and you
-may also swim upwards, into the huge, looming area of darkness in the water
-just above your head, or head straight down towards the ocean floor. {x
+{cYou stand in the middle of a pedestrian thoroughfare about 4 metres above
+the sandy ocean floor, amongst the inhabited ruins of a great, ancient city.
+Some distance to the south you see a huge gate, which cuts off access to
+this canton from the rest of the city.  The thoroughfare continues north and
+south, and you may also swim upwards, into the huge, looming area of
+darkness in the water just above your head, or head straight down towards
+the ocean floor. {x
 ~
 0 0 8
 D0
@@ -5800,11 +5805,11 @@ S
 #27622
 Corner of Aquan Avenue West and Sekolah Way North, Upper~
 {cYou stand at the western corner of Aquan Avenue and Sekolah Way, about 4
-metres above the ocean floor, amongst the inhabited ruins of a great, ancient
-city. You can keep travelling along Aquan Avenure to the east, while Sekolah
-Way continues south. You can also swim straight upwards, into the huge, looming
-area of darkness in the water just above your head, or head down, towards the
-ocean floor.{x
+metres above the ocean floor, amongst the inhabited ruins of a great,
+ancient city. You can keep travelling along Aquan Avenue to the east, while
+Sekolah Way continues south. You can also swim straight upwards, into the
+huge, looming area of darkness in the water just above your head, or head
+down, towards the ocean floor.{x
 ~
 0 0 8
 D1
@@ -5828,7 +5833,7 @@ S
 Intersection of Aquan Avenue and Dae'as Street South, Upper~
 {cYou stand at the intersection of Aquan Avenue and Dae'as Street, about 4
 metres above the ocean floor, amongst the inhabited ruins of a great, ancient
-city. You can keep travelling along Aquan Avenure to the west or east, while
+city. You can keep travelling along Aquan Avenue to the west or east, while
 Dae'as Street continues north. You can also swim straight upwards, into the
 huge, looming area of darkness in the water just above your head, or head
 down, towards the ocean floor.{x
@@ -5859,7 +5864,7 @@ S
 Corner of Aquan Avenue East and Kaliah Alley, Upper~
 {cYou stand on the corner of Aquan Avenue and Kaliah Alley, about 4 metres
 above the ocean floor, amongst the inhabited ruins of a great, ancient city.
-You can keep travelling along Aquan Avenure to the west, while Kaliah Alley
+You can keep travelling along Aquan Avenue to the west, while Kaliah Alley
 continues south. You can also swim straight upwards, into the huge, looming
 area of darkness in the water just above your head, or head down, towards
 the ocean floor.{x
@@ -5978,7 +5983,7 @@ Mother's Ruin Slavemarket, Upper Level~
 "Mother's Ruin". Some sort of magic is in effect here that keeps the ocean's
 water at bay, despite being so far below the sea's surface.
 
-All around you you see evidence of the misery of the Domain's sentient
+All around you is evidence of the misery of the Domain's sentient
 species, and the cruel joy of their unscrupulous captors.  Shackled slaves
 are lined up on wooden platforms while their owners stand nearby, making
 exaggerated claims regarding their quality and abilities and haggling with
@@ -6084,7 +6089,7 @@ Weaponsmith's Quarters~
 {gYou stand in the private quarters of Ahomar the weaponsmith, in the
 underwater ruins of an ancient city. The sparsely-furnished room contains all
 the standard amenities for sahuagin living, as well as a variety of martial
-training equipment.  You may travel down into the Pillager's Arms, or directly
+training equipment.  You may travel down into the Pillagers' Arms, or directly
 up, into the huge, looming area of dark water above you.{x
 ~
 0 4 12
@@ -6155,11 +6160,11 @@ S
 #27637
 Intersection of Dae'as Street North and Malana Bridge Road, Upper~
 {cYou are at the intersection of Dae'as Street and Malana Bridge Road, about
-4 metres above the ocean floor, amongst the inhabited ruins of a great, ancient
-city. From here you can keep travelling along Dae'as Street to the north or
-south, or head east, to Malana Bridge Road. Otherwise you can swim up, towards
-a huge, looming area of darkness in the water just above your head, or head
-down, towards the ocean floor.{x
+4 metres above the ocean floor, amongst the inhabited ruins of a great,
+ancient city. From here you can keep travelling along Dae'as Street to the
+north or south, or head west along Malana Bridge Road. Otherwise you can
+swim up, towards a huge, looming area of darkness in the water just above
+your head, or head down, towards the ocean floor.{x
 ~
 0 0 8
 D0
@@ -6233,8 +6238,8 @@ sahuagin, but also is used to store various items thought by Zigrysk to be of
 use to surface-dwellers and manufacturing equipment for the items he constructs
 personally.
 
-You may travel down from here to the shop, or directly up, into the huge,
-looming area of dark water above you.{x
+A doorway to the south leads into the forge. You can go down to the shop or
+swim up into the dark water above.{x
 ~
 0 4 12
 D2
@@ -6285,10 +6290,10 @@ S
 #27642
 Corner of Dae'as Street North and Teth Avenue West, Upper~
 {cYou stand on the corner of Dae'as Street North and Teth Avenue West, about
-4 metres above the ocean floor, amongst the inhabited ruins of a great, ancient
-city. You can travel south from here, to Dae'as Street, east along Teth Avenue
-Close, straight upwards, into the huge, looming area of darkness in the water
-just above your head, or down, towards the ocean floor.{x
+4 metres above the ocean floor, amongst the inhabited ruins of a great,
+ancient city. Dae'as Street continues south and Teth Avenue leads east. You
+can also swim up into the darkness overhead or down towards the ocean
+floor.{x
 ~
 0 0 8
 D1
@@ -6479,10 +6484,9 @@ Prince's Cross, Upper~
 {cYou stand before the northern gates of Prince's Cross, about 4 metres above
 the ocean floor, amongst the inhabited ruins of a great, ancient city.
 
-While the northern gates to the Prince's canton are currently sealed and
-impassable, from here you can still travel south, back to Teth Avenue, straight
-upwards, into the huge, looming area of darkness in the water just above your
-head, or straight down, towards the ocean floor.{x
+You can open the gates to the north and cross the bridge towards the
+Prince's canton. To the south, Prince's Cross meets Teth Avenue. You can
+also swim up into the dark water above or down towards the ocean floor.{x
 ~
 0 0 8
 D0
@@ -6818,6 +6822,7 @@ D 1 27308 2 1			; Sekolah Way South, Lower Close South
 D 1 27608 2 1			; Sekolah Way South, Upper Close South
 D 1 27336 3 1			; Malana Bridge Road, Lower Close West
 D 1 27636 3 1			; Malana Bridge Road, Upper Close West
+D 1 27808 1 2			; Sekolah's Grotto Lock East
 D 1 27809 3 1			; A Secret Side-chamber Close West
 *
 M 1 27200 1 27309			Pheskak to Pheskak's Maps
