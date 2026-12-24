@@ -1084,7 +1084,7 @@ struct game_data
         GAME_DATA *next;    /* Next game in list */
         int croupier;       /* Vnum of croupier mob */
         GAME_FUN *game_fun; /* Game fun run by mob */
-        int bankroll;       /* Amount of gold in the bank */
+        int64_t bankroll;   /* Copper value; area files specify gold */
         int max_wait;       /* Number of pulse to decision */
         bool cheat;         /* True if mob cheats */
 };
@@ -4967,6 +4967,7 @@ DECLARE_DO_FUN(do_engrave);
 DECLARE_DO_FUN(do_empower); /* smithy Brutus Jul 2022 */
 DECLARE_DO_FUN(do_equipment);
 DECLARE_DO_FUN(do_examine);
+DECLARE_DO_FUN(do_exchange);
 DECLARE_DO_FUN(do_exits);
 DECLARE_DO_FUN(do_fame); /* fame table - geoff */
 DECLARE_DO_FUN(do_feed); /* for vamps - Matt */

@@ -48,6 +48,7 @@
 #else
 #include <sys/types.h>
 #endif
+#include <ctype.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -106,10 +107,40 @@ char *game_string( GAME_FUN *fun )
  *  Modified for use with Maniac's game system by Maniac from Mythran
  *  Radically changed by Zen
  */
+static int game_parse_amount(const char *text)
+{
+        const char *p = text;
+        int precision;
+
+        if (!isdigit((unsigned char)*p))
+                return 0;
+        while (isdigit((unsigned char)*p))
+                p++;
+        if (!*p)
+                return advatoi(text);
+
+        if (*p == 'k' || *p == 'K')
+                precision = 3;
+        else if (*p == 'm' || *p == 'M')
+                precision = 6;
+        else
+                return 0;
+
+        for (p++; isdigit((unsigned char)*p); p++)
+                if (precision-- == 0)
+                        return 0;
+
+        return *p == '\0' ? advatoi(text) : 0;
+}
+
 void do_bet( CHAR_DATA *ch, char *argument )
 {
     CHAR_DATA *	croupier;
     char wager  [ MAX_INPUT_LENGTH  ];
+    char denomination[MAX_INPUT_LENGTH];
+    char *remaining;
+    int64_t value;
+    int unit = COIN_GOLD;
     int		amount;
     int		cheat = FALSE;
     GAME_DATA * pGameIndex;
@@ -165,21 +196,36 @@ void do_bet( CHAR_DATA *ch, char *argument )
 	return;
     }
 
-    if ( !strcmp( wager, "limit" ) )
-	amount = atoi( BET_LIMIT );
+    if (!strcmp(wager, "limit"))
+        value = (int64_t)atoi(BET_LIMIT) * COIN_GOLD;
     else
-	amount = advatoi( wager );
-
-    if ( amount > total_coins_char( ch ) / COIN_GOLD )
     {
-	send_to_char( "You don't have enough coins for that wager!\n\r", ch );
-	return;
+        remaining = one_argument(argument, denomination);
+        if (!str_cmp(denomination, "platinum") || !str_cmp(denomination, "plat"))
+            unit = COIN_PLAT;
+        else if (!str_cmp(denomination, "gold"))
+            unit = COIN_GOLD;
+        else if (!str_cmp(denomination, "silver"))
+            unit = COIN_SILVER;
+        else if (!str_cmp(denomination, "copper"))
+            unit = COIN_COPPER;
+
+        if (unit != COIN_GOLD || !str_cmp(denomination, "gold"))
+            argument = remaining;
+
+        value = (int64_t)game_parse_amount(wager) * unit;
     }
 
-    if ( amount <= 0 )
+    if (value <= 0)
     {
-	send_to_char( "You are unable to wager imaginary gold.\n\r", ch );
-	return;
+        send_to_char("You must wager a positive amount of coins.\n\r", ch);
+        return;
+    }
+
+    if (value > total_coins_char(ch))
+    {
+        send_to_char("You don't have enough coins for that wager!\n\r", ch);
+        return;
     }
 
     if ( pGameIndex->bankroll <= 0 )
@@ -190,7 +236,7 @@ void do_bet( CHAR_DATA *ch, char *argument )
 	return;
     }
 
-    if ( amount > pGameIndex->bankroll )
+    if ( value > pGameIndex->bankroll )
     {
         act( "$n tells you 'Sorry, The bank doesn't have that much money.'",
             croupier, NULL, ch, TO_VICT );
@@ -198,7 +244,7 @@ void do_bet( CHAR_DATA *ch, char *argument )
         return;
     }
 
-    if ( amount > atoi( BET_LIMIT ) )
+    if ( value > (int64_t)atoi(BET_LIMIT) * COIN_GOLD )
     {
 	act( "$n tells you 'Sorry, the house limit is $t.'",
 	    croupier, BET_LIMIT, ch, TO_VICT );
@@ -206,6 +252,7 @@ void do_bet( CHAR_DATA *ch, char *argument )
 	return;
     }
 
+    amount = (int)value;
     cheat = pGameIndex->cheat;
 
     ( *pGameIndex->game_fun ) ( ch, croupier, amount, cheat, argument );
@@ -226,25 +273,49 @@ void do_bet( CHAR_DATA *ch, char *argument )
  * The saved wallet and house bankroll must represent every possible outcome
  * before a wager is taken. Keep the existing gold payouts and house odds.
  */
+/* Preserve the existing gold denominations of whole-gold payouts. */
+static bool game_credit_possible(CHAR_DATA *ch, int amount)
+{
+        return (int64_t)ch->gold + amount / COIN_GOLD <= INT_MAX
+            && (int64_t)ch->silver + amount % COIN_GOLD / COIN_SILVER <= INT_MAX
+            && (int64_t)ch->copper + amount % COIN_SILVER <= INT_MAX;
+}
+
+static void game_credit(CHAR_DATA *ch, int amount)
+{
+        ch->gold += amount / COIN_GOLD;
+        ch->silver += amount % COIN_GOLD / COIN_SILVER;
+        ch->copper += amount % COIN_SILVER;
+}
+
+static void game_format_amount(char *buf, int amount)
+{
+        if (amount % COIN_GOLD)
+                sprintf(buf, "%d.%02d", amount / COIN_GOLD, amount % COIN_GOLD);
+        else
+                sprintf(buf, "%d", amount / COIN_GOLD);
+}
+
 static bool game_payment_possible(CHAR_DATA *ch, CHAR_DATA *croupier,
                                   int amount, int multiplier)
 {
-    CHAR_DATA after_bet = *ch;
+        CHAR_DATA after_bet = *ch;
 
-    if ((int64_t)croupier->pIndexData->pGame->bankroll + amount > INT_MAX)
-    {
-        send_to_char("The house cannot accept that wager.\n\r", ch);
-        return FALSE;
-    }
+        if (croupier->pIndexData->pGame->bankroll + amount
+            > (int64_t)INT_MAX * COIN_GOLD)
+        {
+                send_to_char("The house cannot accept that wager.\n\r", ch);
+                return FALSE;
+        }
 
-    if (!coins_from_char((int64_t)amount * COIN_GOLD, &after_bet)
-        || (int64_t)after_bet.gold + (int64_t)amount * multiplier > INT_MAX)
-    {
-        send_to_char("You cannot carry that many coins.\n\r", ch);
-        return FALSE;
-    }
+        if (!coins_from_char(amount, &after_bet)
+            || !game_credit_possible(&after_bet, amount * multiplier))
+        {
+                send_to_char("You cannot carry that many coins.\n\r", ch);
+                return FALSE;
+        }
 
-    return TRUE;
+        return TRUE;
 }
 
 /*
@@ -267,7 +338,7 @@ void game_u_l_t( CHAR_DATA *ch, CHAR_DATA *croupier,
     int  total;
 
     pGameIndex = croupier->pIndexData->pGame;
-    sprintf ( wager, "%d", amount );
+    game_format_amount(wager, amount);
     one_argument( argument, choice );
 
 /*
@@ -294,7 +365,7 @@ void game_u_l_t( CHAR_DATA *ch, CHAR_DATA *croupier,
  *  Now we have a wagering amount, and a choice.
  *  Let's place the bets and roll the dice, shall we?
  */
-    if (!coins_from_char((int64_t)amount * COIN_GOLD, ch))
+    if (!coins_from_char(amount, ch))
         return;
 
     act( "You place {Y$t gold{x worth of coins on the table, and bet {W$T{x.",
@@ -323,10 +394,10 @@ void game_u_l_t( CHAR_DATA *ch, CHAR_DATA *croupier,
 	    char haul [ MAX_STRING_LENGTH ];
 
 	    amount *= 37;
-	    sprintf( haul, "%d", amount );
-	    act( "It's a {WTRIPLE{x!  You win {Y$t gold coins{x!",
+	    game_format_amount(haul, amount);
+	    act( "It's a {WTRIPLE{x!  You win {Y$t gold{x worth of coins!",
 		ch, haul, NULL, TO_CHAR );
-	    ch->gold += amount;
+	    game_credit(ch, amount);
 	    pGameIndex->bankroll -= amount;
 	}
 	else
@@ -345,9 +416,9 @@ void game_u_l_t( CHAR_DATA *ch, CHAR_DATA *croupier,
 	char haul [ MAX_STRING_LENGTH ];
 
 	amount *= 2;
-	sprintf( haul, "%d", amount );
-	act( "You win {Y$t gold coins{x!", ch, haul, NULL, TO_CHAR );
-	ch->gold += amount;
+	game_format_amount(haul, amount);
+	act( "You win {Y$t gold{x worth of coins!", ch, haul, NULL, TO_CHAR );
+	game_credit(ch, amount);
 	pGameIndex->bankroll -= amount;
     }
     else
@@ -381,7 +452,13 @@ void game_high_dice( CHAR_DATA *ch, CHAR_DATA *croupier,
     int  total2;
 
     pGameIndex = croupier->pIndexData->pGame;
-    sprintf ( wager, "%d", amount );
+    game_format_amount(wager, amount);
+
+    if (argument[0] != '\0')
+    {
+        send_to_char("Syntax: bet <<amount> [platinum|gold|silver|copper]\n\r", ch);
+        return;
+    }
 
     if (!game_payment_possible(ch, croupier, amount, 2))
         return;
@@ -408,7 +485,7 @@ void game_high_dice( CHAR_DATA *ch, CHAR_DATA *croupier,
  	   strcpy ( msg, "Today's my lucky day..." );
 	   break;
     }
-    if (!coins_from_char((int64_t)amount * COIN_GOLD, ch))
+    if (!coins_from_char(amount, ch))
         return;
 
     act( "You place {Y$t gold{x worth of coins on the table and say,{W\"$T\"{x",
@@ -460,9 +537,9 @@ void game_high_dice( CHAR_DATA *ch, CHAR_DATA *croupier,
         char haul [ MAX_STRING_LENGTH ];
 
         amount *= 2;
-        sprintf( haul, "%d", amount );
-        act( "You win {Y$t gold coins{x!", ch, haul, NULL, TO_CHAR );
-        ch->gold += amount;
+        game_format_amount(haul, amount);
+        act( "You win {Y$t gold{x worth of coins!", ch, haul, NULL, TO_CHAR );
+        game_credit(ch, amount);
 	pGameIndex->bankroll -= amount;
     }
     else
@@ -497,7 +574,7 @@ void game_seven( CHAR_DATA *ch, CHAR_DATA *croupier,
     int  total;
 
     pGameIndex = croupier->pIndexData->pGame;
-    sprintf ( wager, "%d", amount );
+    game_format_amount(wager, amount);
     one_argument( argument, choice );
 
          if ( !str_cmp   ( choice, "under" ) ) ichoice = 1;
@@ -517,7 +594,7 @@ void game_seven( CHAR_DATA *ch, CHAR_DATA *croupier,
  *  Now we have a wagering amount, and a choice.
  *  Let's place the bets and roll the dice, shall we?
  */
-    if (!coins_from_char((int64_t)amount * COIN_GOLD, ch))
+    if (!coins_from_char(amount, ch))
         return;
 
     act( "You place {Y$t gold{x worth of coins on the table, and bet '{W$T{x'.",
@@ -545,10 +622,10 @@ void game_seven( CHAR_DATA *ch, CHAR_DATA *croupier,
             char haul [ MAX_STRING_LENGTH ];
 
             amount *= 5;
-            sprintf( haul, "%d", amount );
-            act( "It's a {WSEVEN{x!  You win {Y$t gold coins{x!",
+            game_format_amount(haul, amount);
+            act( "It's a {WSEVEN{x!  You win {Y$t gold{x worth of coins!",
                 ch, haul, NULL, TO_CHAR );
-            ch->gold += amount;
+            game_credit(ch, amount);
 	    pGameIndex->bankroll -= amount;
         }
         else
@@ -567,9 +644,9 @@ void game_seven( CHAR_DATA *ch, CHAR_DATA *croupier,
         char haul [ MAX_STRING_LENGTH ];
 
         amount *= 2;
-        sprintf( haul, "%d", amount );
-        act( "You win {Y$t gold coins{x!", ch, haul, NULL, TO_CHAR );
-        ch->gold += amount;
+        game_format_amount(haul, amount);
+        act( "You win {Y$t gold{x worth of coins!", ch, haul, NULL, TO_CHAR );
+        game_credit(ch, amount);
 	pGameIndex->bankroll -= amount;
     }
     else

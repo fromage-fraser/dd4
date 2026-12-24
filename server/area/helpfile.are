@@ -1721,6 +1721,8 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Shops use larger coins first. Bankers can exchange coins on request.
+- Wagers accept platinum, gold, silver or copper.
 - Fixed the gates, terrain and directions at the Witch's Tower.
 - Corrected Plains of the South trails and the dead King's grey stone reset.
 - Fixed the secret chamber lock and directions in Ota'ar Dar's Market Canton.
@@ -2897,7 +2899,9 @@ Syntax: list  <<object>
 Syntax: sell  <<object>
 Syntax: value <<object>
 
-BUY buys an object from a shop keeper.
+BUY buys an object from a shop keeper. Prices are listed in copper value.
+You pay with the largest coins that fit the price first. If needed, the
+keeper breaks a larger coin and gives you change.
 
 'BUY <<number> <<object>' will let you buy multiple items at once.
 E.g. 'BUY 20 PIE' will let you collect 20 pies at once.
@@ -2907,7 +2911,8 @@ LIST with no argument lists the objects the shop keeper will sell you.
 'LIST <<object>' lists only the items corresponding with <<object> the shop
 keeper will sell you.
 
-SELL sells an object to a shop keeper.
+SELL sells an object to a shop keeper. You are paid in the fewest coins
+possible and shown the exact coins you receive after any loan repayment.
 
 VALUE asks the shop keeper how much he will buy the item for.
 
@@ -6724,12 +6729,15 @@ as they are similar in build to them, their snakelike features aside.
 Yuan-ti are versatile and make a good choice for any class.
 ~
 
-0 BALANCE DEPOSIT WITHDRAW COINS BANK~
+0 BALANCE DEPOSIT WITHDRAW EXCHANGE COINS BANK~
 Syntax: balance
 Syntax: deposit  <<amount> <<coin type>
 Syntax: deposit  all      <<coin type>
 Syntax: deposit  all
+Syntax: withdraw <<amount in copper>
+Syntax: withdraw all
 Syntax: withdraw <<amount> <<coin type>
+Syntax: exchange <<amount> <<coin type> ... [for <<amount> <<coin type> ...]
 Syntax: borrow <<amount in copper>
 Syntax: vault
 Syntax: claim <<item>
@@ -6747,10 +6755,15 @@ available coin types.
 DEPOSIT and WITHDRAW allow you to deposit into and withdraw money from
 your bank account.  You can 'DEPOSIT ALL' and 'DEPOSIT ALL <<coin type>'.
 
-The DEPOSIT and WITHDRAW commands will only work when you are inside a
-BANK.  When you DEPOSIT money, it will be converted into the different coin
-types automatically, enabling you to convert large amounts of lesser value
-coins into smaller numbers of larger amount coins.
+DEPOSIT, WITHDRAW and EXCHANGE require a banker. WITHDRAW with just a
+number treats it as copper value and pays in the fewest coins possible,
+as does WITHDRAW ALL. Name a coin type to get exactly that denomination.
+
+EXCHANGE changes coins from your purse without touching your account.
+Name the coins you want to hand over and, after FOR, the coins you want
+back. The two amounts must have the same total value. Without FOR, the
+banker returns the fewest coins possible.
+For example: EXCHANGE 1 PLATINUM FOR 9 GOLD 10 SILVER.
 
 You may also be able to BORROW money from the bank if you find yourself
 short on funds.  The money you borrow will be automatically paid back to
@@ -10308,17 +10321,16 @@ the croupiers have been known to take advantage of unwary players.
 ~
 
 0 BET WAGER~
-Syntax: bet   <<amount>
-Syntax: bet   <<amount> <<choice>
-Syntax: bet    limit
-Syntax: wager <<amount>
-Syntax: wager <<amount> <<choice>
-Syntax: wager  limit
+Syntax: bet <<amount>
+Syntax: bet <<amount> <<choice>
+Syntax: bet <<amount> <<platinum|gold|silver|copper> [choice]
+Syntax: bet limit [choice]
+WAGER is a synonym for BET.
 
-During a gambling game, you will occasionally need to place a BET.  The
-syntax of the wager will depend on the particular game in which you are
-participating.  Wagering the 'limit' will automatically place the maximum
-bet, if you have enough gold.
+A bare amount is in gold. Name a denomination to wager its exact coin
+value, e.g. BET 15 SILVER UNDER. Wagers may be paid from any combination
+of coins you carry. The house limit is 5000 gold worth of coins; BET LIMIT
+selects that amount. Some games require a choice as well as the wager.
 ~
 
 0 SMITHY~
