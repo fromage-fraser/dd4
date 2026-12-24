@@ -6521,6 +6521,123 @@ int get_cost(CHAR_DATA *keeper, OBJ_DATA *obj, bool fBuy)
         return cost <= INT_MAX ? (int)cost : -1;
 }
 
+enum { SHOP_COIN_TYPES = 4 };
+
+static const struct
+{
+        const char *name;
+        int value;
+} trade_coins[SHOP_COIN_TYPES] =
+{
+        {"platinum", COIN_PLAT}, {"gold", COIN_GOLD},
+        {"silver", COIN_SILVER}, {"copper", COIN_COPPER}
+};
+
+static void format_trade_coins(char *buf, size_t size, const int coins[])
+{
+        size_t used = 0;
+
+        buf[0] = '\0';
+        for (int i = 0; i < SHOP_COIN_TYPES; ++i)
+        {
+                if (!coins[i])
+                        continue;
+                int next = snprintf(buf + used, size - used, "%s%d %s",
+                                    used ? ", " : "", coins[i], trade_coins[i].name);
+                if (next < 0 || (size_t)next >= size - used)
+                        return;
+                used += (size_t)next;
+        }
+        if (!used)
+                snprintf(buf, size, "no coins");
+}
+
+static void split_trade_coins(int64_t value, int coins[])
+{
+        for (int i = 0; i < SHOP_COIN_TYPES; ++i)
+        {
+                coins[i] = (int)(value / trade_coins[i].value);
+                value %= trade_coins[i].value;
+        }
+}
+
+static void set_trade_purse(CHAR_DATA *ch, const int coins[])
+{
+        ch->plat = coins[0];
+        ch->gold = coins[1];
+        ch->silver = coins[2];
+        ch->copper = coins[3];
+        calc_coin_weight(ch);
+}
+
+/*
+ * Spend the largest coins that fit the price first. If the remaining
+ * small coins won't cover it, break the smallest available larger coin.
+ * Commit only after checking the complete change against purse limits.
+ */
+static bool shop_payment(CHAR_DATA *ch, int64_t price, int tender[], int change[])
+{
+        int available[] = {ch->plat, ch->gold, ch->silver, ch->copper};
+
+        if (price <= 0 || total_coins_char(ch) < price)
+                return FALSE;
+
+        for (int i = 0; i < SHOP_COIN_TYPES; ++i)
+        {
+                if (available[i] < 0)
+                        return FALSE;
+                tender[i] = (int)UMIN(available[i], price / trade_coins[i].value);
+                available[i] -= tender[i];
+                price -= (int64_t)tender[i] * trade_coins[i].value;
+                change[i] = 0;
+        }
+
+        if (price)
+        {
+                bool paid = FALSE;
+                for (int i = SHOP_COIN_TYPES - 1; i >= 0; --i)
+                {
+                        if (!available[i] || trade_coins[i].value <= price)
+                                continue;
+
+                        split_trade_coins(trade_coins[i].value - price, change);
+                        bool fits = TRUE;
+                        for (int j = 0; j < SHOP_COIN_TYPES; ++j)
+                                if ((int64_t)available[j] + change[j] > INT_MAX)
+                                        fits = FALSE;
+                        if (!fits)
+                                continue;
+                        --available[i];
+                        ++tender[i];
+                        paid = TRUE;
+                        break;
+                }
+                if (!paid)
+                        return FALSE;
+        }
+
+        for (int i = 0; i < SHOP_COIN_TYPES; ++i)
+                available[i] += change[i];
+        set_trade_purse(ch, available);
+        return TRUE;
+}
+
+static void report_shop_payment(CHAR_DATA *ch, const int tender[], const int change[])
+{
+        char coins[128], buf[180];
+
+        format_trade_coins(coins, sizeof coins, tender);
+        snprintf(buf, sizeof buf, "You pay %s.\n\r", coins);
+        send_to_char(buf, ch);
+
+        if (change[0] || change[1] || change[2] || change[3])
+        {
+                format_trade_coins(coins, sizeof coins, change);
+                snprintf(buf, sizeof buf, "You receive %s in change.\n\r", coins);
+                send_to_char(buf, ch);
+        }
+}
+
 void do_buy(CHAR_DATA *ch, char *argument)
 {
         char arg[MAX_INPUT_LENGTH];
@@ -6542,6 +6659,7 @@ void do_buy(CHAR_DATA *ch, char *argument)
                 ROOM_INDEX_DATA *pRoomIndexNext;
                 ROOM_INDEX_DATA *in_room;
                 char buf[MAX_STRING_LENGTH];
+                int tender[SHOP_COIN_TYPES], change[SHOP_COIN_TYPES];
 
                 if (IS_NPC(ch))
                         return;
@@ -6593,7 +6711,8 @@ void do_buy(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
-                if (!coins_from_char((int64_t)10 * pet->level * pet->level, ch))
+                if (!shop_payment(ch, (int64_t)10 * pet->level * pet->level,
+                                  tender, change))
                 {
                         send_to_char("You can't afford it.\n\r", ch);
                         return;
@@ -6619,6 +6738,7 @@ void do_buy(CHAR_DATA *ch, char *argument)
 
                 char_to_room(pet, ch->in_room);
                 add_follower(pet, ch);
+                report_shop_payment(ch, tender, change);
                 send_to_char("Enjoy your pet.\n\r", ch);
                 act("$n bought $N as a pet.", ch, NULL, pet, TO_ROOM);
                 return;
@@ -6632,6 +6752,7 @@ void do_buy(CHAR_DATA *ch, char *argument)
                 int64_t total_cost;
                 int64_t charcoins;
                 CHAR_DATA buyer_balance;
+                int tender[SHOP_COIN_TYPES], change[SHOP_COIN_TYPES];
                 int discount;
 
                 /* multiple buy additions :P */
@@ -6762,7 +6883,7 @@ void do_buy(CHAR_DATA *ch, char *argument)
 
                 /* Change can make the purse heavier or lighter. */
                 buyer_balance = *ch;
-                if (!coins_from_char(total_cost, &buyer_balance))
+                if (!shop_payment(&buyer_balance, total_cost, tender, change))
                 {
                         send_to_char("You can't afford it.\n\r", ch);
                         return;
@@ -6831,6 +6952,8 @@ void do_buy(CHAR_DATA *ch, char *argument)
                         sprintf(buf, "You buy %d of $p.", item_count);
                         act(buf, ch, obj, NULL, TO_CHAR);
                 }
+
+                report_shop_payment(ch, tender, change);
 
                 if (ch->pcdata->fame < 200 || discount == 0)
                         act("$n places the coins in $s purse.", keeper, NULL, ch, TO_VICT);
@@ -7092,6 +7215,8 @@ void do_sell(CHAR_DATA *ch, char *argument)
         char buf[MAX_STRING_LENGTH];
         char arg[MAX_INPUT_LENGTH];
         int cost, repayment;
+        int paid[SHOP_COIN_TYPES];
+        char coin_text[128];
 
         one_argument(argument, arg);
 
@@ -7207,8 +7332,11 @@ void do_sell(CHAR_DATA *ch, char *argument)
         keeper->copper = keeper_balance.copper;
         calc_coin_weight(keeper);
 
-        sprintf(buf, "You sell $p for %d coin%s.", cost, cost == 1 ? "" : "s");
-        act(buf, ch, obj, NULL, TO_CHAR);
+        act("You sell $p.", ch, obj, NULL, TO_CHAR);
+        split_trade_coins(cost - repayment, paid);
+        format_trade_coins(coin_text, sizeof coin_text, paid);
+        snprintf(buf, sizeof buf, "$n pays you %s.", coin_text);
+        act(buf, keeper, NULL, ch, TO_VICT);
         act("$n sells $p.", ch, obj, NULL, TO_ROOM);
 
         if (repayment > 0)
@@ -8596,163 +8724,191 @@ void do_deposit(CHAR_DATA *ch, char *argument)
         return;
 }
 
+static CHAR_DATA *find_coin_banker(CHAR_DATA *ch)
+{
+        for (CHAR_DATA *banker = ch->in_room->people; banker;
+             banker = banker->next_in_room)
+                if (!banker->deleted && IS_NPC(banker)
+                &&  IS_SET(banker->pIndexData->act, ACT_BANKER))
+                        return banker;
+
+        send_to_char("There is no banker here.\n\r", ch);
+        return NULL;
+}
+
+static int trade_denomination(const char *name)
+{
+        if (*name)
+                for (int i = 0; i < SHOP_COIN_TYPES; ++i)
+                        if (!str_prefix(name, trade_coins[i].name))
+                                return i;
+        return -1;
+}
+
+static bool credit_trade_coins(CHAR_DATA *ch, const int credit[])
+{
+        int coins[] = {ch->plat, ch->gold, ch->silver, ch->copper};
+
+        for (int i = 0; i < SHOP_COIN_TYPES; ++i)
+                if (coins[i] < 0 || credit[i] < 0
+                ||  (int64_t)coins[i] + credit[i] > INT_MAX)
+                        return FALSE;
+                else
+                        coins[i] += credit[i];
+
+        set_trade_purse(ch, coins);
+        return TRUE;
+}
+
+static void report_bank_payment(CHAR_DATA *ch, CHAR_DATA *banker, const int coins[])
+{
+        char text[128], buf[180];
+
+        format_trade_coins(text, sizeof text, coins);
+        snprintf(buf, sizeof buf, "$n hands you %s.", text);
+        act(buf, banker, NULL, ch, TO_VICT);
+}
+
 void do_withdraw(CHAR_DATA *ch, char *argument)
 {
-        CHAR_DATA *banker = NULL;
-        char arg1[MAX_INPUT_LENGTH];
-        char arg2[MAX_INPUT_LENGTH];
-        char buf[MAX_STRING_LENGTH];
-        int amnt;
+        CHAR_DATA *banker;
+        char amount[MAX_INPUT_LENGTH], denomination[MAX_INPUT_LENGTH];
+        int count, type;
+        int coins[SHOP_COIN_TYPES] = {0};
         int64_t value;
-        bool withdrawok;
 
-        if (IS_NPC(ch))
+        if (IS_NPC(ch) || !(banker = find_coin_banker(ch)))
                 return;
 
-        for (banker = ch->in_room->people; banker; banker = banker->next_in_room)
+        argument = one_argument(argument, amount);
+        argument = one_argument(argument, denomination);
+        type = trade_denomination(denomination);
+
+        if (*argument || (*denomination && type == -1))
+                goto syntax;
+
+        if (!str_cmp(amount, "all") && !*denomination)
+                value = ch->pcdata->bank;
+        else if (parse_bank_amount(amount, &count))
         {
-                if (IS_NPC(banker) && IS_SET(banker->pIndexData->act, ACT_BANKER))
-                        break;
+                value = type == -1 ? count : (int64_t)count * trade_coins[type].value;
+                if (type != -1)
+                        coins[type] = count;
         }
+        else
+                goto syntax;
 
-        if (!banker)
+        if (value <= 0 || value > ch->pcdata->bank)
         {
-                sprintf(buf, "The banker is currently not available.\n\r");
-                send_to_char(buf, ch);
-                return;
-        }
-
-        argument = one_argument(argument, arg1);
-        argument = one_argument(argument, arg2);
-
-        if (arg1[0] == '\0' || arg2[0] == '\0')
-        {
-                sprintf(buf, "How many coins of what denomination do you wish to withdraw?\n\r");
-                send_to_char(buf, ch);
-                return;
-        }
-
-        if (!parse_bank_amount(arg1, &amnt))
-        {
-                send_to_char("That is not a valid number of coins to withdraw.\n\r", ch);
+                send_to_char("You do not have that much in the bank.\n\r", ch);
                 return;
         }
 
-        withdrawok = FALSE;
+        if (type == -1)
+                split_trade_coins(value, coins);
 
-        if (!str_prefix(arg2, "platinum"))
+        if (!credit_trade_coins(ch, coins))
         {
-                if (ch->pcdata->bank < COIN_PLAT)
+                send_to_char("You cannot carry that many coins.\n\r", ch);
+                return;
+        }
+
+        ch->pcdata->bank -= (int)value;
+        report_bank_payment(ch, banker, coins);
+        do_balance(ch, "");
+        return;
+
+syntax:
+        send_to_char("Syntax: withdraw <amount in copper> | all | <amount> <coin type>\n\r",
+                     ch);
+}
+
+/* Read one or more amount/denomination pairs, optionally ending at FOR. */
+static bool parse_trade_mix(char **argument, int mix[], int64_t *value, bool *has_target)
+{
+        char amount[MAX_INPUT_LENGTH], denomination[MAX_INPUT_LENGTH];
+        int count, type;
+
+        *value = 0;
+        for (;;)
+        {
+                *argument = one_argument(*argument, amount);
+                if (!*amount)
+                        return *value > 0;
+                if (has_target && !str_cmp(amount, "for"))
                 {
-                        sprintf(buf, "%s, you have no platinum coins to withdraw.", ch->name);
-                        do_say(banker, buf);
+                        *has_target = TRUE;
+                        return *value > 0;
+                }
+
+                *argument = one_argument(*argument, denomination);
+                type = trade_denomination(denomination);
+                if (type == -1 || !parse_bank_amount(amount, &count)
+                ||  (int64_t)mix[type] + count > INT_MAX)
+                        return FALSE;
+
+                mix[type] += count;
+                *value += (int64_t)count * trade_coins[type].value;
+        }
+}
+
+void do_exchange(CHAR_DATA *ch, char *argument)
+{
+        CHAR_DATA *banker;
+        int give[SHOP_COIN_TYPES] = {0}, receive[SHOP_COIN_TYPES] = {0};
+        int purse[] = {ch->plat, ch->gold, ch->silver, ch->copper};
+        int64_t paid, returned;
+        bool has_target = FALSE;
+
+        if (IS_NPC(ch) || !(banker = find_coin_banker(ch)))
+                return;
+
+        if (!parse_trade_mix(&argument, give, &paid, &has_target))
+                goto syntax;
+
+        if (has_target)
+        {
+                if (!parse_trade_mix(&argument, receive, &returned, NULL))
+                        goto syntax;
+                if (paid != returned)
+                {
+                        send_to_char("The two sides of the exchange must have the same value.\n\r",
+                                     ch);
                         return;
                 }
-                value = (int64_t)amnt * COIN_PLAT;
-                if (ch->pcdata->bank < value)
-                {
-                        sprintf(buf, "%s, you do not have %d platinum coins to withdraw.", ch->name, amnt);
-                        do_say(banker, buf);
-                        return;
-                }
-                if ((int64_t)ch->plat + amnt > INT_MAX)
+        }
+        else
+        {
+                if (paid / COIN_PLAT > INT_MAX)
                 {
                         send_to_char("You cannot carry that many platinum coins.\n\r", ch);
                         return;
                 }
-                ch->pcdata->bank -= (int)value;
-                ch->plat += amnt;
-                withdrawok = TRUE;
+                split_trade_coins(paid, receive);
         }
 
-        if (!str_prefix(arg2, "gold"))
+        for (int i = 0; i < SHOP_COIN_TYPES; ++i)
         {
-                if (ch->pcdata->bank < COIN_GOLD)
+                if (purse[i] < give[i])
                 {
-                        sprintf(buf, "%s, you have no gold coins to withdraw.", ch->name);
-                        do_say(banker, buf);
+                        send_to_char("You do not have those coins in your purse.\n\r", ch);
                         return;
                 }
-                value = (int64_t)amnt * COIN_GOLD;
-                if (ch->pcdata->bank < value)
+                if ((int64_t)purse[i] - give[i] + receive[i] > INT_MAX)
                 {
-                        sprintf(buf, "%s, you do not have %d gold coins to withdraw.", ch->name, amnt);
-                        do_say(banker, buf);
+                        send_to_char("You cannot carry that many coins.\n\r", ch);
                         return;
                 }
-                if ((int64_t)ch->gold + amnt > INT_MAX)
-                {
-                        send_to_char("You cannot carry that many gold coins.\n\r", ch);
-                        return;
-                }
-                ch->pcdata->bank -= (int)value;
-                ch->gold += amnt;
-                withdrawok = TRUE;
+                purse[i] = purse[i] - give[i] + receive[i];
         }
 
-        if (!str_prefix(arg2, "silver"))
-        {
-                if (ch->pcdata->bank < COIN_SILVER)
-                {
-                        sprintf(buf, "%s, you have no silver coins to withdraw.", ch->name);
-                        do_say(banker, buf);
-                        return;
-                }
-                value = (int64_t)amnt * COIN_SILVER;
-                if (ch->pcdata->bank < value)
-                {
-                        sprintf(buf, "%s, you do not have %d silver coins to withdraw.", ch->name, amnt);
-                        do_say(banker, buf);
-                        return;
-                }
-                if ((int64_t)ch->silver + amnt > INT_MAX)
-                {
-                        send_to_char("You cannot carry that many silver coins.\n\r", ch);
-                        return;
-                }
-                ch->pcdata->bank -= (int)value;
-                ch->silver += amnt;
-                withdrawok = TRUE;
-        }
-
-        if (!str_prefix(arg2, "copper"))
-        {
-                if (ch->pcdata->bank < COIN_COPPER)
-                {
-                        sprintf(buf, "%s, you have no copper coins to withdraw.", ch->name);
-                        do_say(banker, buf);
-                        return;
-                }
-                value = (int64_t)amnt * COIN_COPPER;
-                if (ch->pcdata->bank < value)
-                {
-                        sprintf(buf, "%s, you do not have %d copper coins to withdraw.", ch->name, amnt);
-                        do_say(banker, buf);
-                        return;
-                }
-                if ((int64_t)ch->copper + amnt > INT_MAX)
-                {
-                        send_to_char("You cannot carry that many copper coins.\n\r", ch);
-                        return;
-                }
-                ch->pcdata->bank -= (int)value;
-                ch->copper += amnt;
-                withdrawok = TRUE;
-        }
-
-        if (!withdrawok)
-        {
-                sprintf(buf, "I'm sorry %s, but %s is not a valid coin of the realm.", ch->name, arg2);
-                do_say(banker, buf);
-                return;
-        }
-
-        calc_coin_weight(ch);
-        sprintf(buf, "Thank you for your custom %s.", ch->name);
-        do_say(banker, buf);
-        do_balance(ch, " ");
-
+        set_trade_purse(ch, purse);
+        report_bank_payment(ch, banker, receive);
         return;
+
+syntax:
+        send_to_char("Syntax: exchange <amount> <coin type> ... [for <amount> <coin type> ...]\n\r",
+                     ch);
 }
 
 void do_borrow(CHAR_DATA *ch, char *argument)
@@ -8834,6 +8990,8 @@ void do_borrow(CHAR_DATA *ch, char *argument)
                 return;
         }
         ch->pcdata->bank -= amnt;
+        int paid[] = {coins.plat, coins.gold, coins.silver, coins.copper};
+        report_bank_payment(ch, banker, paid);
 
         if (ch->pcdata->bank < 0)
         {

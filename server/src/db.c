@@ -6597,7 +6597,7 @@ GAME_DATA *new_game(void)
         pGame->next = NULL;
         pGame->croupier = 0;
         pGame->game_fun = NULL;
-        pGame->bankroll = 5000;
+        pGame->bankroll = 5000 * COIN_GOLD;
         pGame->max_wait = 100;
         pGame->cheat = 0;
 
@@ -6651,7 +6651,7 @@ void load_games(FILE *fp)
                         pMobIndex->pGame = pGame;
                         pGame->croupier = croupier;
                         pGame->game_fun = game_lookup(fread_word(fp));
-                        pGame->bankroll = fread_number(fp, &stat);
+                        pGame->bankroll = (int64_t)fread_number(fp, &stat) * COIN_GOLD;
                         pGame->max_wait = fread_number(fp, &stat);
                         pGame->cheat = fread_number(fp, &stat);
 
