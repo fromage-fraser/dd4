@@ -435,7 +435,7 @@ stone~
 a dull grey stone~
 A dull grey stone sits here and acts stonish.~
 ~
-9 1|32|64|1024|2048 1|16384
+9 1|32|64|1024|2048|274877906944 1|16384
 0~ 0~ 0~ 0~
 1 0 0
 A
@@ -866,10 +866,9 @@ D2
 S
 #18418
 Above the Cliffs~
-You stand atop a high cliff, below which stretches a broad fertile valley.
-You glimpse a town in the distance, far across the valley floor.
-To the east a large mountain range dominates the view. You spy a pass
-running between two peaks.
+You stand atop a high cliff overlooking a broad, fertile valley. You glimpse
+a town far across the valley floor. To the east, a pass runs between two
+mountain peaks. The trail back across the plain leads north.
 ~
 0 0 2
 D0
@@ -883,8 +882,8 @@ D1
 S
 #18419
 A Steep Bank~
-The ground falls away suddenly beneath your feet, hidden by the lengthy
-grass.  You tumble down a long slope.......
+The tall grass hides a sudden drop. You lose your footing and tumble down
+the steep bank. The slope continues west.
 ~
 0 0 2
 D3
@@ -1112,7 +1111,7 @@ S
 #18431
 Grassy Plain~
 The trail you are standing on heads south.  In all other directions
-stretches the featureless grasslands.  With no landmarks to set your
+stretch the featureless grasslands.  With no landmarks to set your
 course by, you decide not to leave the trail.
 ~
 0 0 2
@@ -1124,7 +1123,7 @@ S
 #18432
 Grassy Plain~
 The trail you are standing on heads north.  In all other directions
-stretches the featureless grasslands.  With no landmarks to set your
+stretch the featureless grasslands.  With no landmarks to set your
 course by, you decide not to leave the trail.
 ~
 0 0 2
@@ -1136,7 +1135,7 @@ S
 #18433
 Grassy Plain~
 The trail you are standing on heads south.  In all other directions
-stretches the featureless grasslands.  With no landmarks to set your
+stretch the featureless grasslands.  With no landmarks to set your
 course by, you decide not to leave the trail.
 ~
 0 0 2
@@ -1148,7 +1147,7 @@ S
 #18434
 Grassy Plain~
 The trail you are standing on heads west.  In all other directions
-stretches the featureless grasslands.  With no landmarks to set your
+stretch the featureless grasslands.  With no landmarks to set your
 course by, you decide not to leave the trail.
 ~
 0 0 2
@@ -1159,9 +1158,8 @@ D3
 S
 #18435
 Grassy Plain~
-The trail you are standing on heads east and west.  In all other
-directions stretches the featureless grasslands.  With no landmarks to
-set your course by, you decide not to leave the trail.
+The trail runs west across the open grassland. To the east it narrows into a
+game trail and disappears among the trees.
 ~
 0 0 2
 D1
@@ -1255,11 +1253,9 @@ D3
 S
 #18441
 Grassy Plain~
-You are walking through knee-high grass covering a gently undulating
-landscape.  There are no noticeable landmarks and the plains appear to
-stretch to the horizon. The trail you are following heads north and south.
-A huge mountain range to the east blocks much light, however, you spy
-a trail that winds its way through a pass, leading eastward.
+The trail runs north and south through knee-high grass. Mountains cast long
+shadows across the plain. A narrow path winds east into a pass between the
+peaks.
 ~
 0 0 2
 D0
@@ -1278,7 +1274,7 @@ S
 #18442
 Grassy Plain~
 You are walking through knee-high grass covering a gently undulating
-landscape.  A copse of poppies is growing here and many of the flowers
+landscape.  A patch of poppies is growing here and many of the flowers
 look heavily chewed. The trail you are following heads north and west.
 ~
 0 0 2
@@ -1347,7 +1343,7 @@ S
 #18446
 Grassy Plain~
 The trail you are standing on heads north.  In all other directions
-stretches the featureless grasslands.  With no landmarks to set your
+stretch the featureless grasslands.  With no landmarks to set your
 course by, you decide not to leave the trail.
 ~
 0 0 2
@@ -1359,7 +1355,7 @@ S
 #18447
 Grassy Plain~
 The trail you are standing on heads west.  In all other directions
-stretches the featureless grasslands.  With no landmarks to set your
+stretch the featureless grasslands.  With no landmarks to set your
 course by, you decide not to leave the trail.
 ~
 0 0 2
@@ -1371,7 +1367,7 @@ S
 #18448
 Grassy Plain~
 The trail you are standing on heads east.  In all other directions
-stretches the featureless grasslands.  With no landmarks to set your
+stretch the featureless grasslands.  With no landmarks to set your
 course by, you decide not to leave the trail.
 ~
 0 0 2
@@ -1383,7 +1379,7 @@ S
 #18449
 Grassy Plain~
 The trail you are standing on heads north.  In all other directions
-stretches the featureless grasslands.  With no landmarks to set your
+stretch the featureless grasslands.  With no landmarks to set your
 course by, you decide not to leave the trail.
 ~
 0 0 2
@@ -1395,7 +1391,7 @@ S
 #18450
 Grassy Plain~
 The trail you are standing on heads east.  In all other directions
-stretches the featureless grasslands.  With no landmarks to set your
+stretch the featureless grasslands.  With no landmarks to set your
 course by, you decide not to leave the trail.
 ~
 0 0 2
@@ -1407,7 +1403,7 @@ S
 #18451
 Grassy Plain~
 The trail you are standing on heads west.  In all other directions
-stretches the featureless grasslands.  With no landmarks to set your
+stretch the featureless grasslands.  With no landmarks to set your
 course by, you decide not to leave the trail.
 ~
 0 0 2
@@ -1418,9 +1414,8 @@ D3
 S
 #18452
 Grassy Plain~
-The trail you are standing on heads east-west.  In all other directions
-stretches the featureless grasslands.  With no landmarks to set your
-course by, you decide not to leave the trail.
+The trail crosses the open grassland to the east. To the west it leads into
+the shade of the tall vallenwood trees.
 ~
 0 0 2
 D1
@@ -1483,7 +1478,7 @@ S
 #18456
 Grassy Plain~
 You are walking through knee-high grass covering a gently undulating
-landscape.  A copse of poppies is growing here and many of the flowers
+landscape.  A patch of poppies is growing here and many of the flowers
 look heavily chewed. The trail you are following heads east and south.
 ~
 0 0 2
@@ -1547,7 +1542,7 @@ S
 #18460
 Grassy Plain~
 The trail you are standing on heads south.  In all other directions
-stretches the featureless grasslands.  With no landmarks to set your
+stretch the featureless grasslands.  With no landmarks to set your
 course by, you decide not to leave the trail.
 ~
 0 0 2
@@ -1627,7 +1622,7 @@ S
 #18465
 Grassy Plain~
 The trail you are standing on heads south.  In all other directions
-stretches the featureless grasslands.  With no landmarks to set your
+stretch the featureless grasslands.  With no landmarks to set your
 course by, you decide not to leave the trail.
 ~
 0 0 2
@@ -1639,7 +1634,7 @@ S
 #18466
 Grassy Plain~
 The trail you are standing on heads north.  In all other directions
-stretches the featureless grasslands.  With no landmarks to set your
+stretch the featureless grasslands.  With no landmarks to set your
 course by, you decide not to leave the trail.
 ~
 0 0 2
@@ -1687,7 +1682,7 @@ The interior of this barrow mound is dank and musty.  Over the centuries
 since its construction any exterior sign of the mound's existence has been
 eroded away.
 ~
-0 4 2
+0 4|8 0
 S
 #0
 
@@ -1738,7 +1733,7 @@ G 1 18400 100                         (rock, carried loot)
 M 1 18401 4 18467                       The rolling rock to Grassy Plain
 *
 M 1 18404 1 18470                       The dead King to Barrow Mound
-E 1 18402 100 17
+G 1 18402 100
 *
 M 1 18407 1 18400                       Ben the Trapper to Grassy Plains
 E 0 18406 0 0                           equip his light
