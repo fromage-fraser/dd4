@@ -3650,8 +3650,9 @@ S
 
 #55046
 A small grove~
-You step into a small grove of trees that spread east and west. To the north
-you see a darkness that may be the opening to a cave or something.
+The grove stretches east and west. Through the trees to the northwest, you
+can just make out what might be a cave mouth. You'd have to go west to get
+a closer look.
 ~
 0 1|8192 3
 D 2
@@ -3771,10 +3772,8 @@ S
 #55052
 A temple hallway~
 The stone walls of the hallway appear to be in perfect condition here. Odd.
-You smell various fragrances -some good, some not so good- coming from the
-north.
-
-To the west is a stone door.
+You smell various fragrances, some good and some not so good, coming from
+the north. To the west is a stone door.
 ~
 0 8|8192 0
 D 0
@@ -3818,9 +3817,9 @@ S
 
 #55054
 A temple hallway~
-The temple runs on, as do the signs that there's a battle taking place or has
-recently done so. You don't hear the sound of fighting at the moment so maybe
-it's over. For now.
+The temple stretches on ahead. From the look of the place, there's a battle
+going on, or there was one not long ago. You can't hear any fighting, so
+maybe it's over. For now.
 ~
 0 8|8192 0
 D 0
@@ -3923,8 +3922,7 @@ S
 
 #55061
 A stone hallway~
-A stone walled hallway runs along here, There are cracks and chips in it that
-appear to be fresh.
+Fresh cracks and chips mark the stone walls of the hallway.
 ~
 0 8|8192 0
 D 0
@@ -3951,8 +3949,7 @@ S
 
 #55063
 A stone hallway~
-A stone walled hallway runs along here, there are cracks and chips in it that
-appear to be fresh.
+Fresh cracks and chips mark the stone walls of the hallway.
 ~
 0 8|8192 0
 D 0
@@ -4003,10 +4000,8 @@ S
 
 #55066
 A stone hallway~
-A stone walled hallway runs along here, there are cracks and chips in it that
-appear to be fresh.
-
-A door with a large gouge in it sits to the east.
+Fresh cracks and chips mark the stone walls of the hallway. A door with a
+large gouge in it sits to the east.
 ~
 0 8|8192 0
 D 2
@@ -4057,8 +4052,7 @@ S
 
 #55069
 A stone hallway~
-A stone walled hallway runs along here. There are cracks and chips in it that
-appear to be fresh.
+Fresh cracks and chips mark the stone walls of the hallway.
 ~
 0 8|8192 0
 D 2
@@ -4217,19 +4211,17 @@ S
 
 #55099
 Some kind of vault~
-Climbing out of the crack leads you to this room full of money. There doesn't
-seem to be any other way out other than the same crack you followed in to
-here.
+You climb out of the crack into a room full of money. The only way out
+seems to be back through the crack.
 ~
 0 8|8192 0
 S
 
 #55079
 Aged room~
-As you step into this room you almost fall as the floor gives away at your
-feet. Looking around, the room appears to be....very old. It appears that
-whatever happened to the rest of this place to hold it in time missed this
-room for some reason. The room runs on to the east.
+You almost fall as the floor gives way beneath your feet. This room
+looks... very old. Whatever held the rest of the temple still in time seems
+to have missed this room. It continues to the east.
 ~
 0 8|8192 0
 D 0
@@ -4277,8 +4269,7 @@ S
 
 #55082
 Stone hallway~
-A stone walled hallway runs along here. There are cracks and chips in it that
-appear to be fresh.
+Fresh cracks and chips mark the stone walls of the hallway.
 ~
 0 8|8192 0
 D 1
@@ -4313,10 +4304,8 @@ S
 
 #55084
 Stone hallway~
-A stone walled hallway runs along here. There are cracks and chips in it that
-appear to be fresh.
-
-A door hangs slightly ajar to the east.
+Fresh cracks and chips mark the stone walls of the hallway. A door hangs
+slightly ajar to the east.
 ~
 0 8|8192 0
 D 2
@@ -4426,14 +4415,14 @@ S
 
 #55090
 A wounded creature~
-A wounded creature of some kind lies against the wall. It seems to be healing
-itself some how.
+A wounded creature of some kind lies against the wall. It seems to be
+healing itself somehow.
 ~
 0 8|8192 0
 D 2
 ~
 ~
-0 -1 55083
+1 -1 55083
 D 3
 ~
 ~
@@ -4442,9 +4431,9 @@ S
 
 #55091
 A tranquil room~
-This room seems oddly...tranquil. There doesn't look to be much damage. There
-seems to be old slashes and blast marks on the wall, but they're minor
-compared to some of what you've seen so far.
+This room seems oddly...tranquil. There doesn't look to be much damage. The
+old slashes and blast marks on the wall are minor compared to some of what
+you've seen so far.
 ~
 0 4|8|8192 0
 D 0
@@ -4489,10 +4478,10 @@ S
 
 #55094
 A turbulent room~
-The very fabric of reality seems to be shifting in this room. It's a chaotic
-storm of madness. Everywhere you look forces seem to crash, split, shift.
-There's a single spot of calmness- a small area around a sword that's sticking
-out of the ground in the middle of the room.
+The very fabric of reality seems to be shifting in this room. It's a
+chaotic storm of madness. Everywhere you look, forces seem to crash, split,
+shift. A sword sticks out of the ground in the middle of the room. The only
+patch of calm is right around the blade.
 ~
 0 8|8192 0
 D 3
@@ -4543,11 +4532,10 @@ S
 
 #55102
 Adonis~
-This room is in perfect condition. It's covered in a breath taking
-{wwhite{x everywhere you look. A figure stands in the middle of the
-room, in a blinding outfit complete with a slim blade of the purest
-white that matches the room. There seems to be a slight alcove to
-the east.
+This room is in perfect condition. It's covered in a breathtaking {wwhite{x
+everywhere you look. A figure stands in the middle of the room, in a
+blinding outfit complete with a slim blade of the purest white that matches
+the room. There seems to be a slight alcove to the east.
 ~
 0 8|8192 0
 D 2
@@ -4562,9 +4550,9 @@ S
 
 #55103
 A tranquil room~
-This room seems oddly...tranquil. There doesn't look to be much damage. There
-seems to be old slashes and blast marks on the wall, but they're minor
-compared to some of what you've seen so far.
+This room seems oddly...tranquil. There doesn't look to be much damage. The
+old slashes and blast marks on the wall are minor compared to some of what
+you've seen so far.
 ~
 0 4|8|8192 0
 D 0
@@ -4662,6 +4650,7 @@ D 0 55081 2 1                   close south in Toppled statues
 D 0 55081 1 1                   close east in Toppled statues
 D 0 55082 3 1                   close west in Stone hallway
 D 0 55083 0 1                   close north in A noise from the north
+D 0 55090 2 1                   close south in A wounded creature
 D 0 55084 1 1                   close east in Stone hallway
 D 0 55085 2 1                   close south in An empty room
 D 0 55085 3 1                   close west in An empty room
