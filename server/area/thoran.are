@@ -1151,8 +1151,8 @@ S
 Blood Tavern~
 A single shaft of light thrusts into the main square, its brightness like a
 solid pillar in the heavy fog. Above the gaping doorway, a sign hangs
-precariously askew proclaiming this is the Blood Tavern. To the west you
-see Syrus Street.
+precariously askew proclaiming this is the Blood Tavern. To the west you see
+Syrus Road.
 ~
 0 8 0
 D3
@@ -1188,7 +1188,7 @@ S
 Yram's Home~
 A moaning sob floats through the still gray streets, coloring your thoughts
 with sadness. The sounds flow from this dark, two-story townhouse. To the
-east you see Syrus Street.
+east you see Syrus Road.
 ~
 0 8 0
 D1
@@ -1200,7 +1200,7 @@ S
 Burgomaster's Home~
 This is a weary looking mansion that squats behind a rusting iron fence. The
 iron gates are twisted and torn. The right gate lies cast aside while the
-left swings crazily in the wind. To the west you see Syrus Street.
+left swings crazily in the wind. To the west you see Syrus Road.
 ~
 0 8 0
 D3
@@ -1257,7 +1257,7 @@ S
 #26711
 Syrus Road~
 You are continuing along Syrus Road. Syrus Road continues to the north and
-south. To the east you see a cemetary.
+south. To the east you see a cemetery.
 ~
 0 0 1
 D0
@@ -1274,7 +1274,7 @@ D2
 0 0 26708
 S
 #26712
-Cemetary~
+Cemetery~
 This is the city's graveyard. For a town as large as this one there are
 surprisingly few graves. To the west you see Syrus Road.
 ~
@@ -1355,7 +1355,7 @@ D3
 S
 #26717
 Denar Road~
-You are on Denar Road. It is the east west road of the city. To the north you
+You are on Denar Road. It is the east-west road of the city. To the north you
 see a carriage house and to the west you see the intersection.
 ~
 0 0 1
@@ -1381,8 +1381,8 @@ D2
 S
 #26719
 Denar Road~
-You are continuing along the east west road of the city. To the north you see
-a gypsy encampment, to the east yoy see the intersection and to the west
+You are continuing along the east-west road of the city. To the north you see
+a gypsy encampment, to the east you see the intersection and to the west
 Denar Road continues.
 ~
 0 0 1
@@ -1412,7 +1412,7 @@ D2
 S
 #26721
 Denar Road~
-You are continuing along the east west route of the city. To the north you
+You are continuing along the east-west route of the city. To the north you
 see Madam Ave's Tent and to the east you see Denar Road.
 ~
 0 0 1
@@ -1454,10 +1454,10 @@ D2
 S
 #26724
 Courtyard~
-This is a very beautiful courtyard. It is line with pretty red and blue
-flowers and in the center there is a large granite fountain. To the south
-you see Syrus Road, to the east you see a beautiful garden, and to the
-north you see the entry to the castle.
+This is a very beautiful courtyard. It is lined with pretty red and blue
+flowers and in the center there is a large granite fountain. To the south you
+see Syrus Road, to the east you see a beautiful garden, and to the north you
+see the entry to the castle.
 ~
 0 0 1
 D0
@@ -1475,7 +1475,7 @@ D2
 S
 #26725
 Garden~
-This garden is not in as well as the courtyard. Its flowers are brown and
+This garden is not as well tended as the courtyard. Its flowers are brown and
 wilting. To the north you see a guest hall and to the west you see the
 courtyard.
 ~
@@ -1492,8 +1492,8 @@ S
 #26726
 Entry~
 The ornate massive doors hang open. Fluttering torches cast dim yellow
-flickers of light from the entry way. To the east you see a guest hall, to
-the south you see a carriage house and to the west you see the courtyard.
+flickers of light from the entryway. To the east you see a guest hall, to the
+south you see the courtyard and to the west you see a carriage house.
 ~
 0 8 0
 D1
@@ -1511,7 +1511,7 @@ D3
 S
 #26727
 Guest Hall~
-This is a neatly kept room with two small beds one one side of the room, a
+This is a neatly kept room with two small beds on one side of the room, a
 desk with two chairs on another side of the room, and a large fireplace on
 yet another side of the room. To the north you see the dining hall, to the
 south you see the garden, and to the west you see the entry room.
@@ -1544,9 +1544,9 @@ D2
 S
 #26729
 Carriage House~
-This is a small neatly kept room and not a house at all. You wonder why it
-is called a house when it is inside the castle walls. To the north you see
-the entry room and to the east you see a chapel.
+This is a small neatly kept room and not a house at all. You wonder why it is
+called a house when it is inside the castle walls. To the east you see the
+entry room and to the west you see a chapel.
 ~
 0 8 0
 D1
@@ -1561,10 +1561,10 @@ S
 #26730
 Chapel~
 Thin colored light filters through broken and boarded up stained glass
-windows, illuminating the ancient chapel. Pews and benches like about the
-floor in jumbled disarray, coated with centuries of dust. To the north
-you see the audience hall, to the west you see the carriage house and up
-you see the high tower stairs.
+windows, illuminating the ancient chapel. Pews and benches lie about the
+floor in jumbled disarray, coated with centuries of dust. To the north you
+see the audience hall, to the east you see the carriage house and up you see
+the high tower stairs.
 ~
 0 8|4194304 0
 D0
@@ -1664,7 +1664,7 @@ D2
 S
 #26736
 King's Worship Place~
-This long balcony room overlooks a vst rubble-strewn room. Two large, ornate
+This long balcony room overlooks a vast rubble-strewn room. Two large, ornate
 thrones stand in the middle of the balcony that is covered with dust. To the
 south you see the audience hall.
 ~
@@ -1676,7 +1676,7 @@ D2
 S
 #26737
 Office of the Accountant~
-Dusty scroll and tomes line the walls of this room and are scattered across
+Dusty scrolls and tomes line the walls of this room and are scattered across
 the floor. In the center of all this clutter stands a huge accountant's desk.
 To the east you see the maid's hall and to the west you see the audience
 hall.
@@ -1757,9 +1757,9 @@ D2
 S
 #26742
 Lounge~
-A low ceiling supported by heavy beams, seem to press down on this room. Plush
-overstuffed chairs and couches are placed about the room. To the north you see
-a guest room and to the west you see a bedchamber.
+A low ceiling supported by heavy beams seems to press down on this room.
+Plush overstuffed chairs and couches are placed about the room. To the north
+you see a guest room and to the west you see a bedchamber.
 ~
 0 8 0
 D0
@@ -1878,9 +1878,9 @@ D3
 S
 #26749
 Kitchen~
-This is where the maids, butler's and other servants cook and eat their meals.
-It is of course not as well furnished as the main kitchen. To the west you see
-the hallway.
+This is where the maids, butlers and other servants cook and eat their meals.
+It is of course not as well furnished as the main kitchen. To the west you
+see the hallway.
 ~
 0 8 0
 D3
@@ -1902,15 +1902,19 @@ D1
 S
 #26751
 Hallway~
-This is the hallway leading to the rooms most often used by the servants. To
-the east you see the guard's quarters, to the west you see an office, and
-down you see the dungeon hall.
+This is the hallway leading to the rooms most often used by the servants. The
+hallway continues south past the kitchen. To the east you see the guard's
+quarters, to the west you see an office, and down you see the dungeon hall.
 ~
 0 8 0
 D1
 ~
 ~
 0 0 26752
+D2
+~
+~
+0 0 26748
 D3
 ~
 ~
