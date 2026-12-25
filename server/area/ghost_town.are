@@ -14,8 +14,8 @@ $
 0 'GHOST TOWN'~
 This is purely a simple hack-n-slash area with the interesting added feature
 that you can't recall... You have to fight your way through the many powerful
-high level undead that populate this place. To a good mudder its heaven. To
-someone who flees when fighting the children in Mud School, its probably gonna
+high level undead that populate this place. To a good mudder it's heaven. To
+someone who flees when fighting the children in Mud School, it's probably gonna
 be considered impossible. Either way, have fun.
 
 - Yaegar Dec 1995
@@ -32,7 +32,7 @@ a spectre~
 A Spectre shrieks and cackles.
 ~
 The spirit of some former minion of this place, this foul Undead creature
-will do its best you meet the same fate as all previous intruders in this
+will do its best to see you meet the same fate as all previous intruders in this
 fell domain- DEATH.
 ~
 32|64 8|32|128|524288 -250 S
@@ -46,7 +46,7 @@ a wraith~
 A Wraith strides silently toward you, death in its glowing red eyes.
 ~
 The spirit of some former minion of this place, this foul Undead creature
-will do its best you meet the same fate as all previous intruders in this
+will do its best to see you meet the same fate as all previous intruders in this
 fell domain- DEATH.
 ~
 64 8|32|512|524288 -125 S
@@ -60,7 +60,7 @@ a wight~
 A ghastly wight, still clad in the armor it wore in life, lopes towards you.
 ~
 The spirit of some former minion of this place, this foul Undead creature
-will do its best you meet the same fate as all previous intruders in this
+will do its best to see you meet the same fate as all previous intruders in this
 fell domain- DEATH.
 ~
 64 8|32|128|512 -25 S
@@ -74,7 +74,7 @@ a ghost~
 The ghost of some long-dead adventurer howls maniacally at you.
 ~
 The spirit of some former minion of this place, this foul Undead creature
-will do its best you meet the same fate as all previous intruders in this
+will do its best to see you meet the same fate as all previous intruders in this
 fell domain- DEATH.
 ~
 64 8|32|128|524288|1048576 250 S
@@ -87,9 +87,9 @@ vampire~
 a vampire~
 An evil vampire rises from the sarcophagus, baring its fangs.
 ~
-The Evil Baron and his two brothers were vampires imprisoned here by Xanan
-centuries ago, who had not the power to slay them utterly, and now thanks
-to your disturbance they have risen again!
+Centuries ago, Xanad imprisoned the evil Baron and his two brothers here.
+He lacked the power to destroy the vampires utterly. Thanks to your
+disturbance, they have risen again!
 ~
 2|32|64|4096 8|32|128|512|8192 -1000 S
 72 0 0 0d0+0 0d0+0
@@ -205,7 +205,7 @@ an undead monster~
 An undead monster shambles forth and attacks!
 ~
 The spirit of some former minion of this place, this foul Undead creature
-will do its best you meet the same fate as all previous intruders in this
+will do its best to see you meet the same fate as all previous intruders in this
 fell domain- DEATH.
 ~
 64 8|32|562949953421312 -125 S
@@ -512,9 +512,9 @@ baron vampire~
 a baron vampire~
 The Baron vampire rises from the sarcophagus, bares its fangs and attacks!
 ~
-The Evil Baron and his two brothers were vampires imprisoned here by Xanan
-centuries ago, who had not the power to slay them utterly, and now thanks
-to your disturbance they have risen again!
+Centuries ago, Xanad imprisoned the evil Baron and his two brothers here.
+He lacked the power to destroy the vampires utterly. Thanks to your
+disturbance, they have risen again!
 ~
 2|32|64|4096 8|32|128|512|8192 -1000 S
 80 0 0 0d0+0 0d0+0
@@ -883,7 +883,7 @@ to kill...
 0 8|8192 0
 D1
 ~
-~
+door~
 1 0 8802
 S
 #8804
@@ -896,7 +896,7 @@ to kill...
 0 8|8192 0
 D3
 ~
-~
+door~
 1 0 8802
 S
 #8805
@@ -1126,7 +1126,7 @@ to kill...
 0 8|8192 0
 D2
 ~
-~
+door~
 1 0 8814
 S
 #8816
@@ -1139,7 +1139,7 @@ to kill...
 0 8|8192 0
 D0
 ~
-~
+door~
 1 0 8814
 S
 #8817
@@ -1175,7 +1175,7 @@ to kill...
 0 8|8192 0
 D2
 ~
-~
+door~
 1 0 8817
 S
 #8819
@@ -1188,7 +1188,7 @@ to kill...
 0 8|8192 0
 D0
 ~
-~
+door~
 1 0 8817
 S
 #8820
@@ -1224,7 +1224,7 @@ to kill...
 0 8|8192 0
 D2
 ~
-~
+door~
 1 0 8820
 S
 #8822
@@ -1237,7 +1237,7 @@ to kill...
 0 8|8192 0
 D0
 ~
-~
+door~
 1 0 8820
 S
 #8823
@@ -1250,7 +1250,7 @@ to kill...
 0 8|8192 0
 D1
 ~
-~
+door~
 1 0 8820
 S
 #8824
@@ -1286,7 +1286,7 @@ to kill...
 0 8|8192 0
 D2
 ~
-~
+door~
 1 0 8824
 S
 #8826
@@ -1299,7 +1299,7 @@ to kill...
 0 8|8192 0
 D0
 ~
-~
+door~
 1 0 8824
 S
 #8827
@@ -1335,7 +1335,7 @@ to kill...
 0 8|8192 0
 D2
 ~
-~
+door~
 1 0 8827
 S
 #8829
@@ -1348,7 +1348,7 @@ to kill...
 0 8|8192 0
 D0
 ~
-~
+door~
 1 0 8827
 S
 #8830
@@ -1384,7 +1384,7 @@ to kill...
 0 8 0
 D2
 ~
-~
+door~
 1 0 8830
 S
 #8832
@@ -1397,7 +1397,7 @@ to kill...
 0 8|8192 0
 D0
 ~
-~
+door~
 1 0 8830
 S
 #8833
@@ -1410,7 +1410,7 @@ to kill...
 0 8|8192 0
 D3
 ~
-~
+door~
 1 0 8830
 S
 #8834
@@ -1446,7 +1446,7 @@ to kill...
 0 8|8192 0
 D1
 ~
-~
+door~
 1 0 8834
 S
 #8836
@@ -1459,13 +1459,13 @@ to kill...
 0 8|8192 0
 D3
 ~
-~
+door~
 1 0 8834
 S
 #8837
 An Intersection~
 You are standing at an intersection devoid of houses. A park looms to the
-northwest of here, while the former residences of the Mayor lie directly
+northwest of here, while the former residence of the Mayor lie directly
 west. You aren't sure where the northern path goes, as that area is
 enshrouded in dark fog...
 ~
@@ -1535,15 +1535,15 @@ D1
 0 -1 8839
 D3
 ~
-~
+door~
 1 0 8841
 S
 #8841
 The Hallway~
 You are advancing along a dimly-lit hall lined with garish paintings depicting
-rather macabre-looking members of some decadent family. To the west lies
-a crooked stairway that leads up to the next level. Doors lie to the north and
-south of here.
+rather macabre-looking members of some decadent family. The hall continues
+west towards a crooked stairway. Doors lie to the north and south, and the
+front door is to the east.
 ~
 0 1|8|8192 0
 D0
@@ -1573,7 +1573,7 @@ not to vomit.
 0 1|8|8192 0
 D0
 ~
-~
+door~
 1 0 8841
 S
 #8843
@@ -1586,7 +1586,7 @@ not to vomit.
 0 1|8|8192 0
 D2
 ~
-~
+door~
 1 0 8841
 S
 #8844
@@ -1624,7 +1624,7 @@ not to vomit.
 0 1|8|8192 0
 D0
 ~
-~
+door~
 1 0 8844
 S
 #8846
@@ -1637,7 +1637,7 @@ not to vomit.
 0 1|8|8192 0
 D2
 ~
-~
+door~
 1 0 8844
 S
 #8847
@@ -1684,7 +1684,7 @@ D0
 1 0 8850
 D1
 ~
-~
+door study portal~
 1 0 8852
 D2
 ~
@@ -1705,7 +1705,7 @@ not to vomit.
 0 1|8|8192 0
 D2
 ~
-~
+door~
 1 0 8849
 S
 #8851
@@ -1718,7 +1718,7 @@ not to vomit.
 0 1|8|8192 0
 D0
 ~
-~
+door~
 1 0 8849
 S
 #8852
@@ -1740,7 +1740,7 @@ D2
 1 0 8854
 D3
 ~
-~
+door study portal~
 1 0 8849
 S
 #8853
@@ -1752,7 +1752,7 @@ of this domain usually recline. A painting on one wall catches your eye.
 0 1|8|8192 0
 D2
 ~
-~
+door~
 1 0 8852
 E
 painting~
@@ -1772,7 +1772,7 @@ the very least...
 0 1|8|8192 0
 D0
 ~
-~
+door~
 1 0 8852
 S
 #8855
@@ -1826,7 +1826,7 @@ D0
 0 -1 8856
 D1
 ~
-~
+door oak~
 1 0 8858
 S
 #8858
@@ -1836,12 +1836,12 @@ OH NO!
 You have inadvertently stumbled upon the temporary Prime Material Plane lair
 of ORCUS! If he isn't here, leave quickly. If he is...
 
-There is a shimmering portal to his home dimension to the east.
+A shimmering portal to his home dimension hangs in the air here.
 ~
 0 8|8192 0
 D3
 ~
-~
+door oak~
 1 0 8857
 S
 #8859
@@ -1874,7 +1874,7 @@ can see shapes moving about.
 0 8192 1
 D1
 ~
-~
+door cottage~
 1 0 8861
 D3
 ~
@@ -1887,31 +1887,27 @@ This cottage is, as all the other residences of this place, a ruined mess.
 Broken furniture and decaying corpses litter the floor. To the east, you
 can see a staircase leading down.
 ~
-0 1|8192 0
+0 1|8192|8 0
 D1
 ~
 ~
 0 -1 8862
 D3
 ~
-~
+door cottage~
 1 0 8860
 S
 #8862
 A Staircase~
-This staircase is an ancient stone structure that looks far older than the
-other structures in the village. You peer down in an attempt to ascertain
-what may below, but can see only darkness.
+The stone staircase looks far older than the cottage above it. A few steps
+down, the stairs disappear under a heap of fallen masonry. There is no way
+past the rubble.
 ~
-0 1|4|8192 0
+0 1|4|8192|8 0
 D3
 ~
 ~
 0 -1 8861
-D5
-~
-~
-0 -1 -1
 S
 #8863
 A Murky Mist~
@@ -1962,7 +1958,7 @@ inscribed into its surface in silver.
 0 4|8192 1
 D1
 ~
-~
+door iron~
 1 0 8866
 D3
 ~
@@ -1970,7 +1966,7 @@ D3
 0 -1 8864
 E
 runes door~
-The runes on the door read-
+The runes on the door read
 
   "Here is the final resting place of the Evil Baron Shereck, former
    tyrant of the Barony of Palem, and his two foul brothers. Imprisoned
@@ -1987,10 +1983,10 @@ no-one has been here in centuries. A layer of dust ankle-deep makes progress
 difficult, as do the hanging cobwebs, with strands as thick as your wrist.
 You hope you don't run into the spinner of these webs.
 ~
-0 1|128|8192 0
+0 1|8192|8 0
 D3
 ~
-~
+door iron~
 1 0 8865
 D5
 ~
@@ -2004,7 +2000,7 @@ prominent urge you have right now as you glance about the hellish murals
 on the walls, and the rotting corpses hanging in metal frames from the
 arched ceiling.
 ~
-0 1|128|8192 0
+0 1|8192|8 0
 D0
 ~
 ~
@@ -2029,10 +2025,10 @@ identical- a raised stone sarcophagus with a bas-relief of the image of its
 occupant in life embossed on the lid. Other than that, the place is bare. Or
 is it...?
 ~
-0 1|128|8192 0
+0 1|8192|8 0
 D2
 ~
-~
+door~
 1 0 8867
 S
 #8869
@@ -2042,10 +2038,10 @@ identical- a raised stone sarcophagus with a bas-relief of the image of its
 occupant in life embossed on the lid. Other than that, the place is bare. Or
 is it...?
 ~
-0 1|128|8192 0
+0 1|8192|8 0
 D0
 ~
-~
+door~
 1 0 8867
 S
 #8870
@@ -2055,10 +2051,10 @@ identical- a raised stone sarcophagus with a bas-relief of the image of its
 occupant in life embossed on the lid. Other than that, the place is bare. Or
 is it...?
 ~
-0 1|128|8192 0
+0 1|8192|8 0
 D3
 ~
-~
+door~
 1 0 8867
 S
 #8871
@@ -2109,7 +2105,7 @@ through, you become reluctant to enter. It looks like a virtual maze...
 0 4|8192 3
 D0
 ~
-~
+gate gates garden~
 1 0 8877
 D2
 ~
@@ -2122,7 +2118,7 @@ Here the cowardly necromancer Xantharus lurks, terrified of the evil he
 brought to his village. He would do anything to escape, but is currently
 too petrified to leave his hole.
 ~
-0 1|8192 0
+0 1|8192|8 0
 D4
 ~
 ~
@@ -2132,7 +2128,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2150,7 +2146,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2172,7 +2168,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2194,7 +2190,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2216,7 +2212,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2234,7 +2230,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2256,7 +2252,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2282,7 +2278,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2308,7 +2304,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2334,7 +2330,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2356,7 +2352,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2378,7 +2374,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2404,7 +2400,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2430,7 +2426,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2456,7 +2452,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2478,7 +2474,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2496,7 +2492,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2540,7 +2536,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2562,7 +2558,7 @@ S
 The Garden~
 You find yourself lost in a tangled maze of thorny bushes and rotted trees
 that all seem to move as if with a life of their own. Howls and screams of
-pain and delight occasionally rent the still air- otherwise you are engulfed
+pain and delight occasionally rend the still air. Otherwise you are engulfed
 by a silent dimness that only exaggerates the already-eerie quality of
 your surroundings.
 ~
@@ -2581,8 +2577,7 @@ A Murky Mist~
 You are plowing through a thick mist that has suddenly enshrouded the trail.
 You can still make it out beneath your feet, but only barely. Howls, screams
 and shouts of anger and terror ring out on all sides, and you feel fear
-clutching at your heart. You think you can make out a small stone building
-to the east. A gaping hole looms out of the fog in the ground to the right.
+clutching at your heart. A gaping hole looms out of the fog at your feet.
 ~
 0 1|8192 1
 D0
@@ -2605,7 +2600,7 @@ is how they decorate their lair. So when you enter and see treasure splashed
 everywhere, along with a generous helping of blood and fried corpses, you are
 at least 90% sure you have entered the lair of one...
 ~
-0 1|8192 0
+0 1|8192|8 0
 D4
 ~
 ~
@@ -2616,8 +2611,7 @@ A Murky Mist~
 You are plowing through a thick mist that has suddenly enshrouded the trail.
 You can still make it out beneath your feet, but only barely. Howls, screams
 and shouts of anger and terror ring out on all sides, and you feel fear
-clutching at your heart. You think you can make out a small stone building
-to the east.
+clutching at your heart.
 ~
 0 1|8192 1
 D0
@@ -2634,9 +2628,7 @@ A Murky Mist~
 You are plowing through a thick mist that has suddenly enshrouded the trail.
 You can still make it out beneath your feet, but only barely. Howls, screams
 and shouts of anger and terror ring out on all sides, and you feel fear
-clutching at your heart. You think you can make out a small stone building
-to the east. You aren't sure, but you think you can see a dark tunnel up
-ahead.
+clutching at your heart. You think you can see a dark tunnel to the north.
 ~
 0 1|8192 1
 D0
@@ -2654,7 +2646,7 @@ Can it be? YES! An escape route! From this tunnel emanates the sweet smell
 of green grass and fresh air. You can clamber through and escape, though
 the tunnel is so narrow you doubt you'd be able to return through it.
 ~
-0 1|4|8192 1
+0 1|4|8192|8 0
 D0
 ~
 ~
@@ -2820,7 +2812,7 @@ G 1 8820 0 0          GIVES KEY
 *
 M 1 8816 1 8853   LOADS SUCCUBUS
 O 1 8815 0 8853   LOADS JAR
-P 1 8815 0 8816   PUTS POISON IN JAR
+P 1 8816 0 8815   PUTS POISON IN JAR
 O 1 8806 0 8853   LOADS CHEST
 P 1 8805 0 8806   PUTS HOARD IN CHEST
 *
@@ -2837,7 +2829,7 @@ M 1 8823 2 8867   LOADS SLIME
 M 1 8804 2 8868   LOADS VAMPIRE
 E 1 8811 0 12     WEARS CLOAK
 G 1 8821 0 0          GIVES BLOOD
-M 1 8804 2 8868   LOADS VAMPIRE
+M 1 8804 2 8869   LOADS VAMPIRE
 E 1 8811 0 12     WEARS CLOAK
 G 1 8821 0 0          GIVES BLOOD
 M 1 8834 1 8870   LOADS BARON
