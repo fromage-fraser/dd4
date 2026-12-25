@@ -1698,8 +1698,9 @@ who would live in such a hole.
 ~
 0 4 2
 D0
+The drawbridge leads north to the Old Marsh.
 ~
-~
+gate gates portcullis~
 1 -1 8318
 D1
 ~
@@ -3776,6 +3777,8 @@ S
 
 
 #RESETS
+D 1 8318 2 1            ; Old Marsh Close South
+D 1 29800 0 1           ; Inside the Portcullis Close North
 D 1 29801 3 1           ; A guardhouse Close West
 D 1 29822 1 1           ; A guardhouse Close East
 D 1 29824 3 1           ; Before the barracks Close West
