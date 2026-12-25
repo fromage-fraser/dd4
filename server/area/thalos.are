@@ -517,7 +517,7 @@ A
 #ROOMS
 #5200
 The Grand Gate of Thalos~
-     You stand in the archway of a gigantic stone archway. The two
+     You stand beneath a gigantic stone arch. The two
 steel gates have been forced open and have rusted in place. A hollow
 gust of wind blows by you into the deserted, and seemingly destroyed,
 city.
@@ -566,14 +566,14 @@ S
 #5202
 Main Street~
      This was once a magnificent street, but now is in total ruin. The
-streets are barren and windswept and the silence is unending. On one
-side is a collapsed house while on the other is the entrance to a large
-ruined mansion. Eerie sounds echo within the mansion. Near the center of
-town you see a large domed building, relatively intact.
+streets are barren and windswept and the silence is unending. A collapsed
+house lies to the north. Eerie sounds echo from the ruins of the city
+hall to the south. Near the center of town, a large domed building
+stands relatively intact.
 ~
 52 0 1
 D0
-The remnants of a store lie this way.
+The remnants of a house lie this way.
 ~
 ~
 0 0 5236
@@ -755,7 +755,7 @@ S
 #5210
 A Side Street~
 You are in the common section of the city. Ruined buildings made of
-clay and stone is all the view has to offer. Most of these homes are
+clay and stone are all the view has to offer. Most of these homes are
 nothing but piles of rubble, but some look almost safe enough to venture
 into. The street continues north and south and buildings line the street.
 ~
@@ -767,7 +767,7 @@ D0
 D1
 A small doorway leads into a partially collapsed house.
 ~
-~
+door~
 1 -1 5244
 D2
 ~
@@ -781,8 +781,8 @@ A small clay dwelling sits here.
 S
 #5211
 A Side Street~
-This small side street leads away from the garden path to the south.
-Around you stand large piles or rubble where the houses of commoners
+This small side street leads north from the garden path.
+Around you stand large piles of rubble where the houses of commoners
 used to be. A lone howl makes you worry greatly about your safety here.
 ~
 52 0 1
@@ -839,8 +839,8 @@ S
 #5213
 A side street~
      This small side street is lined with the remains of once great
-buildings. To the north is a dark, foreboding structure while to the
-south lies the entrance to a small tavern. The street continues north
+buildings. To the west is a dark, foreboding guild house. To the east
+lies the entrance to a small tavern. The street continues north
 and south.
 ~
 52 0 1
@@ -849,8 +849,8 @@ D0
 ~
 0 0 5212
 D1
-From the looks of it, this was once a two story abode. The entire second
-floor has collapsed leaving a very little part of the bar still free
+From the looks of it, this was once a two-story abode. The entire second
+floor has collapsed leaving very little of the bar still free
 from debris.
 ~
 ~
@@ -982,7 +982,7 @@ A small side street runs past the building.
 S
 #5220
 The produce stand~
-    A large cart sits here carrying rotted fruit and vegetables. Flys
+    A large cart sits here carrying rotted fruit and vegetables. Flies
 swarm all about what seems to be the last remaining bits of food left
 in the city.
 ~
@@ -1072,7 +1072,7 @@ Above you looms a tall watchtower.
 S
 #5225
 The jewelery stand~
-    A table has been tipped over, spilling fine jewelery and gems
+    A table has been tipped over, spilling fine jewellery and gems
 across the market place. Most of these trinkets are battered and
 tarnished and few would have any value anymore.
 ~
@@ -1116,7 +1116,7 @@ A small side street runs past the house.
 S
 #5228
 A back alley~
-    A narrow alley leads east to one of the city watchtowers and west to
+    A narrow alley leads west to one of the city watchtowers and east to
 a small side street.
 ~
 52 0 1
@@ -1146,11 +1146,11 @@ S
 #5230
 The Tavern of the Sun~
      A glorious place in its prime, this tavern now lies in ruin; tables
-and chairs are broken scattered, bottles and glasses shattered, and
+and chairs are broken and scattered, bottles and glasses shattered, and
 a small performance stage crushed. Musical instruments and personal
 belongings lie under the rubble, but the people they once belonged to are
 not with them. Looking up you see that the entire second floor and roof
-has fallen in, leaving a gaping hole above.
+have fallen in, leaving a gaping hole above.
 ~
 52 0 1
 D3
@@ -1209,9 +1209,9 @@ D3
 S
 #5233
 East wing of the city hall~
-    Here lies the remnants of a fancy office, possibly the mayor's. A few
+    Here lie the remnants of a fancy office, possibly the mayor's. A few
 withered plants and broken pieces of furniture make this place anything
-but fancy, though. The only thing remaining intact here is a large
+but fancy, though. The only thing still standing here is a large
 glass cabinet. A long hallway leads west back to the reception area and
 an ivy-covered archway leads south into a private courtyard.
 ~
@@ -1232,7 +1232,7 @@ beautiful place. The temple's garden path has nothing on this garden.
 Flowers and trees have been smashed into the ground and lawn benches
 thrown through walls. A large marble fountain in the center of the
 courtyard still stands, though, defying any attempts to destroy its
-beauty. Above stands the remnants of one of the watchtowers. Archways
+beauty. Above stand the remnants of one of the watchtowers. Archways
 north and west lead back into the city hall.
 ~
 52 0 1
@@ -1251,7 +1251,7 @@ A small guard house~
 shell, this small shack still stands guarding the entrance both to the
 city and to the city hall.
 ~
-52 0 1
+52 8 1
 D1
 The alley runs by this building.
 ~
@@ -1275,7 +1275,7 @@ S
 A tall dwelling~
      This seems to be the tallest structure remaining in the city. At
 one time this could have been an inn of some sort, but now it's just
-a mess. The back wall as been completely knocked down revealing an
+a mess. The back wall has been completely knocked down revealing an
 entrance into another building through yet another collapsed wall.
 Between the two buildings are a few blast craters and boulders. An old
 set of wooden steps leads up to a creaking second floor.
@@ -1291,7 +1291,7 @@ A small side street winds past the dwelling.
 ~
 0 0 5211
 D4
-The stairs and even the entire second floor itself looks very unsafe
+The stairs and the entire second floor look very unsafe
 for travel. Gusts of wind make them creak and shudder.
 ~
 ~
@@ -1314,7 +1314,7 @@ S
 #5239
 A back alley~
     A narrow back alley goes south to main street and north towards
-a watchtower. A mass of howls catches you of guard.
+a watchtower. A mass of howls catches you off guard.
 ~
 52 0 1
 D0
@@ -1371,8 +1371,8 @@ steamy water still wells up from a hole in the floor. Obviously there
 is a hot spring located under the city (making the decision to put
 a city here seem much more reasonable). Closer inspection of the water
 yields a dead body floating around in it, skin melted away from months
-of floating in there. The west wall has collapsed revealing another
-collapsed house.
+of floating in there. The west wall has collapsed revealing a hole
+in the wall of the adjoining house.
 ~
 52 8 1
 D0
@@ -1423,8 +1423,8 @@ D1
 D3
 A small side street runs past the house.
 ~
-~
-0 0 5210
+door~
+1 -1 5210
 S
 #5245
 On the second floor~
@@ -1503,7 +1503,7 @@ Main street leads out to the main gate of the city.
 S
 #5251
 A back alley~
-     A narrow alley leads east to a wider street and west to one of
+     A narrow alley leads west to a wider street and east to one of
 the city watchtowers.
 ~
 52 0 1
@@ -1729,7 +1729,7 @@ You see a darker part of the forest.
 S
 #5263
 The darker dwarf forest~
-     You see a more dense foliage in these stunted trees.  The gloom caused
+     You see denser foliage in these stunted trees.  The gloom caused
 by them is enhanced by a draft coming from all around.  The trail turns south
 from the west.
 ~
@@ -1747,7 +1747,7 @@ You see nothing in the gloom south of you.
 S
 #5264
 The darker dwarf forest~
-     You see a more dense foliage in these stunted trees.  The gloom caused
+     You see denser foliage in these stunted trees.  The gloom caused
 by them is enhanced by a draft coming from all around.  The trail turns east
 from the north.
 ~
@@ -1765,7 +1765,7 @@ You see nothing in the gloom east of you.
 S
 #5265
 The darker dwarf forest~
-     You see a more dense foliage in these stunted trees.  The gloom caused
+     You see denser foliage in these stunted trees.  The gloom caused
 by them is enhanced by a draft coming from all around.  The trail leads
 east and west.
 ~
@@ -1783,7 +1783,7 @@ You see nothing in the gloom east of you.
 S
 #5266
 The darker dwarf forest~
-    You see a more dense foliage in these stunted trees.  The gloom caused
+    You see denser foliage in these stunted trees.  The gloom caused
 by them is enhanced by a draft coming from all around.  The trail leads
 down into a valley and west.
 ~
@@ -1834,7 +1834,7 @@ A small ugly cave~
 Obviously, no fox lives here!  The oppression makes you want to leave and
 vomit.
 ~
-52 1|4 3
+52 1|4|8 0
 D1
 You see the exit from here!
 ~
@@ -1857,7 +1857,7 @@ A small ugly cave~
 that the owner doesn't want you here.  The exit north is still visible.
 Some writings are on this wall.
 ~
-52 1 3
+52 1|8 0
 D0
 You see more of the cave.
 ~
@@ -1882,10 +1882,10 @@ skeletons appear illusionary.
 S
 #5270
 Down the path into a dead end~
-  You are down the path.  There is no obvious exit in this place, exit the
-one back up north.  All around you, you see skeletons.
+  The path ends here. The only obvious way out is back up the slope.
+Skeletons lie scattered all around you.
 ~
-52 1 3
+52 1|8 0
 D4
 You see your only way back up.
 ~
@@ -1895,7 +1895,7 @@ D5
 You see nothing on the floor except skeletons.
 ~
 secret~
-1 -1 5100
+10 -1 5100
 E
 skeleton skeletons~
 Something is strange about these skeletons.  Upon further investigation, these
