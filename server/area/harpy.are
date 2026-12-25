@@ -183,8 +183,8 @@ You have heard that roc eggs have remarkable healing powers.  Wonder if it's tru
 #9101
 A fluffy white cloud~
 You find yourself standing on a small cloud.  The cloud feels kind
-of spongy beneath your feet.  Below you you see a huge pile of rocks
-at the end of a mountainous trail.  Above you you see another small
+of spongy beneath your feet.  Below you lies a huge pile of rocks
+at the end of a mountainous trail.  Above you floats another small
 cloud, with a similarly odd texture.
 ~
 91 4 5
@@ -325,7 +325,7 @@ the distance as wisps of cloud blow over your face.
 ~
 91 0 5
 D1
-An ominous storm cloud looms to the east.
+A fluffy white cloud hangs above a dark storm to the east.
 ~
 ~
 0 -1 9109
@@ -388,7 +388,7 @@ D2
 ~
 0 -1 9112
 D3
-An ominous storm cloud looms to the east.
+An ominous storm cloud looms to the west.
 ~
 ~
 0 -1 9110
@@ -788,8 +788,8 @@ An isolated little raincloud.
 S
 #9133
 Sneezing little cloud~
-The cloud is wracked with sneezes.  At first you thought you were
-in an earthquake before you realize where you are!
+The cloud is wracked with sneezes.  For a moment you think it's
+an earthquake, until you remember where you are!
 ~
 91 0 5
 D0
@@ -815,7 +815,7 @@ You see a cirrus maximus cloud.
 S
 #9134
 Dopey little cloud~
-This cloud is too busy daydreaming to watch where its going.  It
+This cloud is too busy daydreaming to watch where it's going.  It
 doesn't even notice you landing on it.  It looks like it couldn't
 figure its way out of an open box.
 ~
@@ -916,8 +916,9 @@ D1
 ~
 0 -1 9140
 D2
+The door leads back to the rocky outcropping.
 ~
-~
+door~
 1 -1 9138
 S
 #9140
@@ -1154,6 +1155,10 @@ D2
 ~
 ~
 0 -1 9149
+D5
+~
+~
+0 -1 9153
 S
 #9153
 Calm cloud~
@@ -1264,7 +1269,7 @@ There is a gate here.  It is huge, towering over you.  It creaks
 as it sways in the breeze.  To the south you see a huge lawn.
 There is a rope ladder leading down.
 ~
-21 4 2
+91 4 2
 D2
 You see a huge lawn.
 ~
@@ -1298,7 +1303,7 @@ D3
 S
 #9162
 Croquet game~
-A croquet game has been set up and carelessly left out.  Who ever
+A croquet game has been set up and carelessly left out.  Whoever
 was playing blue was in the lead before they quit.  Benches have
 been set up for spectators and players to enjoy themselves.
 ~
@@ -1407,7 +1412,7 @@ D2
 S
 #9168
 Lawn west of house~
-You stand just outside the west corner of the house.  You try to
+You stand just outside the west side of the house.  You try to
 peek in a window, but it is a little too high to see anything.
 ~
 91 0 2
@@ -1423,7 +1428,8 @@ S
 #9169
 Lawn southwest of house~
 You stand just outside the southwest corner of the house.  You try
-to peek in a window, but it is a little too high to see anything.
+to peek in a window, but it is a little too high to see anything.  A cool draught stirs
+the grass at your feet.
 ~
 91 0 2
 D0
@@ -1441,7 +1447,7 @@ D5
 S
 #9170
 Lawn south of house~
-You stand just outside the south corner of the house.  You try to
+You stand just outside the south side of the house.  You try to
 peek in a window, but it is a little too high to see anything.
 ~
 91 0 2
@@ -1471,7 +1477,7 @@ D3
 S
 #9172
 Lawn east of house~
-You stand just outside the east corner of the house.  You try to
+You stand just outside the east side of the house.  You try to
 peek in a window, but it is a little too high to see anything.
 ~
 91 0 2
@@ -1501,7 +1507,7 @@ D3
 S
 #9174
 Dirty, dusty tunnel~
-This dirty dusty tunnel must lead somewhere.
+A dirty, dusty tunnel leads east.  A shaft opens onto the lawn above.
 ~
 91 9 0
 D1
@@ -1550,7 +1556,7 @@ Foyer~
 "Magnificent" does not even begin to describe the foyer.  Lavishly
 decorated, yet elegant, it gives an impression of indescribable
 wealth.  Paintings and tapestries line the walls depicting scenes
-from throughout history.  Antiques furniture and oriental rugs are
+from throughout history.  Antique furniture and oriental rugs are
 tastefully placed in ideal spots.  The door is at least 10 feet
 high and is made of oak.
 ~
@@ -1595,7 +1601,7 @@ D3
 S
 #9179
 Library~
-You are overwhelmed by the sheer volumes of books here.  The
+You are overwhelmed by the sheer number of books here.  The
 shelves stretch all the way to the ceiling and are on every wall,
 even above the doorway.  There are chairs for sitting and reading
 and a desk for more intense studies.

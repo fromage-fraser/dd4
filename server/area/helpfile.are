@@ -1721,6 +1721,8 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Restored the way down to the roc in Harpy Haven.
+- Fixed a door and a few misleading directions there.
 - Fixed doors, terrain and directions in the Shire.
 - The Shire blacksmith now sells tiny daggers.
 - Restored the Dwarven Kingdom's maze key, missing guards and lizard.
