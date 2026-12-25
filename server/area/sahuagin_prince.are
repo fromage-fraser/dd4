@@ -1980,7 +1980,7 @@ It is a small, simple silver key.
 #27623
 treasure coins~
 a pile of treasure~
-A huge pile treasure is lying here.~
+A huge pile of treasure is lying here.~
 ~
 20 0 1
 200~ 85~ 15~ 5~
@@ -2568,7 +2568,7 @@ S
 #27474
 The Great Hall~
 <98>You stand inside the great hall of the Ota'ar Prince, just south of large
-double doors leading north, to the Lesser Hall.  This hall has been constructed
+double doors leading north, to the Auxiliary Hall.  This hall has been constructed
 to give visitors to the palace the impression of great wealth, power, and
 opulence.  Large statues evidencing exquisite workmanship are placed about the
 hall, and no expense has been spared generally on its interior decoration.
@@ -2576,7 +2576,7 @@ You'd imagine the prince could entertain several thousand individuals in here,
 easily.
 
 You can continue to explore the hall to the south, west, and east, or enter the
-Lesser Hall through the double doors to your north.<0>
+Auxiliary Hall through the double doors to your north.<0>
 ~
 0 4|8 12
 D0
@@ -3137,8 +3137,8 @@ looming area of darkness in the water above.<0>
 ~
 0 0 12
 D0
-gates~
 ~
+gates~
 10 -1 28466
 D2
 ~
@@ -3901,15 +3901,13 @@ D5
 S
 #27778
 Prince's Courtyard, Upper~
-<136>You are swimming about 4 metres above sandy ground in the courtyard of an
-ancient castle, deep underwater. To the north and east are the walls of the
-castle itself; they afford no entrance from here. West lies the
-richly-decorated walls of a building that seems like it serves some sort of
-religious function; its entrance lies downwards and west from here.
+<136>You swim about four metres above the sandy courtyard. The high stone wall
+to the west keeps the air moat at bay. The castle rises to the east, its
+walls unbroken here. To the north you can just make out the ornate walls of
+a chapel.
 
-You can head south or down from here to explore more of the courtyard, or
-straight up, towards the huge, looming area of darkness in the water directly
-above you.<0>
+You can swim north or south along the courtyard, down to the sand, or up
+towards the darkness overhead.<0>
 ~
 0 0 8
 D0
@@ -4039,9 +4037,8 @@ S
 Prince's Courtyard, Upper~
 <136>You are swimming about 4 metres above sandy ground in the courtyard of an
 ancient castle, deep underwater. To the north and east are the walls of the
-castle itself; they afford no entrance from here. West lies the
-richly-decorated walls of a building that seems like it serves some sort of
-religious function; its entrance lies downwards and west from here.
+castle itself; they afford no entrance from here. An ornate building to the west looks
+like a chapel. To reach its doors, swim down and then west.
 
 You can head south or down from here to explore more of the courtyard, or
 straight up, towards the huge, looming area of darkness in the water directly
@@ -4071,7 +4068,7 @@ light.
 
 Elegant furnishings made from intricately woven seaweed and plush sea sponges
 offer places to rest, while tall, slender columns of pearlescent material rise
-to support the vaulted ceiling, from which hangs delicate, bioluminescent
+to support the vaulted ceiling, from which hang delicate, bioluminescent
 jellyfish, providing gentle illumination.
 
 From here, you may travel north to the corridor, south to the throne room, or
@@ -4101,7 +4098,7 @@ light.
 
 Elegant furnishings made from intricately woven seaweed and plush sea sponges
 offer places to rest, while tall, slender columns of pearlescent material rise
-to support the vaulted ceiling, from which hangs delicate, bioluminescent
+to support the vaulted ceiling, from which hang delicate, bioluminescent
 jellyfish, providing gentle illumination.
 
 From here, you may travel south to the throne room, or west to another part of
@@ -4180,9 +4177,9 @@ Prince's Courtyard, Upper~
 <136>You are swimming about 4 metres above sandy ground in the courtyard of an
 ancient castle, deep underwater. To the west you see high stone walls,
 separating the courtyard from the air moat that surrounds it. To the east are
-the walls of the castle itself; they afford no entrance from here. South lies
-the richly-decorated walls of a building that seems like it serves some sort of
-religious function; its entrance lies downwards from here.
+the walls of the castle itself; they afford no entrance from here. An ornate
+building to the south looks like a chapel. To reach its doors, swim down and
+then south.
 
 You can head north or down from here to explore more of the courtyard, or
 straight up, towards the huge, looming area of darkness in the water directly
@@ -4377,8 +4374,8 @@ towards the huge, looming area of darkness in the water directly above you.<0>
 ~
 0 0 8
 D0
-gates~
 ~
+gates~
 10 -1 28766
 D2
 ~

@@ -1218,6 +1218,25 @@ int find_door(CHAR_DATA *ch, char *arg)
         return door;
 }
 
+/* A northern token shouldn't stop you opening the door to the north. */
+static OBJ_DATA *door_command_object(CHAR_DATA *ch, char *arg)
+{
+        OBJ_DATA *obj = get_obj_here(ch, arg);
+
+        if (obj && obj->item_type != ITEM_CONTAINER && ch->in_room)
+        {
+                for (int dir = 0; dir < MAX_DIR; dir++)
+                {
+                        EXIT_DATA *exit = ch->in_room->exit[dir];
+                        if (exit && IS_SET(exit->exit_info, EX_ISDOOR)
+                            && !str_prefix(arg, directions[dir].name))
+                                return NULL;
+                }
+        }
+
+        return obj;
+}
+
 void do_open(CHAR_DATA *ch, char *argument)
 {
         OBJ_DATA *obj;
@@ -1238,7 +1257,7 @@ void do_open(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if ((obj = get_obj_here(ch, arg)))
+        if ((obj = door_command_object(ch, arg)))
         {
                 if (obj->item_type != ITEM_CONTAINER)
                 {
@@ -1565,7 +1584,7 @@ void do_close(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if ((obj = get_obj_here(ch, arg)))
+        if ((obj = door_command_object(ch, arg)))
         {
                 /* 'close object' */
                 if (obj->item_type != ITEM_CONTAINER)
@@ -1742,7 +1761,7 @@ void do_lock(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if ((obj = get_obj_here(ch, arg)))
+        if ((obj = door_command_object(ch, arg)))
         {
                 /* 'lock object' */
                 if (obj->item_type != ITEM_CONTAINER)
@@ -1914,7 +1933,7 @@ void do_unlock(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if ((obj = get_obj_here(ch, arg)))
+        if ((obj = door_command_object(ch, arg)))
         {
                 /* 'unlock object' */
                 if (obj->item_type != ITEM_CONTAINER)
@@ -2103,7 +2122,7 @@ void do_pick(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if ((obj = get_obj_here(ch, arg)))
+        if ((obj = door_command_object(ch, arg)))
         {
                 if (obj->item_type != ITEM_CONTAINER)
                 {
