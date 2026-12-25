@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed a house door, a secret passage and directions in Thalos.
 - Opened the way into the haystack and tidied descriptions in Lea'Non.
 - Fixed the north exit in Shadowsea and clarified map loops and bends in DD-GUI.
 - Fixed a temple door and clarified directions in the Hinterland of Dole.
