@@ -600,7 +600,7 @@ A
 
 #20101
 Mountain Stairs~
-A flight of stairs carved onto the mountain leads up.
+A flight of stairs carved into the mountain leads up.
 You can barely see a temple of some sort on top of the mountain.
 You see the path back to the beach to the south.
 ~
@@ -611,7 +611,7 @@ You see the foot of the mountain ahead.
 ~
 0 0 247
 D4
-The stairs leads up.
+The stairs lead up.
 ~
 ~
 0 -1 20102
@@ -619,8 +619,8 @@ S
 
 #20102
 Path to the Shaolin Temple~
-After struggling up that flight of stairs, you finally reached the top of
-the mountain, well almost. Ahead of you, lies the great Shaolin Temple.
+After struggling up that flight of stairs, you've finally reached the top
+of the mountain.  Well, almost.  The great Shaolin Temple stands above you.
 A side mountain path leads west.
 ~
 201 0 5
@@ -644,7 +644,7 @@ S
 #20103
 A side mountain path~
 This path, overgrown with vegetation, leads north to a small clearing and
-east to where you came from.
+east to the temple path.
 ~
 201 1 5
 D0
@@ -662,19 +662,19 @@ S
 #20104
 Mountain shrine~
 A small shrine lies in one corner of this small clearing. This place
-looks deserted and very forgotten. To the west and north huge stone boulders
-are set into the mountain. South takes you back to the mountain path.
+looks long forgotten.  Two huge boulders are set into the mountain, one to
+the west and one to the north. South takes you back to the mountain path.
 ~
 201 1 3
 D0
 A huge stone set into the mountain.
 ~
-stone boulder~
+stone boulder passage~
 2 -1 27845
 D3
 A huge stone set into the mountain.
 ~
-stone boulder~
+stone boulder cave~
 2 -1 20105
 D2
 A mountain path.
@@ -690,23 +690,23 @@ S
 
 #20105
 A dark cave~
-At the far end of this small cave, stands a strange glowing mirror.
+At the far end of this small cave stands a strange glowing mirror.
 A dark misty shadow slowly takes form as you look into the mirror. You
-gasped in astonishment as your own reflection in the mirror charges at you.
+gasp in astonishment as your own reflection in the mirror charges at you.
 ~
 201 9 0
 D1
-A small clearing.
+The boulder opens onto a small clearing.
 ~
-~
+stone boulder~
 2 -1 20104
 S
 
 #20106
 Entrance to Shaolin Temple~
 You stand at the main entrance of the famous Shaolin Temple, home to the
-most highly skilled of all monks. At both sides of the entrance,are two
-impressive stone lion statues. North leads you into the temple.
+most highly skilled of all monks. Two impressive stone lions flank the
+entrance. North leads you into the temple.
 A plaque on the wall catches your attention.
 ~
 201 0 1
@@ -728,16 +728,16 @@ plaque wall sign~
 |                                         |
 | May your visit be fun and enlightening. |
 |                                         |
-|       <<<<<<<< ----- BOOM ---- >>>>>        |
+|       <<<<<<<< ----- BOOM ---- >>>>>    |
 |=========================================|
 ~
 S
 
 #20107
 The Main Court~
-Large pieces of stone slabs cover
-Pots of plants and flowers line the sides of the court.  This place
-looks simple, and well-maintained.  Exits leads to all directions.
+Large stone slabs cover the court.  Pots of flowering plants line its
+edges.  The place looks simple and well kept.  Paths lead off in all
+four directions.
 ~
 201 0 1
 D0
@@ -764,8 +764,8 @@ S
 
 #20108
 A Side Court~
-Similar to the Main Court, this place looks empty except for few pots of
-plants. The floor is also covered with large stone slabs. Path to the east
+Similar to the Main Court, this place looks empty except for a few pots of
+plants. The floor is also covered with large stone slabs. A path to the east
 leads you back to the Main Court.
 ~
 201 0 1
@@ -809,7 +809,7 @@ S
 
 #20110
 The Kitchen~
-The aroma of fresh hot steaming buns almost make you salivate as you enter
+The aroma of steaming buns almost makes you salivate as you enter
 the kitchen.  Some pots and pans are hung on the wall, waiting to be used.
 ~
 201 8 0
@@ -823,7 +823,7 @@ S
 #20111
 The Monks' Bunk~
 Well, even the toughest of them needs rest.  This is the sleeping chamber
-of the monks. It contains nothing of interest to you, unless if you want
+of the monks. It contains nothing of interest to you, unless you want
 their sleeping mats.
 ~
 201 8 0
@@ -835,7 +835,7 @@ S
 
 #20112
 The Disciples' Bunk~
-This is the sleeping chamber of all the young men, like yourself,who come
+This is the sleeping chamber of the young men who come
 from all over the world to learn the legendary martial skills of Shaolin.
 ~
 201 8 0
@@ -847,12 +847,12 @@ S
 
 #20113
 A Side Court~
-Similar to the Main Court, this place looks empty except for few pots of
-plants. The floor is also covered with large stone slabs. Path to west
+Similar to the Main Court, this place looks empty except for a few pots of
+plants. The floor is also covered with large stone slabs. A path to the west
 leads you back to the Main Court. You hear shouts coming from the north and
-south.  A small building lies on the east.
+south.  A small building lies to the east.
 ~
-201 8 0
+201 0 1
 D1
 A small building.
 ~
@@ -877,10 +877,10 @@ S
 
 #20114
 The Chamber of Wooden Men~
-The room is filled with pulleys and machinery that controls the movement
-of these wooden fighting machines.  You cursed yourself for not paying
+The room is filled with pulleys and machinery that control the movement
+of these wooden fighting machines.  You curse yourself for not paying
 more attention during those training sessions, as those deadly machines
-charged at you.  The only exit lies south.
+charge at you.  The only exit lies south.
 ~
 201 9 0
 D2
@@ -892,7 +892,7 @@ S
 
 #20115
 The Luohan Chamber~
-Within this chamber dwells the legendary Luohans of Shaolin. They are here
+Within this chamber dwell the legendary Luohans of Shaolin. They are here
 to see if you are ready to leave Shaolin.  You mutter a hasty prayer as you
 prepare yourself to face these men of bronze.
 ~
@@ -900,15 +900,14 @@ prepare yourself to face these men of bronze.
 D5
 A trapdoor leads down.
 ~
-door~
+trapdoor door~
 2 20115 20116
 S
 
 #20116
 A Secret Tunnel~
 The floor above you closes and seals off your exit.
-This well-lit passage leads south.  To the south you see a bright source
-of light.
+A glimmer of daylight marks the southern end of the dark passage.
 ~
 201 9 0
 D2
@@ -920,7 +919,7 @@ S
 #20117
 A Training Arena~
 A square court covered with stone slabs.  This is where the monks practice
-their arts.  Rows of weapons adorned both sides of the court.
+their arts.  Rows of weapons adorn both sides of the court.
 ~
 201 0 1
 D0
@@ -933,7 +932,7 @@ S
 #20118
 A Training Arena~
 A square court covered with stone slabs. This is where the disciples practice
-their arts.  Rows of weapons adorned both sides of the court.
+their arts.  Rows of weapons adorn both sides of the court.
 ~
 201 0 1
 D2
@@ -945,9 +944,9 @@ S
 
 #20119
 The Grand Hall~
-This massive hall contains figurines of the Buddha in all sort of sizes and
-positions. Towering above all of them, is a huge golden statue of a sleeping
-Buddha.  Directly in front of it, is a huge stone table for offerings.
+This massive hall contains figurines of the Buddha in all sorts of sizes and
+positions. Towering above all of them is a huge golden statue of a sleeping
+Buddha.  Directly in front of it is a huge stone table for offerings.
 Exits lead west and east to side halls, while south leads you back to the
 Main Court.
 ~
@@ -975,7 +974,7 @@ S
 
 #20120
 A Side Hall~
-This room connects you to the Main Hall.  There are rooms to your north,
+This room connects you to the Grand Hall.  There are rooms to your north,
 south and west.  A staircase leads up.
 ~
 201 8 0
@@ -1000,7 +999,7 @@ A room.
 ~
 0 -1 20122
 D1
-The main hall.
+The Grand Hall.
 ~
 ~
 0 -1 20119
@@ -1036,9 +1035,9 @@ S
 
 #20123
 The Abbot's Chamber~
-This room looks about the same with the rest of the rooms.  Hardly fitting
+This room looks much like the rest of the rooms.  Hardly fitting
 for the chief of Shaolin. You see nothing of value here.  By the way, it
-is out of bounds to people like you, you better leave.
+is out of bounds to people like you.  You had better leave.
 ~
 201 8 0
 D5
@@ -1070,20 +1069,19 @@ S
 #20125
 A Secret Chamber~
 You have found the room where the most precious manuals and sutras are
-kept.  You rubbed your hands eagerly as your eyes take into account the
-treasures hidden here.
+kept.  You rub your hands eagerly at the sight of the treasures hidden here.
 ~
 201 9 0
 D3
-The Library.
+The back of a bookshelf faces you.
 ~
-~
+bookshelf~
 2 20124 20124
 S
 
 #20126
 A Side Hall~
-This room connects you to the Main Hall.  There are rooms to your north,
+This room connects you to the Grand Hall.  There are rooms to your north,
 south and east.  A staircase leads up.
 ~
 201 8 0
@@ -1108,7 +1106,7 @@ A room.
 ~
 0 -1 20128
 D3
-The main hall.
+The Grand Hall.
 ~
 ~
 0 -1 20119
@@ -1121,8 +1119,8 @@ S
 #20127
 A Guest Room~
 This room is reserved for the guests who have come to Shaolin to give
-their offerings.  A table and some chairs is set in the middle of the room.
-The bed looks hard and uninviting, and like the rest of the temple,it is
+their offerings.  A table and some chairs are set in the middle of the room.
+The bed looks hard and uninviting, and like the rest of the temple, it is
 extremely clean and tidy.
 ~
 201 8 0
@@ -1135,8 +1133,8 @@ S
 #20128
 A Guest Room~
 This room is reserved for the guests who have come to Shaolin to give
-their offerings.  A table and some chairs is set in the middle of the room.
-The bed looks hard and uninviting, and like the rest of the temple,it is
+their offerings.  A table and some chairs are set in the middle of the room.
+The bed looks hard and uninviting, and like the rest of the temple, it is
 extremely clean and tidy.
 ~
 201 8 0
@@ -1149,8 +1147,8 @@ S
 #20129
 A Guest Room~
 This room is reserved for the guests who have come to Shaolin to give
-their offerings.  A table and some chairs is set in the middle of the room.
-The bed looks hard and uninviting, and like the rest of the temple,it is
+their offerings.  A table and some chairs are set in the middle of the room.
+The bed looks hard and uninviting, and like the rest of the temple, it is
 extremely clean and tidy.
 ~
 201 8 0
@@ -1163,8 +1161,8 @@ S
 #20130
 A Guest Room~
 This room is reserved for the guests who have come to Shaolin to give
-their offerings.  A table and some chairs is set in the middle of the room.
-The bed looks hard and uninviting, and like the rest of the temple,it is
+their offerings.  A table and some chairs are set in the middle of the room.
+The bed looks hard and uninviting, and like the rest of the temple, it is
 extremely clean and tidy.
 ~
 201 8 0
@@ -1224,7 +1222,7 @@ S
 #20133
 An empty prison~
 Blood and gore are about the only thing you can find in here. It looks like
-any other MUD prisons. What do you expect?
+any other MUD prison. What do you expect?
 ~
 201 9 0
 D3
@@ -1265,14 +1263,14 @@ S
 #20136
 A Mysterious Room~
 The door above you closes and effectively seals off your exit. The walls
-of this strange room glow and hum as if it is alive. This is where the
-body of the high monks are kept after they attain enlightenment. These
-bodies are embalmed and preserved using gold, hence they are sometimes
+of this strange room glow and hum as if alive.  This is where the
+bodies of the high monks are kept after they attain enlightenment. These
+bodies are embalmed and preserved in gold.  They are sometimes
 referred to as "Jinshen". A stairway leads down.
 ~
 201 1|8|512 0
 D5
-The stairway leads down~
+The stairway leads down.~
 ~
 0 -1 20116
 D1
@@ -1284,13 +1282,13 @@ S
 #20137
 A Workshop~
 A long working table stands in one corner of the room. Bottles of strange
-looking potions and pieces of gold flakes are strewn all over the table.
+potions and flakes of gold are strewn all over the table.
 ~
 201 1|8|512 0
 D3
 A mysterious room.
 ~
-~
+workshop wall~
 2 20136 20136
 S
 #0
@@ -1369,9 +1367,9 @@ E 0 20119 0 12          robe
 E 0 20125 0 11          cane shield
 E 0 20114 0 16          chain whip
 * monks
-M 0 20104 1 20117
+M 0 20104 2 20117
 E 0 20116 0 16          horse spear
-M 0 20104 1 20117
+M 0 20104 2 20117
 E 0 20116 0 16          horse spear
 * disciples
 M 0 20103 3 20118
