@@ -753,9 +753,9 @@ The only exit lies to the south.
 S
 #1106
 Bywater Road~
-   You stand on Bywater Road, the busiest street in all of Shiredom.  The road
-continues to the east and west.  To the north, steps lead to a friendly looking
-weaponry/armory while a nursery lies to the south.
+   You stand on Bywater Road, the busiest street in all of Shiredom.  The
+road continues east and west.  Steps lead north to the House of Arms, and a
+nursery lies to the south.
 ~
 11 0 1
 D3
@@ -769,7 +769,7 @@ To the east runs Bywater Road.
 ~
 0 -1 1109
 D0
-Steps lead to a friendly looking weaponry and armory.
+Steps lead up to the House of Arms.
 ~
 ~
 0 -1 1107
@@ -844,27 +844,26 @@ D1
 A door offers passage to the office of the Thain.
 ~
 door~
-1 0 1111
+1 -1 1111
 S
 #1111
 Thain's Office~
-   You stand inside the office of the Thain, the police protectorate of the
-great Shire.  The Thain has sworn to protect the Shire from all thieves and
-murderers with his life, and so eyes you suspiciously.  A door to the west
-leads to the Shiriff Post.
+   You stand in the office of the Thain, sworn to defend the Shire against
+thieves and murderers.  He eyes you suspiciously.  A door to the west leads
+to the Shiriff Post.
 ~
 11 8 0
 D3
 A door offers passage to the Shiriff Post.
 ~
 door~
-1 0 1110
+1 -1 1110
 S
 #1112
 Bywater Road~
-   You stand on Bywater Road, the busiest street in all of Shiredom.  The road
-continues to the north and south.  To the east you spy the training grounds for
-shiriffs in training.
+   You stand on Bywater Road, the busiest street in all of Shiredom.  The
+road runs north and south.  To the east, the shiriffs put their recruits
+through their paces.
 ~
 11 0 1
 D0
@@ -878,7 +877,7 @@ To the south runs Bywater Road.
 ~
 0 -1 1113
 D1
-The Shiriff Training Grounds lies to the east.
+The Shiriff Training Grounds lie to the east.
 ~
 ~
 0 -1 1117
@@ -897,7 +896,7 @@ To the north runs Bywater Road.
 ~
 0 -1 1112
 D1
-You spy the private dwelling of a Shire folk to the east.
+You spy a private smial to the east.
 ~
 ~
 0 -1 1115
@@ -908,7 +907,7 @@ seasoned travellers.
 ~
 0 -1 1116
 D3
-You spy the private dwelling of a Shire folk to the west.
+You spy a private smial to the west.
 ~
 ~
 0 -1 1114
@@ -962,7 +961,7 @@ which way you turn you see halfling trainees at the prime of their youth.  A
 wizened old battle instructor meets your gaze and asks if he may be of
 service.  The only exit lies to the west.
 ~
-11 0 0
+11 0 2
 D3
 The only exit lies to the west.
 ~
@@ -1080,7 +1079,7 @@ Entrance to Watermill~
 workers and the sound of a creaking mill.  Bywater Road is to the north while
 the watermill continues to the south.
 ~
-11 0 0
+11 0 1
 D0
 You see Bywater Road to the north.
 ~
@@ -1108,8 +1107,8 @@ You see the entrance.
 D2
 A wooden door leads to the rear of the watermill.
 ~
-door~
-1 0 1125
+door wooden~
+1 -1 1125
 S
 #1125
 Rear of watermill~
@@ -1119,10 +1118,10 @@ visible portal in the ground catches your eye.
 ~
 11 8 0
 D0
-A watermill meets your gaze.
+A wooden door leads back into the mill.
 ~
-~
-0 -1 1124
+door wooden~
+1 -1 1124
 D5
 A hidden portal reveals a passageway down.
 ~
@@ -1152,8 +1151,9 @@ You see a grassy field to the west.
 S
 #1127
 Northern end of grassy field~
-   You stand in a grassy field--nothing to get too excited about.  The field
-extends toward the south and the west.  To the east you see Took Hill.
+   You stand at the northern edge of a grassy field.  The sounds of a
+birthday party drift up from the south.  Beyond the tables, off to the
+east, you can see Took Hill.
 ~
 11 0 2
 D2
@@ -1193,8 +1193,9 @@ You see a grassy field.
 S
 #1129
 Southern end of grassy field~
-   You stand in a grassy field--nothing to get too excited about.  The field
-extends toward the north and the west.  To the east you see Took Hill.
+   You stand at the southern edge of a grassy field.  The only path leads
+north towards the birthday party.  Took Hill rises beyond the field to the
+east.
 ~
 11 0 2
 D0
@@ -1205,8 +1206,8 @@ You see a grassy field.
 S
 #1130
 Western end of grassy field~
-   You stand in a grassy field--nothing to get too excited about.  The field
-extends every which way but west.
+   You stand at the western edge of a grassy field.  To the east you can
+see the laden tables of a birthday party.
 ~
 11 0 2
 D1
@@ -1298,7 +1299,7 @@ D0
 A large, magnificent house meets your steady gaze.  Above the round door a
 sign reads 'Bag End'.
 ~
-~
+door round~
 1 -1 1135
 D2
 You see Delving Lane.
@@ -1315,15 +1316,15 @@ to the west.
 ~
 11 8 0
 D1
-Through the keyhole you see what looks like a well stocked pantry.
+Through the keyhole you see what looks like a well-stocked pantry.
 ~
-door~
+door oak~
 1 -1 1137
 D2
-You see Delving Lane.
+The round front door opens onto Delving Lane.
 ~
-~
-0 -1 1134
+door round~
+1 -1 1134
 D3
 You see a bedroom.  It looks like the beds have recently been slept in.
 ~
@@ -1333,7 +1334,7 @@ S
 #1136
 Bedroom~
    You stand in the private bedroom of Bag End.  There are two beds to the
-side, neither of which are made.  Portraits of halflings hang on the wall,
+side, neither of which is made.  Portraits of halflings hang on the wall,
 and as you gaze upon them you come to the conclusion that the owner of
 Bag End comes from a long line of distinguished halflings.  A cozy fire
 in the fireplace keeps the room warm and comfortable.
@@ -1356,19 +1357,19 @@ you spy a trapdoor.
 D3
 Beyond the door you see the main room of Bag End.
 ~
-door~
+door oak~
 1 -1 1135
 D5
 It's anyone's guess as to where the trapdoor leads.
 ~
-~
-0 -1 1156
+trapdoor~
+1 -1 1156
 S
 #1138
 A grassy field~
    You stand upon a grassy field.  A bull stands grazing not far away and
 out of the corner of your eye you can see him considering you.  The sound
-of animals fill the air from the north.  To the south you see a pig pen.
+of animals fills the air from the north.  To the south you see a pig pen.
 ~
 11 0 2
 D0
@@ -1393,14 +1394,14 @@ Pig pen~
 oblivious to your company.  A grassy field is to the north while you see
 a small path winding to the west.
 ~
-11 0 1
+11 0 2
 D0
 You see a grassy field.
 ~
 ~
 0 -1 1138
 D3
-A small path winds its way eastward.
+A small path winds its way westward.
 ~
 ~
 0 -1 1140
@@ -1425,7 +1426,7 @@ S
 #1141
 Gamgee Residence~
    You stand inside a modest home.  You deduce that this is indeed the home
-of whomever owns the surrounding lands.  The air is somewhat musty and
+of whoever owns the surrounding lands.  The air is somewhat musty and
 the smell reminds you of a stable.  As you look around disdainfully, you
 think to yourself that this is more of a shack than a proper residence and
 you long for the urban riches of the Shire proper.
@@ -1460,7 +1461,7 @@ You see a grassy field.
 S
 #1143
 A chicken coop~
-   You stand inside a rather crowded chicken coop.  The cackle of hens fill
+   You stand inside a rather crowded chicken coop.  The cackle of hens fills
 the air.  The only exit is to the south.
 ~
 11 8 0
@@ -1605,7 +1606,7 @@ S
 A dark tunnel~
    You stand inside a small underground tunnel.  The ceiling is so low that
 you must crouch to avoid hitting your head.  The tunnel continues north and
-south.  To the west you see a Shirriff Post while to the east lies a small
+south.  To the west you see a Shiriff Post while to the east lies a small
 home.  All you can see is darkness.
 ~
 11 9 0
@@ -1625,10 +1626,10 @@ You see a dark tunnel.
 ~
 0 -1 1149
 D3
-Above a great oak door you see a sign which reads 'Shirriff Post'.
+Above a great oak door you see a sign which reads 'Shiriff Post'.
 ~
-~
-0 -1 1153
+door oak~
+1 -1 1153
 S
 #1152
 A dark tunnel~
@@ -1655,17 +1656,17 @@ You see a halfling hole.
 S
 #1153
 Shiriff Post of the Lower Shire~
-   You are in the shiriff Post which acts as the nucleus for the three shiriffs
+   You are in the Shiriff Post which acts as the nucleus for the three shiriffs
 of the Lower Shire.  As you examine the shiriffs on duty, you come to realise
 that the halflings of the Shire are not to be reckoned with.  You cower with
 awe.  The only exit is to the east.
 ~
 11 8 0
 D1
-You see a dark tunnel.
+The oak door opens into a dark tunnel.
 ~
-~
-0 -1 1151
+door oak~
+1 -1 1151
 S
 #1154
 A halfling hole~
@@ -1707,14 +1708,14 @@ You see a dark tunnel.
 D4
 A trapdoor on the ceiling reveals a passageway.
 ~
-~
-0 -1 1137
+trapdoor~
+1 -1 1137
 S
 #1157
 The Inn of the Green Dragon~
-   You are standing in the Inn of the Green dragon.  Large paintings of
-halflings at work, and halflings at play adorn the walls.  Comfortable
-benches and seats line the walls.  A stairway leads down.
+   You are standing in the Inn of the Green Dragon.  Large paintings of
+halflings at work and at play hang above the comfortable benches that line
+the walls.  A stairway leads down.
 ~
 11 8 0
 D5
@@ -1733,6 +1734,7 @@ G 1 1111 999        bags
 G 1 1112 999        lanterns
 G 1 591 999         pipeweed
 M 0 1120 1 1107     Blacksmith
+G 1 1109 999      Tiny dagger
 M 0 1104 2 1108     Nursemaids
 M 0 1104 2 1108
 M 0 1103 6 1108     Toddlers

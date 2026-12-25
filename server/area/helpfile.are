@@ -1721,6 +1721,8 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed doors, terrain and directions in the Shire.
+- The Shire blacksmith now sells tiny daggers.
 - Restored the Dwarven Kingdom's maze key, missing guards and lizard.
 - Fixed the cellar trapdoor and clarified directions in the kingdom.
 - Fixed door commands when carrying items named after directions.
