@@ -1721,6 +1721,8 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed door commands when carrying items named after directions.
+- Corrected the hidden Omu gates and directions in the Prince's Canton.
 - Fixed three locks and directions in Ota'ar Dar Military Fortress.
 - Fixed a house door, a secret passage and directions in Thalos.
 - Opened the way into the haystack and tidied descriptions in Lea'Non.
