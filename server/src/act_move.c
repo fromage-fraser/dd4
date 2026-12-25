@@ -1218,7 +1218,7 @@ int find_door(CHAR_DATA *ch, char *arg)
         return door;
 }
 
-/* A northern token shouldn't stop you opening the door to the north. */
+/* You can still open the red door while carrying the red key. */
 static OBJ_DATA *door_command_object(CHAR_DATA *ch, char *arg)
 {
         OBJ_DATA *obj = get_obj_here(ch, arg);
@@ -1229,7 +1229,8 @@ static OBJ_DATA *door_command_object(CHAR_DATA *ch, char *arg)
                 {
                         EXIT_DATA *exit = ch->in_room->exit[dir];
                         if (exit && IS_SET(exit->exit_info, EX_ISDOOR)
-                            && !str_prefix(arg, directions[dir].name))
+                            && (!str_prefix(arg, directions[dir].name)
+                                || (exit->keyword && is_name(arg, exit->keyword))))
                                 return NULL;
                 }
         }

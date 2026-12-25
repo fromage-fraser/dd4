@@ -1645,7 +1645,7 @@ This is a small intersection. Paths lead east, west, and south. You are struck
 by the carnage here when you enter the clearing. There appears to have been a
 great battle here. Blood is everywhere and the ground is all torn up. Pieces
 of beaten armour and broken blades lie all around. Examining the tracks here
-lead you to believe that the dead and wounded were dragged off in two
+leads you to believe that the dead and wounded were dragged off in two
 directions, south and east.
 ~
 23 1 4
@@ -1723,7 +1723,7 @@ S
 #2311
 The sparse foothills~
 You are in foothills that are sparsely covered by scraggly bushes and weather
-beaten trees. There are little signs of life here. Only bare rock and dry dirt
+beaten trees. There are few signs of life here. Only bare rock and dry dirt
 can be seen. Looking east, you see a small pass that will allow you to leave
 the foothills. The foothills themselves extend to the south.
 ~
@@ -1741,9 +1741,8 @@ S
 Standing on level ground~
 You are standing at the edge of a steep set of foothills. Looking down,
 you see what appears to be a marshy, dark forest. It reeks of death and
-decay. Even here, you catch its scent on the winds. South will take you
-deeper into the foothills or to the west where a small pass will allow you
-to climb down.
+decay. Even here, you catch its scent on the winds. The path south leads
+deeper into the foothills.  A small pass to the west lets you climb down.
 ~
 23 0 4
 D2
@@ -1778,7 +1777,7 @@ S
 #2314
 Before the huge tree~
 You enter a large ring of boulders. Sheltered by this wall of stones, a small
-cluster of plants have sprung up. In the center of this group of trees and
+cluster of plants has sprung up. In the center of this group of trees and
 bushes is a huge gnarled tree. It appears to have been twisted and torn by
 the forces of nature. It sways and moans as a strong wind from the south tears
 through its old feeble branches. The hills themselves lead in all directions.
@@ -1833,7 +1832,7 @@ The stench is overwhelming. You can hardly breathe as you enter the cave.
 Looking around, you realize that some bizarre and horrible creature uses this
 cave as a home. Skeletal remains lie all over. Several half-eaten corpses are
 rotting away slowly in the gloomy darkness. In the back of the cave, you see a
-large pile of rotting cloth, fur, and plant matter. Light and safety is
+large pile of rotting cloth, fur, and plant matter. Light and safety lie
 towards the west.
 ~
 23 9 0
@@ -1876,7 +1875,7 @@ stiff ocean wind has blown the rocks smooth here and you have to lean forward
 a bit to keep your balance. The salty sea air fills your nostrils and you
 notice signs of life in the rocky crags here. You can climb down towards the
 shore or head north into the hills themselves. The rocky summit you are
-standing leads east and west along the shoreline.
+standing on leads east and west along the shoreline.
 ~
 23 0 4
 D0
@@ -1921,7 +1920,7 @@ S
 #2320
 The rocky shore~
 You are at the base of the rocky hills. Stretching to the south and east, you
-see a rocky shore. To the southeast, you see a small altar of some sorts that
+see a rocky shore. To the southeast, you see a small altar of some sort that
 glows with an eerie blue light. It is possible to climb up into the hills here.
 ~
 23 0 2
@@ -1967,7 +1966,7 @@ S
 The rocky shore~
 You stand at the base of some rocky hills, where they meet a rocky shore. A
 vast sea is to your south. Looking to the southwest, you see a small altar
-that glows with a eerie blue light. The shore stretches out to the south and
+that glows with an eerie blue light. The shore stretches out to the south and
 west. It is possible to climb up into the hills here.
 ~
 23 0 2
@@ -2058,7 +2057,7 @@ Floating in blue light~
 You seem to be floating in blue weightlessness. You tumble head over heels and
 finally right yourself. Gaining your bearings, you notice that there are two
 "windows" in the sea of blue here. One to the south shows an image of a snowy
-plain. Another window the the north shows an image of a rocky shore.
+plain. Another window to the north shows an image of a rocky shore.
 ~
 23 4|8 0
 D0
@@ -2140,7 +2139,7 @@ D3
 S
 #2331
 The swampy path~
-You tread lightly through the mmurky water and sludge that makes up the path
+You tread lightly through the murky water and sludge that make up the path
 you follow. To the east, there is a thick wall of mist. You can see nothing
 within it. Harder ground rises to the north.
 ~
@@ -2253,9 +2252,9 @@ D3
 S
 #2336
 Lost in the Mist~
-You wander, lost, for what seems an eternity. Then....From nowhere....You see
-what appears to be trees and hills to the east. The mist itself thickens to
-the west, while it grows thin to the east.
+You wander, lost, for what seems an eternity.  For a moment the mist
+thins and you glimpse trees and hills beyond it.  Then a swirl of damp
+white fog hides them again.
 ~
 23 9|8192 4
 D0
@@ -2531,8 +2530,8 @@ S
 #2350
 The chieftain's room~
 This appears to be the ogre chieftain's private quarters. A huge pile of furs
-is in the far corner. Large chests fill the room. All of them have heavy pad
-locks. The room is filled with trophies of dead enemies. It is quite lavishly
+is in the far corner. Large chests fill the room. All of them have heavy
+padlocks. The room is filled with trophies of dead enemies. It is quite lavishly
 decorated for such a crude inhabitant as an ogre. A beaded doorway is to the
 south.
 ~
@@ -2545,7 +2544,7 @@ S
 #2351
 The frigid wastelands~
 You wander through the frigid wastelands. Your breath is a cloud before you.
-The cold cuts to the bone. Swirling snow and wind make impossible for you to
+The cold cuts to the bone. Swirling snow and wind make it impossible for you to
 discern any directions.
 ~
 23 0 5
@@ -2831,7 +2830,7 @@ Inside the gates of Mahn-Tor~
 You stand just inside the gates to the city of Mahn-Tor. The city itself
 spreads out in front of you. The buildings are sturdy, as they appear to be
 made from the very rock of this mountain. Snow falls all around and a fine
-sheet of ice can be seen covering all but the most used walk ways. Small city
+sheet of ice can be seen covering all but the most used walkways. Small city
 streets lead east and west, while a main road appears to lead south.
 ~
 23 0 1
@@ -2904,7 +2903,7 @@ S
 The Square of Mahn-Tor~
 This appears to be the main square of Mahn-Tor. A huge fountain graces the
 center of the square, but the extreme cold has turned it into an ice
-sculpture. The water has frozen in arcs through the air. Snow and ice covers
+sculpture. The water has frozen in arcs through the air. Snow and ice cover
 the square and small streets lead east and west. To the north, you see
 the gates to the city. You also notice a small store to the south.
 A small sign hangs outside the store.
@@ -3021,7 +3020,7 @@ S
 Darkoth's Dark Study~
 This room is dark. It reeks of death and evil. Arcane symbols and a small
 altar fill the room. Blood runs from the altar. It is evident that this room
-is used for unholy purposes. A black door leads west.
+is used for unholy purposes. A black door leads east.
 ~
 23 9 0
 D1
@@ -3095,7 +3094,7 @@ D0
 0 0 2376
 D1
 ~
-gate~
+gate gates wooden~
 2 2350 2379
 D2
 ~
@@ -3133,7 +3132,7 @@ D1
 0 0 2380
 D3
 ~
-gate~
+gate gates wooden~
 2 2350 2377
 S
 #2380
@@ -3208,7 +3207,7 @@ The hall leads south and west into other parts of the keep.
 D1
 ~
 throne huge golden gold~
-1 0 2385
+1 -1 2385
 D2
 ~
 ~
@@ -3251,8 +3250,8 @@ door huge stone~
 2 2359 2386
 D3
 ~
-gold throne huge secret~
-1 0 2383
+gold throne huge secret golden~
+1 -1 2383
 E
 gold~
 Looks like the back of a secret door of sorts.
@@ -3485,12 +3484,12 @@ D3
 S
 #2396
 The Master Bedroom~
-This appears to be the master bedroom. A huge bed fills the rooms. Piles of
+This appears to be the master bedroom. A huge bed fills the room. Piles of
 furs and other rich furnishings adorn the room. Candles are everywhere and
 they help a huge fireplace light the room. The lavishness of the room
 overwhelms you. Beaded doorways lead north and west.
 ~
-23 136 0
+23 8 0
 D0
 ~
 ~
@@ -3503,7 +3502,7 @@ S
 #2397
 The end of the guarded hall~
 You are at the end of the hall. Colored doors line the walls to the north. To
-your west, you see a brown door. To you east, you see a grey door. The hall
+your west, you see a brown door. To your east, you see a grey door. The hall
 itself leads north back along the rows of doors.
 ~
 23 8 0
@@ -3548,7 +3547,7 @@ S
 Belrak's Green Room~
 This room is full of green. The furniture and all other items show the color
 of nature. The room smells of pine and forest odors. From the items here, it
-appears as though a woodsman of some sorts lives here. A brown door leads east.
+appears as though a woodsman of some sort lives here. A brown door leads east.
 ~
 23 8 0
 D1
@@ -3817,23 +3816,33 @@ D 0 2377 1 2                   Set Door States at Reset
 D 0 2379 3 2
 *
 D 0 2383 1 1
+D 0 2385 3 1
 *
 D 0 2385 1 2
 D 0 2386 3 2
 *
 D 0 2388 1 2
 D 0 2388 3 2
+D 0 2372 1 2
+D 0 2390 3 2
 *
 D 0 2389 1 2
 D 0 2389 3 2
+D 0 2373 1 2
+D 0 2391 3 2
 *
 D 0 2392 1 2
 D 0 2392 3 2
+D 0 2374 1 2
+D 0 2394 3 2
 *
 D 0 2397 1 2
 D 0 2398 3 2
+D 0 2397 3 2
+D 0 2399 1 2
 *
 D 0 2362 2 1
+D 0 2364 0 1
 *
 * Chris Boggs aka Skurge Ragnarok, High Lord of CHAOS
 * Summer, 1992
