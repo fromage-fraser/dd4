@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed the mountain path, granite door and directions in Goblin Caves.
 - You can open doors by name even when you're carrying a matching key.
 - Fixed doors, directions and a stray crafting bonus in Mahn-Tor Keep.
 - Fixed door names and the east court at Shaolin Temple.

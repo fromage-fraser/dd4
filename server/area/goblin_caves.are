@@ -19,11 +19,11 @@ The Sentry to the Goblin Caves tells you, 'Abandon all hope ye who enter here'
 #20001
 wizard~
 An Ancient Wizard~
-An Ancient Wizard stands here as to prevent you from entering the caves.
+An Ancient Wizard stands here to prevent you from entering the caves.
 ~
 You realize as you look upon this wizened Wizard, that you must defeat him in
-combat before you can enter the caves.  Why waste the effort, you should really
-take the easy way out and leave..
+combat before you can enter the caves.  Why waste the effort?  You should really
+take the easy way out and leave.
 ~
 2 8192 0 S
 10 3 0 10d9+50 10d9+70
@@ -34,7 +34,7 @@ take the easy way out and leave..
 #20002
 goblin~
 Goblin Soldier~
-A Loyal soldier to the Goblin King stands at attention here.
+A loyal soldier of the Goblin King stands at attention here.
 ~
 You have never in your life seen anything so ugly!!!
 ~
@@ -47,7 +47,7 @@ You have never in your life seen anything so ugly!!!
 #20003
 goblin~
 Goblin Soldier~
-A Loyal soldier to the Goblin King stands at attention here.
+A loyal soldier of the Goblin King stands at attention here.
 ~
 You have never in your life seen anything so ugly!!!
 ~
@@ -60,7 +60,7 @@ You have never in your life seen anything so ugly!!!
 #20004
 goblin~
 Goblin Soldier~
-A Loyal soldier to the Goblin King stands at attention here.
+A loyal soldier of the Goblin King stands at attention here.
 ~
 You have never in your life seen anything so ugly!!!
 ~
@@ -73,7 +73,7 @@ You have never in your life seen anything so ugly!!!
 #20005
 goblin~
 Goblin Soldier~
-A Loyal soldier to the Goblin King stands at attention here.
+A loyal soldier of the Goblin King stands at attention here.
 ~
 You have never in your life seen anything so ugly!!!
 ~
@@ -86,7 +86,7 @@ You have never in your life seen anything so ugly!!!
 #20006
 goblin~
 Goblin Soldier~
-A Loyal soldier to the Goblin King stands at attention here.
+A loyal soldier of the Goblin King stands at attention here.
 ~
 You have never in your life seen anything so ugly!!!
 ~
@@ -99,7 +99,7 @@ You have never in your life seen anything so ugly!!!
 #20007
 goblin~
 Goblin Soldier~
-A Loyal soldier to the Goblin King stands at attention here.
+A loyal soldier of the Goblin King stands at attention here.
 ~
 You have never in your life seen anything so ugly!!!
 ~
@@ -112,7 +112,7 @@ You have never in your life seen anything so ugly!!!
 #20008
 goblin~
 Goblin Soldier~
-A Loyal soldier to the Goblin King stands at attention here.
+A loyal soldier of the Goblin King stands at attention here.
 ~
 You have never in your life seen anything so ugly!!!
 ~
@@ -125,7 +125,7 @@ You have never in your life seen anything so ugly!!!
 #20009
 goblin~
 A Goblin Soldier~
-A Loyal soldier to the Goblin King stands at attention here.
+A loyal soldier of the Goblin King stands at attention here.
 ~
 You have never in your life seen anything so ugly!!!
 ~
@@ -138,7 +138,7 @@ You have never in your life seen anything so ugly!!!
 #20010
 goblin~
 A Goblin Soldier~
-A Loyal soldier to the Goblin King stands at attention here.
+A loyal soldier of the Goblin King stands at attention here.
 ~
 You have never in your life seen anything so ugly!!!
 ~
@@ -151,7 +151,7 @@ You have never in your life seen anything so ugly!!!
 #20011
 goblin~
 A Goblin Soldier~
-A Loyal soldier to the Goblin King stands at attention here.
+A loyal soldier of the Goblin King stands at attention here.
 ~
 You have never in your life seen anything so ugly!!!
 ~
@@ -164,7 +164,7 @@ You have never in your life seen anything so ugly!!!
 #20012
 goblin~
 A Goblin Soldier~
-A Loyal soldier to the Goblin King stands at attention here.
+A loyal soldier of the Goblin King stands at attention here.
 ~
 You have never in your life seen anything so ugly!!!
 ~
@@ -177,7 +177,7 @@ You have never in your life seen anything so ugly!!!
 #20013
 goblin~
 A Goblin Soldier~
-A Loyal soldier to the Goblin King stands at attention here.
+A loyal soldier of the Goblin King stands at attention here.
 ~
 You have never in your life seen anything so ugly!!!
 ~
@@ -190,7 +190,7 @@ You have never in your life seen anything so ugly!!!
 #20014
 goblin~
 A Goblin Soldier~
-A Loyal soldier to the Goblin King stands at attention here.
+A loyal soldier of the Goblin King stands at attention here.
 ~
 You have never in your life seen anything so ugly!!!
 ~
@@ -231,8 +231,8 @@ captive creature~
 Captive of the Goblins~
 A poor defenceless creature is here, urging you to look at it.
 ~
-The Creature tells you, 'Please kill me, my life is over and i can't take the
-torture any more.  In return i shall give you the key to a secret doorway that
+The Creature tells you, 'Please kill me, my life is over and I can't take the
+torture any more.  In return I shall give you the key to a secret doorway that
 leads to the king.  This door is .....'.  The poor creature faints.
 ~
 2 8192 0 S
@@ -283,7 +283,7 @@ There is some dust on the ground here.~
 #20004
 sword goblin~
 a Goblin Sword~
-A plain but affective Goblin Sword lies here.~
+A plain but effective Goblin Sword lies here.~
 ~
 5 512 8192|1
 0~ 10~ 25~ 3~
@@ -303,7 +303,7 @@ Some plain looking armor lies here.~
 #20006
 sword~
 a Goblin Sentry's Sword~
-A deadly looking Goblin Sentry'sword~
+A deadly-looking Goblin Sentry's Sword lies here.~
 ~
 5 1024 8192|1
 0~ 10~ 25~ 3~
@@ -315,7 +315,7 @@ A
 #ROOMS
 #20000
 Base of the Mountain~
-You are standing at the base of the Infamous Goblin Caves.
+You are standing at the base of the infamous Goblin Caves.
 ~
 0 4 4
 D2
@@ -371,7 +371,7 @@ D5
 S
 #20004
 Path to the Caves~
-After your long climb you notice that there appears to be a door to North
+After the long climb, you see the path bend north towards the caves.
 ~
 0 0 4
 D0
@@ -385,9 +385,9 @@ D5
 S
 #20005
 Atop the mountain and before the caves~
-You appear to be halfway to the Cave entrance.
+The path turns east along the mountainside towards the cave entrance.
 ~
-0 0 0
+0 0 4
 D1
 ~
 ~
@@ -399,11 +399,11 @@ D2
 S
 #20006
 At the entrance~
-Before you stands the entrance to the Imfamous Goblin Caves.  Legend has it
+Before you stands the entrance to the infamous Goblin Caves.  Legend has it
 that many a brave adventurer has set foot within, but few have ever returned.
-However, you think to yourself "Yeah as if!!"...
+"Yeah, as if!" you think to yourself.
 ~
-0 0 0
+0 0 4
 D3
 ~
 ~
@@ -411,7 +411,7 @@ D3
 D5
 A huge granite door is here daring you to enter.
 ~
-door~
+door granite~
 2 20000 20007
 E
 door~
@@ -428,14 +428,14 @@ D0
 ~
 0 0 20008
 D4
-A huge granite door is here daring you to enter.
+A huge granite door leads back up to the mountainside.
 ~
-Door~
+door granite~
 2 20000 20006
 E
 door~
-A huge granite door is here providing your only escape out, until you finish
-off the Goblin King.
+The huge granite door leads back outside.  Rumour has it there's another
+way out beyond the Goblin King.
 ~
 S
 #20008
@@ -458,9 +458,8 @@ D2
 S
 #20009
 Hallway~
-You come to a turn in the hall, it goes in a southward direction to what
-appears to be a door.
-In the distance you hear a mumbling that sounds very much like voices......
+The hallway turns south here.  In the distance you hear a low mumbling
+that sounds very much like voices...
 ~
 0 9 0
 D2
@@ -476,7 +475,7 @@ S
 End of the Hallway~
 You have finally reached the end of the hallway.  And although it appears to
 be a dead end, there seems to be something very odd about the east wall...
-Also there are sounds coming from that direction as well.
+You can hear faint sounds coming from behind it.
 ~
 0 9 0
 D0
@@ -491,8 +490,8 @@ wall~
 S
 #20011
 Armory~
-I don't know how you did it, but you have reached the armory of the Goblins,
-there are several useful (albeit basic) pieces of armor on the floor.  Against
+I don't know how you did it, but you have reached the goblins' armory.
+The goblins store their swords and breastplates here.  Against
 the east wall there is a huge fire burning steadily, obviously for the
 ironworking.
 ~
@@ -545,9 +544,9 @@ D3
 S
 #20014
 End of the Hallway~
-You have reached the end of the hallway.  Rooms lie to the north, and to the
-west, the room to the west is barred by a door.  Very faintly, you can hear
-grunts, and mumbling from all around, as if the walls were alive!
+You have reached the end of the hallway.  A room opens to the north, and
+a barred door blocks the way west.  Very faintly, you can hear grunts and
+mumbling from all around, as if the walls were alive!
 ~
 0 9 0
 D0
@@ -567,9 +566,9 @@ S
 #20015
 Guard Room~
 You have entered a guard room.  Its furnishings are crude, and unimpressive.
-In general, there are a few tables, a couple chairs but nothing much else that
+There are a few tables, a couple of chairs and little else that
 seems important.  There is a large pile of dung in the corner of the room,
-which smells particularly bad.  Rusted swords lay about, and it seems that a
+which smells particularly bad.  Rusted swords lie about, and it seems that a
 strange game involving sticks had been played upon the table.
 ~
 0 9 0
@@ -580,14 +579,14 @@ D2
 S
 #20016
 Dark Cell~
-You are standing in a dark, and dank cell.  There is barely any light coming
+You are standing in a dark and dank cell.  There is barely any light coming
 from the hallway.  Slime covers everything in sight, and there is a small and
 rotted bench on the far wall.  Rats scurry back and forth, and almost attack
 you as you walk through the sludge.  A hallway leads east from this cell.
 ~
 0 9 0
 D1
-A dark, metal cell door lies upon the west wall.
+A dark, metal cell door lies upon the east wall.
 ~
 cell door~
 1 20002 20014
@@ -629,8 +628,8 @@ D3
 S
 #20019
 Stairway~
-You have entered a newer part of the dungeon, made only recently!  A dark, and
-twisting stairway leads downwards into darkness.  From below, you can hear the
+You have entered a newer part of the dungeon, made only recently!  A narrow,
+twisting stairway leads down into darkness.  From below, you can hear the
 sounds of voices, and rushing water.  A passage leads back to the west.
 ~
 0 9 0
@@ -663,8 +662,8 @@ D4
 S
 #20021
 Eroded Hallway~
-You have reached a very smooth hallway, which is also caused by erosion, or at
-you believe this to be so.  To the east, there is a narrow passage, and to the
+The walls of this hallway are smooth, as if worn away by running water.
+To the east, there is a narrow passage, and to the
 south you can make out a cave-like entrance.  The sound of the waterfall is
 quite loud here, and seems to be coming from all around.
 ~
@@ -685,7 +684,7 @@ S
 #20022
 Cavern Entrance~
 You have come to the entrance of a very large cavern.  Inside, you can hear
-the sound of water rushing quickly.  The walls of the cavern are extrordinarily
+the sound of water rushing quickly.  The walls of the cavern are extraordinarily
 smooth, due to the effects of erosion.  This cavern sends a chill through your
 spine, and you can feel evil within it.  A passage leads south into the dark
 cavern, and north to a hallway.
@@ -738,7 +737,7 @@ S
 Great Waterfall~
 You are standing on a large rock, which looks over the cliff.  Gallons of water
 flow over the edge, falling hundreds of feet to the bottom of the cavern below.
-The sound of the waterfall is deafening, and you clench your ears to cut the
+The sound of the waterfall is deafening, and you cover your ears to cut the
 noise down.  You notice a series of rocks, following the cliff downwards.
 To the north, the river continues.
 ~
@@ -848,17 +847,17 @@ D1
 S
 #20031
 Storage Cave~
-You have entered a large, storage cave of some kind.  Rocks, rusted weaponry,
+You have entered a large storage cave of some kind.  Rocks, rusted weaponry,
 and all other kinds of junk litter the floor.  There is really nothing of great
 value here.  This cave is completely dry, and it almost feels warm.  A larger
-cave opens up to the west.
+cave opens up to the west.  A large portal glows in the south wall.
 ~
 0 9 0
 D2
 A large, glowing portal lies against the south wall.
 ~
 portal~
-1 0 20000
+1 -1 20000
 D3
 ~
 ~
