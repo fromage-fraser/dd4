@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed Elemental Canyon's terrain, directions and missing elemental.
 - You can now search AREAS by name or author.
 - Fixed Little Haven's passages, door names and duplicate alarms.
 - Fixed the Old Marsh gates, tree limb, terrain and directions.

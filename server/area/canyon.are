@@ -848,7 +848,7 @@ Mountainside Tombs~
 There are a few stone heaps here and there, the tombs of those who did not
 last the arduous journey up the mountain.  Curiously you notice a few
 uncovered bodies which don't seem to have died of exhaustion.  A vendor
-stands here, leaning on his cart. The path curves east around the mountain.
+stands here, leaning on his cart. The path climbs around a blind curve.
 ~
 92 0 5
 D5
@@ -893,8 +893,8 @@ This is a stunning vista overlooking a canyon.  There is a sign here that says:
     BEHOLD -- ELEMENTAL CANYON
 
 Fire leaps up from firepits in the western part of the canyon.  The sky looks
-funny, and the air seems hazy to the northwest.  Electricity sparks
-intermittently in the northeast.  To the east you see a strong, magic-looking
+funny, and the air seems hazy to the northeast.  Electricity sparks
+intermittently in the northwest.  To the east you see a strong, magic-looking
 river flowing through the canyon.  Also to the east you spy a cave entrance
 leading into the canyon wall.  The path descends to the north to another
 overlook.
@@ -928,8 +928,8 @@ S
 #9207
 Entrance to Elemental Canyon~
 You are awed by the sounds and sights of great powers at work here.
-Elemental servants bustle back and forth doing the biddings of the elemental
-rulers.  You see a sort of cross roads to the north, and you can climb up to
+Elemental servants bustle back and forth doing the bidding of the elemental
+rulers.  You see a crossroads to the north, and you can climb up to
 the overlook here.
 ~
 92 0 3
@@ -961,13 +961,12 @@ D1
 S
 #9209
 Elemental Gateway~
-To the west a path dips and winds among some flowing firepits.  To the
-northeast a path goes toward the river.  Beyond toward the northeast and
-northwest are outcrops which rise up from the canyon floor. To the east there
-is a cave mouth which leads into the canyon wall.  And to the south the path
-leads up, away, and out of the canyon.  Various pure and cross-breeds of
-elemental forms wander the canyon floor, which extends in a wide swath
-northwards.
+The canyon floor stretches north between two high mesas.  A cave mouth
+opens in the eastern wall, just beyond the next stretch of open ground.
+To the northeast, a stream threads its way towards a glistening bay.
+Fire flickers among the rocks to the northwest.  South lies the path
+back to the overlook.
+    Elemental creatures of every shape and size hurry past you.
 ~
 92 0 3
 D2
@@ -1138,7 +1137,7 @@ The Floor of the Canyon~
 Various elemental forms wander the floor of the canyon.  Some seem to be
 going about their business, while others seem to have no business at
 all.  In general, it is calm, yet there is always an incessant buzz of
-things going on about.  The Canyon floor extends north, south and west.
+things going on about.  The canyon floor extends north, south and west.
 ~
 92 0 3
 D0
@@ -1224,7 +1223,7 @@ Dark Cave~
 You notice a path winding east among some huge boulders.  You feel a powerful
 source of energy from that direction.
 ~
-92 9 3
+92 9 0
 D3
 ~
 ~
@@ -1238,10 +1237,10 @@ S
 Darker Caves~
 You can barely see your way even with a light source.  The rocks of the cave
 are even darker than the darkness.  You hear a powerful humming all around
-you.  Cave paths go south and east roughly, its hard to tell exactly when you
-can't see where you are going.
+you.  Cave paths lead east, south and west.  It's hard to tell exactly where
+they go in the gloom.
 ~
-92 9 3
+92 9 0
 D3
 ~
 ~
@@ -1262,7 +1261,7 @@ are even darker than the darkness.  You hear a powerful humming all around
 you.  Cave paths go south and west roughly; it's hard to tell exactly when you
 can't see where you are going.
 ~
-92 9 3
+92 9 0
 D3
 ~
 ~
@@ -1279,7 +1278,7 @@ are even darker than the darkness.  You hear a powerful humming all around you.
 Cave paths go north, south and east roughly; it's hard to tell exactly when
 you can't see where you are going.
 ~
-92 9 3
+92 9 0
 D0
 ~
 ~
@@ -1300,7 +1299,7 @@ are even darker than the darkness.  You hear a powerful humming all around you.
 Cave paths go north, south and west roughly, it's hard to tell exactly when you
 can't see where you are going.
 ~
-92 9 3
+92 9 0
 D0
 ~
 ~
@@ -1319,9 +1318,9 @@ Darkest Caves~
 Your light doesn't even seem to work here.  Even magical light sources seem
 only to illuminate about a foot ahead of you.  You suddenly realize that the
 path has descended quite a bit but you didn't notice before because of the
-darkness.  You sense a great presence off to the east aways.
+darkness.  You sense a great presence some way to the east.
 ~
-92 9 3
+92 9 0
 D0
 ~
 ~
@@ -1338,7 +1337,7 @@ only to illuminate about a foot ahead of you.  You suddenly realize that the
 path has descended quite a bit but you didn't notice before because of the
 darkness.  You sense a great presence directly to the east.
 ~
-92 9 3
+92 9 0
 D0
 ~
 ~
@@ -1358,7 +1357,7 @@ This is the abode of the Earth Ruler.  He decides about earthquakes,
 landslides, and avalanches.  The Earth Ruler sits upon a huge marble throne
 carved into the wall.
 ~
-92 9 3
+92 9 0
 D3
 ~
 ~
@@ -1373,7 +1372,7 @@ S
 By the River~
 The water in the river seems to bubble and froth with magic.  Though it
 splashes playfully on you, it does not seem wet.  The path leads north closer
-to the water. To the west you see a T-intersection.
+to the water.  To the west you see a crossroads.
 ~
 92 0 3
 D3
@@ -1387,9 +1386,9 @@ D0
 S
 #9229
 In the River~
-To continue you had to walk right in the river.  Though you walk along in
-water up to your knees, you do not seem to get wet.  A bay stretches out to
-the north and the river goes south.
+The path runs straight into the river.  Though you walk along in
+water up to your knees, you do not seem to get wet.  To the north the river
+deepens into a broad bay.  The bank lies to the south.
 ~
 92 0 6
 D2
@@ -1498,6 +1497,7 @@ Elemental Bay~
 The water is crystal clear here and you can see the bottom of the bay 30 feet
 below you.  Then you realize you are walking on the water itself.  Truly
 magical water indeed.  Though you splash through the bay you do not get wet.
+Below you, a pale light shines from a chamber on the floor of the bay.
 ~
 92 0 6
 D2
@@ -1562,6 +1562,7 @@ The Burning Gardens~
 Everywhere around you the landscape is afire; the rocks, the shrubs and even
 the air seems to be aflame.  Curiously, the magical fire does not seem to
 consume its hosts.  A path leads east among some fire pits.
+Blue flames dance in a chamber to the west.
 ~
 92 0 5
 D1
@@ -1603,7 +1604,7 @@ S
 #9247
 The Electric Playground~
 Though there is a seemingly carefree atmosphere here, you sense that
-something much more important takes place near by.  The electric playground
+something much more important takes place nearby.  The electric playground
 extends north and east.
 ~
 92 0 4
@@ -1619,7 +1620,7 @@ S
 #9248
 The Electric Playground~
 Though there is a seemingly carefree atmosphere here, you sense that
-something much more important takes place near by.  There is an electric
+something much more important takes place nearby.  There is an electric
 path heading away south.  The playground extends north and west.
 ~
 92 0 4
@@ -1639,7 +1640,7 @@ S
 #9249
 The Electric Playground~
 Though there is a seemingly carefree atmosphere here, you sense that
-something much more important takes place near by.  The playground continues
+something much more important takes place nearby.  The playground continues
 south and east.
 ~
 92 0 4
@@ -1655,7 +1656,7 @@ S
 #9250
 The Electric Playground~
 Though there is a seemingly carefree atmosphere here, you sense that
-something much more important takes place near by.  The playground is
+something much more important takes place nearby.  The playground is
 south and west.  Something more important catches your eye to the east.
 ~
 92 0 4
@@ -1694,7 +1695,7 @@ There is some sort of control panel here. Apparently the Lightning Ruler
 observes and controls electric forces from here.  A set of steps carved into
 the hill lead down to a causeway.
 ~
-92 8 6
+92 8 0
 D5
 ~
 ~
@@ -1721,7 +1722,8 @@ D3
 S
 #9254
 Mesa East~
-A path starts to the north.  The mesa continues to the west.
+The path ends in a sheer drop to the north.  You would have to fly
+to go any further that way.  The mesa continues to the west.
 Or you can climb down to the canyon floor to the south.
 ~
 92 0 4
@@ -1740,11 +1742,9 @@ D3
 S
 #9255
 Floating in Air~
-Last you knew, you were walking on the mesa.  Abruptly the path dropped
-from beneath your feet much too quickly for you to recover.  Instead of
-plunging to your death, you seemingly miss the ground and begin walking
-on air.  The space to the north and east seems just thin air, but you can
-walk there.  The pathway you came from is to the south.
+The mesa falls away to the south.  A hundred feet below you, the floor
+of the canyon shimmers in the heat.  A powerful updraft tugs at you.
+There is nothing but open air to the north and east.
 ~
 92 0 9
 D0
@@ -1763,7 +1763,7 @@ S
 #9256
 Floating in Air~
 You look down and see the ground 100 feet below you.  The wind whispering
-in your ear seems to reassure you that this is fine.  To the north aways
+in your ear seems to reassure you that this is fine.  To the north
 you spy a portal of sorts.  To the west is more thin air.
 ~
 92 0 9
@@ -1779,7 +1779,7 @@ S
 #9257
 Floating in Air~
 You look down and see the ground 100 feet below you.  The wind whispering
-in your ear seems to reassure you that this is fine.  To the east aways
+in your ear seems to reassure you that this is fine.  To the east
 you spy a portal of sorts.  To the south is more thin air.
 ~
 92 0 9
@@ -1819,10 +1819,10 @@ Through the portal you see a tunnel.
 S
 #9259
 Windy Tunnel~
-A tunnel leads east.  To the west you can enter a portal. The wind in
-this tunnel is quite fierce, it seems as if it's forced.
+A fierce wind rushes through this tunnel from a chamber to the east.
+To the west, a portal opens straight onto empty sky.
 ~
-92 0 4
+92 8 0
 D1
 ~
 ~
@@ -1842,7 +1842,7 @@ Tiny tornadoes come and go and dance along the ground here.  At the back
 of the chamber you notice a huge throne made of swirling clouds.
 A tunnel leads west.
 ~
-92 8 6
+92 8 0
 D3
 ~
 ~
@@ -1925,7 +1925,7 @@ M 0 9205 5 9207
 M 0 9205 5 9250
 M 0 9205 5 9209
 M 0 9205 5 9234
-M 0 9205 5 9222
+M 0 9205 6 9222
 G 1 9224 10
 M 0 9206 4 9246
 M 0 9206 4 9212
