@@ -107,11 +107,11 @@ MobWeight 100
 #27400
 Ota'ar Dar elite soldier member~
 an elite Ota'ar Dar soldier~
-A elite member of Ota'ar Dar's soldiery is here, guarding the fortress gate.
+An elite member of Ota'ar Dar's soldiery is here, guarding the fortress gate.
 ~
 Ota'ar Dar elite soldiers are selected at an early age for their loyalty, size,
 strength and aggression.  This one has been tasked with guarding the gates to
-fortress interior.
+the fortress interior.
 ~
 66 8389160 -470 S
 47 0 0 0d0+0 0d0+0
@@ -142,11 +142,11 @@ mpkill $n
 #27402
 Ota'ar Dar elite soldier~
 an elite Ota'ar Dar soldier~
-A elite member of Ota'ar Dar's soldiery is here, guarding the fortress gate.
+An elite member of Ota'ar Dar's soldiery is here, guarding the fortress gate.
 ~
 Ota'ar Dar elite soldiers are selected at an early age for their loyalty, size,
 strength and aggression.  This one has been tasked with guarding the gates to
-fortress interior.
+the fortress interior.
 ~
 66 8389160 -470 S
 47 0 0 0d0+0 0d0+0
@@ -447,7 +447,7 @@ but it is very robustly constructed, and well-maintained.
 #27420
 Ota'ar Dar elite soldier member~
 an elite Ota'ar Dar soldier~
-A elite member of Ota'ar Dar's soldiery is here, practising his combat skills.
+An elite member of Ota'ar Dar's soldiery is here, practising his combat skills.
 ~
 Ota'ar Dar elite soldiers are selected at an early age for their loyalty, size,
 strength and aggression.  This one is busy practising his combat skills.
@@ -817,7 +817,7 @@ A
 #27512
 spiked pauldron elite~
 an elite soldier's spiked pauldron~
-A elite soldier's spiked pauldron is here.~
+An elite soldier's spiked pauldron is here.~
 ~
 9 0 1|4
 0~ 1~ 6~ 11~
@@ -862,7 +862,7 @@ A piece of paper stamped with the Prince's seal lies here.~
 8 0 0
 E
 fortress pass paper seal~
-The paper, stamped with the baron's seal, entitles its bearer to access to the
+The paper, stamped with the Prince's seal, entitles its bearer to access to the
 inner fortress.
 ~
 #27516
@@ -1154,7 +1154,7 @@ A
 E
 baronic crest~
 This crest belongs to a sahuagin baron.  This one bears the mark of the baron
-of the military canton. It is a thing of polished metal, build for practical
+of the military canton. It is a thing of polished metal, built for practical
 use in battle, and providing good offensive and defensive benefit.
 ~
 #27538
@@ -1444,7 +1444,7 @@ door~
 D1
 ~
 door~
-8 -1 27295
+8 27531 27295
 D2
 ~
 door~
@@ -1458,13 +1458,13 @@ S
 Lower Entrance, Leader's Quarters~
 <46>This tall, cuboid room looks very much like a stairwell, sans stairs. You can
 <82>swim straight up to a landing on the second level, or exit out to the fortress
-<118>parade grounds, which lie west.
+<118>parade grounds, which lie west.<0>
 ~
-0 0 12
+0 8 12
 D3
 ~
 door~
-8 -1 27294
+8 27531 27294
 D4
 ~
 ~
@@ -1517,7 +1517,7 @@ The Fortress Armoury~
 <118>tools and other trappings of the soldiery and blacksmithing trades in their
 <154>various stages of use and completion. It is dominated by a large, smouldering
 <154>forge, responsible for smelting ore and helping to shape the metal used to
-<154>create the items produced here. The only exit is east.
+<154>create the items produced here. The only exit is east.<0>
 ~
 0 8|128 12
 D1
@@ -1700,7 +1700,7 @@ Baron's Portal Room~
 D0
 ~
 door~
-8 -1 27588
+8 27536 27588
 S
 #27584
 <320>On the Fortress Wall Walk<0>~
@@ -1787,7 +1787,7 @@ The Baron's Private Chambers~
 <34>This luxurious room is where the fortress's baron relaxes with his wives. It
 <35>contains a large bed, and many rich decorations.  It also contains everything
 <36>necessary for his wives to see to their comfort and wellbeing.  The only exit
-<37>is east, out to the baron's war room.
+<37>is east, out to the baron's war room.<0>
 ~
 0 8 12
 D1
@@ -1810,11 +1810,11 @@ The Baron's War Room~
 D1
 ~
 door~
-8 -1 27589
+8 27531 27589
 D2
 ~
 door~
-8 -1 27583
+8 27536 27583
 D3
 ~
 door~
@@ -1832,11 +1832,11 @@ placement deliberate and likely meaningful.<0>
 S
 #27589
 The Baron's Antechamber~
-<34>You stand in a large, ornately decorated room wth a large wood and iron door set
+<34>You stand in a large, ornately decorated room with a heavy wood and iron door set
 <35>into the west wall.  This is the Baron's antechamber, usually guarded, where
 <36>people with permission to visit him come through for a final inspection before
 <37>being ushered into his presence.  If you have a right to be here, you can enter
-<37>through the door to the west, otherwise you can travel to the reception are,
+<37>through the door to the west. Otherwise, return to the reception area
 <37>to the north.<0>
 ~
 0 8 12
@@ -1847,7 +1847,7 @@ D0
 D3
 ~
 door~
-8 -1 27588
+8 27531 27588
 S
 #27590
 <320>On the Fortress Wall Walk<0>~
@@ -1941,8 +1941,8 @@ gate~
 S
 #27594
 Leader's Quarters, Reception Area~
-<34>Visitors to the canton's baron must wait here to be vetted before being given a
-<35>visitation token and being shown into his presence.  The room is large, but not
+<34>Visitors wait here while the receptionist checks their appointment tablets.
+<35>She directs those with appointments onward. The room is large, but not
 <36>imposing, with moderate quantities of seating and a large desk usually staffed
 <37>by his secretary. Exits lead south, west, and east from here.<0>
 ~
@@ -1964,7 +1964,7 @@ S
 Upper Entrance, Leader's Quarters~
 <34>You stand on a platform jutting out from a large stone entrance to the leader's
 <35>quarters of the fortress, where the canton baron, his wives, and his elite
-<36>troops spend much of their time.  You can head east into the reception area, or
+<36>troops spend much of their time.  You can head west into the reception area, or
 <37>swim down, to the fortress's lower level.<0>
 ~
 0 4|8 8
@@ -2112,7 +2112,7 @@ S
 D0
 ~
 gate~
-8 -1 27603
+8 -1 27602
 D1
 ~
 ~
@@ -2130,8 +2130,7 @@ S
 <320>On the Fortress Wall Walk<0>~
 <20>You are walking on the wall walk of a military fortress, deep underwater. You
 <26>can look over the <69>parapet<26> to the <69>north<26>, enter turrets to the east and west,
-<33>continue east along the walk, or swim up, into the huge, looming area of
-<33>darkness in the water above you.<0>
+<33>or swim up into the huge, looming area of darkness in the water above you.<0>
 ~
 0 0 12
 D1

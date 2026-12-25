@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed three locks and directions in Ota'ar Dar Military Fortress.
 - Fixed a house door, a secret passage and directions in Thalos.
 - Opened the way into the haystack and tidied descriptions in Lea'Non.
 - Fixed the north exit in Shadowsea and clarified map loops and bends in DD-GUI.
@@ -4768,7 +4769,7 @@ Crafting and spellcrafting locations:
 4752    [Blacksmith's Home]          [Kingdom of Juargan]           [45 65]  [juargan.are] {R*{x
 24023   [The Cobresh Smithy.]        [The Yitrite Mines]            [50 75]  [yitrite.are] {R*{x
 30021   [Gryphon Smithy]             [Krondor]                      [0 100]  [krondor.are]
-27298   [The Fortress Armoury]       [Ota'ar Dar Military Fortress] [45 50]  [sahuagin_miltary.are] {R*{x
+27298   [The Fortress Armoury]       [Ota'ar Dar Military Fortress] [45 50]  [sahuagin_military.are] {R*{x
 27434, 27734 [The Royal Foundry]     [Ota'ar Dar Prince's Canton]   [55 60]  [sahuagin_prince.are] {R*{x
 28435   [Chiefsguard Armoury]        [Omu - Sovereign Quarter]      [65 70]  [omu_sovereign.are] {R*{x
 28755   [Omu Crafting Workshop]      [Omu Central]                  [60 70]  [omu_central.are] {R*{x
