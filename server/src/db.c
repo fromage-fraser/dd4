@@ -5941,11 +5941,28 @@ void do_areas(CHAR_DATA *ch, char *argument)
         char buf1[MAX_STRING_LENGTH];
         char buf_all[MAX_STRING_LENGTH];
         int level = 0;
+        const char *search = NULL;
+        size_t len;
+        bool found = FALSE;
 
-        if (argument[0] != '\0' && is_number(argument))
+        while (isspace((unsigned char)*argument))
+                argument++;
+        len = strlen(argument);
+        while (len && isspace((unsigned char)argument[len - 1]))
+                argument[--len] = '\0';
+
+        /* Keep the whole phrase together, including spaces and apostrophes. */
+        if (len && is_number(argument) && (len > 1 || isdigit((unsigned char)*argument)))
                 level = atoi(argument);
-
-        pArea = area_first;
+        else if (len)
+        {
+                if (len > 2 && (*argument == '\'' || *argument == '"') && argument[len - 1] == *argument)
+                {
+                        argument[len - 1] = '\0';
+                        argument++;
+                }
+                search = argument;
+        }
 
         if (level)
         {
@@ -5953,59 +5970,57 @@ void do_areas(CHAR_DATA *ch, char *argument)
         }
         else
         {
-                sprintf(buf, "----------------------------------------------------\n\r   {CComplete Area List{x\n\r----------------------------------------------------\n\r");
+                sprintf(buf, "----------------------------------------------------\n\r   {C%s{x\n\r----------------------------------------------------\n\r",
+                        search ? "Area Search Results" : "Complete Area List");
         }
 
         sprintf(buf_all, "\n\r");
 
         for (pArea = area_first; pArea; pArea = pArea->next)
         {
-                if (!level || (pArea->low_level <= level && (pArea->high_level >= level || pArea->high_level == -1 || pArea->low_level == -2)))
-                {
-                        /*
-                         * added last || evaluation to if_check above so you see 'all' areas if you supply
-                         * an area number argument to 'area' --Owl 13/2/22
-                         */
+                if (IS_SET(pArea->area_flags, AREA_FLAG_HIDDEN))
+                        continue;
 
-                        /*fprintf(stderr, "var: %d\r\n", pArea->low_level);*/
+                if (search && str_infix(search, pArea->name) && str_infix(search, pArea->author))
+                        continue;
 
-                        if (IS_SET(pArea->area_flags, AREA_FLAG_HIDDEN))
-                                continue;
+                if (level && (pArea->low_level == ROOM_LABEL_CLAN || pArea->low_level > level
+                    || (pArea->high_level < level && pArea->high_level != ROOM_LABEL_PLUS
+                        && pArea->low_level != ROOM_LABEL_ALL)))
+                        continue;
 
-                        if (pArea->low_level == ROOM_LABEL_CLAN)
-                                sprintf(buf1, "{W({x  clan {W){x{x   ");
+                if (pArea->low_level == ROOM_LABEL_CLAN)
+                        sprintf(buf1, "{W({x  clan {W){x{x   ");
 
-                        else if (pArea->low_level == ROOM_LABEL_NONE)
-                                sprintf(buf1, "{W({x  none {W){x   ");
+                else if (pArea->low_level == ROOM_LABEL_NONE)
+                        sprintf(buf1, "{W({x  none {W){x   ");
 
-                        else if (pArea->low_level == ROOM_LABEL_ALL)
-                                sprintf(buf1, "{W({x  all  {W){x   ");
+                else if (pArea->low_level == ROOM_LABEL_ALL)
+                        sprintf(buf1, "{W({x  all  {W){x   ");
 
-                        else if (pArea->low_level == ROOM_LABEL_NOTELEPORT)
-                                sprintf(buf1, "{W({xnot finished{W){x ");
+                else if (pArea->low_level == ROOM_LABEL_NOTELEPORT)
+                        sprintf(buf1, "{W({xnot finished{W){x ");
 
-                        else if (pArea->high_level == ROOM_LABEL_PLUS)
-                                sprintf(buf1, "{W({x%3d  + {W){x   ", pArea->low_level);
+                else if (pArea->high_level == ROOM_LABEL_PLUS)
+                        sprintf(buf1, "{W({x%3d  + {W){x   ", pArea->low_level);
 
-                        else
-                                sprintf(buf1, "{W({x%3d %3d{W){x   ", pArea->low_level, pArea->high_level);
+                else
+                        sprintf(buf1, "{W({x%3d %3d{W){x   ", pArea->low_level, pArea->high_level);
 
-                        if (!(pArea->low_level == -4 && level))
-                        {
-                                if (pArea->low_level == ROOM_LABEL_ALL || pArea->low_level == ROOM_LABEL_CLAN)
-                                {
-                                        strcat(buf_all, buf1);
-                                        sprintf(buf1, "{W%-30s{x {G%-20s{x\n\r", pArea->name, pArea->author);
-                                        strcat(buf_all, buf1);
-                                }
-                                else
-                                {
-                                        strcat(buf, buf1);
-                                        sprintf(buf1, "{W%-30s{x {G%-20s{x\n\r", pArea->name, pArea->author);
-                                        strcat(buf, buf1);
-                                }
-                        }
-                }
+                /* All-level and clan areas go at the end of the list. */
+                char *list = (pArea->low_level == ROOM_LABEL_ALL || pArea->low_level == ROOM_LABEL_CLAN)
+                        ? buf_all : buf;
+
+                strcat(list, buf1);
+                sprintf(buf1, "{W%-30s{x {G%-20s{x\n\r", pArea->name, pArea->author);
+                strcat(list, buf1);
+                found = TRUE;
+        }
+
+        if (search && !found)
+        {
+                send_to_char("No area names or authors match your search.\n\r", ch);
+                return;
         }
 
         strcat(buf, buf_all);

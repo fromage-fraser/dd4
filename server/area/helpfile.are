@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- You can now search AREAS by name or author.
 - Fixed Little Haven's passages, door names and duplicate alarms.
 - Fixed the Old Marsh gates, tree limb, terrain and directions.
 - Fixed doors, the cottage stairs, vampire tombs and poison jar in Ghost Town.
@@ -3283,16 +3284,21 @@ Syntax: wizhelp
 WIZHELP provides a list of all of the immortal commands available to you.
 ~
 
-0 AREAS COMMANDS SOCIALS~
+0 AREA AREAS COMMANDS SOCIALS~
 Syntax: areas
+Syntax: areas <<level>
+Syntax: areas <<text>
 Syntax: commands
 Syntax: socials
 
-AREAS shows you all of the areas in the game, with the author's name and
-the suggested levels.
+AREAS lists the areas, their authors and the suggested levels. You can
+also type AREA for short.
 
-AREAS # will show you all areas for a particular level # eg AREA 10 will
-show all areas where 10 is within the suggested levels.
+AREA 15 shows areas suited to level 15.
+
+To find an area by name or author, type any part of either one. Upper
+and lower case work the same way. You can use several words without
+quotes. Try AREA LITTLE HAVEN or AREA MAHATMA.
 
 COMMANDS shows you all of the commands (except socials) available to you.
 
