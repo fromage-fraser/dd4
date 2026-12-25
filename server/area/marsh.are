@@ -362,7 +362,7 @@ Eastward is the thick bog of ooze...
 ~
 0 -1 8305
 D3
-Westward lies the remnants of a broken and shattered roadway being swallowed
+Westward lie the remnants of a broken and shattered roadway being swallowed
 by the marsh.
 ~
 ~
@@ -409,10 +409,10 @@ have you for a feast.
 ~
 83 1 11
 D1
-Eastward lies a horde of disgusting looking monsters.
+A heavy tree limb hangs across the way east. Beyond it lies another bog.
 ~
-~
-0 -1 8306
+limb branch~
+1 -1 8306
 D3
 Westward lies a marshy area.
 ~
@@ -430,13 +430,13 @@ boots.  Better stop and check for leeches when you get out of here.
 ~
 83 1 11
 D3
-You see a large tree limb that looks easily moved.
+A large tree limb hangs across the way west.
 ~
-limb~
+limb branch~
 1 -1 8305
 E
 limb~
-The limb looks like it is attached to a trap door in the ground.
+The limb swings easily. You could push it aside to clear the path.
 ~
 S
 #8307
@@ -446,7 +446,7 @@ the overwhelming stench of putrid flesh.
 ~
 83 1 11
 D3
-A pool of quick sand lies to the west.
+A pool of quicksand lies to the west.
 ~
 ~
 0 -1 8308
@@ -458,7 +458,7 @@ it is not for the likes of you...'
 S
 #8308
 Pool of Quick Sand~
-You stand by a large oozing pool of quick sand.  Luckily only a complete
+You stand by a large oozing pool of quicksand.  Luckily only a complete
 klutz could not avoid it.  Dancing lights fly about you and one seems to
 be taunting you towards the pool.
 ~
@@ -505,7 +505,7 @@ You see a cloud of darkness to the south.
 ~
 0 -1 8311
 D3
-A hill rises out of the swamp to the east.
+A hill rises out of the swamp to the west.
 ~
 ~
 0 -1 8304
@@ -518,7 +518,7 @@ S
 Gloomy Path Through the Marsh.~
 To the north lies a hill, shrouded in dark clouds, and to the south lies
 a huge patch of vegetation.  You sense an evil presence and notice
-a beast flying overhead to the south east, towards what looks to be a
+a beast flying overhead to the southeast, towards what looks to be a
 huge fortress, half buried in the marsh.
 ~
 83 1 11
@@ -594,7 +594,7 @@ You are standing near a monolith which protrudes some 20 feet from the
 marsh into the air.  Its black obsidian surface shines darkly in the
 strange, almost unearthly light that enters through the clouds above.
 ~
-83 1 5
+83 1 11
 D0
 To the north is a cloud of darkest evil.
 ~
@@ -618,7 +618,7 @@ You have a strong feeling not to go within.
 S
 #8314
 Murky Bog.~
-A murky bog surrounds you.  To the east a black monolith juts forth from the
+A murky bog surrounds you.  To the west a black monolith juts forth from the
 ground.  Far to the north lies a huge pool of quicksand.  Snarls can be heard
 echoing as if from a great distance.
 ~
@@ -682,8 +682,8 @@ To the west is a beach where your boat can land.
 0 -1 8317
 E
 north~
-The way to the north seems to be impassable, due to the rough water and
-strange wild life.
+The water to the north boils and churns. Strange creatures break the
+surface among the waves.
 ~
 S
 #8317
@@ -691,7 +691,7 @@ Beach~
 You are on a sandy shore.  Marsh life creeps across the surface.  To the west
 lies an evil fortress.  You see figures walking along the battlements.
 ~
-83 1 5
+83 1 10
 D1
 To the east lies the southern portion of a small lake.
 ~
@@ -709,9 +709,8 @@ It is hewn of black stone and heavily fortified.
 S
 #8318
 Before the Great Gates.~
-You stand before the gates of a huge fortress.  The drawbridge is up, the
-gates closed, and the portcullis down.  This place looks very dangerous,
-and you decide not to continue onward.
+A drawbridge leads south to the great gates of a fortress. Beyond the
+portcullis, a pair of guardhouses flanks the entrance to the bailey.
 ~
 83 1 3
 D1
@@ -720,8 +719,9 @@ To the east is a marshy beach.
 ~
 0 -1 8317
 D2
+The portcullis guards the entrance to the fortress.
 ~
-~
+gate gates portcullis~
 1 -1 29800
 
 S
@@ -730,7 +730,6 @@ S
 
 
 #RESETS
-D 1 8318 2 1            Close South
 M 0 8301 2 8303         swamp troll
 M 0 8301 2 8308         swamp troll
 M 0 8302 12 8303        green troll
