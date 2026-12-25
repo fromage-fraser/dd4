@@ -1721,6 +1721,8 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Restored the Dwarven Kingdom's maze key, missing guards and lizard.
+- Fixed the cellar trapdoor and clarified directions in the kingdom.
 - Fixed door commands when carrying items named after directions.
 - Corrected the hidden Omu gates and directions in the Prince's Canton.
 - Fixed three locks and directions in Ota'ar Dar Military Fortress.
