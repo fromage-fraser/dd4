@@ -764,7 +764,7 @@ The steep slope of the pyramid rises up before you.
 ~
 0 -1 2602
 D3
-To the east you see the hot sands of the Great Eastern Desert.
+To the west you see the hot sands of the Great Eastern Desert.
 ~
 ~
 0 -1 2600
@@ -872,9 +872,8 @@ S
 #2605
 Climbing the Great Pyramid~
    Here on the eastern side of the pyramid there is a little more shelter
-from the heat and wind.  The stone side is not nearly so slippery smooth
-from the ravages of time, and you think you may be able to even reach the
-top from here.
+from the heat and wind. The stones are less slippery here. You think you
+might even be able to reach the top.
 ~
 26 0 10
 D0
@@ -956,7 +955,7 @@ Climbing the Great Pyramid~
 bit.  You aren't so sure of your footing any more...
 
 Suddenly the wind picks up, and you lose your balance!
-You tumble down the side of the pyramid, and fall to your death!
+You tumble down the side of the pyramid, certain you're about to die!
 
 SPLAT.
 ~
@@ -966,8 +965,8 @@ S
 A Ladder~
    You are climbing an ancient ladder that leads down into the depths of
 the pyramid.  The air around is thick with layers of dust and a strange
-musty smell.  Above you you see tiny beams of light coming through the
-stones of the ceiling.
+musty smell.  Thin shafts of light shine through the stones
+of the ceiling above you.
 ~
 26 12 0
 D4
@@ -1039,9 +1038,10 @@ The Fire Pool~
    This room is dominated by a massive raised pool that is filled with
 not water but flames of intense heat.  The multicoloured flames lick out
 at you, searching for things to burn.
-   The pool proceeds to the east into a small chamber.
+   A narrow stone ledge runs west along the rim of the pool.  Flames
+sweep across it and into a small chamber.
 ~
-26 12 0
+26 12|262144 0
 D1
 You see a large stone door.
 ~
@@ -1055,13 +1055,13 @@ You see a small chamber filled with fire.
 S
 #2611
 The Chamber of the Efreet~
-   You make your way across the fire pool, and into a small stone chamber.
+   The ledge opens into a small stone chamber.
 Here the flames are nearly as high as your head, singeing your face and
 evaporating your sweat instantaneously.
 ~
-26 8 7
+26 8|262144 0
 D1
-The pool of fire ends to the east.
+The ledge leads east along the rim of the fire pool.
 ~
 ~
 0 -1 2610
@@ -1330,7 +1330,7 @@ on all sides.
 D0
 Through the jaws of the tiger you see the blackness of the crevasse.
 ~
-~
+mouth jaws sesame~
 8 2623 2622
 E
 treasure gold coins valuables~
@@ -1472,7 +1472,7 @@ and ceiling of this small landing are covered with strange hieroglyphics.
 D2
 You see a seam in the stone wall.
 ~
-stone~
+stone wall~
 1 -1 2630
 D4
 It is too dark to see up the stairway.
@@ -1497,7 +1497,7 @@ peculiar pictorial form of written language that you don't understand.
 D0
 You see a seam in the stone wall.
 ~
-stone~
+stone wall~
 1 -1 2629
 D2
 You see a small raised dais.
@@ -1524,7 +1524,7 @@ You cannot see past the steps of the dais.
 D5
 You see a seam in the stone floor.
 ~
-tomb~
+tomb floor~
 1 -1 2632
 E
 pedestal writings~
@@ -1542,7 +1542,7 @@ The Tomb of Ramses~
 D4
 That leads back the way you came.
 ~
-tomb~
+tomb ceiling~
 1 -1 2631
 S
 #2633
@@ -1669,7 +1669,7 @@ The hallway proceeds to the east towards a strange smell.
 ~
 0 -1 2640
 D3
-The hallway proceeds towards the west towards a musty smell.
+A musty smell drifts along the hallway from the west.
 ~
 ~
 0 -1 2609
@@ -1687,7 +1687,7 @@ You see a dusty hallway.
 ~
 0 -1 2641
 D3
-You a dusty hallway.
+You see a dusty hallway.
 ~
 ~
 0 -1 2639
@@ -1717,8 +1717,8 @@ A tightly spiralling stone stairway leads up.
 S
 #2642
 A Turn in the Hallway~
-   You are standing in an elbow turn in a dust-covered stone hallway,
-that dead ends to the north and continues on to the west.  To the south
+   You are standing in an elbow turn in a dust-covered stone hallway
+that ends to the north and continues to the west.  To the south
 the stones of the pyramid have been torn asunder by thieves, making
 a low-ceilinged tunnel.
 ~
@@ -1941,10 +1941,9 @@ You see a small vault from which a shining light issues.
 S
 #2652
 A Shining Vault~
-   The stones of the pyramid here take on a strange, twinkling quality,
-almost seeming to shine with an internal light.  As you look closer you
-see tiny glass-like glittery particles within the stones, that reflect
-the light from your light source so perfectly that they seem to shine.
+   The stones of this pyramid vault seem to shine from within. As you look
+closer, you see tiny glass-like flecks in the stone, each catching and
+reflecting your light.
 ~
 26 8 0
 D0
@@ -2152,8 +2151,8 @@ S
 #2659
 Through the Hole in the Sand~
    You squeeze through the small hole in the sand and land in a small
-white chamber.  Above you is a small hole, reachable by climbing up
-the small sandy slope down which you slid.
+white chamber.  Above you is the mouth of a sandy chute.  You can climb it
+back to the dune on the pyramid side of the storm.
 ~
 26 13 0
 D4
