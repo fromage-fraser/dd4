@@ -16441,7 +16441,20 @@ without becoming a paid healer. All other services and specials stay.
 Human defaults are 175 cm/75 kg. Individual measurements follow the
 explicit fat, tall, small or strong descriptions. Other new dimensions
 are whole-cm/whole-kg estimates; unknown masses stay unspecified.
-Preserve room flags, reset caps, equipment and deliberate behaviour.
+Keep the Isle's two mazes. The sea has fixed routes that loop back on
+themselves. The Forest of Delusion (12156-12164) shuffles all four
+directions on reset. Keep those exits off the permanent map. You can
+enter the forest from the sign at 12010 or the gate at 12165.
+
+The return exits go west from 12023 and north from 12080, 12081 and
+12111. The four cottages are indoors. Use inside terrain for the caves
+and tunnels (12101-12135 and 12149-12151). Keep the darkness flags.
+
+The canoe starts at 12001. A cannibal in 12092 carries the steel key
+to the chief's cottage. The silver dragon in 12125 carries the silver
+key to the chest in 12126. Keep the existing door resets, population
+caps, equipment and behaviour.
+
 No matching Quake source exists in the current tree. This does not
 change the requirement to keep authored source/area pairs in sync.
 
