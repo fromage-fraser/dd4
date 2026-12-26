@@ -1569,7 +1569,7 @@ You see a nasty looking cleaver stuck in the ground.~
 #ROOMS
 #10401
 Stone Archway~
-This is a ancient stone archway. Various faces of demons and other grim
+This is an ancient stone archway. Various faces of demons and other grim
 pictures are painted onto it. Stone gargoyles and demons glare down at
 you from atop the arch.
 There is a bronze plaque above the archway.
@@ -1594,7 +1594,7 @@ Descent to Hell
 You just GO TO HELL!!!!
 *chuckle*
 
-Made for levels 30-50
+Made for levels 30-45
 
 Brought to you by Strahd
 ~
@@ -1602,10 +1602,9 @@ S
 #10402
 Ancient Room~
 You are standing in a large stone room. Feels like a crypt. Ancient murals
-of Hell and punishment cover the walls.In the middle of the room are stairs
-that lead down in to the darkness. From the stairway you can smell
-brimstone and sulfur.
-To the west it looks as if there is a shrine.
+of Hell and punishment cover the walls. Stairs in the middle of the room
+lead down into darkness. From the stairway you can smell brimstone and
+sulfur. To the west it looks as if there is a shrine.
 ~
 104 1|8 0
 D1
@@ -1633,7 +1632,7 @@ Maybe this is not such a good idea after all....
 ~
 104 1|8 0
 D3
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10404
@@ -1646,15 +1645,14 @@ S
 #10404
 Landing~
 This landing has been scorched as if a large brushfire swept through it.
-Bits of ash and burnt vegetation covers everything. The walls and floor are
-flawlessly smooth and the ceiling is covered with carved faces and ancient
-symbols and runes.
-A large black iron gates tower over you to the west.
-You see a large gateway to the west.
+Bits of ash and burnt vegetation covers everything. The walls and floor
+are flawlessly smooth and the ceiling is covered with carved faces and
+ancient symbols and runes. Great black iron gates tower over you to the
+west.
 ~
 104 1|8 0
 D1
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10403
@@ -1672,14 +1670,14 @@ seem to make your blood run cold...
 S
 #10405
 Gateway to Hell~
-You stand next to the very gateway of Hell. You are surrounded by
-the sounds of torture and pain. Screams pierce the air and rattle your
-nerves. Displays of the treats of Hell are in all directions.
-A large black iron gates tower over you to the east.
+You stand next to the very gateway of Hell. You are surrounded by the
+sounds of torture and pain. Screams pierce the air and rattle your nerves.
+Displays of the treats of Hell are in all directions. Great black iron
+gates tower over you to the east.
 ~
 104 1|8 0
 D0
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10416
@@ -1689,12 +1687,12 @@ The Gates of Hell
 gates~
 1 -1 10404
 D2
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10426
 D3
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10406
@@ -1714,22 +1712,22 @@ help. Their arms desperately grasp at your clothing as you pass.
 ~
 104 1|8 0
 D0
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10415
 D1
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10405
 D2
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10425
 D3
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10407
@@ -1743,22 +1741,22 @@ help. Their arms desperately grasp at your clothing as you pass.
 ~
 104 1|8 0
 D0
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10414
 D1
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10406
 D2
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10424
 D3
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10408
@@ -1772,22 +1770,22 @@ help. Their arms desperately grasp at your clothing as you pass.
 ~
 104 1|8 0
 D0
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10413
 D1
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10407
 D2
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10423
 D3
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10409
@@ -1801,22 +1799,22 @@ help. Their arms desperately grasp at your clothing as you pass.
 ~
 104 1|8 0
 D0
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10412
 D1
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10408
 D2
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10422
 D3
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10410
@@ -1835,12 +1833,12 @@ help. Their arms desperately grasp at your clothing as you pass.
 ~
 104 1|8 0
 D0
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10411
 D1
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10409
@@ -1853,12 +1851,12 @@ floor to ceiling. You can almost smell the stench of decaying flesh.
 ~
 104 1|8 0
 D1
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10412
 D2
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10410
@@ -1871,17 +1869,17 @@ of horror, pain, and sorrow issuing from the walls.
 ~
 104 1|8 0
 D1
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10413
 D2
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10409
 D3
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10411
@@ -1894,17 +1892,17 @@ show the screaming faces behind them.
 ~
 104 1|8 0
 D1
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10414
 D2
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10408
 D3
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10412
@@ -1918,17 +1916,17 @@ they are made of rubber. All caught in an unending play of agony.
 ~
 104 1|8 0
 D1
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10415
 D2
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10407
 D3
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10413
@@ -1942,17 +1940,17 @@ out to you. You suddenly feel VERY hungry.
 ~
 104 1|8 0
 D1
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10416
 D2
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10406
 D3
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10414
@@ -1972,12 +1970,12 @@ You see a bedroom door.
 door~
 1 -1 10417
 D2
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10405
 D3
-Its too smoky to see.
+It's too smoky to see.
 ~
 ~
 0 -1 10415
@@ -1985,10 +1983,10 @@ S
 #10417
 Bedroom.~
 This is a small bedroom. It is well furnished and a drastic change from
-the room you just stepped out of. A bed stands against the far wall.
-Apon the headboard of the bead are carved two cherub looking figures,
-with the words 'DEE & DEE' written below them.
-The door to the bedroom is to the west.
+the room you just stepped out of. A bed stands against the far wall. Two
+figures that look like cherubs are carved into the headboard, with the
+words 'DEE & DEE' written below them. The door to the bedroom is to the
+west.
 ~
 104 1|8 0
 D3
@@ -2003,7 +2001,7 @@ This is an ancient abandon shrine of some unknown god. It has been
 vandalized and torn apart. What used to be the shrine has been reduced to
 a large pile of stone and other debris. Various runes and demonic faces
 have been spray painted on the walls and floor. Nailed to the ceiling are
-an assortement of skeletons. All seem to have been dead for a very long
+an assortment of skeletons. All seem to have been dead for a very long
 time. All surfaces of the room are covered with dried blood and dust.
 ~
 104 1|8 0
@@ -2071,7 +2069,7 @@ S
 #10422
 Ancient Room~
 This is a very old and dusty room. It looks empty except for a few shards
-or bone and flesh.
+of bone and flesh.
 ~
 104 1|8 0
 D0
@@ -2267,9 +2265,8 @@ S
 #10431
 Bottom of Stairway~
 You are standing at the bottom of a bloody stairway. Or at least you
-thought it was a stairway. It seems to be just a painting the the wall.
-This roughly carved room with evil runes carved  in to the stone floor.
-There is a hallway to the east.
+thought it was a stairway. All you can see now is a painting of one on the
+wall. Evil runes are carved into the stone floor. A hallway leads east.
 ~
 104 1|8 0
 D1
@@ -2362,7 +2359,7 @@ This is a roughly carved hallway. The air here is damp and musty. You
 hear the sound of something dripping in the distance. Your footsteps
 echo down the hall as you walk. There is a strange and deathly silence
 that fills these halls...
-The hallway contines to the south and the west.
+The hallway continues to the south and the west.
 ~
 104 1|8 0
 D2
@@ -2395,7 +2392,7 @@ This is a roughly carved hallway. The air here is damp and musty. You
 hear the sound of something dripping in the distance. Your footsteps
 echo down the hall as you walk. There is a strange and deathly silence
 that fills these halls...
-The hallway contines to the south and the east.
+The hallway continues to the south and the east.
 ~
 104 1|8 0
 D1
@@ -2403,7 +2400,7 @@ It is too dark to see.
 ~
 ~
 0 -1 10439
-D3
+D2
 It is too dark to see.
 ~
 ~
@@ -2411,11 +2408,11 @@ It is too dark to see.
 S
 #10439
 Stone Hall~
-This is a roughly carved hallway. The air here is damp and musty. You
-hear the sound of something dripping in the distance. Your footsteps
-echo down the hall as you walk. There is a strange and deathly silence
-that fills these halls...
-The hallway contines to the west.
+This is a roughly carved hallway. The air here is damp and musty. You hear
+the sound of something dripping in the distance. Your footsteps echo down
+the hall as you walk. There is a strange and deathly silence that fills
+these halls... The hallway continues west. Steel bars close off the cells
+to the east and south. A dark stairway leads down.
 ~
 104 1|8 0
 D1
@@ -2454,13 +2451,13 @@ bars~
 S
 #10441
 Hidden Room~
-This is a long forgotten room. Ancient torture equipment stands around
-collecting dust. Most of this stuff was probably replace with modern
-hi tech torture devices and for sentimental reasons wasn't thrown away.
+Ancient torture equipment stands gathering dust in this long-forgotten
+room. Most of it was probably replaced by modern, high-tech devices.
+Someone must have kept the old stuff for sentimental reasons.
 ~
 104 1|8 0
 D2
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10451
@@ -2471,16 +2468,16 @@ This is a roughly carved hallway. The air here is damp and musty. You
 hear the sound of something dripping in the distance. Your footsteps
 echo down the hall as you walk. There is a strange and deathly silence
 that fills these halls...
-The hallway contines to the north and east.
+The hallway continues to the north and east.
 ~
 104 1|8 0
 D0
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10432
 D1
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10443
@@ -2491,7 +2488,7 @@ This is a roughly carved hallway. The air here is damp and musty. You
 hear the sound of something dripping in the distance. Your footsteps
 echo down the hall as you walk. There is a strange and deathly silence
 that fills these halls...
-The hallway contines to the east and west.
+The hallway continues to the east and west.
 The bars to a cell are to the north.
 ~
 104 1|8 0
@@ -2501,12 +2498,12 @@ You see bars to a cell.
 bars~
 1 -1 10433
 D1
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10444
 D3
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10442
@@ -2517,16 +2514,16 @@ This is a roughly carved hallway. The air here is damp and musty. You
 hear the sound of something dripping in the distance. Your footsteps
 echo down the hall as you walk. There is a strange and deathly silence
 that fills these halls...
-The hallway contines to the north and west.
+The hallway continues to the north and west.
 ~
 104 1|8 0
 D0
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10434
 D3
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10443
@@ -2550,16 +2547,16 @@ This is a roughly carved hallway. The air here is damp and musty. You
 hear the sound of something dripping in the distance. Your footsteps
 echo down the hall as you walk. There is a strange and deathly silence
 that fills these halls...
-The hallway contines to the north and east.
+The hallway continues to the north and east.
 ~
 104 1|8 0
 D0
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10436
 D1
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10447
@@ -2570,7 +2567,7 @@ This is a roughly carved hallway. The air here is damp and musty. You
 hear the sound of something dripping in the distance. Your footsteps
 echo down the hall as you walk. There is a strange and deathly silence
 that fills these halls...
-The hallway contines to the east and west.
+The hallway continues to the east and west.
 You see bars to a cell to the north.
 ~
 104 1|8 0
@@ -2580,12 +2577,12 @@ You see bars to a cell.
 bars~
 1 -1 10437
 D1
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10448
 D3
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10446
@@ -2596,16 +2593,16 @@ This is a roughly carved hallway. The air here is damp and musty. You
 hear the sound of something dripping in the distance. Your footsteps
 echo down the hall as you walk. There is a strange and deathly silence
 that fills these halls...
-The hallway contines to the north and west.
+The hallway continues to the north and west.
 ~
 104 1|8 0
 D0
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10438
 D3
-Its too dark to see.
+It's too dark to see.
 ~
 ~
 0 -1 10447
@@ -2632,6 +2629,11 @@ The smell of brimstone and smoke is all around you.
 The stairs continue down.
 ~
 104 1|8 0
+D1
+A narrow crack opens into a passage.
+~
+~
+0 -1 10451
 D4
 It is too dark to see.
 ~
@@ -2665,12 +2667,11 @@ It is too dark to see.
 S
 #10452
 Stone Arch~
-Before you stands the a large stone arch decorated with many runes you
-cannot decifer. It looks as though it has been closed up for a long time.
-To the east is a hallway of fire.
-To the south you see a large metal door with the words, 'FOREMAN'
-written on the door.
-There is a dark stairway down in the corner of the room.
+A large stone arch stands before you, decorated with runes you cannot
+decipher. It looks as though it has been closed up for a long time. To the
+east is a hallway of fire. To the south you see a large metal door with
+the words, 'FOREMAN' written on the door. There is a dark stairway down in
+the corner of the room.
 ~
 104 1|8 0
 D1
@@ -2738,7 +2739,7 @@ This part of Hell seems to be under repair. Workers are fixing and replacing
 what look like various gas mains and other pipework. You can see many
 gas lines and electrical conduits within the dismantled walls. Partially
 hidden fire sprinklers are being installed in the ceilings.
-You see more contruction to the east and south.
+You see more construction to the east and south.
 ~
 104 1|8 0
 D1
@@ -2758,7 +2759,7 @@ This part of Hell seems to be under repair. Workers are fixing and replacing
 what look like various gas mains and other pipework. You can see many
 gas lines and electrical conduits within the dismantled walls. Partially
 hidden fire sprinklers are being installed in the ceilings.
-You see more contruction to the east and west.
+You see more construction to the east and west.
 ~
 104 1|8 0
 D1
@@ -2766,7 +2767,7 @@ You see a construction area.
 ~
 ~
 0 -1 10457
-D2
+D3
 You see a construction area.
 ~
 ~
@@ -2778,7 +2779,7 @@ This part of Hell seems to be under repair. Workers are fixing and replacing
 what look like various gas mains and other pipework. You can see many
 gas lines and electrical conduits within the dismantled walls. Partially
 hidden fire sprinklers are being installed in the ceilings.
-You see more contruction to the south and west.
+You see more construction to the south and west.
 ~
 104 1|8 0
 D2
@@ -2863,13 +2864,13 @@ You see a hall of fire.
 S
 #10461
 Fire Mural~
-Apon all the walls of this room is an enormous mural. Pictures of burning
-bodies and tortured souls seem to be the main theme of the art. Bright reds
-and hot blues are enphasized throughout the mural. As you stare at it the
-characters within it seem to move and struggle in pain. The hot air around
-you smells of sulfur and methane. To the south you see a stone hallway.
-Hot air blows in at you from the doorway. The air stirs up the methane and
-steals your breath. You choke and gag...
+An enormous mural covers the walls of this room. Pictures of burning
+bodies and tortured souls seem to be the main theme of the art. Bright
+reds and hot blues are emphasized throughout the mural. As you stare at it
+the characters within it seem to move and struggle in pain. The hot air
+around you smells of sulfur and methane. To the south you see a stone
+hallway. Hot air blows in at you from the doorway. The air stirs up the
+methane and steals your breath. You choke and gag...
 ~
 104 1|8 0
 D2
@@ -2880,10 +2881,10 @@ You see a stone hallway.
 S
 #10462
 Foreman's Office~
-You stand in a crudly constructed office. Blueprints and change orders are
+You stand in a crudely constructed office. Blueprints and change orders are
 scattered everywhere. A metal filing cabinet stands in the corner. Before
 you stands a stone table covered with blueprints. On the wall is a
-construction plaque that reads, "4th DEMONsion Contruction"
+construction plaque that reads, "4th DEMONsion Construction"
 ~
 104 1|8 0
 D0
@@ -2894,10 +2895,9 @@ You see the door to the office.
 S
 #10463
 Cold Stairway~
-You stand apon a cold stone stairway. Hot air blows down on you from
-higher up the stairwell. From below you a freezing gusts bite at your skin
-and make you shiver. Icicles drip slowly from the ceiling onto the frosted
-stone floor.
+You stand on a cold stone stairway. Hot air blows down from above.
+Freezing gusts from below bite at your skin and make you shiver. Icicles
+drip slowly from the ceiling onto the frosted stone floor.
 ~
 104 1|8 0
 D4
@@ -2938,7 +2938,7 @@ This part of Hell seems to be under repair. Workers are fixing and replacing
 what look like various gas mains and other pipework. You can see many
 gas lines and electrical conduits within the dismantled walls. Partially
 hidden fire sprinklers are being installed in the ceilings.
-You see more contruction to the north and east.
+You see more construction to the north and east.
 A hall of fire is to the west.
 ~
 104 1|8 0
@@ -2964,7 +2964,7 @@ This part of Hell seems to be under repair. Workers are fixing and replacing
 what look like various gas mains and other pipework. You can see many
 gas lines and electrical conduits within the dismantled walls. Partially
 hidden fire sprinklers are being installed in the ceilings.
-You see more contruction to the east and west.
+You see more construction to the east and west.
 ~
 104 1|8 0
 D1
@@ -2984,7 +2984,7 @@ This part of Hell seems to be under repair. Workers are fixing and replacing
 what look like various gas mains and other pipework. You can see many
 gas lines and electrical conduits within the dismantled walls. Partially
 hidden fire sprinklers are being installed in the ceilings.
-You see more contruction to the north and west.
+You see more construction to the north and west.
 A hall of fire lies to the east.
 ~
 104 1|8 0
@@ -3012,7 +3012,7 @@ lungs as you inhale, and dry your mouth as you exhale. The stone floor
 burns at your feet and hungrily drinks up every drop of sweat as they
 fall from your body.
 The hall of fire continues to the north.
-There are loud noises of contruction to the west.
+There are loud noises of construction to the west.
 ~
 104 1|8 0
 D0
@@ -3034,7 +3034,7 @@ further you notice various posts around the room to which people are
 chained to. The firewalls seem to move in patterns that leave the poor
 people directly in the path of the oncoming fire. The walls seem to creep
 ever so slowly towards them. The people blister and scream as the fire gets
-closer. Thier deaths seem like minutes of agony and pain, and even as they
+closer. Their deaths seem like minutes of agony and pain, and even as they
 burst into flames they seem incapable of grasping the merciful attention of
 death...
 To the north you see a hall of fire.
@@ -3054,9 +3054,9 @@ You see a Lake of fire.
 S
 #10470
 Lake of Fire~
-You stand one the shore of a large lake of fire. The smoke and heat fill this
-enormous room. You can barely make out shapes of something moving
-withing the dancing flames of blue and gold..
+You stand one the shore of a large lake of fire. The smoke and heat fill
+this enormous room. You can barely make out shapes of something moving
+within the dancing flames of blue and gold.
 ~
 104 1|8 0
 D0
@@ -3110,9 +3110,8 @@ S
 Ice Room~
 You are standing in a room of ice. Icicles of every size hang from the
 ceiling. Some shake with every sound. Your reflection off the ice walls
-seems to dance and wiggle as you move about.
-To the south you see more of the frozen room.
-To the west you see an Icy landing.
+seems to dance and wiggle as you move about. To the south you see more of
+the frozen room. The ice room continues west towards the landing.
 ~
 104 1|8 0
 D2
@@ -3166,6 +3165,11 @@ You see more of the Meat locker
 ~
 ~
 0 -1 10485
+D3
+You see more of the meat locker.
+~
+~
+0 -1 10474
 S
 #10476
 Penguin Room~
@@ -3197,10 +3201,9 @@ S
 Penguin Room~
 This is what appears to be a replica of an iceberg. Penguins waddle about
 the room pecking at many poor souls half trapped in the icy floor. You
-seem to be outside, as the walls are painted to seem as if you are standing
-on a vast icy slab with nothing but ocean around you.
-The iceberg continues to the south and east.
-There is a freezer door to the west.
+seem to be outside, as the walls are painted to seem as if you are
+standing on a vast icy slab with nothing but ocean around you. The iceberg
+continues to the south and west.
 ~
 104 1|8 0
 D2
@@ -3216,7 +3219,7 @@ You see lots and lots of ice.
 S
 #10478
 Ice Creamery~
-You appear to be standing in a ice-creamery. Many ice-cream workers run
+You appear to be standing in an ice-creamery. Many ice-cream workers run
 frantically around tending to the various machines.
 The factory continues to the east and south.
 ~
@@ -3234,7 +3237,7 @@ You see lots of ice-cream machines.
 S
 #10479
 Ice Creamery~
-You appear to be standing in a ice-creamery. There seems to be a
+You appear to be standing in an ice-creamery. There seems to be a
 group of people here shouting into containers and then quickly covering
 them. How odd...
 The factory continues to the south and west.
@@ -3422,12 +3425,17 @@ You see a dark passageway.
 ~
 ~
 0 -1 10488
+D3
+The iceberg continues west.
+~
+~
+0 -1 10486
 S
 #10488
 Ice-Creamery~
 You walk into part of an ice-cream factory. Many different types of
-ice-cream and other deserts are made by these machines. Above one
-of the machines a sign reads, 'Eye Splean I Screamery'.
+ice-cream and other desserts are made by these machines. Above one
+of the machines a sign reads, 'Eye Spleen I Screamery'.
 The factory continues to the north and east.
 You can hear sounds of penguins to the west.
 ~
@@ -3450,9 +3458,9 @@ You see a dark passageway.
 S
 #10489
 Ice-Creamery~
-You stand amidst dozens of ice-cream machines. Workers rush about
-for machine to machine, adjusting dials and checking gauges.
-The factory continues to the north and west.
+You stand amidst dozens of ice-cream machines. Workers rush about from
+machine to machine, adjusting dials and checking gauges. The factory
+continues to the north and west.
 ~
 104 1|8 0
 D0
@@ -3489,8 +3497,8 @@ You see an office.
 S
 #10491
 Records Hall~
-This Hallway is actually an enourmous records library. Millions of records
-are kept here detailing the status of peoples lives. These are confidential
+This hallway is actually an enormous records library. Millions of records
+are kept here detailing the status of people's lives. These are confidential
 files and only authorized personnel are allowed to view them.
 The records room continues to the east.
 ~
@@ -3503,8 +3511,8 @@ You see rows and rows of records.
 S
 #10492
 Records Hall~
-This Hallway is actually an enourmous records library. Millions of records
-are kept here detailing the status of peoples lives. These are confidential
+This hallway is actually an enormous records library. Millions of records
+are kept here detailing the status of people's lives. These are confidential
 files and only authorized personnel are allowed to view them.
 The records room continues to the east and west.
 There is another hallway to the south.
@@ -3528,8 +3536,8 @@ You see rows and rows of records.
 S
 #10493
 Records Hall~
-This Hallway is actually an enourmous records library. Millions of records
-are kept here detailing the status of peoples lives. These are confidential
+This hallway is actually an enormous records library. Millions of records
+are kept here detailing the status of people's lives. These are confidential
 files and only authorized personnel are allowed to view them.
 The records room continues to the east and west.
 ~
@@ -3547,8 +3555,8 @@ You see rows and rows of records.
 S
 #10494
 Records Hall~
-This Hallway is actually an enourmous records library. Millions of records
-are kept here detailing the status of peoples lives. These are confidential
+This hallway is actually an enormous records library. Millions of records
+are kept here detailing the status of people's lives. These are confidential
 files and only authorized personnel are allowed to view them.
 The records room continues to the west.
 ~
@@ -3561,7 +3569,7 @@ You see rows and rows of records.
 S
 #10495
 Small Altar~
-This is the private prayer room of the high priest. a small altar stands
+This is the private prayer room of the high priest. A small altar stands
 against the west wall. Evil symbols and pictures are plastered everywhere.
 The new propaganda posters for hell are posted behind the altar.
 You see a blackened hall to the east.
@@ -3662,12 +3670,11 @@ You see a blackened hall.
 S
 #10500
 Administration of Hell~
-This is the entrance to the Administration offices of Hell. The secretaries
-desk sits quietly in the middle of the room. To the south is a metal door
-labeled, 'Authorized Personnel Only'
-To the west is a large glass door.
-There is a stairway down on the opposite side of the room.
-There is a sign posted next to the stairs.
+This is the entrance to the Administration offices of Hell. The
+secretary's desk sits quietly in the middle of the room. A metal door to
+the south is labelled 'Authorized Personnel Only'. To the west is a large
+glass door. The marble hall lies to the north. A sign is posted beside the
+stairs leading down.
 ~
 105 1|8 0
 D0
@@ -3883,8 +3890,8 @@ S
 #10509
 Stairs to the Abyss~
 These dark stairs are made out of the bones of the damned. They rattle
-softly as you tread apon them as if to cry out in protest. The air is filled
-with the wailing of lost souls and the blood curdling screams of the
+softly as you tread upon them as if to cry out in protest. The air is filled
+with the wailing of lost souls and the blood-curdling screams of the
 punished.
 ~
 105 1|8 0
@@ -3896,7 +3903,7 @@ You see the eternal darkness of the Abyss.
 S
 #10510
 Maintenance Walkway~
-This is a maintence accessway. You walk on a metal catwalk hundreds of
+This is a maintenance accessway. You walk on a metal catwalk hundreds of
 feet above the floor. The catwalk sways unsteadily as you walk on it.
 The catwalk continues to the south.
 To the north is a steel door.
@@ -3915,13 +3922,13 @@ You see a maintenance walkway.
 S
 #10511
 Court Room~
-This is the Courts of Hell. Here you are convicted, sentenced and punished.
-An no...you don't get a trial. You don't deserve one. The courtroom is
-filled with spectators and jury members. They seem to have no real reason
-to be here since there isn't going to be a trial. They jeer and boo you as you
-stand in the middle of the courtroom.
-To the north is the Halls of Judgement.
-Behind the judges bench is a wooden door.
+These are the Courts of Hell. Here you are convicted, sentenced and
+punished. And no...you don't get a trial. You don't deserve one. The
+courtroom is filled with spectators and jury members. They seem to have no
+real reason to be here since there isn't going to be a trial. They jeer
+and boo you as you stand in the middle of the courtroom. The Halls of
+Judgement lie to the north. Behind the judge's bench, a wooden doorway
+leads south.
 ~
 105 1|8 0
 D0
@@ -3937,9 +3944,9 @@ You see a large wooden door.
 S
 #10512
 Lawyers Office~
-As you look around you, you realize you've entered a lawyers office. Now
+As you look around you, you realize you've entered a lawyer's office. Now
 you know you are in Hell....Everything in this office seems to be made of
-snakeskin. This is the only lawyers office in hell, so if you don't  like them
+snakeskin. This is the only lawyer's office in hell, so if you don't  like them
 you're out of luck. But then again...if you are in hell...you must've run
 out of luck a while ago.
 To the east is the Office of Complaints.
@@ -3959,12 +3966,12 @@ You see a courtyard.
 S
 #10513
 Office of Complaints~
-This is a relatively small office. There is a large hole in the wall where a
-clerk usually sits and takes complaints about hell. As you peek behind
-the counter you see a large paper shredder and a lot of shredded complaints.
-a sign over the clerks desk reads, 'Hours: 12:00am - 12:01am'
-To the west is a lawyers office.
-To the north you see the Halls of Judgement.
+This is a relatively small office. There is a large hole in the wall where
+a clerk usually sits and takes complaints about hell. As you peek behind
+the counter you see a large paper shredder and a lot of shredded
+complaints. A sign over the clerk's desk reads, 'Hours: 12:00am - 12:01am'
+To the west is a lawyer's office. To the north you see the Halls of
+Judgement.
 ~
 105 1|8 0
 D0
@@ -3973,7 +3980,7 @@ You see the Halls of Judgement.
 ~
 0 -1 10503
 D3
-You see a lawyers office
+You see a lawyer's office
 ~
 ~
 0 -1 10512
@@ -3997,11 +4004,9 @@ You see the Mall from Hell.
 S
 #10515
 Hallway of The Mall from Hell~
-This is definetly the Mall from hell...there are no stores!
-Only in hell would they have a mall with no stores.
-To the east you see the Mall from Hell.
-To the west you see Hiramoto's Buy & Sell.
-The hall continues to the east and south.
+This is definitely the Mall from hell...there are no stores! Only in hell
+would they have a mall with no stores. Hiramoto's Buy & Sell lies to the
+west. The hall continues east and south.
 ~
 105 1|8 0
 D1
@@ -4022,7 +4027,7 @@ You see Hiramoto's Buy & Sell.
 S
 #10516
 Hallway of The Mall from Hell~
-This is definetly the Mall from hell...there are no stores!
+This is definitely the Mall from hell...there are no stores!
 Only in hell would they have a mall with no stores.
 To the north you see a blackened hallway.
 To the east you see the office of Big Mouth.
@@ -4047,11 +4052,11 @@ You see the hallways of the Mall from Hell.
 S
 #10517
 The Office of Big Mouth~
-This is the office of Big Mouth, head demon of Hell's Administration.
-The room is decorated posters of naked women and autographed pictures
-of famous tortured souls. Behind a large oaken desk sleeps Big Mouth.
-This mouth looks large enough to step into if it were open. You wonder
-what this guy eats...
+This is the office of Big Mouth, head demon of Hell's Administration. The
+room is decorated with posters of naked women and autographed pictures of
+famous tortured souls. Behind a large oaken desk sleeps Big Mouth. This
+mouth looks large enough to step into if it were open. You wonder what
+this guy eats...
 ~
 105 1|8 0
 D3
@@ -4068,8 +4073,8 @@ S
 #10518
 Stairs to the Abyss~
 These dark stairs are made out of the bones of the damned. They rattle
-softly as you tread apon them as if to cry out in protest. The air is filled
-with the wailing of lost souls and the blood curdling screams of the
+softly as you tread upon them as if to cry out in protest. The air is filled
+with the wailing of lost souls and the blood-curdling screams of the
 punished.
 ~
 105 1|8 0
@@ -4081,7 +4086,7 @@ You see the eternal darkness of the Abyss.
 S
 #10519
 Maintenance Walkway~
-This is a maintence accessway. You walk on a metal catwalk hundreds of
+This is a maintenance accessway. You walk on a metal catwalk hundreds of
 feet above the floor. The catwalk sways unsteadily as you walk on it.
 The catwalk continues to the east and south.
 ~
@@ -4099,7 +4104,7 @@ You see a maintenance walkway.
 S
 #10520
 Maintenance Walkway~
-This is a maintence accessway. You walk on a metal catwalk hundreds of
+This is a maintenance accessway. You walk on a metal catwalk hundreds of
 feet above the floor. The catwalk sways unsteadily as you walk on it.
 The catwalk continues to the north and west.
 ~
@@ -4117,10 +4122,10 @@ You see a maintenance walkway.
 S
 #10521
 Judge's Chambers~
-This is the private chambers of the High Judge of Hell. He has a cushy job
-and his office reflects that. A golden torches light the walls with dancing
-blue and yellow flames. The judge's black crystal desk sparkles in the
-torchlight.
+These are the private chambers of the High Judge of Hell. He has a cushy
+job and his office reflects that. Golden torches light the walls with
+dancing blue and yellow flames. The judge's black crystal desk sparkles in
+the torchlight.
 ~
 105 8 0
 D0
@@ -4131,32 +4136,32 @@ You see the Courtroom of Hell.
 S
 #10522
 Courtyard~
-This courtyard is barren and neglected. Small weeds grow up inbetween
+This courtyard is barren and neglected. Small weeds grow up between
 the concrete slabs. An old defunct fountain sputters with a grey-brown
 ooze.
-A lawyers office is to the north.
+A lawyer's office is to the north.
 The courtyard continues to the east and south.
 ~
 105 1|8 0
 D0
-You see a lawyers office.
+You see a lawyer's office.
 ~
 ~
 0 -1 10512
 D1
-You see a more of the courtyard.
+You see more of the courtyard.
 ~
 ~
 0 -1 10523
 D2
-You see a more of the courtyard.
+You see more of the courtyard.
 ~
 ~
 0 -1 10532
 S
 #10523
 Courtyard~
-This courtyard is barren and neglected. Small weeds grow up inbetween
+This courtyard is barren and neglected. Small weeds grow up between
 the concrete slabs. An old defunct fountain sputters with a grey-brown
 ooze.
 The courtyard continues to the west and south.
@@ -4169,22 +4174,22 @@ You see Stanley's Magical Steeds store.
 ~
 0 -1 10524
 D2
-You see a more of the courtyard.
+You see more of the courtyard.
 ~
 ~
 0 -1 10533
 D3
-You see a more of the courtyard.
+You see more of the courtyard.
 ~
 ~
 0 -1 10522
 S
 #10524
-Stanely's Magical Steeds~
-This is the shop of Stanely. He used to be an old mage selling cursed
+Stanley's Magical Steeds~
+This is the shop of Stanley. He used to be an old mage selling cursed
 trinkets at the town of Solace. He has recently set up shop in hell selling
-magical figurines. Each figuring is in the shape of some sort of steed.
-Some are recognizable and some are not. Rumor has it that Stanely made
+magical figurines. Each figurine is in the shape of some sort of steed.
+Some are recognizable and some are not. Rumor has it that Stanley made
 a deal with a devil....so I guess his lease is up in seven years.....
 A courtyard is to the west.
 To the south you see the Mall from Hell.
@@ -4203,7 +4208,7 @@ You see an abandon courtyard.
 S
 #10525
 Hallway of The Mall from Hell~
-This is definetly the Mall from hell...there are no stores!
+This is definitely the Mall from hell...there are no stores!
 Only in hell would they have a mall with no stores.
 The hallway continues to the north and south.
 ~
@@ -4213,7 +4218,7 @@ You see a hall of the Mall from Hell.
 ~
 ~
 0 -1 10515
-D1
+D2
 You see a hall of the Mall from Hell.
 ~
 ~
@@ -4235,8 +4240,8 @@ S
 #10527
 Stairs to the Abyss~
 These dark stairs are made out of the bones of the damned. They rattle
-softly as you tread apon them as if to cry out in protest. The air is filled
-with the wailing of lost souls and the blood curdling screams of the
+softly as you tread upon them as if to cry out in protest. The air is filled
+with the wailing of lost souls and the blood-curdling screams of the
 punished.
 ~
 105 1|8 0
@@ -4305,11 +4310,11 @@ This is the break room for the maintenance workers. tables are filled with
 donuts and coffee. As a cruel joke, the cheif engineer has posted his guard
 dogs to guard the room so that no one can take a break.
 To the west is the primary maintenance room.
-To the south is the chief engineers office.
+To the south is the chief engineer's office.
 ~
 105 1|8 0
 D2
-You see the chief engineers office.
+You see the chief engineer's office.
 ~
 ~
 0 -1 10540
@@ -4336,7 +4341,7 @@ You see an abandon courtyard.
 S
 #10532
 Courtyard~
-This courtyard is barren and neglected. Small weeds grow up inbetween
+This courtyard is barren and neglected. Small weeds grow up between
 the concrete slabs. An old defunct fountain sputters with a grey-brown
 ooze.
 The courtyard continues to the north and east.
@@ -4349,7 +4354,7 @@ You see more of the courtyard.
 ~
 0 -1 10522
 D1
-You see a more of the courtyard.
+You see more of the courtyard.
 ~
 ~
 0 -1 10533
@@ -4361,7 +4366,7 @@ You see a kitchen.
 S
 #10533
 Courtyard~
-This courtyard is barren and neglected. Small weeds grow up inbetween
+This courtyard is barren and neglected. Small weeds grow up between
 the concrete slabs. An old defunct fountain sputters with a grey-brown
 ooze.
 The courtyard continues to the north and west.
@@ -4373,21 +4378,21 @@ You see more of the courtyard.
 ~
 0 -1 10523
 D3
-You see a more of the courtyard.
+You see more of the courtyard.
 ~
 ~
 0 -1 10532
 S
 #10534
 Hallway of The Mall from Hell~
-This is definetly the Mall from hell...there are no stores!
+This is definitely the Mall from hell...there are no stores!
 Only in hell would they have a mall with no stores.
 The hallway continues to the east.
-Stanely's magic steeds are to the north.
+Stanley's magic steeds are to the north.
 ~
 105 1|8 0
 D0
-You see Stanely's Magic Steeds.
+You see Stanley's Magic Steeds.
 ~
 ~
 0 -1 10524
@@ -4399,7 +4404,7 @@ You see a hall of the Mall from Hell.
 S
 #10535
 Hallway of The Mall from Hell~
-This is definetly the Mall from hell...there are no stores!
+This is definitely the Mall from hell...there are no stores!
 Only in hell would they have a mall with no stores.
 The hallway continues to the north and west.
 ~
@@ -4409,7 +4414,7 @@ You see a hall of the Mall from Hell.
 ~
 ~
 0 -1 10525
-D1
+D3
 You see a hall of the Mall from Hell.
 ~
 ~
@@ -4418,15 +4423,15 @@ S
 #10536
 Stairs to the Abyss~
 These dark stairs are made out of the bones of the damned. They rattle
-softly as you tread apon them as if to cry out in protest. The air is filled
-with the wailing of lost souls and the blood curdling screams of the
-punished. You can't seem to find the Abyss...you seem to recall a seeing a
-sign....now what did it say again?......
-A firey portal burns to the south.
+softly as you tread upon them as if to cry out in protest. The air is
+filled with the wailing of lost souls and the blood-curdling screams of
+the punished. You can't seem to find the Abyss...you seem to recall seeing
+a sign....now what did it say again?...... A fiery portal burns to the
+south.
 ~
 105 1|8 0
 D2
-You see a firey portal.
+You see a fiery portal.
 ~
 ~
 0 -1 14693
@@ -4462,7 +4467,7 @@ You see the stairs to the control room.
 ~
 0 -1 10528
 D3
-You see a reactor core maintence hatch.
+You see a reactor core maintenance hatch.
 ~
 hatch maintenance reactor core~
 1 -1 10537
