@@ -4927,8 +4927,17 @@ The original 21 mobile-reset rows produce 20 initial inhabitants and
 83 carried items. A second 17503 row is skipped by its existing cap of one.
 Further resets fill the existing caps to 30 inhabitants, including three
 wandering crewmen: one 17503 and two 17517. The author's notes now describe
-those caps and Arthur's existing psionic powers accurately. No reset cap,
-location, wear slot, door, room flag or room description changes.
+those caps and Arthur's existing psionic powers accurately.
+
+Keep both boarding routes. Shade intended the rope ladder to lead to
+an ambush. The anchor lets you board from behind. The rising tide cuts
+off the return. Keep the crew and beach as dead ends.
+
+Seven more doors reset closed on both sides. Keep the cargo ladder open.
+The wall between 17542 and 17550 locks on both sides. The captain
+carries key 17554. Check that it still works from inside after a reset.
+Use desert terrain for dunes 17502 and 17503, as in 17505. The front
+boarding and rowboat rooms use field terrain like the main deck.
 
 Preserve all 55 rooms and 60 objects, the diary/floorboard/cache-key chains
 and area XP setting 115. Room 17543 uses a valid inline vnum/name header;

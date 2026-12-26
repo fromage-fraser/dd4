@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed doors, terrain and descriptions in Smugglers Ship.
 - Fixed the portal, hatch and directions in Hel's Tower.
 - The Great Eastern Desert mirage now points towards the hill as the sands shift.
 - Restored the hidden passage and corrected exits in Descent to Hell.

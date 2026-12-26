@@ -1068,7 +1068,7 @@ S
 #17501
 A game Trail~
 The trees begin to thin out as you continue along. The scent of the sea
-is getting closer now but you cant make anything out in the distance. The
+is getting closer now but you can't make anything out in the distance. The
 trail continues to the east and west.
 ~
 0 0 3
@@ -1087,7 +1087,7 @@ You are closing in on the sea now, you arrive at a collection of rolling sand
 dunes which stretch out in all directions. You can hear waves breaking to the
 east.
 ~
-0 0 2
+0 0 10
 D0
 ~
 ~
@@ -1109,10 +1109,10 @@ S
 Sand Dunes~
 You walk among the sand dunes using tussock grass for hand grips as you
 struggle to climb the steep hills. Looking around you notice that for a
-place so close to the sea there is very little noise from wild life and sea
-birds.
+place so close to the sea there is very little noise from wildlife and
+seabirds.
 ~
-0 0 2
+0 0 10
 D0
 ~
 ~
@@ -1138,11 +1138,11 @@ D2
 S
 #17505
 Sand Dunes~
-You struggle up and down the dunes for a little while but you don't seem to
-be getting anywhere in a hurry. Further to the south you can see the
-forest once more but it's hard work slugging through these dunes and you think
-it might be best not to head that way. You can head back towards the trial to
-the north or head off towards the beach to the east.
+You struggle up and down the dunes for a little while but you don't seem
+to be getting anywhere in a hurry. Further to the south you can see the
+forest once more but it's hard work slugging through these dunes and you
+think it might be best not to head that way. You can head back towards the
+trail to the north or head off towards the beach to the east.
 ~
 0 0 10
 D0
@@ -1158,10 +1158,10 @@ S
 The Beach~
 You slide down the last dune to arrive in an undignified sort of way on the
 beach. It's a nice beach though: smooth sand, quite sheltered; a nice spot
-for a bit of sun bathing and a few quiet ones. To the north the beach
-continues but the way is blocked by a build up of timber and other sea
+for a bit of sunbathing and a few quiet ones. To the north the beach
+continues but the way is blocked by a buildup of timber and other sea
 debris. Looking past it you think you can just make out a ship but when you
-look closer you cant see anything, guess you must have imagined it since
+look closer you can't see anything, guess you must have imagined it since
 there's no reason for a ship to be out here is there?
 ~
 0 0 10
@@ -1202,7 +1202,7 @@ tan. After a few minutes you arrive at a rocky bank. Looking up, you can
 see that the rocks go up for quite a goodly way, probably not a good idea to
 try climbing them just in case you slip. In front of you the rocks head
 out to sea and then curve around the rock face. They look a bit slippery but
-you think you could climb them without too much difficulty if your careful.
+you think you could climb them without too much difficulty if you're careful.
 ~
 0 0 2
 D0
@@ -1220,13 +1220,13 @@ D2
 S
 #17509
 The Sea~
-You slowly wade out into the water. It's quite warm nice and with little
+You slowly wade out into the water. It's nice and warm, and with little
 wind and plenty of sun you relax and swim about for a while and soak up
 some rays. Looking about, the water looks a bit more choppy to the south
-and not nearly as pleasant as here. To the north the water looks as good as it
-is here, you cant see anything to the east further out to sea so decide
-it would be best to stay close to the shore for the meantime just in case
-there's a rip.
+and not nearly as pleasant as here. To the north the water looks as good
+as it is here, you can't see anything to the east further out to sea so
+decide it would be best to stay close to the shore for the meantime just
+in case there's a rip.
 ~
 0 0 6
 D0
@@ -1243,7 +1243,7 @@ The Sea~
 The water is nice and warm here and you enjoy a pleasant swim and lounge
 about in the water. To the north is a rocky looking peninsula, to
 the south the water looks pleasant. You decide against going further
-out to sea as you cant see much out there.
+out to sea as you can't see much out there.
 ~
 0 0 6
 D2
@@ -1258,9 +1258,9 @@ S
 #17511
 Rocky Peninsula~
 You move carefully across the rocks and out towards the end of the
-peninsula. The rocks are quite slippery and it's tough going You notice that
-there are a few seagulls out here and a few more heading in shore. You are
-about half way along the peninsula at this point and you can probably make
+peninsula. The rocks are quite slippery and it's tough going. You notice that
+there are a few seagulls out here and a few more heading inshore. You are
+about halfway along the peninsula at this point and you can probably make
 it all the way without too much difficulty.
 ~
 0 0 5
@@ -1276,17 +1276,14 @@ S
 #17512
 End of the Peninsula~
 You have made it almost to the end of the peninsula when you look about
-and realise that it's getting a lot colder. With all your concentration going
-on where you where going you didn't notice that it's getting really windy now
-and it looks like a storm is brewing. Looking back towards the beach you
-realise that the tide is rising very quickly and you aren't going to be
-able to make it all the way back before the storm hits. But wait in the
-distance
-you can see a ship, maybe it's there to wait out the storm. It's not that far
-out you could probably swim out to it. Alternatively you could keep moving
-along
-the peninsula and see where it leads and hope that there is some shelter
-about.
+and realise that it's getting a lot colder. You were so busy watching your
+footing that you didn't notice the wind picking up. A storm is brewing.
+Looking back towards the beach you realise that the tide is rising very
+quickly and you aren't going to be able to make it all the way back before
+the storm hits. But wait! In the distance you can see a ship. Maybe it's
+there to wait out the storm. It's not that far out. You could probably
+swim out to it. Alternatively you could keep moving along the peninsula
+and see where it leads and hope that there is some shelter about.
 ~
 0 0 5
 D0
@@ -1300,14 +1297,15 @@ D1
 S
 #17513
 Cold Sea~
-Brrrr! The water is icy when you hit and pretty choppy. You can hardly make
-out the ship in the distance it's just a patch of black in the storm. Hang on,
-you see a light flash once, then again and then once more. It's hard to tell if
-the ships signal to something, perhaps they saw you and are trying to
-guide you in. You can make straight for the ship by swimming to the north
-or you could head out to sea further before heading towards it. You don't
-think that you will be able to make it back to the rocks, the sea is dashing
-against them firmly and you don't feel like getting squashed today.
+Brrrr! The water is icy when you hit and pretty choppy. You can hardly
+make out the ship in the distance. It's just a patch of black in the
+storm. Hang on, you see a light flash once, then again and then once more.
+It's hard to tell what the ship is signalling to. Perhaps they saw you and
+are trying to guide you in. You can make straight for the ship by swimming
+to the north or you could head out to sea further before heading towards
+it. You don't think that you will be able to make it back to the rocks,
+the sea is dashing against them firmly and you don't feel like getting
+squashed today.
 ~
 0 1|8192 6
 D0
@@ -1376,7 +1374,7 @@ S
 Front of the Ship~
 You swim out towards the ship as the storm worsens and the rain starts
 really coming down. As you approach the ship, a rope ladder is lowered
-down for you to climb up on board. Gratefully you reach the for the rope
+down for you to climb up on board. Gratefully you reach for the rope
 and grab hold of it, getting ready to climb up.
 ~
 0 1 6
@@ -1388,13 +1386,12 @@ S
 #17518
 Main-Deck  StarBoard~
 You haul yourself up the ladder painfully and finally reach the top.
-Looking up as you climb over you hear a gasp of surprise, "Hey this aint
+Looking up as you climb over you hear a gasp of surprise, "Hey, this ain't
 Harry!" There are three rough looking characters here and by the looks of
-it they aren't happy to see you. The biggest of them says:
-"Kill the bastard! No witness's"
-Uh oh....
+it they aren't happy to see you. The biggest of them says: "Kill the
+bastard! No witnesses!" Uh oh....
 ~
-0 1 1
+0 1 2
 D3
 ~
 ~
@@ -1521,8 +1518,8 @@ D4
 S
 #17524
 By the Mast~
-You stand next to the ships main mast. Looking up you can see it is about
-fifty feet up to the crows nest. In the wind and rain you cant make out if
+You stand next to the ship's main mast. Looking up you can see it is about
+fifty feet up to the crow's nest. In the wind and rain you can't make out if
 anyone is up there or not but a rope ladder is attached to the mast, you
 guess for use in windy conditions such as these. To the north is the long
 boat and the deck continues west and south.
@@ -1644,7 +1641,7 @@ D5
 S
 #17530
 The Galley~
-You have entered the ships galley. The room is extensively furnished with
+You have entered the ship's galley. The room is extensively furnished with
 cooking equipment, several large cooking pots and a large open fire on the
 east wall. Roasting on the fire is what smells like roast boar, and tending
 the evening meal is a large man. The man turns to look at you...
@@ -1770,7 +1767,7 @@ The table is in fair condition and is securely bolted to the floor.
 S
 #17536
 End of the Corridor~
-The corridor comes to and end here. Looking out the small port hole you can
+The corridor comes to an end here. Looking out the small port hole you can
 see the storm is gaining in ferocity. There are doors to the north and south.
 ~
 0 8 0
@@ -1789,7 +1786,7 @@ D2
 S
 #17537
 Guest Quarters~
-You have entered a stylish looking cabin. On each the the walls is a
+You have entered a stylish looking cabin. On each of the walls is a
 large bunk with what look like silk sheets. Under each rests what look
 like sea chests or lockers. There is a desk against the southern wall
 and a small book case against the western wall. There is no one in the room.
@@ -1824,7 +1821,7 @@ Crew Quarters~
 This room is similar to the last crew cabin. There are two hammocks on
 each wall other than the south, and under each hammock is a sea chest. The
 table in the middle of the room is much tidier than the last, the bottles
-are stacked in a much neater fashion. You cant see anyone here.
+are stacked in a much neater fashion. You can't see anyone here.
 ~
 0 8 0
 D2
@@ -1948,7 +1945,7 @@ D0
 1 -1 17549
 D1
 ~
-~
+wall panel~
 1 17554 17550
 D3
 ~
@@ -1957,7 +1954,7 @@ D3
 E
 desk~
 The desk contains little of any interest. You do find a scribbled note
-about purchasing a something for delivery to the lizards but you can't
+about purchasing something for delivery to the lizards but you can't
 really make it out.
 ~
 E
@@ -1967,7 +1964,7 @@ proves that it is an excellent bottle, pity that the bottle is opened.
 ~
 S
 #17543 At the Helm~
-You have arrived by the ships helm. Manning the helm is a brute of a man,
+You have arrived by the ship's helm. Manning the helm is a brute of a man,
 his muscles ripple as he moves his arms. He is resting against the helm and
 does not appear to have seen you. To the north the Poop deck continues and
 there are stairs leading down to the main deck as well.
@@ -1984,7 +1981,7 @@ D5
 S
 #17544
 The Poop Deck~
-You stand in the centre of the poop deck. Looking around you cant see
+You stand in the centre of the poop deck. Looking around you can't see
 anyone, but it is dark and it's difficult to see in the rain. To the south
 you can see the helm and a man standing by it. Stairs also lead down to the
 main deck.
@@ -2001,9 +1998,9 @@ D5
 S
 #17545
 Up the Mast~
-You cling to the rope ladder tightly as you are thrown roughly about in the
-wind! The crows nest is another few metres you think you can make it without
-being blown off.
+You cling to the rope ladder tightly as you are thrown roughly about in
+the wind! The crow's nest is another few metres up. You think you can make
+it without being blown off.
 ~
 0 1 2
 D4
@@ -2017,7 +2014,7 @@ D5
 S
 #17546
 The Crows Nest~
-You haul yourself over the edge of the crows nest. You think you should
+You haul yourself over the edge of the crow's nest. You think you should
 be able to get a good view of the ship from here. You are about to
 collapse in exhaustion but before you do a wicked sabre comes whistling
 towards you!
@@ -2043,17 +2040,17 @@ northern
 wall, casks of wine are stacked neatly. Beside the wine casks are a number
 of large caskets, sealed very tightly. There are three men here carrying
 wine casks and getting them ready to transport up to the main deck. The
-men appear to pre-occupied with their duties to notice you. To the west
-you can see a small curtained off section.
+men appear too preoccupied with their duties to notice you. To the west
+you can see a small curtained-off section.
 ~
 0 1|8 0
 D3
 ~
-~
+curtain~
 1 -1 17548
 D4
 ~
-~
+ladder~
 1 -1 17521
 E
 cloth bolts~
@@ -2077,7 +2074,7 @@ one.
 0 1|8 0
 D1
 ~
-~
+curtain~
 1 -1 17547
 E
 bed beds~
@@ -2094,8 +2091,8 @@ S
 Punjak's Quarters~
 The door opens into a lavishly furnished room of roughly thirty-five feet
 in length. A large bed takes up most of the eastern wall and next to
-it is a ornate bedside table. On the northern wall is a large bookcase
-and shelving unit. On the southern wall is large desk unit with many
+it is an ornate bedside table. On the northern wall is a large bookcase
+and shelving unit. On the southern wall is a large desk unit with many
 containers and books stacked neatly. Sitting at the desk is a thin man. With
 an arrogant raise of his eyebrows he inquires what you are doing in his
 quarters.
@@ -2115,16 +2112,17 @@ S
 A Hidden Chamber!~
 You slide the wall aside to reveal a weapons cache! There are stacks of
 spears and javelins which on inspection appear to be of very high quality.
-All are polished and have a faint odour of oil, a bit like oil used on things
-that are going to be kept underwater. There are also a stack of shields, all
-wrapped individually and emitting the same odour. Finally there is a large
-collection of swords all with there blades wrapped to keep them quiet.
+All are polished and have a faint odour of oil, a bit like oil used on
+things that are going to be kept underwater. There is also a stack of
+shields, all wrapped individually and emitting the same odour. Finally
+there is a large collection of swords all with their blades wrapped to
+keep them quiet.
 ~
 0 1|8 0
 D3
 ~
-~
-1 -1 17542
+wall panel~
+1 17554 17542
 E
 swords~
 Looking at the swords you can see they are also of high quality. A rough
@@ -2159,7 +2157,7 @@ them and they are all coming for you!! Quickly looking round you see a small
 rowboat which you could use to make your escape. Looking west towards the crew, if
 today is a good day to die you could rush them and take a few with you!
 ~
-0 0 1
+0 0 2
 D1
 ~
 ~
@@ -2177,18 +2175,18 @@ the rest arrive and the battle royal is joined. As they slash at you, you
 consider the wisdom of your choice to encounter the ship head on rather
 than scoping out the situation first....
 ~
-0 1 1
+0 1 2
 S
 #17553
 Escape!~
-With a running jump you hurl yourself into the rowboat, seconds ahead of the
-crew. Your weight causes the ropes holding the rowboat to snap and the
+With a running jump you hurl yourself into the rowboat, seconds ahead of
+the crew. Your weight causes the ropes holding the rowboat to snap and the
 rowboat drops violently into the sea. You land with a crash, your head
-bouncing nicely off the wooden seat scrambling your brain nicely. You fumble
-for the oars, wiping away water and blood from your eyes, and finally manage
-to start rowing towards shore.
+bouncing nicely off the wooden seat and scrambling your brains. You fumble
+for the oars, wiping away water and blood from your eyes, and finally
+manage to start rowing towards shore.
 ~
-0 1 1
+0 1 2
 D1
 ~
 ~
@@ -2199,7 +2197,7 @@ On the beach~
 You manage to row to shore after a tough struggle against the force of
 nature. Wearily you haul yourself out of the rowboat and stagger onto the
 shore. You lie exhausted on the shore for some moments thinking over your
-experience against the smugglers ship.
+experience against the smugglers' ship.
 ~
 0 1 10
 S
@@ -2208,8 +2206,15 @@ S
 
 #RESETS
 *
+D 1 17530 1 1           ; The Galley Close East
+D 1 17535 2 1           ; Senior Crew Quarters Close South
+D 1 17538 2 1           ; Crew Quarters Close South
+D 1 17540 2 1           ; Crew Quarters Close South
+D 1 17541 0 1           ; Mate's Cabin Close North
+D 1 17542 3 1           ; The Captains Quarters Close West
+D 1 17548 1 1           ; Gamblers Quarters Close East
+D 1 17550 3 2           ; A Hidden Chamber! Lock West
 D 1 17520 3 1           ; Main Deck Port Close West
-D 1 17522 3 1           ; Main Deck Starboard Close West
 D 1 17531 2 1           ; A Small Corridor Close South
 D 1 17532 2 1           ; The Storeroom Close South
 D 1 17522 3 1           ; Main Deck Starboard Close West
