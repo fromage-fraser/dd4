@@ -675,7 +675,7 @@ D3
 0 -1 13001
 E
 Writing on wall~
-TURN BACK!ONLY DEATH LIES IN THIS PLACE THAT THE GODS HAVE FORSAKEN!
+TURN BACK! ONLY DEATH LIES IN THIS PLACE THAT THE GODS HAVE FORSAKEN!
 ~
 E
 Gates~
@@ -783,7 +783,7 @@ D3
 S
 #13009
 A huge and magnificent ante-chamber~
-You are standing in a huge and magnificent ante-chamber
+You are standing in a huge and magnificent ante-chamber.
 ~
 0 8|0 0
 D0
@@ -801,7 +801,7 @@ D3
 S
 #13010
 A huge and magnificent ante-chamber~
-You are standing in a huge, magnificent ante-chamber
+You are standing in a huge, magnificent ante-chamber.
 ~
 0 8|0 0
 D0
@@ -815,7 +815,7 @@ D1
 S
 #13011
 A huge and magnificent ante-chamber~
-You are standing in a huge and magnificent ante-chamber
+You are standing in a huge and magnificent ante-chamber.
 ~
 0 8|0 0
 D0
@@ -837,7 +837,7 @@ D3
 S
 #13013
 A passageway~
-You are standing in a dark passageway
+You are standing in a dark passageway.
 ~
 0 1|8|0 0
 D1
@@ -889,7 +889,7 @@ S
 #13016
 A room~
 You are standing in an empty room. There is something written on the
-opposite wall
+opposite wall.
 ~
 0 1|4|8|0 0
 D0
@@ -902,8 +902,8 @@ Welcome to the Temple of Kharneth-Dhar, Kyng of all Lyches.  I have taken
 over thys temple and enslaved yt's worshippers to do my byddyng. For those
 who wysh to joyn my swelling ranks and bask in my glory and magnyfycence,
 this shall be your test to see yf you are worthy to kneel at my feet and
-ymplore me to ynduct you into my ranks. Those who fayl or those succeed but
-show ynsolence, shall only find death as I feed your soul to my mynyons. I
+ymplore me to ynduct you into my ranks. Those who fayl or those who succeed
+but show ynsolence, shall only find death as I feed your soul to my mynyons. I
 awayt your arryval yn the crypts yf you have the courage to face me.
 
 Kharneth Dhar, Wytch-King
@@ -1095,7 +1095,7 @@ S
 #13028
 A small room~
 You are standing in a small, unadorned room. Broken pieces of rotting wood
-lie on the floor. There is a door to the south and one to the east
+lie on the floor. There is a door to the south and one to the east.
 ~
 0 1|8|0 0
 D1
@@ -1143,7 +1143,8 @@ and appears to have a serene expression of vast enlightenment.~
 S
 #13031
 A passageway~
-You are standing in a dark north-south-down passageway.
+The dark passage runs north and south. A flight of stairs leads down into
+the Catacombs. There is no way back up these stairs from below.
 ~
 0 1|8|0 0
 D0
@@ -1155,8 +1156,9 @@ D2
 ~
 0 -1 13027
 D5
-Stairs leading to catacombs.~
-simple stairs leading down.~
+A flight of simple stone stairs descends into the Catacombs.
+~
+stairs~
 0 -1 13300
 S
 #13032
@@ -1190,7 +1192,7 @@ D3
 S
 #13034
 A passageway~
-You are standing in dark passageway. The passage here turns north.
+You are standing in a dark passageway. The passage here turns north.
 ~
 0 1|8|0 0
 D0
@@ -1210,7 +1212,7 @@ You are standing in a dark north-south passageway.
 D0
 ~
 ~
-1 -1 13036
+0 -1 13036
 D2
 ~
 ~
@@ -1247,8 +1249,8 @@ D2
 S
 #13038
 A passageway~
-You are standing in a dark passageway. The passage heads south. There are a
-pair of large double doors in the east wall.
+The dark passage leads south. A pair of large double doors stands in the
+east wall.
 ~
 0 1|8|0 0
 D1
@@ -1305,8 +1307,8 @@ D3
 S
 #13042
 A wide passageway~
-You are standing in a wide, dark passageway. A pair of large double doors
-stand in front of you.
+The wide passage runs south into darkness. Large double doors stand to
+the north.
 ~
 0 1|8|0 0
 D0
@@ -1320,12 +1322,12 @@ D2
 S
 #13043
 The Temple~
-You are standing in the temple itself. There are many Temple guards in this
-room. Immediately to your left and right are rows of pews. To the north is
-an aisle leading up a low set of steps to a large altar and a lectern with
-an undead priest giving a sermon to the undead congregation of Temple
-Guards, Temple Sergeants and acolytes. This light in this room seems to
-come from the very walls themselves bathing the room in bright light.
+You are standing in the temple itself. There are many Temple guards in
+this room. Immediately to your left and right are rows of pews. To the
+north is an aisle leading up a low set of steps to a large altar and a
+lectern with an undead priest giving a sermon to the undead congregation
+of Temple Guards, Temple Sergeants and acolytes. The walls themselves
+seem to glow, bathing the room in bright light.
 ~
 0 8|0|8192|16384 0
 D0
@@ -1359,9 +1361,9 @@ D3
 S
 #13046
 The Shop~
-You are standing in what appears to be some kind of extra-dimensional rift
-where someone has setup a shop. The shopkeeper seems delighted to have
-customers.
+You stand in an odd little shop tucked into a rift between worlds. The
+shopkeeper looks delighted to see a customer. Through an opening to the
+east you can make out writing on a distant wall.
 ~
 0 8|0 0
 D1
@@ -1370,10 +1372,8 @@ D1
 0 -1 13016
 E
 shopkeeper~
-The shopkeeper is a short, wizened, old man who appears very fragile
-however after a few moments of watching him you notice that he is far from
-fragile and even though he appears cheerful, he has a mean glint in his
-eye.~
+The old shopkeeper looks frail at first glance. Then you catch the mean
+glint in his eye behind that cheerful smile.~
 S
 #13047
 The Temple~
@@ -1451,10 +1451,10 @@ D3
 S
 #13051
 The Temple~
-You are standing in the aisle of the temple. Here a set of steps leading
-north up to an altar and an undead priest giving a sermon to an undead
-audience. To the east and west are rows of pews. Past the pews are sets of
-double doors. To the south the aisle ends at a set of double doors.
+An aisle runs north between rows of pews to a short flight of steps. An
+undead priest stands above the congregation, delivering his sermon.
+Beyond the pews are double doors to the east and west. Another pair
+stands at the south end of the aisle.
 ~
 0 8|0|8192|16384 0
 D0
@@ -1477,9 +1477,9 @@ S
 #13052
 The Temple~
 You are standing in the temple. There is a font here, presumably,
-containing holy water. To the north in the western wall are a set of double
-doors. To the east are rows of pews. To the far north-east a priest in
-white robes is giving a sermon to a large group of undead.
+containing holy water. To the north, double doors stand in the west wall.
+To the east are rows of pews. To the far north-east a priest in white
+robes is giving a sermon to a large group of undead.
 ~
 0 8|0|8192|16384 0
 D0
@@ -1628,7 +1628,7 @@ D3
 S
 #13059
 The Temple~
-You are standing in the temple. To the south are a set double doors in the
+You are standing in the temple. To the south, double doors stand in the
 west wall. To the east are some low steps which lead up to the altar. On
 the steps is a large group of undead.
 ~
@@ -1692,12 +1692,10 @@ D4
 S
 #13062
 Temple Altar~
-You are standing at the top of the stairs. Before you is a white marble
-altar. A granite lectern in front of it near the steps behind you. Beyond
-the altar stands a huge statue of an armoured man sitting on a throne. The
-man also has a massive stone sword at his side and a huge shield stands
-against his throne to the right. Evidently, this is an idol of the god they
-worship.
+A white marble altar stands at the top of the steps, with a granite
+lectern in front of it. Beyond the altar, a huge stone figure sits on a
+throne. The armoured god has a massive stone sword at his side. A shield
+rests against the right side of the throne.
 ~
 0 8|0|8192|16384 0
 D0
@@ -1790,7 +1788,7 @@ D2
 S
 #13068
 Dark passageway~
-The passageway continues onwards in a north-south direction
+The passageway continues onwards in a north-south direction.
 ~
 0 1|4|8|0|8192 0
 D0
@@ -1818,7 +1816,7 @@ D2
 S
 #13070
 Dark passageway~
-The passage continues in a north-south direction
+The passage continues in a north-south direction.
 ~
 0 1|4|8|0|8192 0
 D0
@@ -1846,8 +1844,9 @@ D2
 S
 #13072
 Dark Junction~
-This room has a light source,  a dimly glowing aura surrounding a archway
-to the west.
+A dim glow spills from an archway to the west. The passage runs back into
+darkness to the south. One staircase leads up and another descends below
+the junction.
 ~
 0 8|0|8192 0
 D2
@@ -1872,8 +1871,9 @@ D5
 S
 #13073
 Entrance to the Underdominion~
-The stairs lead you to this room.  It has been carved out of stone to
-exacting standards.
+A stone staircase leads up to the junction. The walls of this chamber
+have been cut with extraordinary precision. A door in the floor guards
+the way down to the Underdominion.
 ~
 0 1|4|8|0|8192|16384 0
 D4
@@ -1887,10 +1887,9 @@ D5
 S
 #13074
 The entrance to Hel's Tower~
-You are standing at the base of a stairwell leading up into the roof. It
-appears that this leads into a large tower, yet you saw no towers from the
-outside...
-Just to the north a portal hangs in mid-air. It seems to lead to a huge door.
+The steps lead down to the junction. Above you, a stairwell rises into
+the roof of a tower you never saw from outside. A portal hangs in mid-air
+to the north. Through it you can see a huge door.
 ~
 0 4|8|0|8192 0
 D0
@@ -2148,6 +2147,7 @@ D 1 13056 1 1                    ; The Temple Close East
 D 1 13049 3 1                    ; The Temple Close West
 D 1 13038 1 1                    ; A passageway close east
 D 1 13027 1 1                    ; A passageway Close East
+D 1 13044 3 1                    ; Close the cloakroom door from inside
 D 1 13025 1 1                    ; Another passage-way close east
 D 1 13023 3 1                    ; Another ante-chamber Close West
 D 1 13018 0 1                    ; A passage-way close north
