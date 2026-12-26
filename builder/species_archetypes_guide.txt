@@ -4096,16 +4096,23 @@ selection vector use their own override rules, never XOR. In particular,
 Fire Giant explicitly keeps fido/giant 50/50, while the Gem keeps orb 100.
 Traits remain code-only species/profile data, with no area syntax added.
 
-Keep all 84 room flags/doors/exits, 20 object definitions and the
-quest-key chain. Preserve original reset counts/caps/placements apart from
-the five obsolete shark equipment rows and redundant final Gem M described
-above. Do not fill every apparent shark, tentacle or elemental placement:
-the existing caps deliberately remain. The old world has 19 initial mobs
-and 26 after three refills, carrying eight objects; the repaired Gem
-projection adds one carried item without adding a mob. Psi-beasts grow
-from four to eight and flamewings from one to four. There is no matching
-.src; the four other real source/area exports, including Eakos, stay
-unchanged.
+The portal in 13500 is a quest entrance. Leave PET_SHOP off. Both
+sides of the mithril door recognise door and mithril. Players can open
+the iron hatch at 13580 and go down to 13581. Keep this trip one-way.
+The room above resets closed. The chamber has no upward exit or reset.
+The 20 objects, quest keys and Soul Gem healing spell stay as written.
+
+Each M reset checks the total number of that mob in the world. At boot
+the tower loads five sharks, two air elementals, two fire elementals
+and three water elementals. The three Fire traps each get one level 100
+hazard. The twelve tentacles start in 13573 (two), 13576 (three), 13570
+(three) and 13578 (four). Both Leviathan resets share a limit of one.
+
+All three flamewing placements now load at boot. Keep the first limit
+at eight and the other two at three so later resets can still bring the
+total to eight. Psi-beasts also reach eight. With no kills, the tower
+starts with 42 mobs and reaches 51 after five refills. After a kill, the
+first eligible reset can fill the vacancy in a different room.
 
 Correct flys to flies, the flamewing sentence, an Water Elemental to a
 Water Elemental, The Hel to Hel, the missing shark period and ring 13509's
