@@ -726,7 +726,7 @@ A pile of white cloth lies here.~
 #13738
 lantern daeron~
 Daeron's Lantern~
-A iron lantern rests here.~
+An iron lantern rests here.~
 ~
 1 1|1024|274877906944 1
 0~ 1~ -1~ 11~
@@ -783,15 +783,16 @@ A small pile of coins rests here.~
 #ROOMS
 #13700
 The dark tunnel~
-Darkness surrounds you.  There is a closed door above and a badly-lit tunnel leading
-downwards. Although the tunnel is roughly hewn and looks as though it may collapse at
-any moment, you notice that it has had recent and heavy usage...
+Darkness surrounds you. There is a closed door above and a badly lit
+tunnel leading downwards. Although the tunnel is roughly hewn and looks as
+though it may collapse at any moment, you notice that it has had recent
+and heavy usage...
 ~
 0 4|8|1024|8192 0
 D4
 ~
-~
-0 -1 16219
+door~
+1 -1 16219
 D5
 ~
 ~
@@ -835,7 +836,7 @@ D3
 0 -1 13705
 D5
 ~
-~
+trapdoor~
 1 -1 13704
 E
 sign~
@@ -851,14 +852,15 @@ The Pit thanks you for your patronage.~
 S
 #13703
 The spectators area~
-You are standing in a rather lushly presented reception area.  There is a well
-stocked bar to one side, and comfortable chairs and tables dot the room.  People
-are mingling and talking.  You notice there are some pretty rich and famous people here.
+You are standing in a rather lushly presented reception area. There is a
+well-stocked bar to one side, and comfortable chairs and tables dot the
+room. People are mingling and talking. You notice there are some pretty
+rich and famous people here.
 ~
 0 4|8|1024|8192|16384 0
 D0
 ~
-~
+door~
 8 -1 13702
 D4
 ~
@@ -879,14 +881,14 @@ D2
 0 -1 13706
 D4
 ~
-~
+trapdoor~
 1 -1 13702
 E
 sign~
 The gate at the southern end of the room has a self-locking mechanism.  If you pass
 through here you will be sent out into the waiting area before the arena proper.
 Passing through the gate shall be taken as consent to enter the Pit.  We take no
-liability for any damage caused in any way, shape of form by any being, spell or
+liability for any damage caused in any way, shape or form by any being, spell or
 weapon within the arena.
 
 ENTER AT YOUR OWN RISK.
@@ -910,21 +912,22 @@ or you will learn death. Good luck, challenger.  You will need it! ~
 S
 #13706
 The waiting area~
-You hear the click of the gate closing behind you.  You look around and notice
-that you stand in a small waiting area.  Before you, to the south, is a massive
-portcullis leading to the arena.  Looking through the portcullis you see a small landscape
-within the pit. Your portcullis opens out onto a real-looking savannah.  In the middle
-you espy a small tower.  This, the official tells you, is your goal...to defeat
-the Sentinel and claim the tower.  A rotten wooden sign hangs from the portcullis.
+You hear the click of the gate closing behind you. You look around and
+notice that you stand in a small waiting area. Before you, to the south,
+is a massive portcullis leading to the arena. Looking through the
+portcullis you see a small landscape within the pit. Your portcullis opens
+out onto a real-looking savannah. In the middle you espy a small tower.
+This, the official tells you, is your goal... to defeat the Sentinel and
+claim the tower. A rotten wooden sign hangs from the portcullis.
 ~
 0 8|1024|8192|16384 0
 D0
 ~
-~
-0 -1 13704
+gate~
+8 -1 13704
 D2
 ~
-~
+portcullis grille~
 8 -1 13707
 E
 sign rotten wooden~
@@ -937,16 +940,17 @@ Judas Priest~
 S
 #13707
 The grassy plain - The closed portcullis~
-You are standing in three foot long grass.  A small grassy plain stretches before you.
-Behind you is a sheer wall with spikes near the top to stop would-be escapees from fleeing
-the pit.  Above that is an amphitheatre filled with an impatient, blood thirsty crowd.
-To the south you see a lone tower on an island surrounded by a moat. To the south-east
-you see a swamp.  To the south-west is a rocky plateau.
+You are standing in grass three feet tall. A small grassy plain stretches
+before you. Behind you is a sheer wall with spikes near the top to stop
+would-be escapees from fleeing the pit. Above that is an amphitheatre
+filled with an impatient, bloodthirsty crowd. To the south you see a lone
+tower on an island surrounded by a moat. To the south-east you see a
+swamp. To the south-west is a rocky plateau.
 ~
 0 8|1024|8192 2
 D0
 ~
-~
+portcullis grille~
 8 -1 13706
 D1
 ~
@@ -963,9 +967,9 @@ D3
 S
 #13708
 Grassy plain - At the wall~
-The grassy plain follows the curve if the octagonal arena wall.  Spikes near
-the top of the wall prevent you from climbing up into the  crowd.  To the
-south-east is a rocky plateau.  To the south west is a muddy bog.
+The grassy plain follows the curve of the octagonal arena wall. Spikes
+near the top of the wall prevent you from climbing up into the crowd. To
+the south-west is a rocky plateau. To the south-east is a muddy bog.
 ~
 0 8|1024|8192 2
 D1
@@ -1020,9 +1024,9 @@ D3
 S
 #13711
 Grassy plain - At the wall~
-The grassy plain follows the curve if the octagonal arena wall.  Spikes near
-the top of the wall prevent you from climbing up into the  crowd.  To the
-south-east is a rocky plateau.  To the south west is a muddy bog.
+The grassy plain follows the curve of the octagonal arena wall. Spikes
+near the top of the wall prevent you from climbing up into the crowd. To
+the south-west is a rocky plateau. To the south-east is a muddy bog.
 ~
 0 8|1024|8192 2
 D2
@@ -1074,7 +1078,7 @@ S
 Grassy plains meets the swamp~
 This area appears to be an intervening ground between the swamp and the
 grassy savannah.  The way down appears to be no more than a muddy slope
-making the trip down fairly easy.  A way back up maybe out of the
+making the trip down fairly easy.  A way back up may be out of the
 question, though.
 ~
 0 4|8|1024|8192 4
@@ -1089,7 +1093,7 @@ D5
 S
 #13715
 The Bog - At the moat~
-The bog here is ankle waist deep and you feel the cold, muddy water trickling
+The bog here is ankle-deep and you feel the cold, muddy water trickling
 into your boots and leggings making it difficult to move.  The moat here seems
 to overflow mud into the area thus creating the bogginess. To the west is the
 tower on the island but you can see no way of getting there.  To the south you
@@ -1112,7 +1116,7 @@ S
 #13716
 The Bog - At the wall~
 The bog here is thinner and more watery than at the moat.  However, the
-reeds still impedes your progress.  Just as you are getting used to
+reeds still impede your progress.  Just as you are getting used to
 the cold water, you feel something slither past your leg.  To the west
 you see the tower in the centre.  Above you the spikes on the wall
 prevent you from entertaining any ideas of escape.
@@ -1141,7 +1145,7 @@ D0
 0 -1 13716
 D1
 ~
-portcullis~
+portcullis grille~
 8 -1 13706
 D2
 ~
@@ -1157,7 +1161,7 @@ The Bog - At the wall~
 The bog here appears to be a lot muddier and stickier than anywhere else in
 this fetid, smelly swamp.  Above you, the wall has spikes protruding from it
 to prevent escape.  To the west, you see a tower on an island and to
-the south west is a large knotty tree.
+the south-west is a large knotty tree.
 ~
 0 8|1024|8192 11
 D0
@@ -1212,9 +1216,9 @@ D2
 S
 #13721
 Where swamp meets the thick woods~
-A steep, muddy and treacherous-looking bank reaches up to the wooded area above you.
-However, a huge, knotted oak stands here, it's branches reaching over and above the
-top of the bank. The tree looks the better option.
+A steep, muddy and treacherous-looking bank reaches up to the wooded area
+above you. However, a huge, knotted oak stands here, its branches reaching
+over and above the top of the bank. The tree looks the better option.
 ~
 0 4|8|1024|8192 11
 D0
@@ -1281,14 +1285,15 @@ D2
 0 -1 13725
 D3
 ~
-~
+portcullis grille~
 8 -1 13706
 S
 #13725
 Rocky plateau - At the wall~
-The top of the wall is only ten feet above you but it is protected by a row of spikes thus
-preventing escape from the pit. To the north you can see a huge tower. To the south east
-you can see a scree slope descending down to a heavily wooded area.
+The top of the wall is only ten feet above you but it is protected by a
+row of spikes thus preventing escape from the pit. To the north-east you
+can see the tower. To the south-east you can see a scree slope descending
+down to a heavily wooded area.
 ~
 0 8|1024|8192 5
 D0
@@ -1378,7 +1383,7 @@ D1
 0 -1 13731
 D2
 ~
-~
+portcullis grille~
 8 -1 13706
 D3
 ~
@@ -1415,7 +1420,7 @@ D3
 S
 #13733
 Misty Woods~
-You stand here surrounded by trees and fog
+You stand here surrounded by trees and fog.
 ~
 0 8|1024|8192 3
 D0
@@ -1437,9 +1442,9 @@ D3
 S
 #13734
 The Stone Bridge~
-This bridge spans the moat of boiling mud and is, all but, invisible to any of the
-other areas because it has been made of a mud coloured rock. To the north you see
-the small island and the tower.
+This bridge spans the moat of boiling mud and is all but invisible to any
+of the other areas because it has been made of mud-coloured rock. To the
+north you see the small island and the tower.
 ~
 0 4|8|1024|8192 1
 D0
@@ -1611,7 +1616,7 @@ D4
 S
 #13745
 The first story~
-The stairwell opens up on to a empty landing. The stairwell continues up.
+The stairwell opens up onto an empty landing. The stairwell continues up.
 ~
 0 8|1024|8192 0
 D4
@@ -1653,6 +1658,9 @@ S
 
 
 #RESETS
+D 1 13700 4 1                ; The dark tunnel Close Up
+D 1 13706 0 2                ; The waiting area Lock North
+D 1 13746 4 1                ; Close the gate to the platform
 D 1 13702 2 2                ; The mustering area Lock South
 D 1 13704 4 1             ; The changing room Close Up
 D 1 13702 5 1                ; The mustering area Close Down
