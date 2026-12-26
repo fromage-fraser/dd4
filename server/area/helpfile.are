@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Restored the way back from Dragon Tower's Great Hall and fixed doors and terrain.
 - Fixed the forge, library and bronze doors in the Tower of Sorcery.
 - Fixed the silver portal reset, doors and terrain in TenTusks.
 - Restored four return exits and fixed terrain and directions on Quake.
