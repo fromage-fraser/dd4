@@ -805,11 +805,11 @@ The dusty trail leads to outside the east gate of Midgaard.
 S
 #4000
 The hills~
-   You are on a small bewildered path winding its way between the hills in
-lack of better things to do. To the south you have a splendid view over the
-flat, vast, desolate plains. To the north the hills grow steadily darker and
-foreboding. This is the cause of no sunset, it is rather the power of evil
-penetrating these quiet hills. Glancing around you notice only a single bird.
+   You are on a small bewildered path winding its way between the hills for
+lack of anything better to do. To the south you have a splendid view over
+the flat, vast, desolate plains. To the north the hills grow steadily darker
+and foreboding. No sunset is responsible for this. Something evil has crept
+into these quiet hills. Glancing around you notice only a single bird.
 ~
 40 4 4
 D0
@@ -844,11 +844,11 @@ S
 #4002
 End of the path~
    At this point the path has had enough. With a terrified shudder it cowers
-to the ground, only staying here because you're standing on it. with a slight
-feeling of unease you look around noticing only a few bushes and a large sign
-carved into the mountain.  You feel you can hear the cry of help from a
-thousand silent voices all coming from an even darker hole in the mountain to
-the north marking the entrance to a cave (or a grave :-).
+to the ground, only staying here because you're standing on it. With a
+slight feeling of unease you look around noticing only a few bushes and a
+large sign carved into the mountain. You feel you can hear the cry for help
+from a thousand silent voices all coming from an even darker hole in the
+mountain to the north marking the entrance to a cave (or a grave :-).
 ~
 40 4 4
 D0
@@ -929,8 +929,8 @@ S
 #4012
 The tunnel~
    You are in a part of the tunnel that looks uncannily like the rest except
-that it goes in a east-north direction. To the north the tunnel widens into
-a cave.
+that it turns from east to north. To the north the tunnel widens into a
+cave.
 ~
 40 9 5
 D0
@@ -962,8 +962,8 @@ The tunnel~
    You are walking in a narrow tunnel. The walls are only roughly shaped,
 sharp rocks protruding everywhere, even from the floor making you stumble in
 the flickering light. To the south the tunnel narrows even more making it
-almost impossible to pass. To the north it slowly widens into a cave. There
-is a branch of the tunnel going west.
+almost impossible to pass. To the north it slowly widens into a cave. Narrow
+passages branch off to the east and west.
 ~
 40 9 5
 D0
@@ -1089,9 +1089,9 @@ D5
 S
 #4022
 The damp tunnel~
-You are in a damp tunnel.  Your clothes feel wet.  The tunnel continues
-to the north; to the west you see a hole in the floor; and to the east
-there is a large cave.
+   You are in a damp tunnel. Your clothes feel wet. A large cave opens to
+the north. A hole gapes in the floor to the west, and the damp tunnel bends
+away to the east.
 ~
 40 9 5
 D0
@@ -1193,8 +1193,8 @@ D3
 S
 #4028
 The smelly tunnel~
-   You are in a north-south leading tunnel, you see a small light
-to the north. You notice a strange smell from the north..
+   A strange smell hangs in this north-south tunnel. A little light filters
+in from the north.
 ~
 40 9 5
 D0
@@ -1224,8 +1224,8 @@ D2
 S
 #4030
 The light cave~
-   You are in a light cave, through a hole large above you, you see
-the sky. A small tunnel to the south is the only way out.
+   You can see the sky through a large hole overhead. A small tunnel to the
+south is the only way out.
 ~
 40 0 5
 D2
@@ -1249,7 +1249,7 @@ D0
 0 0 4032
 E
 cave~
-Well it doesn't look nice, but it's the only way out.
+It doesn't look inviting. The foothill path north looks a lot more pleasant.
 ~
 S
 #4032
@@ -1288,9 +1288,9 @@ D2
 S
 #4034
 The grassy area of the foothills~
-  The grass here is unusually high.  You notice several areas where
-someone or something large has crushed spots of the down.  Several very
-large rocks litter this area.  You can go north, west or south.
+   The grass here is unusually high. You notice several areas where someone
+or something large has flattened patches of it. Several very large rocks
+litter this area. You can go north, west or south.
 ~
 40 0 2
 D0
@@ -1379,7 +1379,9 @@ D3
 S
 #4040
 The mountain top~
-   Exits are north, east, and west.
+   The mountain falls away to the east. You would have to fly out over open
+air, and there is no way back to this ledge. The trail runs west, and a den
+lies to the north.
 ~
 40 0 5
 D0
@@ -1387,7 +1389,7 @@ D0
 ~
 0 0 4041
 D1
-It doesn't look safe this way.
+Beyond the brink there is only open air. There is no return route.
 ~
 ~
 0 0 7114
@@ -1398,7 +1400,7 @@ D3
 S
 #4041
 The lion's den~
-   Exits are south.
+   The only exit is south.
 ~
 40 0 5
 D2
@@ -1436,9 +1438,9 @@ D3
 S
 #4044
 The hill giant cave~
-   Exits are east.
+   The only exit is east.
 ~
-40 0 5
+40 8 5
 D1
 ~
 ~
@@ -1502,8 +1504,8 @@ D1
 S
 #4054
 The light cave~
-   You are in a cave, to south from you there is a large fire that lights
-the entire cave, to the east and west tunnels leads off.
+   A great fire to the south lights the whole cave. Tunnels lead east and
+west.
 ~
 40 8 5
 D1
@@ -1574,8 +1576,8 @@ D3
 S
 #4059
 The tunnel~
-   You are in a tunnel, only exit is to the east. You sense that the
-tunnel leads slightly down.
+   The tunnel slopes gently here. A damp passage leads north and a narrow
+tunnel continues east.
 ~
 40 13 5
 D0
@@ -2093,9 +2095,8 @@ D2
 S
 #4118
 The cave~
-   You are in a light cave, from torches several feet above your
-head fire lights the room. The cave continues to the west and south.
-To the north a small hole leads to a tunnel.
+   Torches high overhead light the cave. It continues west and south. A
+small hole in the north wall is too narrow to squeeze through.
 ~
 41 8 5
 D2
@@ -2237,8 +2238,8 @@ D2
 S
 #4151
 The small passage~
-   You are in a small passage, to the north you see a hole, and to
-the south you see a large tunnel. The air is damp in this area.
+   The air is damp here. A small passage runs north to a hole and south to a
+long tunnel. A wider tunnel opens to the west.
 ~
 41 9 5
 D0
@@ -2270,8 +2271,8 @@ D2
 S
 #4153
 The large tunnel~
-   You are in a large tunnel leading from the south to the east. The
-air is damp in the area.
+   This large tunnel runs north and south, with a branch to the east. The
+air is damp.
 ~
 41 9 5
 D0
@@ -2333,8 +2334,8 @@ D2
 S
 #4157
 The wet tunnel~
-   You are in a wet, north-south leading tunnel, the floor is
-partly covered by water.
+   Water covers part of the floor of this north-south tunnel. A small maze
+opens to the east.
 ~
 41 9 5
 D0
@@ -2352,8 +2353,8 @@ D1
 S
 #4158
 The small maze~
-   You are in a small maze, exits leads off to the east,  south
-and west. The floor is partly covered by water.
+   Water covers part of the floor here. The maze continues east, south and
+west.
 ~
 41 9 5
 D1
@@ -2371,8 +2372,7 @@ D3
 S
 #4159
 The small maze~
-   You are in a small maze, exits leads off only to the south
-and west. The air is damp in this maze.
+   The air is damp in this part of the maze. You can go south or west.
 ~
 41 9 5
 D2
@@ -2428,8 +2428,8 @@ D2
 S
 #4162
 The small maze~
-   You are in a small maze. The floor is mainly covered by
-water, exits leads north, east and south.
+   Water covers most of the floor here. The maze continues north, east and
+south.
 ~
 41 9 5
 D0
@@ -2447,8 +2447,7 @@ D2
 S
 #4163
 The small maze~
-   You are in a small maze, where the air is damp. Exits
-leads to the north and east.
+   The air is damp here. The maze continues north, east and west.
 ~
 41 9 5
 D0
@@ -2553,7 +2552,7 @@ D3
 S
 #4169
 In the water~
-   You are standing in the water, exits leads both north and east.
+   You are standing in water. The flooded tunnel continues north and east.
 ~
 41 9 6
 D0
@@ -2567,7 +2566,8 @@ D1
 S
 #4170
 In the water~
-   You are standing in the water, it continues east and west.
+   You are standing in water. A flooded passage leads west, the wet maze
+lies north and a little sand bar rises to the east.
 ~
 41 9 6
 D0
@@ -2618,7 +2618,7 @@ S
 *
 M 0 4000 1 4030     The large snake
 G 1 4001 10         Carry a goblin corpse
-P 1 4002 1 4001     Which contains 500 coins.
+P 1 4002 1 4001     Around 32 copper and 18 silver.
 *
 M 0 4001 2 4025     a green snake
 M 0 4001 2 4015     a green snake

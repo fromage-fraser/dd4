@@ -12328,13 +12328,17 @@ family, defences and rock rules remain. Mountain lion 4057 uses puma, not
 common lion. Both remain unplaced. Remove repeated raw absence masks on
 snakes and the centipede/puma/bats so they do not cancel inherited anatomy.
 
-All 121 room flags/exits, 15 objects, original placements/caps, carried-vs-worn
-choices and other loot stay. Moria's definitions produce 62 initial and 67
-refill inhabitants, carrying 17 then 20 items. Its imported Midgaard thief
-3005 still follows the original shared cap and is converted with Midgaard,
-not counted again here. Both mage routines, thief invisibility/Sneak and
-silver dagger remain. The only text corrections are bares its teeth, there
-is, and a reset comment. The two portrait corrections are handled separately.
+Keep the one-way flight east from 4040. It leads to open air at 7114.
+The only way out of 7114 is down into the Abyss. Keep the warning in
+the room and the east exit description. The hill giant cave in 4044
+has INDOORS and mountain terrain. Leave the skylight in 4030 open.
+
+Keep all 121 rooms, 264 exits, 15 objects and the original resets.
+The python's goblin corpse holds about 32 copper and 18 silver.
+Moria's own creatures number 62 at first and 67 after refills. They
+carry 17 items at first and 20 after refills. Count the Midgaard thief
+3005 separately because the two areas share its cap. Keep both mage
+routines and the thief's invisibility, Sneak and silver dagger.
 
 
 Shadow Keep, animated armour and shadow fiends
