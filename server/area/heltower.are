@@ -3482,11 +3482,11 @@ M 1 13501 1 13515                       a pteranodon to The Mist
 
 *
 
-M 1 13509 2 13510                       an Air Elemental to The Mist
+M 1 13509 1 13510                       an Air Elemental to The Mist
 
 *
 
-M 1 13509 2 13505                       an Air Elemental to The Mist
+M 1 13509 1 13505                       an Air Elemental to The Mist
 
 *
 
@@ -3540,33 +3540,33 @@ M 1 13503 8 13542                       a flamewing to A room
 
 *
 
-M 1 13514 3 13543                       The Flames to In the flames
+M 1 13514 1 13543                       The Flames to In the flames
 
 *
 
-M 1 13503 3 13544
+M 1 13503 1 13544
 
 *
 
-M 1 13514 3 13546
+M 1 13514 1 13546
 
 *
 
 *
 
-M 1 13507 2 13547                       a Fire Elemental to The Pathway
+M 1 13507 1 13547                       a Fire Elemental to The Pathway
 
 *
 
-M 1 13507 2 13550
+M 1 13507 1 13550
 
 *
 
-M 1 13514 3 13552
+M 1 13514 1 13552
 
 *
 
-M 1 13503 3 13551                       a flamewing to A room
+M 1 13503 1 13551                       a flamewing to A room
 
 *
 
@@ -3576,72 +3576,72 @@ E 1 13506 100 16
 
 *
 
-M 1 13505 5 13565                       a shark to In the water
+M 1 13505 1 13565                       a shark to In the water
 
 
 *
 
-M 1 13505 5 13575                       a shark to Underwater
+M 1 13505 1 13575                       a shark to Underwater
 
 
 *
 
-M 1 13505 5 13573                       a shark to Underwater
+M 1 13505 1 13573                       a shark to Underwater
 
 
 *
 
-M 1 13505 5 13567                       a shark to In the water
+M 1 13505 1 13567                       a shark to In the water
 
 
 *
 
-M 1 13505 5 13560                       a shark to In the water
+M 1 13505 1 13560                       a shark to In the water
 
 
 *
 
-M 1 13508 3 13564                       an Water Elemental to In the water
+M 1 13508 1 13564                       an Water Elemental to In the water
 
 *
 
-M 1 13508 3 13571                       an Water Elemental to Underwater
+M 1 13508 1 13571                       an Water Elemental to Underwater
 
 *
 
-M 1 13508 3 13559                       an Water Elemental to In the water
+M 1 13508 1 13559                       an Water Elemental to In the water
 
 *
 
-M 1 13512 12 13573                       Tenticle to Underwater
+M 1 13512 1 13573                       Tenticle to Underwater
 
 *
 
-M 1 13512 12 13573                       Tenticle to Underwater
+M 1 13512 1 13573                       Tenticle to Underwater
 
 *
 
-M 1 13512 12 13576                       Tenticle to Underwater
+M 1 13512 1 13576                       Tenticle to Underwater
 
 *
 
-M 1 13512 12 13576                       Tenticle to Underwater
+M 1 13512 1 13576                       Tenticle to Underwater
 
 *
 
-M 1 13512 12 13576                       Tenticle to Underwater
+M 1 13512 1 13576                       Tenticle to Underwater
 
 *
 
-M 1 13512 12 13570                       Tenticle to Underwater
+M 1 13512 1 13570                       Tenticle to Underwater
 
 *
 
-M 1 13512 12 13570                       Tenticle to Underwater
+M 1 13512 1 13570                       Tenticle to Underwater
 
 *
 
-M 1 13512 12 13570                       Tenticle to Underwater
+M 1 13512 1 13570                       Tenticle to Underwater
 
 *
 
@@ -3649,11 +3649,11 @@ M 1 13513 1 13578
 
 *
 
-M 1 13512 12 13578
+M 1 13512 1 13578
 
 *
 
-M 1 13512 12 13578
+M 1 13512 1 13578
 
 D 1 13580 5 1                   ; The Hatchway Close Down
 
@@ -3693,11 +3693,11 @@ M 1 13513 1 13578                       Leviathan to The Leviathan's Lair
 
 *
 
-M 1 13512 12 13578                       Tenticle to The Leviathan's Lair
+M 1 13512 1 13578                       Tenticle to The Leviathan's Lair
 
 *
 
-M 1 13512 12 13578                       Tenticle to The Leviathan's Lair
+M 1 13512 1 13578                       Tenticle to The Leviathan's Lair
 
 O 1 13505 100 13578                     a clear potion to The Leviathan's Lair
 

@@ -15392,17 +15392,16 @@ the iron hatch at 13580 and go down to 13581. Keep this trip one-way.
 The room above resets closed. The chamber has no upward exit or reset.
 The 20 objects, quest keys and Soul Gem healing spell stay as written.
 
-Each M reset checks the total number of that mob in the world. At boot
-the tower loads five sharks, two air elementals, two fire elementals
-and three water elementals. The three Fire traps each get one level 100
-hazard. The twelve tentacles start in 13573 (two), 13576 (three), 13570
-(three) and 13578 (four). Both Leviathan resets share a limit of one.
+Keep the original global caps and placements for every mob, including
+the sharks, elementals, tentacles and flamewings. A reset gives a mob a
+chance to load if its global count is below the limit. It does not
+promise one mob in every room. In particular, the three Fire resets
+share a cap of one, as do the twelve tentacle resets. The two Leviathan
+resets also share a cap of one.
 
-All three flamewing placements now load at boot. Keep the first limit
-at eight and the other two at three so later resets can still bring the
-total to eight. Psi-beasts also reach eight. With no kills, the tower
-starts with 42 mobs and reaches 51 after five refills. After a kill, the
-first eligible reset can fill the vacancy in a different room.
+The tower starts with 19 mobs and reaches 26 after three refills with
+no kills. The psi-beasts grow from four to eight and the flamewings
+from one to four over those refills. The Soul Gem keeps its projection.
 
 Correct flys to flies, the flamewing sentence, an Water Elemental to a
 Water Elemental, The Hel to Hel, the missing shark period and ring 13509's
