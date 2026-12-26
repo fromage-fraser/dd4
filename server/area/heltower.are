@@ -672,18 +672,17 @@ teeth~
 
 #13500
 The Portal~
-You are standing before a huge, 10 foot by 4 foot, mithril-bound door. The
-frame and lintel appear to be made from blood-red marble. There is a plaque
-on the door.
+A mithril-bound door stands before you, ten feet high and four feet wide.
+The frame and lintel look like blood-red marble. There is a plaque on the
+door.
 ~
 
-0 4|8|4096 0
+0 4|8 0
 
 D0
 
 ~
-
-~
+door mithril~
 
 8 13037 13501
 
@@ -691,11 +690,8 @@ E
 
 Plaque~
 
-From here on this area is a NO RECALL zone from here on, making it
-potentially deadly for anyone who enters. Turn back now or enter at your
-own risk!
-
-
+Beyond this door lies a NO RECALL zone. Recall now or enter at your own
+risk!
 
 You have been warned!
 
@@ -715,8 +711,7 @@ ladder attached to it. The ladder leads up into a chute in the roof.
 D2
 
 ~
-
-~
+door mithril~
 
 8 -1 13500
 
@@ -1704,13 +1699,10 @@ S
 #13527
 
 The Wooded Maze~
-
-The staircase leads upward to a large, well lit area full of trees and
-dense undergrowth. The ground is rich loam, soft and brown. A narrow path
-leads east through the otherwise impenetrable undergrowth. The air is hot
-and humid and the ceiling is about 10 feet above your head restricting
-movement to ground level. Looking back, again, the entryway has
-disappeared.
+The staircase opens into a well-lit wood. The soil is rich brown loam, and
+the air is hot and humid. The ceiling hangs barely ten feet above your
+head. A narrow path leads east through the dense undergrowth. When you
+look back, the stairs have vanished.
 ~
 
 0 8|8192 3
@@ -1728,8 +1720,7 @@ S
 #13528
 
 The Mist~
-
-You are surrounded in a thick mist.
+You are surrounded by a thick mist.
 ~
 
 0 8|8192 9
@@ -1867,9 +1858,8 @@ S
 #13531
 
 The Wooded Maze~
-
-You are standing a maze of trees and undergrowth. Paths lead off to the
-east and south.
+You are standing in a maze of trees and undergrowth. Two paths lead away
+through the trees.
 ~
 
 0 8|8192 3
@@ -2036,8 +2026,8 @@ S
 
 #13537
 The Wooded Maze~
-You are standing in a maze of trees and undergrowth. Paths lead off to the
-west and north.
+You are standing in a maze of trees and undergrowth. A path winds away to
+the west. Another disappears into the trees.
 ~
 0 8|8192 3
 D0
@@ -2105,9 +2095,7 @@ S
 #13539
 
 The Wooded Maze~
-
-You are standing in a maze of trees and undergrowth. The path ends in a
-dead-end. The only exit is north.
+The path ends here in a tangle of undergrowth. The only way out is north.
 ~
 
 0 8|8192 3
@@ -2153,13 +2141,10 @@ S
 #13541
 
 The Sea of Fire~
-
-The Staircase leads upward to a stone landing with two pathways projecting
-from it, north and south. the pathways are about a foot above the surface
-of what seems to be a sea of fire. Over the far side of the huge, circular
-chamber is a large giant and to his right is a large pile of corpses.
-Flying here would be impossible as you would burn to a crisp before getting
-halfway across the chamber
+The staircase ends on a stone landing. A narrow path runs west, a foot
+above a sea of fire, then forks north and south. Across the huge circular
+chamber stands a giant. A pile of corpses lies to his right. You doubt you
+could fly even halfway across before burning to a crisp.
 ~
 
 0 8|8192 0
@@ -2458,9 +2443,8 @@ S
 #13550
 
 The Pathway~
-
-You are standing on the pathway above the sea of fire. Here the pathway
-leads west. To the north and south, the sea of fire rages. Entering this
+You are standing on a pathway above the sea of fire. The path runs east
+and west. To the north and south the fire rages. Stepping off the path
 would be suicide!
 ~
 
@@ -2592,12 +2576,10 @@ S
 #13555
 
 Splash!!~
-
-You have fallen into warm, deep, salty, sea green water! How?, you think,
-I was falling UPWARDS! Struggling to stay on the surface you can see ahead
-of you a small island and a small reef of coral protrudes from the water.
-The hole you came through closes up behind you, leaving you trapped in this
-room.
+You splash into warm, salty, sea-green water. How can that be? You were
+falling UPWARDS! Struggling to stay afloat, you catch sight of a small
+island and a reef of sharp coral. The hole you came through closes behind
+you.
 ~
 
 0 4|8|8192 6
@@ -2668,9 +2650,9 @@ S
 
 #13558
 On the island~
-You are standing on a small island built upon a reef. Looking around you
-you notice shark fins in the water. To the south is more of the small
-island. Other than that you are surrounded by water.
+You are standing on a small island built upon a reef. Looking around, you
+notice shark fins in the water. To the south is more of the small island.
+Other than that you are surrounded by water.
 ~
 0 4|8|8192 10
 D0
@@ -2693,9 +2675,9 @@ S
 
 #13559
 In the water~
-You are swimming in the water. To the west is a small beach to a very
-small island and to the south is a coral reef which is has some extremely
-sharp protrusions making it impossible to climb.
+You are swimming in the water. To the west is a small beach on a tiny
+island. To the south, sharp spurs of coral make the reef impossible to
+climb.
 ~
 
 0 8|8192 6
@@ -2800,12 +2782,9 @@ S
 #13562
 
 On the island~
-
-You are standing on the island built upon a reef. There is a palm tree
-here. Typical!, you think to yourself as you look upon this material
-cliche. To the east is a small, yet impassible reef of sharp, pink coral.
-To the north is more of the small island. South and west go back into the
-water.
+A lone palm tree grows here. Typical, you think. The island continues
+north. To the east, a reef of sharp pink coral bars your way. South and
+west lead back into the water.
 ~
 
 0 4|8|8192 10
@@ -2840,7 +2819,7 @@ S
 
 In the water~
 
-You are swimming in the water. Before you is an impassible reef of
+You are swimming in the water. Before you is an impassable reef of
 razor-sharp coral. The only exit is down underwater.
 ~
 
@@ -2947,8 +2926,8 @@ S
 
 In the water~
 
-You are swimming in the water. To the north is an impassible, razor-sharp
-coral reef
+You are swimming in the water. To the north is an impassable, razor-sharp
+coral reef.
 ~
 
 0 8|8192 6
@@ -3003,7 +2982,7 @@ S
 Underwater~
 
 You are swimming beneath the surface of the water. Your vision is impaired
-by the murky water. To the south is an impassible reef of coral.
+by the murky water. To the south is an impassable reef of coral.
 ~
 
 0 8|8192|16384 8
@@ -3021,9 +3000,8 @@ S
 #13569
 
 Underwater~
-
-You are swimming beneath the surface of the water. The vision is impaired
-slightly by the murky water. To the east is an impassible reef of coral.
+You are swimming beneath the surface of the water. Your vision is slightly
+impaired by the murky water. To the east is an impassable reef of coral.
 ~
 
 0 8|8192|16384 8
@@ -3051,7 +3029,7 @@ S
 Underwater~
 
 You are swimming beneath the surface of the water. Your vision is slightly
-impaired by the murky water. To the west is an impassible reef of coral. To
+impaired by the murky water. To the west is an impassable reef of coral. To
 the south the coral has been hollowed out underneath.
 ~
 
@@ -3108,7 +3086,7 @@ S
 Underwater~
 
 You are swimming beneath the surface of the water. Your vision is slightly
-impaired by the murky water. To the east is an impassible reef of coral.
+impaired by the murky water. To the east is an impassable reef of coral.
 ~
 
 0 8|8192|16384 8
@@ -3216,7 +3194,7 @@ S
 Underwater~
 
 You are swimming beneath the surface of the water. Your vision is slightly
-impaired by the murky water. To the north is an impassible reef of coral.
+impaired by the murky water. To the north is an impassable reef of coral.
 ~
 
 0 8|8192|16384 8
@@ -3410,8 +3388,7 @@ D2
 D5
 
 ~
-
-~
+hatch hatchway iron~
 
 1 -1 13581
 
@@ -3420,13 +3397,10 @@ S
 #13581
 
 Hel's Chamber~
-
-You climb out of the hatchway as if you were climbing up in to this room.
-It occurs to you that the last room was upside-down. As you move away from
-the hatchway it slams shut and you notice there doesn't appear to be a way
-to reopen it. Looking north, a beautiful woman steps from her throne. She
-dangles a key before you and says "Step forward and claim your prize" as
-she draws a huge sword.
+You climb out of the hatchway. The last room must have been upside down!
+The hatch slams shut behind you. There is no handle on this side. To the
+north, a beautiful woman rises from her throne. She dangles a key before
+you. "Step forward and claim your prize," she says, drawing a huge sword.
 ~
 
 0 8|8192 0
@@ -3438,14 +3412,6 @@ D0
 ~
 
 0 -1 13582
-
-D4
-
-~
-
-~
-
-8 -1 13580
 
 S
 
@@ -3479,13 +3445,10 @@ S
 #13583
 
 The Fane of the Soul Gem~
-
-You see a huge circular chamber with a high domed ceiling. In the centre
-of the room floats a milky white orb about the size of a melon - The Soul
-Gem. A voice emanates from the orb saying in a soothing voice, "Rest here
-and I shall heal thy wounds as best as I am allowed when you are ready,
-RECALL and I shall send you to the next part of your quest. Until then,
-rest and bathe in my healing aura."
+In the centre of this vast, domed chamber floats a milky white orb the
+size of a melon. It is the Soul Gem. A soothing voice speaks from within
+it. "Rest here and I shall heal thy wounds as best I am allowed. When thou
+art ready, RECALL and I shall send thee to the next part of thy quest."
 ~
 
 0 4|8|1024 0
@@ -3519,11 +3482,11 @@ M 1 13501 1 13515                       a pteranodon to The Mist
 
 *
 
-M 1 13509 1 13510                       an Air Elemental to The Mist
+M 1 13509 2 13510                       an Air Elemental to The Mist
 
 *
 
-M 1 13509 1 13505                       an Air Elemental to The Mist
+M 1 13509 2 13505                       an Air Elemental to The Mist
 
 *
 
@@ -3577,33 +3540,33 @@ M 1 13503 8 13542                       a flamewing to A room
 
 *
 
-M 1 13514 1 13543                       The Flames to In the flames
+M 1 13514 3 13543                       The Flames to In the flames
 
 *
 
-M 1 13503 1 13544
+M 1 13503 3 13544
 
 *
 
-M 1 13514 1 13546
+M 1 13514 3 13546
 
 *
 
 *
 
-M 1 13507 1 13547                       a Fire Elemental to The Pathway
+M 1 13507 2 13547                       a Fire Elemental to The Pathway
 
 *
 
-M 1 13507 1 13550
+M 1 13507 2 13550
 
 *
 
-M 1 13514 1 13552
+M 1 13514 3 13552
 
 *
 
-M 1 13503 1 13551                       a flamewing to A room
+M 1 13503 3 13551                       a flamewing to A room
 
 *
 
@@ -3613,72 +3576,72 @@ E 1 13506 100 16
 
 *
 
-M 1 13505 1 13565                       a shark to In the water
+M 1 13505 5 13565                       a shark to In the water
 
 
 *
 
-M 1 13505 1 13575                       a shark to Underwater
+M 1 13505 5 13575                       a shark to Underwater
 
 
 *
 
-M 1 13505 1 13573                       a shark to Underwater
+M 1 13505 5 13573                       a shark to Underwater
 
 
 *
 
-M 1 13505 1 13567                       a shark to In the water
+M 1 13505 5 13567                       a shark to In the water
 
 
 *
 
-M 1 13505 1 13560                       a shark to In the water
+M 1 13505 5 13560                       a shark to In the water
 
 
 *
 
-M 1 13508 1 13564                       an Water Elemental to In the water
+M 1 13508 3 13564                       an Water Elemental to In the water
 
 *
 
-M 1 13508 1 13571                       an Water Elemental to Underwater
+M 1 13508 3 13571                       an Water Elemental to Underwater
 
 *
 
-M 1 13508 1 13559                       an Water Elemental to In the water
+M 1 13508 3 13559                       an Water Elemental to In the water
 
 *
 
-M 1 13512 1 13573                       Tenticle to Underwater
+M 1 13512 12 13573                       Tenticle to Underwater
 
 *
 
-M 1 13512 1 13573                       Tenticle to Underwater
+M 1 13512 12 13573                       Tenticle to Underwater
 
 *
 
-M 1 13512 1 13576                       Tenticle to Underwater
+M 1 13512 12 13576                       Tenticle to Underwater
 
 *
 
-M 1 13512 1 13576                       Tenticle to Underwater
+M 1 13512 12 13576                       Tenticle to Underwater
 
 *
 
-M 1 13512 1 13576                       Tenticle to Underwater
+M 1 13512 12 13576                       Tenticle to Underwater
 
 *
 
-M 1 13512 1 13570                       Tenticle to Underwater
+M 1 13512 12 13570                       Tenticle to Underwater
 
 *
 
-M 1 13512 1 13570                       Tenticle to Underwater
+M 1 13512 12 13570                       Tenticle to Underwater
 
 *
 
-M 1 13512 1 13570                       Tenticle to Underwater
+M 1 13512 12 13570                       Tenticle to Underwater
 
 *
 
@@ -3686,15 +3649,14 @@ M 1 13513 1 13578
 
 *
 
-M 1 13512 1 13578
+M 1 13512 12 13578
 
 *
 
-M 1 13512 1 13578
+M 1 13512 12 13578
 
 D 1 13580 5 1                   ; The Hatchway Close Down
 
-D 1 13581 4 2                   ; Hel's Chamber Lock Up
 
 *
 
@@ -3731,11 +3693,11 @@ M 1 13513 1 13578                       Leviathan to The Leviathan's Lair
 
 *
 
-M 1 13512 1 13578                       Tenticle to The Leviathan's Lair
+M 1 13512 12 13578                       Tenticle to The Leviathan's Lair
 
 *
 
-M 1 13512 1 13578                       Tenticle to The Leviathan's Lair
+M 1 13512 12 13578                       Tenticle to The Leviathan's Lair
 
 O 1 13505 100 13578                     a clear potion to The Leviathan's Lair
 
