@@ -241,7 +241,7 @@ grin
 say You can recall from here if you want
 bye
 wave
-mpecho Jammers Avatar slowly dematerialises
+mpecho Jammer's Avatar slowly dematerialises.
 mppurge $i
 endif
 ~
@@ -557,9 +557,9 @@ west doorway glow dim~
 S
 #13102
 A dark passage~
-This is a finely made passage.  If there was light here - you would see
-beautiful fresco's painted on the walls and ceiling,  depicting general
-everyday life... There is a doorway to the west.
+This is a finely made passage.  If there were light here, you would see
+beautiful frescoes of everyday life on the walls and ceiling... There is a
+doorway to the west.
 ~
 0 1|8|8192 0
 D3
@@ -835,8 +835,8 @@ D3
 S
 #13117
 A white square~
-You are standing a white square.  To the North there is a black square.
-To the West there is a black square.  To the East there is a black square.
+You are standing on a white square.  There are black squares to the north,
+west and east.
 ~
 0 8|8192 0
 D0
@@ -873,8 +873,8 @@ D3
 S
 #13119
 A white square~
-You are standing on a white square.  There are 3 exits.
-North there is an archway.  The others are to black squares.
+You are standing on a white square.  An archway leads west.  There are
+black squares to the north and east.
 ~
 0 8|8192 0
 D0
@@ -915,7 +915,8 @@ D3
 S
 #13121
 A white square~
-You are standing on a white square.  There are exits in all four corners.
+You are standing on a white square.  Black squares lie to the north, east,
+south and west.
 ~
 0 8|8192 0
 D0
@@ -937,7 +938,8 @@ D3
 S
 #13122
 A black square~
-You are standing on a black square.  There are exits in all four corners.
+You are standing on a black square.  White squares lie to the north, east,
+south and west.
 ~
 0 8|8192 0
 D0
@@ -1047,10 +1049,9 @@ D3
 S
 #13127
 A white square~
-You are standing in a massive room.  Around you you see a checkered floor.
-Each of the squares is about 6 foot square.
-You are standing on a white square.  There is an archway to the East.
-To the North,  West and South are black squares.
+You are standing in a massive room with a checkered floor.  Each square is
+about six feet across.  You stand on a white square, with an archway to
+the east and black squares to the north, west and south.
 ~
 0 4|8|8192 0
 D0
@@ -1318,7 +1319,7 @@ D3
 S
 #13139
 A white square~
-You are standing in the middle of a white square.  All Exits are to black
+You are standing in the middle of a white square.  All exits lead to black
 squares.
 ~
 0 8|8192 0
@@ -1341,8 +1342,8 @@ D3
 S
 #13140
 A black square~
-You are standing in the middle of a black square.  All Exits are to white
-squares
+You are standing in the middle of a black square.  All exits lead to white
+squares.
 ~
 0 8|8192 0
 D0
@@ -1364,8 +1365,8 @@ D3
 S
 #13141
 A white square~
-You are standing in the middle of a white square.  All Exits are to black
-squares
+You are standing in the middle of a white square.  All exits lead to black
+squares.
 ~
 0 8|8192 0
 D0
@@ -1387,8 +1388,8 @@ D3
 S
 #13142
 A black square~
-You are standing in the middle of a black square.  All Exits are to white
-squares
+You are standing in the middle of a black square.  All exits lead to white
+squares.
 ~
 0 8|8192 0
 D0
@@ -1436,10 +1437,10 @@ D3
 S
 #13144
 A black square~
-This room takes you breath away as soon as you enter it.  This massive
-room as a checkered floor consisting of 6 foot squares.
-You are standing on a black square.  There is an archway to the East.
-The other directions all lead onto white squares.
+This room takes your breath away as soon as you enter it.  Its checkered
+floor is made up of six-foot squares.  You are standing on a black square.
+There is an archway to the east.  The other directions all lead onto white
+squares.
 ~
 0 4|8|8192 0
 D0
@@ -1528,8 +1529,8 @@ D3
 S
 #13148
 A black square~
-You are standing on a black square.  All four squares next you are white
-squares.
+You are standing on a black square.  All four squares next to you are
+white.
 ~
 0 8|8192 0
 D0
@@ -2196,8 +2197,8 @@ D2
 S
 #13180
 A North - South passageway~
-You are standing in a North - South passageway.  There is an archway to
-the East and a closed door to the West.
+You are standing in a long north-south passageway.  There is an archway to
+the east and a door to the west.
 ~
 0 4|8|8192|16384 0
 D0
@@ -2272,10 +2273,9 @@ D1
 S
 #13184
 The Descent~
-This circular stone room is filled with a dull humming noise.
-There is a closed door east.  There is a stairway leading down into
-darkness.  There is also a rough message carved ruggedly into the smooth
-North wall.
+This circular stone room is filled with a dull humming noise.  There is a
+door to the east and a stairway leading down into darkness.  Someone has
+carved a rough message into the smooth north wall.
 ~
 0 1|8|16384 0
 D1
@@ -2604,10 +2604,10 @@ Jammer 1995.~
 S
 #13200
 The Final Test Entrance - The Choice Room~
-Some where down the stairs your vision blurs and you appear in a small
-room.  The air here is stale and dank,  and yet the room is
-absolutely spotless. This room has three closed doors.  West,  South and
-East. A plain sign hangings neatly on the North wall.
+Somewhere on the way down the stairs your vision blurs.  You find yourself
+in a small room.  The air is stale and dank, yet the room is absolutely
+spotless.  There are three doors, one to the west, one to the south and
+one to the east.  A plain sign hangs neatly on the north wall.
 ~
 0 1|4|8|16384 0
 D1
@@ -2637,7 +2637,7 @@ Jammer 95.~
 S
 #13201
 An empty room~
-You are standing in a small empty room.  There is a door in front of you.
+You are standing in a small empty room.  An open doorway leads south.
 ~
 0 1|4|8|8192|16384 0
 D2
@@ -2647,7 +2647,7 @@ D2
 S
 #13202
 A dead end~
-You life flashes before your eyes as the Dread takes it from you...
+Your life flashes before your eyes as the Dread takes it from you...
 ~
 0 1|4|8|8192|16384 0
 D0
@@ -2667,9 +2667,9 @@ D0
 S
 #13204
 The chamber~
-You are standing in a large chamber.  Artifacts litter the room,  placed
-rather chaotically.  The walls have magnificent tapestries depicting
-ancient battles,  banners hang from a beam spanning the ceiling.
+You are standing in a large chamber.  Artifacts lie scattered about in no
+particular order.  Magnificent tapestries depicting ancient battles cover
+the walls, and banners hang from a beam spanning the ceiling.
 ~
 0 8|16384 0
 D0
@@ -2707,75 +2707,75 @@ E 1 13102 100 12
 *
 M 1 13107 18 13113                      The White Square to A white square
 *
-M 1 13106 17 13114                      The Black Square to A black square
+M 1 13106 18 13114                      The Black Square to A black square
 *
 M 1 13107 18 13115                      The White Square to A white square
 *
-M 1 13106 17 13116                      The Black Square to A black square
+M 1 13106 18 13116                      The Black Square to A black square
 *
 M 1 13107 18 13117                      The White Square to A white square
 *
-M 1 13106 17 13118                      The Black Square to A black square
+M 1 13106 18 13118                      The Black Square to A black square
 *
 M 1 13107 18 13119                      The White Square to A white square
 *
-M 1 13106 17 13120                      The Black Square to A black square
+M 1 13106 18 13120                      The Black Square to A black square
 *
-M 1 13106 17 13124                      The Black Square to A black square
+M 1 13106 18 13124                      The Black Square to A black square
 *
 M 1 13107 18 13129                      The White Square to A white square
 *
 M 1 13107 18 13133                      The White Square to A white square
 *
-M 1 13106 17 13136                      The Black Square to A black square
+M 1 13106 18 13136                      The Black Square to A black square
 *
 M 1 13107 18 13137                      The White Square to A white square
 *
-M 1 13106 17 13138                      The Black Square to A black square
+M 1 13106 18 13138                      The Black Square to A black square
 *
 M 1 13107 18 13139                      The White Square to A white square
 *
-M 1 13106 17 13140                      The Black Square to A black square
+M 1 13106 18 13140                      The Black Square to A black square
 *
 M 1 13107 18 13141                      The White Square to A white square
 *
-M 1 13106 17 13142                      The Black Square to A black square
+M 1 13106 18 13142                      The Black Square to A black square
 *
 M 1 13107 18 13145                      The White Square to A white square
 *
-M 1 13106 17 13146                      The Black Square to A black square
+M 1 13106 18 13146                      The Black Square to A black square
 *
 M 1 13107 18 13147                      The White Square to A white square
 *
-M 1 13106 17 13148                      The Black Square to A black square
+M 1 13106 18 13148                      The Black Square to A black square
 *
 M 1 13107 18 13149                      The White Square to A white square
 *
-M 1 13106 17 13150                      The Black Square to A black square
+M 1 13106 18 13150                      The Black Square to A black square
 *
 M 1 13107 18 13151                      The White Square to A white square
 *
-M 1 13106 17 13154                      The Black Square to A black square
+M 1 13106 18 13154                      The Black Square to A black square
 *
-M 1 13106 17 13158                      The Black Square to A black square
+M 1 13106 18 13158                      The Black Square to A black square
 *
 M 1 13107 18 13163                      The White Square to A white square
 *
 M 1 13107 18 13167                      The White Square to A white square
 *
-M 1 13106 17 13168                      The Black Square to A black square
+M 1 13106 18 13168                      The Black Square to A black square
 *
 M 1 13107 18 13169                      The White Square to A white square
 *
-M 1 13106 17 13170                      The Black Square to A black square
+M 1 13106 18 13170                      The Black Square to A black square
 *
 M 1 13107 18 13171                      The White Square to A white square
 *
-M 1 13106 17 13172                      The Black Square to A black square
+M 1 13106 18 13172                      The Black Square to A black square
 *
 M 1 13107 18 13173                      The White Square to A white square
 *
-M 1 13106 17 13174                      The Black Square to A black square
+M 1 13106 18 13174                      The Black Square to A black square
 D 1 13184 1 1                   ; The Descent Close East
 *
 M 1 13102 6 13109                      the Dreadguard to North-South Corridor
