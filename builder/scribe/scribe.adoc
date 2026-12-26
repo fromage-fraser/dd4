@@ -20563,6 +20563,16 @@ make a separate spell a weapon attack. Blocked contacts cannot apply
 weapon-based trauma or serrated damage. The trait appears in MSTAT and
 adds no ACT bit, area field or individual trait override.
 
+At the top of the chains (9354), use 'summer' for the forcefield above
+and 'spring' for the one below. Each of the four forcefields answers to
+its season from either side. Keep the locks on the way up and leave
+the return route open. Visitors can still get back from Polaris if
+they lose the keys and the area resets.
+
+Keep the one-way trip into the crystal ball and the drop into Thalos.
+The darkness north of 9324 and the path down from 9318 both lead to
+traps. All four ways out of 9319 take you into the supernova.
+
 Keep the intentionally unusual artifact slots, reset populations and
 encounter behaviours. The King's sceptre remains an infinite ITEM_LIGHT
 in its original light slot; its corrected TAKE|HOLD mask allows holding.

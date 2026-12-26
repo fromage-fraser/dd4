@@ -866,10 +866,9 @@ D0
 S
 #9303
 Inside the Galaxy~
-You are now inside the galaxy, around you you see stars and nebulae smiling
-at your presence, and comets and meteors wandering around you.  You realize
-that this world may not be the true galaxy after all, but just another
-fantasy zone.  Exits lie virtually in all directions.
+You are inside the galaxy. Stars and nebulae smile at you as comets and
+meteors wander by. You begin to suspect this may be just another fantasy
+zone after all. Exits lie in every direction.
 ~
 93 0 9
 D0
@@ -891,8 +890,8 @@ D3
 S
 #9304
 On an InterGalactic Walkway~
-You are on a well-paved path which seems that it was made deliberately for
-visitors like you.  The walkway continues north and a small exit lies west.
+You are on a well-paved path that seems to have been made just for
+visitors like you. The walkway continues north and a small exit lies west.
 ~
 93 0 1
 D0
@@ -990,9 +989,8 @@ D3
 S
 #9310
 The Throne Room of the Nebula King~
-You can only faintly make out that it is a throne room as it is too
-dark in here.  In the middle is an empty throne.  You wonder where
-the King has gone, maybe he is hiding from you?
+In the gloom you can just make out an empty throne in the middle of the
+room. Where has the King gone? Maybe he is hiding from you.
 ~
 93 9 0
 D2
@@ -1071,8 +1069,8 @@ D3
 S
 #9318
 An Edge of the Galaxy~
-You are on the very edge of the galaxy.  Nothing is here except that there
-is a path which leads down.
+You are on the very edge of the galaxy. A path leads down towards a
+swelling red star. You can see no way back up.
 ~
 93 0 9
 D2
@@ -1114,18 +1112,16 @@ D3
 S
 #9320
 Too Bright to Tell~
-Indeed it is too bright to tell.  Because what you are witnessing is the
-rare event of a Supernova, how a star explodes itself into galactic dust.
-You may find yourself lucky to witness this rare event but even luckier,
-you have finally got out of this galaxy as your body turns into dust.
-That really HURTS!
+Too bright? That's putting it mildly! You are witnessing a supernova. The
+star explodes into a cloud of galactic dust, and for a moment you feel
+lucky to be here. Then the heat hits you. That really HURTS!
 ~
 93 4|262144 9
 S
 #9321
 The Star Cluster~
-You are inside the home of the stars.  All you can see around you are stars
-and nothing else.  You eyes become pretty hurt as you look at them.
+You are inside the home of the stars. All you can see around you are stars
+and nothing else. Your eyes begin to ache from the glare.
 ~
 93 8 1
 D0
@@ -1157,8 +1153,9 @@ D2
 S
 #9323
 Corner of the Galaxy~
-You wonder why the galaxy is limited.  All you have done in Astronomy
-courses now prove worthless.  Well who told you to take one at the start?
+You wonder how the galaxy can have an edge. Everything you learnt in
+astronomy class now seems worthless. Well, who told you to take it in the
+first place?
 ~
 93 0 1
 D0
@@ -1176,8 +1173,8 @@ D2
 S
 #9324
 Lost in Space~
-You are now lost in space.  Compasses don't work here, sorry.  What's more
-you can sense darkness engulfing you.  You'd better get out quick.
+You are lost in space. To the north, a patch of utter darkness is
+swallowing the stars. You'd better get out quick.
 ~
 93 1 2
 D0
@@ -1303,9 +1300,8 @@ D5
 S
 #9331
 The Entrance of the Ancient Temple~
-You have entered into this old temple, which was built originally for the gods
-in Mount Olympia, but it is now deserted as someone took over this part of the
-Universe.
+This old temple was built for the gods of Mount Olympus. It has stood
+deserted ever since someone else took over this part of the Universe.
 ~
 93 0 1
 D0
@@ -1376,9 +1372,9 @@ D3
 S
 #9339
 On the Mystic Chains~
-You are dangling on the chains.  You notice exits lie in all directions.
-Up above you see the chains continue upwards.  But a forcefield prevents
-you from going further upwards.
+You dangle from the mystic chains. Paths lead away in all four directions,
+and the chains stretch up as far as you can see. A forcefield bars your
+way up.
 ~
 93 0 5
 D0
@@ -1400,7 +1396,7 @@ D3
 D4
 You see the forcefield of Spring.
 ~
-forcefield~
+forcefield spring~
 2 9324 9354
 D5
 ~
@@ -1428,8 +1424,8 @@ D3
 S
 #9343
 Inside a Spanish Bull-Ring~
-You are inside what used to be a ground for bull fighting.  But you notice
-there are no Matadors around.  Maybe they are all dead?
+You are in what used to be a bullring. There are no matadors in sight.
+Maybe they are all dead?
 ~
 93 0 2
 D1
@@ -1527,8 +1523,8 @@ D3
 S
 #9350
 In the Woods~
-You find yourself in the center of a Centaurion hunting party.  You'd better
-hide yourself before you become the 'center attraction'!
+You find yourself in the middle of a party of centaurs out hunting. You'd
+better hide before you become the centre of attention!
 ~
 93 0 3
 D1
@@ -1575,20 +1571,20 @@ D3
 S
 #9354
 End of the Mystic Chains~
-You have reached the end of the mystic chains.  Looking up, you notice a
-small landing on which you can climb.  However, there seems to be another
+You have reached the end of the mystic chains. Looking up, you notice a
+small landing you could climb onto. However, there seems to be another
 forcefield blocking your way.
 ~
 93 2097152 5
 D4
 You see the forcefield of Summer.
 ~
-forcefield~
+forcefield summer~
 2 9325 9355
 D5
 You see the forcefield of Spring.
 ~
-~
+forcefield spring~
 2 9324 9339
 S
 #9355
@@ -1602,8 +1598,9 @@ D0
 ~
 0 -1 9356
 D5
+You see the forcefield of Summer.
 ~
-~
+forcefield summer~
 2 9325 9354
 S
 #9356
@@ -1639,9 +1636,8 @@ D2
 S
 #9358
 Near the Legs of Draco~
-You are approaching the leg part of this creature.  You look around and see
-that the surrounding is all dark except for some faint lights from the
-distant stars.
+You are approaching one of the creature's legs. All around you is
+darkness, broken only by the faint light of distant stars.
 ~
 93 2097153 4
 D0
@@ -1655,14 +1651,14 @@ D2
 S
 #9359
 On the Back of Draco~
-At last you are half way through this long, weary journey. You can see
+At last you are halfway through this long, weary journey. You can see
 the wings are to the east but it seems that another forcefield is in the way.
 ~
 93 2097153 4
 D1
 You see the forcefield of Autumn.
 ~
-forcefield~
+forcefield autumn~
 2 9326 9360
 D2
 ~
@@ -1680,8 +1676,9 @@ D1
 ~
 0 -1 9361
 D3
+You see the forcefield of Autumn.
 ~
-~
+forcefield autumn~
 2 9326 9359
 S
 #9361
@@ -1716,9 +1713,9 @@ D3
 S
 #9363
 Approaching the Head of Draco~
-You have come to the end of Draco, but you can't find the head!
-You see a forcefield to the south, some distance away, beyond reach.
-If only the head were here ...
+You have reached the end of Draco's neck. The head keeps dipping out of
+sight beneath you. A forcefield shimmers to the south. Mind what comes up
+from below ...
 ~
 93 2097153 4
 D1
@@ -1727,7 +1724,7 @@ D1
 0 -1 9362
 D2
 You see the forcefield of Winter.~
-forcefield~
+forcefield winter~
 2 9327 9364
 S
 #9364
@@ -1739,7 +1736,7 @@ seven rooms in this zone, representing the seven stars of the Dipper.
 93 2097152 1
 D0
 You see the forcefield of Winter.~
-forcefield~
+forcefield winter~
 2 9327 9363
 D2
 ~
@@ -1847,7 +1844,7 @@ The Polar Star~
 You have entered the private chamber of Polaris.  This is a room of great
 significance.  You can see a powerful telescope pointing down towards the
 Universe (SNOOPING!).  It is from here that Polaris commands the Universe.
-You feel you have come to end of your search in this galaxy ...
+You feel you have come to the end of your search in this galaxy ...
 ~
 93 0 1
 D0
