@@ -4566,7 +4566,7 @@ door east~
 1 -1 9501
 D2
 ~
-~
+door steel barred~
 8 -1 9573
 D3
 The corridor continues in this direction.
@@ -4739,7 +4739,7 @@ A black ebony door lies to the north.
 0 4|8 0
 D0
 ~
-door~
+door black ebony~
 8 9502 9511
 D1
 ~
@@ -4842,7 +4842,7 @@ kitchen to the north.
 0 8 0
 D0
 ~
-~
+door silvery~
 2 9514 9512
 D3
 You see the darkened corridor in this direction.
@@ -4902,21 +4902,20 @@ steel doorway lies to the west and you hear a faint snorting noise emanate from 
 0 8|8192 0
 D2
 ~
-~
+door black ebony~
 8 9502 9505
 D3
 ~
-~
+door steel bolted~
 8 9656 9577
 E
 manacles implements~
-Herne seems to be a prolific constructer of torture devices, suspension manacles
+Herne seems to be a prolific constructor of torture devices, suspension manacles
 and implements of pain infliction abound in his private quarters.
 ~
 E
 black ebony door~
-The southern door is black, smooth, unmarked and unadorned; it also is the only
-way out.
+The southern door is black, smooth, unmarked and unadorned. The steel door to the west has a heavy bolt.
 ~
 S
 #9512
@@ -5109,7 +5108,7 @@ occupants are apparent.
 0 1|8 0
 D0
 ~
-~
+door firestop~
 1 -1 9520
 D1
 You look down a dark corridor that terminates in a green door.
@@ -5132,7 +5131,7 @@ heard to the south.
 0 1|8 0
 D0
 ~
-~
+door~
 1 -1 9523
 D1
 The kitchen used by all the inhabitants of this floor lies in this direction.
@@ -5141,7 +5140,7 @@ east~
 0 -1 9510
 D2
 ~
-~
+door firestop~
 1 -1 9521
 E
 north~
@@ -5155,12 +5154,11 @@ from being able to see through the glass.
 S
 #9520
 Ganymede's lounge~
-You stand in a lounge awash with the iconography of masochism and sadism. Lurid
-depictions of countless flavours of countercultural perversion assault you from
-every corner of the room.
-
-Doors lie to the east and south. A loud whooshing noise can be heard coming from
-behind the eastern door.
+You stand in a lounge awash with the iconography of masochism and sadism.
+Lurid depictions of countless flavours of countercultural perversion
+assault you from every corner of the room. Doors lie to the east and
+south. An open foyer leads north. A loud whooshing noise can be heard
+coming from behind the eastern door.
 ~
 0 8 0
 D0
@@ -5169,11 +5167,11 @@ D0
 0 -1 9521
 D1
 ~
-~
+door~
 1 9543 9522
 D2
 ~
-~
+door firestop~
 1 -1 9518
 E
 posters pictures paintings drawings~
@@ -5192,21 +5190,20 @@ lounge can be seen to the south.
 ~
 E
 north~
-A fire escape door covered in posters of a similar flavour to the ones here in
-the lounge can be seen to the north.
+Beyond the foyer to the north, posters cover a firestop door.
 ~
 S
 #9521
 A foyer~
-This is a small foyer leading southwards to a large lounge and living area. The
-decor of the area is immediately striking. Bizarre sculptures and paintings
-clutter the room, overwhelming your senses and causing you to be temporarily
-off-guard..
+This is a small foyer leading southwards to a large lounge and living
+area. The decor of the area is immediately striking. Bizarre sculptures
+and paintings clutter the room, overwhelming your senses and causing you
+to be temporarily off guard.
 ~
 0 8 0
 D0
 ~
-~
+door firestop~
 1 -1 9519
 D2
 ~
@@ -5247,7 +5244,7 @@ The only exit out appears to be the door to your west.
 0 8 0
 D3
 ~
-~
+door~
 1 9543 9520
 E
 items~
@@ -5270,9 +5267,9 @@ Bizarre objects d'Art occupy all the room's nooks and crannies.
 S
 #9523
 Grok's bedroom~
-This room is largely devoid of ornamentation. You see a mattress, a weapon's
-rack, a sturdy steel cupboard and very little else. The only immediately obvious
-exit is through the southern door.
+This room is largely devoid of ornamentation. You see a mattress, a weapon
+rack, a sturdy steel cupboard and very little else. The only immediately
+obvious exit is through the southern door.
 ~
 0 8 0
 D1
@@ -5281,7 +5278,7 @@ cupboard~
 8 9565 9524
 D2
 ~
-~
+door~
 1 -1 9519
 E
 mattress~
@@ -5311,7 +5308,7 @@ this level fear?
 0 1|4|8|512 9
 D3
 ~
-~
+cupboard door~
 8 9565 9523
 D5
 ~
@@ -5359,7 +5356,7 @@ this godforsaken pit.
 0 1|4|8|512 0
 D2
 ~
-~
+door~
 8 -1 9527
 D4
 ~
@@ -5373,13 +5370,13 @@ solid ground again.
 S
 #9527
 A corridor in the catacombs~
-You stand in an underground catacomb, ancient stone walls bound you to your east
+You stand in an underground catacomb. Ancient stone walls bound you to your east
 and west and the corridor continues southward.
 ~
 0 1|8 0
 D0
 ~
-~
+door~
 8 -1 9526
 D2
 ~
@@ -5466,7 +5463,7 @@ D0
 0 -1 9529
 D1
 ~
-~
+door~
 1 -1 9532
 D2
 ~
@@ -5474,7 +5471,7 @@ D2
 0 -1 9538
 D3
 ~
-~
+door~
 1 -1 9531
 E
 north~
@@ -5516,19 +5513,19 @@ dwelling space. Doors lie in all the cardinal directions.
 0 4|8 0
 D0
 ~
-~
+door~
 1 -1 9567
 D1
 ~
-~
+door~
 1 -1 9530
 D2
 ~
-~
+door~
 1 -1 9534
 D3
 ~
-~
+door~
 1 -1 9533
 E
 skulls~
@@ -5552,19 +5549,19 @@ the westward one leading to a corridor and the others to adjoining rooms.
 0 4|8 0
 D0
 ~
-~
+door~
 1 -1 9535
 D1
 ~
-~
+door~
 1 -1 9537
 D2
 ~
-~
+door~
 1 -1 9536
 D3
 ~
-~
+door~
 1 -1 9530
 E
 wall painting canvas artwork artworks~
@@ -5583,20 +5580,21 @@ The door set in this wall leads out into a dark corridor.
 S
 #9533
 Velkyn's laboratory~
-Potions and brews of all description exist in various stages of completion about
-this cluttered laboratory. Foul smelling liquids gurgle and splutter through
-clear tubes, and human corpses - some fresh, some not - are piled high in the
-northernmost corner of the room. Enormous vats lie to the west, filled with
-liquids of incandescent colour and other dark floating shapes of sinister design.
+Potions and brews of all descriptions exist in various stages of
+completion about this cluttered laboratory. Foul-smelling liquids gurgle
+and splutter through clear tubes, and human corpses - some fresh, some not
+- are piled high in the northernmost corner of the room. Enormous vats lie
+to the west, filled with liquids of incandescent colour and other dark
+floating shapes of sinister design.
 ~
 0 8|256 0
 D1
 ~
-~
+door~
 1 -1 9531
 D3
 ~
-~
+vat~
 1 -1 9563
 E
 potions brews liquids potion brew liquid~
@@ -5632,7 +5630,7 @@ dwelling is obviously old-school.
 0 1|8 0
 D0
 ~
-~
+door~
 1 -1 9531
 D2
 ~
@@ -5662,14 +5660,14 @@ sledgehammer or something similar.
 S
 #9535
 Symon's studio~
-You stand in what is clearly a painter's studio, the paraphernalia of the craft
+You stand in what is clearly a painter's studio. The paraphernalia of the craft
 lie scattered about haphazardly and a number of canvasses in various stages of
 completion lean against the surrounding walls.
 ~
 0 8 0
 D2
 ~
-~
+door~
 1 -1 9532
 E
 south~
@@ -5678,21 +5676,20 @@ Southwards lies a living area of some sort.
 S
 #9536
 Nathaniel's studio~
-This studio has clearly been designed with audile concerns in mind, the walls
-are lagged with carpet and thickened paper to reduce noise bleeding. Musical
-instruments of various quality lie scattered about the floor.
-
-A small door opens east and a coffin lies at the rear of the room, to your
-immediate south.
+This studio was built with acoustics in mind. The walls are lined with
+carpet and thick paper to keep the sound from carrying. Musical
+instruments of various quality lie scattered about the floor. A small door
+opens east and a coffin lies at the rear of the room, to your immediate
+south.
 ~
 0 8 0
 D0
 ~
-~
+door~
 1 -1 9532
 D1
 ~
-~
+door booth~
 1 -1 9570
 D2
 ~
@@ -5726,11 +5723,11 @@ An iron door lies in the northeast corner of the room.
 0 8 0
 D0
 ~
-~
+door iron~
 1 9621 9575
 D3
 ~
-~
+door~
 1 -1 9532
 E
 west~
@@ -5744,8 +5741,8 @@ have been inspired by a grim personal vision of the afterlife.
 S
 #9538
 A corridor in the catacombs~
-At this point in the corridor you see a bend to the east southward and light
-streaming from cracks in the wall northward.
+To the south, the corridor bends east. To the north, light streams through
+cracks in the wall.
 ~
 0 8 0
 D0
@@ -5783,11 +5780,11 @@ D1
 0 -1 9545
 D2
 ~
-~
+door stone~
 8 9672 9541
 D3
 ~
-~
+door~
 1 -1 9540
 E
 coppery scent odour smell peculiar~
@@ -5828,11 +5825,11 @@ split-level partition allows access west to a study.
 0 4|8 0
 D1
 ~
-~
+door~
 1 -1 9539
 D2
 ~
-~
+door~
 1 -1 9542
 D3
 ~
@@ -5863,15 +5860,15 @@ first Vampire and his exploits in the wilderness after being cursed by God.
 S
 #9541
 The tithe room~
-In the shelves, cabinets and devices covering all four walls of this large room
-reside what one would imagine to be a human lifetime's worth of blood and
-associated byproducts. You see a dark hole in the southwestern corner of the
-room, the top of a ladder peers over its brink.
+In the shelves, cabinets and devices covering all four walls of this large
+room reside what one would imagine to be a human lifetime's worth of blood
+and associated byproducts. You see a dark hole in the southwestern corner
+of the room. The top of a ladder peeks over its brink.
 ~
 0 4|8 0
 D0
 ~
-~
+door stone~
 1 9672 9539
 D5
 ~
@@ -5911,7 +5908,7 @@ the presence of dozens of screwed up balls of paper on the ground.
 0 8 0
 D0
 ~
-~
+door~
 1 -1 9540
 E
 books stacked~
@@ -5932,11 +5929,11 @@ The papers are abandoned drafts of a somewhat tacky horror novel.
 S
 #9543
 A study~
-This study has been opulently decorated in stained mahogany and gilt. In the
-center of the room is a large cedar writing desk with a split-log along its
-diameter and facing velvet-backed chairs on the north and south sides. The desk
-must have been assembled in this room as neither of the entrances are wide
-enough to carry it out of.
+This study has been opulently decorated in stained mahogany and gilt. In
+the center of the room is a large cedar writing desk with a split-log
+along its diameter and facing velvet-backed chairs on the north and south
+sides. The desk must have been assembled in this room as neither entrance
+is wide enough to get it through.
 ~
 0 8 0
 D1
@@ -5945,7 +5942,7 @@ D1
 0 -1 9540
 D2
 ~
-~
+door~
 1 -1 9544
 E
 stained mahogany gilt~
@@ -5970,7 +5967,7 @@ VAMPYRE POET". Obviously the man(?) doesn't mind blowing his own trumpet.
 0 8 0
 D0
 ~
-~
+door~
 1 -1 9543
 E
 north door~
@@ -6000,7 +5997,7 @@ D1
 0 -1 9546
 D2
 ~
-~
+door steel~
 1 -1 9550
 D3
 ~
@@ -6035,7 +6032,7 @@ southward. A large notice has been set against the northern wall.
 0 8 0
 D1
 ~
-~
+door heavy~
 8 9690 9547
 D2
 ~
@@ -6089,7 +6086,7 @@ Blood stains the ground at your feet.
 0 4|8|512|1024|8192|16384|65536 0
 D3
 ~
-~
+door heavy~
 8 9690 9546
 E
 blood stains ground~
@@ -6133,11 +6130,11 @@ D0
 0 -1 9546
 D2
 ~
-~
+door~
 1 9662 9549
 D3
 ~
-~
+door steel swing-door~
 1 -1 9550
 E
 north~
@@ -6176,7 +6173,7 @@ east and west to other exhibition areas.
 0 8 0
 D0
 ~
-~
+door~
 1 9662 9548
 D1
 ~
@@ -6202,11 +6199,11 @@ and a walk-in fridge to your west.
 0 4|8 0
 D0
 ~
-~
+door steel~
 1 -1 9545
 D1
 ~
-~
+door steel swing-door~
 1 -1 9548
 D2
 ~
@@ -6214,7 +6211,7 @@ D2
 0 -1 9552
 D3
 ~
-~
+fridge freezer door~
 3 -1 9593
 E
 north~
@@ -6226,7 +6223,7 @@ The eastern swing-door leads out into the Galleria reception area.
 ~
 E
 west fridge~
-The walk in fridge door is unlocked.
+The walk-in fridge door is unlocked.
 ~
 E
 passthrough south~
@@ -6236,9 +6233,10 @@ order that the kitchen staff might have easy serving access to the Galleria patr
 S
 #9551
 The cloakroom~
-This smallish room contains the assorted coats and jackets of visitors to the
-exhibition. A chair and desk is to the left of the entrance, presumably in order
-that an attendant might wait here to receive the visitors' vestments.
+This smallish room contains the assorted coats and jackets of visitors to
+the exhibition. A chair and desk are to the left of the entrance,
+presumably in order that an attendant might wait here to receive the
+visitors' vestments.
 ~
 0 4|8 0
 D2
@@ -6279,11 +6277,11 @@ D2
 0 -1 9555
 D3
 ~
-~
+door cupboard~
 8 9705 9560
 E
 door western wall~
-The door seems to lead into an large cupboard/store space. It is of exceptionally
+The door seems to lead into a large storage cupboard. It is of exceptionally
 heavy construction.
 ~
 E
@@ -6307,7 +6305,7 @@ D0
 0 -1 9551
 D1
 ~
-~
+door~
 1 -1 9576
 D2
 ~
@@ -6368,7 +6366,7 @@ D2
 0 -1 9556
 D3
 ~
-~
+door~
 1 -1 9561
 S
 #9556
@@ -6395,7 +6393,7 @@ D2
 0 -1 9587
 D3
 ~
-~
+door~
 1 -1 9562
 S
 #9557
@@ -6485,7 +6483,7 @@ crannies conceal treasure of great worth.
 0 1|4|8|2048|8192 0
 D1
 ~
-~
+door cupboard~
 8 9705 9552
 E
 treasure great worth~
@@ -6506,7 +6504,7 @@ someone of great taste and refinement.
 0 4|8|8192 0
 D1
 ~
-~
+door~
 1 -1 9555
 E
 elegant decor~
@@ -6529,7 +6527,7 @@ immediate left.
 0 4|8 0
 D1
 ~
-~
+door~
 1 -1 9556
 E
 door east~
@@ -6693,7 +6691,7 @@ range.
 0 8 0
 D2
 ~
-~
+door~
 1 -1 9531
 E
 poster phrenological~
@@ -6760,7 +6758,7 @@ west to the studio.
 0 8 0
 D3
 ~
-~
+door booth~
 1 -1 9536
 S
 #9571
@@ -6771,7 +6769,7 @@ nightclub. A downward-sloping set of stairs leads into blackness.
 0 0 1
 D0
 ~
-~
+door~
 8 -1 9573
 D2
 ~
@@ -6803,23 +6801,24 @@ D0
 The darkened corridor continues in this direction. You think you see some doors
 further down but can't be sure.
 ~
-north~
+door north~
 8 -1 9500
 D2
 ~
-~
+door~
 8 -1 9571
 S
 #9574
 Inside a coffin~
-The coffin appears much larger on the inside than the out, doubtlessly some foul
-vampyre magik at work. It is dark and quiet here and the walls covered in padded
-velvet convince you this would make for very comfortable sleeping quarters.
+The coffin appears much larger on the inside than on the outside,
+doubtless some foul vampyre magik at work. It is dark and quiet here and
+the walls covered in padded velvet convince you this would make for very
+comfortable sleeping quarters.
 ~
 0 1|8|512 0
 D0
 ~
-~
+coffin lid~
 1 -1 9536
 S
 #9575
@@ -6831,12 +6830,11 @@ exact center on a marble pillar. Its lid is open.
 0 1|8 0
 D2
 ~
-~
-1 -1 9537
+door iron~
+1 9621 9537
 E
 marble pillar~
-The pillars hold up the iron box. They are rectangular cuboids with no
-distinguishing features.
+The marble pillar supporting the iron box is plain and rectangular.
 ~
 E
 iron box coffin~
@@ -6861,7 +6859,7 @@ wall beside it. There is something scrawled on the southern wall.
 0 4|8 0
 D3
 ~
-~
+door~
 1 -1 9553
 E
 south southern wall~
@@ -6878,7 +6876,7 @@ a receding gloom and a sturdy door with a deadbolt lies to the east.
 0 1|4|512|8192 0
 D1
 ~
-~
+door steel bolted~
 8 9656 9511
 D3
 ~
@@ -7045,11 +7043,11 @@ floor in the room's southeasterly corner.
 0 8 0
 D0
 ~
-~
+door split swing-door~
 1 -1 9586
 D3
 ~
-~
+door split swing-door~
 1 -1 9585
 D5
 ~
@@ -7082,7 +7080,7 @@ manure is quite overpowering here. You can't help noticing scorch marks on the w
 0 8|8192 0
 D1
 ~
-~
+door split swing-door~
 1 9656 9584
 E
 smell manure~
@@ -7104,7 +7102,7 @@ manure is quite overpowering here. You can't help noticing scorch marks on the w
 0 8|8192 0
 D2
 ~
-~
+door split swing-door~
 1 -1 9584
 E
 south~
@@ -7252,7 +7250,7 @@ that all the meat in it is from human beings, and that it is very cold.
 0 1|4|8|512 0
 D1
 ~
-~
+fridge freezer door~
 3 -1 9550
 E
 east door~
@@ -7343,6 +7341,7 @@ M 1 9504 1 9513         Steigen the kitten to Saturnina's bathroom
 E 1 9524 100 3
 P 1 9526 100 9525           a meat pie to container oven
 D 1 9514 2 1            ; Communal bathroom Close North
+D 1 9515 0 1            ; Communal bathroom Close North
 O 1 9527 100 9515           A urinal to Communal bathroom
 D 1 9515 1 1            ; Communal bathroom Close East
 D 1 9515 3 1            ; Communal bathroom Close West
@@ -7571,6 +7570,7 @@ D 1 9532 2 1            ; A living area Close South
 D 1 9532 3 1            ; A living area Close West
 D 1 9530 1 1            ; A corridor in the catacombs Close East
 D 1 9530 3 1            ; A corridor in the catacombs Close West
+D 1 9531 1 1            ; A living area Close East
 D 1 9535 2 1            ; Symon's studio Close South
 D 1 9536 0 1            ; Nathaniel's studio Close North
 D 1 9536 1 1            ; Nathaniel's studio Close East
@@ -7735,6 +7735,7 @@ M 1 9548 1 9551         the cloakroom attendant to The cloakroom
 O 1 9688 100 9551           the pocket of the dress jacket to The cloakroom
 P 1 9689 100 9688           a potion of fortitude to container pocket
 D 1 9545 2 1            ; A corridor in the catacombs Close South
+D 1 9550 0 1            ; Galleria kitchen Close North
 O 1 9699 100 9590           demon sculpture to The Galleria
 O 1 9690 100 9590           an onyx band to The Galleria
 O 1 9691 100 9550           human body pieces to Kitchen in the Catacombs
