@@ -14302,7 +14302,18 @@ caps, equipment, keys, loot and fourteen original programs. The real
 work; the fletcher accepts potpie 3009 and retains his globe hint.
 Keep deliberate aggression/passivity, the secretary's Wimpy flag and
 the guards' authored sleep flavour. Rooms 29851-29854 retain their
-NO_UNDEAD flags, and every other room flag and exit stays unchanged.
+NO_UNDEAD flags.
+
+Jeeves carries key 29858. It opens both ways down into the tunnel,
+from 29811 and 29876. Leave the way up open at each end. The three
+doors north from 29910, 29911 and 29912 also lock from one side.
+Keep the return route open so a reset can't strand anyone inside.
+
+The other doors that close on reset now close from both sides.
+Moonraker's stall stays open at reset. Keep the hidden cupboards and
+the passage between Snypre's and Drogar's rooms. The stables and stalls
+use inside terrain and the pigpen uses field terrain. Keep the toxic
+dungheap difficult to cross.
 Room 29912 receives only the agreed sees/seems spelling correction.
 
 There is no authored prince_fortress.src. Keep the area as .are only;
