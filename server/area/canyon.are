@@ -470,6 +470,20 @@ The vendor leans on his cart, holding a hooded lantern and peering at you.
 0 1
 8 8 1
 < human~ common~
+#9239
+small elemental~
+a small elemental~
+A small, rather non-descript elemental.
+~
+A small elemental, a resident of the canyon.
+~
+2|64 0 0 S
+5 16 5 0d0+60 2d4+0
+0 800
+8 8 0
+< mixed_elemental~ common~
+MobHeight 100
+MobSize 0
 #0
 
 
@@ -1920,12 +1934,13 @@ G 1 9225 10
 M 0 9203 8 9215
 M 0 9203 8 9215
 M 0 9203 8 9218
-M 0 9205 8 9218
+M 0 9205 7 9218
 M 0 9205 5 9207
 M 0 9205 5 9250
 M 0 9205 5 9209
 M 0 9205 5 9234
-M 0 9205 6 9222
+* Separate template so ordinary elemental resets cannot block the jug carrier.
+M 0 9239 1 9222
 G 1 9224 10
 M 0 9206 4 9246
 M 0 9206 4 9212
