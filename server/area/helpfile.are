@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed Argentium's cell keys, door resets, terrain and directions.
 - Fixed doors and resets in Kahsis. Roasted and Toasted now burns.
 - Fixed Nirvana's west exit, weather and a misplaced Hexton.
 - Fixed Astral weather, furnace hazards, door names and the gateway warning.

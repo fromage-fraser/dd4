@@ -18874,12 +18874,26 @@ teacher base15, Thievery Skills75, Armed Combat Knowledge75 and Stealth
 Techniques75. Both guard Repairman roles repair bashed doors; keep them.
 Levisticus retains his working barbed-net weapon, not a new item type.
 
-Preserve all deliberate aggression/passivity, Wimpy, Sentinel, alignments,
-equipment, keys, tickets, teachers, reset order/caps and room flags/exits.
-No shops or ward flags are added. Population remains81 inhabitants and
-167carried objects before and after refills. Omu traitor28422 uses shared
-knife25201, which stays unchanged with Omu's source. Only the approved
-small grammar/name/club corrections alter room/mobile/object prose.
+The jailer in 25227 carries key 25214. Its label reads IX - XII. It
+opens all four cells, including the three off 25231 and 25233. Both
+sides of the cell doors reset locked. Keep their original pick resistance.
+The doors between 25233 and 25235 and between 25265 and 25275 reset
+closed. The arena gate is south of 25255.
+
+Keep the siege, capture, escape and voyage one-way. The bandit leader
+carries the pass in a pouch. Catullus has the steel key. The merchant
+in 25264 carries the house key. The trapped box in 25268 holds the
+red ticket for the gangway. The first attempt to open it can fire a
+dart. Try again to get the ticket.
+
+Below Deck (25283) is indoors. The ocean in 25285 and the shallow lagoon
+in 25293 use SECT_WATER_SWIM. The final cavern (25299) blocks recall.
+Step south into the jungle to recall.
+
+Keep the existing aggression, passivity, Wimpy, Sentinel, alignments,
+equipment, teachers, population caps and traps. There are 81 inhabitants
+and 167 carried items at boot and after refills. The Omu traitor 28422
+also uses knife 25201. Keep that knife consistent with the Omu source.
 
 Four portraits are replaced: human Levisticus, draconic fire griffin,
 full black werepanther and gorgon with beheaded hair snakes. Exact GUI
