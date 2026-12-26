@@ -2195,10 +2195,10 @@ trapdoor~
 S
 #1318
 Mages Tavern~
-  You are in mages tavern. The air is smokey and filled with the smells
-of foreign food and drink. The other patrons pay you little heed, as
-they obviously have more interesting things to contemplate. Strick the
-bartender is here waiting to take your order.
+  You are in the mages' tavern. The air is smoky and filled with the smells
+of foreign food and drink. The other patrons pay you little heed, as they
+obviously have more interesting things to contemplate. Strick the bartender
+is here waiting to take your order.
   The only exit leads back west.
 ~
 13 8 0
@@ -2350,8 +2350,8 @@ D1
 S
 #1327
 A dark cell~
-  You are in a dark cell. Straw and dirt cover the floors here, it is
-very dark. Someone, or something seems to be chained to the far wall.
+  You are in a dark cell. Straw and dirt cover the floor. In the gloom,
+someone or something seems to be chained to the far wall.
   The only exit is back south.
 ~
 13 9 0
@@ -2539,9 +2539,9 @@ D4
 S
 #1339
 The burnt room~
-  You are in what looks to have once been a guest bed room. The walls are
-blackened and burnt by what you could only imagine to be magical fire.
-There is no sign of the previous occupant, undoubtedly he left in a hurry.
+  You are in what looks to have once been a guest bedroom. The walls are
+blackened and burnt by what you could only imagine to be magical fire. There
+is no sign of the previous occupant. Undoubtedly he left in a hurry.
   The only exit leads back west to the hallway.
 ~
 13 9 0
@@ -2553,8 +2553,8 @@ S
 #1340
 A hallway~
   You are in a long hallway leading west from here. The walls emit a faint
-magical glow which provides enough light to see by. Some faint moonlight
-can be seen in the culdesac to the east.
+magical glow which provides enough light to see by. Some faint moonlight can
+be seen in the cul-de-sac to the east.
   The hallway continues west and stairs lead down to the level below.
 ~
 13 8 0
@@ -2578,8 +2578,9 @@ D5
 S
 #1341
 A cul de sac~
-  You are in a small cul de sac. A window to the east is letting in moonlight
-and a pleasant breeze. Through it, the surrounding country side can be seen.
+  You are in a small cul-de-sac. A window to the east is letting in
+moonlight and a pleasant breeze. Through it, the surrounding countryside can
+be seen.
   The only apparent exit leads back west to the hallway.
 ~
 13 8 0
@@ -2976,9 +2977,9 @@ S
 #1365
 A bedroom~
   You are in a large, plush bedroom. The owner is obviously someone of high
-standing in the magical community here. An ice mirror is on one wall, and
-a scrying globe sit on a stand in the middle of the room. An enormous bed
-can be seen floating about a meter above the floor.
+standing in the magical community here. An ice mirror is on one wall, and a
+scrying globe sits on a stand in the middle of the room. An enormous bed can
+be seen floating about a meter above the floor.
   The only exit leads back west to the hallway.
 ~
 13 8 0
@@ -3009,10 +3010,9 @@ D2
 S
 #1367
 The study~
-  You are in a small, well kept study. Ancient tomes are on shelves on the
-walls, A huge table sits in the middle of the room, with maps weighted
-down upon it. The only light source here comes from an interestingly non-
-magical oil lamp.
+  You are in a small, well-kept study. Ancient tomes are on shelves on the
+walls. A huge table sits in the middle of the room, with maps weighted down
+upon it. Curiously, the only light comes from an ordinary oil lamp.
   The only apparent exit leads back west to the hallway.
 ~
 13 8 0
@@ -3110,8 +3110,8 @@ D3
 S
 #1373
 The master scribe's workshop~
-  You are in the workshop of the tower's master scribe. Many half finished
-scrolls lay on the writing table in the center of the room. A giant candle
+  You are in the workshop of the tower's master scribe. Many half-finished
+scrolls lie on the writing table in the center of the room. A giant candle
 flickering with soft blue flames provides the only light here.
   The only apparent exit is the way you came in.
 ~
@@ -3223,8 +3223,8 @@ door iron~
 1 -1 1377
 D2
 ~
-~
-0 -1 1381
+door storeroom~
+1 -1 1381
 S
 #1380
 A hallway~
@@ -3252,7 +3252,7 @@ meters in the air of its own force.
 13 8|128 0
 D0
 ~
-~
+door storeroom~
 1 -1 1379
 D1
 ~
@@ -3260,7 +3260,7 @@ door iron~
 1 -1 1378
 D2
 ~
-door ~
+door enchanter~
 1 -1 1382
 D4
 ~
@@ -3277,7 +3277,7 @@ table.
 13 8 0
 D0
 ~
-door~
+door enchanter~
 1 -1 1381
 S
 #1383
@@ -3496,9 +3496,8 @@ door bronze~
 S
 #1395
 The charm master's chamber~
-  You are in the chambers of the tower's master of charm. Some straw and
-dirt litters the floor here, it looks to have been recently used by wild
-animals.
+  You are in the chambers of the tower's master of charm. Straw and dirt
+litter the floor. Wild animals seem to have been here recently.
   Strange sounds can be heard through the bars to the north.
 ~
 13 8 0
@@ -4062,7 +4061,7 @@ A corridor~
   You are at the east end of a long corridor. Obsidian walls engraved with
 ancient runes of power stretch out before you. Magical energies seem to
 crackle with power all around and whisper in tongues long forgotten, almost
-as if the corridor it self were alive.
+as if the corridor itself were alive.
 ~
 14 8 0
 D3
@@ -4169,10 +4168,10 @@ S
 #1435
 The scrying chamber~
   You are in the scrying chamber of the high tower of sorcery. It is here
-that arcane rituals are performed to enable those of the art to look in
-upon denizens throughout the world and spy out their darkest secrets.
+that arcane rituals are performed to enable those of the art to look in upon
+denizens throughout the world and spy out their darkest secrets.
   A huge black cauldron is in the center of the room, bubbling and gurgling,
-it pours forth a constant stream of smokey fog into the air about you. Here
+it pours forth a constant stream of smoky fog into the air about you. Here
 and there on stands of different sizes are crystal balls and oddly shaped
 mirrors.
 ~
@@ -4195,13 +4194,13 @@ D1
 0 -1 1433
 D3
 ~
-door wooden~
+door wooden library~
 1 -1 1437
 S
 #1437
 The entrance to the library~
   You are in the entrance to the great library of magic. A giant desk is
-here, covered with books parchments and scrolls. Long shelves loaded with
+here, covered with books, parchments and scrolls. Long shelves loaded with
 row upon row of books stretch out in every direction as far as the eye can
 see.
 ~
@@ -4212,8 +4211,8 @@ D0
 0 -1 1439
 D1
 ~
-~
-0 -1 1436
+door wooden library~
+1 -1 1436
 D2
 All you can see are books
 ~
@@ -4229,8 +4228,9 @@ S
 In the library~
   You are in the great library of magic. A strong musty smell permeates the
 entire area. Upon shelves which float just out of reach are hundreds of
-books, tomes and scrolls of every possible shape size and colour. The elusive
-books seem to wink in and out of existence before your untrained eyes.
+books, tomes and scrolls of every possible shape, size and colour. The
+elusive books seem to wink in and out of existence before your untrained
+eyes.
   It is very quiet here.
 ~
 14 8 0
@@ -4255,8 +4255,9 @@ S
 In the library~
   You are in the great library of magic. A strong musty smell permeates the
 entire area. Upon shelves which float just out of reach are hundreds of
-books, tomes and scrolls of every possible shape size and colour. The elusive
-books seem to wink in and out of existence before your untrained eyes.
+books, tomes and scrolls of every possible shape, size and colour. The
+elusive books seem to wink in and out of existence before your untrained
+eyes.
   It is very quiet here.
 ~
 14 8 0
@@ -4281,8 +4282,9 @@ S
 In the library~
   You are in the great library of magic. A strong musty smell permeates the
 entire area. Upon shelves which float just out of reach are hundreds of
-books, tomes and scrolls of every possible shape size and colour. The elusive
-books seem to wink in and out of existence before your untrained eyes.
+books, tomes and scrolls of every possible shape, size and colour. The
+elusive books seem to wink in and out of existence before your untrained
+eyes.
   It is very quiet here.
 ~
 14 8 0
@@ -4307,8 +4309,9 @@ S
 In the library~
   You are in the great library of magic. A strong musty smell permeates the
 entire area. Upon shelves which float just out of reach are hundreds of
-books, tomes and scrolls of every possible shape size and colour. The elusive
-books seem to wink in and out of existence before your untrained eyes.
+books, tomes and scrolls of every possible shape, size and colour. The
+elusive books seem to wink in and out of existence before your untrained
+eyes.
   It is very quiet here.
 ~
 14 8 0
@@ -4333,8 +4336,9 @@ S
 In the library~
   You are in the great library of magic. A strong musty smell permeates the
 entire area. Upon shelves which float just out of reach are hundreds of
-books, tomes and scrolls of every possible shape size and colour. The elusive
-books seem to wink in and out of existence before your untrained eyes.
+books, tomes and scrolls of every possible shape, size and colour. The
+elusive books seem to wink in and out of existence before your untrained
+eyes.
   It is very quiet here.
 ~
 14 8 0
@@ -4476,7 +4480,7 @@ S
 An intersection~
   You are at an intersection of several hallways. You feel as if strange
 mystical forces are pushing and pulling at each other from all around you.
-The sensation of being trapped, in the middle is almost tangible in the air
+The sensation of being trapped in the middle is almost tangible in the air
 here.
   A grey tiled hallway leads south, black tiled east, white tiled west, and
 a multi-coloured hallway swirling with patterns that remain just barely
@@ -4781,13 +4785,13 @@ D3
 S
 #1469
 The chamber of the white light~
-  You are in a vast chamber, its walls floor and ceiling are of an unknown
-metallic material, the brightest white, almost blindingly stark. A flickering
-flame is in the center of the room, seeming to feed off of darkness and
-cleansing the room of any evil. You feel a slight tug at your being as the
-flame flickers towards you.
+  You are in a vast chamber. The walls, floor and ceiling are made of an
+unfamiliar metal, so white it almost blinds you. A flickering flame is in
+the center of the room, seeming to feed off of darkness and cleansing the
+room of any evil. You feel a slight tug at your being as the flame flickers
+towards you.
 ~
-14 0|4194304 0
+14 8|4194304 0
 D0
 ~
 ~
@@ -4851,7 +4855,7 @@ constant motion.
 D0
 ~
 door metal grey~
-2 1473 1474
+2 -1 1474
 D2
 ~
 ~
@@ -4868,11 +4872,11 @@ constant motion.
 D0
 ~
 door obsidian black~
-2 1474 1475
+2 -1 1475
 D2
 ~
 door metal grey~
-2 1473 1473
+2 -1 1473
 S
 #1475
 A wide hallway~
@@ -4885,11 +4889,11 @@ constant motion.
 D0
 ~
 door ivory white~
-2 1475 1476
+2 -1 1476
 D2
 ~
 door obsidian black~
-2 1474 1474
+2 -1 1474
 S
 #1476
 The entranceway~
@@ -4906,7 +4910,7 @@ D0
 D2
 ~
 door white ivory~
-2 1475 1475
+2 -1 1475
 S
 #1477
 The audience chamber~
@@ -5289,6 +5293,7 @@ D 0 1391 1 1
 D 0 1394 3 1
 *
 D 0 1395 0 1
+D 0 1393 1 1               Close the bronze door from the hallway
 D 0 1395 3 1
 M 0 1338 1 1395          Master of Charm
 E 1 1372 1 17              hold flute

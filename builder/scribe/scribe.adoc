@@ -20023,7 +20023,23 @@ every existing 85-percent lesson;1337 retains base 25 and Summoning/
 Conjuration 85;1364 retains base 50 and its three 100-percent lessons.
 Keep their practice flags, the safe lounges, gear, wear slots, carried
 treasury key and the external mithril-bar 1312 reset in Sahuagin Market.
-Keep all 183 room flags/exits, especially NO_UNDEAD 1465/1466/1467/1469/1480.
+Keep NO_UNDEAD in 1465, 1466, 1467, 1469 and 1480. The chamber of the
+white light in 1469 is indoors too.
+
+Keep both sides of the forge storeroom and library doors operable.
+They start open. In the forge, use storeroom, enchanter, iron or vent
+to choose a door. The bronze door between 1393 and 1395 resets closed
+on both sides. The three doors leading north from 1473 are pickproof
+and reset closed but unlocked. Leave their key fields at -1.
+
+The path south disappears at 1312. The prison cell locks from inside.
+The pool below 1325 has no walking exit. You can recall from the cell
+and the pool. You can't recall from the energy field in 1392. It sends
+you to five destinations outside the tower. Keep its changing exits
+and those in the Shadow Grove off the permanent map.
+
+The library maze follows fixed routes. Keep its loops, the illusionist's
+false exits and the one-way escape from the chapel to Midgaard.
 The prisoner's muzzle wording and casting remain deliberately ambiguous.
 
 Grand Mistress 1364 already has female sex 2 and a matching female portrait.
@@ -20038,7 +20054,7 @@ Scribe and conversion
 
 From the checkout root on Windows or Linux:
 
-    python builder/scribe/are 2 src.py server/area/example.are example.src
+    python builder/scribe/are2src.py server/area/example.are example.src
     perl builder/scribe/scribe.pl example.src example.are
 
 Use the actual filenames. Current authored .src/.are pairs must agree in
