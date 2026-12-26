@@ -10774,13 +10774,22 @@ size, level, sourcebook rarity or legacy HP dice notation.
 
 Keep all original reset counts/order/caps/placements: 19 inhabitants and
 22 carried items initially and after three refill resets. Eleven later
-guard/servant/maid rows remain suppressed at their existing caps. Only the
-small key's equipment slot changes. All 36 object definitions/stats
-remain. Make the study return door 13637 east use key 13604, matching
-13635 west; make laboratory return door 13639 south use 13602, matching
-13636 north. Preserve door flags/reset states and approach-side key
-requirements, the crypt's keyless return, magical one-way routes and all
-52 room flags.
+guard/servant/maid rows remain suppressed at their existing caps.
+
+The small key stays on the rakshasa. It opens the desk in the master
+bedroom (13636). The wooden key inside opens the study and the crypt.
+Use key 13604 on both sides of the study door and 13602 on both sides
+of the laboratory door. The way back up from the crypt needs no key.
+Keep the door settings, one-way routes and all 52 room flags.
+
+You can name the trapdoor, slab and stone fixture on the way down to
+the crypt. In the hut, try kitchen, staircase, study or laboratory.
+Both drain and grate work in the wash house.
+
+Keep the fireplace (13632) in the large cave closed but openable.
+OPEN FIREPLACE and GET RING FIREPLACE should give you one black ring.
+The two reset lines put the same ring in the same container, so DD4
+loads just one copy.
 
 Repair obvious spelling and broken words without changing displayed mob
 names. Remove only the accidental trailing space from room 13631's title,
