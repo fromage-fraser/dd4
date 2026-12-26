@@ -11703,6 +11703,16 @@ from a converted cooshee, and duplicate infrared from valley elf overrides.
 Keep the individual's aggression, passivity, movement and other affects.
 Rank remains an encounter choice: it does not determine body dimensions.
 
+The two deer trails (7802 and 7803) hint at the drop. Keep the sixteen
+one-way falls to 7883. The overlook, the two safe rim paths and the rope
+bridge all lead down to the valley floor.
+
+Upstairs, name each door for the room it leads to. For example, you can
+'open quarters' from the study and 'unlock storage' from the elders' room.
+Keep 'door' as well. In the shack, 'trapdoor' works from either side.
+The elder's key opens the two doors into 7846. The pyrohydra's key opens
+the doors to 7881 and 7882.
+
 
 Eerie Woods creature profiles
 ----------------------------

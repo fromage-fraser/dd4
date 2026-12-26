@@ -435,9 +435,8 @@ A
 #ROOMS
 #7800
 A Path from the Plains~
-You are on a path away from the Plains of Ofcol.  The path doesn't look well
-tread, but it is relatively well kept.  To the south are the Plains of Ofcol,
-while this path leads north.
+This well-kept path shows few signs of use. It leads north from the steep
+foothills at the edge of the Plains of the North.
 ~
 78 4 2
 D0
@@ -446,16 +445,16 @@ The path continues north.
 ~
 0 0 7801
 D2
-You see the Plains of Ofcol.
+The path leads back into the foothills.
 ~
 ~
 0 0 323
 S
 #7801
 Along the Path~
-You are on the path away from the Plains of Ofcol.  The main path leads north
-to an overlook and south back toward the Plains of Ofcol.  Western and eastern
-side paths can be seen, probably deer trails by the width of them.
+The main path leads north to an overlook and south to the Plains of the
+North. Narrow trails branch off to the east and west. Judging by their
+width, deer made them.
 ~
 78 0 2
 D0
@@ -469,7 +468,7 @@ You see the small trail.
 ~
 0 0 7803
 D2
-You see the path back toward Ofcol.
+The path leads back towards the plains.
 ~
 ~
 0 0 7800
@@ -481,7 +480,8 @@ You see the small trail.
 S
 #7802
 A Small Trail~
-This small deer trail leads north and east.
+This small deer trail leads north and east. Beyond the bend to the north,
+loose stones tumble over the rim and vanish into the valley below.
 ~
 78 0 2
 D0
@@ -497,7 +497,9 @@ The main path is to the east.
 S
 #7803
 A Small Trail~
-This small deer trail leads north and west.
+This small deer trail leads north and west. From here it looks as though
+you could walk down into the valley almost anywhere. A closer look at the
+slope might change your mind.
 ~
 78 0 2
 D0
@@ -531,9 +533,9 @@ You see the entrance to the valley.
 S
 #7805
 The Entrance to the Valley of the Elves~
-You are at the entrance to the Valley of the Elves.  Elves stare at your
-intrusion, but most are too busy to bother with you.  The valley spreads to
-the north, while enlarging toward the east and west.
+You are at the entrance to the Valley of the Elves. Elves stare at your
+intrusion, but most are too busy to bother with you. The valley opens out
+to the north, spreading east and west.
 ~
 78 0 2
 D0
@@ -962,7 +964,7 @@ The valley continues east.
 ~
 0 0 7824
 D2
-The valley continues south
+The valley continues south.
 ~
 ~
 0 0 7819
@@ -1245,9 +1247,9 @@ You see the trail.
 S
 #7838
 The Living Room~
-You are in the living room of the elven home.  Mats cover the floor, and a
-on a table is a bowl full of fruits.  Through the window you can see the
-valley, with its wild flowers and tall, green grasses.
+You are in the living room of the elven home. Mats cover the floor, and a
+bowl of fruit sits on a table. Through the window you can see the valley,
+with its wild flowers and tall, green grasses.
 ~
 78 8 0
 D1
@@ -1373,18 +1375,18 @@ S
 The Elders' Room~
 You are in the room of the valley elf elders.  Books written in strange
 languages line the numerous shelves, and scrolls cover a table.  There is a
-smooth spheric object in the center of the room.
+smooth spherical object in the center of the room.
 ~
 78 8 0
 D0
 You see another room.
 ~
-door~
+door quarters dormitory~
 1 -1 7847
 D1
 You see another room.
 ~
-door~
+door storage storeroom~
 1 7804 7846
 S
 #7846
@@ -1395,12 +1397,12 @@ You are in a storage room.  Many useless (to you) items fill this room.
 D0
 You see another room.
 ~
-door~
+door study~
 1 7804 7848
 D3
 You see another room.
 ~
-door~
+door elders chamber~
 1 7804 7845
 S
 #7847
@@ -1413,31 +1415,31 @@ line the shelves, but nothing of interest is here.
 D1
 You see another room.
 ~
-door~
+door study~
 1 -1 7848
 D2
 You see another room.
 ~
-door~
+door elders chamber~
 1 -1 7845
 S
 #7848
 Study~
 You are in the study room of the valley elves.  Comfortable mats are on the
 floor, and musical instruments are neatly stacked on shelves.  Books in
-strange languages line some other elves.  A stairway leads down to the
+strange languages line the other shelves.  A stairway leads down to the
 first floor.
 ~
 78 8 0
 D2
 You see another room.
 ~
-door~
+door storage storeroom~
 1 7804 7846
 D3
 You see another room.
 ~
-door~
+door quarters dormitory~
 1 -1 7847
 D5
 You see the first floor.
@@ -1617,7 +1619,8 @@ D1
 ~
 0 0 7856
 D3
-You see a rope bridge~
+You see a rope bridge.
+~
 ~
 0 0 7858
 D5
@@ -1628,11 +1631,11 @@ The trail down doesn't look safe to travel on at all.
 S
 #7858
 On the Rope Bridge~
-You are on the rope bridge.  From here, you can see the whole Valley of the
-Elves.  To the south, you see the main valley.  To the north-east, you see a
-smaller valley with a building in the center of it.  To the north-west, you
-can see a very small valley with a shack in its center.  A rope ladder
-leads down into a trail.
+You are on the rope bridge. From here, you can see the whole Valley of the
+Elves. To the south, you see the main valley. To the north-east, you see a
+smaller valley with a building in the center of it. To the north-west, you
+can see a very small valley with a shack in its center. A rope ladder
+leads down to the trail.
 ~
 78 0 2
 D1
@@ -1850,9 +1853,9 @@ The trail continues east.
 S
 #7869
 A Bend in the Trail~
-You are on a bend in the trail leading from the main valley.  The hills around
-you make this trail quite narrow.  To the west, you can see an even smaller
-valley, with looks like a small shack in the center of it.
+You are on a bend in the trail leading from the main valley. The hills
+around you make this trail quite narrow. To the west, you can see an even
+smaller valley, with what looks like a small shack in the center of it.
 ~
 78 0 2
 D2
@@ -2027,7 +2030,7 @@ door~
 D5
 You see a trap door!
 ~
-trap door~
+trapdoor trap door~
 1 -1 7879
 S
 #7879
@@ -2037,14 +2040,14 @@ quite warm down here.
 ~
 78 9 0
 D2
-The room looks reddish down there.
+A reddish glow comes from the room to the south.
 ~
 ~
 0 0 7880
 D4
 Back to known territory!
 ~
-trap door~
+trapdoor trap door~
 1 -1 7878
 S
 #7880
