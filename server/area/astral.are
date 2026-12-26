@@ -782,7 +782,7 @@ The rainbow extends below you towards Midgaard.
 0 -1 1900
 E
 rainbow~
-The rainbow softly glows with beams of light, in colours that defie
+The rainbow softly glows with beams of light, in colours that defy
 description.
 ~
 S
@@ -806,7 +806,7 @@ The rainbow extends below you towards the land you once knew as home.
 E
 rainbow~
 The rainbow softly glows with beams of light, in colours that
-defie description.
+defy description.
 ~
 S
 #1903
@@ -828,15 +828,15 @@ The rainbow extends far below you, slowly fading into darkness.
 0 -1 1902
 E
 rainbow~
-The rainbow brightly glows with beams of light, in colours that defie any
+The rainbow brightly glows with beams of light, in colours that defy any
 description.
 ~
 S
 #1904
 On the Rainbow~
    You are nearing the end of the rainbow.  The beams of multicoloured
-light have begun to merge and solidify.  All around you you see glowing
-starlike motes of dust.  Ahead of you is a bridge.
+light have begun to merge and solidify.  Starlike motes of dust glow
+all around you.  Ahead of you is a bridge.
 ~
 19 0 5
 D4
@@ -902,7 +902,7 @@ The bridge glows with an unearthly light.
 ~
 E
 gate~
-The gate towers tens of feet above your heads.  Beyond it is a field of utter
+The gate towers tens of feet above your head.  Beyond it is a field of utter
 blackness, from which the motes of light seem to issue forth.
 ~
 S
@@ -928,7 +928,7 @@ below you.
 E
 gate~
 You see a huge, glowing gate wrought from an incredibly hard translucent
-material.  Each of the intricately carved bars of this mighty gate are about
+material.  Each of the intricately carved bars of this mighty gate is about
 as thick as a man's wrist, rising from the floor to a height of forty feet.
 A plaque is inset into the wall next to one side of the gate.
 ~
@@ -951,7 +951,7 @@ of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is very disorienting, although it is not too late to return
 through the gate to the south.
 ~
-19 4 2
+19 4|2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -996,7 +996,7 @@ of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is very disorienting, and it is difficult to maintain your
 bearings and sense of direction.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1030,7 +1030,7 @@ of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is very disorienting, and it is difficult to maintain your
 bearings and sense of direction.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1064,7 +1064,7 @@ of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is very disorienting, and it is difficult to maintain your
 bearings and sense of direction.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1098,7 +1098,7 @@ of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is very disorienting, and it is difficult to maintain your
 bearings and sense of direction.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1132,7 +1132,7 @@ of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is very disorienting, and it is difficult to maintain your
 bearings and sense of direction.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1166,7 +1166,7 @@ of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is somewhat disorienting.
    All exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1205,7 +1205,7 @@ of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is somewhat disorienting.
    All exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1245,7 +1245,7 @@ of this environment is somewhat disorienting, though your instincts say you are
 close to home.
    All exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1281,11 +1281,11 @@ S
 Roaming the Astral Plane~
    You find yourself floating in a field of blackness, filled with tiny tendrils
 of silvery light and insubstantial shining motes of dust.  The weightlessness
-of this environment is somewhat disorenting, though your instincts say you are
+of this environment is somewhat disorienting, though your instincts say you are
 close to home.
    All exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1325,7 +1325,7 @@ of this environment is somewhat disorienting, though your instincts say you are
 close to home.
    All exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1365,7 +1365,7 @@ of this environment is highly disorienting.  Nearby you see a large silvery
 strand of light.
    Most exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1405,7 +1405,7 @@ of this environment is highly disorienting.  Nearby you see a large silvery
 strand of light.
    Most exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1445,7 +1445,7 @@ of this environment is highly disorienting.  Nearby you see a large silvery
 strand of light.
    Most exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1485,7 +1485,7 @@ of this environment is highly disorienting.  Nearby you see a large silvery
 strand of light.
    Most exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1525,7 +1525,7 @@ of this environment is highly disorienting.  Nearby you see a large silvery
 strand of light.
    Most exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1560,7 +1560,7 @@ of this environment is extremely disorienting.  Nearby you see a large silvery
 strand of light.
    Most exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1600,7 +1600,7 @@ of this environment is extremely disorienting.  Nearby you see a large silvery
 strand of light.
    Most exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1640,7 +1640,7 @@ of this environment is extremely disorienting.  Nearby you see a large silvery
 strand of light.
    Most exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 You see a tangible strand of silvery light.
 ~
@@ -1680,7 +1680,7 @@ of this environment is extremely disorienting.  Nearby you see a large silvery
 strand of light.
    Most exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1720,7 +1720,7 @@ of this environment is extremely disorienting.  Nearby you see a large silvery
 strand of light.
    Most exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1754,13 +1754,13 @@ You see a tangible strand of silvery light.
 S
 #1928
 Traversing the Astral Plane~
-   You find yourself deep within in a dark field filled with tiny tendrils
+   You find yourself deep within a dark field filled with tiny tendrils
 of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is extremely disorienting, and you are having trouble
 keeping your sense of direction.
    All exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1794,13 +1794,13 @@ The astral field leads off into infinity.
 S
 #1929
 Traversing the Astral Plane~
-   You find yourself deep within in a dark field filled with tiny tendrils
+   You find yourself deep within a dark field filled with tiny tendrils
 of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is extremely disorienting, and you are having trouble
 keeping your sense of direction.
    All exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1834,13 +1834,13 @@ The astral field leads off into the depths.
 S
 #1930
 Traversing the Astral Plane~
-   You find yourself deep within in a dark field filled with tiny tendrils
+   You find yourself deep within a dark field filled with tiny tendrils
 of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is extremely disorienting, and you are having trouble
 keeping your sense of direction.
    All exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into the depths.
 ~
@@ -1874,13 +1874,13 @@ The astral field leads off into infinity.
 S
 #1931
 Traversing the Astral Plane~
-   You find yourself deep within in a dark field filled with tiny tendrils
+   You find yourself deep within a dark field filled with tiny tendrils
 of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is extremely disorienting, and you are having trouble
 keeping your sense of direction.
    All exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1914,13 +1914,13 @@ The astral field leads off into infinity.
 S
 #1932
 Traversing the Astral Plane~
-   You find yourself deep within in a dark field filled with tiny tendrils
+   You find yourself deep within a dark field filled with tiny tendrils
 of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is extremely disorienting, and you are having trouble
 keeping your sense of direction.
    All exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into the depths.
 ~
@@ -1954,13 +1954,13 @@ The astral field leads off into infinity.
 S
 #1933
 Lost in the Astral Plane~
-   You find yourself in in a field of blackness, filled with tiny tendrils
+   You find yourself in a field of blackness, filled with tiny tendrils
 of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is incredibly disorienting, and you are having trouble
 keeping your senses straight.
    All exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -1989,13 +1989,13 @@ The astral field leads off into infinity.
 S
 #1934
 Lost in the Astral Plane~
-   You find yourself in in a field of blackness, filled with tiny tendrils
+   You find yourself in a field of blackness, filled with tiny tendrils
 of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is incredibly disorienting, and you are having trouble
 keeping your senses straight.
    All exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -2024,13 +2024,13 @@ The astral field leads off into infinity.
 S
 #1935
 Lost in the Astral Plane~
-   You find yourself in in a field of blackness, filled with tiny tendrils
+   You find yourself in a field of blackness, filled with tiny tendrils
 of silvery light and insubstantial shining motes of dust.  The weightlessness
 of this environment is incredibly disorienting, and you are having trouble
 keeping your senses straight.
    All exits lead off into the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads off into infinity.
 ~
@@ -2062,7 +2062,7 @@ Walking the Silvery Strand~
    You are standing atop a silvery strand of light that twists and turns
 through the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The strand of light twists and turns out of sight.
 ~
@@ -2079,7 +2079,7 @@ Walking the Silvery Strand~
    You are standing atop a silvery strand of light that twists and turns
 through the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 You see the infinite expanse of the astral field.
 ~
@@ -2096,7 +2096,7 @@ Walking the Silvery Strand~
    You are standing atop a silvery strand of light that twists and turns
 through the astral field.
 ~
-19 0 2
+19 2097152 2
 D1
 The strand of light twists and turns out of sight.
 ~
@@ -2113,7 +2113,7 @@ Walking the Silvery Strand~
    You are standing atop a silvery strand of light that twists and turns
 through the astral field.
 ~
-19 0 2
+19 2097152 2
 D3
 The strand of light twists and turns out of sight.
 ~
@@ -2130,7 +2130,7 @@ Walking the Silvery Strand~
    You are standing atop a silvery strand of light that twists and turns
 through the astral field.
 ~
-19 0 2
+19 2097152 2
 D1
 The strand of light twists and turns out of sight.
 ~
@@ -2147,7 +2147,7 @@ Walking the Silvery Strand~
    You are standing atop a silvery strand of light that twists and turns
 through the astral field.
 ~
-19 0 2
+19 2097152 2
 D2
 You see the infinite expanse of the astral field.
 ~
@@ -2164,7 +2164,7 @@ Walking the Silvery Strand~
    You are standing atop a silvery strand of light that twists and turns
 through the astral field.
 ~
-19 0 2
+19 2097152 2
 D0
 The strand of light twists and turns out of sight.
 ~
@@ -2181,7 +2181,7 @@ Walking the Silvery Strand~
    You are standing atop a silvery strand of light that twists and turns
 through the astral field.
 ~
-19 0 2
+19 2097152 2
 D2
 The strand of light twists and turns out of sight.
 ~
@@ -2198,7 +2198,7 @@ Walking the Silvery Strand~
    You are standing atop a silvery strand of light that twists and turns
 through the astral field.
 ~
-19 0 2
+19 2097152 2
 D4
 You see the endless expanse of the astral field.
 ~
@@ -2218,7 +2218,7 @@ existence.  Some of the tendrils of light that line the astral field have been
 warped and twisted into portals to other worlds.
    Take care before you step through one -- you might never return.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads on into the depths.
 ~
@@ -2258,7 +2258,7 @@ existence.  Some of the tendrils of light that line the astral field have been
 warped and twisted into portals to other worlds.
    Take care before you step through one -- you might never return.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads on into infinity.
 ~
@@ -2298,7 +2298,7 @@ existence.  Some of the tendrils of light that line the astral field have been
 warped and twisted into portals to other worlds.
    Take care before you step through one -- you might never return.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads on into infinity.
 ~
@@ -2338,7 +2338,7 @@ existence.  Some of the tendrils of light that line the astral field have been
 warped and twisted into portals to other worlds.
    Take care before you step through one -- you might never return.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads on into infinity.
 ~
@@ -2378,7 +2378,7 @@ existence.  Some of the tendrils of light that line the astral field have been
 warped and twisted into portals to other worlds.
    Take care before you step through one -- you might never return.
 ~
-19 0 2
+19 2097152 2
 D0
 The astral field leads on into the depths.
 ~
@@ -2414,14 +2414,14 @@ S
 Inside the Githyanki Keep~
   You are standing just inside a nexial portal that leads out onto the
 Astral Plane.  It seems that you have found the lair of the Githyanki,
-the once-human followers of Lord Gith.  Ahead of you stands a steel door
-leading into the keep hewn from stone.
+the once-human followers of Lord Gith.  A steel door to the north
+leads into the stone keep.
 ~
-19 4 0
+19 4|8 0
 D0
 You see a rusty steel door which leads into the keep.
 ~
-steel~
+steel door~
 1 -1 1951
 D5
 Below you is the nexial portal that leads into the astral plane.
@@ -2435,10 +2435,9 @@ The door is made from a set of rusting steel plates set deep into the stone.
 S
 #1951
 A guard station~
-   This is a small building just inside the keep.  Doors lead out to the east
-and west.  Some small weapons hang on hooks on the walls, for use in defense
-of the keep.
-   Doors stand in all directions save north.
+   Small weapons hang from hooks along the walls of this guard station.
+Iron doors lead east and west to the grey cobblestone road. A rusty steel
+door leads south to the portal.
 ~
 19 8 0
 D1
@@ -2449,7 +2448,7 @@ door iron~
 D2
 You see a rusty steel door which leads out to the nexial link.
 ~
-steel~
+steel portal~
 1 -1 1950
 D3
 You see an iron door which leads out onto a grey stone road.
@@ -2886,7 +2885,7 @@ begin to feel faint and dizzy from the heat...
 
 ... you'd better leave before you pass out and burn to a cinder!
 ~
-19 8 0
+19 8|262144|1048576 0
 D0
 The flames blind you and obscure your vision.
 ~
@@ -2980,7 +2979,7 @@ S
 #1972
 A tiny cell~
    You are in a cold, dank, cramped cell.
-   The only exit is back throught the door to the north.
+   The only exit is back through the door to the north.
 ~
 19 8 0
 D0
@@ -3058,7 +3057,7 @@ room to the north.
 D0
 You think you can see some steps leading up to an altar...
 ~
-mist door~
+mist door arch archway~
 1 -1 1976
 D2
 The great hall continues to the south.
@@ -3093,7 +3092,7 @@ The steps lead north and up to a massive sacrificial altar.
 D2
 You think you can see the hall.
 ~
-mist door~
+mist door arch archway~
 1 -1 1975
 E
 arch archway door~
@@ -3137,15 +3136,16 @@ A Gateway to the Underworld~
 field of blackness.  Through the field you can hear the howls of lost souls
 and long-dead beings.
 ~
-19 9 1
+19 9 0
 D4
 You see the altar chamber.
 ~
 hole~
 1 -1 1977
 D5
-You look down into the field of blackness, and feel a tangible wave of evil wash
-over you.  Stepping into the field would be a bad idea.
+A wave of evil washes over you as you peer into the darkness.  There is
+no ground beneath the gateway.  Even if you can fly, you see no way
+back up.
 ~
 gateway~
 2 1924 1979
@@ -3167,7 +3167,7 @@ Utter darkness and despair~
   You are overwhelmed by the sensation of death and horrible pain as a shape
 begins to coalesce before you.
 ~
-19 1 9
+19 1|2097152 9
 S
 #0
 

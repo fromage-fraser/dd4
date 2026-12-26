@@ -11915,6 +11915,20 @@ separate from applying this source patch.
 The Astral Plane
 ----------------
 
+The maze in rooms 1908 to 1944 shuffles all six directions. Keep those
+resets so the map can show places you've visited without promising a
+route that might change. The cells are meant to stay unlocked.
+
+Use ROOM_NO_WEATHER in the astral field (1907 to 1949) and in Lord
+Gith's void (1979). You can move through the field without flying.
+Keep the forge (1966) available for crafting. Inside the furnace (1968),
+ROOM_BURNING and ROOM_TOXIC work together. Resist Heat stops the burns,
+but the fumes can still cause nausea and slow healing.
+
+Below the altar, use SECT_INSIDE for the gateway room (1978). The
+lich-queen's pentagram opens the way down. Keep the warning about the
+drop. The far side is SECT_AIR and there's no exit back up.
+
 The current catalogue has 341 archetypes, 37 body species, 51 internal
 traits, 135 Scribe special names and 637 skill rows. The seven new
 profiles use existing bodies. There are no new area fields, body-part
@@ -12048,14 +12062,15 @@ units.
 Keep all sexes, levels, alignments, aggression/passivity, WIMPY, Sentinel,
 StayArea and other authored behaviour. Keep original objects, equipment,
 placements, caps and reset order. Initial population 62 carries 88 items;
-three refills produce 75/108. All 80 room flags, sectors, exits, maze
-randomisation, unlocked prison doors and the one-way locked gateway
-remain. Preserve NO_UNDEAD 1905/1906. Queen's black pentagram 1924 is the
-correct key; pouch 1925 is a money object, not a broken container. Silvery
-weapon prose does not by itself mean ITEM_SILVER.
+three refills produce 75/108. Keep the exit destinations, maze resets,
+unlocked prison doors and one-way locked gateway. Keep NO_UNDEAD in 1905
+and 1906. The queen's black pentagram (1924) unlocks the gateway. Pouch
+1925 holds money. Silvery weapon prose alone doesn't imply ITEM_SILVER.
 
-Only narrow prose corrections are made to gish 1910, ghost 1915, rooms
-1906/ 1977 and flaming stone 1913. Mob short names and room titles stay,
+The steel door accepts 'door' at 1950 and 'portal' from the guard station
+at 1951. The mist door accepts 'arch' or 'archway' from either side.
+Keep the guard station's directions and the warning below the altar in
+step with the exits. Mob short names and room titles stay the same,
 keeping media filenames stable. No matching Astral Scribe source exists.
 All 100 portrait/room filenames match current dd-gui. Repaint only fire
 blast 1919 as impersonal furnace flames, without a monster face/body.
