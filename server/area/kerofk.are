@@ -1765,11 +1765,11 @@ D3
 S
 #30205
 Intersection~
-This is the intersection of Citizen Road and Center Road.  The
-pedestrians file past each other with practiced ease.  You have no
-clue how to get across...  Wait, there's an opening!  Sprint, Turn,
-Jab!  Run, Run, Run...  you're across! You look up at the never-ending
-twilight and wonder how so many people could bear to live here.
+   This is the intersection of Citizen's Road and Center Road. The
+pedestrians file past each other with practiced ease. You have no clue how
+to get across... Wait, there's an opening! Sprint, Turn, Jab! Run, Run,
+Run... you're across! You look up at the never-ending twilight and wonder
+how so many people could bear to live here.
 ~
 0 8 1
 D0
@@ -1791,10 +1791,10 @@ D3
 S
 #30206
 Center Road, East~
-The stars shine down on you blindly as you walk down Citizen's
-Road, and for a moment you forget what kind of strange place you're
-in.  A flowerbox filled with wilted flowers brings you back to
-reality; this city hasn't seen the sun for decades...
+   The stars shine down on you blindly as you walk down Center Road, and for
+a moment you forget what kind of strange place you're in. A flowerbox filled
+with wilted flowers brings you back to reality; this city hasn't seen the
+sun for decades...
 ~
 0 8 1
 D1
@@ -1847,13 +1847,12 @@ D3
 S
 #30209
 Cliffside Road, South~
-This looks like an interesting spot.
-   As you hug the buildings to keep away from the thousand foot drop
-to your east (that would surely KILL you), you notice a large casino
-establishment named 'The Edge of Luck' to the west.  Strangely enough,
-the citzenry of Kerofk walk up and down the street, almost oblivious to
-the incredible drop mere feet away.
-   Cliffside Road continues North and South.
+   This looks like an interesting spot. As you hug the buildings to keep
+away from the thousand foot drop to your east (that would surely KILL you),
+you notice a large casino establishment named 'The Edge of Luck' to the
+west. Strangely enough, the citizenry of Kerofk walk up and down the street,
+almost oblivious to the incredible drop mere feet away. Cliffside Road
+continues North and South.
 ~
 0 8 1
 D0
@@ -1956,11 +1955,10 @@ D2
 S
 #30214
 Cliffside Road, North~
-Say, there's a bustling tavern to the west called, 'The
-Cliffhanger'!  Aptly named, too, since its oh...about 5 feet away from
-the cliff's edge.  That cliff looks kind of dangerous actually.  The
-Cliffhanger looks good, though.
-   Cliff Side Road continues to the north and south.
+   A bustling tavern stands to the west. 'The Cliffhanger', says the sign.
+Aptly named, too, since it's about five feet from the cliff's edge. A
+thousand feet of empty air lie to the east. Unless you can fly, stick to
+Cliffside Road, which runs north and south.
 ~
 0 8 1
 D0
@@ -2000,10 +1998,10 @@ D3
 S
 #30216
 Star Gate Road, East~
-This area is strangely quiet for such a bustling city.  The stars
-shine down as you look around for the source of the silence.  Ah,
-there's a bookstore/library to your north!  Moon Gate Road continues
-to the east and west as well.
+   This area is strangely quiet for such a bustling city. The stars shine
+down as you look around for the source of the silence. Ah, there's a
+bookstore/library to your north! Star Gate Road continues to the east and
+west as well.
 ~
 0 8 1
 D0
@@ -2042,11 +2040,11 @@ D3
 S
 #30218
 Citizen's Road, North~
-Private homes line this street, but all seem to keep their distance
-from one mighty mansion to your west.  Its vine-encrusted walls and
-sagging demeanor seem to eminate an air of death and decay and
-cliche's.  Could anyone possibly live in there?
-   Citizen's Road continues north and south.
+   Private homes line this street, but all seem to keep their distance from
+one mighty mansion to your west. Its vine-encrusted walls and sagging
+demeanor seem to give off an air of death, decay and tired old cliches.
+Could anyone possibly live in there? Citizen's Road continues north and
+south.
 ~
 0 8 1
 D0
@@ -2318,10 +2316,10 @@ D3
 S
 #30230
 Business Road, South~
-Shops line this road , some open and some closed.  Northwards you
-see the intersection of of Center Road and Business Road, and
-southwards is another intersection--Business Road and Moon Gate Road.
-   There is a shop to the west, and another to the east.
+   Shops line this road, some open and some closed. Northwards you see the
+intersection of Center Road and Business Road, and southwards is another
+intersection--Business Road and Moon Gate Road. There is a shop to the west,
+and another to the east.
 ~
 0 8 1
 D0
@@ -2493,12 +2491,11 @@ D3
 S
 #30238
 Center Road, West~
-Center Road is lined with grand buildings up and down its entire
-length; for instance, a huge temple of Edahs lies to the south.  Even
-for a temple, this building is big! To the north a door lies open to a
-spendid house, above the door a sign. Perhaps it would be worth a look
-around?
-   Center Road continues to the east and west.
+   Center Road is lined with grand buildings up and down its entire length;
+for instance, a huge temple of Edahs lies to the south. Even for a temple,
+this building is big! To the north a door lies open to a splendid house with
+a sign above the door. Perhaps it would be worth a look around? Center Road
+continues to the east and west.
 ~
 0 8 1
 D0
@@ -2553,7 +2550,7 @@ rickety table, a worn chair and a lantern hanging from the ceiling.
 D3
 ~
 door~
-1 -1 30239
+1 30226 30239
 S
 #30241
 The Edge of Luck~
@@ -2959,10 +2956,10 @@ There's a tag on it: 'Laz-E-Goblin'
 S
 #30262
 Cells~
-AT LAST!  A jail cell thats not damp, musty, smelly and
-cold... its only damp, musty and cold--they must air this place out
-every once in a while.  There is a bit of grime here, but most of its
-associated with the prisoner...
+   AT LAST! A jail cell that's not damp, musty, smelly and cold... it's only
+damp, musty and cold--they must air this place out every once in a while.
+There is a bit of grime here, but most of it's associated with the
+prisoner...
 ~
 0 1|4|8 0
 D3
@@ -3005,10 +3002,10 @@ D0
 S
 #30265
 Kell's Tavern~
-Here is the tavern area of Kell's House.  Many people are here,
-talking about everything from politics to hunting.  Is seems as if
-this is more of a thinker's bar than a drinker's, however.  The
-barmaids seem efficient, though, and the bar is very well stocked.
+   Here is the tavern area of Kell's House. Many people are here, talking
+about everything from politics to hunting. It seems as if this is more of a
+thinker's bar than a drinker's, however. The barmaids seem efficient,
+though, and the bar is very well stocked.
 ~
 0 8 0
 D3
@@ -3039,11 +3036,11 @@ D3
 S
 #30267
 Whoops...~
-You step off the cliff, onto midair. Below  you , you see a ship
-smashed against some rocks.
-To the west lies the relative safety of the clifftop..
+   You hover beyond the cliff's edge. Far below, a dark sloop lies wrecked
+against the rocks. To the west you can reach Cliffside Road a little farther
+south. If you fly down to the wreck, there's no way straight back up.
 ~
-0 2 0
+0 2 9
 D3
 ~
 ~
@@ -3110,10 +3107,10 @@ tongue out at you...
 S
 #30270
 Living Area~
-Small pallets are laid about in an orderly fashion for the priests.
-a small stool and writing desk is in one corner, a old looking man
-working quietly behind it.  A window lets dim light in to supplement
-the lanterns hanging on the brick walls.
+   Small pallets are laid about in an orderly fashion for the priests. In
+one corner an old man sits on a small stool, working quietly at a writing
+desk. A window lets dim light in to supplement the lanterns hanging on the
+brick walls.
 ~
 0 8|1024 0
 D1
@@ -3353,13 +3350,12 @@ D3
 S
 #30282
 Entrance to the Garden~
-Starlight gives this ill-seeming garden illumination, the dim
-twinkling giving the illusion of movement to the plantlife within.
-All around you vines crawl up decaying trellises and the other
-vegetation grows out of control, untended.  You hear a gentle swishing
-of water to a northernly direction, and you can go deeper into the
-garden to the east, but you definitely think going west might be the
-best idea...
+   Starlight gives this ill-seeming garden illumination, the dim twinkling
+giving the illusion of movement to the plant life within. All around you
+vines crawl up decaying trellises and the other vegetation grows out of
+control, untended. You hear the gentle swish of water to the north. You
+could go deeper into the garden to the west, but heading back east to the
+yard is starting to sound like a very good idea...
 ~
 0 8 0
 D0
@@ -3415,9 +3411,9 @@ D2
 S
 #30285
 In the Garden~
-Ugh! The garden is absolutely dead here!  Fumes from the decaying
-plant matter make you dizzy and nauseous.  What ever killed the plants
-you want no part of.  Perhaps leaving post-haste would be wise.
+   Ugh! The garden is absolutely dead here! Fumes from the decaying plant
+matter make you dizzy and nauseous. Whatever killed the plants, you want no
+part of it. Perhaps leaving post-haste would be wise.
 ~
 0 8 0
 D0
@@ -3431,13 +3427,12 @@ D1
 S
 #30286
 Hallway~
-This hallway was once tapestried in beautiful colors, and well-
-illuminated by the lamps on the walls.  Now the tapestries are
-thread-worn and moth-eaten and most the lamps have disappeared,
-leaving dark holes in the walls.  There is a door to your left and one
-to your right, both slightly ajar.  A window to your north looks out
-to an alley behind a gambling parlor, and to the south is the main
-room of the mansion.
+   This hallway was once tapestried in beautiful colors, and well
+illuminated by the lamps on the walls. Now the tapestries are thread-worn
+and moth-eaten and most of the lamps have disappeared, leaving dark holes in
+the walls. There is a door to your left and one to your right, both slightly
+ajar. A window to your north looks out to an alley behind a gambling parlor,
+and to the south is the main room of the mansion.
 ~
 0 8 0
 D1
@@ -3589,13 +3584,13 @@ D3
 S
 #30295
 Hallway~
-This hall leads to the northern part of the second floor, where two
-bedrooms lead off to the east and west.  There is nothing remotely
-interesting here, since the general decrepency of the house is now no
-longer 'new' to you.  Another window looks out over top a gambling
-parlor to the north, where you see several low-life types walking and
-staggering in and out.  The starlight filtering in through the window
-makes this hall a bit more illuminated than the rest of the house.
+   This hall leads to the northern part of the second floor, where two
+bedrooms lead off to the east and west. There is nothing remotely
+interesting here, since the general decrepitude of the house is now no
+longer 'new' to you. Another window looks out over top a gambling parlor to
+the north, where you see several low-life types walking and staggering in
+and out. The starlight filtering in through the window makes this hall a bit
+more illuminated than the rest of the house.
 ~
 0 8 0
 D1
@@ -3825,10 +3820,9 @@ door~
 S
 #30309
 Passageway~
-The door behind you melds into the stone walls without a trace.
-Whomever wasted the magical energies to these doors certainly had
-flair, if not a sense of humor.
-   The passage continues southward.
+   The door behind you melds into the stone walls without a trace. Whoever
+wasted so much magic on these doors certainly had flair, if not a sense of
+humor. The passage continues southward.
 ~
 0 1|8 0
 D2
@@ -3838,9 +3832,8 @@ D2
 S
 #30310
 Passageway~
-You've come to the end of the passage here.  But, instead of a
-door, its a trapdoor!  The excitement is palpable; a change of pace,
-perhaps?
+   You've come to the end of the passage here. But, instead of a door, it's
+a trapdoor! The excitement is palpable; a change of pace, perhaps?
 ~
 0 1|8 0
 D0
@@ -3965,8 +3958,8 @@ D2
 S
 #30319
 Trial of Defense!~
-This is a small close room, with a door exact opposite from where
-you entered.  The door behind you is conveniently gone.
+   This is a small close room, with a door directly opposite from where you
+entered. The door behind you is conveniently gone.
 ~
 0 8 0
 D0
@@ -4029,8 +4022,8 @@ D3
 S
 #30324
 Passageway's End~
-You seem to have come to the end of the twisty passageways, with no
-discernable exit.  Could there be something hidden here?
+   You seem to have come to the end of the twisty passageways, with no
+discernible exit. Could there be something hidden here?
 ~
 0 1|8 0
 D2
@@ -4103,30 +4096,10 @@ D2
 S
 #30329
 Killed by Arrow Traps!~
-Suddenly thousands of arrows pepper your body...turning you into a
-giant pincushion!!!!
-
-YOU ARE DEAD (R.I.P.!)
-
-
-
-
-
-
-Welcome to DikuMUD
-
-0) Exit from DikuMud.
-1) Enter the game.
-2) Enter description.
-3) Change password.
-
-   Make your choice:
-
-
-
-
-
-(and then, the illusion and shock slowly fades away.)
+   Suddenly thousands of arrows pepper your body...turning you into a giant
+pincushion!!!! YOU ARE DEAD (R.I.P.!) Welcome to DikuMUD 0) Exit from
+DikuMud. 1) Enter the game. 2) Enter description. 3) Change password. Make
+your choice: (and then, the illusion and shock slowly fade away.)
 ~
 0 8 0
 D0
@@ -4216,11 +4189,11 @@ D3
 S
 #30335
 Near the City~
-You are very near the city now.  There is a great gate to your
-east, with guards slowly letting people in and out.  The walls
-surrounding the city seem impassable, but several scorch marks along
-its length tells a different stories about war and raids.  To your
-west is a rise where you may get a better vantage point of the city.
+   You are very near the city now. There is a great gate to your east, with
+guards slowly letting people in and out. The walls surrounding the city seem
+impassable, but scorch marks along their length tell another story of war
+and raids. To your west is a rise where you may get a better vantage point
+of the city.
 ~
 0 8 2
 D1
@@ -4251,12 +4224,12 @@ D2
 S
 #30337
 Turn in the Road~
-The road turns here to the east.  Around you you see small cultivated
-fields, tended by farmers who seem paranoid and quick.  The vegetables
-they are harvesting seem pale and lifeless by your standards, with a few
-you've never seen the likes of before.  From several burned out shells of
-houses you guess the farmers just try to grow what they can before the
-city is put under siege again.
+   The road turns here to the east. All around you are small cultivated
+fields, tended by farmers who seem paranoid and quick. The vegetables they
+are harvesting seem pale and lifeless by your standards, with a few you've
+never seen the likes of before. From several burned out shells of houses you
+guess the farmers just try to grow what they can before the city is put
+under siege again.
 ~
 0 8 2
 D1
@@ -4303,9 +4276,9 @@ D3
 S
 #30340
 Near a City~
-There is small gate to your east where guards let farmers into and
-out of the city with their produce.  The walls seem indestructible,
-but scorch marks along its length tell a different story...
+   There is a small gate to your east where guards let farmers into and out
+of the city with their produce. The walls seem indestructible, but scorch
+marks along their length tell a different story...
 ~
 0 8 2
 D1
@@ -4463,11 +4436,11 @@ D2
 S
 #30349
 Graveyard~
-This path leads through the graveyard south and west.  You notice
-several graves have been disturbed here, and one grave has been entirely
-dug up.  The bones of a dead dwarf lie exposed at the bottom of the
-grave, its hands seemingly to clutch at the sky.  The tombstone at
-the head of the grave is completely unreadable.
+   This path leads through the graveyard south and west. You notice several
+graves have been disturbed here, and one grave has been entirely dug up. The
+bones of a dead dwarf lie exposed at the bottom of the grave, its hands
+seeming to clutch at the sky. The tombstone at the head of the grave is
+completely unreadable.
 ~
 0 8 1
 D2
