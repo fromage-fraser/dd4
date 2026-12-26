@@ -502,7 +502,7 @@ D1
 1 -1 5108
 D5
 ~
-~
+trapdoor hatch~
 1 -1 5151
 S
 #5110
@@ -526,14 +526,14 @@ gate~
 S
 #5111
 1st House~
-     You stand in the inner courtyard of the 1st and largest house in the city.
-The room is extremely large and decorative. Mural and paintings hang on the
-walls depicting some battles and a spider queen.
+     You stand in the inner courtyard of the 1st and largest house in the
+city. The room is extremely large and decorative. Murals and paintings hang
+on the walls depicting some battles and a spider queen.
 ~
 51 9 0
 D1
 ~
-~
+gate~
 1 -1 5110
 D3
 ~
@@ -557,8 +557,8 @@ D1
 S
 #5113
 Main Chamber~
-     This is the council chamber for the Matron Mother herself. A huge table
-and chairs surrounding it sits in the center of the room.
+     This is the council chamber for the Matron Mother herself. A ring of
+chairs surrounds a huge table in the center of the room.
 ~
 51 1|8 0
 D2
@@ -656,8 +656,8 @@ D5
 S
 #5120
 Mage's Academy~
-     The mages academy is fairly well decorated see that the drow prefer magic
-over physical power greatly.
+     The fine furnishings of the mages' academy leave little doubt that the
+drow prize magic above physical strength.
 ~
 51 9 0
 D2
@@ -667,8 +667,8 @@ D2
 S
 #5121
 City street~
-     You walk along a highly ornate city street going eastward. To the north is
-a building.
+     An ornate street runs east and west here. The mages' academy stands to
+the north, and another street leads south to the slave chamber.
 ~
 51 9 0
 D0
@@ -740,7 +740,7 @@ S
 #5125
 Throne Room~
      The throne room is basically similar to the inner courtyard in regards
-to decor. there is a small throne behind the altar but that is about it.
+to decor. There is a small throne behind the altar but that is about it.
 ~
 51 9 0
 D3
@@ -767,9 +767,9 @@ S
 #5127
 Hallway~
      You are in a long hallway lined with adamantite. The walls are engraved
-with pictures of elves and spiders. The hallway continues east and west. As you
-look down the hallway you can make out one or two figures moving away from you.
-To the north is a obsidian stairway.
+with pictures of elves and spiders. The hallway continues east and west. As
+you look down the hallway you can make out one or two figures moving away
+from you. To the north is an obsidian stairway.
 ~
 51 9 0
 D0
@@ -943,9 +943,8 @@ D5
 S
 #5137
 Mage's Barracks~
-     The mage's living quarters is rather clean with the exception of a few
-used component containers. It is rather well decorated as well. Cots line the
-floor for the mages to sleep on. the only door is to the west.
+     The mages' living quarters are clean apart from a few empty spell
+component jars. Cots line the walls. The only door is to the west.
 ~
 51 9 0
 D3
@@ -956,8 +955,7 @@ S
 #5138
 Grand Hallway~
      You are walking down a grand hallway, heavily decorated with adamantite
-and gold. To the north the hall goes down a flight of stairs while a door is
-too the west.
+and gold. A flight of stairs leads down, and a door opens to the west.
 ~
 51 9 0
 D2
@@ -987,8 +985,8 @@ D1
 S
 #5140
 Grand Stairway~
-     You are climbing a set of obsidian stairs surrounded by adamantite walls.
-To the north are a set of large golden doors.
+     You are climbing a set of obsidian stairs surrounded by adamantite
+walls. To the north is a set of large golden doors.
 ~
 51 9 0
 D0
@@ -1022,8 +1020,8 @@ D3
 S
 #5142
 Eastern side of Chamber~
-     You are on the eastern side of the chamber overlooking the pit. To the east
-is a door while to the north is an altar.
+     You are on the eastern side of the chamber overlooking the pit. To the
+east is an iron grille. The path north turns west towards the altar.
 ~
 51 9 0
 D0
@@ -1032,7 +1030,7 @@ D0
 0 0 5155
 D1
 ~
-~
+grille~
 1 -1 5146
 D3
 ~
@@ -1041,8 +1039,8 @@ D3
 S
 #5143
 Sacrificial Pit~
-A you climb down into the pit thousands of spiders cover you tearing your
-body to shreds.
+As you climb down into the pit, thousands of spiders swarm over you.
+The walls are too smooth to climb back up.
 
 Lloth thanks you for your sacrifice.
 
@@ -1067,9 +1065,10 @@ D1
 S
 #5145
 The Altar~
-     You are standing in front of a highly and freshly bloodstained altar.
-Engraved on the top of the altar is a giant spider with a human head. Looking
-down from the altar you see a large sacrificial pit.
+     You are standing in front of a freshly bloodstained altar. Engraved on
+the top of the altar is a giant spider with a human head. Looking down from
+the altar you see a large sacrificial pit. Its sheer walls offer no
+footholds.
 ~
 51 9 0
 D0
@@ -1101,14 +1100,14 @@ D0
 1 -1 5147
 D3
 ~
-~
-0 0 5142
+grille~
+1 -1 5142
 S
 #5147
 Slave Pen~
      Rotten meat and breads lie about the floor while shackles hang from the
-walls. The room wreaks of death. You almost become nauseous and decide to leave
-the room since you were obviously too late to save the slave.
+walls. The room reeks of death. You almost become nauseous and decide to
+leave the room since you were obviously too late to save the slave.
 ~
 51 9 0
 D2
@@ -1145,8 +1144,8 @@ D1
 S
 #5150
 Weaponsmaster's Chamber~
-     This one person bedchamber is very elegant. The owner must be held in high
-to get this kind of treatment.
+     This one person bedchamber is very elegant. The owner must be held in
+high esteem to get this kind of treatment.
 ~
 51 9 0
 D2
@@ -1166,14 +1165,14 @@ D3
 1 -1 5152
 D4
 ~
-~
+trapdoor hatch~
 1 -1 5109
 S
 #5152
 Secret Passage~
-You move along a small passage. You see dried blood on the walls and the
-occasional bone of a small humanoid creature. You also notice the odd
-chain and shackle as if prisoners have been transfered through here.
+     You move along a small passage. You see dried blood on the walls and the
+occasional bone of a small humanoid creature. You also notice the odd chain
+and shackle as if prisoners have been transferred through here.
 ~
 51 9 0
 D1
@@ -1187,8 +1186,7 @@ D3
 S
 #5153
 Trap Door~
-The passage ends at a trap door. The door has been bolted and looks to
-be only openable from this side.
+     The passage ends at a bolted trap door. The bolts have rusted solid.
 ~
 51 9 0
 D1
@@ -1300,6 +1298,7 @@ E 1 5115 1 16
 D 0 5100 4 1
 *
 D 0 5109 5 1
+D 0 5151 4 1
 S
 
 
