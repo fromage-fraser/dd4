@@ -4463,9 +4463,15 @@ Anatomically inappropriate equipment becomes carried loot on the mist,
 shadow, vampire bat, prism dragon and DarkenBeast. All loot remains
 obtainable, but worn-item bonuses no longer apply. Natural armour partly
 replaces the two bosses' former equipment defence; it is not an exact
-reproduction of random item bonuses. Every room, exit and room flag stays
-unchanged, including the seven approved NO_UNDEAD rooms. No matching
-Catacombs Scribe source exists in the repository.
+reproduction of random item bonuses.
+
+Both entrances (2001 and 2065) are indoors and keep NO_MOB. From below,
+you can open the floorboards with 'floorboard', 'floorboards', 'board'
+or 'boards'. From 2065, go north into the catacombs or up to the wine
+cellar. Keep all seven NO_UNDEAD rooms and the disappearing passages
+into rooms 2066 to 2069.
+
+No matching Catacombs Scribe source exists in the repository.
 
 Dwarven Day Care creatures
 -------------------------

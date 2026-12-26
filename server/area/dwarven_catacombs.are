@@ -400,19 +400,19 @@ The message reads:
 An ancient Glyph above the entrance keeps monsters from wandering up
 from the catacombs.
 ~
-20 4 1
+20 12 0
 D2
 ~
 ~
 0 -1 2002
 D4
 ~
-floorboard board~
+floorboards boards floorboard board~
 1 -1 6524
 S
 #2002
 North/south tunnel~
-This part of the catacombs looked roughly hewn and man-made. There is
+This part of the catacombs looks roughly hewn and man-made. There is
 a large cross painted on the floor of the tunnel. To the south it seems
 maybe a bit lighter for some odd reason. To the north a ray of light
 comes in from a hole in the ceiling.
@@ -433,9 +433,8 @@ paint recently.~
 S
 #2003
 Weapon training area~
-This is a place to keep up on there weapon skills.  Much of the
-equipment looks old and worn but upon further inspection seems quite
-sturdy in fact.
+The knights practise their weapon skills here. Much of the equipment looks
+old and worn, but on closer inspection it seems quite sturdy.
 ~
 20 8 0
 D1
@@ -466,8 +465,8 @@ S
 #2005
 Junction of hallways~
 Training facilities are evident to the west. To the south lies a hallway
-which has doors every couple of feet, looks like living quarters of some
-sort.  To the east the tunnel leads back into the natural catacombs.
+which has doors every couple of feet. These look like living quarters of
+some sort. To the east the tunnel leads back into the natural catacombs.
 ~
 20 8 0
 D3
@@ -535,9 +534,9 @@ D0
 S
 #2009
 Templar Knights sleeping quarters~
-This is a huge room which is filled wall to wall with beds. Apparently
-all the low level knights all sleep in this one room.  A door on the
-south wall is labelled "Elders only!".
+This is a huge room which is filled wall to wall with beds. Apparently all
+the lower-ranking knights sleep in this one room. A door on the south wall
+is labelled "Elders only!".
 ~
 20 8 0
 D3
@@ -551,7 +550,7 @@ D2
 S
 #2010
 N/S hallway~
-The hallway leads north an south.  A door leads to a templar's room to
+The hallway leads north and south.  A door leads to a templar's room to
 the east.  The decoration looks rather sparse here.
 ~
 20 8 0
@@ -570,9 +569,9 @@ D0
 S
 #2011
 A Middle-aged templar's room~
-This is a room furnished in a room becoming a low level templar scribe.
-No real amenities but better than a communal sleeping quarters. As far
-as you can tell he would be a rank equivalent to a Sergeant.
+This room is furnished as befits a low-ranking templar scribe. There are
+few comforts here, but it beats the communal sleeping quarters. As far as
+you can tell, the scribe holds a rank equivalent to sergeant.
 ~
 20 8 0
 D3
@@ -625,7 +624,7 @@ S
 #2014
 N/S hallway~
 The hallway continues to become more important-looking as you wander
-south.  A room to the east looks rather more pleasant that some of the
+south.  A room to the east looks rather more pleasant than some of the
 others.
 ~
 20 8 0
@@ -656,9 +655,9 @@ D3
 S
 #2016
 Mess hall~
-The a huge table with an immaculate white table cloth stretches way off
-to the south.  The room is kept immaculately clean by the knights
-themselves.  They truly believe that cleanliness is next to godliness.
+A huge table with a spotless white tablecloth stretches way off to the
+south. The room is kept immaculately clean by the knights themselves. They
+truly believe that cleanliness is next to godliness.
 ~
 20 8 0
 D2
@@ -692,7 +691,7 @@ D0
 S
 #2018
 High officer's room~
-First thing you notice in this room is the pleasant aroma of cedar.  All
+The first thing you notice in this room is the pleasant aroma of cedar.  All
 the panelling in the room is made of fine cedar.  A painting of an
 elegant knight hangs on the wall.
 ~
@@ -730,8 +729,8 @@ D0
 S
 #2020
 The holy grove~
-A small grove of birches grow seem to grow from solid rock.  You hear
-birds singing but try as you might you cant see any.  A strange glow
+A small grove of birches seems to grow from solid rock.  You hear
+birds singing but try as you might you can't see any.  A strange glow
 emanates from a place somewhere to the southeast in the grove.
 ~
 20 520|4194304 3
@@ -746,10 +745,10 @@ D1
 S
 #2021
 The holy grove~
-The trees seem real enough even though they take root in solid rock.
-You hear other small animals scampering through the light undergrowth
-yet you see nothing. The grove continues south, east and west. An out of
-place passage way for some reason heads north.
+The trees seem real enough even though they take root in solid rock. You
+hear other small animals scampering through the light undergrowth yet you
+see nothing. The grove continues south, east and west. An oddly
+out-of-place passage leads north.
 ~
 20 520|4194304 3
 D3
@@ -802,7 +801,7 @@ D0
 S
 #2024
 End of a hallway~
-You hear voices coming from a room to the west.  the hallway goes north.
+You hear voices coming from a room to the west.  The hallway goes north.
 To the east lies a room which seems to glow with power and piety.
 ~
 20 8 0
@@ -832,9 +831,9 @@ D3
 S
 #2026
 Very dark passage~
-This room is so dark that even powerful magic lights seems to barely
-illuminate the ground in front of you.  If it's possible it seems even
-darker to the south.  The passage also leads back north.
+This room is so dark that even powerful magical lights barely illuminate
+the ground in front of you. If it's possible it seems even darker to the
+south. The passage also leads back north.
 ~
 20 9 0
 D2
@@ -885,7 +884,7 @@ D0
 S
 #2029
 Very dark caveway~
-This room is so very dark that no one is quite sure whats in it, so
+This room is so very dark that no one is quite sure what's in it, so
 there's nothing really to describe except maybe the powerful sense of
 evil coming from the east and the almost overcoming urge to run to the
 west.
@@ -904,7 +903,7 @@ S
 Deep within the catacombs~
 It stinks like a lair in here.  A rotten smell of humanoid flesh
 lingers.  You stumble over what you think are corpses in the utter
-darkness. You hear a evil growl from somewhere in the room... maybe
+darkness. You hear an evil growl from somewhere in the room... maybe
 from everywhere in the room...
 ~
 20 9 5
@@ -938,10 +937,10 @@ D2
 S
 #2032
 The holy place~
-A glowing stone lies in the center of the clearing.  You recognize it as
-the stone of the Excalibur.  The strange humming glowing makes it
-difficult to see if the Excalibur is there or not. Might want to take a
-closer look if possible.
+A glowing stone lies in the centre of the clearing. You recognise it as
+the stone of Excalibur. A strange hum fills the air, and the glare makes
+it hard to tell whether the sword is still there. Perhaps you should take
+a closer look.
 ~
 20 520|4194304 3
 D0
@@ -952,7 +951,7 @@ glow glowing field forcefield door~
 S
 #2033
 Misty passageway~
-Warm mist swirl about you making you feel threatened as well as
+Warm mist swirls about you making you feel threatened as well as
 protected at the same time.  The swirling mist makes it tough to tell
 directions quite clearly, but you seem to be able to go north or south.
 The mist gets denser to the south.
@@ -1007,10 +1006,9 @@ D1
 S
 #2036
 The burial grounds~
-Random tombs to unknown warriors were lain in rows as far as the eye
-can see.  To your horror many of the graves are empty and desecrated.
-A gap in the rows of tombs leads south and there are more graves to the
-east and west.
+The tombs of unknown warriors stand in rows as far as the eye can see. To
+your horror many of the graves are empty and desecrated. A gap in the rows
+of tombs leads south and there are more graves to the east and west.
 ~
 20 9 5
 D3
@@ -1045,7 +1043,7 @@ S
 #2038
 The burial grounds~
 Legions of skeletal warriors wander by and battle the enemy even in
-death.  Old battlelines have been forgotten and new ones made. It's a
+death.  Old battle lines have been forgotten and new ones made. It's a
 gruesome scene.
 ~
 20 9 5
@@ -1076,9 +1074,9 @@ D2
 S
 #2040
 Misty cavern~
-A chilling icy mist swirl about you.  The dampness and warmth has become
-bitter cold.  The walls of the cavern are several feet thick with ice
-here.  An icy wind blows from the south.
+A chilling icy mist swirls about you. The damp warmth has given way to
+bitter cold. The walls of the cavern are several feet thick with ice here.
+An icy wind blows from the south.
 ~
 20 9 0
 D1
@@ -1092,7 +1090,7 @@ D2
 S
 #2041
 Misty cavern~
-The temperature is a pleasant and mild here.  This is due to a warm wind
+The temperature is pleasant and mild here.  This is due to a warm wind
 blowing in from the east and a chilly breeze blowing in from the west.
 The updrafts create bizarre icy-steamy mists which dance along the
 walls.
@@ -1128,9 +1126,9 @@ D0
 S
 #2043
 Waterfall of mist~
-River of hot mist pour down in a cascade from a hole in the cavern.  It
-falls like water down from the heights like a waterfall and creates
-beautiful swirls.  It causes a hot wind to flow west.
+A river of hot mist pours from a hole high in the cavern, cascading like a
+waterfall. Great swirls of vapour roll across the floor, driving a hot
+wind to the west.
 ~
 20 9 2
 D3
@@ -1214,7 +1212,7 @@ S
 #2048
 Twisty cavern~
 The way twists this way and that and it's all you can do to keep your head
-from spinning.  The air is very cold here and layers of ice on the wall.
+from spinning. The air is very cold here and layers of ice coat the walls.
 The sounds of metal on ice echo through the cavern. A side passage leads
 east and the main passage goes north and south.
 ~
@@ -1298,9 +1296,9 @@ D0
 S
 #2052
 Basement~
-It's dark and it smells like... BATS down here!  All you see is a swirl
-of the darkness and lots of scratching bats madly flailing around. A set
-of stairs go up into the building and a broken window leads west.
+It's dark and it smells like... BATS down here! All you see is a swirl of
+the darkness and lots of scratching bats madly flailing around. A flight
+of stairs leads up into the building and a broken window leads west.
 ~
 20 9 4
 D4
@@ -1332,7 +1330,7 @@ S
 #2054
 Southern gate~
 A rusty gate here no longer keeps anyone out or in.  You see a lonely
-E/W passage to the south.  A little used trail winds east through a
+E/W passage to the south.  A little-used trail winds east through a
 crack in the wall.
 ~
 20 9 2
@@ -1351,7 +1349,7 @@ D0
 S
 #2055
 Scene of ghastly horror~
-An army of undead creatures of all types are lined up patiently. Their
+An army of undead creatures of all types is lined up patiently. Their
 leader is an evil demonoid necromancer.  His plans to use his army of
 undead to take over the world seem about ready to get underway.
 ~
@@ -1369,7 +1367,7 @@ S
 Twisty passage~
 The passage bends north and east here.  To the east you're not certain
 what lies ahead due to all the twists and turns you've made.  To the
-north is seems cold.
+north it seems cold.
 ~
 20 9 0
 D1
@@ -1383,8 +1381,8 @@ D0
 S
 #2057
 Cross of caverns~
-A little-used cavern enters from the south. A passage twists away to
-the west.  An odd twinkling comes from the cave to the north.
+A little-used passage leads south into a cavern. A passage twists away to
+the west. An odd twinkling comes from the cave to the north.
 ~
 20 9 0
 D3
@@ -1453,8 +1451,8 @@ S
 #2061
 Lonely tunnel~
 Something indescribable makes you feel lonesome and sad here. The very
-walls of the tunnel seems to groan.  to the north the tunnel bends and
-east is an intersection.
+walls of the tunnel seem to groan. To the north the tunnel bends. An
+intersection lies to the east.
 ~
 20 9 0
 D1
@@ -1468,7 +1466,7 @@ D0
 S
 #2062
 Intersection~
-To the north you enter the burial grounds.  a trail of blood leads that
+To the north you enter the burial grounds. A trail of blood leads that
 direction.  Also you feel an ominous sense of evil magic from there.
 The tunnel to the west creaks and sighs as if alive.  To the south you
 smell a hint of fresh air.
@@ -1519,8 +1517,8 @@ D0
 S
 #2065
 Southern entrance to the catacombs~
-Through a trapdoor above you streams light.  Through a doorway to
-the south streams darkness.  A message has been scrawled upon the wall
+Light filters through the floorboards above you.  A doorway to the
+north opens into darkness.  A message has been scrawled upon the wall
 here.  The message reads:
      Adventure for the strong yet calculating
      Death for the weak and shallow
@@ -1529,10 +1527,10 @@ here.  The message reads:
 An ancient Glyph above the entrance keeps monsters from wandering up
 from the catacombs.
 ~
-20 4 0
+20 12 0
 D4
 ~
-floorboard board~
+floorboards boards floorboard board~
 1 -1 6527
 D0
 ~
