@@ -12554,8 +12554,16 @@ rows run, with one Turbo in the same room. Their empty ground descriptions
 are filled. The Jakyra's axe is carried instead of being dropped by an
 incompatible wield reset. These changes keep 12 inhabitants and put 33
 items on mobs instead of 29. The single Official/cap and unused ticketing
-room stay. Eight greet programs, all 48 room flags/exits/doors and other
-reset caps/placements are preserved. Two spectator robes use existing
+room stay. All eight greet programs, mob limits and placements stay.
+
+Crossing south from 13704 commits you to the challenge. The gate locks
+behind you in 13706. The south portcullis still opens onto the grass.
+The tunnel door and the gate to the victory platform start closed and
+unlocked. Keep the shifting bushes, both slides and the one-way tower
+entrance. Room 13743 keeps its original flags and terrain. You can still
+recall from there and from the victory platform.
+
+Two spectator robes use existing
 plain-wearable ITEM_TRASH rather than furniture: ARMOR would automatically
 gain AC at creation, so plain wearables preserve their zero-AC behaviour.
 The unnamed Sentinel blast, other object stats, shop prices/hours and
