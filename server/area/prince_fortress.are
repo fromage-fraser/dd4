@@ -1534,7 +1534,7 @@ Prince Makras' grand throne is raised on a dais in the centre of the room.~
 #29896
 key~
 a monstrous key~
-A moustrous key is dropped here.~
+A monstrous key is dropped here.~
 ~
 18 0 1|16384
 29912~ 0~ 0~ 0~
@@ -1790,7 +1790,7 @@ S
 #29805
 Inside the wall~
 The light in this part of the passage seems different somehow, and you think
-You can just make out some sounds coming from the direction of the east wall.
+you can just make out some sounds coming from the direction of the east wall.
 ~
 0 1|8 0
 D0
@@ -2134,7 +2134,7 @@ D2
 0 -1 29830
 D3
 ~
-~
+door barracks~
 1 -1 29825
 S
 #29825
@@ -2146,7 +2146,7 @@ disturbed.
 0 1|8 0
 D1
 ~
-~
+door barracks~
 1 -1 29824
 D2
 ~
@@ -2199,7 +2199,7 @@ D1
 0 -1 29828
 D2
 ~
-~
+door captain~
 1 -1 29829
 E
 bed bunk beds bunks~
@@ -2249,7 +2249,7 @@ corner, and a locker at the foot of the bed.
 0 1|8 0
 D0
 ~
-~
+door captain~
 1 -1 29827
 E
 table chairs tables chairs~
@@ -2291,7 +2291,7 @@ S
 #29831
 In the courtyard~
 To the west you can see a small room off the barracks, which you guess to be
-The captains quarters.  Further south you see the stables, and there is a
+the captain's quarters.  Further south you see the stables, and there is a
 horrible smell wafting on the breeze.
 ~
 0 0 2
@@ -2340,7 +2340,7 @@ D1
 0 -1 29839
 D2
 ~
-~
+door stables~
 1 -1 29835
 D3
 ~
@@ -2365,14 +2365,14 @@ As you step inside, you realise that these stables are awfully small for such
 a big fortress.  There is a stall to your south, and the stable continues to
 the west.
 ~
-0 1|8 2
+0 1|8 0
 D0
 ~
-~
+door stables~
 1 -1 29833
 D2
 ~
-~
+door stall~
 1 -1 29836
 D3
 ~
@@ -2384,10 +2384,10 @@ A stall~
 There is a huge, black warhorse in this stall, and the plaque on the back
 wall proclaims him to be "Moonraker".  He must be the prince's own horse.
 ~
-0 1|8 2
+0 1|8 0
 D0
 ~
-~
+door stall~
 1 -1 29835
 S
 #29837
@@ -2395,14 +2395,14 @@ Inside the stables~
 Already, you have come to the end of the stables.  There is a stall to your
 south and the stables continue back east.
 ~
-0 1|8 2
+0 1|8 0
 D1
 ~
 ~
 0 -1 29835
 D2
 ~
-~
+door stall~
 1 -1 29838
 S
 #29838
@@ -2412,10 +2412,10 @@ wall names her as "Sundancer".  She is suitable for the wife of a Prince,
 and yet, you didn't know the Prince was married.  You wonder who she could
 belong to.
 ~
-0 1|8 2
+0 1|8 0
 D0
 ~
-~
+door stall~
 1 -1 29837
 S
 #29839
@@ -2441,7 +2441,7 @@ S
 By the stables~
 The smell you noticed before is now starting to get unbearable, and seems to
 be coming from somewhere to the south.  The wall of the stables is to the
-east, and the courtyard continues north and south.
+west, and the courtyard continues north and south.
 ~
 0 0 2
 D0
@@ -2457,8 +2457,8 @@ S
 In the courtyard~
 As you round the corner of the keep, you see what you could smell earlier.
 The dung heap behind the stables is to the southwest, and the pigpens are to
-the southeast.  The courtyard continues north and south, and you see the
-outer wall further south.
+the southeast.  The courtyard continues north, east and south.  Beyond it you
+can see the southern wall of the fortress.
 ~
 0 0 2
 D0
@@ -2531,7 +2531,7 @@ Pigs have never really appealed to you, and now you know why.  Living in
 their own muck, eating anything and everything, they are truly disgusting
 creatures.
 ~
-0 0 4
+0 0 2
 D0
 ~
 ~
@@ -2567,8 +2567,8 @@ S
 #29847
 In the courtyard~
 You stand at a corner of the keep.  The pigpens are to the southwest, the
-courtyard continues north and south, and the wall of the keep chapel is to
-your east.
+courtyard continues north, south and west, and the wall of the keep chapel is
+to your east.
 ~
 0 0 2
 D0
@@ -2637,7 +2637,7 @@ D1
 0 -1 29855
 D2
 ~
-~
+door chapel~
 1 -1 29851
 D3
 ~
@@ -2654,7 +2654,7 @@ east, or exit to the north.
 0 1|8|4194304 0
 D0
 ~
-~
+door chapel~
 1 -1 29850
 D1
 ~
@@ -2662,7 +2662,7 @@ D1
 0 -1 29853
 D2
 ~
-~
+door confessional curtain~
 1 -1 29852
 S
 #29852
@@ -2675,7 +2675,7 @@ to the north.
 0 1|8|4194304 0
 D0
 ~
-~
+door confessional curtain~
 1 -1 29851
 E
 window~
@@ -2691,7 +2691,7 @@ and catch sight of a small door marked "Private" to the south.
 0 1|8|4194304 0
 D2
 ~
-~
+door private~
 1 -1 29854
 D3
 ~
@@ -2704,14 +2704,13 @@ it.~
 S
 #29854
 The Priest's box~
-You enter open the private door and wander on in.  There is a Priest taking
-a confession sitting by a small window in the west wall.  The exit is back
-north.
+You open the private door and wander in.  A priest sits by a small window in
+the west wall, listening to a confession.  The exit is back north.
 ~
 0 1|8|4194304 0
 D0
 ~
-~
+door private~
 1 -1 29853
 E
 window~
@@ -2811,7 +2810,7 @@ D2
 0 -1 29856
 D3
 ~
-~
+door garden~
 1 -1 29875
 S
 #29860
@@ -2827,7 +2826,7 @@ D0
 0 -1 29863
 D1
 ~
-~
+door outbuilding fletcher~
 1 -1 29861
 D2
 ~
@@ -2847,7 +2846,7 @@ tools.
 0 1|8 0
 D3
 ~
-~
+door outbuilding fletcher~
 1 -1 29860
 E
 bed bunk~
@@ -2919,7 +2918,7 @@ is a door in the wall of the one to the north.
 0 0 2
 D0
 ~
-~
+door smithy~
 1 -1 29868
 D3
 ~
@@ -2943,7 +2942,7 @@ D1
 0 -1 29862
 D2
 ~
-~
+door keep~
 1 -1 29870
 D3
 ~
@@ -2977,7 +2976,7 @@ The courtyard continues west and south.
 0 0 2
 D1
 ~
-~
+door smithy~
 1 -1 29868
 D2
 ~
@@ -2997,11 +2996,11 @@ There is also a ladder leading up to the loft.
 0 1|8|128 0
 D2
 ~
-~
+door well~
 1 -1 29864
 D3
 ~
-~
+door courtyard~
 1 -1 29867
 D4
 ~
@@ -3035,11 +3034,11 @@ east, and you see a grand staircase to the west.
 0 1|8 0
 D0
 ~
-~
+door keep~
 1 -1 29865
 D1
 ~
-~
+door kitchen~
 1 -1 29874
 D2
 ~
@@ -3122,7 +3121,7 @@ D2
 0 -1 29875
 D3
 ~
-~
+door kitchen~
 1 -1 29870
 S
 #29875
@@ -3137,7 +3136,7 @@ D0
 0 -1 29874
 D1
 ~
-~
+door garden~
 1 -1 29859
 S
 #29876
@@ -3156,7 +3155,7 @@ D3
 0 -1 29877
 D4
 ~
-~
+door staff gate~
 1 -1 29880
 D5
 ~
@@ -3165,8 +3164,9 @@ D5
 S
 #29877
 Inside the keep~
-You see the grand staircase to your east.  There are tapestries on the wall,
-and thick carpets on the floors.
+The servants' stairs are to the east.  The passage north leads to the grand
+staircase.  There are tapestries on the wall, and thick carpets on the
+floors.
 ~
 0 1|8 0
 D0
@@ -3196,8 +3196,8 @@ D4
 S
 #29879
 Below the tunnel in the wall~
-The little tunnel is dark and dusty.  There is a trapdoor above you, or the
-tunnel comes to an end to the north.
+The little tunnel is dark and dusty.  There is a trapdoor above you.  The
+tunnel runs north.
 ~
 0 1|8 0
 D0
@@ -3212,8 +3212,8 @@ S
 #29880
 The first floor landing~
 You have reached the first floor landing on the servant's stairs.  A hallway
-leads west and east, or the servant's stairs continues up or down.  There
-is a large window on the south wall.
+leads west and east, and the stairs continue up and down.  There is a large
+window on the south wall.
 ~
 0 8 0
 D1
@@ -3230,14 +3230,14 @@ D4
 0 -1 29909
 D5
 ~
-~
+door staff gate~
 1 -1 29876
 S
 #29881
 The hallway~
 The hallway has a long, plush carpet running the length of it.  There are
-beautiful paintings hanging on the walls.  The hallway runs to north, or you
-can reach the servant's stairs to the east.  There is also a door to the west
+beautiful paintings hanging on the walls.  The hallway runs north, or you can
+reach the servant's stairs to the east.  There is also a door to the west
 marked "Rieley".
 ~
 0 8 0
@@ -3251,7 +3251,7 @@ D1
 0 -1 29880
 D3
 ~
-~
+door rieley~
 1 -1 29882
 E
 painting picture paintings pictures~
@@ -3268,13 +3268,13 @@ the residence of the Royal Forester.
 0 8 0
 D1
 ~
-~
+door rieley~
 1 -1 29881
 S
 #29883
 The hallway~
 The beautifully furnished hallway continues to the north and south.  There
-are doors to the east and west.  The doors to the east is marked "Snypre",
+are doors to the east and west.  The door to the east is marked "Snypre",
 while the one to the west is marked "Rudolf".
 ~
 0 1|8 0
@@ -3284,7 +3284,7 @@ D0
 0 -1 29886
 D1
 ~
-~
+door snypre~
 1 -1 29884
 D2
 ~
@@ -3292,7 +3292,7 @@ D2
 0 -1 29881
 D3
 ~
-~
+door rudolf~
 1 -1 29885
 S
 #29884
@@ -3307,7 +3307,7 @@ D1
 10 -1 29906
 D3
 ~
-~
+door snypre~
 1 -1 29883
 E
 seal sealset set~
@@ -3323,7 +3323,7 @@ few Midgaard history books.  There is a sleeping pallet in one corner.
 0 8 0
 D1
 ~
-~
+door rudolf~
 1 -1 29883
 S
 #29886
@@ -3335,11 +3335,11 @@ marked "Rutger", and one to the west marked "Jeeves".
 0 1|8 0
 D0
 ~
-~
+door staff~
 1 -1 29889
 D1
 ~
-~
+door rutger~
 1 -1 29887
 D2
 ~
@@ -3347,7 +3347,7 @@ D2
 0 -1 29883
 D3
 ~
-~
+door jeeves~
 1 -1 29888
 S
 #29887
@@ -3359,7 +3359,7 @@ end.
 0 1|8 0
 D3
 ~
-~
+door rutger~
 1 -1 29886
 S
 #29888
@@ -3371,7 +3371,7 @@ small bookshelf.
 0 8 0
 D1
 ~
-~
+door jeeves~
 1 -1 29886
 S
 #29889
@@ -3392,7 +3392,7 @@ D1
 1 -1 29891
 D2
 ~
-~
+door staff~
 1 -1 29886
 D3
 ~
@@ -3442,7 +3442,7 @@ D2
 0 -1 29889
 D3
 ~
-~
+door guest~
 1 -1 29893
 S
 #29893
@@ -3454,7 +3454,7 @@ room.  This room must be reserved for distinguished guests only.
 0 8 0
 D1
 ~
-~
+door guest~
 1 -1 29892
 S
 #29895
@@ -3484,7 +3484,7 @@ door to the east marked "Guest", and the hall continues to the west and south.
 0 8 0
 D1
 ~
-~
+door guest~
 1 -1 29897
 D2
 ~
@@ -3505,7 +3505,7 @@ clothes in the closet.
 0 8 0
 D3
 ~
-~
+door guest~
 1 -1 29896
 S
 #29898
@@ -3526,7 +3526,7 @@ D1
 1 -1 29899
 D2
 ~
-~
+door staff~
 1 -1 29901
 D3
 ~
@@ -3567,11 +3567,11 @@ with a plaque reading "Wintergern".
 0 1|8 0
 D0
 ~
-~
+door staff~
 1 -1 29898
 D1
 ~
-~
+door crinnan~
 1 -1 29902
 D2
 ~
@@ -3579,20 +3579,20 @@ D2
 0 -1 29904
 D3
 ~
-~
+door wintergern~
 1 -1 29903
 S
 #29902
 Crinnan's Room~
 This room is quite bare, with only a few bookshelves and a sleeping pallet.
-The books have such titles as "War and Peace in Midgaard", Solving Petty
-Peasant Disputes", and "Diversions: Pointless Quests for the Army When Not
-at War".
+The books have such titles as "War and Peace in Midgaard", "Solving Petty
+Peasant Disputes", and "Diversions: Pointless Quests for the Army When Not at
+War".
 ~
 0 8 0
 D3
 ~
-~
+door crinnan~
 1 -1 29901
 S
 #29903
@@ -3606,7 +3606,7 @@ such as "Sorcery for beginners", "How to Pretend You Are a Magician", and
 0 1|8 0
 D1
 ~
-~
+door wintergern~
 1 -1 29901
 S
 #29904
@@ -3623,7 +3623,7 @@ D0
 0 -1 29901
 D1
 ~
-~
+door milli~
 1 -1 29905
 D2
 ~
@@ -3631,7 +3631,7 @@ D2
 0 -1 29907
 D3
 ~
-~
+door drogar~
 1 -1 29906
 S
 #29905
@@ -3644,7 +3644,7 @@ and the bed is large and made with rather expensive linen for a servant.
 0 8 0
 D3
 ~
-~
+door milli~
 1 -1 29904
 S
 #29906
@@ -3656,7 +3656,7 @@ is a recent arrival, or they have little favour in the castle.
 0 1|8 0
 D1
 ~
-~
+door drogar~
 1 -1 29904
 D3
 ~
@@ -3677,7 +3677,7 @@ D0
 0 -1 29904
 D1
 ~
-~
+door winster~
 1 -1 29908
 D3
 ~
@@ -3693,7 +3693,7 @@ liquids.  Smoke belches from a fire against one wall.
 0 8 0
 D3
 ~
-~
+door winster~
 1 -1 29907
 S
 #29909
@@ -3705,7 +3705,7 @@ even any windows.
 0 1|8 0
 D0
 ~
-~
+door private~
 1 -1 29910
 D5
 ~
@@ -3714,19 +3714,19 @@ D5
 S
 #29910
 The Secretary's Office~
-You enter the secretary's office and tip your hat politely to the woman behind
-the counter.  She says efficiently, "Do you have an appointment?"  When you
-reply to the negative she replies brightly "Well, we'd better organise one then
-hadn't we?"  Her cheerfulness is rather irritating.
+You enter the secretary's office and tip your hat politely to the woman
+behind the counter.  She says efficiently, "Do you have an appointment?"
+When you shake your head, she says brightly, "Well, we'd better organise one
+then, hadn't we?"  Her cheerfulness is rather irritating.
 ~
 0 1|8 0
 D0
 ~
-~
+door guard~
 8 29890 29911
 D2
 ~
-~
+door private~
 1 -1 29909
 S
 #29911
@@ -3737,11 +3737,11 @@ You DID make an appointment, didn't you?
 0 1|8 0
 D0
 ~
-~
+door throne~
 8 29892 29912
 D2
 ~
-~
+door guard~
 8 -1 29910
 S
 #29912
@@ -3754,11 +3754,11 @@ dressed in exquisitely embroidered velvet.
 0 1|8 0
 D0
 ~
-~
+door treasury~
 8 29896 29913
 D2
 ~
-~
+door throne~
 8 -1 29911
 S
 #29913
@@ -3770,7 +3770,7 @@ eyes!  This room must contain the riches of a whole dynasty!
 0 1|8 0
 D2
 ~
-~
+door treasury~
 8 -1 29912
 S
 #0
@@ -3780,10 +3780,15 @@ S
 D 1 8318 2 1            ; Old Marsh Close South
 D 1 29800 0 1           ; Inside the Portcullis Close North
 D 1 29801 3 1           ; A guardhouse Close West
+D 1 29802 1 1           ; Inside the wall Close East
 D 1 29822 1 1           ; A guardhouse Close East
+D 1 29821 3 1           ; Inside the wall Close West
 D 1 29824 3 1           ; Before the barracks Close West
+D 1 29825 1 1           ; Inside the barracks Close East
 D 1 29827 2 1           ; Inside the barracks Close South
+D 1 29829 0 1           ; The Captain's quarters Close North
 D 1 29833 2 1           ; Before the stables Close South
+D 1 29835 0 1           ; Inside the stables Close North
 D 1 29842 1 1           ; By the dungheap and the pigpen Close East
 D 1 29845 1 1           ; pigpen Close East
 D 1 29845 3 1           ; pigpen Close West
@@ -3791,12 +3796,18 @@ D 1 29845 0 1           ; pigpen Close North
 D 1 29846 2 1           ; In the courtyard Close South
 D 1 29848 3 1           ; In the courtyard Close West
 D 1 29850 2 1           ; Before the chapel Close South
+D 1 29851 0 1           ; Inside the chapel Close North
 D 1 29851 2 1           ; Inside the chapel Close South
+D 1 29852 0 1           ; The confessional box Close North
 D 1 29853 2 1           ; By the altar Close South
+D 1 29854 0 1           ; The Priest's box Close North
 D 1 29860 1 1           ; In the courtyard Close East
+D 1 29861 3 1           ; The fletcher's shed Close West
 O 1 29800 100 29864         the keep well to By the well
 D 1 29867 1 1           ; In the courtyard Close East
+D 1 29868 3 1           ; The smithy Close West
 D 1 29868 2 1           ; The smithy Close South
+D 1 29864 0 1           ; By the well Close North
 *
 M 1 29800 1 29801           the gate guard to A guardhouse
 E 1 29808 100 5
@@ -3922,6 +3933,7 @@ E 1 29845 100 6
 E 1 29844 100 9
 E 1 29843 100 13
 D 1 29865 2 1           ; Before the keep Close South
+D 1 29870 0 1           ; Inside the keep Close North
 D 1 29859 3 1           ; The vegetable garden Close West
 *
 M 1 29819 1 29874           the cook to The kitchen
@@ -3949,25 +3961,44 @@ E 1 29825 100 10
 E 1 29810 100 16
 D 1 29811 5 2           ; Inside the wall Lock Down
 D 1 29881 3 1           ; The hallway Close West
+D 1 29882 1 1           ; Rieley's Room Close East
 D 1 29883 1 1           ; The hallway Close East
+D 1 29884 3 1           ; Snypre's Room Close West
 D 1 29883 3 1           ; The hallway Close West
+D 1 29885 1 1           ; Rudolf's Room Close East
 D 1 29886 1 1           ; The hallway Close East
+D 1 29887 3 1           ; Rutger's Room Close West
 D 1 29886 3 1           ; The hallway Close West
+D 1 29888 1 1           ; Jeeves' Room Close East
 D 1 29889 3 1           ; The hallway Close West
+D 1 29890 1 1           ; A Guest Room Close East
 D 1 29889 1 1           ; The hallway Close East
+D 1 29891 3 1           ; A Guest Room Close West
 D 1 29892 3 1           ; The hallway Close West
+D 1 29893 1 1           ; A Guest Room Close East
 D 1 29896 1 1           ; The hallway Close East
+D 1 29897 3 1           ; A Guest Room Close West
 D 1 29898 1 1           ; The hallway Close East
+D 1 29899 3 1           ; A Guest Room Close West
 D 1 29898 3 1           ; The hallway Close West
+D 1 29900 1 1           ; A Guest Room Close East
 D 1 29901 1 1           ; The hallway Close East
+D 1 29902 3 1           ; Crinnan's Room Close West
 D 1 29901 3 1           ; The hallway Close West
+D 1 29903 1 1           ; Wintergern's Room Close East
 D 1 29904 1 1           ; The hallway Close East
+D 1 29905 3 1           ; Milli's Room Close West
 D 1 29904 3 1           ; The hallway Close West
 D 1 29907 1 1           ; The hallway Close East
+D 1 29908 3 1           ; Winster's room Close West
 D 1 29889 2 1           ; The hallway Close South
+D 1 29886 0 1           ; The hallway Close North
 D 1 29898 2 1           ; The hallway Close South
+D 1 29901 0 1           ; The hallway Close North
 D 1 29876 4 1           ; The servant's stairs Close Up
+D 1 29880 5 1           ; The first floor landing Close Down
 D 1 29909 0 1           ; The top of the stairs Close North
+D 1 29910 2 1           ; The Secretary's Office Close South
 D 1 29910 0 2           ; The Secretary's Office Lock North
 D 1 29911 0 2           ; The Guard Room Lock North
 D 1 29912 0 2           ; The Throne Room Lock North
@@ -4103,8 +4134,11 @@ E 1 29898 100 18
 O 1 29906 100 29913         a huge pile of coins to The Treasure Room
 O 1 29907 100 29913         a jewel-encrusted gold chalice to The Treasure Room
 D 1 29884 1 1           ; Snypre's Room Close East
+D 1 29906 3 1           ; Drogar's Room Close West
 D 1 29870 1 1           ; Inside the keep Close East
+D 1 29874 3 1           ; The kitchen Close West
 D 1 29837 2 1           ; Inside the stables Close South
+D 1 29838 0 1           ; A stall Close North
 D 1 29906 1 1           ; Drogar's Room Close East
 D 1 29875 1 1           ; The kitchen Close East
 M 0 29843 1 8318        gate guard
