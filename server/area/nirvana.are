@@ -239,7 +239,7 @@ The plane extends to the west and east, while a strange nexial link lies
 under your feet.
    A small, incongruous plaque is fixed in the fabric of existence here.
 ~
-81 0 2
+81 2097152 2
 D1
 To the east, the plane extends for what seems to be forever.
 ~
@@ -258,7 +258,7 @@ To the west, the plane extends for what seems to be forever.
 E
 plaque~
 The plaque reads:
-This area written orignally by Forstall for Rivers of Mud.
+This area was originally written by Forstall for Rivers of Mud.
 Modifications by Alander of Rivers of Mud.
 Modifications were made by Andersen for the 4th Realm.
 ~
@@ -268,9 +268,9 @@ The Plane of Nirvana~
 You are traveling the Plane of Nirvana.
 It is boundless to the east and west.
 ~
-81 0 2
+81 2097152 2
 D1
-To the east, there seems to be a bend in direction of travel.
+To the east, there seems to be a bend in the plane.
 ~
 ~
 0 -1 8103
@@ -285,9 +285,9 @@ The Plane of Nirvana~
 You are on a western stretch of the plane.  Boundaries to the east
 and west seem nonexistent.
 ~
-81 0 2
+81 2097152 2
 D1
-The plane seems to strech forever to the east
+The plane seems to stretch forever to the east.
 ~
 ~
 0 -1 8100
@@ -302,14 +302,14 @@ A Change in Direction~
 Here, the plane seems to direct you to the north.
 Also, the plane continues to the west.
 ~
-81 0 2
+81 2097152 2
 D0
 The plane continues to the north with no end in sight.
 ~
 ~
 0 -1 8105
 D3
-The plane contiues to the west with no end in sight.
+The plane continues to the west with no end in sight.
 ~
 ~
 0 -1 8101
@@ -318,7 +318,7 @@ S
 A Change in Direction~
 Here, the plane goes to the north and bends to the east.
 ~
-81 0 2
+81 2097152 2
 D0
 The vast plane seems to have no end to the north.
 ~
@@ -334,7 +334,7 @@ S
 A North-South direction of the plane~
 The plane continues to the north and south.
 ~
-81 0 2
+81 2097152 2
 D0
 To the north, the plane stretches as far as the eye can see.
 ~
@@ -350,7 +350,7 @@ S
 A North-South stretch of the plane~
 The plane continues to the north and the south.
 ~
-81 0 2
+81 2097152 2
 D0
 To the north, the plane stretches as far as the eye can see.
 ~
@@ -381,7 +381,7 @@ door~
 S
 #8108
 A hallway in the Tower of Nirvana~
-You are in a east-west hallway in the tower.  To the west, the hall continues
+You are in an east-west hallway in the tower.  To the west, the hall continues
 and a door lies to the east.
 ~
 81 8 0
@@ -407,7 +407,7 @@ The hallway continues east into oblivion.
 ~
 0 -1 8108
 D3
-The Hallway continues west into oblivion.
+The hallway continues west into oblivion.
 ~
 ~
 0 -1 8111
@@ -418,12 +418,12 @@ A stone passage runs east and west through the tower.
 ~
 81 8 0
 D1
-The hallway contiues east into oblivion.
+The hallway continues east into oblivion.
 ~
 ~
 0 -1 8111
 D3
-The hallway contiues west into oblivion.
+The hallway continues west into oblivion.
 ~
 ~
 0 -1 8107
@@ -440,7 +440,7 @@ The passage continues to the north where it seems to get wider.
 ~
 0 -1 8123
 D1
-The passage ontinues eastward into oblivion.
+The passage continues eastward into oblivion.
 ~
 ~
 0 -1 8109
@@ -456,7 +456,7 @@ You stand on the plane where a mighty door lies to the west.
 The plane also continues north and southward.
 There is a large sign on the door.
 ~
-81 0 2
+81 2097152 2
 D0
 The plane continues northward as far as the eye can see.
 ~
@@ -482,10 +482,10 @@ enter the Tower of Nirvana.
 S
 #8113
 At the door to the Tower of Nirvana~
-The plane continue to the north and south, while a mighty door lies to the
+The plane continues to the north and south, while a mighty door lies to the
 east.  There is a sign on the door.
 ~
-81 0 2
+81 2097152 2
 D0
 The plane stretches to the north as far as the eye can see.
 ~
@@ -513,7 +513,7 @@ S
 A north-south area of the Plane of Nirvana~
 The plane continues to the north and southward.
 ~
-81 0 2
+81 2097152 2
 D0
 The plane continues endlessly to the north.
 ~
@@ -529,7 +529,7 @@ S
 A north-south area on the Plane of Nirvana~
 The plane continues to the north and south.
 ~
-81 0 2
+81 2097152 2
 D0
 The plane continues endlessly to the north.
 ~
@@ -547,7 +547,7 @@ You stand at a dead end where the only exit appears to be west.
 ~
 81 8 0
 D3
-The passage continue to the west.
+The passage continues to the west.
 ~
 ~
 0 -1 8118
@@ -582,7 +582,7 @@ The passage leads west where you can see a bright light ahead.
 S
 #8119
 A Tertian's lair~
-You might have made a terrible mistake coming into here.
+You might have made a terrible mistake coming here.
 Exits lead east and west.
 ~
 81 8 0
@@ -601,7 +601,7 @@ S
 The Lair of Primus~
 You are in a large hall, with a massive pool of what appears to be pure energy
 in the center of the room.  Exits lead in all the cardinal directions.  From
-the pool rises the master of the Plane of Nirvana....
+the pool rises the master of the Plane of Nirvana...
 ~
 81 8 0
 D0
@@ -645,7 +645,7 @@ S
 #8122
 The office of a Quinton~
 You have stumbled upon the office of a page to Primus.
-Scrolls lie about the room along with some strange objects...you can't imagine
+Scrolls lie about the room along with some strange objects... you can't imagine
 what kind of creature would use them.  Exits lead in all the cardinal
 directions.
 ~
@@ -693,7 +693,7 @@ You find yourself in a lair of a Tertian.  Exits lead north and south.
 ~
 81 8 0
 D0
-To the north, you can make out a intersection of tunnels.
+To the north, you can make out an intersection of tunnels.
 ~
 ~
 0 -1 8125
@@ -748,9 +748,9 @@ To the west, you spy a dark passage.
 S
 #8127
 A change of direction~
-The plane curves from the south to west.
+The plane curves from the south to the west.
 ~
-81 0 2
+81 2097152 2
 D2
 Looking south, you see the plane extending beyond view.
 ~
@@ -764,9 +764,9 @@ Looking west, you can't fathom how far the plane extends.
 S
 #8128
 A change of direction~
-Here, the plane takes a turn from the south to heading east.
+Here, the plane curves from south to east.
 ~
-81 0 2
+81 2097152 2
 D1
 The plane heads east from here. You can't see the end of it.
 ~
@@ -782,7 +782,7 @@ S
 An east-west route on the Plane of Nirvana~
 Exits lead east and west.
 ~
-81 0 2
+81 2097152 2
 D1
 Looking east, you spy a door far off in the distance.
 ~
@@ -796,15 +796,15 @@ Looking west, in the distance you can spy a curve south.
 S
 #8130
 An east-west route on The Plane of Nirvana~
-Exits lead east and west
+Exits lead east and west.
 ~
-81 0 2
+81 2097152 2
 D1
 Looking east, you can see a bend in the distance.
 ~
 ~
 0 -1 8127
-D2
+D3
 Glancing west, you can spy a door far off in the distance.
 ~
 ~
@@ -816,7 +816,7 @@ The plane of Nirvana goes east and west.
 A large door is to the south.
 A sign has been posted outside the door.
 ~
-81 0 2
+81 2097152 2
 D1
 Looking east, you see more of the passage.
 ~
@@ -868,7 +868,7 @@ West, you spy an intersection.
 S
 #8133
 The office of the Octon~
-you are in a small room, the only exit is south.
+You are in a small room. The only exit is south.
 ~
 81 8 0
 D2
@@ -894,7 +894,7 @@ Exits lead in all cardinal directions.
 ~
 81 8 0
 D0
-Looking north you spy a average sized room.
+Looking north, you spy an average-sized room.
 ~
 ~
 0 -1 8136
@@ -918,7 +918,7 @@ S
 Lair of a Hexton~
 You are in a room that is in complete disrepair.  Items are thrown throughout
 the room making them worthless piles of junk.
-The only exit is back south
+The only exit is back south.
 ~
 81 8 0
 D2
@@ -940,20 +940,20 @@ Looking north, you can make out a hallway.
 S
 #8138
 Office of a Secundus~
-You are standing in a office of one of the Viceroys of the Plane of Nirvana.
+You are standing in an office of one of the Viceroys of the Plane of Nirvana.
 The occupant doesn't look real thrilled with your presence.  The only exit is
 west.
 ~
 81 8 0
 D3
-Looking west you can see a long hallway.
+Looking west, you can see a long hallway.
 ~
 ~
 0 -1 8135
 S
 #8139
 A Junction in the hallway~
-You are standing in a junction, exits lead in all the cardinal directions.
+You are standing in a junction. Exits lead in all the cardinal directions.
 ~
 81 8 0
 D0
@@ -1003,7 +1003,7 @@ To the north you see a junction.
 S
 #8142
 An east-west passage~
-In east west passage is here with exits in all of the cardinal directions.
+An east-west passage crosses a north-south passage here.
 ~
 81 8 0
 D0
@@ -1017,7 +1017,7 @@ To the east you can see a junction.
 ~
 0 -1 8139
 D2
-To the south you can make out a averaged sized room.
+To the south you can make out an average-sized room.
 ~
 ~
 0 -1 8144
@@ -1042,8 +1042,8 @@ To the south you can see a junction.
 S
 #8144
 The Commander's Post~
-You have stumbled on to the office of the Commander of the forces in the Plane
-Of Nirvana.  The room is well furnished and a sense of courage and bravery
+You have stumbled onto the office of the Commander of the forces in the Plane
+of Nirvana.  The room is well furnished and a sense of courage and bravery
 overtakes you as you enter the room.  The only exit lies to the north.
 ~
 81 8 0
@@ -1056,7 +1056,7 @@ S
 #8145
 The chamber of the second Secundus~
 This huge room is furnished with the finest, and a personal legion guards the
-Secundus. the only exit is to the east.
+Secundus. The only exit is to the east.
 ~
 81 8 0
 D1
@@ -1067,7 +1067,7 @@ To the east you can see a junction.
 S
 #8146
 A Passageway~
-You are in a well lit passage.  A sense of foreboding danger envelops you.
+You are in a well-lit passage.  A sense of foreboding danger envelops you.
 Exits lead in all cardinal directions.
 ~
 81 8 0
@@ -1146,7 +1146,7 @@ S
 #8150
 Chamber of a Hexton~
 You have entered the chamber of a Hexton.  Trophies adorn the walls, some of
-which are human. the only exit is to the south.
+which are human. The only exit is to the south.
 ~
 81 8 0
 D2
@@ -1234,7 +1234,7 @@ south.
 ~
 81 8 0
 D2
-To the south you can visualize a east-west passage.
+To the south you can visualize an east-west passage.
 ~
 ~
 0 -1 8159
@@ -1266,7 +1266,7 @@ To the east you can spot a hallway.
 S
 #8159
 Junction in the hallway~
-Exits lead off in all of the cardinal directions
+Exits lead off in all of the cardinal directions.
 ~
 81 8 0
 D0
@@ -1275,7 +1275,7 @@ To the north lies a large chamber.
 ~
 0 -1 8156
 D1
-To the east , the passage continues.
+To the east, the passage continues.
 ~
 ~
 0 -1 8153
@@ -1285,7 +1285,7 @@ To the south, a small chamber can be found.
 ~
 0 -1 8157
 D3
-To the west, lies a monstrous room.
+To the west lies a monstrous room.
 ~
 ~
 0 -1 8158
@@ -1333,7 +1333,7 @@ M 0 8107 8 8144
 M 0 8107 8 8136
 M 0 8107 8 8137
 M 0 8107 8 8150
-M 0 8107 8 8155
+M 0 8107 8 8151
 M 0 8107 8 8156
 M 0 8107 8 8157
 *
