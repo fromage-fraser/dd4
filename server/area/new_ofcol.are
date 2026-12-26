@@ -1306,9 +1306,10 @@ door~
 S
 #601
 The Big Intersection~
-     You are in the big intersection between Raff Way and Impy Way.  Crowds
-of people walk past you as they go on their daily tasks.  Raff Way continues
-east and west, and Impy Way runs north and south.
+     You are at the busy intersection of Raff Way and Impy Way.  Crowds of
+people hurry past you on their daily errands.  Raff Way runs east towards the
+Golden Citadel.  A small alley leads west into Ofcol.  Impy Way runs north
+and south.
 ~
 6 4|1024 1
 D0
@@ -1327,7 +1328,7 @@ Impy Way continues south.
 ~
 0 0 602
 D3
-Raff Way continues west.
+A small alley leads west into Ofcol.
 ~
 ~
 0 0 5553
@@ -1416,11 +1417,11 @@ You see the Pawn Shop.
 S
 #606
 The Pawn & Repair Shop~
-     You are in a little shop filled with a lot of knick knacks and semi-
-valuable goods.  There is a display case full of little treasures that you are
-sure that you or any other little kid would like to touch!  As well as pawning
-items, you can also get items repaired here, as Madam Tracy is a competent
-tinker.  The exit is east.
+     You are in a little shop filled with a lot of knick-knacks and trinkets.
+There is a display case full of little treasures that you are sure that you
+or any other little kid would like to touch!  As well as pawning items, you
+can also get items repaired here, as Madam Tracy is a competent tinker.  The
+exit is east.
 ~
 6 8 0
 D1
@@ -1472,9 +1473,9 @@ You see Nyles' House of Ale.
 S
 #609
 Nyles' House of Ale~
-     This is a very busy bar, with everyone holding homemade bottles of
-ale.  You see even the more gentile persons here, laughing along with
-Nyles, who offers you a quart of ale too.
+     This is a very busy bar, with everyone holding homemade bottles of ale.
+You see even the more genteel folk here, laughing along with Nyles, who
+offers you a quart of ale too.
 ~
 6 8 0
 D1
@@ -1486,7 +1487,7 @@ S
 #610
 Farmer's Market~
      You see many carts filled with fruits and vegetables.  Many farmers are
-all trying to sell you their produce, each saying their's is better.  The exit
+all trying to sell you their produce, each saying theirs is better.  The exit
 is west.
 ~
 6 8 0
@@ -1587,8 +1588,8 @@ S
 #615
 Fields~
      You are among the wheat fields.  The gentle caress of the wheat and the
-cool shadow from the tall stalks and scarecrow lulls you to sleep and dream
-of a little girl and little dog from a faraway place.  To the east are the corn
+cool shadow from the tall stalks and scarecrow lull you to sleep and dream of
+a little girl and little dog from a faraway place.  To the east are the corn
 stalks, and south of you are the vegetable patches.
 ~
 6 0 2
@@ -1606,8 +1607,8 @@ S
 #616
 The Shed~
      You are in the storage shed.  Bales of wheat, corn and hay are piled
-against the wall, and some vegetables are in carts.  You see a small door
-on the west door.  The main exit is south.
+against the wall, and some vegetables are in carts.  You see a small door in
+the west wall.  The main exit is south.
 ~
 6 8 0
 D2
@@ -1653,7 +1654,7 @@ You see the barn.
 D2
 You see the chicken coop.
 ~
-coop~
+coop door~
 1 -1 619
 D3
 You see the dirt road.
@@ -1670,13 +1671,14 @@ makes you gasp.  The exit is north.
 D0
 You can sense the fresh air.
 ~
-~
+coop door~
 1 -1 618
 S
 #620
 Barn~
      You are in a barn.  There are some cows here, munching on mounds of hay.
-Milk is milked and bottled here.  You see the exit west.
+The cows are milked here and the milk is bottled in the barn.  You see the
+exit west.
 ~
 6 8 0
 D3
@@ -1738,8 +1740,8 @@ You see the dirt road.
 S
 #624
 Pig Sty~
-     For some reason, you are in a pig sty.  You wonder why you are standing in
-muck.  To realise your senses and notice the dirt road is to the east.
+     For some reason, you are in a pig sty.  You wonder why you are standing
+in muck.  You come to your senses and spot the dirt road to the east.
 ~
 6 0 2
 D1
@@ -1751,8 +1753,8 @@ S
 #625
 Impy Way~
      You are on Impy Way.  East and west of you are big houses.  Impy Way
-continues north and reaches a big intersection south.  Children are running to
-from home to home.
+continues north and reaches a big intersection south.  Children are running
+from house to house.
 ~
 6 0 1
 D0
@@ -2045,9 +2047,9 @@ You see the main room of the house.
 S
 #642
 The Big Intersection~
-     You are on the intersection of Impy Way and Swiftest Way.  To the north of
-you is a big house.  Swiftest Way runs east and west, and Impy way continues
-south.  There are quite a few people on this intersection.
+     You are at the intersection of Impy Way and Swiftest Way.  To the north
+of you is a big house.  Swiftest Way runs east and west, and Impy Way
+continues south.  There are quite a few people at this intersection.
 ~
 6 0 1
 D0
@@ -2469,9 +2471,9 @@ S
 Raff Way~
      You are on Raff Way.  To the west, you can see a big intersection.  To
 the east, you see Raff Way continue toward the Golden Citadel.  There are
-beautiful flowers growing along the rode here, making this more of a garden
-than a road. To the south, you see the local office of Dragonhoard Bank, while
-a tidy "Pipes and Smokeables" store lies north.
+beautiful flowers growing along the road here, making this more of a garden
+than a road.  To the south, you see the local office of Dragonhoard Bank,
+while a tidy "Pipes and Smokeables" store lies north.
 ~
 6 0 1
 D0
@@ -2485,7 +2487,7 @@ Raff Way continues east.
 ~
 0 0 667
 D2
-the Ofcol branch of Dragonhoard Bank.
+The Ofcol branch of Dragonhoard Bank.
 ~
 ~
 0 0 800
@@ -2499,7 +2501,7 @@ S
 Raff Way~
      You are on Raff Way.  Raff Way continues west to the city of Ofcol.  To
 the east, you see Raff Way continue toward the Golden Citadel.  There are
-beautiful flowers growing along the rode here, making this more of a garden
+beautiful flowers growing along the road here, making this more of a garden
 than a road.
 ~
 6 0 1
@@ -2540,9 +2542,10 @@ S
 #669
 The Temple of Ofcol~
      You are in the Temple of Ofcol.  Golden tiles cover the floor, and solid
-gold columns reach the twelve foot ceiling of this vast chamber.  Servants in
-golden livery wander this place, making even the raggiest messenger boy look
-richer than you are.  Exits lead to the anterooms in the cardinal directions.
+gold columns reach the twelve-foot ceiling of this vast chamber.  Servants in
+golden livery wander this place, making even the most ragged messenger boy
+look richer than you are.  Exits lead to the anterooms in the cardinal
+directions.
 ~
 6 8|1024|4194304 0
 D0
@@ -2566,7 +2569,7 @@ S
 The Anteroom to the Temple of Ofcol~
      You are in an anteroom to the Temple of Ofcol.  Gold tiles cover the
 floor, and servants in golden livery pass you by peaceably.  The temple is to
-the south, and to the north is a hallway.  A stairways leads up.
+the south, and to the north is a hallway.  A stairway leads up.
 ~
 6 8|4194304 0
 D0
@@ -2586,7 +2589,7 @@ S
 The Anteroom to the Temple of Ofcol~
      You are in an anteroom to the Temple of Ofcol.  Gold tiles cover the
 floor, and servants in golden livery pass you by peaceably.  The temple is to
-the east, and to the west is a hallway.  A stairways leads up.
+the east, and to the west is a hallway.  A stairway leads up.
 ~
 6 8|4194304 0
 D1
@@ -2606,7 +2609,7 @@ S
 The Anteroom to the Temple of Ofcol~
      You are in an anteroom to the Temple of Ofcol.  Gold tiles cover the
 floor, and servants in golden livery pass you by peaceably.  The temple is to
-the west, and to the east is a hallway.  A stairways leads up.
+the west, and to the east is a hallway.  A stairway leads up.
 ~
 6 8|4194304 0
 D1
@@ -2626,7 +2629,7 @@ S
 The Anteroom to the Temple of Ofcol~
      You are in an anteroom to the Temple of Ofcol.  Gold tiles cover the
 floor, and servants in golden livery pass you by peaceably.  The temple is to
-the north, and to the south is a hallway.  A stairways leads up.
+the north, and to the south is a hallway.  A stairway leads up.
 ~
 6 8|4194304 0
 D0
@@ -2857,11 +2860,12 @@ D3
 S
 #686
 An Upper Chamber of the Golden Citadel~
-     You are in one of the upper chambers of the Golden Citadel.  The decora-
-tions of this place surpass even those of the first floor.  Gold tiles etched
-with platinum cover the floor, walls and the ceiling.  The lights from numerous
-torches reflect from these shimmering planes, giving the illusion that you are
-standing in a gem.  Stairways lead up and down, and the hall leads south.
+     You are in one of the upper chambers of the Golden Citadel.  The
+decorations of this place surpass even those of the first floor.  Gold tiles
+etched with platinum cover the floor, walls and the ceiling.  The lights from
+numerous torches reflect from these shimmering planes, giving the illusion
+that you are standing in a gem.  Stairways lead up and down, and the hall
+leads south.
 ~
 6 8 0
 D2
@@ -2879,11 +2883,12 @@ D5
 S
 #687
 An Upper Chamber of the Golden Citadel~
-     You are in one of the upper chambers of the Golden Citadel.  The decora-
-tions of this place surpass even those of the first floor.  Gold tiles etched
-with platinum cover the floor, walls and the ceiling.  The lights from numerous
-torches reflect from these shimmering planes, giving the illusion that you are
-standing in a gem.  Stairways lead up and down, and the hall leads east.
+     You are in one of the upper chambers of the Golden Citadel.  The
+decorations of this place surpass even those of the first floor.  Gold tiles
+etched with platinum cover the floor, walls and the ceiling.  The lights from
+numerous torches reflect from these shimmering planes, giving the illusion
+that you are standing in a gem.  Stairways lead up and down, and the hall
+leads east.
 ~
 6 8 0
 D1
@@ -2927,11 +2932,12 @@ D3
 S
 #689
 An Upper Chamber of the Golden Citadel~
-     You are in one of the upper chambers of the Golden Citadel.  The decora-
-tions of this place surpass even those of the first floor.  Gold tiles etched
-with platinum cover the floor, walls and the ceiling.  The lights from numerous
-torches reflect from these shimmering planes, giving the illusion that you are
-standing in a gem.  Stairways lead up and down, and the hall leads west.
+     You are in one of the upper chambers of the Golden Citadel.  The
+decorations of this place surpass even those of the first floor.  Gold tiles
+etched with platinum cover the floor, walls and the ceiling.  The lights from
+numerous torches reflect from these shimmering planes, giving the illusion
+that you are standing in a gem.  Stairways lead up and down, and the hall
+leads west.
 ~
 6 8 0
 D3
@@ -2949,11 +2955,12 @@ D5
 S
 #690
 An Upper Chamber of the Golden Citadel~
-     You are in one of the upper chambers of the Golden Citadel.  The decora-
-tions of this place surpass even those of the first floor.  Gold tiles etched
-with platinum cover the floor, walls and the ceiling.  The lights from numerous
-torches reflect from these shimmering planes, giving the illusion that you are
-standing in a gem.  Stairways lead up and down, and the hall leads north.
+     You are in one of the upper chambers of the Golden Citadel.  The
+decorations of this place surpass even those of the first floor.  Gold tiles
+etched with platinum cover the floor, walls and the ceiling.  The lights from
+numerous torches reflect from these shimmering planes, giving the illusion
+that you are standing in a gem.  Stairways lead up and down, and the hall
+leads north.
 ~
 6 8 0
 D0
@@ -2971,11 +2978,11 @@ D5
 S
 #691
 A Top Chamber of the Golden Citadel~
-     You are in one of the top chambers of the Golden Citadel.  The decorations
-of this room looks like a dragon's hoard.  The whole room is carved out of pure
-gold, and gems of all types glitter from the walls, ceiling, even the floor.
-It is obvious that this room was not meant for you to intrude upon.  A stair-
-case leads back down, and a doorway leads south.
+     You are in one of the top chambers of the Golden Citadel.  The room
+looks like a dragon's hoard.  The whole room is carved out of pure gold, and
+gems of all types glitter from the walls, ceiling, even the floor.  It is
+obvious that this room was not meant for you to intrude upon.  A staircase
+leads back down, and a doorway leads south.
 ~
 6 8 0
 D2
@@ -2989,11 +2996,11 @@ D5
 S
 #692
 A Top Chamber of the Golden Citadel~
-     You are in one of the top chambers of the Golden Citadel.  The decorations
-of this room looks like a dragon's hoard.  The whole room is carved out of pure
-gold, and gems of all types glitter from the walls, ceiling, even the floor.
-It is obvious that this room was not meant for you to intrude upon.  A stair-
-case leads back down, and a doorway leads east.
+     You are in one of the top chambers of the Golden Citadel.  The room
+looks like a dragon's hoard.  The whole room is carved out of pure gold, and
+gems of all types glitter from the walls, ceiling, even the floor.  It is
+obvious that this room was not meant for you to intrude upon.  A staircase
+leads back down, and a doorway leads east.
 ~
 6 8 0
 D1
@@ -3009,10 +3016,10 @@ S
 The Dragon Chamber~
      You are in a vast chamber carved from gold and platinum.  Gems the size of
 a man's fist protrude from the walls, ceiling, and the floor, making your step
-painful.  A vast open sky-light lets fresh air come in from the top.  In the
+painful.  A broad shaft opens above you.  In the
 center of this chamber, you see a great wealth of coins, and on top of that
 pile of coins, you see a golden dragon squinting at you.  Exits lead to the
-cardinal directions to the anterooms.
+cardinal directions to the anterooms.  You can climb up into the shaft.
 
 There is a mystical pattern drawn on the ground here.
 ~
@@ -3040,11 +3047,11 @@ D4
 S
 #694
 A Top Chamber of the Golden Citadel~
-     You are in one of the top chambers of the Golden Citadel.  The decorations
-of this room looks like a dragon's hoard.  The whole room is carved out of pure
-gold, and gems of all types glitter from the walls, ceiling, even the floor.
-It is obvious that this room was not meant for you to intrude upon.  A stair-
-case leads back down, and a doorway leads west.
+     You are in one of the top chambers of the Golden Citadel.  The room
+looks like a dragon's hoard.  The whole room is carved out of pure gold, and
+gems of all types glitter from the walls, ceiling, even the floor.  It is
+obvious that this room was not meant for you to intrude upon.  A staircase
+leads back down, and a doorway leads west.
 ~
 6 8 0
 D3
@@ -3058,11 +3065,11 @@ D5
 S
 #695
 A Top Chamber of the Golden Citadel~
-     You are in one of the top chambers of the Golden Citadel.  The decorations
-of this room looks like a dragon's hoard.  The whole room is carved out of pure
-gold, and gems of all types glitter from the walls, ceiling, even the floor.
-It is obvious that this room was not meant for you to intrude upon.  A stair-
-case leads back down, and a doorway leads north.
+     You are in one of the top chambers of the Golden Citadel.  The room
+looks like a dragon's hoard.  The whole room is carved out of pure gold, and
+gems of all types glitter from the walls, ceiling, even the floor.  It is
+obvious that this room was not meant for you to intrude upon.  A staircase
+leads back down, and a doorway leads north.
 ~
 6 8 0
 D0
@@ -3092,9 +3099,8 @@ D5
 S
 #697
 In the Shaft from the Dragon Chamber~
-     You are in the shaft leading from the Dragon Chamber.  Below you lies the
-Dragon Chamber of the Golden Citadel.  Above you, you see the sky, but
-currently, the way out is sealed by a layer of diamond that looks impenetrable.
+     The shaft plunges back down towards the Dragon Chamber.  High above, the
+sky glimmers through a sheet of diamond.  There is no way through it.
 ~
 6 8 0
 D5
@@ -3115,19 +3121,19 @@ D1
 0 0 679
 D3
 ~
-gate~
+gate door~
 1 651 699
 S
 #699
 Outside the Entrance to the Golden Citadel~
      You are outside the entrance to the Golden Citadel.  A great gate is to
-to the east, marking the entranceway into the citadel.  The road also leads
-back west to Raff Way.
+the east, marking the entranceway into the citadel.  The road also leads back
+west to Raff Way.
 ~
 6 1024 1
 D1
 ~
-~
+gate door~
 1 651 698
 D3
 ~
@@ -3141,7 +3147,7 @@ Dragonhoard Bank.  High, domed, richly decorated ceilings and polished wooden
 furniture of exceptional quality testify to the success of this branch and
 the wealth of its clients.
 ~
-6 8|16 1
+6 8|16 0
 D0
 ~
 ~
@@ -3153,7 +3159,7 @@ Pipes and Smokeables~
 products, and smokeable substances.  While not showy, it feels comfortable,
 inviting, and well-cared for.
 ~
-8 8 1
+8 8 0
 D2
 ~
 ~
