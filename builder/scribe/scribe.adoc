@@ -15047,10 +15047,22 @@ existing stone key 2237 instead of missing 2297. Give that key to King
 Hydra staff 2244, Tiamat orb 2298, red staff 2245, black leggings 2280 and
 white scale mail 2246 become carried loot. Red helm 2275 and green brooch
 2261 stay equipped. The Old Marsh use of spear 2200 stays unchanged. All
-other reset counts, caps, order, items and room flags remain. The new key
+other reset counts, caps, order and items remain. The new key
 adds one carried object: 49 initially and 58 after three refill resets;
 inhabitants remain 42 initially and 58 after those three resets. Those
 refill totals are observations, not a claim about the eventual maximum.
+
+Go west from 2224 to return through the tapestry hall to 2223.
+The wooden door between 2211 and 2212 starts open and works from both
+sides. Keep the seven door resets. You can still leave through the steel
+gate and the platinum door after a reset. The coffin in 2222 has a lock
+you can pick. Leave its key number at zero.
+
+The trapdoor in 2236 leads up to the foyer only. Keep the warning in
+2239 and leave the bottom of the well in 2244 without a walking exit.
+You can recall from there. Use indoor terrain in 2205-2206 and 2208-2238.
+Keep the spellcraft bonus in 2234-2236. Rooms 2240-2243 use mountain
+terrain, so climbing from the clearing to the summit costs more movement.
 
 Room and mob names stay unchanged. Minor prose fixes repair missing words,
 a bridge typo and the coffin's west-wall direction. No NO_UNDEAD flag is

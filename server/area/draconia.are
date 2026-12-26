@@ -664,8 +664,8 @@ The shadows cloud your vision.
 S
 #2202
 The Foyer~
-This is the entrance to the Tower.  The hallway continues to the north,
-leading towards a staircase.  You notice a grim painting on the wall,  and
+  This is the entrance to the Tower. The hallway continues to the north,
+leading towards a staircase. You notice a grim painting on the wall and
 quickly look away.
 ~
 22 12 0
@@ -715,7 +715,7 @@ The hall continues.
 D1
 You see a door.  You notice a sign.
 ~
-door~
+door nursery~
 1 -1 2205
 D2
 The hall continues.
@@ -725,7 +725,7 @@ The hall continues.
 D3
 You see an oak door.  There is an inscription on it.
 ~
-oak~
+oak door storage~
 1 -1 2206
 E
 sign~
@@ -741,11 +741,11 @@ Nursery~
 It looks like a tornado has been through here.  Toys are scattered everywhere,
 and a small group of dragon hatchlings are fighting over a bone.
 ~
-22 8 1
+22 8 0
 D3
 You see the hallway.
 ~
-~
+door nursery~
 1 -1 2204
 D1
 You see a large stone door.
@@ -755,18 +755,19 @@ door stone~
 S
 #2206
 Storage Room~
-This room is covered with dust, it looks as if no one has been here in ages.
+  This room is covered with dust. It looks as if no one has been here in
+ages.
 ~
-22 8 1
+22 8 0
 D1
 You see the hallway.
 ~
-~
+oak door storage~
 1 -1 2204
 D5
 You see nothing special.
 ~
-trapdoor~
+trapdoor trap door~
 1 -1 2208
 E
 dust~
@@ -802,7 +803,7 @@ Guardian's Room~
 You climb down the rickety stairs and find yourself face to face with a
 gargantuan hydra.  How fast can you climb UP stairs?
 ~
-22 8 1
+22 8 0
 D4
 You see the storage room.
 ~
@@ -811,7 +812,7 @@ door trap trapdoor~
 D2
 A large grey door.
 ~
-grey~
+grey door~
 1 2234 2209
 S
 #2209
@@ -820,11 +821,11 @@ You have made it past the hydra into the vault.  You are astounded by
 the treasure here.  Not only are you now rich, you can probably rest here
 safely.  The west wall seems to have a large door made entirely of ruby.
 ~
-22 12 1
+22 12 0
 D0
 You see nothing special.
 ~
-grey~
+grey door~
 2 2234 2208
 D3
 You see a ruby door!
@@ -837,7 +838,7 @@ The Second Floor~
 You have made it up to the second floor.  You hear hissing and see several
 dragon men rushing you.  You wonder how long you will be staying here.
 ~
-22 8 1
+22 8 0
 D5
 You see the first floor.
 ~
@@ -854,7 +855,7 @@ The Court~
 You have entered what seems to be a large court.  The people guarding it
 don't seem happy to see you ...
 ~
-22 8 1
+22 8 0
 D0
 You see nothing special.
 ~
@@ -876,18 +877,18 @@ Hall O' Pleasure~
 You stop dead in your tracks as you enter this ornately decorated room - it
 is populated with the king's harem.
 ~
-22 8 1
+22 8 0
 D3
 You see the Court.
 ~
-~
-0 -1 2211
+door wooden~
+1 -1 2211
 S
 #2213
 The Court~
 You are continuing down the hall.  To the east and west you see ornate doors.
 ~
-22 0 1
+22 8 0
 D0
 You see the court.
 ~
@@ -914,7 +915,7 @@ The Library~
     You have entered a huge room, filled with books.  A peaceful man is
 sitting at a table, studying.
 ~
-22 8 1
+22 8 0
 D3
 You see the court.
 ~
@@ -926,7 +927,7 @@ The Sanctum~
     This small room is modestly decorated with small dragon icons.  Its sole
 occupant is deep in thought.
 ~
-22 8 1
+22 8 0
 D1
 You see the Court.
 ~
@@ -939,7 +940,7 @@ The Court Ends~
 chair here.  As you enter, he motions with his hand and you are rushed by three
 of his bodyguards.
 ~
-22 8 1
+22 8 0
 D0
 You see the court.
 ~
@@ -955,7 +956,7 @@ S
 bedroom~
     This is the personal room of the draconian king.  It is not empty.
 ~
-22 8 1
+22 8 0
 D3
 You see Court.
 ~
@@ -967,7 +968,7 @@ Entrance to the Crypt~
     You have entered a large room which smells heavily of reptile.  You wonder
 what awaits you here.
 ~
-22 8 1
+22 8 0
 D1
 You see the Treasure Vault.
 ~
@@ -985,7 +986,7 @@ Crypt~
 coffins here.  Open coffins reveal remains of something other than man.
 The smell of reptile is very strong here.
 ~
-22 8 1
+22 8 0
 D1
 You see the entrance.
 ~
@@ -1002,7 +1003,7 @@ The Lair~
     You have entered a large room dominated by a great white dragon.  It growls
 at you before it attacks.
 ~
-22 8 1
+22 8 0
 D2
 You see the cave opening.
 ~
@@ -1014,7 +1015,7 @@ A Lair~
      You have entered a large room dominated by a great black dragon.  It looks
 as though it is amused by your presence.
 ~
-22 8 1
+22 8 0
 D0
 You see the cave opening.
 ~
@@ -1026,7 +1027,7 @@ The Crypt Ends~
     You have come to the end of the Crypt.  It seems deserted.  There is a
 strange coffin lying against the wall.
 ~
-22 8 1
+22 8 0
 D1
 You see the Crypt.
 ~
@@ -1047,7 +1048,7 @@ Entrance to the Great Hall~
 beautiful tapestries depicting a great battle between dragons and men.  The
 dragons appear to be the victors.
 ~
-22 8 1
+22 8 0
 D3
 You see the Nursery.
 ~
@@ -1061,10 +1062,11 @@ The Hall continues.
 S
 #2224
 The Great Hall~
-    You are working your way down the Hall.  To the north, you notice a smaller
-passageway, while the main hall continues to the east.
+  You are working your way down the Hall. To the north, you notice a smaller
+passageway, while the main hall continues to the east. The tapestries hang
+behind you to the west.
 ~
-22 8 1
+22 8 0
 D0
 You see a narrow passageway.
 ~
@@ -1075,12 +1077,18 @@ You see the Hall.
 ~
 ~
 0 -1 2229
+D3
+The tapestries line the hall back towards the nursery.
+~
+~
+0 -1 2223
 S
 #2225
 A Narrow Passageway~
-This Passageway branches off from the main hall and leads somewhere ... where?
+  This passageway branches off from the main hall and leads somewhere ...
+where?
 ~
-22 8 1
+22 8 0
 D0
 You see a large Lair.  It looks dangerous.
 ~
@@ -1098,7 +1106,7 @@ Lair~
 notice the source of these as you come face to face with a rather large red
 dragon.  You notice a trap door in the floor.
 ~
-22 8 1
+22 8 0
 D2
 The narrow passageway.
 ~
@@ -1115,7 +1123,7 @@ Underground Tunnel~
     You have entered an underground tunnel.  It is dark and dirty, and you find
 yourself wishing you were back in Midgaard.
 ~
-22 9 2
+22 9 0
 D0
 You see the tunnel.
 ~
@@ -1131,7 +1139,7 @@ S
 Underground Tunnel~
 This tunnel has come to a dead end.  You feel nervous about being trapped here.
 ~
-22 13 2
+22 13 0
 D2
 You see the tunnel.
 ~
@@ -1140,11 +1148,11 @@ You see the tunnel.
 S
 #2229
 The Great Hall Ends.~
-    You have come to the end of the great hall.  You see before you a huge
-golden door, it must be at least twenty feet tall!  It has beautiful etchings
-of dragons.  You see a sign on the door.
+  You have come to the end of the great hall. You see before you a huge
+golden door. It must be at least twenty feet tall! It has beautiful etchings
+of dragons. You see a sign on the door.
 ~
-22 8 1
+22 8 0
 D3
 You see the hall.
 ~
@@ -1165,7 +1173,7 @@ S
 THE Lair~
     You have entered a huge lair.  You feel that something big lives here or at least did.  The golden door lies back to the west.
 ~
-22 8 2
+22 8 0
 D3
 You see a great golden door.
 ~
@@ -1174,14 +1182,14 @@ door golden great~
 S
 #2231
 The End...~
-    You have reached the final lair.  It is dominated by a huge five headed
-dragon.  You suddenly realize that you have SERIOUS problems...
+  You have reached the final lair. It is dominated by a huge five-headed
+dragon. You suddenly realize that you have SERIOUS problems...
 ~
-22 8 2
+22 8 0
 D2
 You see the top of the mountain.
 ~
-~
+door platinum~
 2 2241 2243
 S
 #2232
@@ -1189,7 +1197,7 @@ Stairwell~
    This is an old decrepit stairwell that leads to the wine cellar.  It looks
 like it hasn't been used for decades.  Well, at least not by anything living.
 ~
-22 8 2
+22 8 0
 D1
 The crypt~
 ~
@@ -1205,7 +1213,7 @@ Wine cellar~
 Nothing living has been in here for a long time.  You see a tunnel leading
 off to the east and boy does it smell bad.  Kind of like rotting flesh.
 ~
-22 1 2
+22 9 0
 D4
 The stairwell
 ~
@@ -1219,12 +1227,12 @@ A tunnel
 S
 #2234
 Tunnel~
-  This tunnel seems to stretch for miles.  You try to distinguish the end but
-your eyes soon tire from the strain.  The smell here has increased two fold.
-The tunnel continues to go to the east.  The wine cellar lies back to the
-west.
+  This tunnel seems to stretch for miles. You try to distinguish the end but
+your eyes soon tire from the strain. The stench is twice as strong here. The
+tunnel continues east, with a cave opening to the north. The wine cellar
+lies back to the west.
 ~
-22 257 2
+22 265 0
 D0
 A cave opening
 ~
@@ -1248,7 +1256,7 @@ the room.  Some human, some indistinguishable.  It smells very bad in here.
 You can hear movement in the cave to the north.  The tunnel goes back to the
 south.
 ~
-22 257 2
+22 265 0
 D0
 The lair
 ~
@@ -1262,11 +1270,11 @@ The tunnel
 S
 #2236
 The End of the tunnel~
-   You have finally come to the end of the tunnel.  Back to the west lies
-the miles of tunnels you have walked through.  You see the faint outline of
-a trapdoor above you.  A bridge over an underground river lies to the south.
+  You have finally come to the end of the tunnel. The tunnel stretches away
+for miles to the west. You see the faint outline of a trapdoor above you. A
+bridge over an underground river lies to the south.
 ~
-22 257 2
+22 265 0
 D3
 The tunnel
 ~
@@ -1289,7 +1297,7 @@ The Bridge~
 might want to hurry along.  To the south, on the other side of the bridge,
 lies a small opening.
 ~
-22 9 2
+22 9 0
 D0
 The tunnel end
 ~
@@ -1307,7 +1315,7 @@ A small opening~
 bridge.  To your south you can see a clearing.  You can see sunlight
 again.  What a welcome relief!
 ~
-22 9 2
+22 9 0
 D0
 bridge
 ~
@@ -1360,7 +1368,7 @@ A path~
    This path leads up the side of the mountain.  A clearing lies below you.
 There is a cave opening to the west.  The path continues up the mountain.
 ~
-22 0 2
+22 0 5
 D3
 cave opening
 ~
@@ -1383,7 +1391,7 @@ A cave opening~
 within the cave.  There are a few skeletons lying about.  The cave lies to
 the south.  The path is back to the east.
 ~
-22 0 2
+22 0 5
 D2
 A lair
 ~
@@ -1400,7 +1408,7 @@ The path continues~
    The path continues up the mountain to the top.  The path also goes down.
 That's it, nothing more to see.
 ~
-22 0 2
+22 0 5
 D4
 top of the mountain
 ~
@@ -1414,15 +1422,15 @@ path
 S
 #2243
 The top of the mountain~
-   You are standing at the top of the mountain.  It feels more like the top of
-the world.  To your north lies a huge platinum door.  You hear very pronounced
-grumbling from behind the doors.  It sounds like something huge and hungry.
-But if you don't have the key you don't have to worry because you can't get in.
-If you do have the key I would suggest not going in.  Some believe the Five
-Headed dragon Tiamat was imprisoned here by the gods.  But who believes in
-fairy tales.  Well, if you're scared, you can always go down the mountain.
+  You are standing at the top of the mountain. It feels more like the top of
+the world. To your north lies a huge platinum door. You hear very pronounced
+grumbling from behind the door. It sounds like something huge and hungry.
+But if you don't have the key you don't have to worry because you can't get
+in. If you do have the key I would suggest not going in. Some believe the
+five-headed dragon Tiamat was imprisoned here by the gods. But who believes
+in fairy tales? Well, if you're scared, you can always go down the mountain.
 ~
-22 0 2
+22 0 5
 D5
 The path continues
 ~
