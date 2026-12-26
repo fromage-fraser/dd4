@@ -577,7 +577,7 @@ The legionnaire eyes you suspiciously.
 #25200
 armour leather~
 some leather armour~
-Some leather armour lays here.~
+Some leather armour lies here.~
 ~
 9 0 1|8
 5~ 1~ 6~ 11~
@@ -653,7 +653,7 @@ and poorly joined.
 #25206
 shield wooden~
 a small wooden shield~
-A small, round wooden shield lays on the ground.~
+A small, round wooden shield lies on the ground.~
 ~
 9 0 1|512
 5~ 1~ 6~ 11~
@@ -690,7 +690,7 @@ of shields to be held to form a continuous wall.
 #25209
 broadsword broad sword~
 a broadsword~
-A sharp broadsword lays on the floor.~
+A sharp broadsword lies on the floor.~
 ~
 5 0 1|8192
 0~ 8~ 16~ 11~
@@ -757,7 +757,7 @@ about its outer face.
 #25214
 key jailer's~
 the jailer's key~
-A small iron key lays here.~
+A small iron key lies here.~
 ~
 18 0 1|16384
 25227~ 1~ 6~ 11~
@@ -847,7 +847,7 @@ This fig smells strongly but looks safe to eat.
 #25220
 shortsword short sword~
 a gladiator's shortsword~
-A vicious shortsword lays here.~
+A vicious shortsword lies here.~
 ~
 5 0 1|8192
 0~ 10~ 20~ 11~
@@ -892,7 +892,7 @@ you prone to attack.
 #25223
 belt leather~
 a thick leather belt~
-A thick leather belt lays on the ground.~
+A thick leather belt lies on the ground.~
 ~
 9 0 1|2048
 8~ 1~ 6~ 11~
@@ -908,7 +908,7 @@ The leather belt is stout and wide, the metal buckle cast as a lion's head.
 #25224
 bullwhip whip~
 a bullwhip~
-A nasty bullwhip lays here.~
+A nasty bullwhip lies here.~
 ~
 5 0 1|8192
 0~ 12~ 22~ 4~
@@ -925,7 +925,7 @@ terrible pain.
 #25225
 facemask leather~
 a leather facemask~
-On the floor lays a leather facemask.~
+On the floor lies a leather facemask.~
 ~
 9 0 1|16
 10~ 1~ 6~ 11~
@@ -968,7 +968,7 @@ The key is made of clean steel.
 #25228
 dagger~
 a dagger~
-A thick-bladed dagger lays here.~
+A thick-bladed dagger lies here.~
 ~
 5 0 1|8192
 0~ 8~ 18~ 11~
@@ -1003,7 +1003,7 @@ body and have a wide hood.
 #25230
 toga~
 a toga~
-A large white toga lays in a bundle.~
+A large white toga lies in a bundle.~
 ~
 9 0 1|1024
 5~ 1~ 6~ 11~
@@ -1031,7 +1031,7 @@ The cudgel is heavy and can effectively knock anything senseless.
 #25232
 coins gold silver~
 some coins~
-Some gold and silver coins lay here.~
+Some gold and silver coins lie here.~
 ~
 20 0 1|16384
 0~ 45~ 16~ 0~
@@ -1147,7 +1147,7 @@ still inflict serious damage.
 #25241
 sash pirate's silk~
 a pirate's sash~
-A silk sash lays on the ground.~
+A silk sash lies on the ground.~
 ~
 9 0 1|2048
 6~ 1~ 6~ 11~
@@ -1222,7 +1222,7 @@ The wooden oar is large and unwieldy as a weapon.
 #25245
 club wooden~
 a wooden club~
-A gigantic wooden club lays here.~
+A gigantic wooden club lies here.~
 ~
 5 0 1|8192
 0~ 12~ 24~ 7~
@@ -1421,9 +1421,10 @@ D3
 S
 #25208
 Guard Post~
-Wooden booths line the path from the gates into the outpost.  The lumber roof
-contains many hatch covered holes that allow the defenders to hurl rocks and
-pour oil onto invading footmen.  An expansive courtyard opens out to the east.
+Wooden booths line the path from the gates into the outpost.  The lumber
+roof contains many hatch-covered holes that allow the defenders to hurl
+rocks and pour oil onto invading footmen.  An expansive courtyard opens out
+to the east.
 ~
 0 8 1
 D1
@@ -1488,7 +1489,7 @@ spreads to the west and south.  A door stands to the east.
 0 0 1
 D1
 ~
-~
+barracks door~
 1 -1 25218
 D2
 ~
@@ -1525,7 +1526,8 @@ S
 #25213
 The Courtyard~
 Soldiers work busily with their equipment in this large courtyard, which
-spreads to the north and west.  There is a door to the east.
+spreads to the north and west.  Shouts drift through the armoury door to the
+east.  If the fighting reaches the door, you'll have no way back.
 ~
 0 0 1
 D0
@@ -1534,7 +1536,7 @@ D0
 0 -1 25212
 D1
 ~
-~
+armoury door~
 1 -1 25219
 D3
 ~
@@ -1585,9 +1587,9 @@ S
 #25217
 The Well~
 A low set brick well sinks into the ground of the courtyard.  The water is
-clear and rises to about a foot below the edge of the well.  Wooden buildings
-lay to the north and south, although you may only gain entrance to them from
-the courtyard, which opens west from here.
+clear and rises to about a foot below the edge of the well.  Wooden
+buildings lie to the north and south, although you may only gain entrance to
+them from the courtyard, which opens west from here.
 ~
 0 0 1
 D3
@@ -1597,13 +1599,14 @@ D3
 S
 #25218
 Barracks~
-This room serves as living quarters for the outpost's soldiers.  Several solid
-bunks line the walls, and a large table and bench sits at the end of the room.
+This room serves as living quarters for the outpost's soldiers.  Several
+solid bunks line the walls, and a large table and bench sit at the end of
+the room.
 ~
 0 0 0
 D3
 ~
-~
+barracks door~
 1 -1 25211
 S
 #25219
@@ -1659,9 +1662,9 @@ D1
 S
 #25222
 The Courtyard~
-Fierce melee breaks out about you as more invaders pour into the outpost.  You
-can force your way north, south and east from here.  The gate hangs broken on
-its hinges to the west.
+Fierce melee breaks out about you as more invaders pour into the outpost.
+You can force your way north, south and east from here.  The gate hangs
+broken on its hinges to the west.  Figures lurk in the shadows beyond it.
 ~
 0 0 1
 D0
@@ -1752,65 +1755,66 @@ S
 #25227
 Dank Prison Cell~
 You are in a tiny cell.  The walls are covered with slime, while dirty straw
-layers the floor.  The room is filthy and smells absolutely disgusting.  A tiny
-grilled window near the ceiling lets sunlight penetrate the gloom, as well as
-allowing storm water to pour into the cell when it rains in the streets above.
+layers the floor.  The room is filthy and smells absolutely disgusting.  A
+tiny grilled window near the ceiling lets sunlight penetrate the gloom, as
+well as allowing storm water to pour into the cell when it rains in the
+streets above.
 ~
 0 1|1048576 0
 D3
 ~
-~
+cell door~
 2 25214 25232
 S
 #25228
 Prison Cell~
-The cell is grubby and wet.  Dirty straw covers the ground and disgusting slime
-oozes down the stone walls.
+The cell is grubby and wet.  Dirty straw covers the ground and disgusting
+slime oozes down the stone walls.
 ~
 0 1|1048576 0
 D3
 ~
-~
-1 -1 25231
+cell door~
+1 25214 25231
 S
 #25229
 Prison Cell~
-The cell is grubby and wet.  Dirty straw covers the ground and disgusting slime
-oozes down the stone walls.
+The cell is grubby and wet.  Dirty straw covers the ground and disgusting
+slime oozes down the stone walls.
 ~
 0 1|1048576 0
 D3
 ~
-~
-1 -1 25233
+cell door~
+1 25214 25233
 S
 #25230
 Prison Cell~
-The cell is grubby and wet.  Dirty straw covers the ground and disgusting slime
-oozes down the stone walls.
+The cell is grubby and wet.  Dirty straw covers the ground and disgusting
+slime oozes down the stone walls.
 ~
 0 1|1048576 0
 D2
 ~
-~
-1 -1 25231
+cell door~
+1 25214 25231
 S
 #25231
 Dungeon~
-The dungeon is well equipped to serve as a prison and torture room.  Manacles
-hang in neat rows and a rack has seen recent use.  A small bed of coals casts
-a warm glow through this terrible chamber.  Stout doors open to the north and
-east, and the dungeon returns south.
+The dungeon is well equipped to serve as a prison and torture room.
+Manacles hang in neat rows and a rack has seen recent use.  A small bed of
+coals casts a warm glow through this terrible chamber.  Stout doors open to
+the north and east, and the dungeon returns south.
 ~
 0 0 0
 D0
 ~
-~
-1 -1 25230
+cell door~
+1 25214 25230
 D1
 ~
-~
-1 -1 25228
+cell door~
+1 25214 25228
 D2
 ~
 ~
@@ -1818,10 +1822,10 @@ D2
 S
 #25232
 Dungeon~
-The dungeon is well equipped to serve as a prison and torture room.  Manacles
-hang in neat rows and a rack has seen recent use.  A small bed of coals casts
-a warm glow through this terrible chamber.  A stout door opens east, while the
-dungeon stretches north and south from here.
+The dungeon is well equipped to serve as a prison and torture room.
+Manacles hang in neat rows and a rack has seen recent use.  A small bed of
+coals casts a warm glow through this terrible chamber.  A stout door opens
+east, while the dungeon stretches north and south from here.
 ~
 0 0 0
 D0
@@ -1830,7 +1834,7 @@ D0
 0 -1 25231
 D1
 ~
-~
+cell door~
 2 25214 25227
 D2
 ~
@@ -1839,10 +1843,10 @@ D2
 S
 #25233
 Dungeon~
-The dungeon is well equipped to serve as a prison and torture room.  Manacles
-hang in neat rows and a rack has seen recent use.  A small bed of coals casts
-a warm glow through this terrible chamber.  Stout doors open to the east and
-west, while an archway leads south.  The dungeon returns north.
+The dungeon is well equipped to serve as a prison and torture room.
+Manacles hang in neat rows and a rack has seen recent use.  A small bed of
+coals casts a warm glow through this terrible chamber.  Stout doors open to
+the east and west, while an archway leads south.  The dungeon returns north.
 ~
 0 0 0
 D0
@@ -1851,15 +1855,15 @@ D0
 0 -1 25232
 D1
 ~
-~
-1 -1 25229
+cell door~
+1 25214 25229
 D2
 ~
 ~
 0 -1 25234
 D3
 ~
-~
+tunnel door~
 1 -1 25235
 S
 #25234
@@ -1876,13 +1880,13 @@ D0
 S
 #25235
 Tunnel~
-Water drips steadily from the ceiling of this dank tunnel, which winds to the
-west.  The door to the dungeon is directly east.
+Water drips steadily from the ceiling of this dank tunnel, which winds to
+the west.  The door to the dungeon is directly east.
 ~
 0 1 0
 D1
 ~
-~
+tunnel door~
 1 -1 25233
 D3
 ~
@@ -2029,8 +2033,8 @@ D2
 S
 #25243
 The Arena~
-Men and beasts fight desperately in combat to the death, as the crowd screams
-and yells.  The arena stretches north, west and south from here.
+Men and beasts fight desperately in combat to the death, as the crowd
+screams and yells.  The arena stretches north, east and south from here.
 ~
 0 0 2
 D0
@@ -2048,13 +2052,13 @@ D2
 S
 #25244
 The Arena~
-The surrounding chaos and the din made by the bloodthirsty crowd excites and
-confuses you at the same time.  The roar of animals pierces the air, with the
+The surrounding chaos and the din made by the bloodthirsty crowd excite and
+confuse you at the same time.  The roar of animals pierces the air, with the
 pathetic screams of the less successful fighters intermingling the cries.
 In the stands above you, soldiers hurl citizens that are not making enough
-noise into the arena with the gladiators.  Anxious people nearby make as much
-commotion as they can.  "Kill the swine!  Up Levisticus!"  You can head north
-and east from here.
+noise into the arena with the gladiators.  Anxious people nearby make as
+much commotion as they can.  "Kill the swine!  Up Levisticus!"  You can head
+north and east from here.
 ~
 0 0 2
 D0
@@ -2103,14 +2107,14 @@ D1
 0 -1 25236
 D3
 ~
-~
+holding door~
 1 -1 25247
 S
 #25247
 Holding Cells~
-Cages line the perimeter of this large chamber, which is poorly lit and smells
-very bad.  Trapped animals growl and whimper from cages to the west and south,
-while the room continues north.
+Cages line the perimeter of this large chamber, which is poorly lit and
+smells very bad.  Trapped animals growl and whimper from cages to the west
+and south, while the room continues north.
 ~
 0 0 0
 D0
@@ -2119,7 +2123,7 @@ D0
 0 -1 25248
 D1
 ~
-~
+holding door~
 1 -1 25246
 D2
 ~
@@ -2152,14 +2156,14 @@ gate door~
 S
 #25249
 Holding Cells~
-Cages line the perimeter of this large chamber, which is poorly lit and smells
-very bad.  Trapped animals growl and whimper from a cage to the west, and a
-solid door stands to the north.  The chamber opens south.
+Cages line the perimeter of this large chamber, which is poorly lit and
+smells very bad.  Trapped animals growl and whimper from a cage to the west,
+and a solid door stands to the north.  The chamber opens south.
 ~
 0 0 0
 D0
 ~
-~
+quarters door~
 1 -1 25250
 D2
 ~
@@ -2172,19 +2176,19 @@ gate door~
 S
 #25250
 Animal Master's Quarters~
-This small chamber is very untidy: stools lay upended, papers lay all over the
-floor and half-eaten food attracts a selection of insects.
+This small chamber is very untidy: stools lie upended, papers lie all over
+the floor and half-eaten food attracts a selection of insects.
 ~
 0 0 0
 D2
 ~
-~
+quarters door~
 1 -1 25249
 S
 #25251
 Animal Pen~
-Excrement and nameless filth cover the floor of this pen, that has been used
-recently to store animals for combat in the arena.
+Excrement and nameless filth cover the floor of this pen, which has been
+used recently to store animals for combat in the arena.
 ~
 0 1 0
 D1
@@ -2194,8 +2198,8 @@ gate door~
 S
 #25252
 Animal Pen~
-Excrement and nameless filth cover the floor of this pen, that has been used
-recently to store animals for combat in the arena.
+Excrement and nameless filth cover the floor of this pen, which has been
+used recently to store animals for combat in the arena.
 ~
 0 1 0
 D1
@@ -2205,8 +2209,8 @@ gate door~
 S
 #25253
 Animal Pen~
-Excrement and nameless filth cover the floor of this pen, that has been used
-recently to store animals for combat in the arena.
+Excrement and nameless filth cover the floor of this pen, which has been
+used recently to store animals for combat in the arena.
 ~
 0 1 0
 D1
@@ -2216,8 +2220,8 @@ gate door~
 S
 #25254
 Animal Pen~
-Excrement and nameless filth cover the floor of this pen, that has been used
-recently to store animals for combat in the arena.
+Excrement and nameless filth cover the floor of this pen, which has been
+used recently to store animals for combat in the arena.
 ~
 0 1 0
 D0
@@ -2227,19 +2231,20 @@ gate door~
 S
 #25255
 Dark Passage~
-A wide passage leads out of the arena into an orderly city street.  The noise
-from the arena is muffled and much quieter.  You thank the gods that you have
-survived the circus and gladly leave the madness behind you.  You turn your
-attention towards avoiding the authorities and escaping from this foreign city.
+A wide passage leads out of the arena into an orderly city street.  The
+noise from the arena is muffled and much quieter.  You thank the gods that
+you have survived the circus and gladly leave the madness behind you.  You
+turn your attention towards avoiding the authorities and escaping from this
+foreign city.  The crowd will sweep you north with no way back.
 ~
 0 0 0
 D0
 ~
-gate door~
+~
 0 -1 25256
 D2
 ~
-~
+gate door~
 2 25227 25241
 S
 #25256
@@ -2276,11 +2281,11 @@ D0
 0 -1 25258
 D1
 ~
-~
+garrison door~
 1 -1 25269
 D2
 ~
-~
+house door~
 1 -1 25271
 D3
 ~
@@ -2289,8 +2294,8 @@ D3
 S
 #25258
 City Street~
-The street runs north and south through the crowded city.  A stout door opens
-into a private house to the east.
+The street runs north and south through the crowded city.  A stout door
+opens into a private house to the east.
 ~
 0 0 1
 D0
@@ -2299,7 +2304,7 @@ D0
 0 -1 25259
 D1
 ~
-~
+house door~
 1 25226 25268
 D2
 ~
@@ -2433,8 +2438,8 @@ S
 #25265
 City Street~
 A pair of beggars grovel for a few coins before you chase them off.  A large
-building can be entered through a door directly west, while the street travels
-north and south.
+building can be entered through a door directly west, while the street
+travels north and south.
 ~
 0 0 1
 D0
@@ -2447,12 +2452,12 @@ D2
 0 -1 25266
 D3
 ~
-~
+house door~
 1 -1 25275
 S
 #25266
 City Street~
-The street makes a turn here leading west and north.  Large horses are being
+The street makes a turn here leading east and north.  Large horses are being
 led by small boys into a long stable via a gate to the west.  A small door
 stands to the south, leading into a tall building.
 ~
@@ -2467,11 +2472,11 @@ D1
 0 -1 25256
 D2
 ~
-~
+house door~
 1 -1 25272
 D3
 ~
-~
+stable gate door~
 1 -1 25273
 S
 #25267
@@ -2489,22 +2494,22 @@ D3
 S
 #25268
 House~
-Boxes and crates filled with goods are stacked against the walls of this house.
-Most of the wares are cheap ornaments and pottery, or large floor mats or
-engravings.  A small box lays on top of a cabinet, and a fireplace is stuffed
-with rubbish.  You find nothing else of interest in the building.
+Boxes and crates filled with goods are stacked against the walls of this
+house.  Most of the wares are cheap ornaments and pottery, or large floor
+mats or engravings.  A small box lies on top of a cabinet, and a fireplace
+is stuffed with rubbish.  You find nothing else of interest in the building.
 ~
 0 8 0
 D3
 ~
-~
+house door~
 1 25226 25258
 S
 #25269
 Garrison~
-The city garrison is well lit and kept sparkling clean by the watch.  Polished
-weapons stand in their racks and several beds are neatly arranged against the
-eastern wall.
+The city garrison is well lit and kept sparkling clean by the watch.
+Polished weapons stand in their racks and several beds are neatly arranged
+against the eastern wall.
 ~
 0 8 0
 D2
@@ -2513,7 +2518,7 @@ D2
 0 -1 25270
 D3
 ~
-~
+garrison door~
 1 -1 25257
 S
 #25270
@@ -2536,18 +2541,19 @@ about a low set table still covered with food and jugs of sweet wine.
 0 8 0
 D0
 ~
-~
+house door~
 1 -1 25257
 S
 #25272
 House~
-Musical instruments lay about the living room and atrium of this house.  Sheet
-music and play manuscripts sit in heaps, next to shelves stacked with books.
+Musical instruments lie about the living room and atrium of this house.
+Sheet music and play manuscripts sit in heaps, next to shelves stacked with
+books.
 ~
 0 8 0
 D0
 ~
-~
+house door~
 1 -1 25266
 S
 #25273
@@ -2562,7 +2568,7 @@ D0
 0 -1 25274
 D1
 ~
-~
+stable gate door~
 1 -1 25266
 S
 #25274
@@ -2583,17 +2589,18 @@ This house is sparsely furnished and appears to have been abandoned.
 0 8 0
 D1
 ~
-~
+house door~
 1 -1 25265
 S
 #25276
 Waterfront~
-The waterfront is alive with merchantmen and sailors, who organize the carting
-of goods off several vessels which have just docked.  A ship's captain stands
-on the wharf as men load equipment onto his ship.  "Boarding now!" he yells.
-"Those leaving for Cyprises must board now.  Have your tickets ready, we leave
-shortly!"  The gangway lays directly behind the captain to the north, while
-you can return east to the city centre.
+The waterfront is alive with merchantmen and sailors, who organize the
+carting of goods off several vessels which have just docked.  A ship's
+captain stands on the wharf as men load equipment onto his ship.  "Boarding
+now!"  he yells.  "Those leaving for Cyprises must board now.  Have your
+tickets ready, we leave shortly!"  The gangway lies directly behind the
+captain to the north, while you can return east to the city centre.  The
+ship will cast off as soon as you board.
 ~
 0 0 1
 D0
@@ -2705,8 +2712,9 @@ S
 #25282
 Fore Deck~
 Chaos erupts about the deck - the ship is on fire in places and beginning to
-sink.  A ladder leads up into the forecastle from here, or you can force your
-way back west.
+sink.  A ladder leads up into the forecastle from here, or you can force
+your way back west.  The deck is giving way beneath the ladder.  Climb up
+and there's no coming back down.
 ~
 0 0 1
 D3
@@ -2721,10 +2729,10 @@ S
 #25283
 Below Deck~
 You climb below deck to find it half underwater.  Hysterical oarsmen attempt
-desperately to escape from the manacles that chain them to the deck - half of
-them have drowned already.  You can still climb upwards onto the deck.
+desperately to escape from the manacles that chain them to the deck - half
+of them have drowned already.  You can still climb upwards onto the deck.
 ~
-0 0 1
+0 8 0
 D4
 ~
 hatch door~
@@ -2750,10 +2758,10 @@ S
 #25285
 Turbulent Ocean~
 You plummet into the waves, which are becoming rougher by the minute.  The
-bubbling foam subsides for a moment, before several serpentine heads rise from
-the water...
+bubbling foam subsides for a moment, before several serpentine heads rise
+from the water...
 ~
-0 0 4
+0 0 6
 D1
 ~
 ~
@@ -2882,11 +2890,11 @@ D1
 S
 #25293
 Lagoon~
-You emerge into a shallow lagoon.  Its waters are warm and clean, and contain
-diverse animal and plant life.  Jungle spreads from the west and east, with a
-waterfall feeding the lagoon's eastern end.
+You emerge into a shallow lagoon.  Its waters are warm and clean, and
+contain diverse animal and plant life.  Jungle spreads from the west and
+east, with a waterfall feeding the lagoon's eastern end.
 ~
-0 4 2
+0 4 6
 D1
 ~
 ~
@@ -2919,7 +2927,7 @@ S
 #25295
 Jungle~
 The jungle is thicker and damper on this side of the island.  You can head
-to the south or west.  Monkeys growl high above you from the canopy.
+to the south or east.  Monkeys growl high above you from the canopy.
 ~
 0 0 3
 D1
@@ -3022,8 +3030,9 @@ D 1 25230 2 2                   ; Prison Cell Lock South
 D 1 25231 1 2                   ; Dungeon Lock East
 D 1 25228 3 2                   ; Prison Cell Lock West
 D 1 25233 1 2                   ; Dungeon Lock East
-D 1 25229 3 1                   ; Prison Cell Close West
+D 1 25229 3 2                   ; Prison Cell Lock West
 D 1 25233 3 1                   ; Dungeon Close West
+D 1 25235 1 1                   ; Tunnel Close East
 D 1 25246 3 1                   ; Tunnel Close West
 D 1 25247 1 1                   ; Holding Cells Close East
 D 1 25247 2 1                   ; Holding Cells Close South
@@ -3203,6 +3212,7 @@ D 1 25257 1 1                   ; City Street Lock East
 D 1 25269 3 1                   ; Garrison Close West
 D 1 25258 1 2                   ; City Street Lock East
 D 1 25265 3 1                   ; City Street Close West
+D 1 25275 1 1                   ; House Close East
 D 1 25279 5 1                   ; Main Deck Close Down
 D 1 25283 4 1                   ; Below Deck Close Up
 *
