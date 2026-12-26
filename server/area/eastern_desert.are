@@ -780,7 +780,7 @@ D3
 S
 #5015
 Underground pool~
-    You are wading in a knee deep pool of lime-water.
+    You are wading in a knee-deep pool of lime-water.
 ~
 50 9 6
 D2
@@ -852,7 +852,8 @@ D0
 ~
 0 0 5017
 D1
-The fragrant smell of fungus spores continues to the east~
+The fragrant smell of fungus spores continues to the east.
+~
 ~
 0 0 5020
 S
@@ -902,7 +903,8 @@ D5
 S
 #5023
 Sloping passage~
-   You are on a path that gently slopes up from the underground pool.
+The underground lake lies to the north. From its shore the path slopes
+gently upwards.
 ~
 50 9 5
 D0
@@ -1051,8 +1053,8 @@ Sand as far as the eye can see.
 S
 #5029
 The Great Eastern Desert~
-A vast desert stretches for miles, the sand constantly shifting around you.
-You feel lost.  To the east, you see a big mirage of a city!  You MUST be
+A vast desert stretches for miles, the sand constantly shifting around
+you. You feel lost. A great city shimmers in the distance. You MUST be
 hallucinating!
 ~
 50 8192 10
@@ -1062,7 +1064,7 @@ Sand as far as the eye can see.
 ~
 0 0 5026
 D1
-Sand as far as the eye can see.
+Beyond a small hill, the towers of a city shimmer in the heat.
 ~
 ~
 0 0 5062
@@ -1193,7 +1195,7 @@ Inside a small tent~
 here and there are young-looking men and women, possibly slaves to the
 leader of this band.
 ~
-50 0 2
+50 8 0
 D1
 You see the center of the nomad camp.~
 ~
@@ -1201,9 +1203,9 @@ You see the center of the nomad camp.~
 S
 #5058
 Beside the camels~
-    Here stand about ten camels, all hitched to some stakes plugged into
-the ground. To the east you see a small tent while to the north you see a
-larger, fancier tent.
+Here stand about ten camels, all hitched to stakes driven into the ground.
+To the east you see a small tent while to the north you see a larger,
+fancier tent.
 ~
 50 0 2
 D0
@@ -1225,7 +1227,7 @@ The warriors' tent~
      This tent has a few furnishings, but mainly it holds the band's
 protectors. They all stare at you coldly as you enter.
 ~
-50 0 2
+50 8 0
 D3
 Outside you see some peaceful camels.~
 ~
@@ -1237,7 +1239,7 @@ The main tent~
 outside. A fancy carpet lies on the sand and numerous baskets line the
 walls.
 ~
-50 0 2
+50 8 0
 D1
 ~
 ~
@@ -1249,11 +1251,10 @@ You see some peaceful camels.~
 S
 #5061
 The main tent~
-     This is where the leader of this band of nomads resides. He is
-definitely rich as you inspect the tapestries, baskets, and a few
-paintings as well.
+This is where the leader of the nomads lives. The rich tapestries, fine
+baskets and paintings leave little doubt about his wealth.
 ~
-50 0 2
+50 8 0
 D3
 You see the entrance to this tent.~
 ~
@@ -1261,10 +1262,10 @@ You see the entrance to this tent.~
 S
 #5062
 Upon a small hill.~
-You crest a small hill, and to the south, you see some glowing sands, and more
-of this mirage of a city!
+From the crest of the hill you can see the glowing sands to the south.
+Beyond them, the mirage of a city still shimmers in the heat.
 ~
-50 4 5
+50 4 4
 D2
 You see some glowing sands to the south!
 ~
@@ -1306,10 +1307,10 @@ D3
 S
 #5065
 The mysterious lair.~
-    You have stumbled upon the home of something. From the treasure
+You have stumbled upon the home of something. From the treasure
 haphazardly strewn about and the rotting carcasses, you would guess that
 this is a dragon's lair. As to what type, you can't really say. The cave
-narrows out into a tunnel to the west.
+narrows into a tunnel to the west.
 ~
 50 9 5
 D1
@@ -1383,8 +1384,8 @@ D1
 S
 #5070
 A small shaft~
-     From within this shaft you can see a narrow hole in the roof just
-large enough for one person. Back east is the cavern.
+From within this shaft you can see a narrow hole in the roof just large
+enough for one person. The cavern lies to the south.
 ~
 50 9 5
 D2
