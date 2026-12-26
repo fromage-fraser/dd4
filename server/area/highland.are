@@ -1767,12 +1767,10 @@ D2
 S
 #11561
 Path along lake~
-This path is filthy with sticky black mud. You still hear
-bagpipes and sheep but they're quieter now--perhaps too quiet.
-The birds have stopped singing, and a feeling of dread
-fills you. This place must harbour a great evil.
-
-To the west a path branches off up hill.
+   This path is filthy with sticky black mud. You still hear bagpipes and
+sheep but they're quieter now--perhaps too quiet. The birds have stopped
+singing, and a feeling of dread fills you. This place must harbour a great
+evil. To the west a path branches off uphill.
 ~
 115 1 2
 D0
@@ -2068,7 +2066,7 @@ A path~
 You enter a forest. It's extremely dark in here, so mind your step--don't trip
 over any tree stumps!
 ~
-115 8 4
+115 1 3
 D1
 ~
 ~
@@ -2307,7 +2305,7 @@ evidently sleeps on a pile of straw in the corner of the room.
 115 8 0
 D2
 ~
-~
+door~
 1 11520 11584
 D4
 ~
@@ -2371,7 +2369,8 @@ D3
 S
 #11598
 In Nessy's cave~
-The light grows brighter. You hear queer noises form the south--maybe she's awake!
+   The light grows brighter. You hear queer noises from the south--maybe
+she's awake!
 ~
 115 8 0
 D0
@@ -2513,7 +2512,7 @@ keeper tends. You can look out in all directions from here.
 115 0 1
 D5
 ~
-~
+trap-door trap door trapdoor down~
 1 0 11607
 E
 north~
@@ -2576,7 +2575,7 @@ functions as a buffer with regard to possible harm from above.
 D4
 There is a trap-door above you.
 ~
-trap-door trap up door~
+trap-door trap trapdoor up door~
 2 0 11612
 D5
 ~
@@ -2585,14 +2584,15 @@ D5
 S
 #11612
 On the top of the tower~
-A mage is here, chanting arcane words and making strange gestures. You reluctantly
-move towards him, hoping the bright light from the beacon conceals your approach.
+   A mage is here, chanting arcane words and making strange gestures. You
+reluctantly move towards her, hoping the bright light from the beacon
+conceals your approach.
 ~
 115 0 1
 D5
 There is a trap-door here.
 ~
-trap-door trap door down~
+trap-door trap trapdoor door down~
 2 0 11611
 E
 north~
@@ -2706,8 +2706,9 @@ trap-door door trap trapdoor down~
 S
 #11619
 In the cellar~
-A fine mess the keeper made of this room, how can he can find anything here? Food remnants
-and empty bottles of scotch are strewn about haphazardly.
+   What a mess the keeper's made of this room! How can he find anything
+here? Food remnants and empty bottles of scotch are strewn about
+haphazardly.
 ~
 115 8 0
 D0
@@ -2727,8 +2728,9 @@ D4
 S
 #11620
 On the first floor~
-Everything is here rose-themed too, talk about obsession! An easel stands in the middle of
-the room; when you look at it you notice (shocker!) it's a half-finished painting of a rose.
+   Everything here is rose-themed too. Talk about obsession! An easel stands
+in the middle of the room; when you look at it you notice (shocker!) it's a
+half-finished painting of a rose.
 ~
 115 8 0
 D4
@@ -3799,11 +3801,10 @@ D3
 S
 #11689
 In a hallway~
-A painting of an ugly man is on the left and one of an even uglier
-woman is to the right.  You are really taken aback by their sheer
-hideousness. The note beneath the paintings have only one numeral
-on them, suggesting both the man and woman might be still alive.
-You silently pray that you never encounter them.
+   A painting of an ugly man is on the left and one of an even uglier woman
+is to the right. You are really taken aback by their sheer hideousness. Each
+portrait bears just one date. Could they both still be alive? You silently
+pray that you never encounter them.
 ~
 115 8 0
 D0
@@ -3829,9 +3830,9 @@ D1
 S
 #11691
 In a hallway~
-To the east and to the west are empty doorframes. Beside the frame
-to the east you see a pentagram and next to the western one you see
-a picture of a woman--the same one you saw in the painting!
+   To the east and to the west are empty doorframes. Beside the frame to the
+west you see a pentagram and next to the eastern one you see a picture of a
+woman--the same one you saw in the painting!
 ~
 115 8 0
 D0
