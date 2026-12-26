@@ -409,7 +409,7 @@ the beautiful landscape here. The path leads north and south.
 ~
 3 0 2
 D0
-The path continues north as small foothills begins to appear.
+The path continues north, where the first foothills rise from the plains.
 ~
 ~
 0 -1 305
@@ -450,25 +450,22 @@ You see the grassy plains here.
 S
 #306
 Path in the foothills~
-  You are on the path leading through the small foothills.
-The wind blow through your hair as you study the beautiful
-landscape here. From the north you sense a certain freshness.
-The path continues east and south. It smells very fresh to 
-the north.
+   The path winds through the low foothills to the east and south. A cool
+breeze blows from the north, carrying the scent of fresh water.
 ~
 3 0 2
 D0
-You see grassy plains and crystal clear water.
+Clear water glints in a hollow among the hills.
 ~
 ~
 0 -1 326
 D1
-The path continues towards east here.
+The path continues east through the foothills.
 ~
 ~
 0 -1 307
 D2
-The path in the plains wind through the small foothills.
+The path winds south towards the plains.
 ~
 ~
 0 -1 305
@@ -499,7 +496,7 @@ the beautiful landscape here. The path goes north and west.
 ~
 3 0 2
 D0
-The narrow path through the foothills turns left here.
+The path meets an east-west track just to the north.
 ~
 ~
 0 -1 309
@@ -598,10 +595,9 @@ You see a long, narrow path running through the foothills.
 S
 #313
 Road to Ofcol~
-   You are walking on a wide road with trail markings on it.  To the north
-you see the village of Ofcol and to the south there is a T-intersection.
-You can enter foothills west.  The foothills to your east are too
-steep to climb.
+   You stand on a wide road marked with trail signs. Ofcol lies to the
+north and a T-intersection to the south. You can climb into the foothills
+to the west. Those to the east are too steep to climb.
 ~
 3 0 2
 D0
@@ -610,7 +606,7 @@ The road continues towards Ofcol.
 ~
 0 -1 314
 D2
-You can see the T-intersection in the souther direction.
+You can see the T-intersection to the south.
 ~
 ~
 0 -1 312
@@ -697,7 +693,7 @@ The plains extend far to the north.
 ~
 0 -1 318
 D1
-When you look to the east you notice at small path.
+A small path crosses the grass to the east.
 ~
 ~
 0 -1 300
@@ -716,7 +712,8 @@ The plains extend far to the east.
 ~
 0 -1 338
 D2
-Some VERY steep slopes prevent you from going this way.
+The slope drops away sharply. You could slide down, but you'd never climb
+back up.
 ~
 ~
 0 -1 345
@@ -751,14 +748,13 @@ The plains extend far to the south.
 S
 #319
 Grassy plains~
-   You walk in the grassy plains among the herbs which grow here. The wind is
-strong and rough. To the north you can see the foothills and just behind
-mountain peaks are visible.
+   A rough wind sweeps through the herbs growing in the grass. To the
+north you can see the foothills, with mountain peaks rising beyond them.
 ~
 3 0 2
 D0
-To the north, the plains extend into small foothills, behind a small hill
-you notice something...
+The plains rise into low foothills. Something peeks out from behind a
+hill to the north.
 ~
 ~
 0 -1 330
@@ -874,8 +870,7 @@ The foothills extend far to the east.
 ~
 0 -1 325
 D2
-The foothills extend downwards to the south. In the horizon you can
-see the City Of Midgaard.
+The foothills slope down to the south. Midgaard lies on the horizon.
 ~
 ~
 0 -1 322
@@ -971,7 +966,7 @@ the foothills, and a pine forest. Further on, mountain peaks are visible.
 ~
 3 0 4
 D0
-The steep foothills seems hard to climb
+The steep foothills look hard to climb.
 ~
 ~
 0 -1 323
@@ -981,12 +976,12 @@ The foothills extend far to the east.
 ~
 0 -1 322
 D2
-To the south the foothills extend into plains far to the south.
+The foothills give way to open plains to the south.
 ~
 ~
 0 -1 319
 D3
-You see a small crumbled hut here, perhaps a hermit lives there?
+A ramshackle hut stands among the pines. Perhaps a hermit lives there.
 ~
 door~
 1 -1 331
@@ -1077,7 +1072,7 @@ Further ahead you see a bridge over a small creek.
 0 -1 336
 E
 markers~
-The markers seems like normal stones, but the way they are
+The markers seem like normal stones, but the way they are
 arranged makes you think there is something special about them.
 ~
 S
@@ -1105,10 +1100,9 @@ in a symbolic circle. You notice it's possible to enter the ring.
 S
 #337
 The ancient path~
-   You find yourself located between the bridge and the rock formations.
-As you approach the formations you begin to realise the true size of
-them, about 15 feet tall and almost perfect rectangular shape.
-You are deeply impressed by the awesome sight.
+   The bridge lies behind you to the west. The closer you get to the
+stones in the east, the larger they loom. Each stands about fifteen feet
+tall and is almost perfectly rectangular.
 ~
 3 0 3
 D1
@@ -1140,17 +1134,16 @@ The plains extend far to the north.
 ~
 0 -1 321
 D3
-The plains extend far to the east.
+The plains extend far to the west.
 ~
 ~
 0 -1 317
 S
 #339
 The Stones of G'harne~
-   You are in the center of 7 15-foot-tall monolith-like black stones.
-In the center of the ring formed by the monoliths you can't help
-noticing a huge altar. The ground is covered with dirt, but the
-altar shows no sign of such. West of here is the ancient path.
+   Seven black monoliths tower fifteen feet above you. A huge altar
+stands in the middle of the ring. The ground is thick with dirt, yet the
+altar is spotless. The ancient path leads west.
 ~
 3 0 2
 D3
@@ -1184,10 +1177,10 @@ There are people summoning giant worms into existence with dark spells.
 S
 #340
 Dark smelly tunnels~
-   You are standing in a gloomy tunnel leading south and west, right under
-the altar of G'harne.  The walls are covered with a smelly slime and small
-rotting pieces of a meat-like substance fills the air with an unbearable
-stench.  You might be able to force your way up into fresh air from here.
+   You stand in a gloomy tunnel beneath the altar of G'harne. Slime coats
+the walls, and scraps of rotting flesh fill the air with an unbearable
+stench. The tunnel leads south and west. You might be able to squeeze up
+into the fresh air.
 ~
 3 1|8 5
 D2
@@ -1226,9 +1219,8 @@ D0
 S
 #342
 Dark smelly tunnels~
-   You are standing in a gloomy tunnel leading east and west.
-The walls are covered with smelly slime and small rotting pieces of a
-meat-like substance, which fills the air with an unbearable stench.
+   The gloomy tunnel runs east and west. Small scraps of rotting flesh
+cling to the slimy walls. The stench is unbearable.
 ~
 3 1|8 5
 D1
@@ -1251,9 +1243,9 @@ You vomit.
 S
 #343
 Dark smelly tunnels~
-   You are standing in a small, smelly tunnel under the plains. The 
-smell is growing stronger to the west, so is the density of the slime 
-and other unidentifiable substances...
+   You stand in a narrow tunnel beneath the plains. To the west the
+stench grows stronger, and the coating of slime on the walls grows
+thicker. You cannot tell what else is mixed in with it.
 ~
 3 1|8 5
 D1
