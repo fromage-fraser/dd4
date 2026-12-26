@@ -584,14 +584,14 @@ void multi_hit(CHAR_DATA *ch, CHAR_DATA *victim, int dt)
                                 {
                                         if (ch == pulse_victim)
                                         {
-                                                act("Your $p pulses.", ch, pulse, pulse_victim, TO_CHAR);
-                                                act("$n's $p pulses.", ch, pulse, pulse_victim, TO_NOTVICT);
+                                                act("$p pulses.", ch, pulse, pulse_victim, TO_CHAR);
+                                                act("$p pulses.", ch, pulse, pulse_victim, TO_NOTVICT);
                                         }
                                         else
                                         {
                                                 act("$p pulses and targets $N.", ch, pulse, pulse_victim, TO_CHAR);
-                                                act("$n's $p pulses and targets you!", ch, pulse, pulse_victim, TO_VICT);
-                                                act("$n's $p pulses and targets $p.", ch, pulse, pulse_victim, TO_NOTVICT);
+                                                act("$p pulses and targets you!", ch, pulse, pulse_victim, TO_VICT);
+                                                act("$p pulses and targets $N.", ch, pulse, pulse_victim, TO_NOTVICT);
                                         }
                                 }
                                 else
@@ -609,8 +609,8 @@ void multi_hit(CHAR_DATA *ch, CHAR_DATA *victim, int dt)
 
                                 if (--pulse->value[2] <= 0)
                                 {
-                                        act("Your $p explodes into fragments.", ch, pulse, NULL, TO_CHAR);
-                                        act("$n's $p explodes into fragments.", ch, pulse, NULL, TO_ROOM);
+                                        act("$p explodes into fragments.", ch, pulse, NULL, TO_CHAR);
+                                        act("$p explodes into fragments.", ch, pulse, NULL, TO_ROOM);
                                         extract_obj(pulse);
                                 }
                         }
