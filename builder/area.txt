@@ -12376,11 +12376,19 @@ Whole-number height/weight estimates are listed in the current catalogue.
 Tertian's height follows the authored twelve feet; Secundus retains its
 approved 300 cm/150 kg. Measurements are descriptive, and unspecified
 length is not a claim of zero physical length. No fractional weights or
-new area columns are introduced. The sixty room flags, routes, doors,
-resets and all five Primus equipment pieces are preserved. There is no
-matching Nirvana Scribe source. The two corrected room titles need media
-filenames generated from their corrected text, preserving hyphens as the
-current dd-gui Lua does.
+new area columns are introduced.
+
+Nirvana's outer ring uses field terrain with ROOM_NO_WEATHER. Apply it
+to rooms 8100 to 8106, 8112 to 8115 and 8127 to 8131. The tower stays
+indoors. From 8130, go west to the north door in 8131. All three tower
+doors close on reset and open without a key.
+
+The Hexton chambers face each other across the hall in 8149. Reset one
+Hexton in 8150 and another in 8151. The Decaton stays in 8155. Keep
+the cap of eight Hextons and all five pieces of equipment on Primus.
+
+There's no matching Nirvana Scribe source. Keep the hyphens in room
+image filenames so DD-GUI can find them.
 
 
 Yggdrasil
