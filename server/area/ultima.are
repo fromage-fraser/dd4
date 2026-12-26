@@ -983,10 +983,9 @@ batlin~
 Batlin~
 Batlin says, 'Join the Fellowship.'
 ~
-Batlin is an evil man that goes around and corrupts the young.
-You see also that he has a full set of mantras, probably stolen
-from their rightful owners.  He is though protected by the power
-of his god.
+Batlin has a silver tongue and a talent for corrupting the young.
+A Fellowship medallion hangs from his neck, and the power of his god
+protects him.
 ~
 1 128 -1000 S
 37 0 0 0d0+0 0d0+0
@@ -1985,11 +1984,9 @@ A large forge dominates the room.~
 #ROOMS
 #2400
 Entrance to Ultima~
-The blue moongate casts an strange blue light upon a huge gate to
-the south.  The gate is open and beyond it you see a simple
-village.  Around the gate there are two pedestals.  On the first
-pedestal, there is a magic scroll.  On the second there is a
-plaque.
+A blue moongate casts a strange light over the huge gate to the south.
+Beyond the gate lies a simple village. A magic scroll rests on one
+pedestal beside the gate, and a plaque stands on the other.
 ~
 0 4|8 0
 D2
@@ -2017,8 +2014,8 @@ The plaque reads, "The Ultima Area was made for Merc 2.0."
 S
 #2401
 New Magincia Road~
-This is the main road of New Magincia.  To the south the dirt
-path continues to the south and a huge gate to the north.
+This is the main road of New Magincia. The dirt path continues south,
+and a huge gate stands to the north.
 ~
 0 0 1
 D0
@@ -2050,8 +2047,8 @@ There is a shimmering light to the south.
 S
 #2403
 The New Magincia Moongate~
-You see another moongate here, exactly between the crossing of
-two paths.
+A blue moongate shimmers where Humility Lane crosses the main road. The
+lane runs east and west.
 ~
 0 4 1
 D0
@@ -2077,8 +2074,8 @@ moongate~
 S
 #2404
 New Magincia Road~
-The path continues to the south and north.  On the east there
-seems to be administrative building.
+The path continues north and south. An administrative building stands to
+the east.
 ~
 0 0 1
 D0
@@ -2112,8 +2109,8 @@ door~
 S
 #2406
 Stables~
-This is the stables for the shepherd.  There are many fine horses
-here.  You can return to the barn in to the south.
+The shepherd keeps some fine horses in these stables. You can return to
+the barn to the south.
 ~
 0 8 1
 D2
@@ -2139,10 +2136,9 @@ door~
 S
 #2408
 Humility Lane~
-This is a even smaller dirt path that crosses New Maginica Road.
-To your north there is a barn, and to the south you see a
-condemned building, though you cannot enter this way.  West is
-blocked off a herd o sheep.
+A narrow dirt lane runs east to New Magincia Road. A barn stands to the
+north. You can see a condemned building to the south, but there is no
+way in from here. A flock of sheep blocks the way west.
 ~
 0 0 1
 D0
@@ -2153,13 +2149,12 @@ D1
 There is a shimmering light to the east.
 ~
 ~
-1 -1 2403
+0 -1 2403
 S
 #2409
 Condemned House~
-This place is wrecked, the rafters have fell, and light shines
-through a large hole in the roof.  You wonder what kinds of
-animals have taken home here.
+The rafters have fallen in, and light shines through a large hole in the
+roof. You wonder what might have made a home in the wreckage.
 ~
 0 8 1
 D2
@@ -2197,8 +2192,7 @@ trapdoor~
 S
 #2412
 House~
-This is a small humble house.  You do not see much here, though
-there are some faint squeaking.
+You hear faint squeaking somewhere above this small, humble house.
 ~
 0 8 1
 D2
@@ -2224,8 +2218,8 @@ door~
 1 -1 2412
 D3
 ~
-door~
-1 -1 2403
+~
+0 -1 2403
 S
 #2414
 Entrance to the Office~
@@ -2245,9 +2239,8 @@ door~
 S
 #2415
 Katrina's Office~
-This is office is very sparse... and humble.  There are no
-decorations, in fact the room is bare except for a simple desk
-and its chair.
+Katrina's office is as humble as the rest of the village. A simple desk
+and chair are the only furnishings.
 ~
 0 8 1
 D0
@@ -2321,7 +2314,7 @@ D3
 S
 #2419
 Library~
-The Library continues here, with exits to the east and south.
+The Library continues here, with exits to the west and south.
 ~
 0 8 0
 E
@@ -2397,7 +2390,7 @@ D3
 S
 #2423
 Library~
-The Library continues here, with exits to the east and south .
+The Library continues here, with exits to the east and south.
 ~
 0 8 0
 E
@@ -2565,7 +2558,7 @@ D3
 S
 #2432
 Library~
-The Library continues here, with exits to the east and west..
+The Library continues here, with exits to the east and west.
 ~
 0 8 0
 E
@@ -2640,7 +2633,7 @@ D2
 S
 #2436
 Library~
-The Library continues here, with exits to the north and east.
+The Library continues here, with exits to the south and east.
 ~
 0 8 0
 E
@@ -2659,10 +2652,9 @@ There is a strange chattering noise to the south.
 S
 #2437
 The Center of the Tavern~
-The moongate has opened inside of a huge party.  There are bards
-and other townsman.  This must be Britain.  There are people
-everywhere carrying their drinks and singing everywhere.  The
-party continues to the north, east south and west.
+The moongate has opened in the middle of a party. Bards and townsfolk
+wander about with drinks in hand, singing at the tops of their voices.
+This must be Britain. The party spills out in all four directions.
 ~
 0 8 0
 D0
@@ -2684,10 +2676,9 @@ D3
 S
 #2438
 The Northwest Corner of the Tavern~
-This is where the tavern entrance would be if it wasn't packed
-with humans trying to get in or get out.  There is no chance of
-you leaving the tavern tonight.you can return to the part to the
-east and the south.
+A crowd jams the tavern entrance. No one can squeeze in or out, so it
+looks as though you're staying for the evening. You can rejoin the party
+to the east or south.
 ~
 0 8 0
 D1
@@ -2703,7 +2694,7 @@ S
 The North Wall of the Tavern~
 Party-goers mingle here in front of the bar.  They seem to be
 having a great time and wish for you to join them.  You can
-continue on to the south, east or north.
+continue on to the south, east or west.
 ~
 0 8 0
 D1
@@ -2755,9 +2746,8 @@ D2
 S
 #2442
 The East Wall of the Tavern~
-The tables are set up here, you see many couples and group just
-sitting and talking.  They have drinks on their tables and smiles
-on there face.
+Couples and small groups sit talking at the tables here, drinks in front
+of them and smiles on their faces.
 ~
 0 8 0
 D0
@@ -2794,8 +2784,7 @@ cellar~
 S
 #2444
 The South Wall of the Tavern~
-The South Wall windows overlook the sea.  There seems to be a
-island far to the south, and boats just floating in the ports.
+The South Wall windows overlook the sea.  There seems to be an island far to the south, and boats just floating in the ports.
 The party-goers just wander around here.
 ~
 0 8 0
@@ -2829,8 +2818,8 @@ D3
 S
 #2446
 Cellar~
-The stairway seems to lie down into the cellar.  It stinks of
-wine, beer and snakes here.
+A staircase leads back up to the tavern. The cellar stinks of wine, beer
+and snakes.
 ~
 0 12 0
 D1
@@ -2932,7 +2921,7 @@ moongate~
 S
 #2451
 Cellar~
-The walls are leaking here.  You here the bang of feet and the
+The walls are leaking here.  You hear the bang of feet and the
 shifting of chairs from above.
 ~
 0 8 0
@@ -2952,7 +2941,7 @@ S
 #2452
 Cellar~
 The damp walls of this corner bother you... not because it's
-damp.  Because its not water!
+damp.  Because it's not water!
 ~
 0 9 0
 D0
@@ -3017,10 +3006,9 @@ D2
 S
 #2456
 In Front of the Courthouse~
-The immense Courthouse faces this street.  All of Brittainia's
-crime goes here to be tried.  There is little crime anymore
-though, after the great enlightenment.  There is also a pub to
-the west.
+The courthouse stands to the south, facing the street. Since the great
+enlightenment, few of Britannia's citizens have stood trial here. The
+pub is along the road to the west.
 ~
 0 0 1
 D0
@@ -3043,9 +3031,9 @@ D3
 S
 #2457
 Justice Row~
-The cobblestone road leads into a clearing of the woods to the
-east and to a pub to the west.  To your south you see a great
-Courthouse, but its entrance is on the east.
+The cobblestone road leads east to a clearing in the woods and west
+towards the pub. To enter the courthouse, follow the road west and then
+turn south.
 ~
 0 0 1
 D1
@@ -3129,9 +3117,8 @@ D3
 S
 #2463
 The Audience Room~
-This is where people would sit to see the cases and wait for the
-Judge.  To the North you see the actual Bench.  All around are
-the pew-like seats.
+Rows of wooden pews face the judge's bench to the south. The great doors
+to the north lead back to the street.
 ~
 0 8 1
 D0
@@ -3897,9 +3884,8 @@ moongate gate moon~
 S
 #2502
 Minoc~
-The moongate has lead to the ocean side city of Minoc.  To the
-north, there is the sea; and to the south there is the town of
-Minoc.
+The moongate has brought you to the seaside town of Minoc. The beach
+lies to the north and the town stretches away to the south.
 ~
 0 4 0
 D0
@@ -3989,8 +3975,9 @@ door~
 S
 #2508
 Sacrifice Street~
-This Street runs from east to west. To the west there is a shop,
-and to there east there is a forge.
+Sacrifice Street runs east and west. The boatseller is at the western
+end and the forge is at the eastern end. To the north you can see the
+fountain.
 ~
 0 1 0
 D0
@@ -4061,7 +4048,8 @@ door~
 S
 #2513
 The Beach~
-This beach ends here.  You can go east or west.
+The beach stretches east from here. A narrow strip of sand leads west to
+the lagoon.
 ~
 4 1 10
 D3
@@ -4109,9 +4097,9 @@ D3
 S
 #2516
 The Beach~
-The Beach seems so idyllic, to bad these monster keep showing up.
+The beach looks idyllic. Too bad the monsters keep showing up.
 ~
-0 1 0
+0 1 10
 D1
 ~
 ~
@@ -4125,7 +4113,7 @@ S
 The Beach~
 The Beach ends here.
 ~
-0 1 0
+0 1 10
 D3
 ~
 ~
@@ -4391,10 +4379,9 @@ moongate~
 S
 #2528
 A Campfire~
-This campfire sits in the middle of the camp.  Many of the
-paladins stand by it looking it the desert beyond.  Some just
-wander by.  To the south is a small tent, to the north are more
-tents.
+Paladins stand around the campfire, looking out over the desert. A small
+tent stands to the south. More tents flank the path north, and a path to
+the east leads deeper into camp.
 ~
 0 0 10
 D0
@@ -4412,8 +4399,8 @@ tent~
 S
 #2529
 Between the Tents~
-There is a grand tent to the south, entered into through the
-east.
+You can see the grand tent to the south, but the entrance is farther
+east. The campfire is back to the west.
 ~
 0 0 10
 D1
@@ -4507,7 +4494,7 @@ S
 #2535
 The Map Tent~
 This room has many maps and scrolls all over the table.  There is
-one in particular that interest you.
+one in particular that interests you.
 ~
 0 8 10
 E
@@ -4517,7 +4504,7 @@ Dear Lord British,
      This is Dupre reporting about the paladin expedition.  We
 are in the process of clearing the desert of those annoying
 sandtraps.  Unfortunately one of my men had wandered into the
-dragon cave and was slayed by that evil creature.  We need
+dragon cave and was slain by that evil creature.  We need
 another knight, and also he had a moonstone.  Thank you, my
 liege.
                          Your Servant,
@@ -4693,7 +4680,7 @@ D1
 S
 #2546
 The Desert~
-The sands blows into your ear and eyes.
+The wind blows sand into your ears and eyes.
 ~
 0 0 10
 D1
@@ -4728,9 +4715,9 @@ moongate~
 S
 #2548
 The Dragon Cave~
-The cave is smoky.  There is a a glint of gold.
+Smoke fills the cave. Through the haze you catch a glint of gold.
 ~
-0 0 10
+0 8 0
 D2
 ~
 ~
@@ -4749,7 +4736,7 @@ engraving~
 Pilgrim,
      You have reached the final step on your way to enlightenment.
 In this last step you will be shown ultimate evil to your north,
-and ultimate food to your south.  This is the land of the undead.
+and ultimate good to your south.  This is the land of the undead.
 
 Both those whose goodness links them to the land, and those whose
 evilness was rejected dead are here.  To have true spirituality
@@ -5014,9 +5001,8 @@ D2
 S
 #2564
 A staircase~
-There is a magical staircase going up.  Beware, for those who go
-up shall not return down.  The other exits except for the west
-are closed for construction.
+A magical staircase rises here. There is no way back down. The hall
+leads east, and the other passages are closed for construction.
 ~
 0 0 0
 D1
@@ -5031,9 +5017,8 @@ You see the altars of enlightenment.
 S
 #2565
 Hallways~
-This is the entrance for Lord British.  Through the great doors
-to the north you can enter.  Another hallways passes across this
-one.
+The great doors to the north lead to Lord British's throne room. Another
+hallway crosses this one.
 ~
 0 0 0
 D0
@@ -5055,9 +5040,8 @@ D3
 S
 #2566
 Hallway~
-This is a hallway that would regularly extend from west to east,
-but it is closed for reconstruction.  There is though a room to
-your north that can be entered.
+Reconstruction has closed the eastern end of the hall. You can enter a
+room to the north or return west.
 ~
 0 0 0
 D0
@@ -5287,7 +5271,7 @@ warp~
 S
 #2581
 The Enlightenment~
-A voice booms out, "You have now truly became Enlightened.  You
+A voice booms out, "You have now truly become Enlightened.  You
 have fought and defeated the Avatar's enemy of the past.  Now the
 time warp leads to the future.  Only the truly courageous can
 survive the enemies there."
@@ -5322,7 +5306,7 @@ S
 The Lagoon~
 The whirlpool-like ocean is to the north, and the beach is back to the east.
 ~
-0 0 0
+0 0 10
 D0
 The Ocean Roars.
 ~
@@ -5444,22 +5428,22 @@ M 0 2443 10 2541 ;load sandtrap in desert
 M 0 2444 1 2548 ;load the dragon in its cave
 G 0 2414 0 ;give dragon the moonstone
 M 0 2445 6 2537 ;load the palidin in his tent
-E 0 2441 0 17 ;give him a sword
+E 0 2441 0 16 ;give him a sword
 E 0 2442 0 5 ;and armour
 M 0 2445 6 2538 ; ditto
-E 0 2441 0 17
+E 0 2441 0 16
 E 0 2442 0 5
 M 0 2445 6 2539 ;ditto
-E 0 2441 0 17
+E 0 2441 0 16
 E 0 2442 0 5
 M 0 2445 6 2529 ;ditto
-E 0 2441 0 17
+E 0 2441 0 16
 E 0 2442 0 5
 M 0 2445 6 2532 ;ditto
-E 0 2441 0 17
+E 0 2441 0 16
 E 0 2442 0 5
 M 0 2445 6 2531 ;ditto
-E 0 2441 0 17
+E 0 2441 0 16
 E 0 2442 0 5
 M 0 2446 1 2536 ; load dupre in his room
 E 0 2407 0 17 ;he holds mantra
@@ -5573,7 +5557,6 @@ D 0 2569 0 2
 D 0 2570 0 2
 D 0 2571 0 2
 D 0 2572 0 2
-D 0 2573 0 2
 D 0 2573 0 2
 D 0 2574 0 2
 D 0 2575 0 2
