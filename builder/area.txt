@@ -7305,6 +7305,15 @@ from a converted cooshee, and duplicate infrared from valley elf overrides.
 Keep the individual's aggression, passivity, movement and other affects.
 Rank remains an encounter choice: it does not determine body dimensions.
 
+The Fire Pool (2610) and the Chamber of the Efreet (2611) both burn.
+Use ROOM_INDOORS and ROOM_BURNING with SECT_INSIDE. Keep ROOM_NO_MOB
+on the pool. You can walk west along the ledge. Resist Heat protects
+you from the flames. Deep water would let a boat cross the fire and
+would even quench a Grung's thirst.
+
+Keep the nine falls, the keyless side of the coffin and the four
+shifting sandstorm rooms. The storm changes its exits at each reset.
+
 The two deer trails (7802 and 7803) hint at the drop. Keep the sixteen
 one-way falls to 7883. The overlook, the two safe rim paths and the rope
 bridge all lead down to the valley floor.
