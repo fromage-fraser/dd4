@@ -8444,10 +8444,18 @@ are unchanged. Its squirming program and death-drop cure-poison paste
 are unchanged. No wrapper, attachment system, disease or Drained
 condition is added. The feeding special's +5 XP applies once.
 
-All dimensions are descriptive. All 200 room flags/exits/randomisation/
-keys, 30 original objects, original reset locations/caps and behaviour
-are retained. Six frog-mouth E rows are added. No Highlands source
-file exists; the four other source/area pairs remain unchanged.
+All dimensions are descriptive. Keep the original population caps,
+placements and six frog-mouth equipment resets. The Highlands has no
+separate Scribe source.
+
+Keep the porch door in 11662 closed but unlocked on reset. Mardonna's
+key fits it, and the door vanishes behind you when you go west. Leave
+the four tower entrances locked. You can use door from inside 11594
+and trapdoor on either side of each beacon hatch.
+
+The dark forest path in 11579 is outdoors. Keep the one-way paths into
+11510 and the nine random exit resets in the castle foyer. Players
+can discover those rooms, but the directions change on reset.
 
 
 Cobresh and the Yitrite Mines
