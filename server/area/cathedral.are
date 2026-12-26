@@ -547,26 +547,24 @@ $
 #ROOMS
 #4300
 The Cathedral Courtyard~
-Leaves blown about by the wind of countless centuries fill this
-lonely empty courtyard with their dull hollow rustle.  As you look
-around an eerie feeling overcomes you, as if you are being watched.
-   Just to the north, you see that the once beautiful double doors
-leading into the cathedral proper have been torn from their frames
-and left lying on the ground near the now open doorway.
-   At the southern end of the courtyard, a large iron wrought gate
-can be seen, creaking in the wind.  On the other side of the gate,
-there seems to be an older road leading away from the cathedral.
+Leaves blown about by the wind of countless centuries fill this lonely
+empty courtyard with their dull hollow rustle. As you look around an eerie
+feeling overcomes you, as if you are being watched.
+   Just to the north, you see that the once beautiful double doors leading
+into the cathedral proper have been torn from their frames and left lying
+on the ground near the now open doorway.
+   At the southern end of the courtyard, a large wrought-iron gate can be
+seen, creaking in the wind. On the other side of the gate, there seems to
+be an older road leading away from the cathedral.
 ~
 0 0 2
 D0
-A large fountain of water can be seen inside the open doorway to the
-north.
+Through the open doorway to the north you can see the ruined font.
 ~
 ~
 0 -1 4301
 D2
-The iron wrought gate stands in the middle of the stone wall, and blocks
-the way southwards towards the old stone road.
+A wrought-iron gate in the stone wall leads south to the old stone road.
 ~
 gate iron wrought~
 1 -1 4355
@@ -592,7 +590,7 @@ is a large open doorway to the south, leading out to the courtyard.
 ~
 0 8 0
 D0
-The way north looks to be almost blocked by numreous overturned pews,
+The way north looks to be almost blocked by numerous overturned pews,
 but passable all the same.
 ~
 ~
@@ -656,7 +654,7 @@ S
 The Aisle Of Pews~
 As you move through the cathedral, you find yourself fighting your
 way through the numerous overturned pews here.  Interspersed amongst
-the pews are mouldy remains of books.  Dust and decay covers everything
+the pews are mouldy remains of books.  Dust and decay cover everything
 here, giving you the impression that nothing has been touched for years.
    The cathedral entrance is off to the south, and the altar is surely
 located somewhere to the north.
@@ -664,8 +662,8 @@ located somewhere to the north.
 ~
 0 8 0
 D0
-The mess of pews ends just to the north where the cathedral opens up
-into a sort of worship chambers.
+The mess of pews ends just to the north where the cathedral opens up into
+a hall of worship.
 ~
 ~
 0 -1 4305
@@ -686,7 +684,7 @@ the wall.  You also seem to hear louder wailings... or was it something
 else?
    To the east and west, you can see what appear to be confessionals.
 To the north there are some more pews, and to the south, you can see the
-destruction where numerous pews have been strew about.
+destruction where numerous pews have been strewn about.
 ~
 0 8 0
 D0
@@ -724,8 +722,8 @@ S
 #4306
 The Confessional~
 In this dingy little room, you can tell that people used to make their
-most holy of confessions here.  There is no relief now, for, those who have
-have lost their souls.
+most holy of confessions here. There is no relief now for those who have
+lost their souls.
    A small and dingy curtain hangs in the entranceway to the east.
 ~
 0 1|8 0
@@ -740,8 +738,8 @@ S
 #4307
 The Confessional~
 In this dingy little room, you can tell that people used to make their
-most holy of confessions here.  There is no relief now, for, those who have
-have lost their souls.
+most holy of confessions here. There is no relief now for those who have
+lost their souls.
    A small and dingy curtain hangs in the entranceway to the west.
 ~
 0 1|8 0
@@ -756,7 +754,7 @@ S
 #4308
 The High Pews~
 Standing amongst these pews, you notice that they appear to be in
-better shape than the ones farther to the south.  Another noticable
+better shape than the ones farther to the south.  Another noticeable
 thing is that the pews themselves seem to be of a much higher quality
 than the ones to the south.  Perhaps this is where the nobles used to
 worship.  Unfortunately, all has fallen into decay and neglect.
@@ -772,24 +770,24 @@ The altar stands right before you.
 0 -1 4309
 D2
 There is an open area just to the south, between these pews and the
-common peoples' pews.
+common people's pews.
 ~
 ~
 0 -1 4305
 S
 #4309
 At The Altar~
-You stand before the pews of the cathedral.  Standing before you is
-the altar.  The floor around the altar, including the steps leading up
-to it, is stained a deep brown that looks almost wet still.  There are
-some sticky footprints left on the floor.
-   The cathedral continues southwards through the pews.  Just to the
-northwest there is a small curtain pulled across a doorway.
+You stand before the pews of the cathedral. Standing before you is the
+altar. The floor around the altar, including the steps leading up to it,
+is stained a deep brown that looks almost wet still. There are some sticky
+footprints left on the floor.
+   The cathedral continues southwards through the pews. A small curtain
+hangs across a doorway in the north wall.
 ~
 0 8 0
 D0
-The curtain has been pulled to across the doorway, making it slighty
-awkward to see through.
+The folds of the curtain make it difficult to see what lies beyond the
+doorway.
 ~
 curtain~
 1 -1 4310
@@ -804,7 +802,7 @@ The Clerical Chambers~
 These chambers are quite large and appear to be rather clean.  Looking
 about, you notice that the beds are made and clean robes are hanging on
 hooks by the heads of each one.  The beds are arranged so that the foot of
-each is in the middle of the room, whilst the heads are in small alcove in
+each is in the middle of the room, whilst the heads are in small alcoves in
 the wall.  There is a small chest at the foot of each, but a quick glance
 reveals nothing out of the ordinary.
    The thing that strikes you most oddly about this room however, is that
@@ -886,7 +884,7 @@ proper.
 ~
 0 -1 4302
 D4
-Looking upwards, the stairs look very unsteady and definetely untrustworthy.
+Looking upwards, the stairs look very unsteady and definitely untrustworthy.
 ~
 ~
 0 -1 4314
@@ -1027,19 +1025,19 @@ you think nothing of it.
 ~
 0 -1 4320
 D3
-A narrow hallways leads off into the darkness.
+A narrow hallway leads off into the darkness.
 ~
 ~
 0 -1 4316
 S
 #4320
 The End Of The Dark Hall~
-You find yourself at what appears to be the southern end of a rather
-long stone hallway lined with wooden doors from end to end.  Looking
-northwards you can see that something is lighting the hallway farther
-along, but insuffuicient light has penetrated the darkness here to
-help your visibility at all.  There is an open wooden door on the east
-side of the hallway here, and a closed one on the west.
+You find yourself at what appears to be the southern end of a rather long
+stone hallway lined with wooden doors from end to end. Looking northwards
+you can see that something is lighting the hallway farther along, but
+insufficient light has penetrated the darkness here to help your
+visibility at all. Splinters litter the open doorway to the east. To the
+west, a battered wooden door hangs from a single hinge.
 ~
 0 1|8 0
 D0
@@ -1126,8 +1124,7 @@ notice that there aren't many lights down that way.
 ~
 0 -1 4319
 D3
-Just like the doors on the eastern side of the hall, there is no
-longer a doorway here on the western side.
+The western doorway stands open. Only splinters remain of the door.
 ~
 ~
 0 -1 4324
@@ -1137,7 +1134,7 @@ A Monk's Room~
 This room is a complete shambles.  What looks to have once been
 a bed of some sort is now lying in pieces which are scattered about
 the small room.  There is a shattered wooden door lying near the
-doorway to the west.  It almost looks as if the door was bashed in.
+doorway to the east.  It almost looks as if the door was bashed in.
 Other than the shards of wood lying about the room, there is nothing
 else out of order, no blood, no material caught anywhere, just the
 broken wood.
@@ -1207,13 +1204,9 @@ hall becoming ever so slightly predictable?
 S
 #4327
 A Cloistered Hall~
-You stand in part of a long stone hallway lined on both the east
-and western sides with doorways.  In most of the doorways it appears
-that the wooden doors that were once there in their entirety are
-smashed and destroyed.  The doors on either side of the hallway here
-are no different.  An eerie feeling pervades your body and you notice
-that everything seems to be covered with a strange, yet bright, yellow
-glow.
+The stone hallway ends here in a strange yellow glow. A shattered door
+hangs open to the west. Against all odds, the sturdy wooden door to the
+east has survived. The hall stretches back into darkness to the south.
 ~
 0 8 0
 D1
@@ -1239,7 +1232,7 @@ S
 A Nun's Room~
 This once beautiful room has obviously been completely and utterly
 destroyed at some time in the past.  At least, everything between its
-four walls has.  Remenants of various articles of clothing and whatnot
+four walls has.  Remnants of various articles of clothing and whatnot
 lie scattered around the room, all collecting mould.  There is a wide
 open doorway to the east where a wooden door once hung upon brass hinges.
 'How did you know this?' you ask yourself... and then notice the wooden
@@ -1257,7 +1250,7 @@ S
 A Nun's Room~
 This once beautiful room has obviously been completely and utterly
 destroyed at some time in the past.  At least, everything between its
-four walls has.  Remenants of various articles of clothing and whatnot
+four walls has.  Remnants of various articles of clothing and whatnot
 lie scattered around the room, all collecting mould.  There is a wide
 open doorway to the west where a wooden door once hung upon brass hinges.
 'How did you know this?' you ask yourself... and then notice the wooden
@@ -1275,7 +1268,7 @@ S
 A Nun's Room~
 This once beautiful room has obviously been completely and utterly
 destroyed at some time in the past.  At least, everything between its
-four walls has.  Remenants of various articles of clothing and whatnot
+four walls has.  Remnants of various articles of clothing and whatnot
 lie scattered around the room, all collecting mould.  There is a wide
 open doorway to the east where a wooden door once hung upon brass hinges.
 'How did you know this?' you ask yourself... and then notice the wooden
@@ -1292,11 +1285,10 @@ S
 #4331
 Mother Superior's Room~
 This room is the same size as all of the others, but contains such
-luxeries as a writing desk and chair in addition to the cot on the
-northern wall.  A narrow window is located in the eastern wall, but
-merely presents a view of the black night outside.
-   A simple wooden door serves as the entrance to this room to the
-east.
+luxuries as a writing desk and chair in addition to the cot on the
+northern wall. A narrow window is located in the eastern wall, but merely
+presents a view of the black night outside.
+   A simple wooden door serves as the entrance to this room to the west.
 ~
 0 8 0
 D3
@@ -1340,10 +1332,10 @@ name of the occupant, none of whom you recognize at all.
 S
 #4333
 A Crypt~
-This small chamber in the crypts has three exits, one to the west,
-one to the east, and one to the south, all through a pair of archways.
-Other things of note in here are the small metal plates in the walls
-with tiny brass plaques set into each one.
+This small chamber in the crypts has three exits, one to the west, one to
+the east, and one to the south, each through a stone archway. Other things
+of note in here are the small metal plates in the walls with tiny brass
+plaques set into each one.
 ~
 0 1|8 0
 D1
@@ -1402,10 +1394,10 @@ name of the occupant, none of whom you recognize at all.
 S
 #4335
 A Crypt~
-This small chamber in the crypts has three exits, one to the north,
-one to the east, and one to the south, all through a pair of archways.
-Other things of note in here are the small metal plates in the walls
-with tiny brass plaques set into each one.
+This small chamber in the crypts has three exits, one to the north, one to
+the east, and one to the south, each through a stone archway. Other things
+of note in here are the small metal plates in the walls with tiny brass
+plaques set into each one.
 ~
 0 8 0
 D0
@@ -1432,10 +1424,10 @@ name of the occupant, none of whom you recognize at all.
 S
 #4336
 A Crypt~
-This small chamber in the crypts has three exits, one to the west,
-one to the east, and one to the north, all through a pair of archways.
-Other things of note in here are the small metal plates in the walls
-with tiny brass plaques set into each one.
+This small chamber in the crypts has three exits, one to the west, one to
+the east, and one to the north, each through a stone archway. Other things
+of note in here are the small metal plates in the walls with tiny brass
+plaques set into each one.
 ~
 0 8 0
 D0
@@ -1462,10 +1454,10 @@ name of the occupant, none of whom you recognize at all.
 S
 #4337
 A Crypt~
-This small chamber in the crypts has three exits, one to the west,
-one to the north, and one to the south, all through a pair of archways.
-Other things of note in here are the small metal plates in the walls
-with tiny brass plaques set into each one.
+This small chamber in the crypts has three exits, one to the west, one to
+the north, and one to the south, each through a stone archway. Other
+things of note in here are the small metal plates in the walls with tiny
+brass plaques set into each one.
 ~
 0 1|8 0
 D0
@@ -1543,10 +1535,8 @@ name of the occupant, none of whom you recognize at all.
 S
 #4340
 A Crypt~
-This small chamber in the crypts has one exit, that to the north
-through a stone archway.  The only other things that may be of any
-interest whatsoever is the large number of small metal plates in the
-walls with tiny brass plaques set into each one.
+A single stone archway leads north. Small metal plates cover the walls of
+this chamber, each inset with a tiny brass plaque.
 ~
 0 8 0
 D0
@@ -1630,13 +1620,12 @@ seems to take a lot of hints to get this fact through to you, doesn't it?
 S
 #4343
 The Inner Crypt~
-You continue to wander through this inner crypt.  From past
-experience, you know that this is often where the nobility of
-the realm would be laid to rest after the elaborate ceremonies
-took place upstairs in the cathedral proper.
-   The crypt continues to the south and west here.  There is
-also a large hole in the eastern wall, through which a fairly
-large amount of light shines through.
+You continue to wander through this inner crypt. From past experience, you
+know that this is often where the nobility of the realm would be laid to
+rest after the elaborate ceremonies took place upstairs in the cathedral
+proper.
+   The crypt continues to the south and west here. There is also a large
+hole in the eastern wall, through which a good deal of light shines.
 ~
 0 8 0
 D1
@@ -1765,7 +1754,7 @@ about the life of Princess Evalynn.
 0 8|4194304 0
 D1
 A large stone door stands just to the east, blocking all entrance into
-this wonderous place.
+this wondrous place.
 ~
 door~
 2 4310 4347
@@ -1787,12 +1776,12 @@ any solid male leadership.
 S
 #4349
 The Large Cavern~
-This room, er, cavern is quite large as it stretches to the north
-and east and looks to have be carved out of the stone below the
-cathedral's foundations.  Hundreds of thousands of bones lie about
-the cavern in small piles.  There is a rather large pile off in the
-northwestern corner of the cavern.  The stone of the floor has been
-shaped to create a ledge of sorts in the southeastern corner.
+This room, er, cavern is quite large as it stretches to the north and east
+and looks to have been carved out of the stone below the cathedral's
+foundations. Hundreds of thousands of bones lie about the cavern in small
+piles. There is a rather large pile off in the northwestern corner of the
+cavern. The stone of the floor has been shaped to create a ledge of sorts
+in the southeastern corner.
 ~
 0 8 0
 D3
@@ -1861,11 +1850,10 @@ of light coming from somewhere below.
 S
 #4353
 Above The Molten Lava~
-You are currently a short distance above the molten lava which just
-so happens to be below.  The walls of the pit are glassy smooth at this
-point, it is probably that the stone has been melted to that consistency.
-The pits continues upwards into the darkness and down a short distance
-into the lava.
+You are currently a short distance above the molten lava which just so
+happens to be below. The walls of the pit are glassy smooth at this point.
+The heat has probably melted the stone. The pit continues upwards into the
+darkness and down a short distance into the lava.
 ~
 0 8|262144  9
 D4
@@ -1874,8 +1862,8 @@ The pit keeps going upwards as far as you can see.
 ~
 0 -1 4352
 D5
-There is scads of molten lava right below you.  Guess this means that
-the pit didn't fall forever doesn't it?
+There are scads of molten lava right below you. Guess that means the pit
+has a bottom after all, doesn't it?
 ~
 ~
 0 -1 4354
@@ -1903,16 +1891,16 @@ S
 An Old Stone Road~
 You find yourself on an old stone road, leading away from a large
 building to the north.  Blocking the road directly to the north is
-a large stone wall with an iron wrought gate planted firmly where the
+a large stone wall with a wrought-iron gate planted firmly where the
 road would pass through it.  The building to the north appears to be
 an old church or cathedral.  The grassy plains of Lea'Non lie south.
 
-A wooden moss covered sign stands crooked before you.
+A wooden moss-covered sign stands crooked before you.
 ~
 0 4 1
 D0
-An iron wrought gate stands in the middle of the stone wall, and blocks
-the way northwards into the courtyard of the cathedral.
+A wrought-iron gate in the stone wall leads north into the courtyard of
+the cathedral.
 ~
 gate iron wrought~
 1 -1 4300
