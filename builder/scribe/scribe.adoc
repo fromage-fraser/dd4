@@ -18984,7 +18984,7 @@ Living snakes regain normal hearts. Water snakes get Swim without
 venom; the python gets the existing level-scaled constrictor special.
 Weed snakes remain harmless, and the existing venom roles use their
 fang-dependent wrapper. Keep the crocodiles' and snakes' Wimpy/passive
-settings and the three NoQuest flags. No population caps are changed.
+settings and the three NoQuest flags.
 
 Crocodile gains stored fangs to match its existing fang attack. Bat,
 crocodile and constrictor_snake now use the existing head-injury trait.
@@ -19003,11 +19003,24 @@ letters are not ranks. All dimensions are descriptive estimates, with
 whole kg and numeric size 0/1/2. Use a zero measurement override when
 leaving an inherited measurement unknown, such as the small asp's mass.
 
-Preserve every deliberate behaviour, room flag, ward, seal key, object
-stat, reset placement/cap/order, area music, reset message and exp_mod115.
-The initial population remains131 with361 carried objects, refilling to
-136 with361 as before. Nine sex fields follow explicit he/her wording;
-28 small text repairs preserve the complete descriptions and dialogue.
+Keep the ward in 25011 and the great door sealed on both sides. The
+spanner on the shelves in 25020 opens the grille in 25014. The vent
+admits one person at a time. The dim tunnel in 25010 is inside.
+
+The Seal of Pain (25026) opens the door from 25031 and 25053. Keep the
+matching door resets in 25050, 25079, 25080, 25097, 25107, 25113 and
+25115. Use pain, anguish or agony to name the three guardians' doors.
+
+Keep both one-way sequences. Going up from the air shaft (25098)
+leads to Roasted and Toasted (25131), where ROOM_BURNING applies.
+Resist Heat protects you and you can still recall. On the queen's
+route, 25120 is your last chance to recall until Sunny Field (25127).
+
+Load the bloated corpse in 25004 before putting the vial in it. Use a
+cap of seven for all seven weed snake placements so the last one starts
+in 25085. The area starts with 132 inhabitants and 361 carried items.
+After refills there are 136 inhabitants and 361 carried items. Keep the
+existing behaviours, item stats, music, reset message and exp_mod 115.
 
 Makis, Seht and the bipedal robot get corrected portraits. Sunny Field's
 new art includes the exhausted traveller, collapsed opening and the

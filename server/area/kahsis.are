@@ -793,7 +793,7 @@ serve as a weapon.
 ~
 #25019
 chisel~
-an blunt chisel~
+a blunt chisel~
 An ancient chisel wouldn't cut through butter in the summer.~
 ~
 5 0 1|8192
@@ -1503,8 +1503,8 @@ Gold and platinum coins lay scattered over the floor.~
 20 0 0
 #25063
 tooth snake~
-a snakes tooth~
-A huge snake tooth lays on the ground.~
+a snake's tooth~
+A huge snake's tooth lies on the ground.~
 ~
 18 0 1|16384
 25126~ 1~ 6~ 11~
@@ -1814,17 +1814,17 @@ Large chunks of masonry spew out from within the snake's mouth, apparently in
 an effort to seal the doorway.  The stones are very large and far too heavy to
 move out of the way, although you notice that there is a small gap between the
 top of the rubble and the roof of the snake's mouth.  The pile of stones forms
-a staircase that will enable to to penetrate the gloom beyond.
+a staircase that will enable you to penetrate the gloom beyond.
 ~
 S
 #25010
 Dim Tunnel~
 A poorly lit tunnel extends from the serpent's mouth, and is filled with rubble
 and stone debris.  It is long and drops sharply.  You make out the outline of
-a sturdy door at the northern end of the passage.  You must now be well under
-ground.
+a sturdy door at the northern end of the passage.  You must now be well
+underground.
 ~
-0 8 1
+0 8 0
 D0
 A closed door is directly north of here. It is covered in writing.
 ~
@@ -1850,7 +1850,7 @@ here; they appear to be covered with paintings and decorations.
 D0
 A gigantic door covers most of the north wall.
 ~
-~
+door seal iron~
 8 -1 25030
 D1
 A door leads east.
@@ -1985,7 +1985,7 @@ You can climb back up to the dim chamber above you.
 E
 skeletons skulls floor~
 Over a dozen skeletons carpet the floor of the hole, their necks half snapped
-or completed severed.  Arm and leg bones lay crushed or broken; spines are
+or completely severed.  Arm and leg bones lie crushed or broken; spines are
 bent backwards.  Skulls stare up with silent screams, protruding canines at
 least an inch long and razor sharp.
 ~
@@ -2100,13 +2100,13 @@ A door leads back east.
 E
 junk metal wood~
 Junk lies strewn about the room.  Broken swords, rusted tools and pieces of
-ruined armour lay thrown everywhere you glance.  All are useless.  Chains and
-tools lay on dusty shelves.
+ruined armour lie thrown everywhere you glance.  All are useless.  Chains and
+tools lie on dusty shelves.
 ~
 E
 boxes chest box~
 Boxes are filled with junk and dumped against the walls.  One is filled with
-broken pottery and pieces of stone masonry.  An open chest if packed with
+broken pottery and pieces of stone masonry.  An open chest is packed with
 yellowing bones, another with nails and bolts, layered with rust.
 ~
 S
@@ -2296,7 +2296,7 @@ The guardroom is small and sparsely furnished.
 ~
 0 1|8 0
 D2
-A sturdy door stands directly north.
+A sturdy door stands directly south.
 ~
 ~
 1 -1 25023
@@ -2323,7 +2323,7 @@ An ornate door leads eastwards.
 D2
 A gigantic door covers most of the southern wall.
 ~
-~
+door seal iron~
 8 -1 25011
 D3
 An ornate door opens west.
@@ -2345,12 +2345,12 @@ here, and this large chamber stretches south.
 ~
 0 1|4|8 0
 D0
-This large chamber continues north.
+The Door of Pain stands to the north.
 ~
-~
+door pain~
 8 25026 25053
 D1
-An ornate door open east.
+An ornate door opens east.
 ~
 ~
 1 -1 25032
@@ -2388,7 +2388,7 @@ The corridor continues to the east.
 ~
 0 -1 25033
 D3
-An ornate door open west.
+An ornate door opens west.
 ~
 ~
 1 -1 25031
@@ -2408,7 +2408,7 @@ A small door is north of here.
 D1
 A heavy iron door leads east.
 ~
-~
+door skull iron~
 8 25025 25034
 D3
 The corridor continues to the west.
@@ -2425,7 +2425,7 @@ of masonry and rubble litter the floor.
 D3
 A heavy iron door leads back into the corridor.
 ~
-~
+door iron~
 8 25025 25033
 S
 #25035
@@ -2499,7 +2499,7 @@ door to the east returns you to the corridor.
 ~
 0 1|8 0
 D1
-A door open east.
+A door opens east.
 ~
 ~
 1 -1 25037
@@ -2528,7 +2528,7 @@ The side chamber extends eastwards.
 E
 charts chart south southern~
 The charts appear to be complex scientific tables, covered in a scrawling
-script that you cannot decipher.  You recognise the depiction of the the four
+script that you cannot decipher.  You recognise the depiction of the four
 elements in a circular diagram, and a large tree with many branches standing
 to the south of a great river.
 ~
@@ -2674,7 +2674,7 @@ A solid door leads south into the corridor.
 D3
 A pair of double doors leads west.
 ~
-~
+doors double chapel door~
 1 25024 25047
 E
 fountain~
@@ -2691,7 +2691,7 @@ hang from the walls, displaying large silver symbols.
 D1
 A pair of double doors leads back out east.
 ~
-~
+doors double chapel door~
 1 25024 25046
 E
 tapestries tapestry~
@@ -2735,9 +2735,9 @@ S
 #25050
 Trashed Library~
 Shelves line the walls of this library, stretching from the floor to the
-ceiling.  Books and scrolls lay discarded upon the floor, pulled from the
+ceiling.  Books and scrolls lie discarded upon the floor, pulled from the
 shelving: most of the writings have been badly burnt, others have been ripped
-or slashed to pieces.  One of the bookcases has been toppled and lays on a
+or slashed to pieces.  One of the bookcases has been toppled and lies on a
 pile of books to the south; the furniture has also been taken to with a lit
 torch, and a thin layer of ash covers the room's trashed remains.
 ~
@@ -2750,7 +2750,7 @@ A small door leads back west.
 S
 #25051
 Broken Furniture~
-Tables and chairs lay broken and upended.
+Tables and chairs lie broken and upended.
 ~
 0 1|8 0
 D0
@@ -2787,10 +2787,10 @@ D1
 ~
 0 -1 25055
 D2
-This large chamber continues north.
+The Door of Pain stands to the south.
 ~
-~
-8 -1 25031
+door pain~
+8 25026 25031
 D3
 ~
 ~
@@ -2803,7 +2803,7 @@ and several wooden chandeliers hang from metal chains.
 ~
 0 1|8 0
 D1
-An ornate door open east.
+An ornate door opens east.
 ~
 ~
 0 -1 25053
@@ -2870,7 +2870,8 @@ S
 #25058
 Hall of Serpents~
 Statues of disturbingly strange beasts stand in the centre of the wide hall,
-their bright paint faded and replaced by dust and grime.  You may head north and
+their bright paint faded and replaced by dust and grime.  You may head north
+and
 south along the hall; doors open west and east of here.
 ~
 0 1|4|8 0
@@ -2904,7 +2905,7 @@ Small wooden doors open to the west and east.
 D0
 The Door of Anguish stands directly north.
 ~
-~
+door anguish~
 8 25042 25099
 D1
 A door stands in the east wall.
@@ -2917,7 +2918,7 @@ The chamber stretches south.
 ~
 0 -1 25058
 D3
-A door open west.
+A door opens west.
 ~
 ~
 1 -1 25080
@@ -3013,7 +3014,7 @@ S
 #25063
 Servants' Quarters~
 You stand in an abandoned dormitory.  The sparse furniture - several rickety
-bunks and a few stools - lays tossed or in pieces about the room.
+bunks and a few stools - lies tossed or in pieces about the room.
 ~
 0 1|8 0
 D2
@@ -3112,7 +3113,7 @@ S
 Dim Tunnel~
 This narrow tunnel has been clawed from the bedrock: the air is foul and very
 hot, and you soon begin to sweat, your clothing clinging unbearably to your
-skin.  Dull noises echo through the passage, that wanders roughly eastwards.
+skin.  Dull noises echo through the passage, which wanders roughly eastwards.
 ~
 0 1|8|1048576 0
 D0
@@ -3174,7 +3175,7 @@ The tunnel returns north.
 D3
 A heavy door stands directly west.
 ~
-~
+door stone vent~
 8 25048 25074
 S
 #25074
@@ -3183,7 +3184,7 @@ A wave of heat swamps you as you enter the room, which is more accurately a
 roughly hewn cavern.  Huge pipes stretch from wall to wall, or disappear into
 the ground.  Several large vents open up in the ground near the west wall.
 One in particular is quite large, large enough for you to climb down it if you
-wished too.  The waves of heat and occasional bursts of flames that arrive
+wished to.  The waves of heat and occasional bursts of flames that arrive
 from the opening of these vents indicate that if you were inclined to enter
 these holes, you might not be alive long enough to get out of them again...
 ~
@@ -3191,7 +3192,7 @@ these holes, you might not be alive long enough to get out of them again...
 D1
 A heavy door stands directly east.
 ~
-~
+door stone vent~
 8 25048 25073
 D5
 A shaft disappears into the ground.  It looks dangerous.
@@ -3307,12 +3308,12 @@ A door stands in the west wall.
 S
 #25080
 Boggy Corridor~
-Water seeps from underneath a wooden door directly west.  Mud and grime also
-cover the floor at this end of the corridor, which stretches east.
+Water seeps from underneath a wooden door directly east.  Mud and grime also
+cover the floor at this end of the corridor, which stretches west.
 ~
 0 1|8 11
 D1
-A door open east.
+A door opens east.
 ~
 ~
 1 -1 25059
@@ -3409,12 +3410,13 @@ S
 #25085
 Snake Pit~
 Crawling serpents writhe in a glistening mass over the floor of this chamber,
-the ground a sea of fanged worms and heaving pythons.  The stretches back to
+the ground a sea of fanged worms and heaving pythons.  The pit stretches
+back to
 the north, and there is a door directly east.
 ~
 0 1|8 0
 D0
-The pit stretches south.
+The pit stretches north.
 ~
 ~
 0 -1 25083
@@ -3543,7 +3545,7 @@ The corridor turns south.
 S
 #25091
 Cramped Workshop~
-A large wooden bench against the east wall lays covered in pieces of broken
+A large wooden bench against the east wall lies covered in pieces of broken
 pipe, plumbing, dials and valves.  Tools stand on the floor and on an extensive
 rack above the workbench and pipes layer the ceiling, spurting steam and water
 into the southern end of the chamber.  An open furnace in the southwest corner
@@ -3633,7 +3635,7 @@ The chamber heads north.
 ~
 0 -1 25092
 D1
-The chamber stretches west.
+The chamber stretches east.
 ~
 ~
 0 -1 25095
@@ -3716,7 +3718,7 @@ I'd start climbing out of this hole, right now..."  You whole-heartedly agree.
 ~
 0 1|8 0
 D4
-The vent open upwards.
+The vent opens upwards.
 ~
 ~
 0 -1 25131
@@ -3729,7 +3731,7 @@ A wide stone staircase disappears into the gloom below.
 D2
 The Door of Anguish stands directly south.
 ~
-~
+door anguish~
 8 25042 25059
 D5
 The stairs lead downwards.
@@ -3853,10 +3855,10 @@ writing.  Doors open to the west and east, while the Grand Hall returns south.
 D0
 A solid door stands north.
 ~
-~
+door agony~
 8 25059 25119
 D1
-A door stands to east.
+A door stands to the east.
 ~
 ~
 1 -1 25115
@@ -3917,7 +3919,7 @@ The chamber stretches west.
 0 -1 25108
 E
 manuals books instruments desk~
-Several thick books lay on the desk top along with about a dozen cruel looking
+Several thick books lie on the desktop along with about a dozen cruel looking
 surgical instruments.  The writings are all written in unreadable script.
 ~
 S
@@ -3963,7 +3965,7 @@ rising from the floor.  You may head to the north or west.
 ~
 0 1|8 0
 D0
-The chamber stretches southwards.
+The chamber stretches northwards.
 ~
 ~
 0 -1 25107
@@ -3975,7 +3977,8 @@ The chamber stretches west.
 S
 #25111
 Hall of the Tooth~
-This passage is narrow and filled with rubble.  An archway opens west, and doors
+This passage is narrow and filled with rubble.  An archway opens west, and
+doors
 lead to the north, east and south of here.
 ~
 0 1|8 0
@@ -4068,7 +4071,7 @@ An archway opens east.
 ~
 0 -1 25117
 D3
-A door stands to west.~
+A door stands to the west.~
 ~
 1 -1 25105
 S
@@ -4095,7 +4098,7 @@ just visible through the haze.
 D1
 A door is visible to the east.
 ~
-~
+door pool~
 8 25054 25118
 D3
 An archway opens west.
@@ -4111,7 +4114,7 @@ Slimy muck floats over the surface of the water in a cold pool.
 D3
 A door is visible to the west.
 ~
-~
+door pool~
 8 25054 25117
 S
 #25119
@@ -4120,7 +4123,7 @@ As you move through this antechamber a pinpoint of intense blue light develops
 to the north.  It grows suddenly and blazes - you cover your eyes as the light
 becomes stronger and stronger.  When it dies down, the flickering blue form
 of a robed maiden floats above you.  The woman is unbelievably beautiful, her
-clothes exquisitely embroidered.  She speaks to your mind.  "I can not stay
+clothes exquisitely embroidered.  She speaks to your mind.  "I cannot stay
 long my friend, the power of the queen is too great, and many of the other
 gods refuse to interfere."  She seems distracted momentarily.  "However, I
 must warn you - you are in great peril.  You have refused to heed the warnings
@@ -4141,14 +4144,15 @@ A solid door stands north.
 1 -1 25120
 D2
 ~
-~
+door agony~
 8 25059 25105
 S
 #25120
 Crash!~
 An almighty crash rings out as rubble pours from the roof behind you - you are
 sealed in!  A wide arch opens north, through which you see a wide dais.  A slim
-woman lounges on a luxuriant throne, several courtiers about her.  She calls out
+woman lounges on a luxuriant throne, several courtiers about her.  She calls
+out
 to you: "Welcome, I have been waiting for ssso long to meet you!"  Her voice
 is radiant and musical, and her gaze pierces you even from a great distance.
 "I have much to thank you for," she continues.  "I have been asssleep for many
@@ -4168,12 +4172,13 @@ Lair of the Queen~
 You step into the throne room.  Kahsis lounges naked before you, surrounded by
 her royal guards.  Her slitted eyes pierce your innards.  "Foolsss," she roars,
 her voice now rumbling and deep.  She stands up.  "I WILL DESTROY YOU."  She
-snickers as crackling light begins to stream from her finger tips.
+snickers as crackling light begins to stream from her fingertips.
 ~
 0 1|8|8192 0
 D3
+A heavy door leads west into the treasury.
 ~
-~
+door treasury~
 8 25060 25122
 S
 #25122
@@ -4235,8 +4240,9 @@ blood pouring from large open wounds in her body.
 ~
 0 1|8|8192 0
 D4
+Daylight shines through an opening above you.
 ~
-~
+opening exit~
 8 25063 25127
 S
 #25127
@@ -4306,7 +4312,7 @@ rock face, screaming.  Fortunately the intense agony is short-lived, as you are
 vaporised in a pool of molten rock at the bottom of the vent.  Perhaps in
 your next life you will behave with a little more common sense.
 ~
-0 1|4|8 0
+0 1|4|8|262144 0
 S
 #0
 
@@ -4355,6 +4361,7 @@ D 1 25048 2 1                   ; Bedroom Close South
 D 1 25033 0 1                   ; Corridor Close North
 D 1 25033 1 2                   ; Corridor Lock East
 D 1 25049 1 1                   ; Bedroom Close East
+D 1 25050 3 1                   ; Trashed Library Close West
 *
 M 1 25000 2 25011                       the Guardian of the Seal to The Seal
 E 1 25002 100 14
@@ -4561,8 +4568,8 @@ G 1 25000 100
 D 1 25031 0 2                   ; The Door of Pain Lock North
 O 1 25016 100 25018                     some stone rubble to Empty Room
 D 1 25020 1 1                   ; Trashed Storeroom Close East
-P 1 25000 100 25015                     a vial to bloated corpse
 O 1 25015 100 25004                     a bloated corpse to Stagnant Pool
+P 1 25000 100 25015                     a vial to bloated corpse
 O 1 25017 100 25020                     some shelves to Trashed Storeroom
 O 1 25021 100 25020                     some bones to Trashed Storeroom
 D 1 25019 0 1                   ; Musty Room Close North
@@ -4660,25 +4667,31 @@ D 1 25087 3 1                   ; Metal Pipes Close West
 D 1 25087 2 1                   ; Metal Pipes Close South
 D 1 25088 0 1                   ; Machinery Close North
 D 1 25059 3 1                   ; The Door of Anguish Close West
+D 1 25080 1 1                   ; Boggy Corridor Close East
 D 1 25077 1 1                   ; Swamp Close East
+D 1 25079 3 1                   ; Boggy Corridor Close West
 D 1 25059 1 1                   ; The Door of Anguish Close East
 D 1 25096 1 1                   ; Antechamber Close East
+D 1 25097 3 1                   ; Room of Mirrors Close West
 D 1 25096 3 1                   ; Antechamber Close West
 D 1 25099 2 2                   ; The Stairs Lock South
 D 1 25059 0 2                   ; The Door of Anguish Lock North
 D 1 25106 1 1                   ; Hallway Close East
 D 1 25100 3 1                   ; The Grand Hall Close West
 D 1 25106 3 1                   ; Hallway Close West
+D 1 25107 1 1                   ; Transformation Laboratory Close East
 D 1 25100 1 1                   ; The Grand Hall Close East
 D 1 25101 3 1                   ; Egg Chamber Close West
 D 1 25105 3 1                   ; The Door of Agony Close West
 D 1 25112 2 1                   ; Side Chamber Close South
 D 1 25111 0 1                   ; Hall of the Tooth Close North
 D 1 25111 2 1                   ; Hall of the Tooth Close South
+D 1 25113 0 1                   ; Side Chamber Close North
 D 1 25111 1 1                   ; Hall of the Tooth Close East
 D 1 25114 3 1                   ; Hall of the Tooth Close West
 D 1 25128 1 1                   ; Dead Portal Close East
 D 1 25105 1 1                   ; The Door of Agony Close East
+D 1 25115 3 1                   ; Baths Close West
 D 1 25117 1 2                   ; Hot Pool Lock East
 D 1 25118 3 2                   ; Cold Pool Lock West
 D 1 25105 0 2                   ; The Door of Agony Lock North
@@ -4878,7 +4891,7 @@ M 1 25019 8 25085                       an asp to Snake Pit
 *
 M 1 25019 8 25085                       an asp to Snake Pit
 *
-M 1 25021 6 25085                       a weed snake to Snake Pit
+M 1 25021 7 25085                       a weed snake to Snake Pit
 *
 M 1 25017 6 25085                       a viper to Snake Pit
 *
