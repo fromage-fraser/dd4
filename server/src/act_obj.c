@@ -6129,8 +6129,8 @@ static void do_zap_activation(CHAR_DATA *ch, char *argument)
         {
                 if (action_character_alive(ch, deaths) && wand->carried_by == ch)
                 {
-                        act("Your $p explodes into fragments.", ch, wand, NULL, TO_CHAR);
-                        act("$n's $p explodes into fragments.", ch, wand, NULL, TO_ROOM);
+                        act("$p explodes into fragments.", ch, wand, NULL, TO_CHAR);
+                        act("$p explodes into fragments.", ch, wand, NULL, TO_ROOM);
                 }
                 extract_obj(wand);
         }
