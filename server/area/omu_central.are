@@ -9431,7 +9431,7 @@ Slave pit~
 with a sense of malaise; its eerie stillness broken only by the occasional groan
 or distant wail of an unseen creature.  Visibility fades quickly in all
 directions, concealing whatever dangers may lurk in the murky depths. Rough-hewn
-sea rock prevents travel west or down; you may venture in any other direction.<0>
+sea rock prevents travel down; you may venture in any other direction.<0>
 ~
 0 1|8|8192|16384 12
 D 0
@@ -9810,7 +9810,7 @@ D 3
 D 4
 ~
 ~
-0 -1 28864
+0 -1 28863
 D 5
 ~
 ~
@@ -10078,8 +10078,8 @@ Slave pit~
 <54>You find yourself in a vast, oppressive underwater prison. The water is thick
 with a sense of malaise; its eerie stillness broken only by the occasional groan
 or distant wail of an unseen creature.  Visibility fades quickly in all
-directions, concealing whatever dangers may lurk in the murky depths. Rough-hewn
-sea rock prevents travel west or down; you may venture in any other direction.<0>
+directions, concealing whatever dangers may lurk in the murky depths. You may
+venture in any direction.<0>
 ~
 0 1|8|8192|16384 8
 D 0
@@ -11426,7 +11426,7 @@ M 0 28524 8 28819               add a red grung juvenile to Inside a Grung Home
 M 0 28522 2 28820               add a red grung to Inside a Grung Home
 M 0 28523 8 28820               add a red grung juvenile to Inside a Grung Home
 M 0 28524 8 28820               add a red grung juvenile to Inside a Grung Home
-I 28438 60 28503 1              an ancient fountain to Central Omu, Lower
+I 28438 60 28495 1              an ancient fountain to Central Omu, Lower
 I 28439 60 28504 1              a large granite statue to Nangnang Shrine
 I 28440 60 28748 1              a large oak table to Omu Spellcrafting Workshop
 I 28441 60 28755 1              a large oak table to Omu Crafting Workshop
