@@ -11464,8 +11464,21 @@ retyped as an ordinary key. All original object stats and wear slots stay.
 
 Room 14105 describes Secundus as a modron rather than a demon. Other minor
 spelling and grammar repairs preserve identities and intended encounters.
-Keep all 131 room flags/sectors/exits apart from the two approved key
-values, all 77 objects, original reset counts/caps/order, 55 initial
+At the statue in 14130, LOOK STATUE still gives the clue. With the orb,
+you can use UNLOCK STATUE or UNLOCK SOUTH. The way back also answers to
+STATUE. Use STEAM or KITCHEN to tell the pantry doors apart. The door at
+the top of the dusty tunnel answers to THRONE from below.
+
+Keep the pit drops, the climb from 14036 and the one-way trapdoor from
+14128 to 14057. The furnace and the drop off the unfinished bridge have
+no walking exits. The route across the river starts west of 14072.
+Leave 14051 isolated.
+
+Keep INDOORS on 14022, 14024, 14028, 14031, 14033, 14034, 14036, 14038,
+14039, 14042, 14054, 14070 and 14098. They all use indoor terrain.
+Keep SAFE in 14036 and BURNING in 14054.
+
+Keep all 131 rooms, all 77 objects, original reset counts/caps/order, 55 initial
 inhabitants and 77 after refill, and 125 initial carried items rising to
 162. There is no matching .src. The four other real source exports,
 including exact Eakos regeneration, remain unchanged.
