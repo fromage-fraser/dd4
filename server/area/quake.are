@@ -1109,9 +1109,9 @@ A heavy-duty fork with braced iron tines has been left here.~
 #ROOMS
 #12000
 Small Haven~
-You enter a small haven from the hardships of your watery voyage.  You
+   You enter a small haven from the hardships of your watery voyage.  You
 feel quite safe here.  You can smell the salty scent of a sea to the north
-and the river is the south.
+and the river lies to the south.
 ~
 120 4 3
 D2
@@ -1586,6 +1586,11 @@ You see the stream.
 ~
 ~
 0 -1 12020
+D3
+You see the forest.
+~
+~
+0 -1 12022
 S
 #12024
 The south-eastern beach~
@@ -1958,8 +1963,8 @@ D2
 S
 #12044
 By the waterfall~
-   You are in the forest by a beautiful waterfall.  The falling water has many
-different colours, it's the most beautiful waterfall you've ever seen.
+   You are in the forest by a beautiful waterfall.  A rainbow shimmers in the
+spray.  A glimmer of light flickers behind the falling water to the north.
 ~
 120 1 3
 D0
@@ -2614,6 +2619,11 @@ The south-western beach~
 hot that you burn your feet.
 ~
 120 0 10
+D0
+You see the beach.
+~
+~
+0 -1 12073
 D1
 ~
 ~
@@ -2630,6 +2640,11 @@ The south-western beach~
 hot that you burn your feet.
 ~
 120 0 10
+D0
+You see the beach.
+~
+~
+0 -1 12080
 D1
 ~
 ~
@@ -2672,8 +2687,8 @@ You see the beach.
 S
 #12084
 Small path in the village~
-   You are walking along a small path in the village.  The path continues north
-and east.
+   You are on a narrow path through the village.  The path turns from east to
+north.  A gap in the trees leads west into the forest.
 ~
 120 0 1
 D0
@@ -2694,8 +2709,9 @@ D3
 S
 #12085
 Small path in the village~
-   You are walking along a small path in the village.  The path continues east
-and west.
+   You are on a narrow path through the village.  The path continues east and
+west.  The centre of the village is north, and a large cottage stands to the
+south.
 ~
 120 0 1
 D0
@@ -2711,7 +2727,7 @@ You see a small path.
 D2
 You see a cottage.
 ~
-~
+door chief cottage~
 1 12011 12096
 D3
 You see a small path.
@@ -2721,8 +2737,8 @@ You see a small path.
 S
 #12086
 Small path in the village~
-   You are walking along a small path in the village.  The path continues north
-and west.
+   You are on a narrow path through the village.  The path turns west and
+north.
 ~
 120 0 1
 D0
@@ -2738,8 +2754,8 @@ You see a small path.
 S
 #12087
 Small path in the village~
-   You are walking along a small path in the village.  The path continues north
-and south.
+   You are on a narrow path through the village.  The path runs north and
+south.  A cottage stands to the east and the centre of the village lies west.
 ~
 120 0 1
 D0
@@ -2765,8 +2781,8 @@ You see the centre of the village.
 S
 #12088
 Small path in the village~
-   You are walking along a small path in the village.  The path continues west
-and south.
+   You are on a narrow path through the village.  The path turns south and
+west.  To the east it disappears into the forest.
 ~
 120 0 1
 D1
@@ -2786,8 +2802,8 @@ You see a small path.
 S
 #12089
 Small path in the village~
-   You are walking along a small path in the village.  The path continues east
-and west.
+   You are on a narrow path through the village.  The path runs east and
+west.  A cottage stands to the north and the cooking pot lies to the south.
 ~
 120 0 1
 D0
@@ -2813,8 +2829,8 @@ You see a small path.
 S
 #12090
 Small path in the village~
-   You are walking along a small path in the village.  The path continues east
-and south.
+   You are on a narrow path through the village.  The path turns south and
+east.  The forest lies to the north.
 ~
 120 0 1
 D0
@@ -2834,8 +2850,8 @@ You see a small path.
 S
 #12091
 Small path in the village~
-   You are walking along a small path in the village.  The path continues north
-and south.
+   You are on a narrow path through the village.  The path runs north and
+south.  A cottage stands west and the centre of the village lies east.
 ~
 120 0 1
 D0
@@ -2890,7 +2906,7 @@ S
 In a cottage~
    You are in a cosy little cottage.
 ~
-120 0 0
+120 8 0
 D2
 You see a small path.
 ~
@@ -2901,7 +2917,7 @@ S
 In a cottage~
    You are in a cosy little cottage.
 ~
-120 0 0
+120 8 0
 D1
 You see a small path.
 ~
@@ -2910,9 +2926,10 @@ You see a small path.
 S
 #12095
 In a cottage~
-   You are in a cosy little cottage.
+   You are in a cosy little cottage.  A square outline breaks the pattern of
+the floorboards.
 ~
-120 0 0
+120 8 0
 D3
 You see a small path.
 ~
@@ -2920,18 +2937,18 @@ You see a small path.
 0 -1 12087
 D5
 ~
-door~
+door trapdoor~
 1 -1 12135
 S
 #12096
 In a big cottage~
    You are in a big cottage.
 ~
-120 0 0
+120 8 0
 D0
 You see a small path.
 ~
-~
+door chief cottage~
 1 12011 12085
 S
 #12097
@@ -2973,10 +2990,10 @@ door~
 S
 #12101
 The large cave~
-   You are in a large cave, the cave continues down, to the south you notice
-some light.
+   You stand in a large cave.  Light seeps in from behind the waterfall to
+the south.  The cave continues down.
 ~
-121 9 2
+121 9 0
 D2
 ~
 door~
@@ -2988,10 +3005,10 @@ D5
 S
 #12102
 The large cave~
-   You are in a large cave, the cave continues east, west and up.  You notice
-a pile of bones in the corner.
+   You are in a large cave with passages leading east, west and up.  You
+notice a pile of bones in the corner.
 ~
-121 9 2
+121 9 0
 D1
 ~
 ~
@@ -3013,7 +3030,7 @@ S
 The large cave~
    You are in the eastern end of the large cave.
 ~
-121 9 2
+121 9 0
 D3
 ~
 ~
@@ -3023,7 +3040,7 @@ S
 The large cave~
    You are in the western end of the large cave.  To the south you see a tunnel.
 ~
-121 9 2
+121 9 0
 D1
 ~
 ~
@@ -3035,10 +3052,10 @@ D2
 S
 #12105
 The damp tunnel~
-   You are in a damp tunnel.  Your clothes feel wet.  The tunnel continues to the
-south and west.
+   You are in a damp tunnel.  Your clothes feel wet.  The tunnel continues
+south and west.  The large cave lies to the north.
 ~
-121 9 2
+121 9 0
 D0
 ~
 ~
@@ -3057,7 +3074,7 @@ The damp tunnel~
    You are in a damp tunnel.  Your clothes feel wet.  The tunnel continues to the
 east and west.
 ~
-121 9 2
+121 9 0
 D1
 ~
 ~
@@ -3072,7 +3089,7 @@ The damp tunnel~
    You are in a damp tunnel.  Your clothes feel wet.  The tunnel continues to the
 east and west.
 ~
-121 9 2
+121 9 0
 D1
 ~
 ~
@@ -3087,7 +3104,7 @@ The damp tunnel~
    You are in a damp tunnel.  Your clothes feel wet.  The tunnel continues to the
 east and west.  To the south you see a cave.
 ~
-121 9 2
+121 9 0
 D1
 ~
 ~
@@ -3105,7 +3122,7 @@ S
 The damp tunnel~
    You are in a corner of a damp tunnel.  You can go east or south.
 ~
-40 9 3
+40 9 0
 D1
 ~
 ~
@@ -3119,7 +3136,7 @@ S
 The cave~
    You are in a cave.  To the west you see a tunnel.
 ~
-121 9 2
+121 9 0
 D3
 ~
 ~
@@ -3127,10 +3144,15 @@ D3
 S
 #12111
 The tunnel~
-   You are in a tunnel.  The tunnel continues west.  You can see a cave to the
-east.
+   You are in a tunnel.  The tunnel continues west.  A damp passage leads
+north.  You can see a cave to the east.
 ~
-40 9 3
+40 9 0
+D0
+You see a damp tunnel.
+~
+~
+0 -1 12105
 D1
 ~
 ~
@@ -3144,7 +3166,7 @@ S
 The tunnel~
    You are in a corner of a tunnel.  You can go east or south.
 ~
-40 9 3
+40 9 0
 D1
 ~
 ~
@@ -3158,7 +3180,7 @@ S
 The small cave~
    You are in a small cave.  The cave continues to the west.
 ~
-121 9 2
+121 9 0
 D3
 ~
 ~
@@ -3169,7 +3191,7 @@ The small cave~
    You are in a small cave.  The cave continues to the east. To the north you
 see a tunnel.
 ~
-121 9 2
+121 9 0
 D0
 ~
 ~
@@ -3184,7 +3206,7 @@ The damp tunnel~
    You are in a damp tunnel.  Your clothes feel wet.  The tunnel continues to the
 north.  To the south you see a small tunnel.
 ~
-40 9 3
+40 9 0
 D0
 ~
 ~
@@ -3198,7 +3220,7 @@ S
 The tunnel~
    You are in a tunnel.  The tunnel continues to the north, south and west.
 ~
-40 9 3
+40 9 0
 D0
 ~
 ~
@@ -3216,7 +3238,7 @@ S
 The tunnel~
    You are in a tunnel.  The tunnel continues to the east and west.
 ~
-40 9 3
+40 9 0
 D1
 ~
 ~
@@ -3230,7 +3252,7 @@ S
 The tunnel~
    You are in a corner of a tunnel.  The tunnel continues to the east and south.
 ~
-40 9 3
+40 9 0
 D1
 ~
 ~
@@ -3244,7 +3266,7 @@ S
 The small tunnel~
    You are in a small tunnel.  You can go north, south and west.
 ~
-40 9 3
+40 9 0
 D0
 ~
 ~
@@ -3262,7 +3284,7 @@ S
 The small tunnel~
    You are in a small tunnel.  You can go east, west and south.
 ~
-40 9 3
+40 9 0
 D1
 ~
 ~
@@ -3281,7 +3303,7 @@ The small tunnel~
    You are in a small tunnel.  The tunnel continues east and north.  To the west
 you see a cave.
 ~
-40 9 3
+40 9 0
 D0
 ~
 ~
@@ -3299,7 +3321,7 @@ S
 The smelly cave~
    You are in a smelly cave.  To the east you see a small tunnel.
 ~
-121 9 2
+121 9 0
 D1
 ~
 ~
@@ -3310,7 +3332,7 @@ The small tunnel~
    You are in a small tunnel.  The tunnel continues south.  To the north you see
 a huge cave and to the east you see a smaller cave.
 ~
-40 9 3
+40 9 0
 D0
 ~
 ~
@@ -3328,7 +3350,7 @@ S
 The cave~
    You are in a cave.  To the west you see a small tunnel.
 ~
-121 9 2
+121 9 0
 D3
 ~
 ~
@@ -3339,7 +3361,7 @@ The huge cave~
    You are in a huge cave.  There are bones lying all over the place.  To the
 north you see a cave and to the south you see a small tunnel.
 ~
-121 9 2
+121 9 0
 D0
 ~
 ~
@@ -3357,7 +3379,7 @@ S
 The light cave~
    You are in a light cave.  To the south you see a huge cave.
 ~
-121 9 2
+121 9 0
 D2
 ~
 ~
@@ -3368,7 +3390,7 @@ The small tunnel~
    You are in a small tunnel.  The tunnel continues north and east.  To the south
 you see a dark cave.
 ~
-40 9 3
+40 9 0
 D0
 ~
 ~
@@ -3387,7 +3409,7 @@ The small tunnel~
    You are in a small tunnel.  The tunnel continues north and west.  To the east
 you see a bigger tunnel.
 ~
-40 9 3
+40 9 0
 D0
 ~
 ~
@@ -3406,7 +3428,7 @@ The tunnel~
    You are in a tunnel.  The tunnel continues to the north and south.  To the
 west you see a small tunnel.
 ~
-40 9 3
+40 9 0
 D0
 ~
 ~
@@ -3424,7 +3446,7 @@ S
 The dark cave~
    You are in a dark cave.  To the north you see a small tunnel.
 ~
-121 9 2
+121 9 0
 D0
 ~
 ~
@@ -3434,7 +3456,7 @@ S
 The tunnel~
    You are in a corner of a tunnel.  You can go north and east.
 ~
-40 9 3
+40 9 0
 D0
 ~
 ~
@@ -3448,7 +3470,7 @@ S
 The tunnel~
    You are in a tunnel.  The tunnel continues to the east and west.
 ~
-40 9 3
+40 9 0
 D1
 ~
 ~
@@ -3462,7 +3484,7 @@ S
 The tunnel~
    You are in a corner of a tunnel.  You can go north and west.
 ~
-40 9 3
+40 9 0
 D0
 ~
 ~
@@ -3477,7 +3499,7 @@ The tunnel~
    You are in a tunnel.  The tunnel continues to the north and south. To the east
 you see a cave.
 ~
-40 9 3
+40 9 0
 D0
 ~
 ~
@@ -3493,16 +3515,17 @@ D2
 S
 #12135
 The dark cave~
-   You are in a dark cave.  To the west you see a tunnel.
+   You are in a dark cave.  A tunnel leads west.  Overhead you can make out a
+trapdoor.
 ~
-121 9 2
+121 9 0
 D3
 ~
 ~
 0 -1 12134
 D4
 ~
-door~
+door trapdoor~
 1 -1 12095
 S
 #12136
@@ -3547,7 +3570,7 @@ S
 #12138
 A path~
    This path leads up the side of the mountain.  The path continues up the
-mountain.
+mountain.  You can see an eagle's nest to the north.
 ~
 121 0 4
 D0
@@ -3604,8 +3627,8 @@ You see a small path.
 S
 #12141
 The top of the mountain~
-   You are standing at the top of the mountain.  It feels more like the top of
-the world.
+   You are standing at the top of the mountain.  The summit stretches south.
+A steep path leads down.
 ~
 121 0 4
 D2
@@ -3709,7 +3732,7 @@ You see a path.
 D1
 You see a little hut.
 ~
-door~
+door hut~
 1 -1 12147
 S
 #12147
@@ -3720,7 +3743,7 @@ Inside a little hut~
 D3
 You see a small path.
 ~
-door~
+door hut~
 1 -1 12146
 S
 #12148
@@ -3742,10 +3765,10 @@ You see a path.
 S
 #12149
 The dark cave~
-   You are in a dark cave, the cave continues west.  To the east you notice some
+   You are in a dark cave that continues west.  To the east you notice some
 light.
 ~
-121 9 2
+121 9 0
 D1
 ~
 ~
@@ -3757,9 +3780,9 @@ D3
 S
 #12150
 The dark cave~
-   You are in a dark cave, the cave continues south.
+   You are in a dark cave that bends from east to south.
 ~
-121 9 2
+121 9 0
 D1
 ~
 ~
@@ -3771,9 +3794,9 @@ D2
 S
 #12151
 The dark cave~
-   You are in a dark cave.  There are lying bones all over the place.
+   You are in a dark cave.  Bones lie scattered across the floor.
 ~
-121 9 2
+121 9 0
 D0
 ~
 ~
@@ -3785,7 +3808,7 @@ The bones are completely picked.
 S
 #12152
 The grassy plains~
-   You are on a grassy plain.  To south you see a path.
+   You are on a grassy plain.  To the south you see a path.
 ~
 121 0 2
 D1
@@ -3817,7 +3840,7 @@ You see a grassy plain.
 S
 #12154
 The grassy plains~
-   You are on a grassy plain.  To the east you see a path.
+   You are on a grassy plain.  To the west you see a path.
 ~
 121 0 2
 D0
@@ -4067,7 +4090,8 @@ doors is equipped with a very big lock.
 S
 #12166
 Inside the gate of Westreen~
-   You stand before the gate of Westreen.  To the north you see the Road Crossing.
+   You stand just inside the gate of Westreen.  To the north you see the Road
+Crossing.
 ~
 121 0 1
 D0
@@ -4120,8 +4144,8 @@ What you see is the Westreender Keapman.
 S
 #12168
 Blackbird Street~
-   You are on Blackbird Street.  To south you can see the Road Crossing.  The
-tavern lies east from here.  Blackbird Street continues north.
+   You are on Blackbird Street.  To the south you can see the Road Crossing.
+The tavern lies east from here.  Blackbird Street continues north.
 ~
 121 0 1
 D0
@@ -4255,7 +4279,7 @@ S
 #12174
 Eastern end of Merchant Road~
    You are at the eastern end of Merchant Road.  To the south you see the
-tailoring.  Merchant Road continues west.
+tailor's shop.  Merchant Road continues west.
 ~
 121 0 1
 D0
@@ -4264,7 +4288,7 @@ You see a house.
 door~
 1 -1 12188
 D2
-You see the tailoring.
+You see the tailor's shop.
 ~
 door~
 1 -1 12191
@@ -4332,7 +4356,7 @@ S
 #12177
 Western end of Merchant Road~
    You are at the western end of Merchant Road.  Thrush Street lies north.
-Merchant Road continues east.
+Merchant Road continues east.  Dragonhoard Bank stands to the south.
 ~
 121 0 1
 D0
@@ -4348,13 +4372,13 @@ You see Merchant Road.
 D2
 You see the Westreen branch of Dragonhoard Bank.
 ~
-~
+door bank~
 1 -1 12200
 S
 #12178
 Thrush Street~
-   You are on Thrush Street.  To the south you can the western end of Merchant
-Road.  Thrush Street continues north.
+   You are on Thrush Street.  To the south you can see the western end of
+Merchant Road.  Thrush Street continues north.
 ~
 121 0 1
 D0
@@ -4599,9 +4623,8 @@ The note reads:
 S
 #12191
 The tailoring~
-   You are inside the taloring.  This is the place to be if you want modern and
-fashionable clothing.
-On the door is a small note.
+   You are inside the tailor's shop.  This is the place to be if you want
+modern and fashionable clothing.  On the door is a small note.
 ~
 121 8 0
 D0
@@ -4698,8 +4721,8 @@ door~
 S
 #12199
 Inside judge Belinda's house~
-   You are inside a big house.  The house is beautifully furnished, just like you
-would your home te be.  To the west you see Thrush Street.
+   You are inside a big house.  The house is beautifully furnished, just as
+you'd like your own home to be.  To the west you see Thrush Street.
 ~
 121 8 0
 D3
@@ -4710,15 +4733,15 @@ door~
 S
 #12200
 Dragonhoard Bank, Westreen Branch~
-   You are inside a the tastefully but sparsely-decorated Westreen branch of
-Dragonhoard Bank. Inside an imposing cashier's cage, a sullen teller waits for
-you to state your business.
+   You are inside the tastefully but sparsely decorated Westreen branch of
+Dragonhoard Bank.  Inside an imposing cashier's cage, a sullen teller waits
+for you to state your business.
 ~
 121 8|16 0
 D0
 You see the Western end of Merchant Road.
 ~
-door~
+door bank~
 1 -1 12177
 S
 #0
