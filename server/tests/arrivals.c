@@ -626,6 +626,39 @@ static void check_detail(CHAR_DATA *ch, DO_FUN *command, char *arg, const char *
                 assert(strstr(d->outbuf, "Shared text."));
 }
 
+static void mount_labels(void)
+{
+        CHAR_DATA *viewer = player("Sorrel", 20, 3001);
+        CHAR_DATA *other = player("Aster", 20, 3001);
+        DESCRIPTOR_DATA *d = viewer->desc;
+
+        SET_BIT(other->act, PLR_TARGETMODE);
+        for (int i = 0; i < 2; i++)
+        {
+                other->position = i ? POS_STANDING : POS_SLEEPING;
+                d->outtop = 0;
+                do_look(viewer, "");
+                assert(strstr(d->outbuf, "Aster"));
+                assert(!strstr(d->outbuf, "<Mount>"));
+                assert(IS_TARGET_MODE(other));
+        }
+
+        CHAR_DATA *horse = create_mobile(get_mob_index(MOB_VNUM_HORSE));
+        assert(IS_SET(horse->act, ACT_MOUNTABLE));
+        char_to_room(horse, viewer->in_room);
+        d->outtop = 0;
+        do_look(viewer, "");
+        assert(strstr(d->outbuf, "<Mount>"));
+
+        other->mount = horse;
+        horse->rider = other;
+        d->outtop = 0;
+        do_look(viewer, "");
+        assert(strstr(d->outbuf, "<Mounted by Aster>"));
+        assert(!strstr(d->outbuf, "<Mount>"));
+        puts("PASS target mode on sleeping and standing players, free and ridden mounts");
+}
+
 static void sunflower(void)
 {
         CHAR_DATA *ch = player("Zinnia", 90, 11315);
@@ -742,6 +775,7 @@ int main(int argc, char **argv)
                 deaths();
                 inspection_details();
                 sunflower();
+                mount_labels();
         }
         return 0;
 }
