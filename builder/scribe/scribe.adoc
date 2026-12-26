@@ -21234,8 +21234,18 @@ wand type and statistics. Space-warp wand30231 gains HOLD while keeping
 its container type and capacity200. Existing equipment slots do not move.
 Keep all other objects, materials, shops, prices, exact lesson lists,
 games, services, numerical combat fields, aggression/passivity, WIMPY,
-caps, resets, room flags, locks and quest paths. Shared tobacconist82
-and paid recall room30234 remain unchanged. No materials pass is made.
+caps, resets, room flags and quest paths. Keep the shared tobacconist
+82 and paid recall room 30234.
+
+Both sides of the door at Jenk's shop use the jailer's key 30226.
+The door between 30239 and 30240 resets closed but unlocked. Going
+east from 30214 takes flight. From 30267, west leads to 30209 and
+down leads to the wreck in 18807. There's no direct flight back up.
+
+Keep the city's permanent twilight, the disappearing doors in the
+Blue Trials and the three wrong turns from 30325 to 30326. The odd
+scroll in chest 30246 opens the Blue Temple gates. The chest's fire
+trap has 20 charges and hits everyone in the room.
 
 There is no maintained matching Kerofk.src. Disposable conversions still
 test authoring without adding a new maintained source. For any current
