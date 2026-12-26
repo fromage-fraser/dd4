@@ -683,7 +683,7 @@ void show_char_to_char_0(CHAR_DATA *victim, CHAR_DATA *ch)
         if (IS_AFFECTED(victim, AFF_CHARM))
                 strcat(buf, "<136>(Charmed)<0> ");
 
-        if (IS_SET(victim->act, ACT_MOUNTABLE))
+        if (IS_NPC(victim) && IS_SET(victim->act, ACT_MOUNTABLE))
         {
                 if (victim->rider)
                 {
