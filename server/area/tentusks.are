@@ -1789,7 +1789,7 @@ have been the result of natural weathering.
 0 4 2
 D1
 ~
-~
+door gate cliff granite rock~
 1 -1 25410
 D3
 ~
@@ -1817,7 +1817,7 @@ D1
 0 -1 25411
 D3
 ~
-~
+door gate cliff granite rock~
 1 -1 25409
 S
 #25411
@@ -1826,7 +1826,7 @@ The dank tunnel continues into the mountain, opening into a larger chamber
 east from here and returning westwards.  Water dribbles down the walls of
 the passage from several long fissures.
 ~
-0 1|4 0
+0 1|4|8 0
 D1
 ~
 ~
@@ -1838,11 +1838,11 @@ D3
 S
 #25412
 Musty Chamber~
-You stand in a large room cut from the rock.  The walls are featureless
-apart from several vacant torch brackets.  A door lays off its hinges in
-front of a small passage leading south from the chamber; a wider tunnel can
-be entered through an archway in the northern wall.  The air is thick and
-stale, and you are beginning to pant and sweat.
+You stand in a large room cut from the rock.  The walls are featureless apart
+from several vacant torch brackets.  A door lies off its hinges in front of a
+small passage leading south from the chamber; a wider tunnel can be entered
+through an archway in the northern wall.  The air is thick and stale, and you
+are beginning to pant and sweat.
 ~
 0 1|8 0
 D0
@@ -1863,7 +1863,7 @@ Narrow Tunnel~
 A narrow tunnel connects the large chamber to the north with a smaller room
 through an archway to the south.
 ~
-0 1 0
+0 1|8 0
 D0
 ~
 ~
@@ -1889,7 +1889,7 @@ D0
 0 -1 25413
 D5
 ~
-~
+trapdoor stone door~
 8 -1 25415
 S
 #25415
@@ -1942,7 +1942,7 @@ tunnel leads south.
 0 1|8 0
 D1
 ~
-~
+door~
 1 -1 25419
 D2
 ~
@@ -1962,7 +1962,7 @@ D1
 0 -1 25420
 D3
 ~
-~
+door~
 1 -1 25418
 S
 #25420
@@ -2003,7 +2003,7 @@ Submerged Hall~
 You stand at the northern end of a large hall.  The room south of here is
 completely submerged, with water dribbling down from dozens of holes and
 fissures in the vaulted ceiling.  The floor slopes downwards to the south,
-and you guess that the water is quite deep at the end the chamber, hidden
+and you guess that the water is quite deep at the end of the chamber, hidden
 in the gloom before you.  You can head back up the ladder, east through a
 small archway, or south into the submerged hall.
 ~
@@ -2024,9 +2024,9 @@ D4
 S
 #25423
 Murky Water~
-You wade through the murky water covering the hall.  Dry ground lays north,
-while you can continue into the water to the south, although it looks to be
-a lot deeper there.
+You wade through the murky water covering the hall.  Dry ground lies north,
+while you can continue into the water to the south, although it looks to be a
+lot deeper there.
 ~
 0 1|8 6
 D0
@@ -2059,9 +2059,9 @@ water south~
 S
 #25425
 Murky Water~
-You have reached the southern end of the submerged hall.  The cracked
-ceiling lays not more than a few feet above you.  You can head back north
-or risk diving down into the water below you.
+You have reached the southern end of the submerged hall.  The cracked ceiling
+lies not more than a few feet above you.  You can head back north or risk
+diving down into the water below you.
 ~
 0 1|8 6
 D0
@@ -2070,15 +2070,15 @@ The water looks quite deep to the north.
 water north~
 0 -1 25424
 D5
-The water is too murky to make out what lays beneath you.
+The water is too murky to make out what lies beneath you.
 ~
 water down~
 0 -1 25426
 S
 #25426
 Murky Water~
-You dive under the water to the bottom of the hall.  You can vaguely make
-out pieces of stone rubble and rusted metal laying on the floor.
+You dive under the water to the bottom of the hall.  You can vaguely make out
+pieces of stone rubble and rusted metal lying on the floor.
 ~
 0 1|8 12
 D4
@@ -2088,13 +2088,13 @@ D4
 S
 #25427
 Flooded Passage~
-This connecting passage has become flooded.  The submerged hall lays west,
+This connecting passage has become flooded.  The submerged hall lies west,
 and you can make out a stone door directly east.
 ~
 0 1|8 7
 D1
 ~
-~
+door stone~
 1 -1 25428
 D3
 ~
@@ -2115,7 +2115,7 @@ D0
 0 -1 25429
 D3
 ~
-~
+door stone~
 1 -1 25427
 S
 #25429
@@ -2127,7 +2127,7 @@ glyphs and strange writing.
 0 1|8 0
 D0
 ~
-~
+door iron gate~
 8 25405 25430
 D2
 ~
@@ -2136,11 +2136,10 @@ D2
 S
 #25430
 Hall of the Portals~
-This corridor appears to have remained undisturbed for centuries, thick
-dust carpets the floor and a mess of spiders webs hangs from the roof.
-Archways lead west and east of here, with a faint light spreading into the
-corridor from each.  The hall continues to the north, with the great door
-directly south.
+This corridor appears to have remained undisturbed for centuries.  Thick dust
+carpets the floor and a tangle of cobwebs hangs from the roof.  Archways lead
+west and east of here, with a faint light spreading into the corridor from
+each.  The hall continues to the north, with the great door directly south.
 ~
 0 4|8 0
 D0
@@ -2154,7 +2153,7 @@ east~
 0 -1 25435
 D2
 ~
-~
+door iron gate~
 8 -1 25429
 D3
 A sickly smell rises from the western arch.
@@ -2173,7 +2172,7 @@ D0
 ~
 0 -1 25432
 D1
-Mud and dirt lay within the eastern portal.
+Mud and dirt lie within the eastern portal.
 ~
 east~
 0 -1 25434
@@ -2191,8 +2190,8 @@ S
 Hall of the Portals~
 You have reached the northern end of the great hall.  The northern wall is
 dominated by a large door: no handles or latches can be seen, although a
-large keyhole lays in its centre.  Archways open west and east, with the
-hall returning to the south.  A crackling portal rises to the north.
+large keyhole lies in its centre.  Archways open west and east, with the hall
+returning to the south.  A crackling portal rises to the north.
 ~
 0 4|8 0
 D0
@@ -2200,7 +2199,7 @@ D0
 portal~
 8 25425 25556
 D1
-Snow and ice lay within the eastern portal.
+Snow and ice lie within the eastern portal.
 ~
 east~
 0 -1 25433
@@ -2566,8 +2565,8 @@ S
 #25451
 Marsh~
 Swamp grasses and masses of tall reeds emerge from the muddy surface of the
-marsh.  Unseen creatures hoot and growl from the distance.  Marsh lays to
-the north, while a huge, twisted tree rises to the east.
+marsh.  Unseen creatures hoot and growl from the distance.  Marsh lies to the
+north, while a huge, twisted tree rises to the east.
 ~
 0 0 11
 D0
@@ -2779,10 +2778,10 @@ D2
 S
 #25462
 Cliff Face~
-Steep, smooth cliffs tower to the north; they rise sharply and disappear
-into the low clouds above you.  It would be impossible for you to climb
-more than a dozen feet.  You can head east, south and west from here, and
-the entrance to a small cave lays north.
+Steep, smooth cliffs tower to the north; they rise sharply and disappear into
+the low clouds above you.  It would be impossible for you to climb more than
+a dozen feet.  You can head east, south and west from here, and the entrance
+to a small cave lies north.
 ~
 0 0 3
 D0
@@ -2846,9 +2845,9 @@ D2
 S
 #25466
 Impenetrable Fog~
-A thick, grey fog envelopes you; you can see no more than a few feet in
-front of you.  As you stumble through the thick clouds, you hear distant,
-eerie shrieks and calls.
+A thick, grey fog envelops you; you can see no more than a few feet in front
+of you.  As you stumble through the thick clouds, you hear distant, eerie
+shrieks and calls.
 ~
 0 1 3
 D0
@@ -2870,10 +2869,10 @@ D3
 S
 #25467
 Impenetrable Fog~
-A thick, grey fog envelopes you; you can see no more than a few feet in
-front of you.  As you stumble through the thick clouds, you hear distant,
-eerie shrieks and calls.  An intense circle of light hangs in the air to
-the north; you define the inside of an ancient hallway in its murky depths.
+A thick, grey fog envelops you; you can see no more than a few feet in front
+of you.  As you stumble through the thick clouds, you hear distant, eerie
+shrieks and calls.  An intense circle of light hangs in the air to the north;
+you can make out the inside of an ancient hallway in its murky depths.
 ~
 0 1 3
 D0
@@ -2891,9 +2890,9 @@ D2
 S
 #25468
 Impenetrable Fog~
-A thick, grey fog envelopes you; you can see no more than a few feet in
-front of you.  As you stumble through the thick clouds, you hear distant,
-eerie shrieks and calls.
+A thick, grey fog envelops you; you can see no more than a few feet in front
+of you.  As you stumble through the thick clouds, you hear distant, eerie
+shrieks and calls.
 ~
 0 1 3
 D1
@@ -2911,9 +2910,9 @@ D3
 S
 #25469
 Impenetrable Fog~
-A thick, grey fog envelopes you; you can see no more than a few feet in
-front of you.  As you stumble through the thick clouds, you hear distant,
-eerie shrieks and calls.
+A thick, grey fog envelops you; you can see no more than a few feet in front
+of you.  As you stumble through the thick clouds, you hear distant, eerie
+shrieks and calls.
 ~
 0 1 3
 D2
@@ -2927,9 +2926,9 @@ D3
 S
 #25470
 Impenetrable Fog~
-A thick, grey fog envelopes you; you can see no more than a few feet in
-front of you.  As you stumble through the thick clouds, you hear distant,
-eerie shrieks and calls.
+A thick, grey fog envelops you; you can see no more than a few feet in front
+of you.  As you stumble through the thick clouds, you hear distant, eerie
+shrieks and calls.
 ~
 0 1 3
 D0
@@ -2947,9 +2946,9 @@ D2
 S
 #25471
 Impenetrable Fog~
-A thick, grey fog envelopes you; you can see no more than a few feet in
-front of you.  As you stumble through the thick clouds, you hear distant,
-eerie shrieks and calls.
+A thick, grey fog envelops you; you can see no more than a few feet in front
+of you.  As you stumble through the thick clouds, you hear distant, eerie
+shrieks and calls.
 ~
 0 1 3
 D0
@@ -2967,9 +2966,9 @@ D3
 S
 #25472
 Impenetrable Fog~
-A thick, grey fog envelopes you; you can see no more than a few feet in
-front of you.  As you stumble through the thick clouds, you hear distant,
-eerie shrieks and calls.
+A thick, grey fog envelops you; you can see no more than a few feet in front
+of you.  As you stumble through the thick clouds, you hear distant, eerie
+shrieks and calls.
 ~
 0 1 3
 D0
@@ -2983,9 +2982,9 @@ D1
 S
 #25473
 Impenetrable Fog~
-A thick, grey fog envelopes you; you can see no more than a few feet in
-front of you.  As you stumble through the thick clouds, you hear distant,
-eerie shrieks and calls.
+A thick, grey fog envelops you; you can see no more than a few feet in front
+of you.  As you stumble through the thick clouds, you hear distant, eerie
+shrieks and calls.
 ~
 0 1 3
 D0
@@ -3003,9 +3002,9 @@ D3
 S
 #25474
 Impenetrable Fog~
-A thick, grey fog envelopes you; you can see no more than a few feet in
-front of you.  As you stumble through the thick clouds, you hear distant,
-eerie shrieks and calls.
+A thick, grey fog envelops you; you can see no more than a few feet in front
+of you.  As you stumble through the thick clouds, you hear distant, eerie
+shrieks and calls.
 ~
 0 1 3
 D0
@@ -3035,7 +3034,7 @@ D0
 0 -1 25474
 D2
 ~
-~
+door iron gate~
 1 -1 25476
 S
 #25476
@@ -3047,7 +3046,7 @@ west, south and east, while the main door opens north into the fog.
 0 1|8 0
 D0
 ~
-~
+door iron gate~
 1 -1 25475
 D1
 ~
@@ -3104,7 +3103,7 @@ D1
 S
 #25480
 Stairwell~
-Narrow stone stairs spiral upwards here, while a large hall lays west.
+Narrow stone stairs spiral upwards here, while a large hall lies west.
 ~
 0 1|8 0
 D3
@@ -3170,9 +3169,9 @@ D0
 S
 #25484
 Laboratory~
-Metal junk and glassware clutters a large bench that spreads about the
-west, north and east sides of the room.  Many books and pamphlets lay
-stacked in piles, and many charts have been plastered to the walls.
+Metal junk and glassware clutters a large bench that spreads about the west,
+north and east sides of the room.  Many books and pamphlets lie stacked in
+piles, and many charts have been plastered to the walls.
 ~
 0 1|8|256 0
 D2
@@ -3182,7 +3181,7 @@ D2
 S
 #25485
 Stairwell~
-A spiral staircase winds up into the gloom.  A large common room lays
+A spiral staircase winds up into the gloom.  A large common room lies
 eastwards through an arch.
 ~
 0 1|8 0
@@ -3219,14 +3218,14 @@ is an intense, solid black, pinholed with a thousand stars and planets.  A
 stairwell to the north leads down into the building, while a small hut with
 a closed door stands to the east.
 ~
-0 8 2
+0 8 0
 D0
 ~
 ~
 0 -1 25486
 D1
 ~
-~
+door hut~
 1 -1 25488
 S
 #25488
@@ -3238,7 +3237,7 @@ telescope in the observatory.
 0 1|8 0
 D3
 ~
-~
+door hut~
 1 -1 25487
 S
 #25489
@@ -3246,7 +3245,7 @@ Mudflats~
 You stand knee deep in an expansive mud flat that stretches about you every
 direction.  Thin, sickly grasses grow through the clag in pathetic clumps,
 and the odour of the mudflats is truly disgusting.  The barren mudscape
-continues north and west, while several mudpools lay directly south.  An
+continues north and west, while several mudpools lie directly south.  An
 enormous geyser spurts hot water high into the air to the east.
 ~
 0 4 4
@@ -4239,10 +4238,10 @@ D3
 S
 #25541
 Volcanic Slopes~
-You march up the sides of a titanic cone volcano.  Thick black smoke
-billows from the crater and the air is thick with the smell of sulfur.
-You can skirt north and south about the face of the volcano, head south
-into the wastelands or climb west up to the crater.
+You march up the sides of a titanic cone volcano.  Thick black smoke billows
+from the crater and the air is thick with the smell of sulfur.  You can skirt
+north and south about the face of the volcano, head east to the magma river
+or climb west up to the crater.
 ~
 0 0 5
 D0
@@ -4327,10 +4326,10 @@ D3
 S
 #25545
 Volcanic Slopes~
-You march up the sides of a titanic cone volcano.  Thick black smoke
-billows from the crater and the air is thick with the smell of sulfur.
-You can skirt west and east about the face of the volcano, head south
-into the wastelands or climb north up to the crater.
+You march up the sides of a titanic cone volcano.  Thick black smoke billows
+from the crater and the air is thick with the smell of sulfur.  You can skirt
+west and east about the face of the volcano, head south to the wooden bridge
+or climb north up to the crater.
 ~
 0 0 5
 D0
@@ -4975,6 +4974,7 @@ M 1 25440 4 25547                       a fire serpent to Magma River
 D 1 25432 0 2                   ; Hall of the Portals Lock North
 D 1 25556 2 2                   ; The Nexus Lock South
 D 1 25556 0 2                   ; The Nexus Lock North
+D 1 25557 2 2                   ; The Nexus Lock South
 D 1 25557 0 2                   ; The Nexus Lock North
 D 1 25558 0 2                   ; The Nexus Lock North
 *
