@@ -633,7 +633,7 @@ a small fireplace~
 A small stone fireplace sits near the meat rack.~
 ~
 15 0 0
-20~ 4~ -1~ 11~
+20~ 5~ -1~ 11~
 100 0 0
 #13633
 ring black~
@@ -778,9 +778,9 @@ worlds and dimensions.~
 S
 #13605
 The great Desert~
-Ahead of you you can see a small valley to the north.  A natural spring flows
-out of the side of the rock face to the east,  and has cut this oasis valley in
-the middle of the desert.
+A small valley lies to the north. A natural spring flows out of the side
+of the rock face to the east, and has cut this oasis valley in the middle
+of the desert.
 ~
 0 1024|8192 10
 D0
@@ -811,9 +811,9 @@ D0
 S
 #13607
 Entrance to Oasis Valley~
-Around you you can see the desert stretch as far as your vision reaches to the
-horizon.  Ahead you see what appears to be a small ravine with a rough path
-leading down into the valley.
+Around you, the desert stretches to the horizon. Ahead you see what
+appears to be a small ravine with a rough path leading down into the
+valley.
 ~
 0 4|1024|8192 10
 D1
@@ -932,9 +932,10 @@ D3
 S
 #13613
 The Canyon wall~
-You are next to the canyon wall.  The forest stretches out covering the floor of
-the valley right up to the other side of the canyon.  There is a trail leading
-west and north from here.  The jungle west looks to be impenetrable.
+You are next to the canyon wall. The forest stretches out covering the
+floor of the valley right up to the other side of the canyon. There is a
+trail leading west and north from here. To the west the jungle looks
+impenetrable on either side of the trail.
 ~
 0 1024|8192 3
 D0
@@ -948,9 +949,9 @@ D3
 S
 #13614
 The Clearing~
-You are standing in a small clearing.  There is the ancient remains of a small
-temple to an unknown god and what looks like the ruins of a small community that
-lived here,  a long time ago...
+You are standing in a small clearing. Here lie the remains of an ancient
+temple to an unknown god and the ruins of a small community that lived
+here long ago...
 ~
 0 1024|8192 3
 D0
@@ -963,7 +964,7 @@ D2
 0 -1 13613
 D5
 ~
-~
+trapdoor hatch~
 4 13603 13615
 S
 #13615
@@ -974,11 +975,11 @@ dank and stagnant and there are cobwebs everywhere.
 0 1|4|8|1024|8192 0
 D4
 ~
-~
+trapdoor hatch~
 4 13603 13614
 D5
 ~
-~
+slab~
 8 13603 13616
 S
 #13616
@@ -998,13 +999,13 @@ D1
 0 -1 13619
 D4
 ~
-~
+slab~
 8 13603 13615
 S
 #13617
 The tomb~
-You are standing in the northwest corner of the tomb.  Along the walls are lined
-enclaves where the bodies of the dead are buried.
+You are standing in the northwest corner of the tomb. The walls are lined
+with alcoves where the dead are buried.
 ~
 0 1|8|1024|8192 0
 D1
@@ -1033,14 +1034,14 @@ D3
 0 -1 13617
 D5
 ~
-~
+stone fixture~
 8 13604 13641
 S
 #13619
 The tomb~
-You are standing in the south east corner of the tomb.  Small depressions in the
+You are standing in the southeast corner of the tomb.  Small depressions in the
 walls are filled with the remains of a long forgotten race of people.  You are
-in awe of the work which went into the intricate carvings and perfect stone work
+in awe of the work which went into the intricate carvings and perfect stonework
 of this mass grave.  Markings above the graves mean little - most are worn away
 and the ones you can make out are in a strange language,  long unused...
 ~
@@ -1228,10 +1229,10 @@ D0
 S
 #13630
 The corridor~
-The corridor stretches northwards.  There is no other exit here.  You notice
-that this place is kept in immaculate order,  there is no tarnishing or fading,
-no sign of dust,  even the air smells fresh.  The walls around you are made of
-some pliable textile,  and are spotlessly clean.
+The corridor stretches northwards. There is no other exit here. The place
+is immaculate. Nothing has tarnished or faded, and there isn't a speck of
+dust. Even the air smells fresh. The walls around you are made of some
+pliable textile, and are spotlessly clean.
 ~
 0 1|8|1024|8192 0
 D0
@@ -1251,7 +1252,7 @@ D0
 0 -1 13632
 D1
 ~
-~
+door staircase~
 1 -1 13633
 D2
 ~
@@ -1259,13 +1260,13 @@ D2
 0 -1 13630
 D3
 ~
-~
+door kitchen~
 1 -1 13638
 S
 #13632
 The end~
-You are standing at a large archway.  Within the arch a glowing purple mist
-swirls around inside...
+You are standing at a large archway. A glowing purple mist swirls within
+it...
 ~
 0 1|8|1024|8192 0
 D0
@@ -1290,7 +1291,7 @@ assortment of tasteful designs on it.
 0 1|8|1024|8192 0
 D3
 ~
-~
+door staircase~
 1 -1 13631
 D4
 ~
@@ -1326,7 +1327,7 @@ sight and there is a door at the end of the landing to the west.
 0 1|8|1024|8192 0
 D3
 ~
-~
+door study~
 8 13604 13637
 D5
 ~
@@ -1335,15 +1336,15 @@ D5
 S
 #13636
 The master bedroom~
-You are standing in a lavish bedroom.  Tapestries line one wall while a massive
-bookshelf lines another.  A large four poster bed is the main feature however,
-but it is immaculately kept and is also carved out of the same wood as the
-staircase outside.  You wonder how all this fits into such a small hut...
+You are standing in a lavish bedroom. Tapestries line one wall while a
+massive bookshelf lines another. An immaculate four-poster bed dominates
+the room. It is carved from the same wood as the staircase outside. You
+wonder how all this fits into such a small hut...
 ~
 0 1|8|1024|8192 0
 D0
 ~
-~
+door laboratory~
 8 13602 13639
 D1
 ~
@@ -1352,7 +1353,7 @@ D1
 S
 #13637
 The study~
-You are standing in a large study.  There is a comfortable looking sofa sitting
+You are standing in a large study.  There is a comfortable-looking sofa sitting
 next to a rather modest fireplace,  and a small desk and bookcase lie within
 handy reach of each other.  A small chest sits in one corner of the room,  and
 there is ample light from a large,  glowing orb floating just beneath the
@@ -1361,19 +1362,19 @@ ceiling.
 0 1|8|1024|8192 0
 D1
 ~
-~
+door study~
 8 13604 13635
 S
 #13638
 The kitchen~
-You are standing in a massive kitchen.  Massive in the respect that everything
-is big - the utensils,  the pots the pans and other cooking items.  This kitchen
-is absolutely immaculately kept.  You start to feel uneasy...
+You are standing in a massive kitchen. Massive in the respect that
+everything is big - the utensils, the pots, the pans, everything. This
+kitchen is absolutely immaculately kept. You start to feel uneasy...
 ~
 0 1|8|1024|8192 0
 D1
 ~
-~
+door kitchen~
 1 -1 13631
 D2
 ~
@@ -1386,16 +1387,16 @@ D3
 S
 #13639
 A small laboratory~
-You are standing in a room cluttered with strange equipment.  There are sights,
-sounds and smells of which you have never encountered before.  A bench sits in
-the middle of the room with a large glass contraption sitting on it.  Inside it,
-boiling liquid flows from one large bowl through copper pipes to another glass
-bowl.  You are at a loss to explain it...
+You are standing in a room cluttered with strange equipment. There are
+sights, sounds and smells you have never encountered before. A bench sits
+in the middle of the room with a large glass contraption sitting on it.
+Inside it, boiling liquid flows from one large bowl through copper pipes
+to another glass bowl. You are at a loss to explain it...
 ~
 0 1|8|256|1024|8192 0
 D2
 ~
-~
+door laboratory~
 8 13602 13636
 S
 #13640
@@ -1421,7 +1422,7 @@ crumbled into dust.
 0 1|1024|8192|16384 0
 D4
 ~
-~
+stone fixture~
 8 -1 13618
 D5
 ~
@@ -1447,9 +1448,10 @@ D1
 S
 #13643
 The wash house~
-You are standing a white panelled room.  There is a gigantic copper tub in the
-middle of the room.  It contains some lukewarm soapy water and some rags.  Along
-another wall there is a pile of neatly stacked dinner dishes and cooking pots.
+You are standing in a white panelled room. There is a gigantic copper tub
+in the middle of the room. It contains some lukewarm soapy water and some
+rags. Along another wall there is a pile of neatly stacked dinner dishes
+and cooking pots.
 ~
 0 1|8|1024|8192 0
 D1
@@ -1460,7 +1462,7 @@ D5
 There is a large round hole which disappears into eerie darkness.  The grate
 over the hole is large and heavy but does not show the slightest sign of rust or
 corrosion.~
-Drain~
+Drain grate~
 8 13603 13627
 S
 #13644
@@ -1485,8 +1487,7 @@ The cave mouth~
 The ledge has a small lip on which you can rest.  The view from this height is
 staggering.  The canyon wall still towers above you,  and to the north,  the
 valley floor widens out considerably.  Behind you to the east,  the cave
-disappears into darkness..
-.
+disappears into darkness...
 ~
 0 4|1024|8192 0
 D1
@@ -1538,7 +1539,7 @@ D3
 S
 #13648
 The sleeping cave~
-You are standing a small room.  This has been carved out of the stone and is
+You are standing in a small room.  This has been carved out of the stone and is
 precise in its measurements and its engineering.  A small fireplace sits in the
 middle of the cave, its glowing embers flickering shapes on the cave walls, and
 in the dim glow you can make out a modest bed lying in the corner of the room.
@@ -1551,7 +1552,7 @@ D2
 S
 #13649
 The hermits cave~
-You are standing a large cavern.  The walls are blackened with soot and large
+You are standing in a large cavern.  The walls are blackened with soot and large
 hunks of rock have been blasted out of the wall.  In the middle of this
 geological chaos,  you see a small wooden workbench and a small stand-alone
 shelf filled with scrolls and tomes of various descriptions.
@@ -1564,9 +1565,10 @@ D0
 S
 #13650
 The gate room~
-Your world folds in around you as you descend the stairs.  Your eyes clear and
-you find yourself standing in the middle of a small room.  There are four rune
-covered archways,  each filled with a strange swirling purple mist.
+Your world folds in around you as you descend the stairs. Your eyes clear
+and you find yourself standing in the middle of a small room. There are
+four rune-covered archways, each filled with a strange swirling purple
+mist.
 ~
 0 1|4|8|1024 0
 E
@@ -1647,7 +1649,7 @@ M 1 13607 1 13613           the Lizardman Guard to The Canyon wall
 E 1 13607 100 11
 E 1 13606 100 16
 D 1 13618 5 2               ; The tomb Lock Down
-O 1 13605 100 13636         a desk to The study
+O 1 13605 100 13636         a desk to The master bedroom
 P 1 13604 100 13605         a polished wooden key to container desk
 *
 M 1 13609 1 13637           Kiqir the Giant Wizard  to The study
