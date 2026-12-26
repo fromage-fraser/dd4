@@ -18464,6 +18464,12 @@ prices, gambling, keys, rewards, gear bonuses and reset caps. The
 initial 170 inhabitants/201 carried objects reach 208/205 on refills,
 as before. All 243 room flags and exits remain unchanged.
 
+The fountain in 28495 is the one you can see from 28484, 28494 and
+28496. In the prison you can swim down from 28863 to 28903 and back
+up again. Only down is blocked in 28892. All six ways work in 28912.
+Keep the hatch in 28933 hidden. The six homes lock from above, but
+you can leave them without a key.
+
 Keep omu_central.src and omu_central.are together. The authored source
 now includes the area's existing music/area/omu_central.mp3 at volume
 20 and room 28504's ambient/room/28504.mp3 at volume 25. Conversion

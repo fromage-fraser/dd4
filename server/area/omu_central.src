@@ -3999,7 +3999,7 @@ de
 with a sense of malaise; its eerie stillness broken only by the occasional groan
 or distant wail of an unseen creature.  Visibility fades quickly in all
 directions, concealing whatever dangers may lurk in the murky depths. Rough-hewn
-sea rock prevents travel west or down; you may venture in any other direction.<0>
+sea rock prevents travel down; you may venture in any other direction.<0>
 ~
 st  underwater_ground
 rf  inside dark no_recall silence
@@ -4209,7 +4209,7 @@ n   28895
 e   28904
 w   28902
 s   28911
-u   28864
+u   28863
 d   28929
 
 $room
@@ -4365,8 +4365,8 @@ de
 <54>You find yourself in a vast, oppressive underwater prison. The water is thick
 with a sense of malaise; its eerie stillness broken only by the occasional groan
 or distant wail of an unseen creature.  Visibility fades quickly in all
-directions, concealing whatever dangers may lurk in the murky depths. Rough-hewn
-sea rock prevents travel west or down; you may venture in any other direction.<0>
+directions, concealing whatever dangers may lurk in the murky depths. You may
+venture in any direction.<0>
 ~
 st  underwater
 rf  inside dark no_recall silence
@@ -10021,7 +10021,7 @@ body    27490
 head    4531
 inv     28484
 
-# 24/8/24 -- Need to add key to all rooms (top/below) for below
+# These driftwood keys fit the hatches above and below each home.
 # "Mudhole" green grung #2
 $addmob
 mb      28473
@@ -10755,7 +10755,7 @@ ch	23
 # ancient fountain
 $addobj
 ob      28438
-rm      28503
+rm      28495
 lv      60
 
 # statue of Nangnang
