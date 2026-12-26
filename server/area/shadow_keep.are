@@ -902,7 +902,7 @@ King of Shadow keep.
 #16600
 A Dark Path~
 The path seems to be getting darker and colder here and a strange chill
-emanates from the west.  Even the shadows seen to grasp at you as you
+emanates from the west.  Even the shadows seem to grasp at you as you
 pass.
 ~
 0 1 3
@@ -1032,9 +1032,9 @@ A Siege Engine~
 You have entered a siege engine that was to be used to scale the castle
 walls. Ropes and pulleys are attached to the walls for the slaves to hoist
 up the ramp. The wood is rotten and the ladder leading to the roof doesn't
-look to safe.
+look too safe.
 ~
-0 8 2
+0 8 0
 D1
 ~
 ~
@@ -1046,9 +1046,9 @@ D4
 S
 #16607
 On Top Of Siege Engine~
-Whoa what a view, you can just about see Midgaard from here. To the west
-you can see the castle walls a mere 10 ft away. The wood on the top of the
-siege engine looks old and rotten.
+Whoa, what a view! You can just about see Midgaard from here. The castle
+walls are a mere ten feet to the west. The rotten planks at the end of the
+ramp creak underfoot. Through the gaps you can see the moat far below.
 ~
 0 0 2
 D3
@@ -1079,8 +1079,8 @@ D2
 S
 #16609
 Moat~
-The Moat seems to be getting clearer here; you can almost see the bottom.
-You can still feel thing brushing against you but now you can make out
+The moat seems to be getting clearer here; you can almost see the bottom.
+You can still feel something brushing against you but now you can make out
 dark green shapes under the water. Something is glinting at the bottom of
 the moat.
 ~
@@ -1096,9 +1096,9 @@ D5
 S
 #16610
 Under The Drawbridge~
-The water Smells even worse here and the water seems to boil and froth as
-you approach. Something big lies beneath the water, the drawbridge above
-looks rotten and might collapse at any moment. The moat continues to the
+The water smells even worse here. It boils and froths as you approach.
+Something big lies beneath the surface. The rotten drawbridge overhead
+looks as if it might collapse at any moment. The moat continues to the
 south.
 ~
 0 0 6
@@ -1129,9 +1129,10 @@ D3
 S
 #16612
 Entrance To sewers~
-The sewer pipe is slick and you find the footing is slippery. Rats and
-other rodents scuttle away as you approach, well most of them. The pipe
-continues into the castle to the west and dim light comes from the east.
+The slick floor of the sewer pipe makes it hard to keep your footing. The
+rats scuttle away as you approach. Well, most of them do. Another pipe
+joins this one from the north. The main pipe runs west into the castle and
+dim light filters in from the east.
 ~
 0 1|8 0
 D0
@@ -1149,12 +1150,11 @@ D3
 S
 #16613
 Underwater Assault~
-The water stings your eyes and seems to taste very salty. Dark green
-shapes swim around the edges of your vision, occasionally you feel a nip
-at the back of your head or legs but nothing seems to be there when you
-look. Below you is the remains of a attempt to breach the castle walls, it
-was not successful from the look of the bodies scattered around the bottom,
-held down by the rusty armour they still wear.
+The salty water stings your eyes. Dark green shapes flit at the edges of
+your vision. Something nips at the back of your head or legs, but when you
+turn to look there's nothing there. Below you lie the remains of an
+attempt to breach the castle walls. Rusty armour still pins the attackers'
+bodies to the bottom.
 ~
 0 0 6
 D4
@@ -1216,10 +1216,10 @@ Wait Who are you ?
 S
 #16617
 Entrance To Drawbridge~
-The path becomes cobblestone here, its made of a strange black stone that
-seems to echo your footsteps as if someone is following you. To the west
-is a old drawbridge leading to a castle that looks as if it has been made
-from the same stone and to the west lies a dark forest.
+The path here is paved with strange black cobblestones. Your footsteps
+echo as if someone were following you. An old drawbridge leads west to a
+castle built of the same black stone. The killing grounds stretch east
+towards the dark forest.
 ~
 0 0 2
 D1
@@ -1251,10 +1251,10 @@ D3
 S
 #16619
 Castle Archway~
-The stones of the wall are old and cracked but still look to be very
-strong and thick. You cant help but wonder what they were trying to keep
-out. The winds seems worse here as if the very air itself is rushing to
-get out from the castle. A Heavy iron door lies to the west.
+The stones of the wall are old and cracked, but still thick and strong.
+You can't help wondering what they were trying to keep out. The wind seems
+worse here, as if the very air were rushing to get out of the castle. A
+heavy iron door stands to the west.
 ~
 0 8 1
 D1
@@ -1315,9 +1315,9 @@ D3
 S
 #16622
 A Stairway~
-This Small room is used by defenders of the castle to climb to the
-battlements above. A old stone staircase winds its way up above you. By
-the dust on the staircase it hasn't been used in a long time.
+An old stone staircase winds up to the battlements. Judging by the thick
+dust on the steps, the defenders of the castle haven't been this way in a
+long time.
 ~
 0 4|8 0
 D2
@@ -1418,9 +1418,9 @@ D5
 S
 #16628
 A Stairway~
-This Small room is used by defenders of the castle to climb to the
-battlements above. A old stone staircase winds its way up above you. By
-the dust on the staircase it hasn't been used in a long time.
+An old stone staircase winds up to the battlements. Judging by the thick
+dust on the steps, the defenders of the castle haven't been this way in a
+long time.
 ~
 0 4|8 0
 D0
@@ -1456,10 +1456,10 @@ D3
 S
 #16630
 Keep Entrance~
-The huge black stone gates of this Keep would keep out a army of giants.
+The huge black stone gates of this Keep would keep out an army of giants.
 The faint mist is seeping from underneath the double doors and weaving
 its way down the steps towards you. The weather seems to suddenly be
-getting colder, better find some shelter fast.
+getting colder. Better find some shelter fast.
 ~
 0 0 1
 D0
@@ -1506,8 +1506,7 @@ SW of castle courtyard~
 The courtyard seems to come to life as you turn your back, whispering and
 talking can be heard and even the sound of metal clanking against armour
 but as you turn to see, the courtyard is empty. Not even the wind makes a
-noise in here. To the south A strong looking oak door is set into the
-black stone.
+noise in here. A sturdy oak door is set into the black stone to the south.
 ~
 0 0 1
 D0
@@ -1520,16 +1519,16 @@ D1
 0 -1 16629
 D2
 ~
-~
+oak door~
 1 -1 16634
 S
 #16633
 The stable~
-The walls and floor are spotless, this must be the kings own stables.
+The walls and floor are spotless. These must be the king's own stables.
 Various brushes and combs lie on a small table against the wall and a coat
 of arms is painted on the north wall.
 ~
-0 8 1
+0 8 0
 D2
 ~
 ~
@@ -1553,14 +1552,14 @@ Sacks of grain lie all over the floor in this room and a few mice and rats
 scurry away as you enter the room. This looks like the storeroom for the
 castle and by the looks of it they have been stockpiling.
 ~
-0 8 1
+0 8 0
 D0
 ~
-Trapdoor~
+oak door~
 1 -1 16632
 D5
 ~
-~
+trapdoor~
 1 -1 16635
 S
 #16635
@@ -1583,9 +1582,9 @@ On closer inspection you find the jewels  are really made from glass~
 S
 #16636
 Inside the keep~
-The entire room is covered with black stone and a pentagram is inscribed
-into the floor before you in red . A Huge set of stone double doors lie to
-the west and smaller wooden doors lie to the north and south.
+Black stone covers the entire room. A red pentagram is inscribed in the
+floor. A huge pair of stone doors stands to the east. Smaller wooden doors
+lead north and south, and the hall continues west.
 ~
 0 8 0
 D0
@@ -1639,10 +1638,10 @@ D1
 S
 #16639
 Servants Quarters~
-There are straw cots lining the walls here and a few old wooden boxes
-which are being used as tables. The floor is covered with dirt and half
-eaten food, it looks as if they are to busy cleaning the castle to clean
-there own room. A Wooden door is in the west wall.
+Straw cots line the walls and a few old wooden boxes serve as tables. Dirt
+and half-eaten food cover the floor. It looks as if the servants are too
+busy cleaning the castle to clean their own room. A wooden door stands in
+the west wall.
 ~
 0 8 0
 D2
@@ -1683,9 +1682,9 @@ D5
 S
 #16642
 Stairs Up~
-Tapestries cover the walls here depicting Knights battling a horrible
-demon in a dark passage. The hall is well lit and you can hear soft voices
-to the west.
+Tapestries depicting knights battling a horrible demon in a dark passage
+cover the walls. The steps rise to the west, towards the sound of soft
+voices.
 ~
 0 8 0
 D1
@@ -1755,9 +1754,9 @@ D4
 S
 #16646
 A Dim Hallway~
-You smell the odor of many bodies down here, the high ceiling looks mouldy
-and dirty but the floor looks well used. The hallway leads to the south
-and there are archways to the east and west.
+The smell of unwashed bodies hangs in the air. The high ceiling is dirty
+and mouldy, but the floor is worn smooth. The hallway runs north and
+south, with archways to the east and west.
 ~
 0 8 0
 D0
@@ -1805,7 +1804,7 @@ S
 A Dim hallway~
 You smell the odor of many bodies down here, the high ceiling looks mouldy
 and dirty but the floor looks well used. The hallway leads to the north
-and west and a archway is to the east.
+and west and an archway is to the east.
 ~
 0 8 0
 D0
@@ -1836,8 +1835,8 @@ S
 #16651
 Steps Down~
 The screaming is becoming deafening now and the torches are placed further
-apart. You have to squint to see down the corridor. It continues to the
-south.
+apart. You have to squint to see down the corridor. The steps descend to
+the south.
 ~
 0 8 0
 D1
@@ -1868,8 +1867,7 @@ S
 #16653
 A Damp Dim Hallway~
 The screaming is becoming deafening now and the torches are placed further
-apart. You have to squint to see down the corridor. It continues tot he
-South.
+apart. You have to squint to see down the corridor. It continues to the south.
 ~
 0 8 0
 D2
@@ -1899,9 +1897,9 @@ D1
 S
 #16655
 A Smelly Hallway~
-The coridor stops here and torches light the sign carved into the east
-door "The Dungeon" There are old wooden doors in the north and east
-walls.
+The corridor ends here. Old wooden doors stand in the north and east
+walls. In the torchlight you can read the words "The Dungeon" carved into
+the eastern door.
 ~
 0 8 0
 D0
@@ -1968,10 +1966,10 @@ D2
 S
 #16659
 A Cell~
-This Is a small dark hole in the wall the floor is covered with straw and
-the smell coming from the corner makes you want to vomit. Through the
-doorway you can hear the bellows of the torturers room heating up the
-tools. Some Straw looks to be covering something on the ground.
+Straw covers the floor of this small, dark hole in the wall. The smell
+from the corner makes you want to vomit. Through the doorway you can hear
+the wheezing of the bellows as the torturer heats his tools. A heap of
+straw seems to be hiding something on the floor.
 ~
 0 8|512 0
 D3
@@ -1991,10 +1989,10 @@ A grate lies here.~
 S
 #16660
 A Cell~
-This Is a small dark hole in the wall the floor is covered with straw and
-the smell coming from the corner makes you want to vomit. Through the
-doorway you can hear the bellows of the torturers room heating up the
-tools. On the ground is a skeleton.
+Straw covers the floor of this small, dark hole in the wall. The smell
+from the corner makes you want to vomit. Through the doorway you can hear
+the wheezing of the bellows as the torturer heats his tools. A skeleton
+lies on the floor.
 ~
 0 8|512 0
 D0
@@ -2009,9 +2007,9 @@ ago. From the looks of the 2 fingers on one hand he must have got hungry.
 S
 #16661
 North Wing~
-The hallway is very plush looking, carpet line the floor and halfway up
-the walls too. Various paintings and sketches of old battles line the
-walls too. A polished door lies to the north.
+Plush carpet covers the floor and reaches halfway up the walls. Above it
+hang paintings and sketches of old battles. A polished door lies to the
+north.
 ~
 0 8 0
 D0
@@ -2033,9 +2031,9 @@ D3
 S
 #16662
 Hallway~
-The hallway is very plush looking, carpet line the floor and halfway up
-the walls too. Various paintings and sketches of old battles line the
-walls too. A polished door lies to the north.
+Plush carpet covers the floor and reaches halfway up the walls. Above it
+hang paintings and sketches of old battles. A polished door lies to the
+north.
 ~
 0 8 0
 D0
@@ -2065,10 +2063,10 @@ D2
 S
 #16664
 Pentagram Room~
-The walls of this room are scorched and blackened. In the centre of the
-room a pentagram has been etched in blood. Various dead corpses of animals
-lie scattered over the room. A Stone Door is to the east and the passage
-continues to the west.
+The walls are scorched and blackened. A pentagram is traced in blood in
+the centre of the floor. The carcasses of animals lie scattered about the
+room. A stone door stands to the east and the passage continues west. A
+faint draught stirs the ashes along the south wall.
 ~
 0 8|8192 0
 D1
@@ -2098,9 +2096,9 @@ D2
 S
 #16666
 Hallway~
-The hallway is very plush looking, carpet line the floor and halfway up
-the walls too. Various paintings and sketches of old battles line the
-walls too. A polished door lies to the north.
+Plush carpet covers the floor and reaches halfway up the walls. Above it
+hang paintings and sketches of old battles. A polished door lies to the
+north.
 ~
 0 8 0
 D0
@@ -2126,9 +2124,9 @@ D2
 S
 #16668
 South Wing~
-The hallway is very plush looking, carpet line the floor and halfway up
-the walls too. Various paintings and sketches of old battles line the
-walls too. A polished door lies to the south.
+Plush carpet covers the floor and reaches halfway up the walls. Above it
+hang paintings and sketches of old battles. A polished door lies to the
+south.
 ~
 0 8 0
 D0
@@ -2150,9 +2148,9 @@ D3
 S
 #16669
 Hallway~
-The hallway is very plush looking, carpet line the floor and halfway up
-the walls too. Various paintings and sketches of old battles line the
-walls too. A polished door lies to the south.
+Plush carpet covers the floor and reaches halfway up the walls. Above it
+hang paintings and sketches of old battles. A polished door lies to the
+south.
 ~
 0 8 0
 D1
@@ -2190,9 +2188,9 @@ D0
 S
 #16672
 Hallway~
-The hallway is very plush looking, carpet line the floor and halfway up
-the walls too. Various paintings and sketches of old battles line the
-walls too. A polished door lies to the south.
+Plush carpet covers the floor and reaches halfway up the walls. Above it
+hang paintings and sketches of old battles. A polished door lies to the
+south.
 ~
 0 8 0
 D2
@@ -2247,7 +2245,8 @@ D0
 ~
 0 -1 16664
 D1
-It appears to able to be moved~
+It looks as if the throne can be moved.
+~
 Throne~
 8 16619 16674
 S
@@ -2268,10 +2267,10 @@ D1
 S
 #16677
 Private Quarters~
-This room has comfortable black silk chairs surrounding a old polished oak
+This room has comfortable black silk chairs surrounding an old polished oak
 table in the shape of a shield. A fiercely burning fire sits in a large
-fireplace to the north wall. The shadows from the flames dance all over
-the room. Fine Oak doors lie to the east and west.
+fireplace in the north wall. The shadows from the flames dance all over
+the room. Fine oak doors lie to the east and west.
 ~
 0 8|8192 0
 D1
@@ -2289,10 +2288,10 @@ D3
 S
 #16678
 Master Bedroom~
-This looks like the kings Bedroom, a massive bed lies in the middle of the
-room and a few old books line the walls. Against the south wall there are
-a few suits of armour ready for the upcoming battle. The only exit is to
-the east.
+This looks like the king's bedroom. A massive bed lies in the middle of
+the room and a few old books line the walls. Against the south wall there
+are a few suits of armour ready for the upcoming battle. The only exit is
+to the east.
 ~
 0 8|8192 0
 D1
@@ -2591,25 +2590,24 @@ D2
 S
 #16696
 Surge Room~
-This room looks as if its used to control the level of the moat in the
-winter season. Below you is the pit used to hold the overflow from the
-moat, at the moment it looks almost empty.
+This room seems to control the level of the moat in winter. One grate is
+set into the west wall. Through a second grate in the floor you can see
+the pit that holds the overflow. It looks almost empty.
 ~
 0 1|8 0
 D3
 ~
-grate~
+wall grate~
 1 -1 16688
 D5
 ~
-grate~
+floor grate~
 1 -1 16697
 S
 #16697
 The Pit~
-The walls are slick and covered with green slime, it looks as if someone
-has been scraping some off in some places. the bottom of the pit is
-covered with mud and body waste.
+Green slime coats the slick walls. Someone seems to have scraped it away
+in places. Mud and filth cover the bottom of the pit.
 ~
 0 1|8 0
 D4
@@ -2622,10 +2620,10 @@ S
 
 #RESETS
 *
-M 1 16600 1 16600                       A Shadow Wraith to A Dark Path
+M 1 16600 2 16600                       A Shadow Wraith to A Dark Path
 E 1 16602 100 16
 *
-M 1 16600 1 16603                       A Shadow Wraith to A Path Towards A Castle
+M 1 16600 2 16603                       A Shadow Wraith to A Path Towards A Castle
 E 1 16602 100 16
 *
 M 1 16601 6 16607                       A Undead Soldier to On Top Of Siege Engine
@@ -2648,13 +2646,10 @@ E 1 16600 100 16
 *
 M 1 16603 1 16612                       A Giant Rat to Entrance To sewers
 *
-M 1 16601 1 16615                       A Undead Soldier to Burial Mound
+M 1 16601 6 16615                       A Undead Soldier to Burial Mound
 E 1 16601 100 6
 E 1 16600 100 16
 *
-D 1 16620 1 1                   ; Castle Courtyard Close East
-D 1 16619 3 2                   ; Castle Archway Lock West
-D 1 16622 2 1                   ; A Stairway Close South
 D 1 16621 0 1               ; NE of castle courtyard Close North
 D 1 16629 2 1               ; SE of castle courtyard Close South
 D 1 16619 3 2               ; Castle Archway Lock West
@@ -2730,7 +2725,6 @@ D 1 16630 3 2                   ; Keep Entrance Lock West
 D 1 16636 1 2                   ; Inside the keep Lock East
 D 1 16638 1 1                   ; The Larder Close East
 D 1 16639 3 1                   ; Servants Quarters Close West
-D 1 16639 3 1                   ; Servants Quarters Close West
 D 1 16641 0 1                   ; Stairs Down Close North
 D 1 16636 0 1                   ; Inside the keep Close North
 D 1 16636 2 1                   ; Inside the keep Close South
@@ -2775,7 +2769,7 @@ E 1 16623 100 11
 E 1 16621 100 16
 *
 M 1 16611 1 16664   the shadow demon to Pentagram Room
-E 1 16625 100 1
+G 1 16625 100
 E 1 16624 100 16
 *
 M 1 16612 6 16644            the keep guard to Kings Waiting Room
@@ -2871,7 +2865,7 @@ D 1 16637 3 1                   ; The Scullery Close West
 M 1 16618 1 16679                       the priest to Priests Room
 E 1 16636 100 12
 E 1 16637 100 16
-E 1 16638 100 17
+G 1 16638 100
 G 1 16639 100
 G 1 16613 100
 *
