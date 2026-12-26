@@ -18679,8 +18679,19 @@ The troll keeps Guard in place of its default active giant special, with
 passive regeneration. Keep all eight shops, prices/stock, banking,
 equipment, keys, loot, population caps and placements. The bank clerk's
 Banker/aggression/detection are deliberate. Initial/refilled counts remain
-91 inhabitants/283 carried items and 95/293. All room flags/exits stay.
-Only the approved small grammar/capitalisation corrections are made.
+91 inhabitants/283 carried items and 95/293. The stable door
+closes on both sides when the area resets. The grate keeps its name.
+You can use 'crew' and 'captain' in the ship corridor, or 'white' and
+'black' on the fourth floor of the tower.
+
+The locksmith sells the same house key that the wolf carries. The fat
+man has the chest key. The black key in the chest opens both the tower
+and Zanbar Bone's room. Keep the last climb one way. The fifth floor
+warns you about it, and you can recall from the roof.
+
+Use inside terrain in 23503, 23506, 23508, 23509, 23516, 23517, 23523,
+23525, 23529 to 23531, 23534, 23536 and 23598. All fourteen rooms have
+the INDOORS flag. The stable keeps its forge and crafting bonus.
 
 Four portraits are replaced: Madam Star's plump/yellow-shawl appearance,
 the female mad woman, robed skeletal Zanbar Bone, and the human vendor.

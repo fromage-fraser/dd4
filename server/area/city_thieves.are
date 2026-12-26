@@ -1506,7 +1506,7 @@ A solid pickaxe with a tempered-steel head and ash‐wood haft is here.~
 Entrance To Port Blacksand~
 As you approach the main gate a chill runs down your spine and you
 grasp your weapon in reassurance. At the gate you are confronted
-by a tall guard wearing black chainmail and a iron helmet.
+by a tall guard wearing black chainmail and an iron helmet.
 He steps forward and yells "Who would enter Port Blacksand uninvited?"
 ~
 0 0 1
@@ -1521,7 +1521,7 @@ D2
 S
 #23501
 An Intersection~
-Through the main gates you see that the rubbish filled streets of the
+Through the main gates you see that the rubbish-filled streets of the
 port are narrow and cobbled. Old and decrepit buildings line them
 closely, with their upper storeys overhanging menacingly.
 To the east lies clock street.
@@ -1558,7 +1558,7 @@ D1
 0 -1 23501
 D2
 ~
-~
+door shop locksmith~
 1 -1 23503
 D3
 ~
@@ -1568,14 +1568,14 @@ S
 #23503
 J. B. Wraggins, Locksmith~
 Sitting on a stool at the back of the shop is an old bespectacled Dwarf.
-He is busy cutting a key on a cast iron treadle machine which squeaks
+He is busy cutting a key on a cast-iron treadle machine which squeaks
 and grinds noisily.
 A sign hangs on one wall.
 ~
-0 0 1
+0 8 0
 D0
 ~
-~
+door shop locksmith~
 1 -1 23502
 E
 sign~
@@ -1618,11 +1618,11 @@ D3
 S
 #23506
 Old house~
-It is dark and smelly in here and a old sheepskin rug lies on the dusty
+It is dark and smelly in here and an old sheepskin rug lies on the dusty
 floor. It looks like this is where the street urchins sleep during the
 night.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -1652,10 +1652,10 @@ S
 #23508
 A Clean House~
 Inside the house you find yourself in a room painted red and empty apart
-from a old wooden table sitting in the middle of the room. A scuffling
+from an old wooden table sitting in the middle of the room. A scuffling
 sound is coming from some wooden stairs that lead upstairs.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -1671,7 +1671,7 @@ A fire is crackling at the end of the room and giving off a warm glow to
 the room. Comfy chairs are scattered about the room and in one a Lizard
 sits glaring at you.
 ~
-0 0 1
+0 8 0
 D5
 ~
 ~
@@ -1731,7 +1731,7 @@ S
 #23513
 Clock Street~
 As you walk down clock street the road starts to narrow and a cold wind
-whistles from the east. Dirt and filth fills the gutters.
+whistles from the east. Dirt and filth fill the gutters.
 ~
 0 0 1
 D1
@@ -1746,7 +1746,7 @@ S
 #23514
 Clock Street~
 As you walk down clock street the road starts to narrow and a cold wind
-whistles from the east. Dirt and filth fills the gutters. The street
+whistles from the east. Dirt and filth fill the gutters. The street
 continues to the north.
 ~
 0 0 1
@@ -1781,12 +1781,12 @@ D3
 S
 #23516
 A Musty Room~
-You enter a large room with brown walls and straw covered floor, there is
-a musty smell hanging in the air which reminds you of the dirty old trolls
-that live on the northern borders. A high archway leads through the room to
-the back of the house, from where a low, murmuring voice issues.
+You enter a large room with brown walls and a straw-covered floor. There
+is a musty smell hanging in the air which reminds you of the dirty old
+trolls that live on the northern borders. A high archway leads through the
+room to the back of the house, from where a low, murmuring voice issues.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -1801,7 +1801,7 @@ An Ogre Lair~
 The archway leads into a large room, in the centre of which crouches a
 human-like creature, some 3 metres tall.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -1810,7 +1810,7 @@ S
 #23518
 Clock Street~
 As you walk down clock street the road starts to narrow and a cold wind
-whistles from the east. Dirt and filth fills the gutters. The street
+whistles from the east. Dirt and filth fill the gutters. The street
 continues to the north.
 ~
 0 0 1
@@ -1826,7 +1826,7 @@ S
 #23519
 Clock Street~
 As you walk down clock street the road starts to narrow and a cold wind
-whistles from the east. Dirt and filth fills the gutters. The street
+whistles from the east. Dirt and filth fill the gutters. The street
 continues to the west.
 ~
 0 0 1
@@ -1874,7 +1874,7 @@ S
 #23522
 Market Street~
 Walking north along the street you see the entrance to a small
-herbalist's shop to the west. There is a open sign outside. Market Street
+herbalist's shop to the west. There is an OPEN sign outside. Market Street
 continues to the north.
 ~
 0 0 1
@@ -1893,12 +1893,12 @@ D3
 S
 #23523
 Herbalist Shop~
-You can see a old wooden counter with a pair of scales upon it, and many
+You can see an old wooden counter with a pair of scales upon it, and many
 sacks of different herbs crowding the floor. The shop owner appears
 human-like but has very ugly facial features and pointed teeth. You
 realize he is a crossbreed--half man, half orc.
 ~
-0 8 1
+0 8 0
 D1
 ~
 ~
@@ -1906,7 +1906,7 @@ D1
 S
 #23524
 Market Street~
-The cobbled stones seem very worn here and a loud banging music comes
+The cobbled stones seem very worn here and loud, pounding music comes
 from the building on the east which is called 'The Spotted Dog'. Market
 street continues to the north.
 ~
@@ -1928,11 +1928,11 @@ S
 The Spotted Dog~
 The old wooden doors open into a dingy smoke-filled room. There are eight
 round tables in the centre of the room. At the back of the tavern is a
-long wooden bar covered with bottles and mugs. The inn keeper is wearing
-a grubby apron. He looks quite old and has a ugly black scar running down
+long wooden bar covered with bottles and mugs. The innkeeper is wearing
+a grubby apron. He looks quite old and has an ugly black scar running down
 his right cheek.
 ~
-0 8 1
+0 8 0
 D3
 ~
 ~
@@ -1956,7 +1956,7 @@ S
 #23527
 Market Street~
 Most of the houses in the street are joined in a long terrace, but you
-see one to west that stands alone and is set back. There appears to be
+see one to the west that stands alone and is set back. There appears to be
 a large wooden kennel outside the heavy oak front door.
 ~
 0 0 1
@@ -1986,19 +1986,19 @@ D1
 0 -1 23527
 D3
 ~
-~
+door oak house~
 1 23537 23529
 S
 #23529
 Entranceway~
-The owner of the house is obviously quite wealthy. Lavish furnishing and
-fine 'objets d'art' adorn the marble floored room in which you stand. An
+The owner of the house is obviously quite wealthy. Lavish furnishings and
+fine 'objets d'art' adorn the marble-floored room in which you stand. An
 archway leads into a back room and stairs lead up to another floor.
 ~
-0 8 1
+0 8 0
 D1
 ~
-~
+door oak house~
 1 23537 23528
 D3
 ~
@@ -2011,11 +2011,11 @@ D4
 S
 #23530
 A Back Room~
-The back room is as lavishly furnished as the entrance way. A large oak
+The back room is as lavishly furnished as the entranceway. A large oak
 reading desk stands in the centre of the room surrounded by shelves
 filled with ancient books.
 ~
-0 8 1
+0 8 0
 D1
 ~
 ~
@@ -2030,7 +2030,7 @@ As you reach the top of the landing you see a fire roaring to the left
 in a large stone fireplace. Thick plush carpets lavish this room, with
 two large antique chairs positioned around the open fire.
 ~
-0 8 1
+0 8 0
 D5
 ~
 ~
@@ -2038,10 +2038,9 @@ D5
 S
 #23532
 A Four Way Junction~
-The Streets open out into a cobbled courtyard here. It looks as if this
-is the start of a marketplace.To the north a crowd of people jostle about
-looking for a bargain. To the east is clock street, west lies key street
-and south market street.
+The streets open out into a cobbled courtyard. To the north, a crowd
+jostles for bargains at the edge of the marketplace. Clock Street runs
+east, Key Street west and Market Street south.
 ~
 0 0 1
 D0
@@ -2064,7 +2063,7 @@ S
 #23533
 Clock Street~
 As you walk down clock street the road starts to narrow and a cold wind
-whistles from the east. Dirt and filth fills the gutters. An open door
+whistles from the east. Dirt and filth fill the gutters. An open door
 lies to the south.
 ~
 0 0 1
@@ -2087,7 +2086,7 @@ You make your way into a shop filled with flowers, the sweet smelling
 scents are a welcome relief to your nostrils after the pungent odours
 outside.
 ~
-0 8 1
+0 8 0
 D0
 ~
 ~
@@ -2096,7 +2095,7 @@ S
 #23535
 Clock Street~
 As you walk down clock street the road starts to narrow and a cold wind
-whistles from the east. Dirt and filth fills the gutters. An open door
+whistles from the east. Dirt and filth fill the gutters. An open door
 lies to the south with a sign proclaiming it as a jewellers.
 ~
 0 0 1
@@ -2119,7 +2118,7 @@ Inside the shop you notice a large glass case. Several ornate antique
 rings inset with diamonds, emeralds and rubies are on display. The
 shopkeeper looks at you with a sly knowing look.
 ~
-0 8 1
+0 8 0
 D0
 ~
 ~
@@ -2128,7 +2127,7 @@ S
 #23537
 A Crowded Street~
 Soon the street opens out into a large market square. All around the
-edges are stalls with vendors carrying on there business. Market street
+edges are stalls with vendors carrying on their business. Market street
 continues to the north.
 ~
 0 0 1
@@ -2143,7 +2142,7 @@ D2
 S
 #23538
 Town Markets~
-A small circle of people are standing around a bare chested man. He is
+A small circle of people are standing around a bare-chested man. He is
 enormous and his muscles look as hard as iron. He is asking the crowd
 for a volunteer to play catch with a cannonball.
 Market street continues to the north.
@@ -2173,7 +2172,7 @@ D0
 0 -1 23541
 D1
 ~
-~
+door tent~
 1 -1 23540
 D2
 ~
@@ -2187,13 +2186,13 @@ S
 #23540
 Madam Star Clairvoyant~
 Sitting behind a small table is a plump woman wearing bright yellow
-clothes and a shawl over her head. She smiles as you enter, bidding you
-to sit down. She eyes knowingly at her  ball.
+clothes and a shawl over her head. She smiles as you enter, bidding you to
+sit down. She glances knowingly at her crystal ball.
 ~
 0 8 0
 D3
 ~
-~
+door tent~
 1 -1 23539
 E
 ball crystal~
@@ -2202,9 +2201,9 @@ dark tower, a chained wolf and a chest containing a dark key.~
 S
 #23541
 Bridge Street~
-The Markets end here and a old wooden sign pointing north tells that
+The Markets end here and an old wooden sign pointing north tells you that
 before you lies Bridge Street. To the east lies an old derelict-looking
-house with the windows boarded up and a old rotting door rattling in the
+house with the windows boarded up and an old rotting door rattling in the
 chill of the wind.
 ~
 0 0 1
@@ -2214,7 +2213,7 @@ D0
 0 -1 23543
 D1
 ~
-~
+door wooden~
 1 -1 23542
 D2
 ~
@@ -2230,7 +2229,7 @@ can hear a strange slithering noise coming from it.
 0 1|8 0
 D3
 ~
-~
+door wooden~
 1 -1 23541
 E
 Pile furniture~
@@ -2277,13 +2276,12 @@ D4
 S
 #23545
 Over Catfish River~
-As you cross over the bridge the wind starts to howl and the heads tied
-to the bridge start to bang against the supports like the beating of a
+As you cross over the bridge the wind starts to howl and the heads tied to
+the bridge start to bang against the supports like the beating of an
 unholy heart. You feel suddenly cold and the hair starts to stand up on
-the back of your neck.
-
-The street here splits in two with a faded white sign proclaiming that to
-the west lies Harbour street and to the east Candle street.
+the back of your neck. The street here splits in two with a faded white
+sign proclaiming that to the west lies Harbour street and to the east
+Candle street.
 ~
 0 0 1
 D1
@@ -2312,7 +2310,7 @@ painted on it. Candle street continues to the east.
 0 0 1
 D0
 ~
-~
+door skulls~
 1 -1 23547
 D1
 ~
@@ -2325,14 +2323,14 @@ D3
 S
 #23547
 A Dark Gloomy Room~
-You enter a small candlelit room with no windows. It is empty apart from
-a table and two chairs, a man wearing black robes and a skullcap is
-standing in the corner. He smiles and points to some paper on the table.
+You enter a small, windowless room lit by candles. A table and two chairs
+are the only furniture. A man in black robes and a skullcap stands in the
+corner. He smiles and points to a piece of paper on the table.
 ~
 0 8 0
 D2
 ~
-~
+door skulls~
 1 -1 23546
 E
 Paper note table~
@@ -2345,8 +2343,8 @@ Choose wisely for failure could mean DEATH!
 S
 #23548
 Candle Street~
-Old buildings line the street here, the black windows look like eye
-sockets and the wind howling through them give you a impression of walking
+Old buildings line the street here. The black windows look like eye
+sockets and the wind howling through them gives you the impression of walking
 through a line of skulls. A scream from the north sends a shiver up your
 spine. A closed door lies here to the north, while Candle street continues
 to the east.
@@ -2354,7 +2352,7 @@ to the east.
 0 0 1
 D0
 ~
-~
+door house~
 1 -1 23549
 D1
 ~
@@ -2369,14 +2367,14 @@ S
 Mad House~
 You enter the house and find yourself in a room full of toys. But they
 are not ordinary toys. These are stuffed creatures with nails through
-there heads, dolls houses that are made to look like they are on fire.
+their heads and dolls' houses that are made to look like they are on fire.
 Knives and other sharp objects have been stabbed into the walls and pools
 of blood lie on the floor near where you are standing.
 ~
 0 8 0
 D2
 ~
-~
+door house~
 1 -1 23548
 S
 #23550
@@ -2440,7 +2438,7 @@ D1
 0 -1 23552
 D2
 ~
-~
+door alley~
 1 -1 23554
 D3
 ~
@@ -2455,7 +2453,7 @@ smells of rotting flesh and decay.
 0 8 0
 D0
 ~
-~
+door alley~
 1 -1 23553
 S
 #23555
@@ -2557,7 +2555,7 @@ Closed doors lie to the east and to the west.
 0 1|8 0
 D1
 ~
-~
+door captain~
 1 -1 23562
 D2
 ~
@@ -2565,7 +2563,7 @@ D2
 0 -1 23559
 D3
 ~
-~
+door crew~
 1 -1 23561
 S
 #23561
@@ -2578,7 +2576,7 @@ floor.
 0 1|8 0
 D1
 ~
-~
+door crew~
 1 -1 23560
 S
 #23562
@@ -2590,12 +2588,12 @@ room. It looks as if the captain is on shore leave.
 0 1|8 0
 D3
 ~
-~
+door captain~
 1 -1 23560
 S
 #23563
 Harbour Street~
-Harbour street continues along the waters edge for a few hundred metres
+Harbour street continues along the water's edge for a few hundred metres
 until you come to a junction.
 To the north you can see a large anchor, and to the east lies Clog street.
 ~
@@ -2638,7 +2636,7 @@ window burns a candle. Clog street continues to the east.
 0 0 1
 D0
 ~
-~
+door candle~
 1 -1 23566
 D1
 ~
@@ -2652,13 +2650,13 @@ S
 #23566
 Candle Makers~
 Inside the shop is a tall, thin man with pointed ears and fair hair,
-pouring hot wax from a iron pan into a mould. He smiles at you and says
-"We are closed, Sorry" .
+pouring hot wax from an iron pan into a mould. He smiles at you and says
+"Sorry, we are closed."
 ~
 0 8 0
 D2
 ~
-~
+door candle~
 1 -1 23565
 S
 #23567
@@ -2671,7 +2669,7 @@ City of Thieves' branch of Dragonhoard Bank.
 0 0 1
 D0
 ~
-~
+door silver~
 1 -1 23568
 D1
 ~
@@ -2688,15 +2686,15 @@ D3
 S
 #23568
 Ben Borryman 'Silversmith'~
-A man wearing a apron is sitting here at a bench busily polishing a silver
-goblet. There are several silver objects in a glass cupboard secured by
-an iron grill at the back of the shop. The man looks at you and says
-" Sorry we are closed, come back tomorrow. "
+A man wearing an apron is sitting here at a bench busily polishing a
+silver goblet. There are several silver objects in a glass cupboard
+secured by an iron grill at the back of the shop. The man looks at you and
+says "Sorry, we are closed. Come back tomorrow."
 ~
 0 8 0
 D2
 ~
-~
+door silver~
 1 -1 23567
 S
 #23569
@@ -2717,7 +2715,7 @@ S
 #23570
 Clog Street~
 Clog street is very narrow and lined with terraced cottages and the
-occasional shop. The road here comes to a junction and a old white sign
+occasional shop. The road here comes to a junction and an old white sign
 says that to the north lies Tower street and to the east lies Stable
 street.
 ~
@@ -2738,7 +2736,7 @@ S
 #23571
 Tower Street~
 A few buildings have been smashed over the street here. Black scorch marks
-scar the remnants of the houses and cobblestones . There does not appear
+scar the remnants of the houses and cobblestones. There does not appear
 to be any way through the rubble.
 ~
 0 0 1
@@ -2787,8 +2785,8 @@ S
 #23574
 Iron Ladder~
 The old iron ladder is attached to stone blocks which are slick with a
-green slimy substance. The smell from below is awful and you cant help
-but wonder what is making it. From below you can hear a high pitch wailing
+green slimy substance. The smell from below is awful and you can't help
+but wonder what is making it. From below you can hear a high-pitched wailing
 sound.
 ~
 0 1|512 0
@@ -2853,7 +2851,7 @@ S
 Dead End~
 The darkness gives way to a slime-covered tunnel. The water here seems to
 ripple as you approach. Something is moving in the water. The tunnel ends
-at a strong metal grate. There does not appear to be any way through
+at a strong metal grate. There does not appear to be any way through.
 ~
 0 1|8 7
 D0
@@ -2862,7 +2860,7 @@ D0
 0 -1 23578
 E
 grate strong metal~
-The Grate looks like it cound stop the executioner, there is no way
+The grate looks strong enough to stop the executioner. There is no way
 past it.~
 S
 #23580
@@ -2886,7 +2884,7 @@ S
 Stable Street~
 Standing in a line across the street are three tall men each armed with
 a spiked club. You notice that each has a red star tattooed on his
-forehead. They are the murderers of this city. Markey street continues
+forehead. They are the murderers of this city. Stable Street continues
 to the north.
 ~
 0 0 1
@@ -2916,7 +2914,7 @@ D2
 0 -1 23581
 D3
 ~
-~
+door oak serpent~
 1 -1 23583
 S
 #23583
@@ -2928,14 +2926,14 @@ feeling.
 0 8 0
 D1
 ~
-~
+door oak serpent~
 1 -1 23582
 S
 #23584
 Stable Street~
 The houses in this section of stable street consist of two rows of
 terraces. They are all made of sandstone and look like they could do
-with a bit of a fix up. A cold clinging mist seems to envelope the road.
+with a bit of a fix up. A cold clinging mist seems to envelop the road.
 ~
 0 0 1
 D0
@@ -2965,20 +2963,20 @@ D2
 0 -1 23584
 D3
 ~
-~
+door stable barn~
 1 -1 23586
 S
 #23586
 A Stable~
 You soon realise that you are in a stable when you see a large, bare-chested
-man wearing a grubby apron busy at work at a open fire. He takes a red hot
+man wearing a grubby apron busy at work at an open fire. He takes a red-hot
 iron bar from the fire with his gloved hand and starts to hammer it into
 the shape of a horseshoe on his anvil.
 ~
 0 8|128 0
 D1
 ~
-~
+door stable barn~
 1 -1 23585
 S
 #23587
@@ -3002,7 +3000,7 @@ Stable Street~
 The mist is getting thicker here and the houses drift in and out of your
 vision. To the east the houses are separated from the street by a wooden
 fence with shrubs, trees, bushes and flowers behind it. There is a
-turnstile in the middle on the fence and a sign reading 'Public gardens'.
+turnstile in the middle of the fence and a sign reading 'Public gardens'.
 Stable street continues to the north.
 ~
 0 0 1
@@ -3021,10 +3019,9 @@ D2
 S
 #23589
 Gardens~
-The garden is not very large, extending some sixty metres to where some
-houses back onto them. The shrubs here seem to have been shaped into
-shapes of animals, you can see a rabbit, a deer and what looks to be a
-Beast of some sort with large claws. The shrubs seem to quiver in the
+The garden stretches some sixty metres to a row of houses. Someone has
+clipped the shrubs into the shapes of animals. You can make out a rabbit,
+a deer and something with very large claws. The shrubs quiver in the
 breeze.
 ~
 0 0 2
@@ -3044,7 +3041,7 @@ towards the wall.
 0 0 1
 D0
 ~
-~
+door tattoo~
 1 -1 23591
 D1
 ~
@@ -3065,12 +3062,12 @@ He looks at you and screams, 'GET OUT NOW!'
 0 8 0
 D2
 ~
-~
+door tattoo~
 1 -1 23590
 S
 #23592
 Mill Street~
-This looks to be the east gate of the city, a large tunnel leads east
+This looks to be the east gate of the city. A large tunnel leads east
 through the wall towards a gloomy looking forest and the mist seems to
 scream as it mixes with the wind gusting from the tunnel.
 ~
@@ -3086,9 +3083,9 @@ D3
 S
 #23593
 The Tunnel~
-All you can hear is the howling of the wind, the mist is stinging your
-eyes and making it hard to see where you are going. Behind you you can
-hear shouts of 'You are a fool, leave now while you still can'.
+All you can hear is the howling of the wind. The mist is stinging your
+eyes and making it hard to see where you are going. Behind you, voices
+rise in shouts of 'You are a fool, leave now while you still can'.
 ~
 0 1|8 0
 D1
@@ -3128,7 +3125,7 @@ you can see many pairs of red eyes looking at you from the mist.
 0 0 3
 D0
 ~
-~
+door skull tower~
 8 23538 23596
 D2
 ~
@@ -3137,7 +3134,7 @@ D2
 S
 #23596
 Tower Hallway~
-You have entered a beautiful marble floored hallway. On three of the four
+You have entered a beautiful marble-floored hallway. On three of the four
 walls hang portraits of evil-looking men and women but on the far wall
 hang two iron shields. A spiral staircase leads up from the center of the
 hallway to the floor above.
@@ -3145,7 +3142,7 @@ hallway to the floor above.
 0 1|8|8192 0
 D2
 ~
-~
+door skull tower~
 8 23538 23595
 D4
 ~
@@ -3164,7 +3161,7 @@ heavy wooden door stands closed to the north.
 0 1|8|8192 0
 D0
 ~
-~
+door wooden~
 1 -1 23598
 D4
 ~
@@ -3177,14 +3174,14 @@ D5
 S
 #23598
 1st Floor Room~
-The room appears to be a guests quarters by the look of all the bloodstains
-on the bed and the floor around the bed. You imagine that the master of
-the tower does not get many visitors.
+This looks like a guest room, judging by the bloodstains on the bed and
+the floor around it. You imagine the master of the tower gets very few
+return visits.
 ~
-0 8|8192 1
+0 8|8192 0
 D2
 ~
-~
+door wooden~
 1 -1 23597
 S
 #23599
@@ -3196,7 +3193,7 @@ solid looking wooden door stands to the north.
 0 1|8|8192 0
 D0
 ~
-~
+door wooden~
 1 -1 23600
 D4
 ~
@@ -3217,7 +3214,7 @@ to be seated in a plush armchair.
 0 1|8|8192 0
 D2
 ~
-~
+door wooden~
 1 -1 23599
 S
 #23601
@@ -3229,7 +3226,7 @@ closed to the north is a solid looking wooden door.
 0 1|8|8192 0
 D0
 ~
-~
+door wooden~
 1 -1 23602
 D4
 ~
@@ -3243,13 +3240,13 @@ S
 #23602
 3rd Floor Room~
 This room is covered in a strange silvery mist. The only thing in the room
-is a Large copper urn standing on a pedestal which appears to be the
+is a large copper urn standing on a pedestal which appears to be the
 source of the mist.
 ~
 0 1|8|8192 0
 D2
 ~
-~
+door wooden~
 1 -1 23601
 S
 #23603
@@ -3262,11 +3259,11 @@ black stone stands to the south.
 0 1|8|8192 0
 D0
 ~
-~
+door white stone~
 1 -1 23604
 D2
 ~
-~
+door black stone~
 8 23538 23605
 D4
 ~
@@ -3286,31 +3283,31 @@ attacking you at the moment.
 0 1|8|8192 0
 D2
 ~
-~
+door white stone~
 1 -1 23603
 S
 #23605
 A Black Room~
-Before you stands a black robed skeleton with green translucent eyes, wearing
+Before you stands a black-robed skeleton with green translucent eyes, wearing
 a black helm on his skull.
 Zanbar Bone ATTACKS!
 ~
 0 1|8|8192 0
 D0
 ~
-~
+door black stone~
 8 23538 23603
 S
 #23606
 5th Floor~
-Looking up you can see that the staircase winds its way all the way up to
-the top of the tower. A cold chill seems to be coming from above. A solid
-wooden door stands to the north.
+The spiral staircase ends at a narrow opening onto the roof. A cold wind
+whistles over the lip. Getting up there looks easy enough. Getting back
+down might be another matter. A solid wooden door stands to the north.
 ~
 0 1|8|8192 0
 D0
 ~
-~
+door wooden~
 1 -1 23607
 D4
 ~
@@ -3330,14 +3327,14 @@ hollow eyes and vacant expressions.
 0 1|8|8192 0
 D2
 ~
-~
+door wooden~
 1 -1 23606
 S
 #23608
 Atop A Dark Tower~
-SAFE! open air. You bathe in the sunlight and marvel at the sight of three
-deathhawks starting to dive at you from above. There appears to be no exits
-from the top of the tower.
+SAFE! Open air. You bathe in the sunlight and marvel at the sight of three
+death hawks starting to dive at you from above. There appear to be no
+exits from the top of the tower.
 ~
 0 4 1
 S
@@ -3383,7 +3380,7 @@ S
 #23613
 Before The City~
 A large city stands to the north from here. The sounds you heard before
-seem to have disappeared and you cant help the feeling the city is trying
+seem to have disappeared and you can't help the feeling the city is trying
 not to scare you off.
 ~
 0 1 2
@@ -3459,6 +3456,7 @@ D 1 23607 2 1           ; 5th Floor Room. Close South
 D 1 23590 0 1           ; Mill Street. Close North
 D 1 23591 2 1           ; 'Jimmy Quicktint', Best Tattooist In Town. Close South
 D 1 23585 3 1           ; Stable Street. Close West
+D 1 23586 1 1           ; A Stable. Close East
 D 1 23582 3 1           ; Stable Street. Close West
 D 1 23583 1 1           ; Serpent Queens Home. Close East
 D 1 23573 5 1           ; Stable Street. Close Down
