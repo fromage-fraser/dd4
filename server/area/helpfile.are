@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed New Ofcol directions, door names and indoor terrain.
 - Fixed Argentium's cell keys, door resets, terrain and directions.
 - Fixed doors and resets in Kahsis. Roasted and Toasted now burns.
 - Fixed Nirvana's west exit, weather and a misplaced Hexton.
@@ -4823,7 +4824,7 @@ Crafting and spellcrafting locations:
 29151   [The Bronze Scabbard]        [Freeport]                     [0 100]  [freeport.are] {R*{x
 30803   [The workshop]               [Bastion of Shadows]           [80 100] [bastion.are] {R*{x
 5321    [The smithy]                 [Old Thalos]                   [10 25]  [mirror.are] {R*{x
-603     [The Blacksmith]             [New Ofcol]                    [0 100]  [ofcol2.are]
+603     [The Blacksmith]             [New Ofcol]                    [0 100]  [new_ofcol.are]
 31041   [The Smithy]                 [The City of Anon]             [0 100]  [tcwn.are]{x
 
 {MSPELLCRAFTING{x

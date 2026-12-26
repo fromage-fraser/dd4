@@ -7718,7 +7718,19 @@ spec_cast_priestess routine is not a substitute. No new paid services are
 added. Tracy keeps repairs, the teller keeps banking, and the maid keeps
 janitor behaviour. The bard does not gain an arbitrary combat caster.
 Marty's son is Jack (610); Jim (604) is the separate blacksmith. The hall
-now describes its three reset sons. All 102 room flags/exits, including seven NO_UNDEAD rooms, stay intact.
+now describes its three reset sons. Keep all seven NO_UNDEAD rooms.
+
+Keep the three house keys (665) with the maids inside the locked houses.
+You can pick the first lock. The Citadel gate between 698 and 699 starts
+open. It has no door reset, so a player can lock it with key 651 and it
+stays locked through a reset. Use gate from either side. The chicken
+coop door between 618 and 619 also accepts coop from either side.
+
+From 601, Raff Way leads east and the alley to Ofcol leads west. The bank
+and pipe shop (800 and 801) use inside terrain. Keep the vault in 800.
+The pattern in 693 stays. The shaft goes up twice and ends at the diamond
+seal in 697. Keep all 75 inhabitants and their 170 carried items.
+
 Portrait corrections are separate from the area-file patch.
 For hand-written .are mobs, keep programs first, then archetype/rank,
 then teacher rows, then named metadata such as MobWeight. Scribe emits
