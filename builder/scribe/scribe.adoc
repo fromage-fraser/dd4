@@ -21468,11 +21468,24 @@ lava body with its original thief role. The queen keeps HUGE and spiked
 forelegs; those are not a head-horn attack. Stone Beard stays Common.
 The original Nexus Common/Rare/Elite/Boss sequence remains.
 
-Keep all gear, caps, placements, room flags, numeric combat inputs and
-aggression choices. The nymph's death summons four water elementals; that
-helper needs no ordinary reset. The statue's exact head-gift trigger and
-all four tusk keys retain their existing routes. Only the misspelled
-statue announcement, the mage sex field and approved prose are corrected.
+Keep the gear, caps, placements, combat values and aggression choices.
+The nymph's death summons four water elementals. They need no ordinary
+reset. Give the octopus's stone head to the statue in 25429 to unlock
+the iron door. Keep the exact gift trigger. If the gate locks behind
+you on reset, you can still recall from the Hall of the Portals.
+
+Use the copper, silver, gold and platinum tusks in that order going
+north. The silver portal between 25556 and 25557 locks on both sides,
+just like the other three. Keep both resets for each portal.
+
+The Slime, Smoke, Mud and Magma gates have separate return portals.
+The fog in 25466, 25469 and 25472 changes direction on reset. Keep
+those shifting exits off the permanent map. Leave Gas and Snow blocked,
+the dummy room at 25415 sealed and the geyser warning in place.
+
+Keep 25411 and 25413 indoors. The glass observatory in 25487 also
+uses inside terrain. East from 25541 leads to the magma river, and
+south from 25545 takes you to the wooden bridge.
 
 No current matching tentusks.src exists. Elsewhere, update real source pairs
 in both directions without flattening individual XOR or losing game data:
