@@ -6940,9 +6940,17 @@ not redundant species data. Keep all 17 lessons and the quest recall to
 room 18835 for 500 points. His archetype line goes before the teacher
 list. He gains no healer or priest service.
 
-Keep all six objects, 47 room flags and sectors, exits and randomisation.
-Correct only "keen an eye" to "keep an eye" in room 18800 and "to dark"
-to "too dark" in room 18833. There is no matching Scribe source. Initial
+The mud pools in 18836 to 18841 lie on the seabed. Use underwater ground
+so anyone who needs air keeps holding their breath. The east pool blocks
+recall in 18836. Once you sink into 18837 you can recall. The other
+two pools lead back to 18823.
+
+Keep all 23 random exit resets. The rocks beside the wreck can change
+direction, so leave compass directions out of the warning. Keep the
+isolated port and the one-way rip through 18800 to 18802. Leave the six
+objects, all room flags and all exits as they are.
+
+There is no matching Scribe source. Initial
 and refill populations stay at twelve, with four carried objects, no
 NO_UNDEAD rooms, no shops and one teacher. No player skill or spell is new.
 
