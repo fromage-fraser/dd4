@@ -39,8 +39,14 @@ static void measure(CHAR_DATA *ch, const char *scenario, int limit)
         for (int i = 0; i < MAX_KEY_HASH; i++)
                 for (ROOM_INDEX_DATA *r = room_index_hash[i]; r; r = r->next)
                 {
-                        if (!room_layout(r) || r->vnum == ROOM_VNUM_LIMBO || (limit && rooms >= limit))
+                        const MAP_ROOM *m = room_layout(r);
+                        if (!m || r->vnum == ROOM_VNUM_LIMBO || (limit && rooms >= limit))
                                 continue;
+                        if (m->exclusion)
+                        {
+                                assert(!exploration_note(ch, r, EXPL_VISITED | EXPL_OBSERVED));
+                                continue;
+                        }
                         assert(exploration_note(ch, r, EXPL_VISITED | EXPL_OBSERVED));
                         if (rooms < 10)
                                 extras[rooms] = r;

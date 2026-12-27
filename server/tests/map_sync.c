@@ -769,17 +769,16 @@ static void delta_tests(void)
         command_id("Ack", receipt);
         delta(mid, receipt);
         assert(strstr(wire, "\\\"r\\\",3005,") && strstr(wire, "\\\"e\\\",3001,"));
-        printf("PASS new room and direction in %d bytes\n", used);
+        assert(strstr(wire, "\\\"e\\\",3005,\\\"n\\\",3001,"));
+        printf("PASS new room and both directions in %d bytes\n", used);
         strcpy(saved, wire);
         walk(3001, DIR_NORTH);
         command_id("Ack", session);
         next_frame("DDMap.Delta");
         assert(!strcmp(saved, wire));
         command_id("Ack", receipt);
-        delta(mid, receipt);
-        assert(!strstr(wire, "\\\"r\\\""));
-        printf("PASS return direction in %d bytes, exact End and Delta repeats\n", used);
-        command_id("Ack", receipt);
+        pulse(NULL);
+        puts("PASS no duplicate return update, exact End and Delta repeats");
         walk(3005, DIR_SOUTH);
         walk(3001, DIR_NORTH);
         pulse(NULL);
@@ -789,17 +788,15 @@ static void delta_tests(void)
 
         strcpy(other, receipt);
         walk(3725, DIR_UP);
+        assert(exploration_mapped_way(ch, room(3725), DIR_DOWN));
         full_copy(school);
         assert(exploration_note(ch, room(3701), EXPL_OBSERVED));
         command_id("Ack", receipt);
-        char school_id[33];
-        strcpy(school_id, receipt);
         delta(mid, other);
         command_id("Ack", receipt);
         strcpy(other, receipt);
         walk(3001, DIR_DOWN);
-        delta(school, school_id);
-        command_id("Ack", receipt);
+        pulse(NULL);
         walk(3725, DIR_UP);
         pulse(NULL);
         walk(3001, DIR_DOWN);
@@ -810,6 +807,22 @@ static void delta_tests(void)
         assert(!strstr(wire, "3002,") && !strstr(wire, "3054,"));
         command_id("Ack", receipt);
         puts("PASS active and inactive areas, revision gaps, public walks, coalescing, familiar returns");
+
+        /* Already seeing the rooms doesn't teach the two streets between them. */
+        walk(3005, DIR_SOUTH);
+        walk(3004, DIR_WEST);
+        delta(mid, receipt);
+        assert(!strstr(wire, "\\\"r\\\"") && strstr(wire, "\\\"e\\\",3004,\\\"e\\\",3005,"));
+        command_id("Ack", receipt);
+        walk(3003, DIR_NORTH);
+        delta(mid, receipt);
+        assert(!strstr(wire, "\\\"r\\\"") && strstr(wire, "\\\"e\\\",3003,\\\"s\\\",3004,"));
+        command_id("Ack", receipt);
+        walk(3004, DIR_SOUTH);
+        walk(3005, DIR_EAST);
+        walk(3001, DIR_NORTH);
+        pulse(NULL);
+        puts("PASS links between previously observed rooms in both directions");
 
         MAP_ROOM *r = (MAP_ROOM *)room_layout(room(3005));
         MAP_ROOM original = *r;
@@ -858,7 +871,12 @@ static void delta_tests(void)
         ch = new_player("Darin", 20, 3001);
         ready(ch);
         full_copy(mid);
+        /* A secret return still needs its own crossing and update. */
+        EXIT_DATA *stair = room(3725)->exit[DIR_DOWN];
+        int flags = stair->exit_info;
+        SET_BIT(stair->exit_info, EX_SECRET);
         walk(3725, DIR_UP);
+        assert(!exploration_linked(ch, room(3725), DIR_DOWN));
         pulse("DDMap.Cancel");
         full_copy(school);
         command_id("Ack", receipt);
@@ -866,6 +884,8 @@ static void delta_tests(void)
         command_id("Ack", receipt);
         walk(3001, DIR_DOWN);
         next_frame("DDMap.Delta");
+        assert(exploration_linked(ch, room(3725), DIR_DOWN));
+        stair->exit_info = flags;
         field("\"id\":\"", receipt);
         command_id("Repair", receipt);
         full_copy(school);

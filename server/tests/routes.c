@@ -12,7 +12,7 @@ static void journey(CHAR_DATA *ch, bool repeat)
     ch->desc->outtop=0;gmcp_update();
     assert(ch->in_room==room(route[s+1]));
     assert(exploration_linked(ch,room(route[s]),DIR_SOUTH));
-    assert((exit_view(ch,ch->in_room,DIR_NORTH)==WAY_KNOWN)==repeat);
+    assert(exit_view(ch,ch->in_room,DIR_NORTH)==WAY_KNOWN);
   }
   for(int s=7;s>0;s--) {
     move_char(ch,DIR_NORTH);
@@ -153,6 +153,7 @@ int main(int argc, char **argv)
             assert(end);
             printf("FIRST %.*s\n",(int)(end-start)-3,start+3);
             if (j<14) move_char(ch,j<7?DIR_SOUTH:DIR_NORTH);
+            if (j<7) assert(exploration_linked(ch,room(route[j+1]),DIR_NORTH));
         }
     }
     journey(ch,TRUE);

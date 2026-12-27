@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Exploring a passage now reveals its return route unless it's secret.
 - Removed the maelstrom's toxic flag and fixed directions in Pirate Seas.
 - Fixed the cavern return, doors and clues in Deathtrap Dungeon.
 - Named the Plane Inn doors and clarified Gleag's directions and the current.
@@ -3053,9 +3054,12 @@ EXITS shows the ways out you can see. Unexplored means you can see a
 way out but don't know where it leads. A closed or locked door can
 still be in your way even if you know what's on the other side.
 
-Try the 'bump' technique for hidden exits. Walk in a direction and
-see what you bump into. Where the game has a map, crossing with sight
-at both ends teaches you that direction. The way back is up to you.
+If you can see both rooms when you cross, you learn the way through.
+Go east and you'll also learn the way west if it leads straight back.
+Shifting exits never stay on your map. To learn a secret exit, you
+must cross it from that side. Try walking in a direction and see
+what you bump into.
+
 The Mud School gives you a head start. See also AUTOEXIT and SCAN.
 ~
 
@@ -3833,8 +3837,10 @@ Type these at the Mudlet prompt as shown. Use HELP GUI to get back here.
   ddmap safe         Wait for the game to confirm each step.
   ddmap fast         Request fast travel on older servers.
 
-Walk each direction yourself to teach the map a new route. You can do
-this even before the area has a drawing. The Mud School comes mapped.
+Walk a route to teach it to your map, even before the area has a
+drawing. You learn the way back too if the opposite exit leads
+straight back and isn't secret. See HELP EXITS for details.
+The Mud School comes mapped.
 If automatic maps are available, your map opens after your first
 successful save. You can save from level 2. Each character gets a
 separate map in this profile. If you turn it off, it stays off here
@@ -5343,7 +5349,9 @@ Try this in the Mud School when its map is loaded.
   maptest status
 
 If you could see both rooms, you should have two visits, two observed
-rooms and one directed link. You went down. You haven't been back up.
+rooms and one directed link. There's no up exit from 3701.
+Now try GOTO 3054, MAPTEST RESET, SOUTH and MAPTEST STATUS. You
+should get two links because north from 3001 takes you back to 3054.
 
 A visit means you got there. You need to see the room to observe it.
 If you arrive blind, try looking again once you can see. That won't

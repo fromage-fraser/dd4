@@ -38,6 +38,8 @@ with tempfile.TemporaryDirectory(dir=server.parent) as tmp:
                 if cycle=='learn':
                     first=[json.loads(l.split("Room.Info ",1)[1]) for l in data if l.startswith("FIRST Room.Info ")]
                     assert len(first)==15
+                    for origin, arrival in zip(first[:7], first[1:8]):
+                        assert int(arrival["exit_details"]["n"]["to"]) == int(origin["vnum"])
                     (capture/(v+"-"+role+"-first.json")).write_text(json.dumps(first))
                 assert len(rows)==8
                 assert all(int(r["exit_details"]["s"]["to"])==int(t["vnum"]) for r,t in zip(rows,rows[1:]))

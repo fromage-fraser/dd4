@@ -162,7 +162,10 @@ secret passages and walls are omitted.
 A drawn direction may append three 0/1 fields for off-page, above and bold,
 then up to 64 pairs of east and north bend coordinates. Keep a cross-area
 direction pending until the matching remote room and generation exist.
-Never infer the return direction.
+One crossing can teach both directions. DD4 checks that the opposite
+exit is stable, leads straight back and isn't secret. It sends a
+separate `e` row for each learned direction. Clients must wait for the
+return row even when the two rooms look adjacent on the drawing.
 
 Outside preview, only observed, placed rooms and the public Mud School starter are eligible.
 Blind visits, imported-only records, Limbo and excluded rooms stay out.
