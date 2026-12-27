@@ -10588,14 +10588,21 @@ kg/Medium; retain mage/Flying/Sanctuary/senses/ Aggressive/Wimpy/Sentinel
 and all gear. Skeleton key 16805 moves HOLD to inventory on its original
 designated owner.
 
-All original mob placements/caps remain:48 initial/49 refill inhabitants
-and 27 top-level carried items plus its one nested knife. All seven knife
-reset rows remain. Only four E-to-G resets change. All 28 objects/stats,58
-roomflags/exits/locks and NO_UNDEAD 16809 stay. Approved spelling/grammar
-fixes affect Keeper/hulk, lung 16808, amphitheatre 16847 and Lazarus reset
-comments. The amphitheatre title becomes The Macabre Amphitheatre. No
-matching.src exists; four other real exports stay unchanged, including
-exact Eakos regeneration. Artwork replacements are separate staged assets.
+Keep the original mob placements and caps. Expect 48 inhabitants on
+the first reset and 49 after refills. They carry 27 items with one
+knife tucked inside the buckler. Keep all seven knife reset rows and
+all 28 object definitions.
+
+Both lungs in 16808 and 16811 use ROOM_INDOORS and ROOM_BURNING.
+Keep the approach tunnels cool. The private heart in 16809 retains
+NO_UNDEAD and its one-way exit north into 16855.
+
+All three drops from the bridge lead to 16816. Players can recall
+from there. The descent from 16826 to 16822 is one-way too. Climb
+back up at 16820. The breeze in 16843 comes from the east, where the
+tunnel opens at the tail. Keep the blocked northern road, the return
+path south, all five door pairs and their resets. The area has no
+matching .src file.
 
 
 The Dragon Tower
