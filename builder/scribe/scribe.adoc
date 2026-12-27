@@ -16610,6 +16610,18 @@ Keep ROOM_VAULT on the bank at 10319. Ghelt's shop at 10320 only sells
 tobacco and smoking supplies. The Town Clerk's depository at 10267 has
 its own lock and uses key 10305.
 
+In Draagdim, West Road runs through 28017 in both directions. Go south
+from the Fane at 28075 to return to the tomb at 28074. The drawbridge
+starts closed and unlocked. Object 28001 is a bread roll.
+
+Keep the different locks on each side of the park fence and the Magus
+Tower door. The guards open them when you give them the quest items.
+You can wade into the lake at 28149. The room below is underwater.
+
+Silvre sends the buyer to a second shop at 28194. Its door leads to a
+copy of the square at 28195, where the sword triggers Thasei's warning.
+Keep the one-way exits back into the ordinary city.
+
 The catalogue now has 350 archetypes, 38 body species, 51 internal traits,
 137 Scribe special names and 637 skill rows. The new body is
 multipedal_reptile, index 37. It represents a living reptile with more
