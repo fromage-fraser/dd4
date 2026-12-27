@@ -17852,6 +17852,21 @@ title periods, and copy existing art to the exact dd-gui names. Preserve
 all old aliases. The gallows/raccoon-dog name fixes also get matching
 copies. No room artwork regeneration or materials pass was made.
 
+The amber desk in 30031 holds scrolls 30003 and 30004. The glass
+cabinet in 30033 holds pin 30064. On each P reset put the item first,
+then the limit, then the container (30006 or 30007). The old numbers
+5307 and 5308 belong to furniture in Old Thalos.
+
+Use decimal 13 for a closed, locked container that can be opened.
+The object loader reads 1|4|8 as 1. Keep the ebony and ivory seals
+5224 and 5226 as the keys. Both locks can also be picked.
+
+The quartz demon carries key 30031 for both street covers and the
+granary trapdoor. Both chutes drop you into the flooded holding tank
+at 30097. You can swim there and climb the steps out. Keep the gates,
+the hidden altar panel, the shifting keep and void, and the isolated
+hound cages as they are.
+
 There is no current matching Krondor .src. Use disposable semantic
 .are -> .src -> .are -> .src -> .are checks on Windows and Linux and keep
 the four current source exports unchanged. When a current real pair

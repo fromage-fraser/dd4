@@ -1600,7 +1600,7 @@ the amber desk~
 A beautiful desk with inlaid amber is here.~
 ~
 15 0 0
-100~ 1|4|8~ 5224~ 0~
+100~ 13~ 5224~ 0~
 0 0 0
 E
 desk~
@@ -1613,7 +1613,7 @@ the glass cabinet~
 A sturdy glass cabinet is here.~
 ~
 15 0 0
-500~ 1|4|8~ 5226~ 0~
+500~ 13~ 5226~ 0~
 0 0 0
 E
 cabinet~
@@ -2693,7 +2693,7 @@ Outside the Grand Gate of Krondor~
 You stand in the midst of a gigantic stone archway. The two steel gates
 look indestructible, yet they are elaborate in engravings.  The faint
 stench of carrion blows in from the east.  Obviously, the city is the
-only oasis of civilization in the rift. There is a small gold plaque on
+only oasis of civilization in the rift. There is a small gold plaque
 mounted on the archway.
 ~
 0 4|1024 1
@@ -2932,7 +2932,7 @@ From the great smell, the meat and poultry stand must be south!
 ~
 0 0 30017
 D3
-A large stall full of miscellanous objects lies to the west!
+A large stall full of miscellaneous objects lies to the west!
 ~
 ~
 0 0 30126
@@ -2970,7 +2970,7 @@ S
 Commons Road~
 You are in the common section of the city. More buildings made of
 clay and stone bedazzles you. Most of these homes are designed so
-beautifully you just cant keep your eyes off them.  Two structures in
+beautifully you just can't keep your eyes off them.  Two structures in
 particular catch your eye and may be worth exploring. The street
 continues north and south and buildings line both sides.
 ~
@@ -2993,7 +2993,7 @@ Commons Road continues south.
 D3
 A small structure sits here.
 ~
-wooden~
+wooden door~
 1 -1 30026
 S
 #30011
@@ -3042,7 +3042,7 @@ portcullis~
 1 -1 30006
 D1
 You see what is most definitely Presidium.  This building is the most
-elaborate of all the building here in Krondor.
+elaborate of all the buildings here in Krondor.
 ~
 door~
 1 -1 30032
@@ -3067,14 +3067,14 @@ You see the sky.
 S
 #30013
 The Merchant Quarter~
-This  side street is lined with great beautifully designed buildings.
-To the north is the magnificent temple while to the west lies the
-entrance to a small friendly tavern. The street continues north
-and south.
+Fine buildings line this stretch of the Merchant Quarter. The temple
+rises above the rooftops to the north. A friendly tavern welcomes
+travellers to the east, opposite the guild house to the west. The
+street continues north and south.
 ~
 0 0 1
 D0
-There is an intersection to the south.
+There is an intersection to the north.
 ~
 ~
 0 0 30012
@@ -3309,7 +3309,7 @@ S
 #30024
 Under the watchtower~
 You stand under one of the city watchtowers built to protect
-the city from invaders.  You know that you are safe from any danger.
+the city from invaders.  The tower looks solid enough to withstand a siege.
 ~
 0 0 1
 D1
@@ -3397,23 +3397,23 @@ A narrow passage is west.
 S
 #30028
 Falkirk Street~
-A narrow street leads east to one of the city watchtowers and west to
-Beggars Gate.  Several old buildings line the street.  On the side of one
-building is bolted a small metal cover.
+A narrow street leads east to Beggars Gate and west to one of the
+city watchtowers. Several old buildings line the street. A small metal
+cover is bolted to the wall of a building on the south side.
 ~
 0 0 1
 D1
-A gate can be seen west.
+Beggars Gate stands to the east.
 ~
 ~
 0 0 30009
 D2
-A small metal cover is bolted onto the side of one building.
+The cover hides a steep, wet chute. There is no handhold below the rim.
 ~
 cover~
 8 30031 30097
 D3
-The narrow street continues east.
+The street continues west towards a watchtower.
 ~
 ~
 0 0 30024
@@ -3865,9 +3865,9 @@ A small shrine is seen.
 S
 #30051
 Antioch Road~
-A narrow street leads east to a wider street and west to one of
+A narrow street leads west to a wider street and east to one of
 the city watchtowers. You see the open entrance to Krondor's branch
-of Dragonhoard bank to the south.
+of Dragonhoard Bank to the south.
 ~
 0 0 1
 D1
@@ -3889,7 +3889,7 @@ S
 #30052
 Under a watchtower~
 You stand at the base of a tall watchtower built to protect the city
-from invaders.  From the looks of things, its doing a great job.
+from invaders.  From the looks of things, it's doing a great job.
 ~
 0 0 1
 D0
@@ -3922,7 +3922,7 @@ A tall watchtower stands a silent vigil over the city.
 ~
 0 0 30052
 D3
-A small metal cover lies bolted into the side of a building.
+A slick chute drops away behind the metal cover. There is no ladder.
 ~
 cover~
 8 30031 30097
@@ -3931,7 +3931,7 @@ S
 The south-east watchtower~
 You stand atop one of the city watchtowers. The view is magnificent
 from here and you can see all the way to the western mountains. To the
-south the you see the bay.  You're confident nothing can touch this tower.
+south you see the bay.  You're confident nothing can touch this tower.
 ~
 0 0 1
 D5
@@ -4168,7 +4168,7 @@ The Portal~
 The road ends abruptly at the beginnings of a desert.  All around is a
 vast desolate place where the wind can howl undisturbed since nothing
 but you bars its way.  Several piles of timber for a half-constructed
-fort lay strewn about the ground.  Peering across the dunes, you see
+fort lie strewn about the ground.  Peering across the dunes, you see
 mountains far in the distance.  A huge vortex, feeding off debris  and
 blowing apart boulders with lightning, skirts the edge of the desert.
 ~
@@ -4251,7 +4251,7 @@ There is a path leading west through the tall trees.
 E
 shrine tumbled stones~
 The stones are covered in a small sticky film of blood.  Small fragments
-of bone scorch marks surround the altar.
+of bone and scorch marks surround the altar.
 ~
 S
 #30069
@@ -4405,41 +4405,41 @@ normal state.  Besides you, an altar stands.
 ~
 0 8|8192 0
 D0
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30094
 D1
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30075
 D3
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30075
 D4
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30076
 D5
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30076
 E
 n N north North~
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 E
 u U up Up~
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 E
 s S south South~
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 E
 altar~
@@ -4458,32 +4458,32 @@ normal state.
 ~
 0 8|8192 0
 D0
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30077
 D1
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30078
 D2
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30077
 D3
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30078
 D4
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30075
 D5
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30075
@@ -4498,32 +4498,32 @@ normal state.
 ~
 0 8|8192 0
 D0
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30076
 D1
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30077
 D2
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30076
 D3
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30077
 D4
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30078
 D5
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30078
@@ -4539,33 +4539,33 @@ the room and disappears.
 ~
 0 8|8192 0
 D1
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30076
 D2
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 18236
 D3
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30076
 D4
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30077
 D5
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30077
 E
 n N north North~
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 E
 altar~
@@ -4892,20 +4892,24 @@ sentinels for the vast forest stretching beyond.  Glancing to the side of
 the trail you see, almost hidden among the undergrowth, the white of
 bones and the hidden glint of metal.
 
-The Northern Gates of Krondor is to the south.
+The Northern Gates of Krondor are to the south.
 A sign is nailed to a nearby tree.
 ~
 0 8192 2
 D2
-The Gates of Krondor protects the city from the surrounding lands.
+The Gates of Krondor protect the city from the surrounding lands.
 ~
 gates~
 1 -1 30009
+E
+sign~
+Here marks the boundary of Krondor. Leave the city limits at your peril.
+~
 S
 #30090
 The Barracks~
 Several tables and cots occupy the room.  Swords, crossbows, and
-armor lay neatly piled on each of the cots. In the middle of the barracks
+armor lie neatly piled on each of the cots. In the middle of the barracks
 is a large round table filled with playing cards, half-eaten dinners, and
 empty bottles.  On the wall is posted a small notice.
 ~
@@ -4952,7 +4956,7 @@ S
 #30092
 Arched Passage~
 The arched passage is well lit with torches.  A blue and red tiled
-floor leads past tapestries containing strange creature and lands you
+floor leads past tapestries containing strange creatures and lands you
 have not seen before.  From the north is the main temple complex.  To the
 south, a strange crackling can be heard.
 ~
@@ -5024,7 +5028,7 @@ The portal pulsates in a subdued red glow.
 ~
 0 0 30093
 D2
-The Gunnungagap stretches to the horizon.
+The Ginnungagap stretches to the horizon.
 ~
 ~
 0 0 30075
@@ -5034,21 +5038,14 @@ KRONDOR
 Extensive modifications made by Pinto on 5 May 1995. Area released on 20
 August 1995.
 
-This area is recommended for levels 35 through 50. Anyone below this level
-is definitely encouraged NOT to enter the area. Level 35 will experience
-some difficulty.
+A later hand has scratched a warning beneath the old dedication.
 
-Within the area, certain sections are designated as player killing. This
-section will expand as more areas are attached. There are NO RULES in the
-player killing area. Immortals do not care what happens in these zones.
-
-However, if you steal, you will still receive a flag. This technicality
-will be removed sometime in the future. So, for now, the rule still
-applies about no stealing anywhere on the mud.
+Beware the rift. The paths through the void shift, and you cannot
+recall from within it.
 ~
 E
 large tome~
-You open the tome and read a flip through a few pages...
+You open the tome and flip through a few pages...
 
 "After my banishment from Midgaard, I fled from that plane through the
 void into a nearby plane.  After studying the void, I have derived its
@@ -5109,7 +5106,7 @@ S
 A Slippery Passage~
 You barely make it through the grate before it crashes behind you.
 The passage slopes steeply downwards and has been made slick due to
-the constant run off of water.  You lose your footing and slip down the
+the constant runoff of water.  You lose your footing and slip down the
 passage.  Several intersecting passageways quickly pass by as you tumble.
 
 Holding Tank
@@ -5120,7 +5117,7 @@ pool with a steady supply of water.  The water level is becoming
 alarmingly high and you also do not feel as if you are alone. A set of
 algae-covered steps leads up from the pool.
 ~
-0 1|8 1
+0 1|8 6
 D4
 Stone steps lead up.
 ~
@@ -5146,7 +5143,7 @@ trap~
 8 30031 30026
 E
 stone stairs~
-The stairs are underwater and can not be used.
+The steps are submerged. You cannot climb back down from here.
 ~
 S
 #30099
@@ -5201,7 +5198,7 @@ S
 On the Rooftop~
 From this vantage, all of Krondor can be seen.  The temple is seen
 towards the west and a mansion is to the north.   The wind makes it
-difficult to manoeuvrer up here, but there are plenty of chimneys and
+difficult to manoeuvre up here, but there are plenty of chimneys and
 gutters to hang on to.  Another building's roof is nearby to the east.
 A small structure with a metal door pokes out of the roof.
 ~
@@ -5222,7 +5219,7 @@ The roof of the building gently slopes down to the south.
 ~
 0 -1 30108
 D3
-The roof of the building gently slopes down to the east.
+The roof of the building gently slopes down to the west.
 ~
 ~
 0 -1 30104
@@ -5293,7 +5290,7 @@ greenhouse.  You now understand why there are a lot of plants outside.
 The entire greenhouse is filled by a single plant wielding a small
 army of mouth-shaped leaves.
 ~
-0 0 1
+0 8 1
 D0
 ~
 ~
@@ -5357,7 +5354,7 @@ S
 On the Rooftop~
 From this vantage, all of Krondor can be seen.  The temple is seen
 towards the west and a mansion is to the north.   The wind makes it
-difficult to manoeuvrer up here, but there are plenty of chimneys and
+difficult to manoeuvre up here, but there are plenty of chimneys and
 gutters to hang on to.  A street is far below.
 ~
 0 0 1
@@ -5400,7 +5397,7 @@ a small room containing a desk, bed and a floor littered with papers.
 All over the walls are charcoal marks of figures - presumably calculations.
 A small sign is on the wall.
 ~
-0 4096 1
+0 4096|8 1
 D1
 A narrow passage leads into the main room.
 ~
@@ -5423,14 +5420,14 @@ Several cages fill the room.  Constantly is heard the sound of
 barking dogs.  There are no exits.
 (Storage for the kennels)
 ~
-0 4 1
+0 4|8 1
 S
 #30113
 Library Counter~
-Before you, behind the large counter sits a helpful young lady.  Behind her is a shelf
-of scrolls of various scrolls.  The young lady looks very shy but subtly confident.
+A helpful young woman sits behind the counter. Scrolls of all kinds
+fill the shelves behind her. She seems shy but quietly confident.
 ~
-0 0 1
+0 8 1
 D0
 ~
 ~
@@ -5445,9 +5442,9 @@ Shoemakers~
 Shoes line the shelves before you, heavy leather boots on one side leading
 to the lighter more civilized street wear of town folk.  Made to measure items
 are being made all the time here.  Hard at work the cobbler puts in many hours to
-acheive the finest quality.
+achieve the finest quality.
 ~
-0 0 1
+0 8 1
 D1
 The carts are full of fresh vegetables and fruits.  You are almost
 tempted to take some.
@@ -5457,11 +5454,11 @@ tempted to take some.
 S
 #30115
 Small Passage~
-You are in a small passage just off the arched passage way.  Tiled floors and walls
-make an impressive sight, someone has spent some time putting small pictures in
-mosaics on the wall.  A plaque is hung on the wall with a few simple words on it.
+This narrow passage opens off the arched passageway. Tiny tiles
+form intricate mosaics on the walls. A plaque hangs beside one
+of the pictures.
 ~
-0 0 1
+0 8 1
 D1
 ~
 ~
@@ -5479,7 +5476,7 @@ S
 Shrine of Adonai~
 This place radiates good, the walls around are all light colours,
 white ceilings and an off-white colour on the walls.  A small box
-for placing money for the up keep of this shrine is set into the wall.
+for placing money for the upkeep of this shrine is set into the wall.
 To the north this passage widens out into a hall.
 ~
 0 8|8192|4194304 1
@@ -5527,7 +5524,7 @@ the walls.
 ~
 0 8|8192|4194304 1
 D0
-A crackling noise can be heard south.
+The front of the hall lies to the north.
 ~
 ~
 0 -1 30123
@@ -5555,9 +5552,8 @@ D3
 S
 #30120
 Front of the hall~
-You stand at the front of the hall, making you presence known.  The
-altar is quite plainly seen from here and you have a good view from
-here of what goes on.  The Shrine attendants keep this place spotless.
+You stand at the front of the hall with a clear view of the altar
+to the north. The shrine attendants keep this place spotless.
 ~
 0 8|8192|4194304 1
 D0
@@ -5592,7 +5588,7 @@ D2
 E
 altar~
 The ornately decorated altar dominates the northern end of the Cathedral.
-Exquisite paintings and detailed sculpture cover the altars fine wooden
+Exquisite paintings and detailed sculpture cover the altar's fine wooden
 panelling.  One of the panels appears to be damaged.
 ~
 S
@@ -5622,9 +5618,8 @@ D3
 S
 #30123
 Front of the Hall~
-You stand at the front of the hall, making you presence known.  The
-altar is quite plainly seen from here and you have a good view from
-here of what goes on.  The Shrine attendants keep this place spotless.
+You stand at the front of the hall with a clear view of the altar
+to the north. The shrine attendants keep this place spotless.
 ~
 0 8|8192|4194304 1
 D0
@@ -5661,11 +5656,11 @@ S
 #30125
 The Ancient Portal~
 You open the hidden entrance to the altar and head along a short tunnel.
-You emerge into a small chamber, basked in deep blue light.  Just before
+You emerge into a small chamber, bathed in deep blue light.  Just before
 the northern wall, a large oval disk of intense blue light crackles and
 sparks: it is a magical portal.
 ~
-0 4 1
+0 4|8 1
 D2
 ~
 ~
@@ -5687,12 +5682,12 @@ You see the centre of the inner city market square.
 S
 #30127
 Dragonhoard Bank, Krondor Branch~
-You stand in the richly-decorated and well-appointed Krondor branch of the
+You stand in the richly-decorated and well-appointed Krondor branch of
 the Domain's infamous Dragonhoard Bank.  A polite, composed teller waits
 behind a counter for you to state your business in the bank, tapping a large
 SIGN behind her.
 ~
-0 4|16 1
+0 4|16|8 1
 D0
 You see the bustling thoroughfare of Antioch Road.
 ~
@@ -5859,11 +5854,11 @@ M 1 30029 1 30003       Stag
 *                       Outer City
 *
 O 1 30006 1 30031       Desk
-P 1 30006 4 5307        (scroll of enchantment)
-P 1 30006 4 5307        (bound scroll)
+P 1 30003 4 30006       (scroll of enchantment)
+P 1 30004 4 30006       (bound scroll)
 *
 O 1 30007 1 30033       Glass Cabinet
-P 1 30007 99 5308           (pin)
+P 1 30064 99 30007           (pin)
 *
 M 1 30008 1 30036           Paradigm the commander
 E 1 30001 1 17  (Ginnungagap artifact)
