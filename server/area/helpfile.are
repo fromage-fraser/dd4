@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Restored the Sewer pit ladder and fixed doors and ledge directions.
 - Exploring a passage now reveals its return route unless it's secret.
 - Removed the maelstrom's toxic flag and fixed directions in Pirate Seas.
 - Fixed the cavern return, doors and clues in Deathtrap Dungeon.

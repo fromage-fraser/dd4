@@ -16590,6 +16590,16 @@ source patch.
 The Sewer
 ---------
 
+The pit ladder connects 7036 and 7122 in both directions. The trapdoor
+between 7102 and 7400 starts open. The little rock between 7111 and 7279
+closes on reset. You can open it from either side without a key. Keep the
+passage between 7204 and 7207 open. The wooden door is south of 7204.
+
+The eastern ledge runs one way from 7116 through 7120. Keep the drops
+into mid-air, the rotating room at 7037 and the grey mass at 7433.
+Rooms 7130 and 7301 have no connecting passages. The views into the
+well and the crack in the wall aren't routes.
+
 The catalogue now has 350 archetypes, 38 body species, 51 internal traits,
 137 Scribe special names and 637 skill rows. The new body is
 multipedal_reptile, index 37. It represents a living reptile with more
