@@ -435,7 +435,7 @@ battle of a lifetime.
 D1
 A sturdy brown door stands to the east.
 ~
-~
+door brown~
 8 5607 5604
 D3
 ~
@@ -738,9 +738,9 @@ D0
 ~
 0 -1 5614
 D1
-A putrid green door stands to the south.
+A putrid green door stands to the east.
 ~
-~
+door green~
 8 5600 5615
 D2
 ~
@@ -781,11 +781,9 @@ D3
 S
 #5615
 Before the green mist~
-A putrid green mist lies east of here.  The smell of a
-disease filled city pours from the mist, and you hope
-that you do not catch anything.  Rest here for awhile
-before continuing on, or return to a doomed world now
-while you still can.
+   A putrid green mist lies to the east. The stench of a disease-ridden city
+rolls out of it. You can rest here for a while. The way back has vanished,
+but you can still recall before you enter the city.
 ~
 0 1|4 2
 D1
@@ -801,11 +799,11 @@ S
 The City of Pestilence~
 The streets of this city are mostly devoid of people.
 Disease and death have taken almost everyone.  The only
-sounds that you can hear are those of disease carrying
+sounds that you can hear are those of disease-carrying
 rats and people wailing in pain due to the sickness
 brought about by Pestilence and his rats.
 ~
-0 1|8192 2
+0 1|8192 1
 D0
 ~
 ~
@@ -827,11 +825,11 @@ S
 The City of Pestilence~
 The streets of this city are mostly devoid of people.
 Disease and death have taken almost everyone.  The only
-sounds that you can hear are those of disease carrying
+sounds that you can hear are those of disease-carrying
 rats and people wailing in pain due to the sickness
 brought about by Pestilence and his rats.
 ~
-0 1|8192 2
+0 1|8192 1
 D0
 ~
 ~
@@ -853,11 +851,11 @@ S
 The City of Pestilence~
 The streets of this city are mostly devoid of people.
 Disease and death have taken almost everyone.  The only
-sounds that you can hear are those of disease carrying
+sounds that you can hear are those of disease-carrying
 rats and people wailing in pain due to the sickness
 brought about by Pestilence and his rats.
 ~
-0 1|8192 2
+0 1|8192 1
 D0
 ~
 ~
@@ -879,11 +877,11 @@ S
 The City of Pestilence~
 The streets of this city are mostly devoid of people.
 Disease and death have taken almost everyone.  The only
-sounds that you can hear are those of disease carrying
+sounds that you can hear are those of disease-carrying
 rats and people wailing in pain due to the sickness
 brought about by Pestilence and his rats.
 ~
-0 1|8192 2
+0 1|8192 1
 D0
 ~
 ~
@@ -905,11 +903,11 @@ S
 The City of Pestilence~
 The streets of this city are mostly devoid of people.
 Disease and death have taken almost everyone.  The only
-sounds that you can hear are those of disease carrying
+sounds that you can hear are those of disease-carrying
 rats and people wailing in pain due to the sickness
 brought about by Pestilence and his rats.
 ~
-0 1|8192 2
+0 1|8192 1
 D0
 ~
 ~
@@ -931,11 +929,11 @@ S
 The City of Pestilence~
 The streets of this city are mostly devoid of people.
 Disease and death have taken almost everyone.  The only
-sounds that you can hear are those of disease carrying
+sounds that you can hear are those of disease-carrying
 rats and people wailing in pain due to the sickness
 brought about by Pestilence and his rats.
 ~
-0 1|8192 2
+0 1|8192 1
 D0
 ~
 ~
@@ -957,11 +955,11 @@ S
 The City of Pestilence~
 The streets of this city are mostly devoid of people.
 Disease and death have taken almost everyone.  The only
-sounds that you can hear are those of disease carrying
+sounds that you can hear are those of disease-carrying
 rats and people wailing in pain due to the sickness
 brought about by Pestilence and his rats.
 ~
-0 1|8192 2
+0 1|8192 1
 D0
 ~
 ~
@@ -983,11 +981,11 @@ S
 The City of Pestilence~
 The streets of this city are mostly devoid of people.
 Disease and death have taken almost everyone.  The only
-sounds that you can hear are those of disease carrying
+sounds that you can hear are those of disease-carrying
 rats and people wailing in pain due to the sickness
 brought about by Pestilence and his rats.
 ~
-0 1|8192 2
+0 1|8192 1
 D0
 ~
 ~
@@ -1009,11 +1007,11 @@ S
 The City of Pestilence~
 The streets of this city are mostly devoid of people.
 Disease and death have taken almost everyone.  The only
-sounds that you can hear are those of disease carrying
+sounds that you can hear are those of disease-carrying
 rats and people wailing in pain due to the sickness
 brought about by Pestilence and his rats.
 ~
-0 1|8192 2
+0 1|8192 1
 D0
 ~
 ~
@@ -1035,11 +1033,11 @@ S
 The City of Pestilence~
 The streets of this city are mostly devoid of people.
 Disease and death have taken almost everyone.  The only
-sounds that you can hear are those of disease carrying
+sounds that you can hear are those of disease-carrying
 rats and people wailing in pain due to the sickness
 brought about by Pestilence and his rats.
 ~
-0 1|8192 2
+0 1|8192 1
 D0
 ~
 ~
@@ -1061,11 +1059,11 @@ S
 The City of Pestilence~
 The streets of this city are mostly devoid of people.
 Disease and death have taken almost everyone.  The only
-sounds that you can hear are those of disease carrying
+sounds that you can hear are those of disease-carrying
 rats and people wailing in pain due to the sickness
 brought about by Pestilence and his rats.
 ~
-0 1|8192 2
+0 1|8192 1
 D0
 ~
 ~
@@ -1077,7 +1075,7 @@ D1
 D2
 A door the colour of blood stands to the south.
 ~
-red~
+door red~
 8 5602 5628
 D3
 ~
@@ -1088,11 +1086,11 @@ S
 The City of Pestilence~
 The streets of this city are mostly devoid of people.
 Disease and death have taken almost everyone.  The only
-sounds that you can hear are those of disease carrying
+sounds that you can hear are those of disease-carrying
 rats and people wailing in pain due to the sickness
 brought about by Pestilence and his rats.
 ~
-0 1|8192 2
+0 1|8192 1
 D0
 ~
 ~
@@ -1112,11 +1110,9 @@ D3
 S
 #5628
 Before the red mists~
-You have reached a safe spot in your journey.  A red mist
-blocks view of what lies to the east.  From deep within
-the mists, you hear the sounds of a raging battle.  Now
-is your last chance for awhile to turn back.  War awaits
-you in the plains ahead.
+   You have reached a quiet spot on your journey. A red mist hides the land
+to the east. From deep within it you hear the clash of a raging battle.
+Recall now if you wish to go home. War awaits you on the plains ahead.
 ~
 0 1|4 2
 D1
@@ -1422,7 +1418,7 @@ D0
 D1
 A door as black as the darkest night stands to the east.
 ~
-black~
+door black~
 8 5601 5641
 D2
 ~
@@ -1463,11 +1459,9 @@ D3
 S
 #5641
 Before the black mist~
-You have reached a safe spot in your journey.  A thick
-black mist blocks your view north.  The smell of death
-and decay emanates from the mist.  Rest here while you
-can, turn back if you will, go forward if you dare.
-Death awaits.
+   You have reached a quiet spot on your journey. A thick black mist blocks
+your view to the north. The smell of death and decay hangs in the air. Rest
+here or recall while you can. Go forward if you dare. Death awaits.
 ~
 0 1|4 2
 D0
@@ -1780,7 +1774,7 @@ your neck.
 D0
 A bright black door stands to the north.
 ~
-black~
+door black~
 8 5609 5654
 D1
 ~
