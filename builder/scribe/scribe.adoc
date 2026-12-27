@@ -21150,6 +21150,17 @@ Remove question marks from four local titles, then use the resulting
 exact filenames; do not broadly change client sanitisation. Keep aliases.
 Five portraits and Poison Ivy's room scene are corrected to descriptions.
 
+South from the cavern (17803) leads back to the corridor (17801).
+The treasure room is behind the wooden door to the west. Close both
+sides of the door between Ivy's room (17811) and the stairs (17812)
+on reset. Keep the different locks on the two sides of the entrance
+and the crypt. Players can now use curtain on either side of the
+velvet curtain in 17791 and 17792.
+
+Keep the three chutes as objects. Entering one in 17783, 17795 or
+17810 takes you to the pool of slime (17817). The three final doors
+use the emerald, sapphire and diamond in that order.
+
 No current Deathtrap.src exists. Do not invent one for a conditional pair
 check. Where a current source exists, test both directions and preserve
 raw masks, optional fields, specials, programs, resets, equipment and media.

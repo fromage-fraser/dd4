@@ -859,7 +859,7 @@ attempt to unlock the doors.
 8 8 1
 >greet_prog 100~
 if ispc($n)
-        say Well Done! Now you must needs have 3 gems to unlocks 3 doors!
+        say Well done! You'll need three gems to unlock the last three doors!
  endif
 ~
 |
@@ -2073,7 +2073,7 @@ This would make a simple but effective weapon.
 #17781
 chest~
 a large oak chest~
-A large oak chest bound with bands of iron rest here.~
+A large oak chest bound with bands of iron rests here.~
 ~
 15 0 1
 500~ 5~ 0~ 0~
@@ -2661,13 +2661,13 @@ quest for fame, glory and, of course, gold. Five other adventurers are
 gathered outside, waiting for the Baron to begin the Trial of Champions,
 at which point you will enter the maze, and find your way through to the
 finish, at which point you will be granted a fabulous reward! Four of them
-enter before you- then its your turn, and you stride purposefully into the
+enter before you. Then it's your turn, and you stride purposefully into the
 dungeon, taking the first few steps of what is known as "The Walk".
 ~
 0 4 1
 D0
 ~
-~
+gate entrance door~
 1 -1 17701
 D2
 ~
@@ -2687,7 +2687,7 @@ runs far to the north. Presently, all exterior light has dissipated, and
 you have to rely solely on your own light source. Water drips occasionally
 from the ceiling, the soft plop it makes as it hits the floor echoing
 eerily in this stony tunnel. Tiny insects, disturbed by your light and noise,
-scurry away into many tiny cracks and holes in the walls. The sets of the
+scurry away into many tiny cracks and holes in the walls. The
 footprints of those who entered before you can be seen on the ground.
 ~
 0 1|4|8 0
@@ -2697,7 +2697,7 @@ D0
 0 -1 17702
 D2
 ~
-~
+gate entrance door~
 1 -1 17700
 S
 #17702
@@ -2801,7 +2801,7 @@ however, should you wish to climb into (or out of) it.
 0 1|4|8 0
 D1
 ~
-~
+door iron~
 1 0 17706
 D5
 ~
@@ -2870,7 +2870,7 @@ heading for an alcove on the far wall...
 0 1|8 0
 D2
 ~
-~
+door iron~
 1 0 17710
 S
 #17712
@@ -3085,7 +3085,7 @@ D2
 0 -1 17721
 D3
 ~
-~
+door metal~
 1 -1 17724
 S
 #17724
@@ -3096,7 +3096,7 @@ encountered in other parts of the dungeon is even more prevalent here.
 0 1|8 0
 D1
 ~
-~
+door metal~
 1 0 17723
 S
 #17725
@@ -3131,7 +3131,7 @@ D0
 0 -1 17729
 D1
 ~
-~
+door~
 1 0 17727
 D2
 ~
@@ -3149,7 +3149,7 @@ of... something.
 0 1|8 0
 D3
 ~
-~
+door~
 1 0 17726
 D5
 Your torchlight does not penetrate deep enough into the darkness to be sure,
@@ -3288,7 +3288,7 @@ D2
 0 -1 17734
 D3
 ~
-~
+door wooden~
 1 0 17736
 S
 #17736
@@ -3303,7 +3303,7 @@ be best if you were not present upon his return...
 0 1|8 0
 D1
 ~
-~
+door wooden~
 1 0 17735
 S
 #17737
@@ -3324,7 +3324,7 @@ D2
 0 -1 17735
 D3
 ~
-~
+door wooden~
 1 0 17740
 S
 #17738
@@ -3369,7 +3369,7 @@ you get the feeling your eastern exit has been blocked...
 0 1|8 0
 D1
 ~
-~
+door wooden~
 1 0 17737
 D3
 The alcove is surrounded by what looks like a large crop of mushrooms.
@@ -3424,31 +3424,31 @@ Doors lead to the north and west, as well as back down.
 0 8 0
 D0
 ~
-~
+door passage~
 1 0 17745
 D3
 ~
-~
+door tunnel~
 1 0 17744
 D5
 ~
-~
+trapdoor trap~
 1 0 17742
 S
 #17744
 Another Tunnel~
-You are in a rough hewn east west tunnel that ends in a door to the east
-and a bend to the north far to the west. There is a wooden door to the north
-here.
+A rough-hewn tunnel runs east and west. The guard room lies behind the
+door to the east. To the west the tunnel bends north. There's a wooden
+door in the north wall here, too.
 ~
 0 1|8 0
 D0
 ~
-~
+door wooden~
 1 0 17747
 D1
 ~
-~
+door guardroom~
 1 0 17743
 D3
 ~
@@ -3472,7 +3472,7 @@ door hand~
 1 0 17746
 D2
 ~
-~
+door guardroom~
 1 0 17743
 S
 #17746
@@ -3485,7 +3485,7 @@ may be able to tell you something useful, though?
 0 1|8 0
 D3
 ~
-~
+door~
 1 0 17745
 S
 #17747
@@ -3497,7 +3497,7 @@ of some sort, though your entry doesn't seem to trigger it...
 0 1|8 0
 D2
 ~
-~
+door wooden~
 1 0 17744
 S
 #17748
@@ -3519,7 +3519,7 @@ S
 #17749
 A Pipe~
 You reach a bend in the passage, with passages heading south down a slope to
-a locked door, and west to a junction. To the east gapes the entrance to a
+a door, and west to a junction. To the east gapes the entrance to a
 smelly, slimy sewerage pipe, which you can enter if you wish *shudder*.
 ~
 0 1|8 0
@@ -3591,8 +3591,8 @@ staircase~
 S
 #17753
 A Bend~
-The passage turns here, heading east toward a junction and south toward a
-staircase heading down into a mirrored hall.
+The passage turns east towards a junction. A staircase leads down
+to the mirrored gallery.
 ~
 0 1|8 0
 D1
@@ -3741,7 +3741,7 @@ stalactites that grow here. There is a large oak door to the east of here.
 0 1|8 0
 D1
 ~
-~
+door oak~
 1 0 17763
 D3
 ~
@@ -3750,9 +3750,9 @@ D3
 S
 #17763
 A Testing Chamber~
-You have entered a testing chamber, but the Trialmaster of this room is
-nowhere to be seen. You hear a click as the door locks behind you, and
-realize that the only way out is to the north.
+You've entered a testing chamber, but the Trialmaster is nowhere to be
+seen. The oak door leads back west to the cavern. A passage continues
+north.
 ~
 0 8 0
 D0
@@ -3761,7 +3761,7 @@ D0
 0 -1 17764
 D3
 ~
-~
+door oak~
 1 0 17762
 S
 #17764
@@ -3773,7 +3773,7 @@ occupant...?
 0 8 0
 D0
 ~
-~
+gate trial~
 1 17826 17767
 D1
 This door has "NO CROP IS" written upon it.
@@ -3799,7 +3799,7 @@ competitors have met their ends here.
 0 8 0
 D1
 ~
-~
+door~
 1 -1 17764
 S
 #17766
@@ -3811,7 +3811,7 @@ competitors have met their ends here.
 0 8 0
 D3
 ~
-~
+door~
 1 -1 17764
 S
 #17767
@@ -3824,11 +3824,11 @@ good fight over it.
 0 8 0
 D0
 ~
-~
+door dungeon~
 1 17827 17768
 D2
 ~
-~
+door arena~
 1 17826 17764
 S
 #17768
@@ -3879,7 +3879,7 @@ once you have to remove insects from your hair and mouth.
 0 1|8 0
 D2
 ~
-~
+door glass panel~
 1 0 17769
 S
 #17771
@@ -3902,7 +3902,7 @@ S
 A Junction~
 From this point you may head north, east or west. A faint buzzing is barely
 audible from the east, while from the north comes the faint sound of running
-water. To the west, you see a bend in the corridor, with a door on the east
+water. To the west, you see a bend in the corridor, with a door on the west
 wall of the bend. You fancy you can hear cries for help emanating from this
 direction...
 ~
@@ -3978,7 +3978,7 @@ draw your weapon.
 0 1|8 0
 D1
 ~
-~
+door~
 1 0 17777
 D2
 ~
@@ -3998,7 +3998,7 @@ D0
 0 -1 17778
 D3
 ~
-~
+door~
 1 0 17776
 S
 #17778
@@ -4072,7 +4072,7 @@ S
 #17782
 An Energy Field~
 The corridor at this point is suffused with a barely visible energy field,
-crackling and humming as is sparks about here. You hesitate before continuing,
+crackling and humming as it sparks about here. You hesitate before continuing,
 until you find that the field actually blocks the passage onward.
 ~
 0 8 0
@@ -4086,7 +4086,7 @@ The End of the Corridor~
 At this point any further passage forward is impossible. The north wall
 contains a narrow chute leading down into darkness, however, which you may
 enter if you wish. To the west, a set of ornate double doors stand partially
-open, and you think that you may be able to see whats inside if you look
+open, and you think that you may be able to see what's inside if you look
 through the crack.
 ~
 0 1|8 0
@@ -4146,7 +4146,7 @@ for release.
 0 1|8 0
 D1
 ~
-~
+passage~
 1 0 17785
 D3
 The drape is quite heavy and dirty. There are several holes in it around
@@ -4164,7 +4164,7 @@ your weapons and prepare to deal with whatever is lurking in here.
 0 1|8 0
 D1
 ~
-~
+drape cage door~
 1 0 17786
 S
 #17788
@@ -4190,7 +4190,7 @@ D3
 S
 #17789
 A Mysterious Corner~
-Rounding the bend here, you can here high pitched whispering and sniggering
+Rounding the bend here, you can hear high-pitched whispering and sniggering
 coming from the north. Wondering what sort of subterfuge or skullduggery is
 being perpetrated, you hesitate before continuing.
 ~
@@ -4237,7 +4237,7 @@ D1
 You peek through and see a tightrope stretched across a deep chasm, and on
 the other side rests a magnificent winged helm.
 ~
-drape east door arch archway~
+drape east door arch archway curtain~
 1 0 17792
 D2
 ~
@@ -4257,7 +4257,7 @@ D1
 0 -1 17793
 D3
 ~
-drape arch archway door west~
+drape arch archway door west curtain~
 1 0 17791
 S
 #17793
@@ -4273,7 +4273,7 @@ S
 #17794
 A Corner~
 Here the passage turns, heading east toward a large chute, and south. To
-the south you can hear high pitched whispering and sniggering, and it makes
+the south you can hear high-pitched whispering and sniggering, and it makes
 you feel both amused and uneasy.
 ~
 0 1|8 0
@@ -4355,7 +4355,7 @@ S
 Snake Bowl~
 You enter the room and see a young elven thief rolling about, attempting to
 free herself of the crushing embrace of just about the biggest Boa anyone's
-ever seen. Neither of them have noticed your entry.
+ever seen. Neither of them has noticed your entry.
 ~
 0 1|8 0
 D1
@@ -4401,15 +4401,14 @@ door west~
 S
 #17802
 A Treasure Room~
-You are excited to see a large wooden chest with iron bands sitting on a
-stone base on the far side of the room. Your excitement fades when you spot
-the footprints in the dust on the floor leading to and from the chest, and
-the fact that the chest is standing open. Still, might be worth a look.
+A large wooden chest bound with iron sits on a stone base across the room.
+Your excitement fades as you spot the footprints leading to and from it
+in the dust. Still, it might be worth a look.
 ~
 0 1|8 0
 D1
 ~
-~
+door wooden~
 1 0 17801
 S
 #17803
@@ -4427,7 +4426,7 @@ D0
 D2
 ~
 ~
-0 -1 17802
+0 -1 17801
 S
 #17804
 On the Bridge~
@@ -4458,14 +4457,13 @@ D0
 0 -1 17806
 D2
 ~
-~
+iron door~
 1 17746 17804
 S
 #17806
 A Junction~
-You reach a junction where the paths to the east and west end in dead ends,
-and the passage to the south ends at a locked iron door. A voice suddenly
-calls from the north, beckoning you, and you proceed.
+The side passages to the east and west go nowhere. You can head south to
+the iron door or north towards a bend. A voice calls from the north.
 ~
 0 1|8 0
 D0
@@ -4558,7 +4556,7 @@ door~
 1 0 17812
 D5
 ~
-~
+basket~
 1 17829 17808
 S
 #17812
@@ -4571,7 +4569,7 @@ feast...
 0 1|8 0
 D3
 ~
-~
+door~
 1 0 17811
 D5
 ~
@@ -4603,7 +4601,7 @@ heard. Whatever lives behind there is big, bad and ANGRY!
 0 1|8 0
 D0
 ~
-~
+door wooden~
 1 0 17815
 D3
 ~
@@ -4619,11 +4617,11 @@ has decided to take out its frustration at its captivity on you.
 0 1|8 0
 D0
 ~
-~
+door hall~
 1 0 17816
 D2
 ~
-~
+door passage~
 1 0 17814
 S
 #17816
@@ -4646,7 +4644,7 @@ D0
 0 -1 17810
 D2
 ~
-~
+door~
 1 0 17815
 S
 #17817
@@ -4659,7 +4657,7 @@ aren't lucky, you are going to have a heck of a fight on your hands!
 0 1|8 0
 D0
 ~
-~
+door~
 1 0 17818
 S
 #17818
@@ -4672,7 +4670,7 @@ alone...
 0 8 0
 D0
 ~
-~
+gate iron~
 1 0 17819
 D2
 ~
@@ -4692,11 +4690,11 @@ and start again.
 0 8 0
 D0
 ~
-~
+door first~
 1 17720 17820
 D2
 ~
-~
+door iron~
 1 0 17818
 S
 #17820
@@ -4706,11 +4704,11 @@ Well Done! You had the Emerald! Now, try the next door...
 0 1|8 0
 D0
 ~
-~
+door second~
 1 17747 17821
 D2
 ~
-~
+door first~
 1 17720 17819
 S
 #17821
@@ -4720,11 +4718,11 @@ Well Done! You had the Emerald and the Sapphire! Now, try the last door...
 0 1|8 0
 D0
 ~
-~
+door final~
 1 17808 17822
 D2
 ~
-~
+door second~
 1 17747 17820
 S
 #17822
@@ -4733,7 +4731,7 @@ Fabulous! You opened all three! You emerge into bright sunlight, and a crowd
 of thousands, who roar with approval as you exit. The baron himself is here,
 congratulating you, and your prize lies here, awaiting you. Well done! You
 feel all warm and fuzzy, and you brush a tear from your eye as you are
-proclaimed the conquerer of Deathtrap Dungeon!
+proclaimed the conqueror of Deathtrap Dungeon!
 ~
 0 4 2
 S
@@ -4792,6 +4790,7 @@ D 1 17804 0 2
 D 1 17805 2 2
 D 1 17808 4 2
 D 1 17811 1 1
+D 1 17812 3 1
 D 1 17811 5 2
 D 1 17814 0 1
 D 1 17815 2 1
