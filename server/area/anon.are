@@ -21,7 +21,7 @@ $
 W. Gate _________|_______________Temple________|___________|_________ E. Gate
                  |                 |                       |
     Smithy  _____|       Locksmith_|_Book Shop             |_____ Weapon Smith
-                 |                 |                       |       (Trainer)
+                 |                 |                       |
         _________|_________________|_______________________|________
         |        |        |        |           |           |       |
         |       Bank   Grocer      |         Baker        Bar      |
@@ -29,6 +29,15 @@ W. Gate _________|_______________Temple________|___________|_________ E. Gate
         |                        Guild                             |
      Warrior                                                     Thief
      Guild                                                       Guild
+
+The portal chambers are south of Victory Parade East, between Deathtrap
+Dungeon and the east gate. Dwart sells the key at the locksmith's shop,
+just west of Glory Avenue.
+
+The bank is upstairs from reception. The smithy has a chippy upstairs.
+The Circuit Road outside the gates takes you around the city to the
+Wastelands in the north, the Plane Inn in the east and the docks in the
+southeast.
 
 ~
 
@@ -2550,7 +2559,7 @@ The City of Anon, created by Yaeger, Modified by Archon 4/14/2000
 D0
 The Interior of the Temple
 ~
-~
+door doors temple~
 1 0 31001
 D1
 Victory Parade East
@@ -2588,7 +2597,7 @@ gath healer~
 D2
 The Temple of Anon
 ~
-~
+door doors temple~
 1 0 31000
 S
 #31003
@@ -2627,7 +2636,7 @@ The Temple of Anon
 D1
 The Book Shoppe.
 ~
-~
+bookshop~
 1 0 31321
 D2
 Glory Avenue
@@ -2637,7 +2646,7 @@ Glory Avenue
 D3
 The Locksmith.
 ~
-~
+locksmith~
 1 0 31322
 S
 #31005
@@ -2661,7 +2670,7 @@ The Temple of Anon
 S
 #31006
 An Intersection in Victory Parade West~
-You have come to an intersection, where Victory Parade west meets with
+You have come to an intersection, where Victory Parade West meets with
 Liberty Lane. To the south you can hear the sounds of a hammer striking
 an anvil, while to the north you hear nothing. But clearly visible in
 both directions are the distinctive walls of Guildhalls.
@@ -2719,13 +2728,13 @@ S
 #31008
 Corner of Stalwart Lane and Victory Parade East~
 You have come to a crossroads, where Stalwart Lane meets Victory Parade
-east. Shops and residences line Stalwart Lane to the north and south, while
+East. Shops and residences line Stalwart Lane to the north and south, while
 the gates of the city loom far to the east. The Temple is just to the west
 of here.
 ~
 0 1024 1
 D0
-Liberty Lane
+Stalwart Lane
 ~
 ~
 0 -1 31042
@@ -2735,7 +2744,7 @@ Victory Parade East
 ~
 0 -1 31011
 D2
-Liberty Lane
+Stalwart Lane
 ~
 ~
 0 -1 31044
@@ -2875,7 +2884,7 @@ Victory Parade East
 D2
 The portal chambers lie to the south.
 ~
-~
+door portal chambers~
 1 31085 31195
 D3
 Victory Parade East
@@ -2954,7 +2963,7 @@ A door to the south leads into the walls of Anon.
 D3
 Outside the Gates
 ~
-~
+gate gates~
 1 31000 31018
 S
 #31017
@@ -2978,7 +2987,7 @@ A door to the north leads into the walls of Anon.
 D1
 Outside the Gates
 ~
-~
+gate gates~
 1 31000 31019
 D2
 A door to the south leads into the walls of Anon.
@@ -2995,9 +3004,9 @@ S
 Outside the Victory Parade West Gate~
 You are standing outside the Gates at the western end of town. They loom
 high above you, tall, gleaming mithril valves designed to keep the most
-persistent of intruders out. Guards wander back and forth both on the
-below and the battlements high above, where they are barely visible through
-the crenelations.
+persistent of intruders out. Guards patrol the road below and the
+battlements high above, where they are barely visible through the
+crenellations.
 
 Roads lead to the north, south and west.
 ~
@@ -3010,7 +3019,7 @@ The Circuit Road
 D1
 Victory Parade West
 ~
-~
+gate gates~
 1 31000 31016
 D2
 The Circuit Road
@@ -3027,9 +3036,9 @@ S
 Outside the Victory Parade East Gate~
 You are standing outside the Gates at the eastern end of town. They loom
 high above you, tall, gleaming mithril valves designed to keep the most
-persistent of intruders out. Guards wander back and forth both on the
-below and the battlements high above, where they are barely visible through
-the crenelations.
+persistent of intruders out. Guards patrol the road below and the
+battlements high above, where they are barely visible through the
+crenellations.
 
 Roads lead to the north and south.
 ~
@@ -3047,7 +3056,7 @@ The Circuit Road
 D3
 Victory Parade East
 ~
-~
+gate gates~
 1 31000 31017
 S
 #31020
@@ -3094,7 +3103,7 @@ bypass the city on their travels.
 ~
 0 0 2
 D1
-A Path to the Plains
+A Path to the Wilderness
 ~
 ~
 0 -1 31023
@@ -3139,7 +3148,7 @@ Northeast Corner of the Circuit Road
 ~
 0 -1 31025
 D3
-A Path to the Desert
+A Path to the Wilderness
 ~
 ~
 0 -1 31023
@@ -3322,8 +3331,7 @@ S
 Outside the Cleric Guild~
 You are standing outside an impressive wooden structure, surrounded by
 cleverly-pruned topiaries and tall ash, oak and elm trees. The faint scent
-of incense comes from within. The double doors ahead stand open- you may
-enter at any time.
+of incense comes from within. Double doors lead south into the guild.
 ~
 0 1024 1
 D0
@@ -3334,23 +3342,21 @@ Glory Avenue
 D2
 Inside the Cleric Guild
 ~
-~
+door doors cleric~
 1 0 31035
 S
 #31035
 Inside the Cleric Guild~
-Stepping through the doors, you are suddenly overcome by a sense of peace
-and serenity that you have never felt before. All around you, everything
-seems to be in harmony with its environment- from the intricately carved
-wooden furniture to the carefully polished bronze fittings on the doors
-and windows, everything is in order. You may proceed east to the Cleric
-bar, or west to the Guildmaster himself.
+A sense of peace settles over you as you step through the doors. From the
+intricately carved wooden furniture to the polished bronze fittings,
+everything seems in harmony. The Cleric Bar lies to the east and the
+Guildmaster's sanctum to the west.
 ~
 0 8|1024|4194304 0
 D0
 Outside the Cleric Guild
 ~
-~
+door doors cleric~
 1 0 31034
 D1
 The Cleric Bar
@@ -3418,7 +3424,7 @@ Victory Parade
 D3
 The Castellan's Office
 ~
-~
+door office~
 1 0 31039
 S
 #31039
@@ -3434,7 +3440,7 @@ labeled boxes. The door to the east leads back to Liberty Lane.
 D1
 Liberty Lane
 ~
-~
+door office~
 1 0 31038
 S
 #31040
@@ -3551,23 +3557,23 @@ Corner of Stalwart Lane and Valiant Street
 S
 #31045
 The Weaponsmith~
-You have entered the Weaponsmith, a crowded little premise loaded with
+You have entered the Weaponsmith, a crowded little shop loaded with
 military regalia of all types. The Weaponsmith is an avid collector of
 memorabilia, but his chief business is the buying and selling of weapons.
 If you are rather lost, try looking at him for help.
 ~
 0 8|1024 0
 D3
-Liberty Lane
+Stalwart Lane
 ~
 ~
 0 -1 31044
 S
 #31046
 Corner of Liberty Lane and Justice Street~
-You are standing at the corner of Justice Street and Liberty Lane. There
-is a Smithy to the south, and various shops and guilds to the east. A
-dark lane runs to the west.
+Liberty Lane runs south across Victory Parade towards the smithy. To the
+north, mercenaries gather in the hiring hall. Justice Street runs east
+past the shops and west to the lane outside the Psionic Guild.
 ~
 0 1024 1
 D0
@@ -3586,7 +3592,7 @@ Liberty Lane
 ~
 0 -1 31038
 D3
-Psionic Guild
+End of Justice Street
 ~
 ~
 0 -1 31086
@@ -3694,12 +3700,12 @@ The Sage
 ~
 0 -1 31053
 D1
-Corner of Honor Avenue and Justice Street
+Corner of Justice Street and Stalwart Lane
 ~
 ~
 0 -1 31054
 D3
-Justice Street
+Corner of Honor Avenue and Justice Street
 ~
 ~
 0 -1 31051
@@ -3778,7 +3784,7 @@ NOW!
 S
 #31057
 Honor Avenue~
-You are strolling alone Honor Avenue, a broad, tree-lined boulevard with
+You are strolling along Honor Avenue, a broad, tree-lined boulevard with
 several impressive-looking residences to either side. To the north lies the
 entrance to the small tower which you saw earlier and now recognize as the
 Mage Guild, and beyond that loom the magnificent city walls.
@@ -3842,7 +3848,7 @@ S
 #31060
 The Office of the Mage Guildmaster~
 This spacious office is lined on every wall by tall bookcases crammed with
-books on magic and mystical lore, as well as treatises on history, science
+books on magic and mystical lore, as well as treatises on history, science,
 mathematics, philosophy and alchemy. The Guildmaster himself sits behind
 a large oak desk covered in scrolls, quills, papers and jars of ink. He
 looks up as you enter and asks how he may be of service. If you don't know,
@@ -3991,13 +3997,13 @@ Valiant Street
 S
 #31067
 Valiant Street~
-You are walking along Valiant Street, which is met to the west and east by
-Stalwart Lane and Glory Avenue respectively. To the south there is a Bakery,
-from which a delicious aroma wafts.
+Glory Avenue crosses Valiant Street to the west, and Stalwart Lane
+joins it to the east. A delicious aroma drifts from the bakery to the
+south.
 ~
 0 1024 1
 D1
-Corner of Stalwart Street and Glory Avenue
+Corner of Stalwart Lane and Valiant Street
 ~
 ~
 0 -1 31069
@@ -4158,7 +4164,7 @@ Valiant Street
 D2
 The Warrior Guild
 ~
-~
+door warrior~
 1 0 31076
 S
 #31076
@@ -4172,7 +4178,7 @@ to the south.
 D0
 Valiant Street
 ~
-~
+door warrior~
 1 0 31075
 D1
 The Warrior Bar
@@ -4298,9 +4304,9 @@ to the south, while there is a Bar to the west...
 ~
 0 1|1024|8 0
 D0
-Valiant Street
+A curtained archway leads back to Valiant Street.
 ~
-~
+curtain~
 1 0 31082
 D2
 The Guildmaster
@@ -4344,7 +4350,7 @@ S
 #31086
 End of Justice Street~
 Justice Street ends in a small lane here that the Psionic Guild opens onto
-from the north. Back east several shops open onto Justice Avenue, and before
+from the north. Back east several shops open onto Justice Street, and before
 that Liberty Lane cuts across this street.
 ~
 0 1024 1
@@ -4363,7 +4369,7 @@ S
 The Brawler Guild~
 You have entered a Martial Arts Dojo devoid of all furniture or decoration
 save several practice mats and some wooden weapons hung on hooks attached
-to the walls. Several students, clad in white Ghis practice basic Karate
+to the walls. Several students, clad in white gis, practice basic Karate
 punches and Judo holds with each other, under the watchful eye of their
 instructor. The Guildmaster resides to the north, and the Guild relaxation
 chambers are to the south.
@@ -4403,7 +4409,7 @@ The Relaxation Room~
 Rigid and disciplined as they are, the members of this Guild don't spend much
 time loafing around. However, when the mood takes them, few can outdrink them
 whatever the beverage, and this small bar lets them be comfortable while
-doing it. A door to the north leads back to the guild.
+doing it. The guild lies to the north.
 ~
 0 8|1024 0
 D0
@@ -4438,7 +4444,7 @@ S
 #31091
 The Psionics' Bar~
 Not many Psionics reside in Anon, so this place is usually empty. Also,
-the general public has a quite understandable fear of a Psionics power
+the general public has a quite understandable fear of a Psionic's power
 to disintegrate, and thus there are very few non-Psionics in this place
 at any particular time...
 ~
@@ -4599,7 +4605,7 @@ Inside the Tower
 S
 #31190
 Inside the Chippy~
-You have entered the local chippy. Your nostrils are almsot immediately
+You have entered the local chippy. Your nostrils are almost immediately
 assailed by a pleasant aroma- it's amazing how good hot fat smells, isn't
 it? You see a portly man standing behind a large glass counter full of
 fried food. It certainly smells a lot better than it looks. A customer
@@ -4636,7 +4642,7 @@ Proceed carefully, for you travel at your own risk!
 0 8|1024 0
 D0
 ~
-~
+door portal chambers~
 1 31085 31013
 D1
 A Dirty Room
@@ -4738,7 +4744,7 @@ versions of some of the greatest works of world literature.
 D3
 Glory Avenue
 ~
-~
+door bookshop~
 1 0 31004
 S
 #31322
@@ -4751,14 +4757,14 @@ You marvel at all the strange technology about you.
 D1
 Glory Avenue
 ~
-~
+door locksmith~
 1 0 31004
 S
 #31323
 The Enhancer's House~
 This is the home of Thom, who is studying at the Mage Guild and the Psionic
 Guild, trying to learn about how to improve body and mind using magic.
-He eventually wants to open a shop where he will improve peoples abilities
+He eventually wants to open a shop where he will improve people's abilities
 with the magic he is currently studying.
 ~
 0 8|1024 0
@@ -4819,6 +4825,7 @@ S
 D 1 31013 2 2           Lock portal chambers from outside..
 D 1 31195 0 1              .. but only close the door from within
 D 1 31082 2 1           CLOSES CURTAIN TO Thief GUILD
+D 1 31083 0 1           Close the curtain from inside the Thief Guild
 D 1 31016 0 1           ; Inside the Victory Parade West Gate Close North
 D 1 31016 2 1           ; Inside the Victory Parade West Gate Close South
 D 1 31017 0 1           ; Inside the Victory Parade East Gate Close North
