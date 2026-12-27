@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Both lungs in Ancalador now burn. Fixed several misleading directions.
 - The misty portal from Swamp to the Swamp of Despair requires level 40.
 - Fixed door keywords, directions and city terrain in Apocalypse Now.
 - Fixed underwater terrain and directions in the Sea of Deception.

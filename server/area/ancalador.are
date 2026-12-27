@@ -767,7 +767,7 @@ D4
 S
 #16806
 A Junction~
-You are in a four way junction.  The dragon's throat continues east
+You are in a four-way junction.  The dragon's throat continues east
 and west, but by squeezing under some stone flaps you can make out
 tunnels leading north and south.
 ~
@@ -815,7 +815,7 @@ S
 A Dragon Lung~
 Ancient fires burn here, awaiting the rebirth of their master.
 ~
-0 8 0
+0 8|262144 0
 D5
 ~
 ~
@@ -859,7 +859,7 @@ breath are here, and though they have been smoldering for so very
 long, they scorch you and make you rue your decision to wear metal
 armor.
 ~
-0 8 0
+0 8|262144 0
 D5
 ~
 ~
@@ -869,7 +869,7 @@ S
 Ancalador's Stomach~
 The dragon's throat ends, revealing a huge cavern lit from below by
 eerie and diffuse lights of yellow and green.  Even more amazingly, a
-wooden bridge spans the the stalactite-roofed cavern!  A steep grade
+wooden bridge spans the stalactite-roofed cavern!  A steep grade
 leads down to the cavern floor safely enough and the bridge leads
 east.
 ~
@@ -906,7 +906,7 @@ You see the entrance ledge to the stomach chamber.
 ~
 0 -1 16812
 D5
-The stalagmites look up menacingly at you.
+Jagged stone spires crowd the drop below. You see no way to climb back.
 ~
 ~
 0 -1 16816
@@ -927,14 +927,14 @@ D3
 ~
 0 -1 16813
 D5
-The stalagmites look up menacingly at you.
+Jagged stone spires crowd the drop below. You see no way to climb back.
 ~
 ~
 0 -1 16816
 S
 #16815
 A Wooden Bridge~
-The wood here is old and acid eaten, similar to the rest of the
+The wood here is old and acid-eaten, similar to the rest of the
 bridge. The deadly stalagmites jut up from below and more of the green
 and yellow light can be seen to move in the mists below.  The bridge
 ends at a small plateau to the east.
@@ -950,7 +950,7 @@ D3
 ~
 0 -1 16814
 D5
-The stalagmites look up menacingly at you.
+Jagged stone spires crowd the drop below. You see no way to climb back.
 ~
 ~
 0 -1 16816
@@ -965,7 +965,7 @@ any way short of magic to escape this predicament.
 S
 #16817
 The Acid Forest~
-Sharp stalagmites reach up wards, created by the mineral ichors
+Sharp stalagmites reach upwards, created by the mineral ichors
 dripping off stalactites far above.  Pools of acid fill every crevice
 on the craggy cavern floor.  The cavern continues to the south and
 east.
@@ -1020,7 +1020,7 @@ S
 The Acid Forest~
 You stand before an amazing sight.  Wrapped within the mists here
 on the cavern floor is a forest of oddly shaped stalagmites surrounded
-everywhere by puddles of what must be the remnants of the dragons
+everywhere by puddles of what must be the remnants of the dragon's
 stomach acid.
 ~
 0 8 4
@@ -1044,7 +1044,7 @@ You see the ledge at the entrance to the stomach cavern.
 S
 #16821
 The Acid Forest~
-You are in the center of the dragons stomach cavern.  A wooden
+You are in the center of the dragon's stomach cavern.  A wooden
 bridge passes far overhead.  Sharp stalagmites poise here to meet
 those who would drop from it.
 ~
@@ -1070,7 +1070,7 @@ S
 The Acid Forest~
 The stalagmites here are large and rainbow-hued, like giants in
 jester's garb.  Puddles of weak stomach acid are pooled on the floor.
-A steep climb up leads to a large plateau at the end of the cavern.
+A plateau looms above you. The rock face is too steep to climb here.
 ~
 0 8 4
 D0
@@ -1093,7 +1093,7 @@ Apparently it is too steep a climb to go back up.
 S
 #16823
 The Acid Forest~
-Mists swirl around strange crystal egg shells here.  The cavern
+Mists swirl around strange crystal eggshells here.  The cavern
 continues to the north and to the east.
 ~
 0 8 4
@@ -1162,7 +1162,8 @@ You see the wooden bridge.
 ~
 0 -1 16815
 D5
-You see a steep climb down to the cavern floor.
+You could scramble down to the cavern floor, but the rock is too
+sheer to climb back up here.
 ~
 ~
 0 -1 16822
@@ -1266,7 +1267,7 @@ D5
 S
 #16833
 The Small Intestine~
-The featureless tunnel leads up and north.  Echo bounce off the
+The featureless tunnel leads up and north.  Echoes bounce off the
 blank walls, whether from near or far, you cannot tell.
 ~
 0 1|8 0
@@ -1281,7 +1282,7 @@ D4
 S
 #16834
 The Small Intestine~
-Bits of broken equipment from long dead adventurers have been
+Bits of broken equipment from long-dead adventurers have been
 collected here.  The tunnel runs north and south.
 ~
 0 1|8 0
@@ -1341,7 +1342,7 @@ The new tunnel seems composed of different textures.
 S
 #16838
 The Large Intestine~
-Unlike the the small intestine, the walls here have a nook and
+Unlike the small intestine, the walls here have a nook and
 cranny quality about them.  They are quite rough and dust fills many
 of the spaces.
 ~
@@ -1372,7 +1373,7 @@ D3
 S
 #16840
 The Large Intestine~
-The rough walls of the tunnel scrape your armor and cuts your
+The rough walls of the tunnel scrape your armor and cut your
 exposed skin as you travel north or south.
 ~
 0 1|8 0
@@ -1417,7 +1418,7 @@ S
 #16843
 A Stony Sphincter~
 You are in a narrow tunnel, barely able to walk upright without
-knocking your head.  A breeze from the south swirls the dust here and
+knocking your head.  A breeze from the east swirls the dust here and
 you begin to believe that safety is not far off.
 ~
 0 1|8 0
@@ -1478,7 +1479,7 @@ S
 An Undead Garden~
 Shaking shrubberies and quivering palms surround a few skeletal
 trees that make up this gruesome garden.  The shrivelled plant life, set
-in niches within the deformed chamber walls, seem to have all died and
+in niches within the deformed chamber walls, seems to have all died and
 come back from the afterlife somehow.  Openings in the petrified organ
 wall lead west and down.
 ~
@@ -1569,7 +1570,7 @@ S
 #16850
 The Kennel Of The Demised~
 This chamber of hard stone is empty save for a sturdy iron ring set
-in the floor.  A large, heavy chain with collar at one end is attached
+in the floor.  A large, heavy chain with a collar at one end is attached
 to the ring.  Small print on the collar reads, 'Quietus.'
 ~
 0 8 0
@@ -1625,7 +1626,7 @@ S
 #16853
 The Altar Of Annihilation~
 You stand before the horrific Altar of Annihilation where the magic
-and power of extinguishment and dissolution are full explored.  You
+and power of extinguishment and dissolution are fully explored.  You
 feel the countless ceremonies of extinction performed here, like a
 gloom that pervades the altar, which looks like a huge rib cage
 centred with a demon's skull.  Before the altar is a black iron
@@ -1704,7 +1705,7 @@ Muddy Path~
 A muddy path extends to the north, while more solid ground
 extends east.  A verdant valley stretches before you to the
 east, while the terrain to the west and south quickly become
-mountainous, and impassible.
+mountainous and impassable.
 ~
 0 0 5
 D0
