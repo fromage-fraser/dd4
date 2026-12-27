@@ -1930,7 +1930,7 @@ A wooden shovel carved from a single plank of oak is here.~
 #10201
 Gateway to Solace~
 This is the gateway to the town of Solace. It keeps the monsters out and
-the people in. This is a quiet farming town on the shores of Crytalmir
+the people in. This is a quiet farming town on the shores of Crystalmir
 Lake.
 There is a sign nailed to a nearby tree.
 There is a plaque embedded in the road.
@@ -1969,7 +1969,7 @@ Please don't feed the animals.
 
 And please behave yourself.
 
-Gates will be closed and lock at night to keep the town safe.
+Gates will be closed and locked at night to keep the town safe.
 
 -Captain of the Guard-
 ~
@@ -2059,7 +2059,7 @@ Intersection at Main Road~
 Here there is an intersection at the main road.
 You see to the east and west, smaller houses and some more shops.
 A grate is set into the street to allow removal of waste water.
-To the road continues to the north.
+The road continues to the north.
 ~
 102 0 1
 D0
@@ -2239,7 +2239,7 @@ door~
 S
 #10213
 Southeast Guardpost and Watchtower~
-This is the Southeast guardpost and guardpost of Solace.
+This is the Southeast guardpost and watchtower of Solace.
 It is used as a watch station and coffee break area for the town guards.
 There are some stairs in the corner leading up to the watchtower.
 There is a sign above the stairway.
@@ -2275,7 +2275,7 @@ Violators will be jailed or killed.
 S
 #10214
 Small Alleyway.~
-You are walking down a small alleyway along the north wall of the town.
+You are walking down a small alleyway along the south wall of the town.
 ~
 102 0 1
 D1
@@ -2291,7 +2291,7 @@ You see a small alleyway.
 S
 #10215
 Small Alleyway~
-You are walking down a small alleyway along the north wall of the town.
+You are walking down a small alleyway along the south wall of the town.
 ~
 102 0 1
 D0
@@ -2312,7 +2312,7 @@ You see a small alleyway.
 S
 #10216
 Small Alleyway~
-You are walking down a small alleyway along the north wall of the town.
+You are walking down a small alleyway along the south wall of the town.
 ~
 102 0 1
 D1
@@ -2328,7 +2328,7 @@ You see the gateway to the town.
 S
 #10217
 Small Alleyway~
-You are walking down a small alleyway along the north wall of the town.
+You are walking down a small alleyway along the south wall of the town.
 ~
 102 0 1
 D1
@@ -2344,7 +2344,7 @@ You see a small alleyway.
 S
 #10218
 Small Alleyway~
-You are walking down a small alleyway along the north wall of the town.
+You are walking down a small alleyway along the south wall of the town.
 ~
 102 0 1
 D0
@@ -2365,7 +2365,7 @@ You see a small alleyway.
 S
 #10219
 Small Alleyway~
-You are walking down a small alleyway along the north wall of the town.
+You are walking down a small alleyway along the south wall of the town.
 ~
 102 0 1
 D1
@@ -2381,7 +2381,7 @@ You see the Southwest Guardpost.
 S
 #10220
 Southwest Guardpost and Watchtower~
-This is the Southwest guardpost and guardpost of Solace.
+This is the Southwest guardpost and watchtower of Solace.
 It is used as a watch station and coffee break area for the town guards.
 There are some stairs in the corner leading up to the watchtower.
 There is a sign above the stairway.
@@ -2418,8 +2418,8 @@ S
 #10221
 Harvest Road~
 You are walking down Harvest Road.
-It is quiet and peacefull here. The smell of baked goods and other foods
-fill the air.
+It is quiet and peaceful here. The smell of baked goods and other foods
+fills the air.
 ~
 102 0 1
 D0
@@ -2441,8 +2441,8 @@ S
 #10222
 Harvest Road~
 You are walking down Harvest Road.
-It is quiet and peacefull here. The smell of baked goods and other foods
-fill the air.
+It is quiet and peaceful here. The smell of baked goods and other foods
+fills the air.
 ~
 102 0 1
 D0
@@ -2464,8 +2464,8 @@ S
 #10223
 Harvest Road~
 You are walking down Harvest Road.
-It is quiet and peacefull here. The smell of baked goods and other foods
-fill the air.
+It is quiet and peaceful here. The smell of baked goods and other foods
+fills the air.
 ~
 102 0 1
 D0
@@ -2613,7 +2613,7 @@ S
 #10230
 Marketplace~
 This is the Marketplace of Solace. Where the farmers come to sell their
-crops. The smell of vegetables and fruit fill the air. There are a couple
+crops. The smell of vegetables and fruit fills the air. There are a couple
 other vendors selling trinkets and other items.
 There is a sign at the entrance to the market.
 ~
@@ -2653,7 +2653,7 @@ S
 #10231
 Marketplace~
 This is the Marketplace of Solace. Where the farmers come to sell their
-crops. The smell of vegetables and fruit fill the air. There are a couple
+crops. The smell of vegetables and fruit fills the air. There are a couple
 other vendors selling trinkets and other items.
 ~
 102 0 1
@@ -2681,7 +2681,7 @@ S
 #10232
 Marketplace~
 This is the Marketplace of Solace. Where the farmers come to sell their
-crops. The smell of vegetables and fruit fill the air. There are a couple
+crops. The smell of vegetables and fruit fills the air. There are a couple
 other vendors selling trinkets and other items.
 ~
 102 0 1
@@ -2709,7 +2709,7 @@ S
 #10233
 Marketplace~
 This is the Marketplace of Solace. Where the farmers come to sell their
-crops. The smell of vegetables and fruit fill the air. There are a couple
+crops. The smell of vegetables and fruit fills the air. There are a couple
 other vendors selling trinkets and other items.
 These are the last stalls in the marketplace. Beyond the westernmost stall
 lies the west wall of the town.
@@ -2738,8 +2738,8 @@ You see Alex's Tinkery.
 S
 #10234
 Jhen's Vegetable Cart~
-This is where Jhen the farmer comes to sell his crops. His wooden vegtable
-cart stands here filled with all sorts of vegetables. All his vegtables are
+This is where Jhen the farmer comes to sell his crops. His wooden vegetable
+cart stands here filled with all sorts of vegetables. All his vegetables are
 unusually large. What kind of plant food does he use anyway...?
 There is a small sign nailed to the cart.
 ~
@@ -2789,7 +2789,7 @@ Janni's Souvenirs~
 This is Janni's Souvenir shop. He makes trinkets year round that he peddles
 here in the market. You wouldn't want to leave Solace without a souvenir
 would you?
-there is a sign behind the glass case.
+There is a sign behind the glass case.
 ~
 102 8 1
 D0
@@ -2810,7 +2810,7 @@ The sign reads:
 S
 #10237
 Nisi's Frozen Food~
-This is one of the oddest venders in the marketplace. Nisi claims to have
+This is one of the oddest vendors in the marketplace. Nisi claims to have
 various fresh frozen types of vegetables. They are frozen all right. In
 fact they are hard enough to stop an axe swing...go figure..
 And just how does she keep them from melting...
@@ -2836,7 +2836,7 @@ S
 #10238
 Molin's Mulburry Extracts~
 This is the shop of the famous mulburry extract. Known throughout the
-valley to quech the thirst of even the thirstiest traveller. What else it does
+valley to quench the thirst of even the thirstiest traveller. What else it does
 is just rumor. That person recovered in a month anyway...
 There is a small sign on the wall.
 ~
@@ -2859,7 +2859,7 @@ The sign reads:
 S
 #10239
 Rashan's Rutabagas~
-This is one shop to stay away from. Rashan's rutabagas have been know
+This is one shop to stay away from. Rashan's rutabagas have been known
 to do strange things to people. And true to its reputation the shop is
 very very empty. I'm sure Rashan would be more than willing to sell
 you one. Business obviously has been very slow....
@@ -2912,7 +2912,7 @@ The sign reads:
 S
 #10241
 Croben's Containers~
-This is the catch all, hold all, container shop. Croben sell all sorts.
+This is the catch all, hold all, container shop. Croben sells all sorts.
 Just take your pick. And no he doesn't know how much each one holds.
 What...you think he has nothing better to do than fill each container
 just to see how much it holds? Get a life....
@@ -3033,7 +3033,7 @@ The McBakery~
    You are standing inside the small bakery.  A sweet scent of McDanish
 and fine McBread fills the room.  The McBread and McDanish are arranged
 in fine order on the McShelves, and seem to be of the finest McQuality. You
-remember seeing a place like this somewhere before. Maybe its a McChain?
+remember seeing a place like this somewhere before. Maybe it's a McChain?
 A small McSign is on the McCounter.
 ~
 102 8 1
@@ -3125,7 +3125,7 @@ S
 Jander's~
    Jander's bar used to be a very popular bar in Solace. For some reason or
 another it is now empty. Dust and cobwebs cover everything. It looks as if
-nobody has tread here in years. The bar is hidden beneath broken bottles
+nobody has trodden here in years. The bar is hidden beneath broken bottles
 and shattered glasses. Tables and chairs are scattered all over the floor.
 There is a sign on the wall.
 There is a door to Ketra Road to the east.
@@ -3156,7 +3156,7 @@ S
 Jander's Poolhall~
    Jander's bar used to be a very popular bar in Solace. For some reason or
 another it is now empty. Dust and cobwebs cover everything. It looks as if
-nobody has tread here in years. The bar is to the east. The pooltables are
+nobody has trodden here in years. The bar is to the east. The pool tables are
 broken in half and lie in a heap on the floor.
 There is a sign on the door to Jander's office.
 A backdoor to the alley is to the south.
@@ -3197,7 +3197,7 @@ S
 Jander's Restaurant~
    Jander's bar and restaurant used to be a very popular bar in Solace.
 For some reason or another it is now empty. Dust and cobwebs cover
-everything. It looks as if nobody has tread here in years.
+everything. It looks as if nobody has trodden here in years.
 The poolhall and bar are to the east.
 A door to the main road is to the west.
 ~
@@ -3216,7 +3216,7 @@ S
 #10258
 Death's Chambers~
    This is the Chamber of Death. If you are lucky, he isn't here right now.
-The walls are covered with twisted faces of a countless tortured
+The walls are covered with twisted faces of countless tortured
 souls crying out in agony. The floor is made of black marble as is the
 ceiling. The air smells of brimstone and makes your lungs burn with
 every breath.
@@ -3236,7 +3236,7 @@ S
 #10259
 Jander's Office~
    This is Jander's Office and obviously you didn't read the sign before
-coming in.The office is dusty and abandon like the rest of the bar, but is
+coming in. The office is dusty and abandoned like the rest of the bar, but is
 otherwise in the same condition as when it was occupied. An oak desk
 sits in the middle of the room. A bookcase rests against the wall. Various
 chairs are set in front of the desk. An employee that was called into Jander's
@@ -3248,7 +3248,7 @@ The office door is to the south.
 D2
 You see the poolhall.
 ~
-door ~
+door~
 1 -1 10256
 S
 #10260
@@ -3257,7 +3257,7 @@ You are inside the Southeast Watchtower.
 From up here you can see above the trees and most of the valley.
 There is a beautiful view of Crystalmir lake.
 Well actually the Southwest watchtower is blocking some of your view.
-You are however not suppose to be up here. If the guards catch you up
+You are however not supposed to be up here. If the guards catch you up
 here you are likely to be in BIG trouble...
 ~
 102 8 1
@@ -3272,7 +3272,7 @@ Inside Southwest Watchtower~
 You are inside the Southwest Watchtower.
 From up here you can see above the trees and most of the valley.
 There is a beautiful view of Crystalmir lake.
-You are however not suppose to be up here. If the guards catch you up
+You are however not supposed to be up here. If the guards catch you up
 here you are likely to be in BIG trouble...
 ~
 102 8 1
@@ -3384,7 +3384,7 @@ A heavy metal depository door is to the west.
 D1
 You see a marble corridor.
 ~
-~
+door officedoor~
 1 -1 10265
 D3
 You see a heavy metal door.
@@ -3445,9 +3445,9 @@ S
 #10270
 Hallway Intersection~
 This is the intersection of four large hallways. Light streams in from the
-stainglass skylight above. Large double doors close off each hallway.
+stained glass skylight above. Large double doors close off each hallway.
 The doors are made of oak and encrusted with gold patterns.
-A pair of double doors are in each direction.
+A pair of double doors is in each direction.
 ~
 102 8 1
 D0
@@ -3473,12 +3473,12 @@ doors~
 S
 #10271
 End of Long Hall~
-This is the end of a long and lavish hallway. exquisite paintings and
+This is the end of a long and lavish hallway. Exquisite paintings and
 statues line the walls. The ceilings are covered with colorful mosaics.
-A pair of double doors lie to the west.
+A pair of double doors lies to the west. The hall continues north.
 ~
 102 8 1
-D1
+D0
 You see a long hallway.
 ~
 ~
@@ -3531,7 +3531,7 @@ S
 Administration Hallway~
 The hallway is just as extravagant as all the others in this building.
 Gem mosaics cover the walls, and intricate patterns are carved in the
-gold laden floors. This doesn't look like an admistration building,
+gold-laden floors. This doesn't look like an administration building,
 more like a palace.
 The Sergeant's waiting room is to the west.
 ~
@@ -3556,7 +3556,7 @@ S
 Administration Hallway~
 The hallway is just as extravagant as all the others in this building.
 Gem mosaics cover the walls, and intricate patterns are carved in the
-gold laden floors. This doesn't look like an admistration building,
+gold-laden floors. This doesn't look like an administration building,
 more like a palace.
 There is an oak door to the north.
 ~
@@ -3581,7 +3581,7 @@ S
 Administration Hallway~
 The hallway is just as extravagant as all the others in this building.
 Gem mosaics cover the walls, and intricate patterns are carved in the
-gold laden floors. This doesn't look like an admistration building,
+gold-laden floors. This doesn't look like an administration building,
 more like a palace.
 A pair of double doors are south of you.
 ~
@@ -3655,7 +3655,7 @@ You see more of a very large room.
 S
 #10280
 West end of Bar.~
-You are standing of the west end of the bar. This is a darker corner where
+You are standing at the west end of the bar. This is a darker corner where
 less seems to occur. Maybe a beer and a nap would be nice.
 ~
 102 8 1
@@ -3701,12 +3701,12 @@ The Inn of the Last Home rests within the trunk of a huge vallenwood tree.
 Warm laughter tumbles from the inn. The worn steps wind around the heavy
 trunk up to the familiar, carved door.
 ~
-102 8 1
+102 0 1
 D0
-You see trees
+You see trees.
 ~
 tree~
-1 -1 10292
+10 -1 10292
 D2
 You see a cobblestone path.
 ~
@@ -3736,7 +3736,7 @@ S
 Administration Hallway~
 The hallway is just as extravagant as all the others in this building.
 Gem mosaics cover the walls, and intricate patterns are carved in the
-gold laden floors. This doesn't look like an admistration building,
+gold-laden floors. This doesn't look like an administration building,
 more like a palace.
 ~
 102 8 1
@@ -3768,7 +3768,7 @@ S
 Administration Hallway~
 The hallway is just as extravagant as all the others in this building.
 Gem mosaics cover the walls, and intricate patterns are carved in the
-gold laden floors. This doesn't look like an admistration building,
+gold-laden floors. This doesn't look like an administration building,
 more like a palace.
 ~
 102 8 1
@@ -3821,7 +3821,7 @@ S
 #10289
 Outside Common Room~
 You are standing in an old vallenwood hallway. Laughter and the murmur
-of conversation comes from the south.
+of conversation come from the south.
 The door to the common room lies to the south.
 ~
 102 8 1
@@ -3892,13 +3892,13 @@ D2
 A wall.
 ~
 wall~
-0 -1 10282
+10 -1 10282
 S
 #10293
 Administration Hallway~
 The hallway is just as extravagant as all the others in this building.
 Gem mosaics cover the walls, and intricate patterns are carved in the
-gold laden floors. This doesn't look like an admistration building,
+gold-laden floors. This doesn't look like an administration building,
 more like a palace.
 ~
 102 8 1
@@ -3917,7 +3917,7 @@ S
 Administration Hallway~
 The hallway is just as extravagant as all the others in this building.
 Gem mosaics cover the walls, and intricate patterns are carved in the
-gold laden floors. This doesn't look like an admistration building,
+gold-laden floors. This doesn't look like an administration building,
 more like a palace.
 ~
 102 8 1
@@ -3961,7 +3961,7 @@ S
 Administration Hallway~
 The hallway is just as extravagant as all the others in this building.
 Gem mosaics cover the walls, and intricate patterns are carved in the
-gold laden floors. This doesn't look like an admistration building,
+gold-laden floors. This doesn't look like an administration building,
 more like a palace.
 ~
 102 8 1
@@ -4060,7 +4060,7 @@ S
 Captain's meeting room~
 You are standing in the meeting room of the Captain of the Guard. This
 is where he holds his administrative meetings and other official functions.
-A large meeting tables sits in the middle of the room.
+A large meeting table sits in the middle of the room.
 There is a pair of glass double doors to the north.
 There is a pair of heavy metal doors with the emblem of the
 townguard to the south.
@@ -4081,7 +4081,7 @@ S
 Administration Hallway~
 The hallway is just as extravagant as all the others in this building.
 Gem mosaics cover the walls, and intricate patterns are carved in the
-gold laden floors. This doesn't look like an admistration building,
+gold-laden floors. This doesn't look like an administration building,
 more like a palace.
 ~
 102 8 1
@@ -4104,14 +4104,14 @@ There is an oak door to the north.
 ~
 102 8 1
 D0
-You see a oak door.
+You see an oak door.
 ~
 door~
 1 -1 10314
 S
 #10305
 Lieutenant's Office~
-This is the Office of the Lieutenant Commander. He basicially does
+This is the Office of the Lieutenant Commander. He basically does
 nothing all day. Hence the fingerpainting tacked to all the walls.
 The furniture is more fitting to a 7 year old than that of a commander.
 Small plastic furniture and plastic flowers adorn the office.
@@ -4128,7 +4128,7 @@ S
 Administration Hallway~
 The hallway is just as extravagant as all the others in this building.
 Gem mosaics cover the walls, and intricate patterns are carved in the
-gold laden floors. This doesn't look like an admistration building,
+gold-laden floors. This doesn't look like an administration building,
 more like a palace.
 ~
 102 8 1
@@ -4164,7 +4164,7 @@ You see a hallway.
 S
 #10308
 Reading Room~
-This is an afternoon reading room. Its especially nice on sunny days when
+This is an afternoon reading room. It's especially nice on sunny days when
 the afternoon sun shines through the large picture window. Many books
 line the walls. All look pretty boring and seem to be more for show than
 for reading.
@@ -4247,16 +4247,16 @@ You see a hallway.
 S
 #10312
 Captain's Waiting Room~
-This is the Reception area for the the Captain of the Guard. A large portrait
+This is the Reception area for the Captain of the Guard. A large portrait
 of the Captain is on the north wall. With the amount of extravagance and
 expensive items that decorate this room you wonder how he gets away with
 it. The title Sultan would be more appropriate than Captain of the Guard.
 You see an oak door to the east.
-There are a pair of glass double doors to the south.
+There is a pair of glass double doors to the south.
 ~
 102 8 1
 D1
-You see a oak door.
+You see an oak door.
 ~
 door~
 1 -1 10313
@@ -4270,7 +4270,7 @@ S
 Administration Hallway~
 The hallway is just as extravagant as all the others in this building.
 Gem mosaics cover the walls, and intricate patterns are carved in the
-gold laden floors. This doesn't look like an admistration building,
+gold-laden floors. This doesn't look like an administration building,
 more like a palace.
 The Captain of the Guard's waiting room is to the west.
 ~
@@ -4295,7 +4295,7 @@ S
 Administration Hallway~
 The hallway is just as extravagant as all the others in this building.
 Gem mosaics cover the walls, and intricate patterns are carved in the
-gold laden floors. This doesn't look like an admistration building,
+gold-laden floors. This doesn't look like an administration building,
 more like a palace.
 There is an oak door to the south.
 ~
@@ -4306,7 +4306,7 @@ You see a hallway.
 ~
 0 -1 10315
 D2
-You see a oak door.
+You see an oak door.
 ~
 door~
 1 -1 10304
@@ -4320,7 +4320,7 @@ S
 Administration Hallway~
 The hallway is just as extravagant as all the others in this building.
 Gem mosaics cover the walls, and intricate patterns are carved in the
-gold laden floors. This doesn't look like an admistration building,
+gold-laden floors. This doesn't look like an administration building,
 more like a palace.
 ~
 102 8 1
@@ -4339,7 +4339,7 @@ S
 Administration Hallway~
 The hallway is just as extravagant as all the others in this building.
 Gem mosaics cover the walls, and intricate patterns are carved in the
-gold laden floors. This doesn't look like an admistration building,
+gold-laden floors. This doesn't look like an administration building,
 more like a palace.
 ~
 102 8 1
@@ -4361,7 +4361,7 @@ You see a hallway.
 S
 #10317
 End of Long Hall~
-This is the end of a long and lavish hallway. exquisite paintings and
+This is the end of a long and lavish hallway. Exquisite paintings and
 statues line the walls. The ceilings are covered with colorful mosaics.
 ~
 102 8 1
@@ -4408,7 +4408,7 @@ This is a smokeables shop belonging to Ghelt. There is a collection of tobaccos
 and other smokeable substances displayed behind Ghelt's tidy glass counters,
 along with other paraphernalia associated with smoking.
 ~
-102 8|16 1
+102 8 1
 D0
 You see East Gullen Way.
 ~
@@ -4991,6 +4991,7 @@ D 0 10285 2 1              close guard 1 door inside
 D 0 10302 2 1              close Captain's office door outside
 D 0 10292 0 1              close Captain's office door inside
 D 0 10282 0 1              close Captain's secret door outside
+D 0 10292 2 1              close Captain's secret door inside
 *
 D 0 10309 2 1              close private room 1 door outside
 D 0 10299 0 1              close private room 1 door inside

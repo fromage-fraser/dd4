@@ -12202,6 +12202,16 @@ into mid-air, the rotating room at 7037 and the grey mass at 7433.
 Rooms 7130 and 7301 have no connecting passages. The views into the
 well and the crack in the wall aren't routes.
 
+In Solace, the long hall runs north from 10271 to 10277. The Captain's
+passage has a secret door at each end (exit type 10). Use 'open tree'
+outside the inn at 10282 and 'open wall' in the office at 10292. Both
+sides reset closed and unlocked. Exploring one side leaves the secret
+return for players to discover.
+
+Keep ROOM_VAULT on the bank at 10319. Ghelt's shop at 10320 only sells
+tobacco and smoking supplies. The Town Clerk's depository at 10267 has
+its own lock and uses key 10305.
+
 The catalogue now has 350 archetypes, 38 body species, 51 internal traits,
 137 Scribe special names and 637 skill rows. The new body is
 multipedal_reptile, index 37. It represents a living reptile with more
