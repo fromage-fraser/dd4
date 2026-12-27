@@ -28,6 +28,8 @@ def build(base, harness='exploration.c'):
                     '-ldl', *(['-Wl,--wrap=rename'] if harness == 'exploration.c' else []),
                     *(['-Wl,--wrap=number_bits'] if harness == 'recall_sounds.c' else []),
                     *(['-Wl,--wrap=write'] if harness in ('map_sync.c', 'routes.c', 'map_access.c') else []),
+                    *(['-Wl,--wrap=number_percent,--wrap=number_bits,--wrap=number_range']
+                      if harness == 'mob_stat_debuffs.c' else []),
                     '-o', exe], cwd=src, check=True)
     return exe
 

@@ -5806,6 +5806,9 @@ int get_trust args((CHAR_DATA * ch));
 int get_age args((CHAR_DATA * ch));
 long long get_played_hours(CHAR_DATA *ch);
 int get_curr_str args((CHAR_DATA * ch));
+int mob_spell_stat_loss(const CHAR_DATA *ch, int location);
+int mob_spell_stat_penalty(int loss);
+int mob_spell_scale_physical(int amount, int loss);
 int get_wield_limit_after_removals(CHAR_DATA *ch, OBJ_DATA *const *removed,
                                   int removed_count);
 bool can_hold_readied_bow(CHAR_DATA *ch, OBJ_DATA *bow,

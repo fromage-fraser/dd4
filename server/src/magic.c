@@ -1178,12 +1178,20 @@ int supernatural_defence_threshold(CHAR_DATA *victim, int threshold,
 static bool saves_spell_with_bonus(CHAR_DATA *source, int level,
                                   CHAR_DATA *victim, int bonus)
 {
-        int base = get_curr_wis(victim) + get_curr_int(victim);
+        int wisdom = get_curr_wis(victim);
+        int base = wisdom + get_curr_int(victim);
         int save;
 
         if (IS_NPC(victim))
         {
-                base *= 2;
+                int int_loss = mob_spell_stat_loss(victim, APPLY_INT);
+                int wis_loss = mob_spell_stat_loss(victim, APPLY_WIS);
+                int spell_penalty = mob_spell_stat_penalty(
+                    UMAX(int_loss, wis_loss));
+                int lamia_penalty = 2 * (13 - wisdom);
+
+                /* The larger mental penalty wins; Lamia Touch is in base. */
+                base = 2 * base - UMAX(0, spell_penalty - lamia_penalty);
 
                 if (victim->level > 80)
                         base += 10;
