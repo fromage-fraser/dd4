@@ -1545,6 +1545,10 @@ static bool one_hit_internal(CHAR_DATA *ch, CHAR_DATA *victim, int dt,
                 dam += GET_DAMROLL(ch);
                 dam += creature_armed_melee_damage_bonus(ch, wield, dt);
 
+                if (melee_attack && IS_NPC(ch))
+                        dam = mob_spell_scale_physical(
+                            dam, mob_spell_stat_loss(ch, APPLY_STR));
+
                 if (wield && IS_SET(wield->extra_flags, ITEM_POISONED)
                 &&  can_be_poisoned(victim)
                 &&  (IS_NPC(victim)
@@ -3803,6 +3807,10 @@ bool check_dodge(CHAR_DATA *ch, CHAR_DATA *victim)
 
         if (IS_AFFECTED(victim, AFF_LEG_TRAUMA))
                 chance /= 2;
+
+        if (IS_NPC(victim))
+                chance -= mob_spell_stat_penalty(
+                    mob_spell_stat_loss(victim, APPLY_DEX));
 
         if (number_percent() >= chance)
                 return FALSE;

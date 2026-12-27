@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Stat-draining spells now weaken mob attacks, saves, dodging or healing.
 - Fixed the walk onto the web from Haon Dor and the Slave Pit exit.
 - Fixed the return path and directions in the Draagdim countryside.
 - Fixed Draagdim's West Road, the Fane return, doors and terrain.

@@ -104,6 +104,57 @@ static int get_curr_str_modified(CHAR_DATA *ch, int modifier)
 }
 
 
+/*
+ * Only the selected spells contribute. Item, form and other sourced
+ * effects must not change mob balance through this path.
+ */
+int mob_spell_stat_loss(const CHAR_DATA *ch, int location)
+{
+        const AFFECT_DATA *af;
+        int loss = 0;
+
+        if (!IS_NPC(ch))
+                return 0;
+
+        for (af = ch->affected; af; af = af->next)
+        {
+                int sn = af->type;
+
+                if (af->deleted || af->source_type != AFFECT_SOURCE_NONE
+                ||  af->location != location || af->modifier >= 0 || sn < 0)
+                        continue;
+
+                if (sn == gsn_chill_touch || sn == gsn_poison
+                ||  sn == gsn_paralysis || sn == gsn_weaken
+                ||  sn == gsn_psychic_drain || sn == gsn_feeblemind
+                ||  sn == gsn_hex || sn == gsn_steal_strength
+                ||  sn == gsn_nausea || sn == gsn_confusion)
+                {
+                        /* The blast and gas use nausea/confusion affects. */
+                        loss = UMAX(loss, -UMAX(-MAX_LEVEL, af->modifier));
+                }
+        }
+
+        return loss;
+}
+
+/* Percentage points. Keep the usual spell ranges linear, then taper. */
+int mob_spell_stat_penalty(int loss)
+{
+        return UMIN(loss, 8) + UMAX(0, loss - 8) / 4;
+}
+
+/* Two percent per point through five, then a quarter percent per point. */
+int mob_spell_scale_physical(int amount, int loss)
+{
+        if (amount <= 0 || loss <= 0)
+                return amount;
+
+        int reduction = 8 * UMIN(loss, 5) + UMAX(0, loss - 5);
+        int delta = (int)(((int64_t)amount * reduction + 200) / 400);
+        return UMAX(1, amount - delta);
+}
+
 int get_curr_str(CHAR_DATA *ch)
 {
         return get_curr_str_modified(ch, 0);

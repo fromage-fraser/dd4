@@ -1253,6 +1253,8 @@ void update_native_regeneration(void)
                 {
                         /* One pulse now, never a loop catching up missed healing. */
                         ch->native_regen_next = current_time + interval;
+                        gain = mob_spell_scale_physical(
+                            gain, mob_spell_stat_loss(ch, APPLY_CON));
                         gain = capped_hit_gain(ch, gain);
                         if (gain > 0)
                         {
@@ -1299,6 +1301,8 @@ int hit_gain(CHAR_DATA *ch)
                         gain = 0;
                 }
 
+                gain = mob_spell_scale_physical(
+                    gain, mob_spell_stat_loss(ch, APPLY_CON));
                 return capped_hit_gain(ch, gain);
         }
 
