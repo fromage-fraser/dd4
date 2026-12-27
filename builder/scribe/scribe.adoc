@@ -16636,6 +16636,16 @@ drop from 6328, the one-way paths north and south from 6365 and the
 trap at 6380. Go up from 6365 for the lair. Both sides of the Great
 Door start locked. A thief can pick the lock.
 
+In Dragon Cult, the skull key (9827) opens the wyrmling's door from
+9869 and 9870. The cell key (9826) only works from the corridor at
+9865. Keep the cell locked from the inside.
+
+Hide the way in behind the tapestry (9856 east), under the tile
+(9864 down), beneath the rug (9873 down), behind the torture chamber
+wall (9884 north) and through the mud (9889 east). Where there's a
+way back, leave it visible. The rug and slide are one-way traps.
+Players can recall once they reach the cell or the dungeon.
+
 The catalogue now has 350 archetypes, 38 body species, 51 internal traits,
 137 Scribe special names and 637 skill rows. The new body is
 multipedal_reptile, index 37. It represents a living reptile with more
