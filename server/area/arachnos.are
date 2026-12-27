@@ -242,7 +242,7 @@ Arachnos the Empress of Spiders welcomes you with an evil smile.
 ~
 She is a very attractive spider with an ornate gown.  She tempts you
 into being one of her many slaves.  She does not possess the venomous
-fangs of normal spiders, but then, as you realize, she does not need
+fangs of normal spiders, but then, as you realise, she does not need
 them.
 ~
 34 10 -1000 S
@@ -412,11 +412,12 @@ An ochre potion has been left here.~
 #ROOMS
 #6200
 On the spider web~
-You are balancing carefully on the giant sticky threads that holds the giant
-web in place.  To the south leads a strand to a cave-like structure made from
-many layers of a spider web.  Another silky strand continues to the north.
+You are balancing carefully on the giant sticky threads that hold the
+giant web in place.  A strand leads south towards the tree.  A cave of
+layered silk lies west of the junction.  Another silky strand continues to
+the north.
 ~
-61 9 6
+61 9 3
 D0
 ~
 ~
@@ -432,11 +433,11 @@ The immense spider web moves softly.
 S
 #6201
 On the spider web~
-You are balancing carefully on the giant sticky threads that holds the giant
-web in place.  To the north leads a strand to a cave-like structure made from
-many layers of a spider web.
+You are balancing carefully on the giant sticky threads that hold the
+giant web in place.  A strand leads north to a cave-like structure made
+from many layers of a spider web.
 ~
-61 9 6
+61 9 3
 D0
 ~
 ~
@@ -448,11 +449,11 @@ The immense spider web moves softly.
 S
 #6202
 On the spider web~
-You are balancing carefully on the giant sticky threads that holds the giant
-web in place.  To the east leads a strand to a cave-like structure made from
-many layers of a spider web.
+You are balancing carefully on the giant sticky threads that hold the
+giant web in place.  A strand leads east to a cave-like structure made
+from many layers of a spider web.
 ~
-61 9 6
+61 9 3
 D1
 ~
 ~
@@ -464,11 +465,10 @@ The immense spider web moves softly.
 S
 #6203
 On the spider web~
-You are balancing carefully on the giant sticky threads that holds the giant
-web in place. A single silky strand lead to the south, while another leads
-off into the northern direction.
+You are balancing carefully on the giant sticky threads that hold the
+giant web in place.  One silky strand leads south, another north.
 ~
-61 9 6
+61 9 3
 D0
 ~
 ~
@@ -485,12 +485,12 @@ S
 #6301
 Webbed Entrance~
      Sticky, sticky, sticky!  The ground is cluttered with leaves, decayed
-remains of webbed crickets, beetle, rats, dogs (?), and even humans.
-You begin to wonder about what lies ahead.  The air is damp here,
-and even the little light that shines through the canopy seems
-absorbed into the webbing.
+remains of webbed crickets, beetles, rats, dogs (?), and even humans.  You
+begin to wonder about what lies ahead.  The air is damp here, and even the
+little light that shines through the canopy seems absorbed into the
+webbing.
 ~
-63 4 1
+63 4 3
 D0
 ~
 ~
@@ -531,7 +531,7 @@ Wasp Hive~
 are honeycomb in shape and many of the maggots and wasps you see
 have fang-marks on their bodies.  You sense some order in their markings.
 ~
-63 0 2
+63 8 0
 D1
 ~
 ~
@@ -635,9 +635,9 @@ D3
 S
 #6310
 Fuzzy Tree Limb~
-     You are on a "fuzzy" tree limb.  Interesting, since the branches
-seem to have "hairs" sprouting from its bark.  As you look
-closer you see millions of aphids covering each limb.
+     You are on a "fuzzy" tree limb.  Interesting, since the branches seem
+to have "hairs" sprouting from their bark.  As you look closer you see
+millions of aphids covering each limb.
 ~
 63 0 2
 D2
@@ -683,9 +683,9 @@ D3
 S
 #6313
 Wolf Spider Lair~
-     Very dark, as all lairs of spiders are.  Not much of furnishings
-save an exit.  The wolf spider keeps no corpses here, but rather
-throws them out at her leisure.
+     Very dark, as all lairs of spiders are.  There is little here but the
+way out.  The wolf spider keeps no corpses here, but rather throws them
+out at her leisure.
 ~
 63 0 2
 D1
@@ -695,9 +695,8 @@ D1
 S
 #6320
 The Webless Path~
-     Strange.  No webbing here.  In fact, no sounds whatsoever.
-The path continues northward, where you find that you may have to
-tightrope your way across a ravine.
+     Strange.  No webbing here.  In fact, no sounds whatsoever.  The fork
+lies to the north.  To the west, a taut strand stretches across a ravine.
 ~
 63 0 2
 D0
@@ -745,9 +744,8 @@ D4
 S
 #6323
 The Web Forest~
-     The trees here take on a different appearance--they are not trees
-any more, but disjointed make-shift silken made shafts, sticky to the touch,
-and webby in texture.  This is another world it would appear.
+     The trees are no longer trees at all.  They are crooked shafts of
+silk, sticky to the touch.  It seems you have stepped into another world.
 ~
 63 0 2
 D0
@@ -766,7 +764,7 @@ The Slave Pit~
 clutter the trail beneath you.
 ~
 63 0 2
-D0
+D1
 ~
 ~
 0 -1 6325
@@ -777,9 +775,8 @@ D4
 S
 #6325
 The Tether Path~
-     Another tether path just like the rest of them.  Surprisingly well
--lit by the golden orbs that hang from the sides, you can see the paths
-become finer and finer in quality.
+     Another tether path just like the rest of them.  Golden orbs hang on
+either side, lighting the ever finer strands.
 ~
 63 0 2
 D1
@@ -809,8 +806,8 @@ S
 A Leader Strand~
      This strand is weightier, more sturdy.  It shimmers as you step on
 it.  You are definitely not in the Midgaardian realms any more.  Just
-where you are you can't tell.  It feels like you're moving through
-ether.  You can still get back down to more surer lands.
+where you are you can't tell.  It feels like you're moving through ether.
+You can still get back down to firmer ground.
 ~
 63 0 2
 D0
@@ -824,9 +821,10 @@ D5
 S
 #6328
 The Entrance of the Ethereal Web~
-     You are at the entrance to ethereal web.  Flickering in and out,
-in and out, each strand reveals a different hue from black to green
-to blue.
+     You are at the entrance to the ethereal web.  Flickering in and out,
+in and out, each strand reveals a different hue from black to green to
+blue.  Below you, the strands fade away.  You can see no way to climb back
+up.
 ~
 63 0 2
 D2
@@ -907,8 +905,8 @@ D3
 S
 #6334
 On A Cloud~
-     Rather thick in consistency.  You realize this is not
-a typical cloud, but it might be the nest of an aerial creature.
+     Rather thick in consistency.  You realise this is not a typical
+cloud, but it might be the nest of an aerial creature.
 ~
 63 0 2
 D0
@@ -918,8 +916,8 @@ D0
 S
 #6335
 A Link in the Ethereal Web~
-     This is another link in the ethereal web.  Various creatures
-seem to get caught (or hypnotized) by its sticky strands.
+     This is another link in the ethereal web.  Various creatures seem to
+get caught (or hypnotised) by its sticky strands.
 ~
 63 0 2
 D1
@@ -952,8 +950,8 @@ D3
 S
 #6340
 The Elder Wormkin's Room~
-     A more mature wormkin it seems resides here.  Various tomes of
-arcane lore clutter the area, along with shards of armor and weaponry.
+     A more mature wormkin seems to live here.  Various tomes of arcane
+lore clutter the area, along with shards of armour and weaponry.
 ~
 63 0 2
 D0
@@ -963,8 +961,8 @@ D0
 S
 #6341
 Another Tree Limb~
-     Once again the web crosses another tree limb.  To the side you
-see the possible entrance to another creatures lair.
+     Once again the web crosses another tree limb.  To the side you see
+the possible entrance to another creature's lair.
 ~
 63 0 2
 D1
@@ -982,9 +980,8 @@ D3
 S
 #6342
 The Bird Spider's Lair~
-     This is a big game hunter among most spiders.  Crush jewels
-and other weapons suggest the inhabitant must have powerful jaws.
-Beware!
+     This is a big game hunter among most spiders.  Crushed jewels and
+broken weapons suggest the inhabitant must have powerful jaws.  Beware!
 ~
 63 0 2
 D0
@@ -994,8 +991,8 @@ D0
 S
 #6345
 A Link in the Ethereal Web~
-     This is another link in the ethereal web.  Various creatures
-seem to get caught (or hypnotized) by its sticky strands.
+     This is another link in the ethereal web.  Various creatures seem to
+get caught (or hypnotised) by its sticky strands.
 ~
 63 0 2
 D1
@@ -1054,9 +1051,9 @@ D0
 S
 #6355
 A Link in the Ethereal Web~
-     This is another link in the ethereal web.  Various creatures
-seem to get caught (or hypnotized) by its sticky strands.  To
-the west you sense the heavy breathing of a fiery animal.
+     This is another link in the ethereal web.  Various creatures seem to
+get caught (or hypnotised) by its sticky strands.  To the west you sense
+the heavy breathing of a fiery animal.
 ~
 63 0 2
 D0
@@ -1086,10 +1083,11 @@ D1
 S
 #6365
 A Link in the Ethereal Web~
-     This is another link in the ethereal web.  Various creatures
-seem to get caught (or hypnotized) by its sticky strands.  A single
-spider line lies to the north, while ghastly visions are due
-southward.  The grim entrance of Arachnos' Lair is downward.
+     This is another link in the ethereal web.  Various creatures seem to
+get caught (or hypnotised) by its sticky strands.  A single spider line
+leads north.  Ghastly visions beckon to the south.  Both strands fray
+behind you as soon as you put any weight on them.  Above you looms the
+entrance to the lair of Arachnos.  The web continues below.
 ~
 63 0 2
 D0
@@ -1111,10 +1109,10 @@ D4
 S
 #6366
 Entrance to the Donjonkeep~
-     A dark path at the end of the web strand, you see ahead
-a torch lit chamber where the souls of unavenged adventurers
-come and gnash their teeth.  The howls and screams of many echo
-through the hall ways.  You see one definite path ahead.
+     At the end of the dark strand you see a torchlit chamber where the
+souls of unavenged adventurers come and gnash their teeth.  The howls and
+screams of many echo through the hallways.  You see one definite path
+ahead.
 ~
 63 0 2
 D1
@@ -1127,7 +1125,7 @@ The Guardian's Room~
      A chair sits here for a tireless guardian who ensures that no
 soul escapes.  The room is undecorated.
 ~
-63 0 2
+63 8 0
 D1
 ~
 ~
@@ -1183,7 +1181,7 @@ you hear.  The walls are thin and wispy.  The only light you receive
 is the shimmering from the strand of the ethereal web you used to get
 here.
 ~
-63 0 2
+63 8 0
 D1
 ~
 ~
@@ -1195,10 +1193,10 @@ D3
 S
 #6371
 The Single Spider Line~
-     A single spider line supports you once more.  As you look
-across the ether you seen a single shack up ahead with a light in
-the window.  You sense a great evil coming from the east and feel
-inclined to go back on the ethereal web and take your chances there.
+     A single spider line supports you once more.  As you look across the
+ether you see a single shack up ahead with a light in the window.  You
+sense a great evil coming from the east and feel inclined to turn back.
+The strand leading back to the ethereal web has vanished.
 ~
 63 0 2
 D1
@@ -1228,9 +1226,10 @@ S
 #6373
 The Hermit's Corner~
      Here you see evidence of a vagrant's abode.  The shack is to the
-east, if you dare enter it.  You get the sneaking feeling you should
-go back now.  The skies above you darken and roar with the laughter
-of thunder.
+east, if you dare enter it.  The strand ends at its threshold.  You get
+the sneaking feeling that anyone who steps inside will have to find
+another way out.  The skies above you darken and roar with the laughter of
+thunder.
 ~
 63 0 2
 D3
@@ -1248,12 +1247,12 @@ Mahatma's Inescapable Trap~
 have.  He says, 'Here, have a quick trip to the Temple of Midgaard.'
 He plunges a black dagger into your back ...
 ~
-63 4 0
+63 12 0
 S
 #6390
 The Entrance to the Arachnos' Lair~
-     All strands inevitably lead here, the center of the web, the
-entrance to Arachnos' Lair.
+     All strands inevitably lead here, the centre of the web, the entrance
+to Arachnos' Lair.
 ~
 63 0 2
 D0
@@ -1268,10 +1267,10 @@ S
 #6391
 The Sticky Chamber~
      You can still bail out since your knees are shaking from the
-anticipation (or is it fear?).  The sky is clear on this strand of
-web, surprisingly unsticky.  The strand does not vibrate like the
-others.  A few ballooning spiders pass by, cackling "You're gonna
-die, you're gonna fry.  Good bye!"
+anticipation (or is it fear?).  The sky is clear on this strand of web,
+surprisingly unsticky.  The strand does not vibrate like the others.  A
+few ballooning spiders pass by, cackling "You're gonna die, you're gonna
+fry.  Goodbye!"
 ~
 63 0 2
 D2
@@ -1285,11 +1284,11 @@ D0
 S
 #6392
 The Great Door~
-     Before you you see a large, web-like door.  Various designs
-of ancient runes and names of Midgaard heroes are etched into
-the webwork.  Perhaps lists of victims?  You can't tell.
+     Before you stands a large, web-like door.  Various designs of ancient
+runes and names of Midgaard heroes are etched into the webwork.  Perhaps
+lists of victims?  You can't tell.
 ~
-63 8 2
+63 8 0
 D0
 ~
 door north~

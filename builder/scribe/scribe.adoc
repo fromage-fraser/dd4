@@ -16626,6 +16626,16 @@ In Draagdim Countryside, the path north from 742 leads to 743, just
 below Arcanum Castle. Go south to return to 742. The path west from
 743 leads to 744, then south to 741. Keep both routes through the hills.
 
+The web between Haon Dor and Arachnos supports a walker. Climb from
+6130 to 6132, go west to 6133 and head north to 6200. The Queen Spider's
+den to the west is still toxic. Leave the two isolated strands at 6201
+and 6202 alone.
+
+East from the Slave Pit at 6324 takes you to 6325. Keep the one-way
+drop from 6328, the one-way paths north and south from 6365 and the
+trap at 6380. Go up from 6365 for the lair. Both sides of the Great
+Door start locked. A thief can pick the lock.
+
 The catalogue now has 350 archetypes, 38 body species, 51 internal traits,
 137 Scribe special names and 637 skill rows. The new body is
 multipedal_reptile, index 37. It represents a living reptile with more
