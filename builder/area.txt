@@ -12248,6 +12248,15 @@ wall (9884 north) and through the mud (9889 east). Where there's a
 way back, leave it visible. The rug and slide are one-way traps.
 Players can recall once they reach the cell or the dungeon.
 
+At the Circus, the icebox in 4442 hides the way south. Close both
+sides on reset, but leave the way back from 4443 visible. The paper
+in the trailer opens the safe behind the painting.
+
+Keep the one-way drop from the high wire at 4425 into the lion cage.
+The tamer carries the cage key. Ivan's barbell (4414) opens the hole
+below the cage at 4424. There's no way back from Binky's Kitchen on
+foot, but players can recall from there.
+
 The catalogue now has 350 archetypes, 38 body species, 51 internal traits,
 137 Scribe special names and 637 skill rows. The new body is
 multipedal_reptile, index 37. It represents a living reptile with more
