@@ -9752,12 +9752,22 @@ The starving-man reset in room 5610 now has global cap 10, matching the
 other four placements. Cap 1 caused that last row to be skipped on a clean
 boot. Initial population becomes 28 instead of 27; eventual refill
 population stays 48, and the cap does not reserve any particular room.
-Carried items remain 11 initially and 16 after refills. Preserve every
-other reset/cap/order, all eleven objects/affects, all 55 room flags,
-exits/doors/keys and the absence of NO_UNDEAD rooms. Only the approved
-Famine hang/hangs and final Horsemen wording corrections accompany it. No
-matching .src exists; the four other real source exports stay. All twelve
-portraits and 55 room images were inspected and retained.
+Carried items remain 11 initially and 16 after refills. Keep all eleven
+objects and their affects, all reset limits and the order of the resets.
+
+The brown door in 5602 takes the invisible dirty key from 5601. The
+green door in 5613 is east. Use Famine's boots there, Pestilence's
+gloves in 5626, War's armour in 5639 and Death's robe in 5652. Each
+door accepts its colour or the word "door". Keep the locks, their
+protections and all four mazes, including both ways from 5635 to 5638.
+
+The streets of Pestilence in 5616 to 5627 use city terrain. All four
+trials stay dark and block recall. Players can recall from the mist
+rooms between trials and from 5654 after collecting the belt.
+
+Leave the room flags alone. None of these rooms has NO_UNDEAD.
+The area has no matching .src file. Keep all twelve portraits, the
+55 room images and the sign in 5601.
 
 
 Purgatory
