@@ -87,14 +87,14 @@ misty portal~
 a misty portal~
 ~~
 33 0 0
-30400~ -1~ 0~ 100~
+30400~ -1~ 40~ 100~
 1 0 0
 E
 misty portal~
 The misty portal shimmers before your eyes.~
 #31403
 magical portal~
-magical portal~
+a magical portal~
 A magical portal glows softly here.~
 ~
 33 0 0
@@ -283,7 +283,7 @@ The swamp bubbles all around.  It is tough to tell in which direction solid
 ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 
-To the east a misty portal hangs in the air.
+A misty portal hangs above the water, wide enough for you to enter.
 ~
 0 1|4 11
 D3
@@ -545,6 +545,8 @@ A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
 strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
+
+To the north, the reeds give way to the thick undergrowth of a jungle.
 ~
 0 1|4 11
 D0
@@ -793,6 +795,8 @@ A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
 strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
+
+To the south, a muddy trail winds towards the mountains.
 ~
 0 1|4 11
 D1

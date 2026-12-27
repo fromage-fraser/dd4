@@ -9529,11 +9529,21 @@ and Wimpy together: this existing aggression rule skips awake targets.
 Both mobs remain Common. Preserve source levels 70/50, original builds,
 sexes, alignments and all six M resets. There is one wisp and five
 alligators initially and after refills, without carried equipment. No
-individual dimension override is needed. Preserve all 50 room flags, exits
-and extras, all four objects and affects, the two portal resets and
-destinations, area audio and reset messages. Correct only 'on he ground'
-to 'on the ground' in the pool cue's long description. No matching .src
-exists. Both mob portraits and all 50 room images stay unchanged.
+individual dimension override is needed. Keep the room flags,
+exits, extra descriptions, four objects, portal resets, area audio and
+reset messages. The area has no matching .src file.
+
+The misty portal in 31410 (object 31402) takes players of levels 40 to
+100 to the Swamp of Despair. The lower limit matches the walking limit
+there. Leave the return portal open to lower levels so anyone who gets
+there another way can leave. The magical portal in 31400 still leads
+to Krondor.
+
+Keep the loop through 31436, 31437 and 31442. West from 31437 leads
+to 31442 and east takes you back. Hakim's Pool Hall in 31449 is a
+private room with no walking connection to the paths.
+
+Both mob portraits and all 50 room images stay unchanged.
 
 
 Wyvern's Tower
