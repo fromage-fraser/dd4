@@ -850,10 +850,10 @@ A large forge dominates the room.~
 #ROOMS
 #5300
 The Grand Gate of Thalos~
-     You stand in the archway of a gigantic stone archway. The two
+     You stand beneath a gigantic stone archway. The two
 steel gates look indestructible, yet they are elaborate in engravings.  You can
 hear laughter and good cheer from the other side of these gates.  Obviously,
-the city is teeming with activity!  There is a small gold plaque on mounted
+the city is teeming with activity!  There is a small gold plaque mounted
 on the archway.
 ~
 53 0 1
@@ -880,7 +880,7 @@ Main Street~
      This is a magnificent street, immaculate all over. The streets are filled
 with people rushing from building to building and a balmy zephyr blows by
 you.  The whole city is teeming with activity.  A cobbled alley leads north
-and south.  Children run pass you as they play tag.
+and south.  Children run past you as they play tag.
 ~
 53 0 1
 D0
@@ -908,14 +908,15 @@ S
 Main Street~
      This is a magnificent street, immaculate all over.  The streets are filled
 with people rushing from building to building and a balmy zephyr blows by you.
-The whole city is teeming with activity.  On one side is a beautiful house
-while on the other is the entrance to a large mansion.  Sounds of people hard
-at work echo within the mansion.  Near the center of town you see a large
+The whole city is teeming with activity.  The Defender's house stands to the
+north.
+To the south, the sounds of people hard at work spill out of City Hall.  Near
+the center of town you see a large
 domed building, magnificent and immense.
 ~
 53 0 1
 D0
-A store lies this way.
+The Defender's house stands north of Main Street.
 ~
 ~
 0 0 5336
@@ -1068,7 +1069,7 @@ The center of the market lies this way.
 ~
 0 0 5307
 D2
->From the great smell, the meat and poultry stand must be south!
+From the great smell, the meat and poultry stand must be south!
 ~
 ~
 0 0 5317
@@ -1096,8 +1097,8 @@ S
 #5310
 A Side Street~
      You are in the common section of the city. More buildings made of
-clay and stone be dazzles you. Most of these homes are designed so
-beautifully you just cant keep your eyes off them.  The street
+clay and stone dazzle you. Most of these homes are designed so
+beautifully you just can't keep your eyes off them.  The street
 continues north and south and buildings line the street.
 ~
 53 0 1
@@ -1106,9 +1107,9 @@ D0
 ~
 0 0 5309
 D1
-A small doorway leads into a little humble dwelling.
+Steam drifts through the doorway of the resting room.
 ~
-~
+door~
 1 -1 5344
 D2
 ~
@@ -1132,7 +1133,7 @@ D0
 ~
 0 0 5310
 D1
-An unusually tall dwelling stands looming over you.
+The public library towers over the street.
 ~
 ~
 0 0 5337
@@ -1163,9 +1164,9 @@ A small garden path encircles the temple.
 0 0 5306
 D1
 You see what is most definitely city hall.  This building is the most
-elaborate of all the building here in Thalos.
+elaborate of all the buildings here in Thalos.
 ~
-~
+door~
 1 -1 5332
 D2
 ~
@@ -1180,10 +1181,9 @@ anvils.  Obviously a smithy.
 S
 #5313
 A side street~
-     This small side street is lined with great beautifully designed
-buildings.  To the north is the magnificent temple while to the
-south lies the entrance to a small friendly tavern. The street continues
-north and south.
+    Handsome buildings line both sides of the street. The temple dome
+rises above the rooftops to the north. Laughter spills from a tavern to the
+east, opposite the guild house. The street continues north and south.
 ~
 53 0 1
 D0
@@ -1211,7 +1211,7 @@ S
 #5314
 A side street~
     You are at the end of a long street leading to the center of the city.
-A long alley runs east and west.
+Alleys lead east and west. A busy shop stands to the south.
 ~
 53 0 1
 D0
@@ -1253,7 +1253,7 @@ D4
 S
 #5316
 A back alley~
-    This alley leads to the rear of meat stand. The aroma of fresh and
+    This alley leads to the rear of the meat stand. The aroma of fresh and
 char-broiled meat catches your sense of smell.  You wipe the drool
 off your chin the instant you know it is there.
 ~
@@ -1446,11 +1446,10 @@ Outside is a small side street.
 S
 #5327
 A stone dwelling~
-     This small house is the dwelling of a humble citizen of Thalos.
-A few rafters stand with thatched straw blowing with the wind gusts
-blowing through the city.
+    This small stone house belongs to a citizen of Thalos. Gusts of
+wind rattle the straw thatch above the exposed rafters.
 ~
-53 0 1
+53 8 1
 D1
 A small side street runs past the house.
 ~
@@ -1459,8 +1458,8 @@ A small side street runs past the house.
 S
 #5328
 A back alley~
-    A narrow alley leads east to one of the city watchtowers and west to
-a small side street.
+    A narrow alley leads west to a watchtower and east to a small side
+street.
 ~
 53 0 1
 D1
@@ -1490,11 +1489,11 @@ S
 The Tavern of the Sun~
      A glorious place, this tavern is second home for many citizens of
 Thalos.  Tables and chairs are set in rows, bottles and glasses are filled,
-and a small performance stage is teaming with dazzling entertainment. Musical
+and a small performance stage is teeming with dazzling entertainment. Musical
 instruments and personal belongings lie in piles belonging to each member
 of this room.
 ~
-53 0 1
+53 8 1
 D3
 A small side street runs past the tavern.
 ~
@@ -1506,7 +1505,7 @@ South wing of the city hall~
      You stand in a large room attached to this end of the hallway which
 leads back north to the reception area. Pedestals and columns stand
 faithfully.  Valuable items hang from the walls each to be admired
-by onlookers.  Chairs lie around, and a large curved desk. To the east
+by onlookers.  Chairs surround a large curved desk. To the east
 is a vine-covered archway leading out into a private courtyard.
 ~
 53 8 1
@@ -1523,9 +1522,9 @@ S
 #5332
 The city hall~
      This is the main reception area of Thalos' city hall. The walls have
-been painted in pure white and thick lush carpet line the floor wall to wall.
+been painted in pure white and thick lush carpet lines the floor wall to wall.
 A side door on the west wall allows you to go out to one of the city's side
-streets.  Hallways lead south and east.
+streets.  Hallways lead south and east. Main Street lies to the north.
 ~
 53 8 1
 D0
@@ -1545,12 +1544,12 @@ A hallway leads to the south wing of the city hall.
 0 0 5331
 D3
 ~
-~
+door~
 1 -1 5312
 S
 #5333
 East wing of the city hall~
-    Here lies fancy office, possibly the mayor's. A few green plants
+    Here is a fancy office, possibly the mayor's. A few green plants
 and pieces of furniture make this place breathtaking.  There is a large
 glass cabinet along the wall. A long hallway leads west back to the
 reception area and an ivy-covered archway leads south into a private
@@ -1588,9 +1587,9 @@ S
 A small guard house~
     This is the barracks for Thalos' cityguards.  Guards populate this
 shack ready, willing, and able to ward off any trouble.  This small
-shack stands guarding both to the entrance to the city and to the city hall.
+shack stands guarding both the entrance to the city and the city hall.
 ~
-53 0 1
+53 8 1
 D1
 The alley runs by this building.
 ~
@@ -1599,11 +1598,11 @@ The alley runs by this building.
 S
 #5336
 An impressive house~
-    This house houses the Defender of Thalos.  He represents all that
+    This is the home of the Defender of Thalos.  He represents all that
 is good and right in this city.  As the most skilled fighting machine,
 he is the commander of the guard.
 ~
-53 0 1
+53 8 1
 D2
 Main street runs past this dwelling.
 ~
@@ -1757,15 +1756,15 @@ D1
 D3
 A small side street runs past the building.
 ~
-~
-0 0 5310
+door~
+1 -1 5310
 S
 #5345
 On the second floor of the library~
      You see more books here.  Through windows, you have a glorious view of
 a nearby bay.  Birds fly by your window.
 ~
-53 0 1
+53 8 1
 D5
 ~
 ~
@@ -1815,7 +1814,7 @@ S
 The Temple of Thalos~
     You stand within one of the most holy places in the realm. This stunning
 domed temple houses the city's worshippers en masse. Long benches line the
-aisles and the altar glistens with the gold and platinum inlay.The walls and
+aisles and the altar glistens with the gold and platinum inlay. The walls and
 roof are all made of ceramic, making this place reflect the sun well.
     The greenery around the temple itself makes this place a great blend of
 nature and man's works of art.
@@ -1834,8 +1833,8 @@ Main street leads out to the main gate of the city.
 S
 #5351
 A back alley~
-     A narrow alley leads east to a wider street and west to one of
-the city watchtowers.  Little kids play tag around you.
+    A narrow alley leads west to a wider street and east to a
+watchtower. Little kids play tag around you.
 ~
 53 0 1
 D3
@@ -1852,7 +1851,7 @@ S
 #5352
 Under a watchtower~
      You stand at the base of a tall watchtower built to protect the city
-from invaders.  From the looks of things, its doing a great job.
+from invaders.  From the looks of things, it's doing a great job.
 ~
 53 0 1
 D0
@@ -1888,7 +1887,7 @@ S
 The south-east watchtower~
      You stand atop one of the city watchtowers. The view is magnificent
 from here and you can see all the way to the western mountains. To the
-south the you see the bay.  You're confident nothing can touch this tower.
+south you see the bay.  You're confident nothing can touch this tower.
 ~
 53 0 1
 D5
@@ -1939,7 +1938,7 @@ S
 #5357
 A trail at the end of the dwarf forest~
      A side trail here leads from the dwarf forest.  It is definitely milder
-here.  The trail continues to the east from here.
+here.  The trail runs east and west.
 ~
 53 0 2
 D3
@@ -2007,7 +2006,7 @@ S
 #5361
 The dwarf forest~
      You see many big green trees here.  You see many leaves on these huge
-trees.  Grass layer the ground with 2 inches of padding.
+trees.  Grass layers the ground with 2 inches of padding.
 ~
 53 0 3
 D0
@@ -2063,10 +2062,9 @@ D2
 S
 #5364
 City Entrance~
-   You stand on the outskirts of a construction site - Midgaard; the capital
-of this land. The road leads east into the peace and quiet - and dangers -
-of the forest; and to the west it becomes the main street of the town;
-surrounded by building foundations of unfinished shops, houses, and temple.
+    You stand on the outskirts of Midgaard, the unfinished capital.
+To the west, the road leads to the East Gate. To the east it runs to the
+crossroads, where the forest trail turns south.
 ~
 53 4 1
 D1
@@ -2088,7 +2086,7 @@ of path to lead to anywhere significant or important but it seems to have
 made up its mind to enter the hills far away north.  A little distance
 further, you lose the trail and decide not to get lost.
 ~
-0 0 1
+0 0 2
 D2
 ~
 ~
@@ -2097,18 +2095,18 @@ S
 #5366
 The holy grove~
    You are standing amidst the ancient oaks and poplars in the holy grove. You
-can feel a strange sensation of contentedness and relief seeping through You,
-as if great burdens have been lifted from Your shoulders. From here, friendly-
+can feel a strange sensation of contentedness and relief seeping through you,
+as if great burdens have been lifted from your shoulders. From here, friendly-
 looking paths lead east and south.
 ~
 53 0|4194304 3
 D1
-The path wind its way through the tall trees, disappearing out of sight.
+The path winds its way through the tall trees, disappearing out of sight.
 ~
 ~
 0 -1 5367
 D2
-The path wind its way through the tall trees, disappearing out of sight.
+The path winds its way through the tall trees, disappearing out of sight.
 ~
 ~
 0 -1 5369
@@ -2116,22 +2114,22 @@ S
 #5367
 The holy grove~
    You are standing amidst the ancient oaks and poplars in the holy grove. You
-feel unusually happy here, as if great burdens have been lifted from Your
+feel unusually happy here, as if great burdens have been lifted from your
 shoulders. From here, pleasant-looking paths lead east, west and south.
 ~
 53 0|4194304 3
 D1
-The path wind its way through the tall trees, towards a clearing faintly seen.
+The path winds its way through the tall trees, towards a clearing faintly seen.
 ~
 ~
 0 -1 5368
 D3
-The path wind its way through the tall trees, disappearing out of sight.
+The path winds its way through the tall trees, disappearing out of sight.
 ~
 ~
 0 -1 5366
 D2
-The path wind its way through the tall trees, towards an open area barely
+The path winds its way through the tall trees, towards an open area barely
 visible in the distance.
 ~
 ~
@@ -2142,11 +2140,12 @@ A clearing in the woods~
    You are standing in a clearing in the light woods. Somehow, this place
 seems powerfully DIFFERENT from the rest of the forest, as if something is
 severely strained in the fabric of reality here.
+   Beyond the bushes to the north, the ground falls away into a sea of
+stars. A traveller on foot can go no farther.
 ~
 53 4 3
 D0
-A small, narrow path winds north, and is quickly lost in the bushes. It
-looks quite a wilderness there!
+The path ends in open air. Stars glitter below as well as above.
 ~
 ~
 0 -1 5375
@@ -2165,29 +2164,29 @@ S
 #5369
 The holy grove~
    You are standing amidst the ancient oaks and poplars in the holy grove. You
-feel calm and relaxed here, as if great burdens have been lifted from Your
+feel calm and relaxed here, as if great burdens have been lifted from your
 shoulders. From here, pleasant-looking paths lead east, north and south. To
-the west, through the trees, You can see the road to Midgaard's construction
+the west, through the trees, you can see the road to Midgaard's construction
 site.
 ~
 53 4|4194304 3
 D1
-The path wind its way through the tall trees, towards a clearing faintly seen.
+The path winds its way through the tall trees, towards a clearing faintly seen.
 ~
 ~
 0 -1 5370
 D0
-The path wind its way through the tall trees, disappearing out of sight.
+The path winds its way through the tall trees, disappearing out of sight.
 ~
 ~
 0 -1 5366
 D2
-The path wind its way through the tall trees, into the grove.
+The path winds its way through the tall trees, into the grove.
 ~
 ~
 0 -1 5372
 D3
-Through the trees, you can see the Midgaard road. Far to the west, You can
+Through the trees, you can see the Midgaard road. Far to the west, you can
 barely glimpse the construction of the city itself.
 ~
 ~
@@ -2198,29 +2197,30 @@ The sacred glade~
    You are standing in the middle of the sacred glades, where the citizens of
 Thalos come to celebrate the spring, where farmers give thanks for bountiful
 harvest in the fall, and where lovers stroll in summer. You feel seasons of
-remembered happiness and joy taking Your sorrows and worries away from You,
-leaving You calm and invigorate, ready for the world. Paths lead into the
+remembered happiness and joy taking your sorrows and worries away from you,
+leaving you calm and invigorated, ready for the world. Paths lead into the
 holy grove to the east, north and west, while to the south a wide, sunny field
 slopes down to a sparkling lake.
 ~
 53 0|4194304 3
 D0
-The path wind its way north, disappearing through the tall trees.
+The path winds its way north, disappearing through the tall trees.
 ~
 ~
 0 -1 5367
 D1
-The path wind its way through the tall trees, disappearing out of sight.
+The path winds its way through the tall trees, disappearing out of sight.
 ~
 ~
 0 -1 5371
 D3
-The path wind its way west between stately poplars and oaks.
+The path winds its way west between stately poplars and oaks.
 ~
 ~
 0 -1 5369
 D2
-To the south, a wide, sunny field stretch out, sloping down towards a brightly
+To the south, a wide, sunny field stretches out, sloping down towards a
+brightly
 glittering lake.
 ~
 ~
@@ -2229,18 +2229,18 @@ S
 #5371
 The holy grove~
    You are standing amidst the ancient oaks and poplars in the holy grove. You
-can feel a strange sensation of joy and calm seeping through You, as if great
-burdens have been lifted from Your shoulders. To the south, You glimpse an open
+can feel a strange sensation of joy and calm seeping through you, as if great
+burdens have been lifted from your shoulders. To the south, you glimpse an open
 area through the trees, while paths lead away north and west.
 ~
 53 0|4194304 3
 D0
-The path wind its way through the tall trees, disappearing out of sight.
+The path winds its way through the tall trees, disappearing out of sight.
 ~
 ~
 0 -1 5368
 D3
-The path wind its way through the tall trees, disappearing out of sight.
+The path winds its way through the tall trees, disappearing out of sight.
 ~
 ~
 0 -1 5370
@@ -2263,7 +2263,7 @@ S
 #5372
 The holy grove~
    You are standing amidst the tall, majestic trees in the southern end of the
-holy grove. Paths lead north and east. To the east, You can see a wide, open
+holy grove. Paths lead north and east. To the east, you can see a wide, open
 field, sloping gently down towards a bright, glittering lake. Somehow, here
 you feel an inexplicable happiness, as if the world's troubles no longer
 really matter to you.
@@ -2277,7 +2277,7 @@ poplars.
 0 -1 5369
 D1
 To the east, the path leads out into a wide, sunny summer's field, sloping
-south towards a beautiful lake. Past the field You can see the construction
+south towards a beautiful lake. Past the field you can see the construction
 of a large foundation for a structure shimmering gently in all the rainbow's
 colours.
 ~
@@ -2298,11 +2298,11 @@ The sunny field~
 fragrance of spring in the air, a sound of summer and a feeling of eternal
 Saturday afternoon. To the south is a clear, sparkling lake, and to the north
 and west is the holy grove. In the wood's edge, to the east, is construction,
-shimmering softly through the colors of the rainbow. You feel as if You
+shimmering softly through the colors of the rainbow. You feel as if you
 could spend the rest of your life here, lying on your back and looking at the
 patterns of the clouds as they gently drift across the sky.
 ~
-53 8 2
+53 0 2
 D0
 There is a path leading north towards the sacred glade.
 ~
@@ -2324,11 +2324,11 @@ foundation.
 S
 #5374
 The croquet lawn~
-   You are standing on a immaculately manicured green lawn, the kind you only
+   You are standing on an immaculately manicured green lawn, the kind you only
 get after 200 years of meticulous work. There is a winding stone path leading
 from the wood's edge to the north, to the softly shimmering, rainbow-colored
 dome covering construction to the south. This place enjoys a perpetual cool,
-sunny summers after-noon.
+sunny summer's afternoon.
 ~
 53 4 2
 D0
