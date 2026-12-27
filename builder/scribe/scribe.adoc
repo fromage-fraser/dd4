@@ -16622,6 +16622,10 @@ Silvre sends the buyer to a second shop at 28194. Its door leads to a
 copy of the square at 28195, where the sword triggers Thasei's warning.
 Keep the one-way exits back into the ordinary city.
 
+In Draagdim Countryside, the path north from 742 leads to 743, just
+below Arcanum Castle. Go south to return to 742. The path west from
+743 leads to 744, then south to 741. Keep both routes through the hills.
+
 The catalogue now has 350 archetypes, 38 body species, 51 internal traits,
 137 Scribe special names and 637 skill rows. The new body is
 multipedal_reptile, index 37. It represents a living reptile with more

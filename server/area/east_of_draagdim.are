@@ -7,7 +7,7 @@ dirty beggar~
 a dirty beggar~
 A dirty beggar holds out his hand as you pass.
 ~
-The beggar is dirty and smells revolting, clothed in filthy woolen rags.
+The beggar is dirty and smells revolting, clothed in filthy woollen rags.
 He stands among the crowd and asks for a coin, his eyes glancing furtively
 over you as you force your way through.
 ~
@@ -149,9 +149,9 @@ behind his head.  He watches you casually.
 #710
 small spotted dog~
 a small spotted dog~
-Garbage is inspected by a small spotted dog.
+A small spotted dog sniffs at the rubbish.
 ~
-The dirty mongrel trots through the area, sniffing piles of garbage and
+The dirty mongrel trots through the area, sniffing piles of rubbish and
 slops.
 ~
 512 0 0 S
@@ -214,7 +214,7 @@ stone giant~
 a stone giant~
 A stone giant hides by the roadside.
 ~
-The hairless gray body of this gargantuan stands well over ten feet.  His
+The hairless grey body of this gargantuan stands well over ten feet.  His
 muscles are as solid as rock, and his hands could easily grind your bones
 to dust!
 ~
@@ -375,16 +375,16 @@ A
 Outside the East Gate~
 You stand outside the East Gate of the city of Draagdim.  The high stone
 walls of the great city rise unassailable, running to the north and south.
-The heavy iron gate stands open; it is guarded by suspicious looking
+The heavy iron gate stands open; it is guarded by suspicious-looking
 soldiers who interrogate everyone who tries to enter.  Bowmen peer down
-from the battlements, alert for trouble makers.
-     The Eastern Road begins here; it is wide and well travelled.  The
-area immediately outside the gate is orderly enough, but further away from
-the soldiers a chaotic rabble of peasants, beggars and adventurers mills
-about.  The gate guards scare off the more miserable looking creatures,
-who harass farmers and town-dwellers as they passage to and from the city.
-     The guards will let you head west into the city, otherwise you can head
-along the road as it travels east.
+from the battlements, alert for troublemakers.
+     The Eastern Road begins here; it is wide and well travelled.  The area
+immediately outside the gate is orderly enough, but further away from the
+soldiers a chaotic rabble of peasants, beggars and adventurers mills about.
+The gate guards scare off the more miserable-looking creatures, who harass
+farmers and town-dwellers as they pass to and from the city.
+     The guards will let you head west into the city.  Otherwise, you can
+head along the road as it travels east.
 ~
 0 4 1
 D 1
@@ -432,8 +432,8 @@ The East Road~
 The walls of the city of Draagdim can be seen to the west as you travel
 along the road.  A crowd of desperate beggars and derelicts has assembled
 here, haranguing people as they travel along the road.  The air is full of
-the babble of voices; trash and disgusting piles of filth litter the road
-side.  More canvas tents can be seen close to the roadside here.
+the babble of voices; rubbish and disgusting piles of filth litter the
+roadside.  More canvas tents can be seen close to the roadside here.
      You can head north from the road closer to the tents, or you can
 travel west and east along the road.
 ~
@@ -455,7 +455,7 @@ S
 #703
 Dirty Encampment~
 Canvas tents have been haphazardly raised along the northern edge of the
-road.  Most are in bad condition, sodden and covered in mold.  The sides
+road.  Most are in bad condition, sodden and covered in mould.  The sides
 of many tents have been rolled up, exposing forlorn groups of beggars and
 gypsies lying on straw pelts or sitting in despondent groups.  The once
 grassy roadside has been churned into thick mud; the squalid camp is
@@ -477,7 +477,7 @@ S
 #704
 Dirty Encampment~
 Canvas tents have been haphazardly raised along the northern edge of the
-road.  Most are in bad condition, sodden and covered in mold.  The sides
+road.  Most are in bad condition, sodden and covered in mould.  The sides
 of many tents have been rolled up, exposing forlorn groups of beggars and
 gypsies lying on straw pelts or sitting in despondent groups.  The once
 grassy roadside has been churned into thick mud; the squalid camp is
@@ -533,9 +533,9 @@ S
 The East Road~
 The road east from Draagdim wanders through large cultivated fields.  To
 the north sway fields of wheat and barley; green, leafy vegetables have
-been plotted in the dark earth to the south.  As you scan west, you see
-the walls and eastern gate of the city.  The hard road heads east for
-quite some way.
+been planted in the dark earth to the south.  As you scan west, you see the
+walls and eastern gate of the city.  The hard road heads east for quite
+some way.
 ~
 0 4 2
 D 1
@@ -651,11 +651,10 @@ S
 #713
 The East Road~
 The east road travels through the rich and productive farmland to the east
-of Draagdim.  Dwimmermere hamlet lies directly south and can be accessed
-by a small road further west along the road.  A long grassy paddock sits
-to the north, nestled against the expansive fields of grain to the north-
-west.   You can head north into the paddock, or west or east along the
-road.
+of Draagdim.  Dwimmermere lies to the south.  The track to the hamlet
+branches off just west of here.  A long grassy paddock sits to the north,
+nestled against the expansive fields of grain to the north-west.  You can
+head north into the paddock, or west or east along the road.
 ~
 0 0 2
 D 0
@@ -800,9 +799,9 @@ S
 #721
 Vegetable Field~
 The rich earth of this field has been fully planted with vegetables.  You
-are surrounded by neat rows of cabbages, carrots, potatoes and turnips.
-A small shed is planted directly south.  You can head north back to the
-other end of the field, or head south into the shed.
+are surrounded by neat rows of cabbages, carrots, potatoes and turnips.  A
+small shed stands directly south.  You can head north back to the other end
+of the field, or head south into the shed.
 ~
 0 0 2
 D 0
@@ -818,7 +817,7 @@ S
 #722
 Paddock~
 The bright green grass of this paddock looks well chewed.  Piles of manure
-lay hidden within the grass; large blowflies bask on the sloppy filth.
+lie hidden within the grass; large blowflies bask on the sloppy filth.
 Livestock eye you suspiciously as you tread carefully through the field.
 The paddock continues further north; you can return to the road through a
 gate to the south.
@@ -837,7 +836,7 @@ S
 #723
 Paddock~
 The bright green grass of this paddock looks well chewed.  Piles of manure
-lay hidden within the grass; large blowflies bask on the sloppy filth.
+lie hidden within the grass; large blowflies bask on the sloppy filth.
 Livestock eye you suspiciously as you tread carefully through the field.
 The paddock seems to end here; your only option is to head back south
 towards the road.
@@ -940,11 +939,10 @@ S
 
 #728
 Farmer's Shed~
-This cluttered shed is used to store equipment for planting and
-maintaining the vegetable plots to the north.  The largest piece of
-equipment is a metal plow, while numerous wooden crates a filled with
-hoes, rakes and trowels.  Bags of seed are stacked at the rear of the
-shed.
+This cluttered shed is used to store equipment for planting and maintaining
+the vegetable plots to the north.  The largest piece of equipment is a
+metal plough, while numerous wooden crates are filled with hoes, rakes and
+trowels.  Bags of seed are stacked at the rear of the shed.
 ~
 0 8 0
 D 0
@@ -957,7 +955,7 @@ S
 The East Road~
 The east road travels through the rich and productive farmland to the east
 of Draagdim.  To the east, the countryside begins to look a little more
-wild.  Round hills can be seen to the southeast.
+wild.  Round hills can be seen to the south-east.
 ~
 0 0 2
 D 1
@@ -974,7 +972,7 @@ S
 The East Road~
 The east road travels through the rich and productive farmland to the east
 of Draagdim.  To the east, the countryside begins to look a little more
-wild.  Round hills can be seen to the southeast.
+wild.  Round hills can be seen to the south-east.
 ~
 0 0 2
 D 1
@@ -1045,7 +1043,7 @@ S
 The East Road~
 You travel along the road as it climbs gently into grassy foothills.  Many
 birds fly fast and low about you, and unseen animals rustle in the
-vegetation.  Few trees stand in this barren wilderness.  The road head
+vegetation.  Few trees stand in this barren wilderness.  The road heads
 north and south.
 ~
 0 0 4
@@ -1243,7 +1241,7 @@ D 0
 D 2
 ~
 ~
-0 -1 741
+0 -1 742
 D 3
 ~
 ~
@@ -1270,10 +1268,10 @@ S
 
 #745
 Barren Hills~
-You march cold and exposed through the grassy ranges.  The hills are
-barren and apparently empty of wildlife.  A few scraggly bushes cling to
-the topsoil, but the grass is long and thick.  The road lays directly
-north; the hills roll eastwards.
+You march cold and exposed through the grassy ranges.  The hills are barren
+and apparently empty of wildlife.  A few scraggly bushes cling to the
+topsoil, but the grass is long and thick.  The road lies directly north;
+the hills roll eastwards.
 ~
 0 0 4
 D 0
@@ -1357,10 +1355,10 @@ S
 
 #749
 Barren Hills~
-You march cold and exposed through the grassy ranges.  The hills are
-barren and apparently empty of wildlife.  A few scraggly bushes cling to
-the topsoil, but the grass is long and thick.  The hills loom to the north
-and west.
+You march cold and exposed through the grassy ranges.  The hills are barren
+and apparently empty of wildlife.  A few scraggly bushes cling to the
+topsoil, but the grass is long and thick.  The hills loom to the north and
+east.
 ~
 0 0 4
 D 0
@@ -1442,10 +1440,10 @@ S
 
 #753
 Barren Hills~
-You march cold and exposed through the grassy ranges.  The hills are
-barren and apparently empty of wildlife.  A few scraggly bushes cling to
-the topsoil, but the grass is long and thick.  Hills sit to the north and
-south, while you spot the road to the east.
+You march cold and exposed through the grassy ranges.  The hills are barren
+and apparently empty of wildlife.  A few scraggly bushes cling to the
+topsoil, but the grass is long and thick.  Hills sit to the north and
+south, while you spot the road to the west.
 ~
 0 0 4
 D 0
