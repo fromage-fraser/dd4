@@ -941,8 +941,8 @@ In the center of this room is a sphere of tumbling light.
 0 8 0
 D 0
 ~
-~
-0 -1 39001
+door~
+1 -1 39001
 E
 light tumbling~
 The sphere hums softly and appears to be turning every which way
@@ -995,7 +995,7 @@ S
 
 #39006
 Room of paintings~
-This room is covered in wall to wall, floor to ceiling, paintings.
+Paintings cover the walls from floor to ceiling.
 ~
 0 8 1
 D 0
@@ -1182,7 +1182,7 @@ S
 Fight!~
 There's a tiny creature that resembles a small mouse walking on 2
 legs here. It spots you, draws its tiny sword, and informs you
-to kiss your ass good bye.
+to kiss your ass goodbye.
 ~
 0 8 0
 D 0
@@ -1370,8 +1370,8 @@ S
 
 #39024
 Brawler's room~
-A simple bed, a sack full of fur hung from a rope tied to a rafter and you
-is all this room contains.
+A simple bed, a sack full of fur hanging from a rafter, and you. That's
+about it.
 ~
 0 8 1
 D 0
@@ -1532,9 +1532,9 @@ S
 
 #39033
 Mage's room~
-All kinds of wonderous and mystifying objects lay around, but
-every time you reach for one you forget what you're doing or
-your hand just stops..
+All kinds of wondrous and mystifying objects lie about. Every time
+you reach for one, you forget what you're doing or your hand just
+stops...
 ~
 0 8 1
 D 0
@@ -1568,7 +1568,7 @@ S
 
 #39035
 Ranger's room~
-Bows and arrows lay scattered about.
+Bows and arrows lie scattered about.
 ~
 0 8 1
 D 0
@@ -1580,7 +1580,7 @@ S
 #39036
 An {bunderwater {clake{x~
 You jump down and suddenly find yourself wet. And it's {cC{bO{cL{bD{x.
-Hope you can swim.
+Hope you brought a boat. Or wings.
 ~
 0 131072 7
 D 2
@@ -1600,8 +1600,8 @@ S
 
 #39037
 The lake continues~
-The lake continues on for a short distance. You can make out the
-end ahead you think though.
+The lake stretches on a little farther. You think you can just
+make out the far shore.
 ~
 0 131072 7
 D 0
@@ -1753,7 +1753,7 @@ S
 #39045
 A bad room~
 In contrast to the room to the east, this room is nothing but
-ordinary, if that. A simple table and a pallet of straw is all
+ordinary, if that. A simple table and a pallet of straw are all
 there is.
 ~
 0 8 0
@@ -1937,8 +1937,8 @@ S
 
 #39055
 A study~
-This room contains an elaborate desk a comfortable chair and small
-bookcase next to a fireplace.
+An elaborate desk, a comfortable chair and a small bookcase stand
+next to a fireplace.
 ~
 0 8 0
 D 0
@@ -1962,12 +1962,13 @@ S
 
 #39056
 A simple door~
-You come upon a closed simple door leading north.
+A perfectly ordinary door leads north. In this place, that alone
+seems odd.
 ~
 0 8 0
 D 0
 ~
-~
+door~
 1 -1 39057
 D 2
 ~
@@ -1992,8 +1993,8 @@ large mirror is against the other.
 0 8 0
 D 2
 ~
-~
-0 -1 39056
+door~
+1 -1 39056
 S
 
 #39058
@@ -2013,9 +2014,9 @@ S
 
 #39059
 What's this! Different...~
-You seem to be in the room above the lake that contains the glowing
-ball but..now, it's no longer glowing or spinning. It's just hanging
-in the air dim and motionless.
+This looks like the room above the lake. The ball of light is still
+here, but... it's stopped spinning. It hangs dim and motionless in
+the air.
 ~
 0 8 0
 D 1
@@ -2034,9 +2035,9 @@ S
 
 #39060
 A featureless room 1~
-The rooms you passed through before seemed to have turned to..this.
-A featureless squareish room of stone. In fact, some of the rooms
-seemed to have just vanished altogether.
+The rooms you passed through earlier have turned into... this.
+A bare, squarish room of stone. Some of the rooms seem to have
+vanished altogether.
 ~
 0 8 0
 D 0
@@ -2049,15 +2050,15 @@ D 1
 0 -1 39059
 E
 wall room~
-It's simple plain stone. Not a trace of anything else.
+It's plain stone. Not a trace of anything else.
 ~
 S
 
 #39061
 A featureless room 2~
-The rooms you passed through before seemed to have turned to..this.
-A featureless squareish room of stone. In fact, some of the rooms
-seemed to have just vanished altogether.
+The rooms you passed through earlier have turned into... this.
+A bare, squarish room of stone. Some of the rooms seem to have
+vanished altogether.
 ~
 0 8 0
 D 0
@@ -2070,15 +2071,15 @@ D 3
 0 -1 39059
 E
 wall room~
-It's simple plain stone. Not a trace of anything else.
+It's plain stone. Not a trace of anything else.
 ~
 S
 
 #39062
 A featureless room 3~
-The rooms you passed through before seemed to have turned to..this.
-A featureless squareish room of stone. In fact, some of the rooms
-seemed to have just vanished altogether.
+The rooms you passed through earlier have turned into... this.
+A bare, squarish room of stone. Some of the rooms seem to have
+vanished altogether.
 ~
 0 8 0
 D 2
@@ -2091,15 +2092,15 @@ D 1
 0 -1 39064
 E
 wall room~
-It's simple plain stone. Not a trace of anything else.
+It's plain stone. Not a trace of anything else.
 ~
 S
 
 #39063
 A featureless room 4~
-The rooms you passed through before seemed to have turned to..this.
-A featureless squareish room of stone. In fact, some of the rooms
-seemed to have just vanished altogether.
+The rooms you passed through earlier have turned into... this.
+A bare, squarish room of stone. Some of the rooms seem to have
+vanished altogether.
 ~
 0 8 0
 D 2
@@ -2112,15 +2113,15 @@ D 3
 0 -1 39064
 E
 wall room~
-It's simple plain stone. Not a trace of anything else.
+It's plain stone. Not a trace of anything else.
 ~
 S
 
 #39064
 A featureless room 5~
-The rooms you passed through before seemed to have turned to..this.
-A featureless squareish room of stone. In fact, some of the rooms
-seemed to have just vanished altogether.
+The rooms you passed through earlier have turned into... this.
+A bare, squarish room of stone. Some of the rooms seem to have
+vanished altogether.
 ~
 0 8 0
 D 0
@@ -2137,15 +2138,15 @@ D 3
 0 -1 39062
 E
 wall room~
-It's simple plain stone. Not a trace of anything else.
+It's plain stone. Not a trace of anything else.
 ~
 S
 
 #39065
 A featureless room 6~
-The rooms you passed through before seemed to have turned to..this.
-A featureless squareish room of stone. In fact, some of the rooms
-seemed to have just vanished altogether.
+The rooms you passed through earlier have turned into... this.
+A bare, squarish room of stone. Some of the rooms seem to have
+vanished altogether.
 ~
 0 8 0
 D 0
@@ -2162,15 +2163,15 @@ D 1
 0 -1 39069
 E
 wall room~
-It's simple plain stone. Not a trace of anything else.
+It's plain stone. Not a trace of anything else.
 ~
 S
 
 #39066
 A featureless room 7~
-The rooms you passed through before seemed to have turned to..this.
-A featureless squareish room of stone. In fact, some of the rooms
-seemed to have just vanished altogether.
+The rooms you passed through earlier have turned into... this.
+A bare, squarish room of stone. Some of the rooms seem to have
+vanished altogether.
 ~
 0 8 0
 D 2
@@ -2183,15 +2184,15 @@ D 3
 0 -1 39067
 E
 wall room~
-It's simple plain stone. Not a trace of anything else.
+It's plain stone. Not a trace of anything else.
 ~
 S
 
 #39067
 A featureless room 8~
-The rooms you passed through before seemed to have turned to..this.
-A featureless squareish room of stone. In fact, some of the rooms
-seemed to have just vanished altogether.
+The rooms you passed through earlier have turned into... this.
+A bare, squarish room of stone. Some of the rooms seem to have
+vanished altogether.
 ~
 0 8 0
 D 2
@@ -2208,15 +2209,14 @@ D 3
 0 -1 39000
 E
 wall room~
-It's simple plain stone. Not a trace of anything else.
+It's plain stone. Not a trace of anything else.
 ~
 S
 
 #39068
 What's this.. changed~
-The ball in this room has stilled also. It appears they must have been
-the focal points of the magic used for the illusions you passed through
-and faced earlier.
+This ball has fallen still too. Perhaps the two spheres powered
+the illusions you faced on your way in.
 ~
 0 8 0
 D 0
@@ -2268,7 +2268,9 @@ S
 
 #RESETS
 D 0 39001 2 1                   close south in Just inside the castle
+D 0 39003 0 1                   close north in the sphere room
 D 0 39056 0 1                   close north in A simple door
+D 0 39057 2 1                   close south in the illusionist chamber
 M 0 39000 1 39001               add the executioner to Just inside the castle
 E 0 39000 0 16                      equip an executioner's axe (wield)
 M 0 39001 1 39000               add The teleporter number 1 mob to The entrance to the hut

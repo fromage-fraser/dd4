@@ -21395,6 +21395,18 @@ Keep all original numerical inputs, sexes, alignments, aggression,
 passivity, reset caps, loot, room flags, exits and materials. The light's
 anti-evil armbands remain carried loot; do not give light arms to wear them.
 
+The castle door between 39001 and 39003 is secret on the castle side
+only. Both sides close on reset, as do both sides of the door between
+39056 and 39057. Use the keyword door on all four faces.
+
+Backwards (39010) really does reverse east and west. Keep the secret
+ways south from 39010 and down from 39027. The lake at 39036 is too
+deep for an ordinary human to cross by swimming alone.
+
+Hesad's real chamber at 39070 has no walking exit. His death takes
+the group to 39059. The west exit from 39067 is a one-way return to
+the dragon statue.
+
 There is no maintained Tabernacle.src. Temporary authoring checks do not
 introduce a new maintained pair. On Windows or Linux, conversion syntax is:
   python builder/scribe/are2src.py server/area/example.are example.src
