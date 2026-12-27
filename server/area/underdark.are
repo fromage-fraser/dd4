@@ -4639,7 +4639,7 @@ Diamond Street is wide here.  For what reason, that lies beyond your grasp.
 There are little bits of stone and wood that lie scattered across your path.
 Only a few glowing orbs shine here.
 
-Diamond street lies east and south
+Diamond Street runs west and south.
 ~
 0 1|8|8192 1
 D2
@@ -5125,9 +5125,9 @@ S
 Slaver's Route~
 You stand at the end of the Slaver's route.  This is part of the residential
 area of the Underdark.  For some reason the screams of the slaves do not
-reach you ears.  The road is well lit with the little floating orbs.
+reach your ears.  The road is well lit with the little floating orbs.
 
-Residential homes lie north and south.  The route stretches west
+Residential homes lie north and south.  The route stretches east.
 ~
 0 1|8|8192 1
 D0
@@ -5226,9 +5226,15 @@ hum of people buying, selling, and trading is overwhelming.  Everywhere you
 look you see people.  Above your head, the floating orbs generate their soft
 light to basically illuminate everything.
 
-To the east and west the route goes on.  and to the south is the gathering place.
+The route continues east and west.  A door leads north into a merchant's
+home.  The Gathering Place lies to the south.
 ~
 0 1|8|8192 1
+D0
+The door leads into a merchant's home.
+~
+door~
+1 -1 16491
 D1
 Slaver's route
 ~
@@ -5453,7 +5459,7 @@ To the north is the whore house, east and west the Slaver's route
 D0
 A door blocks your way to the whorehouse
 ~
-~
+door~
 1 -1 16299
 D1
 Slaver's route
@@ -5536,7 +5542,7 @@ lies behind a door to the north.
 D0
 The Floating Eye inn
 ~
-~
+door~
 1 -1 16442
 D1
 Slaver's route
@@ -6085,7 +6091,7 @@ huge guardian eyes float through the city preventing open fights.  Glowing
 orbs float in the air, casting their dim glow on all around.  Illuminating
 basically nothing but giving some light.
 
-Sunrise goes east and south
+Sunrise runs east and west.
 ~
 0 1|8|8192 1
 D1
@@ -6252,7 +6258,7 @@ home.  South Sunset goes on.
 D0
 A private home
 ~
-~
+door~
 1 -1 16499
 D1
 The street of the Gods
@@ -6752,12 +6758,13 @@ The road of shadows
 S
 #16124
 Sunset~
-You are walking along sunset.  The screams of the slaves reaches your ears
+You are walking along Sunset.  The screams of the slaves reach your ears
 quite clearly here.  The awful stench of a rotting corpse causes your eyes to
 water.  There are glowing orbs floating in the air every ten feet or so,
 casting everything in a dim light, like the light of the predawn.
 
-To the north is the street of the gods, south lies sunset
+The Street of the Gods lies to the north.  Sunset continues south.  A low
+oak door to the west leads into the Svirfneblin Embassy.
 ~
 0 1|8|8192 1
 D0
@@ -6770,6 +6777,11 @@ Sunset
 ~
 ~
 0 -1 16125
+D3
+A short oak door reinforced with iron bands leads into the embassy.
+~
+door~
+1 -1 16361
 S
 #16125
 Sunset~
@@ -7061,7 +7073,7 @@ The road of shadows
 D2
 A shadowy door stands in the dark
 ~
-~
+door~
 1 -1 16369
 D3
 The road of shadows
@@ -7532,7 +7544,7 @@ The forgotten alley
 D3
 A door blocks your way in
 ~
-~
+door~
 1 -1 16424
 E
 door~
@@ -8224,7 +8236,7 @@ This is Death's Lane.  A highly dangerous street that even the people of the
 Underdark will not go near. The only reason to travel along this deadly
 street is when a person is trying to find an assassin to either kill or hire.
 
-East and south death's lane continues, north is Sunrise begins
+Death's Lane continues west and south.  Sunrise begins to the north.
 ~
 0 1|8|8192 1
 D0
@@ -8602,7 +8614,7 @@ S
 Traveler's Crescent~
 You stand just before the Traveler's inn.  The inn stands to your west and
 the crescent goes all the way around it.  The bright and happy floating orbs
-hang in the air merrily casting there glow on all the beautiful objects that
+hang in the air merrily casting their glow on all the beautiful objects that
 lie around this area.
 
 Traveler's Crescent goes north and south, to the west is the inn
@@ -8848,13 +8860,13 @@ The tunnel plunges into darkness to the south
 ~
 0 1|8 1
 D2
-To dark to see
+Too dark to see
 ~
 ~
 0 -1 16220
 D5
 ~
-~
+door~
 1 -1 13700
 S
 #16220
@@ -9099,9 +9111,9 @@ The hall goes on
 ~
 0 -1 16231
 D2
-The a door stands there
+A door stands there.
 ~
-~
+door~
 1 -1 16025
 E
 fur skin~
@@ -9928,7 +9940,7 @@ The dark corridor becomes very chaotic
 D1
 A door stands ready to be used
 ~
-~
+door~
 1 -1 16261
 D3
 The corridor goes on
@@ -10098,7 +10110,7 @@ You are standing in the corridor of the abandoned warehouse.  It is
 basically quiet here, except for the persistent tapping that seems to come
 from the rafters and the walls.
 
-The corridor goes north and west, to the south a door stands.
+The corridor runs north and east.  A door stands to the south.
 ~
 0 1|8|8192 1
 D0
@@ -10112,9 +10124,9 @@ The corridor continues on its merry course
 ~
 0 -1 16270
 D2
-A door blocks your way
-door~
+A door blocks your way.
 ~
+door~
 1 -1 16269
 E
 door~
@@ -10381,7 +10393,7 @@ D0
 The hallway continues
 ~
 ~
-0 -1 16284
+0 -1 16286
 D1
 The hallway goes
 ~
@@ -10437,7 +10449,7 @@ door~
 D3
 ~
 ~
-1 -1 16281
+0 -1 16281
 E
 door~
 The door is ornate with a large tree that has been carved onto it~
@@ -10447,7 +10459,7 @@ Washroom~
 You are standing in what is obviously a washroom.  There is a basin with a
 faucet on it.  As you bring your hand near it water starts to flow.  There is
 a stool with a hole in the middle of it against the south wall.  And against
-the west all is a shower head.
+the west wall is a shower head.
 
 A door stands to the east
 ~
@@ -11914,7 +11926,7 @@ The prison hall
 D2
 A prison door
 ~
-~
+door~
 1 -1 16343
 D3
 The prison hall
@@ -12324,7 +12336,7 @@ The street of the gods
 S
 #16361
 Foyer of Svirfneblin Embassy~
-You are standing the foyer of the deep gnome presence in the Underdark.
+You are standing in the foyer of the deep gnome presence in the Underdark.
 The svirfneblin maintain this building for their own merchants and people
 should they come into trouble here.  The building has a low ceiling, about
 seven feet off the ground.  The walls and ground are earthy in color and
@@ -13327,7 +13339,7 @@ You are standing in a large corridor.  The floor is dark gray and the walls
 are black.  The floor has little rivulets of silver that form many chaotic
 patterns and gleam in the light.
 
-The corridor goes east, there are doors to the north, and west.
+The corridor continues east.  Doors lead north, south and west.
 ~
 0 1|8|8192 1
 D0
@@ -13340,6 +13352,11 @@ The corridor
 ~
 ~
 0 -1 16404
+D2
+A door opens into a small chamber.
+~
+door~
+1 -1 16403
 D3
 A door stands before you
 ~
@@ -14355,7 +14372,7 @@ The sole exit is the door to the south
 D2
 A door leads back out
 ~
-~
+door~
 1 -1 16446
 E
 door~
@@ -14373,7 +14390,7 @@ The sole exit is the door to the north
 D0
 A door leads back out
 ~
-~
+door~
 1 -1 16446
 E
 door~
@@ -14425,7 +14442,7 @@ The sole exit is the door to the north
 D0
 A door leads back out
 ~
-~
+door~
 1 -1 16449
 E
 door~
@@ -14443,7 +14460,7 @@ The sole exit is the door to the south
 D2
 A door leads back out
 ~
-~
+door~
 1 -1 16449
 E
 door~
@@ -14490,7 +14507,7 @@ The sole exit is the door to the south
 D2
 A door leads back out
 ~
-~
+door~
 1 -1 16452
 E
 door~
@@ -14508,7 +14525,7 @@ The sole exit is the door to the north
 D0
 A door leads back out
 ~
-~
+door~
 1 -1 16452
 E
 door~
@@ -14645,7 +14662,7 @@ chamber while all the walls are covered with magical wards and holy
 symbols to confine a demon once it is summoned.  This chamber
 specializes on the level of the abyss that Graz'zt rules.
 
-There is a door to the north, the chamber goes to the east and south
+A door leads north.  The chamber continues east and south.
 ~
 0 8|8192 1
 D0
@@ -14658,7 +14675,7 @@ The summoning chamber
 ~
 ~
 0 -1 16462
-D3
+D2
 The summoning chamber
 ~
 ~
@@ -14712,7 +14729,7 @@ S
 #16464
 Eastern Summoning Chamber~
 You are standing in the southwestern corner of this large chamber.  The
-pentagon glows red and seems to give off and aura of power and
+pentagon glows red and seems to give off an aura of power and
 protection.  The walls are covered with mystic symbols written in gold and
 silver.  The floor is black and is polished so it gleams in the light.
 
@@ -15509,6 +15526,10 @@ S
 
 
 #RESETS
+D 1 16401 2 1
+D 1 16077 0 1
+D 1 16498 2 1
+D 1 16305 1 1
 M 1 16131 1 16500           ; clerk to Dragonhoard Bank
 O 1 16096 100 16437         ; magic workbench to Experimentation room
 M 1 16001 35 16001          ; enforcer eyes, the guards of the city

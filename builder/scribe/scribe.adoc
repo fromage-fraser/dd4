@@ -22562,6 +22562,17 @@ room edits retain the architecture and magical illumination. Trim room 16190's
 single trailing title space to use its already-existing canonical image.
 No new filename convention or dd-gui change is needed.
 
+From Sunset (16124), go west into the Svirfneblin Embassy. Both sides
+of this door start open. The doors into 16403 and 16491 close on reset,
+as do both sides of the doors at 16208/16305 and 16109/16498.
+
+Keep the shortcut through 16486. The Sunset side at 16038 starts locked.
+The door between 16486 and 16074 resists bashing and pass door. Don't
+redirect it to 16488. The three homes at 16488, 16495 and 16497 have
+ways out only. Silence's chamber at 16000 has no exits.
+
+Sentinel Pass resets both sides of the iron gate at 18557/16223.
+
 There is no matching current Underdark.src. When a current pair exists,
 update both files and test both directions. Converter changes still get
 disposable semantic round trips on Windows/Linux, unchanged exports for
