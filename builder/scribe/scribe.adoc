@@ -13045,6 +13045,18 @@ deer/rabbit/body XOR duplicates are cleared without cancelling the
 intended no-arms/no-speech or construct physiology. All aggression,
 passivity, Sentinel, StayArea, Wimpy, base levels, alignments and
 sexes stay. No new trait, body species, area field or ACT bit is added.
+
+The resting room door at 5310 and 5344 opens from either side. So does
+the side door at City Hall, between 5312 and 5332. Both use the keyword
+door and start open. Keep the East Gate and its City Key (3133).
+
+Rooms 5327, 5330, 5335, 5336 and 5345 are indoors on city terrain.
+The plains at 5365 and sunny field at 5373 are both open fields.
+
+The warning at 5368 matters. The way north leads into open air. Keep
+the four Void shuffles and their loops. The green portal at 5375 leads
+to the old grove. The one at 5378 takes you back to Holy Grove at 8903.
+
 All 86 rooms, nine NO_UNDEAD wards, 32 original objects and reset
 caps/placements remain. No matching source exists; the four other
 source/area pairs stay unchanged. Obvious mobile prose errors and
