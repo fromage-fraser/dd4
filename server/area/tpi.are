@@ -944,9 +944,8 @@ for that weird twinkle in his eyes.
 >all_greet_prog 100~
 if carrying($n) == 56069
 if carrying($n) == 56063
-say {gRemember- {rEast from the lab{g and make sure you
-say {rdon't have the Destabilizer in a container{g.
-say {gGood Luck.{x
+say {gRemember, the machine room is {reast of the lab{g.{x
+say {gKeep the {rDestabilizer out of your bags{g. Good luck!{x
 else
 say {gWelcome $n! Welcome to my inn!{x
 mpecho Gleag gestures around.
@@ -989,9 +988,9 @@ say {gbuild. If you're not powerful enough to withstand them{x
 say {gyou'll just be thrown out of the room as the reactions{x
 say {gstart. And if you do withstand the pressure, there's no{x
 say {gtelling what'll happen exactly when it blows, though you{x
-say {gwont be hurt, the same forces that destroy the machines{x
-say {gprotect you. If you want to try to destroy his machine{x
-say {groom it lies {Reast{g of his lab through a {rsecret door{g.{x
+say {gwon't be hurt. The same forces that destroy the machines{x
+say {gprotect you. The machine room lies {Reast{g of his lab,{x
+say {gthrough a {rsecret door{g.{x
 say {gAll you need to do to use the Destabilizer is have it on{x
 say {gyou and {rnot concealed in a container{g when you walk into{x
 say {gthe room.{x
@@ -1028,9 +1027,9 @@ say {gbuild. If you're not powerful enough to withstand them{x
 say {gyou'll just be thrown out of the room as the reactions{x
 say {gstart. And if you do withstand the pressure, there's no{x
 say {gtelling what'll happen exactly when it blows, though you{x
-say {gwont be hurt, the same forces that destroy the machines{x
-say {gprotect you. If you want to try to destroy his machine{x
-say {groom it lies {Reast{g of his lab through a {rsecret door{g.{x
+say {gwon't be hurt. The same forces that destroy the machines{x
+say {gprotect you. The machine room lies {Reast{g of his lab,{x
+say {gthrough a {rsecret door{g.{x
 say {gAll you need to do to use the Destabilizer is have it on{x
 say {gyou and {rnot concealed in a container{g when you walk into{x
 say {gthe room.{x
@@ -2077,12 +2076,11 @@ D 2
 0 -1 56060
 D 1
 ~
-~
+door~
 8 56053 56064
 E
 door~
-Light pours around its edges, giving it the appearance it is glowing even
-brighter than the rest of the citadel.
+Light spills around its edges, brighter than the citadel itself.
 ~
 S
 
@@ -2118,12 +2116,11 @@ D 2
 0 -1 56062
 D 3
 ~
-~
+door~
 8 56053 56064
 E
 door~
-Light pours around its edges, give it the appearance it is glowing even
-brighter than the rest of the citadel.
+Light spills around its edges, brighter than the citadel itself.
 ~
 S
 
@@ -2142,8 +2139,10 @@ S
 
 #56067
 Entering the Alkali~
-You plunge into the dark water and almost pass out from the shocking cold. The
-blackness is almost complete. You feel the life draining out of you.
+You plunge into the dark water and almost pass out from the shocking cold.
+The blackness is almost complete. You feel the life draining out of you.
+Below you, a fierce current sweeps down into the depths. You doubt you
+could swim back against it.
 ~
 0 1|8192|131072 6
 D 4
@@ -2336,8 +2335,8 @@ S
 
 #56079
 Pitch black hole~
-The darkness is all here. You must have fallen into the blackest void of all.
-You can not imagine light ever have been here, nor ever coming.
+You must have fallen into the blackest void of all. You can't imagine
+light ever reaching this far down.
 ~
 0 1|8192|131072 6
 D 4
@@ -2669,9 +2668,8 @@ S
 
 #56095
 Brightest Darkness~
-Light and Dark seem to collide here creating the gray haze that spreads
-throughout the holt. You can not see this, yet you know it to be true
-none the less.
+Light and Dark seem to collide here, creating the gray haze that spreads
+throughout the holt. You can't see it, yet somehow you know it's true.
 ~
 0 8192 3
 D 0
@@ -2692,7 +2690,7 @@ wall.
 0 8192|262144 0
 D 0
 ~
-~
+door~
 1 -1 56081
 E
 door~
@@ -2710,7 +2708,7 @@ indeed such a door.
 0 8192|131072 0
 D 0
 ~
-~
+door~
 1 -1 56179
 E
 door~
@@ -2721,14 +2719,13 @@ S
 
 #56098
 Neutral transition~
-The fog forms a solid wall in front of you, with what looks like a door with a
-keyhole in it in the middle. The door appears to be pitch-black and feels...
-darker than your surroundings.
+The fog forms a solid wall to the north. In its midst stands a pitch-black
+door, cold to the touch. Even here, the darkness beyond it feels deeper.
 ~
 0 8192 0
 D 0
 ~
-~
+door~
 1 -1 56066
 E
 door~
@@ -2741,7 +2738,7 @@ Outside the Planes~
 You are outside the planes. You feel forces flying freely to many
 destinations. Around you is a dazzling display of color and sound. Total
 darkness and blinding light mix to produce sights you can barely visualize.
-It's quite staggering.
+It's quite staggering. At last you can feel the pull of recall again.
 ~
 0 0 0
 S
@@ -2827,7 +2824,7 @@ than the inn. It appears to be quite sturdy, however.
 0 4|8 0
 D 0
 ~
-~
+door~
 8 56069 56114
 D 2
 ~
@@ -2939,9 +2936,9 @@ D 1
 0 -1 56108
 E
 sign~
-To identify an item simply use the following syntax:
-{gidentify <<item>{x
-Where <<item> is the name of an item in your inventory.
+To have an item identified, type {gidentify{x followed by its name.
+For example, type {gidentify sword{x if you have a sword in your inventory.
+The fee is one gold piece.
 ~
 S
 
@@ -2961,7 +2958,7 @@ S
 #56113
 Thee Ye Olde Healer~
 A very ancient man sits here in his mind-bogglingly white robes and performs
-the age old task of being a healer. He's very close to retirement.
+the age-old task of being a healer. He's very close to retirement.
 ~
 0 8 0
 D 1
@@ -2984,7 +2981,7 @@ D 0
 0 -1 56118
 D 2
 ~
-~
+door~
 1 -1 56105
 S
 
@@ -4059,7 +4056,7 @@ stronger now.
 0 8 0
 D 0
 ~
-~
+door~
 1 -1 56177
 D 2
 ~
@@ -4077,7 +4074,7 @@ When he hears you enter he rises up and turns to you.
 0 8 0
 D 2
 ~
-~
+door~
 1 -1 56176
 D 1
 ~
@@ -4109,7 +4106,7 @@ D 0 56065 3 2                   lock west in Entrance to throne
 D 0 56077 5 2                   lock down in A Hole Into Darkness
 D 0 56079 5 2                   lock down in Pitch black hole
 D 0 56080 5 2                   lock down in Hole widens
-D 0 56099 0 2                   lock north in Chamber of {d|||||||||||{x
+D 0 56099 0 2                   lock north in Chamber of {dDarkness{x
 R 0 56083 4                     randomise exits in Trees in the haze
 R 0 56084 4                     randomise exits in Among the trees
 R 0 56085 4                     randomise exits in Section of the Holt
@@ -4170,7 +4167,7 @@ M 0 56068 1 56080               add Blackness to Hole widens
 E 0 56084 0 5                       equip {ddarkness{x (body)
 E 0 56083 0 16                      equip {ddarkness{x (wield)
 E 0 56083 0 18                      equip {ddarkness{x (dual)
-M 0 56060 1 56099               add The Nature of Wickedness to Chamber of {d|||||||||||{x
+M 0 56060 1 56099               add The Nature of Wickedness to Chamber of {dDarkness{x
 E 0 56085 0 5                       equip the caress of the darkness (body)
 E 0 56087 0 16                      equip Hatred (wield)
 E 0 56086 0 21                      equip a shaft of darkness (ranged)
