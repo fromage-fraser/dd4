@@ -507,9 +507,10 @@ seas~
 S
 #17013
 Southpoint~
-You are on a sandy beach. Looking in all directions stretches the
-seas of the infamous pirate lords, except to the south, where a road leads
-back to town. Do you have a boat, compass, and a good set of sea legs?
+You stand on a sandy beach. The seas of the Pirate Lords stretch away
+to the north, east and west. To the south, a path leads back across
+the rolling grasslands. Have you a boat, a compass and a good pair of
+sea legs?
 ~
 0 4 2
 D0
@@ -572,9 +573,9 @@ You have run aground on the shoals and your ship has been torn asunder.
 S
 #17018
 In a quiet cove~
-You have sailed into a quiet cove. To the south of you is a large black
-mountain, and a beach of black sand. The cove continues to the west
-and south where it enters a water cave. There is a small buoy here.
+A black mountain looms over the black sand beach to the south. The
+cove continues east, then turns south into a water cave. A small buoy
+bobs beside your boat.
 ~
 0 4 7
 D0
@@ -671,10 +672,11 @@ shallows~
 S
 #17023
 Seas~
-You are sailing on the high seas of the pirate lords. There is a
-maelstrom here, sucking you downward in a whirling spiral.
+You are sailing on the high seas of the pirate lords. The water
+spirals down into a maelstrom. If you ride it down, there'll be no
+sailing back up.
 ~
-0 1048576 7
+0 0 7
 D0
 seas~
 ~
@@ -1708,8 +1710,8 @@ S
 #17075
 Shipwrecked on Thunder reef~
 You have run aground on the shoals and your ship has been torn asunder.
-A barnacle covered mast sticks out of the water, and leads beneath the
-waves to the dark form of a wreck.
+A barnacle-covered mast juts out of the water. Beneath the waves you
+can make out the dark shape of a wreck.
 ~
 0 4 7
 D5
@@ -1719,8 +1721,8 @@ Diving underwater~
 S
 #17076
 On the seas near Thunder reef~
-You have sailed next to the famed Thunder reef, which you hear crashing
-to your west. Many a mariner has wrecked his ship there.
+You hear the surf crashing against Thunder Reef to the west. Many a
+mariner has lost a ship on those rocks.
 ~
 0 0 7
 D0
@@ -3452,7 +3454,7 @@ S
 Seas~
 You are sailing on the high seas of the pirate lords. The ocean is a
 deep blue, and long slow swells rock your ship. To the north you hear
-a haunting song, that reminds you of home.
+a haunting song that reminds you of home.
 ~
 0 0 7
 D0
@@ -3503,9 +3505,9 @@ You have run aground on the shoals and your ship has been torn asunder.
 S
 #17159
 Sailing the Sea of Ice~
-You have after a very hard journey, finally arrived in the sea of ice.
-The way is treacherous and narrow, and your ship plows through the thin
-ice. You notice some footprints in the snow next to a sign.
+After a hard voyage, you've finally reached the Sea of Ice. Your ship
+plows through thin ice along a narrow, treacherous channel. A trail of
+footprints in the snow leads to a sign.
 ~
 0 4 7
 D0
@@ -3532,9 +3534,8 @@ S
 #17161
 Shallows~
 You are sailing in the shallows of the sea of the pirate lords.
-To the North you spy a dock, and beyond them the Walls of a HUGE city.
-There is movement on the docks, and several ships seem to be moored
-there.
+To the north you spy a pier, the busy docks beyond it and the walls
+of a HUGE city. Several ships lie moored there.
 ~
 0 0 7
 D0
@@ -3587,8 +3588,8 @@ S
 #17167
 Shipwrecked on Hell's reef~
 You have run aground on the shoals and your ship has been torn asunder.
-The rocks you stand on show evidence of inhabitation, mainly a small
-crude fire made of driftwood and the bones of several fish lie here.
+Someone has been living on these rocks. A small driftwood fire burns
+beside a scattering of fish bones.
 ~
 0 4 7
 S
@@ -3606,9 +3607,9 @@ You have run aground on the shoals and your ship has been torn asunder.
 S
 #17170
 In an old shipwreck~
-You have dived underwater to explore the old shipwreck. A strange luminous
-fungus gives enough glow to light the way. The ship is barnacle encrusted,
-and there are bones deposited on the ocean floor.
+You've dived beneath the waves to explore an old shipwreck. A strange
+fungus casts just enough light to see the barnacles crusting the hull
+and the bones scattered across the ocean floor.
 ~
 0 0 12
 D4

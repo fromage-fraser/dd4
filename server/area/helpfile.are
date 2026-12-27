@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Removed the maelstrom's toxic flag and fixed directions in Pirate Seas.
 - Fixed the cavern return, doors and clues in Deathtrap Dungeon.
 - Named the Plane Inn doors and clarified Gleag's directions and the current.
 - Fixed Anon's guild curtain, door names, directions and HELP ANON.

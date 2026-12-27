@@ -17993,6 +17993,16 @@ inherits spec_breath_lightning. Give the storm its aggressive behaviour
 and Sanctuary on its own mob entry. A headless source flashes lightning
 without a reference to a mouth. Its storm cape falls loose when it dies.
 
+The maelstrom in 17023 takes you to 17085 when you go down. Keep that
+trip one way. Leave bit 20 clear here. It predates ROOM_TOXIC in this
+area and would slow recovery and sometimes cause nausea. Keep the
+healing flag in 17140.
+
+Lok deliberately left sailors stranded on the shoals. You can dive
+from Thunder Reef (17075) to the wreck (17170), but coming up puts
+you back on the reef. Keep the four shuffle resets in the Sea of Chaos
+(17054, 17055, 17072 and 17073).
+
 The Rastafarian shopkeeper uses the human profile and keeps Rare rank.
 Only flag an actual teacher for practice and supply a lesson list.
 
