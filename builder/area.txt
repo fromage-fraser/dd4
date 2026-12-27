@@ -6558,8 +6558,14 @@ supplies the old BODY_HAS_TAIL function. Fix the female hierophant's
 ignored 20r20+180 typo to 20d20+180 without changing HP, and change the
 bunny's sentence from "you wished" to "you wish".
 
-Keep all 20 rooms and their flags, including six NO_UNDEAD rooms, all
-14 original objects and every reset/cap. The area has 14 initial
+The sunny field at 8908 and the terrace at 8919 are both outdoors.
+Use SECT_FIELD without ROOM_INDOORS. The terrace keeps ROOM_NO_MOB.
+The path north from 8903 leads into the air over Old Thalos. Keep the
+flight warning and let Old Thalos shuffle the way back. The greenhouse
+is west of the ballroom. The fog at 8999 has no walking connection.
+
+Keep all 20 rooms, the six NO_UNDEAD wards, all 14 original objects
+and every reset/cap. The area has 14 initial
 inhabitants and 18 carried items; three refills reach 21 inhabitants
 and the same 18 items. Preserve mansion/fog rooms, area music/reset text,
 doors, jars, closets, pepper, kernels and the paper's Matrix references.

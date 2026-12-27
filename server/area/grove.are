@@ -335,18 +335,18 @@ Some pinkish herbs are scattered here.~
 #8901
 The holy grove~
    You are standing amidst the ancient oaks and poplars in the holy grove. You
-can feel a strange sensation of contentedness and relief seeping through You,
-as if great burdens have been lifted from Your shoulders. From here, friendly-
+can feel a strange sensation of contentedness and relief seeping through you,
+as if great burdens have been lifted from your shoulders. From here, friendly-
 looking paths lead east and south.
 ~
 89 0|4194304 3
 D1
-The path wind its way through the tall trees, disappearing out of sight.
+The path winds its way through the tall trees, disappearing out of sight.
 ~
 ~
 0 -1 8902
 D2
-The path wind its way through the tall trees, disappearing out of sight.
+The path winds its way through the tall trees, disappearing out of sight.
 ~
 ~
 0 -1 8904
@@ -354,22 +354,22 @@ S
 #8902
 The holy grove~
    You are standing amidst the ancient oaks and poplars in the holy grove. You
-feel unusually happy here, as if great burdens have been lifted from Your
+feel unusually happy here, as if great burdens have been lifted from your
 shoulders. From here, pleasant-looking paths lead east, west and south.
 ~
 89 0|4194304 3
 D1
-The path wind its way through the tall trees, towards a clearing faintly seen.
+The path winds its way through the tall trees, towards a clearing faintly seen.
 ~
 ~
 0 -1 8903
 D3
-The path wind its way through the tall trees, disappearing out of sight.
+The path winds its way through the tall trees, disappearing out of sight.
 ~
 ~
 0 -1 8901
 D2
-The path wind its way through the tall trees, towards an open area barely
+The path winds its way through the tall trees, towards an open area barely
 visible in the distance.
 ~
 ~
@@ -380,12 +380,13 @@ A clearing in the woods~
    You are standing in a clearing in the light woods. Somehow, this place
 seems powerfully DIFFERENT from the rest of the forest, as if something is
 severely strained in the fabric of reality here.  There is a small tablet
-on one of the trees.
+on one of the trees.  A path leads north to the edge of a strange void.
+There is no solid ground beyond the bushes.
 ~
 89 4 3
 D0
-A small, narrow path winds north, and is quickly lost in the bushes. It
-looks quite a wilderness there!
+A narrow path winds north through the bushes.  Beyond them, the ground
+falls away into a starry void.  A traveller on foot can go no farther.
 ~
 ~
 0 -1 5378
@@ -408,28 +409,28 @@ S
 #8904
 The holy grove~
    You are standing amidst the ancient oaks and poplars in the holy grove. You
-feel calm and relaxed here, as if great burdens have been lifted from Your
+feel calm and relaxed here, as if great burdens have been lifted from your
 shoulders. From here, pleasant-looking paths lead east, north and south. To
-the west, through the trees, You can see the road to Midgaard.
+the west, through the trees, you can see the road to Midgaard.
 ~
 89 4|4194304 3
 D1
-The path wind its way through the tall trees, towards a clearing faintly seen.
+The path winds its way through the tall trees, towards a clearing faintly seen.
 ~
 ~
 0 -1 8905
 D0
-The path wind its way through the tall trees, disappearing out of sight.
+The path winds its way through the tall trees, disappearing out of sight.
 ~
 ~
 0 -1 8901
 D2
-The path wind its way through the tall trees, into the grove.
+The path winds its way through the tall trees, into the grove.
 ~
 ~
 0 -1 8907
 D3
-Through the trees, you can see the Midgaard road. Far to the west, You can
+Through the trees, you can see the Midgaard road. Far to the west, you can
 barely glimpse the tall walls and the chimney-smokes of the city itself.
 ~
 ~
@@ -440,29 +441,29 @@ The sacred glade~
    You are standing in the middle of the sacred glades, where the citizens of
 Midgaard come to celebrate the spring, where farmers give thanks for bountiful
 harvest in the fall, and where lovers stroll in summer. You feel seasons of
-remembered happiness and joy taking Your sorrows and worries away from You,
-leaving You calm and invigorated, ready for the world. Paths lead into the
+remembered happiness and joy taking your sorrows and worries away from you,
+leaving you calm and invigorated, ready for the world. Paths lead into the
 holy grove to the east, north and west, while to the south a wide, sunny field
 slopes down to a sparkling lake.
 ~
 89 0|4194304 3
 D0
-The path wind its way north, disappearing through the tall trees.
+The path winds its way north, disappearing through the tall trees.
 ~
 ~
 0 -1 8902
 D1
-The path wind its way through the tall trees, disappearing out of sight.
+The path winds its way through the tall trees, disappearing out of sight.
 ~
 ~
 0 -1 8906
 D3
-The path wind its way west between stately poplars and oaks.
+The path winds its way west between stately poplars and oaks.
 ~
 ~
 0 -1 8904
 D2
-To the south, a wide, sunny field stretch out, sloping down towards a brightly
+To the south, a wide, sunny field stretches out, sloping down towards a brightly
 glittering lake.
 ~
 ~
@@ -471,18 +472,18 @@ S
 #8906
 The holy grove~
    You are standing amidst the ancient oaks and poplars in the holy grove. You
-can feel a strange sensation of joy and calm seeping through You, as if great
-burdens have been lifted from Your shoulders. To the south, You glimpse an open
+can feel a strange sensation of joy and calm seeping through you, as if great
+burdens have been lifted from your shoulders. To the south, you glimpse an open
 area through the trees, while paths lead away north and west.
 ~
 89 0|4194304 3
 D0
-The path wind its way through the tall trees, disappearing out of sight.
+The path winds its way through the tall trees, disappearing out of sight.
 ~
 ~
 0 -1 8903
 D3
-The path wind its way through the tall trees, disappearing out of sight.
+The path winds its way through the tall trees, disappearing out of sight.
 ~
 ~
 0 -1 8905
@@ -495,7 +496,7 @@ the lawn, a softly shimmering, rainbow-colored mansion.
 E
 mansion~
 The mansion is a sprawling, two-story affair with three wings, where the top
-of one wing serves as balcony. The walls look as marble would do, if marble
+of one wing serves as a balcony. The walls look as marble would do, if marble
 changed color slowly, continuously, through the entire spectrum. There are
 large windows all over the house.
 ~
@@ -503,7 +504,7 @@ S
 #8907
 The holy grove~
    You are standing amidst the tall, majestic trees in the southern end of the
-holy grove. Paths lead north and east. To the east, You can see a wide, open
+holy grove. Paths lead north and east. To the east, you can see a wide, open
 field, sloping gently down towards a bright, glittering lake. Somehow, here
 you feel an inexplicable happiness, as if the world's troubles no longer
 really matter to you.
@@ -517,7 +518,7 @@ poplars.
 0 -1 8904
 D1
 To the east, the path leads out into a wide, sunny summer's field, sloping
-south towards a beautiful lake. Past the field You can see a stately mansion,
+south towards a beautiful lake. Past the field you can see a stately mansion,
 shimmering gently in all the rainbow's colours.
 ~
 ~
@@ -525,7 +526,7 @@ shimmering gently in all the rainbow's colours.
 E
 mansion~
 The mansion is a sprawling, two-story affair with three wings, where the top
-of one wing serves as balcony. The walls look as marble would do, if marble
+of one wing serves as a balcony. The walls look as marble would do, if marble
 changed color slowly, continuously, through the entire spectrum. There are
 large windows all over the house.
 ~
@@ -535,20 +536,19 @@ The sunny field~
    You are standing in the middle of a wide, summery, sunlit field. There is a
 fragrance of spring in the air, a sound of summer and a feeling of eternal
 Saturday afternoon. To the south is a clear, sparkling lake, and to the north
-and west is the holy grove. In the wood's edge, to the east, is a stately man-
-sion, shimmering softly through the colors of the rainbow. You feel as if You
-could spend the rest of your life here, lying on your back and looking at the
-patterns of the clouds as they gently drift across the sky.
+and west is the holy grove. At the edge of the woods to the east,
+the terrace of a stately mansion shimmers through the colours of the
+rainbow. You feel as if you could spend the rest of your life here, lying
+on your back and watching the clouds drift across the sky.
 ~
-89 8 2
+89 0 2
 D0
 There is a path leading north towards the sacred glade.
 ~
 ~
 0 -1 8905
 D1
-To the east, You can see the rainbow-colored mansion, shimmering like some-
-thing out of this world.
+To the east, the mansion shimmers like something out of this world.
 ~
 ~
 0 -1 8919
@@ -560,7 +560,7 @@ There is a small path leading into the woods to the west.
 E
 mansion~
 The mansion is a sprawling, two-story affair with three wings, where the top
-of one wing serves as balcony. The walls look as marble would do, if marble
+of one wing serves as a balcony. The walls look as marble would do, if marble
 changed color slowly, continuously, through the entire spectrum. There are
 large windows all over the house. There is a terrace in front of the house,
 next to the low wing, which is almost completely windows.
@@ -568,11 +568,10 @@ next to the low wing, which is almost completely windows.
 S
 #8909
 The croquet lawn~
-   You are standing on a immaculately manicured green lawn, the kind you only
+   You are standing on an immaculately manicured green lawn, the kind you only
 get after 200 years of meticulous work. There is a winding stone path leading
 from the wood's edge to the north, to the softly shimmering, rainbow-colored
-mansion to the south. This place enjoys a perpetual cool, sunny summers after-
-noon.
+mansion to the south. Here it always seems to be a cool, sunny summer afternoon.
 ~
 89 4 2
 D0
@@ -588,7 +587,7 @@ door~
 E
 mansion~
 The mansion is a sprawling, two-story affair with three wings, where the top
-of one wing serves as balcony. The walls look as marble would do, if marble
+of one wing serves as a balcony. The walls look as marble would do, if marble
 changed color slowly, continuously, through the entire spectrum. There are
 large windows all over the house.
 ~
@@ -597,7 +596,7 @@ S
 The foyer~
    You are standing in the foyer of Dragon's mansion. The wide double door to
 the croquet lawn is to the north, flanked by large windows. The walls are
-panelled in oak and hung with strange paintings.  There is door in the south
+panelled in oak and hung with strange paintings.  There is a door in the south
 wall.
 ~
 89 12 0
@@ -623,8 +622,8 @@ S
 #8911
 The hallway~
    You are in the north end of a connecting hallway, tastefully decorated with
-oak paneling and the coat-of-arms of various famous nobles hung on the walls.
-The hallway leads south, and there is a door in the eastern wall.
+oak paneling and the coats of arms of several nobles hung on the walls.
+The hallway leads south.  Doors open to the north and east.
 ~
 89 8 0
 D0
@@ -658,7 +657,7 @@ S
 The hallway~
    You are standing in the south end of the hallway. There are doors in the
 elegant oak-panelled walls to the south, east and west. Many different
-coat-of-arms adorn the walls here.
+coats of arms adorn the walls here.
 ~
 89 8 0
 D0
@@ -681,8 +680,8 @@ S
 #8914
 The red room~
    You are in the red room, one of the guest rooms in Dragon's mansion. The
-walls are wallpapered a deep warm red, and dark mahogany panelling nicely com-
-plements them. There is a large, warm waterbed and a sofa group in dark wood
+walls are wallpapered a deep warm red, and dark mahogany panelling
+complements them. There is a large, warm waterbed and a sofa group in dark wood
 with leather upholstery, including a coffee table. Heavy brown curtains are
 pulled away from the wide windows, to reveal a nice view towards the grove.
 ~
@@ -715,10 +714,10 @@ S
 #8916
 The ballroom~
    You are standing in the middle of a vast palisander floor. This is where
-Dragon entertains large number of guests, but the cloth-covered chairs
-standing forlornly in a corner suggests that this does not happen often.
-There are doors in the south and west walls, while to the east there is a
-short corridor to the greenhouse.
+Dragon entertains large numbers of guests, but the cloth-covered chairs
+standing forlornly in a corner suggest that this does not happen often.
+Doors lead east to the hallway and south to the dining hall.  A short
+corridor leads west to the greenhouse.
 ~
 89 8 0
 D1
@@ -736,7 +735,7 @@ D3
 S
 #8917
 The greenhouse~
-   This is Dragons' greenhouse. Green light filters in slantwise through the
+   This is Dragon's greenhouse. Green light filters in slantwise through the
 plants, giving the room a subtropical ambience. It is not really hot in here,
 though, rather a pleasantly warm temperature. The walls are all windows, except
 the eastern one joining the greenhouse to the main building, but it is hard to
@@ -756,7 +755,7 @@ door~
 S
 #8918
 The dining hall~
-   This is Dragons' dining hall. There is a large long solid oak table,
+   This is Dragon's dining hall. There is a large long solid oak table,
 seating at least 24, with heavy, wooden chairs to match. The oak panel walls
 are filled with paintings. There are doors to the north and east, and to the
 west there is a wide double door opening out onto the sunlit terrace.
@@ -786,19 +785,19 @@ A panoramic picture of Strabo flying between the worlds dominate one wall,
 while a dragons-eye view of Pern (with dragons in the foreground, of course)
 fills another. There even are a few rare medieval renditions of the great
 beast of the Revelation. Over the head of the table hangs a rather modest
-portrait of a silver Dragon, sparkling with blue lightening, looking amused.
+portrait of a silver Dragon, sparkling with blue lightning, looking amused.
 ~
 S
 #8919
 The terrace~
    You are standing on a sunlit terrace in front of Dragon's mansion. To the
-west, there is a splendid view over the field down over the lake. To the north
+west, the sunny field slopes down towards the lake. To the north
 is the greenhouse, its large windowpanes shimmering with weird and wonderful
 colors, while a double door leads into the house proper to the east. It is
 warm and calm here. There is a white-painted table with a parasol here,
 together with a matched set of chairs.
 ~
-89 12 0
+89 4 2
 D0
 ~
 door~
