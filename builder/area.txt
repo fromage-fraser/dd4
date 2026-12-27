@@ -17244,6 +17244,15 @@ container. All original shops, services, aggression, room flags and
 reset caps stay. The former literal-pipe room title is now Chamber of
 {dDarkness{x so the media filename works on Windows and in the manifest.
 
+The inn door in 56105 locks on the corridor side. The maze side
+(56114) only closes. Players can use door on both sides here and at
+the laboratory (56176 and 56177). Leave the two secret passages
+unnamed. The water in the maze and Gleag's directions are the clues.
+
+Keep the twelve shifting rooms in the Holt (56083 to 56094). The
+current below 56067 runs one way. Room 56071 leads south to 56069
+on the level above. Players can recall again from 56179.
+
 There is no current matching tpi.src. Existing source pairs elsewhere
 still require both conversion directions with their individual XOR masks
 and all game data retained. The established syntax remains:
