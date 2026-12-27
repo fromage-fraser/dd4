@@ -2639,7 +2639,7 @@ blade cleaves earth and rock as though they were air.
 #28000
 Gateway to the city~
 You are standing inside the city wall that surrounds the city of
-Draagdim.  Either side of the seemingly miniscule gate, the mighty
+Draagdim.  Either side of the seemingly minuscule gate, the mighty
 city wall, renowned throughout the lands for its steadfastness,
 stands as a rampart holding the wilderness of the surroundings at bay
 from the civility within.  North you smell swamp gas.
@@ -2672,7 +2672,7 @@ D 2
 0 -1 28040
 D 3
 ~
-~
+door iron shop~
 1 -1 28161
 E
 sign~
@@ -2701,10 +2701,10 @@ light of the torches on the walls gleams off the highly polished
 weapons arrayed around this room. The sound of a hammer striking
 metal beats in the background.
 ~
-0 8|8192 1
+0 8|8192 0
 D 1
 ~
-~
+door iron shop~
 1 -1 28195
 S
 
@@ -2802,7 +2802,7 @@ D 0
 D 2
 ~
 drawbridge~
-1 28001 28182
+1 -1 28182
 D 1
 ~
 ~
@@ -2836,7 +2836,7 @@ small gardener's shed.
 0 0 1
 D 0
 ~
-~
+door shed~
 1 -1 28186
 D 3
 ~
@@ -2852,7 +2852,7 @@ needs to keep gardens free from weeds and beautiful as they are here.
 0 8 0
 D 2
 ~
-~
+door shed~
 1 -1 28185
 S
 
@@ -2867,7 +2867,7 @@ the south you see the beautiful palatial gardens.
 0 4 1
 D 0
 ~
-~
+doors door palace~
 1 -1 28188
 D 2
 ~
@@ -2890,7 +2890,7 @@ D 0
 0 -1 28189
 D 2
 ~
-~
+doors door palace~
 1 -1 28187
 S
 
@@ -2928,7 +2928,7 @@ D 0
 0 -1 28049
 D 2
 ~
-~
+door tavern~
 1 -1 28159
 D 1
 ~
@@ -2976,7 +2976,7 @@ doorway.
 0 8 0
 D 0
 ~
-~
+door tavern~
 1 -1 28048
 D 2
 ~
@@ -3075,7 +3075,7 @@ north gate.
 0 0 1
 D 2
 ~
-~
+gate iron~
 1 -1 28055
 D 1
 ~
@@ -3095,7 +3095,7 @@ onto the street.
 0 0 1
 D 0
 ~
-~
+gate iron~
 1 -1 28056
 D 4
 ~
@@ -3109,11 +3109,12 @@ You have entered Madboy's private little apartment. The walls are
 covered with expensive tapestries and hangings and the floor is
 scattered with deep, plush wool rugs and cushions. The windows face
 west overlooking the docks and give an expansive view of the bay.
+The kitchen is south. A flight of stairs leads down to North-Wall.
 ~
 0 8 0
 D 2
 ~
-~
+door apartment~
 1 -1 28053
 D 5
 ~
@@ -3125,18 +3126,17 @@ S
 The kitchen~
 You find yourself standing in a small, tidy kitchen.  Large bay
 windows take up most of the eastern wall affording a brilliant view
-of the harbour, rivalling that of the lounge.  To the south a door
-leads to the butler's quarters and a door in the north leads back out
-into the lounge area.  To the west is the South Wall.
+of the harbour, rivalling that of the lounge.  The door to the north leads into
+Madboy's apartment. The iron gate to the west opens onto the South Wall.
 ~
 0 8 0
 D 0
 ~
-~
+door apartment~
 1 -1 28054
 D 3
 ~
-~
+gate iron kitchen~
 1 -1 28042
 S
 
@@ -3220,7 +3220,7 @@ has his office located to the north.
 0 0 1
 D 0
 ~
-~
+door office exxd~
 1 -1 28192
 D 2
 ~
@@ -3242,8 +3242,8 @@ rests a painting of the magnificent ship Windthief.
 0 4|8 0
 D 2
 ~
-~
-0 -1 28047
+door office exxd~
+1 -1 28047
 S
 
 #28046
@@ -3269,7 +3269,7 @@ S
 The Southern Docks~
 A fresh breeze blows in from across the water carrying with it the
 tangy odour of brine. Many people crowd this wide street some
-strolling and other carrying heavy loads from the boats moored here.
+strolling and others carrying heavy loads from the boats moored here.
 There is a jetty here to the south.
 ~
 0 0 1
@@ -3327,7 +3327,7 @@ passing impossible.
 0 0 1
 D 0
 ~
-~
+door armory~
 1 -1 28044
 D 1
 ~
@@ -3354,7 +3354,7 @@ room you see a counter and a massive forge.
 0 8 0
 D 2
 ~
-~
+door armory~
 1 -1 28043
 S
 
@@ -3372,7 +3372,7 @@ D 0
 0 -1 28041
 D 1
 ~
-~
+gate iron kitchen~
 1 -1 28053
 D 3
 ~
@@ -3469,7 +3469,7 @@ S
 #28039
 The Square~
 You are standing in a large square whose centre is dominated by a
-large statue. To the west is a heavy, iron-bound door, while a tinker'S
+large statue. To the west is a heavy, iron-bound door, while a tinker's
 shop lies to the east.  To the north and south the square continues.
 A sign hangs here.
 ~
@@ -3488,7 +3488,7 @@ D 2
 0 -1 28040
 D 3
 ~
-~
+door iron shop~
 1 -1 28161
 E
 statue~
@@ -3520,7 +3520,7 @@ metal beats in the background.
 0 8|8192 0
 D 1
 ~
-~
+door iron shop~
 1 -1 28039
 S
 
@@ -3567,7 +3567,7 @@ office.
 0 0 1
 D 2
 ~
-~
+door office~
 1 -1 28068
 D 3
 ~
@@ -3580,14 +3580,14 @@ The Ticketing Office~
 Before you, you see a heavy wooden desk with a sign on it and a
 name-plate.  Otherwise, the office is empty.
 ~
-0 0 1
+0 8 0
 D 0
 ~
-~
+door office~
 1 -1 28067
 D 2
 ~
-~
+door back~
 1 -1 28069
 E
 sign~
@@ -3670,7 +3670,7 @@ A sign hangs here.
 0 0 1
 D 2
 ~
-~
+door curios~
 1 -1 28131
 D 3
 ~
@@ -3687,10 +3687,10 @@ Alvyn's Curios~
 This shop is surprisingly well lit. Arranged around you are all sorts
 of knick-knacks, curios and antiques but very few items catch your eye.
 ~
-0 4 1
+0 4|8 0
 D 0
 ~
-~
+door curios~
 1 -1 28130
 S
 
@@ -3810,7 +3810,7 @@ leading downward. To the north is a door.
 0 8 0
 D 0
 ~
-~
+door back~
 1 -1 28068
 D 5
 ~
@@ -3914,7 +3914,7 @@ shadows.
 D 2
 ~
 ~
-0 -1 28045
+0 -1 28074
 S
 
 #28026
@@ -3973,7 +3973,7 @@ D 2
 Above the sturdy iron bound door is a slowly swinging sign with the head of a
 dragon painted on it.
 ~
-~
+door hotel~
 1 -1 28132
 D 1
 ~
@@ -3989,7 +3989,7 @@ S
 The Crossing~
 Here is the main crossroads in the High Quarter.  East lies the Magus's Tower.
 West, the road leads back to the main street.  North, the road leads on
-to the Mayors house.  South, the road winds towards the Market Quarter.
+to the Warden's home.  South, the road winds towards Southlock.
 A large granite statue stands here.
 ~
 0 0 1
@@ -4037,8 +4037,8 @@ S
 
 #28095
 Titan Avenue~
-Rich houses line both sides of the road here.  The road leads in a north-
-south direction.
+Rich houses line both sides of the road here.  The road leads in a north-south
+direction.
 ~
 0 0 1
 D 0
@@ -4072,7 +4072,7 @@ D 1
 0 -1 28103
 D 3
 ~
-~
+door house~
 1 -1 28098
 S
 
@@ -4124,7 +4124,7 @@ climbed. There is a street leading westwards out of the courtyard.
 0 0 1
 D 1
 ~
-~
+door wooden tower~
 1 -1 28089
 D 3
 ~
@@ -4198,7 +4198,7 @@ to the lavish and mightily impressive Millionaires Club.
 0 0 1
 D 0
 ~
-~
+door club~
 1 -1 28162
 D 2
 ~
@@ -4228,11 +4228,11 @@ D 2
 0 -1 28028
 D 1
 ~
-~
+door eastpost~
 1 -1 28085
 D 3
 ~
-~
+door westpost~
 1 -1 28084
 S
 
@@ -4246,7 +4246,7 @@ hustle of the main streets.
 0 0 1
 D 2
 ~
-~
+door jail~
 1 -1 28155
 D 1
 ~
@@ -4271,19 +4271,19 @@ D 3
 0 -1 28104
 D 4
 ~
-~
+door tower hatch~
 1 -1 28106
 S
 
 #28098
 The entry hall~
-You are standing in the hallway of the Wardens home.  Stairs lead up, and a
+You are standing in the hallway of the Warden's home.  Stairs lead up, and a
 door is to the east.
 ~
 0 8 0
 D 1
 ~
-~
+door house~
 1 -1 28097
 D 4
 ~
@@ -4301,7 +4301,7 @@ and gems sits next to an extremely comfortable sofa.
 0 8 0
 D 2
 ~
-~
+door bedroom~
 1 -1 28100
 D 3
 ~
@@ -4309,7 +4309,7 @@ D 3
 0 -1 28101
 D 4
 ~
-~
+door loft hatch~
 1 -1 28102
 D 5
 ~
@@ -4325,7 +4325,7 @@ little else of interest.
 0 8 0
 D 0
 ~
-~
+door bedroom~
 1 -1 28099
 S
 
@@ -4346,17 +4346,17 @@ Loft~
 You are standing inside the loft of the Warden's home.  Assorted dusty
 heirlooms and old furniture lie about, and nothing much else of interest.
 ~
-0 0 1
+0 8 0
 D 5
 ~
-~
+door loft hatch~
 1 -1 28099
 S
 
 #28083
 The City Park~
 You are standing just inside the entrance to the city park.  To the East you
-can see Saturn street.  To the west, the park makes a delightfully airy
+can see Saturn Promenade.  To the west, the park makes a delightfully airy
 contrast to the congestion and hustle and bustle of the city outside.
 ~
 0 4 1
@@ -4481,12 +4481,12 @@ S
 
 #28149
 The Park Lake~
-You are standing knee deep in water in the park lake.  There is an iron fence
+You are standing knee-deep in water in the park lake.  There is an iron fence
 circling the lake, to keep people from doing what you're doing.  Better get
 out before one of the ground staff sees you. There's a rather large something
 in the water down below, too.
 ~
-0 0 1
+0 0 6
 D 0
 ~
 gate fence iron~
@@ -4615,7 +4615,7 @@ D 4
 0 -1 28107
 D 5
 ~
-~
+door tower hatch~
 1 -1 28105
 S
 
@@ -4642,7 +4642,7 @@ interest.
 0 8 0
 D 1
 ~
-~
+door westpost~
 1 -1 28109
 S
 
@@ -4654,20 +4654,20 @@ here.
 0 8 0
 D 3
 ~
-~
+door eastpost~
 1 -1 28109
 S
 
 #28132
 Dragonshead Hotel~
 You are standing in the lobby of the High Quarter's finest lodgings.  The
-prices are High, but the quality is first rate, and the customers here are
+prices are high, but the quality is first rate, and the customers here are
 pampered.
 ~
 0 8 0
 D 0
 ~
-~
+door hotel~
 1 -1 28077
 D 2
 ~
@@ -4675,7 +4675,7 @@ D 2
 0 -1 28134
 D 3
 ~
-~
+door closet~
 1 -1 28133
 D 4
 ~
@@ -4727,11 +4727,11 @@ D 2
 0 -1 28140
 D 1
 ~
-~
+door eastroom~
 1 -1 28138
 D 3
 ~
-~
+door westroom~
 1 -1 28137
 S
 
@@ -4750,11 +4750,11 @@ D 2
 0 -1 28143
 D 1
 ~
-~
+door eastroom~
 1 -1 28141
 D 3
 ~
-~
+door westroom~
 1 -1 28139
 S
 
@@ -4769,12 +4769,12 @@ D 0
 0 -1 28140
 D 1
 ~
-~
-1 56031 28144
+door eastroom~
+1 -1 28144
 D 3
 ~
-~
-1 56032 28142
+door westroom~
+1 -1 28142
 S
 
 #28144
@@ -4785,7 +4785,7 @@ suspended in the air above the bed.
 0 8 0
 D 3
 ~
-~
+door eastroom~
 1 -1 28143
 S
 
@@ -4797,18 +4797,18 @@ the latest in heal orbs.  Your own private healer.
 0 8 0
 D 1
 ~
-~
+door westroom~
 1 -1 28143
 S
 
 #28141
 A room~
-You are standing a small but cosy hotel suite.
+You are standing in a small but cosy hotel suite.
 ~
 0 8 0
 D 3
 ~
-~
+door eastroom~
 1 -1 28140
 S
 
@@ -4819,7 +4819,7 @@ You are standing in a small but cosy hotel suite.
 0 8 0
 D 1
 ~
-~
+door westroom~
 1 -1 28140
 S
 
@@ -4830,7 +4830,7 @@ You are standing in a small but cosy hotel suite.
 0 8 0
 D 3
 ~
-~
+door eastroom~
 1 -1 28136
 S
 
@@ -4841,7 +4841,7 @@ You are standing in a small but cosy hotel suite.
 0 8 0
 D 1
 ~
-~
+door westroom~
 1 -1 28136
 S
 
@@ -4854,7 +4854,7 @@ nostrils.
 0 8 0
 D 2
 ~
-~
+door kitchen~
 1 -1 28165
 S
 
@@ -4866,14 +4866,14 @@ hospitality of the inn.
 0 8 0
 D 1
 ~
-~
+door closet~
 1 -1 28132
 S
 
 #28025
 Watchpost~
 You are standing in a small guardhouse.  There is nothing of great interest
-here except the door to the south.
+here except the doorway to the south.
 ~
 0 8 0
 D 2
@@ -4917,27 +4917,27 @@ east.
 0 8 0
 D 0
 ~
-~
+door jail~
 1 -1 28104
 D 2
 ~
-cell~
+cell door iron~
 1 -1 28156
 D 1
 ~
-~
-1 56034 28157
+door storeroom strongroom~
+1 -1 28157
 S
 
 #28156
 The cell~
 You find yourself standing in a rather drab, grey cell.  The only exit is
-blocked by a study iron bound door.
+blocked by a sturdy iron-bound door.
 ~
 0 8 0
 D 0
 ~
-~
+cell door iron~
 1 -1 28155
 S
 
@@ -4950,7 +4950,7 @@ laws.
 0 8 0
 D 3
 ~
-~
+door storeroom strongroom~
 1 -1 28155
 S
 
@@ -4958,7 +4958,7 @@ S
 Bottom of the lake~
 You find a small feeder pipe, channelling fresh water into the park lake.
 This High Quarter is obviously very rich, as water is a precious commodity
-in this land. A raging whirl pool has taken up existence here as well!
+in this land. A raging whirlpool has taken up existence here as well!
 ~
 0 1|8192 8
 D 4
@@ -4969,7 +4969,7 @@ S
 
 #28164
 The Massage Room~
-This is the where the rich and famous come to rest and relax.  Small benches
+This is where the rich and famous come to rest and relax.  Small benches
 line the walls, and several tables are spread throughout the room.  You may
 sit and relax on the benches, or lie on the tables for a relaxing massage.
 ~
@@ -4990,7 +4990,7 @@ in the Domain.  Sifircas himself does not appear to be present at this time.
 0 8 0
 D 1
 ~
-~
+door office~
 1 -1 28162
 S
 
@@ -5007,11 +5007,11 @@ D 0
 0 -1 28165
 D 2
 ~
-~
+door club~
 1 -1 28108
 D 3
 ~
-~
+door office~
 1 -1 28163
 S
 
@@ -5027,7 +5027,7 @@ Dragonhoard Bank.
 0 8 0
 D 0
 ~
-~
+door kitchen~
 1 -1 28167
 D 2
 ~
@@ -5035,7 +5035,7 @@ D 2
 0 -1 28162
 D 1
 ~
-~
+door toilets~
 1 -1 28166
 D 3
 ~
@@ -5059,7 +5059,7 @@ plumbing technology.  This place has had a lot of money invested here!
 0 8 0
 D 3
 ~
-~
+door toilets~
 1 -1 28165
 S
 
@@ -5074,7 +5074,7 @@ the others, and ornately carved; the plaque above it reads "Arrivals".
 0 8 0
 D 0
 ~
-~
+door arrivals~
 1 -1 28003
 D 1
 ~
@@ -5099,7 +5099,7 @@ There is a mystical pattern drawn on the ground here.
 0 8 0
 D 2
 ~
-~
+door arrivals~
 1 -1 28168
 S
 
@@ -5114,11 +5114,11 @@ reads "Sonne"; the plaque above the southern door reads "{rXeddicus{x".
 0 8 0
 D 0
 ~
-~
+door sonne~
 1 -1 28171
 D 2
 ~
-~
+door xeddicus~
 1 -1 28169
 D 1
 ~
@@ -5141,7 +5141,7 @@ someone is watching you in this room at this very moment.
 0 8 0
 D 2
 ~
-~
+door sonne~
 1 -1 28170
 S
 
@@ -5172,10 +5172,10 @@ various objects in the room. A moving dart board walks along the walls. Funny
 that you missed that before.
 (LOOK at REST or CONTINUE or MORE or SECOND HALF to see the rest of the room)
 ~
-0 0 1
+0 8 0
 D 0
 ~
-~
+door xeddicus~
 1 -1 28170
 E
 con continue rest more second half~
@@ -5330,11 +5330,11 @@ reads "Adrioth"; the plaque above the southern door reads "Dexx".
 0 8 0
 D 0
 ~
-~
+door adrioth~
 1 -1 28172
 D 2
 ~
-~
+door dexx~
 1 -1 28174
 D 1
 ~
@@ -5359,7 +5359,7 @@ the distance you see large golden gates.  Welcome, To the Elysian fields.
 0 0 2
 D 2
 ~
-~
+door adrioth~
 1 -1 28173
 S
 
@@ -5381,7 +5381,7 @@ not to make any sudden moves, it looks vicious.
 0 8 0
 D 0
 ~
-~
+door dexx~
 1 -1 28173
 E
 weapons~
@@ -5441,7 +5441,7 @@ south; a plaque above the door reads "Firetongue".
 0 8 0
 D 2
 ~
-~
+door firetongue~
 1 -1 28176
 D 1
 ~
@@ -5464,7 +5464,7 @@ Shroud is here relaxing in a bubbling pool of sulphur.  Your blood runs
 cold as he turns his fiery eyes upon you and intones in a thunderous
 voice, 'What foolish mortal dares to enter my lair?'
 ~
-0 0 1
+0 8 0
 S
 
 #28176
@@ -5499,7 +5499,7 @@ new leader, Firetongue!"
 0 8 0
 D 0
 ~
-~
+door firetongue~
 1 -1 28175
 S
 
@@ -5514,7 +5514,7 @@ reads "Truk"; the plaque over the southern door is currently blank.
 0 8 0
 D 0
 ~
-~
+door truk~
 1 -1 28178
 D 1
 ~
@@ -5547,7 +5547,7 @@ leave before you are noticed.
 0 8 0
 D 2
 ~
-~
+door truk~
 1 -1 28179
 E
 bed~
@@ -5662,7 +5662,7 @@ S
 
 #28190
 Temple of Samxin~
-You are standing in a massive reliquary dedicated the god Samxin. The walls
+You are standing in a massive reliquary dedicated to the god Samxin. The walls
 are covered in mighty scenes depicting the awesome god pulling the great city
 of Draagdim apart stone by stone and then rebuilding it twice as strong. Great
 faults are blasted out and wonders beyond dreams are put in. One of the final
@@ -5845,7 +5845,7 @@ S
 The South Cross~
 You are standing at an intersection.  Southwards, the road leads
 towards the South Gate.  East and west paths take you around the
-city palace. To the north lay the gates to the city palace.
+city palace. To the north lie the gates to the city palace.
 ~
 0 0 1
 D 0
@@ -5965,10 +5965,10 @@ S
 
 #28030
 The East Road~
-You are standing on the High Road.  The East Gate is a short distance
+You are standing on the East Road.  The East Gate is a short distance
 to the east.  The road leads westwards into the heart of the city.
 North of you is the wall surrounding the High Quarter and south is
-the port Quarter, so you'd better watch your step!
+the Port Quarter, so you'd better watch your step!
 ~
 0 0 1
 D 1
@@ -6088,7 +6088,7 @@ S
 
 #28004
 Temple of Jammer~
-You are standing a small shrine dedicated to the god Jammer.  Soft
+You are standing in a small shrine dedicated to the god Jammer.  Soft
 music, seemingly coming from inside your head, calms you as you
 survey this rather plain looking room.  There are statues of various
 musical instruments, some easily recognized and others curiously
@@ -6120,8 +6120,8 @@ S
 
 #28120
 The South Road~
-The south road runs north and south from here.  To the west you spot
-a small opening in the jumble of shops that is the Draagdim market.
+The south road runs north and south from here.  The shops of the
+Draagdim market crowd together to the west, leaving no way through.
 Southwards, the road runs alongside the estuary to the east to the
 south gate.
 ~
@@ -6159,8 +6159,8 @@ S
 The South Road~
 The South Road runs straight from the south gate to the palace square
 alongside the tidal inlet that is the only entrance by sea into the
-mighty city.  You notice, to the west, a small entranceway into the
-massive shanty town that is the Draagdim market.
+mighty city.  The stalls of the Draagdim market form an unbroken wall
+to the west.
 ~
 0 0 1
 D 0
@@ -6229,8 +6229,7 @@ S
 
 #28013
 The West Road~
-To the south, you notice a small alley leading directly into the
-heart of the jumble of shops in the Marketplace.  The West road
+To the south, a jumble of stalls blocks the alley into the market.  The West road
 continues along towards the West Gate, or east to the city palace.
 ~
 0 0 1
@@ -6250,7 +6249,7 @@ The West Road heads east straight for the heart of the city or
 west towards the entrance to the city gates, whilst carefully
 skirting the mass of shops that make up the famous Draagdim Market.
 ~
-0 8 0
+0 0 1
 D 1
 ~
 ~
@@ -6282,8 +6281,8 @@ S
 #28016
 The West Road~
 The road runs east-west from the heart of the city of Draagdim to the
-Western Gate.South of you the tents and shops open up to reveal a small
-road leading into their depths.
+Western Gate. South of you, the tents and shops crowd right up to the
+edge of the road.
 ~
 0 0 1
 D 1
@@ -6293,7 +6292,7 @@ D 1
 D 3
 ~
 ~
-0 -1 28018
+0 -1 28017
 S
 
 #28017
@@ -6339,7 +6338,7 @@ chairs. The tower leads onwards to the east and there is a door to the south.
 0 4|8 0
 D 2
 ~
-~
+door flame~
 8 28094 28090
 D 1
 ~
@@ -6347,7 +6346,7 @@ D 1
 0 -1 28091
 D 3
 ~
-~
+door wooden tower~
 1 -1 28086
 S
 
@@ -6358,7 +6357,7 @@ The Flame of Wisdom hovers in the air here, burning eternally.
 0 8|8192 0
 D 0
 ~
-~
+door flame~
 1 -1 28089
 S
 
@@ -6413,7 +6412,7 @@ S
 Dragonhoard Bank, Draagdim Branch~
 You follow the stairs down and then you almost fall off the final step as you
 encounter a platinum dragon! After a moment the dragon asks you if you would like
-to deposit anything. Apparently this dragon enjoys hoarding other peoples gold
+to deposit anything. Apparently this dragon enjoys hoarding other people's gold
 and valuables as well as its own.
 ~
 0 8|16|8192 0
@@ -6425,13 +6424,12 @@ S
 
 #28199
 The Hallway~
-This hallway is richly panelled and carpeted.  Doors lead off on either side
-along the hall, with names on gold plaques above the doors.  The hallway seems
+This hallway is richly panelled and carpeted.  The hallway seems
 to go on forever; it is clearly magical, as the Millionaire's Club does not
 seem to be this big from the outside.  The plaques in this section of the
-hallway are currently blank.
+hallway are currently blank. The only way back is west.
 ~
-0 0 1
+0 8 0
 D 3
 ~
 ~
@@ -6490,6 +6488,7 @@ D 0 28054 2 1                   close south in Madboy's sea-view apartment.
 D 0 28053 0 1                   close north in The kitchen
 D 0 28053 3 1                   close west in The kitchen
 D 0 28047 0 1                   close north in The Links
+D 0 28192 2 1                   close south in Captain Exxd's office
 D 0 28043 0 1                   close north in The Southern Docks
 D 0 28044 2 1                   close south in The Armory
 D 0 28042 1 1                   close east in South-Wall
@@ -6555,6 +6554,7 @@ D 0 28165 0 1                   close north in The loungeroom
 D 0 28165 1 1                   close east in The loungeroom
 D 0 28166 3 1                   close west in The toilets
 D 0 28168 0 1                   close north in The Hallway
+D 0 28003 2 1                   close south in the arrivals room
 D 0 28170 0 1                   close north in The Hallway
 D 0 28170 2 1                   close south in The Hallway
 D 0 28171 2 1                   close south in Sonne's Room

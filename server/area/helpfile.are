@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed Draagdim's West Road, the Fane return, doors and terrain.
 - Fixed Solace's secret passage, hall directions and bank access.
 - Restored the Sewer pit ladder and fixed doors and ledge directions.
 - Exploring a passage now reveals its return route unless it's secret.
