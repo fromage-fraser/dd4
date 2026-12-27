@@ -367,7 +367,7 @@ local function updates(path)
   for i,trial in ipairs({
     function() return (d:gsub(msg.base,("f"):rep(32))) end,
     function() return (d:gsub("Square","Broken")) end,
-    function() return (d:gsub('"revision":"3"','"revision":"0"')) end,
+    function() return (d:gsub('"revision":"'..msg.revision..'"','"revision":"0"')) end,
     function() return d end,
     function() return (d:gsub("Square","Conflict")) end
   }) do

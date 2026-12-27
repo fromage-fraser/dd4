@@ -68,17 +68,71 @@ static void paths(void)
         follower->master = leader;
         move_char(leader, DIR_EAST);
         assert(leader->in_room == room(3726) && follower->in_room == room(3726));
-        assert(exploration_revision(leader) == 3 && exploration_revision(follower) == 3);
+        assert(exploration_revision(leader) == 4 && exploration_revision(follower) == 4);
         assert(linked(leader, 3725, DIR_EAST) && linked(follower, 3725, DIR_EAST));
-        assert(!linked(leader, 3726, DIR_WEST) && !linked(follower, 3726, DIR_WEST));
+        assert(linked(leader, 3726, DIR_WEST) && linked(follower, 3726, DIR_WEST));
         follower->master = NULL;
         move_char_flee(leader, DIR_WEST);
-        assert(linked(leader, 3726, DIR_WEST) && !linked(follower, 3726, DIR_WEST));
+        assert(leader->in_room == room(3725) && follower->in_room == room(3726));
         move_char_reason(follower, DIR_WEST, TRIP_CONFUSION);
-        assert(follower->in_room == room(3725) && !linked(follower, 3726, DIR_WEST));
+        assert(follower->in_room == room(3725) && exploration_revision(follower) == 4);
         move_char(leader, DIR_EAST);
         assert(exploration_revision(leader) == 4);
-        puts("PASS independent text and GMCP followers, one-way links, fleeing, confusion, revisits");
+        puts("PASS independent text and GMCP followers, return links, fleeing, confusion, revisits");
+}
+
+static void returns(void)
+{
+        CHAR_DATA *ch = player("Linden", 20, 3054);
+        ROOM_INDEX_DATA *a = room(3054), *b = room(3001);
+        EXIT_DATA *back = b->exit[DIR_NORTH];
+        assert(back && back->to_room == a && !b->shuffle[DIR_NORTH]);
+        exploration_move(ch, b, TRIP_TELEPORT, -1);
+        assert(exit_view(ch, b, DIR_NORTH) == WAY_VISIBLE);
+        move_char_reason(ch, DIR_NORTH, TRIP_CONFUSION);
+        assert(ch->in_room == a && !linked(ch, 3001, DIR_NORTH) && !linked(ch, 3054, DIR_SOUTH));
+
+        SET_BIT(ch->affected_by, AFF_BLIND);
+        move_char(ch, DIR_SOUTH);
+        REMOVE_BIT(ch->affected_by, AFF_BLIND);
+        assert(ch->in_room == b && !linked(ch, 3001, DIR_NORTH) && !linked(ch, 3054, DIR_SOUTH));
+        exploration_move(ch, a, TRIP_TELEPORT, -1);
+
+        /* An old map can have the outward link and still lack the way back. */
+        assert(exploration_connect(ch, a, DIR_SOUTH));
+        assert(exploration_note(ch, b->exit[DIR_SOUTH]->to_room, EXPL_OBSERVED));
+        b->exit[DIR_NORTH] = b->exit[DIR_SOUTH];
+        move_char(ch, DIR_SOUTH);
+        assert(ch->in_room == b && !linked(ch, 3001, DIR_NORTH));
+        assert(!linked(ch, 3001, DIR_SOUTH));
+        b->exit[DIR_NORTH] = back;
+        exploration_move(ch, a, TRIP_TELEPORT, -1);
+        b->shuffle[DIR_NORTH] = 4;
+        move_char(ch, DIR_SOUTH);
+        b->shuffle[DIR_NORTH] = 0;
+        assert(ch->in_room == b && !linked(ch, 3001, DIR_NORTH));
+        exploration_move(ch, a, TRIP_TELEPORT, -1);
+        int flags = back->exit_info;
+        SET_BIT(back->exit_info, EX_ISDOOR | EX_CLOSED | EX_LOCKED);
+        move_char(ch, DIR_SOUTH);
+        assert(ch->in_room == b && linked(ch, 3001, DIR_NORTH));
+        assert(exit_view(ch, b, DIR_NORTH) == WAY_KNOWN);
+        ch->desc->outtop = 0;
+        do_exits(ch, "");
+        assert(strstr(ch->desc->outbuf, a->name) && strstr(ch->desc->outbuf, " (locked)"));
+        assert(IS_SET(back->exit_info, EX_LOCKED));
+        back->exit_info = flags;
+        puts("PASS return needs a matching stable exit, old routes fill in, locks stay locked");
+
+        CHAR_DATA *scout = player("Reed", 20, 3054);
+        SET_BIT(back->exit_info, EX_SECRET);
+        move_char(scout, DIR_SOUTH);
+        assert(scout->in_room == b && linked(scout, 3054, DIR_SOUTH));
+        assert(!linked(scout, 3001, DIR_NORTH) && exit_view(scout, b, DIR_NORTH) == WAY_HIDDEN);
+        move_char(scout, DIR_NORTH);
+        assert(scout->in_room == a && linked(scout, 3001, DIR_NORTH));
+        back->exit_info = flags;
+        puts("PASS secret return stays hidden until crossed from that side");
 }
 
 static void sight(void)
@@ -239,7 +293,7 @@ static void travel_commands(void)
         do_recall(ch, "");
         SET_BIT(room(3700)->room_flags, ROOM_NO_RECALL);
         assert(ch->in_room == room(3701) && known(ch, 3701) == SEEN);
-        assert(!linked(ch, 3700, DIR_DOWN));
+        assert(!linked(ch, 3700, DIR_DOWN) && !linked(ch, 3701, DIR_UP));
         puts("PASS failed and successful wall climbs, recall to an adjacent room");
 }
 
@@ -381,7 +435,7 @@ static void full_world(void)
         assert(ch->in_room == room(28310));
         assert(linked(ch, 28346, DIR_NORTH) && known(ch, 28347) == SEEN);
         assert(known(ch, 28310) == SEEN && !known(ch, 28345));
-        assert(exploration_revision(ch) == 4);
+        assert(linked(ch, 28347, DIR_SOUTH) && exploration_revision(ch) == 5);
         puts("PASS chef greeter, actual kitchen visit, scripted redirect, no NPC-only detour");
 }
 
@@ -753,6 +807,7 @@ int main(int argc, char **argv)
         weather_info.sunlight = SUN_LIGHT;
         visibility();
         movement_causes();
+        returns();
         if (!strcmp(argv[1], "none"))
         {
                 CHAR_DATA *ch = player("Ada", 20, 3700);

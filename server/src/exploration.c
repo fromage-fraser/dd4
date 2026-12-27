@@ -446,15 +446,25 @@ void exploration_move(CHAR_DATA *ch, ROOM_INDEX_DATA *to, TRAVEL_REASON reason, 
         char_from_room(ch);
         char_to_room(ch, to);
 
-        /* Record precisely this crossing before followers and greeting
-         * scripts run. A later transfer gets its own arrival. */
+        /* Record the crossing before followers and greeting scripts run.
+         * A later transfer gets its own arrival. */
         if (from == to || ch->deleted || !to || ch->in_room != to)
                 return;
         exploration_arrive(ch, reason);
         if (route && can_observe_room(ch)
             && (exploration_known(ch, from) & EXPL_OBSERVED)
             && (exploration_known(ch, to) & EXPL_OBSERVED))
+        {
                 exploration_connect(ch, from, dir);
+
+                /* Check the way back even if we knew the outward route.
+                 * A secret exit still needs to be crossed from its own side. */
+                int back = directions[dir].reverse;
+                EXIT_DATA *return_exit = to->exit[back];
+                if (return_exit && return_exit->to_room == from
+                    && !IS_SET(return_exit->exit_info, EX_SECRET))
+                        exploration_connect(ch, to, back);
+        }
 
         /* Annotate this crossing before any greeting moves the player again.
          * An ordinary visible walk still works without an installed map. */

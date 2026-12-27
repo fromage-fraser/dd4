@@ -49,7 +49,7 @@ Four independent bits record visits, observations, accepted imports and
 starter knowledge. Imported knowledge alone conveys no visit credit.
 An exit is a separate directed fact. Both endpoints have to be known.
 The game checks the destination against the current stable exit before
-returning a match. Reverses aren't implied. Shuffling exits are excluded.
+returning a match. It stores the return separately and skips shuffled exits.
 Callers still have to decide what the character can see or learn. A
 recorded connection doesn't grant passage or reveal a currently hidden
 exit.
@@ -69,12 +69,17 @@ a look, reconnection or the next one-second check finishes the observation.
 You keep what you knew before. Infrared alone doesn't let you see a dark
 room. Vampires, Fly form and HOLYLIGHT use the ordinary LOOK exceptions.
 
-A successful crossing teaches one direction when you could see at both
-ends. Walking, following, riding, fleeing, being pushed, climbing and
-falling through successive rooms all qualify. This includes crossing a
-secret passage. Seeing it temporarily doesn't teach it. Recovering your
-sight later doesn't fill in a missed route. An exit still needs to be
-usable whenever you try it. A known drop can be dangerous.
+If you can see both rooms when you cross, you learn the way through.
+Walking, following, riding, fleeing, being pushed, climbing and falling
+through successive rooms all qualify. Recovering your sight later
+doesn't fill in a missed route.
+
+DD4 also checks the opposite exit on arrival. Walk east and you'll learn
+the way west if it's stable, leads straight back and isn't secret. If an
+older map only has the eastward link, walking east again fills in the
+missing return. You have to cross a secret exit from its own side to
+learn it. Seeing it temporarily doesn't count. Knowing the way doesn't
+unlock a door or make a drop safe.
 
 Recall, portals, teleportation, confused movement, Soar, scripted transfers
 and tournament placement can reveal the arrival room without a route.
@@ -108,8 +113,9 @@ for movement, spotting a creature and reading the room separate.
 
 With sight, GMCP sends `Room.Info` with `visibility` set to `visible`.
 Use `exit_details` as the full list. Only known destinations have `to`
-and `cost` and appear in the older `exits` pairs. Never infer a return
-route. Ignore temporary and unstable directions when updating a map.
+and `cost` and appear in the older `exits` pairs. Clients should wait
+for DD4 to confirm each direction, including the way back. Ignore
+temporary and unstable directions when updating a map.
 The only directional arrival kinds are `walk` and `climb`. An arrival
 describes the transition into this room and can recur on a door update.
 
