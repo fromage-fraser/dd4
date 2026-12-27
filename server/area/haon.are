@@ -2137,10 +2137,10 @@ S
 #6132
 Up in the tree~
 You are hanging on the outside of a huge tree trunk covered in a sticky
-substance.  Directly to the west is an immense spider web suspended between
-numerous of the giant trees including the one you are hanging on.
+substance.  Directly to the west is an immense spider web suspended
+between several of the giant trees, including the one you are clinging to.
 ~
-61 13 6
+61 13 3
 D3
 To the west is the immense spider web.  It seems to move softly.
 ~
@@ -2159,11 +2159,11 @@ walk on it.
 S
 #6133
 On the spider web~
-You are balancing carefully on the giant sticky threads that holds the giant
-web in place.  To the east is a giant tree trunk and to the west is an entrance
-to a cave-like structure made from many layers of spider web.
+You are balancing carefully on the giant sticky threads that hold the
+giant web in place.  To the east is a giant tree trunk and to the west is
+an entrance to a cave-like structure made from many layers of spider web.
 ~
-61 0 6
+61 0 3
 D0
 The web continues to the north.
 ~
@@ -2192,11 +2192,11 @@ S
 #6134
 The Den of the Queen Spider~
 You are inside a cave-like structure that seems to be made entirely from
-countless layers of spider web.  Temperature and humidity is very high making
-it hard to breathe the foul air that lingers here.  The walls are covered with
-open cocoons.
+countless layers of spider web.  The heat and humidity make it hard to
+breathe the foul air that lingers here.  The walls are covered with open
+cocoons.
 ~
-61 9|1048576 6
+61 9|1048576 0
 D1
 Compared to this place the east exit looks inviting.
 ~
