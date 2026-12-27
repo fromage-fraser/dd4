@@ -10257,7 +10257,18 @@ text, and preserve speech code 078340306 and transfer to 13442. Remove its
 one internal blank line so the old script interpreter reaches mptransfer
 instead of abandoning the IF block. Key 13356 moves from E 1 13356 100 17
 to G 1 13356 100: carried loot, no longer held in a nonexistent hand.
-Every other reset stays.
+Run mpechoaround before mptransfer. Once the speaker leaves, the lock
+can no longer find them to tell the other players what happened.
+
+In 13376 the Guardian Statue carries the twisted iron key (13351).
+It opens both the trapdoor and the safe below. Keep the trapdoor locked
+on reset, with its protection against picking, bashing and pass door.
+
+Close the brass doors between 13315 and 13410 on both sides. Do the
+same for 13371 and 13373, and for 13436 and 13438. The breeding rooms
+work differently. Keep the one-way locks, including the rusted key in
+the nest. The slide, the study shelf and the drop from the privy are
+one-way trips. Leave the pentagram and the combination puzzle intact.
 
 Ranks are individual encounter design. Guildmaster 13305 and Lich-Lord
 13309 become Boss. Nightmaster 13304, vampire lord 13313, Archwizard 13319
@@ -10274,8 +10285,8 @@ Aggressive/Wimpy combinations, Sentinel, Stay Area, scavenging,
 Regenerator, Practice and NoCharm stay except the explicit
 inert-controller protection. Individual role specials replace the whole
 inherited set at 100 percent; there is no automatic second caster slot.
-Retain all 146 room flags/exits, recall13441, program messages and
-destinations, all79 object definitions/stats/bonuses,
+Keep the flags and exit destinations in all 146 rooms, recall to 13441,
+the program destinations, all 79 object definitions and their bonuses,
 key/treasury/nest/desk chains, reset caps/order/placements and loot. Keep
 skipped low-cap and duplicate armour reset rows: no population correction
 was approved. Population remains110initial/118afterrefill with128/138
@@ -10283,10 +10294,8 @@ carried items. The apprentice stays unplaced.
 
 Monk 13322 keeps its fight-program messages and Stop it! response, but
 uses the existing mppeace command instead of the inaccessible immortal
-peace command. Actual combat now stops. Apart from this command and the
-lock's blank-line removal, all three scripts are preserved. The
-Archwizard's existing word-list trigger and equipment-drop/transfer
-program stay.
+peace command. Actual combat now stops. Keep the Archwizard's existing word-list
+trigger and equipment-drop/transfer program.
 
 Correct only the approved text: Blood Reaper name, Its eyes, Its bottom
 fangs, Neo-Otyugh 'rises up and attacks', library 'catalogue tags don't',
