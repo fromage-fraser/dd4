@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Fixed the cavern return, doors and clues in Deathtrap Dungeon.
 - Named the Plane Inn doors and clarified Gleag's directions and the current.
 - Fixed Anon's guild curtain, door names, directions and HELP ANON.
 - Fixed the vault trapdoor, doors and combination lock message in the Catacombs.
