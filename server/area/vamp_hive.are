@@ -3251,7 +3251,7 @@ D3
 0 -1 25610
 D4
 ~
-~
+grate~
 1 -1 25804
 S
 #25610
@@ -3266,10 +3266,6 @@ D1
 ~
 ~
 0 -1 25609
-D2
-~
-~
-0 -1 -1
 D3
 ~
 ~
@@ -3333,7 +3329,7 @@ D3
 0 -1 25650
 D4
 ~
-~
+cover~
 4 -1 25612
 S
 #25614
@@ -3409,7 +3405,7 @@ S
 Junction in the sewer tunnels~
 You stand at a three-way junction in a sewer tunnel deep underground, up to
 your ankles in raw effluent. The darkness here is absolute and your light
-provide illumination sufficient only for your immediate area. Strange splashing
+provides illumination sufficient only for your immediate area. Strange splashing
 sounds issue from the gloom.
 ~
 0 1|8|1048576 0
@@ -3523,8 +3519,7 @@ S
 Tunnel in the Sewers~
 You stand inside a dank concrete sewer tunnel that runs east-west. Untreated
 sewage congeals about your feet and the stench of filth and decay is overpowering.
-Further along to both the east and the west you see three-way junctions in the
-tunnel network.
+To the east you see a three-way junction. To the west the tunnel bends north.
 
 You are a long way from home.
 ~
@@ -3620,7 +3615,7 @@ To the south and east the tunnel inclines and the mire becomes more shallow,
 permitting you to wade. If you get out of here alive you might consider having
 your adventuring equipment professionally cleaned.
 ~
-0 1|4|8|1048576 8
+0 1|4|8|1048576 6
 D1
 ~
 ~
@@ -3653,7 +3648,7 @@ You stand chest-deep in the filth and bog of an underground sewer, the stench
 is revolting and nausea threatens to overpower you. Westwards the water level
 rises to higher than your head and you will be forced to swim to stay afloat in
 the sucking mire, while east the water level is a little shallower and should
-allow to you move more freely.
+allow you to move more freely.
 ~
 0 1|8|1048576 6
 D1
@@ -3780,7 +3775,7 @@ S
 #25638
 Junction in the sewer tunnels~
 You stand at a three-way junction in a sewer tunnel deep underground, up to your
-ankles in raw effluent. The darkness here is absolute and your light provide
+ankles in raw effluent. The darkness here is absolute and your light provides
 illumination sufficient only for your immediate area. Strange splashing sounds
 issue from the gloom.
 ~
@@ -3856,7 +3851,7 @@ evil filth. To the north and west the tunnel inclines and the mire becomes somew
 more shallow, permitting you to wade. Your mother never told you there would be
 days like this.
 ~
-0 1|4|8|1048576 8
+0 1|4|8|1048576 6
 D0
 ~
 ~
@@ -4059,7 +4054,7 @@ S
 #25653
 Crack in the tunnel wall~
 The crack in the wall is large enough here that a half-dozen people might
-squeeze inside it, yet it narrows to the west, eventually becomes too thin
+squeeze inside it, yet it narrows to the west, eventually becoming too thin
 to allow further passage. Odd scuffling and squeaking noises emanate from
 the darkness.
 ~
@@ -4071,7 +4066,7 @@ D1
 S
 #25654
 Bat cave~
-The inch-thick guano on the ground in this underground cave indicate it is
+The inch-thick guano on the ground in this underground cave indicates it is
 frequented by bats, by the size of some of the droppings very large ones.
 ~
 0 1|8|8192 0
@@ -4291,7 +4286,7 @@ D0
 0 -1 25693
 D1
 ~
-~
+door~
 1 -1 25663
 D2
 ~
@@ -4351,7 +4346,7 @@ D0
 0 -1 25669
 D1
 ~
-~
+door~
 3 25609 25671
 S
 #25671
@@ -4373,7 +4368,7 @@ D2
 0 -1 25676
 D3
 ~
-~
+door~
 3 -1 25670
 E
 equipment~
@@ -4421,7 +4416,7 @@ D0
 0 -1 25672
 D1
 ~
-~
+door~
 8 25610 25677
 D2
 ~
@@ -4535,7 +4530,7 @@ will mean YOU.
 0 8|8192 0
 D3
 ~
-~
+door~
 8 -1 25673
 S
 #25678
@@ -4549,11 +4544,11 @@ east has a plaque above its handle.
 0 8|8192 0
 D0
 ~
-~
+door~
 1 -1 25816
 D1
 ~
-~
+door~
 8 25660 25692
 D2
 ~
@@ -4561,7 +4556,7 @@ D2
 0 -1 25679
 D3
 ~
-~
+door~
 1 -1 25691
 D4
 ~
@@ -4584,7 +4579,7 @@ D0
 0 -1 25678
 D1
 ~
-~
+door~
 1 -1 25690
 D2
 ~
@@ -4592,7 +4587,7 @@ D2
 0 -1 25680
 D3
 ~
-~
+door~
 1 -1 25689
 S
 #25680
@@ -4608,7 +4603,7 @@ D0
 0 -1 25679
 D1
 ~
-~
+door~
 1 -1 25688
 D2
 ~
@@ -4616,7 +4611,7 @@ D2
 0 -1 25681
 D3
 ~
-~
+door~
 1 -1 25687
 S
 #25681
@@ -4632,7 +4627,7 @@ D0
 0 -1 25680
 D1
 ~
-~
+door~
 1 -1 25686
 D2
 ~
@@ -4640,7 +4635,7 @@ D2
 0 -1 25682
 D3
 ~
-~
+door~
 1 -1 25685
 S
 #25682
@@ -4656,11 +4651,11 @@ D0
 0 -1 25681
 D1
 ~
-~
+door~
 1 -1 25684
 D3
 ~
-~
+door~
 1 -1 25683
 S
 #25683
@@ -4672,7 +4667,7 @@ or bespeaking of individualism are frowned upon by the group.
 0 8|8192 0
 D1
 ~
-~
+door~
 1 -1 25682
 E
 coffins copper~
@@ -4687,11 +4682,12 @@ or bespeaking of individualism are frowned upon by the group.
 0 8|8192 0
 D3
 ~
-~
+door~
 1 -1 25682
 E
 copper coffins~
-~
+The plain copper-coloured coffins are empty. There is no telling which belongs
+to whom.~
 S
 #25685
 Recruit quarters~
@@ -4702,7 +4698,7 @@ or bespeaking of individualism are frowned upon by the group.
 0 8|8192 0
 D1
 ~
-~
+door~
 1 -1 25681
 E
 copper-coloured coffins~
@@ -4717,7 +4713,7 @@ or bespeaking of individualism are frowned upon by the group.
 0 8|8192 0
 D3
 ~
-~
+door~
 1 -1 25681
 E
 copper coffins~
@@ -4732,7 +4728,7 @@ or bespeaking of individualism are frowned upon by the group.
 0 1|8|8192 0
 D1
 ~
-~
+door~
 1 -1 25680
 E
 copper coffins~
@@ -4747,7 +4743,7 @@ or bespeaking of individualism are frowned upon by the group.
 0 1|8|8192 0
 D3
 ~
-~
+door~
 1 -1 25680
 E
 copper coffin~
@@ -4762,7 +4758,7 @@ or bespeaking of individualism are frowned upon by the group.
 0 8|8192 0
 D1
 ~
-~
+door~
 1 -1 25679
 S
 #25690
@@ -4774,7 +4770,7 @@ or bespeaking of individualism are frowned upon by the group.
 0 8|8192 0
 D3
 ~
-~
+door~
 1 -1 25679
 S
 #25691
@@ -4787,7 +4783,7 @@ located above them, attached to the ceiling.
 0 1|8 0
 D1
 ~
-~
+door~
 1 -1 25678
 E
 silver coffins~
@@ -4811,7 +4807,7 @@ D1
 0 -1 25787
 D3
 ~
-~
+door~
 8 -1 25678
 E
 maps~
@@ -4839,7 +4835,7 @@ D2
 0 -1 25667
 D3
 ~
-~
+door~
 1 -1 25699
 E
 red pine door small metal plaque west~
@@ -4901,7 +4897,7 @@ D1
 0 -1 25695
 D2
 ~
-~
+door~
 1 -1 25704
 D3
 ~
@@ -4922,7 +4918,7 @@ the heavy brass door to your north.
 0 8|8192 0
 D0
 ~
-~
+door~
 8 25609 25705
 D1
 ~
@@ -4951,11 +4947,11 @@ D1
 0 -1 25697
 D2
 ~
-~
+door~
 8 25642 25773
 D3
 ~
-~
+door~
 1 25609 25786
 E
 south plate steel~
@@ -4979,7 +4975,7 @@ A doorway leading out of here lies to your immediate east.
 0 8|8192 0
 D1
 ~
-~
+door~
 1 -1 25693
 D2
 ~
@@ -5097,7 +5093,7 @@ distance away to the east.
 0 8|8192 0
 D0
 ~
-~
+door~
 1 -1 25696
 D1
 ~
@@ -5122,15 +5118,15 @@ D0
 0 -1 25706
 D1
 ~
-~
+door~
 7 25609 25716
 D2
 ~
-~
+door~
 8 -1 25697
 D3
 ~
-~
+door~
 7 25609 25715
 E
 west~
@@ -5156,7 +5152,7 @@ D0
 0 -1 25707
 D1
 ~
-~
+door~
 1 -1 25714
 D2
 ~
@@ -5164,7 +5160,7 @@ D2
 0 -1 25705
 D3
 ~
-~
+door~
 1 -1 25713
 E
 west~
@@ -5191,7 +5187,7 @@ D0
 0 -1 25709
 D1
 ~
-~
+door~
 1 -1 25712
 D2
 ~
@@ -5237,11 +5233,11 @@ door lies north.
 0 4|8|8192 0
 D0
 ~
-~
+door~
 3 -1 25718
 D1
 ~
-~
+door~
 7 25609 25711
 D2
 ~
@@ -5249,7 +5245,7 @@ D2
 0 -1 25707
 D3
 ~
-~
+door~
 7 25609 25710
 E
 east~
@@ -5275,7 +5271,7 @@ guarded?~
 0 8|8192 0
 D1
 ~
-~
+door~
 7 -1 25709
 D3
 ~
@@ -5296,7 +5292,7 @@ D1
 0 -1 25902
 D3
 ~
-~
+door~
 7 -1 25709
 S
 #25712
@@ -5307,7 +5303,7 @@ with a couple of chairs and a desk covered with papers and diagrams.
 0 8|8192 0
 D3
 ~
-~
+door~
 1 -1 25707
 E
 papers diagrams~
@@ -5321,7 +5317,7 @@ with a couple of chairs and a desk covered with papers and diagrams.
 0 8|8192 0
 D1
 ~
-~
+door~
 1 -1 25706
 E
 papers diagrams~
@@ -5335,7 +5331,7 @@ with a couple of chairs and a desk covered with papers and diagrams.
 0 8|8192 0
 D3
 ~
-~
+door~
 1 -1 25706
 E
 papers diagrams~
@@ -5351,7 +5347,7 @@ guarded?~
 0 8|8192 0
 D1
 ~
-~
+door~
 7 -1 25705
 D3
 ~
@@ -5372,7 +5368,7 @@ D1
 0 -1 25901
 D3
 ~
-~
+door~
 7 -1 25705
 S
 #25717
@@ -5403,11 +5399,11 @@ magical arts. You notice a small plaque on the door.
 0 8|8192 0
 D0
 ~
-~
+door~
 8 25610 25719
 D2
 ~
-~
+door~
 3 -1 25709
 E
 solid steel north~
@@ -5427,15 +5423,15 @@ west while a reinforced steel door leads out southward.
 0 8|8192 0
 D1
 ~
-~
+door~
 8 25706 25769
 D2
 ~
-~
+door~
 8 -1 25718
 D3
 ~
-~
+door~
 8 25706 25766
 E
 east west south cast-iron steel reinforced~
@@ -5454,7 +5450,7 @@ D0
 0 -1 25717
 D1
 ~
-~
+door~
 1 -1 25733
 D2
 ~
@@ -5462,7 +5458,7 @@ D2
 0 -1 25721
 D3
 ~
-~
+door~
 1 -1 25732
 S
 #25721
@@ -5478,7 +5474,7 @@ D0
 0 -1 25720
 D1
 ~
-~
+door~
 1 -1 25735
 D2
 ~
@@ -5486,7 +5482,7 @@ D2
 0 -1 25722
 D3
 ~
-~
+door~
 1 -1 25734
 S
 #25722
@@ -5503,7 +5499,7 @@ D0
 0 -1 25721
 D1
 ~
-~
+door~
 1 -1 25737
 D2
 ~
@@ -5511,7 +5507,7 @@ D2
 0 -1 25723
 D3
 ~
-~
+door~
 1 -1 25736
 S
 #25723
@@ -5532,7 +5528,7 @@ D1
 0 -1 25724
 D3
 ~
-~
+door~
 1 -1 25738
 S
 #25724
@@ -5556,17 +5552,17 @@ S
 Corridor in the barracks~
 You stand at the eastern end of a short corridor running east-west in an
 earthen burrow deep underground. The corridor is lined with doorways and lit by
-pale green light-orbs in brackets running all along its length. You may continue
-along the hall to the west here.
+pale green light-orbs in brackets running all along its length.
+The hall continues west. Doors open to the north and south.
 ~
 0 4|8|8192 0
 D0
 ~
-~
+door~
 1 -1 25730
 D2
 ~
-~
+door~
 1 -1 25726
 D3
 ~
@@ -5582,7 +5578,7 @@ evidenced by all the chairs and rubbish strewn about.
 0 8|8192 0
 D0
 ~
-~
+door~
 1 -1 25725
 D1
 ~
@@ -5660,24 +5656,24 @@ north.
 0 8|8192 0
 D0
 ~
-~
+door~
 4 -1 25731
 D2
 ~
-~
+door~
 1 -1 25725
 S
 #25731
 Inside the chiller~
-You stand inside a medium sized walk in freezer. Humanoid carcasses in various
+You stand inside a medium-sized walk-in freezer. Humanoid carcasses in various
 stages of dismemberment hang on huge iron hooks. A few saws and carving knives
-lay handy to assist the peckish vampire in the consumption of their ghoulish
+lie handy to assist the peckish vampire in the consumption of their ghoulish
 feast. The only exit is back south, into the abattoir.
 ~
-0 8|512|8192 0
+0 8|512|8192|131072 0
 D2
 ~
-~
+door~
 4 -1 25730
 S
 #25732
@@ -5689,7 +5685,7 @@ to the east. The walls have been painted an appealing shade of blue-grey.
 0 8|8192 0
 D1
 ~
-~
+door~
 1 -1 25720
 S
 #25733
@@ -5701,7 +5697,7 @@ to the west. The walls have been painted an appealing shade of blue-grey.
 0 8|8192 0
 D3
 ~
-~
+door~
 1 -1 25720
 S
 #25734
@@ -5713,7 +5709,7 @@ to the east. The walls have been painted an appealing shade of blue-grey.
 0 8|8192 0
 D1
 ~
-~
+door~
 1 -1 25721
 S
 #25735
@@ -5725,7 +5721,7 @@ to the west. The walls have been painted an appealing shade of blue-grey.
 0 8|8192 0
 D3
 ~
-~
+door~
 1 -1 25721
 S
 #25736
@@ -5738,7 +5734,7 @@ enter this room.
 0 8|1024|8192|65536 0
 D1
 ~
-~
+door~
 1 -1 25722
 E
 feeling peacefulness odd~
@@ -5756,7 +5752,7 @@ to the west. The walls have been painted an appealing shade of blue-grey.
 0 8|8192 0
 D3
 ~
-~
+door~
 1 -1 25722
 S
 #25738
@@ -5768,7 +5764,7 @@ to the east.
 0 8|8192 0
 D1
 ~
-~
+door~
 1 -1 25723
 S
 #25739
@@ -5788,7 +5784,7 @@ D0
 0 -1 25740
 D1
 ~
-~
+door~
 8 25642 25741
 D2
 ~
@@ -5811,7 +5807,7 @@ doorway arch lying to your immediate north.
 0 4|8|8192 0
 D0
 ~
-~
+door~
 3 25609 25742
 D2
 ~
@@ -5829,7 +5825,7 @@ atmosphere of well-being and conviviality. Perhaps a waiting room for guests?
 0 4|8|1024|65536 0
 D3
 ~
-~
+door~
 8 -1 25739
 S
 #25742
@@ -5850,7 +5846,7 @@ D1
 0 -1 25744
 D2
 ~
-~
+door~
 3 -1 25740
 S
 #25743
@@ -5940,7 +5936,7 @@ catches your eye.
 0 1|8|8192 0
 D0
 ~
-~
+door~
 8 25610 25748
 D1
 ~
@@ -5970,7 +5966,7 @@ personal coffin is propped against the east wall of the room.
 0 1|8|8192 0
 D2
 ~
-~
+door~
 8 -1 25747
 S
 #25749
@@ -5983,7 +5979,7 @@ length. Time to do some exploring.
 0 4|8|8192 0
 D0
 ~
-~
+door~
 1 -1 25750
 D1
 ~
@@ -5991,7 +5987,7 @@ D1
 0 -1 25752
 D2
 ~
-~
+door~
 1 -1 25751
 D4
 ~
@@ -6008,11 +6004,11 @@ storage containers and neatly stockpiled. A large walk-in freezer lies to the no
 0 8|8192 0
 D0
 ~
-~
+door~
 7 25692 25815
 D2
 ~
-~
+door~
 1 -1 25749
 S
 #25751
@@ -6024,7 +6020,7 @@ corner.
 0 8|8192 0
 D0
 ~
-~
+door~
 1 -1 25749
 D2
 ~
@@ -6050,7 +6046,7 @@ should prefer it thus.
 0 8|8192 0
 D0
 ~
-~
+door~
 1 -1 25756
 D1
 ~
@@ -6058,7 +6054,7 @@ D1
 0 -1 25753
 D2
 ~
-~
+door~
 1 -1 25757
 D3
 ~
@@ -6074,7 +6070,7 @@ side of the walls all the way down its length.
 0 8|8192 0
 D0
 ~
-~
+door~
 1 -1 25758
 D1
 ~
@@ -6082,7 +6078,7 @@ D1
 0 -1 25754
 D2
 ~
-~
+door~
 1 -1 25759
 D3
 ~
@@ -6099,7 +6095,7 @@ from the door handle of the door to the south.
 0 8|8192 0
 D0
 ~
-~
+door~
 1 -1 25760
 D1
 ~
@@ -6107,7 +6103,7 @@ D1
 0 -1 25755
 D2
 ~
-~
+door~
 1 -1 25761
 D3
 ~
@@ -6127,11 +6123,11 @@ the door handle of the door to the north.
 0 8|8192 0
 D0
 ~
-~
+door~
 1 -1 25762
 D2
 ~
-~
+door~
 1 -1 25763
 D3
 ~
@@ -6150,7 +6146,7 @@ to the south.
 0 8|8192 0
 D2
 ~
-~
+door~
 1 -1 25752
 S
 #25757
@@ -6162,7 +6158,7 @@ to the north.
 0 8|8192 0
 D0
 ~
-~
+door~
 1 -1 25752
 S
 #25758
@@ -6174,7 +6170,7 @@ corridor to the south.
 0 8|8192 0
 D2
 ~
-~
+door~
 1 -1 25753
 S
 #25759
@@ -6186,7 +6182,7 @@ corridor to the north.
 0 8|8192 0
 D0
 ~
-~
+door~
 1 -1 25753
 S
 #25760
@@ -6198,7 +6194,7 @@ corridor to the south.
 0 8|8192 0
 D2
 ~
-~
+door~
 1 -1 25754
 S
 #25761
@@ -6210,7 +6206,7 @@ corridor to the north.
 0 8|8192 0
 D0
 ~
-~
+door~
 1 -1 25754
 S
 #25762
@@ -6222,7 +6218,7 @@ corridor to the south.
 0 8|8192 0
 D2
 ~
-~
+door~
 1 -1 25755
 S
 #25763
@@ -6234,7 +6230,7 @@ corridor to the north.
 0 8|8192 0
 D0
 ~
-~
+door~
 1 -1 25755
 S
 #25764
@@ -6281,7 +6277,7 @@ D0
 0 -1 25767
 D1
 ~
-~
+door~
 8 -1 25719
 E
 documents files~
@@ -6375,7 +6371,7 @@ D0
 0 -1 25770
 D3
 ~
-~
+door~
 8 -1 25719
 E
 documents files~
@@ -6481,11 +6477,11 @@ mechanism.
 0 1|8 0
 D0
 ~
-~
+door~
 8 -1 25698
 D2
 ~
-~
+door~
 8 25643 25774
 E
 south~
@@ -6509,11 +6505,11 @@ mechanism.
 0 1|8 0
 D0
 ~
-~
+door~
 8 -1 25773
 D2
 ~
-~
+door~
 8 25644 25775
 E
 north~
@@ -6537,15 +6533,15 @@ lead out of this room in every cardinal direction save south.
 0 4|8|8192 0
 D0
 ~
-~
+door~
 8 -1 25774
 D1
 ~
-~
+door~
 8 25710 25778
 D3
 ~
-~
+door~
 8 25610 25776
 S
 #25776
@@ -6559,11 +6555,11 @@ south.
 0 8|8192 0
 D1
 ~
-~
+door~
 8 -1 25775
 D2
 ~
-~
+door~
 1 -1 25777
 S
 #25777
@@ -6572,10 +6568,10 @@ You stand inside a large and well-stocked walk-in freezer. Perhaps a dozen
 humanoid carcasses in various stages of dismemberment hang on huge iron hooks.
 The only exit is north into the abattoir.
 ~
-0 8|8192 0
+0 8|8192|131072 0
 D0
 ~
-~
+door~
 1 -1 25776
 S
 #25778
@@ -6590,7 +6586,7 @@ D2
 0 -1 25779
 D3
 ~
-~
+door~
 10 25710 25775
 S
 #25779
@@ -6636,7 +6632,7 @@ D0
 0 -1 25780
 D1
 ~
-~
+door~
 10 25710 25782
 S
 #25782
@@ -6657,7 +6653,7 @@ D2
 0 -1 25785
 D3
 ~
-~
+door~
 8 -1 25781
 S
 #25783
@@ -6725,7 +6721,7 @@ footprints on the ground around here, not all of them humanoid.
 0 8|8192 0
 D1
 ~
-~
+door~
 1 -1 25698
 D2
 ~
@@ -6737,7 +6733,7 @@ Best guess is it's a teleportational device of some sort. Question is, to where?
 E
 footprints ground~
 There are a wide variety of animals' and non-humanoid intelligent species'
-footprints in the dirt here.~
+footprints in the dirt here. All the tracks at the arch lead into it.~
 S
 #25787
 Elder quarters~
@@ -7136,7 +7132,7 @@ D0
 0 -1 25807
 D4
 ~
-~
+cover~
 1 -1 25809
 S
 #25809
@@ -7164,7 +7160,7 @@ Peeking under the manhole cover you see the rungs of an old rusty ladder leading
 down into darkness. Might be worth a look-see.~
 E
 graffiti~
-~
+Toilet humour. Appropriate given the general olfactory ambiance of the locale.~
 E
 smell~
 BLEEEEEEEEEEEEEECH. Your lunch threatens to revisit you.~
@@ -7276,15 +7272,15 @@ D2
 S
 #25815
 In the chiller~
-You stand inside a medium sized walk in freezer. Humanoid carcasses in various
+You stand inside a medium-sized walk-in freezer. Humanoid carcasses in various
 stages of dismemberment hang on huge iron hooks. A few saws and carving knives
-lay handy to assist the peckish vampire in the consumption of their ghoulish
+lie handy to assist the peckish vampire in the consumption of their ghoulish
 feast. The only exit is back south into the abattoir.
 ~
-0 8|512|8192 0
+0 8|512|8192|131072 0
 D2
 ~
-~
+door~
 7 -1 25750
 S
 #25816
@@ -7297,24 +7293,24 @@ storage containers and neatly stockpiled. A large walk-in freezer lies to the no
 0 8|8192 0
 D0
 ~
-~
+door~
 1 -1 25817
 D2
 ~
-~
+door~
 1 -1 25678
 S
 #25817
 In the chiller~
-You stand inside a medium sized walk in freezer. Humanoid carcasses in various
+You stand inside a medium-sized walk-in freezer. Humanoid carcasses in various
 stages of dismemberment hang on huge iron hooks. A few saws and carving knives
-lay handy to assist the peckish vampire in the consumption of their ghoulish
+lie handy to assist the peckish vampire in the consumption of their ghoulish
 feast. The only exit is back south, into the abattoir.
 ~
-0 8|512|8192 0
+0 8|512|8192|131072 0
 D2
 ~
-~
+door~
 1 -1 25816
 S
 #25818
@@ -7980,6 +7976,32 @@ O 1 25724 100 25784         blood fountain to Overseer's Living Quarters
 *
 O 1 25721 100 25771
 O 1 25722 100 25772
+* Close the other side without locking anyone in.
+D 1 25613 4 1
+D 1 25667 1 1
+D 1 25671 3 1
+D 1 25686 3 1
+D 1 25731 2 1
+D 1 25732 1 1
+D 1 25733 3 1
+D 1 25734 1 1
+D 1 25735 3 1
+D 1 25736 1 1
+D 1 25737 3 1
+D 1 25738 1 1
+D 1 25748 2 1
+D 1 25766 1 1
+D 1 25769 3 1
+D 1 25773 0 1
+D 1 25774 0 1
+D 1 25775 0 1
+D 1 25776 1 1
+D 1 25777 0 1
+D 1 25782 3 1
+D 1 25786 1 1
+D 1 25808 4 1
+D 1 25816 2 1
+D 1 25817 2 1
 S
 
 

@@ -17310,6 +17310,20 @@ all original gear and reset caps. Bat 25604 now reforms as its own variant
 rather than becoming 25603. The mace of Purity is deliberately carried
 loot, not the Overseer's equipped weapon.
 
+The sewer pools in 25629 and 25642 use SECT_WATER_SWIM. You can keep
+your head above water there, but the sewage is still toxic. Only the
+walk-in freezers at 25731, 25777, 25815 and 25817 use ROOM_FREEZING.
+
+All 66 pairs of doors now reset on both sides. Keep the keyless sides
+closed and unlocked where they face a keyed lock. The filter grill is
+deliberately locked without a key. The iron gate uses different keys
+on its two sides so the password script can operate it.
+
+Keep the handcrank in the third coffin in 25814, the three stone locks
+and both painting portals. Use ENTER PAINTING to travel between 25771
+and 25772. The arch from 25786 to 25790 works only one way. Leave the
+animal lairs at 25653 and 25654 accessible only to their inhabitants.
+
 No current matching vamp_hive.src exists. When a real source pair exists,
 keep both directions working without flattening inherited defaults or
 losing individual XOR, ranks, dimensions, scripts, equipment or metadata:
