@@ -1044,12 +1044,11 @@ A
 #ROOMS
 #30400
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
 To the south a misty portal hangs in the air.
 ~
@@ -1069,15 +1068,14 @@ D3
 S
 #30401
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the west and south the mist looks almost solid and you sense that if you
-stepped into it you might become more disorientated than you already are.
+To the west and south, the mist looks almost solid. Step into it and you
+might lose your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -1099,15 +1097,14 @@ D3
 S
 #30402
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the east and south the mist looks almost solid and you sense that if you
-stepped into it you might become more disorientated than you already are.
+To the east and south, the mist looks almost solid. Step into it and you
+might lose your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -1129,12 +1126,11 @@ D3
 S
 #30403
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1156,15 +1152,14 @@ D3
 S
 #30404
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the east and south the mist looks almost solid and you sense that if you
-stepped into it you might become more disorientated than you already are.
+To the east and south, the mist looks almost solid. Step into it and you
+might lose your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -1175,6 +1170,10 @@ D1
 ~
 ~
 0 -1 30502
+D2
+~
+~
+0 -1 30501
 D3
 ~
 ~
@@ -1182,12 +1181,11 @@ D3
 S
 #30405
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1209,12 +1207,11 @@ D3
 S
 #30406
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1236,15 +1233,14 @@ D3
 S
 #30407
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the west and south the mist looks almost solid and you sense that if you
-stepped into it you might become more disorientated than you already are.
+To the west and south, the mist looks almost solid. Step into it and you
+might lose your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -1266,15 +1262,14 @@ D3
 S
 #30408
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the west the mist looks almost solid and you sense that if you stepped into
-it you might become more disorientated than you already are.
+To the west, the mist looks almost solid. Step into it and you might lose
+your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -1325,12 +1320,11 @@ D5
 S
 #30410
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1352,12 +1346,11 @@ D3
 S
 #30411
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1379,12 +1372,11 @@ D3
 S
 #30412
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1406,15 +1398,14 @@ D3
 S
 #30413
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the south the mist looks almost solid and you sense that if you stepped into
-it you might become more disorientated than you already are.
+To the east and south, the mist looks almost solid. Step into it and you
+might lose your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -1436,12 +1427,11 @@ D3
 S
 #30414
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1463,15 +1453,14 @@ D3
 S
 #30415
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the east and south the mist looks almost solid and you sense that if you
-stepped into it you might become more disorientated than you already are.
+To the east and south, the mist looks almost solid. Step into it and you
+might lose your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -1493,12 +1482,11 @@ D3
 S
 #30416
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1520,12 +1508,11 @@ D3
 S
 #30417
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1547,12 +1534,11 @@ D3
 S
 #30418
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1574,12 +1560,11 @@ D3
 S
 #30419
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1601,15 +1586,14 @@ D3
 S
 #30420
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the north and west the mist looks almost solid and you sense that if you
-stepped into it you might become more disorientated than you already are.
+To the north and west, the mist looks almost solid. Step into it and you
+might lose your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -1631,15 +1615,14 @@ D3
 S
 #30421
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the west the mist looks almost solid and you sense that if you stepped into
-it you might become more disorientated than you already are.
+To the west, the mist looks almost solid. Step into it and you might lose
+your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -1661,12 +1644,11 @@ D3
 S
 #30422
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1688,12 +1670,11 @@ D3
 S
 #30423
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1715,12 +1696,11 @@ D3
 S
 #30424
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1742,12 +1722,11 @@ D3
 S
 #30425
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1769,15 +1748,14 @@ D3
 S
 #30426
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the east the mist looks almost solid and you sense that if you stepped into
-it you might become more disorientated than you already are.
+To the east, the mist looks almost solid. Step into it and you might lose
+your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -1799,15 +1777,14 @@ D3
 S
 #30427
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the east the mist looks almost solid and you sense that if you stepped into
-it you might become more disorientated than you already are.
+To the east, the mist looks almost solid. Step into it and you might lose
+your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -1829,12 +1806,11 @@ D3
 S
 #30428
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1882,12 +1858,11 @@ D3
 S
 #30430
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, but a strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1909,12 +1884,11 @@ D3
 S
 #30431
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, But A strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -1936,15 +1910,14 @@ D3
 S
 #30432
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, But A strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the north and west the mist looks almost solid and you sense that if you
-stepped into it you might become more disorientated than you already are.
+To the north and west, the mist looks almost solid. Step into it and you
+might lose your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -1966,15 +1939,14 @@ D3
 S
 #30433
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, But A strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the west the mist looks almost solid and you sense that if you stepped into
-it you might become more disorientated than you already are.
+To the west, the mist looks almost solid. Step into it and you might lose
+your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -1996,12 +1968,11 @@ D3
 S
 #30434
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, But A strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -2023,12 +1994,11 @@ D3
 S
 #30435
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, But A strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -2050,12 +2020,11 @@ D3
 S
 #30436
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, But A strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -2077,15 +2046,14 @@ D3
 S
 #30437
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, But A strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the east the mist looks almost solid and you sense that if you stepped into
-it you might become more disorientated than you already are.
+To the east, the mist looks almost solid. Step into it and you might lose
+your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -2107,15 +2075,14 @@ D3
 S
 #30438
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, But A strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the north and east the mist looks almost solid and you sense that if you
-stepped into it you might become more disorientated than you already are.
+To the north and east, the mist looks almost solid. Step into it and you
+might lose your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -2137,12 +2104,11 @@ D3
 S
 #30439
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, But A strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -2164,12 +2130,11 @@ D3
 S
 #30440
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, But A strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -2191,12 +2156,11 @@ D3
 S
 #30441
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, But A strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 ~
 0 1|8 11
 D0
@@ -2218,15 +2182,14 @@ D3
 S
 #30442
 Lost in the mist~
-You are wading through mud and slime with no idea if you are actually getting
-anywhere as visibility is almost none. All around you a mist thicker than any
-you have previously encountered is hiding any trace of the landscape. You keep
-moving anyway trying to keep your spirits up, But A strange kind of despondency
-and hopelessness is trying to creep into your mind. Better not pay it any heed
-or you might never get out of this swamp alive.
+You wade through mud and slime, wondering whether you are getting anywhere.
+A mist thicker than any you have ever seen hides every trace of the
+landscape. You press on, trying to keep your spirits up, but a strange sense
+of despair creeps into your thoughts. Best pay it no heed, or you may never
+get out of this swamp alive.
 
-To the north and west the mist looks almost solid and you sense that if you
-stepped into it you might become more disorientated than you already are.
+To the north and west, the mist looks almost solid. Step into it and you
+might lose your bearings altogether.
 ~
 0 1|8 11
 D0
@@ -2248,14 +2211,14 @@ D3
 S
 #30443
 Before the cliff~
-It seems that you have been getting somewhere after all, looming up in front of
-you is a sheer cliff wall. Unfortunately it looks unscalable. Towards the top of
-the cliff a mass of black shadows are swirling and churning, and in their midst
-tall spires rise from the darkness. 'Oh well, better keep looking for a way out'
-you think, as you sigh wearily.
+It seems that you have been getting somewhere after all. A sheer cliff rises
+before you. It looks impossible to scale. Towards the top of the cliff black
+shadows are swirling and churning, and in their midst tall spires rise from
+the darkness. 'Oh well, better keep looking for a way out,' you think with a
+weary sigh.
 
-To the west the mist looks almost solid and you sense that if you stepped into
-it you might become more disorientated than you already are.
+To the west, the mist looks almost solid. Step into it and you might lose
+your bearings altogether.
 ~
 0 1|8 6
 D1
@@ -2273,11 +2236,11 @@ D3
 S
 #30444
 Before the cliff~
-It seems that you have been getting somewhere after all, looming up in front of
-you is a sheer cliff wall. Unfortunately it looks unscalable. Towards the top of
-the cliff a mass of black shadows are swirling and churning, and in their midst
-tall spires rise from the darkness. Then you notice there is a deep crack in the
-cliff face that is almost completely obscured by the tree.
+It seems that you have been getting somewhere after all. A sheer cliff rises
+before you. It looks impossible to scale. Towards the top of the cliff black
+shadows are swirling and churning, and in their midst tall spires rise from
+the darkness. Then you notice a deep crack in the cliff face to the north,
+almost hidden behind the tree.
 ~
 0 1|8 6
 D0
@@ -2299,14 +2262,14 @@ D3
 S
 #30445
 Before the cliff~
-It seems that you have been getting somewhere after all, looming up in front of
-you is a sheer cliff wall. Unfortunately it looks unscalable. Towards the top of
-the cliff a mass of black shadows are swirling and churning, and in their midst
-tall spires rise from the darkness. 'Oh well, better keep looking for a way out'
-you think, as you sigh wearily.
+It seems that you have been getting somewhere after all. A sheer cliff rises
+before you. It looks impossible to scale. Towards the top of the cliff black
+shadows are swirling and churning, and in their midst tall spires rise from
+the darkness. 'Oh well, better keep looking for a way out,' you think with a
+weary sigh.
 
-To the east the mist looks almost solid and you sense that if you stepped into
-it you might become more disorientated than you already are.
+To the east, the mist looks almost solid. Step into it and you might lose
+your bearings altogether.
 ~
 0 1|8 6
 D1
@@ -2543,10 +2506,9 @@ D2
 S
 #30458
 A Dark cavern~
-You have entered a damp stone cavern from what you can make out in the almost
-perfect darkness. As your eyes adjust to the gloom you realise you are standing
-on the edge of a very deep hole, lucky you didn't fall in. Although the stone
-seems somewhat slippery it looks safe enough to climb down if you are careful.
+In the gloom you can just make out the lip of a deep shaft at your feet.
+Water trickles down the slick stone. There is no handhold here. You would
+need to fly to descend safely.
 ~
 0 1|4|8|8192 0
 D2
@@ -2560,8 +2522,8 @@ D5
 S
 #30459
 A Dark cavern~
-You cling to the slippery surface of the cavern wall, above and below you is
-complete darkness.
+The cavern wall slips past you, glistening with moisture. Above and below
+you there is only darkness.
 ~
 0 1|4|8|8192 9
 D4
@@ -2575,10 +2537,9 @@ D5
 S
 #30460
 A Dark cavern~
-The stone walls are wet to touch and rivulets of water run down them in places.
-The cavern was probably formed from the water run offs over a long period of
-time. You notice that it's very dark in here, and deep pools of shadows surround
-you. You can continue deeper into the cavern towards the north.
+Water trickles down the stone walls. Over the centuries it has worn away the
+rock to form this cavern. The shaft above is too sheer to climb. To the
+north, deep pools of shadow fill the passage.
 ~
 0 1|8|8192 0
 D0
@@ -2592,9 +2553,9 @@ D4
 S
 #30461
 A Dark cavern~
-The damp dark cavern is making you cold and a little nervous, you begin to
-wonder what might be hiding in the shadows that surround you. You can continue
-deeper into the cavern towards the north.
+The damp dark cavern is making you cold and a little nervous. You begin to
+wonder what might be hiding in the shadows that surround you. You can
+continue deeper into the cavern towards the north.
 ~
 0 1|8|8192 0
 D0
@@ -2682,10 +2643,11 @@ D2
 S
 #30466
 A Dark cavern~
-You are aware of the faint dripping of water down the stone walls but your main
-attention is being held by the pools of shadows that surround you. Too much time
-spent in this cold damp place is making your mind play tricks on you. The cavern
-has come to an abrupt dead end you'll have to return the way you came.
+You are aware of the faint dripping of water down the stone walls but your
+main attention is being held by the pools of shadows that surround you. Too
+much time spent in this cold damp place is making your mind play tricks on
+you. The cavern has come to an abrupt dead end. You'll have to return the
+way you came.
 ~
 0 1|8|8192 0
 D0
@@ -2779,12 +2741,13 @@ D3
 S
 #30472
 A Dark cavern~
-You are aware of the faint dripping of water down the stone walls but your main
-attention is being held by the pools of shadows that surround you. Too much time
-spent in this cold damp place is making your mind play tricks on you. You can
-see a crack in the ceiling above your head. Maybe if you prayed really loudly
-the gods might hear your prayers from here, otherwise you'll have to return the
-way you came as the cavern has come to an abrupt dead end.
+You are aware of the faint dripping of water down the stone walls but your
+main attention is being held by the pools of shadows that surround you. Too
+much time spent in this cold damp place is making your mind play tricks on
+you. You can see a crack in the ceiling above your head. Maybe if you prayed
+really loudly the gods might hear your prayers from here. Otherwise you'll
+have to return the way you came as the cavern has come to an abrupt dead
+end.
 ~
 0 1|8 0
 D2
@@ -2814,7 +2777,7 @@ D3
 0 -1 30475
 E
 chiselled stone~
-The words  'Bliss was here' have been chiselled deep into the stone, How odd.~
+The words 'Bliss was here' have been chiselled deep into the stone. How odd.~
 S
 #30474
 A Dark cavern~
@@ -2851,11 +2814,10 @@ D1
 S
 #30476
 A Dark cavern~
-You are aware of the faint dripping of water down the stone walls but your main
-attention is being held by the pools of shadows that surround you. Too much time
-spent in this cold damp place is making your mind play tricks on you. The cavern
-continues towards the west. It also looks as if you might be able to scale the
-wall here. There seems to be an opening above you.
+You hear water dripping down the cavern walls. The shadows here seem to
+shift whenever you look away. The cavern continues to the west. High above
+you is an opening in the rock. The wall is too slippery to climb, but you
+could fly up through the shaft.
 ~
 0 1|8|8192 0
 D2
@@ -2873,10 +2835,11 @@ D4
 S
 #30477
 A Dark cavern~
-You are aware of the faint dripping of water down the stone walls but your main
-attention is being held by the pools of shadows that surround you. Too much time
-spent in this cold damp place is making your mind play tricks on you. The cavern
-has come to an abrupt dead end you'll have to return the way you came.
+You are aware of the faint dripping of water down the stone walls but your
+main attention is being held by the pools of shadows that surround you. Too
+much time spent in this cold damp place is making your mind play tricks on
+you. The cavern has come to an abrupt dead end. You'll have to return the
+way you came.
 ~
 0 1|8|8192 0
 D1
@@ -2886,8 +2849,8 @@ D1
 S
 #30478
 A Dark cavern~
-You cling to the slippery surface of the cavern wall, above and below you is
-complete darkness.
+The slick stone wall offers no foothold. The shaft vanishes into darkness
+above and below you.
 ~
 0 1|4|8|8192 9
 D4
@@ -2901,10 +2864,9 @@ D5
 S
 #30479
 A Dark cavern~
-You are aware of the faint dripping of water down the stone walls but your main
-attention is being held by the pools of shadows that surround you. Too much time
-spent in this cold damp place is making your mind play tricks on you. You can
-continue deeper into the cavern towards the north.
+Water drips down the sheer walls of the shaft below you. You would need to
+fly to descend safely. To the north, shadows gather in pools on the cavern
+floor.
 ~
 0 1|8|8192 0
 D0
@@ -3015,14 +2977,14 @@ D3
 S
 #30486
 A Dark cavern~
-You are aware of the faint dripping of water down the stone walls but your main
-attention is being held by the pools of shadows that surround you. Too much time
-spent in this cold damp place is making your mind play tricks on you. You can
-see a crack in the ceiling above your head, Maybe if you prayed really loudly
-the gods might hear your prayers from here.
+You are aware of the faint dripping of water down the stone walls but your
+main attention is being held by the pools of shadows that surround you. Too
+much time spent in this cold damp place is making your mind play tricks on
+you. You can see a crack in the ceiling above your head. Maybe if you prayed
+really loudly the gods might hear your prayers from here.
 
-You can continue deeper into the cavern towards the north, However, there seems
-to be some sort of scratching and snuffling coming from that direction.
+You can continue deeper into the cavern towards the north. You hear
+scratching and snuffling coming from that direction.
 ~
 0 1|4|8 0
 D0
@@ -3054,10 +3016,9 @@ S
 #30488
 A Dragon's hoard~
 Wow, a treasure hoard!
-You decide your unpleasant journey through this cavern might prove to be worth
-the trouble after all. There's gold and gems piled all about the chamber and
-many other trinkets catch your eye including the most beautiful golden lamp you
-have ever seen. A strong gust of wind blows in from the west.
+Perhaps the journey was worth it after all. Gold and gems lie in heaps about
+the chamber. Among the trinkets, the most beautiful golden lamp you have
+ever seen catches your eye. A strong gust of wind blows in from the west.
 ~
 0 1|8|8192 0
 D2
@@ -3074,19 +3035,16 @@ lamp~
 10 -1 30490
 E
 lamp~
-What a beautiful lamp, It is etched in strange symbols that are unfamiliar to
-you and it is sparkling in spite of the fact there is little to no light in this
-room. There is a lid on the top of it that seems to be jammed on, But maybe you
-could pry it lose to see if anything is hidden inside.
+Strange symbols are etched into the gold. The lamp gleams even in
+this dim light. The lid seems to be jammed, but perhaps you could
+prise it loose and see what lies inside.
 ~
 S
 #30489
 An opening in the cavern~
-There seems to be a rather large opening above your head and looking up you are
-horrified by what you see out there. Black mist and shadows like you've never
-seen before are swirling above and poring in through the hole. You stumble
-backwards as you recoil in fear. You decide it might be best to return the way
-you came rather than face whatever might be waiting beyond.
+A great opening gapes overhead. Black mist and shadows swirl above you,
+pouring in through the hole. You stumble backwards in horror. Perhaps you
+should return the way you came instead of facing whatever waits beyond.
 
 A shadowy portal hangs in the air.
 ~
@@ -3098,17 +3056,16 @@ D1
 S
 #30490
 Inside the lamp~
-Plush silk cushions are piled all over the fur rug that covers the floor beneath
-your feet. There is black lace hung from the ceiling and draped about the many
-beautiful statues that line the walls of the room. Incense is burning in a gold
-dish suspended from the roof by a golden rope chain and many treasures of great
-value sparkle before your eyes. But the thing that amazes you the most is the
-fact that this room is somehow inside a lamp.
+Plush silk cushions lie scattered across a fur rug. Black lace hangs from
+the ceiling and drapes the statues lining the walls. Incense burns in a gold
+dish suspended from a golden chain. Treasure sparkles in every corner, yet
+the strangest thing about this room is that it all fits inside a lamp. High
+above you, a seam runs round the rim of the lid.
 ~
-0 1|8|2048 0
+0 1|8|512 0
 D4
 ~
-~
+lid lamp~
 10 -1 30488
 S
 #30491
