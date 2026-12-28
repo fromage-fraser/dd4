@@ -677,7 +677,7 @@ Enter thy Name: ~
 
 -1 MOTD~
 {x
-    [12 December 2026]
+    [28 December 2026]
     ---------------------------------------------------------------------
     {WDragons Domain 4.0{x
 
@@ -690,11 +690,12 @@ Enter thy Name: ~
     We're also active on a Discord server at {Yhttps://discord.gg/aGzmAWmXYb{x
     if you'd like to jump in and say hi!
 
+    {WSERVER-SIDE MAPS{x: All area maps have been created, edited, and are
+    stored on the server, along with your individual character's knowledge of
+    them. See HELP DDMAP.
+
     {WSPECIES AND ARCHETYPES{x: MASSIVE update. All mobs inherit qualities from
     their species and archetypes, making them far more varied and interesting.
-
-    {WUNDEAD{x: Creatures and objects can now be undead, with many supporting
-    skills and spells added--see HELP UNDEAD.
 
 
 To enter the Dragons Domain, press <<Return>. ~
@@ -3858,19 +3859,13 @@ Type these at the Mudlet prompt as shown. Use HELP GUI to get back here.
   ddmap safe         Wait for the game to confirm each step.
   ddmap fast         Request fast travel on older servers.
 
-Every area now has a drawing. The Mud School comes mapped. Walk a
-route to learn it. You learn the way back too if the opposite exit
-leads straight back and isn't secret. See HELP EXITS for details.
-If a drawing goes offline, your discoveries stay safe. Wait for it
-to return before walking there automatically.
+Every area now has a map generated which is revealed to your character as you
+explore it, with the exception of Mud School, which you begin with a fully
+explored map.
 
-At level 1 you can see the whole Mud School map straight away.
-Edits to this starter map are temporary. From level 2, your first
-successful save opens your own map in this profile.
-
-If you turn your character map off, it stays off until
-you use DDMAP ON. Before DD4 knows who you are, OFF lasts for this
-login. It doesn't change server recording.
+If you turn your character map off, it stays off until you use DDMAP ON. OFF
+lasts for this login session, and won't change what the server records you as
+having explored.
 
 If you're testing the manual pilot, use a separate profile.
   ddmap pilot status   Check access without changing your map.
@@ -3887,24 +3882,21 @@ If your character map pauses, leave Mudlet open.
 
 Use a number from your own list. Rollback skips later edits and asks
 for confirmation. DD4 remembers discoveries. Keep your own backup
-of any notes and drawings you'd hate to lose.
+of any notes and maps you'd hate to lose.
 
-You'll start with Mud School and places DD4 remembers you exploring.
-Walk other paths again to learn them. Your old local shortcuts, notes
-and Avoid choices won't carry over. You can pause without losing your
-new discoveries. Imms can use DDMAP SHOWALL. See HELP MAPTEST.
+Imms can use DDMAP SHOWALL. See HELP MAPTEST.
 
-The compass waits for each door to unlock and open. Move manually to
-take over. Speedwalking stops if you lose sight or arrive unexpectedly.
-Choose Avoid on the map to keep automatic walks out of a room. Choose
-Allow to use it again. You can still walk there yourself.
+The compass waits for each door to unlock and open. Move manually to take over.
+Speedwalking stops if you lose your sight or arrive unexpectedly. Mark a room as
+"Avoid" on the map to keep automatic walks from passing through it. Choose
+"Allow" to use it again. You can still walk there yourself.
 
 On the compass, (N) means closed, [N] locked, ?N sensed, !N a wall and
 a wavy mark before N means the way can change.
 
-To walk to a room, double-click it or type ddmap go and its number.
-For example, from Sanctuary in Mud School, ddmap go 3713 takes you
-north, then east. You need a known route. Use ddmap stop to stop early.
+To walk to a room, double-click it or type "ddmap go" and its number.
+For example, from Sanctuary in Mud School, "ddmap go 3713" takes you
+north, then east. You need a known route. Use "ddmap stop" to stop early.
 
 To erase an area's map, right-click a room and choose DD_GUI, then
 "Reset selected area's rooms". Check the area name first. Type RESET if
@@ -3917,7 +3909,7 @@ the request is pending (60 seconds).
 {WRepairs and installation{x
   ddmap cleanup      Remove the conflicting generic_mapper package.
   ignores            Old mapper only. Ignore the portal travel message.
-  reinstallgui       Download and reinstall the published GUI.
+  reinstallgui       Download and reinstall the latest published GUI.
   ugui               Uninstall the GUI.
 
 Mudlet checks for GUI updates when you connect. To turn automatic installs
