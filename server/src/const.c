@@ -5741,7 +5741,7 @@ const struct skill_type skill_table[MAX_SKILL] =
         {"deafness", &gsn_deafness,
          TYPE_INT, TAR_CHAR_OFFENSIVE_SINGLE, POS_FIGHTING, RES_MAGIC | RES_SONIC,
          spell_deafness, 10, 12,
-         "", "The sounds of the world return to you."},
+         "<211>deafening pulse<0>", "The sounds of the world return to you."},
 
         {"cure deafness", &gsn_cure_deafness,
          TYPE_INT, TAR_CHAR_DEFENSIVE, POS_FIGHTING, RES_MAGIC | RES_HOLY,
