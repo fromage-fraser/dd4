@@ -18200,6 +18200,15 @@ The White Witch keeps spec_cast_adept and also has ACT_IS_HEALER for paid
 services. The Weather Mage is Elite. The invisible summoner uses the
 existing script_controller profile with its individual WIZINVIS flag.
 
+The lake surface is solid ice. Use field terrain for all 20 rooms so
+people can walk across it. Keep the freezing flags. The crack at 18650
+leads down into the water at 18702. The way back up is secret. Keep
+the warning at 18717 and the one-way current below it.
+
+From the ravine at 18733, use 'climb wall' twice to reach the ledge at
+18744. Flyers can go straight up. Keep both upward exits climbable and
+use mountain terrain at 18743 and 18744 so climbers can walk back down.
+
 The glacier rooms use titles without a trailing period. Current dd-gui
 therefore requests 18745_on_top_of_the_glacier.png and the equivalent
 18746 filename. Copy the existing paintings under those names.
