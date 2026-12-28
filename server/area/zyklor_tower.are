@@ -2583,7 +2583,7 @@ S
 #14502
 Misty Path~
 You stand on a muddy path. A mist covers the ground like a blanket. Another
-path heads off to the west, between two large rocks, while the castle to the
+path heads off to the east, between two large rocks, while the castle to the
 north beckons you. You think you can hear running water from the east.
 ~
 0 1 2
@@ -2601,7 +2601,7 @@ D2
 0 -1 14501
 E
 rocks boulders~
-A path winds its way between two rocks. scrawled on one of the rocks, you
+A path winds its way between two rocks. Scrawled on one of the rocks, you
 can make out the words:
                       This area was written by Brutus aka Freak aka Xan
                       May 95 - Nov 95,
@@ -2689,7 +2689,7 @@ S
 Beneath the sewer outlet.~
 You are directly beneath a sewer outlet. Above you, a mixture of raw sewage,
 and green sludge fall onto the lake. As you look up, a limb falls into the
-boat. Apparently that was lunch for something, as you feel you boat rock.
+boat. Apparently that was lunch for something, as you feel your boat rock.
 ~
 0 1 7
 D2
@@ -2917,7 +2917,7 @@ D2
 Two large iron gates stand here.
 ~
 iron gate gates~
-5 -1 14519
+5 14547 14519
 E
 wooden door~
 Two wooden doors with a very complex lock, bar your entrance to the main
@@ -2950,7 +2950,7 @@ D2
 A double wooden door.
 ~
 wooden door doors~
-4 -1 14520
+4 14546 14520
 D3
 ~
 ~
@@ -3540,7 +3540,7 @@ D4
 S
 #14557
 Unlit hall~
-This hall, has no torches to light the way. You light source flickers on the
+This hall has no torches to light the way. Your light source flickers on the
 grey-slate wall as you walk. Your shadows seem to fall in a funny way on the
 west wall. You can travel to the east or south.
 ~
@@ -3592,7 +3592,7 @@ door secret door-way~
 S
 #14560
 Unlit Hall~
-This hall, has no torches to light the way. You light source flickers on the
+This hall has no torches to light the way. Your light source flickers on the
 grey-slate wall as you walk. You can travel only to the west or east.
 ~
 0 1|8 0
@@ -3607,7 +3607,7 @@ D3
 S
 #14561
 Unlit hall~
-This hall, has no torches to light the way. You light source flickers on the
+This hall has no torches to light the way. Your light source flickers on the
 grey-slate wall as you walk. You can travel only to the west or east.
 ~
 0 1|8 0
@@ -3622,7 +3622,7 @@ D3
 S
 #14562
 Unlit hall~
-This hall, has no torches to light the way. You light source flickers on the
+This hall has no torches to light the way. Your light source flickers on the
 grey-slate wall as you walk. You can travel only to the west or south.
 ~
 0 1|8 0
@@ -3637,7 +3637,7 @@ D3
 S
 #14563
 Unlit hall~
-This hall, has no torches to light the way. You light source flickers on the
+This hall has no torches to light the way. Your light source flickers on the
 grey-slate wall as you walk. As you walk, you think you hear a muffled scream
 come from the south.
 ~
@@ -3653,7 +3653,7 @@ D2
 S
 #14564
 Unlit hall~
-This hall, has no torches to light the way. You light source flickers on the
+This hall has no torches to light the way. Your light source flickers on the
 grey-slate wall as you walk. As you walk, you think you hear a muffled scream
 come from the south.
 ~
@@ -3669,7 +3669,7 @@ D2
 S
 #14565
 Unlit hall~
-This hall, has no torches to light the way. You light source flickers on the
+This hall has no torches to light the way. Your light source flickers on the
 grey-slate wall as you walk. As you walk, you hear a muffled scream come from
 the south.
 ~
@@ -3685,7 +3685,7 @@ D2
 S
 #14566
 Unlit hall~
-This hall, has no torches to light the way. You light source flickers on the
+This hall has no torches to light the way. Your light source flickers on the
 grey-slate wall as you walk. A rusty metal hatch covers something to the east.
 As you walk, you hear a muffled scream come from the south.
 ~
@@ -3706,7 +3706,7 @@ D2
 S
 #14567
 Unlit hall~
-This hall, has no torches to light the way. You light source flickers on the
+This hall has no torches to light the way. Your light source flickers on the
 grey-slate wall as you walk. As you walk, you hear a cry for help come from
 the south.
 ~
@@ -3939,7 +3939,7 @@ S
 #14580
 Dining room~
 A grand dining table dominates the very large room which extends both to the
-west and south. Looking around, various portraits, ornamental weapons and
+east and north. Looking around, various portraits, ornamental weapons and
 armour decorate the walls. In the corner something glows on the floor. A rune
 is etched into the floor, and emits pure evil, you are unsure as to its
 purpose.
@@ -3957,7 +3957,7 @@ S
 #14581
 Dining room~
 A grand dining table dominates the very large room which extends both to the
-west and south. Looking around, various portraits, ornamental weapons and
+east and south. Looking around, various portraits, ornamental weapons and
 armour decorate the walls. A wooden door is just to the north.
 ~
 0 8 0
@@ -4049,15 +4049,16 @@ S
 Secret room~
 You stumble into a secret room. It was a good idea to map the castle, and
 upon seeing that there was no obvious door into this room, you figured there
-must be a secret access. Looking around a number of thing catch your eye, and
+must be a secret access. Looking around a number of things catch your eye, and
 they are there for the taking. Although there seems to be one problem to
 deal with first.
 ~
 0 1|8 0
 D0
+A concealed panel leads back to the toilet.
 ~
-~
-0 -1 14585
+wall panel~
+1 -1 14585
 S
 #14587
 Storage~
@@ -4116,7 +4117,7 @@ S
 #14590
 Dusty Alcove~
 Crawling under the small door you find yourself in an equally small alcove.
-It is dark here, safe for the light coming through the door-way. You guide
+It is dark here, save for the light coming through the door-way. You guide
 your light source around the room. Various tomes and scrolls lie scattered
 around the room. Picking one up, it crumbles to dust in your hand. However,
 you notice a small box in the corner of the room.
@@ -4529,7 +4530,7 @@ D3
 S
 #14612
 The Pens~
-You stand in a vast cavern that extends to the west and south. Various
+You stand in a vast cavern that extends to the east and south. Various
 creatures are being held here. The place stinks due to the lack of ventilation
 and toilet facilities. These pens extend to the south and east.
 ~
@@ -4545,9 +4546,10 @@ D2
 S
 #14613
 The Pens~
-You stand in a vast cavern that extends to the west and south. Various
+You stand in a vast cavern that extends to the east and north. Various
 creatures are being held here. The place stinks due to the lack of ventilation
-and toilet facilities. Something brushes against your leg, looking down you see
+and toilet facilities. Something brushes against your leg. You look down and
+see
 a rather large rat scurry away. The pens extend to the north and east.
 ~
 0 1|8 0
@@ -4562,7 +4564,7 @@ D1
 S
 #14614
 The Pens~
-You stand in a vast cavern that extends to the west and south. Various
+You stand in a vast cavern that extends to the west and north. Various
 creatures are being held here. The place stinks due to the lack of ventilation
 and toilet facilities. The pens extend to the north or west.
 ~
@@ -4956,7 +4958,7 @@ D2
 S
 #14636
 Marble hall~
-You stand in a whit marble hall. The ceiling, floor and walls are made for it.
+You stand in a white marble hall. Marble covers the floor, walls and ceiling.
 At regular intervals torches, in elegant fittings, are attached to the wall.
 This corridor heads in a north-south direction.
 ~
@@ -4972,7 +4974,7 @@ D2
 S
 #14637
 Marble hall~
-You stand in a whit marble hall. The ceiling, floor and walls are made for it.
+You stand in a white marble hall. Marble covers the floor, walls and ceiling.
 At regular intervals torches, in elegant fittings, are attached to the wall.
 Looking north, you can see a large treasure chest against a wall. The vision
 of the chest shimmers slightly.
@@ -4980,8 +4982,7 @@ of the chest shimmers slightly.
 0 8 0
 D0
 Looking north, and at the chest, you notice that every few seconds or so, it
-seems to 'flicker'. Its like looking into still pond, and a wave flowing over your
-reflection.
+seems to flicker, like a reflection disturbed by ripples in a pond.
 ~
 ~
 0 -1 14649
@@ -4992,7 +4993,7 @@ D2
 S
 #14638
 Marble Hall~
-You stand in a whit marble hall. The ceiling, floor and walls are made for it.
+You stand in a white marble hall. Marble covers the floor, walls and ceiling.
 At regular intervals torches, in elegant fittings, are attached to the wall.
 The corridor extend to the east, to the west you see an intersection.
 ~
@@ -5008,7 +5009,7 @@ D3
 S
 #14639
 Bend in the hall~
-You stand in a whit marble hall. The ceiling, floor and walls are made for it.
+You stand in a white marble hall. Marble covers the floor, walls and ceiling.
 At regular intervals torches, in elegant fittings, are attached to the wall.
 The corridor changes direction here, you can head either south or west.
 There is a large ornate door in the north wall.
@@ -5030,7 +5031,7 @@ D3
 S
 #14640
 Marble hall~
-You stand in a whit marble hall. The ceiling, floor and walls are made for it.
+You stand in a white marble hall. Marble covers the floor, walls and ceiling.
 At regular intervals torches, in elegant fittings, are attached to the wall.
 The corridor extends in a north-south direction.
 ~
@@ -5046,7 +5047,7 @@ D2
 S
 #14641
 Marble Hall~
-You stand in a whit marble hall. The ceiling, floor and walls are made for it.
+You stand in a white marble hall. Marble covers the floor, walls and ceiling.
 At regular intervals torches, in elegant fittings, are attached to the wall.
 A elegant marble hatch covers something in the east wall.
 The corridor extends in a north-south direction.
@@ -5068,7 +5069,7 @@ D2
 S
 #14642
 Marble Hall~
-You stand in a whit marble hall. The ceiling, floor and walls are made for it.
+You stand in a white marble hall. Marble covers the floor, walls and ceiling.
 At regular intervals torches, in elegant fittings, are attached to the wall.
 The corridor extends in a north-south direction.
 ~
@@ -5084,7 +5085,7 @@ D2
 S
 #14643
 End of the Hall~
-You stand in a whit marble hall. The ceiling, floor and walls are made for it.
+You stand in a white marble hall. Marble covers the floor, walls and ceiling.
 At regular intervals torches, in elegant fittings, are attached to the wall.
 The corridor ends here. A black door is in the west wall.
 ~
@@ -5248,7 +5249,7 @@ door~
 S
 #14652
 Room of Riddles~
-You are in a blue room. The walls floor, and the four doors you see leading
+You are in a blue room. The walls, floor and four doors leading
 from the room are blue.
 A silver plaque hangs from the roof.
 ~
@@ -5301,7 +5302,7 @@ D2
 A wooden door.
 ~
 door~
-0 -1 14654
+1 -1 14654
 D3
 A wooden door.
 ~
@@ -5309,26 +5310,26 @@ door~
 1 -1 14785
 E
 mosaic mosaic~
-The mosaic depicts a battle between a huge red dragon, and a gallant knight.
-It is set in a field covered with yellow flowers, A mountain range rises to
+The mosaic depicts a battle between a huge red dragon and a gallant knight.
+It is set in a field covered with yellow flowers. A mountain range rises to
 meet a blood-red sky.
 ~
 E
 yellow flowers flower~
-A field of beautiful flowers carpet the ground.
+A field of beautiful flowers carpets the ground.
 ~
 E
 sky~
-The blood-red sky seems to be a metaphor to the battle it looks down upon.
+The blood-red sky seems to be a metaphor for the battle it looks down upon.
 ~
 E
 mountain range~
-A range of rocky mountains lie in the background.
+A range of rocky mountains lies in the background.
 ~
 E
 dragon~
-An enormous dragon, wounded and bleeding, breaths a column of fire towards
-the knight. The dragons seems to emanate evil.
+An enormous dragon, wounded and bleeding, breathes a column of fire towards
+the knight. The dragon seems to emanate evil.
 ~
 E
 knight~
@@ -5338,12 +5339,12 @@ long sword. In the other, a mighty shield.
 ~
 E
 shield~
-Intricately designed, the shield offers great protection for the dragons
+Intricately designed, the shield offers great protection against the dragon's
 breath.
 ~
 E
 sword~
-The knights sword is a masterful piece of weaponry. It seems to emit a light
+The knight's sword is a masterful piece of weaponry. It seems to emit a light
 that radiates throughout the entire field.
 ~
 E
@@ -5352,28 +5353,27 @@ The golden boots seem to be a size 12.
 ~
 E
 helmet~
-The helmet, covers most of the knights face. From beneath the helm, you can
-see the knights beady eyes.
+The helmet covers most of the knight's face. From beneath the helm, you can
+see the knight's beady eyes.
 ~
 E
 beady eyes~
-The knight seems to be focusing on the dragons feet.
+The knight seems to be focusing on the dragon's feet.
 ~
 E
 feet~
-One of the dragons toe nails is bent upwards, revealing an inscription.
+One of the dragon's toenails is bent upwards, revealing an inscription.
 ~
 E
 inscription toe toenail nail~
-The inscription on the dragons toenail, which the golden knight seems to be
-focusing on while fighting the great red beast in a field of flowers, dwarfed
-by a mountain range and a blood read sky reads:
-"Go South".
+Against a blood-red sky, the golden knight fights the dragon among the
+flowers. His gaze is fixed on two words etched into the dragon's toenail.
+"Go south."
 ~
 S
 #14654
 Room of Riddles~
-You are in a green room. The walls floor, and the four doors you see leading
+You are in a green room. The walls, floor and four doors leading
 from the room are green.
 Hanging from the roof, a large wooden sign.
 ~
@@ -5406,27 +5406,27 @@ you wouldn't pick, if you weren't heading north and didn't turn left.
 S
 #14655
 Room of the doors~
-You are in a white room. The walls, floor, are white, however the four doors
-are a multitude of colours.
+You are in a white room. The walls and floor are white, but the four
+doors are different colours.
 ~
 0 1|8|1024 0
 D0
-A green door, in the shape of a face, it smiles at you before speaking.
+A green door, in the shape of a face smiles at you before speaking.
 ~
 green  door~
 1 -1 14785
 D1
-A blue door in the shape of a face, it smiles at you before speaking.
+A blue door in the shape of a face smiles at you before speaking.
 ~
 blue door~
 1 -1 14785
 D2
-A red door in the shape of a face, it smiles at you before speaking.
+A red door in the shape of a face smiles at you before speaking.
 ~
 red door~
 1 -1 14656
 D3
-A black in the shape of a face, its smiles at you before speaking.
+A black door in the shape of a face smiles at you before speaking.
 ~
 black door~
 1 -1 14785
@@ -5444,21 +5444,17 @@ It says "North is the way to go, and the blue door is lying."
 ~
 E
 green~
-It says "East is not the way to go. and the red door is lying."
+It says "East is not the way to go, and the red door is lying."
 ~
 S
 #14656
 End of the Riddles~
-You made it, You successfully completed the maze of the Riddlers. The door you
+You made it! You successfully completed the maze of the Riddlers. The door you
 came from slams shut, and you cannot seem to re-open it. There is a single exit
 leading west.
 A marble plaque is affixed to the wall here.
 ~
 0 1|8|1024 0
-D0
-~
-~
-0 -1 14655
 D3
 ~
 ~
@@ -5552,7 +5548,7 @@ D2
 The door leads back to the corridor.
 ~
 door wooden~
-4 -1 14660
+4 14577 14660
 S
 #14662
 Ambush~
@@ -5603,7 +5599,7 @@ D1
 S
 #14665
 Blackness~
-You cant see a thing!
+You cannot see a thing!
 ~
 0 1|8|1024|8192 0
 D0
@@ -5625,7 +5621,7 @@ D3
 S
 #14666
 Blackness~
-You cant see a thing!
+You cannot see a thing!
 ~
 0 1|8|1024|8192 0
 D0
@@ -5647,7 +5643,7 @@ D3
 S
 #14667
 Blackness~
-You cant see a thing!
+You cannot see a thing!
 ~
 0 1|8|1024|8192 0
 D0
@@ -5669,7 +5665,7 @@ D3
 S
 #14668
 Blackness~
-You cant see a thing!
+You cannot see a thing!
 ~
 0 1|8|1024|8192 0
 D0
@@ -5691,7 +5687,7 @@ D3
 S
 #14669
 Blackness~
-You cant see a thing!
+You cannot see a thing!
 ~
 0 1|8|1024|8192 0
 D0
@@ -5713,7 +5709,7 @@ D3
 S
 #14670
 Blackness~
-You cant see a thing!
+You cannot see a thing!
 ~
 0 1|8|1024|8192 0
 D0
@@ -5735,7 +5731,7 @@ D3
 S
 #14671
 Blackness~
-You cant see a thing!
+You cannot see a thing!
 ~
 0 1|8|1024|8192 0
 D0
@@ -5757,7 +5753,7 @@ D3
 S
 #14672
 Blackness~
-You cant see a thing!
+You cannot see a thing!
 ~
 0 1|8|1024|8192 0
 D0
@@ -5779,7 +5775,7 @@ D3
 S
 #14673
 Blackness~
-You cant see a thing!
+You cannot see a thing!
 ~
 0 1|8|1024|8192 0
 D0
@@ -5801,7 +5797,7 @@ D3
 S
 #14674
 Blackness~
-You cant see a thing!
+You cannot see a thing!
 ~
 0 1|8|1024|8192 0
 D0
@@ -5823,7 +5819,7 @@ D3
 S
 #14675
 Blackness~
-You cant see a thing!
+You cannot see a thing!
 ~
 0 1|8|1024|8192 0
 D0
@@ -5845,7 +5841,7 @@ D3
 S
 #14676
 Blackness~
-You cant see a thing!
+You cannot see a thing!
 ~
 0 1|8|1024|8192 0
 D0
@@ -5886,7 +5882,7 @@ D3
 S
 #14678
 Majestic Hall~
-You are standing in a very ornate hall-way. The walls seems to be alive, and
+You are standing in a very ornate hall-way. The walls seem to be alive, and
 they emit a red glow, which lights your way. The corridor widens to the north.
 There is a door here to your south.
 ~
@@ -5903,7 +5899,7 @@ door~
 S
 #14679
 Before the ivory doors~
-You are standing at a T intersection. The walls seems to be alive, and they
+You are standing at a crossroads. The walls seem to be alive, and they
 emit a red glow, which lights the room. To the north you see two rather large
 ivory doors.
 ~
@@ -5933,11 +5929,11 @@ passing through them.~
 S
 #14680
 Hallway of the Keys~
-You have made it to the room of the keys. Here are stores the 4 keys that will
+You have made it to the room of the keys. Here are the four keys that will
 unlock the 4 portals so as you can recover the 4 parts of the sword. You
 realise that each key has to be stored in its own special environment. To the
 east you can see a red glow emanate. To the west you see nothing but dirt.
-However a shimmering forcefield blocks your way on both to the west and east.
+A shimmering forcefield bars the way in both directions.
 ~
 0 1|8|1024 0
 D1
@@ -6017,7 +6013,7 @@ D3
 S
 #14685
 Ornate hall.~
-You are standing in a very ornate hall-way. The walls seems to be alive, and
+You are standing in a very ornate hall-way. The walls seem to be alive, and
 they emit a red glow, which lights your way. The corridor extends to the west
 and east.
 ~
@@ -6033,8 +6029,8 @@ D3
 S
 #14686
 End of the hall.~
-You are standing in a very ornate hall-way. The walls seems to be alive, and
-they emit a red glow, which lights your way. A ivory door is set into the
+You are standing in a very ornate hall-way. The walls seem to be alive, and
+they emit a red glow, which lights your way. An ivory door is set into the
 southern wall.
 ~
 0 8|1024 0
@@ -6085,7 +6081,7 @@ Room of Portals~
 You stand in a vast room. The walls are made from a substance that you have
 not seen before. They emit a green light, which lights the room. In the corner
 something glows on the floor. A rune is etched into the floor, and emits pure
-evil. You remember seeing other portals like this through-out the castle,
+evil. You remember seeing other portals like this throughout the castle,
 perhaps it is a way of travelling within the castle.
 ~
 0 8|1024 0
@@ -6116,7 +6112,7 @@ Room of portals~
 You stand in a vast room. The walls are made from a substance that you have
 not seen before. They emit a green light, which lights the room. In the corner
 something glows on the floor. A rune is etched into the floor, and emits pure
-evil. You remember seeing other portals like this through-out the castle,
+evil. You remember seeing other portals like this throughout the castle,
 perhaps it is a way of travelling within the castle.
 ~
 0 8|1024 0
@@ -6143,7 +6139,7 @@ Room of portals.~
 You stand in a vast room. The walls are made from a substance that you have
 not seen before. They emit a green light, which lights the room. In the corner
 something glows on the floor. A rune is etched into the floor, and emits pure
-evil. You remember seeing other portals like this through-out the castle,
+evil. You remember seeing other portals like this throughout the castle,
 perhaps it is a way of travelling within the castle.
 ~
 0 8|1024 0
@@ -6170,7 +6166,7 @@ Room of Portals~
 You stand in a vast room. The walls are made from a substance that you have
 not seen before. They emit a green light, which lights the room. In the corner
 something glows on the floor. A rune is etched into the floor, and emits pure
-evil. You remember seeing other portals like this through-out the castle,
+evil. You remember seeing other portals like this throughout the castle,
 perhaps it is a way of travelling within the castle.
 ~
 0 8|1024 0
@@ -6205,7 +6201,7 @@ D0
 ~
 0 -1 10536
 D2
-A firey portal stand here.
+A fiery portal stands here.
 ~
 portal~
 8 14583 14694
@@ -6661,7 +6657,8 @@ S
 The Air Portal~
 Before you is an invisible barrier. You can see through it, the elements
 pass through it, but you are unable to. You cannot pass through something that
-is not there, nor can you bash or pick what you cant see. You seem to be stuck.
+is not there, nor can you bash or pick what you cannot see. You seem to be
+stuck.
 ~
 0 4|1024 9
 D0
@@ -6870,8 +6867,8 @@ D1
 S
 #14732
 The Earth Portal~
-You enter a small alcove, the only apparent exit to the east. In the wall to the
-east, are inscriptions carved into the wall. Pounding on the wall gives a
+You enter a small alcove, the only apparent exit to the east. Inscriptions
+cover the western wall. Pounding on the wall gives a
 hollow sound. It seems there is something behind the wall, but with no lock
 to pick, or handle to use, there seems to be no way on.
 ~
@@ -7096,12 +7093,17 @@ You can only hope that your gods can transport you to safety.
 S
 #14746
 Garbage chute~
-You are falling head first down a chute lined with smelly stinking garbage.
+You are falling headlong down a chute lined with smelly stinking garbage.
 Waste food and animal products line the chute, making it a very unpleasant
-fall. The only way is down, and you are falling towards the bottom at an ever
+fall. The only way is down, and you are falling towards the bottom at an ever-
 increasing rate.
 ~
 0 1|4|8|1024 0
+D5
+The chute empties into the sewers below.
+~
+~
+0 -1 14771
 S
 #14747
 The sewers~
@@ -7305,7 +7307,8 @@ S
 Musty chamber~
 You burst into a dark, yet dry chamber. The air is very stale here, and you
 realise that no-one has been here for many years. The walls are covered in
-strange writing and hieroglyphics. A large tomb leis in the north-western side of the chamber.
+strange writing and hieroglyphics. A large tomb lies in the north-western
+side of the chamber.
 ~
 0 1|8 0
 D0
@@ -7486,11 +7489,11 @@ D2
 S
 #14768
 Huge Cavern.~
-You stand in a HUGE underground cavern. The first thing you notice is a fast
-flowing river, which emanates from a hole in the wall far to the north-west.
-It slows somewhat to the west, and you think you may be able to get across to
-a bank leading to a ledge. The river runs off to the southeast before disappearing
-into a hole. A path along the river extends to the east, where you see
+A fast-flowing river pours into this huge cavern through a hole in the
+north-west wall. To the west the current slackens near a low bank and a
+ledge. An eastern path leads to a waterfall of sludge. Beyond it, the river
+vanishes into a hole. You will need more than strong swimming to brave
+this current.
 ~
 0 1|8 0
 D0
@@ -7508,10 +7511,10 @@ A subterranean river flows here.~
 S
 #14769
 Beneath the sludgefall.~
-You are directly underneath a waterfall, of sludge, which emanates from the
-north. It falls into a fast flowing river just to your south, which you can
-enter from here. You see that the river disappears into a hole in the
-southern wall of this cavern. The ledge that you stand on heads to the west.
+A waterfall of sludge pours over the ledge into a river to the south.
+You could drop into the river from here, but the current would sweep you
+straight into a hole in the southern wall. There is no way to climb back
+up. The ledge continues west.
 ~
 0 1|8 0
 D0
@@ -7522,6 +7525,11 @@ D3
 ~
 ~
 0 -1 14768
+D2
+The river sweeps past below the ledge. You cannot climb back up here.
+~
+~
+0 -1 14782
 S
 #14770
 Stream of sludge.~
@@ -7557,7 +7565,7 @@ The river changes direction here. It turns to the south, but not before
 slamming you into the wall to the east. By the time you recover you find you
 are unable to clamber out here. You are dragged to the south.
 ~
-0 1|4|8 0
+0 1|4|8 7
 D2
 ~
 ~
@@ -7569,7 +7577,7 @@ This subterranean river continues with great pace to the east. You cannot get
 near enough to the bank to the south to clamber out. You are dragged to the
 east.
 ~
-0 1|4|8 0
+0 1|4|8 7
 D1
 ~
 ~
@@ -7577,12 +7585,12 @@ D1
 S
 #14774
 Fast flowing river~
-You have emersed yourself into a fast flowing river. Water gushes from a hole
-in the west wall, making it impossible to enter it. Above you you spy a grate,
-covered in slime and shit. The fast flowing river drags you with it, you
+You have immersed yourself in a fast-flowing river. Water gushes from a hole
+in the west wall, making it impossible to enter it. Above you, you spy a grate,
+covered in slime and shit. The fast-flowing river drags you with it, you
 cannot help but follow its course.
 ~
-0 1|8 0
+0 1|8 7
 D1
 ~
 ~
@@ -7590,11 +7598,11 @@ D1
 S
 #14775
 Subterranean River.~
-The rivers banks widen here, thus slowing the flow a little. You can escape
+The river banks widen here, thus slowing the flow a little. You can escape
 the river here if you wish, by clambering onto a small bank to the west. You
-can as well continue to follow the path of the river to the south.
+can also continue to follow the path of the river to the south.
 ~
-0 1|4|8 0
+0 1|4|8 7
 D2
 ~
 ~
@@ -7626,7 +7634,7 @@ D3
 S
 #14777
 Small ledge~
-You are standing on a ledge just above a fast flowing river to the north. It
+You are standing on a ledge just above a fast-flowing river to the north. It
 seems you will be able to dive the few feet, without breaking anything. There
 is also a small dark tunnel bored from the rock just to your south. It is a
 few feet high, so you would need to enter it on hands and knees.
@@ -7680,7 +7688,7 @@ to clamber on the banks that surround the river due to the rapid flow of the
 water. The river changes direction here, heading to the east. You follow its
 course
 ~
-0 1|4|8 0
+0 1|4|8 7
 D1
 ~
 ~
@@ -7692,7 +7700,7 @@ The banks narrow here, thus causing the river to gain speed. It is impossible
 to clamber on the banks that surround the river due to the rapid flow of the
 water. You follow its course to the east.
 ~
-0 1|4|8 0
+0 1|4|8 7
 D1
 ~
 ~
@@ -7700,13 +7708,13 @@ D1
 S
 #14782
 River of Sludge!~
-You are in a fast flowing river. You cannot swim against its powerful flow, the
+You are in a fast-flowing river. You cannot swim against its powerful flow, the
 only way onwards is south. From above, a waterfall of sludge falls upon you.
 You believe this emanates from the castle itself - its waste products. Looking
 to the south, the sludge disappears into a dark hole. You have no choice but
-to follow
+to follow it.
 ~
-0 1|4|8 6
+0 1|4|8 7
 D2
 ~
 ~
@@ -7714,7 +7722,7 @@ D2
 S
 #14783
 Darkness.~
-You are sucked into the hole and darkness. The current throwing you around like
+You are sucked into the hole and darkness. The current throws you around like
 a pebble. You have lost your sense of direction, but all you know is that you
 are getting sucked further into blackness by the raging river.
 ~
@@ -7730,16 +7738,16 @@ You are picking up speed, and running out of oxygen. The water here is very
 turbulent. You have no idea which way is up, still you are dragged onwards by
 the raging current.
 ~
-0 1|8 0
+0 1|8 7
 D2
 ~
 ~
 0 -1 14513
 S
 #14785
-The shute~
-You have chosen incorrectly. A narrow shute head down into darkness. You are
-falling at an ever increasing rate, the only way forward is down.
+The chute~
+You have chosen incorrectly. A narrow chute leads down into darkness. You are
+falling at an ever-increasing rate. The only way forward is down.
 ~
 0 1|4|8|1024 0
 D5
@@ -7751,6 +7759,10 @@ S
 
 
 #RESETS
+D 1 14586 0 1      ; Close the wall from the secret room
+D 1 14644 1 1      ; Close the laboratory door
+D 1 14758 2 1      ; Close the way back through the rubble
+D 1 14653 2 0      ; Keep the wooden door open to the south
 O 1 14625 100 14644 ; magical workbench to The Laboratory
 D 1 14520 2 2       ; Entrance-way to the Castle Lock South
 D 1 14519 0 2       ; Before the gates. Lock North
@@ -8141,8 +8153,8 @@ O 1 14618 100 14551           Angels Amulet to The workshop
 O 1 14619 100 14551          a water-stained paper to The workshop
 O 1 14620 100 14590             a small box to Dusty Alcove
 P 1 14565 100 14564            JEWEL IN A DRAGONS HEAD
-P 1 14548 100 14549              doorhandle in a hand
 P 1 14549 100 14550                hand in pipe
+P 1 14548 100 14549              doorhandle in a hand
 P 1 14622 100 14620                potion in a box
 P 1 14621 100 14620               potion in a box
 P 1 14623 100 14607            orb in the coffin
