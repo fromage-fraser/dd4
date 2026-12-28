@@ -21938,11 +21938,19 @@ now uses cast disintegrate $n, the existing spell name; its separate
 60-percent misses message stays. Combining Vorc's duplicate handlers
 reduces the program count from 57 to 56 without dropping a reward.
 
-Only the approved local prose corrections and room 26148's punctuation
-change accompany this conversion. Its title is now Finally, a door that
-{YISN'T{x locked... kidding!; the description, exits, locks and flags stay.
-All 89 objects, including black powder 26032 shared with Omu, stay intact.
-There is no materials pass.
+Close the purple key room's south door on reset. Locking it traps
+anyone inside because that side has no key. Close both sides of the
+armoury door at 26102 and 26104. Keep 'armory' as a door keyword too.
+
+The arena paths run both ways. The third floor corridor passes through
+the dining hall at 26142 in both directions. Keep the secret staircase
+one way and let the four Purgatory rooms shuffle all six directions.
+
+The Test needs 13 copies of the invisible helper 26007, one at 26081
+and one in each room from 26088 to 26099. With a lower cap, the last
+room loses the escape phrase 'I can not do it.' The Reaper's portal
+26020 goes straight to the healer at 26096. Keep the separate portal
+of chance random.
 
 No current matching arcanum.src exists. An imported source is a disposable
 validation copy, not a new maintained source. For a real current source

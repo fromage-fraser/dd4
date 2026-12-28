@@ -78,7 +78,7 @@ He is cloaked from head to foot in dark garb and you can't make out any of his f
    say {dThe Challenge awaits......
    say {dIf you are a true Hero, speak the solution to this:
    say {dI am a window, I am a lamp, I am clouded, I am shining, and I am
-   say {dcolored. I say much, but I have no words. I am?{x
+   say {dcoloured. I say much, but I have no words. I am?{x
 ~
 >speech_prog p Eye.~
    if level($n) < 100
@@ -1471,7 +1471,7 @@ a portal~
 A softly glowing portal leads from the Underworld.~
 ~
 33 1 0
-26096~ 25999~ 1~ 100~
+26096~ -1~ 1~ 100~
 1 0 0
 
 #26021
@@ -2315,7 +2315,7 @@ there is a {Ysign{x next to the locked steel door.
 0 0 2
 D 0
 ~
-~
+door steel~
 8 26017 26002
 D 2
 ~
@@ -2338,7 +2338,7 @@ S
 #26002
 Just inside the castle~
 It appears to be a fairly ancient castle. The walls are not crumbling or
-anything, they looks freshly cleaned in fact. But they give off the sense
+anything, they look freshly cleaned in fact. But they give off the sense
 of time, even so. You can go in all directions from here.
 ~
 0 8 0
@@ -2348,7 +2348,7 @@ D 0
 0 -1 26005
 D 2
 ~
-~
+door steel~
 1 -1 26001
 D 1
 ~
@@ -2387,7 +2387,7 @@ S
 
 #26005
 Stone walled~
-The walls of this hallway are made of cold gray stone. Your footsteps echo
+The walls of this hallway are made of cold grey stone. Your footsteps echo
 off the walls with each step.
 ~
 0 8 0
@@ -2425,7 +2425,7 @@ the area before a {Ccyan{x door looking for trouble. (That would be you.)
 0 8 0
 D 0
 ~
-~
+door cyan~
 1 -1 26084
 D 2
 ~
@@ -2449,7 +2449,7 @@ He seems intent on not letting anyone pass.
 0 8 0
 D 0
 ~
-~
+door purple~
 1 -1 26083
 D 1
 ~
@@ -2469,7 +2469,7 @@ door.
 0 8 0
 D 0
 ~
-~
+door orange~
 1 -1 26085
 D 1
 ~
@@ -2489,7 +2489,7 @@ door, as you expected him to.
 0 8 0
 D 0
 ~
-~
+door green~
 1 -1 26086
 D 3
 ~
@@ -2505,11 +2505,11 @@ wonder what is the point of all the colours.
 0 8 0
 D 0
 ~
-~
+door yellow~
 1 -1 26012
 D 2
 ~
-~
+door yellow~
 1 -1 26011
 S
 
@@ -2521,11 +2521,11 @@ guarding a door.
 0 8 0
 D 0
 ~
-~
+door purple~
 1 -1 26013
 D 2
 ~
-~
+door purple~
 1 -1 26008
 S
 
@@ -2537,27 +2537,27 @@ this one will be more friendly... or not.
 0 8 0
 D 0
 ~
-~
+door cyan~
 1 -1 26014
 D 2
 ~
-~
+door cyan~
 1 -1 26007
 S
 
 #26085
 {yOrange{x door~
-Another guard does his duty here. This time he's in {yorange{x armor and
+Another guard does his duty here. This time he's in {yorange{x armour and
 guarding an {yorange{x door.
 ~
 0 8 0
 D 0
 ~
-~
+door orange~
 1 -1 26015
 D 2
 ~
-~
+door orange~
 1 -1 26009
 S
 
@@ -2568,11 +2568,11 @@ A {Ggreen{x door stands before you along with its attending {Ggreen{x guard.
 0 8 0
 D 0
 ~
-~
+door green~
 1 -1 26016
 D 2
 ~
-~
+door green~
 1 -1 26010
 S
 
@@ -2584,7 +2584,7 @@ starting to really hate anything other than black and white.
 0 8 0
 D 0
 ~
-~
+door yellow~
 1 -1 26082
 D 1
 ~
@@ -2594,77 +2594,78 @@ S
 
 #26012
 {YYellow{x key room~
-In the center of the strangely bare room is a pedestal. A yellow key sits upon
+In the centre of the strangely bare room is a pedestal. A yellow key sits upon
 it and glows with a strange light.
 ~
 0 8 0
 D 2
 ~
-~
+door yellow~
 1 -1 26082
 S
 
 #26013
 {MPurple{x key room~
-In the center of the strangely bare room is a pedestal. A purple key sits upon
+In the centre of the strangely bare room is a pedestal. A purple key sits upon
 it and glows with an odd light.
 ~
 0 8 0
 D 2
 ~
-~
+door purple~
 1 -1 26083
 S
 
 #26014
 {CCyan{x key room~
-In the center of the strangely bare room is a pedestal. A cyan key sits upon
+In the centre of the strangely bare room is a pedestal. A cyan key sits upon
 it and glows with an odd light.
+A {Ggreen{x door blocks the way north.
 ~
 0 8 0
 D 0
 ~
-~
+door green~
 8 26014 26017
 D 2
 ~
-~
+door cyan~
 1 -1 26084
 S
 
 #26015
 {yOrange{x key room~
-In the center of the strangely bare room is a pedestal. An orange key sits
+In the centre of the strangely bare room is a pedestal. An orange key sits
 upon it and glows with an odd light.
 ~
 0 8 0
 D 2
 ~
-~
+door orange~
 1 -1 26085
 S
 
 #26016
 {GGreen{x key room~
-In the center of the strangely bare room is a pedestal. A green key sits upon
+In the centre of the strangely bare room is a pedestal. A green key sits upon
 it and glows with an odd light.
 ~
 0 8 0
 D 2
 ~
-~
+door green~
 1 -1 26086
 S
 
 #26017
 {CAnnoyingly{x locked room~
 A {Ccyan{x door blocks your way. It appears to be locked tight. Given its
-color though, it's obvious the doors are color-coded with their keys.
+colour, though, it's obvious the doors are colour-coded with their keys.
 ~
 0 8 0
 D 0
 ~
-~
+door cyan~
 8 26012 26018
 D 2
 ~
@@ -2675,48 +2676,48 @@ S
 #26018
 {MAnnoyingly{x locked room~
 A {Mpurple{x door blocks your way. It appears to be locked tight. Given its
-color though, it's obvious the doors are color-coded with their keys.
+colour, though, it's obvious the doors are colour-coded with their keys.
 ~
 0 8 0
 D 0
 ~
-~
+door purple~
 8 26011 26019
 D 2
 ~
-~
+door cyan~
 1 -1 26017
 S
 
 #26019
 {YAnnoyingly{x locked room.~
 A {Yyellow{x door blocks your way. It appears to be locked tight. Given its
-color though, it's obvious the doors are color-coded with their keys.
+colour, though, it's obvious the doors are colour-coded with their keys.
 ~
 0 8 0
 D 0
 ~
-~
+door yellow~
 8 26010 26020
 D 2
 ~
-~
+door purple~
 1 -1 26018
 S
 
 #26020
 {x{yAnnoyingly{x locked room~
 An {yorange{x door blocks your way. It appears to be locked tight. Given its
-color though, it's obvious the doors are color-coded with their keys.
+colour, though, it's obvious the doors are colour-coded with their keys.
 ~
 0 4|8 0
 D 0
 ~
-~
+door orange~
 8 26013 26021
 D 2
 ~
-~
+door yellow~
 1 -1 26019
 S
 
@@ -3076,7 +3077,7 @@ D 2
 D 1
 ~
 ~
-0 -1 26043
+0 -1 26042
 D 3
 ~
 ~
@@ -3213,7 +3214,7 @@ S
 #26049
 Corner of the arena~
 The arena finally stops here but runs north and east. In the corner two people
-practice parrying each other's attacks.
+practise parrying each other's attacks.
 ~
 0 8 0
 D 0
@@ -3479,7 +3480,7 @@ A combatant trains here. He looks to be training with a staff weapon.
 D 0
 ~
 ~
-0 -1 26072
+0 -1 26073
 D 2
 ~
 ~
@@ -3560,18 +3561,18 @@ S
 
 #26066
 Another person in the arena~
-An individual wishing to learn the ways of combat practices here. You wonder
+An individual wishing to learn the ways of combat practises here. You wonder
 where exactly this place leads.
 ~
 0 8 0
 D 0
 ~
 ~
-0 -1 26068
+0 -1 26069
 D 2
 ~
 ~
-0 -1 26058
+0 -1 26057
 D 1
 ~
 ~
@@ -3605,7 +3606,7 @@ S
 #26068
 Another corner of the arena.~
 The arena comes to a point here and runs south and west. In the corner a woman
-twirls..something so fast and so nimbly you can't make it out.
+twirls... something so fast and so nimbly you can't make it out.
 ~
 0 8 0
 D 2
@@ -3625,6 +3626,10 @@ skill of the thing in front of you with that dagger he's throwing around with
 practised ease.
 ~
 0 8 0
+D 2
+~
+~
+0 -1 26066
 D 1
 ~
 ~
@@ -3697,10 +3702,14 @@ S
 
 #26073
 A man in the arena~
-The arena provides a place for many people to practice. The person here seems
+The arena provides a place for many people to practise. The person here seems
 to be taking advantage of this fact with great skill.
 ~
 0 8 0
+D 2
+~
+~
+0 -1 26062
 D 1
 ~
 ~
@@ -3829,10 +3838,9 @@ S
 
 #26081
 The Test~
-You appear in a simple room made of stone. On the wall is a sign that reads:
-{rIf at anytime you wish to abandon your try at completing the test simply
-say {x"{gI can not do it.{x"{r. This is the -ONLY- way to get out....other than
-death, of course.{x
+You appear in a simple stone room. A sign on the wall reads:
+{rTo quit from a test room, say {x"{gI can not do it.{x"{r
+In Purgatory and the judgement room, you must find your own way out.{x
 ~
 0 8|8192 0
 D 1
@@ -3995,7 +4003,7 @@ S
 
 #26101
 Top of the stairs~
-You reach of the top of the stairs and the 3rd level of the
+You reach the top of the stairs and the 3rd level of the
 Castle.
 ~
 0 8 0
@@ -4012,7 +4020,7 @@ S
 #26102
 Third floor hallway~
 The third floor hallway runs north and south. To the east and west
-doors lead to rooms marked "Servants' Quarters" and "Armory" respectively.
+doors lead to rooms marked "Servants' Quarters" and "Armoury" respectively.
 ~
 0 8 0
 D 0
@@ -4029,7 +4037,7 @@ D 1
 1 -1 26103
 D 3
 ~
-~
+door armoury armory~
 1 -1 26104
 S
 
@@ -4046,15 +4054,15 @@ D 3
 S
 
 #26104
-Armory~
-This room holds the various weapons and armor the combatants
+Armoury~
+This room holds the various weapons and armour the combatants
 use as they train in the arena.
 ~
 0 8 0
 D 1
 ~
-~
-0 -1 26102
+door armoury armory~
+1 -1 26102
 S
 
 #26105
@@ -4099,7 +4107,7 @@ S
 
 #26107
 Combatant's quarters~
-This room must be used to store the weapons, armor and other things the people
+This room must be used to store the weapons, armour and other things the people
 who train in the arena require.
 ~
 0 8 0
@@ -4126,7 +4134,7 @@ D 0
 D 2
 ~
 ~
-0 -1 26105
+0 -1 26142
 D 1
 ~
 ~
@@ -4242,15 +4250,15 @@ seems to be able to open from this side...
 0 8 0
 D 0
 ~
-~
+wall~
 1 -1 26101
 S
 
 #26116
 Fourth floor hallway~
-The fourth floor hallway is much more grand then the others. It also has
+The fourth floor hallway is much grander than the others. It also has
 guards in it, unlike the others. Except for those rainbow boys out front, but
-they weren't exactly in a hallway..
+they weren't exactly in a hallway.
 ~
 0 8 0
 D 0
@@ -4277,7 +4285,7 @@ This room seems to be used by the guards to rest and relax. A table with cards
 and a pitcher of some drink is in the middle of the room and a small fireplace
 is set into the north wall.
 ~
-0 0 0
+0 8 0
 D 3
 ~
 ~
@@ -4318,7 +4326,7 @@ you, as do a few guards. To each side is a door.
 0 8 0
 D 0
 ~
-~
+door royal~
 1 26018 26122
 D 2
 ~
@@ -4337,7 +4345,7 @@ S
 #26121
 Nobles room~
 This room is where visiting nobles and such stay. In fact, there's a noble in
-it right now and they don't look to happy to have you in here..
+it right now and they don't look too happy to have you in here.
 ~
 0 8 0
 D 3
@@ -4355,7 +4363,7 @@ TOUCH. PROPERTY OF THE KING AND QUEEN.{X"
 0 8 0
 D 2
 ~
-~
+door royal~
 1 -1 26120
 D 1
 ~
@@ -4382,8 +4390,8 @@ S
 
 #26124
 Dungeon entrance~
-The castles dungeon starts here. The only light is provided by a few torches
-placed in brackets along with damp gray walls. You here coughs and echoes from
+The castle's dungeon starts here. The only light is provided by a few torches
+in brackets along the damp grey walls. You hear coughs and echoes from
 what you assume are prisoners.
 ~
 0 8 0
@@ -4423,7 +4431,7 @@ S
 
 #26126
 A cell in the dungeon~
-This is a smell cell in the dungeon. It's rather dingy and dank. A prisoner is
+This is a small cell in the dungeon. It's rather dingy and dank. A prisoner is
 locked up here.
 ~
 0 8 0
@@ -4672,19 +4680,19 @@ S
 #26136
 The Judgment Room~
 This is where you'll face your final judgment.  Your fate will depend on
-your past karma. Silently, you cursed yourself for being such a jerk when
-you were alive.  Overwhelmed by anxiety and tears flowing, you beg for mercy
-and search desperately for your corpse.  Good Luck!
+your past karma. Silently, you curse yourself for being such a jerk when
+you were alive.  With tears streaming down your face, you beg for mercy
+and search desperately for your corpse.  Good luck!
 ~
 0 8 0
 S
 
 #26137
 The garden~
-You walk through the castles lush garden. Flowers and plants of all kinds
+You walk through the castle's lush garden. Flowers and plants of all kinds
 surround you. To the west you make out the stable.
 ~
-0 8 0
+0 0 2
 D 1
 ~
 ~
@@ -4953,7 +4961,7 @@ D 0 26086 2 1                   close south in {GGreen{x door
 D 0 26086 0 1                   close north in {GGreen{x door
 D 0 26011 0 1                   close north in The {Yyellow{x door
 D 0 26012 2 1                   close south in {YYellow{x key room
-D 0 26013 2 2                   lock south in {MPurple{x key room
+D 0 26013 2 1                   close south in {MPurple{x key room
 D 0 26014 0 2                   lock north in {CCyan{x key room
 D 0 26014 2 1                   close south in {CCyan{x key room
 D 0 26015 2 1                   close south in {yOrange{x key room
@@ -4977,6 +4985,7 @@ D 0 26098 1 2                   lock east in The test of deduction
 D 0 26099 1 2                   lock east in Test of gratitude
 D 0 26102 1 1                   close east in 3rd floor hallway
 D 0 26102 3 1                   close west in 3rd floor hallway
+D 0 26104 1 1                   close east in the armoury
 D 0 26103 3 1                   close west in Servants' quarters
 D 0 26105 1 1                   close east in Third floor hallway
 D 0 26105 3 1                   close west in Third floor hallway
@@ -5048,19 +5057,19 @@ M 0 26006 5 26029               add a female servant to Another part of the hall
 E 0 26071 0 1                       equip a ring of fortitude (finger1)
 E 0 26067 0 16                      equip a dust pan (wield)
 E 0 26070 0 17                      equip a dust rag (hold)
-M 0 26007 12 26081              add giver upper mob to The Test
-M 0 26007 12 26088              add giver upper mob to Test of combat
-M 0 26007 12 26089              add giver upper mob to Test of thought
-M 0 26007 12 26090              add giver upper mob to Test of luck
-M 0 26007 12 26091              add giver upper mob to Test of endurance
-M 0 26007 12 26092              add giver upper mob to Test of knowledge
-M 0 26007 12 26093              add giver upper mob to Test of will
-M 0 26007 12 26094              add giver upper mob to Test of morals
-M 0 26007 12 26095              add giver upper mob to Test of determination
-M 0 26007 12 26096              add giver upper mob to Healer
-M 0 26007 12 26097              add giver upper mob to Test of disintegration
-M 0 26007 12 26098              add giver upper mob to The test of deduction
-M 0 26007 12 26099              add giver upper mob to Test of gratitude
+M 0 26007 13 26081              add giver upper mob to The Test
+M 0 26007 13 26088              add giver upper mob to Test of combat
+M 0 26007 13 26089              add giver upper mob to Test of thought
+M 0 26007 13 26090              add giver upper mob to Test of luck
+M 0 26007 13 26091              add giver upper mob to Test of endurance
+M 0 26007 13 26092              add giver upper mob to Test of knowledge
+M 0 26007 13 26093              add giver upper mob to Test of will
+M 0 26007 13 26094              add giver upper mob to Test of morals
+M 0 26007 13 26095              add giver upper mob to Test of determination
+M 0 26007 13 26096              add giver upper mob to Healer
+M 0 26007 13 26097              add giver upper mob to Test of disintegration
+M 0 26007 13 26098              add giver upper mob to The test of deduction
+M 0 26007 13 26099              add giver upper mob to Test of gratitude
 M 0 26008 2 26011               add a yellow guard to The {Yyellow{x door
 M 0 26008 2 26082               add a yellow guard to {YYellow{x door
 M 0 26009 2 26009               add an orange guard to The {yOrange{x door
