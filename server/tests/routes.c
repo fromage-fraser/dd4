@@ -26,7 +26,11 @@ static void stream(const char *file)
     FILE *fp = fopen(file, "w");
     assert(fp);
     if (strstr(wire, "DDMap.Ready")) record(fp);
-    pulse("DDMap.Begin");
+    /* Preparing a drawing can span pulses. The first frame must still be Begin. */
+    clear();
+    for (int i = 0; i < 16 && !used; ++i)
+        map_pulse();
+    assert(used <= MAP_FRAME_MAX && strstr(wire, "DDMap.Begin"));
     record(fp);
     for (int i=0; i<1024; i++) {
         pulse("DDMap.");

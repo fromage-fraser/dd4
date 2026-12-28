@@ -21,7 +21,8 @@ the filename stable. Review the key and identity history before renaming
 an area. Don't infer a match from its displayed title.
 
 Check the boot log for the count and each accepted revision. Missing
-files are normal. A bad drawing gives the key, record number and reason.
+files are expected only in a partial test. Check any missing live file.
+A bad drawing gives the key, record number and reason.
 Line zero means the file itself could not be used. Correct or remove that
 one file and test again. The server keeps the last decision for the rest
 of that boot. Never edit the world to make a drawing pass.
@@ -67,5 +68,37 @@ python3 server/tests/layouts.py /path/to/private/layouts
 
 The test creates disposable copies of area data and the player skeleton.
 It links a separate boot entry point to the game objects and opens no
-network sockets. The expected inventory is the S01 baseline. Recount
-through Builder and DD4 together if the world changes.
+network sockets. It counts rooms, directions and empty destinations from
+the area data independently of the server loader.
+
+## Reviewing a world change
+
+Run these from the repository root. The first two need only a checkout.
+The last two need a Linux build and private drawings.
+
+```sh
+python3 server/tests/world_inventory.py
+python3 server/tests/world_inventory_test.py
+python3 server/tests/map_sync.py /private/pilots /private/layouts
+python3 server/tests/world_maps.py /private/layouts
+```
+
+The inventory follows area.lst and checks room ownership, generations,
+exclusions, topology and cross-area destinations. A text edit alone leaves
+the inventory alone. For a changed exit check the reverse direction too.
+Keep intentional mazes and one-way exits. Review any reported change in
+Builder and rerun the private tests. Only then run the inventory with
+`--record`, inspect the diff and commit the updated baseline with the area.
+
+An ordinary room starts at generation 1. Keep the generation when redrawing
+the same room. Increase it before reusing its number. Put the new generation
+in both the drawing and `server/area/map-identities.txt`. Include an
+`exclude` line there even for a generation 1 staff or off-map room. The
+drawing can go missing. The exception must still protect that room.
+Restoring a previously excluded place calls for a fresh identity review.
+
+The five-area test verifies restricted delivery even with every file present.
+The world test enables the reviewed set in a temporary game. It checks every
+room's position, shading and landmark, every permanent direction, withdrawal
+and restoration. Captures contain undiscovered rooms. Keep them private.
+See [release and recovery](../scripts/map-pilot.md) for the live checks.

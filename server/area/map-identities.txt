@@ -3,3 +3,30 @@
 # area_key vnum generation room|exclude
 # Increment the generation before reusing a room number for a different place.
 # The published drawing must agree with the generation and exclusion.
+
+arena 14238 1 exclude
+hod 55095 1 exclude
+hod 55096 1 exclude
+limbo 1 1 exclude
+limbo 2 1 exclude
+limbo 69 1 exclude
+limbo 70 1 exclude
+limbo 71 1 exclude
+limbo 72 1 exclude
+limbo 73 1 exclude
+limbo 75 1 exclude
+limbo 76 1 exclude
+limbo 77 1 exclude
+limbo 79 1 exclude
+limbo 80 1 exclude
+limbo 81 1 exclude
+limbo 82 1 exclude
+ofcol 5577 1 exclude
+omu_canals 28509 1 exclude
+omu_canals 28510 1 exclude
+omu_canals 28813 1 exclude
+omu_canals 28814 1 exclude
+thoran 26786 1 exclude
+trv 537 1 exclude
+vamp_vale 20744 1 exclude
+vamp_vale 20745 1 exclude

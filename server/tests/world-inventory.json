@@ -1,0 +1,932 @@
+{
+  "abyss": {
+    "rooms": 60,
+    "topology": "cf4e8d8ef94bb4adfa4a68ecbf66cc773789a547c003191da8984cad64d2862d",
+    "identities": "6b132f753618064f8dcaf1ad4c602ead0eaa80a6bcc060a7885f0f204eb40a21",
+    "boundaries": "df24b705f37a29f46a919d4f7d748dd3036feee12857b60742327d76c597b4f1"
+  },
+  "adventurers_guild": {
+    "rooms": 7,
+    "topology": "e049f187e3d39a323595b40a0f16b6584320eee8df8e170a6357ff5c2ed2674a",
+    "identities": "5ed5c92630eee0de88640b1e39b5f3bde0efa881a1e27c001dedc1afb090f0aa",
+    "boundaries": "8f4b1d6784baf4e8e8cba268d15d866a0e144c443d93295a4206e54fd56d8152"
+  },
+  "aesir": {
+    "rooms": 9,
+    "topology": "8a8ea3f3adf9b3cd24e3e5e6359a46f584d45c74354486d9ad680480f226e6ad",
+    "identities": "ec22caa15c2a7bdc8ee14bf9369332610bd188b34c4e069b1474995609672cbc",
+    "boundaries": "d6de78b7999f5aab0f8d9c3d25e507995a3144cd374efaaea03554d07f2f3fcd"
+  },
+  "air": {
+    "rooms": 40,
+    "topology": "26ca33e0e41c2fb8ac5d2ea5f448e6510b2a8bcdf9bc9768b0d6ee34d9c6c502",
+    "identities": "3311bab601ddc0f4c2dc7869cdc8dec5ef1ffc500b9fad99d080349336e628cf",
+    "boundaries": "ad031e31cbe248705354f2164d619a8cdbad3bf9437fa32c3022907d814047d8"
+  },
+  "ambush": {
+    "rooms": 39,
+    "topology": "db1634dbb0027c8c6ece7a1f31d8d39c1b7f27e61140f725199f85487791f5f3",
+    "identities": "927b7b6eb00865b7b778cadf485fe84c6f1e20e10f9b928d211dfeebae58ef20",
+    "boundaries": "72d6ca5e6dc986259ed7565294f79999f95e30af49da862f5f75f5fbac5072db"
+  },
+  "ancalador": {
+    "rooms": 58,
+    "topology": "a46c808aa2bf7b031554dc8f1cc92ae5c0b7c948fa3a70ad9a01a133269b23d7",
+    "identities": "b213b696b01d3c9ca284bae470c0d70557626a3e0830d5169fb49c8e581dd793",
+    "boundaries": "8169191bc3e0edbe90829336f83f3d1a40d243d9de5c162bff0d0acd5dc6bef2"
+  },
+  "anon": {
+    "rooms": 113,
+    "topology": "abf9debcfa2e6a7571c0b1224eb8e2b147f3642554892535fe606a3a07f25c47",
+    "identities": "227552a4393a7ce60a3594ef9657d878ffcca95a9e2c658aa710ffee2b02f0c4",
+    "boundaries": "b9e9cd0c1e2708b2384f95c767758d263b4df7b1578b7bcd43c060a7de467062"
+  },
+  "anon_walls": {
+    "rooms": 120,
+    "topology": "5455e5fc58a15518ce8b47d0688d6278b33c7250a4cb091551588e1ec7f6aa94",
+    "identities": "4e6dae25f066435520e6c6861f37e73a24fd09ae4216008fa460357028506e25",
+    "boundaries": "6166701a2ba783f0cc5433cc63555d476039dd27cd2404b886d98175bf135b43"
+  },
+  "apoc": {
+    "rooms": 55,
+    "topology": "51194142bd45ce138b6e7b9df363257467b91b7b15dab7afe0a31f942e5588e3",
+    "identities": "93989f88407f4505fcbfa6a78631839382b13a02b74a6465aac22bc7ff09ef4c",
+    "boundaries": "ffdd7e80c525d31f0080b1e093a810a42a243273d29af0a97f77f8bc8b4c2bea"
+  },
+  "arachnos": {
+    "rooms": 56,
+    "topology": "2ee819fff52329f0ce98be19e7fabf237bec6bd68be9cd1352e00a3916f0f9a2",
+    "identities": "8112bc0dea7bed64906415f581954f02a514a0564cc619b01570e57279e192c2",
+    "boundaries": "4e386a00ac2d53a33e89c56ee2f6c81ce3a6e25cc28131be1abd842d2fa462eb"
+  },
+  "arcanum": {
+    "rooms": 152,
+    "topology": "8f4a26b444a5e2a11f0a4abc5d58701eced9038e85fc1a27cfde3f416b9fba46",
+    "identities": "2832c8d36c1df36342478756965de4857e7b38465f2512caa3567389ee894ea6",
+    "boundaries": "c2c3b43078dd27f8146c65aaec1d78c41b72c703a9686c8e6e59523702460fd6"
+  },
+  "arena": {
+    "rooms": 50,
+    "topology": "2a42d5d5acfd929b04815dac65c74bcc30174930fd4aa837048416f372bd0022",
+    "identities": "3bf5eafa260927387d06572c382442f9fff0d8e4d2cdddae36bc06c36a5fa091",
+    "boundaries": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "argent": {
+    "rooms": 100,
+    "topology": "285d86178de4a853407759d1f6776bc79e4fbf5c83b5fdcfba419236706f005e",
+    "identities": "877bd23aa7f89929ad8d155319fa27272551d21d670dadbcbfbaa37f7f85938e",
+    "boundaries": "d28adbc4e8838d5a7f3ec2c5fa5e57b3126be547c8f9e79eb07101962b6683a8"
+  },
+  "arikasbab": {
+    "rooms": 57,
+    "topology": "abe1c7df6171f3fa71f318c0d74445e4ed77f722e4a53aa5f78976d9ae8dbbf1",
+    "identities": "9ab0c9116dedaa43e36c96e502a0fa136aae3533bb5c102e49293ac09617d058",
+    "boundaries": "dc95322bb0c426e4021df1e7c1b70765a99c79dc454b951d8987bc644cecbc5c"
+  },
+  "astral": {
+    "rooms": 80,
+    "topology": "9d01ffd5ba6d81f7d5984b359f189a76f156e42b61de13209d3a10f98f6d6dc6",
+    "identities": "62571eee1eb11c48fe4c1f1dba54ec681dc2cb6315e73ba2fcdf25fc6b408f55",
+    "boundaries": "661717d7f8cc39af995675b36bcc837ab302d3dde2cc033b79b116fa4551432a"
+  },
+  "bastion": {
+    "rooms": 210,
+    "topology": "666a3cb9234e0f18b565b179b33afa501135dfe01ff4c564d3fe649ba69e1533",
+    "identities": "460f5f4ff445a298af9f82ae0b50460e2a6828acf021a825bbc2fdde4ff94b86",
+    "boundaries": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "canyon": {
+    "rooms": 55,
+    "topology": "a23194290340905b2e594c8f68199216bacd96935c4b06993d0a92af184ad43f",
+    "identities": "e0af60b3edd69e3fa8f18d62921a6ea1f58d50b4bc31de3f331f738b34ef2f12",
+    "boundaries": "37736213b00dd5f469552c6c0633d965b16ffddd35d290b306528de98f2cbba6"
+  },
+  "catacombs": {
+    "rooms": 146,
+    "topology": "9cfec5f9b9b555908ce7a743e04989930a4a4c50edac86e9b0a12722bd486258",
+    "identities": "ca759fd0a7718795c7df29a949a661399df290dd22c33fe5747d5d41bfa2d7d2",
+    "boundaries": "555102b9d412205aed957b63aec6d5b7035b212aa900a4a65b35bb537d296490"
+  },
+  "cathedral": {
+    "rooms": 56,
+    "topology": "e5b29969074f7abebf8f9573ebaf9e77c057953b5746312854bf7e30a497d2aa",
+    "identities": "d256b16482f26a1ce0d7cf15e236dce89d245437adab2aef4565e2b9c627bb6a",
+    "boundaries": "341242d70e2a40dae74e9321cc88cde8c7810d327e9fcc1ff8708f74c8a2daec"
+  },
+  "chapel": {
+    "rooms": 67,
+    "topology": "69fefdfaa73c74a0ac4eec7aeeaa9fd5806399d13c51148baefd5cbfcb63f432",
+    "identities": "0c17b5ccd8259a20509a6cbf8e25c5e56908c57f2dd1fe0b5ade23d96801ad4f",
+    "boundaries": "cafbf4b33b5ee89e77fa0bb08fe6ab03bd3e482a83e39d6d088bc06c91357b42"
+  },
+  "circus": {
+    "rooms": 51,
+    "topology": "2dff3c74e24c5901223039222ef65e17f086ce09203cce62086e0ff083106c0f",
+    "identities": "7ec36593a2a98513ab2755d10feafe845970d186f668d107d69b3055af0fde69",
+    "boundaries": "d8667efa8ffbe0943ffe4f30d8ac85929eecfa1847dcb3caa865a4a57456ea89"
+  },
+  "city_thieves": {
+    "rooms": 114,
+    "topology": "ccf931d53c7517b178b037111ab385c4775777eabd88052cf0ae2982c522b6a6",
+    "identities": "7c37188fd7986b0b34c2369aae2ea4ce7acc5fe832ba6362092af2acb8aa2f51",
+    "boundaries": "5fabaf2d752f19542d5f1e9694d813851b549a3ccc6a97b5a42a71c26c0d159b"
+  },
+  "cob": {
+    "rooms": 12,
+    "topology": "def133b02c613f8f72570aef1b9295bcd138d741bade67c772d48b5ec26cb2f3",
+    "identities": "95a3fe89f53aae846a14db7696d007c61e58155be1a5d9248c6c08a3d85bcfd2",
+    "boundaries": "664afe4e7dcba163fda37478477d8d7608f84d6174c78cee140ca4e88a60a64a"
+  },
+  "crystal": {
+    "rooms": 79,
+    "topology": "8fda6c983038c3866c7a3bc9270f7a2a7e4ac54c529735de93a326fb15120e68",
+    "identities": "663ee2eeed0e607c3ccca820e1ffdf7f7a8b5289b215882d383e27197981672a",
+    "boundaries": "11edbda871b3f288872fbf5ddc02a04feb12ed043c15cbd8e0b2bfc773cc5591"
+  },
+  "cult": {
+    "rooms": 47,
+    "topology": "5708522af99205323c1d164c7ad367a1b420fb143aefd8710bed502cb1f71f9c",
+    "identities": "8b0e6e4d4287d0cdfc1369bf171ac2377667f9bd0ee1066cf857c5d27f12e081",
+    "boundaries": "fb598d29f59ad7b472501e7262871a37c6c50284280b9e81435365da3f245e0c"
+  },
+  "cyclops": {
+    "rooms": 131,
+    "topology": "41845a8ce9dbe93d2a964886266fe889ca8fddb9cde9bbd91947926d474b93bc",
+    "identities": "fc2d307fb587bea8963c8488240d4264fa0a0967299c8a0b9535255cfeb4284a",
+    "boundaries": "e20a0c99ea0b80af3e1c50833f7f32941cd10e845f23e0dc05a8aafd8781e670"
+  },
+  "darkwood": {
+    "rooms": 96,
+    "topology": "27a3934e880c980f787732e0a4d46ae43bfc7b4a9745ae59922e0206419186f3",
+    "identities": "b5ef8b8450cee299913d77ceb81825958f1c3da7644e466c89d2a0693d5feed8",
+    "boundaries": "3b009ebeaa47b7c679f99b6b245f05dd666e723160ea9e673dcdcea0cd52d7db"
+  },
+  "daycare": {
+    "rooms": 19,
+    "topology": "73246081050cda3193f45618e8252ae91568db41d673b02b33e9d06a54d72212",
+    "identities": "b5654938c7af3d9746c3987ce5872f423644541e97ad3001eb266165ede6fa25",
+    "boundaries": "9daf002fafafb03ea9c3a9a71ad470516601b40ef2941a0e66db125bd3edb150"
+  },
+  "deathdun": {
+    "rooms": 123,
+    "topology": "ec9bb829ab2e0881b7b424b3749eeb94474c23a31088ce5d8449106a665418d9",
+    "identities": "f3451a463ee34dc490eb381acaa02464e638b779e7a1bfbf26638de23aeddb3b",
+    "boundaries": "54b3d584d388ed688b044e7fb349625e961ffdc4b02f9b7abd55416b42b45654"
+  },
+  "demondium": {
+    "rooms": 451,
+    "topology": "219d8ce4b2bd11ab2680ad8a1634708f67dabef7e1fb88db5f916ab1cd3701ed",
+    "identities": "1c7f03ee81c1cf18cc8c5491e08e75a28208d3e6f2ae7749be884fd43fb00db4",
+    "boundaries": "d2592dcd2b1427cb767c23a97fedc40188b7b11af6916b15c91b008c258847d8"
+  },
+  "descent": {
+    "rooms": 141,
+    "topology": "4d365bcf8c926e1cbb7fa7d319f63b40700c56063e104acdc6420cc307d0d0c9",
+    "identities": "db2538795a0e6eb3b6dbc4794718448b3dd4ac1668e8a052235efd855faf1eb5",
+    "boundaries": "c9a8bf308b36a41fcceaa7302f9841023437853ba0481df228561beeceb640f3"
+  },
+  "desert_of_despair": {
+    "rooms": 49,
+    "topology": "aa2cf0b8bd32945f26d5e9fff65bdb13fe59c4d7d84b0269f7a6fe719c96107e",
+    "identities": "64ae0dc932f3e6b33692cf1965480cfe254fdf6789b0351add8a9e64658c88b2",
+    "boundaries": "95a57d36f9e8ef0eb971d321a8f43e21cacaa8e8b2e456baeb1e8560a1347f8b"
+  },
+  "draagdim": {
+    "rooms": 190,
+    "topology": "19f06c635e1d147fd501dba6fa37659a5360a95d909bd9310ad945e11c448709",
+    "identities": "0bdcbba78ea36e2244010854717d94fc9a58a7753073378ba98207594d02f9c1",
+    "boundaries": "bc553c61989dfd9b6ea79d2ef8876952307ba6c0f0fdd5c5d68d56bc739b31a5"
+  },
+  "draconia": {
+    "rooms": 44,
+    "topology": "7a955cca1b80d42fc0bf837b9f30aa51666e861995e39a9900154a9135fe0174",
+    "identities": "e2a773becab2a8e9194ede7128bc03f850e1acee85fc5de3a7962d180536df89",
+    "boundaries": "b2a91e265de4066d54bbcff4a15036d38d771e7022b51d91433da96f2b91b00b"
+  },
+  "dragonquest": {
+    "rooms": 9,
+    "topology": "15f3f5a7ef8faa1a927bc856eb2b6db179d031481e22e6e82d6d941f9134fece",
+    "identities": "73f7d74d39ef7bd9d2b41c132aa8ebe1cf3af9386235fb6ab1e33dddaa81132d",
+    "boundaries": "748092a55e9d5a954a5decf792d6aa470daea1dc6c86b17298acc8bc90098b0e"
+  },
+  "dreams": {
+    "rooms": 52,
+    "topology": "dd4d786f4ee7df4d534a737cd9719a86d3e9d10579ab8b7bcfa25f3050c48eee",
+    "identities": "42c2187e9fe8e7ba286dd853d73b5dfe5b96fe06a0c3976492c2cdd132f52442",
+    "boundaries": "77e83dba7729d326c6caf3e4330add67b5a5d658c6e0cf794dc9720680245a8d"
+  },
+  "drow": {
+    "rooms": 56,
+    "topology": "ef94030e6f488ed5933d4d7570c1c677682d0eff8c3e0b6edc090cf351ccdc23",
+    "identities": "52d6b9e3b92f529a35916f1d5e064e960e7a1a8abe3331be417544e02f0a43ed",
+    "boundaries": "88550dc38ff0a87f684702baba3be603739037d038bd89254b7f664a86a0c814"
+  },
+  "dwarven": {
+    "rooms": 50,
+    "topology": "73b8189456d2c8b729da790ef5c834fb50a015f9d39647873faa4d8ad036d138",
+    "identities": "dc10978534bf542059fb9a57a1c94463f12c23f195ef583bea018f4b51004c59",
+    "boundaries": "51b4035c7d8cca4e83984a574d4d5f007caac4af04707694fa1f8f02874f5d2a"
+  },
+  "dwarven_catacombs": {
+    "rooms": 69,
+    "topology": "877233acb9c983c262cd695bdaaf7ec94612d412659e73ac07d56b5a976dd003",
+    "identities": "1a2fc005037a9c8668d2084d0eae835dd5fd348541cac937afad6f811d09b545",
+    "boundaries": "fd153bd1939582b96eb28a08e08401bd17570d73a7b750b9324def994feb2370"
+  },
+  "dwarven_home": {
+    "rooms": 38,
+    "topology": "cec27948650f0ff652159f453d721c5ed90ff06374db791311ebac2a7dc941a5",
+    "identities": "db2cb3ce1d4432fd0d73f055a5e9bb7eacadd98c7ba41b82c7e914e39777bfe5",
+    "boundaries": "78d5f81fb9ad227a4a702fc96fb22cfd9356fa48a692b4ae28a7cce8e2c64816"
+  },
+  "eakos_canals": {
+    "rooms": 132,
+    "topology": "2fce34e3e134d8c39536001813c6494b47ce5ad457e2502d4bf0abd86feab882",
+    "identities": "36e3a177f6b1b6d343e8a76eac6771e5391e287cc2eb2f84335f818b47f3d3ca",
+    "boundaries": "13e32a893914ab653618306a3be06e297521e498fb61b2221b7b71fcc6dba791"
+  },
+  "east_of_draagdim": {
+    "rooms": 54,
+    "topology": "d934ea341d9f9b2d9344b47b60ee545e0035626bf27738f4758de45d179a5da0",
+    "identities": "b3901989be5fc96516d3b981653f774a2433d4727b38ceb4bee43749e85a158b",
+    "boundaries": "379900ab8bc4e722710780e105dcf8abd38fb8b02edf8fb4ed772289e648d709"
+  },
+  "eastern_desert": {
+    "rooms": 47,
+    "topology": "c42247fa4fabca7029e0a9b80279233f88509a275062367f752eae7f68085292",
+    "identities": "77f04fdbe7902353be80de2a1e0dd25718dd7c2e13df326eba57265e5aff7605",
+    "boundaries": "8049e619fbdf6ef5b8405bb601bd5b83ebe0eedb0aa7ba4e87ec5562417c0723"
+  },
+  "eeriewoods": {
+    "rooms": 57,
+    "topology": "681f2a115a84805276eba09696dfde777cf0cd6f3e85b8ce52a9328f41869d28",
+    "identities": "f54cddfc581ec1375bc0311c3846312c9926b3ab95437aceaa17f08489d605d7",
+    "boundaries": "1675874a09f4d1c6724e2cbd4e2a3d16b4ea8a22027e563f174a43c762a97178"
+  },
+  "fleshmonger": {
+    "rooms": 20,
+    "topology": "8f5a5f22b02a3e5291ca08dd0f34f1a13750d4fa57194aa8f7fcb89938db8239",
+    "identities": "22c639e758d98e41d31b5bd0859130d81df9cfa7a4d85e5e8c40275e99643404",
+    "boundaries": "8c991a46b605635fe63c507f896e7048e13e89a365e17e5de395601a33be09dc"
+  },
+  "forest": {
+    "rooms": 55,
+    "topology": "964f7b37fe27859e0dc322dfec8454d39a93e3ae8961fd7ffeed838eee1f9da0",
+    "identities": "805e2eea769d112a37f499d637db8ffad5a1e08203d127ac4cedd2e7d073626a",
+    "boundaries": "6db0a322ebd234738153acc1e057a4f4b04ebbe4d4c77c5706df731f7298bf21"
+  },
+  "foundry": {
+    "rooms": 22,
+    "topology": "9b6564081e701e7c1419a155195e612af92a3373f89dc228c0081cab1ac8efbf",
+    "identities": "202a1cd64e0c21ac340765a86ad568eb318fac18b1edd26bae9781978b401e13",
+    "boundaries": "57edf53781586916b7d27f132cca9c07ffc86b4b7dcfc5c7e7f216caeebd67f4"
+  },
+  "freeport": {
+    "rooms": 77,
+    "topology": "42c06b22a1599bd88f6c159779b765771c7ef9e4e6911254782f376e90a60155",
+    "identities": "1815aba8f36c0185871c939833b3de9ac14570abcb87c0053fff3b3adb3ef7c9",
+    "boundaries": "1229d64fcd14f277b58aad44825aa8f47f6698cb7add6f159089eead3534b30a"
+  },
+  "frozen_lands": {
+    "rooms": 149,
+    "topology": "8739077d2ee75560944bde37993a3ee8dbeda95f868914af68dd69ec192ecfa0",
+    "identities": "735f82ae8d305af664b70061826f63f231a9ce7ba7b78f87f4e3d01c033e86e8",
+    "boundaries": "f55e401a7a4d4603fed3b9fec97c8856abb51144bf9f579c78afc3d317fa4047"
+  },
+  "galaxy": {
+    "rooms": 61,
+    "topology": "c99c9828553e1e299ed84d9881e190884e3afd1a0be06f34215d2a3eb66365fd",
+    "identities": "e256dabfd36e3a051155b02b7213e8c5ae9a75c9a84ccd329e4a4a88e9748e7e",
+    "boundaries": "0150005955ea8cbc77aaa6a77ae3872ab2ab69162544534921e799b361fedf9b"
+  },
+  "ghost_town": {
+    "rooms": 100,
+    "topology": "cf7e6dc0478a0bc387fb0fa102ec3723a24d0ad67e3d5ed9081a4d60d6b8cc52",
+    "identities": "ca382b32c18e1e3d776c444784833271e29e56f07c4fa91b09d733cd142907f0",
+    "boundaries": "488f86ff38510a3eec08e8e2e8d2f1f3f60cbd03ddeeb8a199a80e1af38b0512"
+  },
+  "gloomy": {
+    "rooms": 38,
+    "topology": "cb475045c27fa939c22014235810d503af6e2021fb632abae673578df25c30b1",
+    "identities": "3eabb3e6dfdf3eb5ecec8216c0fabcb0c68a2352518f10c48c38ee547746cbff",
+    "boundaries": "485b2c4a7ce9daab6b05f5ad217996b396625d6c2d9f92b4c70ea29712894185"
+  },
+  "gnome": {
+    "rooms": 89,
+    "topology": "fe6b3ebbba8723b005104afcb91251b3e7e65f82c0de84ceb5df3a02213968bf",
+    "identities": "f6a2837a91ca3f48854392d389105c61d12c005392f91148fd709af79d78e6cc",
+    "boundaries": "e8b4e1be37162851ab81b8b1aa99c9391fc108a329e4835aad83554cb385bc2c"
+  },
+  "goblin_caves": {
+    "rooms": 32,
+    "topology": "8fcb31dcfaa95a4c28bdc689a7a6a135c9a724efd79447dff56672c3fcc9b6ac",
+    "identities": "2f9310267e3e7d0ccf72783289087f346b511cf4ad495ea08fce1d20c9d7d506",
+    "boundaries": "ce9d8ce058d4f2b4becfc7bb492d0d20f42f41996838b6b49aff146d4cb132af"
+  },
+  "goblin_fortress": {
+    "rooms": 87,
+    "topology": "daae0084dfce4a45377204919bcdd76a4b4f52c8c6c6b55d41fc2ec6f7c5edbb",
+    "identities": "c72fbda4736bd91f6f09547a84eecb33e64897ebb8a4cc50e1207bd20f3e395d",
+    "boundaries": "63eb134e3ddff32640c21e8edab7c5b16bad468ad3e48817c4b0b47ed90802b5"
+  },
+  "golem": {
+    "rooms": 33,
+    "topology": "22c438cb69292b029ddeaa150acb34aa07f9239e4faf02da1671cf421d5cd597",
+    "identities": "4a0ea4c772e18d4f9b9e2b2ff95b60eb84b9d0bc8ac0593d6b166ac19ad3655e",
+    "boundaries": "392360cdf9f8df6642bcc426f2bcc7fa0fce8c066c9eb2b2e5874771c8502353"
+  },
+  "grave": {
+    "rooms": 33,
+    "topology": "956fffdb1136fb5e3e5e613d89235f59993c4e08564a228683244ef9fada9ea7",
+    "identities": "a158e7d1b5ad4cfb94c696e4700ff71a4734382b304823c57854abaf4d73451a",
+    "boundaries": "bb49011d80095758ad8a011c21b37ca4eebe0b7d41098a9ec94c8bca1e2014f6"
+  },
+  "gremlinlair": {
+    "rooms": 33,
+    "topology": "bb9cd1e135c4c79ffac6d476a20660468eb6a242b3ce5045a38580b0c91d7d65",
+    "identities": "4995ad3317066bee3a3a98aeda9d6e8f044aee6bdffa881f7cd781fa7f9f7ea5",
+    "boundaries": "96cbc929bb14b343ff1d0b760e1233b3c43b2cc1c8aa9cb52b3c18504b41ae8d"
+  },
+  "grove": {
+    "rooms": 20,
+    "topology": "bd7e379afdba6e2331ecc78f3db31ecee3cc8a11ca98b486d17bfd895644b2c8",
+    "identities": "8e1070416a4f81495705c0f91fbcdc1667a18fe3871bc4e76ea0823eab134990",
+    "boundaries": "056d30c3753947b8704be9b663f838b8bdd35c1abaaff319a93f6cd681c4d698"
+  },
+  "haon": {
+    "rooms": 71,
+    "topology": "bfcc73aa7d711e8be6aa5f43529493d67435be0448e6a2eabd3025cb58a2f36c",
+    "identities": "e2d0bd995f462e66909b57a6079d92f1ca17b4ab96e9641b636d5ca4f17ff1f4",
+    "boundaries": "2bf7f3ae91935685541a02a3caecb2324c3440006a8343a99075e1862d283362"
+  },
+  "harpy": {
+    "rooms": 88,
+    "topology": "898819459305724944bd7138020ad5b5003c1cf5cd87f9f5c77dfa8f5a7403df",
+    "identities": "920267c93529524962811e3a411100eb300bdded84b919f8ac14d37121c216da",
+    "boundaries": "e95fde7ad91154235d351d0e580537996904748746ecd118c1b249eb13348718"
+  },
+  "haven": {
+    "rooms": 33,
+    "topology": "5ae2a345cad7d6af83915e942cda4410993f69eda8d611659ffcf93ac27a0d08",
+    "identities": "33c9bad79a1a2dc67a08b52c3c27110ac295417f67b3b70629b9b4d1d99a8b7d",
+    "boundaries": "19d9a5147564b0c617570a473edfadd1eee5ea4796072639617a377e7de2e4af"
+  },
+  "heltower": {
+    "rooms": 84,
+    "topology": "6f1124b2147a2641501e61d61d2b95d1a6061c15863618f926a9a0c7c63b5aef",
+    "identities": "973bda33591b40e2639da4013f42ea9a1e31f03ccb128e67ad4a159e4d462bad",
+    "boundaries": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "highland": {
+    "rooms": 200,
+    "topology": "eb2bd9ed50464767b5085ac46b77cd96a0a3acebef1db60a9bdefaf4dc9fdeaa",
+    "identities": "6155713975d21b3b4072ce7181c8a849a153afb1baefc86ebf4e49b5168ff2c1",
+    "boundaries": "0f4c1222be76b8486430fdc8fece299a4fa859dda9eef24bb1971483cc11467f"
+  },
+  "hitower": {
+    "rooms": 183,
+    "topology": "4af3cb397a7a7ced770ea234f3cb18e59e99e76f2497e54e132fde0c1c7b3028",
+    "identities": "412c973f654cc4d36a2cfd00bfe26402afedec4806547f96bb94640ba818877b",
+    "boundaries": "aa970cf8beeca918fe26a6ded81ebaf7f18f91ca552fc68c20a45e69f3e8e021"
+  },
+  "hod": {
+    "rooms": 106,
+    "topology": "f92758436cd7f36bee85c32b0080859d67cf1d743964933c8ba7489a898791e4",
+    "identities": "7f0499da058211d40241fe102b15a3b73f0779a053788ec36f29a2fc50a46117",
+    "boundaries": "2334b8313d4136362764a46125f085f2bb26c86e2a0033cd1f4d4207aab93377"
+  },
+  "hood": {
+    "rooms": 72,
+    "topology": "384d0e7203827aabb8882bb132925948f57123693e317fbf023e5ba4bc6af6e8",
+    "identities": "e7c6f22594233d9eaf36d127494e2f0d2a10c4d330b2b358fd8d34700de01848",
+    "boundaries": "aee54f5472628186d87f60fdfb45ed8372c3b3db2b3d797f7104b0ef7317154b"
+  },
+  "immquest": {
+    "rooms": 1,
+    "topology": "af91202717065b9055e939c390479a6a78f645c3f92db4757007430dfdcc3ccb",
+    "identities": "3f903de5c3bc74112d42e28ccccefd4dc3e05c66e20bf60db42bea28955e3810",
+    "boundaries": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "immquest2": {
+    "rooms": 1,
+    "topology": "b5fc2aed75af3da3589c4ee2e2adeb466dda0488305ad9c00a8c2ca21af71a28",
+    "identities": "24c8c3bbe7fae6422e1ba764b089c8c9be83ec5d83e3a78ba712c35882e6078d",
+    "boundaries": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "juargan": {
+    "rooms": 78,
+    "topology": "dde1be4c8b14698849a49dc32ddd7c4f811a80e176345d68f2c90b94de361edd",
+    "identities": "81e3f25ea9c89dd0688378efd11489fe5241ac46def4cfda3f26dc4d0002c808",
+    "boundaries": "08c67d1688ad290e2760db70805742248d9bb9722beb9a2a45dc3c00e5fb6664"
+  },
+  "kahsis": {
+    "rooms": 132,
+    "topology": "6b907e5ff95ac4f5ac903d036906544baae5a32caca63fea8fddec3862a26d56",
+    "identities": "8f4ebe0496bd05a697ff44fe8dc7601419ef84f68b69896a9c1293fc754d4e53",
+    "boundaries": "f0c56c2aea6cb2005cb9ba8d07de25f64bb28d794c12b4271fe5891847518d7b"
+  },
+  "kaladim": {
+    "rooms": 31,
+    "topology": "ef5878a37a105f3f3fa83307ad8ab72e9e7d1a6499d4773e0f96ebb93a13bb97",
+    "identities": "38a65748ddf1abff6849a317d9027a057ff10b67cd5bca56fea6e68d89aec4a9",
+    "boundaries": "22ab819d644e2a5c41712ba6a34f4252750a7314e4294f1fa2207c33196829c7"
+  },
+  "kerofk": {
+    "rooms": 158,
+    "topology": "62f31acc07a0e0cf123aa43a1d9f8847dc329b03b2f2be9fdde0b7b457bfaa54",
+    "identities": "617a2f33196824b556237eb08485afb25080448cb0704bfe0f30349fc4bce7c3",
+    "boundaries": "f012eb95c634e36a60b54b826409eadb9c7897249ff43e0a8a0713e7c7b5211c"
+  },
+  "krondor": {
+    "rooms": 129,
+    "topology": "6eb1739ac0a30b80b27722cd21f4be7fc6d411a91b4d83de3234548b2a971f5c",
+    "identities": "d0ed7bbe09b2344f9620ac0ae47695ffd32bfa01da751181948e06c6463d5796",
+    "boundaries": "a5e5c88df8f1b116e5c455e5a9565bb1c4214cedf3c109696cbaccf945f46255"
+  },
+  "leanon": {
+    "rooms": 61,
+    "topology": "b2fb3cf7430f8560100d0aaa8debd5df60f259fba70f85fc7540bcdef0018158",
+    "identities": "5b8920aba1e87205a37308104266ed0f46e7a41aabe6b29f0965e9df42934410",
+    "boundaries": "008110732b61bc5208508f0b64a83bbda243ece4e3b360e358df680994f4cc46"
+  },
+  "lemmings": {
+    "rooms": 31,
+    "topology": "f08f09cffb15b0cf39b402d6455cc4f7b66c3204aba8c2424df6ecf468697ba5",
+    "identities": "ba17381f8957310cfff850c462d47ed129ba57843a18e69cc2c8f866689eb6c3",
+    "boundaries": "80e8eb847838bc4b3b5922b223ff83af7c9b9f396fafcdf612c1497192dca562"
+  },
+  "limbo": {
+    "rooms": 27,
+    "topology": "974f5958efadd310373e5f18d8f5fee86d9a7f8d85d425751c8a1f68a27edca8",
+    "identities": "6e58b397a91b082d93ec5549a2a1cc3aef4108169f6d85e6c8e8d2d3b7a882b0",
+    "boundaries": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "loe": {
+    "rooms": 5,
+    "topology": "8b4b47d112f59bab915d8caf9f799159e9a2f38b8f308c5330537ecb0168b0b8",
+    "identities": "487e1f1a55595c36c3b18f4cab748ea7e4d239c6cbaec23a09c2bfdb90f39faa",
+    "boundaries": "965b0fb625ee2521b17d90a1de67feb566e41d0f77bd1cd4b2a8dec3711ada7b"
+  },
+  "lotus_temple": {
+    "rooms": 173,
+    "topology": "9d7aa323e0bfef0df5d57b5ef9effdc506774b07653097f4a8f4f972e72e86cb",
+    "identities": "3af97bff5fc3c69ab4b7787faa892e474b599b31babaa510caf73b4958705b1c",
+    "boundaries": "3c81b31d08cc8f7ab54aa2c3e94052e335c43674e3ed9e2d7f266bc0510753b6"
+  },
+  "magicgarden": {
+    "rooms": 106,
+    "topology": "257e26a600d42f429b4996731c307e8a791d475be812f0ff9bac900c7ee74dbe",
+    "identities": "d3720719412abfc29979985205430121bdcd9e681c4d6d1d57e4996d780a6f70",
+    "boundaries": "ddac2ec7e5924eada248d614ae759051cd46490578411250d85304f7d3be99f9"
+  },
+  "mahntor": {
+    "rooms": 100,
+    "topology": "9a24865df331d2f69b7464456e63ef17c8f37d257cb56aecb441683f281c8f04",
+    "identities": "e0956202f3af1dd1f2368287dd047f87e353e64101b45a1424a7a0f903b9b043",
+    "boundaries": "81f04224a1e62e87e25fc479d57ec321efb8d4041f74b5fd7be1b74632541521"
+  },
+  "marsh": {
+    "rooms": 18,
+    "topology": "a53fd4a5a1412193bb3518de571d69d6baed212ee091c72b2193ee6778215b60",
+    "identities": "fd211b8eb248bc539d90075926a204ca63be6b9ca3209eb05d16e75e40795016",
+    "boundaries": "2b922c07f12231994615953a14f38f6396ce7e637575876105cda40326300db0"
+  },
+  "megacity_one": {
+    "rooms": 28,
+    "topology": "be3ead5173dfa969bceddb49401efed7e640e60e994eba2084f9affbab63c25c",
+    "identities": "45f94155fe293be7d86fe3ce56de4e0822e9a6a0a31776a0895baac2b187e243",
+    "boundaries": "a5e135533fcc50d50ffc2f6d162c90a63fe8ae21f6e6b5d920543e68c74eb1c3"
+  },
+  "midennir": {
+    "rooms": 45,
+    "topology": "145c97a59a816db9675821e5fe86c08802a793e5bc80c01a27ba2b5ab68245e2",
+    "identities": "6b50fc58cd30ea52ab26275b74d5da91c9c40556faea320735b1fb8ae734c94f",
+    "boundaries": "505131754f93fe315b633a0f4213c1b913be781d1ecbf83c6863d2545a7db86f"
+  },
+  "midgaard": {
+    "rooms": 130,
+    "topology": "8c660467eb48c012d6d206af3b4c0f94f3152ebee785aa3dd725021a9f12a568",
+    "identities": "54089ba3f3f74ffe78fafd09a58c769c571ebfda0f703e0dbd03b9ae23a23553",
+    "boundaries": "3df702ad336954c66ee9c782310b0dd9b82d4904655afaecd9cec45ce95c8229"
+  },
+  "mirror_realm": {
+    "rooms": 170,
+    "topology": "7f59cea713fb981e02832250aea05a05e98a6d6461c1fb2a423a0997ddf9c529",
+    "identities": "8baf7d04774bd514a5b962a4f9ac54a9c8195bc1dfda4fee176aadf9f9687c53",
+    "boundaries": "f470ced77375622c586488159c7f2276f1ce8e3e5bb5f212059e123c7e070dc8"
+  },
+  "moc": {
+    "rooms": 6,
+    "topology": "33ad7842110a81a20deaa37fdd1c7d96bc5197ce5b376320033e5883f183dd36",
+    "identities": "674209bd45154fb1a0e0adf16ed8853e6a89ec938729b348ffd7a7921c43fb41",
+    "boundaries": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "moria": {
+    "rooms": 121,
+    "topology": "1c6403e02de25def57996f084917e7d075aa61233741f62095d990f595a65383",
+    "identities": "4a5810df60945367bbb6e506a806338d42b9376ccb9964c52329e0afed6c100e",
+    "boundaries": "cfd3da8e0cdaddb26e00249f576675afb1818ae59406615457d2e62fa8aff1a1"
+  },
+  "mrinthas": {
+    "rooms": 70,
+    "topology": "d65f29498d6716749008a4eba82361d864348e003e1cb8b1fd81a1cffd906a08",
+    "identities": "bc738ee3562c0dca32ba821334ef3c9a0b9828fee10375252c4cc4365e382242",
+    "boundaries": "f983def928c594f2a71b9fabbe2f6d1e9b20d376f0f280fa34b466b45684a92e"
+  },
+  "mtdoom": {
+    "rooms": 107,
+    "topology": "2e542d7ff7a01cbf9f2a9199bc7d608eb55ccebb943de701e3db4bdec09fd2e3",
+    "identities": "4669bd203404200e33375e7a69a430717fd77301e013d3c7a2c2c00f855e981c",
+    "boundaries": "26bb04caa5c6013318bc158a6c3efe77adab381d489ef5a11c77b78c87b842a7"
+  },
+  "new_ofcol": {
+    "rooms": 102,
+    "topology": "59b1e7e40beb312c782ddd29cb4cdec6ba8b2c2384e83612f3f57c6121a8ce84",
+    "identities": "49d3dc6696b3569f8243372623e2847aa9e1001b7a201cec7982bc194ba2bcc6",
+    "boundaries": "02a99a89216aa78ff9db679fda37d4c19b2684672d1559f0ccb0c9be0cdfed6e"
+  },
+  "nirvana": {
+    "rooms": 60,
+    "topology": "6af2e951fb0c4db85c7dbfe586cc1e271e76129fddcf55e69135dc44bca3ca6f",
+    "identities": "bb5d16dffee5de64ea70b388cdefb66116342140e3847e1e6663cf00bfb93ce8",
+    "boundaries": "d6fc1f4d5eaa9bd259ef356afbca0053cba61102531b8d1ecae78855eadf1099"
+  },
+  "ofcol": {
+    "rooms": 8,
+    "topology": "5b312ad7f6f2c3dd632bddb0af6773d9714257336e50ec31f9d86870a71321e8",
+    "identities": "4d52decde4049e7e746d4ca32ac439161df09d0fa80e77d755c7541525c39983",
+    "boundaries": "2a64883f09dc6eefa1f7351442c1789f1d4afbfa89a7da8f294feaa50812d356"
+  },
+  "old_thalos": {
+    "rooms": 86,
+    "topology": "4dcda6d6306f704905b347b803e15f1490ccbf46eda3692aa2d5507b64cab642",
+    "identities": "71b82eff489e40cf902172648e51c7abae8befd5e341c34936076ad12b37114f",
+    "boundaries": "550f19c03258e862f7218a577c7b8e2db3f3645ab3b019b5599e31ba91e99189"
+  },
+  "olympus": {
+    "rooms": 47,
+    "topology": "d61b568e388e3b37ded01dc6af78388881585b761f429bc11d5bc7d09dfa55b7",
+    "identities": "cdf469468758c59c0f573fb070a7bf536414a9d13bd00f808cdfbcdba4ca5460",
+    "boundaries": "43c80c27647e1b60e2dc87cc8314f31d5f69b9c1484bfc4cc0a6fb0d71018375"
+  },
+  "omu_canals": {
+    "rooms": 68,
+    "topology": "2231f6b005debbeb843eeb9e166be397db73eb92ae93f088ffdd3d6517662e01",
+    "identities": "8842c1056b6d0e14b7c6e3729fbf792b3d1377ec3ddcb544bfd3eaea0bb15c5c",
+    "boundaries": "51b8b8ab59d50848fff028016a183e3529b142426e36aa157fc3b086be323d96"
+  },
+  "omu_central": {
+    "rooms": 243,
+    "topology": "210e43d8e69def51c7b0f338ede4458811c46beb22d1019c9c91ede1c386d4a6",
+    "identities": "7a624466c261de7abf58515e90e1357c44bbe7333d72121398276b7cb042cb51",
+    "boundaries": "f52182b8ce92de1f1285ab9bfb6ac7c578177077343e5e56286ebd6f0c4aaaff"
+  },
+  "omu_sovereign": {
+    "rooms": 48,
+    "topology": "d8613415055e04867cdb3d8a36cda89262c0ba4db4c2b0204462fca4f7148945",
+    "identities": "9eb5fba0f1f0a221c1d6ffb9d9f5dfa399d66905ae43a98efc4784af48d12ab0",
+    "boundaries": "f9a972090c0ba2f54e243557ae16f85b0c97ab683d03152194eaf1e35aa9487a"
+  },
+  "pirates_isles": {
+    "rooms": 129,
+    "topology": "85791344a669cbc0cf4aedd2fe4081072e073cc30137b6ebbdf1f1738b617423",
+    "identities": "7735d4cdef93076628be4337a207c582aba34680e4af86427796a337ca604c0e",
+    "boundaries": "e6219acfd0cfb54d717e534eb9347f5919d6e39a5a6ad36cdcf2fe56938c3e6a"
+  },
+  "pirates_seas": {
+    "rooms": 170,
+    "topology": "5caa4ee626448fe728b2f656be1f0faafe0ac595e35ea81f4ae916034eb0fe4c",
+    "identities": "4fc366bc557514c9e57a3876d87958fa1c624c61944724ab390646f6567f9657",
+    "boundaries": "cba3217445c0af774cc655174301c7e503af714c013106a87c62d8fac736093b"
+  },
+  "pit": {
+    "rooms": 48,
+    "topology": "9088f8f2720dcfaa2e73946343449bd0e94e4e0ebd1fbf1e0f6133ab994cfcf0",
+    "identities": "276c428a18dcfa3fb9d4169b73d4d4765f51f957354fdf3935822064fdf12649",
+    "boundaries": "c8679ba60a0f1a41012a2b8ca164368d9f4818b5a10f242e4760b859fccb7ceb"
+  },
+  "plains_north": {
+    "rooms": 46,
+    "topology": "7b1f2668f1063cca340a5bc45932611d8f4b211a648a1cae74dbe405d81b99ee",
+    "identities": "a47f51b7203de805bc47b243dab955e729768b03fc0b45dba873f3b7a0a26f47",
+    "boundaries": "6c4a0499726f3d7a77ca142f1d43cb0a4303399fab39322b8351e19830cd24c2"
+  },
+  "plains_south": {
+    "rooms": 70,
+    "topology": "43d2d056138576ef4d959f876deb0bf5f63a17f41336a1b721d0773e16083469",
+    "identities": "9832531a9f384780398e672f1fc072f180096070728c4c693aa7b8c1cadc787c",
+    "boundaries": "c4062d45b23877811e450848a3bdfacb117678a1cab28e9ea94c8f22b0cc27a2"
+  },
+  "portal": {
+    "rooms": 118,
+    "topology": "de877d555bdcac97b3ed7481babe83653802647061e31483be0ee9f8d5267b1c",
+    "identities": "e6658a349350462f91ec1e2d832d69765660d0a6425555600f6caa27fd666782",
+    "boundaries": "c8087032cc28f5ce4136fb9722f430af9371447cb563aa244fd991686ab55ba0"
+  },
+  "prince_fortress": {
+    "rooms": 113,
+    "topology": "7cb9825238af17eae7e4934fee08c5f39ab8aa7235c8ef2264e7f16a43bfacae",
+    "identities": "f4c67aaa920634e392d28758f268cb0698b4330316a194fb4f0b66c3006a2b62",
+    "boundaries": "9b8a603512086bf611c9a6d4cd9097764182a435050544b46450457a63167ed3"
+  },
+  "purgator": {
+    "rooms": 27,
+    "topology": "a25642f8d26a93ea42a8d1f4874d0796abff7633436689733bc41cbbb5348f21",
+    "identities": "f6c300cc820a3d493a894f611b14e76da875d7bb85eb0a91884f99a8dc779cdc",
+    "boundaries": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "pyramid": {
+    "rooms": 60,
+    "topology": "04039e17855272d698b92261d909de18fd8b097ea18b28c0fceaf7e7c4813439",
+    "identities": "92c4421d67828b76f33acb41039660acef99bfa21352e716e8b4c79e2256ffa9",
+    "boundaries": "660aed0061675a07b913d6623c8457a48973d99e60fdc2232ab1bc64daa4d387"
+  },
+  "quake": {
+    "rooms": 199,
+    "topology": "84e5d904e9cfc73c1fe0f2fbca3b03e11cef24d95b2bf35870721cf0c1736695",
+    "identities": "2dbbbc306ed02baf8f4e028d6694b2791b6e620eee1422a864fd31a78f1d2756",
+    "boundaries": "953da13a50a916a73694b0cb9f5bbb79c8f373697952e9f70ad0b364a2f3a7bb"
+  },
+  "rats": {
+    "rooms": 43,
+    "topology": "7a9feea1ebfbe6313e2c81b97fac3243fb0af0c3d4e5778531d455dde1ddb4ca",
+    "identities": "74d10234bbebed24a958c71bcd1d7b04e4e2213d709c3de586ab4c38379498da",
+    "boundaries": "3fff499cdc7c12d24be82dcb9be9f189e30e91ccd08e3bbddf81f3ae8995bf53"
+  },
+  "redferne": {
+    "rooms": 17,
+    "topology": "6fb3b94812c6aaef5fc408bc035f419a766c7c723ce8cd84ef12391523cd782e",
+    "identities": "514f5e9400974459c412fa5bc2df82242aa0cc86b750de4bfff68db21ace13e9",
+    "boundaries": "dd5e244813d0586fc48af5e843dad10017bc1398ff60cb6d2e63a0ee29d6b0bd"
+  },
+  "river": {
+    "rooms": 47,
+    "topology": "c19570b7f99e027c9d52bc139a5cff1b74b67e37e99b36313455d8b30c6fdc72",
+    "identities": "0930f44021ce8a8e25f12a3a1454c246c1128d42639280ef4aae83dc7ce2753e",
+    "boundaries": "4cd9fcd629043441256eb1c92d4f44f2fc9ab16dd02de25841b80bdf7d9984c1"
+  },
+  "sahuagin_arena_jail": {
+    "rooms": 100,
+    "topology": "091f8f8f61a2038d870767c0a239892cef231cd1a626a1fe4d3abda15138dade",
+    "identities": "4882a47c3dd9a3261c23b4deb676719a8b401e962366df2ca199efa8b6d12345",
+    "boundaries": "eadcad22c413e3de366a39d8811833be7be90218a855d1245fdf0dcee3c3f0f9"
+  },
+  "sahuagin_canals": {
+    "rooms": 231,
+    "topology": "ad1895c51b4e23ddf3fcb5164ef1cc76bcd749353d50c44084480fff46199348",
+    "identities": "08c414fa0472e07a4c0c3da7a18794d8910e8beb1a3d22519b841a68dc9a946b",
+    "boundaries": "f1db29c562780ee34ababf71f5b7999397c87229df5b71328d611da6c72f97b4"
+  },
+  "sahuagin_market": {
+    "rooms": 104,
+    "topology": "f99e538cda72fd5aecea150e96ae3be5136b65c064682966b95849d996697bb9",
+    "identities": "dc7d6aff6e40c0e5c03357ff8cee155494b50d784283c4e798b49307f6d45d35",
+    "boundaries": "fa21f8c6b4346be8b5d51589502bb97b67b040a32b345f020a3ac19e73970bf5"
+  },
+  "sahuagin_military": {
+    "rooms": 48,
+    "topology": "7e1ca5d10ab11334b5cc2bdc5c7572e7259696fb85771d6f901eb1968874a6fb",
+    "identities": "ce850328244cd4e7249410396cb48fbd5c528a4b2ededf9575b125212a097fb9",
+    "boundaries": "781b5449d758495722acfc2033cba412d9c5f1067a4ee01e3a1a9c86f5e0433b"
+  },
+  "sahuagin_prince": {
+    "rooms": 94,
+    "topology": "38f50deac87c213cf463e0a528192571afd0af85ac453cf9251720ff4e703258",
+    "identities": "9203f5c284c1a74ba6190a91ea6b5218f2b18b42ba4476bb17d72f2b27dc7ee3",
+    "boundaries": "f8e1205c4f9bc6b1c43f22e19613f135315443cfae1bb409ad5d5f9c8dfb8559"
+  },
+  "sahuagin_res_north": {
+    "rooms": 40,
+    "topology": "fa94428e855ba3b391181f67230a79fdd341be874d99a0da7d2d78efe486b92c",
+    "identities": "daff39c50849effdf6c5f7eee61a20bb5b7771d014101b382cb885b36094bde3",
+    "boundaries": "b71b95eb27b31f9ef4fb585819a813330787fb53b050a2fc173039b1eea46065"
+  },
+  "sahuagin_res_south": {
+    "rooms": 40,
+    "topology": "17123415a489b41fd411bd45bfe3fa105eae9e89b4ca8b5a436a8a9230f4a6a8",
+    "identities": "d56817858e51a00d33135018684fe71f6dd05d1bb44c413abffbd5f797ee048f",
+    "boundaries": "9cb0db55970eafc444f74a8f15a34ba77c53405017f670be37898c64624ee2c3"
+  },
+  "school": {
+    "rooms": 37,
+    "topology": "97408809a34724db75caa1acad447b3647e0167820fde2b2614819f24ad91134",
+    "identities": "143c382ad49e587077b45e3eb6209faba791a1f6927d90336090dfdd5fc3457a",
+    "boundaries": "3ddcdb61018f024165cafb3a9d5824dc72eec7b5274a3f83b17623f7b47e21c3"
+  },
+  "sea_deception": {
+    "rooms": 47,
+    "topology": "64edb8791983fe05fafa32541d8afaec68f5a3f64c9694566f5629bcc572aacc",
+    "identities": "b2a2e5adf402dde92a60ae118612a6e88c460a8607c81cb6378819fc5b8a097b",
+    "boundaries": "539571d163813945c237e51d394e665995affcab93fee58ab73a2f56e581ea0f"
+  },
+  "sentinel": {
+    "rooms": 73,
+    "topology": "82f04e606432d1e361628e39045aee2465badc3eca2268f62bc02bb5be09b256",
+    "identities": "919820e5123032793e272a8097ec510a4f8103c2872f1bfb71907ca5d6ae4b16",
+    "boundaries": "611e7f3b2a1b4a1e03e23af93fc4b183e11567420ba5ce8a1927eb44d981c921"
+  },
+  "sets": {
+    "rooms": 1,
+    "topology": "2b9488faee3f5d22b57633f1985d9ba1c23f47885b67e68fe958ff86e2eae357",
+    "identities": "cfaf875bc5b306aa59b90d326fb09c95dafbde8fd6b5b57ae42dd25d23674483",
+    "boundaries": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "sewer": {
+    "rooms": 177,
+    "topology": "450ee6aaaedfc25d39a3b2ebd9be08dbb8a3ad68c6ab429d4137a9642555e53b",
+    "identities": "aa0c69d6ca063287d82106aa7f9987c91be756c43ffaae3bb5b9cfc07e30cb20",
+    "boundaries": "a20b354381509c80c38ad9788f66d0a3154c52e7a5a5ad1366fa7c591611891c"
+  },
+  "shadow_keep": {
+    "rooms": 98,
+    "topology": "97f2f72db9cadbf06c091ce6834984f4310eb17bd755aaf7a3f517295337804c",
+    "identities": "375f42dd29538816d547083b87c4b99112d11cb536595bb94fee6ff679b778e5",
+    "boundaries": "ce50b5a6cdcd534ff1aeab0eee9539f4020075b94f0ec53b194165f061040f05"
+  },
+  "shadowsea": {
+    "rooms": 49,
+    "topology": "9022a1c1a6b2252adb8a33a5c2c2e6b497240a42490303873d40b0ab02011d2a",
+    "identities": "8156e09c15556ef994f89f51a56b9d121d3e3319d64ca98271e729b84bd40b31",
+    "boundaries": "fcd575271e7a0e3513f4eecc3241039aed8b95f0f33e81e2b499bd87131c808e"
+  },
+  "shaolin": {
+    "rooms": 37,
+    "topology": "1b343e510aa0debda9d2f82c1ed45c97ea80cb8c9872431db16999b5b7e653e3",
+    "identities": "39c66b4a68c97deb447fe2a5b011f09b307263f1ce60039be8e1a0825e615f6b",
+    "boundaries": "d3bb2ebf56349d072747feb160c01f6c0682c22b018505ff321914feeb5b5d20"
+  },
+  "shire": {
+    "rooms": 58,
+    "topology": "0cb4e965c39d5586e84f6c98ca515518863c658ed1e81ddeb4189059c1a3df77",
+    "identities": "a7e5b5dbb5718a2ce142747145de6eea1570d3be49d60705a0678f63a325d6ff",
+    "boundaries": "973c5337855f6d8d95952380efd8c3c45ecc59cc84a1606e05454fe9e703102f"
+  },
+  "smuggler": {
+    "rooms": 55,
+    "topology": "5b375cdbe0d44c061d2f66e00286763c49b87aa2e6ee349272bb909d121bb2f3",
+    "identities": "4bf771fc92c591f78906c1fef4325abcc8c25be2fafe9ba5742c136e3ddf0d3b",
+    "boundaries": "1b040264461229b264d233528a00f8cd07e9ee29cee3f75219bb9524c9bb724a"
+  },
+  "solace": {
+    "rooms": 120,
+    "topology": "157a832e660e89899de2cd51a10b54d742445ce4c4c02bd131845086e19ccc85",
+    "identities": "a0a3a4ad153cbc9262bf23c1d138e20e3f49a002fffe068518a6346d14112506",
+    "boundaries": "9e4dc01346ae2bda993289d504f63be758ca2c951d4b9defc5ba0d57fe17ee32"
+  },
+  "som": {
+    "rooms": 8,
+    "topology": "f2e9742a169498f058dd7b89760b64752288236aa974cd4b35b472f3d79258f5",
+    "identities": "618105b93eef9b9c331a97acee1f82626f8f17128494baeaeb0e1ed8de00e1b6",
+    "boundaries": "7460c8845b3d6f913f23f981824df462f017774e263933df8757411e37ba3ffb"
+  },
+  "swamp_conn": {
+    "rooms": 50,
+    "topology": "dd3f9a839ae5deddded197f3d073efb27e4907abb9925a2e75be0db4e210d2d7",
+    "identities": "22604bc0db5cbaf5c8e173e7fffafe80e5b88410285e53622216da4c8d46890f",
+    "boundaries": "f1766f760bafa195aa519bd34a0b56f2bbbe3c3e0e556f5bebd1fbff6433facf"
+  },
+  "tabernacle": {
+    "rooms": 72,
+    "topology": "ce1e59b5581424b351b428f4fcec5e35165615ac99fde5b3322f4306d7d11610",
+    "identities": "1d383b8685a7557c982a980d7295488a2a46195cb0b183e92ec86c94fb5cd09e",
+    "boundaries": "0a67e6adf94fd92d0ee6e858f178da3c3187cecd2f2eb4b16b0300522f90d211"
+  },
+  "tentusks": {
+    "rooms": 160,
+    "topology": "27c871ed85a591d35c0f50d4a8efda35c9271af1e9d52b07c9411784caeb896d",
+    "identities": "1306f20164d0afe15019d391ac731443a36ef636fcd6c4635b244df765b82adb",
+    "boundaries": "b99411010cf809446e279bf50cb4066429d36b6479ebcafb75f3931247cc5c51"
+  },
+  "thalos": {
+    "rooms": 80,
+    "topology": "d5efebf7aa4051f9456f59f94b540280c613f52119f697a869d0b810f1873ebb",
+    "identities": "f86591b19588c6f06584391e3d180a3513652286fed410d948070af53b97432d",
+    "boundaries": "59812ec362da96c206131a55f005f6b608bbc1d6cb18aa33b436d3caa0c1d595"
+  },
+  "theswampofdespair": {
+    "rooms": 111,
+    "topology": "b7776b4ec79cf4ac2ba359b1b512d688c0313599adb5d98d106c1e7056425fe0",
+    "identities": "7c48ce57f45a4ba27705b7bc1b8fe723655ea33c0736a091820e54d9e84b6d35",
+    "boundaries": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "thoran": {
+    "rooms": 87,
+    "topology": "89c7960b3d04c2d199015d194648731fa2883acf1b51f6bed97a7f78ff6908dd",
+    "identities": "381fcb082ca62ce317eb1e95cd120780e8dbfe165dc9fbeb83ea42c00483bd79",
+    "boundaries": "2d635700004c50b50e301bec99810a091a954c9e5bd2bc4f448b56ed21dbcb93"
+  },
+  "three_trials": {
+    "rooms": 105,
+    "topology": "b8154faaf08cdf64d2fe0d156db8a661927b6f412742f54e93bf64d078687667",
+    "identities": "d97629eedabd7afc1aadca12a0f6f8f15e5109a2e552b5bca964f1c4f1483ccd",
+    "boundaries": "cb4bcc645ba3fa90cfa26a9f3ac30dc5bdd5fa6bdb71f5510e2b632acde84f8c"
+  },
+  "tpi": {
+    "rooms": 129,
+    "topology": "e93faa8a901b5d037060e0edf89b8b56407d7ea96dffcf615b8e148fbe96b8d5",
+    "identities": "1e7517b965d1c68288437b8ee11e00bc43071d07e93e27ba4dd61a1733bb12a9",
+    "boundaries": "ed0734fb3bb99f7101e9e12c90e8381848cd2ae370ce993cbcfd7f48642a8354"
+  },
+  "trollden": {
+    "rooms": 5,
+    "topology": "b13fc95fd60c88a284a5cd405cc8b6b1861319c7923b2234bc3cae31b8b8d304",
+    "identities": "7cfda454028d38bbc599377df03f62719948a2e21f5c0a190bb2298fe068bb25",
+    "boundaries": "c925bd907aa81e200d3b1ce22da163677d3e79121004412ad77472a983a7d34d"
+  },
+  "trv": {
+    "rooms": 8,
+    "topology": "fd067c99893b87c2fb9f5d5b5e6bf8b02ae24a5cd702ed54a542e8eaebcee097",
+    "identities": "829dff2549ef34de9b5a0194b6c31100d95f2f0e688aac742e4650360c4cdb36",
+    "boundaries": "b6454016caede668829dc2d4a65b82313a5ad309fd1ce80310075557582023dd"
+  },
+  "ultima": {
+    "rooms": 185,
+    "topology": "258117b8a6cf3a4b20ce89830681b47d7b0f69bc7f48d2dcecedefe851543762",
+    "identities": "95292347add9c483268d5523354ffb72e587e659c7406500fe491b7c9eb72d44",
+    "boundaries": "a035b93bb8782949da6ec9f59c8ff7c7aae6ea15cb8f08573b10722dc925de71"
+  },
+  "underdark": {
+    "rooms": 492,
+    "topology": "1e5a5c66638dc3c9ae385e5dff144a9e4d7911a4f08d5c336855d63e054db814",
+    "identities": "20624de4eab300a8f29463825e2dde01dc1032f0a429769b1214b18001726302",
+    "boundaries": "2cc1c8379c0822eba44384773fae0c5e20a9b152531c9a37c2503c1fdcadac27"
+  },
+  "undersea": {
+    "rooms": 101,
+    "topology": "e3001c40f468006b033d9055be7ae264cfbc362c878a9d727727f0e57040ad27",
+    "identities": "4be5b5279b3d8524365628b0404c0848e1abc19eff529aff285e8b2d8623fc79",
+    "boundaries": "56972c2c83196f73b6b4351598437d9c3d71590d5a45d987edf85adfa278b288"
+  },
+  "valley_elves": {
+    "rooms": 84,
+    "topology": "ae96e5e1572649f9ed9cfff0796308eb8d4db3209a75e1e70a1e73ea993ec6a8",
+    "identities": "69a6a25f3ad144e4011cd746786380f79278744bfece45fea59946f75f3ddbaa",
+    "boundaries": "e6848a346d426e0fb000c5bf5ebe49261133f30b104531723a6f0d78c240bf22"
+  },
+  "vamp_catacombs": {
+    "rooms": 95,
+    "topology": "d8f447b08775f0f384803fc18f52af7529b4aa9ddfde8bf7ce409668c41f33c2",
+    "identities": "f1b7b54ad22bdc45f3c50252562c76c8a73671fdc9aad80cef7053e78b4ec799",
+    "boundaries": "44c317e71060333a610b58a5ae6d1ba21579077cde525ad05ae41027124b556e"
+  },
+  "vamp_hive": {
+    "rooms": 218,
+    "topology": "2c37e2bc292114771d20be65c25fa3a166e42f6dcff7b84a3dd7deb561d11da1",
+    "identities": "f449da085168813fefcb144ddeade4bcbfd74e38072bca61a746c2f5797ea593",
+    "boundaries": "2d6dd9b0df52165125597a6a0bccb1aaba919a923e69023783b4d66e15cac95c"
+  },
+  "vamp_vale": {
+    "rooms": 146,
+    "topology": "6be4b8e0f524df1c560fa45546d15457e49e7e2c0286808ac770c20ac16af47c",
+    "identities": "dd9feb664e5048cbdb651ca4cdee9567879eb7a39d1068df47d462e00eb9dc8b",
+    "boundaries": "7ba6083fbde6c5a26751e5b663e8dc2895ed0d8d15546e7d0cf592eee8936786"
+  },
+  "warkeep": {
+    "rooms": 43,
+    "topology": "e3ef17d16536ba22fcbd1d20745023681e1b0fc8f9bcb61ae02c69eb8385847a",
+    "identities": "a785b67afab03d14db65cadf9809272ca1f761ae478c3406b551fd079f817720",
+    "boundaries": "f7b0559b487118096fe8345a40bbb8a687b7382c7da36cbdf41d3b9171034e6c"
+  },
+  "wastelands": {
+    "rooms": 17,
+    "topology": "3981927e2c6dadb4a2fbcad71c16cddd86a2b9b3e7127b1421c1d18da783ec3b",
+    "identities": "24a2500353f107c9c1e6f0de823002cbb5c1f3f85ac48da5925494aa4a2dcee7",
+    "boundaries": "33f30a6500571d985c754385bc1d278034c7da4e627c09c6da17bc23624d5606"
+  },
+  "whitevoid": {
+    "rooms": 5,
+    "topology": "226748369f08213a37e6bb02770f5e1de2c7923318c9a11f2bed797f6c3662f7",
+    "identities": "f6b44f94de50fe238c3f96e5002d7b93cd6948a592d855fc2f345b223c9e4832",
+    "boundaries": "ee6e98523d094e746106b06f52f2f5ba8779292bfb1f7b7effc70cb8d2a8f7e2"
+  },
+  "witch": {
+    "rooms": 70,
+    "topology": "a2ba2e6e2a30e34748c77634eb162b85f38959daab149ac97757fd8853a9edeb",
+    "identities": "11949c756de1bd44288a809bf74612ec5ee8b55ddb1ee9a6f172b687c04e4b1a",
+    "boundaries": "d119ed396179e3720aa54e68c948db91fc29bb55f3cdcea880af19c29bd445c9"
+  },
+  "wyvern": {
+    "rooms": 61,
+    "topology": "06d5ccbc638682f030c99f328136da716d81658b139572fea06d3dd49da03b4a",
+    "identities": "23f6b87bf073db9246519aa28aff8e7c1b93355b158eccaa4abd98e0a10044b5",
+    "boundaries": "0b9ce06434833492edaefd1195892981f6a55d3ffbcf2dd91f8964571d17af5c"
+  },
+  "yggdrasil": {
+    "rooms": 24,
+    "topology": "c427a794eb5cf52c71118d5c8c1bb7159a70fa5cc887101eb9e237cfd198117e",
+    "identities": "3217132155e185053fb0f6bf18bb1f18dc2928a7ba43055b89bf35ee82cfa409",
+    "boundaries": "4c23812089b611677b50d4a1ccc1d6421e223b868ded4f3686557d7f43a58473"
+  },
+  "yitrite": {
+    "rooms": 198,
+    "topology": "65290c308d2b622c93ae4b48bebf66bba91adac60d1e2792d82ae3dfa3c238c0",
+    "identities": "f93775468acf7ebac548ddf1cd0e7ee3c8f5650de4c22e2cac4d60db9c6d1c24",
+    "boundaries": "54bbe0d779bacc9f4df25900fd5a7fb7cb8b1ddad91787596bd9d748e5c61782"
+  },
+  "zyklor_tower": {
+    "rooms": 286,
+    "topology": "7408c5e311ecc510464700e863f847d4d28953b4504dc3feacaeefc2d5eabcba",
+    "identities": "e6baa8cb48549b4b68cda622bec3a7a0378a28cc511a55a3099b71b4f24ec02e",
+    "boundaries": "89a683ac3a31b67fed8e4ec32d58fe9c33bb88fd6df20f9acc649b89fad7697f"
+  }
+}

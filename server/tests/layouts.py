@@ -11,6 +11,8 @@ import sys
 import tempfile
 from pathlib import Path
 
+from world_inventory import inventory
+
 
 def signed(body):
     return body + b"SHA256 " + hashlib.sha256(body).hexdigest().encode() + b"\nEND\n"
@@ -35,11 +37,16 @@ def exercise(base, source):
                     *(o for o in objects if o != "comm.o"), "-lcrypt", "-lm", "-lcrypto",
                     "-ldl", "-o", boot], cwd=src, check=True)
 
+    rooms, owners, _ = inventory(area)
+    slots = sum(map(len, rooms.values()))
+    empty = sum(dest <= 0 for exits in rooms.values() for dest, _, _ in exits.values())
+
     def run(name, count, expected=None):
         proc = subprocess.run([boot, str(count)], cwd=area, stdout=subprocess.PIPE,
                               stderr=subprocess.STDOUT, timeout=40)
         output = proc.stdout.decode(errors="replace")
-        summary = f"Layouts: {count} loaded, 155 areas, 13053 rooms, 31809 exit slots, 32 without a destination."
+        summary = (f"Layouts: {count} loaded, {len(set(owners.values()))} areas, "
+                   f"{len(rooms)} rooms, {slots} exit slots, {empty} without a destination.")
         messages = [s for s in output.splitlines() if "Drawing not loaded" in s]
         assert proc.returncode == 0 and summary in output, (name, messages, output[-900:])
         assert len(messages) == int(expected is not None), (name, messages)

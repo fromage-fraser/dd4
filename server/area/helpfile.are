@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- Kept off-map rooms out of exploration when a drawing is missing.
 - Fixed the spire stairs, doors and directions in Bastion of Shadows.
 - Clarified the notes in Purgatory and the sign in the Judgement Room.
 - Fixed access to the genie's lamp and a mist exit in the Swamp of Despair.
@@ -3856,15 +3857,17 @@ Type these at the Mudlet prompt as shown. Use HELP GUI to get back here.
   ddmap safe         Wait for the game to confirm each step.
   ddmap fast         Request fast travel on older servers.
 
-Walk a route to teach it to your map, even before the area has a
-drawing. You learn the way back too if the opposite exit leads
-straight back and isn't secret. See HELP EXITS for details.
-The Mud School comes mapped.
-If automatic maps are available, your map opens after your first
-successful save. You can save from level 2. Each character gets a
-separate map in this profile. If you turn it off, it stays off here
-for that character until you use DDMAP ON. Before DD4 knows who you
-are, OFF lasts for this login. It doesn't change server recording.
+Every area now has a drawing. The Mud School comes mapped. Walk a
+route to learn it. You learn the way back too if the opposite exit
+leads straight back and isn't secret. See HELP EXITS for details.
+If a drawing goes offline, your discoveries stay safe. Wait for it
+to return before walking there automatically.
+
+Your map normally opens after your first successful save. You can
+save from level 2. Each character gets a separate map in this
+profile. If you turn it off, it stays off for that character until
+you use DDMAP ON. Before DD4 knows who you are, OFF lasts for this
+login. It doesn't change server recording.
 
 If you're testing the manual pilot, use a separate profile.
   ddmap pilot status   Check access without changing your map.
@@ -5301,7 +5304,8 @@ arguments, these reset the messages to their defaults.
 ~
 
 104 MAPCONTROL~
-Use this logged command to run the map pilot.
+Use this logged command to manage exploration and map delivery.
+GENERAL is the usual live setting. Use PILOT or AUTO for testing.
 
   mapcontrol status
   mapcontrol roster
@@ -5324,8 +5328,10 @@ PUBLISH approves the exact candidate shown for the given revision
 and enables it. Check the fingerprint first. A changed drawing must
 have a higher revision. ON resumes the previously approved copy.
 OFF stops automatic travel through that area and keeps discoveries.
-A missing or altered approved file leaves the area closed. An area
-that has never been published still maps normally.
+A missing or altered drawing pauses mapping for that area. Check
+the approved revision and fingerprint before restoring the file.
+Keep excluded rooms in map-identities.txt even during withdrawal.
+Restart after replacing a file and check AREAS UNAVAILABLE again.
 
 A change refreshes active maps and stops automatic walks. Players
 can start another walk once both ends have loaded. An older GUI
@@ -5384,7 +5390,7 @@ still gives you totals but leaves out this room and its exits.
 You can learn routes before an area has a drawing. Saving won't keep
 your test map. Use MAPTEST OFF to return to your permanent map.
 
-In the DD GUI server map trial, turn MAPTEST off before using these.
+In the DD GUI, turn MAPTEST off before using these commands.
 
   ddmap showall          Preview the current published area.
   ddmap showall status   Check whether the preview is on.
