@@ -9,7 +9,7 @@
 -1 demondium~
 Welcome to the pits of Demondium!
 
-Here lies 7 levels of evil, banished by the efforts of Absulom and Zrack.
+Here lie seven levels of evil, banished by the efforts of Absulom and Zrack.
 
 Each level requires that you complete a task before you can proceed.
 
@@ -2946,7 +2946,7 @@ S
 #21504
 Darkness~
 Your torch flickers and succumbs to the power around you.
-You can not see anything at all.
+You cannot see anything at all.
 ~
 0 1|8 5
 D1
@@ -3376,10 +3376,10 @@ D5
 E
 writing~
 Here within this archway lies the Demondium of Thrasher,
-where once I banished them.  Do not wake this demon
+where once I banished him.  Do not wake this demon
 from his slumber!  Else all the lands of the world will regret it severely!
 
--Absolum the Cleric (in memory of Zrack the Mage)
+-Absulom the Cleric (in memory of Zrack the Mage)
 ~
 S
 #21523
@@ -3491,7 +3491,7 @@ D3
 S
 #21529
 Outside a cave in the Pits of Demondium~
-Mist swirls around you, obscuring you vision.
+Mist swirls around you, obscuring your vision.
 The air is foul and rank and hard to breathe in.
 To the north a cave beckons.
 ~
@@ -3519,7 +3519,7 @@ D2
 S
 #21531
 Pits of Demondium~
-Mist swirls around you, obscuring you vision.  The air
+Mist swirls around you, obscuring your vision.  The air
 is foul and rank and hard to breathe in.
 ~
 0 1|8|1048576 5
@@ -3823,7 +3823,7 @@ that stops any further progress.
 0 1|4|8 5
 D0
 ~
-~
+seal~
 8 -1 21548
 D2
 The way is blocked by a magical forbidding.
@@ -3838,7 +3838,7 @@ In front of you lies a magical ward, that stops any further progress.
 0 1|4|8 5
 D0
 ~
-~
+seal~
 8 -1 21549
 D2
 The way is blocked by a magical forbidding.~
@@ -3852,7 +3852,7 @@ In front of you lies a magical ward, that stops any further progress.
 0 1|4|8 5
 D0
 ~
-~
+seal~
 8 -1 21550
 D2
 The way is blocked by a magical forbidding.~
@@ -3869,7 +3869,7 @@ There is a dark gap in the south wall, leading downwards...
 0 1|4|8 5
 D0
 ~
-~
+ward~
 8 -1 21551
 D5
 ~
@@ -5222,7 +5222,7 @@ D0
 0 -1 21639
 D2
 ~
-~
+ward~
 8 21509 21641
 S
 #21641
@@ -5233,11 +5233,11 @@ stops any further progress.
 0 1|8 5
 D0
 ~
-~
+seal~
 8 -1 21640
 D2
 ~
-~
+ward~
 8 21510 21642
 S
 #21642
@@ -5248,11 +5248,11 @@ stops any further progress.
 0 1|8 5
 D0
 ~
-~
+seal~
 8 -1 21641
 D2
 ~
-~
+ward~
 8 21512 21643
 S
 #21643
@@ -5265,7 +5265,7 @@ There is a wooden trapdoor set in the floor.
 0 1|8 5
 D0
 ~
-~
+ward~
 8 -1 21642
 D5
 The trapdoor leads to the next level of
@@ -5276,12 +5276,12 @@ S
 #21644
 The Hall of Portals~
 You are standing in a void, grey, featureless,
-with 8 portals lined up like a corridor ahead of you.
+with eight portals lined up like a corridor ahead of you.
 ~
 0 1|4|8|1024 0
 D4
 ~
-~
+stone~
 1 -1 21500
 S
 #21645
@@ -5643,7 +5643,7 @@ D0
 0 -1 21664
 D2
 ~
-~
+door~
 8 21524 21666
 S
 #21666
@@ -5655,7 +5655,7 @@ completing the third level of Demondium!
 0 1|4|8 5
 D0
 ~
-~
+door~
 8 -1 21665
 S
 #21667
@@ -6223,7 +6223,7 @@ S
 #21701
 Sand Vortex~
 Suddenly the wind picks up and you are lost
-in a whirling vortex....you instantly lose
+in a whirling vortex. You instantly lose
 track of the path you were following and
 stagger through the vicious winds. A gap in
 the wind and sand momentarily opens to the south.
@@ -6256,9 +6256,9 @@ S
 #21703
 Sand Vortex~
 Suddenly the wind picks up and you are lost
-in a whirling vortex....you instantly lose
+in a whirling vortex. You instantly lose
 track of the path you were following and
-stagger through the viscous winds.  A gap
+stagger through the vicious winds.  A gap
 in the wind and sand momentarily opens to the south.
 
 If you had followed the right Arab's advice,
@@ -6281,8 +6281,8 @@ for completing the fourth level of Demondium!
 0 1|8 0
 D0
 ~
-~
-8 -1 21703
+door~
+8 21526 21703
 D5
 The wooden trapdoor leads to the next level of
 Demondium.~
@@ -6440,7 +6440,7 @@ The River Styx flows fast through a narrow
 causeway. The walls are sloped and almost
 impossible to climb.
 ~
-0 0 1
+0 0 7
 D0
 ~
 ~
@@ -6470,17 +6470,17 @@ S
 The River Styx~
 The River Styx flows fast through a narrow
 causeway. The walls are sloped and almost
-impossible to climb.
+impossible to climb. A narrow passage opens to the east.
 ~
-0 0 1
+0 0 7
 D0
 ~
 ~
 0 -1 21714
 D1
 ~
-~
-8 -1 21754
+passage~
+8 21511 21754
 D2
 ~
 ~
@@ -6492,7 +6492,7 @@ The River Styx flows fast through a narrow
 causeway. The walls are sloped and almost
 impossible to climb.
 ~
-0 0 1
+0 0 7
 D0
 ~
 ~
@@ -6506,9 +6506,9 @@ S
 The River Styx~
 The River Styx flows fast through a narrow
 causeway. The walls are sloped and almost
-impossible to climb.
+impossible to climb. A narrow passage opens to the west.
 ~
-0 0 1
+0 0 7
 D0
 ~
 ~
@@ -6519,8 +6519,8 @@ D2
 0 -1 21718
 D3
 ~
-~
-8 -1 21759
+passage~
+8 21511 21759
 S
 #21718
 The River Styx~
@@ -6528,7 +6528,7 @@ The River Styx flows fast through a narrow
 causeway. The walls are sloped and almost
 impossible to climb.
 ~
-0 0 1
+0 0 7
 D0
 ~
 ~
@@ -6544,7 +6544,7 @@ The River Styx flows fast through a narrow
 causeway. The walls are sloped and almost
 impossible to climb.
 ~
-0 0 1
+0 0 7
 D0
 ~
 ~
@@ -6560,7 +6560,7 @@ The River Styx flows fast through a narrow
 causeway. The walls are sloped and almost
 impossible to climb.
 ~
-0 0 1
+0 0 7
 D0
 ~
 ~
@@ -6574,7 +6574,7 @@ S
 Underworld~
 You are walking through a grey featureless tunnel in the Underworld.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -6588,7 +6588,7 @@ S
 Underworld~
 You are walking through a grey featureless tunnel in the Underworld.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -6603,7 +6603,7 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -6618,7 +6618,7 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D0
 ~
 ~
@@ -6633,14 +6633,14 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D0
 ~
 ~
 0 -1 21724
 D1
 ~
-~
+door~
 8 21511 21742
 D2
 ~
@@ -6652,7 +6652,7 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D0
 ~
 ~
@@ -6674,7 +6674,7 @@ D0
 0 -1 21726
 D2
 ~
-~
+door~
 8 21511 21728
 S
 #21728
@@ -6688,14 +6688,14 @@ The earth appears to have been recently disturbed here.
 0 1|8 0
 D0
 ~
-~
-8 -1 21727
+door~
+8 21511 21727
 S
 #21729
 Underworld~
 You are walking through a grey featureless tunnel in the Underworld.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -6709,14 +6709,14 @@ S
 Underworld~
 You are walking through a grey featureless tunnel in the Underworld.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
 0 -1 21731
 D2
 ~
-~
+door~
 1 -1 21739
 D3
 ~
@@ -6727,7 +6727,7 @@ S
 Underworld~
 You are walking through a grey featureless tunnel in the Underworld.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -6742,7 +6742,7 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D2
 ~
 ~
@@ -6757,7 +6757,7 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D0
 ~
 ~
@@ -6772,7 +6772,7 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D0
 ~
 ~
@@ -6787,7 +6787,7 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D0
 ~
 ~
@@ -6802,7 +6802,7 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D0
 ~
 ~
@@ -6817,14 +6817,14 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D0
 ~
 ~
 0 -1 21736
 D2
 ~
-~
+door~
 8 21511 21738
 S
 #21738
@@ -6833,20 +6833,20 @@ You have stumbled upon the burial chamber of a Queen - here lies all the necessa
 items she needs in her journey into the afterlife. The Queen is not entombed here,
 but her servants are!  The ground seems to have been recently disturbed.
 ~
-0 0 1
+0 8 0
 D0
 ~
-~
+door~
 8 -1 21737
 S
 #21739
 Underworld~
 You are walking through a grey featureless tunnel in the Underworld.
 ~
-0 0 1
+0 8 0
 D0
 ~
-~
+door~
 1 -1 21730
 D2
 ~
@@ -6857,7 +6857,7 @@ S
 Underworld~
 You are walking through a grey featureless tunnel in the Underworld.
 ~
-0 0 1
+0 8 0
 D0
 ~
 ~
@@ -6871,7 +6871,7 @@ S
 Underworld~
 You are walking through a grey featureless tunnel in the Underworld.
 ~
-0 0 1
+0 8 0
 D0
 ~
 ~
@@ -6886,15 +6886,15 @@ The walls are covered in hieroglyphs
 showing the glory of the great god
 Osiris.
 ~
-0 1|4|8 1
+0 1|4|8 0
 D2
 ~
 ~
 0 -1 21743
 D3
 ~
-~
-8 -1 21725
+door~
+8 21511 21725
 S
 #21743
 Hall of Osiris~
@@ -6905,7 +6905,7 @@ The walls are covered in hieroglyphs
 showing the glory of the great god
 Osiris.
 ~
-0 0 1
+0 8 0
 D0
 ~
 ~
@@ -6924,7 +6924,7 @@ The walls are covered in hieroglyphs
 showing the glory of the great god
 Osiris.
 ~
-0 0 1
+0 8 0
 D0
 ~
 ~
@@ -6940,7 +6940,7 @@ You have entered the presence of an ancient power - Osiris, God of the Underworl
 The room is covered in hieroglyphs honouring the god who watches over the Underworld
 and guides the spirits of the dead to their Judgement.
 ~
-0 1|8|8192 1
+0 1|8|8192 0
 D0
 ~
 ~
@@ -6950,7 +6950,7 @@ S
 Underworld~
 You are walking through a grey featureless tunnel in the Underworld.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -6960,7 +6960,7 @@ S
 Underworld~
 You are walking through a grey featureless tunnel in the Underworld.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -6974,7 +6974,7 @@ S
 Underworld~
 You are walking through a grey featureless tunnel in the Underworld.
 ~
-0 4 1
+0 4|8 0
 D0
 ~
 ~
@@ -7068,14 +7068,14 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
 0 -1 21755
 D3
 ~
-~
+passage~
 8 -1 21715
 S
 #21755
@@ -7083,7 +7083,7 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -7098,7 +7098,7 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -7113,10 +7113,10 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D2
 ~
-~
+door~
 8 21511 21758
 D3
 ~
@@ -7129,10 +7129,10 @@ This chamber has lain undisturbed for centuries, as the long-dead pharaoh rested
 in the Underworld where none could desecrate his tomb. However now you have
 disturbed his final sleeping place...
 ~
-0 1|8 1
+0 1|8 0
 D0
 ~
-~
+door~
 8 21511 21757
 S
 #21759
@@ -7140,10 +7140,10 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D1
 ~
-~
+passage~
 8 -1 21717
 D3
 ~
@@ -7155,7 +7155,7 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -7170,7 +7170,7 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
@@ -7185,26 +7185,26 @@ Halls of the Underworld~
 Your footfalls echo softly as you walk further and further and further into the
 Underworld. You wonder if you will ever get out of here.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
 0 -1 21761
 D2
 ~
-~
+door~
 8 21511 21763
 S
 #21763
 Queen's Tomb~
-This chamber has lain undisturbed for centuries, as the long dead Queen rested
+This chamber has lain undisturbed for centuries, as the long-dead queen rested
 in the Underworld where none could desecrate her tomb.  However now you have
 disturbed her final sleeping place...
 ~
-0 1|8 1
+0 1|8 0
 D0
 ~
-~
+door~
 8 21511 21762
 S
 #21764
@@ -7217,7 +7217,7 @@ time of Judgement has arrived.
 0 1|8|8192 0
 D2
 ~
-~
+door~
 8 21609 21765
 D4
 ~
@@ -7230,10 +7230,10 @@ This room glows yellow with riches beyond
 your wildest dreams! This must be your reward
 for completing the fifth level of Demondium!
 ~
-0 1|8 1
+0 1|8 0
 D0
 ~
-~
+door~
 8 -1 21764
 S
 #21766
@@ -7435,7 +7435,7 @@ Mountain ridge~
 You have climbed to a ridge on the mountain,
 and the winds threaten to blow you off this
 exposed place. You can continue to follow
-the ridge to the south.
+the ridge to the west.
 ~
 0 1|8|8192 4
 D0
@@ -7775,7 +7775,7 @@ S
 Small Trail~
 You are walking down a small trail towards the foot of Karem Soulbiter. The
 mountain looms ominously, filling the entire horizon. You can see a little
-further to south the makings of a trail up the mountain.
+further to the south the makings of a trail up the mountain.
 ~
 0 1|8|8192 4
 D0
@@ -7822,7 +7822,7 @@ D2
 0 -1 21801
 D3
 ~
-~
+ward~
 8 21511 21803
 S
 #21803
@@ -7833,7 +7833,7 @@ before, and where it leads to.
 0 1|8|8192 5
 D1
 ~
-~
+ward~
 8 -1 21802
 D3
 ~
@@ -7857,7 +7857,7 @@ S
 #21805
 Secret Path~
 The path here turns to the south, and you
-can feel magic power in th air...
+can feel magic power in the air...
 ~
 0 1|8|8192 4
 D1
@@ -8012,7 +8012,7 @@ of a vast granite cliff. The sheer size of
 it makes you feel lonely, cold and powerless.
 
 It would be unclimbable, were it not for
-the stairs carved into the granite to your north.
+the stairs carved into the granite to your east.
 ~
 0 1|8|8192 4
 D0
@@ -8376,11 +8376,10 @@ this great harsh mountain!  The summit is
 a mere 2m wide, but from here you can see
 all the lands around you - and everything
 looks grey, harsh and cold.  The only way
-off is back down, however there now seems
-to be a ward blocking your way in that
-direction. This is also the last place
-where you can recall ... the only other
-way out lies in killing Thrasher.
+off is down, but a ward now bars the way.
+If you plan to recall, do it here. The
+stairs beyond the ward lead deep into
+the mountain.
 ~
 0 1|8 4
 D5
@@ -8410,7 +8409,7 @@ hiding place of the Demon Lord Thrasher himself...
 0 1|8|8192 4
 D4
 ~
-~
+ward warding~
 8 21608 21838
 D5
 ~
@@ -8436,7 +8435,7 @@ S
 #21841
 Inside the mountain~
 You climb further down the set of stairs
-into the hearth of the mountain. The stairs
+into the heart of the mountain. The stairs
 end here and to your east you can sense
 a great source of power...
 ~
@@ -8478,7 +8477,7 @@ sign~
 Hear me stranger - do not attempt to breach
 the portal.  Once it has been used by a
 living creature, then all the undead hordes
-lead by Thrasher will be unleashed.  Instead
+led by Thrasher will be unleashed.  Instead
 your path lies in the tunnels around you.
 You must visit all three tunnels to continue.
 I strongly advise you to take the south tunnel
@@ -9296,14 +9295,14 @@ S
 The Hall of Thrasher~
 The staircase ends here, in a wide hall.
 Set in the floor is the emblem of Thrasher.
-You can not go any further down, as the
+You cannot go any further down, as the
 heat is too great. A large wooden door is
 to the west. There is a small sign on the wall.
 ~
 0 1|8 0
 D3
 ~
-~
+door wooden~
 8 21606 21894
 D4
 ~
@@ -9311,9 +9310,9 @@ D4
 0 -1 21888
 E
 sign~
-I have removed the heavy curse of this place, it should be safe to recall from here.
+I have lifted the curse here. You can safely recall from this hall.
 
--- Absolum~
+-- Absulom~
 S
 #21894
 1st Guardian of Thrasher~
@@ -9323,11 +9322,11 @@ a door, and the door's guardian.
 0 1|8|8192 0
 D1
 ~
-~
+door wooden~
 8 21606 21893
 D3
 ~
-~
+door bronze~
 8 21607 21895
 S
 #21895
@@ -9338,11 +9337,11 @@ a door, and the door's guardian.
 0 1|8|8192 0
 D1
 ~
-~
-8 -1 21894
+door bronze~
+8 21607 21894
 D3
 ~
-~
+door silver~
 8 21609 21896
 S
 #21896
@@ -9353,11 +9352,11 @@ a door, and the door's guardian.
 0 1|8|8192 0
 D1
 ~
-~
-8 -1 21895
+door silver~
+8 21609 21895
 D3
 ~
-~
+door gold~
 8 21610 21897
 S
 #21897
@@ -9368,11 +9367,11 @@ a door, and the door's guardian.
 0 1|8|8192 0
 D1
 ~
-~
-8 -1 21896
+door gold~
+8 21610 21896
 D3
 ~
-~
+door mithril~
 8 21611 21898
 S
 #21898
@@ -9383,11 +9382,11 @@ a door, and the door's guardian.
 0 1|8|8192 0
 D1
 ~
-~
-8 -1 21897
+door mithril~
+8 21611 21897
 D3
 ~
-~
+door adamantium~
 8 21612 21899
 S
 #21899
@@ -9398,11 +9397,11 @@ a door, and the door's guardian.
 0 1|8|8192 0
 D1
 ~
-~
-8 -1 21898
+door adamantium~
+8 21612 21898
 D3
 ~
-~
+door platinum~
 8 21613 21900
 S
 #21900
@@ -9415,8 +9414,8 @@ Thrasher himself.
 0 1|8|8192 0
 D1
 ~
-~
-8 -1 21899
+door platinum~
+8 21613 21899
 D5
 The trapdoor leads downwards - towards your
 ultimate goal perhaps?~
@@ -9488,7 +9487,7 @@ S
 #21905
 Room of Worship~
 You are in a small, circular room. It is normally packed with black clad
-worshippers of Thrasher. In the center a circular stone table has fresh blood
+worshippers of Thrasher. In the centre a circular stone table has fresh blood
 stains on it from a recent sacrifice.
 ~
 0 1|8|8192 0
@@ -9586,7 +9585,7 @@ S
 #21911
 3rd Room of Worship~
 You are in a large, circular room. It is packed with black clad worshippers of
-Thrasher. In the center a circular stone table has a naked female strapped to it.
+Thrasher. In the centre a circular stone table has a naked female strapped to it.
 Standing above her are three priests.
 ~
 0 1|8|8192 0
@@ -9684,7 +9683,7 @@ S
 #21917
 2nd Room of Worship~
 You are in a medium sized, circular room. It is packed with black clad
-worshippers of Thrasher. In the center a circular stone table has a naked
+worshippers of Thrasher. In the centre a circular stone table has a naked
 female strapped to it. Standing above her are three acolytes.
 ~
 0 1|8|8192 0
@@ -9739,7 +9738,7 @@ D0
 0 -1 21919
 D2
 ~
-~
+door black~
 8 -1 21950
 S
 #21921
@@ -9788,7 +9787,7 @@ D1
 0 -1 21924
 D4
 ~
-~
+bunk~
 8 -1 21921
 S
 #21924
@@ -9905,7 +9904,7 @@ D2
 0 -1 21932
 D3
 ~
-~
+door~
 1 -1 21934
 S
 #21932
@@ -9920,7 +9919,7 @@ D0
 0 -1 21931
 D2
 ~
-~
+door~
 1 -1 21933
 S
 #21933
@@ -9933,7 +9932,7 @@ brainwashing equipment.
 0 1|8|8192 0
 D0
 ~
-~
+door~
 1 -1 21932
 S
 #21934
@@ -9944,7 +9943,7 @@ converted or sacrificed.
 0 1|8|8192 0
 D1
 ~
-~
+door~
 1 -1 21931
 D5
 A stone in the corner of the cell appears to be
@@ -9966,7 +9965,7 @@ D3
 0 -1 21936
 D4
 ~
-~
+stone~
 1 -1 21934
 S
 #21936
@@ -10025,7 +10024,7 @@ D2
 0 -1 21940
 D4
 ~
-~
+floorboards~
 8 -1 21922
 S
 #21940
@@ -10176,7 +10175,7 @@ S
 #21949
 Secret Chamber~
 The rough tunnel ends here in a small round chamber. The chamber is very dark
-and smells of death.  There is a small round sacrificial table in the center of
+and smells of death.  There is a small round sacrificial table in the centre of
 the room. You feel that the Gods would answer you if you prayed for transportation
 from this room.
 ~
@@ -10196,7 +10195,7 @@ Thrasher's Altar~
 You stop suddenly, shocked at where you have dared enter.  The room is circular
 and huge evil magical powers race around the circumference of the circle
 incessantly. Dominating the room is a round, jet black sacrificial table in its
-center. Dominating the table is a being of such immense evil the sight of whom
+centre. Dominating the table is a being of such immense evil the sight of whom
 shocks you deeply, making you unable to move.
 
 The Demon Lord Thrasher says 'I have been watching you, peasant.'
@@ -10204,18 +10203,18 @@ The Demon Lord Thrasher says 'I have been watching you, peasant.'
 0 1|8|8192 0
 D0
 ~
-~
+door black~
 8 -1 21920
 D5
 ~
-~
+grate~
 8 21527 21949
 S
 #21951
 Jago's Fireside Lounge~
 You have been transported to Jago's Fireside Lounge - The most exclusive lounge
 bar on the mud.  The decor is tasteful and warm, and a fire crackles in a hearth
-in the center of the room.
+in the centre of the room.
 ~
 0 4|8|1024|8192|16384 0
 S
@@ -10231,7 +10230,7 @@ There is a plaque set into the wall.
 0 8192 1
 D0
 A large rock is rolled across a cave entrance
-to the south.  It looks too heavy to move.~
+to the north.  It looks too heavy to move.~
 stone rock~
 8 -1 21814
 E
