@@ -18359,6 +18359,19 @@ and seven invisible script controllers are Common. The old halfling
 uses an individual weight of 25 kg. The actual script programs,
 placements and quest items still determine how the puzzles work.
 
+Keep the stone doors between 14804 and 14847 sealed. In 14847, 'dragon'
+selects the stone doors to the east. Both 'door' and 'wooden' select
+the wooden door to the west. Use 'wheel' on either side of either
+stone wheel. In 14859, the dragon doors lock on reset. The way on
+is down the ladder.
+
+The mazes fold back on themselves. Keep the hole under the moss
+hidden and the way into the skeleton rooms one way. Leave the book
+and wall clues intact. The three collapsing crossings on the way out
+are one way, but the burning bridge at 14901 still works both ways.
+You can climb the wall in 14912 with a rope or fly up. The green
+portal leads to Brutus's ending at 14839. Players can recall there.
+
 == DragonQuest
 
 Infernal_wyrm uses the dragon body. It has four legs, wings, scales,
