@@ -14252,18 +14252,22 @@ spells and book charges stay. Initial population is one Reaper and two
 lost souls, with three souls after refills; total population is therefore
 3 initially and 4 after refills. Carried items stay at 3.
 
-All 27 room records, flags, exits, maze randomization, hints, area safety,
-recall and ambience stay. The area has no NO_UNDEAD rooms. Preserve entry
-room 401, player-corpse/judgement room 427 and portal object 404 leading
-to room 3054. These identifiers are used by player extraction, corpse
-placement, executioner pursuit, quest-room exclusion and the portal's
-save-after-entry behavior. A mob, room and object sharing a number are
-separate records; classification must not renumber them.
+Keep all 27 rooms safe and leave recall disabled. Rooms 401 and 410
+shuffle their exits on reset. The map shades these two rooms and leaves
+their changing directions out of automatic routes. In the other matching
+squares of the maze, up and down both lead to the opposite level.
 
-The only wording correction is the Reaper's doesn't seems to doesn't seem.
-There is no matching .src. All four other real source exports remain
-unchanged. Both portraits and all 27 room images were reviewed and
-retained; no image generation or publication accompanies this step.
+The notes in 414, 421 and 425 all lead to the last hint in 422.
+Going north from there takes you through a one-way passage to 426.
+The next step east leads to the Reaper in the Judgement Room.
+
+Keep the arrival room at 401 and the corpse room at 427. The portal
+object 404 takes players back to 3054 and saves the character on arrival.
+The room, object and mobile numbers overlap here. Check which kind of
+record you are editing before you change a number.
+
+Purgatory has no matching .src file. Keep the existing room titles,
+image names, area ambience, flags, scripts and resets.
 
 
 The Magic Garden
