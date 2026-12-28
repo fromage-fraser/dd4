@@ -12278,6 +12278,17 @@ drops visitors into the swamp. They leave by going north. At the hotel,
 leave the Honeymoon Suite unlocked so guests can pick up the heart key
 inside and lock the door themselves.
 
+In Demondium, the portal keeper sells key 21511. It opens the passages
+from the River Styx to the royal tombs. Go east from 21715 for the
+pharaoh or west from 21717 for the queen. The river is deep all the way
+to Judgement. The ferry is scenery, so fly or bring a boat.
+
+Where both sides of a door lock on reset, give the way back the same
+key. This matters in the sand vortex, the burial chamber, the Hall of
+Osiris and the Hall of Thrasher. Keep the black door to the altar
+sealed. The silver spoon in 21938 opens the grate above 21949.
+Leave Jago's cave and private lounge alone.
+
 The catalogue now has 350 archetypes, 38 body species, 51 internal traits,
 137 Scribe special names and 637 skill rows. The new body is
 multipedal_reptile, index 37. It represents a living reptile with more
