@@ -19450,10 +19450,21 @@ Soulless. Keep its behaviour, protective effects, equipment and held
 golden flute, which is already a musical instrument. The ancient helm's
 zero-count ground reset is valid and still loads one helm in 30490.
 
-Preserve all 111 room flags/exits, all 26 spawn placements/caps, 39 carried
-items, all reset arguments/order, egg/cherry/portal/corpse contents and
-inline mobile scripts. Seventeen small prose repairs and two reset
-comments change wording only. No current matching authored source exists.
+Keep all 26 spawns and their caps, the 39 carried items, the reset
+order and the original scripts. Keep the eggs, cherries, portals
+and corpses where they are.
+
+Use PRIVATE inside the lamp at 30490. The genie counts as an occupant,
+so SOLITARY keeps everyone else out. PRIVATE leaves room for one visitor
+while the genie is home. Keep both sides secret and closed on reset.
+Players can open the lamp from 30488 and open the lid from inside.
+
+South from 30404 leads into the mist at 30501. In all 20 outer mist
+rooms, north and south deliberately lead back to the same room. East
+and west both take you elsewhere in the swamp. Keep the air shafts at
+30459 and 30478 and the recall clues at 30472 and 30486.
+
+No current matching authored source exists.
 Temporary checks do not invent a new repository .src. When a matching
 source exists, update it and test both directions without flattening
 inheritance, raw masks, specials, scripts or other game data.
