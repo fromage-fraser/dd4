@@ -65,6 +65,12 @@ def exercise(tmp, args):
         config = tmp / 'map-pilot.conf'
         config.write_text('\n'.join(lines) + '\nEND\n')
         config.chmod(0o600)
+        if label == 'available':
+            trial = subprocess.run([exe, 'starter'], cwd=area, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                   env=dict(os.environ, DD4_MAP_ALLOW_GENERAL='1'), timeout=120)
+            output = trial.stdout.decode(errors='replace')
+            assert trial.returncode == 0 and 'runtime error:' not in output, output[-950:]
+            print(output.splitlines()[-1])
         result = subprocess.run([exe, label], cwd=area, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
                                 env=dict(os.environ, DD4_MAP_ALLOW_GENERAL='1'), timeout=120)
         log = result.stdout.decode(errors='replace')

@@ -420,6 +420,14 @@ static void automatic_reply(DESCRIPTOR_DATA *d, const char *state, const SESSION
         char body[320], extra[160] = "";
         if (offer)
                 snprintf(extra, sizeof extra, ",\"world\":\"%s\",\"character\":\"%s\"",offer->world,offer->cache);
+        else if (!strcmp(state, "school"))
+        {
+                /* Older clients still wait for a save. Ask for a fresh location
+                 * in case the first Room.Info arrived before the drawing. */
+                state = "saving";
+                snprintf(extra, sizeof extra, ",\"school\":\"%s\"", d->character->in_room->area->layout->fingerprint);
+                p->bGMCPUpdatePackage[GMCP_ROOM] = true;
+        }
         snprintf(body,sizeof body,"{\"state\":\"%s\",\"probe\":\"%s\",\"token\":\"%s\",\"recording\":%s%s}",
                  state,p->auto_probe,p->auto_ticket,map_recording()?"true":"false",extra);
         control_frame(d,"DDMap.Auto",body);
@@ -722,8 +730,8 @@ static bool fields(const char *p, char session[33], char id[33], char handle[65]
         return !*space(p + 1);
 }
 
-enum { A_WAIT=1, A_OFF, A_MANUAL, A_SAVING, A_RESTRICTED, A_HIDDEN, A_OFFER, A_EXPIRED };
-static const char *const reasons[] = {"","waiting","off","manual","saving","restricted","hidden","offer","expired"};
+enum { A_WAIT=1, A_OFF, A_MANUAL, A_SAVING, A_RESTRICTED, A_HIDDEN, A_OFFER, A_EXPIRED, A_SCHOOL };
+static const char *const reasons[] = {"","waiting","off","manual","saving","restricted","hidden","offer","expired","school"};
 
 static unsigned automatic_state(DESCRIPTOR_DATA *d)
 {
@@ -734,7 +742,16 @@ static unsigned automatic_state(DESCRIPTOR_DATA *d)
         unsigned mode=map_delivery();
         if (mode==MAP_OFF) return A_OFF;
         if (mode==MAP_PILOT) return A_MANUAL;
-        if (!ch->pcdata->id_saved) return A_SAVING;
+        if (!ch->pcdata->id_saved)
+        {
+                /* A beginner can use the public drawing without opening a character map. */
+                if (mode == MAP_GENERAL && ch->level == 1 && eligible(d)
+                    && map_available(ch->in_room->area)
+                    && !strcmp(ch->in_room->area->layout_key, "school")
+                    && room_generation(ch->in_room) == 1)
+                        return A_SCHOOL;
+                return A_SAVING;
+        }
         if (!map_admitted(d)) return A_RESTRICTED;
         if (!eligible(d) || ch->pcdata->test_history) return A_HIDDEN;
         return A_OFFER;
@@ -775,7 +792,7 @@ static bool automatic_poll(DESCRIPTOR_DATA *d)
         }
         else
         {
-                if (state==A_SAVING) ++auto_waits;
+                if (state==A_SAVING || state==A_SCHOOL) ++auto_waits;
                 if (state==A_EXPIRED) ++auto_failures;
                 if (state!=A_WAIT) automatic_reply(d,reasons[state],NULL);
         }
