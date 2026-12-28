@@ -41,7 +41,7 @@ The rocks are rather large and they are very very sharp.
 8 8 0
 >death_prog 100~
 mpecho The rock sinks into the river.
-mpgoto 11275
+mpgoto 11272
 ~
 |
 < rock_hazard~ common~
@@ -59,7 +59,7 @@ makes it difficult to get a grip on.
 8 8 0
 >death_prog 100~
 mpecho The rock sinks into the river.
-mpgoto 11275
+mpgoto 11272
 ~
 |
 < rock_hazard~ common~
@@ -116,7 +116,7 @@ The rocks are sharp and jagged.
 8 8 0
 >death_prog 100~
 mpecho The rock sinks into the river.
-mpgoto 11275
+mpgoto 11272
 ~
 |
 < rock_hazard~ common~
@@ -517,10 +517,10 @@ a mushroom is growing here.~
 #ROOMS
 #11200
 The Light Forest~
-The tress loom all about you and although the forest isn't dark
-it feels very eerie and you find yourself looking over your should at
-the slightest of sounds. A strange breeze blows gently upon your
-face as you walk deeper into the forest.
+The trees loom all about you. Although the forest isn't dark, it feels
+eerie. You find yourself looking over your shoulder at the slightest sound.
+A strange breeze blows gently upon your face as you walk deeper into the
+forest.
 ~
 0 1|4 3
 D1
@@ -534,10 +534,10 @@ D3
 S
 #11201
 The Light Forest~
-The tress loom all about you and although the forest isn't dark it feels
-very eerie and you find yourself looking over your should at the slightest
-of sounds. A strange breeze blows gently upon your face as you walk deeper
-into the forest.
+The trees loom all about you. Although the forest isn't dark, it feels
+eerie. You find yourself looking over your shoulder at the slightest sound.
+A strange breeze blows gently upon your face as you walk deeper into the
+forest.
 ~
 0 1 3
 D0
@@ -559,10 +559,10 @@ D3
 S
 #11202
 The Light Forest~
-The tress loom all about you and although the forest isn't dark it
-feels very eerie and you find yourself looking over your shoulder
-at the slightest of sounds. A strange breeze blows gently upon your
-face as you walk deeper into the forest.
+The trees loom all about you. Although the forest isn't dark, it feels
+eerie. You find yourself looking over your shoulder at the slightest sound.
+A strange breeze blows gently upon your face as you walk deeper into the
+forest.
 ~
 0 1 3
 D0
@@ -576,11 +576,10 @@ D1
 S
 #11203
 The darkening forest~
-The tress loom all about you and as the trees get thicker the forest
-becomes darker and more menacing. The path you follow is getting thinner
-and less worn, by the looks of things no-one has been this way for a while.
-A strange breeze blows gently upon your face as you walk deeper into
-the forest.
+The trees crowd closer and the forest grows darker and more menacing. The
+path narrows to a faint trail. It looks as though no one has been this way
+for a while. A strange breeze blows gently upon your face as you walk deeper
+into the forest.
 ~
 0 1 3
 D0
@@ -602,10 +601,10 @@ D3
 S
 #11204
 The darkening forest~
-The tress loom all about you and as the trees get thicker the forest becomes
-darker and more menacing. The path you follow is getting thinner and less
-worn, by the looks of things no-one has been this way for a while. A strange
-breeze blows gently upon your face as you walk deeper into the forest.
+The trees crowd closer and the forest grows darker and more menacing. The
+path narrows to a faint trail. It looks as though no one has been this way
+for a while. A strange breeze blows gently upon your face as you walk deeper
+into the forest.
 ~
 0 1 3
 D0
@@ -627,11 +626,10 @@ D3
 S
 #11205
 The misty forest~
-A fine mist now covers the forest floor and you can no-longer seen
-the ground beneath your feet.  The trees seem to be grabbing at you,
-pulling you back maybe, you have the sensation of being watched but it's
-too late to turn back now, you can only continue and hope it's just
-your imagination playing tricks with you.
+A fine mist now covers the forest floor and you can no longer see the ground
+beneath your feet. The trees seem to be reaching out to pull you back. You
+feel as though you're being watched, but it's too late to turn back now. You
+press on, hoping it's just your imagination.
 ~
 0 1 3
 D0
@@ -652,12 +650,11 @@ D3
 0 -1 11206
 S
 #11206
-the misty forest~
-A fine mist now covers the forest floor and you can no-longer seen the ground
-beneath your feet.  The trees seem to be grabbing at you, pulling you
-back maybe, you have the sensation of being watched but it's too
-late to turn back now, you can only continue and hope it's just your
-imagination playing tricks with you.
+The misty forest~
+A fine mist now covers the forest floor and you can no longer see the ground
+beneath your feet. The trees seem to be reaching out to pull you back. You
+feel as though you're being watched, but it's too late to turn back now. You
+press on, hoping it's just your imagination.
 ~
 0 1 3
 D0
@@ -678,13 +675,11 @@ D3
 0 -1 11207
 S
 #11207
-the misty forest~
-A fine mist now covers the forest floor and you can no-longer
-seen the ground beneath your feet.  The trees seem to be grabbing at
-you, pulling you back maybe, you have the sensation of being watched
-but it's too late to turn back now, you can only continue and hope
-it's just your imagination playing tricks with you. You hear sounds
-of a river to the north.
+The misty forest~
+A fine mist now covers the forest floor and you can no longer see the ground
+beneath your feet. The trees seem to be reaching out to pull you back. You
+feel as though you're being watched, but it's too late to turn back now. You
+press on, hoping it's just your imagination. You hear a river to the north.
 ~
 0 1 3
 D0
@@ -706,12 +701,10 @@ D3
 S
 #11208
 Before a Bridge~
-You stand before a bridge which swings over a deep canyon, far below you
-can hear the sound of river. The bridge looks safe enough to walk across
-but the mist is thicker here and it covers the bridge, you can barely see
-want lies ahead of you let alone what lies on the other side of the bridge.
-Two large wooden post on either side of the bridge help support it, the post
-are covered in green stringy moss.
+A bridge swings over a deep canyon. Far below, you hear the roar of a river.
+The boards look sound, but a bank of mist hides the far end. A sudden gust
+sets the bridge swaying under your hand. Two stout wooden posts, draped in
+stringy green moss, support the ropes.
 ~
 0 1 2
 D0
@@ -733,8 +726,8 @@ the message reads:
 S
 #11209
 A misty bridge~
-A thick mist surrounds you as you slowly make your way across
-the bridge, you hear nothing but the distant sound of water from below.
+A thick mist surrounds you as you slowly make your way across the bridge.
+You hear nothing but the distant sound of water from below.
 ~
 0 1|512|8192 4
 D0
@@ -748,9 +741,8 @@ D2
 S
 #11210
 A misty bridge~
-Your can see nothing but a thick mist, you tightly grip the sides
-of the bridge as you work your way across. far below you comes the
-sounds of a river.
+You can see nothing but thick mist. You grip the sides of the bridge tightly
+as you work your way across. Far below, you hear the river.
 ~
 0 1|512|8192 4
 D0
@@ -764,9 +756,8 @@ D2
 S
 #11211
 A misty bridge~
-The mist becomes very cold and very thick, all of a sudden it
-begins to stir about you and seems to take on a form of some kind,
-as if it was alive.
+The mist grows bitterly cold. Suddenly it stirs around you, taking shape as
+though it were alive.
 ~
 0 1|512|8192 4
 D0
@@ -780,10 +771,10 @@ D2
 S
 #11212
 The other side~
-The mist clears to reveal a thick entanglement of vines and trees,
-a path way has been carefully carved through the thick forest
-leaving a tunnel-like passage leading north. Behind you lies
-the bridge while ahead is the pathway through the jungle.
+The mist clears to reveal a thick entanglement of vines and trees. A path
+has been carefully carved through the thick forest leaving a tunnel-like
+passage leading north. Behind you lies the bridge while ahead is the pathway
+through the jungle.
 ~
 0 1 3
 D0
@@ -797,10 +788,10 @@ D2
 S
 #11213
 A mighty river!~
-You have landed in a powerful river which runs deep within a
-canyon, it begins to drag you down stream towards large rocks and
-boulders. You catch a glimpse of the bridge above you before it disappears
-in a thick cloud of mist.
+You have landed in a powerful river which runs deep within a canyon. It
+begins to drag you downstream towards large rocks and boulders. You catch a
+glimpse of the bridge above you before it disappears in a thick cloud of
+mist.
 ~
 0 1|8192 5
 D3
@@ -810,9 +801,9 @@ D3
 S
 #11214
 The mighty river~
-The rivers powerful current continues to force you down stream
-while driving you into sharp rock. There's nothing you can do
-but let the river take you. You do your best to stay alive.
+The river's powerful current continues to force you downstream while driving
+you against sharp rocks. There's nothing you can do but let the river take
+you. You do your best to stay alive.
 ~
 0 1|8192 5
 D3
@@ -822,9 +813,9 @@ D3
 S
 #11215
 The mighty river~
-The rivers powerful current continues to force you down stream while
-driving you into sharp rock. There's nothing you can do but let
-the river take you. You do your best to stay alive.
+The river's powerful current continues to force you downstream while driving
+you against sharp rocks. There's nothing you can do but let the river take
+you. You do your best to stay alive.
 ~
 0 1|8192 5
 D3
@@ -834,10 +825,9 @@ D3
 S
 #11216
 The mighty river~
-The rivers powerful current continues to force you down stream while driving
-you into sharp rock. There's nothing you can do but let the river take you.
-You do your best to stay alive, however the roaring of the river seems to
-be getting louder.
+The river's powerful current continues to force you downstream while driving
+you against sharp rocks. There's nothing you can do but let the river take
+you. You do your best to stay alive. The roar of the river grows louder.
 ~
 0 1|8192 5
 D3
@@ -847,9 +837,9 @@ D3
 S
 #11217
 The mighty river~
-The rivers powerful current continues to force you down stream while
-driving you into sharp rock. You do your best to stay alive. You
-notice a loud roaring of water and realize it must be a waterfall!
+The river's powerful current continues to force you downstream while driving
+you against sharp rocks. You do your best to stay alive. You notice a loud
+roaring of water and realise it must be a waterfall!
 ~
 0 1|4|8192 5
 D3
@@ -859,11 +849,9 @@ D3
 S
 #11218
 The edge~
-Now you begin to fight against the current as you are at the edge
-of a large waterfall, you have battled far to hard for it to
-end like this. You hopelessly hold onto a rock but you know
-that you can't hold on to it for much longer, sooner or later
-you'll have to let go.
+You fight the current at the very brink of a waterfall. You've fought far
+too hard for it to end like this. You cling to a rock, but your grip is
+slipping. Sooner or later you'll have to let go.
 ~
 0 1|4|8192 5
 D5
@@ -873,9 +861,9 @@ D5
 S
 #11219
 ...Falling~
-You are thrown over the edge of the waterfall. You close your eyes and
-think of the good times as you whisper one last prayer to your God.
-You lose consciousness, you must be dead.
+You are thrown over the edge of the waterfall. You close your eyes and think
+of the good times as you whisper one last prayer to your God. You lose
+consciousness. You must be dead.
 ~
 0 1|4|8192 5
 D5
@@ -885,12 +873,11 @@ D5
 S
 #11220
 The lagoon~
-To your surprise you find yourself lying on a white sand beach beside a
-beautiful lagoon, you have no idea how you got here but you are glad to still
-be alive. The lagoon is set in a deep valley surrounded by steep cliffs, a
-waterfall runs into the lagoon, the crystal clear water looks fresh
-enough to drink . To the south you see a small path leading into the side
-of a mountain.
+To your surprise, you're lying on a white sandy beach beside a beautiful
+lagoon. You have no idea how you got here, but you're glad to be alive.
+Steep cliffs surround the valley. A waterfall feeds the lagoon and the clear
+water looks fresh enough to drink. A small path leads south towards the
+mountain.
 ~
 0 1|4|8192 5
 D2
@@ -900,9 +887,8 @@ D2
 S
 #11221
 A small path~
-You follow a small path leading towards the base of a mountain. The air
-is fresh and somewhat silent, small bushes line the path which hasn't
-had much use by the looks of it.
+You follow a small path leading towards the base of a mountain. The air is
+fresh and still. Small bushes crowd the edges of the little-used path.
 ~
 0 1|4|8192 5
 D0
@@ -917,8 +903,7 @@ S
 #11222
 A small path~
 You follow a small path leading towards the base of a mountain. The air is
-fresh and somewhat silent, small bushes line the path which hasn't had
-much use by the looks of it.
+fresh and still. Small bushes crowd the edges of the little-used path.
 ~
 0 1|4|8192 5
 D1
@@ -932,9 +917,8 @@ D2
 S
 #11223
 A small path~
-You follow a small path leading towards the base of a mountain. The air
-is fresh and somewhat silent, small bushes line the path which hasn't
-had much use by the looks of it.
+You follow a small path leading towards the base of a mountain. The air is
+fresh and still. Small bushes crowd the edges of the little-used path.
 ~
 0 1|4|8192 5
 D0
@@ -948,9 +932,9 @@ D2
 S
 #11224
 Before the mountain~
-You reach the base of the mountain to find a large cave entrance. In
-side the cave it looks dark but you can see no tracks on the ground
-so you figure it's probably empty.
+You reach the base of the mountain to find a large cave entrance. It's dark
+inside, but you can see no tracks on the ground so you figure it's probably
+empty.
 ~
 0 1|4|8192 5
 D0
@@ -967,7 +951,7 @@ A tunnel~
 The cool dark tunnel slopes upwards slightly. Its dark grey walls give
 no clues to what could be in here.
 ~
-0 1|4|8|8192 5
+0 1|4|8|8192 0
 D0
 ~
 ~
@@ -982,7 +966,7 @@ A tunnel~
 The cool dark tunnel slopes upwards slightly. Its dark grey walls
 give no clues to what could be in here.
 ~
-0 1|4|8|8192 5
+0 1|4|8|8192 0
 D2
 ~
 ~
@@ -997,7 +981,7 @@ A tunnel~
 The cool dark tunnel slopes upwards slightly. Its dark grey walls give
 no clues to what could be in here.
 ~
-0 1|4|8|8192 5
+0 1|4|8|8192 0
 D0
 ~
 ~
@@ -1012,7 +996,7 @@ A tunnel~
 The cool dark tunnel slopes upwards slightly. Its dark grey walls
 give no clues to what could be in here.
 ~
-0 1|4|8|8192 5
+0 1|4|8|8192 0
 D1
 ~
 ~
@@ -1027,7 +1011,7 @@ A tunnel~
 The cool dark tunnel slopes upwards slightly. Its dark grey walls give
 no clues to what could be in here.
 ~
-0 1|4|8|8192 5
+0 1|4|8|8192 0
 D2
 ~
 ~
@@ -1039,11 +1023,11 @@ D3
 S
 #11230
 A tunnel~
-The cool dark tunnel slopes upwards slightly. Its dark grey walls give
-no clues to what could be in here. You see a bright light up ahead, could
-it treasure!
+The cool dark tunnel slopes upwards slightly. Its dark grey walls give no
+clues to what could be in here. You see a bright light ahead. Could it be
+treasure?
 ~
-0 1|4|8|8192 5
+0 1|4|8|8192 0
 D0
 ~
 ~
@@ -1055,17 +1039,16 @@ D3
 S
 #11231
 The Crystal Cavern~
-The cave open out into a large cavern. The walls are covered in tiny
-crystals which reflect light begin beamed in from a small crystal
-window in the ceiling of the cavern. You glancing around the magnificent
-chamber you spot a horde of treasure! but guarding the treasure is a large
-dragon, it would be very unwise to disturb him.
+The cave opens into a vast cavern. Light pours through a small crystal
+window in the ceiling and sparkles on thousands of tiny crystals in the
+walls. A large dragon guards a hoard of treasure. It would be very unwise to
+disturb him.
 ~
-0 1|8|8192 5
+0 1|8|8192 0
 D0
 There seems to be a door there.
 ~
-crystal~
+crystal door~
 8 11205 11232
 D1
 ~
@@ -1074,15 +1057,12 @@ D1
 S
 #11232
 The Crystal Chamber~
-The room has been carved out of a large crystal, who created it and
-how they created it you could only guess but why they created it will
-remain the biggest mystery. It smooth shiny walls gleam and sparkle in
-a light which seems to come from with the crystal walls itself. You
-gazed about the crystal room in wonder, then you realize the door you
-had entered from has now disappeared. It looks like there is no way
-out, how will you ever get back home
+Someone has carved this chamber out of a single great crystal. How they
+managed it is a mystery, but why they did it is a greater mystery still. The
+smooth walls gleam with a light that seems to come from within. You turn
+back towards the door and find it has vanished. How will you ever get home?
 ~
-0 1|4|8|8192|16384 5
+0 1|4|8|8192|16384 0
 E
 chamber crystal crystals wall walls~
 The crystal walls beat as if they were alive.
@@ -1143,10 +1123,9 @@ D3
 S
 #11236
 Dark Wood~
-You make your way through the dark woods which are thick with trees and
-vines, if it wasn't for the path it would be almost impossible to
-walk through. The thick canopy of trees and vines overhead makes the
-forest dark and gloomy.
+You make your way through the dark woods. Without the path it would be
+almost impossible to get through the tangle of trees and vines. The thick
+canopy of trees and vines overhead makes the forest dark and gloomy.
 ~
 0 1 3
 D1
@@ -1160,9 +1139,8 @@ D3
 S
 #11237
 Dark Wood~
-The Forest is alive with life, small animals can be seen scurrying through
-the trees and there cries echo through the forest.
-The path continues to the north.
+Small animals scurry through the trees, their cries echoing through the
+forest. The path continues to the north.
 ~
 0 1 3
 D0
@@ -1176,9 +1154,8 @@ D3
 S
 #11238
 Dark Wood~
-The forest is alive with life, You hold you light high as you
-follow the path through Dark Wood. You can go either
-east or west.
+The forest teems with life. You hold your light high as you follow the path
+through Dark Wood. You can go either east or west.
 ~
 0 1 3
 D1
@@ -1196,9 +1173,8 @@ D3
 S
 #11239
 Dark Wood~
-The path continues through Dark Wood, the thick trees and vines makes
-the forest difficult to see yet you notice many eyes gleaming at you
-through the trees.
+The path continues through Dark Wood. You can barely see through the tangle
+of trees and vines, yet countless eyes gleam back at you.
 ~
 0 1 3
 D3
@@ -1224,10 +1200,9 @@ D3
 S
 #11241
 Dark Wood~
-You make your way through the dark woods which are thick with trees and
-vines, if it wasn't for the path it would be almost impossible to
-walk through. The thick canopy of trees and vines overhead makes
-the forest dark and gloomy.
+You make your way through the dark woods. Without the path it would be
+almost impossible to get through the tangle of trees and vines. The thick
+canopy of trees and vines overhead makes the forest dark and gloomy.
 ~
 0 1 3
 D1
@@ -1241,9 +1216,8 @@ D3
 S
 #11242
 Dark Wood~
-The Forest is alive with life, small animals can be seen scurrying through
-the trees and there cries echo through the forest. Another path leads
-off to the east.
+Small animals scurry through the trees, their cries echoing through the
+forest. Another path winds between the trees.
 ~
 0 1 3
 D0
@@ -1289,10 +1263,9 @@ D3
 S
 #11245
 Dark Wood~
-You make your way through the dark woods which are thick with trees
-and vines, if it wasn't for the path it would be almost impossible to
-walk through. The thick canopy of trees and vines overhead makes the
-forest dark and gloomy.
+You make your way through the dark woods. Without the path it would be
+almost impossible to get through the tangle of trees and vines. The thick
+canopy of trees and vines overhead makes the forest dark and gloomy.
 ~
 0 1 3
 D0
@@ -1306,8 +1279,8 @@ D2
 S
 #11246
 Dark Wood~
-The Forest is alive with life, small animals can be seen scurrying through
-the trees and there cries echo through the forest.
+Small animals scurry through the trees, their cries echoing through the
+forest.
 ~
 0 1 3
 D0
@@ -1409,10 +1382,10 @@ D1
 S
 #11252
 Dark Wood~
-You make your way through the dark woods which are thick with trees and
-vines, if it wasn't for the path it would be almost impossible to walk
-through. The thick canopy of trees and vines overhead makes the
-forest dark and gloomy. Your foot hits something on the ground.
+You make your way through the dark woods. Without the path it would be
+almost impossible to get through the tangle of trees and vines. The thick
+canopy of trees and vines overhead makes the forest dark and gloomy. Your
+foot hits something on the ground.
 ~
 0 1 3
 D2
@@ -1474,9 +1447,9 @@ D3
 S
 #11256
 Dark Wood~
-You make your way through the dark woods which are thick with trees
-and vines, if it wasn't for the path it would be almost impossible to
-walk through. The forest looks the same, one could easy get lost.
+You make your way through the dark woods. Without the path it would be
+almost impossible to get through the tangle of trees and vines. Every path
+looks the same. You could easily get lost.
 ~
 0 1 3
 D0
@@ -1550,10 +1523,9 @@ D3
 S
 #11260
 Dark Wood~
-You make your way through the dark woods which are thick with trees
-and vines, if it wasn't for the path it would be almost impossible to
-walk through. The thick canopy of trees and vines overhead makes
-the forest dark and gloomy.
+You make your way through the dark woods. Without the path it would be
+almost impossible to get through the tangle of trees and vines. The thick
+canopy of trees and vines overhead makes the forest dark and gloomy.
 ~
 0 1 3
 D0
@@ -1631,15 +1603,14 @@ D3
 S
 #11265
 A small hut~
-The path comes to an end before a small hut set into the surrounding
-foliage. The small dwelling is covered in green stringy moss, a
-small window next to the door is covered by a cloth, the door is
-closed. The hut looks abandoned.
+The path ends at a small hut half hidden in the foliage. Stringy green moss
+covers the walls. A cloth hangs across a small window beside the wooden
+door. The hut looks abandoned.
 ~
 0 1 3
 D1
 ~
-wooden~
+wooden door~
 1 -1 11266
 D2
 ~
@@ -1648,33 +1619,29 @@ D2
 S
 #11266
 Inside a small hut~
-The small one room house has not been lived in for a long
-time, a table in the centre and a bed in the corner are
-both covered in a thick layer of dust. A pile of wood is
-stacked next an empty fireplace, each log as one end of
-it sharpened to a point. There is a steel chest in darkest
-corner of the room.
+No one has lived in this one-room hut for a long time. Thick dust covers the
+table in the centre of the room and the bed in the corner. A pile of logs
+lies beside the empty fireplace. Each log has been sharpened to a point at
+one end. A steel chest stands in the darkest corner.
 ~
 0 1|4|8 0
 D3
 ~
-~
+wooden door~
 1 -1 11265
 S
 #11267
 The Tower of Dark Wood~
-Before you is tall grey tower made of stone slabs. A sturdy
-looking door at the base of the tower has no handle but is sealed by
-magic of some kind. Thorny vines grow up the walls of the tower but
-the thorns prevent any attempt to climb the tower. This tower may be
-keeping something in or maybe it's trying to keep people out.. it
-could be full of treasure!
+A tall grey tower of stone slabs stands before you. The sturdy door at its
+base has no handle. A magical seal holds it fast. Thorny vines cover the
+walls, making them impossible to climb. Is the tower meant to keep people
+out, or to keep something in? It could be full of treasure!
 ~
 0 1|4 3
 D0
 The magical seal has an imprint shaped like a cross.
 ~
-Seal~
+Seal door~
 8 11209 11268
 D1
 ~
@@ -1687,15 +1654,14 @@ The magical seal has an imprint shaped like a cross
 S
 #11268
 The Tower of Dark Wood~
-The interior of the tower is dim and moist, dry hay covers the floor and
-what looks like the remains of a pair of manacles has rusted to one wall.
-A ladder which once lead to the second floor now lays broken on the
-ground, the only way up there would be to fly.
+The tower is dim and damp. Dry hay covers the floor. The remains of a pair
+of manacles have rusted to one wall. A ladder that once led to the second
+floor lies broken on the ground. The only way up is to fly.
 ~
 0 1|8|8192 0
 D2
 ~
-~
+seal door~
 8 -1 11267
 D4
 ~
@@ -1704,10 +1670,9 @@ D4
 S
 #11269
 The Tower of Dark Wood~
-The second floor is also covered in dry hay, droplets of moisture cling
-to the grey stone walls. There is a hole in the ceiling which must
-lead to the next floor, it's too high to reach so the only way up there
-would be to fly.
+The second floor is also covered in dry hay. Droplets of moisture cling to
+the grey stone walls. There is a hole in the ceiling which must lead to the
+next floor. It's too high to reach unless you can fly.
 ~
 0 1|8|8192 9
 D4
@@ -1721,10 +1686,9 @@ D5
 S
 #11270
 The Tower of Dark Wood~
-Dry hay covers the floor and the air is thin and musty, this floor is
-darker and it's difficult to see the walls, many shadows flicker
-around you light, a faint red glow can be see through a gap in
-the roof.
+Dry hay covers the floor and the air is thin and musty. It's darker here and
+you can barely see the walls. Shadows flicker around your light. A faint red
+glow shows through a gap in the roof.
 ~
 0 1|8|8192 9
 D4
@@ -1738,10 +1702,10 @@ D5
 S
 #11271
 The Tower of Dark Wood~
-Darkness engulfs this room, even your light seems to fall back from the
-darkness leaving the corners of the room unseen. A gust of wind blows
-around you yet you have no idea where it comes from. You feel a dark
-presence in the room.
+Darkness engulfs this room. Even your light seems to fall back from the
+darkness leaving the corners of the room unseen. A gust of wind blows around
+you yet you have no idea where it comes from. You feel a dark presence in
+the room.
 ~
 0 1|8|8192 9
 D5
@@ -1759,9 +1723,8 @@ there job in the realm has finished.
 S
 #11273
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow bigger
-and thicker, less light shines through the thick canopy of leaves
-and vines. The path heads north.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. The path heads north.
 ~
 0 1|4 3
 D0
@@ -1775,9 +1738,8 @@ D1
 S
 #11274
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow
-bigger and thicker, less light shines through the thick
-canopy of leaves and vines.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines.
 ~
 0 1|4 3
 D0
@@ -1791,9 +1753,8 @@ D2
 S
 #11275
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow bigger
-and thicker, less light shines through the thick canopy of leaves
-and vines.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines.
 ~
 0 1|4 3
 D0
@@ -1807,9 +1768,9 @@ D2
 S
 #11276
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow bigger
-and thicker, less light shines through the thick canopy of leaves
-and vines. The path continues east and west.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. The path branches
+among the trees.
 ~
 0 1|4 3
 D1
@@ -1827,9 +1788,9 @@ D3
 S
 #11277
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow
-bigger and thicker, less light shines through the thick canopy
-of leaves and vines. The path goes north and south.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. The path goes north
+and south.
 ~
 0 1|4 3
 D0
@@ -1847,10 +1808,9 @@ D2
 S
 #11278
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow bigger
-and thicker, less light shines through the thick canopy of
-leaves and vines. The path ends suddenly leaving your only exit
-being south.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. The path ends
+abruptly. Your only way out is south.
 ~
 0 1|4 3
 D2
@@ -1860,9 +1820,9 @@ D2
 S
 #11279
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow
-bigger and thicker, less light shines through the thick
-canopy of leaves and vines. The path leads north only.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. The path leads north
+only.
 ~
 0 1|4 3
 D0
@@ -1872,9 +1832,9 @@ D0
 S
 #11280
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow bigger
-and thicker, less light shines through the thick canopy of leaves
-and vines. The trail heads east and west.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. The trail heads east
+and west.
 ~
 0 1|4 3
 D1
@@ -1888,9 +1848,9 @@ D3
 S
 #11281
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow bigger
-and thicker, less light shines through the thick canopy of leaves
-and vines. Another trail heads north.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. Another trail heads
+north.
 ~
 0 1|4 3
 D0
@@ -1908,9 +1868,9 @@ D3
 S
 #11282
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow bigger
-and thicker, less light shines through the thick canopy of leaves
-and vines. You could easily get lost in this forest.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. You could easily get
+lost in this forest.
 ~
 0 1|4 3
 D1
@@ -1924,9 +1884,8 @@ D2
 S
 #11283
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow
-bigger and thicker, less light shines through the thick canopy
-of leaves and vines.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines.
 ~
 0 1|4 3
 D0
@@ -1940,11 +1899,9 @@ D3
 S
 #11284
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow
-bigger and thicker, less light shines through the thick
-canopy of leaves and vines. The path stops, you can tell it once
-continued north but the forest has since taken  over the path making
-it impassable.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. The path ends here. It
+once continued north, but the forest has reclaimed it.
 ~
 0 1|4 3
 D2
@@ -1954,10 +1911,9 @@ D2
 S
 #11285
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow
-bigger and thicker, less light shines through the thick canopy
-of leaves and vines. Cries of wild animals can be heard echoing
-through the forest.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. Cries of wild animals
+can be heard echoing through the forest.
 ~
 0 1|4 3
 D1
@@ -1971,9 +1927,8 @@ D3
 S
 #11286
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow
-bigger and thicker, less light shines through the thick canopy
-of leaves and vines.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines.
 ~
 0 1|4 3
 D1
@@ -1987,10 +1942,9 @@ D3
 S
 #11287
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow
-bigger and thicker, less light shines through the thick canopy
-of leaves and vines. Trails lead east, west and south, you not
-sure which way you should go.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. Several trails wind
+off into the trees. You're not sure which way to go.
 ~
 0 1|4 3
 D1
@@ -2008,9 +1962,9 @@ D3
 S
 #11288
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow bigger
-and thicker, less light shines through the thick canopy of leaves
-and vines. You continue down the path.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. You continue down the
+path.
 ~
 0 1|4 3
 D1
@@ -2024,9 +1978,9 @@ D3
 S
 #11289
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow bigger
-and thicker, less light shines through the thick canopy of leaves
-and vines.  Everything looks the same.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. Everything looks the
+same.
 ~
 0 1|4 3
 D0
@@ -2044,9 +1998,9 @@ D3
 S
 #11290
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow bigger
-and thicker, less light shines through the thick canopy of leaves
-and vines. You notice it's a lot lighter to the west.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. You notice it's a lot
+lighter to the west.
 ~
 0 1|4 3
 D2
@@ -2060,11 +2014,9 @@ D3
 S
 #11291
 A Clearing~
-You stumble out into a small clearing surrounded by the giant trees of
-Dark Wood. here in this tranquil setting the forest looks beautifully
-peaceful, you listen the delightful sounds of forest birds glad in the
-fact this place is different from the doom and gloom of the rest of the
-forest.
+You stumble into a small clearing surrounded by the giant trees of Dark
+Wood. Here the forest seems wonderfully peaceful. You pause to listen to the
+birdsong, glad of a respite from the gloom.
 ~
 0 1|4 3
 D1
@@ -2074,9 +2026,8 @@ D1
 S
 #11292
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow
-bigger and thicker, less light shines through the thick canopy
-of leaves and vines.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines.
 ~
 0 1|4 3
 D0
@@ -2090,9 +2041,9 @@ D1
 S
 #11293
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow bigger
-and thicker, less light shines through the thick canopy of leaves
-and vines. Large trees block the way ahead.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. Large trees block the
+way ahead.
 ~
 0 1|4 3
 D3
@@ -2102,9 +2053,9 @@ D3
 S
 #11294
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow bigger
-and thicker, less light shines through the thick canopy of leaves
-and vines. The path goes north and south.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. The path goes north
+and south.
 ~
 0 1|4 3
 D0
@@ -2118,10 +2069,9 @@ D2
 S
 #11295
 Dark Wood~
-You are deep in the forest of Dark Wood, the trees here grow bigger
-and thicker, less light shines through the thick canopy of leaves
-and vines. You try to look deeper into the forest but it's just too dark
-and the trees are far to big.
+You are deep in Dark Wood. The trees grow taller and thicker here. Little
+light filters through the canopy of leaves and vines. You try to look deeper
+into the forest but it's just too dark and the trees are far too big.
 ~
 0 1|4 3
 D0
@@ -2170,6 +2120,7 @@ M 1 11205 2 11216           the jagged rocks to The mighty river
 R 1 11256 4                 ; Randomize Dark Wood
 R 1 11242 2                 ; Randomize Dark Wood
 D 1 11265 1 1               ; A small hut Close East
+D 1 11266 3 1               ; Inside a small hut Close West
 D 1 11267 0 2               ; The Tower of Dark Wood Lock North
 *
 M 1 11211 1 11268           the vampire to The Tower of Dark Wood
