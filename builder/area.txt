@@ -12257,6 +12257,16 @@ The tamer carries the cage key. Ivan's barbell (4414) opens the hole
 below the cage at 4424. There's no way back from Binky's Kitchen on
 foot, but players can recall from there.
 
+In Dark Wood, keep the nine exit shuffles. The mist at 11211 can drop
+travellers into the river from either side of the bridge. The carving
+under the moss at 11208 tells them what to say in the crystal chamber.
+Send the sinking rocks to 11272, away from the forest path.
+
+Close both sides of the hut door on reset. The steel key in the dirt at
+11252 opens the chest in the hut. The silver cross inside opens the
+tower seal. Lock the entrance at 11267 but leave the way out from 11268
+open so anyone without flight can still leave.
+
 The catalogue now has 350 archetypes, 38 body species, 51 internal traits,
 137 Scribe special names and 637 skill rows. The new body is
 multipedal_reptile, index 37. It represents a living reptile with more
