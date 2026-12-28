@@ -267,7 +267,7 @@ of a winter sky. The dragon regards you momentarily then continues with its sear
      say I found this lying around, you can have it if you like.
      give silver $n
      mpjunk gem
-     say I must go and hide my egg in a safe place so it wont be stolen again.
+     say I must go and hide my egg in a safe place so it won't be stolen again.
      mpecho The dragon shambles off.
     else
      mpecho $I examines $O closely.
@@ -1962,7 +1962,7 @@ to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. To the west and south sprawls a white snow-covered landscape,
 while to the north and east the frozen lake continues.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -1993,7 +1993,7 @@ to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. To the south sprawls a white snow-covered landscape, while to
 the north, west and east the frozen lake continues.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2024,7 +2024,7 @@ to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. To the south sprawls a white snow-covered landscape, while to
 the north, west and east the frozen lake continues.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2055,7 +2055,7 @@ to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. To the south sprawls a white snow-covered landscape, while to
 the north, west and east the frozen lake continues.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2086,7 +2086,7 @@ to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. To the east and south sprawls a white snow-covered landscape,
 while to the north and west the frozen lake continues.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2219,7 +2219,7 @@ to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. To the east sprawls a white snow-covered landscape, while to the
 north, west and south the frozen lake continues.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2250,7 +2250,7 @@ you every time you move. The lake is well and truly frozen and there is no need
 to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. The frozen lake stretches out in all directions.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2280,7 +2280,7 @@ you every time you move. The lake is well and truly frozen and there is no need
 to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. The frozen lake stretches out in all directions.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2311,7 +2311,7 @@ you every time you move. The lake is well and truly frozen and there is no need
 to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. The frozen lake stretches out in all directions.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2343,7 +2343,7 @@ to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. To the west sprawls a white snow-covered landscape, while to the
 north, east and south the frozen lake continues.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2479,7 +2479,7 @@ to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. To the west sprawls a white snow-covered landscape, while to the
 north, east and south the frozen lake continues.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2510,7 +2510,7 @@ you every time you move. The lake is well and truly frozen and there is no need
 to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. The frozen lake stretches out in all directions.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2537,11 +2537,11 @@ S
 #18650
 On the frozen lake~
 It is very slippery on the ice and your feet threaten to slide out from under
-you every time you move. There is a wide crack in the ice here, better be
-careful not to slip into the icy water. The frozen lake stretches out in all
+you every time you move. There is a wide crack in the ice here. Take care
+not to slip into the icy water. The frozen lake stretches out in all
 directions.
 ~
-0 4|8|131072 0
+0 4|8|131072 2
 D0
 ~
 ~
@@ -2564,8 +2564,8 @@ D5
 8 -1 18702
 E
 crack ice~
-There is a wide crack in the ice here, better be careful not to slip into the
-icy water.
+There is a wide crack in the ice here. Take care not to slip into the icy
+water.
 
 ~
 S
@@ -2576,7 +2576,7 @@ you every time you move. The lake is well and truly frozen and there is no need
 to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. The frozen lake stretches out in all directions.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2608,7 +2608,7 @@ to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. To the east sprawls a white snow-covered landscape, while to the
 north, west and south the frozen lake continues.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2746,7 +2746,7 @@ to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. To the north and east sprawls a white snow-covered landscape,
 while to the west and south the frozen lake continues.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2778,7 +2778,7 @@ to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. To the north sprawls a white snow-covered landscape, while to
 the west, east and south the frozen lake continues.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2810,7 +2810,7 @@ to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. To the north sprawls a white snow-covered landscape, while to
 the west, east and south the frozen lake continues.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2842,7 +2842,7 @@ to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. To the north sprawls a white snow-covered landscape, while to
 the west, east and south the frozen lake continues.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -2873,7 +2873,7 @@ to worry about cracking the ice with your weight. Below the ice, dark shadows
 shift and move. To the north and west sprawls a white snow-covered landscape,
 while to the east and south the frozen lake continues.
 ~
-0 8|131072 6
+0 8|131072 2
 D0
 ~
 ~
@@ -4336,8 +4336,8 @@ In the icy water~
 You are submerged in the icy water below the lake and you are going to freeze to
 death if you do not get out soon. Looking up towards the surface it is hard to
 tell where the opening in the ice is and you begin to panic, thinking that you
-might drown in the icy depths of the lake. There is a strong downward current
-here, better be careful you don't get sucked into it.
+might drown in the icy depths of the lake. A strong current pulls you down.
+If it catches you, you won't be able to swim back up.
 ~
 0 8|8192|131072 8
 D0
@@ -4777,7 +4777,7 @@ S
 A ravine~ The winds have died down in here and you are relieved to be out of the
 worst of the storm. You are in a wide ravine with solid walls of ice towards the
 east and south. The ravine continues to the north and west. Looking at the south
-wall you notice there are quiet a few rocks poking through the ice that may
+wall you notice there are quite a few rocks poking through the ice that may
 allow you enough of a grip to scale it.
 
 There is a track of paw prints in the snow.
@@ -4793,11 +4793,11 @@ D3
 0 -1 18732
 D4
 ~
-~
-0 -1 18743
+wall ice rocks~
+9 -1 18743
 E
 wall ice south~
-Looking at the south wall you notice there are quiet a few rocks poking through
+Looking at the south wall you notice there are quite a few rocks poking through
 the ice that may allow you enough of a grip to scale it.
 
 ~
@@ -4836,8 +4836,8 @@ made them.
 S
 #18735
 sucked down a whirlpool~
-You have been sucked down a whirlpool and the current is too strong to resist,
-you are unable to fight your way back to the surface and will soon drown if you
+You have been sucked down a whirlpool and the current is too strong to resist.
+You are unable to fight your way back to the surface and will soon drown if you
 do not get air.
 ~
 0 4|8|16384|131072 8
@@ -4848,8 +4848,8 @@ D5
 S
 #18736
 sucked down a whirlpool~
-You have been sucked down a whirlpool and the current is too strong to resist,
-you are unable to fight your way back to the surface and will soon drown if you
+You have been sucked down a whirlpool and the current is too strong to resist.
+You are unable to fight your way back to the surface and will soon drown if you
 do not get air.
 ~
 0 8|16384|131072 8
@@ -4860,8 +4860,8 @@ D5
 S
 #18737
 sucked down a whirlpool~
-You have been sucked down a whirlpool and the current is too strong to resist,
-you are unable to fight your way back to the surface and will soon drown if you
+You have been sucked down a whirlpool and the current is too strong to resist.
+You are unable to fight your way back to the surface and will soon drown if you
 do not get air.
 ~
 0 8|16384|131072 8
@@ -4872,8 +4872,8 @@ D2
 S
 #18738
 sucked down a whirlpool~
-You have been sucked down a whirlpool and the current is too strong to resist,
-you are unable to fight your way back to the surface and will soon drown if you
+You have been sucked down a whirlpool and the current is too strong to resist.
+You are unable to fight your way back to the surface and will soon drown if you
 do not get air.
 ~
 0 8|16384|131072 8
@@ -4884,8 +4884,8 @@ D1
 S
 #18739
 sucked down a whirlpool~
-You have been sucked down a whirlpool and the current is too strong to resist,
-you are unable to fight your way back to the surface and will soon drown if you
+You have been sucked down a whirlpool and the current is too strong to resist.
+You are unable to fight your way back to the surface and will soon drown if you
 do not get air.
 ~
 0 8|16384|131072 8
@@ -4896,8 +4896,8 @@ D5
 S
 #18740
 sucked down a whirlpool~
-You have been sucked down a whirlpool and the current is too strong to resist,
-you are unable to fight your way back to the surface and will soon drown if you
+You have been sucked down a whirlpool and the current is too strong to resist.
+You are unable to fight your way back to the surface and will soon drown if you
 do not get air.
 ~
 0 8|16384|131072 8
@@ -4908,8 +4908,8 @@ D3
 S
 #18741
 sucked down a whirlpool~
-You have been sucked down a whirlpool and the current is too strong to resist,
-you are unable to fight your way back to the surface and will soon drown if you
+You have been sucked down a whirlpool and the current is too strong to resist.
+You are unable to fight your way back to the surface and will soon drown if you
 do not get air.
 ~
 0 8|16384|131072 8
@@ -4920,8 +4920,8 @@ D2
 S
 #18742
 sucked down a whirlpool~
-You have been sucked down a whirlpool and the current is too strong to resist,
-you are unable to fight your way back to the surface and will soon drown if you
+You have been sucked down a whirlpool and the current is too strong to resist.
+You are unable to fight your way back to the surface and will soon drown if you
 do not get air.
 ~
 0 8|16384|131072 8
@@ -4937,11 +4937,11 @@ You try not to look down for fear you will suffer vertigo and fall to your
 death. A sudden gust of strong wind threatens to dislodge you from the wall and
 you question the wisdom of this perilous climb.
 ~
-0 4|8 9
+0 4|8 5
 D4
 ~
-~
-0 -1 18744
+wall ice ledge~
+9 -1 18744
 D5
 ~
 ~
@@ -4954,7 +4954,7 @@ to stay in a crouching position to avoid being blown off the slippery ledge. You
 can descend the wall of ice to the ground below or you can take your chances and
 continue along the ledge towards the south.
 ~
-0 4|8|131072 9
+0 4|8|131072 5
 D2
 ~
 ~
