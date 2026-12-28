@@ -624,9 +624,8 @@ static void emit(FILE *fp, MAP_SNAPSHOT *s)
         map_release(s);
 }
 
-static void archive(void)
+static void archive_player(CHAR_DATA *ch)
 {
-        CHAR_DATA *ch = new_player("Flora", 1, 3700);
         MAP_DIRECTORY directory = {0};
         for (AREA_DATA *a = area_first; a; a = a->next)
                 if (a->layout)
@@ -1014,7 +1013,7 @@ int main(int argc, char **argv)
         if (layouts)
         {
                 privacy();
-                archive();
+                archive_player(new_player("Flora", 1, 3700));
                 delta_tests();
                 recovery_tests();
         }

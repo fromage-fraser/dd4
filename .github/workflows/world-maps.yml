@@ -1,0 +1,16 @@
+name: Check world maps
+on:
+  pull_request:
+    paths: ['server/area/**', 'server/tests/world*', '.github/workflows/world-maps.yml']
+  push:
+    branches: [master]
+    paths: ['server/area/**', 'server/tests/world*', '.github/workflows/world-maps.yml']
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 server/tests/world_inventory.py
+      - run: python3 server/tests/world_inventory_test.py

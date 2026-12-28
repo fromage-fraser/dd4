@@ -10,7 +10,7 @@ import zlib
 from exploration import build, server
 
 
-def check(path, label):
+def check(path, label, world=None):
     active = None
     rooms = {}
     links = []
@@ -58,10 +58,13 @@ def check(path, label):
         assert any(len(e) == 137 for _, e in links)
         return
     assert len(set(directory.values())) == len(directory)
-    # Even loading the entire builder sweep may only serve the approved five.
-    assert set(directory) == {'school', 'midgaard', 'gloomy', 'lemmings', 'abyss'}
-    assert len(rooms) == 296
-    assert len(links) == 515, len(links)
+    if world is None:
+        # Even loading the entire builder sweep may only serve the approved five.
+        assert set(directory) == {'school', 'midgaard', 'gloomy', 'lemmings', 'abyss'}
+        assert len(rooms) == 296
+        assert len(links) == 515, len(links)
+    else:
+        world(directory, rooms, links)
     assert len({(e[1], e[2]) for _, e in links}) == len(links)
     for key, e in links:
         assert key in directory and rooms[e[1]][0] == key

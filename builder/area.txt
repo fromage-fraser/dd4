@@ -3,6 +3,21 @@ Last update of this document 18/3/24
 
 
 
+=== Updating an area on the world map
+
+Every area with rooms has a private DD Builder drawing. Keep the area key
+and room numbers stable. Test both ends of an exit, especially where it
+leaves the area. Preserve deliberate one-way passages and secret returns.
+
+Run python3 server/tests/world_inventory.py in the DD4 checkout. Wording
+changes alone need no new layout. Review changes to exits, room ownership
+and generations with the operator before updating the inventory.
+
+If you give a room number to a different place, increase its generation.
+Keep the drawing and server/area/map-identities.txt in step. Add an exclude
+row for every staff or off-map room so a missing drawing cannot expose it
+to exploration. See server/doc/area-layouts.md for the release checks.
+
 === Preface
 
 This document describes features available to the area builder for Dragons
