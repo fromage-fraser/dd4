@@ -2044,12 +2044,12 @@ static void damage_with_aggravated_component_internal(
 
 /*
  * Public damage entry point for a caller that already knows its
- * resistance categories.
+ * resistance categories. Return how many HP the hit actually cost.
  *
  * This is not physical weapon contact, so ghost weapon-phase rules are
  * not inferred merely from RES_MAGIC/RES_HOLY/etc.
  */
-void damage_with_resistance_types(
+int damage_with_resistance_types(
     CHAR_DATA *ch,
     CHAR_DATA *victim,
     int dam,
@@ -2057,6 +2057,8 @@ void damage_with_resistance_types(
     bool poison,
     unsigned long int res_types)
 {
+        int dealt;
+
         damage_internal(
             ch,
             victim,
@@ -2067,7 +2069,8 @@ void damage_with_resistance_types(
             FALSE,
             FALSE,
             FALSE,
-            0, 0, 0, NULL, NULL, NULL, FALSE);
+            0, 0, 0, NULL, &dealt, NULL, NULL);
+        return dealt;
 }
 
 /* Runtime-only, monotonically allocated identities survive no extraction. */
@@ -2297,6 +2300,8 @@ static void damage_internal(CHAR_DATA *ch,
         int reflected_dam = 0;
         bool crit = FALSE;
         RESISTANCE_RESULT resistance_result;
+        /* A burn is an injury. The victim's offensive bonuses don't fuel it. */
+        bool holy_tick = ch == victim && dt >= 0 && dt == gsn_holy_burns;
         bool dracolich_contact = FALSE;
         bool serrated_contact = serrated_weapon_contact(contact_weapon);
         int cold_bonus;
@@ -2400,11 +2405,12 @@ static void damage_internal(CHAR_DATA *ch,
         /* Apply the opted-in light response once, after contact and resistance. */
         dam = creature_light_damage(victim, dam);
 
-        if ((!forced_fall || ch != victim) && !IS_NPC(ch)
+        if (!holy_tick && (!forced_fall || ch != victim) && !IS_NPC(ch)
         &&  !is_noncorporeal_player(ch))
                 ch->pcdata->dam_per_fight += dam;
 
-        if (!forced_fall && !IS_NPC(ch) && (ch->position == POS_STANDING) && IS_AFFECTED(ch, AFF_BONUS_INITIATE))
+        if (!forced_fall && !holy_tick && !IS_NPC(ch)
+        &&  ch->position == POS_STANDING && IS_AFFECTED(ch, AFF_BONUS_INITIATE))
         {
                 dam += dam / 3;
         }
@@ -2714,7 +2720,7 @@ static void damage_internal(CHAR_DATA *ch,
                         creature_elemental_reaction(victim, elemental_contact_damage, elemental_reaction_types);
         }
 
-        if (dt != TYPE_UNDEFINED)
+        if (!holy_tick && dt != TYPE_UNDEFINED)
         {
                 dam_message(
                     ch,
@@ -2790,7 +2796,7 @@ static void damage_internal(CHAR_DATA *ch,
                     ch, retaliation_hit_before, firedam, RES_FIRE);
         }
 
-        if (!forced_fall && !IS_NPC(ch) && IS_AFFECTED(ch, AFF_BONUS_DAMAGE))
+        if (!forced_fall && !holy_tick && !IS_NPC(ch) && IS_AFFECTED(ch, AFF_BONUS_DAMAGE))
                 dam += dam / 3;
 
         /* hurt the victim, and inform the victim of his new state */
@@ -12094,7 +12100,7 @@ int aggravated_healing_limit(const CHAR_DATA *ch)
 static bool can_restore_hit_points(CHAR_DATA *ch)
 {
         return ch && !ch->deleted && ch->in_room
-            && ch->position != POS_DEAD
+            && ch->position != POS_DEAD && !has_holy_burns(ch)
             && !(IS_NPC(ch) && IS_SET(ch->act, ACT_NO_HEAL));
 }
 

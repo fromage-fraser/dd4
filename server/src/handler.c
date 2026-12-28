@@ -4957,6 +4957,17 @@ int gain_feeding_blood(CHAR_DATA *ch, CHAR_DATA *victim, int amount)
 }
 
 
+bool holy_water_harms(CHAR_DATA *ch)
+{
+        return IS_UNDEAD(ch)
+            && creature_trait_value(ch, CREATURE_TRAIT_HOLY_WATER_IMMUNITY) <= 0;
+}
+
+bool has_holy_burns(CHAR_DATA *ch)
+{
+        return IS_UNDEAD(ch) && gsn_holy_burns >= 0 && is_affected(ch, gsn_holy_burns);
+}
+
 /* These checks govern new poison applications, not automatic cures. */
 bool can_be_poisoned(CHAR_DATA *ch)
 {

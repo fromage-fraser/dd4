@@ -424,7 +424,7 @@ bool has_tranquility(CHAR_DATA *ch);
 #define LEVEL_IMMORTAL L_BUI
 #define LEVEL_HERO (LEVEL_IMMORTAL - 1)
 
-#define MAX_SKILL 641
+#define MAX_SKILL 642
 #define MAX_PRE_REQ 1617
 #define MAX_SPELL_GROUP 488
 #define MAX_PREREQ_CHAIN_DEPTH 6 /* Maximum depth for prerequisite chain display */
@@ -4625,6 +4625,7 @@ extern int gsn_bubble_jet;
 extern int gsn_banish;
 extern int gsn_stench;
 extern int gsn_mummy_rot;
+extern int gsn_holy_burns;
 extern int gsn_strength_drain;
 extern int gsn_lamia_touch;
 extern int gsn_mimic_glue;
@@ -5740,7 +5741,7 @@ void state_update args((void));
 bool is_safe args((CHAR_DATA * ch, CHAR_DATA *victim));
 void multi_hit args((CHAR_DATA * ch, CHAR_DATA *victim, int dt));
 void damage args((CHAR_DATA * ch, CHAR_DATA *victim, int dam, int dt, bool poison));
-void damage_with_resistance_types
+int damage_with_resistance_types
         args((CHAR_DATA *ch, CHAR_DATA *victim,
               int dam, int dt, bool poison,
               unsigned long int res_types));
@@ -5781,6 +5782,10 @@ void update_drained_condition(CHAR_DATA *ch, time_t now, bool offline);
 bool add_drained_stack(CHAR_DATA *ch);
 void show_drained_condition(CHAR_DATA *viewer, CHAR_DATA *victim);
 int aggravated_healing_limit(const CHAR_DATA *ch);
+#define HOLY_BURN_LIMIT 3
+#define HOLY_BURN_TICKS 3
+bool holy_water_harms(CHAR_DATA *ch);
+bool has_holy_burns(CHAR_DATA *ch);
 int heal_hit_points(CHAR_DATA *ch, int amount);
 int holy_focus_turn_bonus(CHAR_DATA *ch);
 int holy_focus_save_bonus(CHAR_DATA *ch, CHAR_DATA *source);

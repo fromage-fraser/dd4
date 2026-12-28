@@ -3152,8 +3152,7 @@ static bool liquid_splash_is_hostile(
         switch (liquid)
         {
         case LIQ_HOLY_WATER:
-                return IS_UNDEAD(victim)
-                    && creature_trait_value(victim, CREATURE_TRAIT_HOLY_WATER_IMMUNITY) <= 0;
+                return holy_water_harms(victim);
 
         default:
                 return FALSE;
@@ -3281,6 +3280,28 @@ static void liquid_splash_poison_effect(
             victim);
 }
 
+/* Each splash has its own expiry. Even at the limit the splash itself still hits. */
+static void leave_holy_burn(CHAR_DATA *victim, int base)
+{
+        int count = 0;
+        AFFECT_DATA burn = {0};
+
+        for (AFFECT_DATA *af = victim->affected; af; af = af->next)
+                if (!af->deleted && af->type == gsn_holy_burns)
+                        count++;
+        if (count >= HOLY_BURN_LIMIT)
+                return;
+
+        /* Leave AFF_DOT clear. It would also roll for damage during combat. */
+        burn.type = gsn_holy_burns;
+        burn.duration = HOLY_BURN_TICKS;
+        burn.location = APPLY_NONE;
+        burn.modifier = UMAX(1, base / 10);
+        affect_to_char(victim, &burn);
+        if (!count)
+                send_to_char("The holy water keeps burning. Your wounds won't heal!\n\r", victim);
+}
+
 /*
  * Resolve the special effect of liquid which has already been splashed.
  *
@@ -3321,8 +3342,7 @@ static void liquid_splash_effect(
                  * Holy water has no special splash effect on a living
                  * target. Against undead it is explicit holy damage.
                  */
-                if (!IS_UNDEAD(victim)
-                ||  creature_trait_value(victim, CREATURE_TRAIT_HOLY_WATER_IMMUNITY) > 0)
+                if (!holy_water_harms(victim))
                         return;
 
                 dam = UMAX(
@@ -3343,13 +3363,11 @@ static void liquid_splash_effect(
                     "{WThe holy water burns into $N's undead form!{x",
                     ch, NULL, victim, TO_NOTVICT);
 
-                damage_with_resistance_types(
-                    ch,
-                    victim,
-                    dam,
-                    TYPE_UNDEFINED,
-                    FALSE,
-                    RES_HOLY);
+                int deaths = action_deaths(victim);
+                int dealt = damage_with_resistance_types(
+                    ch, victim, dam, TYPE_UNDEFINED, FALSE, RES_HOLY);
+                if (dealt > 0 && action_character_alive(victim, deaths))
+                        leave_holy_burn(victim, dam);
                 return;
 
         default:

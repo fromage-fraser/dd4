@@ -5748,6 +5748,11 @@ const struct skill_type skill_table[MAX_SKILL] =
          spell_cure_deafness, 5, 12,
          "", "!Cure Deafness!"},
 
+        {"holy burns", &gsn_holy_burns,
+         TYPE_NULL, TAR_IGNORE, POS_DEAD, RES_HOLY,
+         spell_null, 0, 0,
+         "holy burns", "The last of your holy burns fades."},
+
         /*
          *  Add new spells/skills at the end of the section just above.  NOWHERE ELSE.
          */

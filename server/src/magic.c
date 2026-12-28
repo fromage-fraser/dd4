@@ -188,6 +188,17 @@ static bool credit_group_support(CHAR_DATA *ch, CHAR_DATA *victim)
         return TRUE;
 }
 
+static bool holy_burns_prevent_healing(CHAR_DATA *ch, CHAR_DATA *victim)
+{
+        if (!has_holy_burns(victim))
+                return FALSE;
+
+        send_to_char("Your holy burns keep your wounds from healing.\n\r", victim);
+        if (ch != victim)
+                act("$N's holy burns keep $S wounds from healing.", ch, NULL, victim, TO_CHAR);
+        return TRUE;
+}
+
 /* Dark restoration uses the same wound ceiling as every other HP heal. */
 int restore_undead_energy(
         CHAR_DATA *ch, CHAR_DATA *victim, int amount, bool shifts_alignment)
@@ -200,6 +211,9 @@ int restore_undead_energy(
         ||  !action_character_in_room(victim, ch->in_room,
                                      action_deaths(victim))
         ||  is_noncorporeal_player(ch) || is_noncorporeal_player(victim))
+                return 0;
+
+        if (holy_burns_prevent_healing(ch, victim))
                 return 0;
 
         healed = heal_hit_points(victim, amount);
@@ -377,6 +391,7 @@ bool try_undead_support_spell(int sn, CHAR_DATA *ch)
                         if (spell_restores_undead(sn, victim))
                         {
                                 if ((IS_NPC(victim) && IS_SET(victim->act, ACT_NO_HEAL))
+                                ||  has_holy_burns(victim)
                                 ||  victim->hit >= aggravated_healing_limit(victim))
                                         continue;
                         }
@@ -2523,7 +2538,7 @@ void spell_deafness(int sn, int level, CHAR_DATA *ch, void *vo)
 
         if (!susceptible_to_deafness(victim))
         {
-                send_to_char("Your spell finds no hearing to dull.\n\r", ch);
+                send_to_char("Your target has no hearing to dull.\n\r", ch);
                 return;
         }
         if (saves_resistance_effect(ch, level, victim, skill_table[sn].res_type))
@@ -2535,7 +2550,7 @@ void spell_deafness(int sn, int level, CHAR_DATA *ch, void *vo)
         }
         lose_hearing(victim, URANGE(1, 1 + level / 40, 3), AFFECT_SOURCE_NONE);
         if (ch != victim)
-                act("$N suddenly looks bewildered as the sounds around $M fade.", ch, NULL, victim, TO_CHAR);
+                act("$N looks bewildered as the sounds around $M fade.", ch, NULL, victim, TO_CHAR);
 }
 
 void spell_cure_deafness(int sn, int level, CHAR_DATA *ch, void *vo)
@@ -3278,13 +3293,9 @@ void spell_cure_critical(int sn, int level, CHAR_DATA *ch, void *vo)
         if (victim->hit > effective_max_hit(victim))
                 return;
 
-        if (victim->hit < aggravated_healing_limit(victim))
-        {
-                victim->hit =
-                    UMIN(
-                        (long long)victim->hit + heal,
-                        aggravated_healing_limit(victim));
-        }
+        if (holy_burns_prevent_healing(ch, victim))
+                return;
+        heal_hit_points(victim, heal);
 
         update_pos(victim);
 
@@ -3433,13 +3444,9 @@ void spell_cure_light(int sn, int level, CHAR_DATA *ch, void *vo)
         if (victim->hit > effective_max_hit(victim))
                 return;
 
-        if (victim->hit < aggravated_healing_limit(victim))
-        {
-                victim->hit =
-                    UMIN(
-                        (long long)victim->hit + heal,
-                        aggravated_healing_limit(victim));
-        }
+        if (holy_burns_prevent_healing(ch, victim))
+                return;
+        heal_hit_points(victim, heal);
         update_pos(victim);
 
         if (ch != victim)
@@ -3838,13 +3845,9 @@ void spell_cure_serious(int sn, int level, CHAR_DATA *ch, void *vo)
         if (victim->hit > effective_max_hit(victim))
                 return;
 
-        if (victim->hit < aggravated_healing_limit(victim))
-        {
-                victim->hit =
-                    UMIN(
-                        (long long)victim->hit + heal,
-                        aggravated_healing_limit(victim));
-        }
+        if (holy_burns_prevent_healing(ch, victim))
+                return;
+        heal_hit_points(victim, heal);
         update_pos(victim);
 
         if (ch != victim)
@@ -4109,6 +4112,8 @@ void spell_regenerate(int sn, int level, CHAR_DATA *ch, void *vo)
 
         if (positive_healing_harms_undead(
                 sn, level, ch, victim, UMAX(1, level)))
+                return;
+        if (holy_burns_prevent_healing(ch, victim))
                 return;
 
         if (IS_NPC(victim))
@@ -6057,13 +6062,9 @@ void spell_heal(int sn, int level, CHAR_DATA *ch, void *vo)
         if (victim->hit > effective_max_hit(victim))
                 return;
 
-        if (victim->hit < aggravated_healing_limit(victim))
-        {
-                victim->hit =
-                    UMIN(
-                        (long long)victim->hit + heal,
-                        aggravated_healing_limit(victim));
-        }
+        if (holy_burns_prevent_healing(ch, victim))
+                return;
+        heal_hit_points(victim, heal);
 
         update_pos(victim);
 
@@ -6207,13 +6208,9 @@ void spell_power_heal(int sn, int level, CHAR_DATA *ch, void *vo)
         if (victim->hit > effective_max_hit(victim))
                 return;
 
-        if (victim->hit < aggravated_healing_limit(victim))
-        {
-                victim->hit =
-                    UMIN(
-                        (long long)victim->hit + heal,
-                        aggravated_healing_limit(victim));
-        }
+        if (holy_burns_prevent_healing(ch, victim))
+                return;
+        heal_hit_points(victim, heal);
 
         update_pos(victim);
 
@@ -9535,7 +9532,8 @@ void spell_vitalize(int sn, int level, CHAR_DATA *ch, void *vo)
         if (hearing_can_be_restored(victim))
                 restore_hearing(victim);
 
-        if (victim->hit < aggravated_healing_limit(victim))
+        if (!holy_burns_prevent_healing(ch, victim)
+        &&  victim->hit < aggravated_healing_limit(victim))
                 victim->hit = aggravated_healing_limit(victim);
         if (victim->mana < effective_max_mana(victim))
                 victim->mana = effective_max_mana(victim);
@@ -9567,6 +9565,9 @@ void spell_complete_healing(int sn, int level, CHAR_DATA *ch, void *vo)
                 if (IS_SET(victim->act, ACT_NO_HEAL))
                         return;
         }
+
+        if (holy_burns_prevent_healing(ch, victim))
+                return;
 
         if (victim->hit < aggravated_healing_limit(victim))
         {
@@ -10312,6 +10313,9 @@ void spell_lend_health(int sn, int level, CHAR_DATA *ch, void *vo)
                 return;
         }
 
+        if (holy_burns_prevent_healing(ch, victim))
+                return;
+
         hpch = (int)UMIN(100,
             (long long)aggravated_healing_limit(victim) - victim->hit);
 
@@ -10495,13 +10499,9 @@ void spell_psychic_healing(int sn, int level, CHAR_DATA *ch, void *vo)
         if (victim->hit > effective_max_hit(victim))
                 return;
 
-        if (victim->hit < aggravated_healing_limit(victim))
-        {
-                victim->hit =
-                    UMIN(
-                        (long long)victim->hit + heal,
-                        aggravated_healing_limit(victim));
-        }
+        if (holy_burns_prevent_healing(ch, victim))
+                return;
+        heal_hit_points(victim, heal);
         update_pos(victim);
 
         send_to_char("You feel better!\n\r", victim);
@@ -11252,7 +11252,6 @@ static void mass_positive_healing(
         {
                 int old_hit;
                 bool was_confused;
-                long long ceiling;
 
                 if (!action_character_in_room(ch, room, deaths))
                         break;
@@ -11272,14 +11271,7 @@ static void mass_positive_healing(
 
                 old_hit = gch->hit;
                 was_confused = IS_AFFECTED(gch, AFF_CONFUSION) != 0;
-                ceiling = aggravated_healing_limit(gch);
-                if (gch->hit < ceiling)
-                {
-                        gch->hit = UMIN(
-                            (long long)gch->hit
-                                + holy_healing_amount(sn, gch, amount),
-                            ceiling);
-                }
+                heal_hit_points(gch, (int)holy_healing_amount(sn, gch, amount));
 
                 update_pos(gch);
 
@@ -11293,7 +11285,8 @@ static void mass_positive_healing(
 
                 targets[i].helped = gch->hit > old_hit
                     || (was_confused && !IS_AFFECTED(gch, AFF_CONFUSION));
-                send_to_char(message, gch);
+                if (!holy_burns_prevent_healing(ch, gch))
+                        send_to_char(message, gch);
         }
 
         if (action_character_in_room(ch, room, deaths))
@@ -13372,6 +13365,8 @@ void spell_runic_mend(int sn, int level, CHAR_DATA *ch, void *vo)
         if (victim->hit > effective_max_hit(victim))
                 return;
 
+        if (holy_burns_prevent_healing(ch, victim))
+                return;
         if (victim->hit < aggravated_healing_limit(victim))
         {
                 victim->hit =
@@ -14502,6 +14497,9 @@ void spell_detect_undead(int sn, int level, CHAR_DATA *ch, void *vo)
  */
 bool skill_cannot_be_dispelled(int sn)
 {
+        if (sn == gsn_holy_burns)
+                return TRUE;
+
         if (sn == gsn_dirt || sn == gsn_coil || sn == gsn_stun || sn == gsn_transfix || sn == gsn_trap || sn == gsn_gouge || sn == gsn_choke || sn == gsn_crush || sn == gsn_howl || sn == gsn_snare || sn == gsn_web || sn == gsn_mount || sn == gsn_battle_aura || sn == gsn_berserk || sn == gsn_warcry || sn == gsn_swallow || sn == gsn_eye_trauma || sn == gsn_head_trauma || sn == gsn_arm_trauma || sn == gsn_leg_trauma || sn == gsn_turn_undead || sn == gsn_heart_trauma || sn == gsn_tail_trauma || sn == gsn_torso_trauma || sn == gsn_swim)
                 return TRUE;
 

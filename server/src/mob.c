@@ -13243,7 +13243,7 @@ void creature_elemental_reaction(CHAR_DATA *victim, int contact_damage,
                 fire_healing = TRUE;
         }
         if (((types & RES_ELECTRICITY) || fire_healing) && percent > 0
-        && !IS_SET(victim->act, ACT_NO_HEAL))
+        && !IS_SET(victim->act, ACT_NO_HEAL) && !has_holy_burns(victim))
         {
                 limit = UMIN(effective_max_hit(victim), aggravated_healing_limit(victim));
                 if (victim->hit < limit)
