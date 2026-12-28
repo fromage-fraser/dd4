@@ -16697,6 +16697,19 @@ south from 14769 is one way, and the current is too strong to swim.
 Keep the bank and ledge dry. In the riddle rooms, the door behind the
 player in 14656 slams shut. Leave west as the only way out.
 
+On Fire Island, the staircase from the dock leads up to 17212. Follow
+the warm air south through 17215 and 17216, then go east and south to
+reach Redbeard in 17218. Leave both iron gates locked. Redbeard carries
+key 17021. You can also get to his hall through the crater hatch.
+
+In the Flying Mountain keep, the door west from 17266 leads to 17268.
+Close it from both sides on reset. Keep the six rooms of turbulent air
+below the mountain free to shuffle.
+
+In the iceberg, the chute leads to the great cavern. The ice door there
+is meant to stay frozen shut. To reach Cutter, open the trapdoor in
+17278. Leave the rope ladder as the way back up.
+
 The catalogue now has 350 archetypes, 38 body species, 51 internal traits,
 137 Scribe special names and 637 skill rows. The new body is
 multipedal_reptile, index 37. It represents a living reptile with more
