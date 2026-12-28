@@ -15279,10 +15279,16 @@ cloud angel and Boss Shadow Lord; the other 26 definitions stay Common.
 Rank HP factors apply once. Rank follows encounter design, not HP letters,
 job titles or level alone. Dimensions use whole kg and numeric size0/1/2.
 
-Preserve all 210 room flags/exits, ward30802, keys/portals/contents,13 inline
-programs, original spawn caps/placements/order, area exp_mod110 and all
-deliberate behaviour, sex and alignment fields. Nine small wording fixes
-and the crow reset's old owl comment preserve meaning and reset arguments.
+Keep the iron gate between 30624 and 30684 locked from both sides.
+The gargoyle's small key opens the cliff and stable doors. Players can
+also enter through the hidden passage under the loose stones. Leave the
+ledge east of 30624 and the stable passage from 30648 to 30651 open.
+Room 30656 is the foot of the spire stairs. Use SECT_INSIDE so players
+can walk there from either direction.
+
+Keep the keys, portals, containers, 13 inline programs and all existing
+spawn caps, placements and reset order. Preserve the ward in 30802 and
+the area experience modifier of 110.
 Keep wings, energy, souls and shadows as their authored armour/loot types;
 no wing targeting region or extra body weapon is invented.
 
