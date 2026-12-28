@@ -1073,6 +1073,8 @@ static int capped_hit_gain(CHAR_DATA *ch, int gain)
 
         if (gain <= 0)
                 return gain;
+        if (has_holy_burns(ch))
+                return 0;
 
         room = (long long)aggravated_healing_limit(ch) - ch->hit;
         return (int)UMIN((long long)gain, UMAX(0LL, room));
@@ -1229,7 +1231,7 @@ void update_native_regeneration(void)
                         gain /= 4;
                 if (IS_AFFECTED(ch, AFF_SLOW))
                         gain /= 2;
-                if (IS_SET(ch->act, ACT_NO_HEAL))
+                if (IS_SET(ch->act, ACT_NO_HEAL) || has_holy_burns(ch))
                         gain = 0;
 
                 /* Only eligible elapsed seconds count; pauses and stalls bank nothing. */
@@ -2372,6 +2374,8 @@ void char_update(void)
                 if (ch->deleted)
                         continue;
 
+                int holy_damage = 0;
+
                 /* Give idle undead a legal way out before this tick's ward burn. */
                 if (IS_NPC(ch))
                 {
@@ -2444,7 +2448,7 @@ void char_update(void)
                         else
                                 ch->hit += hit_change;
 
-                        if (ch->aggro_dam > 0)
+                        if (ch->aggro_dam > 0 && !has_holy_burns(ch))
                                 ch->aggro_dam -= UMIN(ch->level / 8, ch->aggro_dam);
 
                         ch->mana += mana_gain(ch);
@@ -2539,6 +2543,23 @@ void char_update(void)
                         if (paf->deleted)
                                 continue;
 
+                        /* Count the final tick too. Healing has already been blocked
+                         * above, and the damage can safely kill after this loop. */
+                        if (paf->type == gsn_holy_burns)
+                        {
+                                if (paf->duration <= 0 || paf->duration > HOLY_BURN_TICKS
+                                ||  paf->modifier <= 0 || paf->modifier > MAX_DAMAGE
+                                ||  !holy_water_harms(ch))
+                                {
+                                        affect_remove(ch, paf);
+                                        continue;
+                                }
+                                holy_damage = UMIN(MAX_DAMAGE, holy_damage + paf->modifier);
+                                if (--paf->duration == 0)
+                                        affect_remove(ch, paf);
+                                continue;
+                        }
+
                         /* Body wraps expire on combat pulses, not long ticks. */
                         if (paf == ch->body_wrap_affect)
                                 continue;
@@ -2588,6 +2609,21 @@ void char_update(void)
                         }
 
                         affect_remove(ch, paf);
+                }
+
+                if (holy_damage > 0)
+                {
+                        int deaths = action_deaths(ch);
+                        send_to_char("{WThe holy water sears you again!{x\n\r", ch);
+                        act("{W$n recoils as holy water sears $m again!{x", ch, NULL, NULL, TO_ROOM);
+                        damage(ch, ch, holy_damage, gsn_holy_burns, FALSE);
+                        if (!action_character_alive(ch, deaths))
+                                continue;
+                        if (!has_holy_burns(ch))
+                        {
+                                send_to_char(skill_table[gsn_holy_burns].msg_off, ch);
+                                send_to_char("\n\r", ch);
+                        }
                 }
 
                 /*

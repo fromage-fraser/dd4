@@ -724,6 +724,7 @@ int gsn_bubble_jet;
 int gsn_banish;
 int gsn_stench = -1;
 int gsn_mummy_rot = -1;
+int gsn_holy_burns = -1;
 int gsn_strength_drain = -1;
 int gsn_lamia_touch = -1;
 int gsn_mimic_glue = -1;

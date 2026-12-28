@@ -3108,8 +3108,13 @@ void prayer_healing (CHAR_DATA *ch)
          * Full restore
          */
 
-        ch->aggro_dam = 0;
-        ch->hit = UMAX(ch->hit, effective_max_hit(ch));
+        if (has_holy_burns(ch))
+                send_to_char("Your holy burns keep your wounds from healing.\n\r", ch);
+        else
+        {
+                ch->aggro_dam = 0;
+                ch->hit = UMAX(ch->hit, effective_max_hit(ch));
+        }
         ch->mana = UMAX(ch->mana, effective_max_mana(ch));
         ch->move = UMAX(ch->move, ch->max_move);
 

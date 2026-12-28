@@ -96,7 +96,7 @@ static bool healer_can_mend_undead(CHAR_DATA *ch)
         return IS_UNDEAD(ch) && !is_noncorporeal_player(ch)
             && ch->position != POS_DEAD
             && !(IS_NPC(ch) && IS_SET(ch->act, ACT_NO_HEAL))
-            && ch->hit < aggravated_healing_limit(ch);
+            && (has_holy_burns(ch) || ch->hit < aggravated_healing_limit(ch));
 }
 
 void do_heal(CHAR_DATA *ch, char *argument)
@@ -203,6 +203,15 @@ void do_heal(CHAR_DATA *ch, char *argument)
                         send_to_char("That service is unavailable.\n\r", ch);
                         return;
                 }
+        }
+
+        /* Don't take payment for healing that the burns will block. */
+        if (service->kind == HEALER_SPELL && has_holy_burns(ch)
+        && (sn == gsn_cure_light || sn == gsn_cure_serious || sn == gsn_cure_critical
+         || sn == gsn_heal || sn == gsn_power_heal || sn == gsn_regenerate))
+        {
+                send_to_char("You need undead mending before your wounds can heal.\n\r", ch);
+                return;
         }
 
         if (service->kind == HEALER_BLESS_WEAPON)
@@ -351,7 +360,17 @@ void do_heal(CHAR_DATA *ch, char *argument)
         else if (antimagic_blocks_activation(mob, RES_MAGIC))
                 return;
         else if (service->kind == HEALER_MEND)
-                restore_undead_energy(mob, ch, service->amount, FALSE);
+        {
+                /* Unholy Word and Energy Drain share the heal, but only a
+                 * dark healer's mending can put out the burns. */
+                if (has_holy_burns(ch))
+                {
+                        affect_strip(ch, gsn_holy_burns);
+                        send_to_char("The dark energy draws the last of the holy fire out of you.\n\r", ch);
+                }
+                if (ch->hit < aggravated_healing_limit(ch))
+                        restore_undead_energy(mob, ch, service->amount, FALSE);
+        }
         else if (service->kind == HEALER_MANA)
         {
                 if (ch->mana < effective_max_mana(ch))
