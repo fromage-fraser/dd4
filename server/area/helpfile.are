@@ -1721,6 +1721,7 @@ blocking unrelated directions.
 - Swamp creatures use species profiles; the wisp keeps lightning and idle fading.
 
 {WDecember 2026{x
+- DD-GUI now shows Mud School as soon as you start at level 1.
 - Kept off-map rooms out of exploration when a drawing is missing.
 - Fixed the spire stairs, doors and directions in Bastion of Shadows.
 - Clarified the notes in Purgatory and the sign in the Judgement Room.
@@ -3863,9 +3864,11 @@ leads straight back and isn't secret. See HELP EXITS for details.
 If a drawing goes offline, your discoveries stay safe. Wait for it
 to return before walking there automatically.
 
-Your map normally opens after your first successful save. You can
-save from level 2. Each character gets a separate map in this
-profile. If you turn it off, it stays off for that character until
+At level 1 you can see the whole Mud School map straight away.
+Edits to this starter map are temporary. From level 2, your first
+successful save opens your own map in this profile.
+
+If you turn your character map off, it stays off until
 you use DDMAP ON. Before DD4 knows who you are, OFF lasts for this
 login. It doesn't change server recording.
 
