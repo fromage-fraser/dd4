@@ -16687,6 +16687,16 @@ Osiris and the Hall of Thrasher. Keep the black door to the altar
 sealed. The silver spoon in 21938 opens the grate above 21949.
 Leave Jago's cave and private lounge alone.
 
+In Zyklor's Tower, the outlet pipe in 14513 contains an arm. The arm
+holds the door handle. Reset the pipe first, then put arm 14549 in pipe
+14550 and handle 14548 in the arm. If you reverse the two P resets, the
+handle will be missing when the game starts.
+
+All four hatches lead to 14746. Go down to reach the sewers. The drop
+south from 14769 is one way, and the current is too strong to swim.
+Keep the bank and ledge dry. In the riddle rooms, the door behind the
+player in 14656 slams shut. Leave west as the only way out.
+
 The catalogue now has 350 archetypes, 38 body species, 51 internal traits,
 137 Scribe special names and 637 skill rows. The new body is
 multipedal_reptile, index 37. It represents a living reptile with more
