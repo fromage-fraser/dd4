@@ -3034,11 +3034,11 @@ That's about it.  Have fun! :-)~
 S
 #19002
 The Path~
-The row of trees comes to an end here; the fields to either side of the rising
-path slope downward and away.  The path continues its rise to the north,
-climbing higher and higher until it intersects the largest mountain in the
-range, nestled between a smaller mountain to the right and a deep ridge to the
-left.
+The row of trees comes to an end here; the fields to either side of the
+rising path slope downward and away. The path continues its rise to the east
+before bending north, climbing higher and higher until it intersects the
+largest mountain in the range, nestled between a smaller mountain to the
+right and a deep ridge to the left.
 ~
 0 0 4
 D1
@@ -3098,7 +3098,7 @@ symbols and figures.
 0 0 5
 D0
 ~
-~
+wooden doors door~
 1 -1 19006
 D2
 ~
@@ -3116,14 +3116,15 @@ foundering in a storm.~
 S
 #19006
 The Path Above the Realm~
-As you pass through the thick doorway and enter the mountain, bright sunlight
-strikes your eyes: the mountain's top has apparently been blown off by some
-ancient eruption, allowing light and life to reach down into the valleys below.
-Two villages have sprung up on either side of this high path, set far below
-you in the valley floor.  The two seem to be almost identical, save for two
-features: the valley to the west is colorful, with a bright, sparkling tower
-set against the western rim; the valley to the east is grimmer, darker, with
-a glittering black tower rising in front of the mountain's eastern rim.
+As you pass through the thick doorway and enter the mountain, bright
+sunlight strikes your eyes: the mountain's top has apparently been blown off
+by some ancient eruption, allowing light and life to reach down into the
+valleys below. Two villages have sprung up on either side of this high path,
+set far below you in the valley floor. The two seem to be almost identical,
+save for two features: the valley to the west is colourful, with a bright,
+sparkling tower set against the western rim; the valley to the east is
+grimmer, darker, with a glittering black tower rising in front of the
+mountain's eastern rim.
 ~
 0 0 2
 D0
@@ -3132,7 +3133,7 @@ D0
 0 -1 19007
 D2
 ~
-~
+wooden doors door~
 1 -1 19005
 S
 #19007
@@ -3166,7 +3167,7 @@ D0
 0 -1 19011
 D1
 ~
-~
+east door~
 1 -1 19010
 D2
 ~
@@ -3174,22 +3175,22 @@ D2
 0 -1 19007
 D3
 ~
-~
+west door~
 1 -1 19009
 S
 #19009
 Inside a Watchtower~
-The wooden guard station looks out over the bright, colorful side of the
-realm; large, open windows let you watch over the land as a whole, and
-a telescope bolted to the floor allows you to look more closely.  The room is
+The wooden guard station looks out over the bright, colourful side of the
+realm; large, open windows let you watch over the land as a whole, and a
+telescope bolted to the floor allows you to look more closely. The room is
 empty, save for the telescope--there are no beer bottles, pictures, or even
-chairs here; the only thing on the floor is an open hatchway with a large black
-iron knob.
+chairs here; the only thing on the floor is an open hatchway with a large
+black iron knob.
 ~
 0 8 0
 D1
 ~
-~
+door~
 1 -1 19008
 D5
 ~
@@ -3207,11 +3208,11 @@ floor.
 0 8 0
 D3
 ~
-~
+door~
 1 -1 19008
 D5
 ~
-~
+hatch hatchway door knob~
 1 -1 19107
 S
 #19011
@@ -3309,13 +3310,14 @@ D4
 0 -1 19024
 S
 #19015
-The Center of the Great Hall~
-From your position in the center of the hall, you can see that the set of
+The Centre of the Great Hall~
+From your position in the centre of the hall, you can see that the set of
 tapestries on each wall forms a complete picture; for example,the two simple
-blue tapestries on the back wall form the sea that the king's ship sails on in
-the center.  The tapestry on the northern wall doesn't follow this pattern,
-however; a recessed alcove fills the center of the wall, flanked by tapestries
-depicting a magnificent shining sword and a sparkling jewelled shield.
+blue tapestries on the back wall form the sea that the king's ship sails on
+in the centre. The tapestry on the northern wall doesn't follow this
+pattern, however; a recessed alcove fills the centre of the wall, flanked by
+tapestries depicting a magnificent shining sword and a sparkling jewelled
+shield.
 ~
 0 1|8 0
 D0
@@ -3348,11 +3350,11 @@ the pit that holds the trapped child.
 S
 #19016
 Left Wall of the Great Hall~
-The tapestry on the left wall depicts a knight in blue armor trying to free a
-silver-coated unicorn from its trap inside a circle of burning wood and brush.
-Though the knight's horse has fled, running off the right side of the tapestry,
-the knight still struggles on, hacking through burning bushes to reach the
-frenzied unicorn in the center.
+The tapestry on the left wall depicts a knight in blue armour trying to free
+a silver-coated unicorn from its trap inside a circle of burning wood and
+brush. Though the knight's horse has fled, running off the right side of the
+tapestry, the knight still struggles on, hacking through burning bushes to
+reach the frenzied unicorn in the centre.
 ~
 0 1|8 0
 D0
@@ -3370,9 +3372,9 @@ D4
 S
 #19017
 A Front Corner of the Great Hall~
-The tapestry to the left is simple, showing only red slashes of color, but
+The tapestry to the left is simple, showing only red slashes of colour, but
 the one in front of you is more interesting: it shows a sparkling, golden-
-hilted sword with a tremendously fine edge.  An intricate series of warring
+hilted sword with a tremendously fine edge. An intricate series of warring
 figures fills the tapestry's border, apparently telling the history of some
 battle between good and evil--perhaps a battle over the sword itself.
 ~
@@ -3539,7 +3541,7 @@ D0
 0 -1 19029
 D1
 The tapestry is somewhat translucent to the east.~
-~
+tapestry~
 1 -1 19043
 D2
 ~
@@ -3555,11 +3557,11 @@ D5
 0 -1 19014
 S
 #19025
-Floating Above the Center of the Great Hall~
-You are floating in midair above the center of the Great Hall; from here,
-you can see far enough away to see each wall somewhat clearly.  You can
-also see a shadowy object in the recessed area to the north; you can't
-see what it is from here, though.
+Floating Above the Centre of the Great Hall~
+You are floating in midair above the centre of the Great Hall; from here,
+you can see far enough away to see each wall somewhat clearly. You can also
+see a shadowy object in the recessed area to the north; you can't see what
+it is from here, though.
 ~
 0 1|8 9
 D0
@@ -3664,10 +3666,10 @@ S
 #19029
 Floating Before the Tapestry of the Shield~
 If the tapestry is at all accurate, the Sunrise Shield is an incredibly
-detailed and beautiful piece of armor.  Each of the rays are made up of
-thin lines of powdered gemstones, including diamond and ruby; the picture
-of the sun itself is made up of cut diamonds, which reflect beams of
-light in every direction.
+detailed and beautiful piece of armour. Each of the rays are made up of thin
+lines of powdered gemstones, including diamond and ruby; the picture of the
+sun itself is made up of cut diamonds, which reflect beams of light in every
+direction.
 ~
 0 1|8 9
 D2
@@ -3686,14 +3688,14 @@ S
 #19030
 In Front of the Castle Entrance~
 The rock walls recede here in front of the entrance to the palace, allowing
-you to approach the doors unhindered.  The doors themselves lack the carvings
-and ornate figurines of the doors set into the face on the mountain; here,
+you to approach the doors unhindered. The doors themselves lack the carvings
+and ornate figurines of the doors set into the face of the mountain; here,
 there are only a few words carved into the frame.
 ~
 0 0 2
 D0
 ~
-~
+castle doors door~
 1 -1 19031
 D2
 ~
@@ -3706,10 +3708,10 @@ S
 #19031
 Entrance to the Castle~
 The heels of your boots click loudly on the floor as you enter; there are
-mirrors above and below you, as well as to either side.  Your image repeats
-into dizzying infinity, and every move you make catches the corner of your eye.
-Even the guards standing here wear mirrored armor; they don't appear to be
-disoriented, however.
+mirrors above and below you, as well as to either side. Your image repeats
+into dizzying infinity, and every move you make catches the corner of your
+eye. Even the guards standing here wear mirrored armour; they don't appear
+to be disoriented, however.
 ~
 0 8 0
 D0
@@ -3718,7 +3720,7 @@ D0
 0 -1 19032
 D2
 ~
-~
+castle doors door~
 1 -1 19030
 S
 #19032
@@ -3955,7 +3957,7 @@ side of the wall; a thin blanket covers half its rough surface.
 0 1|8 0
 D3
 ~
-~
+tapestry~
 1 -1 19024
 S
 #19044
@@ -3985,7 +3987,7 @@ small figure carved into the rock above the doorway.
 0 8 0
 D3
 ~
-~
+stone door~
 1 -1 19048
 D4
 ~
@@ -3998,7 +4000,7 @@ S
 #19046
 End of the Path~
 Grass and weeds have grown through the southern part of the gravel path;
-from here, the gray stones only lead northward.  A dark forest lies to the
+from here, the grey stones only lead northward. A dark forest lies to the
 south, made up of thick evergreens; every now and then, you catch a faint
 glimpse of some sort of animal.
 ~
@@ -4054,7 +4056,7 @@ D0
 0 -1 19049
 D1
 ~
-~
+stone door~
 1 -1 19045
 D2
 ~
@@ -4130,9 +4132,10 @@ S
 #19052
 The pond~
 A school of fat goldfish float lazily around in the shallow water, nipping
-gently at the ripples you leave behind you.  The reeds to the north and west,
-growing at the edge of the pond, provide food for a few more fish; the center
-of the pond lies to the south, just below a white gazebo covered with vines.
+gently at the ripples you leave behind you. The reeds to the north and west,
+growing at the edge of the pond, provide food for a few more fish; the
+centre of the pond lies to the south, just below a white gazebo covered with
+vines.
 ~
 0 4 7
 D1
@@ -4150,10 +4153,11 @@ D3
 S
 #19053
 Under the Gazebo~
-Though shadowed from the sun, the water under the gazebo glows with an
-odd, white light: pale, glowing fish fill the water, and small, almost
+Though shadowed from the sun, the water under the gazebo glows with an odd,
+white light: pale, glowing fish fill the water, and small, almost
 microscopic animals have stuck their glowing bodies like barnacles onto the
-gazebo's bottom.
+gazebo's bottom. The bottom drops away below you. You would have to dive to
+see what lies beyond the ledge.
 ~
 0 4 7
 D0
@@ -4296,8 +4300,8 @@ S
 The pond~
 This area of the pond appears to be home to a whole family of goldfish:
 hundreds of them swim around here, poking gently at everything that passes
-by.  A large, almost pure white goldfish seems to be the center of attention--
-smaller goldfish nip at it almost endlessly.
+by. A large, almost pure white goldfish seems to be the centre of
+attention-- smaller goldfish nip at it almost endlessly.
 ~
 0 4 7
 D1
@@ -4315,8 +4319,8 @@ D3
 S
 #19060
 A Grove of Trees~
-The tall trees here break up the light, making it fall in rays onto the
-gray gravel path.  Thick bracken blocks your passage to the south, but you can
+The tall trees here break up the light, making it fall in rays onto the grey
+gravel path. Thick bracken blocks your passage to the south, but you can
 just hear the faint ripplings of water; another grove of trees lies to the
 east, while the path bends just west of here.
 ~
@@ -4397,13 +4401,13 @@ D3
 S
 #19064
 Along the Path Behind the Wooden Buildings~
-Daffodils and tulips line this part of the path, growing in almost every color
-possible; there are even some daffodils growing just in the water of the pond
-to the east.  To the west, the flowers' growth is slowed somewhat by the
-wooden buildings that block the sun; most look healthy, though, since they
-still get light most of the day.  Once again, the sparkling rainbow tower
-dominates the horizon to the west, seeming to reach almost as high as the
-mountain wall itself.
+Daffodils and tulips line this part of the path, growing in almost every
+colour possible; there are even some daffodils growing just in the water of
+the pond to the east. To the west, the flowers' growth is slowed somewhat by
+the wooden buildings that block the sun; most look healthy, though, since
+they still get light most of the day. Once again, the sparkling rainbow
+tower dominates the horizon to the west, seeming to reach almost as high as
+the mountain wall itself.
 ~
 0 0 2
 D0
@@ -4475,17 +4479,17 @@ D3
 0 -1 19063
 D4
 Ivy nearly covers a small panel set into the gazebo's roof.~
-panel~
+panel hatch door~
 2 -1 19152
 S
 #19068
-Center of the Street~
+Centre of the Street~
 A smooth dirt pathway runs north and south between two rows of wooden
-buildings, each with a large, painted sign out front.  The buildings
-themselves are all connected, and look to be about two stories high; each
-shopkeeper probably has their own private quarters above their store.
-The glittering tower stands just to the west, its entrance protected
-by a narrow moat; the garden lies to the east.
+buildings, each with a large, painted sign out front. The buildings
+themselves are all connected, and look to be about two storeys high; each
+shopkeeper probably has their own private quarters above their store. The
+glittering tower stands just to the west, its entrance protected by a narrow
+moat; the garden lies to the east.
 ~
 0 0 1
 D0
@@ -4688,11 +4692,11 @@ D1
 S
 #19077
 The Chapel~
-The chapel appears to have suffered the most from the isolation of this land;
-the pews are scratched and worn, and the hymnals are discolored and tattered.
-The icons on the altar still shine brightly, though, and the church still shines
-with a bright, friendly light; someone still cares enough to keep things mostly
-clean and neat.
+The chapel appears to have suffered the most from the isolation of this
+land; the pews are scratched and worn, and the hymnals are discoloured and
+tattered. The icons on the altar still shine brightly, though, and the
+church still shines with a bright, friendly light; someone still cares
+enough to keep things mostly clean and neat.
 ~
 0 8|4194304 0
 D2
@@ -4703,11 +4707,11 @@ S
 #19078
 Crossing the Bridge to the Rainbow Tower~
 A sparkling crystal tower rises high into the air above this small village,
-glittering in every color of the rainbow: clear crystal forms the highest and
-lowest floors, while the floors in between run from red to orange to yellow to
-green to blue and finally to a deep violet.  The moat below you sparkles,
-reflecting the tower's colors; it seems to be more a thing of beauty than a
-form of defense.
+glittering in every colour of the rainbow: clear crystal forms the highest
+and lowest floors, while the floors in between run from red to orange to
+yellow to green to blue and finally to a deep violet. The moat below you
+sparkles, reflecting the tower's colours; it seems to be more a thing of
+beauty than a form of defence.
 ~
 0 4 2
 D1
@@ -4721,19 +4725,21 @@ D3
 S
 #19079
 Entrance to the Rainbow Tower~
-The clear walls sparkle as the light reflects off the crystal's facets, shining
-light throughout what appears to be a relatively small room.  The only exit,
-aside from the one leading out, is a spiral staircase leading upwards through
-a closed hatch in the ceiling.
+The clear walls sparkle as the light reflects off the crystal's facets,
+shining light throughout what appears to be a relatively small room. The
+only exit, aside from the one leading out, is a spiral staircase leading
+upwards through a closed hatch in the ceiling. Six coloured stones encircle
+the rim of the hatch. Someone has carved a few words beneath them. 'Seek the
+sigils of the Light. Each colour opens the way to the next.'
 ~
-0 0 2
+0 8 0
 D1
 ~
 ~
 0 -1 19078
 D4
 ~
-~
+hatch door~
 1 -1 19080
 S
 #19080
@@ -4748,13 +4754,14 @@ above the hatch that allowed you into this room.
 ~
 0 8 0
 D4
+A shallow recess in the hatch is shaped like the ruby sigil.
 ~
-~
-2 19159 19081
+ruby hatch door~
+2 19144 19081
 D5
 ~
-~
-0 -1 19079
+hatch door~
+1 -1 19079
 E
 sign light~
 You see the Sign of the Light, a rainbow surrounded in a circle of ivy.~
@@ -4768,15 +4775,16 @@ wooden throne stands against the north wall, just below the Sign of the Light;
 two snapdragons grow on its left and right, while sprigs of goldenrod grow
 upwards just behind its head.
 ~
-0 4 0
+0 4|8 0
 D4
+A shallow recess in the hatch is shaped like the amber sigil.
 ~
-~
-2 19160 19082
+amber hatch door~
+2 19149 19082
 D5
 ~
-~
-2 19159 19080
+hatch door~
+2 19144 19080
 E
 sign light~
 You see the Sign of the Light, a rainbow surrounded in a circle of ivy.~
@@ -4790,13 +4798,14 @@ forsythia branches that surround it seem dull in comparison.
 ~
 0 4|8 0
 D4
+A shallow recess in the hatch is shaped like the topaz sigil.
 ~
-~
-2 19161 19083
+topaz hatch door~
+2 19140 19083
 D5
 ~
-~
-2 19160 19081
+hatch door~
+2 19149 19081
 E
 sign light~
 You see the Sign of the Light, a rainbow surrounded in a circle of ivy.~
@@ -4811,13 +4820,14 @@ wall.
 ~
 0 4|8 0
 D4
+A shallow recess in the hatch is shaped like the emerald sigil.
 ~
-~
-2 19162 19084
+emerald hatch door~
+2 19148 19084
 D5
 ~
-~
-2 19161 19082
+hatch door~
+2 19140 19082
 E
 sign light~
 You see the Sign of the Light, a rainbow surrounded in a circle of ivy.~
@@ -4833,35 +4843,38 @@ marble below your feet.
 ~
 0 4|8 0
 D4
+A shallow recess in the hatch is shaped like the sapphire sigil.
 ~
-~
-2 19163 19085
+sapphire hatch door~
+2 19145 19085
 D5
 ~
-~
-2 19162 19083
+hatch door~
+2 19148 19083
 E
 sign light~
 You see the Sign of the Light, a rainbow inside a circle of ivy.~
 S
 #19085
 The Violet Room~
-The violet light streaming from these eight walls gives this room an unearthly
-air: normally white objects shine with an ethereal indigo light, while almost
-all other colors are darkened to a rich, deep, purple-black.  An almost
-imperceptible breeze stirs the violet petals that cover the floor here, swirling
-them gently around your face and hands.  Sprigs of lilac grow from behind the
-dark throne on the north wall, brushing gently against the Sign of the Light.
+The violet light streaming from these eight walls gives this room an
+unearthly air: normally white objects shine with an ethereal indigo light,
+while almost all other colours are darkened to a rich, deep, purple-black.
+An almost imperceptible breeze stirs the violet petals that cover the floor
+here, swirling them gently around your face and hands. Sprigs of lilac grow
+from behind the dark throne on the north wall, brushing gently against the
+Sign of the Light.
 ~
 0 4|8 0
 D4
+A shallow recess in the hatch is shaped like the amethyst sigil.
 ~
-~
-2 19164 19086
+amethyst hatch door~
+2 19142 19086
 D5
 ~
-~
-2 19163 19084
+hatch door~
+2 19145 19084
 E
 sign light~
 You see the Sign of the Light, a rainbow surrounded by a circle of ivy.~
@@ -4869,18 +4882,18 @@ S
 #19086
 At the Top of the Tower - The Prism Room~
 Beams of rainbow light fly across the room, reflected over and over again by
-the curving, faceted crystal walls: you stand in a glittering half-globe made
-of thousands of tiny prisms.  Warm rainbows flow over your entire body, bending
-and turning to match its contours; a few more rainbows twist and bend through
-a smooth glass throne set underneath the northern part of the curving wall.
-Above the throne hangs the Sign of the Light; here, the unfiltered light allows
-it to sparkle with all its rainbow colors.
+the curving, faceted crystal walls: you stand in a glittering half-globe
+made of thousands of tiny prisms. Warm rainbows flow over your entire body,
+bending and turning to match its contours; a few more rainbows twist and
+bend through a smooth glass throne set underneath the northern part of the
+curving wall. Above the throne hangs the Sign of the Light; here, the
+unfiltered light allows it to sparkle with all its rainbow colours.
 ~
 0 4|8 0
 D5
 ~
-~
-2 19164 19085
+hatch door~
+2 19142 19085
 E
 sign light~
 You see the Sign of the Light, a rainbow surrounded by a circle of ivy.~
@@ -4930,11 +4943,12 @@ D2
 S
 #19089
 The Intersection~
-Two wooden pathways meet here before the cracked rock face, providing the only
-safe and dry passage across a stinking swamp.  Though the two boardwalks are
-fairly rickety, they seem to have held up fairly well under the gloom and muck
-surrounding them. There seems to be no color in this land, no color at all; the
-swamp mud is a deep black, while the sun and sky themselves seem dull and gray.
+Two wooden pathways meet here before the cracked rock face, providing the
+only safe and dry passage across a stinking swamp. Though the two boardwalks
+are fairly rickety, they seem to have held up fairly well under the gloom
+and muck surrounding them. There seems to be no colour in this land, no
+colour at all; the swamp mud is a deep black, while the sun and sky
+themselves seem dull and grey.
 ~
 0 0 11
 D0
@@ -4951,7 +4965,7 @@ D2
 0 -1 19088
 D3
 ~
-~
+stone door~
 1 -1 19108
 S
 #19090
@@ -4984,10 +4998,10 @@ D3
 S
 #19091
 The Corner of the Wooden Path~
-The wooden path swings east and south here, matching the curve of the mountain
-wall, and curving around the murkier, more watery part of the swamp.  Strange
-plants grow in the muck here, with forked, grayish-green leaves and twisted
-brown stems.
+The wooden path swings east and south here, matching the curve of the
+mountain wall, and curving around the murkier, more watery part of the
+swamp. Strange plants grow in the muck here, with forked, greyish-green
+leaves and twisted brown stems.
 ~
 0 0 11
 D1
@@ -5122,10 +5136,10 @@ D3
 S
 #19098
 The Swamp~
-Thick bushes grow at the northern end of the swamp, with their roots striving
-to hold them in the steep, marshy ground.  A small gazebo stands to the south,
-seeming to have lost the struggle against the decay of the swamp; several of its
-gray boards have fallen into the waters below.
+Thick bushes grow at the northern end of the swamp, with their roots
+striving to hold them in the steep, marshy ground. A small gazebo stands to
+the south, seeming to have lost the struggle against the decay of the swamp;
+several of its grey boards have fallen into the waters below.
 ~
 0 4 11
 D1
@@ -5193,11 +5207,11 @@ D3
 S
 #19101
 Below the Fisherman's Hut~
-A gray wooden hut teeters here on six rickety supports, hanging partially over
-the waters of the swamp; on the western side, two of the supports have partially
-given way, making the hut lean sharply downwards.  More stable ground lies to
-the south--at least, it's stable enough to allow a dense, dark grove of trees
-to grow high into the air.
+A grey wooden hut teeters here on six rickety supports, hanging partially
+over the waters of the swamp; on the western side, two of the supports have
+partially given way, making the hut lean sharply downwards. More stable
+ground lies to the south--at least, it's stable enough to allow a dense,
+dark grove of trees to grow high into the air.
 ~
 0 0 11
 D0
@@ -5286,11 +5300,11 @@ D3
 S
 #19105
 The Path~
-Here, the wooden path passes behind a row of decrepit wooden buildings to the
-east; each is two stories high, and prevents you from seeing whatever lies on
-the other side. There is a break in the row to the north, however, with a path
-leading between two of the buildings; also, the swamp lies to the west, while
-a dark forest rises in the distance to the south.
+Here, the wooden path passes behind a row of decrepit wooden buildings to
+the east; each is two storeys high, and prevents you from seeing whatever
+lies on the other side. There is a break in the row to the north, however,
+with a path leading between two of the buildings; also, the swamp lies to
+the west, while a dark forest rises in the distance to the south.
 ~
 0 0 2
 D0
@@ -5334,10 +5348,10 @@ begins just below the wooden floor of the watchtower and continues downwards
 towards the ground below.  A torch flickers faintly from below, shedding
 enough light for you to see a small handle attached to the hatchway above.
 ~
-0 0 0
+0 8 0
 D4
 ~
-~
+hatch hatchway door knob~
 1 -1 19010
 D5
 ~
@@ -5354,7 +5368,7 @@ rock above the doorway.
 0 8 0
 D1
 ~
-~
+stone door~
 1 -1 19089
 D4
 ~
@@ -5366,13 +5380,13 @@ The Sign of the Dark, a raven diving inside a circle of bone, is carved into
 the rock above the door.~
 S
 #19109
-Center of the Street~
-A rough, muddy path runs north and south between two rows of wooden buildings,
-each with a tarnished sign out front.  The gray wood has begun to rot away
-from all the exposure to the water and swamp muck, and the second story
-as a whole looks rather unsteady.  The glittering black tower to the east
-seems to be the only stable building in the entire realm, unaffected by the
-mire of the swamp to its west.
+Centre of the Street~
+A rough, muddy path runs north and south between two rows of wooden
+buildings, each with a tarnished sign out front. The grey wood has begun to
+rot away from all the exposure to the water and swamp muck, and the second
+storey as a whole looks rather unsteady. The glittering black tower to the
+east seems to be the only stable building in the entire realm, unaffected by
+the mire of the swamp to its west.
 ~
 0 0 1
 D0
@@ -5466,12 +5480,13 @@ tingling faintly and beginning to stand on end.~
 S
 #19113
 The Restaurant of the Hemlock Bush~
-Strange murals cover the walls of this restaurant--they're apparently some sort
-of abstract art, since instead of portraying a series of figures or a broad
-landscape, they contain dizzying (and rather unappetizing) swirls of colors,
-with only the faintest hint of demonic-looking figures here and there.  The
-floor is liberally coated with vomit and scum, and many of the chairs look to
-have fallen victim to the same fight that took out most of the bar.
+Strange murals cover the walls of this restaurant--they're apparently some
+sort of abstract art, since instead of portraying a series of figures or a
+broad landscape, they contain dizzying (and rather unappetizing) swirls of
+colours, with only the faintest hint of demonic-looking figures here and
+there. The floor is liberally coated with vomit and scum, and many of the
+chairs look to have fallen victim to the same fight that took out most of
+the bar.
 ~
 0 8 0
 D2
@@ -5530,12 +5545,12 @@ D3
 S
 #19117
 The Travellers' Shop~
-A layer of dust covers the empty counters and bare shelves, thick enough
-to write in; discolored rectangles on the walls reveal where signs and posters
-used to hang.  Though the store might have been prosperous at one time, it now
-offers nothing more than rat droppings and dirt, as the villagers have taken
-everything else in their struggle to stay alive; the shelves, the counter, and
-even the staircase to the second floor have been torn apart.
+A layer of dust covers the empty counters and bare shelves, thick enough to
+write in; discoloured rectangles on the walls reveal where signs and posters
+used to hang. Though the store might have been prosperous at one time, it
+now offers nothing more than rat droppings and dirt, as the villagers have
+taken everything else in their struggle to stay alive; the shelves, the
+counter, and even the staircase to the second floor have been torn apart.
 ~
 0 8 0
 D1
@@ -5614,17 +5629,18 @@ D3
 S
 #19122
 Entrance to the Dark Tower~
-Cold gray marble covers the walls and the floor, giving the entire room a dim,
-dirty air.  Save for a staircase leading upwards, the room is entirely empty.
+Cold grey marble covers the walls and the floor, giving the entire room a
+dim, dirty air. Save for a staircase leading upwards, the room is entirely
+empty.
 ~
-0 8 1
+0 8 0
 D3
 ~
 ~
 0 -1 19119
 D4
 ~
-~
+hatch door~
 2 -1 19123
 S
 #19123
@@ -5639,11 +5655,11 @@ painted in dull black on the shiny black wall.
 0 1|8 0
 D4
 ~
-~
+hatch door~
 2 -1 19124
 D5
 ~
-~
+hatch door~
 2 -1 19122
 S
 #19124
@@ -5657,11 +5673,11 @@ white against the bright white background.
 0 8 0
 D4
 ~
-~
+hatch door~
 2 -1 19125
 D5
 ~
-~
+hatch door~
 2 -1 19123
 S
 #19125
@@ -5676,11 +5692,11 @@ painted in dull black on the shiny black wall.
 0 1|8 0
 D4
 ~
-~
+hatch door~
 1 -1 19126
 D5
 ~
-~
+hatch door~
 2 -1 19124
 S
 #19126
@@ -5694,15 +5710,15 @@ white against the bright white background.
 0 8 0
 D4
 ~
-~
+hatch door~
 2 -1 19127
 D5
 ~
-~
+hatch door~
 1 -1 19125
 S
 #19127
-The Top of the Dark Tower - Gray Mists~
+The Top of the Dark Tower - Grey Mists~
 A thick grey fog swirls around you, blinding you entirely and swallowing up
 every ray of light in the room.  You can only vaguely see what might be the
 sign of the Dark, suspended somewhere in the distance.
@@ -5710,7 +5726,7 @@ sign of the Dark, suspended somewhere in the distance.
 0 8 0
 D5
 ~
-~
+hatch door~
 2 -1 19126
 S
 #19128
@@ -5835,10 +5851,11 @@ D3
 S
 #19134
 The Forest ~
-The thick forest comes to a halt here against the high, gray-brown rock of the
-mountain face; thick brush grows along the base of the wall, but even its thin
-roots cannot find a foothold in the sheer rock.  The forest ends to the north
-as well, meeting up with a neat gravel pathway as it enters a clearing.
+The thick forest comes to a halt here against the high, grey-brown rock of
+the mountain face; thick brush grows along the base of the wall, but even
+its thin roots cannot find a foothold in the sheer rock. The forest ends to
+the north as well, meeting up with a neat gravel pathway as it enters a
+clearing.
 ~
 0 0 3
 D0
@@ -5898,7 +5915,7 @@ D1
 0 -1 19135
 D2
 ~
-~
+branch tree door~
 1 -1 19163
 D3
 ~
@@ -5925,7 +5942,7 @@ D1
 0 -1 19136
 D5
 ~
-rock~
+rock door~
 1 -1 19155
 E
 violet violets rock~
@@ -5955,6 +5972,8 @@ D5
 0 -1 19135
 E
 bee hive beehive bees~
+Bees hurry along the glass tubes overhead. You can follow their progress
+right up to the netting, where the tubes vanish through the ceiling.
 ~
 S
 #19139
@@ -6085,11 +6104,11 @@ D4
 S
 #19145
 Dark Forest ~
-The trees here are covered with damp gray moss, and their branches drip slime
-all over the rocky wall to the south, making it impossible to climb.  A thin
-shaft of blue sky is just visible over the southern mountain wall, far
-beyond the boundaries of this dark realm; another stretch of blue lies to the
-west, beyond the mountain wall that separates this valley from the next.
+The trees here are covered with damp grey moss, and their branches drip
+slime all over the rocky wall to the south, making it impossible to climb. A
+thin shaft of blue sky is just visible over the southern mountain wall, far
+beyond the boundaries of this dark realm; another stretch of blue lies to
+the west, beyond the mountain wall that separates this valley from the next.
 ~
 0 1 3
 D0
@@ -6136,13 +6155,10 @@ area :-).  Anyway, better recall or get someone to transfer you out of here,
 S
 #19148
 The Fisherman's Hut~
-The rickety floor sags below you as you enter, and as you take another step
-forward, the whole hut drops sharply, sending you flying forward through
-an enormous hole in the western wall....
-
-...and you land with a *SPLAT* in the murky waters of the swamp.  The black
-mire sticks to your clothing, and gets in your mouth; it smells awful, and now
-so do you.
+The rickety floor sags beneath you. As you take another step the whole hut
+lurches, pitching you through a gaping hole in the wall. SPLAT! You land in
+the murky swamp. Black mire clings to your clothes and fills your mouth. It
+smells awful, and now so do you. The only way out is north.
 ~
 0 0 11
 D0
@@ -6185,11 +6201,11 @@ D5
 S
 #19151
 A Small Room~
-For once, a room in the castle without mirrors!  Simple wooden beams make up
+For once, a room in the castle without mirrors! Simple wooden beams make up
 the walls and ceiling of this open-air room; sunlight streams in the eight
-narrow windows, giving the room a bright, almost cheerful air.  Bits of twigs
-and branches cover the floor, piled into a large nest in the center of the room
-by some sort of bird....
+narrow windows, giving the room a bright, almost cheerful air. Bits of twigs
+and branches cover the floor, piled into a large nest in the centre of the
+room by some sort of bird....
 ~
 0 1|8 0
 D5
@@ -6205,10 +6221,10 @@ gazebo, enclosed by its wooden framework.  The wooden panel sits in the
 floorboard beneath you; a simple wooden knob is attached across from two
 shiny brass hinges.
 ~
-0 2048 1
+0 2048|8 0
 D5
 ~
-~
+panel hatch door~
 2 -1 19067
 S
 #19153
@@ -6225,7 +6241,7 @@ D0
 0 -1 19154
 D5
 ~
-~
+netting door~
 1 -1 19138
 S
 #19154
@@ -6237,7 +6253,7 @@ bees buzz loudly but not ominously; many of them have been calmed by the
 smoke, and the rest seem to be content to ignore you and make the delicious
 honey whose sweet, sticky scent fills the air.
 ~
-0 0 1
+0 8 0
 D2
 ~
 ~
@@ -6253,10 +6269,10 @@ from the ceiling, gently brushing your face and hands; as you look, you see
 that a new petal slowly unfurls from the place where the falling one used
 to lie.
 ~
-0 0 1
+0 8 0
 D4
 ~
-~
+rock door~
 1 -1 19137
 S
 #19156
@@ -6266,7 +6282,7 @@ mountain wall has almost completely destroyed this room.  Falling rock has
 bashed a large hole in the wall to the west, allowing you to head outside;
 to the north, a doorway still provides access to another room.
 ~
-0 0 1
+0 8 0
 D0
 ~
 ~
@@ -6285,10 +6301,10 @@ brick oven rests unaffected in a fissure in the mountain wall.
 A large fire burns in a fireplace in the north wall, kept in check
 by a thick iron grate.
 ~
-0 0 1
+0 8 0
 D0
 ~
-grate fire fireplace~
+grate fire fireplace door~
 1 -1 19158
 D1
 ~
@@ -6309,10 +6325,10 @@ itself, keeping the flames at a safe distance.  The heat still envelops
 you, though, threatening to cook you with its intensity; the fire seems
 to be far hotter and larger than it seemed from the outside.
 ~
-0 2048 1
+0 2048|8 0
 D2
 ~
-~
+grate fire fireplace door~
 1 -1 19157
 S
 #19159
@@ -6323,10 +6339,10 @@ from all the black soot that covers the deep brown bricks.  Two steel
 oven doors lie at one end of the passage, while a single thick panel lies
 at the other.
 ~
-0 0 1
+0 8 0
 D1
 ~
-panel~
+panel door~
 1 -1 19160
 D3
 ~
@@ -6341,14 +6357,14 @@ seep in.  The back of a brick oven stove lies on the west wall, undamaged
 by the rise of the mountain wall; though it now stands cold with its panel
 shut, it probably once provided the heat for this small room.
 ~
-0 0 1
+0 8 0
 D1
 ~
 ~
 0 -1 19090
 D3
 ~
-panel~
+panel door~
 1 -1 19159
 S
 #19161
@@ -6359,7 +6375,7 @@ than the rest: the pond floor slopes downwards into a deep indentation. The
 gazebo casts a faint white reflection on the water above you....and you can
 see what appears to be some sort of cave lying just ahead.
 ~
-0 0 1
+0 0 8
 D0
 ~
 ~
@@ -6372,14 +6388,14 @@ S
 #19162
 Underwater Cave - The Blue Altar~
 As you swim onwards, you see a light above you and a rock wall ahead of you;
-you surface, and find yourself inside a cool subterranean cave.  Gentle
-waterfalls splash downwards from large cracks in the ceiling; they completely
-cover all four walls, cooling the air dramatically and giving the cave a
-fresh, clean scent.  The waterfalls--as well as the water you came from--
-sparkle in the misty light that shines from a large altar in the center of
-the room.
+you surface, and find yourself inside a cool subterranean cave. Gentle
+waterfalls splash downwards from large cracks in the ceiling; they
+completely cover all four walls, cooling the air dramatically and giving the
+cave a fresh, clean scent. The waterfalls--as well as the water you came
+from-- sparkle in the misty light that shines from a large altar in the
+centre of the room.
 ~
-0 0 1
+0 8 0
 D2
 ~
 ~
@@ -6393,22 +6409,22 @@ ground.  Crickets and beetles, hidden somewhere in the ivy, chirp loudly
 in the cool, moist air, and the head of a white dove just peeks out of a
 nest of green branches.
 ~
-0 0 1
+0 8 0
 D0
 ~
-branch tree~
+branch tree door~
 1 -1 19136
 S
 #19164
 Hallway~
-A dark, wood-panelled hallway leads north past a series of doors: two
-lie to your left and right in this section of the hall, while three lie in
-the section up ahead.
+A dark, wood-panelled hallway runs east from the head of the stairs. There
+is a bedroom to the north and a door bearing Mr Teece's name to the south.
+Three more doors lie along the hall to the east.
 ~
-0 0 1
+0 8 0
 D0
 ~
-~
+north bedroom door~
 1 -1 19165
 D1
 ~
@@ -6416,7 +6432,7 @@ D1
 0 -1 19167
 D2
 ~
-~
+south teece door~
 1 -1 19166
 D5
 ~
@@ -6430,10 +6446,10 @@ lies against one wall, covered with a plain green comforter; a table,
 two chairs, and an oil lamp sit in one corner; a chest of drawers stands
 near the bed.
 ~
-0 0 1
+0 8 0
 D2
 ~
-~
+door~
 1 -1 19164
 S
 #19166
@@ -6444,30 +6460,31 @@ instruments, from guitars to mandolins, rest in stands on the floor.  A few
 books of sheet music sit in a small bookshelf; most seem to have music and
 lyrics for various sorts of blues and jazz.
 ~
-0 0 1
+0 8 0
 D0
 ~
-~
+door~
 1 -1 19164
 S
 #19167
 Hallway~
-The wood-panelled hallway comes to an end here before an ornate doorway
-ornamented with brass and silver.  To the west lies a normal room, while
-the door to the east holds a plaque that reads "Honeymoon Suite."
+The wood-panelled hallway ends here. A bedroom lies to the north and an
+ornate door opens into a suite to the east. A brass plaque on the southern
+door reads 'Honeymoon Suite'. The stairs are back along the hall to the
+west.
 ~
-0 0 0
+0 8 0
 D0
 ~
-~
+north bedroom door~
 1 -1 19168
 D1
 ~
-~
+east suite door~
 1 -1 19170
 D2
 ~
-~
+south honeymoon door~
 2 19166 19169
 D3
 ~
@@ -6481,10 +6498,10 @@ against one wall, covered with a plain green comforter; a table, two
 chairs, and an oil lamp sit in one corner; a chest of drawers stands near
 the bed.
 ~
-0 0 0
+0 8 0
 D2
 ~
-~
+door~
 1 -1 19167
 S
 #19169
@@ -6496,32 +6513,45 @@ well as a personal card of congratulations from the hotel manager; a key
 sits in the lock, allowing you to lock yourself in if you should want
 some privacy...
 ~
-0 0 0
+0 8 0
 D0
 ~
-~
+honeymoon door~
 2 19166 19167
 S
 #19170
 The Suite~
-A lava lamp provides the only illumination in this dark, smoky room; its
-dim purple light allows you to see tie-dyed blankets hanging on the walls,
-as well as funky glowing posters with weird, swirling designs.  Poems and
+A lava lamp provides the only illumination in this dark, smoky room; its dim
+purple light allows you to see tie-dyed blankets hanging on the walls, as
+well as funky glowing posters with weird, swirling designs. Poems and
 phrases have been scribbled all over the walls and ceilings in a wide
-variety of colors, ranging from simple black to fluorescent green.
-Musky incense and other smells envelop you, and you drift into a sort of
+variety of colours, ranging from simple black to fluorescent green. Musky
+incense and other smells envelop you, and you drift into a sort of
 psychedelic fugue....
 ~
-0 0 0
+0 8 0
 D3
 ~
-~
+door~
 1 -1 19167
 S
 #0
 
 
 #RESETS
+D 1 19031 2 1                   ; Close south on the return side
+D 1 19043 3 1                   ; Close west on the return side
+D 1 19089 3 1                   ; Close west on the return side
+D 1 19080 5 1                   ; Close down on the return side
+D 1 19124 5 1                   ; Close down on the return side
+D 1 19125 5 1                   ; Close down on the return side
+D 1 19126 5 1                   ; Close down on the return side
+D 1 19152 5 1                   ; Close down on the return side
+D 1 19153 5 1                   ; Close down on the return side
+D 1 19155 4 1                   ; Close up on the return side
+D 1 19158 2 1                   ; Close south on the return side
+D 1 19159 1 1                   ; Close east on the return side
+D 1 19159 3 1                   ; Close west on the return side
 *
 *
 O 1 19005 100 19020                     a throne to The Alcove with the King's Throne

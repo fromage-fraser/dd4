@@ -12267,6 +12267,17 @@ Close both sides of the hut door on reset. The steel key in the dirt at
 tower seal. Lock the entrance at 11267 but leave the way out from 11268
 open so anyone without flight can still leave.
 
+In Mirror Realm, the six coloured sigils unlock the Rainbow Tower.
+The upward hatches from 19080 to 19085 take the ruby, amber, topaz,
+emerald, sapphire and amethyst sigils in that order. The clear crystal
+sigil has a separate place in the gazebo. Keep the way down unlocked
+so a reset never traps anyone upstairs.
+
+Leave the nine mirror rooms free to shuffle. The eastern fishing hut
+drops visitors into the swamp. They leave by going north. At the hotel,
+leave the Honeymoon Suite unlocked so guests can pick up the heart key
+inside and lock the door themselves.
+
 The catalogue now has 350 archetypes, 38 body species, 51 internal traits,
 137 Scribe special names and 637 skill rows. The new body is
 multipedal_reptile, index 37. It represents a living reptile with more
