@@ -2445,26 +2445,28 @@ void talk_auction(char *argument)
 {
         DESCRIPTOR_DATA *d;
         char buf[MAX_STRING_LENGTH];
+        char coloured[MAX_STRING_LENGTH];
         CHAR_DATA *original;
 
         for (d = descriptor_list; d != NULL; d = d->next)
         {
                 original = d->original ? d->original : d->character;
 
-                if (d->connected == CON_PLAYING && !original->silent_mode && !IS_SET(original->deaf, CHANNEL_AUCTION))
+                if (d->connected == CON_PLAYING && d->character && original
+                &&  !original->silent_mode && !IS_SET(original->deaf, CHANNEL_AUCTION))
                 {
                         int colour_index = get_colour_index_by_code(original->colors[COLOR_AUCTION]);
 
                         if (colour_index < 0 || colour_index >= MAX_8BIT_COLORS)
                                 colour_index = 0;
 
-                        sprintf(buf, "%sAUCTION: $t$R",
-                                color_table_8bit[colour_index].act_code);
-
-                        act(buf, original, argument, NULL, TO_CHAR);
-
                         if (IS_AWAKE(original))
                         {
+                                /* A switched player has no descriptor on their original body. */
+                                snprintf(buf, sizeof buf, "%sAUCTION: %s<0>\n\r",
+                                         color_table_8bit[colour_index].act_code, argument);
+                                colourconv_8bit(coloured, buf, d->character);
+                                write_to_buffer(d, coloured, 0);
                                 gmcp_send_comm(
                                         d,
                                         NULL,

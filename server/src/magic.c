@@ -12925,7 +12925,12 @@ void spell_transport(int sn, int level, CHAR_DATA *ch, void *vo)
                 return;
         }
 
-        if ((!(victim = get_char_world(ch, target_name))) || (!IS_NPC(ch) && ch->fighting) || IS_SET(victim->in_room->room_flags, ROOM_SOLITARY) || victim->level >= level + 3 || victim == ch)
+        if (!(victim = get_char_world(ch, target_name))
+        ||  IS_NPC(victim)
+        ||  !victim->in_room
+        ||  (!IS_NPC(ch) && ch->fighting)
+        ||  IS_SET(victim->in_room->room_flags, ROOM_SOLITARY)
+        ||  victim->level >= level + 3 || victim == ch)
         {
                 send_to_char("Nothing happens.\n\r", ch);
                 return;
