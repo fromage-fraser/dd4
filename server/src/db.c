@@ -5011,7 +5011,7 @@ OBJ_DATA *create_object(OBJ_INDEX_DATA *pObjIndex, int level, char *rank, int ra
                                 waf->location = paf->location;
                                 if (waf->location != APPLY_NONE && paf->modifier != 0 && strcmp(affect_loc_name(paf->location), "(unknown)"))
                                 {
-                                        waf->modifier = random_qnd(paf->modifier, rank, paf->type);
+                                        waf->modifier = random_qnd(paf->modifier, rank, paf->location);
                                 }
                                 else
                                 {
@@ -5116,7 +5116,7 @@ OBJ_DATA *create_object(OBJ_INDEX_DATA *pObjIndex, int level, char *rank, int ra
                                 waf->location = paf->location;
                                 if (waf->location != APPLY_NONE && paf->modifier != 0 && strcmp(affect_loc_name(paf->location), "(unknown)"))
                                 {
-                                        waf->modifier = random_qnd(paf->modifier, rank, paf->type);
+                                        waf->modifier = random_qnd(paf->modifier, rank, paf->location);
                                 }
                                 else
                                 {
@@ -5174,7 +5174,7 @@ OBJ_DATA *create_object(OBJ_INDEX_DATA *pObjIndex, int level, char *rank, int ra
                                 waf->location = paf->location;
                                 if (waf->location != APPLY_NONE && paf->modifier != 0 && strcmp(affect_loc_name(paf->location), "(unknown)"))
                                 {
-                                        waf->modifier = random_qnd(paf->modifier, rank, paf->type);
+                                        waf->modifier = random_qnd(paf->modifier, rank, paf->location);
                                 }
                                 else
                                 {
@@ -5241,7 +5241,7 @@ OBJ_DATA *create_object(OBJ_INDEX_DATA *pObjIndex, int level, char *rank, int ra
                                 waf->location = paf->location;
                                 if (waf->location != APPLY_NONE && paf->modifier != 0 && strcmp(affect_loc_name(paf->location), "(unknown)"))
                                 {
-                                        waf->modifier = random_qnd(paf->modifier, rank, paf->type);
+                                        waf->modifier = random_qnd(paf->modifier, rank, paf->location);
                                 }
                                 else
                                 {
@@ -6709,355 +6709,416 @@ void load_games(FILE *fp)
         return;
 }
 
-/* Randomiser - Brutus Oct 2022 */
-void randomise_object(OBJ_DATA *obj, int level, char *rank)
+/* Strong gear rolls use their own pool; IMBUE retains its existing table. */
+enum gear_theme
+{
+        GEAR_MARTIAL = 1,
+        GEAR_DEFENSIVE = 2,
+        GEAR_CASTER = 4,
+        GEAR_EVASIVE = 8,
+        GEAR_ELEMENTAL = 16
+};
+
+static const struct
+{
+        int location;
+        int themes;
+} gear_stats[] =
+{
+        {APPLY_DAMROLL, GEAR_MARTIAL},
+        {APPLY_HITROLL, GEAR_MARTIAL},
+        {APPLY_AC, GEAR_DEFENSIVE | GEAR_EVASIVE},
+        {APPLY_STR, GEAR_MARTIAL},
+        {APPLY_DEX, GEAR_MARTIAL | GEAR_EVASIVE},
+        {APPLY_INT, GEAR_CASTER},
+        {APPLY_WIS, GEAR_CASTER | GEAR_ELEMENTAL},
+        {APPLY_CON, GEAR_DEFENSIVE | GEAR_EVASIVE},
+        {APPLY_CRIT, GEAR_MARTIAL},
+        {APPLY_MANA, GEAR_CASTER | GEAR_ELEMENTAL},
+        {APPLY_HIT, GEAR_DEFENSIVE},
+        {APPLY_RESIST_ACID, GEAR_ELEMENTAL | GEAR_DEFENSIVE},
+        {APPLY_RESIST_LIGHTNING, GEAR_ELEMENTAL | GEAR_DEFENSIVE},
+        {APPLY_RESIST_HEAT, GEAR_ELEMENTAL | GEAR_DEFENSIVE},
+        {APPLY_RESIST_COLD, GEAR_ELEMENTAL | GEAR_DEFENSIVE},
+        {APPLY_SWIFTNESS, GEAR_EVASIVE}
+};
+
+#define GEAR_STAT_COUNT (sizeof(gear_stats) / sizeof(gear_stats[0]))
+#define GEAR_MAX_BONUSES 4
+
+/* Cap individual stats separately from the item's overall power budget. */
+static int gear_stat_cap(int location, int level, bool penalty)
+{
+        switch (location)
+        {
+        case APPLY_STR:
+        case APPLY_DEX:
+        case APPLY_INT:
+        case APPLY_WIS:
+        case APPLY_CON:
+                return penalty ? 3 : 6 + level / 20;
+
+        case APPLY_HITROLL:
+        case APPLY_DAMROLL:
+                return penalty ? UMAX(1, level / 6) : level * 3 / 5;
+
+        case APPLY_AC:
+                return penalty ? level / 2 : level * 2;
+
+        case APPLY_HIT:
+        case APPLY_MANA:
+                /* Resource penalties must remain small even across a full set. */
+                return penalty ? UMAX(1, level / 12) : level * 2;
+
+        case APPLY_CRIT:
+        case APPLY_SWIFTNESS:
+                return penalty ? UMAX(1, level / 12) : UMAX(1, level / 8);
+
+        case APPLY_RESIST_ACID:
+        case APPLY_RESIST_LIGHTNING:
+        case APPLY_RESIST_HEAT:
+        case APPLY_RESIST_COLD:
+                /* Resistances are boolean in combat, not damage percentages. */
+                return penalty ? 0 : 1;
+        }
+        return 0;
+}
+
+static void add_random_gear_affect(OBJ_DATA *obj, int location, int magnitude,
+                                  bool penalty)
 {
         AFFECT_DATA *paf;
-        int random;
-        int mob_bonus = 1;
-        int r1;
-        int r2;
-        int r3;
-        int r4;
-        int modifier1 = 1;
-        int modifier2 = 1;
-        int modifier3 = 1;
-        int modifier4 = 1;
-        /*     char buf2[256]; */
-        char mod1;
-        char mod2;
-        char mod3;
-        char mod4;
 
-        /* Strip all affects from items over level 10 this was for the Index data
-        if (level >= 10)
+        if (!magnitude)
+                return;
+
+        if (!affect_free)
+                paf = alloc_perm(sizeof(*paf));
+        else
         {
-                AFFECT_DATA *paf;
-                AFFECT_DATA *paf_next;
-                for ( paf = obj->pIndexData->affected; paf; paf = paf_next )
-                {
-                       paf_next = paf->next;
-                        paf->deleted = TRUE;
-                        paf->type               = 0;
-                        paf->duration           = 0;
-                        paf->location           = 0;
-                        paf->modifier           = 0;
-                        paf->bitvector          = 0;
-                }
-        } */
-
-        /* Figure out the mob rank*/
-
-        mob_bonus = rank_bonus(rank);
-
-        /* find a random number between 1 - 1000*/
-        random = number_range(0, 1000);
-
-        /* Find some unique random buffs */
-        r1 = number_range(0, MAX_RANDOMS - 1);
-
-        r2 = number_range(0, MAX_RANDOMS - 1);
-        while (r1 == r2)
-        {
-                r2 = number_range(0, MAX_RANDOMS - 1);
+                paf = affect_free;
+                affect_free = affect_free->next;
         }
 
-        r3 = number_range(0, MAX_RANDOMS - 1);
-        while (r1 == r3 || r2 == r3)
+        memset(paf, 0, sizeof(*paf));
+        paf->type = -1;
+        paf->duration = -1;
+        paf->location = location;
+        paf->modifier = (location == APPLY_AC ? -magnitude : magnitude);
+        if (penalty)
+                paf->modifier = -paf->modifier;
+        paf->next = obj->affected;
+        obj->affected = paf;
+        SET_BIT(obj->extra_flags, ITEM_MAGIC);
+}
+
+/* Keep the original affect budgets and low-level fickle behaviour. */
+static void randomise_beginner_object(OBJ_DATA *obj, int level, char *rank)
+{
+        int roll = number_range(0, 1000);
+        int bonus = rank_bonus(rank);
+        int count, target;
+        bool used[MAX_RANDOMS] = {false};
+
+        if (roll > 999 - LEGENDARY_CHANCE * bonus && !strcmp(rank, "boss"))
         {
-                r3 = number_range(0, MAX_RANDOMS - 1);
-        }
-
-        r4 = number_range(0, MAX_RANDOMS - 1);
-        while (r1 == r4 || r2 == r4 || r3 == r4)
-        {
-                r4 = number_range(0, MAX_RANDOMS - 1);
-        }
-
-        mod1 = random_list[r1].apply_buff;
-        mod2 = random_list[r2].apply_buff;
-        mod3 = random_list[r3].apply_buff;
-        mod4 = random_list[r4].apply_buff;
-        modifier1 = 1;
-        modifier2 = 1;
-        modifier3 = 1;
-        modifier4 = 1;
-
-        /*   sprintf(buf2, "[*****] RANDOMS: %d: 1:(%d %d %d) 2:(%d %d %d) 3:(%d %d %d) 4:(%d %d %d)", random, mod1, gain1, modifier1, mod2, gain2, modifier2, mod3, gain3, modifier3, mod4, gain4, modifier4);
-           log_string (buf2);
-   */
-        if (random > (999 - (LEGENDARY_CHANCE * mob_bonus)) && (!strcmp(rank, "boss"))) /* 1 in 1000 chance to get a legendary */
-        {
-                static char buf2[MAX_STRING_LENGTH];
-                int target;
-
-                /* try to randomise the gains for each mod */
+                count = 4;
                 target = number_range(ITEM_SCORE_LEGENDARY, 1000);
-
-                modifier1 = target / 4 / calc_aff_score(mod1, level);
-                modifier2 = target / 4 / calc_aff_score(mod2, level);
-                modifier3 = target / 4 / calc_aff_score(mod3, level);
-                modifier4 = target / 4 / calc_aff_score(mod4, level);
-
-                if (modifier1 < 1)
-                        modifier1 = 1;
-                if (modifier2 < 1)
-                        modifier2 = 1;
-                if (modifier3 < 1)
-                        modifier3 = 1;
-                if (modifier4 < 1)
-                        modifier4 = 1;
-
-                modifier1 = ((mod1 == APPLY_AC) ? (-modifier1) : modifier1);
-                modifier2 = ((mod2 == APPLY_AC) ? (-modifier2) : modifier2);
-                modifier3 = ((mod3 == APPLY_AC) ? (-modifier3) : modifier3);
-                modifier4 = ((mod4 == APPLY_AC) ? (-modifier4) : modifier4);
-
-                sprintf(buf2, "[*****] RANDOMS: Got a LEGENDARY target %d for vnum %d - lvl %d: 1:(%d %d) 2:(%d %d) 3:(%d %d) 4:(%d %d)", target, obj->pIndexData->vnum, level, mod1, modifier1, mod2, modifier2, mod3, modifier3, mod4, modifier4);
-                log_string(buf2);
-
-                if (!affect_free)
-                {
-                        paf = alloc_perm(sizeof(*paf));
-                }
-                else
-                {
-                        paf = affect_free;
-                        affect_free = affect_free->next;
-                }
-
-                paf->type = -1;
-                paf->duration = -1;
-                paf->location = mod1;
-                paf->modifier = modifier1;
-                paf->bitvector = 0;
-                paf->next = obj->affected;
-                obj->affected = paf;
-
-                if (!affect_free)
-                {
-                        paf = alloc_perm(sizeof(*paf));
-                }
-                else
-                {
-                        paf = affect_free;
-                        affect_free = affect_free->next;
-                }
-
-                paf->type = -1;
-                paf->duration = -1;
-                paf->location = mod2;
-                paf->modifier = modifier2;
-                paf->bitvector = 0;
-                paf->next = obj->affected;
-                obj->affected = paf;
-
-                if (!affect_free)
-                {
-                        paf = alloc_perm(sizeof(*paf));
-                }
-                else
-                {
-                        paf = affect_free;
-                        affect_free = affect_free->next;
-                }
-
-                paf->type = -1;
-                paf->duration = -1;
-                paf->location = mod3;
-                paf->modifier = modifier3;
-                paf->bitvector = 0;
-                paf->next = obj->affected;
-                obj->affected = paf;
-
-                if (!affect_free)
-                {
-                        paf = alloc_perm(sizeof(*paf));
-                }
-                else
-                {
-                        paf = affect_free;
-                        affect_free = affect_free->next;
-                }
-
-                paf->type = -1;
-                paf->duration = -1;
-                paf->location = mod4;
-                paf->modifier = modifier4;
-                paf->bitvector = 0;
-                paf->next = obj->affected;
-                obj->affected = paf;
         }
-        else if (random > (999 - (EPIC_CHANCE * mob_bonus)) && ((!strcmp(rank, "elite"))))
+        else if (roll > 999 - EPIC_CHANCE * bonus && !strcmp(rank, "elite"))
         {
-                static char buf2[MAX_STRING_LENGTH];
-                int target;
-
-                /* try to randomise the gains for each mod */
+                count = 3;
                 target = number_range(ITEM_SCORE_EPIC, ITEM_SCORE_LEGENDARY);
-
-                modifier1 = target / 3 / calc_aff_score(mod1, level);
-                modifier2 = target / 3 / calc_aff_score(mod2, level);
-                modifier3 = target / 3 / calc_aff_score(mod3, level);
-
-                if (modifier1 < 1)
-                        modifier1 = 1;
-                if (modifier2 < 1)
-                        modifier2 = 1;
-                if (modifier3 < 1)
-                        modifier3 = 1;
-
-                modifier1 = ((mod1 == APPLY_AC) ? (-modifier1) : modifier1);
-                modifier2 = ((mod2 == APPLY_AC) ? (-modifier2) : modifier2);
-                modifier3 = ((mod3 == APPLY_AC) ? (-modifier3) : modifier3);
-
-                sprintf(buf2, "[*****] RANDOMS: Got a EPIC target %d for vnum %d: level %d:(%d %d %d) 2:(%d %d %d) 3:(%d %d %d)", target, obj->pIndexData->vnum, level, mod1, modifier1, calc_aff_score(mod1, level), mod2, modifier2, calc_aff_score(mod2, level), mod3, modifier3, calc_aff_score(mod3, level));
-                log_string(buf2);
-
-                if (!affect_free)
-                {
-                        paf = alloc_perm(sizeof(*paf));
-                }
-                else
-                {
-                        paf = affect_free;
-                        affect_free = affect_free->next;
-                }
-
-                paf->type = -1;
-                paf->duration = -1;
-                paf->location = mod1;
-                paf->modifier = modifier1;
-                paf->bitvector = 0;
-                paf->next = obj->affected;
-                obj->affected = paf;
-
-                if (!affect_free)
-                {
-                        paf = alloc_perm(sizeof(*paf));
-                }
-                else
-                {
-                        paf = affect_free;
-                        affect_free = affect_free->next;
-                }
-
-                paf->type = -1;
-                paf->duration = -1;
-                paf->location = mod2;
-                paf->modifier = modifier2;
-                paf->bitvector = 0;
-                paf->next = obj->affected;
-                obj->affected = paf;
-
-                if (!affect_free)
-                {
-                        paf = alloc_perm(sizeof(*paf));
-                }
-                else
-                {
-                        paf = affect_free;
-                        affect_free = affect_free->next;
-                }
-
-                paf->type = -1;
-                paf->duration = -1;
-                paf->location = mod3;
-                paf->modifier = modifier3;
-                paf->bitvector = 0;
-                paf->next = obj->affected;
-                obj->affected = paf;
         }
-        else if (random > (999 - (RARE_CHANCE * mob_bonus)))
+        else if (roll > 999 - RARE_CHANCE * bonus)
         {
-
-                int target;
-
-                /* try to randomise the gains for each mod */
+                count = 2;
                 target = number_range(ITEM_SCORE_RARE, ITEM_SCORE_EPIC);
-
-                modifier1 = target / 2 / calc_aff_score(mod1, level);
-                modifier2 = target / 2 / calc_aff_score(mod2, level);
-
-                if (modifier1 < 1)
-                        modifier1 = 1;
-                if (modifier2 < 1)
-                        modifier2 = 1;
-
-                modifier1 = ((mod1 == APPLY_AC) ? (-modifier1) : modifier1);
-                modifier2 = ((mod2 == APPLY_AC) ? (-modifier2) : modifier2);
-
-                if (!affect_free)
-                {
-                        paf = alloc_perm(sizeof(*paf));
-                }
-                else
-                {
-                        paf = affect_free;
-                        affect_free = affect_free->next;
-                }
-
-                paf->type = -1;
-                paf->duration = -1;
-                paf->location = mod1;
-                paf->modifier = modifier1;
-                paf->bitvector = 0;
-                paf->next = obj->affected;
-                obj->affected = paf;
-
-                if (!affect_free)
-                {
-                        paf = alloc_perm(sizeof(*paf));
-                }
-                else
-                {
-                        paf = affect_free;
-                        affect_free = affect_free->next;
-                }
-
-                paf->type = -1;
-                paf->duration = -1;
-                paf->location = mod2;
-                paf->modifier = modifier2;
-                paf->bitvector = 0;
-                paf->next = obj->affected;
-                obj->affected = paf;
         }
-        else if (random > (999 - (UNCOMMON_CHANCE * mob_bonus)))
+        else if (roll > 999 - UNCOMMON_CHANCE * bonus)
         {
-
-                int target;
-
-                /* try to randomise the gains for each mod */
+                count = 1;
                 target = number_range(ITEM_SCORE_UNCOMMON, ITEM_SCORE_RARE);
-
-                modifier1 = target / calc_aff_score(mod1, level);
-                if (modifier1 < 1)
-                        modifier1 = 1;
-                modifier1 = ((mod1 == APPLY_AC) ? (-modifier1) : modifier1);
-
-                if (!affect_free)
-                {
-                        paf = alloc_perm(sizeof(*paf));
-                }
-                else
-                {
-                        paf = affect_free;
-                        affect_free = affect_free->next;
-                }
-
-                paf->type = -1;
-                paf->duration = -1;
-                paf->location = mod1;
-                paf->modifier = modifier1;
-                paf->bitvector = 0;
-                paf->next = obj->affected;
-                obj->affected = paf;
         }
         else
                 return;
 
-        SET_BIT(obj->extra_flags, ITEM_MAGIC);
+        for (int i = 0; i < count; i++)
+        {
+                int index, location, cost;
+                do
+                {
+                        index = number_range(0, MAX_RANDOMS - 1);
+                } while (used[index]);
+                used[index] = true;
+                location = random_list[index].apply_buff;
+                cost = UMAX(1, calc_aff_score(location, level));
+                add_random_gear_affect(obj, location,
+                                       UMAX(1, target / count / cost), false);
+        }
+}
+
+/* Cumulative chances per 10,000. Higher ranks never lose access to a tier. */
+static int random_gear_tier(char *rank)
+{
+        int legendary = 1, epic = 11;
+        int bonus = rank_bonus(rank);
+        int roll = number_range(1, 10000);
+
+        if (!strcmp(rank, "rare"))
+        {
+                legendary = 3;
+                epic = 53;
+        }
+        else if (!strcmp(rank, "elite"))
+        {
+                legendary = 8;
+                epic = 308;
+        }
+        else if (!strcmp(rank, "boss"))
+        {
+                legendary = 50;
+                epic = 450;
+        }
+        else if (!strcmp(rank, "world"))
+        {
+                legendary = 80;
+                epic = 580;
+        }
+
+        if (roll <= legendary)
+                return 4;
+        if (roll <= epic)
+                return 3;
+        if (roll <= RARE_CHANCE * bonus * 10)
+                return 2;
+        if (roll <= UNCOMMON_CHANCE * bonus * 10)
+                return 1;
+        return 0;
+}
+
+static int random_gear_quality(void)
+{
+        int roll = number_percent();
+
+        /* Heavy tails on strong rolls only; mean multiplier is about 1.02. */
+        if (roll <= 10)
+                return number_range(35, 60);
+        if (roll <= 25)
+                return number_range(65, 85);
+        if (roll <= 75)
+                return number_range(85, 115);
+        if (roll <= 95)
+                return number_range(120, 150);
+        return number_range(160, 200);
+}
+
+/* Choose a penalty outside the item's favoured theme where possible. */
+static int random_gear_penalty(int level, int theme, int budget,
+                               int *magnitude)
+{
+        int candidates[GEAR_STAT_COUNT];
+        int count = 0;
+
+        for (size_t i = 0; i < GEAR_STAT_COUNT; i++)
+        {
+                int location = gear_stats[i].location;
+                int cost = UMAX(1, calc_aff_score(location, level));
+                if (gear_stat_cap(location, level, true) > 0
+                &&  cost <= budget
+                &&  !(gear_stats[i].themes & theme))
+                        candidates[count++] = (int)i;
+        }
+
+        if (!count)
+        {
+                *magnitude = 0;
+                return -1;
+        }
+
+        int index = candidates[number_range(0, count - 1)];
+        int location = gear_stats[index].location;
+        int cost = UMAX(1, calc_aff_score(location, level));
+        *magnitude = UMIN(gear_stat_cap(location, level, true),
+                         UMAX(1, budget / cost));
+        return index;
+}
+
+/* Randomly choose distinct affordable stats, with a soft thematic preference. */
+static int select_gear_stat(bool used[], int theme, int level, int budget)
+{
+        int candidates[GEAR_STAT_COUNT];
+        int weights[GEAR_STAT_COUNT];
+        int count = 0, total = 0;
+
+        for (size_t i = 0; i < GEAR_STAT_COUNT; i++)
+        {
+                int location = gear_stats[i].location;
+                int cost = UMAX(1, calc_aff_score(location, level));
+
+                if (used[i] || cost > budget)
+                        continue;
+
+                candidates[count] = (int)i;
+                weights[count] = (gear_stats[i].themes & theme) ? 4 : 1;
+                total += weights[count++];
+        }
+
+        if (!total)
+                return -1;
+
+        int roll = number_range(1, total);
+        for (int i = 0; i < count; i++)
+        {
+                roll -= weights[i];
+                if (roll <= 0)
+                        return candidates[i];
+        }
+        return -1;
+}
+
+/* Only newly created strong-randomised gear uses the high-variance roll. */
+void randomise_object(OBJ_DATA *obj, int level, char *rank)
+{
+        bool used[GEAR_STAT_COUNT] = {false};
+        int chosen[GEAR_MAX_BONUSES], costs[GEAR_MAX_BONUSES];
+        int caps[GEAR_MAX_BONUSES], amounts[GEAR_MAX_BONUSES];
+        int weights[GEAR_MAX_BONUSES];
+        int tier, target, budget, theme = 0, count = 0, weight_total = 0;
+        int penalty_index = -1, penalty_amount = 0;
+
+        if (level <= 0)
+                return;
+
+        if (level < RANDOMISER_MIN_LEVEL)
+        {
+                randomise_beginner_object(obj, level, rank);
+                return;
+        }
+
+        tier = random_gear_tier(rank);
+        if (!tier)
+        {
+                /* Most common drops remain unmodified; some are flawed. */
+                if (number_percent() <= 8)
+                {
+                        penalty_index = random_gear_penalty(level, 0,
+                            number_range(60, 120), &penalty_amount);
+                        if (penalty_index >= 0)
+                                add_random_gear_affect(obj,
+                                    gear_stats[penalty_index].location,
+                                    penalty_amount, true);
+                }
+                return;
+        }
+
+        switch (tier)
+        {
+        case 4:
+                target = number_range(ITEM_SCORE_LEGENDARY, 1000);
+                break;
+        case 3:
+                target = number_range(ITEM_SCORE_EPIC, ITEM_SCORE_LEGENDARY);
+                break;
+        case 2:
+                target = number_range(ITEM_SCORE_RARE, ITEM_SCORE_EPIC);
+                break;
+        default:
+                target = number_range(ITEM_SCORE_UNCOMMON, ITEM_SCORE_RARE);
+                break;
+        }
+
+        target = target * random_gear_quality() / 100;
+        budget = target;
+        if (number_percent() <= 40)
+                theme = 1 << number_range(0, 4);
+
+        /* A drawback funds a larger positive bonus, not a free extra penalty. */
+        if (number_percent() <= 20)
+        {
+                penalty_index = random_gear_penalty(level, theme,
+                    target * number_range(15, 35) / 100, &penalty_amount);
+                if (penalty_index >= 0)
+                {
+                        used[penalty_index] = true;
+                        budget += penalty_amount * UMAX(1,
+                            calc_aff_score(gear_stats[penalty_index].location,
+                                           level));
+                }
+        }
+
+        /* Reserve one affordable point for each distinct chosen stat. */
+        for (int i = 0; i < tier; i++)
+        {
+                int index = select_gear_stat(used, theme, level, budget);
+                int location;
+                if (index < 0)
+                        break;
+                used[index] = true;
+                location = gear_stats[index].location;
+                chosen[count] = location;
+                costs[count] = UMAX(1, calc_aff_score(location, level));
+                caps[count] = gear_stat_cap(location, level, false);
+                amounts[count] = 1;
+                weights[count] = number_range(1, 100);
+                weight_total += weights[count];
+                budget -= costs[count++];
+        }
+
+        /* Unequal allocations let a roll specialise rather than split evenly. */
+        int remaining = budget;
+        for (int i = 0; i < count; i++)
+        {
+                int extra = UMIN(caps[i] - 1,
+                                 budget * weights[i] / weight_total / costs[i]);
+                amounts[i] += extra;
+                remaining -= extra * costs[i];
+        }
+
+        /* Spend affordable rounding/cap residue, favouring the larger share. */
+        for (;;)
+        {
+                int best = -1;
+                for (int i = 0; i < count; i++)
+                {
+                        if (amounts[i] < caps[i] && costs[i] <= remaining
+                        &&  (best < 0 || weights[i] > weights[best]))
+                                best = i;
+                }
+
+                if (best < 0)
+                        break;
+
+                int extra = UMIN(caps[best] - amounts[best],
+                                 remaining / costs[best]);
+                amounts[best] += extra;
+                remaining -= extra * costs[best];
+        }
+
+        /*
+         * When a cap consumes much of the budget (especially a binary
+         * resistance), spend the surplus on one additional distinct stat.
+         * Keep the maximum of four positive affects even on exceptional gear.
+         */
+        if (count < GEAR_MAX_BONUSES && remaining >= target / 4)
+        {
+                int index = select_gear_stat(used, theme, level, remaining);
+                if (index >= 0)
+                {
+                        int location = gear_stats[index].location;
+                        int cost = UMAX(1, calc_aff_score(location, level));
+                        chosen[count] = location;
+                        amounts[count++] = UMIN(gear_stat_cap(location, level,
+                                                             false),
+                                                remaining / cost);
+                }
+        }
+
+        for (int i = 0; i < count; i++)
+                add_random_gear_affect(obj, chosen[i], amounts[i], false);
+        if (count && penalty_index >= 0)
+                add_random_gear_affect(obj, gear_stats[penalty_index].location,
+                                       penalty_amount, true);
 }
 
 /*
