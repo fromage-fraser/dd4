@@ -264,7 +264,7 @@ static void pet_assist(CHAR_DATA *pet, CHAR_DATA *owner)
         ||  undead_protection_blocks_aggression(pet, victim))
                 return;
 
-        act("$n comes to your aid!", pet, NULL, owner, TO_VICT);
+        act("{W$n comes to your aid!{x", pet, NULL, owner, TO_VICT);
         multi_hit(pet, victim, TYPE_UNDEFINED);
 }
 
