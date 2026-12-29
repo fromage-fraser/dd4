@@ -1602,7 +1602,7 @@ const struct mob_type mob_table[MAX_MOB] =
 
         {
                 "shadow", "humanoid", "icon1", "icon2",
-                ACT_UNDEAD, AFF_NON_CORPOREAL | AFF_INFRARED | AFF_SNEAK | AFF_PASS_DOOR | AFF_DETECT_HIDDEN,
+                ACT_UNDEAD, AFF_INFRARED | AFF_SNEAK | AFF_PASS_DOOR | AFF_DETECT_HIDDEN,
                 BODY_NO_HEART | BODY_NO_CORPSE | BODY_NO_SPEECH | BODY_INORGANIC
                     | PART_HEART | PART_BRAINS | PART_GUTS, 0,
                 RES_DARK, RES_HOLY, RES_COLD | RES_POISON | RES_SLEEP | RES_CHARM | RES_HOLD | RES_DRAIN | RES_NONMAGIC,
