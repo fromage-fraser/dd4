@@ -111,7 +111,7 @@ static void learn(CHAR_DATA *ch)
         obj_cast_spell(sn, 100, teacher, teacher, NULL);
         assert(!get_eq_char(teacher, WEAR_FLOAT));
         command(ch, "help floating disc");
-        expect_output(ch, "Mana Craft 80");
+        expect_output(ch, "requires a free \"floating\" slot");
         puts("PASS non-Warlocks and NPCs cannot bypass the restriction with an item");
 
         for (int level = 1; level <= LEVEL_HERO; level++)
