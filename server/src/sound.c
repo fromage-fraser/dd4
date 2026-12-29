@@ -61,7 +61,8 @@ static void media_heartbeat_arm(protocol_t *proto)
 }
 
 /* Your queue function signature (per your latest version) */
-extern void sfx_enqueue( DESCRIPTOR_DATA *d, const char *file, int vol, const char *tag, int delay_ticks );
+static void sfx_enqueue_mixed(DESCRIPTOR_DATA *d, const char *file, int vol,
+                              const char *tag, int delay_ticks, bool foley);
 
 static bool receives_channel_info( CHAR_DATA *to )
 {
@@ -149,6 +150,27 @@ void sfx_queue_clear( DESCRIPTOR_DATA *d )
         memset( d->sfx_q, 0, sizeof( d->sfx_q ) );
 
         if (SND_LOG_ENABLED ) { log_stringf( "SFXQ: CLEAR d=%p", d ); }
+}
+
+/* Discard just the muted mixer bucket, preserving order in the ring. */
+static void sfx_queue_mute(DESCRIPTOR_DATA *d, bool foley)
+{
+        int read, write;
+
+        if (!d)
+                return;
+
+        write = d->sfx_head;
+        for (read = d->sfx_head; read != d->sfx_tail;
+             read = (read + 1) % MAX_SFX_QUEUE)
+        {
+                if (d->sfx_q[read].foley == foley)
+                        continue;
+                if (write != read)
+                        d->sfx_q[write] = d->sfx_q[read];
+                write = (write + 1) % MAX_SFX_QUEUE;
+        }
+        d->sfx_tail = write;
 }
 
 static const char *sound_event_pick_file( const sound_event_def *ev )
@@ -600,11 +622,7 @@ void sound_footstep_sfx( CHAR_DATA *actor, ROOM_INDEX_DATA *from_room, ROOM_INDE
 
                 if ( SND_LOG_ENABLED) { log_stringf("SFX: playing footstep sound %s", file); }
 
-                sfx_enqueue( vch->desc,
-                             file,
-                             vol,
-                             "foley",
-                             0 );
+                sfx_enqueue_mixed(vch->desc, file, vol, "foley", 0, TRUE);
         }
 }
 
@@ -1118,11 +1136,8 @@ static int sfx_queue_count_tag( DESCRIPTOR_DATA *d, const char *tag )
 }
 
 /* sound_play_room_file: enqueue instead of play */
-void sfx_enqueue( DESCRIPTOR_DATA *d,
-                  const char *file,
-                  int vol,
-                  const char *tag,
-                  int delay_ticks )
+static void sfx_enqueue_mixed(DESCRIPTOR_DATA *d, const char *file, int vol,
+                              const char *tag, int delay_ticks, bool foley)
 {
         static unsigned long seq = 0;
         int next;
@@ -1168,6 +1183,7 @@ void sfx_enqueue( DESCRIPTOR_DATA *d,
         e->volume = URANGE( 1, vol, 100 );
 
         e->delay_ticks = delay_ticks;
+        e->foley = foley;
 
         if ( SND_LOG_ENABLED ) { log_stringf( "SFXQ: ENQ d=%p head=%d tail=%d next=%d cd=%d delay=%d tag=%s vol=%d id=%s file=%s",
                      d,
@@ -1182,6 +1198,12 @@ void sfx_enqueue( DESCRIPTOR_DATA *d,
                      e->file ); }
 
         d->sfx_tail = next;
+}
+
+void sfx_enqueue(DESCRIPTOR_DATA *d, const char *file, int vol,
+                 const char *tag, int delay_ticks)
+{
+        sfx_enqueue_mixed(d, file, vol, tag, delay_ticks, FALSE);
 }
 
 /* Plays a one-shot file to everyone in a room (SFX category), scaled per player. */
@@ -3173,6 +3195,7 @@ static void set_sound_options(CHAR_DATA *ch, char *argument)
             else
             {
                 ch->pcdata->snd_sfx = 0;
+                sfx_queue_mute(ch->desc, FALSE);
                 send_to_char("Sfx are now {ROFF{x.\n\r", ch);
             }
             return;
@@ -3205,6 +3228,7 @@ static void set_sound_options(CHAR_DATA *ch, char *argument)
             else
             {
                 ch->pcdata->snd_foley = 0;
+                sfx_queue_mute(ch->desc, TRUE);
                 send_to_char("Foley is now {ROFF{x.\n\r", ch);
             }
             return;
@@ -3252,6 +3276,13 @@ static void set_sound_options(CHAR_DATA *ch, char *argument)
         }
 
         *slot = URANGE(0, atoi(arg2), 100);
+        if (*slot == 0)
+        {
+                if (slot == &ch->pcdata->snd_sfx)
+                        sfx_queue_mute(ch->desc, FALSE);
+                else if (slot == &ch->pcdata->snd_foley)
+                        sfx_queue_mute(ch->desc, TRUE);
+        }
 
         {
             char buf[MAX_STRING_LENGTH];
@@ -3423,7 +3454,8 @@ static void sound_combat_event_sfx(CHAR_DATA *ch, CHAR_DATA *victim,
                                   vch == victim ? SFX_VICTIM : SFX_ROOM)))
                         continue;
 
-                if ( !str_prefix("sfx.foley.", key) )
+                bool foley = !str_prefix("sfx.foley.", key);
+                if (foley)
                         vol = media_apply_volume( ev->default_volume, vch, "foley", "sound" );
                 else
                         vol = media_apply_volume( ev->default_volume, vch, "sfx", "sfx" );
@@ -3431,11 +3463,7 @@ static void sound_combat_event_sfx(CHAR_DATA *ch, CHAR_DATA *victim,
                 if ( vol <= 0 )
                         continue;
 
-                sfx_enqueue( vch->desc,
-                             file,
-                             vol,
-                             ( ev->tag && *ev->tag ) ? ev->tag : "sfx",
-                             1 );
+                sfx_enqueue_mixed(vch->desc, file, vol, ev->tag, 1, foley);
         }
 }
 

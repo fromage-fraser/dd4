@@ -263,6 +263,7 @@ typedef struct sfx_event
         char id[64];
         int volume;
         int delay_ticks; /* gap after this sound */
+        bool foley;     /* mixer bucket, independent of playback tag */
 } SFX_EVENT;
 
 /*
