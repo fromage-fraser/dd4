@@ -519,17 +519,56 @@ static void pet_status(CHAR_DATA *ch, COMPANION *p)
 }
 
 
-/* Warn before stabling rather than losing keys or the contents of a bag. */
-static bool can_stable_items(CHAR_DATA *pet, OBJ_DATA *list)
+/* At the shop the owner can take these items back. During a retreat,
+ * leave them where the pet was, including anything tucked inside a bag. */
+static bool check_stable_items(CHAR_DATA *pet, OBJ_DATA *list, bool retreat)
 {
-        for (OBJ_DATA *obj = list; obj; obj = obj->next_content)
+        bool all_allowed = TRUE;
+        for (OBJ_DATA *obj = list, *next; obj; obj = next)
         {
+                next = obj->next_content;
                 if (obj->deleted) continue;
                 if (obj->item_type == ITEM_KEY || obj->item_type == ITEM_CLAN_OBJECT
-                || obj->level > pet->level || !can_stable_items(pet, obj->contains))
-                        return FALSE;
+                || obj->level > pet->level)
+                {
+                        if (!retreat) return FALSE;
+                        if (obj->in_obj)
+                                obj_from_obj(obj);
+                        else
+                                obj_from_char(obj);
+                        obj_to_room(obj, pet->in_room);
+                        all_allowed = FALSE;
+                }
+                else if (obj->contains && !check_stable_items(pet, obj->contains, retreat))
+                        all_allowed = FALSE;
         }
-        return TRUE;
+        return all_allowed;
+}
+
+void pet_retreat(CHAR_DATA *owner)
+{
+        COMPANION *p = companion(owner);
+        if (!p || !p->mob) return;
+        CHAR_DATA *pet = p->mob;
+
+        /* A pet killed in the same fight still needs its own death and corpse. */
+        if (pet->deleted || !pet->in_room || pet->position == POS_DEAD || pet->hit <= 0)
+                return;
+
+        stop_fighting(pet, TRUE);
+        if (!pet_snapshot(owner))
+        {
+                log_stringf("Could not stable companion %d for %s after death.", p->vnum, owner->name);
+                send_to_char("Your companion couldn't reach the stables. Check PET.\n\r", owner);
+                return;
+        }
+
+        if (!check_stable_items(pet, pet->carrying, TRUE))
+                send_to_char("Your companion left some gear behind that the stables can't keep.\n\r", owner);
+        act("$n retreats to the stables.", pet, NULL, NULL, TO_ROOM);
+        p->state = 'S';
+        remove_pet(p);
+        send_to_char("Your companion has retreated to the stables. Use PET COLLECT at a pet shop.\n\r", owner);
 }
 
 static bool available(CHAR_DATA *ch, CHAR_DATA *pet)
@@ -661,7 +700,7 @@ void do_pet(CHAR_DATA *ch, char *argument)
                         return;
                 }
                 if (!available(ch, p->mob)) return;
-                if (!can_stable_items(p->mob, p->mob->carrying))
+                if (!check_stable_items(p->mob, p->mob->carrying, FALSE))
                 {
                         send_to_char("Take back any keys, clan items and gear above your pet's level first.\n\r", ch);
                         return;

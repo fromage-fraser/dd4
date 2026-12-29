@@ -491,6 +491,7 @@ bool pet_name_valid(const char *name);
 bool pet_can_wear(const CHAR_DATA *pet, int slot);
 void pet_advance(CHAR_DATA *owner);
 void pet_died(CHAR_DATA *pet);
+void pet_retreat(CHAR_DATA *owner);
 void pet_detach(CHAR_DATA *pet);
 void pet_depart(CHAR_DATA *owner);
 bool pet_can_quit(CHAR_DATA *owner);

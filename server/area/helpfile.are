@@ -682,7 +682,7 @@ Enter thy Name: ~
 
 -1 MOTD~
 {x
-    [28 December 2026]
+    [29 December 2026]
     ---------------------------------------------------------------------
     {WDragons Domain 4.0{x
 
@@ -695,12 +695,12 @@ Enter thy Name: ~
     We're also active on a Discord server at {Yhttps://discord.gg/aGzmAWmXYb{x
     if you'd like to jump in and say hi!
 
+    {WPETS{x: Pets are now persistent. You can stable them, resurrect them, and
+    they can level alongside you.  See HELP PET.
+
     {WSERVER-SIDE MAPS{x: All area maps have been created, edited, and are
     stored on the server, along with your individual character's knowledge of
     them. See HELP DDMAP.
-
-    {WSPECIES AND ARCHETYPES{x: MASSIVE update. All mobs inherit qualities from
-    their species and archetypes, making them far more varied and interesting.
 
 
 To enter the Dragons Domain, press <<Return>. ~
@@ -2002,6 +2002,7 @@ blocking unrelated directions.
 - Convert Vampire Catacombs mobs and attach their natural weapons.
 - Convert Prince's Canton mobs; fix animated bodies and Flyer targeting.
 - Keep one companion, stable it or ask a healer to bring it back. HELP PET.
+- Surviving companions retreat to the stables when you die.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~
@@ -3073,6 +3074,11 @@ Use GIVE and ORDER to manage its gear. Try ORDER CLOVER WEAR COLLAR.
 An animal can only use gear that suits its body and level. Its pack and
 equipment save by the same rules as yours. Take back keys, clan items
 and gear above its level before quitting or stabling it.
+
+If you die, your surviving companion retreats to the stables, even in
+mid-fight. Use PET COLLECT at any of the four shops to get it back for
+free. It keeps its wounds and leaves any gear the stables can't take
+in the room it fled from.
 
 If your companion dies, its belongings follow the usual corpse rules.
 Any healer can bring it back at full health. Type HEAL to see the price

@@ -4973,6 +4973,9 @@ static void raw_kill_internal(CHAR_DATA *ch, CHAR_DATA *victim, bool corpse, boo
         }
         else
                 exploration_arrive(victim, TRIP_RESPAWN);
+
+        /* Save the survivor and the owner's final room together. */
+        pet_retreat(victim);
         save_char_obj(victim);
 }
 
