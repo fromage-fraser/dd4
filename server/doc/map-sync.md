@@ -272,6 +272,8 @@ is optional and exercises all 155 areas. The five approved pilot files
 take precedence over the temporary exports. The harness never logs in to
 a running game.
 
+The following commands require the local-only test suite, which is not tracked in Git.
+
 ```sh
 make -C server/src -B
 python3 server/tests/map_sync.py /private/pilots /private/all --capture /tmp/dd4-test-frames

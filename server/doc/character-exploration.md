@@ -241,6 +241,8 @@ Run these checks on Linux from the repository root. Supply the five
 private layouts. The optional second directory contains the full set of
 temporary Builder exports for the maximum-size exercise.
 
+The following commands require the local-only test suite, which is not tracked in Git.
+
 ```sh
 make -C server/src -B
 python3 server/tests/exploration.py /private/pilots

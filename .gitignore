@@ -25,3 +25,7 @@
 
 # Snyk Security Extension - AI Rules (auto-generated)
 .github/instructions/snyk_rules.instructions.md
+
+# Local-only regression suites.
+/server/tests/
+/builder/scribe/tests/
