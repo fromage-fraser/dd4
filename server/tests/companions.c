@@ -432,6 +432,126 @@ static void after_restart(void)
         puts("PASS fresh process restores the injured pet and its gear, confirmed replacement persists");
 }
 
+/* No logout between death and collection. The owner should be able to
+ * collect a survivor even when it was still trading blows at death. */
+static void owner_death(void)
+{
+        CHAR_DATA *ch = player("Della", 11, 3031);
+        room(3031)->light = room(3032)->light = 1;
+        purse(ch, 50, 0, 0, 0);
+        command(ch, "buy beagle Bramble");
+        CHAR_DATA *pet = get_char_room(ch, "Bramble");
+        assert(pet && pet->master == ch);
+        MOB_INDEX_DATA *index = pet->pIndexData;
+        int count = index->purchased_count;
+        int roll = pet->hp_roll, span = pet->hp_span;
+        int level = pet->level;
+
+        OBJ_DATA *collar = stock(pet, "collar", 3373, 5);
+        collar->item_type = ITEM_ARMOR;
+        collar->wear_flags = ITEM_TAKE | ITEM_WEAR_NECK;
+        command(ch, "order Bramble wear collar");
+        assert(get_eq_char(pet, WEAR_NECK_1) == collar);
+        OBJ_DATA *bag = stock(pet, "pouch", 3373, 1);
+        bag->item_type = ITEM_CONTAINER;
+        OBJ_DATA *note = create_object(get_obj_index(3373), 1, "common", CREATED_NO_RANDOMISER);
+        obj_to_obj(note, bag);
+        OBJ_DATA *key = create_object(get_obj_index(3373), 1, "common", CREATED_NO_RANDOMISER);
+        key->item_type = ITEM_KEY;
+        obj_to_obj(key, bag);
+        OBJ_DATA *clan = stock(pet, "clan", 3373, 1);
+        clan->item_type = ITEM_CLAN_OBJECT;
+        OBJ_DATA *heavy = stock(pet, "heavy", 3373, 1);
+        heavy->level = level + 1;
+        purse(pet, 1, 2, 3, 4);
+        int hurt = pet->hit = pet->max_hit / 2;
+
+        travel(ch, 3725);
+        travel(pet, 3725);
+        REMOVE_BIT(room(3725)->room_flags, ROOM_SAFE);
+        CHAR_DATA *foe = create_mobile_at_level(get_mob_index(3091), 1);
+        char_to_room(foe, ch->in_room);
+        set_fighting(ch, foe);
+        set_fighting(foe, pet);
+        set_fighting(pet, foe);
+        assert(pet->fighting == foe && foe->fighting == pet && !pet_can_quit(ch));
+        ch->position = POS_DEAD;
+        ch->hit = -50;
+        raw_kill(foe, ch, TRUE);
+        assert(ch->in_room == room(ROOM_VNUM_PURGATORY_A));
+        assert(pet->deleted && !foe->fighting && !pet->fighting && pet_can_quit(ch));
+        assert(!pet_price(ch) && index->purchased_count == count - 1);
+        assert(collar->deleted && bag->deleted && note->deleted);
+        assert(key->in_room == room(3725) && clan->in_room == room(3725)
+               && heavy->in_room == room(3725));
+        expect_output(ch, "retreated to the stables");
+        command(ch, "pet");
+        expect_output(ch, "Stabled");
+        travel(ch, 3054);
+        command(ch, "heal");
+        assert(!strstr(ch->desc->outbuf, "resurrect"));
+        travel(ch, 3031);
+        int64_t balance = total_coins_char(ch);
+        command(ch, "pet collect");
+        pet = get_char_room(ch, "Bramble");
+        assert(pet && pet->master == ch && pet->level == level && pet->hit == hurt);
+        assert(pet->hp_roll == roll && pet->hp_span == span && total_coins_char(pet) == 1234);
+        assert(get_eq_char(pet, WEAR_NECK_1) && total_coins_char(ch) == balance);
+        bag = get_obj_carry(pet, "pouch");
+        assert(bag && bag->contains && !bag->contains->next_content);
+        command(ch, "pet collect");
+        assert(index->purchased_count == count);
+        puts("PASS owner death ends combat, preserves wounds and gear and allows immediate free collection");
+
+        /* A separated pet retreats too. Leave this save for the second
+         * process so it reads the death save without a subsequent QUIT. */
+        travel(ch, 3725);
+        raw_kill(foe, ch, TRUE);
+        assert(pet->deleted && !pet_price(ch));
+        command(ch, "pet");
+        expect_output(ch, "Stabled");
+}
+
+static void retreat_after_restart(void)
+{
+        CHAR_DATA *ch = login("Della")->character;
+        ch->next = char_list;
+        char_list = ch;
+        exploration_start(ch);
+        char_to_room(ch, ch->in_room);
+        exploration_arrive(ch, TRIP_LOGIN);
+        pet_login(ch);
+        command(ch, "pet");
+        expect_output(ch, "Stabled");
+        travel(ch, 3031);
+        command(ch, "pet collect");
+        CHAR_DATA *pet = get_char_room(ch, "Bramble");
+        assert(pet && pet->master == ch && get_eq_char(pet, WEAR_NECK_1));
+        assert(pet->hit == pet->max_hit / 2 && total_coins_char(pet) == 1234);
+        command(ch, "pet stable");
+        assert(pet->deleted);
+        CHAR_DATA *foe = create_mobile_at_level(get_mob_index(3091), 1);
+        char_to_room(foe, ch->in_room);
+        raw_kill(foe, ch, TRUE);
+        travel(ch, 3031);
+        command(ch, "pet collect");
+        pet = get_char_room(ch, "Bramble");
+        assert(pet && pet->master == ch);
+        travel(foe, 3031);
+        pet->hit = 0;
+        pet->position = POS_DEAD;
+        raw_kill(foe, ch, TRUE);
+        assert(!pet->deleted && pet->master == ch);
+        raw_kill(foe, pet, TRUE);
+        int price = pet_price(ch);
+        assert(price > 0);
+        raw_kill(ch, ch, TRUE);
+        assert(pet_price(ch) == price);
+        command(ch, "pet");
+        expect_output(ch, "Fallen");
+        puts("PASS separated retreat survives restart, stabled and fallen pets stay put and death still costs gold");
+}
+
 int main(int argc, char **argv)
 {
         setbuf(stdout, NULL);
@@ -442,10 +562,12 @@ int main(int argc, char **argv)
         if (argc == 2 && !strcmp(argv[1], "restart"))
         {
                 after_restart();
+                retreat_after_restart();
                 return 0;
         }
         lifecycle();
         shops();
         growth();
+        owner_death();
         return 0;
 }
