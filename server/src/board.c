@@ -435,13 +435,22 @@ static void load_board (BOARD_DATA *board)
                                 bug ("Could not open archive boards for writing",0);
                         else
                         {
+                                bool archived;
+
                                 append_note (fp_archive, pnote);
-                                fclose (fp_archive); /* it might be more efficient to close this later */
+                                archived = !ferror(fp_archive);
+                                if (fclose(fp_archive) != 0)
+                                        archived = FALSE;
+                                if (archived)
+                                {
+                                        free_note (pnote);
+                                        board->changed = TRUE;
+                                        continue;
+                                }
+                                bug ("Could not write archive boards", 0);
                         }
 
-                        free_note (pnote);
-                        board->changed = TRUE;
-                        continue;
+                        /* Retain the note in the active board until archiving succeeds. */
 
         }
 

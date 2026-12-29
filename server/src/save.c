@@ -2240,7 +2240,7 @@ void load_pkill_table (int clan)
                 int pkills;
                 int stat;
 
-                for (iter = 0; iter < FAME_TABLE_LENGTH; iter++)
+                for (iter = 0; iter < CLAN_PKILL_TABLE_LENGTH; iter++)
                 {
                         char *word;
                         word = fread_word(fp);

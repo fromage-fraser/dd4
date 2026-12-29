@@ -2821,6 +2821,9 @@ void nanny(DESCRIPTOR_DATA *d, char *argument)
                 break;
 
         case CON_READ_MOTD:
+        {
+                bool first_entry = ch->level == 0;
+
                 /* A reconnect keeps the existing character and its unsaved history. */
                 exploration_start(ch);
                 ch->next = char_list;
@@ -2829,7 +2832,7 @@ void nanny(DESCRIPTOR_DATA *d, char *argument)
 
                 send_to_char("\n\r{RWelcome to the Dragons Domain... tread carefully, adventurer!{x\n\r", ch);
 
-                if (ch->level == 0)
+                if (first_entry)
                 {
                         OBJ_DATA *obj;
 
@@ -2930,7 +2933,7 @@ void nanny(DESCRIPTOR_DATA *d, char *argument)
 
                 exploration_arrive(ch, TRIP_LOGIN);
                 pet_login(ch);
-                if (ch->level == 1)
+                if (first_entry)
                 {
                         sprintf(buf, "%s, a %s of the %s race, is born unto the Domain.",
                                 ch->name,
@@ -3002,6 +3005,7 @@ void nanny(DESCRIPTOR_DATA *d, char *argument)
                         send_to_char("\n\rYou are in silent mode.\n\r", ch);
 
                 break;
+        }
 
         case CON_NOTE_TO:
                 handle_con_note_to(d, argument);
