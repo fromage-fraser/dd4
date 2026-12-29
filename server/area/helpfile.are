@@ -185,7 +185,6 @@ Syntax: heal blessweapon <carried weapon>
 Syntax: heal refill <carried drink container>
 
 HEAL lists the services available from the healers in your room.
-HEAL DEAFNESS costs five gold, just like HEAL BLINDNESS.
 Ordinary healer services and prices remain. Some priests also offer:
 
  restoration  Clear Drained                   40 gold
@@ -197,9 +196,6 @@ Ordinary healer services and prices remain. Some priests also offer:
 
 Restoration removes Drained and shadow strength drain without refilling
 HP, mana or movement. See HELP RESTORATION.
-
-The protective spells keep their normal durations. An already active
-copy is refused before payment.
 
 Bless Weapon is the existing permanent enchantment, including its mana
 and saving-throw bonuses. Carry an unworn, unblessed weapon without
@@ -5473,20 +5469,21 @@ See 'HELP PRAY' for information on praying to deities.
 0 DEAFNESS DEAF DEAFENED 'CAUSE DEAFNESS'~
 Syntax: cast deafness <<victim>
 
-A high ringing drowns out the world.  You can still speak, but you miss
+A high ringing drowns out the world.  The victim can still speak, but misses
 nearby speech, shouts, yells and spell words.  Tells and chat still work.
 
-Watch your back.  It's harder to catch someone sneaking up on you or dodge
-a blow you can't see coming.  You may stumble over a spoken spell.  You
-can still play for others, but you'll miss the benefits of songs you need
-to hear.  On the bright side, a siren won't be able to charm you by song.
+Deaf characters must watch their backs.  It's harder to catch someone sneaking
+up on you or dodge a blow you can't hear coming.  You may stumble over a spoken
+spell.  Bards can still play songs for others, but will miss the benefits of
+songs they need to hear.  On the bright side, a siren won't be able to charm a
+deaf character.
 
 A spell can keep you deaf for hours.  A blast or a roar may leave your ears
 ringing for just a few rounds.  Check AFFECTS to see how long you have left.
 
 If you have sound on, you'll hear a high ringing over the muffled sounds
 around you. Turn it down with SCONFIG TINNITUS 20 or switch it off with
-SCONFIG -TINNITUS. Your hearing still has to recover.
+SCONFIG -TINNITUS.
 
 See also CURE DEAFNESS, SONIC BLAST, ECHOLOCATION and SCONFIG.
 ~
@@ -5498,7 +5495,7 @@ Syntax: cast 'cure deafness' <<character>
 Restores hearing lost to a spell or a sudden blast.  A healer charges five
 gold.  Adepts can help too, and Midgaard's wizard shop sells an amber potion
 you can carry with you.  Vitalize also restores hearing.  Dispel Magic can
-lift the spell.  None of these cures changes a creature born deaf.
+lift the spell.  None of these cures affects a creature born deaf.
 ~
 
 0 BLINDNESS~
