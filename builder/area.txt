@@ -4182,6 +4182,10 @@ These are the spells registered in the skill table. Use their exact names
 when choosing spells for wands, scrolls, staves, potions, paints, smokeables,
 and pills. Make sure the spell's targeting suits the item.
 
+Floating Disc needs a Warlock with Mana Craft 80, Warlock Base 30 and
+a free float slot, even when cast from an item. Leave object 595 in
+Limbo for the spell to create. Don't reset it as ordinary equipment.
+
     abyssal hand                acid blast
     acid breath                 adrenaline control
     agitation                   animate dead
@@ -4230,67 +4234,67 @@ and pills. Make sure the spell's targeting suits the item.
     fire breath                 fireball
     fireshield                  firestorm
     flamestrike                 flesh armor
-    fleshrot                    flood
-    fly                         freedom
-    frenzy                      frost breath
-    fury of nature              gaias warning
-    gas breath                  gate
-    general purpose             giant strength
-    glaciation                  globe of invulnerability
-    harm                        haste
-    heal                        hellfire
-    hex                         high explosive
-    holy word                   identify
-    inebriate                   inertial barrier
-    infernal fury               inflict pain
-    infravision                 inner fire
-    intellect fortress          invis
-    knock                       know alignment
-    lend health                 levitation
-    lightning bolt              lightning breath
-    locate object               lore
-    magic missile               malefic immolation
-    mass heal                   mass invis
-    mass power heal             mass protection vs evil
-    mass protection vs good     mass sanctuary
-    mending rune                mental barrier
-    meteor storm                mind thrust
-    moonray                     nausea
-    paralysis                   parch
-    pass door                   poison
-    possession                  power heal
-    prayer                      prismatic spray
-    project force               protection
-    protection vs evil          protection vs good
-    protection vs undead        psionic blast
-    psychic crush               psychic drain
-    psychic healing             psychometry
-    pyro rune                   recharge item
-    recharge mana               refresh
-    regenerate                  release
-    remove curse                rend rune
-    resist acid                 resist cold
-    resist heat                 resist lightning
-    resist magic                restoration
-    sanctuary                   sense traps
-    sense wisdom                seraphic mantle
-    share strength              shield
-    shocking grasp              sleep
-    slow                        sonic blast
-    spiritwrack                 stab rune
-    stabilise                   starve
-    steal soul                  steal strength
-    steam breath                stone skin
-    summon                      summon avatar
-    summon demon                summon familiar
-    sunray                      synaptic blast
-    teleport                    thought shield
-    transport                   ultrablast
-    unholy word                 ventriloquate
-    vitalize                    ward against undead
-    ward rune                   weaken
-    wither                      word of recall
-    wrath of god
+    fleshrot                    floating disc
+    flood                       fly
+    freedom                     frenzy
+    frost breath                fury of nature
+    gaias warning               gas breath
+    gate                        general purpose
+    giant strength              glaciation
+    globe of invulnerability    harm
+    haste                       heal
+    hellfire                    hex
+    high explosive              holy word
+    identify                    inebriate
+    inertial barrier            infernal fury
+    inflict pain                infravision
+    inner fire                  intellect fortress
+    invis                       knock
+    know alignment              lend health
+    levitation                  lightning bolt
+    lightning breath            locate object
+    lore                        magic missile
+    malefic immolation          mass heal
+    mass invis                  mass power heal
+    mass protection vs evil     mass protection vs good
+    mass sanctuary              mending rune
+    mental barrier              meteor storm
+    mind thrust                 moonray
+    nausea                      paralysis
+    parch                       pass door
+    poison                      possession
+    power heal                  prayer
+    prismatic spray             project force
+    protection                  protection vs evil
+    protection vs good          protection vs undead
+    psionic blast               psychic crush
+    psychic drain               psychic healing
+    psychometry                 pyro rune
+    recharge item               recharge mana
+    refresh                     regenerate
+    release                     remove curse
+    rend rune                   resist acid
+    resist cold                 resist heat
+    resist lightning            resist magic
+    restoration                 sanctuary
+    sense traps                 sense wisdom
+    seraphic mantle             share strength
+    shield                      shocking grasp
+    sleep                       slow
+    sonic blast                 spiritwrack
+    stab rune                   stabilise
+    starve                      steal soul
+    steal strength              steam breath
+    stone skin                  summon
+    summon avatar               summon demon
+    summon familiar             sunray
+    synaptic blast              teleport
+    thought shield              transport
+    ultrablast                  unholy word
+    ventriloquate               vitalize
+    ward against undead         ward rune
+    weaken                      wither
+    word of recall              wrath of god
 
 If you have any questions about area writing, please contact any of the
 immortals on the DD4 Discord server at https://discord.gg/aGzmAWmXYb (preferred)

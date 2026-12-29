@@ -562,6 +562,7 @@ int gsn_thought_shield;
 int gsn_ultrablast;
 int gsn_animate_weapon;
 int gsn_dark_ritual;
+int gsn_floating_disc;
 int gsn_transport;
 int gsn_know_alignment;
 int gsn_ventriloquate;

@@ -198,10 +198,12 @@ static void get_obj_internal(CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container,
                 return;
         }
 
-        /* Non-money contents of carried containers keep the same total weight. */
+        /* Moving something off a disc puts its weight back on the player. */
         for (carrier_container = container; carrier_container && carrier_container->in_obj;
              carrier_container = carrier_container->in_obj)
                 ;
+        if (is_floating_disc(carrier_container))
+                carrier_container = NULL;
 
         if (obj->item_type == ITEM_MONEY)
         {
@@ -1379,6 +1381,15 @@ static bool pouch_accepts(const OBJ_DATA *obj)
             || obj->item_type == ITEM_PAINT || obj->item_type == ITEM_DRINK_CON;
 }
 
+/* A packed bag counts as one load. Check its contents too. */
+static bool fits_container(OBJ_DATA *obj, OBJ_DATA *container)
+{
+        int weight = get_obj_weight(obj);
+        if (is_floating_disc(container) && weight > container->value[3])
+                return FALSE;
+        return (int64_t)weight + get_obj_weight(container) <= container->value[0];
+}
+
 void do_put(CHAR_DATA *ch, char *argument)
 {
         OBJ_DATA *container;
@@ -1480,7 +1491,7 @@ void do_put(CHAR_DATA *ch, char *argument)
                         }
                 }
 
-                if (get_obj_weight(obj) + get_obj_weight(container) > container->value[0])
+                if (!fits_container(obj, container))
                 {
                         send_to_char("It won't fit.\n\r", ch);
                         return;
@@ -1506,7 +1517,7 @@ void do_put(CHAR_DATA *ch, char *argument)
                 {
                         obj_next = obj->next_content;
 
-                        if ((arg1[3] == '\0' || is_name(&arg1[4], obj->name)) && can_see_obj(ch, obj) && obj->wear_loc == WEAR_NONE && obj != container && can_drop_obj(ch, obj) && ch->level >= obj->level && get_obj_weight(obj) + get_obj_weight(container) <= container->value[0])
+                        if ((arg1[3] == '\0' || is_name(&arg1[4], obj->name)) && can_see_obj(ch, obj) && obj->wear_loc == WEAR_NONE && obj != container && can_drop_obj(ch, obj) && ch->level >= obj->level && fits_container(obj, container))
                         {
                                 if (IS_SET(container->wear_flags, ITEM_WEAR_POUCH) && !pouch_accepts(obj))
                                         continue;
@@ -3982,7 +3993,7 @@ static bool can_remove_obj(CHAR_DATA *ch, OBJ_DATA *obj, bool fReplace)
         if (!fReplace)
                 return FALSE;
 
-        if (IS_SET(obj->extra_flags, ITEM_NOREMOVE))
+        if (is_floating_disc(obj) || IS_SET(obj->extra_flags, ITEM_NOREMOVE))
         {
                 act("You can't remove $p.", ch, obj, NULL, TO_CHAR);
                 return FALSE;

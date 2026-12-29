@@ -1471,6 +1471,15 @@ static void show_object_contents(CHAR_DATA *ch, OBJ_DATA *obj)
 {
         char buf[MAX_STRING_LENGTH];
 
+        if (is_floating_disc(obj))
+        {
+                snprintf(buf, sizeof buf,
+                         "Load: %d/%d lbs. Maximum per item: %d lbs. Time left: %d tick%s.\n\r",
+                         get_obj_weight(obj), obj->value[0], obj->value[3],
+                         obj->timer, obj->timer == 1 ? "" : "s");
+                send_to_char(buf, ch);
+        }
+
         switch (obj->item_type)
         {
         default:

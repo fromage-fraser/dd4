@@ -2852,10 +2852,36 @@ void obj_update()
                 if (obj->timer < -1)
                         obj->timer = -1;
 
+                if (obj->timer > 0 && is_floating_disc(obj) && obj->carried_by)
+                {
+                        if (!obj->carried_by->in_room)
+                                continue;
+                        if (obj->timer == 6)
+                                send_to_char("Your floating disc flickers. It will fade in five ticks.\n\r", obj->carried_by);
+                        else if (obj->timer == 2)
+                                send_to_char("Your floating disc is about to vanish!\n\r", obj->carried_by);
+                }
+
                 if (--obj->timer == 0)
                 {
                         switch (obj->item_type)
                         {
+                        case ITEM_CONTAINER:
+                                message = "$p vanishes.";
+                                if (is_floating_disc(obj) && obj->contains)
+                                {
+                                        ROOM_INDEX_DATA *room = obj->carried_by
+                                            ? obj->carried_by->in_room : obj->in_room;
+                                        if (!room)
+                                        {
+                                                obj->timer = 1;
+                                                continue;
+                                        }
+                                        message = "$p fades, spilling its contents onto the ground.";
+                                        spill_floating_disc(obj, room);
+                                }
+                                break;
+
                         default:
                                 message = "$p vanishes.";
                                 break;
@@ -2885,8 +2911,11 @@ void obj_update()
                         }
 
                         if (obj->carried_by)
+                        {
                                 act(message, obj->carried_by, obj, NULL, TO_CHAR);
-
+                                if (is_floating_disc(obj))
+                                        act(message, obj->carried_by, obj, NULL, TO_ROOM);
+                        }
                         else if (obj->in_room && (rch = obj->in_room->people))
                         {
                                 act(message, rch, obj, NULL, TO_ROOM);
