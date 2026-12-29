@@ -178,11 +178,17 @@ Midgaard's healer sells a wooden symbol for a base price of 25 gold.
 Normal shop discounts and restrictions still apply.
 ~
 
-0 'HEALER' 'PRIEST SERVICES' 'UNDEAD MENDING'~
+0 'HEALER' 'PRIEST SERVICES' 'UNDEAD MENDING' 'HEAL RESURRECT'~
 Syntax: heal
 Syntax: heal <service>
 Syntax: heal blessweapon <carried weapon>
 Syntax: heal refill <carried drink container>
+Syntax: heal resurrect
+
+If your permanent companion has died, HEAL shows the price to bring it
+back. You pay one gold per pet level plus the square of its level divided
+by 20, rounded down. That's 15 gold at level 10 and 175 gold at level 50.
+Your pet returns at full health without its old gear. See HELP PET.
 
 HEAL lists the services available from the healers in your room.
 Ordinary healer services and prices remain. Some priests also offer:
@@ -1995,6 +2001,7 @@ blocking unrelated directions.
 - BORROW reports clearly when you owe nothing and how your loan is repaid.
 - Convert Vampire Catacombs mobs and attach their natural weapons.
 - Convert Prince's Canton mobs; fix animated bodies and Flyer targeting.
+- Keep one companion, stable it or ask a healer to bring it back. HELP PET.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~
@@ -3029,18 +3036,52 @@ five daggers, and you were interested in buying the third one, you would
 type: 'BUY 3.DAGGER'.
 ~
 
-0 PETS~
-You can buy pets from a pet shop.  You may buy one more pet each time you
-advance in level.  Your pet-buying opportunities do not accumulate; use
-them or lose them.  This policy prevents wholesale abuse of pets.
+0 PET PETS COMPANION COMPANIONS 'PET SHOP' STABLES~
+Try BUY BEAGLE BRAMBLE at the Midgaard pet shop. Your first eligible animal
+becomes your permanent companion. You can also buy one at Anon's pet shop,
+Marilyn's Bird Factory in Solace or the kennel in Krondor.
 
-A shop in a NO_UNDEAD room cannot sell you an undead pet. A refused
-purchase takes no coins and does not use your pet allowance. Living pets
-are still allowed. See HELP NO_UNDEAD.
+You can buy one pet per level. Unused chances don't carry over. You can
+have several followers, but only one permanent companion. Other purchases,
+summoned creatures and creatures you charm are temporary.
 
-You are responsible for the actions of your pets.  Conversely, if you attack
-someone else's pet, you will be penalized as if you attacked them.  It is
-a good idea to refrain from attacking creatures labelled '(Charmed)'.
+A shop in a NO_UNDEAD room can't sell you an undead pet. Refusal costs
+you nothing and leaves your pet allowance intact.
+
+  PET                       Check on your companion.
+  PET RENAME Clover         Give your companion a new name (1-16 letters).
+  PET KEEP kitten           Choose another animal you bought.
+  PET STABLE                Leave your companion at a shop listed above.
+  PET COLLECT               Pick it up at any of those four shops.
+  PET RELEASE               Say goodbye for good.
+
+KEEP and RELEASE ask you to confirm before you give up a companion.
+Collect a stabled pet first. Replacing a living pet leaves it following
+you as an ordinary pet. Replacing or releasing a fallen pet means you
+can never bring that pet back.
+
+Your companion gains a level each time you do, up to level 100, even
+while stabled or awaiting resurrection. Its original hit point roll
+stays with it. A level gain won't heal its wounds.
+
+From level 2, your pet saves with you. If you're together when you quit,
+it will join you when you return. If you get separated or it can't enter
+the room, collect it from a shop. You can't quit while it's fighting or
+swallowed. Dismount before stabling it.
+
+Use GIVE and ORDER to manage its gear. Try ORDER CLOVER WEAR COLLAR.
+An animal can only use gear that suits its body and level. Its pack and
+equipment save by the same rules as yours. Take back keys, clan items
+and gear above its level before quitting or stabling it.
+
+If your companion dies, its belongings follow the usual corpse rules.
+Any healer can bring it back at full health. Type HEAL to see the price
+and HEAL RESURRECT to pay. You don't need the corpse. The healer can't
+replace lost gear. You can wait as long as you like.
+
+You're responsible for your pet's actions. Attacking your own pet breaks
+the bond. Attacking someone else's pet carries the same penalties as
+attacking its owner. See HELP ORDER and HELP NO_UNDEAD.
 ~
 
 0 CAST~
@@ -3281,8 +3322,8 @@ ORDER ALL while you find a cure.
 
 Most charmed creatures lose their aggressive nature (while charmed).
 
-If your charmed creature engages in combat, that will break the charm, and
-they will no longer follow your orders.
+Your pet can fight for you. If you attack it yourself, it will stop
+following you and you'll lose your bond. See HELP PET.
 ~
 
 

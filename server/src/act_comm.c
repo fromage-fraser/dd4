@@ -1539,13 +1539,30 @@ void do_quit(CHAR_DATA *ch, char *argument)
         quit_char(ch, NULL);
 }
 
+/* Players and their companions have the same gear limits at logout. */
+void donate_quit_items(CHAR_DATA *ch)
+{
+        OBJ_DATA *pobj, *pobj_next;
+        for (pobj = ch->carrying; pobj; pobj = pobj_next)
+        {
+                pobj_next = pobj->next_content;
+
+                if (pobj->deleted)
+                        continue;
+
+                if (pobj->item_type == ITEM_CLAN_OBJECT || (ch->level < pobj->level && pobj->item_type != ITEM_KEY))
+                {
+                        obj_from_char(pobj);
+                        obj_to_room(pobj, get_room_index(ROOM_VNUM_DONATION_4));
+                }
+        }
+}
+
 /* Report logout success without accessing the character after extraction. */
 static bool quit_char(CHAR_DATA *ch, char *deleting_id)
 {
         DESCRIPTOR_DATA *d;
         char buf[MAX_STRING_LENGTH];
-        OBJ_DATA *pobj;
-        OBJ_DATA *pobj_next;
 
         if (IS_NPC(ch))
         {
@@ -1593,6 +1610,9 @@ static bool quit_char(CHAR_DATA *ch, char *deleting_id)
                 }
         }
 
+        if (!pet_can_quit(ch))
+                return FALSE;
+
         /* Apply tournament changes only after all refusal checks. */
         if (tournament_status != TOURNAMENT_STATUS_FINISHED
         &&  is_entered_in_tournament(ch))
@@ -1605,20 +1625,7 @@ static bool quit_char(CHAR_DATA *ch, char *deleting_id)
                 tournament_init();
         }
 
-        /* drop items above ch level or clan items */
-        for (pobj = ch->carrying; pobj; pobj = pobj_next)
-        {
-                pobj_next = pobj->next_content;
-
-                if (pobj->deleted)
-                        continue;
-
-                if (pobj->item_type == ITEM_CLAN_OBJECT || (ch->level < pobj->level && pobj->item_type != ITEM_KEY))
-                {
-                        obj_from_char(pobj);
-                        obj_to_room(pobj, get_room_index(ROOM_VNUM_DONATION_4));
-                }
-        }
+        donate_quit_items(ch);
 
         /* check for mounted player */
         if (ch->mount)
@@ -1778,6 +1785,7 @@ void stop_follower(CHAR_DATA *ch)
 
         /* Spell cleanup can re-enter follower cleanup. Detach first. */
         master = ch->master;
+        pet_detach(ch);
         ch->master = NULL;
 
         if (IS_AFFECTED(ch, AFF_CHARM))

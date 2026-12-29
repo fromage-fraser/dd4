@@ -119,6 +119,7 @@ const struct cmd_type cmd_table[] =
         {"levels", do_levels, POS_DEAD, 0, LOG_NORMAL},
         {"pkillers", do_pkillers, POS_DEAD, 0, LOG_NORMAL},
         {"report", do_report, POS_DEAD, 0, LOG_NORMAL},
+        {"pet", do_pet, POS_RESTING, 0, LOG_NORMAL},
         {"review", do_review, POS_DEAD, 0, LOG_NORMAL},
         {"pagelength", do_pagelen, POS_DEAD, 0, LOG_NORMAL},
         {"read", do_look, POS_RESTING, 0, LOG_NORMAL},

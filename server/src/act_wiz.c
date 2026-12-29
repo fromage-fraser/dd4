@@ -5017,6 +5017,7 @@ void do_advance(CHAR_DATA *ch, char *argument)
                 return;
         }
 
+        int starting_level = victim->level;
         if (level <= victim->level)
         {
                 int sn;
@@ -5051,6 +5052,8 @@ void do_advance(CHAR_DATA *ch, char *argument)
                 send_to_char("You raise a level!!  ", victim);
                 victim->level += 1;
                 advance_level(victim);
+                if (victim->level > starting_level)
+                        pet_advance(victim);
         }
 
         victim->exp = level_table[UMIN(victim->level, LEVEL_HERO) - 1].exp_total;

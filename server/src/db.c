@@ -4099,7 +4099,7 @@ void reset_area(AREA_DATA *pArea)
 
                         level = URANGE(0, pMobIndex->level - 2, LEVEL_HERO);
 
-                        if (pMobIndex->count >= pReset->arg2)
+                        if (pMobIndex->count - pMobIndex->purchased_count >= pReset->arg2)
                         {
                                 last = FALSE;
                                 break;
@@ -4596,7 +4596,7 @@ void reset_area(AREA_DATA *pArea)
 
 /* The shared index owns the population count, including runtime variants. */
 static CHAR_DATA *spawn_mobile(MOB_INDEX_DATA *index, MOB_INDEX_DATA *pMobIndex,
-                               int level);
+                               int level, int roll, int span);
 
 /* Create an instance of a mobile. */
 CHAR_DATA *create_mobile(MOB_INDEX_DATA *pMobIndex)
@@ -4607,7 +4607,7 @@ CHAR_DATA *create_mobile(MOB_INDEX_DATA *pMobIndex)
 /* A positive level is fixed; zero retains the normal random variation. */
 CHAR_DATA *create_mobile_at_level(MOB_INDEX_DATA *pMobIndex, int level)
 {
-        return spawn_mobile(pMobIndex, pMobIndex, level);
+        return spawn_mobile(pMobIndex, pMobIndex, level, 0, 0);
 }
 
 /* Arena opponents share a vnum, but each can inherit its own profile. */
@@ -4633,11 +4633,54 @@ CHAR_DATA *create_mobile_as(MOB_INDEX_DATA *index, const char *archetype)
         }
 
         /* The live character takes ownership of the variant's name. */
-        return spawn_mobile(index, &variant, 0);
+        return spawn_mobile(index, &variant, 0, 0, 0);
+}
+
+CHAR_DATA *restore_pet_mobile(MOB_INDEX_DATA *index, int level, int roll, int span)
+{
+        return spawn_mobile(index, index, level, roll, span);
+}
+
+/* A fresh spawn rolls once. Keep the exact fraction for later levels so
+ * rounding never accumulates. Only replace the base underneath worn gear
+ * and spells. This also keeps a real zero roll distinct from a new draw. */
+void mobile_level_stats(CHAR_DATA *mob, MOB_INDEX_DATA *index, int level)
+{
+        int low = level * level / 4;
+        int width = level * level - low;
+        int hp, crit, swift;
+        if (mob->hp_span == 0)
+        {
+                mob->hp_roll = number_range(low, level * level) - low;
+                mob->hp_span = UMAX(1, width);
+        }
+
+        if (mob->spawn_max_hit)
+                mob->armor -= interpolate(mob->level, 100, -100);
+        else
+                mob->armor = 0;
+        mob->level = level;
+        mob->armor += interpolate(level, 100, -100);
+        hp = level * 8 + low
+           + (int)(((int64_t)mob->hp_roll * width + mob->hp_span / 2) / mob->hp_span);
+        mob->spawn_base_hit = hp * rank_table[rank_sn_index(index)].hp_bonus;
+        mob->spawn_hp_mod = index->hp_mod;
+        hp = apply_mob_hp_modifier(mob->spawn_base_hit, mob->spawn_hp_mod);
+        mob->max_hit = hp + (mob->spawn_max_hit ? mob->max_hit - mob->spawn_max_hit : 0);
+        mob->spawn_max_hit = hp;
+
+        mob->spawn_crit_mod = index->crit_mod;
+        mob->spawn_haste_mod = index->haste_mod;
+        crit = MOB_SPAWN_BASE_CRIT + mob->spawn_crit_mod;
+        swift = MOB_SPAWN_BASE_SWIFTNESS + mob->spawn_haste_mod;
+        mob->crit += crit - mob->spawn_crit;
+        mob->swiftness += swift - mob->spawn_swiftness;
+        mob->spawn_crit = crit;
+        mob->spawn_swiftness = swift;
 }
 
 static CHAR_DATA *spawn_mobile(MOB_INDEX_DATA *index, MOB_INDEX_DATA *pMobIndex,
-                               int level)
+                               int level, int roll, int span)
 {
         CHAR_DATA *mob;
         if (!pMobIndex)
@@ -4711,45 +4754,10 @@ static CHAR_DATA *spawn_mobile(MOB_INDEX_DATA *index, MOB_INDEX_DATA *pMobIndex,
 
         mob->ghost_phase = (GHOST_PHASE)pMobIndex->initial_ghost_phase;
 
-        mob->armor = interpolate(mob->level, 100, -100);
-
-        mob->max_hit =
-            mob->level * 8
-            + number_range(
-                mob->level * mob->level / 4,
-                mob->level * mob->level);
-
-        mob->max_hit *=
-            rank_table[rank_sn_index(pMobIndex)].hp_bonus;
-
-        /*
-         * Apply the resolved HP scalar exactly once, after normal level
-         * and rank HP generation. Preserve the inputs/result for mstat.
-         */
-        mob->spawn_base_hit = mob->max_hit;
-        mob->spawn_hp_mod = pMobIndex->hp_mod;
-
-        mob->max_hit = apply_mob_hp_modifier(
-            mob->spawn_base_hit,
-            mob->spawn_hp_mod);
-
-        mob->spawn_max_hit = mob->max_hit;
+        mob->hp_roll = roll;
+        mob->hp_span = span;
+        mobile_level_stats(mob, pMobIndex, mob->level);
         mob->hit = mob->max_hit;
-
-        /*
-         * Apply resolved score adjustments once during creation.
-         * Preserve negative values so later equipment bonuses do not
-         * erase part of a configured penalty.
-         */
-        mob->spawn_crit_mod = pMobIndex->crit_mod;
-        mob->spawn_haste_mod = pMobIndex->haste_mod;
-
-        mob->crit = MOB_SPAWN_BASE_CRIT + mob->spawn_crit_mod;
-        mob->swiftness =
-            MOB_SPAWN_BASE_SWIFTNESS + mob->spawn_haste_mod;
-
-        mob->spawn_crit = mob->crit;
-        mob->spawn_swiftness = mob->swiftness;
 
         if (IS_SET(mob->act, ACT_CLAN_GUARD))
                 REMOVE_BIT(mob->affected_by, AFF_HIDE);
@@ -5345,6 +5353,8 @@ void free_char(CHAR_DATA *ch)
         AFFECT_DATA *paf;
 
         clear_rescue_retaliation(ch);
+        if (ch->pcdata)
+                pet_free(ch->pcdata);
 
         unequip_all_for_removal(ch);
 

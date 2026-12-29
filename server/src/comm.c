@@ -2929,6 +2929,7 @@ void nanny(DESCRIPTOR_DATA *d, char *argument)
                 }
 
                 exploration_arrive(ch, TRIP_LOGIN);
+                pet_login(ch);
                 if (ch->level == 1)
                 {
                         sprintf(buf, "%s, a %s of the %s race, is born unto the Domain.",

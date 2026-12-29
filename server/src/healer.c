@@ -157,6 +157,12 @@ void do_heal(CHAR_DATA *ch, char *argument)
                                         service->keyword, service->spell_name, service->price);
                         send_to_char(buf, ch);
                 }
+                if (pet_price(ch))
+                {
+                        sprintf(buf, " {W%-13s{x {w%-22s {Y%5d gold{x\n\r",
+                                "resurrect", "fallen companion", pet_price(ch));
+                        send_to_char(buf, ch);
+                }
                 if (omitted_service)
                         send_to_char("\n\rThe healer leaves out spells that would harm you.\n\r", ch);
                 if (!IS_NPC(ch) && ch->sub_class == SUB_CLASS_VAMPIRE)
@@ -169,6 +175,12 @@ void do_heal(CHAR_DATA *ch, char *argument)
         if (!IS_NPC(ch) && (!ch->pcdata || ch->pcdata->fame < 0))
         {
                 act("$N says 'I won't heal the likes of you!'", ch, NULL, mob, TO_CHAR);
+                return;
+        }
+
+        if (!str_cmp(arg, "resurrect"))
+        {
+                pet_resurrect(ch, mob);
                 return;
         }
 
