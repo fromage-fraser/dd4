@@ -61,6 +61,8 @@ the complete grammar.
 On Linux, run these commands from a test checkout with the five
 approved revision 2 pilot files available in a private directory.
 
+The following commands require the local-only test suite, which is not tracked in Git.
+
 ```sh
 make -C server/src -B
 python3 server/tests/layouts.py /path/to/private/layouts
@@ -73,8 +75,10 @@ the area data independently of the server loader.
 
 ## Reviewing a world change
 
-Run these from the repository root. The first two need only a checkout.
+Run these from the repository root. The first two need no private drawings.
 The last two need a Linux build and private drawings.
+
+The following commands require the local-only test suite, which is not tracked in Git.
 
 ```sh
 python3 server/tests/world_inventory.py

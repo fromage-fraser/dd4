@@ -77,4 +77,4 @@ test character agree. Preserve the original world identity and player data.
 
 ## Testing
 
-Build with the normal Linux Makefile. Run `python3 server/tests/map_sync.py /private/pilots` and `python3 server/tests/routes.py /private/pilots`. An optional second directory containing all 155 drawings checks that the other 150 cannot be delivered. The test harnesses use synthetic characters and a temporary world.
+Build with the normal Linux Makefile. With the local test suite installed, run `python3 server/tests/map_sync.py /private/pilots` and `python3 server/tests/routes.py /private/pilots`. An optional second directory containing all 155 drawings checks that the other 150 cannot be delivered. The test harnesses use synthetic characters and a temporary world.

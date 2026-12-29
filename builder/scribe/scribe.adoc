@@ -188,7 +188,7 @@ Its complete original headers and #$ terminator remain inside it.
 
 For every future Scribe change, test both directions. Update the forward
 compiler and importer together whenever a new field or section needs it.
-Run the converter tests from the repository root:
+With the local test suite installed, run the converter tests from the repository root:
 
     python -m unittest discover -s .\builder\scribe\tests -v
 
