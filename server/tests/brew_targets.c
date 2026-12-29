@@ -76,6 +76,12 @@ int main(void)
         vial->wear_loc = WEAR_NONE;
         ch->wait = 0;
         OBJ_DATA *scroll = held(ch, ITEM_SCROLL);
+        const int before_scribe = ch->mana;
+        command(ch, "scribe decay");
+        assert(!scroll->deleted && scroll->value[1] == -1);
+        assert(ch->mana == before_scribe && ch->wait == 0);
+        assert(strstr(d->outbuf, "You can't scribe a spell that targets an object in the room."));
+        puts("PASS SCRIBE refuses room-target magic without spending resources");
         command(ch, "scribe 'create water'");
         assert(!scroll->deleted && scroll->value[1] == water);
         puts("PASS SCRIBE still permits Create Water");
