@@ -511,6 +511,12 @@ void begin_tournament (CHAR_DATA *ch)
                 return;
         }
         
+        if (tournament_status == TOURNAMENT_STATUS_FINISHED)
+        {
+                send_to_char("The tournament has finished. Post a new tournament first.\n\r", ch);
+                return;
+        }
+
         if (ch != tournament_host) 
         {
                 send_to_char("You may not start the tournament.\n\r", ch);

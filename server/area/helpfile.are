@@ -9534,17 +9534,12 @@ Syntax: cast 'floating disc'
         look in disc
         get sword disc
 
-Warlocks can learn this spell with Mana Craft 80 and Warlock Base 30.
-You need a free floating slot. The disc hovers beside you for two ticks
-per level and leaves both hands free.
+Warlocks can learn this spell, which requires a free "floating" slot. The
+disc hovers beside you and leaves both hands free.  Its carrying capacity
+increases with caster level.
 
-It carries 10 lb per level, up to 5 lb per level for any one item.
-A full bag counts as one item, including everything in it. At level
-100 that's 1,000 lb in total and up to 500 lb per item.
-
-The load doesn't weigh you down. You'll need room to carry anything
-you take back. LOOK IN DISC shows the load and how long you have left.
-If you die or the disc fades, everything on it falls to the ground.
+LOOK IN DISC shows the load and how long you have left.  If you die or the disc
+fades, everything on it falls to the ground.
 ~
 
 0 'TRANSPORT ITEM'~

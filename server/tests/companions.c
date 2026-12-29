@@ -124,6 +124,42 @@ static void advance(CHAR_DATA *ch)
         assert(ch->level == level + 1);
 }
 
+static void sleep_after_login(void)
+{
+        CHAR_DATA *ch = player("Mireva", 11, 3031);
+        room(3031)->light = 1;
+        purse(ch, 50, 0, 0, 0);
+        command(ch, "buy beagle Hazel");
+        CHAR_DATA *pet = get_char_room(ch, "Hazel");
+        assert(pet && pet->position == POS_STANDING);
+
+        ch = relog(ch);
+        pet = get_char_room(ch, "Hazel");
+        assert(pet && pet->position == POS_STANDING);
+        assert(!IS_AFFECTED(pet, AFF_SLEEP));
+
+        OBJ_DATA *collar = stock(pet, "collar", 3373, 5);
+        collar->item_type = ITEM_ARMOR;
+        collar->wear_flags = ITEM_TAKE | ITEM_WEAR_NECK;
+        AFFECT_DATA af = { .type = gsn_sleep, .duration = 4, .bitvector = AFF_SLEEP };
+        affect_to_char(pet, &af);
+        force_sleep(pet, NULL);
+        assert(pet->position == POS_SLEEPING);
+
+        ch = relog(ch);
+        pet = get_char_room(ch, "Hazel");
+        assert(pet && IS_AFFECTED(pet, AFF_SLEEP));
+        command(ch, "order Hazel wear collar");
+        assert(!get_eq_char(pet, WEAR_NECK_1));
+        assert(pet->position == POS_SLEEPING);
+        affect_strip(pet, gsn_sleep);
+        command(ch, "wake Hazel");
+        command(ch, "order Hazel wear collar");
+        assert(pet->position == POS_STANDING && get_eq_char(pet, WEAR_NECK_1));
+        command(ch, "quit");
+        puts("PASS magically sleeping companions remain asleep after login and cannot wear gear until awake");
+}
+
 static void lifecycle(void)
 {
         CHAR_DATA *ch = player("Talora", 11, 3031);
@@ -751,6 +787,7 @@ int main(int argc, char **argv)
                 retreat_after_restart();
                 return 0;
         }
+        sleep_after_login();
         lifecycle();
         shops();
         growth();

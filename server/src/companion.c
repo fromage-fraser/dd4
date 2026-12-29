@@ -317,6 +317,9 @@ static bool unpack(COMPANION *p, CHAR_DATA *pet)
         if (c != '#') goto done;
         ungetc(c, fp);
         if (!pet_load_gear(fp, pet)) goto done;
+        /* Restoring the sleep affect alone does not change the mob's position. */
+        if (IS_AFFECTED(pet, AFF_SLEEP))
+                pet->position = POS_SLEEPING;
         pet->hit = scaled_hit(pet, hit, max);
         pet->move = UMIN(move, pet->max_move);
         pet->mana = UMIN(mana, effective_max_mana(pet));

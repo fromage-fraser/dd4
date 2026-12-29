@@ -66,6 +66,36 @@ static void expect(CHAR_DATA *ch, const char *file, int volume)
         d->outbuf[0] = '\0';
 }
 
+static void queued_mutes(CHAR_DATA *ch)
+{
+        DESCRIPTOR_DATA *d = ch->desc;
+        int i;
+
+        ch->pcdata->snd_foley = ch->pcdata->snd_sfx = 100;
+        sfx_queue_clear(d);
+        d->sfx_head = d->sfx_tail = MAX_SFX_QUEUE - 1;
+        d->sfx_cooldown = 2;
+        sfx_enqueue(d, "first.mp3", 50, "combat", 1);
+        sound_foley_sfx(ch, "sfx.foley.step.generic");
+        sfx_enqueue(d, "last.mp3", 50, "door", 0);
+        assert(d->sfx_tail == 2);
+
+        do_sconfig(ch, "foley 0");
+        assert(d->sfx_tail == 1 && d->sfx_cooldown == 2);
+        i = d->sfx_head;
+        assert(!strcmp(d->sfx_q[i].file, "first.mp3"));
+        assert(!strcmp(d->sfx_q[(i + 1) % MAX_SFX_QUEUE].file, "last.mp3"));
+        do_sconfig(ch, "+foley");
+        sound_foley_sfx(ch, "sfx.foley.step.generic");
+        assert(d->sfx_tail == 2);
+        do_sconfig(ch, "-sfx");
+        assert(d->sfx_tail == 0 && d->sfx_cooldown == 2);
+        assert(!strcmp(d->sfx_q[d->sfx_head].tag, "foley"));
+        do_sconfig(ch, "+sfx");
+        assert(d->sfx_tail == 0);
+        puts("PASS muting a mixer bucket drops only its queued events");
+}
+
 int main(void)
 {
         setbuf(stdout, NULL);
@@ -175,5 +205,6 @@ int main(void)
         expect(witness, NULL, 0);
         expect(other, NULL, 0);
         puts("PASS failed and successful combat recall");
+        queued_mutes(ch);
         return 0;
 }
