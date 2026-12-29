@@ -27,6 +27,7 @@ def build(base, harness='exploration.c'):
                     *(o for o in objects if o != 'comm.o'), '-lcrypt', '-lm', '-lcrypto',
                     '-ldl', *(['-Wl,--wrap=rename'] if harness == 'exploration.c' else []),
                     *(['-Wl,--wrap=number_bits'] if harness == 'recall_sounds.c' else []),
+                    *(['-Wl,--wrap=number_percent'] if harness == 'arrivals.c' else []),
                     *(['-Wl,--wrap=write'] if harness in ('map_sync.c', 'routes.c', 'map_access.c', 'world_maps.c') else []),
                     *(['-Wl,--wrap=number_percent,--wrap=number_bits,--wrap=number_range']
                       if harness == 'mob_stat_debuffs.c' else []),

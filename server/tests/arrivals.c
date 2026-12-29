@@ -297,6 +297,37 @@ static void travel_commands(void)
         puts("PASS failed and successful wall climbs, recall to an adjacent room");
 }
 
+static bool force_failed_climb;
+int __real_number_percent(void);
+
+int __wrap_number_percent(void)
+{
+        return force_failed_climb ? 100 : __real_number_percent();
+}
+
+static void climb_falls(void)
+{
+        CHAR_DATA *ch = player("Rolan", 40, 3725);
+        EXIT_DATA *wall = ch->in_room->exit[DIR_EAST];
+        int saved_flags = wall->exit_info;
+
+        SET_BIT(wall->exit_info, EX_WALL);
+        ch->pcdata->learned[gsn_climb] = 75;
+        force_failed_climb = true;
+        do_climb(ch, "east");
+        assert(ch->in_room == room(3725) && ch->position == POS_RESTING);
+        assert(ch->hit > 0 && ch->hit < ch->max_hit);
+
+        ch->hit = 1;
+        ch->position = POS_STANDING;
+        do_climb(ch, "east");
+        force_failed_climb = false;
+        wall->exit_info = saved_flags;
+        assert(ch->in_room == room(ROOM_VNUM_PURGATORY_A) && ch->hit == 1);
+        assert(ch->position == POS_STANDING);
+        puts("PASS a climb fall leaves a survivor resting and a respawned player standing");
+}
+
 extern void aggr_update(void);
 
 static void falling(void)
@@ -807,6 +838,7 @@ int main(int argc, char **argv)
         weather_info.sunlight = SUN_LIGHT;
         visibility();
         movement_causes();
+        climb_falls();
         returns();
         if (!strcmp(argv[1], "none"))
         {

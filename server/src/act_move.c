@@ -1538,9 +1538,9 @@ void do_climb(CHAR_DATA *ch, char *argument)
                         act("You begin to climb the $d but lose your footing and fall!", ch, NULL, pexit->keyword, TO_CHAR);
                         act("$n tries to scale the $d, but looses his footing.", ch,
                             NULL, pexit->keyword, TO_ROOM);
+                        ch->position = POS_RESTING;
                         if (!is_noncorporeal_player(ch))
                                 damage(ch, ch, ch->level / 2, gsn_climb, FALSE);
-                        ch->position = POS_RESTING;
                         update_pos(ch);
                         return;
                 }
