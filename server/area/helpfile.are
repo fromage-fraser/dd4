@@ -2003,6 +2003,7 @@ blocking unrelated directions.
 - Convert Prince's Canton mobs; fix animated bodies and Flyer targeting.
 - Keep one companion, stable it or ask a healer to bring it back. HELP PET.
 - Surviving companions retreat to the stables when you die.
+- Companions now join your fights and share kill experience. HELP PET.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~
@@ -3060,6 +3061,12 @@ KEEP and RELEASE ask you to confirm before you give up a companion.
 Collect a stabled pet first. Replacing a living pet leaves it following
 you as an ordinary pet. Replacing or releasing a fallen pet means you
 can never bring that pet back.
+
+A standing companion will join your fight on its next combat round if
+it can see and attack your opponent. You don't need to give an order.
+While it's in the room with you, its level counts towards the usual
+group split, even without GROUP. You still get your share if it lands
+the killing blow. If you leave, you get nothing for its kills.
 
 Your companion gains a level each time you do, up to level 100, even
 while stabled or awaiting resurrection. Its original hit point roll

@@ -341,6 +341,7 @@ static void growth(void)
 {
         CHAR_DATA *ch = player("Carmen", 10, 3031);
         command(ch, "help pet");
+        expect_output(ch, "even without GROUP");
         expect_output(ch, "HEAL RESURRECT");
         command(ch, "help healer");
         expect_output(ch, "175 gold");
@@ -552,6 +553,191 @@ static void retreat_after_restart(void)
         puts("PASS separated retreat survives restart, stabled and fallen pets stay put and death still costs gold");
 }
 
+static CHAR_DATA *opponent(CHAR_DATA *ch)
+{
+        CHAR_DATA *foe = create_mobile_at_level(get_mob_index(3091), 11);
+        char_to_room(foe, ch->in_room);
+        REMOVE_BIT(foe->act, ACT_PET | ACT_NO_EXPERIENCE | ACT_DIE_IF_MASTER_GONE);
+        foe->hit = foe->max_hit = 5000;
+        /* Use the ordinary 10 XP per level floor to remove the random roll. */
+        foe->exp_modifier = -1000;
+        assert(foe->level == 11 && get_mob_exp_modifier(foe) == 0);
+        return foe;
+}
+
+static void expect_share(CHAR_DATA *ch, int levels)
+{
+        char line[100];
+        snprintf(line, sizeof line, "You receive %d experience points for the kill.",
+                 110 * ch->level / levels);
+        expect_output(ch, line);
+}
+
+static void finish(CHAR_DATA *killer, CHAR_DATA *foe)
+{
+        foe->hit = 1;
+        damage(killer, foe, 50, TYPE_UNDEFINED, FALSE);
+        assert(foe->deleted);
+}
+
+static void combat(void)
+{
+        CHAR_DATA *ch = player("Neris", 11, 3031);
+        room(3031)->light = room(3032)->light = 1;
+        purse(ch, 50, 0, 0, 0);
+        command(ch, "buy beagle Jasper");
+        CHAR_DATA *pet = get_char_room(ch, "Jasper");
+        assert(pet && pet_owner(pet) == ch && !is_same_group(pet, ch));
+        int level = pet->level;
+        int pet_exp = pet->exp;
+        travel(ch, 3725);
+        travel(pet, 3725);
+        REMOVE_BIT(ch->in_room->room_flags, ROOM_SAFE | ROOM_PLAYER_KILLER);
+        ch->exp = level_table[ch->level - 1].exp_total;
+        ch->max_hit = ch->hit = 5000;
+        CHAR_DATA *foe = opponent(ch);
+        set_fighting(ch, foe);
+        set_fighting(foe, ch);
+        violence_update();
+        assert(pet->fighting == foe && foe->fighting == ch);
+        expect_output(ch, "comes to your aid!");
+        assert(!is_same_group(ch, pet));
+        CHAR_DATA *other = opponent(ch);
+        change_fighting(ch, other);
+        violence_update();
+        assert(pet->fighting == foe);
+        stop_fighting(other, TRUE);
+        stop_fighting(foe, TRUE);
+        extract_char(other, TRUE);
+        puts("PASS a bought companion joins its owner's fight and keeps its existing opponent");
+
+        /* A defensive fight should work too. Let the attacker open combat. */
+        command(ch, "order Jasper rest");
+        assert(pet->position == POS_RESTING);
+        damage(foe, ch, 1, TYPE_UNDEFINED, FALSE);
+        assert(ch->fighting == foe);
+        violence_update();
+        assert(!pet->fighting);
+        command(ch, "order Jasper stand");
+        assert(pet->position == POS_STANDING);
+        SET_BIT(pet->affected_by, AFF_BLIND);
+        violence_update();
+        assert(!pet->fighting);
+        REMOVE_BIT(pet->affected_by, AFF_BLIND);
+        pet->wait = 1;
+        violence_update();
+        assert(!pet->fighting);
+        pet->wait = 0;
+        SET_BIT(pet->affected_by, AFF_HOLD);
+        violence_update();
+        assert(!pet->fighting);
+        REMOVE_BIT(pet->affected_by, AFF_HOLD);
+        travel(pet, 3031);
+        violence_update();
+        assert(!pet->fighting);
+        travel(pet, 3725);
+        violence_update();
+        assert(pet->fighting == foe);
+        stop_fighting(foe, TRUE);
+        puts("PASS defence, rest, blindness, recovery and separation");
+
+        CHAR_DATA *ally = player("Norin", 11, 3725);
+        ally->exp = ch->exp;
+        ally->max_hit = ally->hit = 5000;
+        SET_BIT(ch->in_room->room_flags, ROOM_SAFE);
+        set_fighting(ch, ally);
+        violence_update();
+        assert(!pet->fighting);
+        assert(!strstr(ch->desc->outbuf, "Not in a place of sanctuary"));
+        SET_BIT(ch->in_room->room_flags, ROOM_PLAYER_KILLER);
+        ally->leader = ch;
+        violence_update();
+        assert(!pet->fighting);
+        ally->leader = NULL;
+        violence_update();
+        assert(pet->fighting == ally);
+        stop_fighting(ally, TRUE);
+        REMOVE_BIT(ch->in_room->room_flags, ROOM_SAFE | ROOM_PLAYER_KILLER);
+        travel(ally, 3031);
+        puts("PASS safe players and group members are protected, legal PvP still works");
+
+        ch->pcdata->dam_bonus = 0;
+        int before = ch->exp, kills = ch->pcdata->kills;
+        int split = 110 * ch->level / (ch->level + level);
+        command(ch, "look");
+        finish(pet, foe);
+        expect_share(ch, ch->level + level);
+        assert(ch->pcdata->kills == kills + 1 && ch->exp == before + split);
+        assert(pet->exp == pet_exp && pet->level == level);
+        command(ch, "group Jasper");
+        assert(is_same_group(ch, pet));
+        finish(ch, opponent(ch));
+        expect_share(ch, ch->level + level);
+        assert(ch->pcdata->kills == kills + 2);
+        command(ch, "group Jasper");
+        assert(!is_same_group(ch, pet));
+        finish(ch, opponent(ch));
+        expect_share(ch, ch->level + level);
+        puts("PASS player or pet last hit, no double charge for GROUP and no pet XP");
+
+        travel(ally, 3725);
+        ch->leader = ally;
+        command(ch, "look");
+        command(ally, "look");
+        finish(pet, opponent(ch));
+        expect_share(ch, 22 + level);
+        expect_share(ally, 22 + level);
+        ch->leader = NULL;
+        travel(ally, 3031);
+
+        kills = ch->pcdata->kills;
+        foe = opponent(pet);
+        travel(ch, 3031);
+        finish(pet, foe);
+        assert(ch->pcdata->kills == kills);
+        travel(ch, 3725);
+        foe = opponent(ch);
+        SET_BIT(foe->act, ACT_NO_EXPERIENCE);
+        finish(pet, foe);
+        assert(ch->pcdata->kills == kills);
+        puts("PASS both group members share, no remote or excluded kill rewards");
+
+        ch->sub_class = SUB_CLASS_INFERNALIST;
+        CHAR_DATA *demon = create_mobile_at_level(get_mob_index(MOB_VNUM_DEMON), level);
+        char_to_room(demon, ch->in_room);
+        add_follower(demon, ch);
+        assert(!pet_owner(demon) && demon->level == level);
+        finish(demon, opponent(ch));
+        assert(ch->pcdata->kills == kills);
+        travel(pet, 3031);
+        command(ch, "look");
+        finish(ch, opponent(ch));
+        expect_share(ch, ch->level);
+        command(ch, "group demon");
+        assert(is_same_group(ch, demon));
+        before = ch->exp;
+        finish(demon, opponent(ch));
+        expect_share(ch, ch->level + level);
+        assert(ch->exp == before + split);
+        travel(pet, 3725);
+        command(ch, "look");
+        finish(pet, opponent(ch));
+        expect_share(ch, ch->level + 2 * level);
+        assert(pet->level == level && pet->exp == pet_exp);
+        puts("PASS identical demon and companion splits, separate and together");
+
+        /* A shared kill can level the owner. The animal grows just once. */
+        ch->sub_class = 0;
+        SET_BIT(ch->act, PLR_AUTOLEVEL);
+        ch->pcdata->questpoints = 1000;
+        ch->exp = level_table[ch->level].exp_total - 1;
+        foe = opponent(ch);
+        foe->hit = 1;
+        assert(aggro_damage(pet, foe, 10));
+        assert(ch->level == 12 && pet->level == level + 1 && pet->exp == pet_exp);
+        puts("PASS a companion's lethal aggravated damage levels its owner and grows it once");
+}
+
 int main(int argc, char **argv)
 {
         setbuf(stdout, NULL);
@@ -569,5 +755,6 @@ int main(int argc, char **argv)
         shops();
         growth();
         owner_death();
+        combat();
         return 0;
 }
