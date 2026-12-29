@@ -619,7 +619,7 @@ The kitten looks like a cute, little, fierce fighter.
 518 0 400 S
 1 20 9 1d6+11 1d4+0
 0 0
-8 8 0
+8 8 2
 < domestic_cat~ common~
 MobHeight 20
 MobWeight 1
@@ -634,7 +634,7 @@ The puppy looks like a cute, little, fierce fighter.
 518 0 400 S
 3 20 9 1d6+11 1d4+0
 0 0
-8 8 0
+8 8 1
 < dog~ common~
 MobHeight 25
 MobWeight 5
@@ -649,7 +649,7 @@ The beagle looks like a fierce fighter.
 518 0 400 S
 5 19 8 1d12+22 1d6+0
 0 0
-8 8 0
+8 8 1
 < dog~ common~
 MobHeight 40
 MobWeight 12
@@ -664,7 +664,7 @@ The rottweiler looks like a strong, fierce fighter.
 518 0 400 S
 7 18 7 1d12+35 1d7+0
 0 0
-8 8 0
+8 8 1
 < dog~ common~
 MobHeight 65
 MobWeight 45
@@ -679,7 +679,7 @@ The wolf looks like a strong, fearless fighter.
 131590 0 0 S
 9 17 6 1d12+47 1d8+0
 0 0
-8 8 0
+8 8 1
 < great_wolf~ common~
 #3100
 maid~
