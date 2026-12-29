@@ -481,6 +481,31 @@ bool has_tranquility(CHAR_DATA *ch);
 #define REVIEW_CHANNEL_COUNT 8
 
 DECLARE_DO_FUN(do_review);
+DECLARE_DO_FUN(do_pet);
+
+void donate_quit_items(CHAR_DATA *ch);
+
+/* companion.c */
+void pet_bought(CHAR_DATA *owner, CHAR_DATA *pet, const char *name);
+bool pet_name_valid(const char *name);
+bool pet_can_wear(const CHAR_DATA *pet, int slot);
+void pet_advance(CHAR_DATA *owner);
+void pet_died(CHAR_DATA *pet);
+void pet_detach(CHAR_DATA *pet);
+void pet_depart(CHAR_DATA *owner);
+bool pet_can_quit(CHAR_DATA *owner);
+void pet_login(CHAR_DATA *owner);
+void pet_free(PC_DATA *pc);
+bool pet_snapshot(CHAR_DATA *owner);
+void pet_write(FILE *fp, CHAR_DATA *owner);
+bool pet_read(FILE *fp, CHAR_DATA *owner);
+int pet_price(CHAR_DATA *owner);
+void pet_resurrect(CHAR_DATA *owner, CHAR_DATA *healer);
+void pet_save_gear(FILE *fp, CHAR_DATA *pet);
+bool pet_load_gear(FILE *fp, CHAR_DATA *pet);
+void mobile_level_stats(CHAR_DATA *mob, MOB_INDEX_DATA *index, int level);
+CHAR_DATA *restore_pet_mobile(MOB_INDEX_DATA *index, int level, int roll, int span);
+
 
 struct review_data
 {
@@ -2818,6 +2843,7 @@ struct mob_index_data
         char *footstep_key[SECT_MAX];
         int vnum;
         int count;
+        int purchased_count; /* Exclude sold copies from room reset caps. */
         int killed;
         int sex;
         int level;
@@ -3041,11 +3067,12 @@ struct char_data
         int hit;
         int max_hit;
 
-        /*
-         * NPC creation snapshots for diagnostics.
-         * Later equipment, spells, scripts and live edits do not recalculate
-         * these values.
-         */
+        int pet_shop; /* Purchase room, zero for stock, -1 once released. */
+        char pet_name[17];
+
+        /* Only spawning and companion growth set these base values.
+         * The original HP roll stays fixed as a companion grows. */
+        int hp_roll, hp_span;
         int spawn_base_hit;
         int spawn_hp_mod;
         int spawn_max_hit;
@@ -3248,6 +3275,7 @@ extern bool MOBtrigger;
 struct pc_data
 {
         PC_DATA *next;
+        struct companion_data *companion;
         char char_id[33]; /* Permanent identity, independent of the login name. */
         bool entered_world, id_saved, map_blocked;
         struct exploration *history;
@@ -4714,7 +4742,7 @@ extern int gsn_prayer_plague;
    once removed  --Owl */
 
 #define CAN_WEAR(class, cur_form, obj, part, loc) \
-        (IS_SET(obj->wear_flags, part) && (IS_NPC(ch) || (loc_wear_table[class].can_wear[loc] && form_wear_table[cur_form].can_wear[loc] && wear_table[class].can_wear[obj->item_type])))
+        (IS_SET(obj->wear_flags, part) && (IS_NPC(ch) ? pet_can_wear(ch, loc) : (loc_wear_table[class].can_wear[loc] && form_wear_table[cur_form].can_wear[loc] && wear_table[class].can_wear[obj->item_type])))
 
 #define IS_OBJ_STAT(obj, stat) (IS_SET((obj)->extra_flags, (stat)))
 #define IS_SPELL(skill) ((skill) >= 0 && (skill) < MAX_SKILL \

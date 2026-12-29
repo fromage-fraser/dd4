@@ -4174,7 +4174,7 @@ static void wear_obj_internal(CHAR_DATA *ch, OBJ_DATA *obj, bool fReplace,
         if (hold_wand_or_staff
         &&  (obj->item_type == ITEM_WAND || obj->item_type == ITEM_STAFF))
         {
-                if (ch->form && !form_wear_table[ch->form].can_wear[BIT_HOLD])
+                if (!pet_can_wear(ch, BIT_HOLD) || (ch->form && !form_wear_table[ch->form].can_wear[BIT_HOLD]))
                 {
                         send_to_char("You cannot hold that in your current form.\n\r", ch);
                         return;
@@ -4474,8 +4474,12 @@ static void wear_obj_internal(CHAR_DATA *ch, OBJ_DATA *obj, bool fReplace,
                 }
         }
 
-        if (((obj->item_type == ITEM_WAND || obj->item_type == ITEM_STAFF || obj->item_type == ITEM_PIPE) && (!ch->form || form_wear_table[ch->form].can_wear[BIT_HOLD])) || CAN_WEAR(eff_class, ch->form, obj, ITEM_HOLD, BIT_HOLD))
-        {        if (!remove_obj(ch, WEAR_HOLD, fReplace))
+        if (((obj->item_type == ITEM_WAND || obj->item_type == ITEM_STAFF || obj->item_type == ITEM_PIPE)
+             && pet_can_wear(ch, BIT_HOLD)
+             && (!ch->form || form_wear_table[ch->form].can_wear[BIT_HOLD]))
+        || CAN_WEAR(eff_class, ch->form, obj, ITEM_HOLD, BIT_HOLD))
+        {
+                if (!remove_obj(ch, WEAR_HOLD, fReplace))
                         return;
                 act("You hold $p in your hands.", ch, obj, NULL, TO_CHAR);
                 act("$n holds $p in $s hands.", ch, obj, NULL, TO_ROOM);
@@ -6676,7 +6680,6 @@ void do_buy(CHAR_DATA *ch, char *argument)
                 CHAR_DATA *pet;
                 ROOM_INDEX_DATA *pRoomIndexNext;
                 ROOM_INDEX_DATA *in_room;
-                char buf[MAX_STRING_LENGTH];
                 int tender[SHOP_COIN_TYPES], change[SHOP_COIN_TYPES];
 
                 if (IS_NPC(ch))
@@ -6729,6 +6732,13 @@ void do_buy(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
+                one_argument(argument, arg);
+                if (*arg && !pet_name_valid(arg))
+                {
+                        send_to_char("Choose a pet name of 1 to 16 letters.\n\r", ch);
+                        return;
+                }
+
                 if (!shop_payment(ch, (int64_t)10 * pet->level * pet->level,
                                   tender, change))
                 {
@@ -6740,22 +6750,9 @@ void do_buy(CHAR_DATA *ch, char *argument)
                 SET_BIT(pet->act, ACT_PET);
                 SET_BIT(pet->affected_by, AFF_CHARM);
 
-                argument = one_argument(argument, arg);
-
-                if (arg[0] != '\0')
-                {
-                        sprintf(buf, "%s %s", pet->name, arg);
-                        free_string(pet->name);
-                        pet->name = str_dup(buf);
-                }
-
-                sprintf(buf, "%sA neck tag says 'I belong to %s'.\n\r",
-                        pet->description, ch->name);
-                free_string(pet->description);
-                pet->description = str_dup(buf);
-
                 char_to_room(pet, ch->in_room);
                 add_follower(pet, ch);
+                pet_bought(ch, pet, arg);
                 report_shop_payment(ch, tender, change);
                 send_to_char("Enjoy your pet.\n\r", ch);
                 act("$n bought $N as a pet.", ch, NULL, pet, TO_ROOM);

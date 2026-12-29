@@ -4924,6 +4924,9 @@ static void raw_kill_internal(CHAR_DATA *ch, CHAR_DATA *victim, bool corpse, boo
         if (corpse)
                 make_corpse(victim);
 
+        /* The corpse owns any loot. Save only the fallen companion. */
+        pet_died(victim);
+
         /*
          * Need to remember prayer effects because we want to
          * call reset_char_stats, wipe the slate clean and add them back;

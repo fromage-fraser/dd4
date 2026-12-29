@@ -1034,6 +1034,7 @@ void gain_exp(CHAR_DATA *ch, int gain)
                 send_to_char("\n\rYou raise a level!!  ", ch);
                 ch->level += 1;
                 advance_level(ch);
+                pet_advance(ch);
 
                 if (ch->level == 75 || ch->level == 85 || ch->level == 95 || ch->level == LEVEL_HERO)
                 {
@@ -4840,8 +4841,10 @@ void gmcp_update(void)
                                                                 IS_NPC(enemy) ? enemy->description : "",
                                                                 MAX_STRING_LENGTH );
 
-                                                GMCPJSONEscape(buf2, IS_NPC(enemy) ? enemy->short_descr : enemy->name,
-                                                               sizeof(buf2));
+                                                const char *name = !IS_NPC(enemy) ? enemy->name
+                                                    : enemy->pet_shop ? enemy->pIndexData->short_descr
+                                                                      : enemy->short_descr;
+                                                GMCPJSONEscape(buf2, name, sizeof(buf2));
 #else
                                                 GMCPJSONEscape(buf2, enemy->name, sizeof(buf2));
 #endif

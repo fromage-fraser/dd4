@@ -120,6 +120,7 @@ static void write_player_file(FILE *fp, CHAR_DATA *ch, bool vault)
                 fwrite_char(ch, fp);
                 if (ch->carrying)
                         fwrite_obj(ch, ch->carrying, fp, 0, FALSE);
+                pet_write(fp, ch);
         }
         fprintf(fp, "#END\n");
 }
@@ -134,6 +135,9 @@ bool save_char_obj(CHAR_DATA *ch)
         if (IS_NPC(ch) || ch->level < 2 || !ch->pcdata || !ch->pcdata->entered_world)
                 return FALSE;
         if (!build_player_path(path, sizeof path, ch->name, ""))
+                return FALSE;
+
+        if (!pet_snapshot(ch))
                 return FALSE;
 
         time_t previous = ch->save_time;
@@ -511,7 +515,7 @@ void fwrite_obj (CHAR_DATA *ch, OBJ_DATA *obj, FILE *fp, int iNest, bool vault)
         fprintf(fp, "EgoFlags     %d\n",        obj->ego_flags              );
         fprintf(fp, "WearLoc      %d\n",        obj->wear_loc               );
 
-        if (!vault && iNest == 0 && obj->wear_loc == WEAR_NONE
+        if (ch->pcdata && !vault && iNest == 0 && obj->wear_loc == WEAR_NONE
             && !IS_SET(obj->extra_flags, ITEM_BODY_PART))
         {
                 int slot;
@@ -830,6 +834,14 @@ bool load_char_obj (DESCRIPTOR_DATA *d, char *name)
                                 fread_char(ch, fp);
                         else if (!str_cmp(word, "OBJECT"))
                                 fread_obj(ch, fp, FALSE);
+                        else if (!str_cmp(word, "COMPANION"))
+                        {
+                                if (!pet_read(fp, ch))
+                                {
+                                        fclose(fp);
+                                        goto fail;
+                                }
+                        }
                         else if (!str_cmp(word, "END"))
                                 break;
                         else
@@ -1693,7 +1705,7 @@ void fread_obj (CHAR_DATA *ch, FILE *fp, bool vault)
                                         }
 
                                         /* Restore the pending slot without equipping at login. */
-                                        if (!vault && iNest == 0 && morph_wear != WEAR_NONE
+                                        if (ch->pcdata && !vault && iNest == 0 && morph_wear != WEAR_NONE
                                             && obj->wear_loc == WEAR_NONE
                                             && !IS_SET(obj->extra_flags, ITEM_BODY_PART)
                                             && !ch->pcdata->morph_list[morph_wear])
@@ -1724,8 +1736,12 @@ void fread_obj (CHAR_DATA *ch, FILE *fp, bool vault)
                         {
                                 iNest = fread_number( fp, &stat );
 
-                                if (iNest < 0 || iNest >= MAX_NEST)
+                                if (iNest < 0 || iNest >= MAX_NEST
+                                || (iNest > 0 && !rgObjNest[iNest - 1]))
+                                {
+                                        fNest = FALSE;
                                         bug("Fread_obj: bad nest %d.", iNest);
+                                }
                                 else
                                 {
                                         rgObjNest[iNest] = obj;
@@ -1830,6 +1846,55 @@ void fread_obj (CHAR_DATA *ch, FILE *fp, bool vault)
                         break;
                 }
         }
+}
+
+/* Use the same item format, level limits and exclusions as a player's pack.
+ * A companion has a separate nesting stack from both the player and vault. */
+void pet_save_gear(FILE *fp, CHAR_DATA *pet)
+{
+        if (pet->carrying)
+                fwrite_obj(pet, pet->carrying, fp, 0, FALSE);
+        /* Only the final player file terminator may pass the save check. */
+        fprintf(fp, "#ENDPET\n");
+}
+
+bool pet_load_gear(FILE *fp, CHAR_DATA *pet)
+{
+        OBJ_DATA *worn[MAX_WEAR] = { NULL };
+        memset(rgObjNest, 0, sizeof rgObjNest);
+        for (;;)
+        {
+                OBJ_DATA *previous = object_list;
+                if (fread_letter(fp) != '#')
+                        return FALSE;
+                const char *word = fread_word(fp);
+                if (!str_cmp(word, "ENDPET"))
+                        break;
+                if (str_cmp(word, "OBJECT"))
+                        return FALSE;
+                fread_obj(pet, fp, FALSE);
+                OBJ_DATA *obj = object_list;
+                if (!obj || obj == previous)
+                        return FALSE;
+                int slot = obj->wear_loc;
+                obj->wear_loc = WEAR_NONE;
+                if (slot < 0 || slot >= MAX_WEAR || obj->carried_by != pet
+                || worn[slot] || obj->level > pet->level || !is_obj_owner(obj, pet))
+                        continue;
+                int bit = eq_slot_to_wear_bit[slot];
+                if (!pet_can_wear(pet, bit))
+                        continue;
+                /* Wear flags start at TAKE. Light has its own slot. */
+                if (bit == BIT_LIGHT ? obj->item_type == ITEM_LIGHT
+                    : IS_SET(obj->wear_flags, 1 << (bit - BIT_TAKE)))
+                        worn[slot] = obj;
+        }
+
+        /* Freshly spawned mobiles don't have the player's pre-applied bonuses. */
+        for (int i = 0; i < MAX_WEAR; i++)
+                if (worn[i])
+                        equip_char(pet, worn[i], i);
+        return TRUE;
 }
 
 

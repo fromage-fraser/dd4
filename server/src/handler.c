@@ -2854,6 +2854,8 @@ void extract_char( CHAR_DATA *ch, bool fPull )
             && !cancel_auction("a participant is leaving", TRUE, ch))
                 return;
 
+        if (fPull && !IS_NPC(ch))
+                pet_depart(ch);
         invalidate_order_context(ch);
 
         /* Extraction must not leave links to this character behind. */
@@ -3014,7 +3016,11 @@ void extract_char( CHAR_DATA *ch, bool fPull )
         /* fPull == TRUE : full extraction (quit, purge, etc.) */
 
         if ( IS_NPC( ch ) )
+        {
+                if (ch->pet_shop)
+                        --ch->pIndexData->purchased_count;
                 --ch->pIndexData->count;
+        }
 
         if ( ch->desc && ch->desc->original )
                 do_return( ch, "" );

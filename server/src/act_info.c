@@ -910,7 +910,9 @@ static void report_mob_inspection(CHAR_DATA *ch, CHAR_DATA *victim, int maxhp)
         if (!IS_NPC(victim) || !victim->pIndexData || !ch->desc ||
             !ch->desc->pProtocol || !ch->desc->pProtocol->bGMCP)
                 return;
-        GMCPJSONEscape(name, victim->short_descr, sizeof(name));
+        /* DD-GUI looks up portraits by the original name and vnum. */
+        GMCPJSONEscape(name, victim->pet_shop ? victim->pIndexData->short_descr
+                                             : victim->short_descr, sizeof(name));
         snprintf(body, sizeof(body),
 #ifndef COLOR_CODE_FIX
                  "{"
