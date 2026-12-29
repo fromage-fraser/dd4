@@ -7325,6 +7325,11 @@ sh  a small potted plant
 we  take hold
 ----
 
+An item worn with `float` uses the same slot as a Warlock's Floating Disc.
+The disc can only appear when that slot is free. Leave Limbo object 595
+for the spell to create. Giving a bag the `float` flag alone won't make
+its contents weightless.
+
 *`ed` — Extra description*
 
 _Multi-line text block_

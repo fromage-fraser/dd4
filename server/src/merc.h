@@ -424,9 +424,9 @@ bool has_tranquility(CHAR_DATA *ch);
 #define LEVEL_IMMORTAL L_BUI
 #define LEVEL_HERO (LEVEL_IMMORTAL - 1)
 
-#define MAX_SKILL 642
-#define MAX_PRE_REQ 1617
-#define MAX_SPELL_GROUP 488
+#define MAX_SKILL 643
+#define MAX_PRE_REQ 1619
+#define MAX_SPELL_GROUP 489
 #define MAX_PREREQ_CHAIN_DEPTH 6 /* Maximum depth for prerequisite chain display */
 #define MAX_GROUPS 62            /* Includes the Illusion group boundary. */
 #define MAX_FORM_SKILL 74        /* 73 + 1 for 'swallow' | for form skill table */
@@ -2213,6 +2213,7 @@ extern WANTED_DATA *wanted_list_last;
 #define OBJ_VNUM_DIRT_PILE 581
 #define OBJ_VNUM_GENERIC_BODY_PART 593
 #define OBJ_VNUM_WYVERN_STINGER 594
+#define OBJ_VNUM_FLOATING_DISC 595
 
 #define OBJ_VNUM_MUSHROOM 20
 #define OBJ_VNUM_LIGHT_BALL 21
@@ -4048,6 +4049,7 @@ extern int gsn_third_spell;
 extern int gsn_fourth_spell;
 extern int gsn_animate_weapon; /* magical disarm -  Istari */
 extern int gsn_dark_ritual;
+extern int gsn_floating_disc;
 extern int gsn_transport; /* transport object - Istari */
 extern int gsn_shield_block;
 extern int gsn_smash;
@@ -5327,6 +5329,7 @@ DECLARE_SPELL_FUN(spell_holy_word);
 DECLARE_SPELL_FUN(spell_unholy_word);
 DECLARE_SPELL_FUN(spell_animate_weapon); /* for psi's - Istari*/
 DECLARE_SPELL_FUN(spell_dark_ritual);    /* for Infernalists - Shade */
+DECLARE_SPELL_FUN(spell_floating_disc);
 DECLARE_SPELL_FUN(spell_transport);
 DECLARE_SPELL_FUN(spell_armor);
 DECLARE_SPELL_FUN(spell_astral_sidestep); /* werewolf - Brutus */
@@ -5918,6 +5921,8 @@ OD *get_obj_herevault args((CHAR_DATA * ch, char *argument));
 OD *get_obj_world args((CHAR_DATA * ch, char *argument));
 OD *create_money args((int plat, int gold, int silver, int copper));
 OD *create_smelted_materials args((int smelted_steel, int smelted_titanium, int smelted_adamantite, int smelted_electrum, int smelted_starmetal));
+bool is_floating_disc(const OBJ_DATA *obj);
+void spill_floating_disc(OBJ_DATA *disc, ROOM_INDEX_DATA *room);
 int get_obj_number args((OBJ_DATA * obj));
 int get_inv_number args((OBJ_DATA * obj));
 int get_obj_weight args((OBJ_DATA * obj));

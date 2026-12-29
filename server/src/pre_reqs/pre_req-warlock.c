@@ -10,6 +10,9 @@
 {&gsn_recharge_item,            &gsn_group_craft,       50,     PRE_WARLOCK},
 {&gsn_recharge_item,            &gsn_warlock_base,      30,     PRE_WARLOCK},
 
+{&gsn_floating_disc,            &gsn_group_craft,       80,     PRE_WARLOCK},
+{&gsn_floating_disc,            &gsn_warlock_base,      30,     PRE_WARLOCK},
+
 {&gsn_transport,                &gsn_group_craft,       90,     PRE_WARLOCK},
 {&gsn_transport,                &gsn_warlock_base,      30,     PRE_WARLOCK},
 

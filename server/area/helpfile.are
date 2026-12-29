@@ -2004,6 +2004,7 @@ blocking unrelated directions.
 - Keep one companion, stable it or ask a healer to bring it back. HELP PET.
 - Surviving companions retreat to the stables when you die.
 - Companions now join your fights and share kill experience. HELP PET.
+- Warlocks can haul treasure on a floating disc. HELP FLOATING DISC.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~
@@ -8732,7 +8733,7 @@ warcry                  enhanced hit            whirlwind
 dual                    forge                   dragon shield
 fireshield              transport item          swim
 slow                    enhanced swiftness      target
-confusion               freedom
+confusion               freedom                 floating disc
 ~
 
 -1 SWITCH~
@@ -9526,6 +9527,25 @@ may be learned, and potent manoeuvres such as the knife strike, hammer
 fist and roundhouse kick can be combined for deadly effect.
 ~
 
+
+0 'FLOATING DISC' 'FLOATING DISK' DISC DISK~
+Syntax: cast 'floating disc'
+        put sword disc
+        look in disc
+        get sword disc
+
+Warlocks can learn this spell with Mana Craft 80 and Warlock Base 30.
+You need a free floating slot. The disc hovers beside you for two ticks
+per level and leaves both hands free.
+
+It carries 10 lb per level, up to 5 lb per level for any one item.
+A full bag counts as one item, including everything in it. At level
+100 that's 1,000 lb in total and up to 500 lb per item.
+
+The load doesn't weigh you down. You'll need room to carry anything
+you take back. LOOK IN DISC shows the load and how long you have left.
+If you die or the disc fades, everything on it falls to the ground.
+~
 
 0 'TRANSPORT ITEM'~
 Syntax: cast transport <<object> <<target>

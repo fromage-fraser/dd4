@@ -2516,6 +2516,7 @@ struct spell_group_struct spell_group_table[MAX_SPELL_GROUP] =
         {&gsn_group_craft, 0},
         {&gsn_scribe, 0},
         {&gsn_recharge_item, 0},
+        {&gsn_floating_disc, 0},
         {&gsn_transport, 0},
         {&gsn_stabilise, 0},
 
@@ -5752,6 +5753,11 @@ const struct skill_type skill_table[MAX_SKILL] =
          TYPE_NULL, TAR_IGNORE, POS_DEAD, RES_HOLY,
          spell_null, 0, 0,
          "holy burns", "The last of your holy burns fades."},
+
+        {"floating disc", &gsn_floating_disc,
+         TYPE_INT, TAR_IGNORE, POS_STANDING, RES_MAGIC,
+         spell_floating_disc, 40, 24,
+         "", "!Floating Disc!"},
 
         /*
          *  Add new spells/skills at the end of the section just above.  NOWHERE ELSE.

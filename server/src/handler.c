@@ -1984,7 +1984,8 @@ void obj_to_char( OBJ_DATA *obj, CHAR_DATA *ch )
         obj->in_room = NULL;
         obj->in_obj = NULL;
         ch->carry_number += get_obj_number( obj );
-        ch->carry_weight += get_obj_weight( obj );
+        if (!is_floating_disc(obj))
+                ch->carry_weight += get_obj_weight( obj );
 }
 
 /*
@@ -2018,7 +2019,8 @@ void obj_to_charfromvault( OBJ_DATA *obj, CHAR_DATA *ch )
         obj->in_room = NULL;
         obj->in_obj = NULL;
         ch->carry_number += get_obj_number( obj );
-        ch->carry_weight += get_obj_weight( obj );
+        if (!is_floating_disc(obj))
+                ch->carry_weight += get_obj_weight( obj );
         ch->pcdata->vault_number -= get_obj_number( obj );
         ch->pcdata->vault_weight -= get_obj_weight( obj );
 }
@@ -2079,7 +2081,8 @@ void obj_from_char( OBJ_DATA *obj )
         obj->carried_by = NULL;
         obj->next_content = NULL;
         ch->carry_number -= get_obj_number( obj );
-        ch->carry_weight -= get_obj_weight( obj );
+        if (!is_floating_disc(obj))
+                ch->carry_weight -= get_obj_weight( obj );
 }
 
 /*
@@ -2585,6 +2588,24 @@ void obj_to_room( OBJ_DATA *obj, ROOM_INDEX_DATA *pRoomIndex )
 }
 
 
+/* Keep the real weight for PUT and LOOK. Only the carrier gets relief. */
+bool is_floating_disc(const OBJ_DATA *obj)
+{
+        return obj && obj->pIndexData
+            && obj->pIndexData->vnum == OBJ_VNUM_FLOATING_DISC;
+}
+
+/* Move whole bags and their contents before the disc is extracted. */
+void spill_floating_disc(OBJ_DATA *disc, ROOM_INDEX_DATA *room)
+{
+        while (disc->contains)
+        {
+                OBJ_DATA *obj = disc->contains;
+                obj_from_obj(obj);
+                obj_to_room(obj, room);
+        }
+}
+
 /*
  * Move an object into an object.
  */
@@ -2607,7 +2628,7 @@ void obj_to_obj( OBJ_DATA *obj, OBJ_DATA *obj_to )
                 if ( obj_to->deleted )
                         continue;
 
-                if ( obj_to->carried_by )
+                if ( obj_to->carried_by && !is_floating_disc(obj_to) )
                 {
                         /* Strider - Comment out line below - Container code fix  */
                         /* obj_to->carried_by->carry_number += get_obj_number( obj ); */
@@ -2693,7 +2714,7 @@ void obj_from_obj( OBJ_DATA *obj )
         {
                 if ( obj_from->deleted )
                         continue;
-                if ( obj_from->carried_by )
+                if ( obj_from->carried_by && !is_floating_disc(obj_from) )
                 {
                         /* Strider - Comment out line below - Container code fix  */
                         /*obj_from->carried_by->carry_number -= get_obj_number( obj ); */
@@ -4117,7 +4138,7 @@ OBJ_DATA *create_money( int plat, int gold, int silver, int copper )
  */
 int get_obj_number( OBJ_DATA *obj )
 {
-        return 1;
+        return is_floating_disc(obj) ? 0 : 1;
 
         /*
          * Strider - Comment out entire function, replace with ->  return 1;
@@ -4669,6 +4690,8 @@ bool is_blessed_weapon(const OBJ_DATA *obj)
  */
 bool can_drop_obj( CHAR_DATA *ch, OBJ_DATA *obj )
 {
+        if (is_floating_disc(obj))
+                return FALSE;
         if ( !IS_SET( obj->extra_flags, ITEM_NODROP ) )
                 return TRUE;
         return FALSE;

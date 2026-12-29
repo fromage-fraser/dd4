@@ -1301,6 +1301,25 @@ static void cast_immune_elemental_packet(int sn, int level, CHAR_DATA *ch,
                 (*spell)(sn, level, ch, victim);
 }
 
+/* Check before charging for a cast, and again for spells from items. */
+static bool can_create_disc(CHAR_DATA *ch)
+{
+        if (IS_NPC(ch) || ch->sub_class != SUB_CLASS_WARLOCK
+        ||  !has_pre_req(ch, gsn_floating_disc))
+        {
+                send_to_char("Only a Warlock trained in Mana Craft can create a floating disc.\n\r", ch);
+                return FALSE;
+        }
+
+        OBJ_DATA *floating = get_eq_char(ch, WEAR_FLOAT);
+        if (floating)
+        {
+                act("$p is already floating beside you.", ch, floating, NULL, TO_CHAR);
+                return FALSE;
+        }
+        return TRUE;
+}
+
 static void do_cast_activation(CHAR_DATA *ch, char *argument);
 /* Roll once for spoken casting, before any extra spell attacks.
  * Psionic powers and the two silent voice illusions have no recitation.
@@ -1430,6 +1449,9 @@ static void do_cast_activation(CHAR_DATA *ch, char *argument)
                         return;
                 }
         }
+
+        if (sn == gsn_floating_disc && !can_create_disc(ch))
+                return;
 
         /* mana calc */
         mana = direct_cast_mana_cost(ch, sn);
@@ -2938,6 +2960,33 @@ void spell_colour_spray(int sn, int level, CHAR_DATA *ch, void *vo)
                     skill_table[sn].res_type | RES_ENERGY);
         else
                 damage(ch, victim, dam, sn, FALSE);
+}
+
+void spell_floating_disc(int sn, int level, CHAR_DATA *ch, void *vo)
+{
+        if (!can_create_disc(ch))
+                return;
+
+        OBJ_INDEX_DATA *index = get_obj_index(OBJ_VNUM_FLOATING_DISC);
+        if (!index || index->item_type != ITEM_CONTAINER)
+        {
+                bug("Floating disc: missing or invalid object %d.", OBJ_VNUM_FLOATING_DISC);
+                send_to_char("The disc fails to take shape.\n\r", ch);
+                return;
+        }
+
+        /* The caster supports the disc, even when using a scroll. */
+        int power = URANGE(1, ch->level, LEVEL_HERO);
+        OBJ_DATA *disc = create_object(index, 0, "common", CREATED_NO_RANDOMISER);
+        disc->cost = 0;
+        disc->value[0] = 10 * power;
+        disc->value[3] = 5 * power;
+        disc->timer = disc->timermax = 2 * power;
+        set_obj_owner(disc, ch->name);
+        obj_to_char(disc, ch);
+        equip_char(ch, disc, WEAR_FLOAT);
+        send_to_char("You trace a circle in the air. A black disc of force settles beside you.\n\r", ch);
+        act("A black disc of force takes shape beside $n.", ch, NULL, NULL, TO_ROOM);
 }
 
 void spell_continual_light(int sn, int level, CHAR_DATA *ch, void *vo)
@@ -8843,7 +8892,7 @@ void spell_acid_breath(int sn, int level, CHAR_DATA *ch, void *vo)
                                 break;
 
                         case ITEM_CONTAINER:
-                                if (obj_lose->pIndexData->vnum == OBJ_VNUM_STEEL_CACHE)
+                                if (obj_lose->pIndexData->vnum == OBJ_VNUM_STEEL_CACHE || is_floating_disc(obj_lose))
                                 {
                                         break;
                                 }
@@ -8913,7 +8962,7 @@ void spell_fire_breath(int sn, int level, CHAR_DATA *ch, void *vo)
                         if (resist && number_bits(1))
                                 continue;
 
-                        if (obj_lose->pIndexData->vnum == OBJ_VNUM_STEEL_CACHE)
+                        if (obj_lose->pIndexData->vnum == OBJ_VNUM_STEEL_CACHE || is_floating_disc(obj_lose))
                                 continue;
 
                         switch (obj_lose->item_type)
@@ -9041,7 +9090,7 @@ void spell_frost_breath(int sn, int level, CHAR_DATA *ch, void *vo)
                         if (obj_lose->deleted)
                                 continue;
 
-                        if (obj_lose->pIndexData->vnum == OBJ_VNUM_STEEL_CACHE)
+                        if (obj_lose->pIndexData->vnum == OBJ_VNUM_STEEL_CACHE || is_floating_disc(obj_lose))
                                 continue;
 
                         if (number_bits(2) != 0)
@@ -9895,6 +9944,8 @@ void spell_disintegrate(int sn, int level, CHAR_DATA *ch, void *vo)
 
                         act("$p disintegrates!", victim, obj_lose, NULL, TO_CHAR);
                         act("$n's $p disintegrates!", victim, obj_lose, NULL, TO_ROOM);
+                        if (is_floating_disc(obj_lose))
+                                spill_floating_disc(obj_lose, victim->in_room);
                         extract_obj(obj_lose);
                 }
                 damage(ch, victim, UMIN(level, victim->hit - 1), sn, FALSE);

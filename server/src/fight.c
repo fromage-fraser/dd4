@@ -4968,6 +4968,16 @@ static void raw_kill_internal(CHAR_DATA *ch, CHAR_DATA *victim, bool corpse, boo
                 sound_mobdeath_room_key(victim->in_room, "sfx.combat.mobdeath.2", 40);
         }
 
+        /* Disintegration can kill without leaving a corpse. The disc
+         * still gives up its load here, before the character moves. */
+        OBJ_DATA *disc = get_eq_char(victim, WEAR_FLOAT);
+        if (is_floating_disc(disc))
+        {
+                act("$p fades away.", victim, disc, NULL, TO_ROOM);
+                spill_floating_disc(disc, victim->in_room);
+                extract_obj(disc);
+        }
+
         if (corpse)
                 make_corpse(victim);
 
