@@ -1,6 +1,15 @@
 #AREA  Karl~    The Highlands~
 15 25 0 100
 
+#AREA_SPECIAL
+reset_msg <94>You hear the distant sound of bagpipes playing a mournful melody.<0>
+~
+reset_sound notify/area/the_highlands_reset.mp3
+reset_sound_vol 35
+music music/area/the_highlands.mp3
+music_vol 15
+$
+
 #MOBILES
 #11500
 Frog gigantic~
