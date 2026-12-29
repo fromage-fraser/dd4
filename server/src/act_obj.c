@@ -7922,6 +7922,15 @@ static bool can_craft_imprint(CHAR_DATA *ch, OBJ_DATA *obj, int sn)
                 return FALSE;
         }
 
+        /* QUAFF cannot supply a separate object target. */
+        if (obj->item_type == ITEM_POTION
+        &&  (skill_table[sn].target == TAR_OBJ_INV
+             || skill_table[sn].target == TAR_OBJ_ROOM))
+        {
+                send_to_char("You can't brew a spell that targets an object.\n\r", ch);
+                return FALSE;
+        }
+
         for (sp_slot = i = 1; i < 4; i++)
         {
                 if (obj->value[i] != -1)
