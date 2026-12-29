@@ -486,6 +486,7 @@ DECLARE_DO_FUN(do_pet);
 void donate_quit_items(CHAR_DATA *ch);
 
 /* companion.c */
+CHAR_DATA *pet_owner(CHAR_DATA *pet);
 void pet_bought(CHAR_DATA *owner, CHAR_DATA *pet, const char *name);
 bool pet_name_valid(const char *name);
 bool pet_can_wear(const CHAR_DATA *pet, int slot);

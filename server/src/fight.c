@@ -53,6 +53,10 @@ struct blood_contact
         int *gained;
 };
 
+/* Orders already announce combat. An automatic assist should be quiet
+ * if the owner isn't allowed to attack. */
+enum attack_notice { ATTACK_SILENT, ATTACK_REFUSAL, ATTACK_ANNOUNCE };
+
 /*
  * Local functions.
  */
@@ -61,14 +65,13 @@ bool check_dodge args((CHAR_DATA * ch, CHAR_DATA *victim));
 bool check_acrobatics args((CHAR_DATA * ch, CHAR_DATA *victim));
 bool check_aura_of_fear args((CHAR_DATA * ch, CHAR_DATA *victim));
 void check_killer args((CHAR_DATA * ch, CHAR_DATA *victim));
-static bool is_safe_internal(CHAR_DATA *ch, CHAR_DATA *victim, bool notify);
+static bool is_safe_internal(CHAR_DATA *ch, CHAR_DATA *victim, enum attack_notice notice);
 static bool ordered_attack_is_safe(CHAR_DATA *ch, CHAR_DATA *victim);
 bool check_parry args((CHAR_DATA * ch, CHAR_DATA *victim));
 void dam_message args((CHAR_DATA * ch, CHAR_DATA *victim, int dam, int dt, bool poison, bool crit, RESISTANCE_RESULT resistance_result));
 bool check_shield_block args((CHAR_DATA * ch, CHAR_DATA *victim));
 void death_cry args((CHAR_DATA * ch));
 static void raw_kill_internal(CHAR_DATA *ch, CHAR_DATA *victim, bool corpse, bool arena);
-void group_gain args((CHAR_DATA * ch, CHAR_DATA *victim, bool mob_called));
 int xp_compute args((CHAR_DATA * gch, CHAR_DATA *victim));
 void make_corpse args((CHAR_DATA * ch));
 static OBJ_DATA *disarm_weapon args((CHAR_DATA *victim));
@@ -89,7 +92,7 @@ static bool one_hit_internal(CHAR_DATA *ch, CHAR_DATA *victim, int dt,
                              bool haste, bool aggravated_bite,
                              int feed_amount, int *feed_gained);
 static void group_gain_internal
-        args((CHAR_DATA *ch, CHAR_DATA *victim, bool mob_called,
+        args((CHAR_DATA *ch, CHAR_DATA *victim, CHAR_DATA *follower,
               bool solo, bool survivors_only));
 static void damage_with_firebrand_component
         args((CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, bool poison,
@@ -238,6 +241,33 @@ void state_update(void)
         sprintf(last_function, "leaving state_update");
 }
 
+/* The companion uses its own turn, so joining never grants an extra attack. */
+static void pet_assist(CHAR_DATA *pet, CHAR_DATA *owner)
+{
+        CHAR_DATA *victim = owner->fighting;
+
+        if (!victim || owner->in_room != pet->in_room || !IS_AWAKE(owner)
+        ||  is_noncorporeal_player(owner) || pet->position != POS_STANDING
+        ||  pet->desc || pet->wait > 0 || pet->inside
+        ||  !IS_AFFECTED(pet, AFF_CHARM)
+        ||  IS_AFFECTED(pet, AFF_SLEEP | AFF_HOLD | AFF_DAZED | AFF_SWALLOWED)
+        ||  IS_SET(pet->act, ACT_NO_FIGHT) || !mob_interacts_players(pet))
+                return;
+
+        if (victim->deleted || victim->in_room != pet->in_room
+        ||  victim->position == POS_DEAD || victim == pet
+        ||  is_same_group(owner, victim)
+        ||  (victim->master && is_same_group(owner, victim->master))
+        ||  is_group_members_mount(victim, owner)
+        ||  (!IS_NPC(victim) && IS_AFFECTED(victim, AFF_DETER))
+        ||  !can_see(pet, victim) || is_safe_internal(owner, victim, ATTACK_SILENT)
+        ||  undead_protection_blocks_aggression(pet, victim))
+                return;
+
+        act("$n comes to your aid!", pet, NULL, owner, TO_VICT);
+        multi_hit(pet, victim, TYPE_UNDEFINED);
+}
+
 void violence_update(void)
 {
         CHAR_DATA *ch;
@@ -310,6 +340,13 @@ void violence_update(void)
 
                 if (IS_AFFECTED(ch, AFF_BLIND) || (IS_NPC(ch) && ch->pIndexData->pShop) || (IS_NPC(ch) && ch->rider))
                         continue;
+
+                CHAR_DATA *owner = pet_owner(ch);
+                if (owner)
+                {
+                        pet_assist(ch, owner);
+                        continue;
+                }
 
                 /*
                  * Ok. So ch is not fighting anyone.
@@ -2171,25 +2208,24 @@ static bool dracolich_natural_attack(CHAR_DATA *ch, int dt)
 static void damage_death_gain(CHAR_DATA *opponent, CHAR_DATA *fighter,
                               bool forced_fall, bool survivors_only)
 {
-        /* If a mob you're grouped with killsteals for you, you get the reward */
-        if ((IS_NPC(opponent) && opponent->master)
-        && (!forced_fall || (!opponent->master->deleted
-            && opponent->master->in_room == fighter->in_room
-            && opponent->master->position != POS_DEAD
-            && opponent->master->desc
-            && opponent->master->desc->connected == CON_PLAYING))
-        && (opponent->master->sub_class == SUB_CLASS_WITCH || opponent->master->sub_class == SUB_CLASS_INFERNALIST || opponent->master->sub_class == SUB_CLASS_NECROMANCER || opponent->master->sub_class == SUB_CLASS_KNIGHT || ((opponent->master->class == CLASS_SHAPE_SHIFTER) && (opponent->master->sub_class == 0)) || opponent->master->sub_class == SUB_CLASS_WEREWOLF))
-        {
-                group_gain_internal(opponent->master, fighter, TRUE,
-                    forced_fall && opponent->master->in_room != fighter->in_room,
-                    survivors_only);
-        }
+        CHAR_DATA *master = IS_NPC(opponent) ? opponent->master : NULL;
+
+        if (master && !master->deleted
+        &&  (!forced_fall || (master->in_room == fighter->in_room
+            && master->position != POS_DEAD && master->desc
+            && master->desc->connected == CON_PLAYING))
+        &&  (pet_owner(opponent)
+            || master->sub_class == SUB_CLASS_WITCH
+            || master->sub_class == SUB_CLASS_INFERNALIST
+            || master->sub_class == SUB_CLASS_NECROMANCER
+            || master->sub_class == SUB_CLASS_KNIGHT
+            || (master->class == CLASS_SHAPE_SHIFTER && !master->sub_class)
+            || master->sub_class == SUB_CLASS_WEREWOLF))
+                group_gain_internal(master, fighter, opponent, FALSE, survivors_only);
         else
-        {
-                group_gain_internal(opponent, fighter, FALSE,
+                group_gain_internal(opponent, fighter, NULL,
                     forced_fall && opponent->in_room != fighter->in_room,
                     survivors_only);
-        }
 }
 
 /* These older retaliation paths subtract HP without entering damage(). */
@@ -2438,9 +2474,14 @@ static void damage_internal(CHAR_DATA *ch,
                         victim->position = POS_FIGHTING;
 
                         /*
-                         * If victim is charmed, ch might attack victim's master
+                         * Companions stick to their target. Other mobs may
+                         * turn on a charmed opponent's master.
                          */
-                        if (IS_NPC(ch) && IS_NPC(victim) && IS_AFFECTED(victim, AFF_CHARM) && victim->master && !victim->master->deleted && !is_noncorporeal_player(victim->master) && victim->master->in_room == ch->in_room && number_bits(3) == 0 && !ch->mount)
+                        if (IS_NPC(ch) && IS_NPC(victim) && IS_AFFECTED(victim, AFF_CHARM)
+                        &&  victim->master && !victim->master->deleted
+                        &&  !is_noncorporeal_player(victim->master)
+                        &&  victim->master->in_room == ch->in_room && !ch->mount
+                        &&  !pet_owner(ch) && number_bits(3) == 0)
                         {
                                 change_fighting(ch, victim->master);
                                 return;
@@ -3291,7 +3332,7 @@ void chat_killer(CHAR_DATA *ch, CHAR_DATA *victim)
  */
 bool is_safe(CHAR_DATA *ch, CHAR_DATA *victim)
 {
-        return is_safe_internal(ch, victim, TRUE);
+        return is_safe_internal(ch, victim, ATTACK_ANNOUNCE);
 }
 
 /* Shared attack paths recheck orders without repeating PvP announcements. */
@@ -3300,10 +3341,10 @@ static bool ordered_attack_is_safe(CHAR_DATA *ch, CHAR_DATA *victim)
         CHAR_DATA *player;
 
         return get_ordered_player(ch, &player)
-            && is_safe_internal(ch, victim, FALSE);
+            && is_safe_internal(ch, victim, ATTACK_REFUSAL);
 }
 
-static bool is_safe_internal(CHAR_DATA *ch, CHAR_DATA *victim, bool notify)
+static bool is_safe_internal(CHAR_DATA *ch, CHAR_DATA *victim, enum attack_notice notice)
 {
         CHAR_DATA *player;
         bool ordered = get_ordered_player(ch, &player);
@@ -3315,30 +3356,34 @@ static bool is_safe_internal(CHAR_DATA *ch, CHAR_DATA *victim, bool notify)
 
         if (IS_AFFECTED(ch, AFF_NON_CORPOREAL))
         {
-                send_to_char("You can't attack them in your current form.\n\r", ch);
+                if (notice != ATTACK_SILENT)
+                        send_to_char("You can't attack them in your current form.\n\r", ch);
                 return TRUE;
         }
 
         if (IS_AFFECTED(victim, AFF_NON_CORPOREAL))
         {
-                send_to_char("You can't attack them in their current form.\n\r", ch);
+                if (notice != ATTACK_SILENT)
+                        send_to_char("You can't attack them in their current form.\n\r", ch);
                 return TRUE;
         }
 
         if (ordered)
-                return is_safe_internal(player, victim, notify);
+                return is_safe_internal(player, victim, notice);
 
         if (IS_NPC(victim) && victim->rider)
         {
                 if ((IS_SET(victim->in_room->room_flags, ROOM_SAFE) || IS_SET(victim->in_room->area->area_flags, AREA_FLAG_SAFE)) && (!IS_IMMORTAL(ch)))
                 {
-                        send_to_char("Not in a place of sanctuary.\n\r", ch);
+                        if (notice != ATTACK_SILENT)
+                                send_to_char("Not in a place of sanctuary.\n\r", ch);
                         return TRUE;
                 }
 
                 if (!in_pkill_range(ch, victim->rider) && !IS_IMMORTAL(ch))
                 {
-                        send_to_char("They are not in your pkilling range.\n\r", ch);
+                        if (notice != ATTACK_SILENT)
+                                send_to_char("They are not in your pkilling range.\n\r", ch);
                         return TRUE;
                 }
         }
@@ -3352,38 +3397,40 @@ static bool is_safe_internal(CHAR_DATA *ch, CHAR_DATA *victim, bool notify)
 
         if (IS_SET(victim->status, PLR_KILLER))
         {
-                if (notify)
+                if (notice == ATTACK_ANNOUNCE)
                         chat_killer(ch, victim);
                 return FALSE;
         }
 
         if (IS_SET(victim->in_room->room_flags, ROOM_PLAYER_KILLER))
         {
-                if (notify)
+                if (notice == ATTACK_ANNOUNCE)
                         chat_killer(ch, victim);
                 return FALSE;
         }
 
         if (victim->in_room->area->low_level == -4 && victim->in_room->area->high_level == -4 && victim->level > 50 && ch->level > 50)
         {
-                if (notify)
+                if (notice == ATTACK_ANNOUNCE)
                         chat_killer(ch, victim);
                 return FALSE;
         }
 
         if ((IS_SET(victim->in_room->room_flags, ROOM_SAFE) || IS_SET(victim->in_room->area->area_flags, AREA_FLAG_SAFE)) && (!IS_IMMORTAL(ch)))
         {
-                send_to_char("Not in a place of sanctuary.\n\r", ch);
+                if (notice != ATTACK_SILENT)
+                        send_to_char("Not in a place of sanctuary.\n\r", ch);
                 return TRUE;
         }
 
         if (!in_pkill_range(ch, victim) && !IS_IMMORTAL(ch))
         {
-                send_to_char("They are not in your pkilling range.\n\r", ch);
+                if (notice != ATTACK_SILENT)
+                        send_to_char("They are not in your pkilling range.\n\r", ch);
                 return TRUE;
         }
 
-        if (notify)
+        if (notice == ATTACK_ANNOUNCE)
                 chat_killer(ch, victim);
         return FALSE;
 }
@@ -4979,18 +5026,9 @@ static void raw_kill_internal(CHAR_DATA *ch, CHAR_DATA *victim, bool corpse, boo
         save_char_obj(victim);
 }
 
-/*
- * GG_MARK
- */
-
-void group_gain(CHAR_DATA *ch, CHAR_DATA *victim, bool mob_called)
-{
-        group_gain_internal(ch, victim, mob_called, FALSE, FALSE);
-}
-
 /* A remote fall credits its live cause, never the cause's unrelated room group. */
 static void group_gain_internal(CHAR_DATA *ch, CHAR_DATA *victim,
-                                bool mob_called, bool solo,
+                                CHAR_DATA *follower, bool solo,
                                 bool survivors_only)
 {
         CHAR_DATA *gch;
@@ -4998,6 +5036,8 @@ static void group_gain_internal(CHAR_DATA *ch, CHAR_DATA *victim,
         char buf[MAX_STRING_LENGTH];
         int members;
         int npc_members;
+        bool companion_kill = pet_owner(follower) != NULL;
+        bool eligible_follower = FALSE;
         int pc_members;
         int grxp;
         int xp;
@@ -5019,8 +5059,8 @@ static void group_gain_internal(CHAR_DATA *ch, CHAR_DATA *victim,
         }
 
         /* A pet's ordinary kill only rewards a master at the kill location. */
-        if (mob_called && !solo
-            && (!ch->in_room || ch->in_room != victim->in_room))
+        if (follower && (!ch->in_room || ch->in_room != victim->in_room
+            || is_noncorporeal_player(ch)))
         {
                 return;
         }
@@ -5044,8 +5084,12 @@ static void group_gain_internal(CHAR_DATA *ch, CHAR_DATA *victim,
                 if (survivors_only && (gch->deleted || gch->in_room != room))
                         continue;
 
-                /* Casualties still count for the existing reward formulas. */
-                if (is_same_group(gch, ch))
+                /* Companions share the split even without GROUP. Count each
+                 * body once, including casualties in a simultaneous kill. */
+                CHAR_DATA *owner = pet_owner(gch);
+                bool grouped = is_same_group(gch, ch);
+                if (grouped || (owner && owner->in_room == room
+                    && !is_noncorporeal_player(owner) && is_same_group(owner, ch)))
                 {
                         tlevel += gch->level;
                         members++;
@@ -5053,6 +5097,8 @@ static void group_gain_internal(CHAR_DATA *ch, CHAR_DATA *victim,
                         if (IS_NPC(gch))
                         {
                                 npc_members++;
+                                if (companion_kill ? gch == follower : grouped)
+                                        eligible_follower = TRUE;
                         }
                         else
                         {
@@ -5061,19 +5107,10 @@ static void group_gain_internal(CHAR_DATA *ch, CHAR_DATA *victim,
                 }
         }
 
-        /*
-         * If function called by a mob on behalf of ch and there are no npc group members in room,
-         * return, as this implies that the player's mobs have killed the victim mob after the player
-         * has fled.  --Owl 31/7/22
-         */
-
-        if (mob_called && !solo)
-        {
-                if (npc_members == 0)
-                {
-                        return;
-                }
-        }
+        /* An automatic pet share mustn't qualify an unrelated ungrouped
+         * follower for a kill. Keep the existing grouped NPC rule for them. */
+        if (follower && !eligible_follower)
+                return;
 
         if (members == 0 || tlevel <= 0)
                 return;
@@ -7507,15 +7544,7 @@ void do_backstab(CHAR_DATA *ch, char *argument)
                         }
                         else
                         {
-                                /* If a mob you're grouped with killsteals, you get the reward */
-                                if ((IS_NPC(ch) && ch->master) && (ch->master->sub_class == SUB_CLASS_WITCH || ch->master->sub_class == SUB_CLASS_INFERNALIST || ch->master->sub_class == SUB_CLASS_NECROMANCER || ch->master->sub_class == SUB_CLASS_KNIGHT || ((ch->master->class == CLASS_SHAPE_SHIFTER) && (ch->master->sub_class == 0)) || ch->master->sub_class == SUB_CLASS_WEREWOLF))
-                                {
-                                        group_gain(ch->master, victim, TRUE);
-                                }
-                                else
-                                {
-                                        group_gain(ch, victim, FALSE);
-                                }
+                                damage_death_gain(ch, victim, FALSE, FALSE);
 
                                 check_player_death(ch, victim);
                                 death_penalty(ch, victim);
@@ -12190,18 +12219,7 @@ bool aggro_damage(CHAR_DATA *ch, CHAR_DATA *victim, int damage)
         notify_native_hp_loss(victim, hit_before, damage, 0);
         if (victim->hit < 1)
         {
-                /*
-                 * If a mob you're grouped with killsteals, and you're a fights-with-mobs class,
-                 * you get the reward. -- Owl 26/7/22
-                 */
-                if ((IS_NPC(ch) && ch->master) && (ch->master->sub_class == SUB_CLASS_WITCH || ch->master->sub_class == SUB_CLASS_INFERNALIST || ch->master->sub_class == SUB_CLASS_NECROMANCER || ch->master->sub_class == SUB_CLASS_KNIGHT || ((ch->master->class == CLASS_SHAPE_SHIFTER) && (ch->master->sub_class == 0)) || ch->master->sub_class == SUB_CLASS_WEREWOLF))
-                {
-                        group_gain(ch->master, victim, TRUE);
-                }
-                else
-                {
-                        group_gain(ch, victim, FALSE);
-                }
+                damage_death_gain(ch, victim, FALSE, FALSE);
 
                 check_player_death(ch, victim);
                 death_penalty(ch, victim);

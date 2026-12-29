@@ -23,6 +23,17 @@ static COMPANION *companion(CHAR_DATA *ch)
         return ch && !IS_NPC(ch) && ch->pcdata ? ch->pcdata->companion : NULL;
 }
 
+/* Other followers can have the same master, shop and even name. */
+CHAR_DATA *pet_owner(CHAR_DATA *pet)
+{
+        if (!pet || !IS_NPC(pet) || pet->deleted || !pet->master
+        ||  pet->master->deleted)
+                return NULL;
+
+        COMPANION *p = companion(pet->master);
+        return p && p->mob == pet ? pet->master : NULL;
+}
+
 /* Check the actual purchase as well as the stock number. Other shops sell
  * mercenaries, aquatic mounts and captives through the same BUY command. */
 static int home_shop(int vnum)
