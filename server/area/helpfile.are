@@ -2015,6 +2015,7 @@ blocking unrelated directions.
 - Room traps still hit remaining targets when a companion retreats.
 - Staff map previews show all six exit directions.
 - Nested mobile-program conditionals skip the correct branches.
+- Tournament bots respect kill-stealing preferences and target scores.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~
@@ -9416,7 +9417,7 @@ A refused trip costs no travel mana. A refused PATTERN RETURN also keeps
 your saved pattern.
 
 At level 95, a true Mage who has mastered Nexus can open a public link
-to that point with CAST NEXUS PATTERN. See HELP NEXUS.
+to a pattern point with CAST NEXUS PATTERN. See HELP NEXUS.
 ~
 
 -1 RANDOM ATTRIBUTES STRENGTH INTELLIGENCE WISDOM DEXTERITY CONSTITUTION~
@@ -9583,19 +9584,17 @@ spell. Try an unenchanted dagger, a boot or an empty bag. Keep it in
 your inventory. LOOK at it to see where it leads and how long it has
 left. You can give it away or send it with CAST TRANSPORT.
 
-Anyone who wants to come along can TOUCH the item to take hold for two
-ticks. TOUCH RELEASE lets go. Moving away or handing over the item also
+Anyone who wants to come along can TOUCH the item to take hold of it.
+TOUCH RELEASE lets go. Moving away or handing over the item also
 breaks contact. The bearer types PORTKEY followed by the item's name.
 You have three seconds to join, let go or use PORTKEY CANCEL before
 departure. If a traveller can't go, the whole party stays put.
 
 The portkey vanishes on arrival. If it expires unused, the ordinary
-item remains. You can have one bound at a time. The magic lasts ten
-ticks plus one per five levels. It won't survive logging out with the
-item or a reboot.
+item remains. You can have one bound at a time. It won't survive logging
+out with the item or a reboot.
 
-You'll need level 60, Warlock Base 30, Mana Craft 95, 150 mana and a
-warp stone. See HELP WARP STONE and HELP NEXUS.
+You'll need a warp stone to make a portkey. See HELP WARP STONE and HELP NEXUS.
 ~
 
 0 NEXUS~
@@ -9611,25 +9610,22 @@ To invite a mage to open one in your room, use NEXUS ALLOW with their
 full name. Permission lasts two ticks and ends if you move, disconnect,
 revoke it or the link opens. Opening a nexus never moves you.
 
-True Mages need level 75, Mage Base 75, Summoning Magiks 100, Pattern 90,
-300 mana and a warp stone. At level 95 with Nexus at 100%, you can spend
-400 mana and a warp stone to link to your own PATTERN SET point instead.
+You'll need a warp stone to create a nexus. At level 95 with Nexus at 100%,
+you can use a warp stone to link to your own PATTERN SET point instead.
 You lose the point only when the nexus opens.
 
-A nexus lasts two ticks, three at level 85 and four at 95. You can open
-one at a time. NEXUS CLOSE shuts both ends early. Wait five ticks after
-it closes before opening another. NEXUS shows how long you have left.
+NEXUS CLOSE shuts both ends of a nexus early. You need to wait a little while
+after a nexus closes before opening another. NEXUS shows how long you have left.
 
 See HELP WARP STONE for travel restrictions.
 ~
 
 0 'WARP STONE' WARPSTONE~
 Each successful casting of Create Portkey or Nexus uses one warp stone
-from your inventory. You can buy one for 200 gold before discounts in
+from your inventory. You can buy one for 200 gold (before discounts) in
 The Mystic Eye in Freeport and The Store of Wonders in Draagdim. Use
-QUEST BUY WARP STONE at a questmaster for 25 quest points. Look for
-them on the Astral Plane too, particularly around the Guardian, the
-Gith warlock and their queen.
+QUEST BUY WARP STONE at a questmaster to buy one for 25 quest points.
+Look for them on the Astral Plane too.
 
 Both journeys require you to be standing, out of combat and free of
 curses and restraints. Private rooms, arenas and wards against recall,
