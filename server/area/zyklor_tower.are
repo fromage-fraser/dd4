@@ -4707,7 +4707,7 @@ You are in a dark, damp prison cell. Rats run between your legs trying to
 escape from this sudden movement. There are several pairs of shackles attached
 to the wall. The only exit is to the east.
 ~
-0 1|8 0
+0 1|8|8388608 0
 D1
 An iron door is the only exit from here.
 ~
@@ -4720,7 +4720,7 @@ You are in a dark, damp prison cell. Rats run between your legs trying to
 escape from this sudden movement. There are several pairs of shackles attached
 to the wall, one of which is taken. The only exit is to the west.
 ~
-0 1|8 0
+0 1|8|8388608 0
 D3
 An iron door is the only exit from here.
 ~
@@ -4733,7 +4733,7 @@ You are in a dark, damp prison cell. Rats run between your legs trying to
 escape from this sudden movement. There are several pairs of shackles attached
 to the wall, one of which is taken. The only exit is to the east
 ~
-0 1|8 0
+0 1|8|8388608 0
 D1
 This door is the only exit from the cell.
 ~
@@ -4746,7 +4746,7 @@ You are in a dark, damp prison cell. Rats run between your legs trying to
 escape from this sudden movement. There are several pairs of shackles attached
 to the wall, one of which is taken. The only exit is to the west.
 ~
-0 1|8 0
+0 1|8|8388608 0
 D3
 This door is the only exit from the cell.
 ~

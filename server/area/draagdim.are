@@ -6656,6 +6656,7 @@ G 0 28007 0                         carry a glass of juice
 M 0 28009 1 28087               add the Wizard to The Store of Wonders
 G 0 28009 0                         carry a Holy Symbol
 G 0 28004 0                         carry a stone rune
+G 0 596 0                         sell warp stones
 M 0 28008 1 28082               add the Jeweller to The Jeweller
 G 0 28008 0                         carry an opaque gem
 G 0 28010 0                         carry a greenstone token

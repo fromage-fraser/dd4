@@ -1051,7 +1051,7 @@ Mob Quest~
 The Mob Scatterer Mob sits in here until ordered to scatter mobs around the
 Domain for players to slaughter.
 ~
-0 8 0
+0 8|8388608 0
 S
 #0
 

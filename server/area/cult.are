@@ -1252,7 +1252,7 @@ All sorts of horrible implements of pain are strewn about the room.  A
 skeleton rots on a rack.  A scrape marks the floor by the northern wall.
 The only visible exit is the cell door to the east.
 ~
-98 8 0
+98 8|8388608 0
 D0
 ~
 secret~

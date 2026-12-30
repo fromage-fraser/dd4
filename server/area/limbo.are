@@ -2220,6 +2220,29 @@ A black disc of force hovers just above the ground.~
 15 64|137438953472 32768
 0~ 0~ 0~ 0~
 0 0 0
+
+#596
+warpstone warp stone crystal~
+a warp stone~
+A small, irregular fragment of translucent blue crystal lies here.~
+~
+8 64|137438953472 1
+0~ 0~ 0~ 0~
+1 20000 1
+E
+warpstone warp stone crystal~
+Distant landscapes flicker in the depths of the crystal as you turn it.
+For a moment you could swear you saw yourself looking back at you.
+~
+
+#597
+nexus gateway~
+a shimmering blue nexus~
+A shimmering blue nexus hangs suspended in mid-air.~
+~
+33 64|137438953472 0
+0~ -1~ 0~ 100~
+0 0 0
 #0
 
 

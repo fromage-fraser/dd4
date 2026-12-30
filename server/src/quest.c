@@ -186,6 +186,14 @@ bool chance(int num)
         return number_range(1,100) <= num;
 }
 
+bool quest_token_vnum(int vnum)
+{
+        for (int i = 0; i < NUM_QUEST_OBJQUEST; ++i)
+                if (quest_objquest_vnums[i] == vnum)
+                        return TRUE;
+        return FALSE;
+}
+
 /* Only the live token created for this assignment can complete it. */
 OBJ_DATA *get_quest_object(CHAR_DATA *ch)
 {
@@ -354,11 +362,7 @@ void do_quest (CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        /*
-         * Checks for a character in the room with spec_questmaster set. This special
-         * procedure must be defined in special.c. You could instead use an
-         * ACT_QUESTMASTER flag instead of a special procedure.
-         */
+        /* The same questmaster handles requests and purchases. */
 
         if (!ch->in_room)
         {
@@ -380,6 +384,8 @@ void do_quest (CHAR_DATA *ch, char *argument)
 
         if (is_name(arg1, "list"))
         {
+                sprintf(buf, "A warp stone costs %d quest points. Type QUEST BUY WARP STONE.\n\r", WARP_STONE_QP);
+                send_to_char(buf, ch);
                 send_to_char ("Recall points available for purchase:\n\r\n\r", ch);
 
                 for (next = 0; next < NUMBER_RECALL_POINTS; next++)
@@ -406,13 +412,20 @@ void do_quest (CHAR_DATA *ch, char *argument)
         {
                 if (arg2[0] == '\0')
                 {
-                        send_to_char("To buy an item, type 'QUEST BUY <<recall point>'.\n\r",ch);
+                        send_to_char("Type QUEST BUY <<recall point> or QUEST BUY WARP STONE.\n\r",ch);
                         return;
                 }
 
                 if (IS_AFFECTED(ch, AFF_NON_CORPOREAL))
                 {
                         send_to_char("Not in your current form.\n\r", ch);
+                        return;
+                }
+
+                if ((!str_cmp(arg2, "warp") && !str_cmp(argument, "stone"))
+                || !str_cmp(arg2, "warp stone") || !str_cmp(arg2, "warpstone"))
+                {
+                        buy_warp_stone(ch);
                         return;
                 }
 

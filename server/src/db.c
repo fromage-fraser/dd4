@@ -563,6 +563,8 @@ int gsn_ultrablast;
 int gsn_animate_weapon;
 int gsn_dark_ritual;
 int gsn_floating_disc;
+int gsn_create_portkey;
+int gsn_nexus;
 int gsn_transport;
 int gsn_know_alignment;
 int gsn_ventriloquate;
@@ -5397,6 +5399,7 @@ void free_char(CHAR_DATA *ch)
                 free_string(ch->pcdata->title);
                 exploration_free(ch->pcdata);
                 free_tell_history(ch->pcdata);
+                gateway_free(ch);
                 ch->pcdata->next = pcdata_free;
                 pcdata_free = ch->pcdata;
         }

@@ -3341,8 +3341,19 @@ ROOM_ flags:
     ROOM_TOXIC              BIT_20      Healing slowed, chance of being poisoned
     ROOM_NO_WEATHER         BIT_21      No weather in room
     ROOM_NO_UNDEAD          BIT_22      Blocks undead NPCs; burns player vampires
+    ROOM_NO_GATEWAY         BIT_23      Bar player portkeys and nexuses
     ROOM_NO_DROP            BIT_63      Cannot drop items in room
 
+
+ROOM_NO_GATEWAY (8388608, Scribe no_gateway) protects either end of a
+player gateway. Consider it for a locked vault, trial or prison where
+transport would bypass the intended route. Check adjoining rooms too.
+It leaves built-in portals, recall, exits and Pattern Return alone.
+NO_RECALL already blocks player gateways. SAFE on its own allows them.
+
+Reserve Limbo 596 for warp stones. Shop stock costs 200 gold before
+discounts. Never reset 597. The spell creates and removes both ends of
+the nexus together. The existing portal 590 is unrelated.
 
 ROOM_NO_UNDEAD is a permanent room flag, separate from the temporary Ward
 Against Undead spell. It checks ordinary exit travel, mobile resets,
@@ -4182,6 +4193,9 @@ These are the spells registered in the skill table. Use their exact names
 when choosing spells for wands, scrolls, staves, potions, paints, smokeables,
 and pills. Make sure the spell's targeting suits the item.
 
+Create Portkey and Nexus require direct casting and a warp stone. They
+appear in the spell list for reference. Keep them off magical items.
+
 Floating Disc needs a Warlock with Mana Craft 80, Warlock Base 30 and
 a free float slot, even when cast from an item. Leave object 595 in
 Limbo for the spell to create. Don't reset it as ordinary equipment.
@@ -4207,60 +4221,61 @@ Limbo for the spell to create. Don't reset it as ordinary equipment.
     conflagration               confusion
     continual light             control flames
     control weather             create food
-    create sound                create spring
-    create water                cryo rune
-    cure blindness              cure critical
-    cure deafness               cure light
-    cure poison                 cure rune
-    cure serious                curse
-    dark globe                  dark ritual
-    deafness                    death field
-    decay                       demon flames
-    detect curse                detect evil
-    detect good                 detect hidden
-    detect invis                detect magic
-    detect poison               detect sneak
-    detect undead               deter
-    detonate                    disintegrate
-    dispel evil                 dispel magic
-    displacement                domination
-    dragon shield               earthquake
-    ectoplasmic form            ego whip
-    enchant weapon              energy containment
-    energy drain                enhance armor
-    enhanced strength           entrapment
-    faerie fire                 faerie fog
-    fear                        feeblemind
-    fire breath                 fireball
-    fireshield                  firestorm
-    flamestrike                 flesh armor
-    fleshrot                    floating disc
-    flood                       fly
-    freedom                     frenzy
-    frost breath                fury of nature
-    gaias warning               gas breath
-    gate                        general purpose
-    giant strength              glaciation
-    globe of invulnerability    harm
-    haste                       heal
-    hellfire                    hex
-    high explosive              holy word
-    identify                    inebriate
-    inertial barrier            infernal fury
-    inflict pain                infravision
-    inner fire                  intellect fortress
-    invis                       knock
-    know alignment              lend health
-    levitation                  lightning bolt
-    lightning breath            locate object
-    lore                        magic missile
-    malefic immolation          mass heal
-    mass invis                  mass power heal
-    mass protection vs evil     mass protection vs good
-    mass sanctuary              mending rune
-    mental barrier              meteor storm
-    mind thrust                 moonray
-    nausea                      paralysis
+    create portkey              create sound
+    create spring               create water
+    cryo rune                   cure blindness
+    cure critical               cure deafness
+    cure light                  cure poison
+    cure rune                   cure serious
+    curse                       dark globe
+    dark ritual                 deafness
+    death field                 decay
+    demon flames                detect curse
+    detect evil                 detect good
+    detect hidden               detect invis
+    detect magic                detect poison
+    detect sneak                detect undead
+    deter                       detonate
+    disintegrate                dispel evil
+    dispel magic                displacement
+    domination                  dragon shield
+    earthquake                  ectoplasmic form
+    ego whip                    enchant weapon
+    energy containment          energy drain
+    enhance armor               enhanced strength
+    entrapment                  faerie fire
+    faerie fog                  fear
+    feeblemind                  fire breath
+    fireball                    fireshield
+    firestorm                   flamestrike
+    flesh armor                 fleshrot
+    floating disc               flood
+    fly                         freedom
+    frenzy                      frost breath
+    fury of nature              gaias warning
+    gas breath                  gate
+    general purpose             giant strength
+    glaciation                  globe of invulnerability
+    harm                        haste
+    heal                        hellfire
+    hex                         high explosive
+    holy word                   identify
+    inebriate                   inertial barrier
+    infernal fury               inflict pain
+    infravision                 inner fire
+    intellect fortress          invis
+    knock                       know alignment
+    lend health                 levitation
+    lightning bolt              lightning breath
+    locate object               lore
+    magic missile               malefic immolation
+    mass heal                   mass invis
+    mass power heal             mass protection vs evil
+    mass protection vs good     mass sanctuary
+    mending rune                mental barrier
+    meteor storm                mind thrust
+    moonray                     nausea
+    nexus                       paralysis
     parch                       pass door
     poison                      possession
     power heal                  prayer

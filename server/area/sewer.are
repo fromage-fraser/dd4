@@ -2833,7 +2833,7 @@ You are in a small but well-equipped treasury.  You can see some writing on
 the wall.  The ceiling has a funny glow, which enables you to see.  You can
 get back into the inner lair through the stone door which is east.
 ~
-72 12 0
+72 12|8388608 0
 D1
 You look back through the opening into the inner lair.
 ~

@@ -1453,8 +1453,15 @@ static void do_cast_activation(CHAR_DATA *ch, char *argument)
         if (sn == gsn_floating_disc && !can_create_disc(ch))
                 return;
 
+        /* A refused gateway costs neither the stone nor the travel mana. */
+        char *travel_argument = target_name;
+        if (gateway_spell(sn) && !gateway_cast(ch, sn, travel_argument, FALSE))
+                return;
+
         /* mana calc */
         mana = direct_cast_mana_cost(ch, sn);
+        if (sn == gsn_nexus && !str_cmp(arg2, "pattern") && ch->level < LEVEL_IMMORTAL)
+                mana = 400;
 
         /*
          * Locate targets.
@@ -1742,7 +1749,17 @@ static void do_cast_activation(CHAR_DATA *ch, char *argument)
 
                 if (antimagic_blocks_activation(ch, skill_table[sn].res_type))
                         return;
-                (*skill_table[sn].spell_fun)(sn, URANGE(1, ch->level, MAX_LEVEL), ch, vo);
+                if (gateway_spell(sn))
+                {
+                        if (!action_character_in_room(ch, cast_room, caster_deaths)
+                        || !gateway_cast(ch, sn, travel_argument, TRUE))
+                        {
+                                ch->mana += mana;
+                                return;
+                        }
+                }
+                else
+                        (*skill_table[sn].spell_fun)(sn, URANGE(1, ch->level, MAX_LEVEL), ch, vo);
                 if (!action_character_alive(ch, caster_deaths))
                         return;
                 sound_spell_sfx( ch, sn, "cast" );
@@ -1928,6 +1945,12 @@ void obj_cast_spell(int sn, int level, CHAR_DATA *ch, CHAR_DATA *victim, OBJ_DAT
 
         if (sn <= 0)
                 return;
+
+        if (gateway_spell(sn))
+        {
+                send_to_char("You must weave this magic yourself.\n\r", ch);
+                return;
+        }
 
         if (sn >= MAX_SKILL || skill_table[sn].spell_fun == 0)
         {
@@ -10854,7 +10877,7 @@ bool spell_imprint(int sn, int level, CHAR_DATA *ch, void *vo)
         int sp_slot, spells, i, mana;
         char buf[MAX_STRING_LENGTH];
 
-        if (skill_table[sn].spell_fun == spell_null)
+        if (gateway_spell(sn) || skill_table[sn].spell_fun == spell_null)
         {
                 send_to_char("That is not a spell.\n\r", ch);
                 return FALSE;
@@ -10975,7 +10998,7 @@ void OLD_spell_imprint(int sn, int level, CHAR_DATA *ch, void *vo)
         int sp_slot, i, mana;
         char buf[MAX_STRING_LENGTH];
 
-        if (skill_table[sn].spell_fun == spell_null)
+        if (gateway_spell(sn) || skill_table[sn].spell_fun == spell_null)
         {
                 send_to_char("That is not a spell.\n\r", ch);
                 return;

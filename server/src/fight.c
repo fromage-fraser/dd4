@@ -4979,7 +4979,11 @@ static void raw_kill_internal(CHAR_DATA *ch, CHAR_DATA *victim, bool corpse, boo
         }
 
         if (corpse)
+        {
+                if (ch != victim)
+                        warp_stone_loot(victim);
                 make_corpse(victim);
+        }
 
         /* The corpse owns any loot. Save only the fallen companion. */
         pet_died(victim);

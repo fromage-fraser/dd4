@@ -4880,7 +4880,7 @@ The Jail~
 You are in a dark and humid jail.  The dark stone walls are hard and cold
 to the touch.  A heavy steel door is to the north.
 ~
-0 8|1024 0
+0 8|1024|8388608 0
 D0
 You see the heavy steel door.
 ~

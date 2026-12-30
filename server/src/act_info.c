@@ -1598,6 +1598,7 @@ static void report_inspection(CHAR_DATA *ch, OBJ_DATA *obj, int vnum, const char
 void report_object_inspection(CHAR_DATA *ch, OBJ_DATA *obj, const EXTRA_DESCR_DATA *extra)
 {
         report_inspection(ch, obj, obj->pIndexData->vnum, extra ? extra->keyword : NULL);
+        gateway_inspect(ch, obj);
 }
 
 static void show_room_view(CHAR_DATA *ch, bool automatic)
@@ -4308,6 +4309,13 @@ int has_pre_req(CHAR_DATA *ch, int sn)
         /* char buf[MAX_STRING_LENGTH];
         sprintf(buf,"sn in: %d | %s",sn, skill_table[sn].name);
         log_string(buf); */
+
+        /* A Warlock starts with base 30. Portkeys also need level 60. */
+        if (sn == gsn_create_portkey && (ch->level < 60 || ch->class != CLASS_MAGE
+        || ch->sub_class != SUB_CLASS_WARLOCK))
+                return 0;
+        if (sn == gsn_nexus && (ch->class != CLASS_MAGE || ch->sub_class != SUB_CLASS_NONE))
+                return 0;
 
         /* Ugly Vampire and Werewolf hacks - Anonymous */
         if (ch->sub_class == SUB_CLASS_VAMPIRE)

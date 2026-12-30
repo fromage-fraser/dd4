@@ -1067,7 +1067,7 @@ You are in a small, unlit room.  There is nothing of interest here other than
 the obvious treasure piled in the center of this room!  The steel door leads
 west out of here.
 ~
-38 9 0
+38 9|8388608 0
 D3
 ~
 door steel~
