@@ -1023,6 +1023,16 @@ static void check_weapon_weight(CHAR_DATA *ch, OBJ_DATA *weapon)
                         break;
 
                 unequip_char(ch, wield);
+                /* Enforce the weight limit without bypassing ROOM_NO_DROP. */
+                if (!ch->in_room)
+                        continue;
+                if (IS_SET(ch->in_room->room_flags, ROOM_NO_DROP))
+                {
+                        act("$p is too heavy for you to hold! You keep it in your inventory.",
+                            ch, wield, NULL, TO_CHAR);
+                        act("$n stops wielding $p.", ch, wield, NULL, TO_ROOM);
+                        continue;
+                }
                 obj_from_char(wield);
                 act("$p is too heavy for you to hold!\n\rYour weapon slips from your hand.",
                     ch, wield, NULL, TO_CHAR);
