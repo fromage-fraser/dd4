@@ -5396,6 +5396,7 @@ void free_char(CHAR_DATA *ch)
                 free_string(ch->pcdata->bamfout);
                 free_string(ch->pcdata->title);
                 exploration_free(ch->pcdata);
+                free_tell_history(ch->pcdata);
                 ch->pcdata->next = pcdata_free;
                 pcdata_free = ch->pcdata;
         }

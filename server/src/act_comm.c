@@ -45,9 +45,6 @@ void talk_channel args((CHAR_DATA * ch, char *argument, int channel, const char 
 static CHAR_DATA *comm_identity(CHAR_DATA *ch);
 static CHAR_DATA *comm_body(CHAR_DATA *ch);
 static bool quit_char(CHAR_DATA *ch, char *deleting_id);
-static void deliver_tell(CHAR_DATA *ch, CHAR_DATA *speaker,
-                         CHAR_DATA *victim, CHAR_DATA *body,
-                         char *argument, bool show_afk);
 
 static const char *gmcp_comm_channel_name(int channel);
 
@@ -922,46 +919,164 @@ void do_say(CHAR_DATA *ch, char *argument)
         return;
 }
 
+/* Keep the names each player saw. Looking someone up again could unmask them. */
+struct tell_entry
+{
+        time_t when;
+        char *peer;
+        char *text;
+        bool outgoing;
+};
+
+struct tell_history
+{
+        struct tell_entry entries[REVIEW_BUFFER_LENGTH];
+        int next;
+        int count;
+        unsigned int away;
+        unsigned int disconnected;
+};
+
+void free_tell_history(PC_DATA *pc)
+{
+        struct tell_history *history = pc->tells;
+
+        if (!history)
+                return;
+
+        for (int i = 0; i < history->count; i++)
+        {
+                free_string(history->entries[i].peer);
+                free_string(history->entries[i].text);
+        }
+        free(history);
+        pc->tells = NULL;
+}
+
+static void remember_tell(PC_DATA *pc, const char *peer, const char *text, bool outgoing)
+{
+        struct tell_history *history = pc->tells;
+        struct tell_entry *entry = &history->entries[history->next];
+
+        free_string(entry->peer);
+        free_string(entry->text);
+        entry->when = current_time;
+        entry->peer = str_dup(peer);
+        entry->text = str_dup(text);
+        entry->outgoing = outgoing;
+        history->next = (history->next + 1) % REVIEW_BUFFER_LENGTH;
+        if (history->count < REVIEW_BUFFER_LENGTH)
+                history->count++;
+}
+
+void notify_missed_tells(CHAR_DATA *ch, bool reconnected)
+{
+        struct tell_history *history = ch->pcdata->tells;
+        unsigned int *count;
+        char buf[256];
+
+        if (!history || !ch->desc)
+                return;
+        count = reconnected ? &history->disconnected : &history->away;
+        if (!*count)
+                return;
+
+        snprintf(buf, sizeof(buf), "You received %u tell%s while %s.\n\r"
+                 "Type REVIEW TELLS to read %s.\n\r", *count, *count == 1 ? "" : "s",
+                 reconnected ? "disconnected" : "you were away",
+                 *count == 1 ? "it" : "them");
+        send_to_char(buf, ch);
+        if (*count > REVIEW_BUFFER_LENGTH)
+        {
+                snprintf(buf, sizeof(buf), "Only the last %d messages are kept.\n\r",
+                         REVIEW_BUFFER_LENGTH);
+                send_to_char(buf, ch);
+        }
+        *count = 0;
+}
+
+static const char *tell_colour(CHAR_DATA *ch)
+{
+        return color_table_8bit[get_colour_index_by_code(ch->colors[COLOR_TELL])].act_code;
+}
+
 /* Text, GMCP and reply state must reach the same active recipient. */
 static void deliver_tell(CHAR_DATA *ch, CHAR_DATA *speaker,
-                         CHAR_DATA *victim, CHAR_DATA *body,
-                         char *argument, bool show_afk)
+                         CHAR_DATA *victim, CHAR_DATA *body, char *argument)
 {
         CHAR_DATA *settings = comm_identity(body);
+        bool players = !IS_NPC(speaker) && !IS_NPC(settings);
+        bool disconnected = players && !body->desc;
+        const char *to = PERS(victim, ch);
+        const char *from = PERS(speaker, body);
         char buf[MAX_STRING_LENGTH];
         char gmcp_channel[MAX_INPUT_LENGTH];
         int position;
 
-        sprintf(buf, "%sYou tell $N '$t'$R",
-                color_table_8bit[get_colour_index_by_code(speaker->colors[COLOR_TELL])].act_code);
-        act(buf, ch, argument, victim, TO_CHAR);
+        if (players)
+        {
+                PC_DATA *sender = speaker->pcdata;
+                PC_DATA *recipient = settings->pcdata;
 
+                if (!sender->tells)
+                        sender->tells = calloc(1, sizeof(*sender->tells));
+                if (!recipient->tells)
+                        recipient->tells = calloc(1, sizeof(*recipient->tells));
+                if (!sender->tells || !recipient->tells)
+                {
+                        send_to_char("Your message didn't get through.\n\r", ch);
+                        return;
+                }
+
+                remember_tell(sender, to, argument, TRUE);
+                if (sender != recipient)
+                {
+                        remember_tell(recipient, from, argument, FALSE);
+                        if (disconnected)
+                                recipient->tells->disconnected++;
+                        else if (IS_SET(settings->act, PLR_AFK))
+                                recipient->tells->away++;
+                }
+        }
+
+        /* Pass the whole line as text so a literal $ in a tell stays literal. */
+        snprintf(buf, sizeof(buf), "%sYou tell %s '%s'", tell_colour(speaker), to, argument);
+        act("$t$R", ch, buf, victim, TO_CHAR);
         if (ch->desc && IS_AWAKE(ch))
         {
-                snprintf(gmcp_channel, sizeof(gmcp_channel),
-                         "tell %s", PERS(victim, ch));
+                snprintf(gmcp_channel, sizeof(gmcp_channel), "tell %s", to);
                 gmcp_send_comm(ch->desc, speaker, ch, gmcp_channel, argument);
         }
 
-        sprintf(buf, "%s$C tells you '$t'$R",
-                color_table_8bit[get_colour_index_by_code(settings->colors[COLOR_TELL])].act_code);
-        position = body->position;
-        body->position = POS_STANDING;
-        act(buf, body, argument, speaker, TO_CHAR);
-
-        if (body->desc)
+        if (!disconnected)
         {
-                snprintf(gmcp_channel, sizeof(gmcp_channel),
-                         "tell %s", PERS(speaker, body));
-                gmcp_send_comm(body->desc, speaker, body, gmcp_channel, argument);
+                snprintf(buf, sizeof(buf), "%s%s tells you '%s'", tell_colour(settings),
+                         capitalize_initial(from), argument);
+                position = body->position;
+                body->position = POS_STANDING;
+                act("$t$R", body, buf, speaker, TO_CHAR);
+                if (body->desc)
+                {
+                        snprintf(gmcp_channel, sizeof(gmcp_channel), "tell %s", from);
+                        GMCPSendCommChannelText(body->desc, gmcp_channel, from, argument);
+                }
+                body->position = position;
         }
 
-        body->position = position;
         body->reply = speaker;
         settings->reply = speaker;
 
-        if (show_afk && IS_SET(settings->act, PLR_AFK))
-                act("Just so you know, $E is AFK.", ch, NULL, victim, TO_CHAR);
+        if (disconnected)
+        {
+                snprintf(buf, sizeof(buf), "%s has lost their connection. Your message has been saved.\n\r",
+                         capitalize_initial(to));
+                send_to_char(buf, ch);
+        }
+        else if (players && IS_SET(settings->act, PLR_AFK))
+        {
+                snprintf(buf, sizeof(buf), "Just so you know, %s is AFK.\n\r", to);
+                send_to_char(buf, ch);
+        }
 }
 
 void do_tell(CHAR_DATA *ch, char *argument)
@@ -1023,7 +1138,7 @@ void do_tell(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        deliver_tell(ch, speaker, victim, body, argument, TRUE);
+        deliver_tell(ch, speaker, victim, body, argument);
 }
 
 void do_reply(CHAR_DATA *ch, char *argument)
@@ -1079,7 +1194,7 @@ void do_reply(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        deliver_tell(ch, speaker, victim, body, argument, FALSE);
+        deliver_tell(ch, speaker, victim, body, argument);
 }
 
 void do_emote(CHAR_DATA *ch, char *argument)
@@ -2554,6 +2669,117 @@ void server_message(const char *text)
  * 'Review' channel recall command and related functions; Gezhp 2001
  */
 
+static void review_tells(CHAR_DATA *ch, char *argument)
+{
+        CHAR_DATA *owner = comm_identity(ch);
+        struct tell_history *history;
+        const char *colour;
+        const char *usage = "Syntax: review tells [number|name|clear]\n\r";
+        char option[MAX_INPUT_LENGTH];
+        char line[MAX_STRING_LENGTH];
+        char wrapped[MAX_STRING_LENGTH];
+        char *page = NULL;
+        size_t length = 0, capacity = 0;
+        int limit = REVIEW_BUFFER_LENGTH;
+        int shown = 0;
+
+        if (IS_NPC(owner) || !ch->desc)
+                return;
+        if (IS_AFFECTED(ch, AFF_NON_CORPOREAL))
+        {
+                send_to_char("Not in your current form.\n\r", ch);
+                return;
+        }
+
+        argument = one_argument(argument, option);
+        if (*argument)
+        {
+                send_to_char(usage, ch);
+                return;
+        }
+        if (!str_cmp(option, "clear"))
+        {
+                free_tell_history(owner->pcdata);
+                send_to_char("You clear your tell history.\n\r", ch);
+                return;
+        }
+        if (*option && !isalpha((unsigned char)option[0]))
+        {
+                char *end;
+                long n = strtol(option, &end, 10);
+
+                if (*end || n < 1 || n > REVIEW_BUFFER_LENGTH)
+                {
+                        snprintf(line, sizeof(line), "Choose a number from 1 to %d.\n\r",
+                                 REVIEW_BUFFER_LENGTH);
+                        send_to_char(line, ch);
+                        return;
+                }
+                limit = (int)n;
+                option[0] = '\0';
+        }
+
+        history = owner->pcdata->tells;
+        if (!history || !history->count)
+        {
+                send_to_char("You have no tells to review.\n\r", ch);
+                return;
+        }
+
+        if (!append_paged_text(&page, &length, &capacity, "---- Reviewing your tells ----\n\r\n\r"))
+                goto failed;
+
+        colour = tell_colour(owner);
+        for (int offset = UMIN(history->count, limit); offset > 0; offset--)
+        {
+                int i = (history->next + REVIEW_BUFFER_LENGTH - offset) % REVIEW_BUFFER_LENGTH;
+                const struct tell_entry *entry = &history->entries[i];
+                struct tm local;
+                char stamp[6];
+                int n;
+
+                if (*option && str_cmp(option, entry->peer))
+                        continue;
+
+                if (!localtime_r(&entry->when, &local)
+                ||  !strftime(stamp, sizeof(stamp), "%H:%M", &local))
+                        strcpy(stamp, "--:--");
+
+                if (entry->outgoing)
+                        n = snprintf(line, sizeof(line), "<8>[%s]{x %sYou tell {W%s{x%s '%s'{x",
+                                     stamp, colour, entry->peer, colour, entry->text);
+                else
+                        n = snprintf(line, sizeof(line), "<8>[%s]{x {W%s{x%s tells you '%s'{x",
+                                     stamp, capitalize_initial(entry->peer), colour, entry->text);
+
+                if (n < 0 || (size_t)n >= sizeof(line)
+                ||  !format_paragraph(wrapped, sizeof(wrapped), line, 8)
+                ||  !append_paged_text(&page, &length, &capacity, wrapped))
+                        goto failed;
+                shown++;
+        }
+
+        if (!shown)
+                send_to_char("No tells match that name.\n\r", ch);
+        else
+        {
+                if (!append_paged_text(&page, &length, &capacity, "\n\r---- Review ends ----\n\r"))
+                        goto failed;
+                send_to_char_paged(page, ch);
+        }
+        free(page);
+        return;
+
+failed:
+        free(page);
+        send_to_char("Unable to display your tells right now.\n\r", ch);
+}
+
+void do_replay(CHAR_DATA *ch, char *argument)
+{
+        review_tells(ch, argument);
+}
+
 void do_review(CHAR_DATA *ch, char *argument)
 {
         char arg[MAX_INPUT_LENGTH];
@@ -2562,7 +2788,8 @@ void do_review(CHAR_DATA *ch, char *argument)
         char *when;
         bool found = FALSE;
 
-        const char *usage = "Syntax: review <<chat|music|shout|info|arena|immtalk|dirtalk|clan|newbie>\n\r";
+        const char *usage = "Syntax: review <<chat|music|shout|info|arena|immtalk|dirtalk|clan|newbie>\n\r"
+                            "        review tells [number|name|clear]\n\r";
 
         const char *channels[] =
             {
@@ -2574,6 +2801,13 @@ void do_review(CHAR_DATA *ch, char *argument)
                 "immtalk",
                 "dirtalk",
                 "newbie"};
+
+        char *rest = one_argument(argument, arg);
+        if (!str_cmp(arg, "tell") || !str_cmp(arg, "tells"))
+        {
+                review_tells(ch, rest);
+                return;
+        }
 
         if (IS_NPC(ch))
                 return;
@@ -2592,7 +2826,6 @@ void do_review(CHAR_DATA *ch, char *argument)
 
         when = ctime(&current_time);
         when[strlen(when) - 9] = '\0';
-        one_argument(argument, arg);
 
         for (i = 0; i < REVIEW_CHANNEL_COUNT; i++)
         {

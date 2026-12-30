@@ -2006,6 +2006,9 @@ blocking unrelated directions.
 - Companions now join your fights and share kill experience. HELP PET.
 - Warlocks can haul treasure on a floating disc. HELP FLOATING DISC.
 - AUTOSPLIT shares coins you loot from mobs with your group. HELP AUTOSPLIT.
+- REVIEW TELLS or REPLAY shows your last 50 private messages.
+- You can catch up on tells after going AFK or losing your connection.
+- You must be awake to start a tell. You can still reply in your sleep.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~
@@ -3375,11 +3378,14 @@ mortally wounded).
 SAY sends a message to all awake players in your room.  The single quote
 (') is a synonym for SAY.
 
-TELL sends a message to one awake player anywhere in the world.
+TELL sends a private message to a player anywhere in the world. Normally
+they must be awake, out of combat and accepting tells. If they've lost
+their connection but are still in the game, they can read accepted tells
+when they reconnect. You can't leave a tell for someone who's quit.
 
-REPLY sends a message to the last player who sent you a TELL.  REPLY will
-work even if you can't see the player, and without revealing their
-identity.
+REPLY answers the last person who sent you a tell. You can reply even
+if you can't see them. Reviewing old tells won't change who you reply to.
+Type REVIEW TELLS or REPLAY to catch up. See HELP REVIEW and HELP AFK.
 
 You must be awake to SAY or TELL, but you can still REPLY while sleeping.
 
@@ -3517,7 +3523,7 @@ adversaries has the current focus.
   {wsay chat shout answer music yell    {WCombat:{x
   {wgtell clantalk tell reply review      kill murder flee wimpy cast
   emote pose auction report newbie
-                                      {WPracticing and training:{x
+  replay                              {WPractising and training:{x
 {WClans, pkilling, questing and fame:{x     {wadvice practice slist train
   pkillers vanquished guild leave
   fame legends quest home cscore      {WOther commands:{x
@@ -10371,15 +10377,41 @@ of five.  This cannot exceed that hit's actual HP damage; later rot ticks
 add no aggravated damage.
 ~
 
-0 REVIEW~
-Syntax: review <<chat|music|shout|info|tournament|immtalk|dirtalk|clan|newbie>
+0 REVIEW REPLAY 'REVIEW TELLS' 'REVIEW TELL'~
+Syntax: review <<chat|music|shout|info|arena|immtalk|dirtalk|clan|newbie>
+        review tells
+        review tells <<number>
+        review tells <<name>
+        review tells clear
+        replay [number|name|clear]
 
-Review recent communication on many of the MUD's talk channels.  Enter
-'REVIEW <<channel name>' to list up to twenty broadcast statements.  You
-may only review the immtalk and dirtalk channels if you are authorized to
-use those channels.  You can only review the clan channel for the clan you
-are a member of.  You may only review the newbie channel if you are a newbie
-or an immortal or hero.
+REVIEW shows up to 50 recent messages, oldest first. You can only review
+staff channels you have access to and your own clan's channel. Newbies,
+guides, heroes and immortals can review NEWBIE.
+
+REVIEW TELLS shows your last 50 private tells and replies, both sent and
+received. REVIEW TELL and REPLAY work too. For example, REVIEW TELLS 10
+shows the last ten messages. REVIEW TELLS DORRIK shows your conversation
+with Dorrik from that history. Someone stays Someone, even if you can
+see them now.
+
+Reading your tells doesn't erase them or change who receives your next
+REPLY. Your history survives death and reconnection. It's gone when you
+quit, the game logs you out or the server restarts.
+
+REVIEW TELLS CLEAR erases your copy in the game. It leaves the other
+player's copy and any logs kept by your client, including DD-GUI, alone.
+
+See also HELP TELL, TELLMODE and AFK.
+~
+
+0 AFK~
+Syntax: afk
+
+Type AFK when you step away from the keyboard. Tells and replies still
+reach you and the sender is told you're away. Type AFK again or enter
+another command to return. If you received any tells while you were
+away, you'll see how many. Type REVIEW TELLS to catch up.
 ~
 
 0 'HERO CLUB ROOMS' 'HERO CLUB' 'MILLIONAIRES CLUB'~

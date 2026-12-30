@@ -3151,45 +3151,6 @@ void do_help(CHAR_DATA *ch, char *argument)
  *  Routines for printing 'who' information for individual characters
  *  moved to print_who_data() for reuse by 'whois'; Gezhp 2000.
  */
-/* Keep the complete list for paging without a fixed aggregate string limit. */
-static bool append_who_text(char **buffer, size_t *length, size_t *capacity,
-                            const char *text)
-{
-        size_t added = strlen(text);
-        size_t needed;
-        char *grown;
-
-        if (*length > MAX_NOTE_DISPLAY_LENGTH
-        || added > MAX_NOTE_DISPLAY_LENGTH - *length)
-                return FALSE;
-
-        needed = *length + added + 1;
-        if (needed > *capacity)
-        {
-                size_t next = *capacity ? *capacity : 1024;
-
-                while (next < needed)
-                {
-                        if (next > (MAX_NOTE_DISPLAY_LENGTH + 1) / 2)
-                        {
-                                next = MAX_NOTE_DISPLAY_LENGTH + 1;
-                                break;
-                        }
-                        next *= 2;
-                }
-
-                grown = realloc(*buffer, next);
-                if (!grown)
-                        return FALSE;
-                *buffer = grown;
-                *capacity = next;
-        }
-
-        memcpy(*buffer + *length, text, added + 1);
-        *length += added;
-        return TRUE;
-}
-
 void do_who(CHAR_DATA *ch, char *argument)
 {
         DESCRIPTOR_DATA *d;
@@ -3318,13 +3279,13 @@ void do_who(CHAR_DATA *ch, char *argument)
                             ? "Heroes of the Dragons Domain\n\r-=-=-=-=-=-=-=-=-=-=-=-=-=-=\n\r"
                             : "Mortals in the Dragons Domain\n\r-=-=-=-=-=-=-=-=-=-=-=-=-=-=-\n\r";
 
-                        if (!append_who_text(&sections[group], &lengths[group],
+                        if (!append_paged_text(&sections[group], &lengths[group],
                                              &capacities[group], title))
                                 goto failed;
                 }
 
                 print_who_data(wch, buf2);
-                if (!append_who_text(&sections[group], &lengths[group],
+                if (!append_paged_text(&sections[group], &lengths[group],
                                      &capacities[group], buf2))
                         goto failed;
                 nMatch++;
@@ -3357,13 +3318,13 @@ void do_who(CHAR_DATA *ch, char *argument)
         {
                 if (!sections[group])
                         continue;
-                if (!append_who_text(&buf, &length, &capacity, sections[group]))
+                if (!append_paged_text(&buf, &length, &capacity, sections[group]))
                         goto failed;
                 if (group < 2
-                && !append_who_text(&buf, &length, &capacity, "\n\r"))
+                && !append_paged_text(&buf, &length, &capacity, "\n\r"))
                         goto failed;
         }
-        if (!append_who_text(&buf, &length, &capacity, buf2))
+        if (!append_paged_text(&buf, &length, &capacity, buf2))
                 goto failed;
         send_to_char_paged(buf, ch);
         goto cleanup;
@@ -6109,6 +6070,7 @@ void do_afk(CHAR_DATA *ch, char *argument)
         {
                 REMOVE_BIT(ch->act, PLR_AFK);
                 send_to_char("You are back at your keyboard.\n\r", ch);
+                notify_missed_tells(ch, FALSE);
                 act("$n has returned to $s keyboard.", ch, NULL, ch, TO_ROOM);
         }
         else
