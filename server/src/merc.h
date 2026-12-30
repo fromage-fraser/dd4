@@ -3357,6 +3357,7 @@ struct pc_data
         int bounty;
         int allow_look;
         time_t review_stamp;
+        struct tell_history *tells; /* Private to this session, including reconnects. */
         int pattern;
         int soar;
         int group_support_bonus;
@@ -5198,6 +5199,7 @@ DECLARE_DO_FUN(do_remove);
 DECLARE_DO_FUN(do_rename); /* New hero wiz-command - Brutus */
 DECLARE_DO_FUN(do_rent);
 DECLARE_DO_FUN(do_reply);
+DECLARE_DO_FUN(do_replay);
 DECLARE_DO_FUN(do_report);
 DECLARE_DO_FUN(do_rescue);
 DECLARE_DO_FUN(do_reset);
@@ -5613,6 +5615,8 @@ char *crypt args((const char *key, const char *salt));
 
 /* act_comm.c */
 bool is_silenced args((CHAR_DATA * ch));
+void free_tell_history(PC_DATA *pc);
+void notify_missed_tells(CHAR_DATA *ch, bool reconnected);
 void add_follower args((CHAR_DATA * ch, CHAR_DATA *master));
 void stop_follower args((CHAR_DATA * ch));
 void die_follower args((CHAR_DATA * ch, char *name));
@@ -5711,6 +5715,8 @@ void send_to_char args((const char *txt, CHAR_DATA *ch));
 bool send_to_char_paged args((const char *txt, CHAR_DATA *ch));
 bool send_to_char_paged_bw args((const char *txt, CHAR_DATA *ch));
 size_t paragraph_atom_size(const char *p, unsigned int *width);
+bool format_paragraph(char *buf, size_t capacity, const char *text, unsigned int indent);
+bool append_paged_text(char **buffer, size_t *length, size_t *capacity, const char *text);
 void send_paragraph_to_char(const char *text, CHAR_DATA *ch, unsigned int indent);
 void ansi_color args((const char *txt, CHAR_DATA *ch));
 void show_string args((DESCRIPTOR_DATA * d, char *input));

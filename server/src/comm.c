@@ -3286,6 +3286,7 @@ bool check_reconnect(DESCRIPTOR_DATA *d, char *name, bool fConn)
                                 d->connected = CON_PLAYING;
                                 MXPSendTag(d, "<VERSION>");
                                 ch->pcdata->has_quit = FALSE;
+                                notify_missed_tells(ch, TRUE);
                                 exploration_observe(ch);
                                 /*
                                  *  Reconnection must not be able to be used to
@@ -3418,9 +3419,45 @@ void send_to_all_char(const char *text)
         return;
 }
 
-/*
- * Write to one char.
- */
+/* WHO and REVIEW TELLS can span many pages. Grow the text up to the pager limit. */
+bool append_paged_text(char **buffer, size_t *length, size_t *capacity,
+                       const char *text)
+{
+        size_t added = strlen(text);
+        size_t needed;
+        char *grown;
+
+        if (*length > MAX_NOTE_DISPLAY_LENGTH
+        || added > MAX_NOTE_DISPLAY_LENGTH - *length)
+                return FALSE;
+
+        needed = *length + added + 1;
+        if (needed > *capacity)
+        {
+                size_t next = *capacity ? *capacity : 1024;
+
+                while (next < needed)
+                {
+                        if (next > (MAX_NOTE_DISPLAY_LENGTH + 1) / 2)
+                        {
+                                next = MAX_NOTE_DISPLAY_LENGTH + 1;
+                                break;
+                        }
+                        next *= 2;
+                }
+
+                grown = realloc(*buffer, next);
+                if (!grown)
+                        return FALSE;
+                *buffer = grown;
+                *capacity = next;
+        }
+
+        memcpy(*buffer + *length, text, added + 1);
+        *length += added;
+        return TRUE;
+}
+
 /* Pager strings have one owner and are never passed to the pooled allocator. */
 static void clear_page(DESCRIPTOR_DATA *d)
 {
@@ -3526,7 +3563,7 @@ static bool send_to_char_paged_mode(const char *txt, CHAR_DATA *ch, bool colour)
         return TRUE;
 
 failed:
-        write_to_buffer(ch->desc, "Unable to display this note right now.\n\r", 0);
+        write_to_buffer(ch->desc, "Unable to display this text right now.\n\r", 0);
         return FALSE;
 }
 
@@ -4591,15 +4628,14 @@ size_t paragraph_atom_size(const char *p, unsigned int *width)
         return 1;
 }
 
-void send_paragraph_to_char(const char *text, CHAR_DATA *ch, unsigned int indent)
+bool format_paragraph(char *buf, size_t capacity, const char *text, unsigned int indent)
 {
         const unsigned int margin = 78;
-        char buf[MAX_STRING_LENGTH];
         size_t used = 0;
         unsigned int padding = 0;
 
-        if (!text)
-                return;
+        if (!text || capacity < sizeof("{x"))
+                return FALSE;
 
         indent = UMIN(indent, margin / 2);
         while (*text)
@@ -4626,11 +4662,10 @@ void send_paragraph_to_char(const char *text, CHAR_DATA *ch, unsigned int indent
                         p = space;
 
                 len = p - text;
-                if (padding + len + 2 > sizeof(buf) - used - sizeof("{x"))
+                if (padding + len + 2 > capacity - used - sizeof("{x"))
                 {
                         memcpy(buf + used, "{x", sizeof("{x"));
-                        send_to_char(buf, ch);
-                        return;
+                        return FALSE;
                 }
 
                 memset(buf + used, ' ', padding);
@@ -4656,6 +4691,16 @@ void send_paragraph_to_char(const char *text, CHAR_DATA *ch, unsigned int indent
         }
 
         buf[used] = '\0';
+        return TRUE;
+}
+
+void send_paragraph_to_char(const char *text, CHAR_DATA *ch, unsigned int indent)
+{
+        char buf[MAX_STRING_LENGTH];
+
+        if (!text)
+                return;
+        format_paragraph(buf, sizeof(buf), text, indent);
         send_to_char(buf, ch);
 }
 

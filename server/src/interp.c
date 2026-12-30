@@ -88,7 +88,7 @@ const struct cmd_type cmd_table[] =
         {"spy", do_spy, POS_STANDING, 0, LOG_NORMAL},
         {"status", do_status, POS_DEAD, 0, LOG_NORMAL},
         {"stand", do_stand, POS_SLEEPING, 0, LOG_NORMAL},
-        {"tell", do_tell, POS_DEAD, 0, LOG_NORMAL},
+        {"tell", do_tell, POS_RESTING, 0, LOG_NORMAL},
         {"wield", do_wear, POS_RESTING, 0, LOG_NORMAL},
         {"lodge", do_lodge, POS_RESTING, 0, LOG_NORMAL},
         {"claim", do_claim, POS_RESTING, 0, LOG_NORMAL},
@@ -176,6 +176,7 @@ const struct cmd_type cmd_table[] =
         {"board", do_board, POS_SLEEPING, 0, LOG_NORMAL},
         {"pose", do_pose, POS_RESTING, 0, LOG_NORMAL},
         {"reply", do_reply, POS_SLEEPING, 0, LOG_NORMAL},
+        {"replay", do_replay, POS_DEAD, 0, LOG_NORMAL},
         {"say", do_say, POS_RESTING, 0, LOG_NORMAL},
         {"'", do_say, POS_RESTING, 0, LOG_NORMAL},
         {"shout", do_shout, POS_RESTING, 3, LOG_NORMAL},
@@ -2834,6 +2835,7 @@ void interpret(CHAR_DATA *ch, char *argument)
         if (!IS_NPC(ch) && IS_SET(ch->act, PLR_FREEZE))
         {
                 REMOVE_BIT(ch->act, PLR_AFK);
+                notify_missed_tells(ch, FALSE);
                 send_to_char("You're totally frozen!\n\r", ch);
                 return;
         }
@@ -2873,8 +2875,12 @@ void interpret(CHAR_DATA *ch, char *argument)
         }
 
         /* Let AFK toggle itself; any other input clears it as before. */
-        if (!IS_NPC(ch) && (!found || cmd_table[cmd].do_fun != do_afk))
+        if (!IS_NPC(ch) && IS_SET(ch->act, PLR_AFK)
+        &&  (!found || cmd_table[cmd].do_fun != do_afk))
+        {
                 REMOVE_BIT(ch->act, PLR_AFK);
+                notify_missed_tells(ch, FALSE);
+        }
 
         /* Keep sensitive arguments out of diagnostics and command snooping. */
         if (found && cmd_table[cmd].log == LOG_NEVER)
