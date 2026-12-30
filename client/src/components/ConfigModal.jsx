@@ -4,7 +4,7 @@ import './ConfigModal.css';
 /**
  * ConfigModal component - Settings modal for toggling character config options
  * 
- * Displays all 16 config flags (autoexit, autoloot, etc.) as toggles.
+ * Displays character config flags (autoexit, autoloot, etc.) as toggles.
  * Sends config +/-<option> commands to server and enforces 1-second cooldown
  * between toggles. State syncs via GMCP Char.Config messages.
  */
@@ -18,6 +18,7 @@ function ConfigModal({ configOptions, onCommand, onClose, connected }) {
     { key: 'autoloot', label: 'Auto Loot', description: 'Automatically loot corpses' },
     { key: 'autosac', label: 'Auto Sacrifice', description: 'Automatically sacrifice corpses' },
     { key: 'autocoin', label: 'Auto Coin', description: 'Automatically take coin from corpses' },
+    { key: 'autosplit', label: 'Auto Split', description: 'Share coins looted from mobs with grouped players in the room' },
     { key: 'autowield', label: 'Auto Wield', description: 'Automatically wield weapons in combat' },
     { key: 'autolevel', label: 'Auto Level', description: 'Automatically level with enough XP' },
     { key: 'blank', label: 'Blank Line', description: 'Blank line before prompt' },

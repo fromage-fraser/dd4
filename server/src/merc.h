@@ -2776,6 +2776,7 @@ extern DIR_DATA directions[MAX_DIR];
 #define PLR_AUTOWIELD BIT_27
 #define PLR_AUTOCOIN BIT_28 /* Automatically loot coins; Gez */
 #define PLR_NOTELL BIT_29 /* Immortal restriction on initiating TELL. */
+#define PLR_AUTOSPLIT BIT_30 /* Share coins looted from fallen mobs. */
 
 /*
  * Status bits
@@ -4918,6 +4919,7 @@ DECLARE_DO_FUN(do_attack); /* sets number of magic attacks */
 DECLARE_DO_FUN(do_auction);
 DECLARE_DO_FUN(do_auto);
 DECLARE_DO_FUN(do_autocoin); /* autoloot coin from corpses; Gez */
+DECLARE_DO_FUN(do_autosplit);
 DECLARE_DO_FUN(do_autoexit);
 DECLARE_DO_FUN(do_autowield);
 DECLARE_DO_FUN(do_autoloot);
@@ -5615,12 +5617,14 @@ void add_follower args((CHAR_DATA * ch, CHAR_DATA *master));
 void stop_follower args((CHAR_DATA * ch));
 void die_follower args((CHAR_DATA * ch, char *name));
 bool is_same_group args((CHAR_DATA * ach, CHAR_DATA *bch));
+void split_group_coins(CHAR_DATA *ch, int64_t amount, const COIN_DATA *before_loot);
 bool is_note_to args((CHAR_DATA * ch, NOTE_DATA *pnote));
 void talk_auction args((char *argument));
 void do_quit args((CHAR_DATA * ch, char *argument));
 bool is_group_members_mount(CHAR_DATA *mount, CHAR_DATA *ch);
 void server_message(const char *text);
 void gmcp_send_channel_state args((CHAR_DATA * ch));
+void gmcp_update_config(DESCRIPTOR_DATA *d);
 
 /*
  * Colour stuff by Lope of Loping Through The MUD

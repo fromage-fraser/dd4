@@ -2445,10 +2445,11 @@ void do_score(CHAR_DATA *ch, char *argument)
                 get_age(ch), get_played_hours(ch));
         strcat(buf1, buf);
 
-        sprintf(buf, "Autoexit: %s  Autoloot: %s  Autocoin: %s\n\r",
+        sprintf(buf, "Autoexit: %s  Autoloot: %s  Autocoin: %s  Autosplit: %s\n\r",
                 IS_SET(ch->act, PLR_AUTOEXIT) ? "{GYES {x" : "{RNO  {x",
                 IS_SET(ch->act, PLR_AUTOLOOT) ? "{GYES {x" : "{RNO  {x",
-                IS_SET(ch->act, PLR_AUTOCOIN) ? "{GYES{x" : "{RNO {x");
+                IS_SET(ch->act, PLR_AUTOCOIN) ? "{GYES{x" : "{RNO {x",
+                IS_SET(ch->act, PLR_AUTOSPLIT) ? "{GYES{x" : "{RNO {x");
         strcat(buf1, buf);
 
         sprintf(buf, "Autosac: %s  Autowield: %s  Autolevel: %s\n\r\n\r",
@@ -5647,6 +5648,11 @@ void do_config(CHAR_DATA *ch, char *argument)
                                  : "<6>[<196>-<0><246>autocoin<0>  <6>]<0> You don't automatically take money from corpses.\n\r",
                              ch);
 
+                send_to_char(IS_SET(ch->act, PLR_AUTOSPLIT)
+                                 ? "<6>[<40>+<0><556>AUTOSPLIT<0> <6>]<0> You automatically share coins looted from mobs.\n\r"
+                                 : "<6>[<196>-<0><246>autosplit<0> <6>]<0> You don't automatically share coins looted from mobs.\n\r",
+                             ch);
+
                 send_to_char(IS_SET(ch->act, PLR_AUTOSAC)
                                  ? "<6>[<40>+<0><556>AUTOSAC<0>   <6>]<0> You automatically sacrifice corpses.\n\r"
                                  : "<6>[<196>-<0><246>autosac<0>   <6>]<0> You don't automatically sacrifice corpses.\n\r",
@@ -5751,6 +5757,8 @@ void do_config(CHAR_DATA *ch, char *argument)
                         bit = PLR_AUTOLOOT;
                 else if (!str_cmp(arg + 1, "autocoin"))
                         bit = PLR_AUTOCOIN;
+                else if (!str_cmp(arg + 1, "autosplit"))
+                        bit = PLR_AUTOSPLIT;
                 else if (!str_cmp(arg + 1, "autosac"))
                         bit = PLR_AUTOSAC;
                 else if (!str_cmp(arg + 1, "autolevel"))
@@ -5798,41 +5806,8 @@ void do_config(CHAR_DATA *ch, char *argument)
                 /* Send GMCP update to telnet clients */
                 if (ch->desc && ch->desc->pProtocol && ch->desc->pProtocol->bGMCP)
                 {
-                        GMCP_VARIABLE var = GMCP_NULL;
-
-                        /* Map bit to GMCP variable */
-                        if (bit == PLR_AUTOEXIT)
-                                var = GMCP_CONFIG_AUTOEXIT;
-                        else if (bit == PLR_AUTOLOOT)
-                                var = GMCP_CONFIG_AUTOLOOT;
-                        else if (bit == PLR_AUTOSAC)
-                                var = GMCP_CONFIG_AUTOSAC;
-                        else if (bit == PLR_AUTOCOIN)
-                                var = GMCP_CONFIG_AUTOCOIN;
-                        else if (bit == PLR_AUTOWIELD)
-                                var = GMCP_CONFIG_AUTOWIELD;
-                        else if (bit == PLR_AUTOLEVEL)
-                                var = GMCP_CONFIG_AUTOLEVEL;
-                        else if (bit == PLR_BLANK)
-                                var = GMCP_CONFIG_BLANK;
-                        else if (bit == PLR_BRIEF)
-                                var = GMCP_CONFIG_BRIEF;
-                        else if (bit == PLR_COMBINE)
-                                var = GMCP_CONFIG_COMBINE;
-                        else if (bit == PLR_TARGETMODE)
-                                var = GMCP_CONFIG_TARGETMODE;
-                        else if (bit == PLR_PROMPT)
-                                var = GMCP_CONFIG_PROMPT;
-                        else if (bit == PLR_ANSI)
-                                var = GMCP_CONFIG_ANSI;
-                        else if (bit == PLR_TELNET_GA)
-                                var = GMCP_CONFIG_TELNETGA;
-
-                        if (var != GMCP_NULL)
-                        {
-                                UpdateGMCPNumber(ch->desc, var, fSet ? 1 : 0);
-                                SendUpdatedGMCP(ch->desc);
-                        }
+                        gmcp_update_config(ch->desc);
+                        SendUpdatedGMCP(ch->desc);
                 }
 
                 /* Send config update to web clients */
@@ -5927,6 +5902,11 @@ void do_autocoin(CHAR_DATA *ch, char *argument)
             ? sprintf(buf, "-autocoin")
             : sprintf(buf, "+autocoin");
         do_config(ch, buf);
+}
+
+void do_autosplit(CHAR_DATA *ch, char *argument)
+{
+        do_config(ch, IS_SET(ch->act, PLR_AUTOSPLIT) ? "-autosplit" : "+autosplit");
 }
 
 void do_autolevel(CHAR_DATA *ch, char *argument)

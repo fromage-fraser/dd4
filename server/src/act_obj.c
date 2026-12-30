@@ -107,6 +107,18 @@ static bool can_access_player_corpse(CHAR_DATA *ch, OBJ_DATA *obj)
         return TRUE;
 }
 
+/* Some containers, including the Undersea conch, use the corpse type too. */
+static bool is_mob_loot_container(const OBJ_DATA *container)
+{
+        if (!container || !container->pIndexData)
+                return FALSE;
+
+        return (container->item_type == ITEM_CORPSE_NPC
+                && container->pIndexData->vnum == OBJ_VNUM_CORPSE_NPC)
+            || (container->item_type == ITEM_REMAINS
+                && container->pIndexData->vnum == OBJ_VNUM_REMAINS);
+}
+
 static void get_obj_internal(CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container,
                              bool retracting)
 {
@@ -273,6 +285,10 @@ static void get_obj_internal(CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container,
                 const char *coin[] = {"copper", "silver", "gold", "platinum"};
                 bool found = FALSE;
                 int i;
+                bool autosplit = !IS_NPC(ch) && IS_SET(ch->act, PLR_AUTOSPLIT)
+                    && is_mob_loot_container(container);
+                COIN_DATA before = {ch->plat, ch->gold, ch->silver, ch->copper};
+                int64_t previous = total_coins_char(ch);
 
                 ch->copper += obj->value[0];
                 ch->silver += obj->value[1];
@@ -302,6 +318,8 @@ static void get_obj_internal(CHAR_DATA *ch, OBJ_DATA *obj, OBJ_DATA *container,
 
                 calc_coin_weight(ch);
                 extract_obj(obj);
+                if (autosplit)
+                        split_group_coins(ch, total_coins_char(ch) - previous, &before);
         }
         else
                 obj_to_char(obj, ch);

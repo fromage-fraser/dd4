@@ -2228,22 +2228,9 @@ void do_quiet(CHAR_DATA *ch, char *argument)
  */
 void do_split(CHAR_DATA *ch, char *argument)
 {
-        CHAR_DATA *gch;
-        char buf[MAX_STRING_LENGTH];
         char arg[MAX_INPUT_LENGTH];
-        int members;
         int64_t amount;
-        int64_t share;
-        int64_t extra;
         char *end;
-        CHAR_DATA after_split;
-        struct split_balance
-        {
-                CHAR_DATA *member;
-                COIN_DATA coins;
-        } *balances;
-        int planned;
-        int i;
 
         one_argument(argument, arg);
 
@@ -2274,19 +2261,49 @@ void do_split(CHAR_DATA *ch, char *argument)
                 return;
         }
 
+        split_group_coins(ch, amount, NULL);
+}
+
+static bool gets_coin_share(CHAR_DATA *member, CHAR_DATA *ch, bool automatic)
+{
+        return !member->deleted && (!automatic || !IS_NPC(member))
+            && is_same_group(member, ch);
+}
+
+/* For AUTOSPLIT the pickup has already succeeded. If anyone's share
+ * won't fit, the collector keeps the entire haul. */
+void split_group_coins(CHAR_DATA *ch, int64_t amount, const COIN_DATA *before_loot)
+{
+        CHAR_DATA *gch;
+        char buf[MAX_STRING_LENGTH];
+        int members;
+        bool automatic = before_loot != NULL;
+        int64_t share;
+        int64_t extra;
+        CHAR_DATA after_split;
+        struct split_balance
+        {
+                CHAR_DATA *member;
+                COIN_DATA coins;
+        } *balances;
+        int planned;
+        int i;
+
+        if (!ch->in_room || ch->deleted)
+                return;
+
         members = 0;
 
         for (gch = ch->in_room->people; gch; gch = gch->next_in_room)
         {
-                if (gch->deleted)
-                        continue;
-                if (is_same_group(gch, ch))
+                if (gets_coin_share(gch, ch, automatic))
                         members++;
         }
 
         if (members < 2)
         {
-                send_to_char("Just keep it all.\n\r", ch);
+                if (!automatic)
+                        send_to_char("Just keep it all.\n\r", ch);
                 return;
         }
 
@@ -2295,7 +2312,8 @@ void do_split(CHAR_DATA *ch, char *argument)
 
         if (share == 0)
         {
-                send_to_char("Don't even bother, cheapskate.\n\r", ch);
+                if (!automatic)
+                        send_to_char("Don't even bother, cheapskate.\n\r", ch);
                 return;
         }
 
@@ -2303,23 +2321,37 @@ void do_split(CHAR_DATA *ch, char *argument)
         if ((size_t)members > SIZE_MAX / sizeof(*balances)
         ||  !(balances = malloc((size_t)members * sizeof(*balances))))
         {
-                send_to_char("Just keep it all.\n\r", ch);
+                send_to_char(automatic ? "Autosplit failed. You keep all the coins.\n\r"
+                                       : "Just keep it all.\n\r", ch);
                 return;
         }
         planned = 0;
         for (gch = ch->in_room->people; gch; gch = gch->next_in_room)
         {
-                if (gch->deleted || !is_same_group(gch, ch))
+                if (!gets_coin_share(gch, ch, automatic))
                         continue;
 
                 after_split = *gch;
-                if ((gch == ch && !coins_from_char(amount, &after_split))
-                ||  !coins_to_char(gch == ch ? share + extra : share,
-                                   &after_split, COINS_ADD))
+                if (gch == ch && automatic)
                 {
-                        send_to_char(gch == ch
-                            ? "You cannot carry that many coins.\n\r"
-                            : "They cannot carry that many coins.\n\r", ch);
+                        /* Only make change from the loot. */
+                        after_split.plat = before_loot->plat;
+                        after_split.gold = before_loot->gold;
+                        after_split.silver = before_loot->silver;
+                        after_split.copper = before_loot->copper;
+                }
+
+                if ((gch == ch && !automatic && !coins_from_char(amount, &after_split))
+                ||  !coins_to_char(gch == ch ? share + extra : share, &after_split, COINS_ADD)
+                ||  (automatic && (int64_t)after_split.carry_weight + after_split.coin_weight
+                                  > can_carry_w(gch)))
+                {
+                        if (automatic)
+                                send_to_char("Someone can't carry their share. You keep all the coins.\n\r", ch);
+                        else
+                                send_to_char(gch == ch
+                                    ? "You cannot carry that many coins.\n\r"
+                                    : "They cannot carry that many coins.\n\r", ch);
                         free(balances);
                         return;
                 }
@@ -2342,11 +2374,15 @@ void do_split(CHAR_DATA *ch, char *argument)
                 calc_coin_weight(gch);
         }
 
-        sprintf(buf, "You split %lld coppers worth of coins.  Your share is %lld coins.\n\r",
+        sprintf(buf, automatic
+                ? "You split the loot worth %lld copper. Your share is %lld copper.\n\r"
+                : "You split %lld coppers worth of coins.  Your share is %lld coins.\n\r",
                 (long long)amount, (long long)(share + extra));
         send_to_char(buf, ch);
 
-        sprintf(buf, "$n splits %lld coppers worth of coins.  Your share is %lld coins.",
+        sprintf(buf, automatic
+                ? "$n splits the loot worth %lld copper. Your share is %lld copper."
+                : "$n splits %lld coppers worth of coins.  Your share is %lld coins.",
                 (long long)amount, (long long)share);
 
         for (i = 0; i < planned; i++)

@@ -5472,6 +5472,7 @@ char *pact_bit_name (unsigned long int vector)
         if ( vector & PLR_AFK           ) return "afk";
         if ( vector & PLR_AUTOWIELD     ) return "autowield";
         if ( vector & PLR_AUTOCOIN      ) return "autocoin";
+        if ( vector & PLR_AUTOSPLIT     ) return "autosplit";
 
         return "none";
 }

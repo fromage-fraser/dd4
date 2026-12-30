@@ -2005,6 +2005,7 @@ blocking unrelated directions.
 - Surviving companions retreat to the stables when you die.
 - Companions now join your fights and share kill experience. HELP PET.
 - Warlocks can haul treasure on a floating disc. HELP FLOATING DISC.
+- AUTOSPLIT shares coins you loot from mobs with your group. HELP AUTOSPLIT.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~
@@ -3509,9 +3510,9 @@ adversaries has the current focus.
   recite brandish quaff zap           {WConfiguration:{x
   {wlock unlock open close pick bash      config channels password autocoin
   inventory equipment look compare      autoloot autosac autoexit autowield
-  eat drink fill smear                  autolevel blank prompt color ansi
-                                        pagelength attacks gag brief notell
-                                        quiet
+  eat drink fill smear                  autolevel autosplit blank prompt
+                                        color ansi pagelength attacks gag
+                                        brief notell quiet
 {WCommunication:{x
   {wsay chat shout answer music yell    {WCombat:{x
   {wgtell clantalk tell reply review      kill murder flee wimpy cast
@@ -4035,6 +4036,7 @@ Options that CONFIG + or - can change:
     AUTOLOOT   You automatically loot corpses.
     AUTOSAC    You automatically sacrifice corpses.
     AUTOCOIN   You automatically take coin from corpses.
+    AUTOSPLIT  You share coins looted from mobs with your group in the room.
     AUTOWIELD  You automatically wield weapons picked up when in combat.
     AUTOLEVEL  You automatically level when you gain enough experience.
     BLANK      You have a blank line before your prompt.
@@ -4047,8 +4049,8 @@ Options that CONFIG + or - can change:
 
 CONFIG also shows GAG, QUIET, ALLOWEQ and TELL status. To change those
 settings, use GAG, QUIET, ALLOWEQ or TELLMODE directly.
-AUTOEXIT, AUTOLOOT, AUTOSAC, AUTOWIELD, BLANK, BRIEF and COMBINE also
-have their own toggle commands.
+AUTOEXIT, AUTOLOOT, AUTOSAC, AUTOCOIN, AUTOSPLIT, AUTOWIELD, AUTOLEVEL,
+BLANK, BRIEF and COMBINE also have their own toggle commands.
 ~
 
 0 AUTOWIELD~
@@ -4073,7 +4075,27 @@ See CONFIG to find out which toggle is on and which is off.
 Syntax: autocoin
 
 Toggle whether you automatically take coins from the corpses of creatures
-you kill.
+you kill. To share them with your group, see HELP AUTOSPLIT.
+~
+
+0 AUTOSPLIT~
+Syntax: autosplit
+        config +autosplit
+        config -autosplit
+
+AUTOSPLIT is off by default. Type AUTOSPLIT to switch it on or off.
+Your character remembers your choice.
+
+When you take coins from a mob's corpse or remains, you share their value
+with the other players in your group who are in the room. This works by
+hand, with AUTOCOIN or with AUTOLOOT. Only your setting matters when you
+pick up the coins. Pets and summoned creatures don't get a share.
+
+You keep any spare copper. If there's too little to go round or someone
+can't carry their share, you keep the lot. Coins from player corpses,
+loose coins on the ground and rewards for sacrifices stay yours.
+
+See also HELP SPLIT, GROUP, AUTOCOIN, AUTOLOOT and CONFIG.
 ~
 
 0 AUTOLOOT~
@@ -4875,7 +4897,8 @@ For a list of all available spells for your class, type SLIST.
 0 SPLIT~
 Syntax: split <<equivalent amount of copper coins>
 
-Share an amount of coins between all members of your group.
+Share an amount of coins between all members of your group in the room.
+To share coins as you loot mobs, see HELP AUTOSPLIT.
 ~
 
 0 STEAL~

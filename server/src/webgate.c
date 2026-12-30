@@ -3152,7 +3152,7 @@ void webgate_send_gmcp_char_config(WEB_DESCRIPTOR_DATA *web_desc, CHAR_DATA *ch)
         return;
 
     snprintf(json, sizeof(json),
-             "{\"autoexit\":%d,\"autoloot\":%d,\"autosac\":%d,\"autocoin\":%d,"
+             "{\"autoexit\":%d,\"autoloot\":%d,\"autosac\":%d,\"autocoin\":%d,\"autosplit\":%d,"
              "\"autowield\":%d,\"autolevel\":%d,\"blank\":%d,\"brief\":%d,"
              "\"combine\":%d,\"prompt\":%d,\"ansi\":%d,\"gag\":%d,"
              "\"quiet\":%d,\"alloweq\":%d,\"telnetga\":%d,\"tell\":%d}",
@@ -3160,6 +3160,7 @@ void webgate_send_gmcp_char_config(WEB_DESCRIPTOR_DATA *web_desc, CHAR_DATA *ch)
              IS_SET(ch->act, PLR_AUTOLOOT) ? 1 : 0,
              IS_SET(ch->act, PLR_AUTOSAC) ? 1 : 0,
              IS_SET(ch->act, PLR_AUTOCOIN) ? 1 : 0,
+             IS_SET(ch->act, PLR_AUTOSPLIT) ? 1 : 0,
              IS_SET(ch->act, PLR_AUTOWIELD) ? 1 : 0,
              IS_SET(ch->act, PLR_AUTOLEVEL) ? 1 : 0,
              IS_SET(ch->act, PLR_BLANK) ? 1 : 0,
