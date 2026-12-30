@@ -5743,7 +5743,7 @@ void spell_fireshield(int sn, int level, CHAR_DATA *ch, void *vo)
         }
         else if (sn == gsn_malefic_immolation)
         {
-                send_to_char("<88>Your shadow ignites, and writhing tendrils of black flame coil about your flesh.<0>\n\r", victim);
+                send_to_char("<88>Writhing tendrils of black flame coil about your flesh.<0>\n\r", victim);
                 act("<88>$c's shadow erupts into black flames that hungrily envelop $m.<0>", victim, NULL, NULL, TO_ROOM);
         }
         else
