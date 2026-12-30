@@ -1858,6 +1858,8 @@ void char_from_room( CHAR_DATA *ch )
 {
         OBJ_DATA *obj;
 
+        gateway_leave(ch);
+
         release_body_wraps(ch);
         clear_rescue_retaliation(ch);
         clear_fall_source(ch);
@@ -2055,6 +2057,8 @@ static void clear_morph_slots(CHAR_DATA *ch, const OBJ_DATA *obj)
 void obj_from_char( OBJ_DATA *obj )
 {
         CHAR_DATA *ch;
+
+        gateway_released(obj);
 
         if ( !( ch = obj->carried_by ) )
         {
@@ -2555,6 +2559,9 @@ void obj_from_room( OBJ_DATA *obj )
                 return;
         }
 
+        if (obj->pIndexData->vnum == OBJ_VNUM_NEXUS)
+                gateway_removed(obj);
+
         if ( obj == in_room->contents )
         {
                 in_room->contents = obj->next_content;
@@ -2812,6 +2819,8 @@ void extract_obj( OBJ_DATA *obj )
         if (auction && auction->item == obj
             && !cancel_auction("the item is no longer available", FALSE, NULL))
                 return;
+
+        gateway_removed(obj);
 
         if ( obj->in_room )
                 obj_from_room( obj );
@@ -5663,6 +5672,7 @@ char* room_flag_name (unsigned long int vector)
                 case ROOM_TOXIC:            return "toxic";
                 case ROOM_NO_WEATHER:       return "no_weather";
                 case ROOM_NO_UNDEAD:        return "no_undead";
+                case ROOM_NO_GATEWAY:       return "no_gateway";
                 case ROOM_NO_DROP:          return "no_drop";
 
                 default: return "(unknown)";

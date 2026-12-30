@@ -3761,6 +3761,8 @@ void update_handler()
 
         sprintf(last_function, "entering update_hander");
 
+        gateway_pulse();
+
         if (--pulse_area <= 0)
         {
                 pulse_area = number_range(PULSE_AREA / 2, 3 * PULSE_AREA / 2);
@@ -3807,6 +3809,7 @@ void update_handler()
                 sprintf(last_function, "update_hander: calling undead_room_ward_update");
                 undead_room_ward_update();
                 sprintf(last_function, "update_hander: calling obj_update");
+                gateway_tick();
                 obj_update();
                 sprintf(last_function, "update_hander: calling list_update");
                 list_update();

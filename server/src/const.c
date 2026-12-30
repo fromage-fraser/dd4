@@ -2417,6 +2417,7 @@ struct spell_group_struct spell_group_table[MAX_SPELL_GROUP] =
         {&gsn_teleport, 0},
         {&gsn_summon, 0},
         {&gsn_pattern, 0},
+        {&gsn_nexus, 0},
 
         {&gsn_group_mana, 0},
         {&gsn_meditate, 0},
@@ -2517,6 +2518,7 @@ struct spell_group_struct spell_group_table[MAX_SPELL_GROUP] =
         {&gsn_scribe, 0},
         {&gsn_recharge_item, 0},
         {&gsn_floating_disc, 0},
+        {&gsn_create_portkey, 0},
         {&gsn_transport, 0},
         {&gsn_stabilise, 0},
 
@@ -5758,6 +5760,16 @@ const struct skill_type skill_table[MAX_SKILL] =
          TYPE_INT, TAR_IGNORE, POS_STANDING, RES_MAGIC,
          spell_floating_disc, 40, 24,
          "", "!Floating Disc!"},
+
+        {"create portkey", &gsn_create_portkey,
+         TYPE_INT, TAR_IGNORE, POS_STANDING, RES_MAGIC,
+         spell_gateway, 150, 2 * PULSE_VIOLENCE,
+         "", "!Create Portkey!"},
+
+        {"nexus", &gsn_nexus,
+         TYPE_INT, TAR_IGNORE, POS_STANDING, RES_MAGIC,
+         spell_gateway, 300, 3 * PULSE_VIOLENCE,
+         "", "!Nexus!"},
 
         /*
          *  Add new spells/skills at the end of the section just above.  NOWHERE ELSE.

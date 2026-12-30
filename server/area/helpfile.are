@@ -2009,6 +2009,8 @@ blocking unrelated directions.
 - REVIEW TELLS or REPLAY shows your last 50 private messages.
 - You can catch up on tells after going AFK or losing your connection.
 - You must be awake to start a tell. You can still reply in your sleep.
+- Warlocks can bind portkeys. True Mages can open a two-way nexus.
+- Magic shops and questmasters now sell warp stones. HELP WARP STONE.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~
@@ -4364,7 +4366,11 @@ QUEST ABORT
         request another.
 
 QUEST LIST
-        List what recall points you may buy with your quest points.
+        List the recall points and warp stones you can buy.
+
+QUEST BUY WARP STONE
+        Spend 25 quest points on a warp stone. Try Suturb in the
+        Adventurer's Guild in Midgaard. See HELP WARP STONE.
 
 QUEST BUY <<recall point name>
         Buy a recall point.
@@ -7265,6 +7271,8 @@ ease the suffering of the weak.
 Spells in summoning include:
     summon
     summon familiar
+    pattern
+    nexus
     create food
     create water
     control weather
@@ -8450,7 +8458,7 @@ fourth spell            firestorm               meteor storm
 third spell             haste                   prismatic spray
 mount                   steam breath            globe of invulnerability
 freedom                 resist acid             resist lightning
-resist heat             resist cold
+resist heat             resist cold             nexus
 
 See 'HELP SWARLOCK' and 'HELP SNECROMANCER' for lists of warlock and
 necromancer skills respectively.
@@ -8763,6 +8771,7 @@ dual                    forge                   dragon shield
 fireshield              transport item          swim
 slow                    enhanced swiftness      target
 confusion               freedom                 floating disc
+create portkey
 ~
 
 -1 SWITCH~
@@ -9401,6 +9410,9 @@ refuse undead NPC mounts, and NO_MOUNT rooms refuse mounted travel.
 
 A refused trip costs no travel mana. A refused PATTERN RETURN also keeps
 your saved pattern.
+
+At level 95, a true Mage who has mastered Nexus can open a public link
+to that point with CAST NEXUS PATTERN. See HELP NEXUS.
 ~
 
 -1 RANDOM ATTRIBUTES STRENGTH INTELLIGENCE WISDOM DEXTERITY CONSTITUTION~
@@ -9557,6 +9569,81 @@ fist and roundhouse kick can be combined for deadly effect.
 ~
 
 
+0 'CREATE PORTKEY' PORTKEY TOUCH~
+Syntax: cast 'create portkey' <<item>
+        portkey <<item>       portkey cancel
+        touch <<item>         touch release
+
+A Warlock can bind an ordinary item to the room where they cast the
+spell. Try an unenchanted dagger, a boot or an empty bag. Keep it in
+your inventory. LOOK at it to see where it leads and how long it has
+left. You can give it away or send it with CAST TRANSPORT.
+
+Anyone who wants to come along can TOUCH the item to take hold for two
+ticks. TOUCH RELEASE lets go. Moving away or handing over the item also
+breaks contact. The bearer types PORTKEY followed by the item's name.
+You have three seconds to join, let go or use PORTKEY CANCEL before
+departure. If a traveller can't go, the whole party stays put.
+
+The portkey vanishes on arrival. If it expires unused, the ordinary
+item remains. You can have one bound at a time. The magic lasts ten
+ticks plus one per five levels. It won't survive logging out with the
+item or a reboot.
+
+You'll need level 60, Warlock Base 30, Mana Craft 95, 150 mana and a
+warp stone. See HELP WARP STONE and HELP NEXUS.
+~
+
+0 NEXUS~
+Syntax: nexus allow <<mage>       nexus revoke
+        cast nexus <<player>      cast nexus pattern
+        look nexus               enter nexus
+        nexus                    nexus close
+
+A nexus links two rooms. Anyone who can make the journey may walk
+through in either direction. LOOK NEXUS shows where it leads.
+
+To invite a mage to open one in your room, use NEXUS ALLOW with their
+full name. Permission lasts two ticks and ends if you move, disconnect,
+revoke it or the link opens. Opening a nexus never moves you.
+
+True Mages need level 75, Mage Base 75, Summoning Magiks 100, Pattern 90,
+300 mana and a warp stone. At level 95 with Nexus at 100%, you can spend
+400 mana and a warp stone to link to your own PATTERN SET point instead.
+You lose the point only when the nexus opens.
+
+A nexus lasts two ticks, three at level 85 and four at 95. You can open
+one at a time. NEXUS CLOSE shuts both ends early. Wait five ticks after
+it closes before opening another. NEXUS shows how long you have left.
+
+See HELP WARP STONE for travel restrictions.
+~
+
+0 'WARP STONE' WARPSTONE~
+Each successful casting of Create Portkey or Nexus uses one warp stone
+from your inventory. You can buy one for 200 gold before discounts in
+The Mystic Eye in Freeport and The Store of Wonders in Draagdim. Use
+QUEST BUY WARP STONE at a questmaster for 25 quest points. Look for
+them on the Astral Plane too, particularly around the Guardian, the
+Gith warlock and their queen.
+
+Both journeys require you to be standing, out of combat and free of
+curses and restraints. Private rooms, arenas and wards against recall,
+magic, teleportation or gateways can stop you at either end. Level
+limits still apply. A mount must be able to make the trip with you.
+A companion can follow if allowed. Other followers stay behind.
+
+See HELP CREATE PORTKEY, HELP NEXUS and HELP PATTERN.
+~
+
+0 'MANA CRAFT'~
+Warlocks need Mana Control Disciplines 90 and Warlock Base 30.
+You can recharge items at 50, create a floating disc at 80, transport
+items at 90 and bind a portkey at 95. Create Portkey also needs level 60.
+
+See HELP SWARLOCK, HELP FLOATING DISC and HELP CREATE PORTKEY.
+~
+
 0 'FLOATING DISC' 'FLOATING DISK' DISC DISK~
 Syntax: cast 'floating disc'
         put sword disc
@@ -9575,7 +9662,7 @@ fades, everything on it falls to the ground.
 Syntax: cast transport <<object> <<target>
 
 Using this skill, a Warlock can transport any item in their inventory to
-another player on the mud.
+another player on the mud. You can send a bound portkey this way.
 ~
 
 0 'MIST WALK'~

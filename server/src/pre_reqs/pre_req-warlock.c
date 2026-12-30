@@ -16,6 +16,9 @@
 {&gsn_transport,                &gsn_group_craft,       90,     PRE_WARLOCK},
 {&gsn_transport,                &gsn_warlock_base,      30,     PRE_WARLOCK},
 
+{&gsn_create_portkey,           &gsn_group_craft,       95,     PRE_WARLOCK},
+{&gsn_create_portkey,           &gsn_warlock_base,      30,     PRE_WARLOCK},
+
 /* **** MAJOR PROTECTION **** */
 
 {&gsn_group_majorp,             &gsn_group_protection,  95,     PRE_WARLOCK},
@@ -103,4 +106,3 @@
 
 {&gsn_freedom,                  &gsn_confusion,         100,    PRE_WARLOCK},
 {&gsn_freedom,                  &gsn_warlock_base,      90,     PRE_WARLOCK},
-

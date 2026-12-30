@@ -3611,7 +3611,7 @@ surprisingly clean for a prison cell. The cell is pretty much bare except for
 a small bench against the far wall.
 The only exit is to the west.
 ~
-0 8 0
+0 8|8388608 0
 D3
 You see a prison cell.
 ~
@@ -3625,7 +3625,7 @@ surprisingly clean for a prison cell. The cell is pretty much bare except for
 a small bench against the far wall.
 The only exit is to the east.
 ~
-0 8 0
+0 8|8388608 0
 D1
 You see a prison cell bars.
 ~
@@ -3685,7 +3685,7 @@ surprisingly clean for a prison cell. The cell is pretty much bare except for
 a small bench against the far wall.
 The only exit is to the east.
 ~
-0 8 0
+0 8|8388608 0
 D1
 You see a prison cell bars.
 ~

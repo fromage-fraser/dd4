@@ -1211,7 +1211,7 @@ A prison cell~
 It looks dark and gloomy, probably the only place in the temple that is not
 kept clean and maintained.
 ~
-201 9 0
+201 9|8388608 0
 D1
 The guard room.
 ~
@@ -1224,7 +1224,7 @@ An empty prison~
 Blood and gore are about the only thing you can find in here. It looks like
 any other MUD prison. What do you expect?
 ~
-201 9 0
+201 9|8388608 0
 D3
 The guard room.
 ~
@@ -1252,7 +1252,7 @@ Hmmm.. Female prisoners here in Shaolin? You wonder what crimes they could
 have committed. The sight of blood and shreds of torn clothing on the floor
 tells you everything.  At least now you don't regret killing those monks.
 ~
-201 9 0
+201 9|8388608 0
 D2
 The guard room.
 ~

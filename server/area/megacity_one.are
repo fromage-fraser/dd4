@@ -901,7 +901,7 @@ S
 Throt & Gleep's Vault~
 The vault is musty with a slight smell of ozone in the air.
 ~
-80 8 0
+80 8|8388608 0
 D2
 ~
 vault door~

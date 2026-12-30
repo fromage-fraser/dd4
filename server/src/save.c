@@ -389,6 +389,8 @@ void fwrite_char (CHAR_DATA *ch, FILE *fp)
         if (ch->pcdata->totalqp)
                 fprintf(fp, "QPTotal     %d\n",  ch->pcdata->totalqp);
 
+        if (gateway_active(ch) || ch->pcdata->nexus_rest > 0)
+                fprintf(fp, "NexusRest   %d\n", gateway_active(ch) ? 5 : ch->pcdata->nexus_rest);
         if (ch->pcdata->questpoints)
                 fprintf(fp, "QuestPnts   %d\n",  ch->pcdata->questpoints);
 
@@ -1232,6 +1234,7 @@ void fread_char(CHAR_DATA *ch, FILE *fp)
                                 fMatch = TRUE;
                                 break;
                         }
+                        KEY("NexusRest", ch->pcdata->nexus_rest, fread_number( fp, &stat ));
                         KEY("Note", ch->last_note, fread_number( fp, &stat ));
                         break;
 

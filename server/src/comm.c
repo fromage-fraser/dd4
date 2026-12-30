@@ -1179,6 +1179,7 @@ void close_socket(DESCRIPTOR_DATA *dclose)
         extern void webgate_cleanup_mud_descriptor(DESCRIPTOR_DATA * mud_desc);
         webgate_cleanup_mud_descriptor(dclose);
 
+        gateway_leave(dclose->original ? dclose->original : dclose->character);
         media_tinnitus_stop(dclose);
         if (dclose->outtop > 0)
                 process_output(dclose, FALSE);

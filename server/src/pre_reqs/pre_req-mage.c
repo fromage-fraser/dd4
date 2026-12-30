@@ -168,3 +168,8 @@
 
 /* **** RIDING **** */
 {&gsn_group_riding,             &gsn_mage_base,         59,     PRE_MAGE},
+
+/* Magical travel */
+{&gsn_nexus,                    &gsn_group_summoning,  100,    PRE_MAGE},
+{&gsn_nexus,                    &gsn_pattern,          90,     PRE_MAGE},
+{&gsn_nexus,                    &gsn_mage_base,        75,     PRE_MAGE},

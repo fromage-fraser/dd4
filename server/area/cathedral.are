@@ -832,7 +832,7 @@ lined with chests.  There are no lights visible in the room, and even the
 door to the south seems to have been a perfect fit in its frame.
    A single door to the south blocks the entrance to this room.
 ~
-0 1|8 0
+0 1|8|8388608 0
 D2
 You see a door.
 ~

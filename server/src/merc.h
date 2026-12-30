@@ -425,9 +425,9 @@ bool has_tranquility(CHAR_DATA *ch);
 #define LEVEL_IMMORTAL L_BUI
 #define LEVEL_HERO (LEVEL_IMMORTAL - 1)
 
-#define MAX_SKILL 643
-#define MAX_PRE_REQ 1619
-#define MAX_SPELL_GROUP 489
+#define MAX_SKILL 645
+#define MAX_PRE_REQ 1624
+#define MAX_SPELL_GROUP 491
 #define MAX_PREREQ_CHAIN_DEPTH 6 /* Maximum depth for prerequisite chain display */
 #define MAX_GROUPS 62            /* Includes the Illusion group boundary. */
 #define MAX_FORM_SKILL 74        /* 73 + 1 for 'swallow' | for form skill table */
@@ -488,6 +488,7 @@ void donate_quit_items(CHAR_DATA *ch);
 
 /* companion.c */
 CHAR_DATA *pet_owner(CHAR_DATA *pet);
+bool pet_can_travel(CHAR_DATA *pet, ROOM_INDEX_DATA *room);
 void pet_bought(CHAR_DATA *owner, CHAR_DATA *pet, const char *name);
 bool pet_name_valid(const char *name);
 bool pet_can_wear(const CHAR_DATA *pet, int slot);
@@ -2215,6 +2216,9 @@ extern WANTED_DATA *wanted_list_last;
 #define OBJ_VNUM_GENERIC_BODY_PART 593
 #define OBJ_VNUM_WYVERN_STINGER 594
 #define OBJ_VNUM_FLOATING_DISC 595
+#define OBJ_VNUM_WARP_STONE 596
+#define OBJ_VNUM_NEXUS 597
+#define WARP_STONE_QP 25
 
 #define OBJ_VNUM_MUSHROOM 20
 #define OBJ_VNUM_LIGHT_BALL 21
@@ -2628,6 +2632,7 @@ extern WANTED_DATA *wanted_list_last;
 #define ROOM_TOXIC BIT_20
 #define ROOM_NO_WEATHER BIT_21 /* Weather cannot occur in this room --Owl 16/6/26 */
 #define ROOM_NO_UNDEAD BIT_22 /* Keeps undead mobs out and burns player vampires. */
+#define ROOM_NO_GATEWAY BIT_23 /* Player-created gateways only. */
 #define ROOM_NO_DROP BIT_63 /* Can't drop items in room, will prevent disarming in room too -- Owl 6/8/22 */
 
 /*
@@ -3359,6 +3364,11 @@ struct pc_data
         time_t review_stamp;
         struct tell_history *tells; /* Private to this session, including reconnects. */
         int pattern;
+        int nexus_rest;            /* Ticks left after closing a nexus. */
+        int nexus_consent;
+        char nexus_mage[33];       /* Only this character may open the link. */
+        uint64_t touching_key;     /* One live object, never a prototype. */
+        int touch_ticks;
         int soar;
         int group_support_bonus;
         int meter;
@@ -4053,6 +4063,8 @@ extern int gsn_fourth_spell;
 extern int gsn_animate_weapon; /* magical disarm -  Istari */
 extern int gsn_dark_ritual;
 extern int gsn_floating_disc;
+extern int gsn_create_portkey;
+extern int gsn_nexus;
 extern int gsn_transport; /* transport object - Istari */
 extern int gsn_shield_block;
 extern int gsn_smash;
@@ -5091,6 +5103,9 @@ DECLARE_DO_FUN(do_mount); /* mounting mobs for riding */
 DECLARE_DO_FUN(do_dismount);
 DECLARE_DO_FUN(do_destrier);
 DECLARE_DO_FUN(do_pattern);
+DECLARE_DO_FUN(do_nexus);
+DECLARE_DO_FUN(do_portkey);
+DECLARE_DO_FUN(do_touch);
 DECLARE_DO_FUN(do_sconfig); /* Sound configuration - Owl 13/9/25 */
 DECLARE_DO_FUN(do_smoke);   /* for smokeables - Owl 17/12/23 */
 DECLARE_DO_FUN(do_soar);
@@ -5335,6 +5350,24 @@ DECLARE_SPELL_FUN(spell_unholy_word);
 DECLARE_SPELL_FUN(spell_animate_weapon); /* for psi's - Istari*/
 DECLARE_SPELL_FUN(spell_dark_ritual);    /* for Infernalists - Shade */
 DECLARE_SPELL_FUN(spell_floating_disc);
+DECLARE_SPELL_FUN(spell_gateway);
+
+/* gateway.c */
+bool gateway_room_allowed(const ROOM_INDEX_DATA *room);
+bool gateway_spell(int sn);
+bool gateway_cast(CHAR_DATA *ch, int sn, char *argument, bool commit);
+void gateway_tick(void);
+void gateway_pulse(void);
+void gateway_leave(CHAR_DATA *ch);
+void gateway_free(CHAR_DATA *ch);
+void gateway_removed(OBJ_DATA *obj);
+void gateway_released(OBJ_DATA *obj);
+void gateway_inspect(CHAR_DATA *ch, OBJ_DATA *obj);
+void enter_nexus(CHAR_DATA *ch, OBJ_DATA *obj);
+bool gateway_active(CHAR_DATA *ch);
+bool is_portkey(const OBJ_DATA *obj);
+void warp_stone_loot(CHAR_DATA *victim);
+void buy_warp_stone(CHAR_DATA *ch);
 DECLARE_SPELL_FUN(spell_transport);
 DECLARE_SPELL_FUN(spell_armor);
 DECLARE_SPELL_FUN(spell_astral_sidestep); /* werewolf - Brutus */
@@ -6491,6 +6524,7 @@ int scale_pipe(int limit_level, int load_level, int base_value, bool higher_bad)
 
 /* quest.c */
 OBJ_DATA *get_quest_object(CHAR_DATA *ch);
+bool quest_token_vnum(int vnum);
 bool mob_is_quest_target(CHAR_DATA *ch);
 void add_hoard_hint(ROOM_INDEX_DATA *room);
 void remove_hoard_hint(ROOM_INDEX_DATA *room);

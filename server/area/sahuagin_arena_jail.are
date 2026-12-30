@@ -1346,7 +1346,7 @@ underwater. The walls are crumbling and filthy, and its bars rusty, but it is
 robust and intact, and quite capable of containing and restraining anyone
 unfortunate enough to find themselves locked in it.  The only exit is north.{x
 ~
-0 4|8 12
+0 4|8|8388608 12
 D0
 ~
 ~
@@ -1359,7 +1359,7 @@ underwater. The walls are crumbling and filthy, and its bars rusty, but it is
 robust and intact, and quite capable of containing and restraining anyone
 unfortunate enough to find themselves locked in it.  The only exit is north.{x
 ~
-0 4|8 12
+0 4|8|8388608 12
 D0
 ~
 ~
@@ -1373,7 +1373,7 @@ and an atmosphere of cruel efficiency permeates the space. Cells lie south and
 up from here, and a door to the north leads out of the jail and to the arena's
 southern seating area. The administration area continues east.<0>
 ~
-0 0 12
+0 8388608 12
 D0
 ~
 ~
@@ -1400,7 +1400,7 @@ administration area. Guards wander to and fro keeping an eye on the prisoners,
 and an atmosphere of cruel efficiency permeates the space. Cells lie south and
 up from here. The administration area continues east and west.<0>
 ~
-0 0 12
+0 8388608 12
 D1
 ~
 ~
@@ -1427,7 +1427,7 @@ administration area. Guards wander to and fro keeping an eye on the prisoners,
 and an atmosphere of cruel efficiency permeates the space. Cells lie east and
 up from here. The administration area continues west.<0>
 ~
-0 0 12
+0 8388608 12
 D1
 You see an air-filled cell containing miserable-looking humans.
 ~
@@ -1452,7 +1452,7 @@ of the cell are rusty, but it is robust and intact, and quite capable of
 containing and restraining its inhabitants.  The cell continues upwards.
 The door is to the west.{x
 ~
-0 8 0
+0 8|8388608 0
 D3
 ~
 ~
@@ -2669,7 +2669,7 @@ robust and intact, and quite capable of containing and restraining anyone
 unfortunate enough to find themselves locked in it. The cell continues south,
 but the only way out is through the door below you.{x
 ~
-0 4|8 12
+0 4|8|8388608 12
 D2
 ~
 ~
@@ -2687,7 +2687,7 @@ robust and intact, and quite capable of containing and restraining anyone
 unfortunate enough to find themselves locked in it. The cell continues south,
 but the only way out is through the door below you.{x
 ~
-0 4|8 12
+0 4|8|8388608 12
 D2
 ~
 ~
@@ -2704,7 +2704,7 @@ underwater. The walls are crumbling and filthy, and its bars rusty, but it is
 robust and intact, and quite capable of containing and restraining anyone
 unfortunate enough to find themselves locked in it.  The only exit is down.{x
 ~
-0 4|8 12
+0 4|8|8388608 12
 D5
 ~
 ~

@@ -329,15 +329,10 @@ done:
         return ok;
 }
 
-static bool admits(CHAR_DATA *ch, COMPANION *p)
+/* NO_MOB keeps wanderers out. A companion can still follow its owner
+ * to the healer at Midgaard's temple altar. */
+static bool pet_terrain(ROOM_INDEX_DATA *room, unsigned long int affects)
 {
-        ROOM_INDEX_DATA *room = ch->in_room;
-        MOB_INDEX_DATA *index = get_mob_index(p->vnum);
-        /* NO_MOB stops wandering, not pets following their owners. The
-         * healer at Midgaard's temple altar is in just such a room. */
-        if (!room || !index
-        || room->vnum == ROOM_VNUM_LIMBO || !undead_can_spawn_in_room(index, room))
-                return FALSE;
         switch (room->sector_type)
         {
         case SECT_UNDERWATER:
@@ -345,12 +340,26 @@ static bool admits(CHAR_DATA *ch, COMPANION *p)
                 return FALSE;
         case SECT_WATER_NOSWIM:
         case SECT_AIR:
-                return !!IS_SET(index->affected_by, AFF_FLYING);
+                return !!IS_SET(affects, AFF_FLYING);
         case SECT_WATER_SWIM:
-                return !!IS_SET(index->affected_by, AFF_FLYING | AFF_SWIM);
+                return !!IS_SET(affects, AFF_FLYING | AFF_SWIM);
         default:
                 return TRUE;
         }
+}
+
+static bool admits(CHAR_DATA *ch, COMPANION *p)
+{
+        ROOM_INDEX_DATA *room = ch->in_room;
+        MOB_INDEX_DATA *index = get_mob_index(p->vnum);
+        return room && index && room->vnum != ROOM_VNUM_LIMBO
+            && undead_can_spawn_in_room(index, room) && pet_terrain(room, index->affected_by);
+}
+
+bool pet_can_travel(CHAR_DATA *pet, ROOM_INDEX_DATA *room)
+{
+        return pet_owner(pet) && room && room->vnum != ROOM_VNUM_LIMBO
+            && undead_can_travel_to_room(pet, room) && pet_terrain(room, pet->affected_by);
 }
 
 static void remove_pet(COMPANION *p)

@@ -1448,6 +1448,12 @@ void do_put(CHAR_DATA *ch, char *argument)
                 return;
         }
 
+        if (is_portkey(container))
+        {
+                send_to_char("The portkey must stay empty.\n\r", ch);
+                return;
+        }
+
         if (container->item_type != ITEM_CONTAINER)
         {
                 if (container->item_type != ITEM_TURRET)
@@ -3708,7 +3714,7 @@ void do_enter(CHAR_DATA *ch, char *argument)
         {
                 for (obj = ch->in_room->contents; obj; obj = obj->next_content)
                 {
-                        if (obj->item_type == ITEM_PORTAL)
+                        if (obj->item_type == ITEM_PORTAL && obj->pIndexData->vnum != OBJ_VNUM_NEXUS)
                                 break;
                 }
 
@@ -3730,6 +3736,12 @@ void do_enter(CHAR_DATA *ch, char *argument)
         if (obj->item_type != ITEM_PORTAL)
         {
                 send_to_char("You can't enter that.\n\r", ch);
+                return;
+        }
+
+        if (obj->pIndexData->vnum == OBJ_VNUM_NEXUS)
+        {
+                enter_nexus(ch, obj);
                 return;
         }
 
@@ -6523,6 +6535,13 @@ int get_cost(CHAR_DATA *keeper, OBJ_DATA *obj, bool fBuy)
 
         if (!obj || !(pShop = keeper->pIndexData->pShop))
                 return 0;
+
+        if (!fBuy && is_portkey(obj))
+                return 0;
+
+        /* Trade in warp stones at a common price, regardless of shop markup. */
+        if (obj->pIndexData->vnum == OBJ_VNUM_WARP_STONE)
+                return fBuy ? 200 * COIN_GOLD : 0;
 
         if (fBuy)
                 cost = (int64_t)obj->cost * (pShop->profit_buy + INT64_C(100)) / 100;

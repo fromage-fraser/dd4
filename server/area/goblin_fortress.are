@@ -1709,7 +1709,7 @@ torture devices here, including the iron maiden, the stretcher, and the rack.
 There is blood covering the walls, and there is the horrible stench of death.
 The door to the north leads back to the dungeon.
 ~
-0 8 0
+0 8|8388608 0
 D0
 The dungeon lies to the north.~
 door~

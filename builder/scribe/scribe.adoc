@@ -7887,9 +7887,30 @@ no_mount          room may not be entered while mounted
 toxic    healing slowed, chance of being poisoned
 no_weather        weather effects prevented in room
 no_undead         bars undead NPCs; player vampires take sunlight-level harm
+no_gateway        blocks player portkeys and nexuses at either end
 no_drop           objects may not be dropped in room
 E.g.    rf  safe healing no_mob
 ----
+
+==== Player gateways
+
+Use `rf  no_gateway` (8388608) where a shortcut would spoil a puzzle, bypass
+a lock or let a party escape a trial. Add it alongside the other room flags.
+For instance, `rf  safe no_gateway` keeps a safe room safe. Check the whole
+protected space. A party could still open a link in an adjoining room.
+
+The server checks both ends when opening a nexus or using a portkey. You
+cannot bind a portkey in a protected room. This flag leaves ordinary exits,
+builder portals, recall and Pattern Return alone. Existing no-recall rooms
+already block player gateways. Safe rooms alone allow them.
+
+Reserve Limbo object 596 for warp stones. Use it for intended stock or
+rewards. The server creates both ends of a nexus from 597. Never reset 597
+or use it as an ordinary portal. Create Portkey binds the player's actual
+item. The older portal 590 has no part in the spell. Create Portkey and
+Nexus require direct casting and cannot be put on magical items.
+
+==== Undead wards
 
 `no_undead` is a permanent room setting, not the temporary Ward Against Undead
 spell. It checks ordinary exit travel (including following, hunting and

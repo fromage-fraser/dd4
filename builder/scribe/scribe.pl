@@ -700,6 +700,7 @@ my %room_rf = (
         toxic           => 1048576,
         no_weather      => 2097152,
         no_undead       => 4194304,
+        no_gateway      => 8388608,
         no_drop         => 9223372036854775808,
         nodrop          => 9223372036854775808,
 
@@ -2526,6 +2527,19 @@ sub check_object_values(\%) {
 
     $err .= " type '$obj_ty[$type]':";
 
+
+    # These two spells require a player, an argument and a warp stone.
+    my @slots = ($type == 2 || $type == 10 || $type == 28 || $type == 26 || $type == 54)
+              ? qw/v1 v2 v3/
+              : ($type == 3 || $type == 4 || $type == 50 || $type == 51) ? ('v3') : ();
+    for my $slot (@slots) {
+        my $spell = $$obj{$slot} || '';
+        $spell =~ s/'//g;
+        if ($spell =~ /^\s*(create\s+portkey|nexus)\s*$/i) {
+            print "$err $slot '$spell' must be cast directly by a player\n";
+            $errors++;
+        }
+    }
 
     #  Light sources
 

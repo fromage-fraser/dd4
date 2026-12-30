@@ -3767,7 +3767,7 @@ This room is filled to overflowing with treasure like you had never imagined.
 Chalices, staves, lanterns, bowls, hangings, carpets, you can't believe your
 eyes!  This room must contain the riches of a whole dynasty!
 ~
-0 1|8 0
+0 1|8|8388608 0
 D2
 ~
 door treasury~
