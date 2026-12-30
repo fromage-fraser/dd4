@@ -5774,6 +5774,7 @@ CD *create_mobile args((MOB_INDEX_DATA * pMobIndex));
 CD *create_mobile_at_level args((MOB_INDEX_DATA *pMobIndex, int level));
 CD *create_mobile_as args((MOB_INDEX_DATA *index, const char *archetype));
 OD *create_object args((OBJ_INDEX_DATA * pObjIndex, int level, char *rank, int randomise));
+uint64_t allocate_target_id(void);
 void clear_char args((CHAR_DATA * ch));
 void free_char args((CHAR_DATA * ch));
 const EXTRA_DESCR_DATA *get_extra_descr args((const char *name, const EXTRA_DESCR_DATA *ed));

@@ -1286,16 +1286,22 @@ void trapdamage(CHAR_DATA *ch, OBJ_DATA *obj)
                 }
         }
         else {
-                CHAR_DATA *wch_next = NULL;
+                ACTION_ROOM_TARGET *targets;
+                size_t count;
+                size_t i;
                 const int base_dam = dam;
 
-                for (wch = ch->in_room->people; wch; wch = wch_next) {
-                        wch_next = wch->next_in_room;
-
-                        if (obj->trap_dam == TRAP_DAM_POISON && !can_be_poisoned(wch))
+                targets = action_room_snapshot(room, &count);
+                if (!targets)
+                        return;
+                for (i = 0; i < count; i++) {
+                        if (obj->deleted)
+                                break;
+                        wch = targets[i].character;
+                        if (!action_character_in_room(wch, room, targets[i].deaths))
                                 continue;
 
-                        if (wch->deleted || wch->position == POS_DEAD)
+                        if (obj->trap_dam == TRAP_DAM_POISON && !can_be_poisoned(wch))
                                 continue;
 
                         if (physical_damage && !IS_NPC(wch)
@@ -1417,6 +1423,7 @@ void trapdamage(CHAR_DATA *ch, OBJ_DATA *obj)
                                 raw_kill( wch, wch, TRUE );
                         }
                 }
+                free(targets);
         }
         return;
 }

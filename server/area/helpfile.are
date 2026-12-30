@@ -2011,6 +2011,10 @@ blocking unrelated directions.
 - You must be awake to start a tell. You can still reply in your sleep.
 - Warlocks can bind portkeys. True Mages can open a two-way nexus.
 - Magic shops and questmasters now sell warp stones. HELP WARP STONE.
+- Portkeys carry only consenting passengers; gateway spells cannot be imbued.
+- Room traps still hit remaining targets when a companion retreats.
+- Staff map previews show all six exit directions.
+- Nested mobile-program conditionals skip the correct branches.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~

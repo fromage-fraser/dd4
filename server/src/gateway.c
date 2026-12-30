@@ -218,9 +218,18 @@ static void let_go(PC_DATA *pc)
         pc->touch_ticks = 0;
 }
 
+static bool touching_portkey(const CHAR_DATA *ch, const OBJ_DATA *key)
+{
+        return key->target_id != 0 && !ch->deleted && !IS_NPC(ch)
+            && ch->pcdata && ch->pcdata->touch_ticks > 0
+            && ch->pcdata->touching_key == key->target_id;
+}
+
 static void release_hands(GATEWAY *g)
 {
         g->countdown = 0;
+        if (!g->first->target_id)
+                return;
         for (CHAR_DATA *p = char_list; p; p = p->next)
                 if (!p->deleted && !IS_NPC(p) && p->pcdata
                 && p->pcdata->touching_key == g->first->target_id)
@@ -544,7 +553,7 @@ bool gateway_cast(CHAR_DATA *ch, int sn, char *argument, bool commit)
 
 static bool usable_key(CHAR_DATA *ch, GATEWAY *g)
 {
-        if (!ordinary(g->first))
+        if (!g->first->target_id || !ordinary(g->first))
                 return refuse(ch, "The portkey must be unworn, ordinary and empty.\n\r");
         if (ch->in_room == g->anchor)
                 return refuse(ch, "The portkey already leads here.\n\r");
@@ -625,7 +634,7 @@ void do_portkey(CHAR_DATA *ch, char *argument)
         g->countdown = 3 * PULSE_PER_SECOND;
         /* A world tick can fall in the middle of the countdown. */
         for (CHAR_DATA *p = ch->in_room->people; p; p = p->next_in_room)
-                if (online(p) && p->pcdata->touching_key == g->first->target_id)
+                if (online(p) && touching_portkey(p, g->first))
                         p->pcdata->touch_ticks = 2;
         send_to_char("Your portkey leaves in three seconds. Use PORTKEY CANCEL to stop it.\n\r", ch);
         act("{M$n holds up $p. Violet runes flare into life!{x", ch, g->first, NULL, TO_ROOM);
@@ -654,7 +663,7 @@ static void depart(GATEWAY *g)
         size_t count = 1;
         for (CHAR_DATA *p = from->people; p; p = p->next_in_room)
         {
-                if (p == holder || p->deleted || IS_NPC(p) || p->pcdata->touching_key != item->target_id)
+                if (p == holder || !touching_portkey(p, item))
                         continue;
                 if (!ready(p, to))
                 {
@@ -673,7 +682,7 @@ static void depart(GATEWAY *g)
         count = 0;
         party[count++] = holder;
         for (CHAR_DATA *p = from->people; p; p = p->next_in_room)
-                if (p != holder && !p->deleted && !IS_NPC(p) && p->pcdata->touching_key == item->target_id)
+                if (p != holder && touching_portkey(p, item))
                         party[count++] = p;
 
         extract_obj(item);

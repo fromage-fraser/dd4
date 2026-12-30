@@ -1529,7 +1529,10 @@ char *mprog_process_if( char *ifchck, char *com_list, CHAR_DATA *mob,
          return com_list;
        if ( !str_cmp( buf, "else" ) )
        {
-           while ( str_cmp( buf, "endif" ) )
+           unsigned depth = 0;
+
+           /* Only the ENDIF paired with this IF ends the skipped ELSE. */
+           for ( ; ; )
            {
                cmnd     = com_list;
                com_list = mprog_next_command( com_list );
@@ -1541,9 +1544,16 @@ char *mprog_process_if( char *ifchck, char *com_list, CHAR_DATA *mob,
                         mob->pIndexData->vnum );
                    return null;
                }
-               morebuf = one_argument( cmnd,buf );
+               one_argument( cmnd, buf );
+               if ( !str_cmp( buf, "if" ) )
+                 ++depth;
+               else if ( !str_cmp( buf, "endif" ) )
+               {
+                   if ( depth == 0 )
+                     return com_list;
+                   --depth;
+               }
            }
-           return com_list;
        }
        mprog_process_cmnd( cmnd, mob, actor, obj, vo, rndm );
        cmnd     = com_list;
@@ -1559,8 +1569,22 @@ char *mprog_process_if( char *ifchck, char *com_list, CHAR_DATA *mob,
    }
  else /*false ifcheck, find else and do existing commands or quit at endif*/
    {
-     while ( ( str_cmp( buf, "else" ) ) && ( str_cmp( buf, "endif" ) ) )
+     unsigned depth = 0;
+
+     /* An inner ELSE or ENDIF is not the boundary for a false outer IF. */
+     for ( ; ; )
        {
+         if ( !str_cmp( buf, "if" ) )
+           ++depth;
+         else if ( !str_cmp( buf, "endif" ) )
+         {
+             if ( depth == 0 )
+               break;
+             --depth;
+         }
+         else if ( depth == 0 && !str_cmp( buf, "else" ) )
+           break;
+
          cmnd     = com_list;
          com_list = mprog_next_command( com_list );
          while ( *cmnd == ' ' )
