@@ -145,6 +145,7 @@ const struct cmd_type cmd_table[] =
         {"autoloot", do_autoloot, POS_DEAD, 0, LOG_NORMAL},
         {"autolevel", do_autolevel, POS_DEAD, 0, LOG_NORMAL},
         {"autosac", do_autosac, POS_DEAD, 0, LOG_NORMAL},
+        {"autosplit", do_autosplit, POS_DEAD, 0, LOG_NORMAL},
         {"blank", do_blank, POS_DEAD, 0, LOG_NORMAL},
         {"brief", do_brief, POS_DEAD, 0, LOG_NORMAL},
         {"channels", do_channels, POS_DEAD, 0, LOG_NORMAL},

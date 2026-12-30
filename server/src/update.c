@@ -4604,6 +4604,34 @@ static void gmcp_room_view(DESCRIPTOR_DATA *d, ROOM_INDEX_DATA *room)
         gmcp_room_exits(d, room);
 }
 
+/* Char.Config sends the whole list, even if only one option changed. */
+void gmcp_update_config(DESCRIPTOR_DATA *d)
+{
+        CHAR_DATA *ch = d->character;
+
+        if (!d->pProtocol || !d->pProtocol->bGMCP || !ch || IS_NPC(ch))
+                return;
+
+        UpdateGMCPNumber(d, GMCP_CONFIG_AUTOEXIT, IS_SET(ch->act, PLR_AUTOEXIT) ? 1 : 0);
+        UpdateGMCPNumber(d, GMCP_CONFIG_AUTOLOOT, IS_SET(ch->act, PLR_AUTOLOOT) ? 1 : 0);
+        UpdateGMCPNumber(d, GMCP_CONFIG_AUTOSAC, IS_SET(ch->act, PLR_AUTOSAC) ? 1 : 0);
+        UpdateGMCPNumber(d, GMCP_CONFIG_AUTOCOIN, IS_SET(ch->act, PLR_AUTOCOIN) ? 1 : 0);
+        UpdateGMCPNumber(d, GMCP_CONFIG_AUTOSPLIT, IS_SET(ch->act, PLR_AUTOSPLIT) ? 1 : 0);
+        UpdateGMCPNumber(d, GMCP_CONFIG_AUTOWIELD, IS_SET(ch->act, PLR_AUTOWIELD) ? 1 : 0);
+        UpdateGMCPNumber(d, GMCP_CONFIG_AUTOLEVEL, IS_SET(ch->act, PLR_AUTOLEVEL) ? 1 : 0);
+        UpdateGMCPNumber(d, GMCP_CONFIG_BLANK, IS_SET(ch->act, PLR_BLANK) ? 1 : 0);
+        UpdateGMCPNumber(d, GMCP_CONFIG_BRIEF, IS_SET(ch->act, PLR_BRIEF) ? 1 : 0);
+        UpdateGMCPNumber(d, GMCP_CONFIG_COMBINE, IS_SET(ch->act, PLR_COMBINE) ? 1 : 0);
+        UpdateGMCPNumber(d, GMCP_CONFIG_TARGETMODE, IS_SET(ch->act, PLR_TARGETMODE) ? 1 : 0);
+        UpdateGMCPNumber(d, GMCP_CONFIG_PROMPT, IS_SET(ch->act, PLR_PROMPT) ? 1 : 0);
+        UpdateGMCPNumber(d, GMCP_CONFIG_ANSI, IS_SET(ch->act, PLR_ANSI) ? 1 : 0);
+        UpdateGMCPNumber(d, GMCP_CONFIG_GAG, ch->gag);
+        UpdateGMCPNumber(d, GMCP_CONFIG_QUIET, ch->silent_mode);
+        UpdateGMCPNumber(d, GMCP_CONFIG_ALLOWEQ, ch->pcdata->allow_look);
+        UpdateGMCPNumber(d, GMCP_CONFIG_TELNETGA, IS_SET(ch->act, PLR_TELNET_GA) ? 1 : 0);
+        UpdateGMCPNumber(d, GMCP_CONFIG_TELL, IS_SET(ch->act, PLR_NO_TELL) ? 0 : 1);
+}
+
 void gmcp_update(void)
 {
         DESCRIPTOR_DATA *d;
@@ -4642,6 +4670,7 @@ void gmcp_update(void)
                          * differs from the last body sent to this descriptor.
                          */
                         gmcp_send_channel_state(d->character);
+                        gmcp_update_config(d);
 
                         UpdateGMCPString(d, GMCP_NAME, d->character->name);
                         UpdateGMCPString(d, GMCP_RACE, race_table[d->character->race].race_name);

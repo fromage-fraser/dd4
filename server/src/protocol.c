@@ -3434,6 +3434,7 @@ const struct gmcp_variable_struct GMCPVariableTable[GMCP_MAX + 1] =
         {GMCP_CONFIG_AUTOLOOT, GMCP_CONFIG, "autoloot", GMCP_NUMBER},
         {GMCP_CONFIG_AUTOSAC, GMCP_CONFIG, "autosac", GMCP_NUMBER},
         {GMCP_CONFIG_AUTOCOIN, GMCP_CONFIG, "autocoin", GMCP_NUMBER},
+        {GMCP_CONFIG_AUTOSPLIT, GMCP_CONFIG, "autosplit", GMCP_NUMBER},
         {GMCP_CONFIG_AUTOWIELD, GMCP_CONFIG, "autowield", GMCP_NUMBER},
         {GMCP_CONFIG_AUTOLEVEL, GMCP_CONFIG, "autolevel", GMCP_NUMBER},
         {GMCP_CONFIG_BLANK, GMCP_CONFIG, "blank", GMCP_NUMBER},
