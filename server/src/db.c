@@ -82,7 +82,7 @@ AUCTION_DATA *auction;
  */
 static uint64_t next_target_id = 1;
 
-static uint64_t allocate_target_id(void)
+uint64_t allocate_target_id(void)
 {
         if (next_target_id == 0)
         {
