@@ -176,9 +176,14 @@ customised, only turned on/off or have their relative volume adjusted.
 Overridable Footstep Foley for NPCs
 ===================================
 
-By default mobiles have the footstep sounds of a medium-sized humanoid, modified
-by terrain type.  If you wish to override these on a per-mob basis, you can do
-it like so:
+A mobile inherits a gait from its body species unless its archetype supplies
+one. The listener hears the version for their own terrain. A flying creature
+can use a separate flight recording. Unassigned mobs use the ordinary set.
+The mount supplies the sound for a rider. Sneaking stays silent.
+
+A registered FStep key overrides the gait for that mobile on that terrain,
+including during flight. Other terrains keep their inherited recordings.
+Check mstat for the gait, the current key and all the mobile's overrides.
 
 Add any of the following keys (for the terrain-type foley you want to override
 for the mob) after the mob's #MOBILES entry, where the "3060" is the mob's vnum:
@@ -192,6 +197,7 @@ FStepMountain sfx.foley.mob.3060.mountain~
 FStepDesert sfx.foley.mob.3060.desert~
 FStepSwamp sfx.foley.mob.3060.swamp~
 FStepWater sfx.foley.mob.3060.water~
+FStepNoSwim sfx.foley.mob.3060.noswim~
 FStepUnderwater sfx.foley.mob.3060.underwater~
 FStepUnderwaterGround sfx.foley.mob.3060.underwater_ground~
 FStepAir sfx.foley.mob.3060.air~

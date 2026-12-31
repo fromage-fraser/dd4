@@ -42,6 +42,7 @@ const struct species_type species_table[MAX_SPECIES] =
          * hp, damage, critical and haste modifier defaults
          * height, weight, size and language defaults
          * default special-function names
+         * special chances, ghost phase, body length and optional footstep gait
          */
 
         {
@@ -108,7 +109,8 @@ const struct species_type species_table[MAX_SPECIES] =
                 NULL, NULL, NULL,
                 MOB_SPECIAL_CHANCES_INHERIT,
                 GHOST_PHASE_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "dragon",
@@ -132,7 +134,8 @@ const struct species_type species_table[MAX_SPECIES] =
                 NULL, NULL, NULL,
                 MOB_SPECIAL_CHANCES_INHERIT,
                 GHOST_PHASE_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DRAGON
         },
 
         {
@@ -151,7 +154,8 @@ const struct species_type species_table[MAX_SPECIES] =
                 NULL, NULL, NULL,
                 MOB_SPECIAL_CHANCES_INHERIT,
                 GHOST_PHASE_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_CHAMELEON
         },
 
         {
@@ -169,7 +173,8 @@ const struct species_type species_table[MAX_SPECIES] =
                 NULL, NULL, NULL,
                 MOB_SPECIAL_CHANCES_INHERIT,
                 GHOST_PHASE_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_SNAKE
         },
 
         {
@@ -204,7 +209,8 @@ const struct species_type species_table[MAX_SPECIES] =
                 NULL, NULL, NULL,
                 MOB_SPECIAL_CHANCES_INHERIT,
                 GHOST_PHASE_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_BAT
         },
 
         {
@@ -222,7 +228,8 @@ const struct species_type species_table[MAX_SPECIES] =
                 NULL, NULL, NULL,
                 MOB_SPECIAL_CHANCES_INHERIT,
                 GHOST_PHASE_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DRAGON
         },
 
         {
@@ -327,7 +334,8 @@ const struct species_type species_table[MAX_SPECIES] =
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
                 NULL, NULL, NULL,
                 MOB_SPECIAL_CHANCES_INHERIT,
-                GHOST_PHASE_NONE, MOB_TEMPLATE_UNSET
+                GHOST_PHASE_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_CLOP
         },
         /* The archetype supplies the avian and mammalian details of a hybrid. */
         {
@@ -440,7 +448,8 @@ const struct species_type species_table[MAX_SPECIES] =
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
                 NULL, NULL, NULL,
                 MOB_SPECIAL_CHANCES_INHERIT, GHOST_PHASE_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_HAWK
         },
         /* Dolphins and whales are mammals with flippers and flukes, not fish. */
         {
@@ -490,7 +499,8 @@ const struct species_type species_table[MAX_SPECIES] =
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
                 NULL, NULL, NULL,
                 MOB_SPECIAL_CHANCES_INHERIT, GHOST_PHASE_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_SPIDER
         },
         {
                 "insect",
@@ -522,7 +532,8 @@ const struct species_type species_table[MAX_SPECIES] =
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
                 NULL, NULL, NULL,
                 MOB_SPECIAL_CHANCES_INHERIT, GHOST_PHASE_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_SPIDER
         },
         /* Living plants have sap, but no animal blood or pain sensation. */
         {
@@ -568,7 +579,8 @@ const struct species_type species_table[MAX_SPECIES] =
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
                 NULL, NULL, NULL,
                 MOB_SPECIAL_CHANCES_INHERIT, GHOST_PHASE_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_SPIDER
         },
         /* These fungi have a thinking body, without animal organs or eyes. */
         {
@@ -680,7 +692,8 @@ const struct species_type species_table[MAX_SPECIES] =
                 NULL, NULL, NULL,
                 MOB_SPECIAL_CHANCES_INHERIT,
                 GHOST_PHASE_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_CHAMELEON
         },
         {
                 "geometric_being",
@@ -875,6 +888,7 @@ const struct mob_type mob_table[MAX_MOB] =
          * hp, damage, critical and haste scalar overrides
          * height, weight, size and language scalar overrides
          * default special-function overrides
+         * XP, special chances, ghost phase, family, body length and optional gait
          */
 
         {
@@ -900,7 +914,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 70, 55, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 110
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 110,
+                .footstep_gait = GAIT_CLOP
         },
 
         {
@@ -1093,7 +1108,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_SEMI_MATERIAL,
                 CREATURE_FAMILY_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "wight", "humanoid", "icon1", "icon2",
@@ -1210,7 +1226,8 @@ const struct mob_type mob_table[MAX_MOB] =
                  */
                 GHOST_PHASE_SEMI_MATERIAL,
                 CREATURE_FAMILY_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "spectre", "humanoid", "icon1", "icon2",
@@ -1266,7 +1283,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 /* Start with the existing semi-material contact rules. */
                 GHOST_PHASE_SEMI_MATERIAL,
                 CREATURE_FAMILY_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "mummy", "humanoid", "icon1", "icon2",
@@ -1310,7 +1328,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_SEMI_MATERIAL,
                 CREATURE_FAMILY_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "death_knight", "humanoid", "icon1", "icon2",
@@ -1581,7 +1600,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_MIST
         },
 
         {
@@ -1614,7 +1634,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE,
-                MOB_TEMPLATE_UNSET
+                MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_MIST
         },
 
         /* The large-bat form has a three-foot body; 10 kg is our estimate. */
@@ -1650,7 +1671,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE,
-                120
+                120,
+                .footstep_gait = GAIT_BAT
         },
 
         ANIMATED_TOY_ARCHETYPE("animated_soft_toy", RES_FIRE, 1),
@@ -1687,7 +1709,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE,
-                90
+                90,
+                .footstep_gait = GAIT_WOLF
         },
 
 
@@ -1783,7 +1806,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE,
                 CREATURE_FAMILY_NONE,
-                800
+                800,
+                .footstep_gait = GAIT_SNAKE
         },
 
         /* The mirror gives the reflection a mind, but no living organs. */
@@ -1951,7 +1975,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 30, 4, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "",
                 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 50
+                CREATURE_FAMILY_NONE, 50,
+                .footstep_gait = GAIT_CAT
         },
         /* This invisible actor runs room scripts rather than living in the world. */
         {
@@ -1978,7 +2003,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 183, 500, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_manticore", "", "",
                 5, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 457
+                CREATURE_FAMILY_NONE, 457,
+                .footstep_gait = GAIT_GRIFFIN
         },
         /* This descriptive human variant adds wings, not celestial powers. */
         {
@@ -2057,7 +2083,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 "spec_swallow", "", "",
                 0, /* The existing Swallow special supplies its XP adjustment. */
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 460
+                CREATURE_FAMILY_NONE, 460,
+                .footstep_gait = GAIT_SNAKE
         },
         /* Rabbits have incisors; their attached teeth supply the ordinary bite. */
         {
@@ -2069,7 +2096,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 25, 2, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "",
                 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 40
+                CREATURE_FAMILY_NONE, 40,
+                .footstep_gait = GAIT_CAT
         },
         /* Colour-specific powers and individual casting remain separate choices. */
         {
@@ -2107,7 +2135,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 152, 600, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "",
                 5, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 275
+                CREATURE_FAMILY_NONE, 275,
+                .footstep_gait = GAIT_GRIFFIN
         },
         /* Cattle and goats share ordinary mammal anatomy. */
         {
@@ -2119,7 +2148,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 150, 650, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "",
                 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 250
+                CREATURE_FAMILY_NONE, 250,
+                .footstep_gait = GAIT_CLOP
         },
         /* Native rock supplies and catches belong to the reviewed giant types. */
         {
@@ -2178,7 +2208,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 10, 12, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "spec_fido", "", "",
                 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 150
+                CREATURE_FAMILY_NONE, 150,
+                .footstep_gait = GAIT_SNAKE
         },
         /* Gnome Village adds reviewed bodies; the last three rows are target identities only. */
         {
@@ -2212,7 +2243,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 3, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "",
                 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 10
+                CREATURE_FAMILY_NONE, 10,
+                .footstep_gait = GAIT_CAT
         },
         {
                 "rat", "quadrupedal_mammal", "icon1", "icon2",
@@ -2223,7 +2255,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 8, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "",
                 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 20
+                CREATURE_FAMILY_NONE, 20,
+                .footstep_gait = GAIT_CAT
         },
         {
                 "fire_bat", "elemental_being", "icon1", "icon2",
@@ -2235,7 +2268,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 30, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "spec_breath_fire_anatomical", "", "",
                 10, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 61
+                CREATURE_FAMILY_NONE, 61,
+                .footstep_gait = GAIT_BAT
         },
         {
                 "giant_hermit_crab", "crustacean", "icon1", "icon2",
@@ -2246,7 +2280,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 152, 350, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "",
                 5, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 250
+                CREATURE_FAMILY_NONE, 250,
+                .footstep_gait = GAIT_SCORPION
         },
         {
                 "kobold", "humanoid", "icon1", "icon2",
@@ -2334,7 +2369,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 100, 70, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 160
+                CREATURE_FAMILY_NONE, 160,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "stag", "quadrupedal_mammal", "icon1", "icon2",
@@ -2343,7 +2379,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 130, 180, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 210
+                CREATURE_FAMILY_NONE, 210,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "eel", "fish", "icon1", "icon2",
@@ -2423,7 +2460,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 150, 450, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_bear", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 280
+                CREATURE_FAMILY_NONE, 280,
+                .footstep_gait = GAIT_BEAR
         },
         {
                 "mosquito_swarm", "insect_swarm", "icon1", "icon2",
@@ -2431,7 +2469,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_poison", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_FLY
         },
         {
                 "wasp_swarm", "insect_swarm", "icon1", "icon2",
@@ -2439,7 +2478,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_poison", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_FLY
         },
         {
                 "badger", "quadrupedal_mammal", "icon1", "icon2",
@@ -2448,7 +2488,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 30, 12, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 70
+                CREATURE_FAMILY_NONE, 70,
+                .footstep_gait = GAIT_BEAR
         },
         {
                 "robin", "bird", "icon1", "icon2",
@@ -2466,7 +2507,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 55, 20, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 100
+                CREATURE_FAMILY_NONE, 100,
+                .footstep_gait = GAIT_TIGER
         },
         {
                 "fox", "quadrupedal_mammal", "icon1", "icon2",
@@ -2475,7 +2517,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 40, 7, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 100
+                CREATURE_FAMILY_NONE, 100,
+                .footstep_gait = GAIT_WOLF
         },
         {
                 "wolf", "quadrupedal_mammal", "icon1", "icon2",
@@ -2484,7 +2527,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 80, 50, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 150
+                CREATURE_FAMILY_NONE, 150,
+                .footstep_gait = GAIT_WOLF
         },
         /* Wargs have their own simple speech; being wild does not make a mount. */
         {
@@ -2494,7 +2538,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 PART_FANGS, 0, 0, 0, 0, 0, 0, 0,
                 100, 120, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 210
+                CREATURE_FAMILY_NONE, 210,
+                .footstep_gait = GAIT_DIREWOLF
         },
         /* Their sturdy saves and elusive movement use ordinary DD4 defences. */
         {
@@ -2583,7 +2628,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 60, 35, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_poison", "", "", 0,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 150
+                CREATURE_FAMILY_NONE, 150,
+                .footstep_gait = GAIT_FLY
         },
         {
                 "spider_empress", "arachnoid_humanoid", "icon1", "icon2",
@@ -2605,7 +2651,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 61, 12, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "ki_rin", "quadrupedal_mammal", "icon1", "icon2",
@@ -2617,7 +2664,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 235, 950, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 400
+                CREATURE_FAMILY_NONE, 400,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "wormkin", "serpentine_reptile", "icon1", "icon2",
@@ -2638,7 +2686,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 180, 55, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_HAWK
         },
         /* A moving cloud has no fixed head or limbs. */
         {
@@ -2684,7 +2733,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 100, 120, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_bear", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 180
+                CREATURE_FAMILY_NONE, 180,
+                .footstep_gait = GAIT_BEAR
         },
         {
                 "hydra", "quadrupedal_reptile", "icon1", "icon2",
@@ -2692,7 +2742,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 250, 3000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 900
+                CREATURE_FAMILY_NONE, 900,
+                .footstep_gait = GAIT_HYDRA
         },
         {
                 "imp", "humanoid", "icon1", "icon2",
@@ -2703,7 +2754,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 61, 12, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "valley_elf", "humanoid", "icon1", "icon2",
@@ -2720,7 +2772,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 80, 60, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_cooshee", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 150
+                CREATURE_FAMILY_NONE, 150,
+                .footstep_gait = GAIT_WOLF
         },
         {
                 "antelope", "quadrupedal_mammal", "icon1", "icon2",
@@ -2729,7 +2782,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 100, 70, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 160
+                CREATURE_FAMILY_NONE, 160,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "bee", "insect", "icon1", "icon2",
@@ -2737,7 +2791,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "spec_poison", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 2
+                CREATURE_FAMILY_NONE, 2,
+                .footstep_gait = GAIT_FLY
         },
         {
                 "enchanted_oak", "plant", "icon1", "icon2",
@@ -2761,7 +2816,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 150, 450, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 230
+                CREATURE_FAMILY_NONE, 230,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "polar_bear", "quadrupedal_mammal", "icon1", "icon2",
@@ -2770,7 +2826,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 200, 900, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_bear", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 400
+                CREATURE_FAMILY_NONE, 400,
+                .footstep_gait = GAIT_BEAR
         },
         {
                 "adult_white_dragon", "dragon", "icon1", "icon2",
@@ -2831,7 +2888,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 350, 25000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_steam_anatomical", "", "", 0,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 1200
+                CREATURE_FAMILY_NONE, 1200,
+                .footstep_gait = GAIT_DRAGON
         },
         /* These wingless lair dwellers keep their own authored behaviour. */
         {
@@ -2872,7 +2930,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 75, 60, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 200
+                CREATURE_FAMILY_NONE, 200,
+                .footstep_gait = GAIT_TIGER
         },
         /* Venom stays opt-in; the school's introductory cobra only bites. */
         {
@@ -2889,7 +2948,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 90, 120, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 160
+                CREATURE_FAMILY_NONE, 160,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "halfling", "humanoid", "icon1", "icon2",
@@ -2913,7 +2973,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 75, 120, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 130
+                CREATURE_FAMILY_NONE, 130,
+                .footstep_gait = GAIT_CLOP
         },
         /* Wings describe the bird; brief fluttering is not full aerial flight. */
         {
@@ -2970,7 +3031,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM,
                 MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "lion", "quadrupedal_mammal", "icon1", "icon2",
@@ -2979,7 +3041,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 110, 190, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 280
+                CREATURE_FAMILY_NONE, 280,
+                .footstep_gait = GAIT_TIGER
         },
         {
                 "elephant", "quadrupedal_mammal", "icon1", "icon2",
@@ -3065,7 +3128,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 PART_FANGS, 0, 0, 0, 0, 0, 0, 0,
                 30, 8, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 60
+                CREATURE_FAMILY_NONE, 60,
+                .footstep_gait = GAIT_CAT
         },
         {
                 "animated_armour", "bipedal_construct", "icon1", "icon2",
@@ -3089,7 +3153,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 183, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "macaw", "bird", "icon1", "icon2",
@@ -3137,7 +3202,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 PART_CLAWS | PART_FANGS, 0, 0, 0, 0, 0, 0, 0,
                 120, 300, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 240
+                CREATURE_FAMILY_NONE, 240,
+                .footstep_gait = GAIT_DIREWOLF
         },
         {
                 "jakyra", "quadrupedal_mammal", "icon1", "icon2",
@@ -3152,7 +3218,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, PART_HORNS, PART_HORNS, 0, 0, 0, 0, 0, 0, 0,
                 220, 350, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "mastodon", "quadrupedal_mammal", "icon1", "icon2",
@@ -3169,7 +3236,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_TEMPLATE_UNSET, 1, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 5, /* The attached stinger uses ordinary Venom. */
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 20
+                CREATURE_FAMILY_NONE, 20,
+                .footstep_gait = GAIT_SCORPION
         },
         {
                 "purple_worm", "limbless_invertebrate", "icon1", "icon2",
@@ -3178,7 +3246,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 MOB_TEMPLATE_UNSET, 12000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_swallow", "", "", 5, /* Venom; Swallow adds its own XP once. */
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 1500
+                CREATURE_FAMILY_NONE, 1500,
+                .footstep_gait = GAIT_SNAKE
         },
         {
                 "adult_brass_dragon", "dragon", "icon1", "icon2",
@@ -3259,7 +3328,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 80, 70, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 120
+                CREATURE_FAMILY_NONE, 120,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "plesiosaur", "quadrupedal_reptile", "icon1", "icon2",
@@ -3300,7 +3370,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 240, 180, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "hell_hound", "quadrupedal_mammal", "icon1", "icon2",
@@ -3309,7 +3380,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 90, 65, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_breath_fire_anatomical", "", "", 0,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 150
+                CREATURE_FAMILY_NONE, 150,
+                .footstep_gait = GAIT_DIREWOLF
         },
         {
                 "acid_hell_hound", "quadrupedal_mammal", "icon1", "icon2",
@@ -3318,7 +3390,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 100, 100, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_breath_fire_anatomical", "", "", 0,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 180
+                CREATURE_FAMILY_NONE, 180,
+                .footstep_gait = GAIT_DIREWOLF
         },
         {
                 "baby_beholder", "limbless_invertebrate", "icon1", "icon2",
@@ -3335,7 +3408,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 150, 140, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 210
+                CREATURE_FAMILY_NONE, 210,
+                .footstep_gait = GAIT_TIGER
         },
         {
                 "stone_golem", "bipedal_construct", "icon1", "icon2",
@@ -3364,7 +3438,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 150, 140, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_lamia", "", "", 0,
-                MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 210
+                MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 210,
+                .footstep_gait = GAIT_TIGER
         },
         {
                 "mimic", "amorphous_organism", "icon1", "icon2",
@@ -3395,7 +3470,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 244, 220, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 10,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "flesh_golem", "bipedal_construct", "icon1", "icon2",
@@ -3481,7 +3557,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 0
+                CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "yeti", "humanoid", "icon1", "icon2",
@@ -3501,7 +3578,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 150, 12000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_frost_anatomical", "", "", 5,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 1500
+                CREATURE_FAMILY_NONE, 1500,
+                .footstep_gait = GAIT_SNAKE
         },
         {
                 "minotaur", "humanoid", "icon1", "icon2",
@@ -3511,7 +3589,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 230, 250, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_horn_gore", "", "", 5,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "mist_hazard", "environmental_hazard", "icon1", "icon2",
@@ -3519,7 +3598,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 0, 0, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "rock_hazard", "environmental_hazard", "icon1", "icon2",
@@ -3559,7 +3639,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 100, 220, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300,
+                .footstep_gait = GAIT_TIGER
         },
         {
                 "decaying_demon", "humanoid", "icon1", "icon2",
@@ -3567,7 +3648,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 240, 220, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 10, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "morepork", "bird", "icon1", "icon2",
@@ -3583,7 +3665,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 100, 250, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 5, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 250
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 250,
+                .footstep_gait = GAIT_SCORPION
         },
         {
                 "sasquatch", "humanoid", "icon1", "icon2",
@@ -3625,7 +3708,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 30, 6, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 50
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 50,
+                .footstep_gait = GAIT_CAT
         },
         {
                 "will_o_wisp", "mysterious_being", "icon1", "icon2",
@@ -3665,7 +3749,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 183, 180, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 10, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "killer_frog", "quadrupedal_amphibian", "icon1", "icon2",
@@ -3705,7 +3790,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 100, 220, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 10, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300,
+                .footstep_gait = GAIT_TIGER
         },
         {
                 /* A conscious manifestation; each avatar keeps its own powers. */
@@ -3724,7 +3810,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 230, 1400, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 5, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 330
+                CREATURE_FAMILY_NONE, 330,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 /* The garden drake keeps its own magical flight and equipment. */
@@ -3734,7 +3821,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 250, 2500, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 1000
+                CREATURE_FAMILY_NONE, 1000,
+                .footstep_gait = GAIT_DRAGON
         },
         {
                 /* River water can think and take a shape without animal organs. */
@@ -3811,7 +3899,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 198, 100, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 5, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 0
+                CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 /* The bite selector does not give the slug anatomical fangs. */
@@ -3873,7 +3962,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 175, 0, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 0
+                CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_MIST
         },
         {
                 /* A small asp keeps its authored venom and ordinary snake organs. */
@@ -3893,7 +3983,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 20, 2, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 50
+                CREATURE_FAMILY_NONE, 50,
+                .footstep_gait = GAIT_CAT
         },
         {
                 /* Its five-centimetre height is the thickness of the carpet. */
@@ -3942,7 +4033,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 213, 300, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 5,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 350
+                CREATURE_FAMILY_NONE, 350,
+                .footstep_gait = GAIT_GRIFFIN
         },
         {
                 /* An individual may replace its forelegs with a human upper body. */
@@ -3953,7 +4045,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 213, 260, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 5,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 330
+                CREATURE_FAMILY_NONE, 330,
+                .footstep_gait = GAIT_GRIFFIN
         },
         {
                 "criosphinx", "quadrupedal_hybrid", "icon1", "icon2",
@@ -3963,7 +4056,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 229, 400, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_horn_gore", "", "", 5,
                 MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 400
+                CREATURE_FAMILY_NONE, 400,
+                .footstep_gait = GAIT_GRIFFIN
         },
         {
                 "androsphinx", "quadrupedal_hybrid", "icon1", "icon2",
@@ -3973,7 +4067,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 244, 500, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_cast_cleric", "spec_terrifying_roar", "", 10,
                 {70, 30, 0}, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 450
+                CREATURE_FAMILY_NONE, 450,
+                .footstep_gait = GAIT_GRIFFIN
         },
         {
                 /* It keeps its shell and mandibles, but no working organs. */
@@ -3986,7 +4081,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 120, 350, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 300
+                CREATURE_FAMILY_NONE, 300,
+                .footstep_gait = GAIT_SPIDER
         },
         {
                 /* Acidic contact replaces a punch; it does not add another hit. */
@@ -4114,7 +4210,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 120, 350, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 366
+                CREATURE_FAMILY_NONE, 366,
+                .footstep_gait = GAIT_SPIDER
         },
         {
                 "bulette", "quadrupedal_hybrid", "icon1", "icon2",
@@ -4134,7 +4231,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 75, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 200
+                CREATURE_FAMILY_NONE, 200,
+                .footstep_gait = GAIT_TIGER
         },
         {
                 /* Slow native regeneration replaces ordinary tick healing. */
@@ -4410,7 +4508,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 150, 0, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 200
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 200,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "energy_mote", "elemental_being", "icon1", "icon2",
@@ -4502,7 +4601,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 150, 400, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_fire_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300,
+                .footstep_gait = GAIT_GRIFFIN
         },
         {
                 "pegasus", "quadrupedal_mammal", "icon1", "icon2",
@@ -4512,7 +4612,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 170, 700, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 260
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 260,
+                .footstep_gait = GAIT_CLOP
         },
         /* Ghost Town gives these bodies their first proper profiles. */
         {
@@ -4523,7 +4624,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 180, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "revenant_spirit", "humanoid", "icon1", "icon2",
@@ -4533,7 +4635,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 175, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_SEMI_MATERIAL, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                GHOST_PHASE_SEMI_MATERIAL, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "haunt", "humanoid", "icon1", "icon2",
@@ -4543,7 +4646,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 175, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_SEMI_MATERIAL, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                GHOST_PHASE_SEMI_MATERIAL, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "crypt_thing", "humanoid", "icon1", "icon2",
@@ -4573,7 +4677,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 183, 65, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_succubus_fascination", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "gray_ooze", "amorphous_organism", "icon1", "icon2",
@@ -4593,7 +4698,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 183, 700, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 270
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 270,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "retriever", "arachnid", "icon1", "icon2",
@@ -4613,7 +4719,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 198, 100, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "orcus_avatar", "humanoid", "icon1", "icon2",
@@ -4623,7 +4730,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 610, 3000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "water_weird", "elemental_being", "icon1", "icon2",
@@ -4743,7 +4851,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 40, 15, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 100
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 100,
+                .footstep_gait = GAIT_SPIDER
         },
         {
                 "giant_maggot", "limbless_invertebrate", "icon1", "icon2",
@@ -4753,7 +4862,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 25, 8, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 100
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 100,
+                .footstep_gait = GAIT_SNAKE
         },
         {
                 "homunculus", "humanoid", "icon1", "icon2",
@@ -4964,7 +5074,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 160, 600, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_cast_psionicist", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 250
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 250,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "dretch", "humanoid", "icon1", "icon2",
@@ -4974,7 +5085,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 110, 45, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "chasme", "insect", "icon1", "icon2",
@@ -4984,7 +5096,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 90, 60, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_demon", "spec_lulling_drone", "", 0, {70, 30, 0},
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 213
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 213,
+                .footstep_gait = GAIT_FLY
         },
         {
                 "babau", "humanoid", "icon1", "icon2",
@@ -4994,7 +5107,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 213, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "yagnoloth", "humanoid", "icon1", "icon2",
@@ -5004,7 +5118,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 366, 450, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "kostchtchie_avatar", "humanoid", "icon1", "icon2",
@@ -5014,7 +5129,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 853, 8000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_GIANT, 0
+                GHOST_PHASE_NONE, CREATURE_FAMILY_GIANT, 0,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "nabassu", "humanoid", "icon1", "icon2",
@@ -5024,7 +5140,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 213, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "cloud_dragon", "dragon", "icon1", "icon2",
@@ -5054,7 +5171,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 213, 350, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_thief", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 305
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 305,
+                .footstep_gait = GAIT_TIGER
         },
         {
                 "gorgimera", "quadrupedal_mammal", "icon1", "icon2",
@@ -5064,7 +5182,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 150, 500, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_fire_anatomical", "spec_paralysing_gas", "", 0, {50, 50, 0},
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 350
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 350,
+                .footstep_gait = GAIT_GRIFFIN
         },
         {
                 "giant_squirrel", "quadrupedal_mammal", "icon1", "icon2",
@@ -5074,7 +5193,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 100, 80, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 240
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 240,
+                .footstep_gait = GAIT_CAT
         },
         /* Authored behaviour and venom roles remain individual area choices. */
         {
@@ -5105,7 +5225,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 40, 15, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 60
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 60,
+                .footstep_gait = GAIT_SPIDER
         },
         {
                 "sea_anemone", "radial_invertebrate", "icon1", "icon2",
@@ -5195,7 +5316,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 60, 200, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 250
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 250,
+                .footstep_gait = GAIT_SCORPION
         },
         {
                 "giant_octopus", "cephalopod", "icon1", "icon2",
@@ -5592,7 +5714,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 180, MOB_TEMPLATE_UNSET, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_fire", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_SEMI_MATERIAL, CREATURE_FAMILY_NONE, 300
+                GHOST_PHASE_SEMI_MATERIAL, CREATURE_FAMILY_NONE, 300,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "three_legged_spirit_horse", "quadrupedal_mammal", "icon1", "icon2",
@@ -5604,7 +5727,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 150, MOB_TEMPLATE_UNSET, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_gas", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_SEMI_MATERIAL, CREATURE_FAMILY_NONE, 230
+                GHOST_PHASE_SEMI_MATERIAL, CREATURE_FAMILY_NONE, 230,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "higue_fire_form", "mysterious_being", "icon1", "icon2",
@@ -5722,7 +5846,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 91, 10, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 5, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 35
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 35,
+                .footstep_gait = GAIT_SCORPION
         },
         {
                 "forged_lava_worm", "limbless_construct", "icon1", "icon2",
@@ -5730,7 +5855,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, RES_FIRE, 0, 0, 0, 0,
                 MOB_TEMPLATE_UNSET, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_breath_fire", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 180
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 180,
+                .footstep_gait = GAIT_SNAKE
         },
         {
                 "lava_lizard", "quadrupedal_reptile", "icon1", "icon2",
@@ -5796,7 +5922,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0, 0, 0, 0,
                 180, 800, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_bear", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300,
+                .footstep_gait = GAIT_BEAR
         },
         {
                 "penguin", "bird", "icon1", "icon2",
@@ -5816,7 +5943,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 80, 50, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 150
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 150,
+                .footstep_gait = GAIT_WOLF
         },
         {
                 "ice_fish", "fish", "icon1", "icon2",
@@ -5866,7 +5994,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 45, 10, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 110
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 110,
+                .footstep_gait = GAIT_WOLF
         },
         {
                 "venomous_vampire", "humanoid", "icon1", "icon2",
@@ -5922,7 +6051,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 100, 85, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "",
                 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 180
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 180,
+                .footstep_gait = GAIT_DIREWOLF
         },
         {
                 "giant_bat", "winged_mammal", "icon1", "icon2",
@@ -5944,7 +6074,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 185, 85, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "",
                 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_BAT
         },
         {
                 "dreadguard", "humanoid", "icon1", "icon2",
@@ -6051,7 +6182,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 100, 4000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_acid_anatomical", "", "",
                 5, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 800
+                CREATURE_FAMILY_NONE, 800,
+                .footstep_gait = GAIT_SNAKE
         },
         {
                 "infernal_wyrm", "dragon", "icon1", "icon2",
@@ -6224,7 +6356,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 MOB_TEMPLATE_UNSET, 2, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "spec_fido", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 50
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 50,
+                .footstep_gait = GAIT_SCORPION
         },
         {
                 "boxfish", "fish", "icon1", "icon2",
@@ -6374,7 +6507,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 MOB_TEMPLATE_UNSET, 150, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_cast_electric", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 400
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 400,
+                .footstep_gait = GAIT_SNAKE
         },
         {
                 "bay", "humanoid", "icon1", "icon2",
@@ -6434,7 +6568,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 75, 80, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 220
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 220,
+                .footstep_gait = GAIT_TIGER
         },
         {
                 "weretiger", "humanoid", "icon1", "icon2",
@@ -6534,7 +6669,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 0, 250, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_bloodsucker_bite", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 600
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 600,
+                .footstep_gait = GAIT_SNAKE
         },
         {
                 "mist_wolf", "quadrupedal_mammal", "icon1", "icon2",
@@ -6544,7 +6680,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 120, 80, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_breath_gas_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 200
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 200,
+                .footstep_gait = GAIT_WOLF
         },
         {
                 "nighthunter", "humanoid", "icon1", "icon2",
@@ -6564,7 +6701,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 0, 0, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_confusing_presence", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "skeletal_hound", "quadrupedal_mammal", "icon1", "icon2",
@@ -6574,7 +6712,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 50, 8, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 90
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 90,
+                .footstep_gait = GAIT_WOLF
         },
         {
                 "winged_demon", "humanoid", "icon1", "icon2",
@@ -6584,7 +6723,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 220, 160, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "mist_horror", "mysterious_being", "icon1", "icon2",
@@ -6594,7 +6734,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 0, 0, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "shadow_dragon", "dragon", "icon1", "icon2",
@@ -6634,7 +6775,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 175, 0, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "giant_raven", "bird", "icon1", "icon2",
@@ -6684,7 +6826,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 175, 60, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_HAWK
         },
         {
                 "water_giant", "humanoid", "icon1", "icon2",
@@ -6904,7 +7047,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 100, 85, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 180
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 180,
+                .footstep_gait = GAIT_WOLF
         },
         {
                 "iron_golem", "bipedal_construct", "icon1", "icon2",
@@ -7066,7 +7210,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 180, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "mist_dragon", "dragon", "icon1", "icon2",
@@ -7181,7 +7326,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 203, 900, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_fire", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 300,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "winged_dragon", "dragon", "icon1", "icon2",
@@ -7201,7 +7347,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 183, 80, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_succubus_fascination", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "erinyes", "humanoid", "icon1", "icon2",
@@ -7211,7 +7358,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 183, 75, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "bone_golem", "bipedal_construct", "icon1", "icon2",
@@ -7231,7 +7379,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 91, 12, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "spec_stiffening_gaze", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 120
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 120,
+                .footstep_gait = GAIT_HAWK
         },
         {
                 "hrulgin", "quadrupedal_mammal", "icon1", "icon2",
@@ -7241,7 +7390,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 160, 450, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 245
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 245,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "ancient_black_dragon", "dragon", "icon1", "icon2",
@@ -7285,7 +7435,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_FLY
         },
         {
                 "information_wisp", "mysterious_being", "icon1", "icon2",
@@ -7357,7 +7508,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 220, 160, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "guardian_manifestation", "head_only", "icon1", "icon2",
@@ -7423,7 +7575,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 110, 190, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 280
+                CREATURE_FAMILY_NONE, 280,
+                .footstep_gait = GAIT_TIGER
         },
         {
                 "giant_scorpion", "arachnid", "icon1", "icon2",
@@ -7431,7 +7584,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 80, 250, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 300
+                CREATURE_FAMILY_NONE, 300,
+                .footstep_gait = GAIT_SCORPION
         },
         {
                 "ram", "quadrupedal_mammal", "icon1", "icon2",
@@ -7439,7 +7593,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 85, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 140
+                CREATURE_FAMILY_NONE, 140,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "large_fish", "fish", "icon1", "icon2",
@@ -7537,7 +7692,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 175, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "hell_weed", "plant", "icon1", "icon2",
@@ -7557,7 +7713,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 60, 200, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 230
+                CREATURE_FAMILY_NONE, 230,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "ice_devil", "humanoid", "icon1", "icon2",
@@ -7567,7 +7724,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 250, 200, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_frost_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "killer_penguin", "bird", "icon1", "icon2",
@@ -7597,7 +7755,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 90, 30, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "meat_carcass", "limbless_construct", "icon1", "icon2",
@@ -7637,7 +7796,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 250, 220, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "stomach_dragon", "dragon", "icon1", "icon2",
@@ -7657,7 +7817,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 240, 600, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "ant", "insect", "icon1", "icon2",
@@ -7667,7 +7828,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 1
+                CREATURE_FAMILY_NONE, 1,
+                .footstep_gait = GAIT_SPIDER
         },
         {
                 "cockatoo", "bird", "icon1", "icon2",
@@ -7707,7 +7869,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 30, 10, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 90
+                CREATURE_FAMILY_NONE, 90,
+                .footstep_gait = GAIT_SPIDER
         },
         {
                 "gorilla", "humanoid", "icon1", "icon2",
@@ -7737,7 +7900,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 75, 70, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 220
+                CREATURE_FAMILY_NONE, 220,
+                .footstep_gait = GAIT_TIGER
         },
         {
                 "silver_dragon_wyrmling", "dragon", "icon1", "icon2",
@@ -7757,7 +7921,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 5, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 20
+                CREATURE_FAMILY_NONE, 20,
+                .footstep_gait = GAIT_SCORPION
         },
         {
                 "acid_burrower", "limbless_invertebrate", "icon1", "icon2",
@@ -7777,7 +7942,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 400, MOB_TEMPLATE_UNSET, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_lightning", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "air_dragon_elemental", "elemental_being", "icon1", "icon2",
@@ -7787,7 +7953,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 400, MOB_TEMPLATE_UNSET, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_lightning_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 1600
+                CREATURE_FAMILY_NONE, 1600,
+                .footstep_gait = GAIT_DRAGON
         },
         {
                 "animated_refuse", "bipedal_construct", "icon1", "icon2",
@@ -7837,7 +8004,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 400, 3000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_acid_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "earth_dragon_elemental", "elemental_being", "icon1", "icon2",
@@ -7847,7 +8015,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 400, 20000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 1600
+                CREATURE_FAMILY_NONE, 1600,
+                .footstep_gait = GAIT_DRAGON
         },
         {
                 "elemental_golem", "bipedal_construct", "icon1", "icon2",
@@ -7867,7 +8036,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 350, MOB_TEMPLATE_UNSET, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_fire_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 1200
+                CREATURE_FAMILY_NONE, 1200,
+                .footstep_gait = GAIT_DRAGON
         },
         {
                 "fire_orb", "elemental_being", "icon1", "icon2",
@@ -7887,7 +8057,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 350, 600, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "half_giant", "humanoid", "icon1", "icon2",
@@ -7927,7 +8098,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 61, 12, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "slimer", "serpentine_reptile", "icon1", "icon2",
@@ -7957,7 +8129,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 400, 15000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_acid_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 1200
+                CREATURE_FAMILY_NONE, 1200,
+                .footstep_gait = GAIT_DRAGON
         },
         {
                 "storm_giant", "humanoid", "icon1", "icon2",
@@ -7977,7 +8150,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 400, 3000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_frost", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "water_dragon_elemental", "elemental_being", "icon1", "icon2",
@@ -7987,7 +8161,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 400, 5000, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_frost_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 1600
+                CREATURE_FAMILY_NONE, 1600,
+                .footstep_gait = GAIT_DRAGON
         },
         {
                 "winged_mutant", "humanoid", "icon1", "icon2",
@@ -8027,7 +8202,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 150, 350, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 240
+                CREATURE_FAMILY_NONE, 240,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "mutant_humanoid", "humanoid", "icon1", "icon2",
@@ -8077,7 +8253,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 100, 80, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_poison_contact", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 180
+                CREATURE_FAMILY_NONE, 180,
+                .footstep_gait = GAIT_FLY
         },
         {
                 "mirror_demon", "humanoid", "icon1", "icon2",
@@ -8087,7 +8264,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 175, 75, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "bloodbeast", "serpentine_reptile", "icon1", "icon2",
@@ -8260,7 +8438,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 200, MOB_TEMPLATE_UNSET, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 800
+                CREATURE_FAMILY_NONE, 800,
+                .footstep_gait = GAIT_DRAGON
         },
         {
                 "dust_dweller", "limbless_invertebrate", "icon1", "icon2",
@@ -8280,7 +8459,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 150, 450, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 230
+                CREATURE_FAMILY_NONE, 230,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "mousefolk", "humanoid", "icon1", "icon2",
@@ -8361,7 +8541,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 100, MOB_TEMPLATE_UNSET, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 180
+                CREATURE_FAMILY_NONE, 180,
+                .footstep_gait = GAIT_CAT
         },
         {
                 "horned_jungle_beast", "humanoid", "icon1", "icon2",
@@ -8391,7 +8572,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_breath_frost", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 200
+                CREATURE_FAMILY_NONE, 200,
+                .footstep_gait = GAIT_MIST
         },
         {
                 "werewolf_hybrid", "humanoid", "icon1", "icon2",
@@ -8401,7 +8583,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 200, 110, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DIREWOLF
         },
         {
                 "squirrel", "quadrupedal_mammal", "icon1", "icon2",
@@ -8411,7 +8594,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 20, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 40
+                CREATURE_FAMILY_NONE, 40,
+                .footstep_gait = GAIT_CAT
         },
         {
                 "blood_minion", "humanoid", "icon1", "icon2",
@@ -8513,7 +8697,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 200, MOB_TEMPLATE_UNSET, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET
+                CREATURE_FAMILY_NONE, MOB_TEMPLATE_UNSET,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "clay_giant", "elemental_being", "icon1", "icon2",
@@ -8553,7 +8738,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 20, 20, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 120
+                CREATURE_FAMILY_NONE, 120,
+                .footstep_gait = GAIT_SNAKE
         },
         {
                 "mud_beetle_queen", "insect", "icon1", "icon2",
@@ -8563,7 +8749,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 160, 500, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_fire_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 600
+                CREATURE_FAMILY_NONE, 600,
+                .footstep_gait = GAIT_SPIDER
         },
         {
                 "fire_wyrm", "winged_reptile", "icon1", "icon2",
@@ -8584,7 +8771,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 50, 25, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "spec_vampire", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 90
+                CREATURE_FAMILY_NONE, 90,
+                .footstep_gait = GAIT_WOLF
         },
         {
                 "vampire_rat_form", "quadrupedal_mammal", "icon1", "icon2",
@@ -8594,7 +8782,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 30, 8, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "spec_vampire", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 60
+                CREATURE_FAMILY_NONE, 60,
+                .footstep_gait = GAIT_CAT
         },
         {
                 "vampire_dragon_form", "dragon", "icon1", "icon2",
@@ -8614,7 +8803,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 90, 150, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 150
+                CREATURE_FAMILY_NONE, 150,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "shadowbeast", "quadrupedal_mammal", "icon1", "icon2",
@@ -8675,7 +8865,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 5, MOB_TEMPLATE_UNSET, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 12
+                CREATURE_FAMILY_NONE, 12,
+                .footstep_gait = GAIT_CAT
         },
         {
                 "stork", "bird", "icon1", "icon2",
@@ -8735,7 +8926,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 120, 350, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 600
+                CREATURE_FAMILY_NONE, 600,
+                .footstep_gait = GAIT_SNAKE
         },
         /* These forms keep flight, shields and service spells individual. */
         {
@@ -8746,7 +8938,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 120, 30, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 200
+                CREATURE_FAMILY_NONE, 200,
+                .footstep_gait = GAIT_PHOENIX
         },
         {
                 "banking_terminal", "limbless_construct", "icon1", "icon2",
@@ -8928,7 +9121,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 150, 45, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 230
+                CREATURE_FAMILY_NONE, 230,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "crawling_insect_swarm", "insect_swarm", "icon1", "icon2",
@@ -8938,7 +9132,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 0, 0, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 25
+                CREATURE_FAMILY_NONE, 25,
+                .footstep_gait = GAIT_SPIDER
         },
         {
                 "moose", "quadrupedal_mammal", "icon1", "icon2",
@@ -8948,7 +9143,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 200, 500, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, { 0, 0, 0 }, GHOST_PHASE_NONE,
-                CREATURE_FAMILY_NONE, 270
+                CREATURE_FAMILY_NONE, 270,
+                .footstep_gait = GAIT_CLOP
         },
         /* Krondor keeps each creature's authored role and personality. */
         {
@@ -8969,7 +9165,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 110, 150, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 180
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 180,
+                .footstep_gait = GAIT_CLOP
         },
         {
                 "dire_hyena", "quadrupedal_mammal", "icon1", "icon2",
@@ -8979,7 +9176,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 100, 80, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 160
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 160,
+                .footstep_gait = GAIT_DIREWOLF
         },
         {
                 "aardwolf", "quadrupedal_mammal", "icon1", "icon2",
@@ -8989,7 +9187,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 50, 12, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "spec_fido", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 90
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 90,
+                .footstep_gait = GAIT_WOLF
         },
         {
                 "rat_swarm", "animal_swarm", "icon1", "icon2",
@@ -9049,7 +9248,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 0, 0, CHAR_SIZE_SMALL, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 6
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 6,
+                .footstep_gait = GAIT_SNAKE
         },
         {
                 "mould_demon", "humanoid", "icon1", "icon2",
@@ -9059,7 +9259,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 200, 120, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_breath_gas", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "drake_goat_chimera", "quadrupedal_mammal", "icon1", "icon2",
@@ -9069,7 +9270,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 250, 1200, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_breath_fire_anatomical", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 650
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 650,
+                .footstep_gait = GAIT_GRIFFIN
         },
         {
                 "quartz_demon", "humanoid", "icon1", "icon2",
@@ -9079,7 +9281,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 180, 300, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "spec_demon", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 0,
+                .footstep_gait = GAIT_DEMON
         },
         {
                 "gilded_icon", "bipedal_construct", "icon1", "icon2",
@@ -9099,7 +9302,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 122, 150, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_cast_psionicist", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 220
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 220,
+                .footstep_gait = GAIT_DIREWOLF
         },
         /* These profiles keep Demondium's authored forms and roles. */
         {
@@ -9180,7 +9384,8 @@ const struct mob_type mob_table[MAX_MOB] =
                 0, 0, 0, 0,
                 75, 90, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
-                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 200
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 200,
+                .footstep_gait = GAIT_TIGER
         },
         {
                 "mummy_body_weapon", "humanoid", "icon1", "icon2",
@@ -13889,6 +14094,10 @@ bool resolve_mob_template(int mob_type,
                 body_species->language,
                 archetype->language);
 
+        /* A gait names a sound set. It never changes how the creature moves. */
+        resolved->footstep_gait = archetype->footstep_gait != GAIT_INHERIT
+            ? archetype->footstep_gait : body_species->footstep_gait;
+
         resolved->initial_ghost_phase =
             resolve_template_scalar(
                 body_species->initial_ghost_phase,
@@ -14892,6 +15101,8 @@ void initialise_mob_index_flags(MOB_INDEX_DATA *index)
             resolve_template_scalar(
                 inherited.language,
                 index->area_language);
+
+        index->footstep_gait = inherited.footstep_gait;
 
         index->initial_ghost_phase =
             resolve_template_scalar(

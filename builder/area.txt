@@ -702,12 +702,16 @@ part keywords and examples. mstat lists the current death-part candidates.
 Body parts from mobiles with 'BODY_INORGANIC' set are made type
 'trash' and are inedible (but still have a timer set to prevent clutter).
 
-The "mob_foley_type" and  "mob_foley_key" values are what allow you to
-optionally override default mobile foley sounds.  Currently footstep foley is
-implemented by terrain type.  The default footstep sounds are those of a
-medium-sized humanoid moving through SECT_CITY, SECT_SWAMP, etc.  To override
-them you can use types and keys per below, where "3060" in the list below is the
-mob's vnum.  Any sounds not overridden will use the defaults.
+A mobile inherits a gait from its body species unless its archetype supplies
+one. The listener hears the version for their own terrain. A flying creature
+can use a separate flight recording. Unassigned mobs use the ordinary set.
+The mount supplies the sound for a rider. Sneaking stays silent.
+
+A registered FStep key overrides the gait for that mobile on that terrain,
+including during flight. Other terrains keep their inherited recordings.
+Check mstat for the gait, the current key and all the mobile's overrides.
+
+Here are the available fields, using 3060 as the example vnum:
 
     FStepInside sfx.foley.mob.3060.inside~
     FStepCity sfx.foley.mob.3060.city~
@@ -718,6 +722,7 @@ mob's vnum.  Any sounds not overridden will use the defaults.
     FStepDesert sfx.foley.mob.3060.desert~
     FStepSwamp sfx.foley.mob.3060.swamp~
     FStepWater sfx.foley.mob.3060.water~
+    FStepNoSwim sfx.foley.mob.3060.noswim~
     FStepUnderwater sfx.foley.mob.3060.underwater~
     FStepUnderwaterGround sfx.foley.mob.3060.underwater_ground~
     FStepAir sfx.foley.mob.3060.air~

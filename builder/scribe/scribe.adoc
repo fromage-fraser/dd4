@@ -3424,7 +3424,14 @@ te  75 flamestrike
 
 _Line of text_
 
-Defines a terrain-specific footstep foley override for this mobile. This causes scribe to generate an FStep field in the formatted area file, using the mobile’s final absolute vnum.
+A mobile normally gets its footstep sounds from its body species.
+The archetype can replace that gait. Each listener hears the recording for
+their own terrain. A flying bat, for example, uses its flight recording.
+
+Use `ff` for a custom recording on one terrain. Scribe writes an
+`FStep...` field with the final absolute vnum. A registered key takes
+priority over the inherited gait, even in flight. Other terrains keep their
+usual sounds. Use `mstat` to check the current key and any overrides.
 
 Use one terrain keyword per `ff` field. You may define as many `ff` fields as required for a mobile.
 
