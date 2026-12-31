@@ -2024,6 +2024,12 @@ blocking unrelated directions.
 - NPC followers cannot use EMPOWER.
 - NPCs wielding Smithy weapons no longer access player charge meters.
 - Mob footsteps now reflect the creature, its terrain and whether it flies.
+
+{WJanuary 2027{x
+- Non-damaging offensive item spells no longer wake sleeping targets.
+- Earthquake leaves sleeping players in other rooms asleep.
+- Chain Lightning stops bouncing when its energy runs out.
+- Earthquake and Call Lightning stop if the caster dies or leaves.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~
