@@ -2011,6 +2011,16 @@ blocking unrelated directions.
 - You must be awake to start a tell. You can still reply in your sleep.
 - Warlocks can bind portkeys. True Mages can open a two-way nexus.
 - Magic shops and questmasters now sell warp stones. HELP WARP STONE.
+- Portkeys carry only consenting passengers; gateway spells cannot be imbued.
+- Room traps still hit remaining targets when a companion retreats.
+- Staff map previews show all six exit directions.
+- Nested mobile-program conditionals skip the correct branches.
+- Tournament bots respect kill-stealing preferences and target scores.
+- Tournament results no longer retain recycled entrant records.
+- Reflector units find spells even when other objects are in the room.
+- Reflector units no longer absorb non-spell attacks.
+- NOTELL also prevents initiating tells through ordered followers.
+- PATTERN travel respects curse and no-recall effects.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~

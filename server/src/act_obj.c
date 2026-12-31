@@ -7959,6 +7959,12 @@ static bool can_craft_imprint(CHAR_DATA *ch, OBJ_DATA *obj, int sn)
                 return FALSE;
         }
 
+        if (gateway_spell(sn))
+        {
+                send_to_char("You must cast that spell yourself with a warp stone.\n\r", ch);
+                return FALSE;
+        }
+
         /* QUAFF cannot supply a separate object target. */
         if (obj->item_type == ITEM_POTION
         &&  (skill_table[sn].target == TAR_OBJ_INV

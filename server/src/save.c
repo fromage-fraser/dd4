@@ -1686,6 +1686,8 @@ void fread_obj (CHAR_DATA *ch, FILE *fp, bool vault)
                                                         obj->description = str_dup(obj->pIndexData->description);
                                                 }
                                         }
+                                        /* Saved objects receive a new process-local identity. */
+                                        obj->target_id = allocate_target_id();
                                         obj->next       = object_list;
                                         object_list     = obj;
                                         obj->pIndexData->count++;

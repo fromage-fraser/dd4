@@ -264,7 +264,7 @@ failed:
         return NULL;
 }
 
-static unsigned char permitted(CHAR_DATA *ch, AREA_DATA *area, ROOM_INDEX_DATA *room)
+static uint16_t permitted(CHAR_DATA *ch, AREA_DATA *area, ROOM_INDEX_DATA *room)
 {
         bool preview = map_previewing(ch);
         if (!room || room->area != area || !room_layout(room) || !room_generation(room)
