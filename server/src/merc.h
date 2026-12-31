@@ -2831,11 +2831,37 @@ struct learned_data
         int learned[MAX_SKILL];
 };
 
+/* Only the sound of movement changes. Zero lets an archetype use its species. */
+typedef enum
+{
+        GAIT_INHERIT,
+        GAIT_GENERIC,
+        GAIT_CLOP,
+        GAIT_MIST,
+        GAIT_HAWK,
+        GAIT_DRAGON,
+        GAIT_PHOENIX,
+        GAIT_FLY,
+        GAIT_BAT,
+        GAIT_DEMON,
+        GAIT_GRIFFIN,
+        GAIT_CHAMELEON,
+        GAIT_CAT,
+        GAIT_SNAKE,
+        GAIT_SCORPION,
+        GAIT_SPIDER,
+        GAIT_BEAR,
+        GAIT_TIGER,
+        GAIT_HYDRA,
+        GAIT_DIREWOLF,
+        GAIT_WOLF,
+        GAIT_COUNT
+} FOOTSTEP_GAIT;
+
 /*
  * Prototype for a mob.
  * This is the in-memory version of #MOBILES.
  */
-
 struct mob_index_data
 {
         MOB_INDEX_DATA *next;
@@ -2851,6 +2877,7 @@ struct mob_index_data
         char *description;
         char *mobspec; /* MB SPEC data */
         char *rank;    /* Rank of a mob (elite, boss, rare) */
+        FOOTSTEP_GAIT footstep_gait;
         char *footstep_key[SECT_MAX];
         int vnum;
         int count;
@@ -3058,6 +3085,7 @@ struct char_data
         char *description;
         char *prompt;
         char *mobspec; /* MOB SPEC data  */
+        FOOTSTEP_GAIT footstep_gait; /* A shared vnum can spawn different archetypes. */
         char *rank;
         int sex;
         int class;
@@ -3844,6 +3872,7 @@ struct mob_template_data
         int initial_ghost_phase;
 
         int length; /* Descriptive body length; inherits when unspecified. */
+        FOOTSTEP_GAIT footstep_gait;
 };
 
 /*
@@ -3923,6 +3952,7 @@ struct mob_type
         CREATURE_FAMILY family;
 
         int length; /* Descriptive body length; inherits when unspecified. */
+        FOOTSTEP_GAIT footstep_gait;
 };
 
 /*
@@ -3965,6 +3995,7 @@ struct species_type
         int initial_ghost_phase;
 
         int length; /* Descriptive body length; inherits when unspecified. */
+        FOOTSTEP_GAIT footstep_gait;
 };
 
 struct rank

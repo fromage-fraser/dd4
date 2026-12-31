@@ -4721,6 +4721,7 @@ static CHAR_DATA *spawn_mobile(MOB_INDEX_DATA *index, MOB_INDEX_DATA *pMobIndex,
         mob->long_descr = pMobIndex->long_descr;
         mob->description = pMobIndex->description;
         mob->mobspec = pMobIndex->mobspec;
+        mob->footstep_gait = pMobIndex->footstep_gait;
         mob->specials = pMobIndex->specials;
         mob->prompt = str_dup("<%hhp %mm %vmv> ");
         mob->rank = pMobIndex->rank;

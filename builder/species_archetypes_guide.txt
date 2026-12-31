@@ -873,7 +873,7 @@ Both species_table and mob_table live in:
 Their structure definitions and count constants live in:
     C:\Games\dd4\server\src\merc.h
 
-The existing C rows are positional. Each comma-separated value belongs to
+The C rows start with positional fields. Each comma-separated value has
 a specific field. Don't insert or omit a value because it looks repetitive.
 Comments alongside a copied row help, but the structure definitions remain
 the authority for field order.
@@ -907,12 +907,13 @@ Archetype row order, in full:
  25 initial_ghost_phase  GHOST_PHASE_NONE/ETHEREAL/SEMI_MATERIAL or inherit
  26 family               CREATURE_FAMILY_* identity, or NONE
  27 length               inherited/replacing body length in cm
+ 28 footstep_gait        optional movement sound set, e.g. GAIT_SNAKE
 
 icon_m/icon_f are not the vnum-based portrait filename or the mob's sex.
 Copy appropriate existing placeholders if the project hasn't assigned a
 different use. Don't put a portrait URL there expecting the GUI to load it.
 
-A body-species row has 22 fields, in this order:
+A body-species row has 23 fields, in this order:
 
     species;
     act, affected_by;
@@ -921,7 +922,7 @@ A body-species row has 22 fields, in this order:
     hp_mod, dam_mod, crit_mod, haste_mod;
     height, weight, size, language;
     spec_fun1, spec_fun2, spec_boss;
-    spec_chance[3]; initial_ghost_phase; length.
+    spec_chance[3]; initial_ghost_phase; length; footstep_gait.
 
 The body row has no icon fields, family field or xp_mod. Its masks establish
 the starting body; they aren't toggles over a parent species. There is no
@@ -929,12 +930,49 @@ general species-to-species parent field in these ordinary tables.
 
 Zero is a good raw mask when that layer should add/remove nothing. It is
 not a good substitute for MOB_TEMPLATE_UNSET when a scalar should inherit.
-Likewise, NULL and"" are different special-name choices. An omitted trailing
-C initializer becomes a zero/default value, not a magical request to inherit.
+Likewise, NULL and "" are different special-name choices. C sets omitted
+trailing fields to zero. For footstep_gait, zero means GAIT_INHERIT.
 
 Use named C constants, e.g.RES_FIRE or PART_FANGS, in code. Use Scribe's
 keywords in source. Use the appropriate numeric masks only where the area
 format requires them. Keep those three representations straight.
+
+
+Choosing footsteps
+------------------
+
+Try the inherited sounds first. A cobra gets GAIT_SNAKE from the
+serpentine_reptile body. A scorpion uses the arachnid body but replaces
+GAIT_SPIDER with GAIT_SCORPION. Listeners hear the version for the
+terrain in their own room. A bat switches from bat_flying to bat when
+it lands.
+
+To give a body or an archetype its own sound set, put a comma after the
+length value in its row in mob.c. Add this before the closing brace:
+
+    .footstep_gait = GAIT_SCORPION
+
+Leave this field out to inherit. Use GAIT_GENERIC to clear the species
+sound and get ordinary footsteps. Pick one gait, with no XOR or area flag.
+The gait only changes the sound. It never gives the mob wings, a new form
+or the ability to fly. A rider uses the mount's sound once per move.
+
+The choices in merc.h are GAIT_ followed by one of these names:
+
+    GENERIC  CLOP   MIST    HAWK       DRAGON   PHOENIX  FLY
+    BAT      DEMON  GRIFFIN CHAMELEON  CAT      SNAKE    SCORPION
+    SPIDER   BEAR   TIGER   HYDRA      DIREWOLF WOLF
+
+For one mob on one terrain, use Scribe's ff field or an FStep line in
+the area file. A registered override always wins on that terrain, even
+in flight. For example, Midgaard's dog 3062 has its own city and indoor
+recordings. In a forest it uses the wolf recording from the dog archetype.
+Keep FStepWater and FStepNoSwim separate when you want custom water sounds.
+
+Use mstat to check the base gait, the key for the current room and any
+overrides. A sneaking mob stays silent. See msp.txt for the sound keys.
+If you add recordings, check footstep_sets in sound.c and register each
+terrain and the fallback file in sound_const.c before publishing them.
 
 
 13. CREATE A NEW ARCHETYPE, STEP BY STEP

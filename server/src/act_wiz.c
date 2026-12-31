@@ -2804,6 +2804,16 @@ void do_mstat(CHAR_DATA *ch, char *argument)
                         }
                         strcat(buf1, "{x\n\r");
                 }
+                send_to_char(buf1, ch);
+                buf1[0] = '\0';
+
+                sdef = victim->in_room
+                    ? sound_footstep_event(victim, victim->in_room->sector_type) : NULL;
+                snprintf(buf, sizeof(buf), "Footsteps: {W%s{x  Here: {C%s{x%s\n\r",
+                    sound_gait_name(victim->footstep_gait),
+                    sdef ? sdef->key : "none",
+                    IS_AFFECTED(victim, AFF_SNEAK) ? " (sneaking)" : "");
+                send_to_char(buf, ch);
                 for ( sect = 0; sect < SECT_MAX; sect++ )
                 {
                         if ( !victim->pIndexData->footstep_key[sect]
@@ -2813,16 +2823,13 @@ void do_mstat(CHAR_DATA *ch, char *argument)
                         fname = ( sdef && sdef->files[0] && sdef->files[0][0] != '\0' )
                             ? sdef->files[0]
                             : "(no sound_const.c match)";
-                        sprintf( buf,
+                        snprintf( buf, sizeof(buf),
                                 "Footstep foley: {W%s{x  Key: {C%s{x  File: {G%s{x\n\r",
                                 sector_name( sect ),
                                 victim->pIndexData->footstep_key[sect],
                                 fname );
-                        strcat( buf1, buf );
+                        send_to_char(buf, ch);
                 }
-                
-                send_to_char(buf1, ch);
-                buf1[0] = '\0';
                 show_death_parts(ch, victim);
 
                 if ((paf = victim->affected))

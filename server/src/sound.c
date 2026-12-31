@@ -451,87 +451,112 @@ static const char *sound_terrain_key( int sector )
         return "generic";
 }
 
+/* The same recordings serve a changed player and a creature born that way.
+ * A gait has no effect on flight, anatomy or any of the form's abilities. */
+static const struct
+{
+        int form;
+        const char *ground;
+        const char *air;
+} footstep_sets[GAIT_COUNT] =
+{
+        [GAIT_GENERIC]   = { FORM_NORMAL,    "generic",   NULL },
+        [GAIT_CLOP]      = { FORM_NORMAL,    "clop",      NULL },
+        [GAIT_MIST]      = { FORM_NORMAL,    "mist",      "mist" },
+        [GAIT_HAWK]      = { FORM_HAWK,      "hawk",      "hawk_flying" },
+        [GAIT_DRAGON]    = { FORM_DRAGON,    "dragon",    "dragon_flying" },
+        [GAIT_PHOENIX]   = { FORM_PHOENIX,   "phoenix",   "phoenix_flying" },
+        [GAIT_FLY]       = { FORM_FLY,       "fly",       "fly_flying" },
+        [GAIT_BAT]       = { FORM_BAT,       "bat",       "bat_flying" },
+        [GAIT_DEMON]     = { FORM_DEMON,     "demon",     "demon_flying" },
+        [GAIT_GRIFFIN]   = { FORM_GRIFFIN,   "griffin",   "griffin_flying" },
+        [GAIT_CHAMELEON] = { FORM_CHAMELEON, "chameleon", NULL },
+        [GAIT_CAT]       = { FORM_CAT,       "cat",       NULL },
+        [GAIT_SNAKE]     = { FORM_SNAKE,     "snake",     NULL },
+        [GAIT_SCORPION]  = { FORM_SCORPION,  "scorpion",  NULL },
+        [GAIT_SPIDER]    = { FORM_SPIDER,    "spider",    NULL },
+        [GAIT_BEAR]      = { FORM_BEAR,      "bear",      NULL },
+        [GAIT_TIGER]     = { FORM_TIGER,     "tiger",     NULL },
+        [GAIT_HYDRA]     = { FORM_HYDRA,     "hydra",     NULL },
+        [GAIT_DIREWOLF]  = { FORM_DIREWOLF,  "direwolf",  NULL },
+        [GAIT_WOLF]      = { FORM_WOLF,      "wolf",      NULL }
+};
+
+const char *sound_gait_name( FOOTSTEP_GAIT gait )
+{
+        if ( gait <= GAIT_INHERIT || gait >= GAIT_COUNT || !footstep_sets[gait].ground )
+                return "generic";
+        return footstep_sets[gait].ground;
+}
+
 static const char *sound_footstep_gait( CHAR_DATA *actor )
 {
-        if ( !actor )
-                return "generic";
+        bool flying = IS_AFFECTED(actor, AFF_FLYING) != 0;
 
-        if ( actor->mount
-        &&   IS_NPC(actor->mount)
-        &&   IS_SET(actor->mount->act, ACT_MOUNTABLE)
-        &&   !IS_AFFECTED(actor->mount, AFF_SWIM)
-        &&   !IS_AFFECTED(actor->mount, AFF_FLYING) )
-                return "clop";
-
-        if (is_affected(actor, gsn_mist_walk))
+        if ( is_affected(actor, gsn_mist_walk) )
                 return "mist";
 
-        switch ( actor->form )
+        /* Keep the form's own sound when it has no separate flight recording. */
+        if ( actor->form != FORM_NORMAL )
         {
-            case FORM_HAWK:
-                if ( IS_AFFECTED(actor, AFF_FLYING) )
-                        return "hawk_flying";
-                return "hawk";
-
-            case FORM_DRAGON:
-                if ( IS_AFFECTED(actor, AFF_FLYING) )
-                        return "dragon_flying";
-                return "dragon";
-
-            case FORM_PHOENIX:
-                if ( IS_AFFECTED(actor, AFF_FLYING) )
-                        return "phoenix_flying";
-                return "phoenix";
-
-            case FORM_FLY:
-                if ( IS_AFFECTED(actor, AFF_FLYING) )
-                        return "fly_flying";
-                return "fly";
-
-            case FORM_BAT:
-                if ( IS_AFFECTED(actor, AFF_FLYING) )
-                        return "bat_flying";
-                return "bat";
-
-            case FORM_DEMON:
-                if ( IS_AFFECTED(actor, AFF_FLYING) )
-                        return "demon_flying";
-                return "demon";
-
-            case FORM_GRIFFIN:
-                if ( IS_AFFECTED(actor, AFF_FLYING) )
-                        return "griffin_flying";
-                return "griffin";
-
-            case FORM_CHAMELEON: return "chameleon";
-            case FORM_CAT:       return "cat";
-            case FORM_SNAKE:     return "snake";
-            case FORM_SCORPION:  return "scorpion";
-            case FORM_SPIDER:    return "spider";
-            case FORM_BEAR:      return "bear";
-            case FORM_TIGER:     return "tiger";
-            case FORM_GHOST:     return "ghost";
-            case FORM_HYDRA:     return "hydra";
-            case FORM_DIREWOLF:  return "direwolf";
-            case FORM_WOLF:      return "wolf";
+                for ( int i = GAIT_GENERIC; i < GAIT_COUNT; ++i )
+                        if ( footstep_sets[i].form == actor->form )
+                                return flying && footstep_sets[i].air
+                                    ? footstep_sets[i].air : footstep_sets[i].ground;
+                if ( actor->form == FORM_GHOST )
+                        return "generic"; /* No ghost recordings in the sound pack. */
         }
 
-        if ( IS_AFFECTED(actor, AFF_FLYING) )
-                return "flying";
+        if ( IS_NPC(actor) && actor->pIndexData )
+        {
+                FOOTSTEP_GAIT gait = actor->footstep_gait;
+                if ( !flying )
+                        return sound_gait_name(gait);
+                if ( gait > GAIT_INHERIT && gait < GAIT_COUNT && footstep_sets[gait].air )
+                        return footstep_sets[gait].air;
+        }
 
+        if ( flying )
+                return "flying";
         if ( !IS_NPC(actor) && actor->race == RACE_CENTAUR )
                 return "clop";
-
         if ( !IS_NPC(actor) && actor->race == RACE_YUAN_TI )
                 return "snake";
-
-        if ( IS_NPC(actor)
-        &&   IS_SET(actor->act, ACT_MOUNTABLE)
-        &&   !IS_AFFECTED(actor, AFF_SWIM)
-        &&   !IS_AFFECTED(actor, AFF_FLYING) )
-                return "clop";
-
         return "generic";
+}
+
+const sound_event_def *sound_footstep_event( CHAR_DATA *actor, int sector )
+{
+        char key[MAX_INPUT_LENGTH];
+        const sound_event_def *ev;
+
+        if ( !actor )
+                return NULL;
+
+        /* A builder can give just one terrain its own recording. */
+        if ( IS_NPC(actor) && actor->pIndexData && sector >= 0 && sector < SECT_MAX )
+        {
+                const char *custom = actor->pIndexData->footstep_key[sector];
+                if ( custom && *custom && (ev = sound_event_lookup(custom)) != NULL )
+                        return ev;
+        }
+
+        const char *terrain = sound_terrain_key(sector);
+        const char *gait = sound_footstep_gait(actor);
+        snprintf(key, sizeof(key), "sfx.foley.step.%s.%s", gait, terrain);
+        ev = sound_event_lookup(key);
+
+        if ( !ev )
+        {
+                snprintf(key, sizeof(key), "sfx.foley.step.%s.generic", gait);
+                ev = sound_event_lookup(key);
+        }
+        if ( !ev )
+        {
+                snprintf(key, sizeof(key), "sfx.foley.step.generic.%s", terrain);
+                ev = sound_event_lookup(key);
+        }
+        return ev ? ev : sound_event_lookup("sfx.foley.step.generic");
 }
 
 void sound_footstep_sfx( CHAR_DATA *actor, ROOM_INDEX_DATA *from_room, ROOM_INDEX_DATA *to_room, ROOM_INDEX_DATA *hear_room, CHAR_DATA *except )
@@ -539,58 +564,21 @@ void sound_footstep_sfx( CHAR_DATA *actor, ROOM_INDEX_DATA *from_room, ROOM_INDE
         const sound_event_def *ev;
         const char            *file;
         CHAR_DATA             *vch;
-        char                   key[MAX_INPUT_LENGTH];
-        const char            *terrain;
-        const char            *gait;
-        const char            *override_key;
 
         if ( !actor || !from_room || !to_room || !hear_room )
                 return;
 
-        if ( actor->rider )
+        /* The rider's move plays the mount's sound. Its own follow-up move is silent. */
+        if ( actor->rider || IS_AFFECTED(actor, AFF_SNEAK) )
                 return;
-
-        if ( IS_AFFECTED(actor, AFF_SNEAK) )
-                return;
-
-        terrain = sound_terrain_key( hear_room->sector_type );
-        gait    = sound_footstep_gait( actor );
-
-        override_key = NULL;
-
-        if ( IS_NPC(actor)
-        &&   actor->pIndexData
-        &&   hear_room->sector_type >= 0
-        &&   hear_room->sector_type < SECT_MAX )
-                override_key = actor->pIndexData->footstep_key[hear_room->sector_type];
-
-        if ( override_key && *override_key )
+        if ( actor->mount && IS_NPC(actor->mount) )
         {
-                ev = sound_event_lookup( override_key );
-                if ( SND_LOG_ENABLED) { log_stringf("SFX: Initial key (MOB FOLEY) is %s", override_key); }
-        }
-        else
-        {
-                snprintf( key, sizeof(key), "sfx.foley.step.%s.%s", gait, terrain );
-               /* if ( SND_LOG_ENABLED) { log_stringf("SFX: Initial key is %s", key); } */
-                ev = sound_event_lookup( key );
+                actor = actor->mount;
+                if ( IS_AFFECTED(actor, AFF_SNEAK) )
+                        return;
         }
 
-        if ( !ev )
-        {
-                snprintf( key, sizeof(key), "sfx.foley.step.%s.generic", gait );
-                ev = sound_event_lookup( key );
-        }
-
-        if ( !ev )
-        {
-                snprintf( key, sizeof(key), "sfx.foley.step.generic.%s", terrain );
-                ev = sound_event_lookup( key );
-        }
-
-        if ( !ev )
-                ev = sound_event_lookup( "sfx.foley.step.generic" );
-
+        ev = sound_footstep_event(actor, hear_room->sector_type);
         if ( !ev )
                 return;
 

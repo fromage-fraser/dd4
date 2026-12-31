@@ -90,6 +90,8 @@ void            sound_combat_transfix_sfx       ( CHAR_DATA *ch, CHAR_DATA *vict
 void            sound_combat_blink_sfx          ( CHAR_DATA *ch, CHAR_DATA *victim );
 void            sound_spell_sfx                 ( CHAR_DATA *ch, int sn, const char *phase );
 void            sound_combat_resist_toxin_sfx   ( CHAR_DATA *victim );
+const char            *sound_gait_name          ( FOOTSTEP_GAIT gait );
+const sound_event_def *sound_footstep_event     ( CHAR_DATA *actor, int sector );
 void            sound_footstep_sfx              ( CHAR_DATA *actor, ROOM_INDEX_DATA *from_room, ROOM_INDEX_DATA *to_room, ROOM_INDEX_DATA *hear_room, CHAR_DATA *except );
 void            sound_combat_maul_sfx           ( CHAR_DATA *ch, CHAR_DATA *victim );
 void            sound_combat_web_sfx            ( CHAR_DATA *ch, CHAR_DATA *victim );

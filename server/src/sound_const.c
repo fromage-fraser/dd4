@@ -1314,7 +1314,7 @@ static const sound_event_def sound_events[] = {
 
     FOOTSTEP_TERRAIN_SET(generic),
     FOOTSTEP_TERRAIN_SET(clop),
-    FOOTSTEP_BASE(clop),
+    { "sfx.foley.step.clop.generic", { "sfx/foley/step/clop_generic.mp3", NULL }, { 0 }, 45, "foley", 1 },
     FOOTSTEP_TERRAIN_SET(flying),
     FOOTSTEP_BASE(flying),
     FOOTSTEP_TERRAIN_SET(hawk_flying),
@@ -1347,8 +1347,6 @@ static const sound_event_def sound_events[] = {
     FOOTSTEP_BASE(griffin),
     FOOTSTEP_TERRAIN_SET(chameleon),
     FOOTSTEP_BASE(chameleon),
-    FOOTSTEP_TERRAIN_SET(hawk),
-    FOOTSTEP_BASE(hawk),
     FOOTSTEP_TERRAIN_SET(cat),
     FOOTSTEP_BASE(cat),
     FOOTSTEP_TERRAIN_SET(snake),

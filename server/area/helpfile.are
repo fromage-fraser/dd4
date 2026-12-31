@@ -2023,6 +2023,7 @@ blocking unrelated directions.
 - PATTERN travel respects curse and no-recall effects.
 - NPC followers cannot use EMPOWER.
 - NPCs wielding Smithy weapons no longer access player charge meters.
+- Mob footsteps now reflect the creature, its terrain and whether it flies.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~
@@ -4020,7 +4021,7 @@ Syntax:
   sconfig master N        Set master volume (0..100, 0=mute)
   sconfig ambient N       Environment (area/room/sector) volume scale
   sconfig music N         Music volume scale (boss/combat etc.)
-  sconfig foley N         Foley volume scale (mobs/players)
+  sconfig foley N         Footsteps for players, mobs and mounts
   sconfig sfx N           SFX volume scale (combat/items)
   sconfig tinnitus N      Ringing while deaf (0..100, default 60)
   sconfig -tinnitus       Turn off just the ringing
