@@ -5182,6 +5182,10 @@ void do_empower (CHAR_DATA *ch, char *argument)
         OBJ_DATA        *obj;
         OBJ_DATA        *forge;
         bool found = FALSE;
+
+        if (IS_NPC(ch))
+                return;
+
         argument = one_argument(argument, arg);
 
         if( !CAN_DO( ch, gsn_empower ) )
