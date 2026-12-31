@@ -2332,7 +2332,7 @@ static void damage_internal(CHAR_DATA *ch,
         int count;
         bool simultaneous_deaths;
         int no_defense = 0;
-        OBJ_DATA *turret_unit;
+        OBJ_DATA *reflector = NULL;
         int reflected_dam = 0;
         bool crit = FALSE;
         RESISTANCE_RESULT resistance_result;
@@ -2718,18 +2718,20 @@ static void damage_internal(CHAR_DATA *ch,
                 }
         }
 
-        /* Reflector Unit (Smithy) */
-        for (turret_unit = victim->in_room->contents; turret_unit; turret_unit = turret_unit->next_content)
+        /* Reflector Unit (Smithy) intercepts only damaging spells. */
+        if (!forced_fall && dam > 0 && IS_SPELL(dt) && ch != victim
+        &&  !IS_NPC(victim) && victim->in_room)
         {
-                if (turret_unit->item_type == ITEM_REFLECTOR_UNIT)
+                for (OBJ_DATA *obj = victim->in_room->contents; obj;
+                     obj = obj->next_content)
                 {
-                        if (!forced_fall && (dam > 0) && (dt < 1000) && (ch != victim) && (!IS_NPC(victim)))
-                        {
-                                reflected_dam = dam;
-                                dam = 0;
-                        }
+                        if (obj->deleted || obj->item_type != ITEM_REFLECTOR_UNIT)
+                                continue;
+                        reflector = obj;
+                        reflected_dam = dam;
+                        dam = 0;
+                        break;
                 }
-                break;
         }
         /*
                 if (!IS_NPC(victim))
@@ -2774,7 +2776,7 @@ static void damage_internal(CHAR_DATA *ch,
         }
 
         /* Reflector Unit (Smithy) */
-        if ((turret_unit) && (reflected_dam > 0) && (IS_SPELL(dt)) && (ch != victim) && (!IS_NPC(victim)))
+        if (reflector)
         {
                 dam_message(
                     victim,
@@ -2796,8 +2798,8 @@ static void damage_internal(CHAR_DATA *ch,
                 notify_native_hp_loss(
                     ch, retaliation_hit_before, reflected_dam, res_types);
 
-                act("Your $p <316><102><562>V A P O U R I S E S<563><0> from the overload.<0>", ch, turret_unit, victim, TO_VICT);
-                obj_from_room(turret_unit);
+                act("Your $p <316><102><562>V A P O U R I S E S<563><0> from the overload.<0>", ch, reflector, victim, TO_VICT);
+                extract_obj(reflector);
         }
 
         /* Fireshield */

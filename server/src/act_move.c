@@ -4376,7 +4376,8 @@ void do_pattern(CHAR_DATA *ch, char *argument)
 
         if (!str_cmp(arg, "set"))
         {
-                if (IS_SET(ch->in_room->room_flags, ROOM_NO_RECALL))
+                if (IS_SET(ch->in_room->room_flags, ROOM_NO_RECALL)
+                ||  IS_AFFECTED(ch, AFF_CURSE | AFF_NO_RECALL))
                 {
                         send_to_char("You cannot create a mystic pattern here.\n\r", ch);
                         return;
@@ -4428,7 +4429,8 @@ void do_pattern(CHAR_DATA *ch, char *argument)
                 location = get_room_index(pattern_list[target].location);
         }
 
-        if (!location || IS_SET(ch->in_room->room_flags, ROOM_NO_RECALL))
+        if (!location || IS_SET(ch->in_room->room_flags, ROOM_NO_RECALL)
+        ||  IS_AFFECTED(ch, AFF_CURSE | AFF_NO_RECALL))
         {
                 send_to_char("You cannot find a link to a mystic pattern here.\n\r", ch);
                 return;
