@@ -2021,6 +2021,8 @@ blocking unrelated directions.
 - Reflector units no longer absorb non-spell attacks.
 - NOTELL also prevents initiating tells through ordered followers.
 - PATTERN travel respects curse and no-recall effects.
+- NPC followers cannot use EMPOWER.
+- NPCs wielding Smithy weapons no longer access player charge meters.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~

@@ -1607,7 +1607,7 @@ static bool one_hit_internal(CHAR_DATA *ch, CHAR_DATA *victim, int dt,
                 }
 
                 /* adds to the meter for smithys */
-                if (wield && (IS_SET(wield->ego_flags, EGO_ITEM_EMPOWERED)) && (ch->pcdata->meter < 100))
+                if (!IS_NPC(ch) && wield && (IS_SET(wield->ego_flags, EGO_ITEM_EMPOWERED)) && (ch->pcdata->meter < 100))
                 {
                         if ((number_percent() < ch->pcdata->learned[gsn_empower]) && (victim->level + 5 >= ch->level))
                         {
@@ -1617,7 +1617,7 @@ static bool one_hit_internal(CHAR_DATA *ch, CHAR_DATA *victim, int dt,
                         }
                 }
 
-                if (wield && (IS_SET(wield->ego_flags, EGO_ITEM_ENGRAVED)) && (ch->pcdata->dam_meter < ch->damage_enhancement) && (victim->level + 5 >= ch->level))
+                if (!IS_NPC(ch) && wield && (IS_SET(wield->ego_flags, EGO_ITEM_ENGRAVED)) && (ch->pcdata->dam_meter < ch->damage_enhancement) && (victim->level + 5 >= ch->level))
                 {
                         ch->pcdata->dam_meter += (number_percent() / 35);
                         if (ch->pcdata->dam_meter >= ch->damage_enhancement)
