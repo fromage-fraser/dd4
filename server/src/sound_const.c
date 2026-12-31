@@ -1140,6 +1140,11 @@ static const sound_event_def sound_events[] = {
                 "sfx/spell/cast/generic.6.mp3",
                 "sfx/spell/cast/generic.7.mp3",
                 "sfx/spell/cast/generic.8.mp3",
+                "sfx/spell/cast/generic.9.mp3",
+                "sfx/spell/cast/generic.10.mp3",
+                "sfx/spell/cast/generic.11.mp3",
+                "sfx/spell/cast/generic.12.mp3",
+                "sfx/spell/cast/generic.13.mp3",
                 NULL
         },
         { 0 },
@@ -1157,6 +1162,11 @@ static const sound_event_def sound_events[] = {
                 "sfx/spell/wearoff/generic.5.mp3",
                 "sfx/spell/wearoff/generic.6.mp3",
                 "sfx/spell/wearoff/generic.7.mp3",
+                "sfx/spell/wearoff/generic.8.mp3",
+                "sfx/spell/wearoff/generic.9.mp3",
+                "sfx/spell/wearoff/generic.10.mp3",
+                "sfx/spell/wearoff/generic.11.mp3",
+                "sfx/spell/wearoff/generic.12.mp3",
                 NULL
         },
         { 0 },
