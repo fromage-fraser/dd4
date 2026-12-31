@@ -2076,7 +2076,7 @@ void obj_cast_spell(int sn, int level, CHAR_DATA *ch, CHAR_DATA *victim, OBJ_DAT
         &&  (skill_table[sn].target == TAR_CHAR_OFFENSIVE || sn == gsn_deafness || undead_harmful)
         &&  action_character_in_room(ch, cast_room, caster_deaths)
         &&  action_character_in_room(victim, cast_room, victim_deaths)
-        &&  victim->master != ch && ch != victim)
+        &&  victim->master != ch && ch != victim && IS_AWAKE(victim))
         {
                 CHAR_DATA *vch;
 
@@ -2683,7 +2683,13 @@ void spell_burning_hands(int sn, int level, CHAR_DATA *ch, void *vo)
 void spell_call_lightning(int sn, int level, CHAR_DATA *ch, void *vo)
 {
         CHAR_DATA *vch;
+        ROOM_INDEX_DATA *room;
+        int deaths = action_deaths(ch);
         int dam;
+
+        if (!action_character_alive(ch, deaths))
+                return;
+        room = ch->in_room;
 
         if (!IS_OUTSIDE(ch) || ch->in_room->sector_type == SECT_UNDERWATER || ch->in_room->sector_type == SECT_UNDERWATER_GROUND)
         {
@@ -2702,13 +2708,15 @@ void spell_call_lightning(int sn, int level, CHAR_DATA *ch, void *vo)
 
         for (vch = char_list; vch; vch = vch->next)
         {
+                if (!action_character_in_room(ch, room, deaths))
+                        break;
                 if (vch->deleted || !vch->in_room)
                         continue;
 
                 if (!mob_interacts_players(vch))
                         continue;
 
-                if (vch->in_room == ch->in_room && vch != ch && (IS_NPC(ch) ? !IS_NPC(vch) : IS_NPC(vch)))
+                if (vch->in_room == room && vch != ch && (IS_NPC(ch) ? !IS_NPC(vch) : IS_NPC(vch)))
                 {
                         dam = dice(level, 8);
 
@@ -2718,7 +2726,7 @@ void spell_call_lightning(int sn, int level, CHAR_DATA *ch, void *vo)
                         continue;
                 }
 
-                if (vch->in_room->area == ch->in_room->area && (vch->in_room->sector_type != SECT_UNDERWATER) && (vch->in_room->sector_type != SECT_UNDERWATER_GROUND) && IS_OUTSIDE(vch) && IS_AWAKE(vch) && !IS_SET(vch->in_room->room_flags, ROOM_NO_WEATHER))
+                if (vch->in_room->area == room->area && (vch->in_room->sector_type != SECT_UNDERWATER) && (vch->in_room->sector_type != SECT_UNDERWATER_GROUND) && IS_OUTSIDE(vch) && IS_AWAKE(vch) && !IS_SET(vch->in_room->room_flags, ROOM_NO_WEATHER))
                         send_to_char("{YLightning{x flashes in the sky.\n\r", vch);
         }
 }
@@ -2778,7 +2786,7 @@ void spell_chain_lightning(int sn, int level, CHAR_DATA *ch, void *vo)
                 found = FALSE;
 
                 for (tmp_vict = ch->in_room->people;
-                     tmp_vict;
+                     tmp_vict && level > 0;
                      tmp_vict = next_vict)
                 {
                         next_vict = tmp_vict->next_in_room;
@@ -5411,16 +5419,24 @@ void spell_dispel_evil(int sn, int level, CHAR_DATA *ch, void *vo)
 void spell_earthquake(int sn, int level, CHAR_DATA *ch, void *vo)
 {
         CHAR_DATA *vch;
+        ROOM_INDEX_DATA *room;
+        int deaths = action_deaths(ch);
+
+        if (!action_character_alive(ch, deaths))
+                return;
+        room = ch->in_room;
 
         send_to_char("The earth trembles beneath your feet!\n\r", ch);
         act("$c makes the earth tremble and shiver!", ch, NULL, NULL, TO_ROOM);
 
         for (vch = char_list; vch; vch = vch->next)
         {
+                if (!action_character_in_room(ch, room, deaths))
+                        break;
                 if (vch->deleted || !vch->in_room)
                         continue;
 
-                if (vch->in_room == ch->in_room)
+                if (vch->in_room == room)
                 {
                         if (vch == ch->mount || is_group_members_mount(vch, ch) || is_same_group(vch, ch))
                                 continue;
@@ -5439,10 +5455,10 @@ void spell_earthquake(int sn, int level, CHAR_DATA *ch, void *vo)
                         continue;
                 }
 
-                if (vch->in_room->area == ch->in_room->area)
+                if (vch->in_room->area == room->area)
                 {
                         send_to_char("The earth trembles and shivers.\n\r", vch);
-                        if (!IS_NPC(vch) && number_percent() < 50)
+                        if (!IS_NPC(vch) && IS_AWAKE(vch) && number_percent() < 50)
                         {
                                 send_to_char("The tremor causes you to lose your equilibrium.\n\r", vch);
                                 vch->position = POS_RESTING;
