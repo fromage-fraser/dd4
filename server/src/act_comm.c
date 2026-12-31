@@ -1082,12 +1082,15 @@ static void deliver_tell(CHAR_DATA *ch, CHAR_DATA *speaker,
 void do_tell(CHAR_DATA *ch, char *argument)
 {
         CHAR_DATA *speaker = comm_identity(ch);
+        CHAR_DATA *owner;
         CHAR_DATA *victim;
         CHAR_DATA *body;
         CHAR_DATA *settings;
         char arg[MAX_INPUT_LENGTH];
 
         if (is_silenced(ch)
+        ||  (get_ordered_player(ch, &owner)
+                && (!owner || IS_SET(owner->act, PLR_NOTELL)))
         ||  (!IS_NPC(speaker)
                 && (speaker->silent_mode || IS_SET(speaker->act, PLR_NO_TELL)
                     || IS_SET(speaker->act, PLR_NOTELL))))

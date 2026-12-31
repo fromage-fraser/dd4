@@ -27,6 +27,7 @@ int tournament_upper_level;
 int tournament_options;
 int tournament_team_count;
 int tournament_countdown;
+static bool tournament_winner_pending;
 
 struct tournament_entrant tournament_entrants [TOURNAMENT_MAX_TEAMS] [TOURNAMENT_MAX_ENTRANTS];
 
@@ -134,6 +135,7 @@ void tournament_init ()
         }
         tournament_banned_count = 0;
         tournament_countdown = 0;
+        tournament_winner_pending = FALSE;
         tournament_host = NULL;
         
         for (i = 0; i < TOURNAMENT_MAX_TEAMS; i++)
@@ -824,7 +826,14 @@ void do_tournament_countdown ()
         char buf [64];
         
         if (tournament_countdown < 1)
+        {
+                if (tournament_winner_pending)
+                {
+                        tournament_winner_pending = FALSE;
+                        check_for_tournament_winner();
+                }
                 return;
+        }
         
         if (tournament_countdown == 1)
         {
@@ -976,15 +985,15 @@ void transfer_entrants ()
 
                 for (i = 0; i < tournament_entrant_count[h]; i++)
                 {
+                        if (tournament_entrants[h][i].status != TOURNAMENT_ENTRANT_ALIVE)
+                                continue;
+
                         ch = tournament_entrants[h][i].ch;
                         if (!tournament_traveller_is_live(ch))
                         {
                                 cancel_tournament_transfer("An entrant is no longer available; nobody was transferred.\n\r");
                                 return;
                         }
-
-                        if (tournament_entrants[h][i].status != TOURNAMENT_ENTRANT_ALIVE)
-                                continue;
 
                         problem = tournament_transfer_problem(ch, assembly_room);
                         if (problem)
@@ -1213,9 +1222,11 @@ void check_for_tournament_winner ()
                         
                         for (i = 0; i < tournament_entrant_count[winning_team]; i++)
                         {
-                                send_to_char("\n\r{Y>>> {WCongratulations!  {CYour team has won the tournament! {Y<<<{x\n\r\n\r", 
-                                             tournament_entrants[winning_team][i].ch);
-                                tournament_entrants[winning_team][i].ch->tournament_team = -1;
+                                ch = tournament_entrants[winning_team][i].ch;
+                                if (!tournament_traveller_is_live(ch))
+                                        continue;
+                                send_to_char("\n\r{Y>>> {WCongratulations!  {CYour team has won the tournament! {Y<<<{x\n\r\n\r", ch);
+                                ch->tournament_team = -1;
                         }
                         
                         tournament_status = TOURNAMENT_STATUS_FINISHED;
@@ -1270,6 +1281,9 @@ void tournament_death (CHAR_DATA *victim, CHAR_DATA *killer)
                                 tournament_entrants[h][i].status = TOURNAMENT_ENTRANT_DEAD;
                                 sprintf(buf, "{RKilled by %s{x", killer->name);
                                 strcpy(tournament_entrants[h][i].killer, buf);
+                                /* Bots are extracted, unlike respawned players. */
+                                if (IS_NPC(victim))
+                                        tournament_entrants[h][i].ch = NULL;
                         }
                         
                         else if (tournament_entrants[h][i].status == TOURNAMENT_ENTRANT_ALIVE)
@@ -1327,6 +1341,54 @@ bool is_still_alive_in_tournament (CHAR_DATA *ch)
 }
 
         
+/* Full extraction invalidates a participant's runtime identity, but its
+ * roster entry remains a historical record. Ordinary PC respawn is exempt. */
+void tournament_character_extracted(CHAR_DATA *ch)
+{
+        bool lost_alive = FALSE;
+
+        for (int i = 0; i < bot_entry_count; i++)
+                if (bot_status_table[i].ch == ch)
+                {
+                        bot_status_table[i].ch = NULL;
+                        bot_status_table[i].status = BOT_STATUS_DEAD;
+                }
+
+        if (ch == tournament_host)
+        {
+                tournament_init();
+                return;
+        }
+
+        for (int h = 0; h < tournament_team_count; h++)
+        {
+                bool alive = FALSE;
+                bool detached = FALSE;
+                for (int i = 0; i < tournament_entrant_count[h]; i++)
+                {
+                        struct tournament_entrant *entry = &tournament_entrants[h][i];
+                        if (entry->ch == ch)
+                        {
+                                if (entry->status == TOURNAMENT_ENTRANT_ALIVE)
+                                {
+                                        entry->status = TOURNAMENT_ENTRANT_DISQUALIFIED;
+                                        lost_alive = TRUE;
+                                }
+                                entry->ch = NULL;
+                                detached = TRUE;
+                        }
+                        if (entry->status == TOURNAMENT_ENTRANT_ALIVE)
+                                alive = TRUE;
+                }
+                if (detached && !alive)
+                        tournament_team_alive[h] = FALSE;
+        }
+        ch->tournament_team = -1;
+        if (lost_alive && tournament_status == TOURNAMENT_STATUS_RUNNING
+        && !tournament_countdown)
+                tournament_winner_pending = TRUE;
+}
+
 bool tournament_action_illegal (CHAR_DATA *ch, int flag)
 {
         if (tournament_status == TOURNAMENT_STATUS_RUNNING

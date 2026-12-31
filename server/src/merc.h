@@ -1759,6 +1759,7 @@ bool is_entered_in_tournament(CHAR_DATA *ch);
 void tournament_message(char *text, CHAR_DATA *ch);
 void arena_commentary(char *text, CHAR_DATA *ch, CHAR_DATA *victim);
 void remove_from_tournament(CHAR_DATA *ch);
+void tournament_character_extracted(CHAR_DATA *ch);
 void do_tournament_countdown();
 void disqualify_tournament_entrant(CHAR_DATA *ch, char *reason);
 void check_for_tournament_winner();

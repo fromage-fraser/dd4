@@ -2894,6 +2894,8 @@ void extract_char( CHAR_DATA *ch, bool fPull )
             && !cancel_auction("a participant is leaving", TRUE, ch))
                 return;
 
+        if (fPull)
+                tournament_character_extracted(ch);
         if (fPull && !IS_NPC(ch))
                 pet_depart(ch);
         invalidate_order_context(ch);
