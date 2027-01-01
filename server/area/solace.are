@@ -109,7 +109,7 @@ Matt the brewmaster~
 Matt the brewmaster is here looking for something to drink.
 ~
 ~
-1|2 128 800 S
+1|2 128|512 800 S
 25 20 9 2d6+10 1d5+0
 0 100
 8 8 1
@@ -192,7 +192,7 @@ a ghost of a barkeeper is here waiting an eternity to take your order.
 This is probably another of Jander's victims. Probably got caught with
 his hand in the cash or something.
 ~
-2 0 900 S
+2 512 900 S
 13 2 2 1d1+30000 1d8+20
 0 80000
 8 8 1
@@ -260,7 +260,7 @@ Jhen the farmer is here.
 ~
 a rather tall man who works hard for his money.
 ~
-2|32768 0 800 S
+2|32768 512 800 S
 23 15 -2 1d1+999 2d10+20
 0 19000
 8 8 1
@@ -275,7 +275,7 @@ Krista the fruit peddler is here.
 a pretty woman who works hard for her money. Travelling every year
 to the market to sell her fruits.
 ~
-2|32768 0 800 S
+2|32768 512 800 S
 24 15 -2 1d1+999 2d10+20
 0 19000
 8 8 2
@@ -287,7 +287,7 @@ Janni is here.
 ~
 Janni has spent his whole life making trinkets for people to enjoy.
 ~
-2|32768 0 800 S
+2|32768 512 800 S
 22 15 -2 1d1+999 2d10+20
 0 19000
 8 8 1
@@ -299,7 +299,7 @@ Nisi is here.
 ~
 Nisi is a very interesting person. It shows in the wares she sells.
 ~
-2|32768 0 800 S
+2|32768 512 800 S
 24 15 -2 1d1+999 2d10+20
 0 19000
 8 8 2
@@ -311,7 +311,7 @@ Molin the brewer is here.
 ~
 Molin is a grey old man with hair down to his toes.
 ~
-2|32768 0 800 S
+2|32768 512 800 S
 24 15 -2 1d1+999 2d10+20
 0 19000
 8 8 1
@@ -323,7 +323,7 @@ Rashan the farmer is here.
 ~
 Rashan is a middle aged man who grows his rutabagas by candlelight.
 ~
-2|32768 0 800 S
+2|32768 512 800 S
 21 15 -2 1d1+999 2d10+20
 0 19000
 8 8 1
@@ -336,7 +336,7 @@ Lexie is here.
 Lexie is an accomplished diver. But he seems to have problems keeping
 students.
 ~
-2|32768 0 800 S
+2|32768 512 800 S
 25 15 -2 1d1+999 2d10+20
 0 19000
 8 8 1
@@ -349,7 +349,7 @@ Croben is here.
 Croben is a young man who learned the art of container making from his
 grandfather.
 ~
-2|32768 0 800 S
+2|32768 512 800 S
 25 15 -2 1d1+999 2d10+20
 0 19000
 8 8 1
@@ -364,7 +364,7 @@ Otik is an older man with a gift for cooking.
 Otik whispers, "A magical staff! I bet it was forged by demons from the
 terrible Darken Wood. There are terrible mysteries in that place, there are."
 ~
-2|32768 0 800 S
+2|32768 512 800 S
 27 15 -2 1d1+999 2d10+20
 0 19000
 8 8 1
@@ -379,7 +379,7 @@ green eyes match her low-cut blouse. She is a brash young barmaid who
 looks older than her 19 years. Rough living has hardened her and she
 presents a tough image as protection against her sense of vulnerability.
 ~
-2|32768 0 800 S
+2|32768 512 800 S
 16 15 -2 1d1+999 2d10+20
 0 19000
 8 8 2

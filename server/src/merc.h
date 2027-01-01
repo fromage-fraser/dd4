@@ -1180,6 +1180,18 @@ struct clan_items
         int pouch_item;
 };
 
+struct triton_crossing
+{
+        int portal, room, keeper, gold, key, reusable;
+        bool trial;
+};
+
+struct triton_order
+{
+        int keeper, item, prize;
+        const char *thanks[4];
+};
+
 struct pattern_points
 {
         int location;
@@ -2021,6 +2033,9 @@ extern WANTED_DATA *wanted_list_last;
 #define MOB_VNUM_WOLF 19904
 #define MOB_VNUM_DEMON 19905
 #define MOB_VNUM_LESSER 19906
+#define MOB_VNUM_TRITON_CHAMPION 29405
+#define MOB_VNUM_TRITON_RESERVE_FIRST 29445
+#define MOB_VNUM_TRITON_RESERVE_LAST 29447
 
 /*
  * ACT bits for mobs.  Used in #MOBILES.
@@ -2060,6 +2075,7 @@ extern WANTED_DATA *wanted_list_last;
 #define ACT_PRIEST_SERVICES BIT_32    /* Extra holy services through HEAL */
 #define ACT_UNDEAD_HEALER BIT_33      /* Undead mending through HEAL */
 /* ACT bits 34-36 are retired creature traits; keep these positions reserved. */
+#define ACT_AQUATIC BIT_37            /* Needs water, even when flying */
 #define ACT_UNKILLABLE BIT_63         /* Can't be killed. 'slay' still works. - Owl */
 
 /*
@@ -2225,6 +2241,10 @@ extern WANTED_DATA *wanted_list_last;
 #define OBJ_VNUM_LIGHT_BALL 21
 #define OBJ_VNUM_SPRING 22
 #define OBJ_VNUM_PORTAL 26
+#define OBJ_VNUM_PRISMATIC_CRYSTAL 29405
+#define OBJ_VNUM_ROYAL_CRYSTAL 29406
+#define OBJ_VNUM_TRITON_CONCH 29407
+#define OBJ_VNUM_TRITON_HARNESS 29499
 #define OBJ_VNUM_LIGHT_BALL_CRAFT 64
 
 /* these are for smithy blueprints (2700-2799*/
@@ -2579,6 +2599,7 @@ extern WANTED_DATA *wanted_list_last;
  * Defined in #ROOMS.
  */
 #define ROOM_VNUM_LIMBO 2
+#define ROOM_VNUM_COURT_OF_PROOF 29409
 #define ROOM_VNUM_TEMPLE 3001
 #define ROOM_VNUM_ALTAR 3054
 #define ROOM_VNUM_SCHOOL 3700
@@ -4866,6 +4887,8 @@ extern const struct mob_type mob_table[MAX_MOB];
 extern const struct species_type species_table[MAX_SPECIES];
 extern const struct rank rank_table[MAX_RANK];
 extern const struct social_type social_table[];
+extern const struct triton_crossing triton_crossings[];
+extern const struct triton_order triton_orders[];
 extern const struct pattern_points pattern_list[MAX_PATTERN];
 extern const struct soar_points soar_list[MAX_SOAR];
 extern const struct ws_terrain ws_terrain_list[SECT_MAX + 1];
@@ -6016,13 +6039,16 @@ bool room_is_private args((ROOM_INDEX_DATA * pRoomIndex));
 bool room_has_undead_ward args((const ROOM_INDEX_DATA *room));
 bool undead_ward_repel_mobile args((CHAR_DATA *ch));
 bool room_blocks_undead args((const ROOM_INDEX_DATA *room));
-bool undead_can_enter_room args((const CHAR_DATA *ch,
-                                const ROOM_INDEX_DATA *room));
-bool undead_can_travel_to_room args((const CHAR_DATA *ch,
-                                    const ROOM_INDEX_DATA *room));
+bool room_is_water(const ROOM_INDEX_DATA *room);
+bool mob_needs_water(const CHAR_DATA *ch);
+bool mob_swims_naturally(const CHAR_DATA *ch);
+bool room_allows_entry args((const CHAR_DATA *ch,
+                             const ROOM_INDEX_DATA *room));
+bool room_allows_travel args((const CHAR_DATA *ch,
+                              const ROOM_INDEX_DATA *room));
 bool mounted_travel_ready args((CHAR_DATA *ch));
-bool undead_can_spawn_in_room args((const MOB_INDEX_DATA *index,
-                                   const ROOM_INDEX_DATA *room));
+bool room_allows_spawn args((const MOB_INDEX_DATA *index,
+                             const ROOM_INDEX_DATA *room));
 bool can_see args((CHAR_DATA * ch, CHAR_DATA *victim));
 bool can_see_obj args((CHAR_DATA * ch, OBJ_DATA *obj));
 bool can_drop_obj args((CHAR_DATA * ch, OBJ_DATA *obj));
@@ -6189,11 +6215,8 @@ DECLARE_SPEC_FUN(spec_triton_conch);
 DECLARE_SPEC_FUN(spec_triton_champion);
 DECLARE_SPEC_FUN(spec_triton_gatewarden);
 DECLARE_SPEC_FUN(spec_triton_architect);
-bool guarded_crossing(CHAR_DATA *ch, OBJ_DATA *portal);
 void triton_challenge(CHAR_DATA *ch, const char *words);
 bool triton_bout_over(CHAR_DATA *ch, CHAR_DATA *victim);
-bool triton_commission(CHAR_DATA *ch, CHAR_DATA *mob, OBJ_DATA *gift);
-bool pet_habitat_allows(const CHAR_DATA *pet, const ROOM_INDEX_DATA *room);
 DECLARE_SPEC_FUN(spec_lurker_wrap);
 DECLARE_SPEC_FUN(spec_water_weird_wrap);
 DECLARE_SPEC_FUN(spec_succubus_fascination);
@@ -6410,6 +6433,7 @@ bool build_mob_specials args((const char *const *names, const int *chance, MOB_S
 bool mob_specials_valid args((const MOB_SPECIAL_DATA *set));
 bool mob_has_special args((CHAR_DATA *mob, SPEC_FUN *special));
 bool mob_has_specials args((CHAR_DATA *mob));
+CHAR_DATA *find_ready_mob args((ROOM_INDEX_DATA *room, int vnum, SPEC_FUN *special));
 bool set_mob_specials args((CHAR_DATA *mob, const MOB_SPECIAL_DATA *set));
 void set_mob_single_special args((CHAR_DATA *mob, SPEC_FUN *special));
 bool run_mob_special args((CHAR_DATA *mob));

@@ -236,7 +236,7 @@ A jelly-fish is lying here.  You better not step on it.
 ~
 It looks weak and slithery.
 ~
-3 0 500 S
+3|137438953472 0 500 S
 3 0 0 1d1+1 1d1+1
 0 0
 0 0 0

@@ -42,7 +42,7 @@ A stranded sailor stands here, selling marine goods.
 ~
 It appears that this sailor's captain has left him here on the dock.
 ~
-1|2|64|512|4096|32768|8388608|16777216  0 900 S
+1|2|64|512|4096|32768|8388608|16777216  512 900 S
 23 2 2 1d30000+0 1d8+32
 0 80000
 8 8 1

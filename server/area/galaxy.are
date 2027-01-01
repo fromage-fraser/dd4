@@ -382,7 +382,7 @@ Pisces the mermaid is sitting here, waiting for your help.
 She has been forced to serve her husband, who had been cursed to turn into a
 fish and she deserves your pity.
 ~
-66 128 1000 S
+66|137438953472 128 1000 S
 28 0 -5 4d5+500 3d7+0
 0 80000
 6 6 2
@@ -395,7 +395,7 @@ Pisces the fish, is jealous of your approach...
 He was once a very handsome man but now has turned into an ugly big fish.
 So he becomes jealous of any living thing which is more handsome than him.
 ~
-98 128 -1000 S
+98|137438953472 128 -1000 S
 32 4 0 3d3+400 3d6+2
 0 80000
 8 8 1

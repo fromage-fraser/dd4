@@ -3044,7 +3044,7 @@ void prayer_rescue (CHAR_DATA *ch)
 
         /* Find sanctuary before ending combat or leaving a mount behind. */
         room = get_room_index(ROOM_VNUM_TEMPLE);
-        if (!undead_can_enter_room(ch, room))
+        if (!room_allows_entry(ch, room))
         {
                 patron_message("I cannot find a place to rescue you to.", ch);
                 ch->pcdata->deity_timer = 0;
@@ -3296,7 +3296,7 @@ static void prayer_chaos_teleport(CHAR_DATA *victim)
                 ||  IS_SET(room->room_flags, ROOM_NO_RECALL)
                 ||  IS_SET(room->room_flags, ROOM_PLAYER_KILLER)
                 ||  IS_SET(room->room_flags, ROOM_SOLITARY)
-                ||  !undead_can_travel_to_room(victim, room)
+                ||  !room_allows_travel(victim, room)
                 ||  (mount && IS_SET(room->room_flags, ROOM_NO_MOUNT)))
                         continue;
 
@@ -3493,7 +3493,7 @@ void prayer_transport (CHAR_DATA *ch, char *text)
 
         mount = ch->mount;
 
-        if (!undead_can_travel_to_room(ch, room)
+        if (!room_allows_travel(ch, room)
         ||  (mount && IS_SET(room->room_flags, ROOM_NO_MOUNT)))
         {
                 patron_message("I cannot take you and your mount into that room.", ch);

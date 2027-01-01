@@ -262,6 +262,7 @@ my %mob_act = (
         priest_services    => '4294967296',
         undead_healer      => '8589934592',
         undead_healing     => '8589934592',
+        aquatic            => '137438953472',
         unkillable         => 9223372036854775808,
 );
 

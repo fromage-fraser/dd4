@@ -465,7 +465,7 @@ Ghelt is here, selling tobacco and related supplies.
 A cheerful and friendly-natured man, he likes nothing better than chatting over
 a good smoke. He grins at you, thumbs behind his overall straps.
 ~
-2|32768 128 900 S
+2|32768 128|512 900 S
 30 2 2 1d1+30000 1d8+32
 0 0
 8 8 1

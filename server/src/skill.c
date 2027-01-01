@@ -3596,7 +3596,7 @@ void do_extort (CHAR_DATA *extortionist, char *targetList)
                                 break;
                         }
 
-                        if (!undead_can_spawn_in_room(guard_index, room))
+                        if (!room_allows_spawn(guard_index, room))
                                 break;
 
                         for( index = 1; index <= number_of_guards; index++ )
@@ -3618,7 +3618,7 @@ void do_extort (CHAR_DATA *extortionist, char *targetList)
                                 break;
                         }
 
-                        if (!undead_can_spawn_in_room(guard_index, extortionist->in_room))
+                        if (!room_allows_spawn(guard_index, extortionist->in_room))
                                 break;
 
                         char_to_room(create_mobile(guard_index), extortionist->in_room);

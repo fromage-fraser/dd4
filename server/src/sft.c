@@ -524,7 +524,7 @@ void do_soar(CHAR_DATA* ch, char* argument)
                 return;
         }
 
-        if (!undead_can_travel_to_room(ch, location))
+        if (!room_allows_travel(ch, location))
         {
                 send_to_char("That room will not let you and your mount through.\n\r", ch);
                 return;

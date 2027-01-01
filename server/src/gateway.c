@@ -123,7 +123,7 @@ static bool ready(CHAR_DATA *ch, ROOM_INDEX_DATA *to)
                 return FALSE;
         if (ch->mount && (IS_SET(to->room_flags, ROOM_NO_MOUNT) || restrained(ch->mount)))
                 return refuse(ch, "Your mount cannot make that journey.\n\r");
-        if (!undead_can_travel_to_room(ch, to))
+        if (!room_allows_travel(ch, to))
                 return refuse(ch, "That room will not let you through.\n\r");
         return TRUE;
 }

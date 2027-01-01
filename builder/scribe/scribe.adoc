@@ -3033,6 +3033,7 @@ undead         Marks mobile as undead
 fear_aura      Frightens opponents who can see this mobile in combat
 priest_services  Extra holy services; also needs healer
 undead_healing   Undead mending services; also needs healer
+aquatic          Can only load and travel in water
 unkillable  will not die, no matter how much damage is
     done to it
 
@@ -3040,6 +3041,18 @@ E.g.    act aggro scavenger
     act no_charm no_quest lose_fame
     act mount
 ----
+
+Use `act aquatic` for a creature that needs water. The four suitable
+sectors are `water_swim`, `water_no_swim`, `underwater` and
+`underwater_ground`. Flight won't get an aquatic mount across dry land.
+Swimming ability is a separate affect.
+
+Fish already inherit `ACT_AQUATIC` (bit 37, `137438953472`). If you're
+building a normal shark, leave `aquatic` out of its individual ACT list.
+For a magical shark that can also go ashore, add `aquatic` to that list
+to toggle the inherited restriction off. Keep any other flags you need,
+including `mount` for a trained mount. Check the flag layers with
+`mstat <mobile> full`.
 
 `act fear_aura` gives any mobile the passive fear aura. Each opponent who
 fights and can see it makes one magic/psychic fear save per fight. Failure
@@ -22908,10 +22921,16 @@ kind in the world. It can frighten swimming fish. Giant squid are immune.
 Leave 29445 to 29447 out of normal mobile resets.
 
 For a new crossing, give the portal a destination and level range as usual.
-Pair its object, room and warden in the crossings table in server/src/eakos.c.
-The special alone does not impose a fee. Keep the gate notice and the warden's
-greeting in step with the actual price. The orders table in triton_commission
-matches the recipient and offered object by vnum. Other items are handed back.
+In server/src/const.c, add the portal, room and warden to triton_crossings.
+Set the toll or key there too. The special alone does not impose a fee.
+Keep the gate notice and the warden's greeting in step with the actual price.
+
+The triton_orders table in the same file pairs each recipient and gift with
+a reward and a reply. Allow for the speaker's full short description, the
+verb and the quotes when you split a reply into lines of up to 80 characters.
+In server/src/act_obj.c, triton_commission hands back unwanted gifts and
+guarded_crossing checks passage. The five specials and the champion's bout
+are in server/src/special.c.
 
 Use hippocampus for a horse with a fish's tail. The fish body supplies the
 underwater anatomy and the archetype adds forelegs and hooves. Set mount

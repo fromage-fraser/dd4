@@ -1986,8 +1986,8 @@ void mobile_update(void)
                 }
 
                 /* The conch summons a patrol only for the current fight. */
-                if (IS_NPC(ch) && !ch->fighting && ch->pIndexData->vnum >= 29445
-                && ch->pIndexData->vnum <= 29447)
+                if (IS_NPC(ch) && !ch->fighting && ch->pIndexData->vnum >= MOB_VNUM_TRITON_RESERVE_FIRST
+                && ch->pIndexData->vnum <= MOB_VNUM_TRITON_RESERVE_LAST)
                 {
                         act("$n swims back to the guard pens.", ch, NULL, NULL, TO_ROOM);
                         extract_char(ch, TRUE);
@@ -3006,9 +3006,9 @@ static bool gravity_destination_allowed(CHAR_DATA *ch,
                 return FALSE;
 
         if (ch->mount && IS_SET(room->room_flags, ROOM_NO_MOUNT))
-                return undead_can_enter_room(ch, room);
+                return room_allows_entry(ch, room);
 
-        return undead_can_travel_to_room(ch, room);
+        return room_allows_travel(ch, room);
 }
 
 /*

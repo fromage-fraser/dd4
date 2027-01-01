@@ -402,7 +402,7 @@ const struct species_type species_table[MAX_SPECIES] =
         /* Fins and a tail replace limbs; the ordinary organs are still there. */
         {
                 "fish",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 BODY_NO_ARMS | BODY_NO_LEGS | BODY_NO_SPEECH
                     | PART_HEAD | PART_EYE | PART_HEART | PART_BRAINS
                     | PART_GUTS | PART_FINS | PART_TAIL,
@@ -454,7 +454,7 @@ const struct species_type species_table[MAX_SPECIES] =
         /* Dolphins and whales are mammals with flippers and flukes, not fish. */
         {
                 "cetacean",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 BODY_NO_ARMS | BODY_NO_LEGS | BODY_NO_SPEECH
                     | PART_HEAD | PART_EYE | PART_HEART | PART_BRAINS
                     | PART_GUTS | PART_FINS | PART_TAIL,
@@ -649,7 +649,7 @@ const struct species_type species_table[MAX_SPECIES] =
         /* A cephalopod keeps its organs; a separately targeted limb does not. */
         {
                 "cephalopod",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 BODY_NO_LEGS | BODY_NO_SPEECH | PART_HEAD | PART_EYE
                     | PART_ARMS | PART_MANY_ARMS | PART_TENTACLES
                     | PART_HEART | PART_BRAINS | PART_GUTS,
@@ -712,7 +712,7 @@ const struct species_type species_table[MAX_SPECIES] =
                 MOB_TEMPLATE_UNSET
         },
         {
-                "bivalve", 0, AFF_SWIM,
+                "bivalve", ACT_AQUATIC, AFF_SWIM,
                 BODY_NO_HEAD | BODY_NO_ARMS | BODY_NO_LEGS | BODY_NO_SPEECH | PART_HEART | PART_GUTS | PART_EYE | PART_HUSK_SHELL, 0, 0, 0, 0,
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
                 MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET, MOB_TEMPLATE_UNSET,
@@ -721,7 +721,7 @@ const struct species_type species_table[MAX_SPECIES] =
         },
         /* Four flippers and a tail give this reptile its aquatic body plan. */
         {
-                "marine_reptile", 0, AFF_SWIM,
+                "marine_reptile", ACT_AQUATIC, AFF_SWIM,
                 BODY_NO_ARMS | BODY_NO_LEGS | BODY_NO_SPEECH
                     | PART_HEAD | PART_EYE | PART_HEART | PART_BRAINS
                     | PART_GUTS | PART_FINS | PART_TAIL,
@@ -3333,7 +3333,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "plesiosaur", "quadrupedal_reptile", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 /* Its four swimming limbs have fins rather than ordinary feet. */
                 PART_FEET | PART_FINS | PART_FANGS | BODY_HUGE,
                 PART_FANGS, 0, 0, 0, 0, 0, 0, 0,
@@ -4351,7 +4351,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "giant_squid_tentacle", "living_appendage", "icon1", "icon2",
-                0, 0,
+                ACT_AQUATIC, 0,
                 BODY_HUGE,
                 PART_TENTACLES, 0, 0, 0,
                 0, 0, 0, 0,
@@ -5219,7 +5219,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "spider_crab", "crustacean", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 PART_CLAWS,
                 PART_CLAWS, 0, 0, 0,
                 0, 0, 0, 0,
@@ -5230,7 +5230,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "sea_anemone", "radial_invertebrate", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 PART_TENTACLES,
                 PART_TENTACLES, 0, 0, 0,
                 0, 0, 0, 0,
@@ -5260,7 +5260,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "sea_snake", "serpentine_reptile", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 PART_FANGS,
                 PART_FANGS, 0, 0, 0,
                 0, 0, 0, 0,
@@ -5280,7 +5280,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "jellyfish", "radial_invertebrate", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 PART_TENTACLES,
                 PART_TENTACLES, 0, 0, 0,
                 0, 0, 0, 0,
@@ -5310,7 +5310,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "giant_lobster", "crustacean", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 PART_CLAWS | PART_TAIL,
                 PART_CLAWS, 0, 0, 0,
                 0, 0, 0, 0,
@@ -5351,8 +5351,9 @@ const struct mob_type mob_table[MAX_MOB] =
                 GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 80
         },
         {
+                /* The aerial forms in the Abyss trade water for flight. */
                 "mesopelag", "fish", "icon1", "icon2",
-                0, AFF_FLYING | AFF_SWIM,
+                ACT_AQUATIC, AFF_FLYING | AFF_SWIM,
                 PART_FANGS,
                 PART_FANGS, 0, 0, 0,
                 0, 0, 0, 0,
@@ -5432,7 +5433,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "abralia", "cephalopod", "icon1", "icon2",
-                0, AFF_FLYING | AFF_SWIM,
+                ACT_AQUATIC, AFF_FLYING | AFF_SWIM,
                 BODY_NO_CORPSE | PART_FINS | PART_BEAK,
                 PART_TENTACLES | PART_BEAK, 0, 0, 0,
                 0, 0, 0, 0,
@@ -5442,7 +5443,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "veranyi", "fish", "icon1", "icon2",
-                0, AFF_FLYING | AFF_SWIM,
+                ACT_AQUATIC, AFF_FLYING | AFF_SWIM,
                 BODY_HUGE | PART_FANGS,
                 PART_FANGS, 0, 0, 0,
                 0, 0, 0, 0,
@@ -5452,7 +5453,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "calimedusae", "cephalopod", "icon1", "icon2",
-                0, AFF_FLYING | AFF_SWIM,
+                ACT_AQUATIC, AFF_FLYING | AFF_SWIM,
                 PART_FINS | PART_BEAK,
                 PART_TENTACLES | PART_BEAK, 0, 0, 0,
                 0, 0, 0, 0,
@@ -5462,7 +5463,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "cyclothone", "fish", "icon1", "icon2",
-                0, AFF_FLYING | AFF_SWIM,
+                ACT_AQUATIC, AFF_FLYING | AFF_SWIM,
                 PART_FANGS,
                 PART_FANGS, 0, 0, RES_ELECTRICITY,
                 0, 0, 0, 0,
@@ -5813,7 +5814,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "merfolk", "humanoid", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 BODY_NO_LEGS | PART_2_LEGS | PART_FEET
                     | PART_TAIL | PART_FINS | PART_SCALES,
                 0, 0, 0, 0,
@@ -6197,7 +6198,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "giant_sea_python", "serpentine_reptile", "icon1", "icon2",
-                0, AFF_SWIM, BODY_HUGE | PART_FANGS, PART_FANGS,
+                ACT_AQUATIC, AFF_SWIM, BODY_HUGE | PART_FANGS, PART_FANGS,
                 0, 0, 0, 0, 0, 0, 0,
                 MOB_TEMPLATE_UNSET, 800, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
                 "spec_constrictor", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
@@ -6350,7 +6351,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "giant_isopod", "crustacean", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 BODY_NO_ARMS | PART_ARMS | PART_EYESTALKS | PART_TAIL,
                 0, 0, 0, 0,
                 0, 0, 0, 0,
@@ -6381,7 +6382,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "emperor_shrimp", "crustacean", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 PART_CLAWS | PART_TAIL,
                 PART_CLAWS, 0, 0, 0,
                 0, 0, 0, 0,
@@ -6501,7 +6502,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "giant_sea_worm", "limbless_invertebrate", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 BODY_NO_EYES | PART_EYE,
                 0, 0, 0, 0,
                 0, 0, 0, 0,
@@ -6790,7 +6791,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "giant_sea_slug", "limbless_invertebrate", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 BODY_HUGE,
                 0, 0, 0, RES_BLUNT,
                 0, 0, 0, 0,
@@ -6810,7 +6811,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "ingkludd", "limbless_invertebrate", "icon1", "icon2",
-                0, AFF_SWIM | AFF_BLIND,
+                ACT_AQUATIC, AFF_SWIM | AFF_BLIND,
                 BODY_NO_HEAD | BODY_NO_EYES | PART_HEAD | PART_EYE | PART_HUSK_SHELL,
                 0, 0, 0, 0,
                 0, 0, 0, 0,
@@ -6841,7 +6842,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "lorwyn_merrow", "humanoid", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 BODY_NO_LEGS | PART_2_LEGS | PART_FEET | PART_FINS | PART_TAIL | PART_SCALES,
                 0, 0, 0, 0,
                 0, 0, 0, 0,
@@ -6871,7 +6872,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "wretchglow", "quadrupedal_reptile", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 BODY_HUGE | PART_SCALES | PART_CLAWS | PART_FANGS | PART_TAIL,
                 PART_CLAWS | PART_FANGS | PART_TAILATTACK, 0, 0, 0,
                 0, 0, 0, 0,
@@ -6921,7 +6922,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "stone_urchin", "radial_invertebrate", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 BODY_NO_ARMS | PART_ARMS | PART_MANY_ARMS | PART_HUSK_SHELL,
                 0, 0, 0, 0,
                 0, 0, 0, 0,
@@ -6991,7 +6992,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "sea_wyrm", "serpentine_reptile", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 BODY_HUGE | PART_SCALES | PART_FANGS | PART_TAIL,
                 PART_FANGS | PART_TAILATTACK, 0, 0, 0,
                 0, 0, 0, 0,
@@ -8954,7 +8955,7 @@ const struct mob_type mob_table[MAX_MOB] =
         /* Keep individual spells and behaviours with their original mobs. */
         {
                 "giant_starfish", "radial_invertebrate", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 0, 0,
                 0, 0, 0,
                 0, 0, 0, 0,
@@ -9044,7 +9045,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "reekmurk", "amorphous_organism", "icon1", "icon2",
-                0, AFF_FLYING | AFF_PASS_DOOR | AFF_SWIM,
+                ACT_AQUATIC, AFF_FLYING | AFF_PASS_DOOR | AFF_SWIM,
                 BODY_NO_CORPSE | BODY_HUGE, 0,
                 0, 0, 0,
                 0, 0, 0, 0,
@@ -9054,7 +9055,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "uzollru", "crustacean", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 BODY_NO_LEGS | BODY_HUGE | PART_MANY_LEGS | PART_EYESTALKS | PART_TENTACLES | PART_FINS | PART_TAIL | PART_CLAWS | PART_HUSK_SHELL, PART_CLAWS,
                 0, 0, 0,
                 0, 0, 0, 0,
@@ -9074,7 +9075,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "giant_limpet", "limbless_invertebrate", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 PART_HUSK_SHELL, 0,
                 0, 0, 0,
                 0, 0, 0, 0,
@@ -9084,7 +9085,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "coral_colony", "radial_invertebrate", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 BODY_NO_ARMS | BODY_NO_CORPSE | PART_ARMS | PART_MANY_ARMS, 0,
                 0, 0, 0,
                 0, 0, 0, 0,
@@ -9094,7 +9095,7 @@ const struct mob_type mob_table[MAX_MOB] =
         },
         {
                 "sea_cucumber", "radial_invertebrate", "icon1", "icon2",
-                0, AFF_SWIM,
+                ACT_AQUATIC, AFF_SWIM,
                 BODY_NO_ARMS | PART_ARMS | PART_MANY_ARMS, 0,
                 0, 0, 0,
                 0, 0, 0, 0,
@@ -15980,6 +15981,24 @@ bool mob_has_special(CHAR_DATA *mob, SPEC_FUN *special)
         }
 
         return FALSE;
+}
+
+/* The warden and the champion must be awake and free to act. */
+CHAR_DATA *find_ready_mob(ROOM_INDEX_DATA *room, int vnum, SPEC_FUN *special)
+{
+        CHAR_DATA *mob;
+
+        if (!room || !special)
+                return NULL;
+
+        for (mob = room->people; mob; mob = mob->next_in_room)
+        {
+                if (!mob->deleted && IS_NPC(mob) && mob->pIndexData->vnum == vnum
+                &&  IS_AWAKE(mob) && !mob->fighting && !IS_AFFECTED(mob, AFF_CHARM)
+                &&  mob_has_special(mob, special))
+                        return mob;
+        }
+        return NULL;
 }
 
 bool mob_has_specials(CHAR_DATA *mob)

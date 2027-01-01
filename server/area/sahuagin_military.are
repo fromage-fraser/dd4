@@ -40,7 +40,7 @@ world's temperate and tropical oceans. This one has been magically enchanted to
 serve as a mount for sahuagin cavalry, and can operate on land, under the sea,
 and in the air.
 ~
-131136 524832 0 S
+131136|137438953472 524832 0 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -57,7 +57,7 @@ spinal blades in their tails that may be poisoned and are used in self-defense.
 This one has been magically enchanted to serve as a mount for sahuagin cavalry,
 and can operate on land, under the sea, and in the air.
 ~
-131136 524832 0 S
+131136|137438953472 524832 0 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -74,7 +74,7 @@ flattened and laterally extended into a "hammer" shape called a cephalofoil.
 This one has been magically enchanted to serve as a mount for sahuagin cavalry,
 and can operate on land, under the sea, and in the air.
 ~
-131136 524960 0 S
+131136|137438953472 524960 0 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 2
@@ -348,7 +348,7 @@ a ray.
 This one has been magically enchanted to serve as a mount for sahuagin cavalry,
 underwater, on land, and in the air.
 ~
-131330 524832 0 S
+131330|137438953472 524832 0 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 2
@@ -363,7 +363,7 @@ world's temperate and tropical oceans. This one has been magically enchanted to
 serve as a mount for sahuagin cavalry, and can operate on land, under the sea,
 and in the air.
 ~
-131138 524832 0 S
+131138|137438953472 524832 0 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -380,7 +380,7 @@ spinal blades in their tails that may be poisoned and are used in self-defense.
 This one has been magically enchanted to serve as a mount for sahuagin cavalry,
 and can operate on land, under the sea, and in the air.
 ~
-131138 524832 0 S
+131138|137438953472 524832 0 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -397,7 +397,7 @@ flattened and laterally extended into a "hammer" shape called a cephalofoil.
 This one has been magically enchanted to serve as a mount for sahuagin cavalry,
 and can operate on land, under the sea, and in the air.
 ~
-131138 524960 0 S
+131138|137438953472 524960 0 S
 45 0 0 0d0+0 0d0+0
 0 0
 8 8 2
@@ -676,7 +676,7 @@ might be 6 metres from snout to tailfin. Best not to annoy it.
 The terrifying beast has been magically enchanted to serve as a mount for
 sahuagin warriors, and can operate on land, under the sea, and in the air.
 ~
-131328 524832 0 S
+131328|137438953472 524832 0 S
 49 0 0 0d0+0 0d0+0
 0 0
 8 8 1

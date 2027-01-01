@@ -2031,6 +2031,7 @@ blocking unrelated directions.
 - Chain Lightning stops bouncing when its energy runs out.
 - Earthquake and Call Lightning stop if the caster dies or leaves.
 - Eakos City opens with guarded gates, shops and aquatic companions.
+- Aquatic creatures stay in water. Sahuagin mounts can still come ashore.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~
@@ -3070,7 +3071,8 @@ Try BUY BEAGLE BRAMBLE at the Midgaard pet shop. Your first eligible animal
 becomes your permanent companion. You can also buy one at Anon's pet shop,
 Marilyn's Bird Factory in Solace, the kennel in Krondor or the royal
 stables in Eakos City. Seahorses and hippocampi need water.
-Stable them before going inland. A trained sea lion can come ashore.
+Stable them before going inland. Even flight won't get them ashore.
+A trained sea lion can come ashore, as can the sahuagin's magical mounts.
 
 You can buy one pet per level. Unused chances don't carry over. You can
 have several followers, but only one permanent companion. Other purchases,
@@ -5169,6 +5171,8 @@ Syntax: oload <<vnum> <<level> <<copies>
 MLOAD loads a mobile given its vnum (virtual number).
 NO_UNDEAD rooms refuse undead mobiles before creating them, using the
 mobile template's resolved inherited and overridden flags.
+Aquatic mobiles need water, either on the surface or below it.
+A swamp or a fountain won't do. See HELP MSTAT.
 
 OLOAD loads (optional) number of copies of an object at (optional) level
 given its (required) vnum.
@@ -5308,12 +5312,15 @@ search defaults to 1.
 ~
 
 102 MSTAT OSTAT RSTAT~
-Syntax: mstat <<character>
+Syntax: mstat <<character> [full]
 Syntax: ostat <<object>
 Syntax: rstat <<location>
 Syntax: rstat
 
-MSTAT shows you statistics on a character.
+MSTAT shows you statistics on a character. For a mobile, add FULL to
+see which flags it inherits and which the area toggles. For example,
+a shark with aquatic on both Template and #MOBILES can come ashore.
+Check the Live line to see which flags the creature has now.
 
 OSTAT shows you statistics on an object.
 
@@ -8310,6 +8317,10 @@ practice dismount.
 
 Note that to prevent maltreatment of creatures, a creature has to have a
 '<<Mount>' flag in order to be mounted.
+
+Aquatic mounts need water, even if they can fly. Dismount before
+going ashore and stable your companion if necessary. The sahuagin's
+enchanted mounts can carry you between sea and land.
 ~
 
 0 'SNAP NECK' 'BREAK WRIST'~

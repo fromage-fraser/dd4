@@ -431,9 +431,9 @@ void do_mpmload( CHAR_DATA *ch, char *argument )
         return;
     }
 
-    if (!undead_can_spawn_in_room(pMobIndex, ch->in_room))
+    if (!room_allows_spawn(pMobIndex, ch->in_room))
     {
-        bug("Mpmload - Room bars undead mobile %d.", pMobIndex->vnum);
+        bug("Mpmload - Room bars mobile %d.", pMobIndex->vnum);
         return;
     }
 
@@ -702,7 +702,7 @@ static bool mptravel_collect_pair(MPTRAVEL_ENTRY **plan,
 
         /* Refreshing the current room is not a new entry. */
         if (location != source
-        &&  (!undead_can_travel_to_room(rider, location)
+        &&  (!room_allows_travel(rider, location)
              || (rider->mount && IS_SET(location->room_flags, ROOM_NO_MOUNT))))
                 return FALSE;
 
@@ -810,9 +810,9 @@ void do_mpat( CHAR_DATA *ch, char *argument )
     original = ch->in_room;
 
     /* Only the mobile visits; its rider or mount stays behind. */
-    if (location != original && !undead_can_enter_room(ch, location))
+    if (location != original && !room_allows_entry(ch, location))
     {
-        bug("Mpat - Room bars undead mobile: vnum %d.",
+        bug("Mpat - Room bars mobile: vnum %d.",
             ch->pIndexData->vnum);
         return;
     }

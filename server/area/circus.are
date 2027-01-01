@@ -22,7 +22,7 @@ The Ticket Clerk extends his hand for your money.
 The ticket clerk is bored, but is not so bored that he really wants to talk
 to you.  So are you going to buy a ticket or what????
 ~
-2 0 250 S
+2 512 250 S
 31 8 8 8d8+8 10d10+10
 0 8
 8 8 1
@@ -396,7 +396,7 @@ The cotton candy vendor waits to take your money.
 He is wearing a colorful pair of overalls and a bright painter's cap.  He
 makes cotton candy in a big tub, where all the kids can watch him.
 ~
-2 0 1000 S
+2 512 1000 S
 7 8 8 8d8+8 10d10+10
 0 8
 8 8 1

@@ -14327,6 +14327,8 @@ ACT
       4294967296 = ACT_PRIEST_SERVICES
   undead_healer, undead_healing
       8589934592 = ACT_UNDEAD_HEALER
+  aquatic
+      137438953472 = ACT_AQUATIC
   unkillable
       9223372036854775808 = ACT_UNKILLABLE
 
@@ -14867,10 +14869,16 @@ kind in the world. It can frighten swimming fish. Giant squid are immune.
 Leave 29445 to 29447 out of normal mobile resets.
 
 For a new crossing, give the portal a destination and level range as usual.
-Pair its object, room and warden in the crossings table in server/src/eakos.c.
-The special alone does not impose a fee. Keep the gate notice and the warden's
-greeting in step with the actual price. The orders table in triton_commission
-matches the recipient and offered object by vnum. Other items are handed back.
+In server/src/const.c, add the portal, room and warden to triton_crossings.
+Set the toll or key there too. The special alone does not impose a fee.
+Keep the gate notice and the warden's greeting in step with the actual price.
+
+The triton_orders table in the same file pairs each recipient and gift with
+a reward and a reply. Allow for the speaker's full short description, the
+verb and the quotes when you split a reply into lines of up to 80 characters.
+In server/src/act_obj.c, triton_commission hands back unwanted gifts and
+guarded_crossing checks passage. The five specials and the champion's bout
+are in server/src/special.c.
 
 Use hippocampus for a horse with a fish's tail. The fish body supplies the
 underwater anatomy and the archetype adds forelegs and hooves. Set mount
@@ -14879,4 +14887,29 @@ on an animal trained to carry riders. A rider still needs to breathe.
 The royal stables at 29448 use the next room, 29449, for stock. Keep the
 stock pen off the player map and leave it without exits. The seahorses and
 hippocampi need water. The sea lion can come ashore. Permanent companion
-eligibility and habitat checks live in server/src/companion.c.
+eligibility lives in server/src/companion.c. The room checks for wild
+creatures, pets and mounts live in server/src/handler.c.
+
+Which creatures need water?
+---------------------------
+
+Give a creature Swim if it can swim. Give it Aquatic if it must stay in
+water. A sea lion can come ashore. An ordinary seahorse can't, even with
+a rider or a flying spell. Use water_swim, water_no_swim, underwater or
+underwater_ground for its resets and for any shop that sells it. Swamps,
+dry caves and rooms with fountains won't work.
+
+Fish, cetaceans, cephalopods, bivalves and marine reptiles inherit Aquatic
+from their species. For a mixed family, put it on the archetype instead.
+A jellyfish needs it, but a dustdigger shares its body plan and lives in
+sand. The flying creatures of the Abyss keep their aerial habits.
+
+In DD Builder, aquatic is an ACT flag. In Scribe, use act aquatic.
+The raw bit is 137438953472 (BIT_37). Remember that each layer uses XOR.
+Leave aquatic off an ordinary shark's individual ACT list. Add it to a
+sahuagin riding shark's list to cancel the inherited restriction. Keep
+Swim. Mount by itself doesn't make an animal amphibious.
+
+Use mstat <mobile> full. Check Template, #MOBILES, Prototype and Live.
+On a magical riding shark, aquatic appears on the first two ACT lines
+and cancels out on the last two. Test the shoreline and the return trip.
