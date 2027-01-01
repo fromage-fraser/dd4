@@ -3315,6 +3315,8 @@ struct pc_data
 {
         PC_DATA *next;
         struct companion_data *companion;
+        time_t monolith_pass;
+        bool in_bout;
         char char_id[33]; /* Permanent identity, independent of the login name. */
         bool entered_world, id_saved, map_blocked;
         struct exploration *history;
@@ -3806,7 +3808,7 @@ typedef enum resistance_result
         RES_RESULT_VULNERABLE
 } RESISTANCE_RESULT;
 
-#define MAX_MOB 804
+#define MAX_MOB 805
 #define MAX_SPECIES 46
 #define MAX_RANK 6
 
@@ -6182,6 +6184,16 @@ void release_creature_grips(CHAR_DATA *source);
 void clear_body_wrap(CHAR_DATA *victim);
 void release_body_wraps(CHAR_DATA *ch);
 void update_bounded_creature_powers(void);
+DECLARE_SPEC_FUN(spec_triton_guard);
+DECLARE_SPEC_FUN(spec_triton_conch);
+DECLARE_SPEC_FUN(spec_triton_champion);
+DECLARE_SPEC_FUN(spec_triton_gatewarden);
+DECLARE_SPEC_FUN(spec_triton_architect);
+bool guarded_crossing(CHAR_DATA *ch, OBJ_DATA *portal);
+void triton_challenge(CHAR_DATA *ch, const char *words);
+bool triton_bout_over(CHAR_DATA *ch, CHAR_DATA *victim);
+bool triton_commission(CHAR_DATA *ch, CHAR_DATA *mob, OBJ_DATA *gift);
+bool pet_habitat_allows(const CHAR_DATA *pet, const ROOM_INDEX_DATA *room);
 DECLARE_SPEC_FUN(spec_lurker_wrap);
 DECLARE_SPEC_FUN(spec_water_weird_wrap);
 DECLARE_SPEC_FUN(spec_succubus_fascination);

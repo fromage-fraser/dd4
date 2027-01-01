@@ -9547,6 +9547,17 @@ const struct mob_type mob_table[MAX_MOB] =
                 152, 50, CHAR_SIZE_MEDIUM, MOB_TEMPLATE_UNSET,
                 "", "", "", 5, MOB_SPECIAL_CHANCES_AUTO,
                 GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 180
+        },
+        {
+                "hippocampus", "fish", "icon1", "icon2",
+                0, 0,
+                BODY_NO_LEGS | PART_2_LEGS | PART_FORELEGS | PART_HOOVES
+                    | PART_EAR | PART_SCALES | PART_FANGS,
+                PART_HOOVES | PART_FANGS, 0, 0, 0,
+                0, 0, 0, 0,
+                195, 480, CHAR_SIZE_LARGE, MOB_TEMPLATE_UNSET,
+                "", "", "", 0, MOB_SPECIAL_CHANCES_AUTO,
+                GHOST_PHASE_NONE, CREATURE_FAMILY_NONE, 390
         }
 };
 
@@ -12475,6 +12486,7 @@ static const CREATURE_TRAIT_PROFILE archetype_trait_profiles[] =
         {"stingray", NULL, ray_crushing_trait_changes, TRAIT_ITEMS(ray_crushing_trait_changes)},
         {"skate", NULL, ray_crushing_trait_changes, TRAIT_ITEMS(ray_crushing_trait_changes)},
         {"great_white_shark", NULL, marine_armour_5_head_traits, TRAIT_ITEMS(marine_armour_5_head_traits)},
+        {"hippocampus", NULL, triton_trait_changes, TRAIT_ITEMS(triton_trait_changes)},
         {"triton", NULL, triton_trait_changes, TRAIT_ITEMS(triton_trait_changes)},
         {"green_grung", NULL, marine_armour_3_head_traits, TRAIT_ITEMS(marine_armour_3_head_traits)},
         {"sheepshead_wrasse", NULL, marine_armour_3_head_traits, TRAIT_ITEMS(marine_armour_3_head_traits)},
@@ -16387,6 +16399,11 @@ static int mob_special_exp_bonus(SPEC_FUN *special)
                 { "spec_superwimpy", 5 },
                 { "spec_spectral_minion", 5 },
                 { "spec_kungfu_poison", 5 },
+                { "spec_triton_guard", 5 },
+                { "spec_triton_conch", 12 },
+                { "spec_triton_champion", 0 },
+                { "spec_triton_gatewarden", 5 },
+                { "spec_triton_architect", 0 },
                 { "spec_guard", 5 },
                 { "spec_sahuagin_guard", 5 },
                 { "spec_cast_judge", 5 },

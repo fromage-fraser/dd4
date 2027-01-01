@@ -375,6 +375,12 @@ void move_char_reason(CHAR_DATA *ch, int door, TRAVEL_REASON reason)
                 return;
         }
 
+        if (!pet_habitat_allows(ch, to_room) || !pet_habitat_allows(ch->mount, to_room))
+        {
+                send_to_char("That mount needs water. Dismount and stable it before going ashore.\n\r", ch);
+                return;
+        }
+
         if (to_room != in_room
         &&  !undead_can_travel_to_room(ch, to_room))
         {
@@ -605,7 +611,8 @@ void move_char_reason(CHAR_DATA *ch, int door, TRAVEL_REASON reason)
                                 return;
                         }
 
-                        if (to_room->sector_type == SECT_WATER_NOSWIM && !IS_AFFECTED(ch->mount, AFF_FLYING))
+                        if (to_room->sector_type == SECT_WATER_NOSWIM && !IS_AFFECTED(ch->mount, AFF_FLYING)
+                        && !(ch->mount->pet_shop == 29448 && IS_AFFECTED(ch->mount, AFF_SWIM)))
                         {
                                 found_boat = FALSE;
 
@@ -902,7 +909,8 @@ void move_char_reason(CHAR_DATA *ch, int door, TRAVEL_REASON reason)
          * remain independently owned.
          */
 
-        if ((((IS_AFFECTED(ch, AFF_SWIM))
+        if ((!IS_NPC(ch) || ch->pet_shop != 29448)
+        && (((IS_AFFECTED(ch, AFF_SWIM))
         ||    is_affected(ch, gsn_swim))
         &&   ch->form != FORM_SNAKE
         &&   ch->level <= LEVEL_HERO)
@@ -926,7 +934,8 @@ void move_char_reason(CHAR_DATA *ch, int door, TRAVEL_REASON reason)
                 }
         }
 
-        if ((((IS_AFFECTED(ch, AFF_SWIM))
+        if ((!IS_NPC(ch) || ch->pet_shop != 29448)
+        && (((IS_AFFECTED(ch, AFF_SWIM))
         ||    is_affected(ch, gsn_swim))
         &&   ch->level <= LEVEL_HERO)
         &&  ch->in_room->sector_type == SECT_WATER_NOSWIM)

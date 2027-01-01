@@ -38,6 +38,7 @@ CHAR_DATA *pet_owner(CHAR_DATA *pet)
  * mercenaries, aquatic mounts and captives through the same BUY command. */
 static int home_shop(int vnum)
 {
+        if (vnum >= 29440 && vnum <= 29444) return 29448;
         if (vnum >= 3090 && vnum <= 3094) return 3031;
         if (vnum >= 10250 && vnum <= 10253) return 10252;
         if ((vnum >= 31019 && vnum <= 31023) || vnum == 31065) return 31055;
@@ -49,7 +50,7 @@ static bool at_shop(CHAR_DATA *ch)
 {
         int room = ch->in_room->vnum;
         return IS_SET(ch->in_room->room_flags, ROOM_PET_SHOP)
-            && (room == 3031 || room == 10252 || room == 31055 || room == 30111);
+            && (room == 29448 || room == 3031 || room == 10252 || room == 31055 || room == 30111);
 }
 
 bool pet_name_valid(const char *s)
@@ -331,8 +332,38 @@ done:
 
 /* NO_MOB keeps wanderers out. A companion can still follow its owner
  * to the healer at Midgaard's temple altar. */
-static bool pet_terrain(ROOM_INDEX_DATA *room, unsigned long int affects)
+/* A swimming spell does not turn a land animal into a fish. The trained
+ * sea lion can come ashore. The seahorses and hippocampi need open water. */
+static bool marine_stock(int vnum)
 {
+        return vnum >= 29440 && vnum <= 29444;
+}
+
+static bool water_sector(const ROOM_INDEX_DATA *room)
+{
+        return room->sector_type == SECT_UNDERWATER
+            || room->sector_type == SECT_UNDERWATER_GROUND
+            || room->sector_type == SECT_WATER_NOSWIM
+            || room->sector_type == SECT_WATER_SWIM;
+}
+
+bool pet_habitat_allows(const CHAR_DATA *pet, const ROOM_INDEX_DATA *room)
+{
+        if (!pet || !IS_NPC(pet) || !pet->pIndexData || !room)
+                return TRUE;
+        int vnum = pet->pIndexData->vnum;
+        return !marine_stock(vnum) || vnum == 29444 || water_sector(room);
+}
+
+static bool pet_terrain(ROOM_INDEX_DATA *room, unsigned long int affects, int vnum)
+{
+        if (marine_stock(vnum))
+        {
+                if (water_sector(room))
+                        return TRUE;
+                if (vnum != 29444)
+                        return FALSE;
+        }
         switch (room->sector_type)
         {
         case SECT_UNDERWATER:
@@ -353,13 +384,13 @@ static bool admits(CHAR_DATA *ch, COMPANION *p)
         ROOM_INDEX_DATA *room = ch->in_room;
         MOB_INDEX_DATA *index = get_mob_index(p->vnum);
         return room && index && room->vnum != ROOM_VNUM_LIMBO
-            && undead_can_spawn_in_room(index, room) && pet_terrain(room, index->affected_by);
+            && undead_can_spawn_in_room(index, room) && pet_terrain(room, index->affected_by, p->vnum);
 }
 
 bool pet_can_travel(CHAR_DATA *pet, ROOM_INDEX_DATA *room)
 {
         return pet_owner(pet) && room && room->vnum != ROOM_VNUM_LIMBO
-            && undead_can_travel_to_room(pet, room) && pet_terrain(room, pet->affected_by);
+            && undead_can_travel_to_room(pet, room) && pet_terrain(room, pet->affected_by, pet->pIndexData->vnum);
 }
 
 static void remove_pet(COMPANION *p)

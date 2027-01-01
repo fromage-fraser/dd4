@@ -14849,3 +14849,34 @@ so Vargo's portrait is mobs/11000_vargo.png.
 Sets vnum 2700 is an unplaced Common skeleton for builder tests. Its humanoid
 body and skeleton archetype already supply Medium size, 175 cm and 12 kg.
 The conversion inventory covers 153 loaded areas and 4,131 mob definitions.
+
+Eakos City
+----------
+
+Choose triton for a citizen of Eakos. Assign a job only if the individual
+needs it. A triton does not automatically police the streets.
+
+  spec_triton_guard       Defends tritons and challenges killers and thieves.
+  spec_triton_conch       Does the same, and sounds conch 29407 when held.
+  spec_triton_gatewarden  Attends a particular crossing.
+  spec_triton_champion    Hosts the bout in the Court of Proof.
+  spec_triton_architect   Checks arches. Give the builder clues in a MobProg.
+
+The conch calls one reserve at a time into a room, with up to two of each
+kind in the world. It can frighten swimming fish. Giant squid are immune.
+Leave 29445 to 29447 out of normal mobile resets.
+
+For a new crossing, give the portal a destination and level range as usual.
+Pair its object, room and warden in the crossings table in server/src/eakos.c.
+The special alone does not impose a fee. Keep the gate notice and the warden's
+greeting in step with the actual price. The orders table in triton_commission
+matches the recipient and offered object by vnum. Other items are handed back.
+
+Use hippocampus for a horse with a fish's tail. The fish body supplies the
+underwater anatomy and the archetype adds forelegs and hooves. Set mount
+on an animal trained to carry riders. A rider still needs to breathe.
+
+The royal stables at 29448 use the next room, 29449, for stock. Keep the
+stock pen off the player map and leave it without exits. The seahorses and
+hippocampi need water. The sea lion can come ashore. Permanent companion
+eligibility and habitat checks live in server/src/companion.c.

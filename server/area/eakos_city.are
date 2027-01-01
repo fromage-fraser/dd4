@@ -1,0 +1,3598 @@
+#AREA sangfroid~ Eakos City~
+70 85 50 100
+
+#RECALL
+29427
+
+#AREA_SPECIAL
+reset_msg {cA low conch sounds over Eakos. One by one the gates answer.{x
+~
+$
+
+#HELPS
+0 EAKOS 'EAKOS CITY' 'EAKOS GATES' PERSANA~
+Persana's temple is the local recall. HEAL lists the priest's services.
+The dispensary is north, the passage office north of Persana Square.
+At the Royal Stables use LIST, BUY and PET. See HELP PET.
+
+Each crossing admits one traveller. There is no return ticket.
+70  ENTER RIMEGATE    Frozen Lands, 25 gold.
+70  ENTER OBSIDIAN    Keep of the Warlock, 50 gold.
+75  ENTER PRISMATIC   Arcanum Castle. Bring a cut or royal crystal.
+80  ENTER MONOLITHS   The Portal. SAY CHALLENGE in the Court of Proof.
+Win the bout and go up within ten minutes. The mark lasts one crossing
+or until you leave the game. Stable aquatic mounts before leaving.
+
+Ask Kelis about Omu. Meriel, Lasra and Joras need help with the gates.
+~
+0 $~
+
+#MOBILES
+#29400
+neris warden gatewarden triton~
+Neris, warden of Rime~
+<87>Neris chips a crust of frost from her tally stick.<0>
+~
+Rime has turned the fine green filaments of her hair white. She wears thick
+gloves with little pockets for each webbed finger.
+~
+2|64|512|4096|8388608|16777216 0 400 S
+78 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+>greet_prog 100~
+say Frozen Lands. Level 70, twenty-five gold. ENTER RIMEGATE when you are ready.
+~
+|
+< triton~ rare~
+
+#29401
+thalen warden gatewarden triton~
+Thalen, warden of Obsidian~
+<87>Thalen holds a black tally across the road to the keep.<0>
+~
+Beneath his eyes the scales are stained black with grit. He keeps the toll
+chest on the far side of the arch.
+~
+2|64|512|4096|8388608|16777216 0 400 S
+80 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+>greet_prog 100~
+say The Warlock takes a dim view of visitors. Level 70. ENTER OBSIDIAN to cross for fifty gold.
+~
+|
+< triton~ rare~
+
+#29402
+iria warden gatewarden triton~
+Iria, warden of Facets~
+<87>Iria examines a crystal through a little brass tube.<0>
+~
+A dozen spare lenses hang from her belt. Each reflects a slightly different
+expression of disapproval.
+~
+2|64|512|4096|8388608|16777216 0 400 S
+82 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+>greet_prog 100~
+say Bring a crystal from the House of Attunement. Level 75. ENTER PRISMATIC to cross.
+~
+|
+< triton~ rare~
+
+#29403
+vaun warden gatewarden triton~
+Vaun, warden of Monoliths~
+<87>Vaun watches the combat circle through the gap in the stones.<0>
+~
+He has been standing so still that little worms have begun to build white
+tubes on his greaves.
+~
+2|64|512|4096|8388608|16777216 0 400 S
+85 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+>greet_prog 100~
+say Win your bout below, then ENTER MONOLITHS. Level 80. Your mark lasts ten minutes.
+~
+|
+< triton~ rare~
+
+#29404
+serrik warden gatewarden triton~
+Serrik, warden of the Crooked Arch~
+<87>Serrik quietly draws the shutters behind you.<0>
+~
+A narrow band of unworn scales circles the spot where his badge should hang.
+His thumb rests on a cord leading up through the ceiling.
+~
+2|64|512|4096|8388608|16777216 0 -450 S
+82 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+>greet_prog 100~
+say Zyklor. A hundred gold. Level 70. ENTER CROOKED and forget you ever saw me.
+~
+|
+< triton~ rare~
+
+#29405
+orsan champion duellist triton~
+Orsan the champion~
+<87>Orsan waits at the edge of the white circle.<0>
+~
+His nose has been broken more than once. He bows before every bout, even to
+a land-dweller.
+~
+2|64|512|4096|8388608|16777216|9223372036854775808 0 300 S
+80 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+>greet_prog 100~
+say Level 80? SAY CHALLENGE for a bout. I yield at fifteen per cent. I expect the same courtesy.
+~
+|
+< triton~ rare~
+
+#29406
+meriel architect triton~
+Meriel the architect~
+<87>Meriel fits a pearl into a fractured arch.<0>
+~
+Tiny chips of nacre glitter on her blue eyelids.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+81 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+>greet_prog 100~
+say Give me the Marid's strings of pearls for a cut crystal. The market crier of Ota'ar Dar knows his weakness.
+~
+|
+< triton~ common~
+
+#29407
+kelis archivist triton~
+Kelis the archivist~
+<87>Kelis looks up from three unsealed letters.<0>
+~
+He has kept every letter that has left the Pavilion for the past eighty
+years. A wet black stain is spreading from his pen.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+76 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+>greet_prog 100~
+say Have you news of our emissary? Ask me about Omu.
+~
+>speech_prog omu emissary~
+say Find the glittering scroll sent to the Chief of Omu. Give it to me as proof and I shall give you the embassy sash.
+~
+>speech_prog triton~
+say Look beneath the prisoner over the hatch in Omu Canals. Our people are still held in the city.
+~
+|
+< triton~ common~
+
+#29408
+astel judge triton~
+Astel the judge~
+<87>Astel listens to two fishermen arguing over a net.<0>
+~
+Astel has already measured the holes in the net. She wants to see how long
+the fishermen will keep lying.
+~
+2|64|4096|8388608 0 300 S
+85 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+>speech_prog truce~
+say Our Lord Commander wants a meeting with the Prince. The Baron would sooner see us dead.
+~
+|
+< triton~ rare~
+
+#29409
+varos conch guard triton~
+Varos the conch guard~
+<87>Varos rests a hand on his banded conch.<0>
+~
+A silver chain secures the conch. He can bring it to his lips without
+lowering his spear.
+~
+2|64|4096|8388608 0 300 S
+79 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< triton~ common~
+
+#29410
+sentry gate guard triton~
+a Triton sentry~
+<87>A blue-green sentry watches for trouble.<0>
+~
+Rows of silver scales run down the outside of her legs. Her trident is sharp
+enough to catch the light at each tip.
+~
+2|64|4096|8388608 0 300 S
+76 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+< triton~ common~
+
+#29411
+soreth healer triton~
+Soreth the healer~
+<87>Soreth tends the sick beneath the silver lamp.<0>
+~
+A tiny conch rests against the blue scales of his throat. His hands smell of
+fennel and clean brine.
+~
+2|64|512|4096|8192|8388608|16777216|4294967296 0 300 S
+85 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+>greet_prog 100~
+say HEAL for my services. You may refill holy water here. My dispensary is north.
+~
+|
+< triton~ common~
+
+#29412
+haleth armourer triton~
+Haleth the armourer~
+<87>Haleth balances a trident on one finger.<0>
+~
+The fingers of her other hand have been badly scarred by the barbs.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+78 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+>greet_prog 100~
+say LIST shows my prices. I buy sound weapons and armour.
+~
+|
+< triton~ common~
+
+#29413
+tiris acolyte triton~
+Tiris the acolyte~
+<87>Tiris fits a stopper to a silver flask.<0>
+~
+His little white shells are exact copies of the symbol at the altar.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+78 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< triton~ common~
+
+#29414
+renna keeper of attunements triton~
+Renna the keeper of attunements~
+<87>Renna holds a crystal up to the light.<0>
+~
+A black velvet glove protects her palm from the freshly cut edges.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+78 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+>greet_prog 100~
+say A cut key is good for one passage. A royal key will serve for life.
+~
+|
+< triton~ common~
+
+#29415
+oderis pearl merchant triton~
+Oderis the pearl merchant~
+<87>Oderis rolls a pearl across a square of velvet.<0>
+~
+He can value most pearls by touch alone. The loupe is for the benefit of his
+customers.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+78 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< triton~ common~
+
+#29416
+talar fishmonger triton~
+Talar the fishmonger~
+<87>Talar offers you a morsel of spiced kelp.<0>
+~
+His sharp thumbnail has opened more oysters than you have seen in your life.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+78 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< triton~ common~
+
+#29417
+arien bowyer triton~
+Arien the bowyer~
+<87>Arien spans a crossbow with a winding handle.<0>
+~
+A white scar crosses one cheek where a string once parted under tension.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+78 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+< triton~ common~
+
+#29418
+nethra chart seller triton~
+Nethra the chart seller~
+<87>Nethra unrolls a sheet of tin for you.<0>
+~
+Her fingertips are black with wax rubbed into the lines of her charts.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+78 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+< triton~ common~
+
+#29419
+vesha apothecary triton~
+Vesha the apothecary~
+<87>Vesha suspends a blue drop between two glass bulbs.<0>
+~
+Her eyes are magnified to an alarming size by her spectacles.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+78 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+< triton~ common~
+
+#29420
+ellos net maker triton~
+Ellos the net maker~
+<87>Ellos ties a neat knot with his toes.<0>
+~
+Ellos has a mouthful of hooks. It seems imprudent to make him laugh.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+78 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< triton~ common~
+
+#29421
+hyren stablemaster triton~
+Hyren the stablemaster~
+<87>Hyren gently pushes a muzzle away from your pockets.<0>
+~
+He keeps his treats in a pouch well out of reach of the young hippocampi.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+79 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+>greet_prog 100~
+say LIST for companions. Read the notice before buying. These animals need water.
+~
+|
+< triton~ common~
+
+#29422
+lasra master builder triton~
+Lasra the master builder~
+<87>Lasra quietly withdraws a wooden prop.<0>
+~
+A gold measuring chain is looped round her waist. A single link is missing.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+84 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+>greet_prog 100~
+say A thief took our plans. Look for a stranger on the upper streets. Return the plans to me for a badge.
+~
+|
+< triton~ common~
+
+#29423
+joras lens maker triton~
+Joras the lens maker~
+<87>Joras squints through a disc of green glass.<0>
+~
+Behind the glass a dark eye moves independently of his own.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+81 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+>greet_prog 100~
+say Bring me the eye of the kraken from the Pirate Isles and I will cut you a focusing lens.
+~
+|
+< triton~ common~
+
+#29424
+selith watch commander triton~
+Selith the watch commander~
+<87>Selith sweeps the red counters off the chart.<0>
+~
+Her left fin is badly torn. A sahuagin arrowhead hangs from her belt.
+~
+2|64|4096|8388608 0 300 S
+84 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+>speech_prog baron truce~
+say Tell the Baron my brother is still in his jail. Ask him what his truce is worth.
+~
+|
+< triton~ elite~
+
+#29425
+nalis lookout triton~
+Nalis the lookout~
+<87>Nalis tries to hide a length of cord behind his back.<0>
+~
+His pockets bulge with unfamiliar coins.
+~
+2|64|4096|8388608 0 -200 S
+74 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+>rand_prog 9~
+mpat 29419 mpecho The cord twitches twice. Serrik glances towards the shutters.
+~
+|
+< triton~ common~
+
+#29426
+sella lapidary triton~
+Sella the lapidary~
+<87>Sella turns a crystal against the wheel.<0>
+~
+She has polished the scales of her right hand quite flat.
+~
+2|64|4096|8388608 0 300 S
+74 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+>greet_prog 100~
+say Buy your crystal north of Persana Square. Take it up to the arch.
+~
+|
+< triton~ common~
+
+#29427
+doros net master triton~
+Doros the net master~
+<87>Doros untangles a recruit with a practised flick.<0>
+~
+His heavily webbed hands work their way over the knots without a glance.
+~
+2|64|4096|8388608 0 300 S
+77 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< triton~ common~
+
+#29428
+caelis keeper of the seal triton~
+Caelis the keeper of the seal~
+<87>Caelis stands with her back to you, facing the stone.<0>
+~
+Her spear point follows a mark on the stone as though she expects it to
+move.
+~
+2|64|4096|8388608 0 300 S
+85 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+>rand_prog 9~
+mpecho Three slow knocks come from the other side of the slab.
+mpasound A low knocking travels through the stone.
+mpat 29501 mpecho The lip of the silent bell begins to tremble.
+~
+|
+< triton~ elite~
+
+#29429
+oriel cantor triton~
+Oriel the cantor~
+<87>Oriel lifts a finger and the choir draws breath.<0>
+~
+A silver tuning fork hangs from each ear.
+~
+2|64|4096|8388608 0 300 S
+80 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+>rand_prog 9~
+mpasound A low note makes your teeth hum.
+~
+|
+< triton~ common~
+
+#29430
+recruit cadet triton~
+a Triton recruit~
+<87>A recruit straightens his harness as you approach.<0>
+~
+His new harness still has the price scratched on the inside of the collar.
+~
+2|64|4096|8388608 0 300 S
+70 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< triton~ common~
+
+#29431
+apprentice scribe novice triton~
+a temple apprentice~
+<87>A temple apprentice carries a bundle of tablets.<0>
+~
+The top tablet shows a fault in an arch. Each successive drawing suggests a
+more elaborate remedy.
+~
+2|64|4096|8388608 0 300 S
+72 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+< triton~ common~
+
+#29432
+citizen traveller merchant triton~
+a Triton citizen~
+<87>A silver-scaled citizen regards you with lofty disdain.<0>
+~
+The frill on her calf is pierced with dozens of little seed pearls.
+~
+2|64|4096|8388608 0 300 S
+70 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+< triton~ common~
+
+#29433
+groom handler keeper triton~
+a royal groom~
+<87>A groom whistles softly to the animals.<0>
+~
+His tunic is full of tufts of weed, each wound round a piece of dried fish.
+~
+2|64|4096|8388608 0 300 S
+71 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< triton~ common~
+
+#29434
+spy thief stranger courier sahuagin~
+a cloaked stranger~
+<110>A cloaked stranger is studying a stolen folio.<0>
+~
+A forked tail protrudes from the borrowed cloak. Brown ink stains the long
+claws of a sahuagin.
+~
+2|64|4096|8388608 0 -700 S
+78 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< sahuagin~ common~
+
+#29435
+officer customs watch triton~
+a customs officer~
+<87>A customs officer scrutinises your baggage.<0>
+~
+He wears the silver stripe of the passage office across one shoulder.
+~
+2|64|4096|8388608 0 300 S
+75 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< triton~ common~
+
+#29436
+silent watch sentry triton~
+a sentry of the Silent Watch~
+<87>A sentry stands perfectly still.<0>
+~
+His badge is a bell without a clapper.
+~
+2|64|4096|8388608 0 300 S
+82 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< triton~ rare~
+
+#29437
+courier rider triton~
+a Triton courier~
+<87>A courier waits for a gap in the traffic.<0>
+~
+A roll of sealed dispatches is tucked into her belt.
+~
+2|64|4096|8388608 0 300 S
+72 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+< triton~ common~
+
+#29440
+juvenile giant seahorse~
+a juvenile giant seahorse~
+<110>A juvenile giant seahorse waits by the rail.<0>
+~
+The youngster curls his tail round the nearest post and peers out at you.
+~
+2|64|256|512|4096|8388608 0 300 S
+45 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< giant_seahorse~ common~
+MobHeight 115
+MobLength 168
+MobWeight 95
+
+#29441
+coral crested giant seahorse~
+a coral-crested giant seahorse~
+<110>A coral-crested giant seahorse waits by the rail.<0>
+~
+A bright fan of coral spines runs down her armoured neck. Bubbles escape
+from her narrow muzzle.
+~
+2|64|256|512|4096|131072|8388608 0 300 S
+60 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+>fight_prog 20~
+bubble $n
+~
+|
+< giant_seahorse~ common~
+
+#29442
+silver hippocampus hippocamp~
+a silver hippocampus~
+<110>A silver hippocampus waits by the rail.<0>
+~
+Her forehooves are hard as flint. A long silver tail sweeps the water behind
+her powerful shoulders.
+~
+2|64|256|512|4096|131072|8388608 0 300 S
+70 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+< hippocampus~ common~
+
+#29443
+royal hippocampus hippocamp~
+a royal hippocampus~
+<110>A royal hippocampus waits by the rail.<0>
+~
+The great stallion tosses a mane of blue-green filaments. His gill covers
+open and close like little shields.
+~
+2|64|256|512|4096|131072|8388608 0 300 S
+80 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< hippocampus~ common~
+MobHeight 218
+MobLength 450
+MobWeight 620
+
+#29444
+trained sea lion sealion~
+a trained sea lion~
+<110>A trained sea lion waits by the rail.<0>
+~
+A thick mane frames a whiskered muzzle. He watches your fingers for a
+signal.
+~
+2|64|256|512|4096|8388608 0 300 S
+65 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< sea_lion~ common~
+
+#29445
+hippocampus reserve~
+a guard hippocampus~
+<110>A guard hippocampus answers the conch.<0>
+~
+She wears the banded harness of the reserve guard.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+72 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+< hippocampus~ common~
+
+#29446
+sea lion reserve~
+a guard sea lion~
+<110>A guard sea lion answers the conch.<0>
+~
+She wears the banded harness of the reserve guard.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+72 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+< sea_lion~ common~
+
+#29447
+giant seahorse reserve~
+a guard giant seahorse~
+<110>A guard giant seahorse answers the conch.<0>
+~
+She wears the banded harness of the reserve guard.
+~
+2|64|512|4096|8388608|16777216 0 300 S
+72 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+>fight_prog 20~
+bubble $n
+~
+|
+< giant_seahorse~ common~
+#0
+
+#OBJECTS
+#29400
+rimegate rime gate portal arch~
+the Rimegate~
+Snow blows through the pale arch of the Rimegate.~
+~
+33 64 0
+18748~ 0~ 70~ 100~
+100 0 0
+
+#29401
+obsidian arch gate portal mirror~
+the Obsidian Arch~
+A black mirror opens onto the road to the Keep of the Warlock.~
+~
+33 64 0
+15900~ 0~ 70~ 100~
+100 0 0
+
+#29402
+prismatic gate prism portal arch~
+the Prismatic Gate~
+A crystal arch refracts the towers of Arcanum Castle.~
+~
+33 64 0
+26001~ 0~ 75~ 100~
+100 0 0
+
+#29403
+monoliths gate portal arch~
+the Gate of Monoliths~
+A dim road passes between two immense monoliths.~
+~
+33 64 0
+14800~ 0~ 80~ 100~
+100 0 0
+
+#29404
+crooked gate arch portal~
+the Crooked Arch~
+A furtive glimmer of light escapes from the Crooked Arch.~
+~
+33 64 0
+14500~ 0~ 70~ 100~
+100 0 0
+
+#29405
+cut key crystal prismatic~
+a cut prismatic crystal~
+A cut prismatic crystal lies here.~
+~
+8 64 1
+~ ~ ~ ~
+1 0 70
+E
+cut key crystal prismatic~
+For one crossing to Arcanum Castle. The facets cloud as soon as the gate
+admits you.
+~
+
+#29406
+royal key crystal prismatic~
+a royal prismatic crystal~
+A royal prismatic crystal lies here.~
+~
+8 1|64 1
+~ ~ ~ ~
+1 0 75
+E
+royal key crystal prismatic~
+The royal cut fits the Prismatic Gate again and again.
+~
+
+#29407
+conch horn muster guard~
+a banded muster conch~
+A banded muster conch lies here.~
+~
+36 0 1|16384
+~ ~ ~ ~
+4 0 70
+E
+conch horn muster guard~
+Three notches mark the calls of the marine guard.
+~
+
+#29408
+plans stolen folio drawings~
+a bundle of stolen gate plans~
+A bundle of stolen gate plans lies here.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+E
+plans stolen folio drawings~
+The architects of Eakos have signed these in blue. The corrections are in
+the brown ink favoured by sahuagin spies.
+~
+
+#29409
+lens kraken architects~
+a lens of dark crystal~
+A lens of dark crystal lies here.~
+~
+9 64 1|16384
+0~ 0~ 0~ 0~
+1 0 0
+E
+lens kraken architects~
+An image of an eye floats in the polished glass.
+~
+A
+24 -4
+A
+12 30
+
+#29410
+spear coral polished~
+a polished coral spear~
+A polished coral spear lies here.~
+~
+5 0 1|8192
+0~ 0~ 0~ 11~
+9 0 45
+A
+18 3
+A
+19 2
+
+#29411
+trident triton three pronged~
+a three-pronged Triton trident~
+A three-pronged Triton trident lies here.~
+~
+5 0 1|8192
+0~ 0~ 0~ 2~
+14 0 55
+A
+18 4
+A
+19 4
+
+#29412
+crossbow bow heavy underwater~
+a heavy underwater crossbow~
+A heavy underwater crossbow lies here.~
+~
+5 1073741824 1|131072
+0~ 0~ 0~ 11~
+18 0 60
+A
+18 4
+A
+19 3
+
+#29413
+trident pearlsteel barbed~
+a barbed pearlsteel trident~
+A barbed pearlsteel trident lies here.~
+~
+5 16777216 1|8192
+0~ 0~ 0~ 2~
+15 0 70
+A
+18 5
+A
+19 6
+
+#29414
+long spear coral enchanted~
+a long spear tipped with enchanted coral~
+A long spear tipped with enchanted coral lies here.~
+~
+5 64 1|8192
+0~ 0~ 0~ 11~
+14 0 75
+A
+18 6
+A
+19 6
+A
+24 -2
+
+#29415
+sharkskin scales suit~
+a suit of overlapping sharkskin scales~
+A suit of overlapping sharkskin scales lies here.~
+~
+9 0 1|8
+0~ 0~ 0~ 0~
+19 0 55
+A
+13 18
+A
+17 -4
+
+#29416
+scale mail armour silver blue~
+a suit of silver-blue scale mail~
+A suit of silver-blue scale mail lies here.~
+~
+9 0 1|8
+0~ 0~ 0~ 0~
+26 0 65
+A
+13 24
+A
+17 -6
+
+#29417
+helm crested shell~
+a crested helm of polished shell~
+A crested helm of polished shell lies here.~
+~
+9 0 1|16
+0~ 0~ 0~ 0~
+5 0 60
+A
+18 2
+A
+17 -5
+
+#29418
+bracers whalebone~
+a pair of carved whalebone bracers~
+A pair of carved whalebone bracers lies here.~
+~
+9 0 1|256
+0~ 0~ 0~ 0~
+6 0 65
+A
+19 3
+A
+17 -4
+
+#29419
+cloak seaweed enchanted~
+a cloak woven from enchanted seaweed~
+A cloak woven from enchanted seaweed lies here.~
+~
+9 64 1|1024
+0~ 0~ 0~ 0~
+3 0 70
+A
+14 40
+A
+24 -3
+
+#29420
+shield nautilus shell~
+a shield fashioned from a nautilus shell~
+A shield fashioned from a nautilus shell lies here.~
+~
+9 0 1|512
+0~ 0~ 0~ 0~
+16 0 75
+A
+17 -8
+A
+13 25
+
+#29421
+symbol conch holy persana pendant~
+a conch-shaped holy symbol of Persana~
+A conch-shaped holy symbol of Persana lies here.~
+~
+9 64|256|4398046511104 1|4|16384
+0~ 0~ 0~ 0~
+1 0 50
+A
+24 -1
+
+#29422
+flask holy water silver~
+a silver flask of holy water~
+A silver flask of holy water lies here.~
+~
+17 256 1|16384
+12~ 12~ 16~ 0~
+2 0 1
+
+#29423
+antidote poison vial~
+a green glass vial of antidote~
+A green glass vial of antidote lies here.~
+~
+10 0 1
+70~ cure poison~ ~ ~
+1 0 30
+
+#29424
+draught breath water breathing~
+a sky-blue draught of water breathing~
+A sky-blue draught of water breathing lies here.~
+~
+10 0 1
+70~ breathe water~ ~ ~
+1 0 30
+
+#29425
+protection evil ward draught~
+a draught of protection against evil~
+A draught of protection against evil lies here.~
+~
+10 0 1
+65~ protection vs evil~ ~ ~
+1 0 40
+
+#29426
+shellfish smoked clam~
+a smoked clam~
+A smoked clam lies here.~
+~
+19 0 1
+18~ ~ ~ 0~
+1 0 1
+
+#29427
+seaweed parcel kelp~
+a parcel of spiced seaweed~
+A parcel of spiced seaweed lies here.~
+~
+19 0 1
+22~ ~ ~ 0~
+1 0 1
+
+#29428
+pearl pink rose~
+a rose-coloured pearl~
+A rose-coloured pearl lies here.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 40
+
+#29429
+net fishing basket kelp~
+a netted fishing basket~
+A netted fishing basket lies here.~
+~
+15 0 1
+90~ 0~ -1~ ~
+3 0 20
+
+#29430
+hooks line tackle~
+a coil of line with shell hooks~
+A coil of line with shell hooks lies here.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 5
+
+#29431
+quarrels bolts bundle~
+a bundle of practice quarrels~
+A bundle of practice quarrels lies here.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 5
+E
+quarrels bolts bundle~
+Practice ammunition for the bowyer's range. The blunted heads make these
+unsuitable for battle.
+~
+
+#29432
+spare string bowstring~
+a spare length of bowstring~
+A spare length of bowstring lies here.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 5
+
+#29433
+map chart eakos Nethra~
+a tin chart of Eakos~
+A tin chart of Eakos lies here.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 5
+E
+map chart eakos Nethra~
+From Persana Square go north for keys or south for arms. For the Rimegate go
+west, south, west, south, west. For Prism Court go east twice, south three
+times and west twice. The public crossings are marked with four stars.
+~
+
+#29434
+chart crossings passage routes~
+a chart of the four crossings~
+A chart of the four crossings lies here.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 10
+E
+chart crossings passage routes~
+White leads to the Sea of Ice. Black leads to the Warlock. Crystal leads to
+Arcanum Castle. The stones lead to The Portal. Each crossing is one way.
+~
+
+#29435
+sash envoy embassy seal~
+a sash bearing the seal of the embassy~
+A sash bearing the seal of the embassy lies here.~
+~
+9 64 1|2048
+0~ 0~ 0~ 0~
+1 0 0
+A
+12 25
+A
+14 25
+
+#29436
+badge surveyor college~
+a silver surveyor's badge~
+A silver surveyor's badge lies here.~
+~
+9 64 1|4
+0~ 0~ 0~ 0~
+1 0 0
+A
+3 1
+A
+24 -2
+
+#29437
+fish smoked haddock~
+a fillet of smoked haddock~
+A fillet of smoked haddock lies here.~
+~
+19 0 1
+24~ ~ ~ 0~
+1 0 1
+#0
+
+#ROOMS
+#29400
+The Sealed Gateway~
+A slab of green stone stands on end in a bed of white sand. There is no
+mortar about it, no hinge, no seam wide enough to take the point of a knife.
+On this side someone has worn two deep furrows in the floor, pacing from end
+to end. The guards have their backs to you.
+~
+0 2097152|8388608 12
+D 1
+~
+~
+0 -1 29401
+D 4
+~
+~
+0 -1 29500
+E
+slab gate stone seal gateway~
+A bronze staple across the centre has bent outwards. Fresh tool marks scar
+its two ends.
+~
+S
+
+#29401
+The Inward Watch~
+For the last few yards of the lane the paving has been wrapped in thick
+folds of sailcloth. Even the buckles of the sentries' harnesses are bound
+with strips of felt. Every spear in this little guard post points west.
+~
+0 2097152|8388608 12
+D 0
+~
+~
+0 -1 29405
+D 3
+~
+~
+0 -1 29400
+D 4
+~
+~
+0 -1 29501
+S
+
+#29402
+The Hall of Facets~
+A lapidary's wheel spins in the current. Every now and then a sliver of
+crystal comes off it and joins the glittering drift under the benches.
+Overhead, a hundred facets of an arch catch the light at a hundred different
+angles.
+~
+0 1024|2097152|8388608 12
+D 1
+~
+~
+0 -1 29403
+D 4
+~
+~
+0 -1 29502
+S
+
+#29403
+Prism Court, Lower~
+The sand is so full of blue glass that it crunches underfoot. A line of
+customers winds west into the cutting house. A bronze plaque beside the
+entrance advises bearers of chipped keys to have them examined before
+ascending.
+~
+0 2097152 12
+D 1
+~
+~
+0 -1 29404
+D 3
+~
+~
+0 -1 29402
+D 4
+~
+~
+0 -1 29503
+S
+
+#29404
+Duhnenath Avenue South, Lower~
+Here Duhnenath Avenue ends at the webbed feet of a bronze surveyor. His left
+hand holds the end of a long measuring chain. The other end disappears
+through a narrow opening to the west, into Prism Court.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29411
+D 3
+~
+~
+0 -1 29403
+D 4
+~
+~
+0 -1 29504
+S
+
+#29405
+Last Watch Lane South, Lower~
+A succession of small shrines has been cut into the eastern wall. Each
+contains a single upright spear and a twist of dark green hair. Towards the
+south even the hum of the market dies away.
+~
+0 2097152|8388608 12
+D 0
+~
+~
+0 -1 29412
+D 2
+~
+~
+0 -1 29401
+D 4
+~
+~
+0 -1 29505
+S
+
+#29406
+The Rimegate~
+Frost feathers the inside of an arch of pale grey stone. Through it you can
+see a stretch of brilliant white ice, and beyond the ice, snow blowing
+sideways across a leaden sky. A brass toll plate is bolted to the sill.
+~
+0 1024|2097152|8388608 12
+D 1
+~
+~
+0 -1 29407
+D 4
+~
+~
+0 -1 29506
+E
+plate toll arch frost~
+The Order of Rime. Frozen Lands, Sea of Ice. Level 70. One passage costs 25
+gold. ENTER RIMEGATE to pay and cross.
+~
+S
+
+#29407
+The Toll Court~
+Two queues form at a little brass grille in the wall. Travellers in furs
+shuffle west in clouds of melting rime. Those carrying the black tally of
+the Warlock's road swim up to the gallery. A tariff board hangs between the
+queues.
+~
+0 2097152|8388608 12
+D 0
+~
+~
+0 -1 29416
+D 1
+~
+~
+0 -1 29408
+D 3
+~
+~
+0 -1 29406
+D 4
+~
+~
+0 -1 29507
+E
+tariff board grille~
+Frozen Lands, west. 25 gold. Keep of the Warlock, east then up. 50 gold.
+Both orders require level 70. No return fares. Each passenger must enter
+separately.
+~
+S
+
+#29408
+The Obsidian Guardroom~
+Fine black grit settles on the shoulders of the watch. A guard has drawn a
+neat line through it with the butt of a spear, marking the point beyond
+which only one traveller may pass at a time. The arch hangs directly above
+you.
+~
+0 1024|2097152|8388608 12
+D 3
+~
+~
+0 -1 29407
+D 4
+~
+~
+0 -1 29508
+S
+
+#29409
+The Court of Proof~
+A circle of white coral has been let into the flagstones. The marks inside
+it are all scuffs and scratches. None of the dark stains you might expect to
+see in a fighting pit discolour the floor. A tablet gives the rules of the
+bout.
+~
+0 2097152|8388608 12
+D 1
+~
+~
+0 -1 29410
+D 4
+~
+~
+0 -1 29509
+E
+tablet rules circle~
+Level 80 or higher. SAY CHALLENGE to request a bout. Fight alone. Either
+combatant may yield. Win and go up to ENTER MONOLITHS within ten minutes.
+Your right of passage is personal and expires on use or logout.
+~
+S
+
+#29410
+Nacre Lane, Lower~
+North of the lane a flight of worn steps vanishes behind a frayed awning.
+For a shuttered shop it seems to have had a remarkable number of customers.
+To the west you can hear the clash of weapons in the Court of Proof.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29419
+D 1
+~
+~
+0 -1 29411
+D 3
+~
+~
+0 -1 29409
+D 4
+~
+~
+0 -1 29510
+S
+
+#29411
+Corner of Nacre Lane and Duhnenath Avenue, Lower~
+A shop sign in the shape of a little spiral shell swings over the corner.
+Its tip points west along Nacre Lane. A stream of blue glass chips washed
+out of Prism Court marks the southern stretch of Duhnenath Avenue.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29420
+D 2
+~
+~
+0 -1 29404
+D 3
+~
+~
+0 -1 29410
+D 4
+~
+~
+0 -1 29511
+S
+
+#29412
+Last Watch Lane North, Lower~
+At the turn of the lane stands a plain stone with a single notch cut across
+it at shoulder height. The bright pennants of the customs house end here.
+Beyond the stone the watch wear unpolished mail and carry muffled spears.
+~
+0 2097152|8388608 12
+D 0
+~
+~
+0 -1 29421
+D 2
+~
+~
+0 -1 29405
+D 4
+~
+~
+0 -1 29512
+S
+
+#29413
+The Spear Yard~
+Pairs of recruits advance across the sand with their spear shafts crossed.
+At a sharp command they close the gap and pin a straw figure to the wall.
+Someone has thoughtfully painted a very surprised face on it.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29423
+D 1
+~
+~
+0 -1 29414
+D 4
+~
+~
+0 -1 29513
+S
+
+#29414
+The School of the Net~
+A net the size of a ship's mainsail is stretched across the wall. One corner
+has been picked apart to show how the little lead weights are bound in, each
+with a slip knot that can be pulled free with the teeth.
+~
+0 2097152 12
+D 3
+~
+~
+0 -1 29413
+D 4
+~
+~
+0 -1 29514
+S
+
+#29415
+Conch Street West, Lower~
+A frieze of marching Tritons turns the corner with the street. The first
+rank carries tridents, the second nets and the third an extraordinary
+collection of musical instruments. A worn arch opens north into the barracks
+yard.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29425
+D 1
+~
+~
+0 -1 29416
+D 4
+~
+~
+0 -1 29515
+S
+
+#29416
+Conch Street, Lower~
+The serried ranks on the wall give way to a carved procession of priests.
+Above them swings a silver conch, its open lip pointing south through a gap
+in the wall. The passage leads to the Toll Court.
+~
+0 2097152 12
+D 1
+~
+~
+0 -1 29417
+D 2
+~
+~
+0 -1 29407
+D 3
+~
+~
+0 -1 29415
+D 4
+~
+~
+0 -1 29516
+S
+
+#29417
+Conch Street East, Lower~
+The road broadens below the southern steps of the temple. Long brass sockets
+in the paving hold the poles of the processional canopy. Westwards, a faint
+answering note rises from the barracks whenever the choir pauses.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29427
+D 3
+~
+~
+0 -1 29416
+D 4
+~
+~
+0 -1 29517
+S
+
+#29418
+The Armoury of the Seven Tides~
+Rows of long spears stand in a rack of living coral. A smith tests the
+balance of a trident on one finger while a customer struggles out of a suit
+of scale mail. A notice over the counter offers coin for serviceable arms
+and armour.
+~
+0 1024|2097152 12
+D 0
+~
+~
+0 -1 29428
+D 4
+~
+~
+0 -1 29518
+S
+
+#29419
+The Crooked Arch~
+Behind the shutters a little arch of mismatched stones leans drunkenly to
+one side. Beyond it, a tower flickers in and out of sight. The warden has
+turned his badge to the wall. The only way out at street level is south.
+~
+0 1024|2097152|8388608 12
+D 2
+~
+~
+0 -1 29410
+D 4
+~
+~
+0 -1 29519
+E
+badge shutters tower arch~
+The Tower of Zyklor. 100 gold, level 70. ENTER CROOKED. Keep your mouth shut
+and the watch will do the same.
+~
+S
+
+#29420
+Duhnenath Avenue, Lower~
+Visitors queue beneath a row of carved dolphins to have their names entered
+on a roll of thin lead. Beyond the clerk's stool the broad avenue runs north
+to Persana Way and south towards the courts of the gatewardens.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29430
+D 1
+~
+~
+0 -1 29421
+D 2
+~
+~
+0 -1 29411
+D 4
+~
+~
+0 -1 29520
+S
+
+#29421
+The Eastern Gate of Eakos, Lower~
+Twin leaves of hammered bronze frame a view east along the Southern Bridge.
+Across the canal the walls of Ota'ar Dar rise like a second cliff. A customs
+desk occupies the western archway and a narrow lane runs south.
+~
+0 2097152 12
+D 1
+~
+~
+0 -1 29206
+D 2
+~
+~
+0 -1 29412
+D 3
+~
+~
+0 -1 29420
+D 4
+~
+~
+0 -1 29521
+E
+desk gates bridge notice~
+Welcome to Eakos. West, north, then west along Persana Way for the temple.
+HELP EAKOS lists the crossings.
+~
+S
+
+#29422
+The Conch Guard Barracks~
+Conches hang in individual slings of braided kelp. Each has been cut to a
+different pitch and bears a little ivory tag naming its keeper. A broad
+bench below the rack is scarred by the points of a hundred tridents.
+~
+0 2097152 12
+D 1
+~
+~
+0 -1 29423
+D 4
+~
+~
+0 -1 29522
+S
+
+#29423
+Barrack Street, Lower~
+There is barely room here for two ranks of soldiers to pass abreast. A low
+whistle from the yard to the south brings a file of recruits hurrying past
+the barracks, their nets rolled tightly under their arms.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29433
+D 2
+~
+~
+0 -1 29413
+D 3
+~
+~
+0 -1 29422
+D 4
+~
+~
+0 -1 29523
+S
+
+#29424
+The Eastern Barracks~
+A row of sea chests occupies the whole length of the wall. Beneath a roster
+of the eastern patrols stand three untouched bowls of shellfish. The names
+beside them have been left on the duty slate for another watch.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29434
+D 1
+~
+~
+0 -1 29425
+D 4
+~
+~
+0 -1 29524
+S
+
+#29425
+The Barracks Yard~
+A broad ramp slopes down from Vur'gath Road to a square of closely fitted
+stone. The grooves left by iron-shod hooves run in pairs and stop abruptly
+where the mounts take to the water. Conch Street lies south.
+~
+0 2097152 12
+D 2
+~
+~
+0 -1 29415
+D 3
+~
+~
+0 -1 29424
+D 4
+~
+~
+0 -1 29525
+S
+
+#29426
+The Altar of the First Waters~
+A shallow basin holds a ball of clear water quite distinct from the sea
+around it. A single pearl hangs motionless at its centre. A trident and a
+coiled shell have been carved together into the lip of the basin.
+~
+0 1024|2097152|4194304|8388608 12
+D 1
+~
+~
+0 -1 29427
+D 4
+~
+~
+0 -1 29526
+E
+basin pearl trident shell~
+The First Waters are holy to Persana. The undead will burn before this
+altar. The healer in the temple to the east receives all travellers.
+~
+S
+
+#29427
+The Temple of Persana~
+Three great ribs of coral rise from the floor to meet in the dome above.
+Between them stands Persana, a builder's line in one hand and a trident in
+the other. The healer tends the sick at his feet. A silver lamp marks the
+place of recall.
+~
+0 1024|65536|2097152|8388608 12
+D 0
+~
+~
+0 -1 29437
+D 1
+~
+~
+0 -1 29428
+D 2
+~
+~
+0 -1 29417
+D 3
+~
+~
+0 -1 29426
+D 4
+~
+~
+0 -1 29527
+E
+lamp statue persana trident~
+Persana, Guardian of the Deep. HEAL lists the services of the priesthood.
+The dispensary lies north. Give the altar to the west a wide berth if you
+are undead.
+~
+S
+
+#29428
+Persana Square~
+A mosaic of the four public gates fills the square. Worn paths cross it from
+the temple in the west to Persana Way in the east, and from the passage
+office in the north to the armoury in the south. A directory stands beside
+the mosaic.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29438
+D 1
+~
+~
+0 -1 29429
+D 2
+~
+~
+0 -1 29418
+D 3
+~
+~
+0 -1 29427
+D 4
+~
+~
+0 -1 29528
+E
+mosaic directory gates~
+West, temple and healer. North, keys and fares. South, arms and armour.
+East, market and Eastern Gate. For the stables, go west, south, west twice,
+north, west, north three times and east. HELP EAKOS for the gates.
+~
+S
+
+#29429
+Junction of Zhur-ka Road and Persana Way, Lower~
+Green ropes lead north to the residential bridge. On the corner a Triton
+child is trying to teach a small silver fish to swim a figure of eight
+between the strands. The fish seems to have other ideas.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29439
+D 1
+~
+~
+0 -1 29430
+D 3
+~
+~
+0 -1 29428
+D 4
+~
+~
+0 -1 29529
+S
+
+#29430
+Corner of Persana Way and Duhnenath Avenue, Lower~
+Two street names picked out in pearl meet on the rounded corner of a customs
+house. Duhnenath Avenue runs south, Persana Way runs west and a narrow
+opening to the east gives a tantalising glimpse of the market.
+~
+0 2097152 12
+D 1
+~
+~
+0 -1 29431
+D 2
+~
+~
+0 -1 29420
+D 3
+~
+~
+0 -1 29429
+D 4
+~
+~
+0 -1 29530
+S
+
+#29431
+Talar's Close, Lower~
+Talar's Close makes an abrupt turn north here. Above a pair of shuttered
+stalls, a painted dolphin points the way to the fish market. The scent of
+crushed fennel is strong enough to make your eyes water.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29441
+D 3
+~
+~
+0 -1 29430
+D 4
+~
+~
+0 -1 29531
+S
+
+#29432
+The Vur'gath Gate, Lower~
+The western gate is a single piece of polished basalt bored through with a
+perfect circle. Vur'gath Bridge stretches west towards the Commander's
+Pavilion. Two grooves in the stone show where the great grille comes down.
+~
+0 2097152 12
+D 1
+~
+~
+0 -1 29433
+D 3
+~
+~
+0 -1 29259
+D 4
+~
+~
+0 -1 29532
+S
+
+#29433
+Corner of Vur'gath Road and Barrack Street, Lower~
+A small guard post occupies the angle between the two streets. A runner from
+the watch house to the north has left a trail of fine white sand across the
+darker paving of the road to the western gate.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29442
+D 1
+~
+~
+0 -1 29434
+D 2
+~
+~
+0 -1 29423
+D 3
+~
+~
+0 -1 29432
+D 4
+~
+~
+0 -1 29533
+S
+
+#29434
+Vur'gath Road at Hippocamp Lane, Lower~
+The smell of fresh kelp drifts down Hippocamp Lane. On the opposite side of
+the road an arch opens south to the barracks. Eastwards, a scribe waits by a
+narrow opening with a bundle of rolled lead sheets.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29443
+D 1
+~
+~
+0 -1 29435
+D 2
+~
+~
+0 -1 29424
+D 3
+~
+~
+0 -1 29433
+D 4
+~
+~
+0 -1 29534
+S
+
+#29435
+The Archive of the Gates~
+Hundreds of narrow stone drawers line the archive. Three letters bearing the
+seal of Valas Duhnenath have been laid out on a reading desk. Beside them a
+fourth drawer stands open, awaiting a reply from Omu.
+~
+0 1024|2097152 12
+D 3
+~
+~
+0 -1 29434
+D 4
+~
+~
+0 -1 29535
+E
+letters drawer desk seal~
+To the Baron, a warning. To the Prince, an invitation to meet. To the Chief
+of Omu, an offer of common cause against their southern neighbour. Each is
+signed Valas Duhnenath, Lord Commander of Eakos.
+~
+S
+
+#29436
+The Court of Tides~
+A judge's chair faces a low rail of black coral. The petitioners on one side
+have brought a broken spear, those on the other a torn fishing net. Both
+parties appear to regard the evidence as conclusive.
+~
+0 2097152 12
+D 1
+~
+~
+0 -1 29437
+D 4
+~
+~
+0 -1 29536
+S
+
+#29437
+The Temple Dispensary~
+Glass flasks stand upside down in sockets drilled into the counter. An
+acolyte fills each from a silver pipe and drives in a stopper before a drop
+can mingle with the sea. Conch pendants glimmer in a shallow tray.
+~
+0 1024|2097152 12
+D 0
+~
+~
+0 -1 29446
+D 2
+~
+~
+0 -1 29427
+D 3
+~
+~
+0 -1 29436
+D 4
+~
+~
+0 -1 29537
+S
+
+#29438
+The House of Attunement~
+There are no two crystals quite alike in the keeper's cabinet. A little
+model arch stands ready to test each cut. Above you the chart seller unrolls
+a map, a tiny castle at its centre.
+~
+0 1024|2097152|8388608 12
+D 2
+~
+~
+0 -1 29428
+D 4
+~
+~
+0 -1 29538
+E
+cabinet keys crystal arch~
+A cut crystal buys one passage to Arcanum Castle. A royal crystal is
+reusable. Both require level 75. The lapidary and the arch are in Prism
+Court.
+~
+S
+
+#29439
+The Zhur-ka Gate, Lower~
+On the far side of the gate Zhur-ka Bridge runs north towards the homes of
+the Tritons. Porters bring covered baskets through the arch in a steady
+stream, pausing just long enough for the sentries to inspect the seals.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29214
+D 2
+~
+~
+0 -1 29429
+D 4
+~
+~
+0 -1 29539
+S
+
+#29440
+The Pearl Exchange~
+Two merchants sit on opposite sides of a black velvet cloth. A tiny pink
+pearl rolls back and forth between them, gaining a little in value on every
+journey. A set of scales is chained to the counter.
+~
+0 1024|2097152 12
+D 1
+~
+~
+0 -1 29441
+D 4
+~
+~
+0 -1 29540
+S
+
+#29441
+The Dolphin Market~
+Strings of fresh shellfish hang from the beaks of stone dolphins. A
+fishmonger pries open a clam with a thumbnail and offers you the contents.
+The little street to the south leads back towards Persana Way.
+~
+0 1024|2097152 12
+D 2
+~
+~
+0 -1 29431
+D 3
+~
+~
+0 -1 29440
+D 4
+~
+~
+0 -1 29541
+S
+
+#29442
+The Western Watch House~
+A chart of the approaches to Ota'ar Dar covers a long table. Someone has set
+a row of red counters across the Southern Bridge. Another hand has swept
+them all into a heap and written TRUCE in the sand.
+~
+0 2097152 12
+D 2
+~
+~
+0 -1 29433
+D 4
+~
+~
+0 -1 29542
+E
+chart counters table truce~
+Six names have been rubbed out along the frontier. Under the wax you can
+still make out the words ARCHITECTS and MISSING.
+~
+S
+
+#29443
+Hippocamp Lane, Lower~
+Fresh hoof marks lead north from Vur'gath Road. At every few paces a ring
+has been driven into the wall to tether a mount. A chorus of indignant
+barking comes from behind the partition to the east.
+~
+0 2097152 12
+D 0
+~
+~
+0 -1 29447
+D 1
+~
+~
+0 -1 29444
+D 2
+~
+~
+0 -1 29434
+D 4
+~
+~
+0 -1 29543
+S
+
+#29444
+The Sea Lion Pens~
+Sleek brown heads turn towards you in unison. The sea lions have learnt to
+distinguish the rattle of a feed bucket from the clink of a guard's harness,
+and seem disappointed by the absence of either.
+~
+0 2097152 12
+D 3
+~
+~
+0 -1 29443
+D 4
+~
+~
+0 -1 29544
+S
+
+#29445
+The Vault of Pearls~
+A dozen stone trays are sealed with wax stamped with the mark of the
+College. One tray lies empty except for a length of broken silk and a label
+bearing the name of a Marid in Ota'ar Dar.
+~
+0 2097152 12
+D 1
+~
+~
+0 -1 29446
+D 4
+~
+~
+0 -1 29545
+S
+
+#29446
+The College of Architects~
+A row of apprentice architects kneels beside a half-built arch. Their master
+quietly pulls out the centring and waits. For a long moment nothing happens.
+Then a single stone drops neatly into his outstretched hand.
+~
+0 2097152 12
+D 2
+~
+~
+0 -1 29437
+D 3
+~
+~
+0 -1 29445
+D 4
+~
+~
+0 -1 29546
+S
+
+#29447
+The Royal Stable Yard~
+A low wall shelters the yard from the current. Racks of saddles line its
+inner face, each with a curious hinged girth to allow for the movement of a
+tail. The stable doors stand open to the east.
+~
+0 2097152 12
+D 1
+~
+~
+0 -1 29448
+D 2
+~
+~
+0 -1 29443
+D 4
+~
+~
+0 -1 29547
+S
+
+#29448
+The Royal Hippocamp Stables~
+A silver hippocampus leans over a gate and noses hopefully at your pockets.
+Behind it a groom combs a mane of fine green filaments. The stablemaster has
+hung a list of companions and a notice about their care beside the counter.
+~
+0 1024|4096|2097152|8388608 12
+D 3
+~
+~
+0 -1 29447
+D 4
+~
+~
+0 -1 29548
+E
+list notice stalls companions~
+LIST to see the animals and prices. BUY SILVER, for example. Your first
+eligible purchase becomes your companion. See HELP PET. Stable aquatic
+companions before travelling inland. A mount cannot breathe for its rider.
+~
+S
+
+#29449
+The Royal Stock Pens~
+Slatted partitions divide this sheltered pen into stalls. Fresh kelp is
+threaded through the bars and the floor is swept clean of every broken
+shell. The keepers bring each animal out separately for inspection.
+~
+0 4|512|1024|8192|2097152|8388608|9223372036854775808 12
+S
+
+#29500
+The Crown of the Seal~
+A mass of darker stone bulges from the crown of the ancient arch. Beneath
+the delicate tracery of modern repairs runs a single line of writing. Every
+copy of the plans you have seen leaves this stretch of stone quite blank.
+~
+0 2097152|8388608 8
+D 1
+~
+~
+0 -1 29501
+D 5
+~
+~
+0 -1 29400
+E
+writing inscription keystone~
+A later hand has cut a warning beneath the older script. IF IT ASKS YOUR
+NAME, DO NOT ANSWER.
+~
+S
+
+#29501
+The Silent Belfry~
+A bronze bell hangs in a frame above the watch. There is no clapper. As you
+watch, a ripple crosses the water inside the bell and the great lip quivers
+almost imperceptibly.
+~
+0 2097152|8388608 8
+D 0
+~
+~
+0 -1 29505
+D 3
+~
+~
+0 -1 29500
+D 5
+~
+~
+0 -1 29401
+E
+bell frame~
+The bell is bolted to the gateway itself. There is no need for a clapper.
+~
+S
+
+#29502
+The Prismatic Gate~
+Two images of an iron-bound door hang in the water. As you draw nearer they
+slide together, leaving a single arch of flawless crystal. A narrow slot
+beside the warden's hand is just the size of a cut key.
+~
+0 1024|2097152|8388608 8
+D 1
+~
+~
+0 -1 29503
+D 5
+~
+~
+0 -1 29402
+E
+slot crystal arch~
+The Order of Facets. Level 75. ENTER PRISMATIC with a crystal from the House
+of Attunement. A royal crystal survives the crossing. The outer door of the
+castle remains locked.
+~
+S
+
+#29503
+Prism Court, Upper~
+Shards of coloured light spill out of the western arch. Each fragment
+carries a tiny image of a distant castle. Turn your head too quickly and the
+whole court seems to wheel about you.
+~
+0 2097152 8
+D 1
+~
+~
+0 -1 29504
+D 3
+~
+~
+0 -1 29502
+D 5
+~
+~
+0 -1 29403
+S
+
+#29504
+Duhnenath Avenue South, Upper~
+A string of hollow glass floats marks the turn west into Prism Court. The
+floats nearest the corner are chipped where passing travellers have struck
+them with the ends of their spears.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29511
+D 3
+~
+~
+0 -1 29503
+D 5
+~
+~
+0 -1 29404
+S
+
+#29505
+Last Watch Lane South, Upper~
+Long streamers of mourning silk hang absolutely still above the lane. A
+little way to the south a bronze bell fills the mouth of a stone tower. No
+rope leads down from it.
+~
+0 2097152|8388608 8
+D 0
+~
+~
+0 -1 29512
+D 2
+~
+~
+0 -1 29501
+D 5
+~
+~
+0 -1 29405
+S
+
+#29506
+The Frosted Grille~
+Ice grows in long needles on the underside of a bronze grille. A sentry
+scrapes them away before they can reach the warm water of the gallery.
+Below, a white landscape shows through the swirling rime.
+~
+0 1024|2097152|8388608 8
+D 1
+~
+~
+0 -1 29507
+D 5
+~
+~
+0 -1 29406
+S
+
+#29507
+The Toll Gallery~
+From a little box above the queues a clerk checks the tolls against a slate.
+An abacus rattles incessantly at his elbow. The arch immediately east is
+shedding a fine rain of black sand.
+~
+0 2097152|8388608 8
+D 0
+~
+~
+0 -1 29516
+D 1
+~
+~
+0 -1 29508
+D 3
+~
+~
+0 -1 29506
+D 5
+~
+~
+0 -1 29407
+S
+
+#29508
+The Obsidian Arch~
+A road climbs a lonely hill in the depths of a black mirror. At its summit a
+keep stands out against a stormy sky. The illusion is spoilt only by the
+occasional grain of real grit drifting out of the frame.
+~
+0 1024|2097152|8388608 8
+D 3
+~
+~
+0 -1 29507
+D 5
+~
+~
+0 -1 29408
+E
+mirror road frame plaque~
+The Order of Obsidian. Level 70. ENTER OBSIDIAN to pay 50 gold and cross to
+the road before the Keep of the Warlock.
+~
+S
+
+#29509
+The Gate of Monoliths~
+Two monstrous uprights support a third block of stone. For a moment you can
+see another pair beyond them, then a great stone door fills the opening. The
+warden looks down at the combat circle between passing travellers.
+~
+0 1024|2097152|8388608 8
+D 1
+~
+~
+0 -1 29510
+D 5
+~
+~
+0 -1 29409
+E
+stone uprights door tablet~
+The Order of Monoliths. Level 80. Win the bout below. ENTER MONOLITHS within
+ten minutes to travel to The Portal. The trial does not unlock the stone
+door there.
+~
+S
+
+#29510
+Nacre Lane, Upper~
+A thin white line of shell runs along the top of the lane. To the north it
+disappears behind a frayed awning. You catch the glint of an eye at a small
+hole in the fabric.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29519
+D 1
+~
+~
+0 -1 29511
+D 3
+~
+~
+0 -1 29509
+D 5
+~
+~
+0 -1 29410
+S
+
+#29511
+Corner of Nacre Lane and Duhnenath Avenue, Upper~
+A board above the junction bears a pair of crossed spears pointing west and
+a blue crystal pointing south. One corner has been rubbed clean of paint by
+the shoulders of passing porters.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29520
+D 2
+~
+~
+0 -1 29504
+D 3
+~
+~
+0 -1 29510
+D 5
+~
+~
+0 -1 29411
+S
+
+#29512
+Last Watch Lane North, Upper~
+A chain of dull iron spans the lane below you. Where it passes through the
+wall a sentry has tucked a sprig of white sea lavender into the last link.
+The customs arch lies north.
+~
+0 2097152|8388608 8
+D 0
+~
+~
+0 -1 29521
+D 2
+~
+~
+0 -1 29505
+D 5
+~
+~
+0 -1 29412
+S
+
+#29513
+The Muster Gallery~
+An officer marks the progress of the recruits with a pair of coloured
+pennants. From here the complicated manoeuvres resolve themselves into a
+simple pattern, always leaving a gap through which a prisoner may surrender.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29523
+D 1
+~
+~
+0 -1 29514
+D 5
+~
+~
+0 -1 29413
+S
+
+#29514
+Among the Practice Nets~
+You swim among curtains of knotted cord. Recruits race to free themselves as
+a sluice sends a strong current through the meshes. A veteran with a sharp
+knife follows their progress closely.
+~
+0 2097152 8
+D 3
+~
+~
+0 -1 29513
+D 5
+~
+~
+0 -1 29414
+S
+
+#29515
+Conch Street West, Upper~
+A row of bright pennants swings out over the corner. Below, the last of the
+carved musicians has raised his conch to his lips. The real musicians can be
+heard tuning up to the east.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29525
+D 1
+~
+~
+0 -1 29516
+D 5
+~
+~
+0 -1 29415
+S
+
+#29516
+Conch Street, Upper~
+A silver chain as thick as your wrist holds a vast conch above the street.
+Tiny fish dart in and out of its opening. A gap to the south leads into the
+Toll Gallery.
+~
+0 2097152 8
+D 1
+~
+~
+0 -1 29517
+D 2
+~
+~
+0 -1 29507
+D 3
+~
+~
+0 -1 29515
+D 5
+~
+~
+0 -1 29416
+S
+
+#29517
+Conch Street East, Upper~
+The sound of the choir travels along the street in waves. To the north the
+ribs of the dome are pierced with small holes, each stopped with a plug of a
+different length.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29527
+D 3
+~
+~
+0 -1 29516
+D 5
+~
+~
+0 -1 29417
+S
+
+#29518
+The Royal Bowyer's Loft~
+Short bows of laminated horn are clamped to a curved bench. A bowyer winds a
+new string round the drum of a heavy crossbow and sights along the stock.
+Bundles of short quarrels hang within easy reach.
+~
+0 1024|2097152 8
+D 0
+~
+~
+0 -1 29528
+D 5
+~
+~
+0 -1 29418
+S
+
+#29519
+The Warden's Lookout~
+The back of the awning is covered in tiny chalk marks. A loose cord runs
+down through the floor to the chamber below. It twitches twice as a patrol
+passes the southern opening.
+~
+0 1024|2097152|8388608 8
+D 2
+~
+~
+0 -1 29510
+D 5
+~
+~
+0 -1 29419
+S
+
+#29520
+Duhnenath Avenue, Upper~
+The banners of visiting delegations hang above the customs desk. An
+embroidered shark and a squat golden frog have been placed as far apart as
+the width of the avenue will allow.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29530
+D 1
+~
+~
+0 -1 29521
+D 2
+~
+~
+0 -1 29511
+D 5
+~
+~
+0 -1 29420
+S
+
+#29521
+The Eastern Gate of Eakos, Upper~
+Through a screen of bronze bars you can see the upper span of the Southern
+Bridge. A customs officer peers down at the arriving traffic through a long
+tube with a glass disc at either end.
+~
+0 2097152 8
+D 1
+~
+~
+0 -1 29306
+D 2
+~
+~
+0 -1 29512
+D 3
+~
+~
+0 -1 29520
+D 5
+~
+~
+0 -1 29421
+S
+
+#29522
+The Signal Loft~
+The mouths of six enormous horns project through the stone. Each bears a
+picture of the animal trained to answer its call. A seventh, roughly
+scratched picture shows a squid with its arms over its ears.
+~
+0 2097152 8
+D 1
+~
+~
+0 -1 29523
+D 5
+~
+~
+0 -1 29422
+E
+horns squid pictures~
+The keeper has added a note. A squid cannot be frightened off with a conch.
+Send for help instead.
+~
+S
+
+#29523
+Barrack Street, Upper~
+Two ropes keep swimmers clear of the soldiers drilling below. The knots have
+been tied at regular intervals so that an officer can judge the spacing of a
+file at a glance.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29533
+D 2
+~
+~
+0 -1 29513
+D 3
+~
+~
+0 -1 29522
+D 5
+~
+~
+0 -1 29423
+S
+
+#29524
+The Sailcloth Hammocks~
+Hammocks of old sailcloth hang between the pillars. Each is weighted with a
+single stone at the foot. A sleeping soldier has let go of his helmet and it
+is sinking very slowly towards the chests below.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29534
+D 1
+~
+~
+0 -1 29525
+D 5
+~
+~
+0 -1 29424
+S
+
+#29525
+The Captains' Walk~
+A covered walk surrounds the head of the ramp. From the balustrade the
+captains can watch a mounted patrol form up below and follow its progress up
+the road to the western gate.
+~
+0 2097152 8
+D 2
+~
+~
+0 -1 29515
+D 3
+~
+~
+0 -1 29524
+D 5
+~
+~
+0 -1 29425
+S
+
+#29526
+The Choir of the Deep~
+The singers float in three concentric rings, their feet barely moving. A
+small boy strikes two pieces of mother-of-pearl together and the lowest
+voices begin a note you feel in the pit of your stomach.
+~
+0 1024|2097152|8388608 8
+D 1
+~
+~
+0 -1 29527
+D 5
+~
+~
+0 -1 29426
+S
+
+#29527
+Beneath the Sacred Dome~
+The ribs of the dome meet in the three points of Persana's trident. Light
+pours through a disc of clear shell and falls in a wavering column on the
+healer far below. The choir hangs in the water to the west.
+~
+0 1024|2097152|8388608 8
+D 0
+~
+~
+0 -1 29537
+D 1
+~
+~
+0 -1 29528
+D 2
+~
+~
+0 -1 29517
+D 3
+~
+~
+0 -1 29526
+D 5
+~
+~
+0 -1 29427
+S
+
+#29528
+Above Persana Square~
+A relief of the city is suspended on four chains. Four arches of coloured
+glass stand proud of the model. Beside a tiny lane inlaid with white shell,
+a fifth patch of stone has been chiselled flat.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29538
+D 1
+~
+~
+0 -1 29529
+D 2
+~
+~
+0 -1 29518
+D 3
+~
+~
+0 -1 29527
+D 5
+~
+~
+0 -1 29428
+E
+relief model arches patch~
+A little saw has cut through the model wall on the south side of the missing
+arch. The cut opens onto Nacre Lane.
+~
+S
+
+#29529
+Junction of Zhur-ka Road and Persana Way, Upper~
+Silver fish follow a green guide rope through the junction. Several have
+learnt to wait at the northern turn for the small scraps of food that escape
+the porters' baskets.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29539
+D 1
+~
+~
+0 -1 29530
+D 3
+~
+~
+0 -1 29528
+D 5
+~
+~
+0 -1 29429
+S
+
+#29530
+Corner of Persana Way and Duhnenath Avenue, Upper~
+The guide ropes divide here. White leads west towards the temple dome, blue
+turns south down Duhnenath Avenue and a greasy length of plain hemp leads
+east into Talar's Close.
+~
+0 2097152 8
+D 1
+~
+~
+0 -1 29531
+D 2
+~
+~
+0 -1 29520
+D 3
+~
+~
+0 -1 29529
+D 5
+~
+~
+0 -1 29430
+S
+
+#29531
+Talar's Close, Upper~
+Baskets travel overhead on a line of pulleys. A fishmonger hauls an empty
+one north, cursing as it catches on the ornament above a shuttered window.
+The dolphin carved there wears a remarkably human grin.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29541
+D 3
+~
+~
+0 -1 29530
+D 5
+~
+~
+0 -1 29431
+S
+
+#29532
+The Vur'gath Gate, Upper~
+A sentry leans out over the upper span of Vur'gath Bridge to inspect a
+messenger's seal. A little slit in the wall beside him gives a clear view of
+the signal post.
+~
+0 2097152 8
+D 1
+~
+~
+0 -1 29533
+D 3
+~
+~
+0 -1 29359
+D 5
+~
+~
+0 -1 29432
+S
+
+#29533
+Corner of Vur'gath Road and Barrack Street, Upper~
+The upper windows of the watch house open onto this corner. An officer
+balances a tablet on the sill and keeps one eye on the gate to the west and
+the other on the soldiers below.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29542
+D 1
+~
+~
+0 -1 29534
+D 2
+~
+~
+0 -1 29523
+D 3
+~
+~
+0 -1 29532
+D 5
+~
+~
+0 -1 29433
+S
+
+#29534
+Vur'gath Road at Hippocamp Lane, Upper~
+Mounted couriers swing wide as they turn north into Hippocamp Lane. A
+polished strip along the wall bears witness to the reach of a hippocampus's
+tail. The chart room opens to the east.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29543
+D 1
+~
+~
+0 -1 29535
+D 2
+~
+~
+0 -1 29524
+D 3
+~
+~
+0 -1 29533
+D 5
+~
+~
+0 -1 29434
+S
+
+#29535
+The Chamber of Soundings~
+Lead weights hang from cords over a chart of the ocean bed. Each marks the
+depth of a gateway. One cord runs straight through a hole in the chart and
+vanishes into the archive below.
+~
+0 2097152 8
+D 3
+~
+~
+0 -1 29534
+D 5
+~
+~
+0 -1 29435
+S
+
+#29536
+The Petitioners' Gallery~
+A family in travelling cloaks waits on a ledge above the court. The youngest
+holds a small pair of webbed gloves. An official is copying the names of
+prisoners held in Omu onto a strip of beaten lead.
+~
+0 2097152 8
+D 1
+~
+~
+0 -1 29537
+D 5
+~
+~
+0 -1 29436
+S
+
+#29537
+The Architects' Gallery~
+A hairline crack runs through the model of an arch. An architect fits a
+pearl into a little socket and the fracture disappears, only to return the
+instant she lifts her hand.
+~
+0 1024|2097152 8
+D 0
+~
+~
+0 -1 29546
+D 2
+~
+~
+0 -1 29527
+D 3
+~
+~
+0 -1 29536
+D 5
+~
+~
+0 -1 29437
+S
+
+#29538
+Nethra's Charts~
+Thin sheets of hammered tin hang from clips around a circular desk. Nethra
+has etched a different route on each. A few carry little sketches of what a
+traveller can expect to find on the far side.
+~
+0 1024|2097152|8388608 8
+D 2
+~
+~
+0 -1 29528
+D 5
+~
+~
+0 -1 29438
+S
+
+#29539
+The Zhur-ka Gate, Upper~
+A patrol inspects the cargo on the upper span of Zhur-ka Bridge. Baskets of
+laundry from the houses to the north float past on a line, each neatly
+labelled with the name of its owner.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29314
+D 2
+~
+~
+0 -1 29529
+D 5
+~
+~
+0 -1 29439
+S
+
+#29540
+Vesha's Apothecary~
+Glass bulbs filled with coloured liquids hang over a worktable. Vesha uses a
+hollow spine to draw a single drop from one and inject it into another. The
+mixture goes the colour of a summer sky.
+~
+0 1024|2097152 8
+D 1
+~
+~
+0 -1 29541
+D 5
+~
+~
+0 -1 29440
+S
+
+#29541
+The Hanging Net Market~
+Beneath an awning of faded red netting, traders display their wares on
+strings of shell hooks. A boy with a very long pole retrieves loose baskets
+before they can drift out over the city.
+~
+0 1024|2097152 8
+D 2
+~
+~
+0 -1 29531
+D 3
+~
+~
+0 -1 29540
+D 5
+~
+~
+0 -1 29441
+S
+
+#29542
+The Pavilion Signal Post~
+Shutters faced with polished shell flash in a complicated sequence. A moment
+later a point of light answers from the direction of the Commander's
+Pavilion. A clerk records the reply in a shorthand of dots and strokes.
+~
+0 2097152 8
+D 2
+~
+~
+0 -1 29533
+D 5
+~
+~
+0 -1 29442
+S
+
+#29543
+Hippocamp Lane, Upper~
+Two guide rails divide the traffic above the lane. Riders returning to the
+paddock keep to the left. A small seahorse, evidently new to the
+arrangement, has brought both lines to a standstill.
+~
+0 2097152 8
+D 0
+~
+~
+0 -1 29547
+D 1
+~
+~
+0 -1 29544
+D 2
+~
+~
+0 -1 29534
+D 5
+~
+~
+0 -1 29443
+S
+
+#29544
+The Handlers' Gallery~
+A handler holds up a finger for silence and sounds a single low note. Below
+you, six sleek heads turn at once. A battered training slate bears a warning
+about trying the same trick on giant squid.
+~
+0 2097152 8
+D 3
+~
+~
+0 -1 29543
+D 5
+~
+~
+0 -1 29444
+E
+slate warning squid~
+A giant squid ignores the alarm call. When you see one, sound the muster for
+the sea lions.
+~
+S
+
+#29545
+The Marid's Window~
+In a convex window of green glass the distant canals appear close enough to
+touch. A jeweller has pinned a sample of fine silk to the frame beside a
+sketch of a Marid wearing a dozen strings of pearls.
+~
+0 1024|2097152 8
+D 1
+~
+~
+0 -1 29546
+D 5
+~
+~
+0 -1 29445
+E
+window marid silk~
+The crier at the market in Ota'ar Dar knows the form of greeting that a
+Marid likes to hear.
+~
+S
+
+#29546
+The Hall of Models~
+A model of the city fills the hall. Its upper streets lift away on a system
+of counterweights, exposing the lower lanes and the intricate foundations of
+the gates. One heavy block in the south-east refuses to budge.
+~
+0 2097152 8
+D 2
+~
+~
+0 -1 29537
+D 3
+~
+~
+0 -1 29545
+D 5
+~
+~
+0 -1 29446
+S
+
+#29547
+The Exercise Paddock~
+Young hippocampi circle the yard in a glittering procession. A groom swims
+alongside the smallest, keeping a hand under its chin until it learns to
+balance with its tail.
+~
+0 2097152 8
+D 1
+~
+~
+0 -1 29548
+D 2
+~
+~
+0 -1 29543
+D 5
+~
+~
+0 -1 29447
+S
+
+#29548
+The Seahorse Nursery~
+Newborn seahorses cling to a lattice of fine weed by their tails. In the
+next enclosure a heavily pregnant male rocks gently in the current. The
+keeper motions you away from the brood pouch.
+~
+0 1024|2097152|8388608 8
+D 3
+~
+~
+0 -1 29547
+D 5
+~
+~
+0 -1 29448
+S
+#0
+
+#RESETS
+M 0 29400 1 29406               add Neris, warden of Rime to The Rimegate
+M 0 29401 1 29508               add Thalen, warden of Obsidian to The Obsidian Arch
+M 0 29402 1 29502               add Iria, warden of Facets to The Prismatic Gate
+M 0 29403 1 29509               add Vaun, warden of Monoliths to The Gate of Monoliths
+M 0 29404 1 29419               add Serrik, warden of the Crooked Arch to The Crooked Arch
+M 0 29405 1 29409               add Orsan the champion to The Court of Proof
+E 0 29411 0 16                      equip a three-pronged Triton trident (wield)
+M 0 29406 1 29537               add Meriel the architect to The Architects' Gallery
+M 0 29407 1 29435               add Kelis the archivist to The Archive of the Gates
+M 0 29408 1 29436               add Astel the judge to The Court of Tides
+M 0 29409 1 29422               add Varos the conch guard to The Conch Guard Barracks
+E 0 29410 0 16                      equip a polished coral spear (wield)
+E 0 29407 0 17                      equip a banded muster conch (hold)
+M 0 29410 10 29421              add a Triton sentry to The Eastern Gate of Eakos, Lower
+E 0 29416 0 5                       equip a suit of silver-blue scale mail (body)
+E 0 29411 0 16                      equip a three-pronged Triton trident (wield)
+M 0 29410 10 29432              add a Triton sentry to The Vur'gath Gate, Lower
+E 0 29416 0 5                       equip a suit of silver-blue scale mail (body)
+E 0 29411 0 16                      equip a three-pronged Triton trident (wield)
+M 0 29410 10 29439              add a Triton sentry to The Zhur-ka Gate, Lower
+E 0 29416 0 5                       equip a suit of silver-blue scale mail (body)
+E 0 29411 0 16                      equip a three-pronged Triton trident (wield)
+M 0 29410 10 29424              add a Triton sentry to The Eastern Barracks
+E 0 29416 0 5                       equip a suit of silver-blue scale mail (body)
+E 0 29411 0 16                      equip a three-pronged Triton trident (wield)
+M 0 29410 10 29425              add a Triton sentry to The Barracks Yard
+E 0 29416 0 5                       equip a suit of silver-blue scale mail (body)
+E 0 29411 0 16                      equip a three-pronged Triton trident (wield)
+M 0 29410 10 29539              add a Triton sentry to The Zhur-ka Gate, Upper
+E 0 29416 0 5                       equip a suit of silver-blue scale mail (body)
+E 0 29411 0 16                      equip a three-pronged Triton trident (wield)
+M 0 29410 10 29532              add a Triton sentry to The Vur'gath Gate, Upper
+E 0 29416 0 5                       equip a suit of silver-blue scale mail (body)
+E 0 29411 0 16                      equip a three-pronged Triton trident (wield)
+M 0 29410 10 29401              add a Triton sentry to The Inward Watch
+E 0 29416 0 5                       equip a suit of silver-blue scale mail (body)
+E 0 29411 0 16                      equip a three-pronged Triton trident (wield)
+M 0 29410 10 29501              add a Triton sentry to The Silent Belfry
+E 0 29416 0 5                       equip a suit of silver-blue scale mail (body)
+E 0 29411 0 16                      equip a three-pronged Triton trident (wield)
+M 0 29410 10 29412              add a Triton sentry to Last Watch Lane North, Lower
+E 0 29416 0 5                       equip a suit of silver-blue scale mail (body)
+E 0 29411 0 16                      equip a three-pronged Triton trident (wield)
+M 0 29411 1 29427               add Soreth the healer to The Temple of Persana
+M 0 29412 1 29418               add Haleth the armourer to The Armoury of the Seven Tides
+G 0 29410 0                         carry a polished coral spear
+G 0 29411 0                         carry a three-pronged Triton trident
+G 0 29412 0                         carry a heavy underwater crossbow
+G 0 29413 0                         carry a barbed pearlsteel trident
+G 0 29414 0                         carry a long spear tipped with enchanted coral
+G 0 29415 0                         carry a suit of overlapping sharkskin scales
+G 0 29416 0                         carry a suit of silver-blue scale mail
+G 0 29417 0                         carry a crested helm of polished shell
+G 0 29418 0                         carry a pair of carved whalebone bracers
+G 0 29419 0                         carry a cloak woven from enchanted seaweed
+G 0 29420 0                         carry a shield fashioned from a nautilus shell
+M 0 29413 1 29437               add Tiris the acolyte to The Temple Dispensary
+G 0 29421 0                         carry a conch-shaped holy symbol of Persana
+G 0 29422 0                         carry a silver flask of holy water
+G 0 29423 0                         carry a green glass vial of antidote
+G 0 29425 0                         carry a draught of protection against evil
+M 0 29414 1 29438               add Renna the keeper of attunements to The House of Attunement
+G 0 29405 0                         carry a cut prismatic crystal
+G 0 29406 0                         carry a royal prismatic crystal
+M 0 29415 1 29440               add Oderis the pearl merchant to The Pearl Exchange
+G 0 29428 0                         carry a rose-coloured pearl
+M 0 29416 1 29441               add Talar the fishmonger to The Dolphin Market
+G 0 29426 0                         carry a smoked clam
+G 0 29427 0                         carry a parcel of spiced seaweed
+G 0 29437 0                         carry a fillet of smoked haddock
+M 0 29417 1 29518               add Arien the bowyer to The Royal Bowyer's Loft
+G 0 29412 0                         carry a heavy underwater crossbow
+G 0 29431 0                         carry a bundle of practice quarrels
+G 0 29432 0                         carry a spare length of bowstring
+M 0 29418 1 29538               add Nethra the chart seller to Nethra's Charts
+G 0 29433 0                         carry a tin chart of Eakos
+G 0 29434 0                         carry a chart of the four crossings
+M 0 29419 1 29540               add Vesha the apothecary to Vesha's Apothecary
+G 0 29423 0                         carry a green glass vial of antidote
+G 0 29424 0                         carry a sky-blue draught of water breathing
+G 0 29425 0                         carry a draught of protection against evil
+M 0 29420 1 29541               add Ellos the net maker to The Hanging Net Market
+G 0 29429 0                         carry a netted fishing basket
+G 0 29430 0                         carry a coil of line with shell hooks
+M 0 29421 1 29448               add Hyren the stablemaster to The Royal Hippocamp Stables
+M 0 29422 1 29446               add Lasra the master builder to The College of Architects
+M 0 29423 1 29545               add Joras the lens maker to The Marid's Window
+M 0 29424 1 29442               add Selith the watch commander to The Western Watch House
+E 0 29413 0 16                      equip a barbed pearlsteel trident (wield)
+E 0 29407 0 17                      equip a banded muster conch (hold)
+M 0 29425 1 29519               add Nalis the lookout to The Warden's Lookout
+M 0 29426 1 29402               add Sella the lapidary to The Hall of Facets
+M 0 29427 1 29414               add Doros the net master to The School of the Net
+M 0 29428 1 29400               add Caelis the keeper of the seal to The Sealed Gateway
+E 0 29414 0 16                      equip a long spear tipped with enchanted coral (wield)
+E 0 29407 0 17                      equip a banded muster conch (hold)
+M 0 29429 1 29526               add Oriel the cantor to The Choir of the Deep
+M 0 29430 7 29413               add a Triton recruit to The Spear Yard
+M 0 29430 7 29413               add a Triton recruit to The Spear Yard
+M 0 29430 7 29514               add a Triton recruit to Among the Practice Nets
+M 0 29430 7 29523               add a Triton recruit to Barrack Street, Upper
+M 0 29430 7 29524               add a Triton recruit to The Sailcloth Hammocks
+M 0 29430 7 29525               add a Triton recruit to The Captains' Walk
+M 0 29430 7 29543               add a Triton recruit to Hippocamp Lane, Upper
+M 0 29431 7 29426               add a temple apprentice to The Altar of the First Waters
+M 0 29431 7 29527               add a temple apprentice to Beneath the Sacred Dome
+M 0 29431 7 29536               add a temple apprentice to The Petitioners' Gallery
+M 0 29431 7 29546               add a temple apprentice to The Hall of Models
+M 0 29431 7 29445               add a temple apprentice to The Vault of Pearls
+M 0 29431 7 29535               add a temple apprentice to The Chamber of Soundings
+M 0 29431 7 29507               add a temple apprentice to The Toll Gallery
+M 0 29432 14 29428              add a Triton citizen to Persana Square
+M 0 29432 14 29429              add a Triton citizen to Junction of Zhur-ka Road and Persana Way, Lower
+M 0 29432 14 29430              add a Triton citizen to Corner of Persana Way and Duhnenath Avenue, Lower
+M 0 29432 14 29431              add a Triton citizen to Talar's Close, Lower
+M 0 29432 14 29528              add a Triton citizen to Above Persana Square
+M 0 29432 14 29529              add a Triton citizen to Junction of Zhur-ka Road and Persana Way, Upper
+M 0 29432 14 29530              add a Triton citizen to Corner of Persana Way and Duhnenath Avenue, Upper
+M 0 29432 14 29531              add a Triton citizen to Talar's Close, Upper
+M 0 29432 14 29433              add a Triton citizen to Corner of Vur'gath Road and Barrack Street, Lower
+M 0 29432 14 29434              add a Triton citizen to Vur'gath Road at Hippocamp Lane, Lower
+M 0 29432 14 29443              add a Triton citizen to Hippocamp Lane, Lower
+M 0 29432 14 29415              add a Triton citizen to Conch Street West, Lower
+M 0 29432 14 29416              add a Triton citizen to Conch Street, Lower
+M 0 29432 14 29417              add a Triton citizen to Conch Street East, Lower
+M 0 29433 4 29447               add a royal groom to The Royal Stable Yard
+M 0 29433 4 29544               add a royal groom to The Handlers' Gallery
+M 0 29433 4 29547               add a royal groom to The Exercise Paddock
+M 0 29433 4 29548               add a royal groom to The Seahorse Nursery
+M 0 29434 1 29510               add a cloaked stranger to Nacre Lane, Upper
+G 0 29408 0                         carry a bundle of stolen gate plans
+M 0 29435 10 29404              add a customs officer to Duhnenath Avenue South, Lower
+M 0 29435 10 29405              add a customs officer to Last Watch Lane South, Lower
+M 0 29435 10 29407              add a customs officer to The Toll Court
+M 0 29435 10 29420              add a customs officer to Duhnenath Avenue, Lower
+M 0 29435 10 29503              add a customs officer to Prism Court, Upper
+M 0 29435 10 29504              add a customs officer to Duhnenath Avenue South, Upper
+M 0 29435 10 29506              add a customs officer to The Frosted Grille
+M 0 29435 10 29520              add a customs officer to Duhnenath Avenue, Upper
+M 0 29435 10 29542              add a customs officer to The Pavilion Signal Post
+M 0 29435 10 29522              add a customs officer to The Signal Loft
+M 0 29436 3 29500               add a sentry of the Silent Watch to The Crown of the Seal
+E 0 29411 0 16                      equip a three-pronged Triton trident (wield)
+M 0 29436 3 29505               add a sentry of the Silent Watch to Last Watch Lane South, Upper
+E 0 29411 0 16                      equip a three-pronged Triton trident (wield)
+M 0 29436 3 29512               add a sentry of the Silent Watch to Last Watch Lane North, Upper
+E 0 29411 0 16                      equip a three-pronged Triton trident (wield)
+M 0 29437 5 29515               add a Triton courier to Conch Street West, Upper
+M 0 29437 5 29516               add a Triton courier to Conch Street, Upper
+M 0 29437 5 29517               add a Triton courier to Conch Street East, Upper
+M 0 29437 5 29534               add a Triton courier to Vur'gath Road at Hippocamp Lane, Upper
+M 0 29437 5 29533               add a Triton courier to Corner of Vur'gath Road and Barrack Street, Upper
+M 0 29440 1 29449               add a juvenile giant seahorse to The Royal Stock Pens
+M 0 29441 1 29449               add a coral-crested giant seahorse to The Royal Stock Pens
+M 0 29442 1 29449               add a silver hippocampus to The Royal Stock Pens
+M 0 29443 1 29449               add a royal hippocampus to The Royal Stock Pens
+M 0 29444 1 29449               add a trained sea lion to The Royal Stock Pens
+I 29400 1 29406 1               the Rimegate to The Rimegate
+I 29401 1 29508 1               the Obsidian Arch to The Obsidian Arch
+I 29402 1 29502 1               the Prismatic Gate to The Prismatic Gate
+I 29403 1 29509 1               the Gate of Monoliths to The Gate of Monoliths
+I 29404 1 29419 1               the Crooked Arch to The Crooked Arch
+S
+
+#SHOPS
+29412 5 9 0 0 0 100 35 0 23     shop run by Haleth the armourer
+29413 10 9 17 0 0 100 35 0 23   shop run by Tiris the acolyte
+29414 8 0 0 0 0 100 35 0 23     shop run by Renna the keeper of attunements
+29415 8 0 0 0 0 100 35 0 23     shop run by Oderis the pearl merchant
+29416 19 0 0 0 0 100 35 0 23    shop run by Talar the fishmonger
+29417 5 8 0 0 0 100 35 0 23     shop run by Arien the bowyer
+29418 8 0 0 0 0 100 35 0 23     shop run by Nethra the chart seller
+29419 10 0 0 0 0 100 35 0 23    shop run by Vesha the apothecary
+29420 15 8 0 0 0 100 35 0 23    shop run by Ellos the net maker
+0
+
+#SPECIALS
+M 29400 spec_triton_gatewarden  Neris, warden of Rime
+M 29401 spec_triton_gatewarden  Thalen, warden of Obsidian
+M 29402 spec_triton_gatewarden  Iria, warden of Facets
+M 29403 spec_triton_gatewarden  Vaun, warden of Monoliths
+M 29404 spec_triton_gatewarden  Serrik, warden of the Crooked Arch
+M 29405 spec_triton_champion    Orsan the champion
+M 29406 spec_triton_architect   Meriel the architect
+M 29408 spec_cast_cleric        Astel the judge
+M 29409 spec_triton_conch       Varos the conch guard
+M 29410 spec_triton_guard       a Triton sentry
+M 29411 spec_cast_adept         Soreth the healer
+M 29422 spec_triton_architect   Lasra the master builder
+M 29423 spec_triton_architect   Joras the lens maker
+M 29424 spec_triton_conch       Selith the watch commander
+M 29427 spec_triton_guard       Doros the net master
+M 29428 spec_triton_conch       Caelis the keeper of the seal
+M 29429 spec_cast_cleric        Oriel the cantor
+M 29434 spec_thief              a cloaked stranger
+M 29435 spec_triton_guard       a customs officer
+M 29436 spec_triton_guard       a sentry of the Silent Watch
+S
+
+#$

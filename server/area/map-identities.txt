@@ -5,6 +5,7 @@
 # The published drawing must agree with the generation and exclusion.
 
 arena 14238 1 exclude
+eakos_city 29449 1 exclude
 hod 55095 1 exclude
 hod 55096 1 exclude
 limbo 1 1 exclude

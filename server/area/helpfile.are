@@ -2030,6 +2030,7 @@ blocking unrelated directions.
 - Earthquake leaves sleeping players in other rooms asleep.
 - Chain Lightning stops bouncing when its energy runs out.
 - Earthquake and Call Lightning stop if the caster dies or leaves.
+- Eakos City opens with guarded gates, shops and aquatic companions.
 ~
 
 0 'AGGRAVATED DAMAGE' 'AGGRO DAM'~
@@ -3067,7 +3068,9 @@ type: 'BUY 3.DAGGER'.
 0 PET PETS COMPANION COMPANIONS 'PET SHOP' STABLES~
 Try BUY BEAGLE BRAMBLE at the Midgaard pet shop. Your first eligible animal
 becomes your permanent companion. You can also buy one at Anon's pet shop,
-Marilyn's Bird Factory in Solace or the kennel in Krondor.
+Marilyn's Bird Factory in Solace, the kennel in Krondor or the royal
+stables in Eakos City. Seahorses and hippocampi need water.
+Stable them before going inland. A trained sea lion can come ashore.
 
 You can buy one pet per level. Unused chances don't carry over. You can
 have several followers, but only one permanent companion. Other purchases,
@@ -3080,7 +3083,7 @@ you nothing and leaves your pet allowance intact.
   PET RENAME Clover         Give your companion a new name (1-16 letters).
   PET KEEP kitten           Choose another animal you bought.
   PET STABLE                Leave your companion at a shop listed above.
-  PET COLLECT               Pick it up at any of those four shops.
+  PET COLLECT               Pick it up at any of those shops.
   PET RELEASE               Say goodbye for good.
 
 KEEP and RELEASE ask you to confirm before you give up a companion.
@@ -3109,7 +3112,7 @@ equipment save by the same rules as yours. Take back keys, clan items
 and gear above its level before quitting or stabling it.
 
 If you die, your surviving companion retreats to the stables, even in
-mid-fight. Use PET COLLECT at any of the four shops to get it back for
+mid-fight. Use PET COLLECT at any pet shop to get it back for
 free. It keeps its wounds and leaves any gear the stables can't take
 in the room it fled from.
 

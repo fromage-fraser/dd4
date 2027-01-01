@@ -12,7 +12,7 @@ bv  0
 # RECALL
 
 $recall
-rl  27347
+rl  29427
 
 # AREA SPECIALS
 
@@ -2176,26 +2176,23 @@ de
 Ota'ar Dar from each other, or you can head upwards, towards the huge, looming area
 of darkness in the water above.
 
-A large <14>SIGN<159> has been fastened to Eakos City's locked and barred gates.<0>
+A large <14>SIGN<159> has been fastened to Eakos City's open gates.<0>
 ~
 st  underwater_ground
 rf  none
 
 ed  sign
-o------------------------------------------------------------------------o
-| Due to military tensions Eakos City is currently closed to foreigners. |
-o------------------------------------------------------------------------o
+o--------------------------------------------------------------------o
+| The Southern Gate is open. Visitors report to customs in the west. |
+o--------------------------------------------------------------------o
 ~
 n   29208
 e   29207
 s   29204
-w   29206
+w   29421
 wde
-Glittering, glorious.  Magnificent, really.
+The gate stands open. Beyond it lies Eakos City.
 ~
-wnm gate
-wlo pick_bash_pass
-wds lock
 u   29306
 
 $room
@@ -2359,9 +2356,9 @@ st  underwater_ground
 rf  no_mob
 
 ed  signs sign
-o-------------------------------------------------------------------o
-| Due to military tensions Eakos is currently closed to foreigners. |
-o-------------------------------------------------------------------o
+o--------------------------------------------------------------------o
+| Eakos City is open to the south. The northern gate remains closed. |
+o--------------------------------------------------------------------o
 ~
 n   29214
 nde
@@ -2371,13 +2368,10 @@ nnm gates north
 nlo pick_bash_pass
 nds lock
 e   29215
-s   29214
+s   29439
 sde
-Impressive.  Shiny.  Old.
+The gate stands open. Beyond it lies Eakos City.
 ~
-snm gates south
-slo pick_bash_pass
-sds lock
 w   29213
 u   29314
 
@@ -3201,18 +3195,15 @@ st  underwater_ground
 rf  none
 
 ed  sign
-o--------------------------------------------------------------o
-| Due to military tensions Eakos City is closed to foreigners. |
-o--------------------------------------------------------------o
+o------------------------------------------------------------o
+| Enter Eakos City to the east. The Pavilion remains closed. |
+o------------------------------------------------------------o
 ~
 n   29258
-e   29259
+e   29432
 ede
-Very skilfully polished.  Ancient.
+The gate stands open. Beyond it lies Eakos City.
 ~
-enm gate
-elo pick_bash_pass
-eds lock
 u   29359
 
 $room
@@ -3375,26 +3366,23 @@ de
 each other, you may travel downwards, towards the ocean floor, or you can swim 
 upwards, directly into the huge, looming area of dark water above your head.
 
-A large <21>SIGN<45> has been fastened to Eakos City's locked and barred gates.<0>
+A large <21>SIGN<45> has been fastened to Eakos City's open gates.<0>
 ~
 st  underwater
 rf  none
 
 ed  sign
-o------------------------------------------------------------------------o
-| Due to military tensions Eakos City is currently closed to foreigners. |
-o------------------------------------------------------------------------o
+o--------------------------------------------------------------------o
+| The Southern Gate is open. Visitors report to customs in the west. |
+o--------------------------------------------------------------------o
 ~
 n   29308
 e   29307
 s   29304
-w   29306
+w   29521
 wde
-Glittering, glorious.  Magnificent, really.
+The gate stands open. Beyond it lies Eakos City.
 ~
-wnm gate
-wlo pick_bash_pass
-wds lock
 u   27145
 d   29206
 
@@ -3565,9 +3553,9 @@ st  underwater
 rf  no_mob
 
 ed  signs sign
-o-------------------------------------------------------------------o
-| Due to military tensions Eakos is currently closed to foreigners. |
-o-------------------------------------------------------------------o
+o--------------------------------------------------------------------o
+| Eakos City is open to the south. The northern gate remains closed. |
+o--------------------------------------------------------------------o
 ~
 n   29314
 nde
@@ -3577,13 +3565,10 @@ nnm gates north
 nlo pick_bash_pass
 nds lock
 e   29315
-s   29314
+s   29539
 sde
-Glittering, majestic.  Intimidating.
+The gate stands open. Beyond it lies Eakos City.
 ~
-snm gates south
-slo pick_bash_pass
-sds lock
 w   29313
 u   27147
 d   29214
@@ -4477,18 +4462,15 @@ st  underwater
 rf  none
 
 ed  sign
-o--------------------------------------------------------------o
-| Due to military tensions Eakos City is closed to foreigners. |
-o--------------------------------------------------------------o
+o------------------------------------------------------------o
+| Enter Eakos City to the east. The Pavilion remains closed. |
+o------------------------------------------------------------o
 ~
 n   29358
-e   29359
+e   29532
 ede
-Wow.  Just wow.
+The gate stands open. Beyond it lies Eakos City.
 ~
-enm gates
-elo pick_bash_pass
-eds lock
 u   27148
 d   29259
 

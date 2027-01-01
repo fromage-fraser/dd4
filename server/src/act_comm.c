@@ -915,6 +915,7 @@ void do_say(CHAR_DATA *ch, char *argument)
                         continue;
         }
 
+        triton_challenge(ch, argument);
         mprog_speech_trigger(argument, ch);
         return;
 }
