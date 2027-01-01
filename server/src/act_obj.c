@@ -2725,6 +2725,8 @@ void do_give(CHAR_DATA *ch, char *argument)
         act("You give $p to $N.", ch, obj, victim, TO_CHAR);
         act("$n gives you $p.", ch, obj, victim, TO_VICT);
         act("$n gives $p to $N.", ch, obj, victim, TO_NOTVICT);
+        if (triton_commission(ch, victim, obj))
+                return;
         mprog_give_trigger(victim, ch, obj); /* for mob progs - Brutus */
 }
 
@@ -3647,7 +3649,8 @@ static void enter_portal(CHAR_DATA *ch, OBJ_DATA *obj, MOB_INDEX_DATA *quarry)
                 return;
         }
 
-        if (ch->mount && IS_SET(room->room_flags, ROOM_NO_MOUNT))
+        if (ch->mount && (!pet_habitat_allows(ch->mount, room)
+                          || IS_SET(room->room_flags, ROOM_NO_MOUNT)))
         {
                 send_to_char("Your mount cannot go through that portal.\n\r", ch);
                 return;
@@ -3658,6 +3661,9 @@ static void enter_portal(CHAR_DATA *ch, OBJ_DATA *obj, MOB_INDEX_DATA *quarry)
                 send_to_char("That room will not let you through.\n\r", ch);
                 return;
         }
+
+        if (!guarded_crossing(ch, obj))
+                return;
 
         if (is_affected(ch, gsn_mist_walk))
         {
@@ -3742,6 +3748,12 @@ void do_enter(CHAR_DATA *ch, char *argument)
         if (obj->pIndexData->vnum == OBJ_VNUM_NEXUS)
         {
                 enter_nexus(ch, obj);
+                return;
+        }
+
+        if (!arg[0] && obj->pIndexData->vnum >= 29400 && obj->pIndexData->vnum <= 29404)
+        {
+                send_to_char("Name the gate to accept its terms and cross.\n\r", ch);
                 return;
         }
 
@@ -6539,7 +6551,9 @@ int get_cost(CHAR_DATA *keeper, OBJ_DATA *obj, bool fBuy)
         if (!fBuy && is_portkey(obj))
                 return 0;
 
-        /* Trade in warp stones at a common price, regardless of shop markup. */
+        /* Warp stones and Eakos crystals have fixed base prices and no buy-back. */
+        if (obj->pIndexData->vnum == 29405 || obj->pIndexData->vnum == 29406)
+                return fBuy ? (obj->pIndexData->vnum == 29405 ? 150 : 2500) * COIN_GOLD : 0;
         if (obj->pIndexData->vnum == OBJ_VNUM_WARP_STONE)
                 return fBuy ? 200 * COIN_GOLD : 0;
 

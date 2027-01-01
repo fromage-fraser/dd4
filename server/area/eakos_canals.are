@@ -2,7 +2,7 @@
 70 85 45 100
 
 #RECALL
-27347
+29427
 
 #AREA_SPECIAL
 exp_mod 112
@@ -2048,7 +2048,7 @@ Ota'ar Dar / Eakos Southern Bridge, Lower~
 Ota'ar Dar from each other, or you can head upwards, towards the huge, looming area
 of darkness in the water above.
 
-A large <14>SIGN<159> has been fastened to Eakos City's locked and barred gates.<0>
+A large <14>SIGN<159> has been fastened to Eakos City's open gates.<0>
 ~
 0 0 12
 D 0
@@ -2064,19 +2064,19 @@ D 2
 ~
 0 -1 29204
 D 3
-Glittering, glorious.  Magnificent, really.
+The gate stands open. Beyond it lies Eakos City.
 ~
-gate~
-8 -1 29206
+~
+0 -1 29421
 D 4
 ~
 ~
 0 -1 29306
 E
 sign~
-o------------------------------------------------------------------------o
-| Due to military tensions Eakos City is currently closed to foreigners. |
-o------------------------------------------------------------------------o
+o--------------------------------------------------------------------o
+| The Southern Gate is open. Visitors report to customs in the west. |
+o--------------------------------------------------------------------o
 ~
 S
 
@@ -2302,10 +2302,10 @@ D 1
 ~
 0 -1 29215
 D 2
-Impressive.  Shiny.  Old.
+The gate stands open. Beyond it lies Eakos City.
 ~
-gates south~
-8 -1 29214
+~
+0 -1 29439
 D 3
 ~
 ~
@@ -2316,9 +2316,9 @@ D 4
 0 -1 29314
 E
 signs sign~
-o-------------------------------------------------------------------o
-| Due to military tensions Eakos is currently closed to foreigners. |
-o-------------------------------------------------------------------o
+o--------------------------------------------------------------------o
+| Eakos City is open to the south. The northern gate remains closed. |
+o--------------------------------------------------------------------o
 ~
 S
 
@@ -3455,19 +3455,19 @@ D 0
 ~
 0 -1 29258
 D 1
-Very skilfully polished.  Ancient.
+The gate stands open. Beyond it lies Eakos City.
 ~
-gate~
-8 -1 29259
+~
+0 -1 29432
 D 4
 ~
 ~
 0 -1 29359
 E
 sign~
-o--------------------------------------------------------------o
-| Due to military tensions Eakos City is closed to foreigners. |
-o--------------------------------------------------------------o
+o------------------------------------------------------------o
+| Enter Eakos City to the east. The Pavilion remains closed. |
+o------------------------------------------------------------o
 ~
 S
 
@@ -3704,7 +3704,7 @@ Ota'ar Dar / Eakos Southern Bridge, Upper~
 each other, you may travel downwards, towards the ocean floor, or you can swim 
 upwards, directly into the huge, looming area of dark water above your head.
 
-A large <21>SIGN<45> has been fastened to Eakos City's locked and barred gates.<0>
+A large <21>SIGN<45> has been fastened to Eakos City's open gates.<0>
 ~
 0 0 8
 D 0
@@ -3720,10 +3720,10 @@ D 2
 ~
 0 -1 29304
 D 3
-Glittering, glorious.  Magnificent, really.
+The gate stands open. Beyond it lies Eakos City.
 ~
-gate~
-8 -1 29306
+~
+0 -1 29521
 D 4
 ~
 ~
@@ -3734,9 +3734,9 @@ D 5
 0 -1 29206
 E
 sign~
-o------------------------------------------------------------------------o
-| Due to military tensions Eakos City is currently closed to foreigners. |
-o------------------------------------------------------------------------o
+o--------------------------------------------------------------------o
+| The Southern Gate is open. Visitors report to customs in the west. |
+o--------------------------------------------------------------------o
 ~
 S
 
@@ -3989,10 +3989,10 @@ D 1
 ~
 0 -1 29315
 D 2
-Glittering, majestic.  Intimidating.
+The gate stands open. Beyond it lies Eakos City.
 ~
-gates south~
-8 -1 29314
+~
+0 -1 29539
 D 3
 ~
 ~
@@ -4007,9 +4007,9 @@ D 5
 0 -1 29214
 E
 signs sign~
-o-------------------------------------------------------------------o
-| Due to military tensions Eakos is currently closed to foreigners. |
-o-------------------------------------------------------------------o
+o--------------------------------------------------------------------o
+| Eakos City is open to the south. The northern gate remains closed. |
+o--------------------------------------------------------------------o
 ~
 S
 
@@ -5348,10 +5348,10 @@ D 0
 ~
 0 -1 29358
 D 1
-Wow.  Just wow.
+The gate stands open. Beyond it lies Eakos City.
 ~
-gates~
-8 -1 29359
+~
+0 -1 29532
 D 4
 ~
 ~
@@ -5362,9 +5362,9 @@ D 5
 0 -1 29259
 E
 sign~
-o--------------------------------------------------------------o
-| Due to military tensions Eakos City is closed to foreigners. |
-o--------------------------------------------------------------o
+o------------------------------------------------------------o
+| Enter Eakos City to the east. The Pavilion remains closed. |
+o------------------------------------------------------------o
 ~
 S
 
@@ -5586,26 +5586,20 @@ S
 $
 
 #RESETS
-D 0 29206 3 2                   lock west in Ota'ar Dar / Eakos Southern Bridge, Lower
 D 0 29207 1 2                   lock east in Ota'ar Dar / Eakos Southern Bridge, Lower
 D 0 29214 0 2                   lock north in Zhur-ka Bridge, Lower
-D 0 29214 2 2                   lock south in Zhur-ka Bridge, Lower
 D 0 29234 3 2                   lock west in Ota'ar Dar / Eakos Northern Bridge, Lower
 D 0 29235 1 1                   close east in Ota'ar Dar / Eakos Northern Bridge, Lower
 D 0 29254 1 2                   lock east in Ael'thir Bridge, Lower
 D 0 29254 3 2                   lock west in Ael'thir Bridge, Lower
 D 0 29258 0 2                   lock north in Northern end of Vur'gath Bridge, Lower
-D 0 29259 1 2                   lock east in Southern end of Vur'gath Bridge, Lower
-D 0 29306 3 2                   lock west in Ota'ar Dar / Eakos Southern Bridge, Upper
 D 0 29307 1 2                   lock east in Ota'ar Dar / Eakos Southern Bridge, Upper
 D 0 29314 0 2                   lock north in Zhur-ka Bridge, Upper
-D 0 29314 2 2                   lock south in Zhur-ka Bridge, Upper
 D 0 29334 3 2                   lock west in Ota'ar Dar / Eakos Northern Bridge, Upper
 D 0 29335 1 1                   close east in Ota'ar Dar / Eakos Northern Bridge, Upper
 D 0 29354 1 2                   lock east in Ael'thir Bridge, Upper
 D 0 29354 3 2                   lock west in Ael'thir Bridge, Upper
 D 0 29358 0 2                   lock north in Northern end of Vur'gath Bridge, Upper
-D 0 29359 1 2                   lock east in Southern end of Vur'gath Bridge, Upper
 M 0 29200 5 29202               add a giant sea slug to Ota'ar Dar / Eakos Canal, Lower
 G 0 29202 0                         carry thick grey slime
 M 0 29200 5 29202               add a giant sea slug to Ota'ar Dar / Eakos Canal, Lower

@@ -182,7 +182,7 @@ my %mob_archetype = map { $_ => 1 } qw/
         blood_worm mist_wolf nighthunter dream_shadow skeletal_hound
         winged_demon mist_horror shadow_dragon
         soul_collector angel spectral_minion giant_raven
-        giant_sea_slug marple ingkludd deepsea_harpy water_giant lorwyn_merrow deinosuchus mosasaur wretchglow deep_scion anguillian ocean_strider pearl_dragon stone_urchin scrag ashiera ocean_sprite giant_seahorse newborn_giant_seahorse vapour_imp sea_wyrm myrmyxicus
+        giant_sea_slug marple ingkludd deepsea_harpy water_giant lorwyn_merrow deinosuchus mosasaur wretchglow deep_scion anguillian ocean_strider pearl_dragon stone_urchin scrag ashiera ocean_sprite giant_seahorse newborn_giant_seahorse hippocampus vapour_imp sea_wyrm myrmyxicus
         adult_silver_dragon
         rust_monster enchanted_portrait werewolf_wolf_form iron_golem
         diamond_golem wooden_golem bronze_golem cloth_golem adamantite_golem
@@ -456,6 +456,7 @@ my @mob_spec = qw/
     spec_breath_frost	    spec_cast_undead	    spec_cast_priestess	      spec_uzollru
     spec_breath_gas	        spec_executioner	    spec_mast_vampire	      spec_sahuagin_baron
     spec_breath_lightning	spec_fido	            spec_bloodsucker	      spec_sahuagin_prince
+    spec_triton_guard spec_triton_conch spec_triton_champion spec_triton_gatewarden spec_triton_architect
     spec_breath_steam	    spec_guard	            spec_spectral_minion	  spec_green_grung
     spec_cast_adept	        spec_janitor	        spec_celestial_repairman  spec_sahuagin_infantry
     spec_cast_hooker	    spec_poison	            spec_sahuagin	          spec_sahuagin_cavalry

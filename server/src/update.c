@@ -1985,6 +1985,15 @@ void mobile_update(void)
                         continue;
                 }
 
+                /* The conch summons a patrol only for the current fight. */
+                if (IS_NPC(ch) && !ch->fighting && ch->pIndexData->vnum >= 29445
+                && ch->pIndexData->vnum <= 29447)
+                {
+                        act("$n swims back to the guard pens.", ch, NULL, NULL, TO_ROOM);
+                        extract_char(ch, TRUE);
+                        continue;
+                }
+
                 if (undead_ward_repel_mobile(ch))
                         continue;
 

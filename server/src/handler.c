@@ -4357,7 +4357,8 @@ bool undead_can_enter_room(const CHAR_DATA *ch,
 bool undead_can_travel_to_room(const CHAR_DATA *ch,
                                const ROOM_INDEX_DATA *room)
 {
-        if (!undead_can_enter_room(ch, room))
+        if (!undead_can_enter_room(ch, room)
+        || !pet_habitat_allows(ch, room) || !pet_habitat_allows(ch->mount, room))
                 return FALSE;
 
         /*

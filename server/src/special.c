@@ -288,6 +288,11 @@ SPEC_FUN *spec_lookup (const char *name )
         if (!str_cmp(name, "spec_manticore"))            return spec_manticore;
         if (!str_cmp(name, "spec_giant"))                return spec_giant;
         if (!str_cmp(name, "spec_clan_guard"))           return spec_clan_guard;
+        if (!str_cmp(name, "spec_triton_guard")) return spec_triton_guard;
+        if (!str_cmp(name, "spec_triton_conch")) return spec_triton_conch;
+        if (!str_cmp(name, "spec_triton_champion")) return spec_triton_champion;
+        if (!str_cmp(name, "spec_triton_gatewarden")) return spec_triton_gatewarden;
+        if (!str_cmp(name, "spec_triton_architect")) return spec_triton_architect;
         if (!str_cmp(name, "spec_guard"))                return spec_guard;
         if (!str_cmp(name, "spec_ghoul"))                return spec_ghoul;
         if (!str_cmp(name, "spec_ghast"))                return spec_ghast;
@@ -478,6 +483,11 @@ const char *mob_special_name(SPEC_FUN *special)
         if (special == spec_manticore) return "spec_manticore";
         if (special == spec_giant) return "spec_giant";
         if (special == spec_clan_guard) return "spec_clan_guard";
+        if (special == spec_triton_guard) return "spec_triton_guard";
+        if (special == spec_triton_conch) return "spec_triton_conch";
+        if (special == spec_triton_champion) return "spec_triton_champion";
+        if (special == spec_triton_gatewarden) return "spec_triton_gatewarden";
+        if (special == spec_triton_architect) return "spec_triton_architect";
         if (special == spec_guard) return "spec_guard";
         if (special == spec_janitor) return "spec_janitor";
         if (special == spec_poison) return "spec_poison";

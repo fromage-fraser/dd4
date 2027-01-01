@@ -246,7 +246,8 @@ static void pet_assist(CHAR_DATA *pet, CHAR_DATA *owner)
 {
         CHAR_DATA *victim = owner->fighting;
 
-        if (!victim || owner->in_room != pet->in_room || !IS_AWAKE(owner)
+        if (!victim || (owner->pcdata && owner->pcdata->in_bout)
+        ||  owner->in_room != pet->in_room || !IS_AWAKE(owner)
         ||  is_noncorporeal_player(owner) || pet->position != POS_STANDING
         ||  pet->desc || pet->wait > 0 || pet->inside
         ||  !IS_AFFECTED(pet, AFF_CHARM)
@@ -2845,6 +2846,8 @@ static void damage_internal(CHAR_DATA *ch,
         /* hurt the victim, and inform the victim of his new state */
         hit_before = victim->hit;
         victim->hit -= dam;
+        if (triton_bout_over(ch, victim))
+                return;
 
         /* immortality.  imms can be nuked by higher imms :) */
         if (!IS_NPC(victim) && victim->level >= LEVEL_IMMORTAL && victim->hit < 1)
@@ -4207,6 +4210,8 @@ static void stop_fighting_internal(CHAR_DATA *ch, bool fBoth, bool preserve_unar
                         if (fch->position == POS_FIGHTING
                         ||  (fch->position == POS_RESTING && fch->fighting))
                                 fch->position = POS_STANDING;
+                        if (!IS_NPC(fch) && fch->pcdata)
+                                fch->pcdata->in_bout = FALSE;
                         fch->fighting = NULL;
                         fch->fear_aura_checked = FALSE;
 
