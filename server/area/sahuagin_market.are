@@ -481,7 +481,7 @@ Reaver Tiareo is the receptionist and first point of contact for entrants into
 the Reaver guildhall. She often sets new initiates tasks to test their mettle
 and suitability as Reavers. If you're interested, ask her about a 'quest'.
 ~
-25203266 544 -670 S
+25203266 544|8|8388608 -670 S
 35 0 0 0d0+0 0d0+0
 0 0
 8 8 2
@@ -4306,6 +4306,27 @@ An iron-pronged rake rimmed in brushed steel has been abandoned here.~
 6 0 1|16384
 26~ 26~ 77~ 120~
 1 10000 40
+#27634
+stiletto reaver reavers reaver's dagger tooth blackened blade~
+a Reaver's stiletto~
+A slender black stiletto lies here, its point all but lost to sight.~
+~
+5 64 1|8192
+0~ 0~ 0~ 11~
+3 0 0
+A
+19 14
+A
+18 8
+A
+50 10
+E
+stiletto reaver reavers reaver's dagger tooth blackened blade~
+Some great beast of the deeps has furnished a single tooth for the making
+of this wicked little blade.  Blackened from hilt to point, it is scarcely
+broader than a sailmaker's needle.  A length of fine purple silk is wound
+about the haft, the last few turns concealing the mark of the Reavers.
+~
 #0
 
 
@@ -4764,6 +4785,7 @@ Currently available quests for prospective Reavers to undertake:
 <15>10.  One Ring to School<0>           (<123>50-70<0>)
 <15>A.   Hook, Line and Inker<0>         (<123>55-75<0>)
 <15>B.   The Marvellous Toy<0>           (<123>70-85<0>)
+<15>C.   Cloak and Dagger<0>             (<123>70-80<0>)
 
 ~
 S

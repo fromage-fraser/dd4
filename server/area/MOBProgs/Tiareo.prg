@@ -7,7 +7,7 @@
                 mpecho {WReaver Tiareo says 'You are too inexperienced for us to contemplate you becoming a Reaver.  Try again when you're more experienced.'{x
         break
         else
-        if level($n) > 70
+        if level($n) > 85
                 mpecho {WReaver Tiareo says '$n, you're far too experienced for our current missions.  Keep checking back, though!'{x
         break
         else
@@ -212,6 +212,26 @@
                 mpecho {W'this toy, and bring it hither.'{x
         endif
         endif
+~
+
+>speech_prog C~
+        if level($n) < 70
+                mpecho {WReaver Tiareo says 'The Tritons would make short work of you yet.'{x
+                break
+        endif
+        if level($n) > 80
+                mpecho {WReaver Tiareo says 'I have a younger blade in mind for this errand.'{x
+                break
+        endif
+        mpecho Reaver Tiareo leans across the desk and lowers her voice.
+        mpecho {WReaver Tiareo says 'One of our countrymen has taken to spying in Eakos.'{x
+        mpecho {W'Ordinarily I should applaud such enterprise.  There is, however, one'{x
+        mpecho {W'little difficulty.  None of my brethren can recall sending him.'{x
+        mpecho {W'Seek him in the upper streets of the city, about Nacre Lane.  They say'{x
+        mpecho {W'he cuts quite a figure in his fine blue cloak, save for the fork of'{x
+        mpecho {W'his tail hanging out beneath the hem.'{x
+        mpecho {W'Bring me that cloak.  I know a tailor who can tell me to the very'{x
+        mpecho {W'last copper whose purse paid for the stitching.'{x
 ~
 
 >speech_prog one 1~
@@ -476,7 +496,7 @@
         endif
 ~
 >give_prog marvellous toy~
-        if level($n) > 80
+        if level($n) > 85
                 mpecho {WReaver Tiareo says 'That mission was for someone less experienced.'{x
                 give marvellous $n
         break
@@ -494,5 +514,30 @@
                 give marvellous $n
         endif
         endif
+~
+>give_prog cloak borrowed eakos ink blue weave short~
+        if number($o) != 29487
+                mpecho {WReaver Tiareo says 'No, this is quite the wrong stitch.'{x
+                give borrowed $n
+                break
+        endif
+        if level($n) < 70
+                mpecho {WReaver Tiareo says 'Who put you up to this?  Take it back.'{x
+                give borrowed $n
+                break
+        endif
+        if level($n) > 80
+                mpecho {WReaver Tiareo says 'Leave a little glory for the young blades.'{x
+                give borrowed $n
+                break
+        endif
+        mpecho Reaver Tiareo runs a claw along the stitching inside the collar.
+        mpecho {WReaver Tiareo says 'Well, well.  His Excellency has been a busy little fish.'{x
+        mpjunk borrowed
+        mpecho Reaver Tiareo folds the cloak and slips it beneath her desk.
+        mpoload 27634 75
+        mpecho {WReaver Tiareo says 'You have furnished me with a cloak.'{x
+        mpecho {W'It seems only fitting that I should furnish you with a dagger.'{x
+        give stiletto $n
 ~
 |
