@@ -1,0 +1,623 @@
+$area
+bv 0
+au Sandman
+ti Dwarven Day Care
+ls 1
+us 5
+le 0
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+exp_mod 125
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native MOBILES END_NATIVE_MOBILES
+#6600
+youth dwarven dwarf~
+the dwarven youth~
+A young dwarf plays with a toy axe.
+~
+This is a young but not totally harmless creature.
+~
+68 0 -5 S
+3 17 6 1d4+30 1d4+3
+0 400
+6 8 1
+< dwarf_untrained~ common~
+MobHeight 90
+MobWeight 20
+#6601
+teddy bear~
+a teddy bear~
+A cute and fuzzy teddy bear stands here.
+~
+This is a tiny little bear with a heart on his chest.
+~
+68 0 500 S
+1 19 9 1d10+10 1d4+1
+0 75
+8 8 1
+< animated_soft_toy~ common~
+#6602
+doll raggedy anne~
+a raggedy anne doll~
+A raggedy anne doll is sitting here.
+~
+You see a small little cute rag doll.
+~
+68 0 300 S
+2 18 9 2d5+19 1d5+1
+0 200
+6 8 2
+< animated_soft_toy~ common~
+#6603
+soldier toy~
+a toy soldier~
+A toy soldier is standing here.
+~
+The toy is looking for target practice.
+~
+68 0 -300 S
+3 18 7 3d5+26 2d3+2
+0 300
+8 8 1
+< animated_toy_soldier~ common~
+#6604
+bear ugly~
+the ugly bear~
+An ugly stuffed bear stands here.
+~
+This is obviously a reject from the factory.
+He snarls and growls at you.
+~
+68 0 -400 S
+3 17 6 3d4+25 1d5+2
+0 300
+8 8 1
+< animated_soft_toy~ common~
+#6605
+doll old~
+an old doll~
+An abused and old doll is here.
+~
+This doll has been hugged and played with until there is almost nothing left.
+~
+68 0 -2 S
+1 20 10 1d10+1 1d4+2
+0 50
+8 8 0
+< animated_soft_toy~ common~
+#6606
+nanny~
+the nanny~
+An old wrinkled nanny stands here, looking over the little ones.
+~
+You see an old dwarven lady who has been hunched over with age.  However, it
+appears that there is still some fight left in her.
+~
+64 0 10 S
+5 16 6 4d4+50 1d8+2
+0 750
+8 8 2
+< dwarf~ common~
+MobHeight 120
+MobWeight 55
+#6607
+guard~
+the armed guard~
+An armed guard stands here looking lost.
+~
+This is a big mean bully who is tired of being lost in this maze.
+You suddenly think that you had better flee.
+~
+70 8 -800 S
+8 9 2 3d10+100 3d5+2
+0 2000
+8 8 1
+< dwarf~ rare~
+MobHeight 140
+MobWeight 100
+#6608
+brat spoiled~
+the spoiled brat~
+A spoiled brat is crying here.
+~
+You see a little tyke who has always gotten what he wanted.  You have the
+biggest urge to put him out of his misery.
+~
+70 0 -400 S
+1 18 9 2d4+15 2d2+1
+0 50
+8 8 1
+< dwarf_untrained~ common~
+MobHeight 115
+MobWeight 45
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#6600
+axe toy~
+a toy axe~
+An axe made of plastic lies here.~
+~
+5 0 8193
+0~ 1~ 6~ 3~
+15 600 200
+#6601
+ring pink ice~
+a pink ice ring~
+A pink ice ring draws your eye.~
+~
+9 0 3
+1~ 0~ 0~ 0~
+8 7000 2500
+A
+1  1
+A
+13 6
+#6621
+robe linen~
+a linen robe~
+A linen robe is crumpled into a ball here.~
+~
+9 0 1025
+1~ 0~ 0~ 0~
+5 4000 2000
+A
+4 1
+A
+12 5
+#6644
+meat steak~
+a juicy steak~
+A juicy steak sits on a plate here.~
+~
+19 0 1
+15~ 0~ 0~ 0~
+5 15 2
+#6645
+steak rotten~
+a rotten steak~
+A dry steak lies on the floor.~
+~
+19 0 1
+4~ 0~ 0~ 1~
+5 14 1
+#6646
+potion amber~
+an amber potion~
+An amber potion sits in a corner.~
+~
+10 0 1
+30~ cure light~ armor~ ~
+1 1500 500
+#6647
+gun toy~
+a toy gun~
+A toy gun with a sharp bayonet lies here.~
+~
+5 0 8193
+0~ 2~ 3~ 7~
+5 1700 1000
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 6601
+nm The Dwarven Drop Off
+de
+This is where the dwarven mommies and daddies come to drop off their
+annoying little brats.  You have the urge to leave.  There is a sign here.
+~
+rf 12
+st 0
+an 66
+n 6500
+s 6602
+sde
+You see a large room full of noisy brats.
+~
+slo 1
+ed sign
+This is an area for newbies, so have fun.  -- Sandman
+~
+
+$room
+vn 6602
+nm Day Care Center
+de
+You are in the north-east corner of the main part of the center.  Toys and
+toddlers are all over the room.  There is a kitchen to the east.
+~
+rf 8
+st 0
+an 66
+n 6601
+nde
+You see the drop off.
+~
+nlo 1
+e 6626
+ede
+You see an extremely messy kitchen.
+~
+s 6604
+sde
+You see a large room full of noisy brats.
+~
+w 6603
+wde
+You see a large room full of noisy brats.
+~
+
+$room
+vn 6603
+nm Day Care Center
+de
+You are in the north-west corner of the main part of the center.  Toys and
+toddlers are all over the room.  There is a bathroom to the west.
+~
+rf 8
+st 0
+an 66
+e 6602
+ede
+You see a large room full of noisy brats.
+~
+s 6605
+sde
+You see a large room full of noisy brats.
+~
+w 6606
+wde
+You see a messy bathroom.
+~
+
+$room
+vn 6604
+nm Day Care Center
+de
+You are in the south-east corner of the main part of the center.  Toys and
+toddlers are all over the room.  There is a playground to the east.
+~
+rf 8
+st 0
+an 66
+n 6602
+nde
+You see a large room full of noisy brats.
+~
+e 6610
+ede
+You see the playground.
+~
+w 6605
+wde
+You see a large room full of noisy brats.
+~
+
+$room
+vn 6605
+nm Day Care Center
+de
+You are in the south-west corner of the main part of the center.  Toys and
+toddlers are all over the room.  There is a staircase to the west.
+~
+rf 8
+st 0
+an 66
+n 6603
+nde
+You see a large room full of noisy brats.
+~
+e 6604
+ede
+You see a large room full of noisy brats.
+~
+w 6607
+wde
+You see a staircase leading down.
+~
+
+$room
+vn 6606
+nm The Messy Bathroom
+de
+You hold your nose as you realize you have made the worst mistake of your
+life.  The air is rancid and the walls are stained.
+~
+rf 8
+st 0
+an 66
+e 6603
+ede
+You see a large room full of noisy brats.
+~
+
+$room
+vn 6607
+nm The Staircase
+de
+You stand on top of a staircase leading down, and wonder what mystery could
+lie down under.  Beware!
+~
+rf 8
+st 0
+an 66
+e 6605
+ede
+You see a large room full of noisy brats.
+~
+d 6612
+dde
+You see the entrance to something.
+~
+
+$room
+vn 6608
+nm The Playground
+de
+You are in the north-west corner of the playground.
+~
+rf 0
+st 2
+an 66
+e 6609
+ede
+You see the playground.
+~
+s 6610
+sde
+You see the playground.
+~
+
+$room
+vn 6609
+nm The Playground
+de
+You are in the north-east corner of the playground.
+~
+rf 0
+st 2
+an 66
+s 6611
+sde
+You see the playground.
+~
+w 6608
+wde
+You see the playground.
+~
+
+$room
+vn 6610
+nm The Playground
+de
+You are in the south-west corner of the playground.
+~
+rf 0
+st 2
+an 66
+n 6608
+nde
+You see the playground.
+~
+e 6611
+ede
+You see the playground.
+~
+w 6604
+wde
+You see a large room full of noisy brats.
+~
+
+$room
+vn 6611
+nm The Playground
+de
+You are in the south-east corner of the playground.
+~
+rf 0
+st 2
+an 66
+n 6609
+nde
+You see the playground.
+~
+w 6610
+wde
+You see the playground.
+~
+
+$room
+vn 6612
+nm Entrance to the Mini-Maze
+de
+You stand in the entrance to a small, but confusing maze.  You really hope
+that you don't get lost.
+~
+rf 13
+st 0
+an 66
+e 6613
+u 6607
+ude
+You see some stairs.
+~
+
+$room
+vn 6613
+nm Mini-Maze
+de
+You are in a small passage that looks just like every other one.
+~
+rf 9
+st 0
+an 66
+e 6614
+s 6615
+w 6612
+
+$room
+vn 6614
+nm Mini-Maze
+de
+You are in a small passage that looks just like every other one.
+~
+rf 9
+st 0
+an 66
+s 6616
+w 6613
+
+$room
+vn 6615
+nm Mini-Maze
+de
+You are in a small passage that looks just like every other one.
+~
+rf 9
+st 0
+an 66
+n 6613
+e 6616
+
+$room
+vn 6616
+nm Mini-Maze
+de
+You are in a small passage that looks just like every other one.
+~
+rf 9
+st 0
+an 66
+n 6614
+s 6624
+w 6615
+
+$room
+vn 6624
+nm End of the Mini-Maze
+de
+You stand at the end of your journey.  There is a big sign here and you had
+better read it!
+~
+rf 9
+st 0
+an 66
+n 6616
+s 6631
+ed sign
+If you are not level 6 or above, then don't go south!!!!  It is a dangerous
+area, but congrats for getting this far - Sandman
+~
+
+$room
+vn 6626
+nm Messy Kitchen
+de
+You stand in the kitchen and eating area of the day care center.  Pots and
+pans are everywhere, while the toddlers continue to create chaos.
+~
+rf 8
+st 0
+an 66
+w 6602
+wde
+You see a large room full of noisy brats.
+~
+
+$room
+vn 6631
+nm The End?
+de
+You have reached the final lair.  It is dominated by a huge five-headed
+dragon (actually an overgrown brat with a Halloween mask).
+~
+rf 9
+st 0
+an 66
+n 6624
+
+
+$native RESETS END_NATIVE_RESETS
+R 0 6613 4
+R 0 6614 4
+R 0 6615 4
+R 0 6616 4
+*
+M 0 6607 1 6624
+M 0 6608 1 6631
+M 0 6600 7 6602
+E 1 6600 10 16
+M 0 6601 2 6602
+M 0 6602 3 6602
+M 0 6606 2 6602
+G 1 6646 20
+G 1 6644 20
+E 1 6621 20 12
+*
+M 0 6600 7 6603
+E 1 6600 10 16
+*
+M 0 6600 7 6604
+E 1 6600 10 16
+M 0 6602 3 6604
+M 0 6606 2 6604
+G 1 6646 20
+M 0 6605 4 6604
+*
+M 0 6600 7 6605
+E 1 6600 10 16
+M 0 6602 3 6605
+G 1 6645 20
+M 0 6605 4 6605
+E 1 6601 20 1
+*
+M 0 6600 7 6608
+M 0 6603 6 6608
+E 1 6647 10 16
+*
+M 0 6600 7 6609
+M 0 6604 3 6609
+M 0 6603 6 6609
+E 1 6647 10 16
+M 0 6603 6 6609
+E 1 6647 10 16
+*
+M 0 6600 7 6610
+M 0 6604 3 6610
+M 0 6603 6 6610
+E 1 6647 10 16
+M 0 6605 4 6610
+*
+M 0 6604 3 6611
+M 0 6603 6 6611
+E 1 6647 10 16
+M 0 6603 6 6611
+E 1 6647 10 16
+*
+M 0 6605 4 6606
+M 0 6601 3 6606
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M  6600 spec_thief
+M  6601 spec_thief
+M  6602 spec_thief
+M  6603 spec_thief
+M  6604 spec_thief
+M  6605 spec_thief
+M  6606 spec_cast_cleric
+M  6608 spec_thief
+S
+END_NATIVE_SPECIALS
+

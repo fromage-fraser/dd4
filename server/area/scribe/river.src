@@ -1,0 +1,1395 @@
+$area
+bv 0
+au Picard
+ti The River
+ls -2
+us -2
+le 0
+ue 100
+
+
+$native HELPS END_NATIVE_HELPS
+0 $~
+END_NATIVE_HELPS
+
+
+$native MOBILES END_NATIVE_MOBILES
+#201
+witch hag woman~
+a witch~
+A robust woman grins as she watches you in her cottage.
+~
+She appears to be an old woman whom you guess to be a witch since
+she has in her hand a wand, which she is waving over a glowing
+red book.
+
+Witches, of course, are learned in the psionic arts. Perhaps she
+can educate you in psionicism and witchery?
+~
+1|2|512|1024 0 0 S
+28 0 0 0d0+0 0d0+0
+0 2000
+0 0 2
+< human~ common~
+& 15 'teacher base'
+& 75 'mental defense disciplines'
+& 75 'matter control disciplines'
+& 75 'energy control disciplines'
+& 75 'telepathy disciplines'
+& 75 'body control disciplines'
+& 75 'mana control disciplines'
+& 75 'divination magiks'
+& 75 'summoning magiks'
+& 75 'enchantment magiks'
+& 30 'psionic base'
+MobWeight 85
+#202
+sailor stranded~
+the sailor~
+A stranded sailor stands here, selling marine goods.
+~
+It appears that this sailor's captain has left him here on the dock.
+~
+1|2|64|512|4096|32768|8388608|16777216  512 900 S
+23 2 2 1d30000+0 1d8+32
+0 80000
+8 8 1
+
+< human~ common~
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#201
+book red~
+a red book~
+A dusty red book is lying here.~
+a huge red book of magic
+~
+15 64 1|16384
+50~ 1~ -1~ 0~
+5 1200 80
+E
+book red~
+The hands of Time can rule the world.~
+#202
+flask glass~
+a colorless flask~
+A flask used to hold various liquids has been left here.~
+a small flask
+~
+17 64 1|16384
+250~ 50~ 0~ 0~
+15 500 40
+#203
+canoe~
+a canoe~
+A canoe has been left here.~
+~
+22 0 1
+0~ 0~ 0~ 0~
+32 1000 0
+#204
+potion breathe water~
+a potion of breathe water~
+A potion of breathe water.~
+~
+10 64 1|4096|8192|16384
+50~ breathe water~ ~ ~
+1 0 0
+#205
+bladder inflatable~
+an inflatable bladder~
+The bladder sac of some large animal lies here.~
+~
+9 0 1|1024
+4~ 0~ 0~ 0~
+2 0 0
+A
+40 -1
+E
+bladder inflatable~
+This large animal's bladder is filled with air and has various straps and
+buckles sewn to it that allow it to be worn about the body.  It has a long
+tube protruding from one end that is placed in the mouth, allowing its wearer
+to breathe underwater for long periods of time.~
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 201
+nm On the River
+de
+The river flows slowly west from Midgaard. Upstream to the east, a
+bridge spans the river. A field rises from the southern bank, and thick
+forest lines the shore to the north.
+~
+rf 4
+st 6
+an 2
+e 3200
+ede
+A bridge leading from northern to southern Midgaard crosses the river there.
+~
+w 202
+wde
+The river continues westward.
+~
+
+$room
+vn 202
+nm On the River
+de
+You've left the farmland of Midgaard behind. You can no longer hear
+the bustle of the city. The forest on either bank casts a deep shadow over
+the water as the river winds west.
+~
+rf 4
+st 6
+an 2
+e 201
+ede
+Going east on the river will take you to Midgaard.
+~
+w 203
+wde
+The river continues into the shadows.
+~
+
+$room
+vn 203
+nm On the River
+de
+You can barely see the sun through the treetops. The current picks up
+as the river narrows and twists west through the forest. A small figure
+watches you from the northern shore.
+~
+rf 4
+st 6
+an 2
+e 202
+ede
+The river leads east towards a city.
+~
+w 204
+wde
+The river continues to the west.
+~
+ed figure small north
+As you look towards the shore, the figure disappears into the forest.
+~
+
+$room
+vn 204
+nm The Wide River
+de
+The river widens here. With so few branches overhead, the water is
+much brighter than it was upstream to the east. You can just make out land
+far downstream to the west.
+~
+rf 4
+st 6
+an 2
+e 203
+ede
+Looking upstream, the river narrows and darkens.
+~
+w 205
+wde
+There appears to be an island in the middle of the river ahead.
+~
+
+$room
+vn 205
+nm A Split in the River
+de
+The river divides around a small island to the southwest. The main
+channel flows west, while a smaller branch turns south. The brackish water
+reflects your face like a mirror until the slightest movement breaks the
+surface.
+~
+rf 4
+st 6
+an 2
+e 204
+ede
+Looking east you can see a widening in the river.
+~
+s 207
+sde
+This way leads past the eastern side of the island.
+~
+w 206
+wde
+This way will take you to the northern side of the island.
+~
+
+$room
+vn 206
+nm On the River
+de
+The current carries you west along the north side of a small island.
+The vegetation is so thick that there's no way ashore here.
+~
+rf 4
+st 6
+an 2
+e 205
+ede
+Upstream to the east, the river forks around the island.
+~
+w 209
+wde
+The river continues onwards towards a large body of water.
+~
+
+$room
+vn 207
+nm The Southeast Split in the River
+de
+The smaller channel turns west along the southern edge of the island.
+Thick vegetation keeps you from landing here. To the north you can see the
+main channel.
+~
+rf 4
+st 6
+an 2
+n 205
+nde
+The main current flows west past the north side of the island.
+~
+w 208
+wde
+Here you can see the southern side of the island.
+~
+
+$room
+vn 208
+nm The Little River
+de
+This narrower route around the island has brought you within sight
+of a small path cut out of the vegetation leading north into the depths
+of the island.
+~
+rf 4
+st 6
+an 2
+n 242
+nde
+A small path leads into the shadowy island.
+~
+e 207
+ede
+You see the southeast split in the river.
+~
+w 210
+wde
+You see the southwest split in the river.
+~
+
+$room
+vn 209
+nm On the Big River
+de
+The two channels meet here and flow west together. To the southeast,
+the trees grow right down to the water's edge. There's nowhere to land on
+this side of the island.
+~
+rf 4
+st 6
+an 2
+e 206
+ede
+Upstream to the east, the main channel skirts the island.
+~
+s 210
+sde
+You see the southwest split in the river.
+~
+w 211
+wde
+The river continues its slow movement toward a larger body of water.
+~
+
+$room
+vn 210
+nm The Southwest Split in the River
+de
+Tall trees cover the western tip of the island to the east. The
+smaller channel turns north here to rejoin the main river.
+~
+rf 4
+st 6
+an 2
+n 209
+nde
+The two channels meet to the north and flow west towards the sea.
+~
+e 208
+ede
+Going upstream from here you may pass by the southern side of the island.
+~
+
+$room
+vn 211
+nm The Wide River
+de
+The river flows westward from here. Looking at the distant shores
+you notice they continue to get further apart and all that can be seen to
+the west is more water which touches the sky at the horizon. Upstream
+it appears there is land near the middle of the river.
+~
+rf 4
+st 6
+an 2
+n 12000
+nde
+A small haven can be seen to the north.
+~
+e 209
+ede
+The river continues upstream to the east.
+~
+w 212
+wde
+The mouth of the river can be seen to the west.
+~
+
+$room
+vn 212
+nm The Mouth of the River
+de
+The river is merging with the ocean! Waves rock you back and forth
+as you move about. The river snakes its way into the land and disappears
+to the east. To the west is the big, blue ocean. To the north and south
+the forest has given way to grass fields and small bushes on fairly flat land.
+~
+rf 4
+st 6
+an 2
+e 211
+ede
+The river continues upstream to the east.
+~
+w 213
+wde
+Beyond the river mouth the waves break hard against the shore. You'd need
+more than a strong stroke to cross that water.
+~
+
+$room
+vn 213
+nm The Big Blue Ocean
+de
+You are in the ocean. Waves rock you back and forth occasionally
+crashing over you, drenching you in salt water. To the east can be seen
+a river as it leads into an immense land mass. The ocean continues to
+the north, south, and west.
+~
+rf 4
+st 7
+an 2
+n 214
+nde
+To the north only the ocean can be seen.
+~
+e 212
+ede
+You can see the mouth of a large river.
+~
+s 215
+sde
+To the south only the ocean can be seen.
+~
+w 216
+wde
+To the west only the ocean can be seen.
+~
+d 27000
+dde
+The water below you teems with life.
+~
+
+$room
+vn 214
+nm The Big Blue Ocean
+de
+You are in the ocean. Waves rock you back and forth occasionally
+crashing over you, drenching you in salt water. To the north, south, and west
+the ocean continues as far as your eyes can see. To the east, a large land mass
+can be seen, however rocks along the shore prevent you from landing there.
+~
+rf 4
+st 7
+an 2
+n 217
+nde
+To the north only the ocean can be seen.
+~
+s 213
+sde
+To the south only the ocean can be seen.
+~
+w 221
+wde
+To the west only the ocean can be seen.
+~
+d 27001
+dde
+The water below you teems with life.
+~
+
+$room
+vn 215
+nm The Big Blue Ocean
+de
+You are in the ocean. Waves rock you back and forth occasionally
+crashing over you, drenching you in salt water. To the north, south, and west
+the ocean continues as far as your eyes can see. To the east, a large land mass
+can be seen, however rocks along the shore prevent you from landing there.
+~
+rf 4
+st 7
+an 2
+n 213
+nde
+To the north only the ocean can be seen.
+~
+s 222
+sde
+To the south only the ocean can be seen.
+~
+w 224
+wde
+To the west only the ocean can ben seen.
+~
+d 27011
+dde
+The water below you teems with life.
+~
+
+$room
+vn 216
+nm The Big Blue Ocean
+de
+You are in the ocean. Waves rock you back and forth occasionally
+crashing over you, drenching you in salt water. To the north, south, east and
+west the ocean continues as far as your eyes can see.
+~
+rf 4
+st 7
+an 2
+n 221
+nde
+To the north only the ocean can be seen.
+~
+e 213
+ede
+To the east only the ocean can be seen.
+~
+s 224
+sde
+To the south only the ocean can be seen.
+~
+w 229
+wde
+To the west only the ocean can be seen.
+~
+d 27007
+dde
+The water below you teems with life.
+~
+
+$room
+vn 217
+nm The Big Blue Ocean
+de
+You are in the ocean. Waves rock you back and forth occasionally
+crashing over you, drenching you in salt water. To the north, south, and west
+the ocean continues as far as your eyes can see. To the east, a large land mass
+can be seen, however rocks along the shore prevent you from landing there.
+~
+rf 4
+st 7
+an 2
+n 218
+nde
+To the north the ocean appears to have frozen.
+~
+s 214
+sde
+To the south only the ocean can be seen.
+~
+w 220
+wde
+To the west only the ocean can be seen.
+~
+d 27002
+dde
+The water below you teems with life.
+~
+
+$room
+vn 218
+nm In a Frozen Ocean
+de
+The ocean is beginning to freeze and turn to ice. To the north can
+be seen large blocks of ice which block further passage in that direction. To
+the south and west the ocean continues. To the east, a large land mass
+can be seen, however rocks along the shore prevent you from landing there.
+Looking further inland you can see a number of large mountains.
+~
+rf 132100
+st 7
+an 2
+s 217
+sde
+To the south only the ocean can be seen.
+~
+w 219
+wde
+To the west the ocean appears frozen.
+~
+d 27003
+dde
+The water below you teems with life.
+~
+
+$room
+vn 219
+nm In a Frozen Ocean
+de
+The ocean is beginning to freeze and turn to ice. To the north can
+be seen large blocks of ice which block further passage in that direction. To
+the south and east the ocean continues.
+~
+rf 131076
+st 7
+an 2
+e 218
+ede
+To the east the ocean appears frozen.
+~
+s 220
+sde
+To the south only the ocean can be seen.
+~
+d 27004
+dde
+The water below you teems with life.
+~
+
+$room
+vn 220
+nm The Big Blue Ocean
+de
+You are in the ocean. Waves rock you back and forth occasionally
+crashing over you, drenching you in salt water. To the north, south, east and
+west the ocean continues as far as your eyes can see.
+~
+rf 4
+st 7
+an 2
+n 219
+nde
+To the north the ocean appears to have frozen.
+~
+e 217
+ede
+To the east only the ocean can be seen.
+~
+s 221
+sde
+To the south only the ocean can be seen.
+~
+w 234
+wde
+To the west only the ocean can be seen.
+~
+d 27005
+dde
+The water below you teems with life.
+~
+
+$room
+vn 221
+nm The Big Blue Ocean
+de
+You are in the ocean. Waves rock you back and forth occasionally
+crashing over you, drenching you in salt water. To the north, south, east and
+west the ocean continues as far as your eyes can see.
+~
+rf 4
+st 7
+an 2
+n 220
+nde
+To the north only the ocean can be seen.
+~
+e 214
+ede
+To the east only the ocean can be seen.
+~
+s 216
+sde
+To the south only the ocean can be seen.
+~
+w 233
+wde
+To the west only the ocean can be seen.
+~
+d 27006
+dde
+The water below you teems with life.
+~
+
+$room
+vn 222
+nm The Big Blue Ocean
+de
+You are in the ocean. Waves rock you back and forth occasionally
+crashing over you, drenching you in salt water. To the north and west the
+ocean continues as far as your eyes can see. To the east the shore rises steeply
+into a vertical cliff. To the south the water seems to be turning cooler.
+~
+rf 4
+st 7
+an 2
+n 215
+nde
+To the north only the ocean can be seen.
+~
+s 1801
+sde
+To the south appears a dangerous region inhabited by polar bears.
+~
+w 223
+wde
+To the west only the ocean can be seen.
+~
+d 27012
+dde
+The water below you teems with life.
+~
+
+$room
+vn 223
+nm The Big Blue Ocean
+de
+You are in the ocean. Waves rock you back and forth occasionally
+crashing over you, drenching you in salt water. To the north, east and west
+the ocean continues as far as your eyes can see. To the south large pieces of floating
+ice make the waters impassable.
+~
+rf 4
+st 7
+an 2
+n 224
+nde
+To the north only the ocean can be seen.
+~
+e 222
+ede
+To the east only the ocean can be seen.
+~
+w 225
+wde
+To the west only the ocean can be seen.
+~
+d 27013
+dde
+The water below you teems with life.
+~
+
+$room
+vn 224
+nm The Big Blue Ocean
+de
+You are in the ocean. Waves rock you back and forth occasionally
+crashing over you, drenching you in salt water. To the north, south, east and
+west the ocean continues as far as your eyes can see.
+~
+rf 4
+st 7
+an 2
+n 216
+nde
+To the north only the ocean can be seen.
+~
+e 215
+ede
+To the east only the ocean can be seen.
+~
+s 223
+sde
+To the south only the ocean can be seen.
+~
+w 226
+wde
+To the west the ocean grows in ferocity.
+~
+d 27014
+dde
+The water below you teems with life.
+~
+
+$room
+vn 225
+nm The Angry Sea
+de
+Although you didn't know it at the time, you have come upon
+the dreaded area of the ocean where many an adventurer has perished
+never to be heard of again.
+~
+rf 4
+st 7
+an 2
+n 226
+nde
+To the north the ocean grows in ferocity.
+~
+e 223
+ede
+To the east only the ocean can be seen.
+~
+s 227
+sde
+To the south only the ocean can be seen.
+~
+w 228
+wde
+To the west only the sea can be seen.
+~
+d 27016
+dde
+The water below you teems with life.
+~
+
+$room
+vn 226
+nm A Ferocious Sea
+de
+As you make your way here the sky darkens, and the
+wind rises. Waves now pour over you, filling your stomach with
+the taste of salt water. Gradually things subside, and you are able to
+continue your journey.
+~
+rf 4
+st 7
+an 2
+n 229
+nde
+To the north only the ocean can be seen.
+~
+e 224
+ede
+To the east only the ocean can be seen.
+~
+s 225
+sde
+To the south only the ocean can be seen.
+~
+w 230
+wde
+To the west only the ocean can be seen.
+~
+d 27015
+dde
+The water below you teems with life.
+~
+
+$room
+vn 227
+nm A Tropical Sea
+de
+You have reached the calm warm waters of the Yeats Sea.
+The clear blue-green waters support a variety of life below the surface.
+Stuck to simply wandering above though, you notice land to the south, but
+volcanic lava flows prevent landing.
+~
+rf 4
+st 7
+an 2
+n 225
+nde
+To the north waves increase in size and the sky appears darker.
+~
+w 231
+wde
+To the west only the smooth sea can be seen.
+~
+d 27017
+dde
+The water below you teems with life.
+~
+
+$room
+vn 228
+nm A Tropical Sea
+de
+You have reached the calm warm waters of the Yeats Sea.
+The clear blue-green waters support a variety of life below the surface.
+The sea continues north, south, east, and west, however the sky
+appears much cloudier looking to the east than in the other directions.
+~
+rf 4
+st 7
+an 2
+n 230
+nde
+To the north only the sea can be seen.
+~
+e 225
+ede
+To the east the sea grows in ferocity.
+~
+s 231
+sde
+To the south only the sea can be seen.
+~
+w 232
+wde
+To the west only the sea can be seen.
+~
+d 27020
+dde
+The water below you teems with life.
+~
+
+$room
+vn 229
+nm The Big Blue Ocean
+de
+You are in the ocean. Waves rock you back and forth occasionally
+crashing over you, drenching you in salt water. To the north, south, and east
+the ocean continues as far as your eyes can see. You see land in the west, seemingly
+unconnected with that on which Midgaard rests.
+~
+rf 4
+st 7
+an 2
+n 233
+nde
+To the north only the ocean can be seen.
+~
+e 216
+ede
+To the east only the ocean can be seen.
+~
+s 226
+sde
+Dark clouds gather to the south. A storm is brewing.
+~
+d 27008
+dde
+The water below you teems with life.
+~
+
+$room
+vn 230
+nm A Tropical Sea
+de
+You have reached the calm warm waters of the Yeats Sea.
+The clear blue-green waters support a variety of life below the surface.
+The sea continues south, east, and west, however the sky appears
+much cloudier looking to the east than in the other directions. You see
+land to the north, seemingly unconnected with that on which Midgaard rests.
+~
+rf 4
+st 7
+an 2
+e 226
+ede
+To the east clouds seem to be gathering, threatening a storm.
+~
+s 228
+sde
+To the south only the sea can be seen.
+~
+w 235
+wde
+To the west only the sea can be seen.
+~
+d 27027
+dde
+The water below you teems with life.
+~
+
+$room
+vn 231
+nm A Tropical Sea
+de
+You traverse the calm warm waters of the Yeats Sea. The clear
+ blue-green waters support a variety of life below the surface. The sea
+continues north, south, east, and west.
+~
+rf 4
+st 7
+an 2
+n 228
+nde
+To the north only the sea can be seen.
+~
+e 227
+ede
+To the east only the sea can be seen.
+~
+s 236
+sde
+To the south only the sea can be seen.
+~
+w 237
+wde
+To the west only the sea can be seen.
+~
+d 27018
+dde
+The water below you teems with life.
+~
+
+$room
+vn 232
+nm A Tropical Sea
+de
+You traverse the calm warm waters of the Yeats Sea. The clear
+ blue-green waters support a variety of life below the surface. The sea
+continues north, south, east, and west.
+~
+rf 4
+st 7
+an 2
+n 235
+nde
+To the north only the sea can be seen.
+~
+e 228
+ede
+To the east only the sea can be seen.
+~
+s 237
+sde
+To the south only the sea can be seen.
+~
+w 238
+wde
+To the west only the sea can be seen.
+~
+d 27023
+dde
+The water below you teems with life.
+~
+
+$room
+vn 233
+nm The Big Blue Ocean
+de
+You are in the ocean. Waves rock you back and forth occasionally
+crashing over you, drenching you in salt water. To the north, south, and east
+the ocean continues as far as your eyes can see. You see land in the west, seemingly
+unconnected with that on which Midgaard rests.
+~
+rf 4
+st 7
+an 2
+n 234
+nde
+To the north only the ocean can be seen.
+~
+e 221
+ede
+To the east only the ocean can be seen.
+~
+s 229
+sde
+To the south only the ocean can be seen.
+~
+d 27009
+dde
+The water below you teems with life.
+~
+
+$room
+vn 234
+nm The Big Blue Ocean
+de
+You are in the ocean. Waves rock you back and forth occasionally
+crashing over you, drenching you in salt water. To the south and east the
+ocean continues as far as your eyes can see. You see land in the west, seemingly
+unconnected with that on which Midgaard rests. To the north the cliffs
+break away to a narrow stretch of beach.
+~
+rf 4
+st 7
+an 2
+n 245
+nde
+You see the beach ahead.
+~
+nke 0
+e 220
+ede
+To the east only the ocean can be seen.
+~
+s 233
+sde
+To the south only the ocean can be seen.
+~
+d 27010
+dde
+The water below you teems with life.
+~
+
+$room
+vn 235
+nm A Tropical Sea
+de
+You traverse the calm warm waters of the Yeats Sea.
+The clear blue-green waters support a variety of life below the surface.
+The sea continues south and east. You see land to the north and west
+seemingly unconnected with that on which Midgaard rests. A small
+dock allows you to continue north onto land. The air here crackles with
+a peculiar sort of energy--almost like electricity?
+~
+rf 4
+st 7
+an 2
+n 239
+nde
+To the north you see a small dock.
+~
+e 230
+ede
+To the east only the sea can be seen.
+~
+s 232
+sde
+To the south only the sea can be seen.
+~
+d 27026
+dde
+The water below you teems with life.
+~
+
+$room
+vn 236
+nm A Tropical Sea
+de
+You have reached the calm warm waters of the Yeats Sea.
+The clear blue-green waters support a variety of life below the surface.
+Stuck to simply wandering above though, you notice land to the south and
+east, but volcanic lava flows prevent landing.
+~
+rf 4
+st 7
+an 2
+n 231
+nde
+To the north only the sea can be seen.
+~
+w 240
+wde
+To the west only the sea can be seen.
+~
+d 27019
+dde
+The water below you teems with life.
+~
+
+$room
+vn 237
+nm A Tropical Sea
+de
+You traverse the calm warm waters of the Yeats Sea. The clear
+ blue-green waters support a variety of life below the surface. The sea
+continues north, south, east, and west.
+~
+rf 4
+st 7
+an 2
+n 232
+nde
+To the north only the sea can be seen.
+~
+e 231
+ede
+To the east only the sea can be seen.
+~
+s 240
+sde
+To the south only the sea can be seen.
+~
+w 241
+wde
+To the west only the sea can be seen.
+~
+d 27022
+dde
+The water below you teems with life.
+~
+
+$room
+vn 238
+nm A Tropical Sea
+de
+You traverse the calm warm waters of the Yeats Sea.
+The clear blue-green waters support a variety of life below the surface.
+The sea continues south and east. You see land to the north and west
+seemingly unconnected with that on which Midgaard rests. The banks
+are too steep to climb.
+~
+rf 4
+st 7
+an 2
+e 232
+ede
+To the east only the sea can be seen.
+~
+s 241
+sde
+To the south only the sea can be seen.
+~
+d 27025
+dde
+The water below you teems with life.
+~
+
+$room
+vn 239
+nm The Dock
+de
+The timber of this little dock has weathered to a dull grey. The water
+is so shallow that only a small boat could tie up here. You wonder who
+built the dock. There's no sign of a trail leading inland. The only way
+out is back to sea to the south.
+~
+rf 1028
+st 1
+an 2
+s 235
+sde
+To the south only the sea can be seen.
+~
+
+$room
+vn 240
+nm A Tropical Sea
+de
+You sail the calm warm waters of the Yeats Sea. The clear
+blue-green waters support a variety of life below the surface. Stuck to
+simply wandering above though, you notice land to the south and
+west, but volcanic lava flows prevent landing.
+~
+rf 4
+st 7
+an 2
+n 237
+nde
+To the north only the sea can be seen.
+~
+e 236
+ede
+To the east only the sea can be seen.
+~
+d 27021
+dde
+The water below you teems with life.
+~
+
+$room
+vn 241
+nm A Tropical Sea
+de
+You sail the calm warm waters of the Yeats Sea. The clear
+blue-green waters support a variety of life below the surface. Stuck to
+simply wandering above though, you notice land to the south and
+west on which forested hills rise and fall like the waves of the sea for as
+far as the eye can see. The shores are too steep to climb.
+~
+rf 4
+st 7
+an 2
+n 238
+nde
+To the north only the sea can be seen.
+~
+e 237
+ede
+To the east only the sea can be seen.
+~
+d 27024
+dde
+The water below you teems with life.
+~
+
+$room
+vn 242
+nm A Small Path
+de
+As you push through the head-high weeds, the path becomes clearer.
+Just as you lose sight of the river, you make out a small cottage in the
+shadows ahead. Light filters through the shutters of a small window.
+~
+rf 0
+st 3
+an 2
+n 243
+nde
+To the north you can see a small cottage.
+~
+s 208
+sde
+To the south you can see the river.
+~
+
+$room
+vn 243
+nm Beside the Cottage
+de
+You stand in front of a small cottage made of shabbily
+connected boards and sticks, the kinds of things one might see
+floating down a river. As you approached a noise came from
+within, and now all is quiet.  The entrance is to the west, or you
+may return on the path to the south.
+~
+rf 0
+st 3
+an 2
+s 242
+sde
+To the south you can see a small path leading through the
+forest.
+~
+w 244
+wde
+To the west can be seen a wooden door.
+~
+wnm door wooden
+wlo 1
+
+$room
+vn 244
+nm Inside the Cottage
+de
+Around the room you can see a number of books and
+flasks, perhaps used in the manufacture of magical potions. On
+the far side of the room from where you stand the picture of a
+beautiful woman dressed in a formal gown can be seen. A door
+leading outside is east of here.
+~
+rf 1032
+st 0
+an 2
+e 243
+ede
+The door leads outside.
+~
+elo 1
+
+$room
+vn 245
+nm A Beach
+de
+You come to a narrow beach.  Vertical cliffs loom to the east and west,
+and the harsh ocean is to the south.  To the north, you can see a less steep
+mountain ahead, which you can probably climb.
+~
+rf 0
+st 10
+an 2
+n 246
+nde
+The beach continues toward the mountain.
+~
+nke 0
+s 234
+sde
+You see the vast ocean before you.
+~
+ske 0
+
+$room
+vn 246
+nm Along the Beach
+de
+You are along the beach.  Evidently, not many people travel on this
+rocky shore, and you are lucky you found this place.  Continuing north is the
+foot of a large mountain, while south of you, you can hear the roar of the
+waves crashing against the rocky beach.  The vertical cliffs to the east and
+west block any movement in those directions.
+~
+rf 0
+st 10
+an 2
+n 247
+nde
+You see the foot of the mountains.
+~
+nke 0
+s 245
+sde
+You see the beach and the vast ocean beyond.
+~
+ske 0
+
+$room
+vn 247
+nm Foot of the Mountain
+de
+You are at the foot of the mountain.  A narrow trail leads up the face
+of the mountain to the north, while the beach leads back south toward the
+ocean.  Vertical cliffs block all travel east and west.  It almost looks as if
+stairs have been carved into the trail to the north.
+~
+rf 0
+st 5
+an 2
+n 20101
+nde
+You see the path along the foot of the mountain.
+~
+nke 0
+s 246
+sde
+You see the beach and the vast ocean beyond.
+~
+ske 0
+
+
+$native RESETS END_NATIVE_RESETS
+*This area was created by Picard for EnvyMud
+*you are welcome to use the area as long as appropriate
+*credit remains with me for the original.
+*
+M 0 201 1 244      Put witch in cottage
+E 1 202 1 17            Give flask to witch
+*
+O 0 201 1 244      Put book in cottage
+*
+M 0 202 1 239      Put sailor on dock
+G 1 203 500              Give canoe to Sailor
+G 1 204 500              Give potion of breathe water to Sailor
+G 1 205 500              Give bladder to Sailor
+*
+
+D 0 243 3 1             Closes door to cottage
+D 0 244 1 1
+*
+S
+END_NATIVE_RESETS
+
+
+$native SHOPS END_NATIVE_SHOPS
+202 22  10  0  0  0  120 90 0 23            ; The sailor
+0
+END_NATIVE_SHOPS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+*
+*
+M 201 spec_cast_psionicist       a witch
+S
+END_NATIVE_SPECIALS
+

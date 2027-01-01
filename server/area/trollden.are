@@ -1,4 +1,4 @@
-#AREA   Merc~    Troll Den~
+#AREA Merc~ Troll Den~
 10 15 0 100
 
 #AREA_SPECIAL
@@ -7,7 +7,6 @@ ambient_vol 30
 reset_msg The den trembles faintly as its monstrous residents return.
 ~
 $
-
 
 #MOBILES
 #2800
@@ -145,8 +144,6 @@ He advances toward you.
 < troll~ common~
 #0
 
-
-
 #OBJECTS
 #2800
 corpse cadaver~
@@ -224,31 +221,30 @@ A
 18 -1
 #0
 
-
-
 #ROOMS
 #2801
 Wastedump~
 This room is filled with bone shards and fragments.  Something (or things)
 very big lives here.  A small plaque is on the wall.
 ~
-28 1|8 0
-D2
-You find the stench is stronger inside.
-~
-~
-0 0 2803
-D0
+28 9 0
+D 0
 A gap between the roots leads back into the dark forest.
 ~
 ~
 0 0 6124
+D 2
+You find the stench is stronger inside.
+~
+~
+0 0 2803
 E
 plaque~
 This zone (trollden) is created by MERC for any MERC Mud.
 copyright 1992
 ~
 S
+
 #2802
 Troll's Larder~
 This room has blood and grime all over the walls.  You see maggots and other
@@ -256,8 +252,8 @@ insects crawling up them.  The resident is definitely uncivilized.  Half-eaten
 and rotting body parts scatter the floor, each having its own colony of flies,
 worms, and maggots.
 ~
-28 1|8 0
-D1
+28 9 0
+D 1
 You welcome the fresh breeze coming from the east, but wrinkle your nose when
 the stench bears down on you once more.
 ~
@@ -268,44 +264,46 @@ Half-eaten body rotting corpse~
 YUCK!  You find worms crawling in and out of this poor unfortunate former human.
 ~
 S
+
 #2803
 Troll's Living Room~
 This small cave opens to the north, south, east, and west.  You are
 overcome by the stench and consider turning around.
 ~
-28 1|8 0
-D0
+28 9 0
+D 0
 There is a trail of bone shards and fragments leading north.
 ~
 ~
 0 0 2801
-D1
+D 1
 Good God!  You spy corpses all over the floor in there.  It looks like a
 virtual graveyard in there.
 ~
 ~
 0 0 2804
-D2
+D 2
 Whoa!  You reel back from the stench.  You believe you have found the source
 of this bad smell.
 ~
 ~
 0 0 2805
-D3
+D 3
 You puke as you watch worms crawl between this room and the room west of here
 as they bore new holes into a corpse lying against the far wall of the west room.
 ~
 ~
 0 0 2802
 S
+
 #2804
 The Playpen~
 The walls are covered with blood (and body parts!?!?).  Plastered on the far
 wall you see what looks like a human arm.  A half-eaten body lies here with
 its chest ripped out.  The predator seems disinterested in it.
 ~
-29 1|8 0
-D3
+29 9 0
+D 3
 You welcome the fresh breeze coming from the west, but wrinkle your nose when
 the stench bears down on you once more.
 ~
@@ -317,6 +315,7 @@ This reminds you of what a baby would do to its formula during dinnertime,
 plastering it on the wall.
 ~
 S
+
 #2805
 Troll's Bedroom~
 Obviously something REALLY big lives here.  The stench is quite unbearable.
@@ -325,8 +324,8 @@ orcs, (and humans?) strewn across the floor.  There is a larger, more
 prominent pile of rotten parts over in a corner.  It seems to have been
 flattened by something.
 ~
-28 1|4|8 0
-D0
+28 13 0
+D 0
 You welcome the fresh breeze coming from the north, but wrinkle your nose when
 the stench bears down on you once more.
 ~
@@ -334,8 +333,6 @@ the stench bears down on you once more.
 0 0 2803
 S
 #0
-
-
 
 #RESETS
 M 0 2800  2 2801         guardian beast in wastedump
@@ -367,7 +364,5 @@ M 0 2806 20 2804         worm in playpen
 M 0 2807  1 2802         roving beast in larder
 M 0 2808  1 2803         wandering troll in living room
 S
-
-
 
 #$

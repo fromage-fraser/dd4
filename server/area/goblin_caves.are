@@ -1,4 +1,4 @@
-#AREA  Manx~    Goblin Caves~
+#AREA Manx~ Goblin Caves~
 10 26 0 100
 
 #MOBILES
@@ -285,7 +285,7 @@ sword goblin~
 a Goblin Sword~
 A plain but effective Goblin Sword lies here.~
 ~
-5 512 8192|1
+5 512 8193
 0~ 10~ 25~ 3~
 20 100 3
 A
@@ -296,7 +296,7 @@ plate~
 a Goblin Breast Plate~
 Some plain looking armor lies here.~
 ~
-9 512 8|1
+9 512 9
 0~ 0~ 0~ 0~
 20 100 3
 
@@ -305,7 +305,7 @@ sword~
 a Goblin Sentry's Sword~
 A deadly-looking Goblin Sentry's Sword lies here.~
 ~
-5 1024 8192|1
+5 1024 8193
 0~ 10~ 25~ 3~
 20 100 3
 A
@@ -318,85 +318,91 @@ Base of the Mountain~
 You are standing at the base of the infamous Goblin Caves.
 ~
 0 4 4
-D2
+D 2
 ~
 ~
 0 0 5278
-D4
+D 4
 ~
 ~
 0 0 20001
 S
+
 #20001
 On the Mountain Path~
 You are walking along an old and dusty path.
 ~
 0 0 4
-D4
+D 4
 ~
 ~
 0 0 20002
-D5
+D 5
 ~
 ~
 0 0 20000
 S
+
 #20002
 On the Mountain Path~
 You are walking along an old and dusty path.
 ~
 0 0 4
-D4
+D 4
 ~
 ~
 0 0 20003
-D5
+D 5
 ~
 ~
 0 0 20001
 S
+
 #20003
 On the Mountain Path~
 You are walking along an old and dusty path.
 ~
 0 0 4
-D4
+D 4
 ~
 ~
 0 0 20004
-D5
+D 5
 ~
 ~
 0 0 20002
 S
+
 #20004
 Path to the Caves~
 After the long climb, you see the path bend north towards the caves.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 0 20005
-D5
+D 5
 ~
 ~
 0 0 20003
 S
+
 #20005
 Atop the mountain and before the caves~
 The path turns east along the mountainside towards the cave entrance.
 ~
 0 0 4
-D1
+D 1
 ~
 ~
 0 0 20006
-D2
+D 2
 ~
 ~
 0 0 20004
 S
+
 #20006
 At the entrance~
 Before you stands the entrance to the infamous Goblin Caves.  Legend has it
@@ -404,11 +410,11 @@ that many a brave adventurer has set foot within, but few have ever returned.
 "Yeah, as if!" you think to yourself.
 ~
 0 0 4
-D3
+D 3
 ~
 ~
 0 0 20005
-D5
+D 5
 A huge granite door is here daring you to enter.
 ~
 door granite~
@@ -418,16 +424,17 @@ door~
 A huge granite door is here daring you to enter.
 ~
 S
+
 #20007
 Within the Entrance~
 You stand inside the entrance to some very dank, dark and smelly caves.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 0 20008
-D4
+D 4
 A huge granite door leads back up to the mountainside.
 ~
 door granite~
@@ -438,39 +445,42 @@ The huge granite door leads back outside.  Rumour has it there's another
 way out beyond the Goblin King.
 ~
 S
+
 #20008
 Hallway~
 You stand in one of the many hallways that traverse the caves.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 0 20012
-D1
+D 1
 ~
 ~
 0 0 20009
-D2
+D 2
 ~
 ~
 0 0 20007
 S
+
 #20009
 Hallway~
 The hallway turns south here.  In the distance you hear a low mumbling
 that sounds very much like voices...
 ~
 0 9 0
-D2
+D 2
 ~
 ~
 0 0 20010
-D3
+D 3
 ~
 ~
 0 0 20008
 S
+
 #20010
 End of the Hallway~
 You have finally reached the end of the hallway.  And although it appears to
@@ -478,16 +488,17 @@ be a dead end, there seems to be something very odd about the east wall...
 You can hear faint sounds coming from behind it.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 0 20009
-D1
+D 1
 A strange looking wall.
 ~
 wall~
 1 20001 20011
 S
+
 #20011
 Armory~
 I don't know how you did it, but you have reached the goblins' armory.
@@ -496,12 +507,13 @@ the east wall there is a huge fire burning steadily, obviously for the
 ironworking.
 ~
 0 9 0
-D3
+D 3
 A strange looking wall.
 ~
 wall~
 1 20001 20010
 S
+
 #20012
 Intersection~
 You have reached an intersection in the hallway.  To the west, you can just
@@ -510,21 +522,20 @@ and voices talking.  You also hear the footsteps of several creatures walking
 about, grunting to each other.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 0 20017
-
-D2
+D 2
 ~
 ~
 0 0 20008
-
-D3
+D 3
 ~
 ~
 0 0 20013
 S
+
 #20013
 Hallway~
 You are walking down a narrow hallway made of stone.  Slime coats the walls,
@@ -533,15 +544,16 @@ if someone had been through here today!  To the west you see a cell door, and
 to the east, you can see an intersection.
 ~
 0 9 0
-D1
+D 1
 ~
 ~
 0 0 20012
-D3
+D 3
 ~
 ~
 0 0 20014
 S
+
 #20014
 End of the Hallway~
 You have reached the end of the hallway.  A room opens to the north, and
@@ -549,20 +561,21 @@ a barred door blocks the way west.  Very faintly, you can hear grunts and
 mumbling from all around, as if the walls were alive!
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 0 20015
-D1
+D 1
 ~
 ~
 0 0 20013
-D3
+D 3
 A dark, metal cell door lies upon the west wall.
 ~
 cell door~
 1 20002 20016
 S
+
 #20015
 Guard Room~
 You have entered a guard room.  Its furnishings are crude, and unimpressive.
@@ -572,11 +585,12 @@ which smells particularly bad.  Rusted swords lie about, and it seems that a
 strange game involving sticks had been played upon the table.
 ~
 0 9 0
-D2
+D 2
 ~
 ~
 0 0 20014
 S
+
 #20016
 Dark Cell~
 You are standing in a dark and dank cell.  There is barely any light coming
@@ -585,12 +599,13 @@ rotted bench on the far wall.  Rats scurry back and forth, and almost attack
 you as you walk through the sludge.  A hallway leads east from this cell.
 ~
 0 9 0
-D1
+D 1
 A dark, metal cell door lies upon the east wall.
 ~
 cell door~
 1 20002 20014
 S
+
 #20017
 Hallway~
 You have come to another intersection in the dungeon.  Hallways lead off to
@@ -599,15 +614,16 @@ distance, as well as the very faint sound of water rushing.  You cannot tell
 exactly where it is coming from, but it is a definite sound.
 ~
 0 9 0
-D1
+D 1
 ~
 ~
 0 0 20018
-D2
+D 2
 ~
 ~
 0 0 20012
 S
+
 #20018
 Alcove~
 You have reached a small alcove in the dungeon.  There is nothing interesting
@@ -616,16 +632,17 @@ smoothed out, and used as storage.  There is a small bench against the north
 wall, and a few strange rocks, but other than that, there is nothing strange.
 ~
 0 9 0
-D1
+D 1
 Secret Doorway
 ~
 secret~
 1 20003 20019
-D3
+D 3
 ~
 ~
 0 0 20017
 S
+
 #20019
 Stairway~
 You have entered a newer part of the dungeon, made only recently!  A narrow,
@@ -633,16 +650,17 @@ twisting stairway leads down into darkness.  From below, you can hear the
 sounds of voices, and rushing water.  A passage leads back to the west.
 ~
 0 9 0
-D3
+D 3
 Secret Doorway
 ~
 secret~
 1 20003 20018
-D5
+D 5
 ~
 ~
 0 0 20020
 S
+
 #20020
 Lower caves~
 You have reached the bottom of the stairway.  The walls here are made of very
@@ -651,15 +669,16 @@ moving water.  In the distance, you can hear footsteps, but they are almost
 covered by the incessant roar of a waterfall nearby!
 ~
 0 9 0
-D2
+D 2
 ~
 ~
 0 0 20021
-D4
+D 4
 ~
 ~
 0 0 20019
 S
+
 #20021
 Eroded Hallway~
 The walls of this hallway are smooth, as if worn away by running water.
@@ -668,19 +687,20 @@ south you can make out a cave-like entrance.  The sound of the waterfall is
 quite loud here, and seems to be coming from all around.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 0 20020
-D1
+D 1
 ~
 ~
 0 0 20026
-D2
+D 2
 ~
 ~
 0 0 20022
 S
+
 #20022
 Cavern Entrance~
 You have come to the entrance of a very large cavern.  Inside, you can hear
@@ -690,15 +710,16 @@ spine, and you can feel evil within it.  A passage leads south into the dark
 cavern, and north to a hallway.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 0 20021
-D2
+D 2
 ~
 ~
 0 0 20023
 S
+
 #20023
 Dark Tunnel~
 You are walking through a dark tunnel running north, and east.  Pools of water
@@ -707,15 +728,16 @@ water seems to be coming from the far east, as does the roaring sound of the
 waterfall.  To the north, lies the entrance to this cavern underground.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 0 20022
-D1
+D 1
 ~
 ~
 0 0 20024
 S
+
 #20024
 Cavern Opening~
 You are crawling along a dark tunnel, and to the east you see an immense
@@ -724,15 +746,16 @@ cover the walls, and the rocks are slippery.  To the west, there is another
 dark tunnel, which looks considerably drier.
 ~
 0 9 0
-D1
+D 1
 ~
 ~
 0 0 20025
-D3
+D 3
 ~
 ~
 0 0 20023
 S
+
 #20025
 Great Waterfall~
 You are standing on a large rock, which looks over the cliff.  Gallons of water
@@ -742,19 +765,20 @@ noise down.  You notice a series of rocks, following the cliff downwards.
 To the north, the river continues.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 0 20028
-D3
+D 3
 ~
 ~
 0 0 20024
-D5
+D 5
 ~
 ~
 0 0 20029
 S
+
 #20026
 Underground River~
 You have come to a very large, underground river.  The water is quite deep in
@@ -763,15 +787,16 @@ cloud of water vapor covers your body in a cool dampness.  The river is at a
 dangerously wild state.  A passage leads back to the west.
 ~
 0 9 0
-D2
+D 2
 ~
 ~
 0 0 20027
-D3
+D 3
 ~
 ~
 0 0 20021
 S
+
 #20027
 Underground Pool~
 You are standing on a small ledge of rock, which follows its way along these
@@ -781,15 +806,16 @@ a mighty river from the north pours into the room.  As you look east, you see
 that a larger river seems to be flowing eastwards, very quickly.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 0 20026
-D1
+D 1
 ~
 ~
 0 0 20028
 S
+
 #20028
 Underground River~
 You have come to a large river, spanning the cavern.  To the south, the river
@@ -799,15 +825,16 @@ even near the edge.  To the west you see a large pool, from which this river
 seems to originate.
 ~
 0 9 0
-D2
+D 2
 ~
 ~
 0 0 20025
-D3
+D 3
 ~
 ~
 0 0 20027
 S
+
 #20029
 Below Waterfall~
 You have arrived on the cavern floor, just near the waterfall.  From here, you
@@ -817,15 +844,16 @@ screaming coming from within the cave.  A set of rocks lies against the wall
 of the cliffside here.
 ~
 0 9 0
-D2
+D 2
 ~
 ~
 0 0 20030
-D4
+D 4
 ~
 ~
 0 0 20025
 S
+
 #20030
 Large Cave~
 You have reached a large, smooth cave, behind the waterfall.  A small fire
@@ -836,15 +864,16 @@ and against the western wall, you see a rather large chest.  Also, you notice
 a smaller cave to the east.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 0 20029
-D1
+D 1
 ~
 ~
 0 0 20031
 S
+
 #20031
 Storage Cave~
 You have entered a large storage cave of some kind.  Rocks, rusted weaponry,
@@ -853,18 +882,17 @@ value here.  This cave is completely dry, and it almost feels warm.  A larger
 cave opens up to the west.  A large portal glows in the south wall.
 ~
 0 9 0
-D2
+D 2
 A large, glowing portal lies against the south wall.
 ~
 portal~
 1 -1 20000
-D3
+D 3
 ~
 ~
 0 0 20030
 S
 #0
-
 
 #RESETS
 D 0 20006 5 2
@@ -943,7 +971,5 @@ S
 #SPECIALS
 M 20001 spec_cast_mage
 S
-
-
 
 #$

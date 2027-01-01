@@ -1,4 +1,4 @@
-#AREA   Thorne~ Arika's Bed & Breakfast~
+#AREA Thorne~ Arika's Bed & Breakfast~
 -2 -2 0 100
 
 #MOBILES
@@ -410,7 +410,6 @@ direction.
 8 8 1
 < human~ common~
 #0
-
 
 #OBJECTS
 #28300
@@ -1733,7 +1732,6 @@ A small brass key has been dropped here.~
 28300~ 0~ 0~ 0~
 1 0 0
 #0
-
 
 #ROOMS
 #28300
@@ -3373,7 +3371,6 @@ A building that wasn't here before!
 S
 #0
 
-
 #RESETS
 O 1 28300 100 28309         a large mahogany desk to the office
 O 1 28301 100 28347         a large oven to in the kitchen
@@ -3550,12 +3547,10 @@ E 1 28390 100 8
 O 1 28391 100 28332         a wrought-iron bed to a guest room
 S
 
-
 #SHOPS
 28304 0 0 0 0 0 100 100 0 23            the Waitress
 28305 8 36 0 0 0 200 300 0 23           the Fat Merchant
 0
-
 
 #SPECIALS
 M  28300 spec_guard                     the Shadow
@@ -3567,6 +3562,5 @@ M  28309 spec_janitor                   the Maid
 M  28311 spec_fido                      the Fat Black Cat
 M  28312 spec_cast_psionicist           Bob
 S
-
 
 #$

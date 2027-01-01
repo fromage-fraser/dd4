@@ -10,16 +10,16 @@ The patrolling guard greets you as you enter the room.
 The patrolling guard is an aberration, an insane cross between a human and a
 goblin.  He is well-armoured and intent on stopping you entering the tower.
 ~
-2|64 8|32|8388608 -500 S
+66 8388648 -500 S
 10 0 0 0d0+0 0d0+0
 0 0
 0 0 1
 >greet_prog 100~
-    say The Fleshmonger is not receiving visitors, please leave now.
+say The Fleshmonger is not receiving visitors, please leave now.
 ~
 |
-
 < human_goblin~ common~
+
 #9401
 guard hybrid duty~
 the on-duty guard~
@@ -30,14 +30,14 @@ saw you enter the tower through the opening in the door.  Now he wants to stop
 you getting any further into his master's domain.  Like his partner in the
 foyer, he is some sort of goblin/human hybrid.
 ~
-2|64 0 -500 S
+66 0 -500 S
 10 0 0 0d0+0 0d0+0
 0 0
 0 0 1
-
 < human_goblin~ common~
 MobHeight 175
 MobWeight 80
+
 #9402
 guard hybrid mufti~
 the mufti guard~
@@ -47,12 +47,12 @@ The off-duty guard, dressed simply in mufti pants, seems to have been having
 a nap.  Your presence has awoken him, however, and he probably isn't too happy
 about that.  He appears to be a cross between a human and an orc.
 ~
-2|64 0 -500 S
+66 0 -500 S
 10 0 0 0d0+0 0d0+0
 0 0
 0 0 1
-
 < half_orc~ common~
+
 #9403
 cook~
 the cook~
@@ -62,12 +62,12 @@ The cook appears to be human, one of the few in residence in this tower.  He
 is completely absorbed in his duties, and does not look up as you enter the
 kitchen.
 ~
-2|64 0 0 S
+66 0 0 S
 8 0 0 0d0+0 0d0+0
 0 0
 0 0 1
-
 < human~ common~
+
 #9404
 boy cooks~
 the cook's boy~
@@ -77,14 +77,14 @@ The cook's boy is human, like his boss.  When you enter the room, he glances
 up at you, then at the cook; when he realises the cook is ignoring you, he
 ignores you too.
 ~
-2|64|128 0 0 S
+194 0 0 S
 6 0 0 0d0+0 0d0+0
 0 0
 0 0 1
-
 < human~ common~
 MobHeight 155
 MobWeight 45
+
 #9405
 guard hybrid duty~
 the on-duty guard~
@@ -95,12 +95,12 @@ he appears to be playing some sort of crude card game with his partner, he
 keeps one eye on the stairwell outside the room.  He seems to be some sort of
 human/goblin hybrid.
 ~
-2|32|64 8|32|8388608 -500 S
+98 8388648 -500 S
 10 0 0 0d0+0 0d0+0
 0 0
 0 0 1
-
 < human_goblin~ common~
+
 #9406
 prisoner hybrid~
 a hybrid prisoner~
@@ -111,12 +111,12 @@ same experiment that produced the guards in the foyer and guard room.  He
 seems to be a cross between a human and a goblin, but is not as well-trained
 as his guards.  He doesn't appear to be able to talk.
 ~
-2|64|128 0 -500 S
+194 0 -500 S
 10 0 0 0d0+0 0d0+0
 32 0
 0 0 1
-
 < human_goblin~ common~
+
 #9407
 prisoner hybrid~
 a hybrid prisoner~
@@ -127,12 +127,12 @@ the same experiment that produced the guards in the barracks upstairs.  He
 appears to be a cross between a human and an orc, but is not as well trained
 as the guards above.  He doesn't appear to be able to talk.
 ~
-2|64|128 0 -500 S
+194 0 -500 S
 10 0 0 0d0+0 0d0+0
 32 0
 0 0 1
-
 < half_orc~ common~
+
 #9408
 prisoner human~
 a human prisoner~
@@ -142,12 +142,12 @@ This human prisoner is absolutely filthy.  Pity wells up inside you as you
 look at him.  He is covered in dirt and grime, and his hair is long, matted,
 and very dirty.  He appears to have been treated very badly.
 ~
-2|64|128 0 0 S
+194 0 0 S
 10 0 0 0d0+0 0d0+0
 0 0
 0 0 1
-
 < human~ common~
+
 #9409
 prisoner orc~
 an orc prisoner~
@@ -157,12 +157,12 @@ This orc prisoner is covered in caked-on dirt.  He is grasping a bunch of
 rushes from the floor in one hand.  Covered in bruises and festering cuts, he
 appears to have been treated very badly.
 ~
-2|64|128 0 -1000 S
+194 0 -1000 S
 10 0 0 0d0+0 0d0+0
 32 0
 0 0 1
-
 < orc~ common~
+
 #9410
 prisoner goblin~
 a goblin prisoner~
@@ -172,12 +172,12 @@ This goblin prisoner is covered in mud and rushes, as if he has tried to
 clothe himself in his disgusting bedding.  He grovels in the dirt before you,
 unsure if you are his saviour or executioner.
 ~
-2|64|128 0 -1000 S
+194 0 -1000 S
 10 0 0 0d0+0 0d0+0
 32 0
 0 0 1
-
 < goblin~ common~
+
 #9411
 servant hobgoblin~
 a hobgoblin servant~
@@ -187,12 +187,12 @@ This hobgoblin servant appears very frightened.  He peers at you, curious but
 confused: what are you doing in his master's chambers?  He is uncertain what
 he should do about you.
 ~
-2|64|128 0 500 S
+194 0 500 S
 8 0 0 0d0+0 0d0+0
 0 0
 0 0 1
-
 < hobgoblin~ common~
+
 #9412
 guard senior hybrid~
 the senior guard~
@@ -203,14 +203,14 @@ presence in his master's inner sanctum.  He is also a lot bigger, and a lot
 angrier.  He appears to be some sort of strange combination of human, orc, and
 goblin.
 ~
-2|64 0 -750 S
+66 0 -750 S
 12 0 0 0d0+0 0d0+0
 0 0
 0 0 1
-
 < half_orc~ rare~
 MobHeight 195
 MobWeight 110
+
 #9413
 fleshmonger mage man~
 the Fleshmonger~
@@ -220,19 +220,18 @@ The Fleshmonger is furious that you have intruded in his secret laboratory,
 and orders his guard to attack.  He is human, but is so twisted and evil that
 he is barely recognisable as such.
 ~
-2|64 8|32|8388608 -1000 S
+66 8388648 -1000 S
 15 0 0 0d0+0 0d0+0
 0 0
 0 0 1
 >greet_prog 100~
-    if mobhere(senior) == 9412
+if mobhere(senior) == 9412
         say Guard! Seize the intruder!
         mpforce senior scowl $n
         mpforce senior mpkill $n
     endif
 ~
 |
-
 < human~ elite~
 #0
 
@@ -400,18 +399,18 @@ what appears to be another guard moving around behind the door.
 ~
 door north~
 1 -1 9401
-D 2
-The door is sturdy, and has a sliding section in the top to enable the
-inhabitants of the room behind to look out.  The section is currently closed.
-~
-door south~
-1 -1 9402
 D 1
 The door is solid and shut tight, but you can still smell the delicious aromas
 wafting from behind it.
 ~
 door east~
 1 -1 9403
+D 2
+The door is sturdy, and has a sliding section in the top to enable the
+inhabitants of the room behind to look out.  The section is currently closed.
+~
+door south~
+1 -1 9402
 D 3
 The door is solid and reinforced with heavy iron bars.
 ~
@@ -440,7 +439,7 @@ You also notice the stink of this room.  There is dirty straw strewn across
 the floor, and a rickety table and chairs in the middle of the room.  The door
 to the foyer is south.
 ~
-0 1|8 0
+0 9 0
 D 2
 The door has a large opening in the top, reinforced with wooden bars.  You can
 see the foyer of the tower on the other side.
@@ -510,22 +509,22 @@ dungeon.  The stairs continue up, or down into darkness.  A hallway leads
 south, or you can enter a small room to the east.  There are cells north and
 west.
 ~
-0 1|8 0
+0 9 0
 D 0
 The cell door is made from iron bars.
 ~
 cell north~
 1 9400 9407
-D 2
-You see a hallway leading to more cells.
-~
-hall south~
-0 -1 9405
 D 1
 You see a table and some chairs in a room to the east.
 ~
 door east~
 1 9400 9406
+D 2
+You see a hallway leading to more cells.
+~
+hall south~
+0 -1 9405
 D 3
 The cell door is made from iron bars.
 ~
@@ -553,22 +552,22 @@ The hallway is dimly lit, with only a couple of low-burning torches in sconces
 on the walls.  There are cells to the west, south, and east, and you see a
 stairwell to the north.
 ~
-0 1|8 0
+0 9 0
 D 0
 You see an iron stairwell to the north, which leads up and down.
 ~
 stairwell north~
 0 -1 9404
-D 2
-The cell door is made from iron bars.
-~
-cell south~
-1 9400 9410
 D 1
 The cell door is made from iron bars.
 ~
 cell east~
 1 9400 9411
+D 2
+The cell door is made from iron bars.
+~
+cell south~
+1 9400 9410
 D 3
 The cell door is made from iron bars.
 ~
@@ -583,7 +582,7 @@ crude card game for two players is laid out on the table.  The straw on the
 floor is dirty, and does not appear to have been changed for some time.  There
 is an open door to the west.
 ~
-0 1|8 0
+0 9 0
 D 3
 Through the doorway, you see an iron stairwell to the west, which leads up and
 down.
@@ -616,7 +615,7 @@ excrement in it as it does straw.  There is a mouldy pallet in one corner,
 which has insects crawling all over it.  A bucket of water and a bedpan are in
 one corner.
 ~
-0 1|8 0
+0 9 0
 D 2
 Through the doorway, you see an iron stairwell to the south, which leads up
 and down.
@@ -648,7 +647,7 @@ woven mat.  Piles of excrement have been pushed into corners - obviously the
 cell's inhabitant has been making an effort to keep his lodgings tidy, even if
 the guards have not.
 ~
-0 1|8 0
+0 9 0
 D 1
 Through the doorway, you see an iron stairwell to the east, which leads up and
 down.
@@ -669,7 +668,7 @@ This cell is rather dirty.  There is a small, lumpy sleeping pallet in one
 corner, but the floor is bare.  There are no other furnishings.  Excrement is
 smeared on the floor and walls, and even the ceiling.
 ~
-0 1|8|1048576 0
+0 1048585 0
 D 1
 Through the doorway, you see a dimly-lit hallway.
 ~
@@ -689,7 +688,7 @@ This cell is dirty, but does not appear to have a current inhabitant.  It
 smells slightly musty, rather than gaggingly disgusting.  You wonder what
 happened to its occupant.
 ~
-0 1|8 0
+0 9 0
 D 0
 Through the doorway, you see a dimly-lit hallway.
 ~
@@ -704,7 +703,7 @@ the floor.  The bedpan is overturned to one side of the doorway, and the
 bedding pallet seems to have been torn to shreds.  The rushes from the floor
 are mixed up with everything else.
 ~
-0 1|8 0
+0 9 0
 D 3
 Through the doorway, you see a dimly-lit hallway.
 ~
@@ -727,22 +726,22 @@ You appear to be at the bottom of a stairwell.  The stairs wind up above you
 into darkness.  There are cells to the north, south, west, and east.  The
 cells are unlit, and there is a terrible stench in the air.
 ~
-0 1|8 0
+0 9 0
 D 0
 The cell door is made from iron bars.
 ~
 cell north~
 1 9400 9413
-D 2
-The cell door is made from iron bars.
-~
-cell south~
-1 9400 9415
 D 1
 The cell door is made from iron bars.
 ~
 cell east~
 1 9400 9416
+D 2
+The cell door is made from iron bars.
+~
+cell south~
+1 9400 9415
 D 3
 The cell door is made from iron bars.
 ~
@@ -766,7 +765,7 @@ nothing compared to this.  You have never seen anything so bad, and you feel
 your gorge rising.  You cannot believe that any creature could live in such
 filth.
 ~
-0 1|8|1048576 0
+0 1048585 0
 D 2
 Through the cell bars you see a spiral staircase.
 ~
@@ -785,7 +784,7 @@ You cannot believe that anything could live in such filth as this.  You hold
 your nose and try to restrain yourself from running back out and bringing up
 your last meal.
 ~
-0 1|8|1048576 0
+0 1048585 0
 D 1
 Through the cell bars you see a spiral staircase.
 ~
@@ -803,7 +802,7 @@ The state of this cell disgusts you.  You think you've seen bad, but you've
 never seen anything as terrible as this.  You don't allow yourself to believe
 that anything could live in this state.
 ~
-0 1|8 0
+0 9 0
 D 0
 Through the cell bars you see a spiral staircase.
 ~
@@ -822,7 +821,7 @@ and waste all over the floor.  As you wade through it you hold your nose and
 try not to bring up your last meal.  You cannot believe that any creature
 could survive in conditions like this.
 ~
-0 1|8 0
+0 9 0
 D 3
 Through the cell bars you see a spiral staircase.
 ~
@@ -909,7 +908,7 @@ surface.  There are no windows.  In two places under the desk, there are
 sleeping pallets.  One is more luxurious than the other.  There is a stairwell
 in the middle of the floor, which winds down through a trapdoor.
 ~
-0 8|256 0
+0 264 0
 D 5
 The stairwell is made of iron, and the stairs wind down through a trapdoor
 into the tower.

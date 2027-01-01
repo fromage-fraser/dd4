@@ -1,0 +1,1285 @@
+$area
+bv 0
+au Gezhp
+ti Draagdim Countryside
+ls -2
+us -2
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#700
+dirty beggar~
+a dirty beggar~
+A dirty beggar holds out his hand as you pass.
+~
+The beggar is dirty and smells revolting, clothed in filthy woollen rags.
+He stands among the crowd and asks for a coin, his eyes glancing furtively
+over you as you force your way through.
+~
+4|128|512 0 250 S
+5 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+
+< human~ common~
+#701
+peasant~
+a peasant~
+A peasant travels quickly along the road.
+~
+The peasant works in the fields outlying the city.  He hurries through the
+mass of beggars stationed outside the gate.
+~
+128|512 0 450 S
+8 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+
+< human~ common~
+#702
+peasant~
+a peasant~
+A peasant carries sacks of grain and vegetables.
+~
+The peasant struggles with large sacks of produce, swearing and kicking at
+the throng of beggars and wretches amassed at the roadside.
+~
+128|512 0 500 S
+9 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+
+< human~ common~
+#703
+gypsy~
+a gypsy~
+A gypsy casts his eyes over your possessions.
+~
+Dressed in colourful but dirty clothes, the gypsy manoeuvres through the
+crowd to get closer to you.  You spot a small knife tucked inside his
+fist.
+~
+4|128|512 32768 -100 S
+12 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+
+< human~ common~
+#704
+halfgoblin half-goblin goblin~
+a half-goblin~
+A small half-goblin scrounges around in the mud.
+~
+The ugly, despised half-goblin squats in the dirt, avoiding your gaze.
+His mottled grey skin is covered in nasty sores.
+~
+4|128|512 0 -400 S
+6 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+
+< human_goblin~ common~
+#705
+farmer~
+a farmer~
+A farmer heads along the road.
+~
+The farmer helps to tend the extensive network of fields that lie to the
+east of Draagdim.  He walks quickly along the road, trying to avoid
+contact with the rabble lurking outside the gate.
+~
+512 0 300 S
+14 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+
+< human~ common~
+#706
+robed monk~
+a monk~
+A robed monk hands out bread to the starving crowd.
+~
+The monk distributes small hard loaves of bread to the greedy crowd.  He
+ventures out from the gate every day to distribute food and tend to the
+unwell and injured.
+~
+2|512 0 800 S
+25 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+
+< human~ common~
+#707
+farmer~
+a farmer~
+A farmer walks briskly through the farmland.
+~
+The middle-aged farmer has worked many days in the harsh heat of the sun;
+his skin is brown and lined with scars.
+~
+128|512 0 500 S
+22 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+
+< human~ common~
+#708
+field worker peasant~
+a field worker~
+A field worker stoops in the dirt, tending to the vegetables.
+~
+The peasant works tirelessly in this large patch of leafy vegetables,
+diligently grubbing the earth and removing weeds and rubbish.
+~
+2|512 0 0 S
+17 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+
+< human~ common~
+#709
+peasant~
+a peasant~
+A peasant relaxes in the sun.
+~
+The man lounges about in the pleasant environment of the hamlet, hands
+behind his head.  He watches you casually.
+~
+2|512 0 0 S
+23 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+
+< human~ common~
+#710
+small spotted dog~
+a small spotted dog~
+A small spotted dog sniffs at the rubbish.
+~
+The dirty mongrel trots through the area, sniffing piles of rubbish and
+slops.
+~
+512 0 0 S
+4 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+
+< dog~ common~
+MobHeight 35
+MobWeight 12
+MobLength 65
+#711
+cow~
+a cow~
+A cow concentrates on eating the long grass here.
+~
+The cow looks well fed and in good condition.  Your presence doesn't seem
+to bother it as it eats mouthful after mouthful of grass.
+~
+512 0 0 S
+12 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+
+< cattle~ common~
+#712
+bull~
+a bull~
+A feisty bull looks like it wants to cause trouble.
+~
+The bull takes its job of watching the cows very seriously.  It constantly
+snorts and stomps as you wander about.
+~
+32|512 0 0 S
+23 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+
+< cattle~ common~
+MobHeight 170
+MobWeight 1000
+MobLength 280
+#713
+hill giant~
+a hill giant~
+A hill giant lurks in the vegetation.
+~
+The hill giant is at least nine feet tall and incredibly muscular.  He has
+dirty brown skin and is covered in disgusting wiry hair.  His black eyes
+are full of hatred and rage; his maw is lined with evil yellow teeth.
+~
+2|4|32 32|65536|8388608 -400 S
+43 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+
+< hill_giant~ common~
+#714
+stone giant~
+a stone giant~
+A stone giant hides by the roadside.
+~
+The hairless grey body of this gargantuan stands well over ten feet.  His
+muscles are as solid as rock, and his hands could easily grind your bones
+to dust!
+~
+2|32 8|65536 -250 S
+47 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+
+< stone_giant~ common~
+#715
+hill giant priestess green robed~
+a hill giant priestess~
+Thick green robes cover a tall hill giant.
+~
+Tall but still quite solid, the hill giant priestess is cunning and
+skilful in the arts of woodland magic.  She has led her small band to the
+road to waylay travellers who stray too far east.
+~
+2|32 8|65536|8388608 -700 S
+50 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+< hill_giant~ elite~
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#700
+stone well murky~
+a stone well~
+Murky water can be seen within a small stone well.~
+~
+25 0 0
+0~ 0~ 0~ 1~
+10000 0 0
+
+#701
+loaf bread~
+a loaf of bread~
+You see a small, hard loaf of bread.~
+~
+19 0 1|16384
+3~ ~ ~ 0~
+1 0 0
+
+#702
+small knife~
+a small knife~
+A small knife would have trouble cutting through butter.~
+~
+5 0 1|8192
+~ ~ ~ 2~
+1 0 0
+
+#703
+sack vegetables~
+a sack of vegetables~
+A small sack is filled with vegetables.~
+~
+19 0 1|16384
+10~ ~ ~ 0~
+20 0 0
+
+#704
+sack grain~
+a sack of grain~
+Grain spills from a small sack.~
+~
+19 0 1|16384
+8~ ~ ~ 0~
+19 0 0
+
+#705
+crude iron bracers~
+some crude iron bracers~
+Crudely made iron bracers sit together.~
+~
+9 0 1|256
+~ ~ ~ ~
+25 0 0
+A
+17 -15
+A
+19 2
+
+#706
+tree branch~
+a thick tree branch~
+A club has been fashioned from a thick tree branch.~
+~
+5 0 1|8192
+~ ~ ~ 7~
+30 0 0
+A
+19 3
+A
+18 -3
+
+#707
+large rock~
+a large rock~
+A large rock is covered with dark blood stains.~
+~
+5 0 1|8192
+~ ~ ~ 8~
+45 0 0
+A
+19 4
+A
+17 15
+
+#708
+rigid leather armour~
+some rigid leather armour~
+Some rigid leather body armour looks in bad condition.~
+~
+9 0 1|8
+~ ~ ~ ~
+20 0 0
+
+#709
+green robes dirty material~
+some thick green robes~
+You see a large pile of dirty green material.~
+~
+9 0 1|1024
+~ ~ ~ ~
+5 0 0
+A
+13 45
+
+#710
+wiggly twig~
+a wiggly twig~
+A wiggly twig lies on the ground.~
+~
+3 64 1|16384
+45~ 4~ 3~ flamestrike~
+1 0 0
+
+#711
+ring amber~
+a thick ring made of amber~
+A ring has been crudely cut from a chunk of amber.~
+~
+9 0 1|2
+~ ~ ~ ~
+1 0 0
+A
+4 2
+A
+3 2
+A
+13 45
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 700
+nm Outside the East Gate
+de
+You stand outside the East Gate of the city of Draagdim.  The high stone
+walls of the great city rise unassailable, running to the north and south.
+The heavy iron gate stands open; it is guarded by suspicious-looking
+soldiers who interrogate everyone who tries to enter.  Bowmen peer down
+from the battlements, alert for troublemakers.
+     The Eastern Road begins here; it is wide and well travelled.  The area
+immediately outside the gate is orderly enough, but further away from the
+soldiers a chaotic rabble of peasants, beggars and adventurers mills about.
+The gate guards scare off the more miserable-looking creatures, who harass
+farmers and town-dwellers as they pass to and from the city.
+     The guards will let you head west into the city.  Otherwise, you can
+head along the road as it travels east.
+~
+rf 4
+st 1
+e 701
+w 28034
+
+$room
+vn 701
+nm The East Road
+de
+The East Gate of Draagdim can be seen to the west.  The road here has been
+turned into a makeshift campsite by a throng of beggars and travellers who
+have been denied access to the city.  You are hassled and insulted as you
+force yourself through the tight crowds, who are mostly filthy and
+destitute.
+     A large group of people have assembled to the south of the road, and
+canvas tents have been erected directly north.  The road heads east; more
+desperate people can be seen loitering there.
+~
+rf 0
+st 2
+n 703
+e 702
+s 705
+w 700
+
+$room
+vn 702
+nm The East Road
+de
+The walls of the city of Draagdim can be seen to the west as you travel
+along the road.  A crowd of desperate beggars and derelicts has assembled
+here, haranguing people as they travel along the road.  The air is full of
+the babble of voices; rubbish and disgusting piles of filth litter the
+roadside.  More canvas tents can be seen close to the roadside here.
+     You can head north from the road closer to the tents, or you can
+travel west and east along the road.
+~
+rf 0
+st 2
+n 704
+e 706
+w 701
+
+$room
+vn 703
+nm Dirty Encampment
+de
+Canvas tents have been haphazardly raised along the northern edge of the
+road.  Most are in bad condition, sodden and covered in mould.  The sides
+of many tents have been rolled up, exposing forlorn groups of beggars and
+gypsies lying on straw pelts or sitting in despondent groups.  The once
+grassy roadside has been churned into thick mud; the squalid camp is
+depressing and smells terrible.  The wretches here watch you with combined
+hatred and fear.
+     From here you can move east through the camp or south to the road.
+~
+rf 0
+st 2
+e 704
+s 701
+
+$room
+vn 704
+nm Dirty Encampment
+de
+Canvas tents have been haphazardly raised along the northern edge of the
+road.  Most are in bad condition, sodden and covered in mould.  The sides
+of many tents have been rolled up, exposing forlorn groups of beggars and
+gypsies lying on straw pelts or sitting in despondent groups.  The once
+grassy roadside has been churned into thick mud; the squalid camp is
+depressing and smells terrible.  The wretches here watch you with combined
+hatred and fear.
+     From here you can move west through the camp or south to the road.
+~
+rf 0
+st 2
+s 702
+w 703
+
+$room
+vn 705
+nm Roadside Well
+de
+A large group of miserable beggars and gypsies surrounds a stone well dug
+not far from the road.  Some drink from bowls filled with the dirty water
+as it is hauled up from the ground, others feed greedily on loaves of
+bread and fruit handed out by robed monks.  To the north lies the East
+Road.
+~
+rf 0
+st 2
+n 701
+
+$room
+vn 706
+nm The East Road
+de
+The road heads east through the grassy countryside surrounding Draagdim.
+A wretched group of gypsies and derelicts have made camp to the west, not
+far from the city walls.  The road to the east works between heavily
+cultivated fields.
+~
+rf 4
+st 2
+e 707
+w 702
+
+$room
+vn 707
+nm The East Road
+de
+The road east from Draagdim wanders through large cultivated fields.  To
+the north sway fields of wheat and barley; green, leafy vegetables have
+been planted in the dark earth to the south.  As you scan west, you see the
+walls and eastern gate of the city.  The hard road heads east for quite
+some way.
+~
+rf 4
+st 2
+e 708
+w 706
+
+$room
+vn 708
+nm The East Road
+de
+The east road travels through the rich and productive farmland to the east
+of Draagdim.  Fields of tall wheat sway in the gentle breeze to the north.
+Directly south, a wooden gate opens into a field of vegetables.  The road
+heads west and east from here.
+~
+rf 0
+st 2
+e 709
+s 720
+snm gate wooden
+slo 1
+w 707
+
+$room
+vn 709
+nm The East Road
+de
+The east road travels through the rich and productive farmland to the east
+of Draagdim.  A wooden gate to the north leads into a large field of
+wheat.  The road turns south here, and heads west back towards the city.
+~
+rf 0
+st 2
+n 716
+nnm gate wooden
+nlo 1
+s 710
+w 708
+
+$room
+vn 710
+nm The East Road
+de
+The east road travels through the rich and productive farmland to the east
+of Draagdim.  You can head north and south along the road.  A long
+vegetable plantation can be seen to the west, while a large paddock full
+of livestock lies east.
+~
+rf 0
+st 2
+n 709
+s 711
+
+$room
+vn 711
+nm The East Road
+de
+The east road travels through the rich and productive farmland to the east
+of Draagdim.  The road bends here; you may head north or east.
+~
+rf 0
+st 2
+n 710
+e 712
+
+$room
+vn 712
+nm The East Road near Dwimmermere Hamlet
+de
+The east road travels through the rich and productive farmland to the east
+of Draagdim.  The road wanders east and west.  The small but lively hamlet
+of Dwimmermere is settled south from here.  Smoke rises from low-walled
+houses in thin grey tendrils; laughter and shouts can be occasionally
+heard from the road.  A small dirt track heads south towards the buildings.
+~
+rf 0
+st 2
+e 713
+s 724
+w 711
+
+$room
+vn 713
+nm The East Road
+de
+The east road travels through the rich and productive farmland to the east
+of Draagdim.  Dwimmermere lies to the south.  The track to the hamlet
+branches off just west of here.  A long grassy paddock sits to the north,
+nestled against the expansive fields of grain to the north-west.  You can
+head north into the paddock, or west or east along the road.
+~
+rf 0
+st 2
+n 722
+nnm gate wooden
+nlo 1
+e 714
+w 712
+
+$room
+vn 714
+nm The East Road
+de
+The east road travels through the rich and productive farmland to the east
+of Draagdim.
+~
+rf 4
+st 2
+e 729
+w 713
+
+$room
+vn 715
+nm Wheat Field
+de
+Ripe wheat sways about you in the gentle breeze.  The grain that will be
+harvested from this field is destined for the markets of Draagdim.  Small
+paths run north and east through the tall wheat.
+~
+rf 0
+st 2
+n 717
+e 716
+
+$room
+vn 716
+nm Wheat Field
+de
+Ripe wheat sways about you in the gentle breeze.  The grain that will be
+harvested from this field is destined for the markets of Draagdim.  Small
+paths run north and west through the tall wheat, while a gate to the south
+leads back to the road.
+~
+rf 0
+st 2
+n 718
+s 709
+snm gate wooden
+slo 1
+w 715
+
+$room
+vn 717
+nm Wheat Field
+de
+Ripe wheat sways about you in the gentle breeze.  The grain that will be
+harvested from this field is destined for the markets of Draagdim.  Small
+paths run south and east through the tall wheat.
+~
+rf 0
+st 2
+e 718
+s 715
+
+$room
+vn 718
+nm Wheat Field
+de
+Ripe wheat sways about you in the gentle breeze.  The grain that will be
+harvested from this field is destined for the markets of Draagdim.  Small
+paths run south and west through the tall wheat, while you spot a small
+wooden hut to the east.
+~
+rf 0
+st 2
+e 719
+enm door wooden
+elo 1
+s 716
+w 717
+
+$room
+vn 719
+nm Farmer's Hut
+de
+Scythes and other tools, wicker baskets and gear for horses are arranged
+within this small wooden hut.  The only way out is west through the small
+door.
+~
+rf 8
+st 0
+w 718
+wnm door wooden
+wlo 1
+
+$room
+vn 720
+nm Vegetable Field
+de
+The rich earth of this field has been fully planted with vegetables.  You
+are surrounded by neat rows of cabbages, carrots, potatoes and turnips.
+You can head south to the other end of the field, or head north out of the
+gate back onto the road.
+~
+rf 0
+st 2
+n 708
+nnm gate wooden
+nlo 1
+s 721
+
+$room
+vn 721
+nm Vegetable Field
+de
+The rich earth of this field has been fully planted with vegetables.  You
+are surrounded by neat rows of cabbages, carrots, potatoes and turnips.  A
+small shed stands directly south.  You can head north back to the other end
+of the field, or head south into the shed.
+~
+rf 0
+st 2
+n 720
+s 728
+snm door wooden
+slo 1
+
+$room
+vn 722
+nm Paddock
+de
+The bright green grass of this paddock looks well chewed.  Piles of manure
+lie hidden within the grass; large blowflies bask on the sloppy filth.
+Livestock eye you suspiciously as you tread carefully through the field.
+The paddock continues further north; you can return to the road through a
+gate to the south.
+~
+rf 0
+st 2
+n 723
+s 713
+snm gate wooden
+slo 1
+
+$room
+vn 723
+nm Paddock
+de
+The bright green grass of this paddock looks well chewed.  Piles of manure
+lie hidden within the grass; large blowflies bask on the sloppy filth.
+Livestock eye you suspiciously as you tread carefully through the field.
+The paddock seems to end here; your only option is to head back south
+towards the road.
+~
+rf 0
+st 2
+s 722
+
+$room
+vn 724
+nm Dwimmermere Hamlet
+de
+You approach the squat wooden buildings of the hamlet of Dwimmermere.  The
+smoke from small fires drifts lazily into the air; you hear distant voices
+and the occasional call of an animal.  The peasants who live here sit in
+small groups at outdoor tables, or slowly carry sacks or push barrows
+through the central road.  The atmosphere seems friendly enough... the
+people of Dwimmermere nod politely to you as they pass by.
+     Groups of houses stand directly east and south-east.  A large barn
+and grain silo rise to the south.  North from here takes you back to the
+road.
+~
+rf 0
+st 2
+n 712
+e 725
+s 726
+
+$room
+vn 725
+nm Farmers' Houses
+de
+Several large, low-set wooden buildings serve as home to the peasants who
+tend the surrounding fields.  Carts are parked in between the buildings,
+stacked with tools and containers.  Goats and dogs trot along the dirt
+paths travelling about the buildings.  Peasants smile at your approach,
+but don't invite you inside their homes.
+     The entrance to the hamlet lies due west.  More houses can be seen to
+the south, while to the south-west a large barn and silo are visible.
+~
+rf 0
+st 2
+s 727
+w 724
+
+$room
+vn 727
+nm Farmers' Houses
+de
+Several large, low-set wooden buildings serve as home to the peasants who
+tend the surrounding fields.  Carts are parked in between the buildings,
+stacked with tools and containers.  Goats and dogs trot along the dirt
+paths travelling about the buildings.  Peasants smile at your approach,
+but don't invite you inside their homes.
+     More houses can be seen to the north, while to the west a large barn
+and silo are visible.
+~
+rf 0
+st 2
+n 725
+w 726
+
+$room
+vn 726
+nm Barn and Grain Silo
+de
+A large communal barn dominates this part of the hamlet.  A tall grain
+silo stands close by.  The barn doors are wide open and the interior seems
+fairly empty: a few carts, sacks and wicker baskets can be seen.  Several
+men stand lazily by the entrance and occasionally talk.
+     Houses can be seen east from here, and the entrance to the hamlet
+lies directly north.
+~
+rf 0
+st 2
+n 724
+e 727
+
+$room
+vn 728
+nm Farmer's Shed
+de
+This cluttered shed is used to store equipment for planting and maintaining
+the vegetable plots to the north.  The largest piece of equipment is a
+metal plough, while numerous wooden crates are filled with hoes, rakes and
+trowels.  Bags of seed are stacked at the rear of the shed.
+~
+rf 8
+st 0
+n 721
+nnm door wooden
+nlo 1
+
+$room
+vn 729
+nm The East Road
+de
+The east road travels through the rich and productive farmland to the east
+of Draagdim.  To the east, the countryside begins to look a little more
+wild.  Round hills can be seen to the south-east.
+~
+rf 0
+st 2
+e 730
+w 714
+
+$room
+vn 730
+nm The East Road
+de
+The east road travels through the rich and productive farmland to the east
+of Draagdim.  To the east, the countryside begins to look a little more
+wild.  Round hills can be seen to the south-east.
+~
+rf 0
+st 2
+e 731
+w 729
+
+$room
+vn 731
+nm The East Road
+de
+You have left the fields of Draagdim behind to the west; the countryside
+here is untended, the road more overgrown.  The highway seems much less
+travelled.  You can head west towards the farmland or south into the
+wilderness.
+~
+rf 0
+st 2
+s 732
+w 730
+
+$room
+vn 732
+nm The East Road
+de
+You have left the fields of Draagdim behind to the west; the countryside
+here is untended, the road more overgrown.  The highway seems much less
+travelled.  You may head north or east along the road as it begins to wind
+into the foothills.  Larger hills can be seen to the east.
+~
+rf 0
+st 2
+n 731
+e 733
+
+$room
+vn 733
+nm The East Road
+de
+You travel along the road as it climbs gently into grassy foothills.  Many
+birds fly fast and low about you, and unseen animals rustle in the
+vegetation.  Few trees stand in this barren wilderness.  The road turns
+south here.
+~
+rf 0
+st 4
+s 734
+w 732
+
+$room
+vn 734
+nm The East Road
+de
+You travel along the road as it climbs gently into grassy foothills.  Many
+birds fly fast and low about you, and unseen animals rustle in the
+vegetation.  Few trees stand in this barren wilderness.  The road heads
+north and south.
+~
+rf 0
+st 4
+n 733
+s 735
+
+$room
+vn 735
+nm The East Road
+de
+You travel along the road as it climbs gently into grassy foothills.  Many
+birds fly fast and low about you, and unseen animals rustle in the
+vegetation.  Few trees stand in this barren wilderness.  The road turns
+east here.
+~
+rf 0
+st 4
+n 734
+e 736
+
+$room
+vn 736
+nm The East Road
+de
+The road is becoming more wild and overgrown as it winds its way through
+the round foothills.  Larger, steeper hills loom directly east.  The road
+returns west.
+~
+rf 0
+st 4
+e 737
+w 735
+
+$room
+vn 737
+nm The East Road
+de
+The road is becoming more wild and overgrown as it winds its way through
+the round foothills.  Larger, steeper hills loom directly east.  The road
+returns west; you can head north or south into the hills.
+~
+rf 4
+st 4
+n 739
+e 738
+s 745
+w 736
+
+$room
+vn 738
+nm End of the East Road
+de
+The road comes to a halt here; it travels no further into the hills.  The
+grassy mountains rise up around you, sparsely covered with small shrubs
+and bushes.  You can head back west, or else into the hills.
+~
+rf 0
+st 4
+n 740
+e 753
+s 746
+w 737
+
+$room
+vn 739
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are
+barren and apparently empty of wildlife.  A few scraggly bushes cling to
+the topsoil, but the grass is long and thick.  You can head east through
+the hills, or head south back to the road.
+~
+rf 0
+st 4
+e 740
+s 737
+
+$room
+vn 740
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are
+barren and apparently empty of wildlife.  A few scraggly bushes cling to
+the topsoil, but the grass is long and thick.  You can head west and east
+through the hills, or south to the road.
+~
+rf 0
+st 4
+e 741
+s 738
+w 739
+
+$room
+vn 741
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are
+barren and apparently empty of wildlife.  A few scraggly bushes cling to
+the topsoil, but the grass is long and thick.  You can head in every
+direction.
+~
+rf 0
+st 4
+n 744
+e 742
+s 753
+w 740
+
+$room
+vn 742
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are
+barren and apparently empty of wildlife.  A few scraggly bushes cling to
+the topsoil, but the grass is long and thick.  The hills spread north and
+west.
+~
+rf 0
+st 4
+n 743
+w 741
+
+$room
+vn 743
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are
+barren and apparently empty of wildlife.  A few scraggly bushes cling to
+the topsoil, but the grass is long and thick.  You can head west and south
+from here.  To the north, a large castle rises from the hills.
+~
+rf 0
+st 4
+n 26001
+s 742
+w 744
+
+$room
+vn 744
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are
+barren and apparently empty of wildlife.  A few scraggly bushes cling to
+the topsoil, but the grass is long and thick.  You can head east through
+the hills, or head south back to the road.
+~
+rf 0
+st 4
+e 743
+s 741
+
+$room
+vn 745
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are barren
+and apparently empty of wildlife.  A few scraggly bushes cling to the
+topsoil, but the grass is long and thick.  The road lies directly north;
+the hills roll eastwards.
+~
+rf 0
+st 4
+n 737
+e 746
+
+$room
+vn 746
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are
+barren and apparently empty of wildlife.  A few scraggly bushes cling to
+the topsoil, but the grass is long and thick.  You can see the road to the
+north; the hills surround you everywhere else.
+~
+rf 0
+st 4
+n 738
+e 747
+s 749
+w 745
+
+$room
+vn 747
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are
+barren and apparently empty of wildlife.  A few scraggly bushes cling to
+the topsoil, but the grass is long and thick.  The hills surround you.
+~
+rf 0
+st 4
+n 753
+e 748
+s 750
+w 746
+
+$room
+vn 748
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are
+barren and apparently empty of wildlife.  A few scraggly bushes cling to
+the topsoil, but the grass is long and thick.  You can head west or south
+through the hills.
+~
+rf 0
+st 4
+s 751
+w 747
+
+$room
+vn 749
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are barren
+and apparently empty of wildlife.  A few scraggly bushes cling to the
+topsoil, but the grass is long and thick.  The hills loom to the north and
+east.
+~
+rf 0
+st 4
+n 746
+e 750
+
+$room
+vn 750
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are
+barren and apparently empty of wildlife.  A few scraggly bushes cling to
+the topsoil, but the grass is long and thick.  You can head in every
+direction.
+~
+rf 0
+st 4
+n 747
+e 751
+s 752
+w 749
+
+$room
+vn 751
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are
+barren and apparently empty of wildlife.  A few scraggly bushes cling to
+the topsoil, but the grass is long and thick.  You can head north and west
+from here.
+~
+rf 0
+st 4
+n 748
+w 750
+
+$room
+vn 752
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are
+barren and apparently empty of wildlife.  A few scraggly bushes cling to
+the topsoil, but the grass is long and thick.
+     You climb to the top of a hill that is one of the tallest in the
+range; you can see the hills stretch for miles to the north.  The ground
+on the top of the hill seems poisoned; no grass grows here.  A large pit
+opens like a mouth near the centre of the summit.  Foul vapours rise from
+within.  You can head north down the hill, or carefully down into this
+evil cave.
+~
+rf 4
+st 4
+n 750
+d 21500
+
+$room
+vn 753
+nm Barren Hills
+de
+You march cold and exposed through the grassy ranges.  The hills are barren
+and apparently empty of wildlife.  A few scraggly bushes cling to the
+topsoil, but the grass is long and thick.  Hills sit to the north and
+south, while you spot the road to the west.
+~
+rf 0
+st 4
+n 741
+s 747
+w 738
+
+
+$native RESETS END_NATIVE_RESETS
+D 0 708 2 1                     close south in The East Road
+D 0 709 0 0                     open north in The East Road
+D 0 713 0 1                     close north in The East Road
+D 0 716 2 0                     open south in Wheat Field
+D 0 718 1 1                     close east in Wheat Field
+D 0 719 3 1                     close west in Farmer's Hut
+D 0 720 0 1                     close north in Vegetable Field
+D 0 721 2 1                     close south in Vegetable Field
+D 0 722 2 1                     close south in Paddock
+D 0 728 0 1                     close north in Farmer's Shed
+M 0 700 3 703                   add a dirty beggar to Dirty Encampment
+M 0 700 3 704                   add a dirty beggar to Dirty Encampment
+M 0 700 3 705                   add a dirty beggar to Roadside Well
+M 0 701 2 701                   add a peasant to The East Road
+M 0 701 2 702                   add a peasant to The East Road
+M 0 701 2 701                   add a peasant to The East Road
+M 0 703 2 705                   add a gypsy to Roadside Well
+E 0 702 0 16                        equip a small knife (wield)
+M 0 703 2 704                   add a gypsy to Dirty Encampment
+E 0 702 0 16                        equip a small knife (wield)
+M 0 704 1 702                   add a half-goblin to The East Road
+M 0 705 2 702                   add a farmer to The East Road
+G 0 703 0                           carry a sack of vegetables
+G 0 704 0                           carry a sack of grain
+M 0 705 2 701                   add a farmer to The East Road
+G 0 703 0                           carry a sack of vegetables
+G 0 704 0                           carry a sack of grain
+M 0 706 2 705                   add a monk to Roadside Well
+G 0 701 0                           carry a loaf of bread
+G 0 701 0                           carry a loaf of bread
+M 0 706 2 705                   add a monk to Roadside Well
+G 0 701 0                           carry a loaf of bread
+G 0 701 0                           carry a loaf of bread
+M 0 707 2 708                   add a farmer to The East Road
+M 0 707 2 713                   add a farmer to The East Road
+M 0 708 3 721                   add a field worker to Vegetable Field
+M 0 708 3 721                   add a field worker to Vegetable Field
+M 0 708 3 720                   add a field worker to Vegetable Field
+M 0 709 3 724                   add a peasant to Dwimmermere Hamlet
+M 0 709 3 725                   add a peasant to Farmers' Houses
+M 0 709 3 726                   add a peasant to Barn and Grain Silo
+M 0 710 1 724                   add a small spotted dog to Dwimmermere Hamlet
+M 0 711 4 722                   add a cow to Paddock
+M 0 711 4 723                   add a cow to Paddock
+M 0 712 1 723                   add a bull to Paddock
+M 0 713 2 734                   add a hill giant to The East Road
+E 0 705 0 10                        equip some crude iron bracers (arms)
+E 0 706 0 16                        equip a thick tree branch (wield)
+M 0 713 2 734                   add a hill giant to The East Road
+E 0 708 0 5                         equip some rigid leather armour (body)
+E 0 706 0 16                        equip a thick tree branch (wield)
+M 0 714 1 734                   add a stone giant to The East Road
+E 0 708 0 5                         equip some rigid leather armour (body)
+E 0 707 0 16                        equip a large rock (wield)
+M 0 715 1 734                   add a hill giant priestess to The East Road
+E 0 711 0 1                         equip a thick ring made of amber (finger1)
+E 0 709 0 12                        equip some thick green robes (about)
+E 0 710 0 17                        equip a wiggly twig (hold)
+O 0 700 0 705                   a stone well to Roadside Well
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M 703 spec_thief                a gypsy
+M 706 spec_cast_cleric_helper          a monk
+M 715 spec_cast_druid           a hill giant priestess
+S
+END_NATIVE_SPECIALS
+

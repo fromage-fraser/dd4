@@ -1,4 +1,4 @@
-#AREA   Generic~ Old Marsh~
+#AREA Generic~ Old Marsh~
 15 25 0 100
 
 #AREA_SPECIAL
@@ -7,7 +7,6 @@ ambient_vol 30
 reset_msg Distant croaks echo through the mire.
 ~
 $
-
 
 #MOBILES
 #8301
@@ -236,8 +235,6 @@ This creepy fellow looks like he could use you as a meal.
 < gargoyle~ common~
 #0
 
-
-
 #OBJECTS
 #8301
 spear long~
@@ -298,8 +295,6 @@ E
 potion~
 It looks really disgusting and doesn't smell very nice either.~
 #0
-
-
 
 #ROOMS
 #8301
@@ -727,8 +722,6 @@ gate gates portcullis~
 S
 #0
 
-
-
 #RESETS
 M 0 8301 2 8303         swamp troll
 M 0 8301 2 8308         swamp troll
@@ -783,14 +776,10 @@ E 1 8302 5 6                    give him the horned helmet
 M 0 8319 1 8313         orc shaman by the monolith
 S
 
-
-
 #SPECIALS
 M  8312 spec_thief
 M  8313 spec_cast_undead
 M  8319 spec_cast_cleric
 S
-
-
 
 #$

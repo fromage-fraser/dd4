@@ -1,4 +1,4 @@
-#AREA   Mahatma~ Little Haven~
+#AREA Mahatma~ Little Haven~
 10 30 0 100
 
 #MOBILES
@@ -140,6 +140,7 @@ A frozen branch lies on the ground.~
 4 1 16385
 21~ 3~ 3~ frost breath~
 7 1900 200
+
 #1802
 wand fire~
 a wand of fire~
@@ -148,6 +149,7 @@ A glowing ember of wood melts the snow beneath it.~
 3 1 16385
 15~ 3~ 3~ fireball~
 7 1900 200
+
 #1803
 flaming axe~
 a flaming axe~
@@ -160,6 +162,7 @@ A
 13 2
 A
 18 2
+
 #1804
 shield south wind~
 the Shield of the South Wind~
@@ -174,6 +177,7 @@ A
 5 1
 A
 2 3
+
 #1805
 mint sprig~
 a sprig of mints~
@@ -186,6 +190,7 @@ A
 14 100
 A
 13 1
+
 #1806
 fuchsia fuschia potion~
 a fuchsia potion~
@@ -195,7 +200,6 @@ A pinkish purple potion is on the floor.~
 15~ shield~ remove curse~ ~
 1 100 100
 #0
-
 
 #ROOMS
 #1801

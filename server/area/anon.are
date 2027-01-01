@@ -1,4 +1,4 @@
-#AREA   Yaegar~ The City of Anon~
+#AREA Yaegar~ The City of Anon~
 -2 -2 0 100
 
 #AREA_SPECIAL
@@ -42,7 +42,6 @@ southeast.
 ~
 
 0 $~
-
 
 #MOBILES
 #31000
@@ -1222,7 +1221,6 @@ with recommendations and demonstrations of his goods.
 < human~ common~
 
 #0
-
 
 #OBJECTS
 #31000
@@ -2536,7 +2534,6 @@ A swirling, glowing portal lies before you. A bad smell comes from it.~
 8001~ -1~ 0~ 100~
 1 0 0
 #0
-
 
 #ROOMS
 #31000
@@ -4819,7 +4816,6 @@ The Portal Chambers
 S
 #0
 
-
 #RESETS
 *
 D 1 31013 2 2           Lock portal chambers from outside..
@@ -5145,7 +5141,6 @@ G 1 560 100
 
 S
 
-
 #SHOPS
 31003  9 28  0  0  0 150 80 0 23
 31004  5 29 30  6  0 150 80 0 23
@@ -5170,7 +5165,6 @@ S
 31068 52 53 54 28  0 175 80 0 23
 0
 
-
 #SPECIALS
 M  31000 spec_cast_adept        Gath the Healer
 M  31005 spec_cast_psionicist   Mercenary Master
@@ -5186,6 +5180,5 @@ M  31045 spec_guard             a City Guard
 M  31046 spec_guard             a City Guard
 M  31063 spec_cast_psionicist   ATM machine
 S
-
 
 #$

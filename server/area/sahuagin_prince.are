@@ -11,7 +11,6 @@ no_quest
 $
 
 #MOBILES
-
 #27462
 death hawk~
 the death hawk~
@@ -2011,7 +2010,6 @@ M 1
 
 #0
 
-
 #ROOMS
 #27427
 <184>Prince's Drawbridge - South, Lower<0>~
@@ -2023,27 +2021,28 @@ and to the east and west some magical force holds the seawater at bay, and
 it gives way to breathable air.<0>
 ~
 0 4 12
-D0
+D 0
 ~
 gate~
 8 -1 27435
-D1
+D 1
 ~
 ~
 0 -1 27430
-D2
+D 2
 ~
 gate~
 8 -1 27420
-D3
+D 3
 ~
 ~
 0 -1 27428
-D4
+D 4
 ~
 ~
 0 -1 27727
 S
+
 #27428
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -2056,23 +2055,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D1
+D 1
 ~
 ~
 0 -1 27427
-D3
+D 3
 ~
 ~
 0 -1 27429
-D4
+D 4
 ~
 ~
 0 -1 27728
-D5
+D 5
 ~
 ~
 0 -1 27728
 S
+
 #27429
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -2085,31 +2085,32 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer wal
 down directions. The air moat also seems to continue west and south from here.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27433
-D1
+D 1
 ~
 ~
 0 -1 27428
-D2
+D 2
 ~
 ~
 0 -1 27492
-D3
+D 3
 ~
 ~
 0 -1 27432
-D4
+D 4
 ~
 ~
 0 -1 27729
-D5
+D 5
 ~
 ~
 0 -1 27729
 S
+
 #27430
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -2122,23 +2123,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D1
+D 1
 ~
 ~
 0 -1 27431
-D3
+D 3
 ~
 ~
 0 -1 27427
-D4
+D 4
 ~
 ~
 0 -1 27730
-D5
+D 5
 ~
 ~
 0 -1 27730
 S
+
 #27431
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -2151,23 +2153,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D1
+D 1
 ~
 ~
 0 -1 27432
-D3
+D 3
 ~
 ~
 0 -1 27430
-D4
+D 4
 ~
 ~
 0 -1 27731
-D5
+D 5
 ~
 ~
 0 -1 27731
 S
+
 #27432
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -2180,23 +2183,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions. The air moat also seems to continue east from here.<0>
 ~
 0 0 9
-D1
+D 1
 ~
 ~
 0 -1 27429
-D3
+D 3
 ~
 ~
 0 -1 27431
-D4
+D 4
 ~
 ~
 0 -1 27732
-D5
+D 5
 ~
 ~
 0 -1 27732
 S
+
 #27433
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -2209,23 +2213,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27439
-D2
+D 2
 ~
 ~
 0 -1 27429
-D4
+D 4
 ~
 ~
 0 -1 27733
-D5
+D 5
 ~
 ~
 0 -1 27733
 S
+
 #27434
 The Royal Foundry, Lower~
 <153>You stand in the Royal Foundry belonging to the Ota'ar Dar Prince.  Weapons
@@ -2238,20 +2243,21 @@ elaborate venting system.
 From here you may travel north or east to explore the courtyard further, or
 head up to the upper level of the foundry, where the forge is.<0>
 ~
-0 8|128 12
-D0
+0 136 12
+D 0
 ~
 ~
 0 -1 27440
-D1
+D 1
 ~
 ~
 0 -1 27435
-D4
+D 4
 ~
 ~
 0 -1 27734
 S
+
 #27435
 Prince's Courtyard, Lower~
 <130>You stand on sandy ground in the courtyard of an ancient castle, deep
@@ -2266,23 +2272,24 @@ drawbridge gates, west to the Royal Foundry, or up, towards the huge, looming
 area of darkness in the water above.<0>
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27436
-D2
+D 2
 ~
 gate~
 8 -1 27427
-D3
+D 3
 ~
 ~
 0 -1 27434
-D4
+D 4
 ~
 ~
 0 -1 27735
 S
+
 #27436
 Prince's Courtyard, Lower~
 <130>You stand on sandy ground in the courtyard of an ancient castle, deep
@@ -2296,19 +2303,20 @@ stable gates, or swim directly up, towards the huge, looming area of darkness
 in the water above.<0>
 ~
 0 0 12
-D1
+D 1
 ~
 gate~
 8 -1 27437
-D3
+D 3
 ~
 ~
 0 -1 27435
-D4
+D 4
 ~
 ~
 0 -1 27736
 S
+
 #27437
 Prince's Stables, Lower~
 <222>You stand in the lower level of the Prince's stables.  A variety of equipment
@@ -2320,19 +2328,20 @@ From here you may exit west, through the stable gates, or explore the stables
 further east and upwards.<0>
 ~
 0 8 12
-D1
+D 1
 ~
 ~
 0 -1 27438
-D3
+D 3
 ~
 gate~
 8 -1 27436
-D4
+D 4
 ~
 ~
 0 -1 27737
 S
+
 #27438
 Prince's Stables, Lower~
 <222>You stand in the lower level of the Prince's stables.  A variety of equipment
@@ -2343,15 +2352,16 @@ that serve as mounts to the sahuagin.
 From here you may explore the stables further west and upwards.<0>
 ~
 0 8 12
-D3
+D 3
 ~
 ~
 0 -1 27437
-D4
+D 4
 ~
 ~
 0 -1 27738
 S
+
 #27439
 <184>Prince's Drawbridge - West, Lower<0>~
 <179>You are standing on the western drawbridge leading to the interior courtyard
@@ -2362,27 +2372,28 @@ and to the north and south some magical force holds the seawater at bay, and
 it gives way to breathable air.<0>
 ~
 0 4 12
-D0
+D 0
 ~
 ~
 0 -1 27471
-D1
+D 1
 ~
 gate~
 8 -1 27440
-D2
+D 2
 ~
 ~
 0 -1 27433
-D3
+D 3
 ~
 gate~
 8 -1 27418
-D4
+D 4
 ~
 ~
 0 -1 27739
 S
+
 #27440
 Prince's Courtyard, Lower~
 <130>You stand on sandy ground in the courtyard of an ancient castle, deep
@@ -2397,23 +2408,24 @@ drawbridge gates, south to the Royal Foundry, or up, towards the huge, looming
 area of darkness in the water above.<0>
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27472
-D2
+D 2
 ~
 ~
 0 -1 27434
-D3
+D 3
 ~
 gate~
 8 -1 27439
-D4
+D 4
 ~
 ~
 0 -1 27740
 S
+
 #27441
 The Great Hall~
 <98>You stand inside the great hall of the Ota'ar Prince, in its south-western
@@ -2426,15 +2438,16 @@ several thousand individuals in here, easily.
 You can continue to explore the hall to the north and east.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27473
-D1
+D 1
 ~
 ~
 0 -1 27442
 S
+
 #27442
 The Great Hall~
 <98>You stand inside the great hall of the Ota'ar Prince. The hall has been
@@ -2447,19 +2460,20 @@ individuals in here, easily.
 You can continue to explore the hall to the north, west, and east.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27474
-D1
+D 1
 ~
 ~
 0 -1 27443
-D3
+D 3
 ~
 ~
 0 -1 27441
 S
+
 #27443
 The Great Hall~
 <98>You stand inside the great hall of the Ota'ar Prince, in its south-eastern
@@ -2472,15 +2486,16 @@ several thousand individuals in here, easily.
 You can continue to explore the hall to the north and west.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27475
-D3
+D 3
 ~
 ~
 0 -1 27442
 S
+
 #27471
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -2493,23 +2508,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27476
-D2
+D 2
 ~
 ~
 0 -1 27439
-D4
+D 4
 ~
 ~
 0 -1 27771
-D5
+D 5
 ~
 ~
 0 -1 27771
 S
+
 #27472
 Prince's Courtyard, Lower~
 <130>You stand on sandy ground in the courtyard of an ancient castle, deep
@@ -2521,23 +2537,24 @@ You can head north or south to explore more of the courtyard, or up, towards
 the huge, looming area of darkness in the water above.<0>
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27478
-D1
+D 1
 ~
 door~
 8 -1 27473
-D2
+D 2
 ~
 ~
 0 -1 27440
-D4
+D 4
 ~
 ~
 0 -1 27772
 S
+
 #27473
 The Great Hall~
 <98>You stand inside the great hall of the Ota'ar Prince, just to the east of the
@@ -2551,20 +2568,21 @@ thousand individuals in here, easily.
 You can continue to explore the hall to the south and east, or return to the
 courtyard via the large double doors leading west.<0>
 ~
-0 4|8 12
-D1
+0 12 12
+D 1
 ~
 ~
 0 -1 27474
-D2
+D 2
 ~
 ~
 0 -1 27441
-D3
+D 3
 ~
 door~
 8 -1 27472
 S
+
 #27474
 The Great Hall~
 <98>You stand inside the great hall of the Ota'ar Prince, just south of large
@@ -2578,24 +2596,25 @@ easily.
 You can continue to explore the hall to the south, west, and east, or enter the
 Auxiliary Hall through the double doors to your north.<0>
 ~
-0 4|8 12
-D0
+0 12 12
+D 0
 ~
 door~
 8 -1 27480
-D1
+D 1
 ~
 ~
 0 -1 27475
-D2
+D 2
 ~
 ~
 0 -1 27442
-D3
+D 3
 ~
 ~
 0 -1 27473
 S
+
 #27475
 The Great Hall~
 <98>You stand inside the great hall of the Ota'ar Prince, in its north-eastern
@@ -2608,15 +2627,16 @@ several thousand individuals in here, easily.
 You can continue to explore the hall to the south and west.<0>
 ~
 0 8 12
-D2
+D 2
 ~
 ~
 0 -1 27443
-D3
+D 3
 ~
 ~
 0 -1 27474
 S
+
 #27476
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -2629,23 +2649,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D2
+D 2
 ~
 ~
 0 -1 27471
-D3
+D 3
 ~
 ~
 0 -1 27477
-D4
+D 4
 ~
 ~
 0 -1 27776
-D5
+D 5
 ~
 ~
 0 -1 27776
 S
+
 #27477
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -2658,23 +2679,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27481
-D1
+D 1
 ~
 ~
 0 -1 27476
-D4
+D 4
 ~
 ~
 0 -1 27777
-D5
+D 5
 ~
 ~
 0 -1 27777
 S
+
 #27478
 Prince's Courtyard, Lower~
 <130>You stand on sandy ground in the courtyard of an ancient castle, deep
@@ -2686,19 +2708,20 @@ You can head north or south to explore more of the courtyard, or up, towards
 the huge, looming area of darkness in the water above.<0>
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27483
-D2
+D 2
 ~
 ~
 0 -1 27472
-D4
+D 4
 ~
 ~
 0 -1 27778
 S
+
 #27479
 The Auxiliary Hall~
 <98>You stand in a large, richly-decorated hall in the Ota'ar Dar Prince's Castle,
@@ -2710,15 +2733,16 @@ capabilities lie.
 The hall continues to the north and east of here.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27484
-D1
+D 1
 ~
 ~
 0 -1 27480
 S
+
 #27480
 The Auxiliary Hall~
 <98>You stand in a large, richly-decorated hall in the Ota'ar Dar Prince's Castle,
@@ -2731,19 +2755,20 @@ This hall continues to the north and west of here, and you can enter the
 castle's Great Hall through the imposing double doors to the south.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27485
-D2
+D 2
 ~
 door~
 8 -1 27474
-D3
+D 3
 ~
 ~
 0 -1 27479
 S
+
 #27481
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -2756,23 +2781,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27486
-D2
+D 2
 ~
 ~
 0 -1 27477
-D4
+D 4
 ~
 ~
 0 -1 27781
-D5
+D 5
 ~
 ~
 0 -1 27781
 S
+
 #27482
 The Royal Chapel of Sekolah~
 <129>You stand inside a small but lavishly appointed chapel built in honour of the
@@ -2785,19 +2811,20 @@ Double doors lead out of the chapel into the castle courtyard to the north and
 east.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 doors~
 8 -1 27488
-D1
+D 1
 ~
 doors~
 8 -1 27483
-D4
+D 4
 ~
 ~
 0 -1 27782
 S
+
 #27483
 Prince's Courtyard, Lower~
 <130>You stand on sandy ground in the courtyard of an ancient castle, deep
@@ -2811,19 +2838,20 @@ building to the west, or head straight up, towards the huge, looming area of
 darkness in the water above.<0>
 ~
 0 0 12
-D2
+D 2
 ~
 ~
 0 -1 27478
-D3
+D 3
 ~
 door~
 8 -1 27482
-D4
+D 4
 ~
 ~
 0 -1 27783
 S
+
 #27484
 The Auxiliary Hall~
 <98>You stand in a large, richly-decorated hall in the Ota'ar Dar Prince's Castle,
@@ -2835,15 +2863,16 @@ capabilities lie.
 The hall continues to the south and east of here.<0>
 ~
 0 8 12
-D1
+D 1
 ~
 ~
 0 -1 27485
-D2
+D 2
 ~
 ~
 0 -1 27479
 S
+
 #27485
 The Auxiliary Hall~
 <98>You stand in a large, richly-decorated hall in the Ota'ar Dar Prince's Castle,
@@ -2856,19 +2885,20 @@ The hall continues to the south and west of here, and a relatively
 modest-looking door leads north from here, exiting the hall.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 door~
 8 -1 27491
-D2
+D 2
 ~
 ~
 0 -1 27480
-D3
+D 3
 ~
 ~
 0 -1 27484
 S
+
 #27486
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -2881,27 +2911,28 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27492
-D2
+D 2
 ~
 ~
 0 -1 27481
-D3
+D 3
 ~
 ~
 0 -1 27487
-D4
+D 4
 ~
 ~
 0 -1 27786
-D5
+D 5
 ~
 ~
 0 -1 27786
 S
+
 #27487
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -2914,19 +2945,20 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D1
+D 1
 ~
 ~
 0 -1 27486
-D4
+D 4
 ~
 ~
 0 -1 27787
-D5
+D 5
 ~
 ~
 0 -1 27787
 S
+
 #27488
 Prince's Courtyard, Lower~
 <130>You stand on sandy ground in the courtyard of an ancient castle, deep
@@ -2941,19 +2973,20 @@ building to the south, or head straight up, towards the huge, looming area of
 darkness in the water above.<0>
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27493
-D2
+D 2
 ~
 doors~
 8 -1 27482
-D4
+D 4
 ~
 ~
 0 -1 27788
 S
+
 #27489
 The Dining Hall~
 <98>The prince's dining hall is a marvel of architectural ingenuity and aquatic
@@ -2966,15 +2999,16 @@ ocean.
 The hall continues north and east from here.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27494
-D1
+D 1
 ~
 ~
 0 -1 27490
 S
+
 #27490
 The Dining Hall~
 <98>The prince's dining hall is a marvel of architectural ingenuity and aquatic
@@ -2987,19 +3021,20 @@ ocean.
 The hall continues north and west from here.  A small door opens east.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27495
-D1
+D 1
 ~
 door~
 8 -1 27491
-D3
+D 3
 ~
 ~
 0 -1 27489
 S
+
 #27491
 The Prince's Column~
 <98>This tall, pillar-like room is richly-decorated, but not large.  It is the
@@ -3011,20 +3046,21 @@ giving the prince plenty of notice in case of attack.
 Doors lead south and west, or you can swim up to the castle's upper level from
 here.<0>
 ~
-0 4|8|512 12
-D2
+0 524 12
+D 2
 ~
 door~
 8 -1 27485
-D3
+D 3
 ~
 door~
 8 -1 27490
-D4
+D 4
 ~
 ~
 0 -1 27791
 S
+
 #27492
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -3037,23 +3073,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions. The air moat also seems to continue north from here.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27429
-D2
+D 2
 ~
 ~
 0 -1 27486
-D4
+D 4
 ~
 ~
 0 -1 27792
-D5
+D 5
 ~
 ~
 0 -1 27792
 S
+
 #27493
 Prince's Courtyard, Lower~
 <130>You stand on sandy ground in the courtyard of an ancient castle, deep
@@ -3065,19 +3102,20 @@ You can head north or south to explore more of the courtyard, or up, towards
 the huge, looming area of darkness in the water above.<0>
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27496
-D2
+D 2
 ~
 ~
 0 -1 27488
-D4
+D 4
 ~
 ~
 0 -1 27793
 S
+
 #27494
 The Dining Hall~
 <98>The prince's dining hall is a marvel of architectural ingenuity and aquatic
@@ -3091,19 +3129,20 @@ The hall continues south and east from here.  A large swing door opens north,
 to the bakehouse.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 door~
 8 -1 27497
-D1
+D 1
 ~
 ~
 0 -1 27495
-D2
+D 2
 ~
 ~
 0 -1 27489
 S
+
 #27495
 The Dining Hall~
 <98>The prince's dining hall is a marvel of architectural ingenuity and aquatic
@@ -3116,15 +3155,16 @@ ocean.
 The hall continues south and west from here.<0>
 ~
 0 8 12
-D2
+D 2
 ~
 ~
 0 -1 27490
-D3
+D 3
 ~
 ~
 0 -1 27494
 S
+
 #27496
 Prince's Courtyard, Lower~
 <130>You stand on sandy ground in the courtyard of an ancient castle, deep
@@ -3136,15 +3176,15 @@ You can head south to explore more of the courtyard, or up, towards the huge,
 looming area of darkness in the water above.<0>
 ~
 0 0 12
-D0
+D 0
 ~
 gates~
 10 -1 28466
-D2
+D 2
 ~
 ~
 0 -1 27493
-D4
+D 4
 ~
 ~
 0 -1 27796
@@ -3154,6 +3194,7 @@ Investigating the walls closely, you find a pair of rusted, overgrown gates
 beneath the flora covering the wall.  You could probably prise them open.
 ~
 S
+
 #27497
 The Bakehouse~
 <98>You stand in an underwater kitchen/bakehouse, a marvel of aquatic architecture
@@ -3167,16 +3208,17 @@ provide a natural, soft lighting, creating an otherworldly ambiance.
 Large swing doors lead south into the dining hall, or you can head to the food
 preparation area, to the east.<0>
 ~
-0 4|8 12
-D1
+0 12 12
+D 1
 ~
 ~
 0 -1 27498
-D2
+D 2
 ~
 door~
 8 -1 27494
 S
+
 #27498
 The Bakehouse~
 <98>You stand in an underwater kitchen/bakehouse, a marvel of aquatic architecture
@@ -3190,11 +3232,12 @@ provide a natural, soft lighting, creating an otherworldly ambiance.
 You can travel only west from here.<0>
 ~
 0 8 12
-D3
+D 3
 ~
 ~
 0 -1 27497
 S
+
 #27727
 Prince's Drawbridge - South, Upper~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -3210,31 +3253,32 @@ south, affording entrance into the Prince's courtyard and the Ota'ar Dar canal
 system, respectively.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 gate~
 8 -1 27735
-D1
+D 1
 ~
 ~
 0 -1 27730
-D2
+D 2
 ~
 gate~
 8 -1 27720
-D3
+D 3
 ~
 ~
 0 -1 27728
-D4
+D 4
 ~
 ~
 0 -1 27727
-D5
+D 5
 ~
 ~
 0 -1 27427
 S
+
 #27728
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -3247,23 +3291,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D1
+D 1
 ~
 ~
 0 -1 27727
-D3
+D 3
 ~
 ~
 0 -1 27729
-D4
+D 4
 ~
 ~
 0 -1 27428
-D5
+D 5
 ~
 ~
 0 -1 27428
 S
+
 #27729
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -3276,31 +3321,32 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer wal
 down directions. The air moat also seems to continue west and south from here.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27733
-D1
+D 1
 ~
 ~
 0 -1 27728
-D2
+D 2
 ~
 ~
 0 -1 27792
-D3
+D 3
 ~
 ~
 0 -1 27732
-D4
+D 4
 ~
 ~
 0 -1 27429
-D5
+D 5
 ~
 ~
 0 -1 27429
 S
+
 #27730
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -3313,23 +3359,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D1
+D 1
 ~
 ~
 0 -1 27731
-D3
+D 3
 ~
 ~
 0 -1 27727
-D4
+D 4
 ~
 ~
 0 -1 27430
-D5
+D 5
 ~
 ~
 0 -1 27430
 S
+
 #27731
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -3342,23 +3389,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D1
+D 1
 ~
 ~
 0 -1 27732
-D3
+D 3
 ~
 ~
 0 -1 27730
-D4
+D 4
 ~
 ~
 0 -1 27431
-D5
+D 5
 ~
 ~
 0 -1 27431
 S
+
 #27732
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -3371,23 +3419,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions. The air moat also seems to continue east from here.<0>
 ~
 0 0 9
-D1
+D 1
 ~
 ~
 0 -1 27729
-D3
+D 3
 ~
 ~
 0 -1 27731
-D4
+D 4
 ~
 ~
 0 -1 27432
-D5
+D 5
 ~
 ~
 0 -1 27432
 S
+
 #27733
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -3400,23 +3449,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27739
-D2
+D 2
 ~
 ~
 0 -1 27729
-D4
+D 4
 ~
 ~
 0 -1 27433
-D5
+D 5
 ~
 ~
 0 -1 27433
 S
+
 #27734
 The Royal Foundry, Upper~
 <147>You stand in the upper level of the Royal Foundry belonging to the Ota'ar
@@ -3430,23 +3480,24 @@ produced by the forge are removed from the area by an elaborate venting system.
 
 The only obvious exit from here is down, to the lower level of the Foundry.<0>
 ~
-0 8|128 12
-D4
+0 136 12
+D 4
 The flue is probably wide enough to fit yourself into, if you're that crazy!
 ~
 flue~
 10 -1 27858
+D 5
+~
+~
+0 -1 27434
 E
 flue~
 The flue is quite broad and wide, to accommodate all the fumes from the forge.
 If you were really crazy, you could probably fit your body (and not much else!)
 into it.
 ~
-D5
-~
-~
-0 -1 27434
 S
+
 #27735
 Prince's Courtyard, Upper~
 <136>You are swimming about 4 metres above sandy ground in the courtyard of an
@@ -3463,23 +3514,24 @@ gates to head out to the air moat, or swim straight up, towards the huge,
 looming area of darkness in the water directly above you.<0>
 ~
 0 4 8
-D1
+D 1
 ~
 ~
 0 -1 27736
-D2
+D 2
 ~
 gate~
 8 -1 27727
-D4
+D 4
 ~
 ~
 0 -1 27128
-D5
+D 5
 ~
 ~
 0 -1 27435
 S
+
 #27736
 Prince's Courtyard, Upper~
 <136>You are swimming about 4 metres above sandy ground in the courtyard of an
@@ -3492,23 +3544,24 @@ head west or down to further explore the courtyard, or straight up, towards the
 huge, looming area of darkness in the water directly above you.<0>
 ~
 0 0 8
-D1
+D 1
 ~
 gate~
 8 -1 27737
-D3
+D 3
 ~
 ~
 0 -1 27735
-D4
+D 4
 ~
 ~
 0 -1 27130
-D5
+D 5
 ~
 ~
 0 -1 27436
 S
+
 #27737
 Prince's Stables, Upper~
 <228>You stand in the upper level of the Prince's stables.  A variety of equipment
@@ -3520,19 +3573,20 @@ From here you may exit west, through the stable gates, or explore the stables
 further east and downwards.<0>
 ~
 0 8 12
-D1
+D 1
 ~
 ~
 0 -1 27738
-D3
+D 3
 ~
 gate~
 8 -1 27736
-D5
+D 5
 ~
 ~
 0 -1 27437
 S
+
 #27738
 Prince's Stables, Upper~
 <228>You stand in the upper level of the Prince's stables.  A variety of equipment
@@ -3543,15 +3597,16 @@ that serve as mounts to the sahuagin.
 From here you may explore the stables further west and downwards.<0>
 ~
 0 8 12
-D3
+D 3
 ~
 ~
 0 -1 27737
-D5
+D 5
 ~
 ~
 0 -1 27438
 S
+
 #27739
 Prince's Drawbridge - West, Upper~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -3567,31 +3622,32 @@ west, affording entrance into the Prince's courtyard and the Ota'ar Dar canal
 system, respectively.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27771
-D1
+D 1
 ~
 gate~
 8 -1 27740
-D2
+D 2
 ~
 ~
 0 -1 27733
-D3
+D 3
 ~
 gate~
 8 -1 27718
-D4
+D 4
 ~
 ~
 0 -1 27739
-D5
+D 5
 ~
 ~
 0 -1 27439
 S
+
 #27740
 Prince's Courtyard, Upper~
 <136>You are swimming about 4 metres above sandy ground in the courtyard of an
@@ -3608,23 +3664,24 @@ gates to head out to the air moat, or swim straight up, towards the huge,
 looming area of darkness in the water directly above you.<0>
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27772
-D3
+D 3
 ~
 gate~
 8 -1 27739
-D4
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27440
 S
+
 #27741
 The Advisor's Quarters~
 <129>You are in the room of the sahuagin prince's advisor. The walls of this secluded
@@ -3638,12 +3695,13 @@ including crystal orbs filled with bioluminescent plankton and maps of the
 oceanic currents. The room is illuminated by a soft, ambient glow emanating from
 strategically placed luminescent corals.<0>
 ~
-0 8|256|65536 12
-D1
+0 65800 12
+D 1
 ~
 door~
 8 -1 27742
 S
+
 #27742
 The Prince's Dayroom~
 <129>You stand in a room illuminated only by the faint, unsettling glow of deep-sea
@@ -3660,19 +3718,20 @@ The water here is cold, as if the warmth of life itself recoils from this place.
 Doors lead north, east, and west from here.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 door~
 8 -1 27774
-D1
+D 1
 ~
 door~
 8 -1 27743
-D3
+D 3
 ~
 door~
 8 -1 27741
 S
+
 #27743
 The Prince's Quarters~
 <129>The spacious chamber is adorned with exquisite coral sculptures and walls inlaid
@@ -3688,25 +3747,26 @@ southern wall.
 A door leads west, or you may travel north, farther into the prince's quarters.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27775
-D2
+D 2
 ~
 statue~
 10 -1 27737
+D 3
+~
+door~
+8 -1 27742
 E
 statue~
 Shifting the statue aside you see a curtain hiding a narrow exit to the south,
 just wide enough to squeeze through.  You're not sure you could get back through
 it the other way, though.
 ~
-D3
-~
-door~
-8 -1 27742
 S
+
 #27771
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -3719,23 +3779,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27776
-D2
+D 2
 ~
 ~
 0 -1 27739
-D4
+D 4
 ~
 ~
 0 -1 27471
-D5
+D 5
 ~
 ~
 0 -1 27471
 S
+
 #27772
 Prince's Courtyard, Upper~
 <136>You are swimming about 4 metres above sandy ground in the courtyard of an
@@ -3749,23 +3810,24 @@ or straight up, towards the huge, looming area of darkness in the water
 directly above you.<0>
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27778
-D2
+D 2
 ~
 ~
 0 -1 27740
-D4
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27472
 S
+
 #27773
 The Throne Room~
 <129>You stand in a vast throne room within an underwater palace, a breathtaking
@@ -3782,15 +3844,16 @@ visitors' gazes toward the regal seat of power.
 You may travel north or east from here.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27779
-D1
+D 1
 ~
 ~
 0 -1 27774
 S
+
 #27774
 The Throne Room~
 <129>You stand in a vast throne room within an underwater palace, a breathtaking
@@ -3808,19 +3871,20 @@ You may travel north or west from here. A gilded door is also set into the
 southern wall.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27780
-D2
+D 2
 ~
 door~
 8 -1 27742
-D3
+D 3
 ~
 ~
 0 -1 27773
 S
+
 #27775
 The Prince's Quarters~
 <129>Within the heart of the underwater palace, the quarters of the sahuagin prince
@@ -3835,12 +3899,13 @@ rippling like the surface of the sea under a moonlit sky.
 
 You can head south from here, or enter the portal to parts unknown.<0>
 ~
-0 8|65536 12
-D2
+0 65544 12
+D 2
 ~
 ~
 0 -1 27743
 S
+
 #27776
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -3853,23 +3918,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D2
+D 2
 ~
 ~
 0 -1 27771
-D3
+D 3
 ~
 ~
 0 -1 27777
-D4
+D 4
 ~
 ~
 0 -1 27476
-D5
+D 5
 ~
 ~
 0 -1 27476
 S
+
 #27777
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -3882,23 +3948,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27781
-D1
+D 1
 ~
 ~
 0 -1 27776
-D4
+D 4
 ~
 ~
 0 -1 27477
-D5
+D 5
 ~
 ~
 0 -1 27477
 S
+
 #27778
 Prince's Courtyard, Upper~
 <136>You swim about four metres above the sandy courtyard. The high stone wall
@@ -3910,23 +3977,24 @@ You can swim north or south along the courtyard, down to the sand, or up
 towards the darkness overhead.<0>
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27783
-D2
+D 2
 ~
 ~
 0 -1 27772
-D4
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27478
 S
+
 #27779
 The Throne Room~
 <129>You stand in a vast throne room within an underwater palace, a breathtaking
@@ -3944,19 +4012,20 @@ You may travel south or east from here. A large door is also set into the
 northern wall, leading to the waiting room.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 door~
 8 -1 27784
-D1
+D 1
 ~
 ~
 0 -1 27780
-D2
+D 2
 ~
 ~
 0 -1 27773
 S
+
 #27780
 The Throne Room~
 <129>You stand in a vast throne room within an underwater palace, a breathtaking
@@ -3974,19 +4043,20 @@ You may travel south or west from here. A large door is also set into the
 northern wall, leading to the waiting room.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 door~
 8 -1 27785
-D2
+D 2
 ~
 ~
 0 -1 27774
-D3
+D 3
 ~
 ~
 0 -1 27779
 S
+
 #27781
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -3999,23 +4069,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27786
-D2
+D 2
 ~
 ~
 0 -1 27777
-D4
+D 4
 ~
 ~
 0 -1 27481
-D5
+D 5
 ~
 ~
 0 -1 27481
 S
+
 #27782
 The Royal Chapel of Sekolah, Ceiling~
 <126>You swim near the ceiling of a richly-decorated chapel dedicated to the
@@ -4028,11 +4099,12 @@ Down below you, double doors lead out of the chapel and into the castle
 courtyard to the north and east.<0>
 ~
 0 8 8
-D5
+D 5
 ~
 ~
 0 -1 27482
 S
+
 #27783
 Prince's Courtyard, Upper~
 <136>You are swimming about 4 metres above sandy ground in the courtyard of an
@@ -4045,19 +4117,20 @@ straight up, towards the huge, looming area of darkness in the water directly
 above you.<0>
 ~
 0 0 8
-D2
+D 2
 ~
 ~
 0 -1 27778
-D4
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27483
 S
+
 #27784
 The Waiting Room~
 <129>You stand in the exquisite waiting room of the palace, just outside the throne
@@ -4074,20 +4147,21 @@ jellyfish, providing gentle illumination.
 From here, you may travel north to the corridor, south to the throne room, or
 east to another part of the waiting room.<0>
 ~
-0 8|65536 12
-D0
+0 65544 12
+D 0
 ~
 door~
 8 -1 27790
-D1
+D 1
 ~
 ~
 0 -1 27785
-D2
+D 2
 ~
 door~
 8 -1 27779
 S
+
 #27785
 The Waiting Room~
 <129>You stand in the exquisite waiting room of the palace, just outside the throne
@@ -4104,16 +4178,17 @@ jellyfish, providing gentle illumination.
 From here, you may travel south to the throne room, or west to another part of
 the waiting room.<0>
 ~
-0 8|65536 12
-D2
+0 65544 12
+D 2
 ~
 door~
 8 -1 27780
-D3
+D 3
 ~
 ~
 0 -1 27784
 S
+
 #27786
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -4126,27 +4201,28 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27792
-D2
+D 2
 ~
 ~
 0 -1 27781
-D3
+D 3
 ~
 ~
 0 -1 27787
-D4
+D 4
 ~
 ~
 0 -1 27486
-D5
+D 5
 ~
 ~
 0 -1 27486
 S
+
 #27787
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -4159,19 +4235,20 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions.<0>
 ~
 0 0 9
-D1
+D 1
 ~
 ~
 0 -1 27786
-D4
+D 4
 ~
 ~
 0 -1 27487
-D5
+D 5
 ~
 ~
 0 -1 27487
 S
+
 #27788
 Prince's Courtyard, Upper~
 <136>You are swimming about 4 metres above sandy ground in the courtyard of an
@@ -4186,35 +4263,37 @@ straight up, towards the huge, looming area of darkness in the water directly
 above you.<0>
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27793
-D4
+D 4
 ~
 ~
 0 -1 27136
-D5
+D 5
 ~
 ~
 0 -1 27488
 S
+
 #27789
 Corridor in the Prince's Castle~
 <129>You stand in the middle of a corridor in the upper level of an ancient castle,
 deep underwater.  An ornate golden door adorned with precious jewels is set in
 the northern wall, and you can also head down the corridor to the east.<0>
 ~
-0 4|8 12
-D0
+0 12 12
+D 0
 ~
 door~
 8 -1 27794
-D1
+D 1
 ~
 ~
 0 -1 27790
 S
+
 #27790
 Corridor in the Prince's Castle~
 <129>You stand in the middle of a corridor in the upper level of an ancient castle,
@@ -4222,15 +4301,19 @@ deep underwater.  Powerfully-constructed, ornate steel doors are set in the
 southern wall, and you can also continue travelling the length of the corridor
 to the east or west. A small <141>sign<0><129> hangs above the doors.<0>
 ~
-0 4|8 12
-D1
+0 12 12
+D 1
 ~
 ~
 0 -1 27791
-D2
+D 2
 ~
 door~
 8 27602 27784
+D 3
+~
+~
+0 -1 27789
 E
 sign~
 The sign reads:
@@ -4239,11 +4322,8 @@ The sign reads:
 only attend upon the regular consultations held with all canton barons (or their
 tokenised emissaries) simultaneously."
 ~
-D3
-~
-~
-0 -1 27789
 S
+
 #27791
 Top of the Prince's Column~
 <129>You stand at the eastern end of an upper-storey corridor in an ancient castle,
@@ -4251,16 +4331,17 @@ deep underwater.  Beneath you is a large circular hole leading down to the
 castle's lower storey.  You can travel west, farther down the corridor, or
 directly down from here.<0>
 ~
-0 4|8 8
-D3
+0 12 8
+D 3
 ~
 ~
 0 -1 27790
-D5
+D 5
 ~
 ~
 0 -1 27491
 S
+
 #27792
 The Air Moat~
 <74>You are in mid-air in the magical air moat that surrounds the Prince's canton
@@ -4273,23 +4354,24 @@ clearly sandwiched between the walls of the Prince's courtyard and the outer
 and down directions. The air moat also seems to continue north from here.<0>
 ~
 0 0 9
-D0
+D 0
 ~
 ~
 0 -1 27729
-D2
+D 2
 ~
 ~
 0 -1 27786
-D4
+D 4
 ~
 ~
 0 -1 27492
-D5
+D 5
 ~
 ~
 0 -1 27492
 S
+
 #27793
 Prince's Courtyard, Upper~
 <136>You are swimming about 4 metres above sandy ground in the courtyard of an
@@ -4302,23 +4384,24 @@ or straight up, towards the huge, looming area of darkness in the water
 directly above you.<0>
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27796
-D2
+D 2
 ~
 ~
 0 -1 27788
-D4
+D 4
 ~
 ~
 0 -1 27136
-D5
+D 5
 ~
 ~
 0 -1 27493
 S
+
 #27794
 The Prince's Harem~
 <129>You stand in a breathtaking room in an underwater palace, designed to house the
@@ -4330,19 +4413,20 @@ here, while imposing gold and jewel-encrusted doors lead out to a corridor
 southward.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27797
-D1
+D 1
 ~
 ~
 0 -1 27795
-D2
+D 2
 ~
 door~
 8 -1 27789
 S
+
 #27795
 The Prince's Harem~
 <129>You stand in a breathtaking room in an underwater palace, designed to house the
@@ -4353,15 +4437,16 @@ bioluminescent flora.  You can explore the room to the north and west from
 here.<0>
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27798
-D3
+D 3
 ~
 ~
 0 -1 27794
 S
+
 #27796
 Prince's Courtyard, Upper~
 <136>You are swimming about 4 metres above sandy ground in the courtyard of an
@@ -4373,19 +4458,19 @@ You can head south or down from here to explore more of the courtyard, or up,
 towards the huge, looming area of darkness in the water directly above you.<0>
 ~
 0 0 8
-D0
+D 0
 ~
 gates~
 10 -1 28766
-D2
+D 2
 ~
 ~
 0 -1 27793
-D4
+D 4
 ~
 ~
 0 -1 27136
-D5
+D 5
 ~
 ~
 0 -1 27496
@@ -4395,6 +4480,7 @@ Investigating the walls closely, you find a pair of rusted, overgrown gates
 beneath the flora covering the wall.  You could probably prise them open.
 ~
 S
+
 #27797
 The Prince's Harem~
 <129>You stand in a breathtaking room in an underwater palace, designed to house the
@@ -4405,15 +4491,16 @@ bioluminescent flora.  You can explore the room to the south and east from
 here.<0>
 ~
 0 8 12
-D1
+D 1
 ~
 ~
 0 -1 27798
-D2
+D 2
 ~
 ~
 0 -1 27794
 S
+
 #27798
 The Prince's Harem~
 <129>You stand in a breathtaking room in an underwater palace, designed to house the
@@ -4424,15 +4511,16 @@ bioluminescent flora.  You can explore the room to the south and west from
 here.<0>
 ~
 0 8 12
-D2
+D 2
 ~
 ~
 0 -1 27795
-D3
+D 3
 ~
 ~
 0 -1 27797
 S
+
 #27858
 <11>Inside the Flue<0>~
 <161>It's very hot inside the flue, and a tight fit, but here you are.
@@ -4440,16 +4528,17 @@ S
 You can go down from here, back to the upper level of the foundry, or
 travel up higher into the flue.<0>
 ~
-0 4|8|512|262144 8
-D4
+0 262668 8
+D 4
 ~
 ~
 0 -1 27859
-D5
+D 5
 ~
 ~
 0 -1 27734
 S
+
 #27859
 <11>Inside the Flue<0>~
 <161>It's very hot inside the flue, and a tight fit, but here you are.
@@ -4457,16 +4546,17 @@ S
 You can travel up or down the flue from here, but you really can't see
 much in either direction; the fumes are too thick.<0>
 ~
-0 8|512|262144 8
-D4
+0 262664 8
+D 4
 ~
 ~
 0 -1 27860
-D5
+D 5
 ~
 ~
 0 -1 27858
 S
+
 #27860
 <11>Inside the Flue<0>~
 <161>It's very hot inside the flue, and a tight fit, but here you are.
@@ -4474,16 +4564,17 @@ S
 You can travel up or down the flue from here, but you really can't see
 much in either direction; the fumes are too thick.<0>
 ~
-0 8|512|262144 8
-D4
+0 262664 8
+D 4
 ~
 ~
 0 -1 27861
-D5
+D 5
 ~
 ~
 0 -1 27859
 S
+
 #27861
 <11>Inside the Flue<0>~
 <161>It's very hot inside the flue, and a tight fit, but here you are.
@@ -4493,12 +4584,12 @@ you, but there's some sort of light shining through a... fissure above
 you?  You could probably force your way through it, but you doubt you
 could get back in the same way.<0>
 ~
-0 4|8|512|262144 8
-D4
+0 262668 8
+D 4
 ~
 ~
 0 -1 27400
-D5
+D 5
 ~
 ~
 0 -1 27860

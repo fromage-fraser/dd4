@@ -1,8 +1,9 @@
-#AREA   Jammer/Madboy~  The Catacombs~
+#AREA Jammer/Madboy~ The Catacombs~
 50 -1 0 100
 
 #RECALL
 13441
+
 #MOBILES
 #13300
 blood reaper~
@@ -366,7 +367,6 @@ in past campaigns.
 
 < human~ rare~
 #0
-
 
 #OBJECTS
 #13300
@@ -1397,7 +1397,6 @@ A workbench for magical crafting stands here.~
 15~ 0~ 0~ 0~
 1000 0 0
 #0
-
 
 #ROOMS
 #13300
@@ -3703,7 +3702,6 @@ D5
 S
 #0
 
-
 #RESETS
 O 1 13378 100 13407
 D 1 13306 2 1                   ; A room Close South
@@ -4255,7 +4253,6 @@ D 1 13443 0 0                   ; The Long Tunnel Open North
 D 1 13396 3 1                   ; A small tunnel Close West
 S
 
-
 #SPECIALS
 M  13301 spec_thief                     a thief
 M  13302 spec_thief                     a thief guard
@@ -4273,6 +4270,5 @@ M  13321 spec_cast_cleric                       the WatchGuard
 M  13322 spec_cast_cleric                       the Mrinthian Monk
 M  13324 spec_breath_gas_anatomical                        the Guardian Statue
 S
-
 
 #$

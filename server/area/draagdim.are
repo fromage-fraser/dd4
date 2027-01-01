@@ -2701,7 +2701,7 @@ light of the torches on the walls gleams off the highly polished
 weapons arrayed around this room. The sound of a hammer striking
 metal beats in the background.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 door iron shop~
@@ -2799,14 +2799,14 @@ D 0
 ~
 ~
 0 -1 28187
-D 2
-~
-drawbridge~
-1 -1 28182
 D 1
 ~
 ~
 0 -1 28185
+D 2
+~
+drawbridge~
+1 -1 28182
 D 3
 ~
 ~
@@ -2926,14 +2926,14 @@ D 0
 ~
 ~
 0 -1 28049
-D 2
-~
-door tavern~
-1 -1 28159
 D 1
 ~
 ~
 0 -1 28047
+D 2
+~
+door tavern~
+1 -1 28159
 D 3
 ~
 ~
@@ -3022,14 +3022,14 @@ continues. To the west is a jetty. A large avenue called North-Wall
 leads off to the east from here.
 ~
 0 0 1
-D 2
-~
-~
-0 -1 28049
 D 1
 ~
 ~
 0 -1 28056
+D 2
+~
+~
+0 -1 28049
 D 3
 ~
 ~
@@ -3073,14 +3073,14 @@ off by a wrought-iron gate and further along to the east you see the
 north gate.
 ~
 0 0 1
-D 2
-~
-gate iron~
-1 -1 28055
 D 1
 ~
 ~
 0 -1 28059
+D 2
+~
+gate iron~
+1 -1 28055
 D 3
 ~
 ~
@@ -3183,14 +3183,14 @@ D 0
 ~
 ~
 0 -1 28028
-D 2
-~
-~
-0 -1 28036
 D 1
 ~
 ~
 0 -1 28064
+D 2
+~
+~
+0 -1 28036
 D 3
 ~
 ~
@@ -3239,7 +3239,7 @@ Draagdim. A desk sits in the middle of the room with many papers stacked up in
 piles upon it. Various sea-going instruments line the walls and to one side
 rests a painting of the magnificent ship Windthief.
 ~
-0 4|8 0
+0 12 0
 D 2
 ~
 door office exxd~
@@ -3273,14 +3273,14 @@ strolling and others carrying heavy loads from the boats moored here.
 There is a jetty here to the south.
 ~
 0 0 1
-D 2
-~
-~
-0 -1 28051
 D 1
 ~
 ~
 0 -1 28043
+D 2
+~
+~
+0 -1 28051
 D 3
 ~
 ~
@@ -3439,14 +3439,14 @@ statue. To the south and west you espy shop signs and to the east
 you see the North Gate road.
 ~
 0 0 1
-D 2
-~
-~
-0 -1 28039
 D 1
 ~
 ~
 0 -1 28037
+D 2
+~
+~
+0 -1 28039
 D 3
 ~
 ~
@@ -3517,7 +3517,7 @@ light of the torches on the walls gleams off the highly polished
 weapons arrayed around this room. The sound of a hammer striking
 metal beats in the background.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 door iron shop~
@@ -3639,14 +3639,14 @@ D 0
 ~
 ~
 0 -1 28129
-D 2
-~
-~
-0 -1 28127
 D 1
 ~
 ~
 0 -1 28130
+D 2
+~
+~
+0 -1 28127
 E
 statue~
 The statue depicts two figures, one a massive, half-dragon
@@ -3687,7 +3687,7 @@ Alvyn's Curios~
 This shop is surprisingly well lit. Arranged around you are all sorts
 of knick-knacks, curios and antiques but very few items catch your eye.
 ~
-0 4|8 0
+0 12 0
 D 0
 ~
 door curios~
@@ -3763,14 +3763,14 @@ D 0
 ~
 ~
 0 -1 28039
-D 2
-~
-~
-0 -1 28041
 D 1
 ~
 ~
 0 -1 28126
+D 2
+~
+~
+0 -1 28041
 E
 statue~
 The statue depicts two figures, one a massive, half-dragon
@@ -3876,7 +3876,7 @@ stench causes bile to flood your mouth and your gorge to rise. The
 hideous stream winds for what seems like miles before coming to
 a lit area.
 ~
-0 8|1048576 0
+0 1048584 0
 D 0
 ~
 ~
@@ -3893,7 +3893,7 @@ You are standing in a brightly lit chamber lined on each side with
 statues of dead kings. To the north you see a pedestal with a glowing
 sword resting upon it.
 ~
-0 8|4194304 0
+0 4194312 0
 D 0
 ~
 ~
@@ -3910,7 +3910,7 @@ You are standing before a pedestal with a glowing sword resting upon
 it. The room here is not so brightly lit and you see movements in the
 shadows.
 ~
-0 8|4194304 0
+0 4194312 0
 D 2
 ~
 ~
@@ -3928,14 +3928,14 @@ D 0
 ~
 ~
 0 -1 28025
-D 2
-~
-~
-0 -1 28027
 D 1
 ~
 ~
 0 -1 28076
+D 2
+~
+~
+0 -1 28027
 D 3
 ~
 ~
@@ -3969,16 +3969,16 @@ east in the distance you can see the Fabled Magus Tower.  To the west the
 road leads westwards back to the main street.
 ~
 0 0 1
+D 1
+~
+~
+0 -1 28078
 D 2
 Above the sturdy iron bound door is a slowly swinging sign with the head of a
 dragon painted on it.
 ~
 door hotel~
 1 -1 28132
-D 1
-~
-~
-0 -1 28078
 D 3
 ~
 ~
@@ -3997,14 +3997,14 @@ D 0
 ~
 ~
 0 -1 28094
-D 2
-~
-~
-0 -1 28079
 D 1
 ~
 ~
 0 -1 28088
+D 2
+~
+~
+0 -1 28079
 D 3
 ~
 ~
@@ -4062,14 +4062,14 @@ the city wall.  To the east you can see the North East Guardtower and to
 the west is the Mayors House.
 ~
 0 0 1
-D 2
-~
-~
-0 -1 28095
 D 1
 ~
 ~
 0 -1 28103
+D 2
+~
+~
+0 -1 28095
 D 3
 ~
 door house~
@@ -4222,14 +4222,14 @@ D 0
 ~
 ~
 0 -1 28108
-D 2
-~
-~
-0 -1 28028
 D 1
 ~
 door eastpost~
 1 -1 28085
+D 2
+~
+~
+0 -1 28028
 D 3
 ~
 door westpost~
@@ -4244,14 +4244,14 @@ tower that stands there.  To the west the road wanders back toward the
 hustle of the main streets.
 ~
 0 0 1
-D 2
-~
-door jail~
-1 -1 28155
 D 1
 ~
 ~
 0 -1 28105
+D 2
+~
+door jail~
+1 -1 28155
 D 3
 ~
 ~
@@ -4491,14 +4491,14 @@ D 0
 ~
 gate fence iron~
 1 -1 28145
-D 2
-~
-gate fence iron~
-1 -1 28152
 D 1
 ~
 gate fence iron~
 1 -1 28150
+D 2
+~
+gate fence iron~
+1 -1 28152
 D 3
 ~
 gate fence iron~
@@ -4518,14 +4518,14 @@ D 0
 ~
 ~
 0 -1 28033
-D 2
-~
-~
-0 -1 28151
 D 1
 ~
 gate iron fence~
 8 -1 28149
+D 2
+~
+~
+0 -1 28151
 S
 
 #28033
@@ -4534,14 +4534,14 @@ You are standing in a corner of the city park.  There is a bench here where
 you can rest and a small fountain.
 ~
 0 0 1
-D 2
-~
-~
-0 -1 28148
 D 1
 ~
 ~
 0 -1 28145
+D 2
+~
+~
+0 -1 28148
 S
 
 #28145
@@ -4549,14 +4549,14 @@ The City Park~
 The path leads in a west east direction.
 ~
 0 0 1
-D 2
-~
-gate iron fence~
-8 -1 28149
 D 1
 ~
 ~
 0 -1 28146
+D 2
+~
+gate iron fence~
+8 -1 28149
 D 3
 ~
 ~
@@ -4721,14 +4721,14 @@ D 0
 ~
 ~
 0 -1 28135
-D 2
-~
-~
-0 -1 28140
 D 1
 ~
 door eastroom~
 1 -1 28138
+D 2
+~
+~
+0 -1 28140
 D 3
 ~
 door westroom~
@@ -4744,14 +4744,14 @@ D 0
 ~
 ~
 0 -1 28136
-D 2
-~
-~
-0 -1 28143
 D 1
 ~
 door eastroom~
 1 -1 28141
+D 2
+~
+~
+0 -1 28143
 D 3
 ~
 door westroom~
@@ -4901,7 +4901,7 @@ hearth and assorted equipment and items are on display here, it is almost
 spotlessly clean.  From the outside of the building you could swear that it
 was just another house, like the rest in the street.
 ~
-0 8|128 0
+0 136 0
 D 1
 ~
 ~
@@ -4919,14 +4919,14 @@ D 0
 ~
 door jail~
 1 -1 28104
-D 2
-~
-cell door iron~
-1 -1 28156
 D 1
 ~
 door storeroom strongroom~
 1 -1 28157
+D 2
+~
+cell door iron~
+1 -1 28156
 S
 
 #28156
@@ -4960,7 +4960,7 @@ You find a small feeder pipe, channelling fresh water into the park lake.
 This High Quarter is obviously very rich, as water is a precious commodity
 in this land. A raging whirlpool has taken up existence here as well!
 ~
-0 1|8192 8
+0 8193 8
 D 4
 ~
 ~
@@ -4973,7 +4973,7 @@ This is where the rich and famous come to rest and relax.  Small benches
 line the walls, and several tables are spread throughout the room.  You may
 sit and relax on the benches, or lie on the tables for a relaxing massage.
 ~
-0 8|65536 0
+0 65544 0
 D 1
 ~
 ~
@@ -5029,14 +5029,14 @@ D 0
 ~
 door kitchen~
 1 -1 28167
-D 2
-~
-~
-0 -1 28162
 D 1
 ~
 door toilets~
 1 -1 28166
+D 2
+~
+~
+0 -1 28162
 D 3
 ~
 ~
@@ -5116,14 +5116,14 @@ D 0
 ~
 door sonne~
 1 -1 28171
-D 2
-~
-door xeddicus~
-1 -1 28169
 D 1
 ~
 ~
 0 -1 28173
+D 2
+~
+door xeddicus~
+1 -1 28169
 D 3
 ~
 ~
@@ -5332,14 +5332,14 @@ D 0
 ~
 door adrioth~
 1 -1 28172
-D 2
-~
-door dexx~
-1 -1 28174
 D 1
 ~
 ~
 0 -1 28175
+D 2
+~
+door dexx~
+1 -1 28174
 D 3
 ~
 ~
@@ -5439,14 +5439,14 @@ the portal there is a plaque that reads "Shroud".  There is a door to the
 south; a plaque above the door reads "Firetongue".
 ~
 0 8 0
-D 2
-~
-door firetongue~
-1 -1 28176
 D 1
 ~
 ~
 0 -1 28179
+D 2
+~
+door firetongue~
+1 -1 28176
 D 3
 ~
 ~
@@ -5688,14 +5688,14 @@ D 0
 ~
 ~
 0 -1 28117
-D 2
-~
-~
-0 -1 28007
 D 1
 ~
 ~
 0 -1 28190
+D 2
+~
+~
+0 -1 28007
 D 3
 ~
 ~
@@ -5731,14 +5731,14 @@ D 0
 ~
 ~
 0 -1 28005
-D 2
-~
-~
-0 -1 28008
 D 1
 ~
 ~
 0 -1 28191
+D 2
+~
+~
+0 -1 28008
 D 3
 ~
 ~
@@ -5757,14 +5757,14 @@ D 0
 ~
 ~
 0 -1 28007
-D 2
-~
-~
-0 -1 28009
 D 1
 ~
 ~
 0 -1 28026
+D 2
+~
+~
+0 -1 28009
 S
 
 #28009
@@ -5794,14 +5794,14 @@ You are standing at the northwest corner of the Palace Square.  The
 road leads either east or south.
 ~
 0 0 1
-D 2
-~
-~
-0 -1 28011
 D 1
 ~
 ~
 0 -1 28009
+D 2
+~
+~
+0 -1 28011
 S
 
 #28011
@@ -5852,14 +5852,14 @@ D 0
 ~
 ~
 0 -1 28181
-D 2
-~
-~
-0 -1 28119
 D 1
 ~
 ~
 0 -1 28022
+D 2
+~
+~
+0 -1 28119
 D 3
 ~
 ~
@@ -5892,14 +5892,14 @@ D 0
 ~
 ~
 0 -1 28024
-D 2
-~
-~
-0 -1 28022
 D 1
 ~
 ~
 0 -1 28028
+D 2
+~
+~
+0 -1 28022
 S
 
 #28024
@@ -5931,14 +5931,14 @@ D 0
 ~
 ~
 0 -1 28109
-D 2
-~
-~
-0 -1 28061
 D 1
 ~
 ~
 0 -1 28029
+D 2
+~
+~
+0 -1 28061
 D 3
 ~
 ~
@@ -6335,15 +6335,15 @@ The Entrance to the Magus's Tower~
 You are standing in a small anteroom.  It is bare apart from two wooden
 chairs. The tower leads onwards to the east and there is a door to the south.
 ~
-0 4|8 0
-D 2
-~
-door flame~
-8 28094 28090
+0 12 0
 D 1
 ~
 ~
 0 -1 28091
+D 2
+~
+door flame~
+8 28094 28090
 D 3
 ~
 door wooden tower~
@@ -6354,7 +6354,7 @@ S
 The Flame of Wisdom~
 The Flame of Wisdom hovers in the air here, burning eternally.
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 door flame~
@@ -6415,7 +6415,7 @@ encounter a platinum dragon! After a moment the dragon asks you if you would lik
 to deposit anything. Apparently this dragon enjoys hoarding other people's gold
 and valuables as well as its own.
 ~
-0 8|16|8192 0
+0 8216 0
 D 4
 ~
 ~
@@ -6444,7 +6444,7 @@ repaired items, some you struggle to believe have been restored to such fine
 condition based on how they looked when they came in.  Clearly, a master
 tinker runs this establishment.
 ~
-0 8|8192 0
+0 8200 0
 D 3
 ~
 ~
@@ -6458,13 +6458,12 @@ ever seen.  Magical pipes and smokeables of all kinds festoon the walls and
 no expense has been spared in their acquisition and display.  It's hard to
 know where to start.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
 0 -1 28038
 S
-
 #0
 
 #RESETS
@@ -7006,4 +7005,3 @@ M 28040 spec_thief              a thief
 S
 
 #$
-

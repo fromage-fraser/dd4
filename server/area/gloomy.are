@@ -11,15 +11,15 @@ The waif child is malnourished and dark-skinned.  They look as if they have
 never in their short life seen a decent meal.  Their eyes are wide and
 frightened as they try to slip past you.
 ~
-4|64 32768|65536 500 S
+68 98304 500 S
 50 0 0 0d0+0 0d0+0
 0 0
 0 0 1
-
 < human~ common~
 MobHeight 125
 MobWeight 20
 MobSize 0
+
 #251
 starving woman dark~
 a starving woman~
@@ -31,7 +31,7 @@ and the people all live in fear.  She explains that they are a village of
 slaves for a nearby tower, and you gather their master is very cruel, but
 cannot get any further information out of her.
 ~
-4|64 32768|65536 500 S
+68 98304 500 S
 55 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -48,7 +48,7 @@ feel strangely pessimistic about your hopes of survival in such an
 oppressive place.  The forest thickens to the west, or you can
 return to Draagdim to the east.
 ~
-0 1|4 3
+0 5 3
 D 1
 The gates of Draagdim welcome you.
 ~
@@ -70,16 +70,16 @@ Draagdim back along the path to the east.  Or you can brave the gloom
 of the forest to the south.
 ~
 0 1 3
-D 2
-The gloom deepens.
-~
-~
-0 -1 252
 D 1
 The path retreats back to Draagdim.
 ~
 ~
 0 -1 250
+D 2
+The gloom deepens.
+~
+~
+0 -1 252
 S
 
 #252
@@ -137,16 +137,16 @@ You see some small village huts.
 ~
 ~
 0 -1 258
-D 2
-You see some small village huts.
-~
-~
-0 -1 257
 D 1
 You see a gloomy path through the forest.
 ~
 ~
 0 -1 253
+D 2
+You see some small village huts.
+~
+~
+0 -1 257
 D 3
 You see some small village huts.
 ~
@@ -168,16 +168,16 @@ You see some small village huts.
 ~
 ~
 0 -1 259
-D 2
-You see some small village huts.
-~
-~
-0 -1 260
 D 1
 You see the edge of the village.
 ~
 ~
 0 -1 254
+D 2
+You see some small village huts.
+~
+~
+0 -1 260
 D 3
 You see some small village huts.
 ~
@@ -199,16 +199,16 @@ You see some small village huts.
 ~
 ~
 0 -1 262
-D 2
-You see some small village huts.
-~
-~
-0 -1 261
 D 1
 You see some small village huts.
 ~
 ~
 0 -1 255
+D 2
+You see some small village huts.
+~
+~
+0 -1 261
 D 3
 You see the edge of the village.
 ~
@@ -264,16 +264,16 @@ glimpse of the inhabitants of the village.  The village continues west, east,
 and south.
 ~
 0 1 3
-D 2
-You see some small village huts.
-~
-~
-0 -1 255
 D 1
 You see some small village huts.
 ~
 ~
 0 -1 258
+D 2
+You see some small village huts.
+~
+~
+0 -1 255
 D 3
 You see some small village huts.
 ~
@@ -343,16 +343,16 @@ You see a trail through the gloomy forest leading to a dark tower.
 ~
 ~
 0 -1 284
-D 2
-You see some small village huts.
-~
-~
-0 -1 256
 D 1
 You see some small village huts.
 ~
 ~
 0 -1 259
+D 2
+You see some small village huts.
+~
+~
+0 -1 256
 D 3
 You see some small village huts.
 ~
@@ -368,16 +368,16 @@ the forest; you can also head east towards some more village huts, or south
 to the main entrance to the village.
 ~
 0 1 3
-D 2
-You see the entrance to the village.
-~
-~
-0 -1 265
 D 1
 You see some small village huts.
 ~
 ~
 0 -1 262
+D 2
+You see the entrance to the village.
+~
+~
+0 -1 265
 D 3
 You see a small hunting trail leading into the gloomy forest.
 ~
@@ -399,16 +399,16 @@ You see some small village huts.
 ~
 ~
 0 -1 263
-D 2
-You see some small village huts.
-~
-~
-0 -1 264
 D 1
 You see some small village huts.
 ~
 ~
 0 -1 256
+D 2
+You see some small village huts.
+~
+~
+0 -1 264
 D 3
 You see a small path through the gloomy forest.
 ~
@@ -482,7 +482,7 @@ a dark tower rising over the swamp, on top of a small hill.  The trees thin
 out around you, and the forest comes to an end to the north.  You can head
 back along the gloomy path to the south.
 ~
-0 1|4 3
+0 5 3
 D 0
 You see a path leading through a swamp.
 ~
@@ -569,16 +569,16 @@ The path widens into a road.
 ~
 ~
 0 -1 269
-D 2
-The path continues into the trees.
-~
-~
-0 -1 267
 D 1
 You see a small path through the trees and maybe some huts.
 ~
 ~
 0 -1 287
+D 2
+The path continues into the trees.
+~
+~
+0 -1 267
 S
 
 #269
@@ -588,7 +588,7 @@ into a dirt road.  To the south, the path leads into the gloomy forest.  To
 the north, the road widens even further, and you think you can see the
 edge of the forest. You also think you see a side path farther north.
 ~
-0 1|4 3
+0 5 3
 D 0
 The path widens into a dirt road.
 ~
@@ -651,7 +651,7 @@ The road you are on runs north-south.  To the south, it disappears into
 the forest, while north you can just see the gates of a city, and the tops
 of buildings, through the trees.
 ~
-0 1|4 3
+0 5 3
 D 0
 You see a wide road leading to a city.
 ~
@@ -691,16 +691,16 @@ this foreboding forest.  Small tendrils of mist snake out of the trees and
 coil around your ankles, almost as if they are alive.
 ~
 0 1 3
-D 2
-You see a misty forest path.
-~
-~
-0 -1 275
 D 1
 You see a misty forest path.
 ~
 ~
 0 -1 273
+D 2
+You see a misty forest path.
+~
+~
+0 -1 275
 S
 
 #275
@@ -771,16 +771,16 @@ this foreboding forest.  Small tendrils of mist snake out of the trees and
 coil around your ankles, almost as if they are alive.
 ~
 0 1 3
-D 2
-You see a misty forest path.
-~
-~
-0 -1 279
 D 1
 You see a misty forest path.
 ~
 ~
 0 -1 277
+D 2
+You see a misty forest path.
+~
+~
+0 -1 279
 S
 
 #279
@@ -870,7 +870,7 @@ the ground closely for the path markers.  You would not want to get lost in
 this foreboding forest.  Small tendrils of mist snake out of the trees and
 coil around your ankles, almost as if they are alive.
 ~
-0 1|4 3
+0 5 3
 D 0
 You see a misty forest path.
 ~
@@ -899,4 +899,3 @@ M 251 spec_fido               a starving woman
 S
 
 #$
-

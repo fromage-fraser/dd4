@@ -1,5 +1,8 @@
-#AREA   Envy~   Purgatory~
+#AREA Envy~ Purgatory~
 -2 -2 0 100
+
+#RECALL
+401
 
 #AREA_SPECIAL
 safe
@@ -7,11 +10,7 @@ ambient ambient/area/purgator.mp3
 ambient_vol 25
 $
 
-#RECALL
-401
-
 #MOBILES
-
 #401
 dead reaper~
 The Reaper of the Dead~
@@ -53,7 +52,6 @@ wasting time if you don't want to end up like it.
 #0
 
 #OBJECTS
-
 #401
 tear potion drop~
 a drop of elves' tear~
@@ -103,19 +101,18 @@ A softly glowing portal leads from the Underworld.~
 #0
 
 #ROOMS
-
 #401
 The Purgatory~
 White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  Better find your corpse fast!
 ~
-4 8|1024|8192 0
-D4
+4 9224 0
+D 4
 ~
 ~
 0 -1 410
-D5
+D 5
 ~
 ~
 0 -1 410
@@ -127,28 +124,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 406
-D1
+D 1
 ~
 ~
 0 -1 403
-D2
+D 2
 ~
 ~
 0 -1 410
-D3
+D 3
 ~
 ~
 0 -1 405
-D4
+D 4
 ~
 ~
 0 -1 414
-D5
+D 5
 ~
 ~
 0 -1 414
@@ -160,28 +157,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 407
-D1
+D 1
 ~
 ~
 0 -1 404
-D2
+D 2
 ~
 ~
 0 -1 411
-D3
+D 3
 ~
 ~
 0 -1 402
-D4
+D 4
 ~
 ~
 0 -1 415
-D5
+D 5
 ~
 ~
 0 -1 415
@@ -193,28 +190,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 408
-D1
+D 1
 ~
 ~
 0 -1 405
-D2
+D 2
 ~
 ~
 0 -1 412
-D3
+D 3
 ~
 ~
 0 -1 403
-D4
+D 4
 ~
 ~
 0 -1 416
-D5
+D 5
 ~
 ~
 0 -1 416
@@ -226,28 +223,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 409
-D1
+D 1
 ~
 ~
 0 -1 402
-D2
+D 2
 ~
 ~
 0 -1 413
-D3
+D 3
 ~
 ~
 0 -1 404
-D4
+D 4
 ~
 ~
 0 -1 417
-D5
+D 5
 ~
 ~
 0 -1 417
@@ -259,28 +256,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 410
-D1
+D 1
 ~
 ~
 0 -1 407
-D2
+D 2
 ~
 ~
 0 -1 402
-D3
+D 3
 ~
 ~
 0 -1 409
-D4
+D 4
 ~
 ~
 0 -1 418
-D5
+D 5
 ~
 ~
 0 -1 418
@@ -292,28 +289,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 411
-D1
+D 1
 ~
 ~
 0 -1 408
-D2
+D 2
 ~
 ~
 0 -1 403
-D3
+D 3
 ~
 ~
 0 -1 406
-D4
+D 4
 ~
 ~
 0 -1 419
-D5
+D 5
 ~
 ~
 0 -1 419
@@ -325,28 +322,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 412
-D1
+D 1
 ~
 ~
 0 -1 409
-D2
+D 2
 ~
 ~
 0 -1 404
-D3
+D 3
 ~
 ~
 0 -1 407
-D4
+D 4
 ~
 ~
 0 -1 420
-D5
+D 5
 ~
 ~
 0 -1 420
@@ -358,28 +355,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 413
-D1
+D 1
 ~
 ~
 0 -1 406
-D2
+D 2
 ~
 ~
 0 -1 405
-D3
+D 3
 ~
 ~
 0 -1 408
-D4
+D 4
 ~
 ~
 0 -1 421
-D5
+D 5
 ~
 ~
 0 -1 421
@@ -391,28 +388,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 402
-D1
+D 1
 ~
 ~
 0 -1 411
-D2
+D 2
 ~
 ~
 0 -1 406
-D3
+D 3
 ~
 ~
 0 -1 413
-D4
+D 4
 ~
 ~
 0 0 401
-D5
+D 5
 ~
 ~
 0 0 401
@@ -424,28 +421,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 403
-D1
+D 1
 ~
 ~
 0 -1 412
-D2
+D 2
 ~
 ~
 0 -1 407
-D3
+D 3
 ~
 ~
 0 -1 410
-D4
+D 4
 ~
 ~
 0 -1 423
-D5
+D 5
 ~
 ~
 0 -1 423
@@ -457,28 +454,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 404
-D1
+D 1
 ~
 ~
 0 -1 413
-D2
+D 2
 ~
 ~
 0 -1 408
-D3
+D 3
 ~
 ~
 0 -1 411
-D4
+D 4
 ~
 ~
 0 -1 424
-D5
+D 5
 ~
 ~
 0 -1 424
@@ -490,28 +487,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 405
-D1
+D 1
 ~
 ~
 0 -1 410
-D2
+D 2
 ~
 ~
 0 -1 409
-D3
+D 3
 ~
 ~
 0 -1 412
-D4
+D 4
 ~
 ~
 0 -1 425
-D5
+D 5
 ~
 ~
 0 -1 425
@@ -524,24 +521,24 @@ you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 A small note is posted here.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 418
-D1
+D 1
 ~
 ~
 0 -1 415
-D3
+D 3
 ~
 ~
 0 -1 417
-D4
+D 4
 ~
 ~
 0 -1 402
-D5
+D 5
 ~
 ~
 0 -1 402
@@ -564,28 +561,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 419
-D1
+D 1
 ~
 ~
 0 -1 416
-D2
+D 2
 ~
 ~
 0 -1 423
-D3
+D 3
 ~
 ~
 0 -1 414
-D4
+D 4
 ~
 ~
 0 -1 403
-D5
+D 5
 ~
 ~
 0 -1 403
@@ -597,28 +594,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 420
-D1
+D 1
 ~
 ~
 0 -1 417
-D2
+D 2
 ~
 ~
 0 -1 424
-D3
+D 3
 ~
 ~
 0 -1 415
-D4
+D 4
 ~
 ~
 0 -1 404
-D5
+D 5
 ~
 ~
 0 -1 404
@@ -630,28 +627,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 421
-D1
+D 1
 ~
 ~
 0 -1 414
-D2
+D 2
 ~
 ~
 0 -1 425
-D3
+D 3
 ~
 ~
 0 -1 416
-D4
+D 4
 ~
 ~
 0 -1 405
-D5
+D 5
 ~
 ~
 0 -1 405
@@ -663,28 +660,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 422
-D1
+D 1
 ~
 ~
 0 -1 419
-D2
+D 2
 ~
 ~
 0 -1 414
-D3
+D 3
 ~
 ~
 0 -1 421
-D4
+D 4
 ~
 ~
 0 -1 406
-D5
+D 5
 ~
 ~
 0 -1 406
@@ -696,28 +693,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 423
-D1
+D 1
 ~
 ~
 0 -1 420
-D2
+D 2
 ~
 ~
 0 -1 415
-D3
+D 3
 ~
 ~
 0 -1 418
-D4
+D 4
 ~
 ~
 0 -1 407
-D5
+D 5
 ~
 ~
 0 -1 407
@@ -729,28 +726,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 424
-D1
+D 1
 ~
 ~
 0 -1 421
-D2
+D 2
 ~
 ~
 0 -1 416
-D3
+D 3
 ~
 ~
 0 -1 419
-D4
+D 4
 ~
 ~
 0 -1 408
-D5
+D 5
 ~
 ~
 0 -1 408
@@ -763,28 +760,28 @@ you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 A small note is posted here.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 425
-D1
+D 1
 ~
 ~
 0 -1 418
-D2
+D 2
 ~
 ~
 0 -1 417
-D3
+D 3
 ~
 ~
 0 -1 420
-D4
+D 4
 ~
 ~
 0 -1 409
-D5
+D 5
 ~
 ~
 0 -1 409
@@ -808,22 +805,21 @@ not waste any more time.  You're cold, hungry and very naked ... and your
 corpse is rotting!
 A note is posted here.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 426
-D1
+D 1
 ~
 ~
 0 -1 423
-D2
+D 2
 ~
 ~
 0 -1 418
 E
 note~
-
 Hint: try going north!
 
 EMAD
@@ -836,28 +832,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 415
-D1
+D 1
 ~
 ~
 0 -1 424
-D2
+D 2
 ~
 ~
 0 -1 419
-D3
+D 3
 ~
 ~
 0 -1 422
-D4
+D 4
 ~
 ~
 0 -1 411
-D5
+D 5
 ~
 ~
 0 -1 411
@@ -869,28 +865,28 @@ White mist fills the air.  You can't tell where you are or what lies around
 you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 416
-D1
+D 1
 ~
 ~
 0 -1 425
-D2
+D 2
 ~
 ~
 0 -1 420
-D3
+D 3
 ~
 ~
 0 -1 423
-D4
+D 4
 ~
 ~
 0 -1 412
-D5
+D 5
 ~
 ~
 0 -1 412
@@ -903,24 +899,24 @@ you.  In the distance, you hear the screams and wails of other suffering
 souls.  You feel cold, hungry and hopelessly lost.
 A small note is posted here.
 ~
-4 8|1024|8192 0
-D0
+4 9224 0
+D 0
 ~
 ~
 0 -1 417
-D2
+D 2
 ~
 ~
 0 -1 421
-D3
+D 3
 ~
 ~
 0 -1 424
-D4
+D 4
 ~
 ~
 0 -1 413
-D5
+D 5
 ~
 ~
 0 -1 413
@@ -942,8 +938,8 @@ The Purgatory~
 Yes!  You've finally found your way through this godforsaken place.  Up
 ahead, a tall, dark figure presides over a pile of cadavers.
 ~
-4 2|4|8|1024|8192 0
-D1
+4 9230 0
+D 1
 ~
 ~
 0 -1 427
@@ -957,7 +953,7 @@ alive.  With tears in your eyes, you beg for mercy and search desperately
 for your corpse.  Good luck!
 A sign is posted here.
 ~
-4 8|1024|8192 0
+4 9224 0
 E
 sign~
 The sign reads:
@@ -990,11 +986,7 @@ S
 0
 
 #SPECIALS
-
 M 401  spec_cast_adept      Death Reaper double as healer
 S
 
-
 #$
-
-

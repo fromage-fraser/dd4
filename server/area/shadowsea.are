@@ -358,7 +358,6 @@ MobHeight 165
 MobWeight 58
 #0
 
-
 #OBJECTS
 #27101
 chain length huge~
@@ -610,7 +609,6 @@ A
 23 -10
 #0
 
-
 #ROOMS
 #27101
 {BThe Eerie Deep{x~
@@ -621,32 +619,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27130
-D1
+D 1
 ~
 ~
 0 -1 27137
-D2
+D 2
 ~
 ~
 0 -1 27103
-D3
+D 3
 ~
 ~
 0 -1 27102
-D4
+D 4
 ~
 ~
 0 -1 27075
-D5
+D 5
 ~
 ~
 0 -1 27650
 S
+
 #27102
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -656,32 +655,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27128
-D1
+D 1
 ~
 ~
 0 -1 27101
-D2
+D 2
 ~
 ~
 0 -1 27104
-D3
+D 3
 ~
 ~
 0 -1 27132
-D4
+D 4
 ~
 ~
 0 -1 27073
-D5
+D 5
 ~
 ~
 0 -1 27649
 S
+
 #27103
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -691,32 +691,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27101
-D1
+D 1
 ~
 ~
 0 -1 27138
-D2
+D 2
 ~
 ~
 0 -1 27108
-D3
+D 3
 ~
 ~
 0 -1 27104
-D4
+D 4
 ~
 ~
 0 -1 27076
-D5
+D 5
 ~
 ~
 0 -1 27644
 S
+
 #27104
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -726,32 +727,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27102
-D1
+D 1
 ~
 ~
 0 -1 27103
-D2
+D 2
 ~
 ~
 0 -1 27107
-D3
+D 3
 ~
 ~
 0 -1 27105
-D4
+D 4
 ~
 ~
 0 -1 27072
-D5
+D 5
 ~
 ~
 0 -1 27643
 S
+
 #27105
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -761,32 +763,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27132
-D1
+D 1
 ~
 ~
 0 -1 27104
-D2
+D 2
 ~
 ~
 0 -1 27106
-D3
+D 3
 ~
 ~
 0 -1 27136
-D4
+D 4
 ~
 ~
 0 -1 27071
-D5
+D 5
 ~
 ~
 0 -1 27642
 S
+
 #27106
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -796,32 +799,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27105
-D1
+D 1
 ~
 ~
 0 -1 27107
-D2
+D 2
 ~
 ~
 0 -1 27111
-D3
+D 3
 ~
 ~
 0 -1 27135
-D4
+D 4
 ~
 ~
 0 -1 27070
-D5
+D 5
 ~
 ~
 0 -1 27637
 S
+
 #27107
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -831,32 +835,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27104
-D1
+D 1
 ~
 ~
 0 -1 27108
-D2
+D 2
 ~
 ~
 0 -1 27110
-D3
+D 3
 ~
 ~
 0 -1 27106
-D4
+D 4
 ~
 ~
 0 -1 27074
-D5
+D 5
 ~
 ~
 0 -1 27638
 S
+
 #27108
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -866,32 +871,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27103
-D1
+D 1
 ~
 ~
 0 -1 27140
-D2
+D 2
 ~
 ~
 0 -1 27109
-D3
+D 3
 ~
 ~
 0 -1 27107
-D4
+D 4
 ~
 ~
 0 -1 27077
-D5
+D 5
 ~
 ~
 0 -1 27639
 S
+
 #27109
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -901,32 +907,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27108
-D1
+D 1
 ~
 ~
 0 -1 27141
-D2
+D 2
 ~
 ~
 0 -1 27114
-D3
+D 3
 ~
 ~
 0 -1 27110
-D4
+D 4
 ~
 ~
 0 -1 27079
-D5
+D 5
 ~
 ~
 0 -1 27634
 S
+
 #27110
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -936,32 +943,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27107
-D1
+D 1
 ~
 ~
 0 -1 27109
-D2
+D 2
 ~
 ~
 0 -1 27113
-D3
+D 3
 ~
 ~
 0 -1 27111
-D4
+D 4
 ~
 ~
 0 -1 27078
-D5
+D 5
 ~
 ~
 0 -1 27633
 S
+
 #27111
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -971,32 +979,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27106
-D1
+D 1
 ~
 ~
 0 -1 27110
-D2
+D 2
 ~
 ~
 0 -1 27112
-D3
+D 3
 ~
 ~
 0 -1 27134
-D4
+D 4
 ~
 ~
 0 -1 27069
-D5
+D 5
 ~
 ~
 0 -1 27632
 S
+
 #27112
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1007,32 +1016,33 @@ outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27111
-D1
+D 1
 ~
 ~
 0 -1 27113
-D2
+D 2
 ~
 ~
 0 -1 27117
-D3
+D 3
 ~
 ~
 0 -1 27119
-D4
+D 4
 ~
 ~
 0 -1 27068
-D5
+D 5
 ~
 ~
 0 -1 27628
 S
+
 #27113
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1042,32 +1052,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27110
-D1
+D 1
 ~
 ~
 0 -1 27114
-D2
+D 2
 ~
 ~
 0 -1 27116
-D3
+D 3
 ~
 ~
 0 -1 27112
-D4
+D 4
 ~
 ~
 0 -1 27080
-D5
+D 5
 ~
 ~
 0 -1 27629
 S
+
 #27114
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1077,32 +1088,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27109
-D1
+D 1
 ~
 ~
 0 -1 27142
-D2
+D 2
 ~
 ~
 0 -1 27115
-D3
+D 3
 ~
 ~
 0 -1 27113
-D4
+D 4
 ~
 ~
 0 -1 27081
-D5
+D 5
 ~
 ~
 0 -1 27630
 S
+
 #27115
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1112,32 +1124,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27114
-D1
+D 1
 ~
 ~
 0 -1 27143
-D2
+D 2
 ~
 ~
 0 -1 27131
-D3
+D 3
 ~
 ~
 0 -1 27116
-D4
+D 4
 ~
 ~
 0 -1 27056
-D5
+D 5
 ~
 ~
 0 -1 27625
 S
+
 #27116
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1147,32 +1160,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27113
-D1
+D 1
 ~
 ~
 0 -1 27115
-D2
+D 2
 ~
 ~
 0 -1 27129
-D3
+D 3
 ~
 ~
 0 -1 27117
-D4
+D 4
 ~
 ~
 0 -1 27057
-D5
+D 5
 ~
 ~
 0 -1 27624
 S
+
 #27117
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1183,32 +1197,33 @@ outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27112
-D1
+D 1
 ~
 ~
 0 -1 27116
-D2
+D 2
 ~
 ~
 0 -1 27125
-D3
+D 3
 ~
 ~
 0 -1 27118
-D4
+D 4
 ~
 ~
 0 -1 27058
-D5
+D 5
 ~
 ~
 0 -1 27623
 S
+
 #27118
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1218,32 +1233,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27119
-D1
+D 1
 ~
 ~
 0 -1 27117
-D2
+D 2
 ~
 ~
 0 -1 27124
-D3
+D 3
 ~
 ~
 0 -1 27120
-D4
+D 4
 ~
 ~
 0 -1 27066
-D5
+D 5
 ~
 ~
 0 -1 27622
 S
+
 #27119
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1253,32 +1269,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27134
-D1
+D 1
 ~
 ~
 0 -1 27112
-D2
+D 2
 ~
 ~
 0 -1 27118
-D3
+D 3
 ~
 ~
 0 -1 27146
-D4
+D 4
 ~
 ~
 0 -1 27067
-D5
+D 5
 ~
 ~
 0 -1 27627
 S
+
 #27120
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1288,32 +1305,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27146
-D1
+D 1
 ~
 ~
 0 -1 27118
-D2
+D 2
 ~
 ~
 0 -1 27123
-D3
+D 3
 ~
 ~
 0 -1 27121
-D4
+D 4
 ~
 ~
 0 -1 27065
-D5
+D 5
 ~
 ~
 0 -1 27621
 S
+
 #27121
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1323,32 +1341,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27147
-D1
+D 1
 ~
 ~
 0 -1 27120
-D2
+D 2
 ~
 ~
 0 -1 27122
-D3
+D 3
 ~
 ~
 0 -1 27144
-D4
+D 4
 ~
 ~
 0 -1 27064
-D5
+D 5
 ~
 ~
 0 -1 27621
 S
+
 #27122
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1358,32 +1377,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27121
-D1
+D 1
 ~
 ~
 0 -1 27123
-D2
+D 2
 ~
 ~
 0 -1 27149
-D3
+D 3
 ~
 ~
 0 -1 27145
-D4
+D 4
 ~
 ~
 0 -1 27053
-D5
+D 5
 ~
 ~
 0 -1 27615
 S
+
 #27123
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1393,32 +1413,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27120
-D1
+D 1
 ~
 ~
 0 -1 27124
-D2
+D 2
 ~
 ~
 0 -1 27126
-D3
+D 3
 ~
 ~
 0 -1 27122
-D4
+D 4
 ~
 ~
 0 -1 27063
-D5
+D 5
 ~
 ~
 0 -1 27617
 S
+
 #27124
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1428,32 +1449,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27118
-D1
+D 1
 ~
 ~
 0 -1 27125
-D2
+D 2
 ~
 ~
 0 -1 27127
-D3
+D 3
 ~
 ~
 0 -1 27123
-D4
+D 4
 ~
 ~
 0 -1 27060
-D5
+D 5
 ~
 ~
 0 -1 27617
 S
+
 #27125
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1463,32 +1485,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27117
-D1
+D 1
 ~
 ~
 0 -1 27129
-D2
+D 2
 ~
 ~
 0 -1 27133
-D3
+D 3
 ~
 ~
 0 -1 27124
-D4
+D 4
 ~
 ~
 0 -1 27059
-D5
+D 5
 ~
 ~
 0 -1 27619
 S
+
 #27126
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1498,32 +1521,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27123
-D1
+D 1
 ~
 ~
 0 -1 27127
-D2
+D 2
 ~
 ~
 0 -1 27148
-D3
+D 3
 ~
 ~
 0 -1 27149
-D4
+D 4
 ~
 ~
 0 -1 27062
-D5
+D 5
 ~
 ~
 0 -1 27611
 S
+
 #27127
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1533,32 +1557,33 @@ ruined outlines of a vast undersea city.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27124
-D1
+D 1
 ~
 ~
 0 -1 27133
-D2
+D 2
 ~
 ~
 0 -1 27139
-D3
+D 3
 ~
 ~
 0 -1 27126
-D4
+D 4
 ~
 ~
 0 -1 27061
-D5
+D 5
 ~
 ~
 0 -1 27613
 S
+
 #27128
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1570,32 +1595,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27129
-D1
+D 1
 ~
 ~
 0 -1 27130
-D2
+D 2
 ~
 ~
 0 -1 27102
-D3
+D 3
 ~
 ~
 0 -1 27130
-D4
+D 4
 ~
 ~
 0 -1 27073
-D5
+D 5
 ~
 ~
 0 -1 27649
 S
+
 #27129
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1607,32 +1633,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27116
-D1
+D 1
 ~
 ~
 0 -1 27131
-D2
+D 2
 ~
 ~
 0 -1 27128
-D3
+D 3
 ~
 ~
 0 -1 27125
-D4
+D 4
 ~
 ~
 0 -1 27057
-D5
+D 5
 ~
 ~
 0 -1 27620
 S
+
 #27130
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1644,32 +1671,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27131
-D1
+D 1
 ~
 ~
 0 -1 27128
-D2
+D 2
 ~
 ~
 0 -1 27101
-D3
+D 3
 ~
 ~
 0 -1 27128
-D4
+D 4
 ~
 ~
 0 -1 27075
-D5
+D 5
 ~
 ~
 0 -1 27650
 S
+
 #27131
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1681,32 +1709,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27115
-D1
+D 1
 ~
 ~
 0 -1 27145
-D2
+D 2
 ~
 ~
 0 -1 27130
-D3
+D 3
 ~
 ~
 0 -1 27129
-D4
+D 4
 ~
 ~
 0 -1 27056
-D5
+D 5
 ~
 ~
 0 -1 27620
 S
+
 #27132
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1718,32 +1747,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27133
-D1
+D 1
 ~
 ~
 0 -1 27102
-D2
+D 2
 ~
 ~
 0 -1 27105
-D3
+D 3
 ~
 ~
 0 -1 27137
-D4
+D 4
 ~
 ~
 0 -1 27071
-D5
+D 5
 ~
 ~
 0 -1 27648
 S
+
 #27133
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1755,32 +1785,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27125
-D1
+D 1
 ~
 ~
 0 -1 27149
-D2
+D 2
 ~
 ~
 0 -1 27132
-D3
+D 3
 ~
 ~
 0 -1 27127
-D4
+D 4
 ~
 ~
 0 -1 27059
-D5
+D 5
 ~
 ~
 0 -1 27614
 S
+
 #27134
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1792,32 +1823,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27135
-D1
+D 1
 ~
 ~
 0 -1 27111
-D2
+D 2
 ~
 ~
 0 -1 27119
-D3
+D 3
 ~
 ~
 0 -1 27141
-D4
+D 4
 ~
 ~
 0 -1 27069
-D5
+D 5
 ~
 ~
 0 -1 27631
 S
+
 #27135
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1829,32 +1861,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27136
-D1
+D 1
 ~
 ~
 0 -1 27106
-D2
+D 2
 ~
 ~
 0 -1 27134
-D3
+D 3
 ~
 ~
 0 -1 27140
-D4
+D 4
 ~
 ~
 0 -1 27070
-D5
+D 5
 ~
 ~
 0 -1 27636
 S
+
 #27136
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1866,32 +1899,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27139
-D1
+D 1
 ~
 ~
 0 -1 27105
-D2
+D 2
 ~
 ~
 0 -1 27135
-D3
+D 3
 ~
 ~
 0 -1 27138
-D4
+D 4
 ~
 ~
 0 -1 27071
-D5
+D 5
 ~
 ~
 0 -1 27641
 S
+
 #27137
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1903,32 +1937,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27143
-D1
+D 1
 ~
 ~
 0 -1 27132
-D2
+D 2
 ~
 ~
 0 -1 27138
-D3
+D 3
 ~
 ~
 0 -1 27101
-D4
+D 4
 ~
 ~
 0 -1 27075
-D5
+D 5
 ~
 ~
 0 -1 27652
 S
+
 #27138
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1940,32 +1975,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27137
-D1
+D 1
 ~
 ~
 0 -1 27136
-D2
+D 2
 ~
 ~
 0 -1 27140
-D3
+D 3
 ~
 ~
 0 -1 27103
-D4
+D 4
 ~
 ~
 0 -1 27076
-D5
+D 5
 ~
 ~
 0 -1 27646
 S
+
 #27139
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -1977,32 +2013,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27127
-D1
+D 1
 ~
 ~
 0 -1 27148
-D2
+D 2
 ~
 ~
 0 -1 27136
-D3
+D 3
 ~
 ~
 0 -1 27148
-D4
+D 4
 ~
 ~
 0 -1 27061
-D5
+D 5
 ~
 ~
 0 -1 27609
 S
+
 #27140
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -2014,32 +2051,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27138
-D1
+D 1
 ~
 ~
 0 -1 27135
-D2
+D 2
 ~
 ~
 0 -1 27141
-D3
+D 3
 ~
 ~
 0 -1 27108
-D4
+D 4
 ~
 ~
 0 -1 27077
-D5
+D 5
 ~
 ~
 0 -1 27640
 S
+
 #27141
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -2051,32 +2089,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27140
-D1
+D 1
 ~
 ~
 0 -1 27134
-D2
+D 2
 ~
 ~
 0 -1 27142
-D3
+D 3
 ~
 ~
 0 -1 27109
-D4
+D 4
 ~
 ~
 0 -1 27079
-D5
+D 5
 ~
 ~
 0 -1 27635
 S
+
 #27142
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -2088,32 +2127,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27141
-D1
+D 1
 ~
 ~
 0 -1 27147
-D2
+D 2
 ~
 ~
 0 -1 27143
-D3
+D 3
 ~
 ~
 0 -1 27114
-D4
+D 4
 ~
 ~
 0 -1 27081
-D5
+D 5
 ~
 ~
 0 -1 27630
 S
+
 #27143
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -2125,32 +2165,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27142
-D1
+D 1
 ~
 ~
 0 -1 27144
-D2
+D 2
 ~
 ~
 0 -1 27137
-D3
+D 3
 ~
 ~
 0 -1 27115
-D4
+D 4
 ~
 ~
 0 -1 27056
-D5
+D 5
 ~
 ~
 0 -1 27625
 S
+
 #27144
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -2162,32 +2203,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27145
-D1
+D 1
 ~
 ~
 0 -1 27121
-D2
+D 2
 ~
 ~
 0 -1 27145
-D3
+D 3
 ~
 ~
 0 -1 27143
-D4
+D 4
 ~
 ~
 0 -1 27064
-D5
+D 5
 ~
 ~
 0 -1 27621
 S
+
 #27145
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -2199,32 +2241,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27144
-D1
+D 1
 ~
 ~
 0 -1 27122
-D2
+D 2
 ~
 ~
 0 -1 27144
-D3
+D 3
 ~
 ~
 0 -1 27131
-D4
+D 4
 ~
 ~
 0 -1 27053
-D5
+D 5
 ~
 ~
 0 -1 27616
 S
+
 #27146
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -2236,32 +2279,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27148
-D1
+D 1
 ~
 ~
 0 -1 27119
-D2
+D 2
 ~
 ~
 0 -1 27120
-D3
+D 3
 ~
 ~
 0 -1 27147
-D4
+D 4
 ~
 ~
 0 -1 27065
-D5
+D 5
 ~
 ~
 0 -1 27626
 S
+
 #27147
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -2273,32 +2317,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27149
-D1
+D 1
 ~
 ~
 0 -1 27146
-D2
+D 2
 ~
 ~
 0 -1 27121
-D3
+D 3
 ~
 ~
 0 -1 27142
-D4
+D 4
 ~
 ~
 0 -1 27064
-D5
+D 5
 ~
 ~
 0 -1 27626
 S
+
 #27148
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -2310,32 +2355,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27126
-D1
+D 1
 ~
 ~
 0 -1 27139
-D2
+D 2
 ~
 ~
 0 -1 27146
-D3
+D 3
 ~
 ~
 0 -1 27139
-D4
+D 4
 ~
 ~
 0 -1 27062
-D5
+D 5
 ~
 ~
 0 -1 27608
 S
+
 #27149
 {BThe Eerie Deep{x~
 {bThe water pressure at this depth is overwhelming, and the entire
@@ -2347,34 +2393,33 @@ simultaneously.  Foul magiks are at play.
 
 You can move in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27122
-D1
+D 1
 ~
 ~
 0 -1 27126
-D2
+D 2
 ~
 ~
 0 -1 27147
-D3
+D 3
 ~
 ~
 0 -1 27133
-D4
+D 4
 ~
 ~
 0 -1 27062
-D5
+D 5
 ~
 ~
 0 -1 27612
 S
 #0
-
 
 #RESETS
 *
@@ -2448,7 +2493,6 @@ M 1 27115 1 27108			the Whooping Boy
 G 1 27116 100
 S
 
-
 #SPECIALS
 M  27101 spec_cast_undead			a duppy
 M  27102 spec_cast_undead			a duppy
@@ -2461,6 +2505,5 @@ M  27115 spec_thief			        the Whooping Boy
 M  27116 spec_warrior			a selkie in his human form
 M  27117 spec_warrior			a selkie in her human form
 S
-
 
 #$

@@ -214,6 +214,11 @@ Note that the working directory for the running MUD server is the `area` directo
 
 ### Builder tools
 
+Edit areas in `server/area/scribe/`. From the repository root, run
+`python builder/scribe/areas.py build <name>` and include the generated
+`.are` with the source. Run `python builder/scribe/areas.py check` to verify
+all pairs. See [Scribe](builder/scribe/README.md) for the full workflow.
+
 The dev image has the contents of the `builder` directory under `/dd4-builder`. The area building tool _Scribe_ is available as the command `scribe.pl`.
 
     root@container:/dd4-dev# scribe.pl

@@ -1,4 +1,4 @@
-#AREA  Karl~    The Highlands~
+#AREA Karl~ The Highlands~
 15 25 0 100
 
 #AREA_SPECIAL
@@ -304,7 +304,6 @@ thing he cares about.
 0 0 1
 < human~ common~
 #0
-
 
 #OBJECTS
 #11500
@@ -631,7 +630,6 @@ A giant frog's mouth lies here.~
 1~ 0~ 0~ 10~
 0 0 0
 #0
-
 
 #ROOMS
 #11500
@@ -3993,6 +3991,7 @@ D0
 
 S
 #0
+
 #RESETS
 D 0 11530 2 2
 D 0 11536 0 2
@@ -4192,6 +4191,7 @@ D 0 11668 2 1
 D 0 11670 0 1
 D 0 11671 2 1
 S
+
 #SPECIALS
 *
 M 11506 spec_warrior            Barbarian Lord
@@ -4202,4 +4202,5 @@ M 11514 spec_breath_any         Nessy's child
 M 11500 spec_swallow            gigantic frog
 *
 S
+
 #$

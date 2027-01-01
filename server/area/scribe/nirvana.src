@@ -1,0 +1,1511 @@
+$area
+bv 0
+au Forstal
+ti The Plane of Nirvana
+ls 20
+us 45
+le 5
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+ambient ambient/area/nirvana.mp3
+ambient_vol 30
+reset_msg Reality shivers; Nirvana’s horizon folds and reforms.
+~
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native MOBILES END_NATIVE_MOBILES
+#8100
+tridrone~
+a tridrone~
+A tridrone is here, doing a menial task.
+~
+You see what appears to be a 3 sided pyramid with spidery arms and legs.
+~
+1|4|64 0 0 S
+18 11 4 3d20+80 1d6+6
+0 8500
+8 8 0
+< modron_tridrone~ common~
+#8101
+quadrone~
+a quadrone~
+A quadrone is here, watching for trespassers.
+~
+A cubic creature, with spiny arms and legs.
+~
+1|4|32|64 8 0 S
+21 9 3 14d10+70 2d8+0
+0 13000
+8 8 0
+< modron_quadrone~ common~
+#8102
+pentadrone~
+a pentadrone~
+A pentadrone is here, policing the area.
+~
+A five-armed creature which resembles a starfish on thin stilt-like legs.
+~
+1|2|32|64 8 0 S
+23 8 0 15d12+80 3d4+3
+0 17000
+8 8 0
+< modron_pentadrone~ common~
+#8103
+decaton~
+a decaton~
+A decaton is here, overseeing the other modrons.
+~
+A Decaton appears as a 10 tentacled sphere on stumpy legs.
+~
+1|2|32|64 8 0 S
+25 6 2 25d10+50 2d8+2
+0 23000
+8 8 0
+< modron_decaton~ common~
+#8104
+nonaton~
+A nonaton~
+A nonaton is here, preserving law and order.
+~
+A cylindrical modron with 9 tentacles and stubby legs.
+~
+1|2|32|64 136 0 S
+27 5 2 11d8+150 2d10+1
+0 27000
+8 8 0
+< modron_nonaton~ common~
+#8105
+octon~
+An octon~
+An octon is here, governing his ward of responsibility.
+~
+An octon has a collar at shoulder level with 8 tentacled arms outside his
+collar.
+~
+1|2|32|64 8 0 S
+29 4 1 25d10+75 3d6+5
+0 31000
+8 8 1
+< modron_octon~ common~
+#8106
+septon~
+a septon~
+A septon is here, preserving order.
+~
+A septon appears as a human with a large bald head.  It has a shoulder collar
+with 7 tentacles coming from it.
+~
+1|2|32|64 8 300 S
+31 3 1 5d10+180 2d8+8
+0 34000
+8 8 0
+< modron_septon~ common~
+#8107
+hexton~
+a hexton~
+A hexton is here, watching over his armies.
+~
+A hexton appears as a humanoid with 6 arms: 2 large human arms with 6 fingers,
+and 4 tentacles below tipped with sharp claws.
+~
+1|2|32|64 8|128 0 S
+33 1 -2 1d1+249 5d6+5
+0 50000
+8 8 1
+< modron_hexton~ common~
+#8108
+quinton~
+a quinton~
+A quinton is here keeping records.
+~
+Quintons look like tall, stocky humanoids with 4 flexible arms jutting from the
+shoulders.  A prehensile tail serves as the creature's 5th arm, and it has
+fan-like wings attached to their shoulders.
+~
+1|2|32|64 8 0 S
+35 1 0 8d12+150 4d5+4
+0 50000
+8 8 0
+< modron_quinton~ common~
+#8109
+tertian~
+a tertian~
+A tertian is here administering the law.
+~
+Tertians look very human, save for their 12 foot size, the horns jutting from
+the sides of their bald heads, and the long prehensile tail ending in a mace-
+like ball.
+~
+1|2|32|64 8 0 S
+40 0 -5 1d1+349 4d6+5
+0 70000
+8 8 0
+< modron_tertian~ rare~
+#8110
+secundus~
+Secundus~
+Secundus, Viceroy of the quarter, is here.
+~
+The secundi appear as incredibly thin, tall humanoids with long, narrow faces
+and deep-set eyes.
+~
+1|2|32|64 8|128 0 S
+45 0 -6 1e1+499 5d6+10
+0 200000
+8 8 1
+< modron_secundus~ elite~
+#8111
+primus~
+Primus~
+Primus, ruler of all the planes of Nirvana, forms out of an energy pool.
+~
+Primus is a huge being who rises out of the energy pool and glares at you with
+violet eyes. His right hand is wreathed in darkness, his left in light, and
+he looks very displeased to see you.
+~
+1|2|32|64 8|128 0 S
+60 0 -10 1b1+1999 3d20+20
+0 700000
+8 8 1
+< primus_manifestation~ boss~
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#8100
+sword realms~
+Realms sword~
+The sword of the rulers of the Realm.~
+~
+5 2|4|64 8193
+0~ 2~ 12~ 3~
+24 55000 12000
+A
+18 5
+A
+19 4
+#8101
+radiant vest~
+a radiant vest~
+A vest made of some glowing substance.~
+~
+9 64|1024 9
+8~ 0~ 0~ 0~
+30 12000 3000
+A
+19 2
+A
+1 3
+#8102
+helm radiant~
+a radiant helm~
+A helm glowing and pulsing with radiance.~
+~
+9 2|4|64|1024 17
+8~ 0~ 0~ 0~
+10 5000 1800
+A
+18 2
+#8103
+sleeves radiant~
+Aura of radiance~
+An aura lies here shimmering before you.~
+~
+9 2|4|64|1024 257
+7~ 0~ 0~ 0~
+10 12450 2200
+A
+18 2
+A
+19 2
+#8104
+shield aura force~
+a shimmering field of power~
+A pool of energy lies here.~
+~
+9 2|4|64|512 513
+7~ 0~ 0~ 0~
+5 500 100
+A
+20 -4
+A
+21 -6
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 8100
+nm In the Plane of Nirvana
+de
+You stand in a higher plane of absolute balance and order.  It is equally hot
+and cold, equally light and dark, and made of equal parts of solid and liquid.
+The plane extends to the west and east, while a strange nexial link lies
+under your feet.
+   A small, incongruous plaque is fixed in the fabric of existence here.
+~
+rf 2097152
+st 2
+an 81
+e 8101
+ede
+To the east, the plane extends for what seems to be forever.
+~
+w 8102
+wde
+To the west, the plane extends for what seems to be forever.
+~
+d 1949
+dde
+The nexial link leads back into the astral plane.
+~
+ed plaque
+The plaque reads:
+This area was originally written by Forstall for Rivers of Mud.
+Modifications by Alander of Rivers of Mud.
+Modifications were made by Andersen for the 4th Realm.
+~
+
+$room
+vn 8101
+nm The Plane of Nirvana
+de
+You are traveling the Plane of Nirvana.
+It is boundless to the east and west.
+~
+rf 2097152
+st 2
+an 81
+e 8103
+ede
+To the east, there seems to be a bend in the plane.
+~
+w 8100
+wde
+To the west, the plane seems to extend forever.
+~
+
+$room
+vn 8102
+nm The Plane of Nirvana
+de
+You are on a western stretch of the plane.  Boundaries to the east
+and west seem nonexistent.
+~
+rf 2097152
+st 2
+an 81
+e 8100
+ede
+The plane seems to stretch forever to the east.
+~
+w 8104
+wde
+The plane continues to the west where it appears to change direction.
+~
+
+$room
+vn 8103
+nm A Change in Direction
+de
+Here, the plane seems to direct you to the north.
+Also, the plane continues to the west.
+~
+rf 2097152
+st 2
+an 81
+n 8105
+nde
+The plane continues to the north with no end in sight.
+~
+w 8101
+wde
+The plane continues to the west with no end in sight.
+~
+
+$room
+vn 8104
+nm A Change in Direction
+de
+Here, the plane goes to the north and bends to the east.
+~
+rf 2097152
+st 2
+an 81
+n 8106
+nde
+The vast plane seems to have no end to the north.
+~
+e 8102
+ede
+To the east, the plane has no visible end.
+~
+
+$room
+vn 8105
+nm A North-South direction of the plane
+de
+The plane continues to the north and south.
+~
+rf 2097152
+st 2
+an 81
+n 8112
+nde
+To the north, the plane stretches as far as the eye can see.
+~
+s 8103
+sde
+To the south, the plane stretches as far as the eye can see.
+~
+
+$room
+vn 8106
+nm A North-South stretch of the plane
+de
+The plane continues to the north and the south.
+~
+rf 2097152
+st 2
+an 81
+n 8113
+nde
+To the north, the plane stretches as far as the eye can see.
+~
+s 8104
+sde
+To the south, the plane stretches as far as the eye can see.
+~
+
+$room
+vn 8107
+nm In the Tower of Nirvana
+de
+Entering the tower, there seems to be enough light to see by, but no source is
+visible.  The hall continues to the east, while a door lies to the west.
+~
+rf 8
+st 0
+an 81
+e 8110
+ede
+The hall continues east into oblivion.
+~
+w 8113
+wde
+A great door lies to the west.
+~
+wnm door
+wlo 1
+
+$room
+vn 8108
+nm A hallway in the Tower of Nirvana
+de
+You are in an east-west hallway in the tower.  To the west, the hall continues
+and a door lies to the east.
+~
+rf 8
+st 0
+an 81
+e 8112
+ede
+A great door lies to the east.
+~
+enm door
+elo 1
+w 8109
+wde
+The hallway continues west into oblivion.
+~
+
+$room
+vn 8109
+nm An east-west hallway in the Tower of Nirvana
+de
+The hallway continues to the east, and stretches to the west.
+~
+rf 8
+st 0
+an 81
+e 8108
+ede
+The hallway continues east into oblivion.
+~
+w 8111
+wde
+The hallway continues west into oblivion.
+~
+
+$room
+vn 8110
+nm An east-west passage in the Tower of Nirvana
+de
+A stone passage runs east and west through the tower.
+~
+rf 8
+st 0
+an 81
+e 8111
+ede
+The hallway continues east into oblivion.
+~
+w 8107
+wde
+The hallway continues west into oblivion.
+~
+
+$room
+vn 8111
+nm An intersection in the Tower of Nirvana
+de
+You are at an intersection where the east-west passage continues, but a large
+passage leads to the north.
+~
+rf 8
+st 0
+an 81
+n 8123
+nde
+The passage continues to the north where it seems to get wider.
+~
+e 8109
+ede
+The passage continues eastward into oblivion.
+~
+w 8110
+wde
+The passage continues westward into oblivion.
+~
+
+$room
+vn 8112
+nm At the door to the Tower of Nirvana
+de
+You stand on the plane where a mighty door lies to the west.
+The plane also continues north and southward.
+There is a large sign on the door.
+~
+rf 2097152
+st 2
+an 81
+n 8114
+nde
+The plane continues northward as far as the eye can see.
+~
+s 8105
+sde
+The plane continues southward as far as the eye can see.
+~
+w 8108
+wde
+A mighty door lies to the west.
+~
+wnm door
+wlo 1
+ed sign
+The sign reads:
+                     WARNING
+Only those brave of heart and high of level should
+enter the Tower of Nirvana.
+~
+
+$room
+vn 8113
+nm At the door to the Tower of Nirvana
+de
+The plane continues to the north and south, while a mighty door lies to the
+east.  There is a sign on the door.
+~
+rf 2097152
+st 2
+an 81
+n 8115
+nde
+The plane stretches to the north as far as the eye can see.
+~
+e 8107
+ede
+A mighty door sits to the east.
+~
+enm door
+elo 1
+s 8106
+sde
+The plane continues to the south as far as the eye can see.
+~
+ed sign
+The sign reads:
+                  WARNING!
+Only those brave of heart and high of level
+should attempt to enter the Tower of Nirvana.
+~
+
+$room
+vn 8114
+nm A north-south area of the Plane of Nirvana
+de
+The plane continues to the north and southward.
+~
+rf 2097152
+st 2
+an 81
+n 8127
+nde
+The plane continues endlessly to the north.
+~
+s 8112
+sde
+The plane continues endlessly to the south.
+~
+
+$room
+vn 8115
+nm A north-south area on the Plane of Nirvana
+de
+The plane continues to the north and south.
+~
+rf 2097152
+st 2
+an 81
+n 8128
+nde
+The plane continues endlessly to the north.
+~
+s 8113
+sde
+The plane continues endlessly to the south.
+~
+
+$room
+vn 8116
+nm Dead End
+de
+You stand at a dead end where the only exit appears to be west.
+~
+rf 8
+st 0
+an 81
+w 8118
+wde
+The passage continues to the west.
+~
+
+$room
+vn 8117
+nm Dead End
+de
+You are at what appears to be a dead end.  The only exit is back east.
+~
+rf 8
+st 0
+an 81
+e 8119
+ede
+The passage continues to the east.
+~
+
+$room
+vn 8118
+nm A Tertian's lair
+de
+You quite possibly have made a terrible mistake coming in here.
+Exits lead east and west.
+~
+rf 8
+st 0
+an 81
+e 8116
+ede
+The passage continues to the east.
+~
+w 8120
+wde
+The passage leads west where you can see a bright light ahead.
+~
+
+$room
+vn 8119
+nm A Tertian's lair
+de
+You might have made a terrible mistake coming here.
+Exits lead east and west.
+~
+rf 8
+st 0
+an 81
+e 8120
+ede
+The passage continues eastward where you can see a bright light.
+~
+w 8117
+wde
+The passage continues westward into oblivion.
+~
+
+$room
+vn 8120
+nm The Lair of Primus
+de
+You are in a large hall, with a massive pool of what appears to be pure energy
+in the center of the room.  Exits lead in all the cardinal directions.  From
+the pool rises the master of the Plane of Nirvana...
+~
+rf 8
+st 0
+an 81
+n 8124
+nde
+A passage leads north into the unknown.
+~
+e 8118
+ede
+A passage leads east into the unknown.
+~
+s 8121
+sde
+A passage leads south into the unknown.
+~
+w 8119
+wde
+A passage leads west into the unknown.
+~
+
+$room
+vn 8121
+nm A Tertian's lair
+de
+Maybe coming here wasn't such a hot idea.  You feel very unwelcome here.
+Exits lead north and south.
+~
+rf 8
+st 0
+an 81
+n 8120
+nde
+The passage leads north where you can see a bright light.
+~
+s 8122
+sde
+The passage leads south into the unknown.
+~
+
+$room
+vn 8122
+nm The office of a Quinton
+de
+You have stumbled upon the office of a page to Primus.
+Scrolls lie about the room along with some strange objects... you can't imagine
+what kind of creature would use them.  Exits lead in all the cardinal
+directions.
+~
+rf 8
+st 0
+an 81
+n 8121
+nde
+The passage heads northward where you can see nothing.
+~
+e 8146
+ede
+The passage goes east where you feel it might be bad to go.
+~
+s 8123
+sde
+The passage goes south into oblivion.
+~
+w 8153
+wde
+The passage heads westward into oblivion.
+~
+
+$room
+vn 8123
+nm A wide north-south passageway
+de
+You find yourself in a passage where the exits are north and south.
+~
+rf 8
+st 0
+an 81
+n 8122
+nde
+To the north, you spy an intersection of tunnels.
+~
+s 8111
+sde
+To the south you can barely make out a junction of passageways.
+~
+
+$room
+vn 8124
+nm A Tertian's lair
+de
+You find yourself in a lair of a Tertian.  Exits lead north and south.
+~
+rf 8
+st 0
+an 81
+n 8125
+nde
+To the north, you can make out an intersection of tunnels.
+~
+s 8120
+sde
+To the south, you can see a bright light.
+~
+
+$room
+vn 8125
+nm A north south tunnel
+de
+You are in a passage where the only exits are north and south.
+~
+rf 8
+st 0
+an 81
+n 8126
+nde
+Far to the north you can see a door.
+~
+s 8124
+sde
+To the south you stare into darkness.
+~
+
+$room
+vn 8126
+nm An intersection of passages
+de
+You stand at an intersection.  Exits lead off into all the cardinal
+directions.  A door lies to the north, allowing passage out.
+~
+rf 8
+st 0
+an 81
+n 8131
+nde
+You see a massive door.
+~
+nnm door
+nlo 1
+e 8132
+ede
+To the east, you spy a dark passage.
+~
+s 8125
+sde
+To the south you stare into oblivion.
+~
+w 8139
+wde
+To the west, you spy a dark passage.
+~
+
+$room
+vn 8127
+nm A change of direction
+de
+The plane curves from the south to the west.
+~
+rf 2097152
+st 2
+an 81
+s 8114
+sde
+Looking south, you see the plane extending beyond view.
+~
+w 8130
+wde
+Looking west, you can't fathom how far the plane extends.
+~
+
+$room
+vn 8128
+nm A change of direction
+de
+Here, the plane curves from south to east.
+~
+rf 2097152
+st 2
+an 81
+e 8129
+ede
+The plane heads east from here. You can't see the end of it.
+~
+s 8115
+sde
+Looking south, you view the plane extending for miles.
+~
+
+$room
+vn 8129
+nm An east-west route on the Plane of Nirvana
+de
+Exits lead east and west.
+~
+rf 2097152
+st 2
+an 81
+e 8131
+ede
+Looking east, you spy a door far off in the distance.
+~
+w 8128
+wde
+Looking west, in the distance you can spy a curve south.
+~
+
+$room
+vn 8130
+nm An east-west route on The Plane of Nirvana
+de
+Exits lead east and west.
+~
+rf 2097152
+st 2
+an 81
+e 8127
+ede
+Looking east, you can see a bend in the distance.
+~
+w 8131
+wde
+Glancing west, you can spy a door far off in the distance.
+~
+
+$room
+vn 8131
+nm At a door into the Tower of Nirvana
+de
+The plane of Nirvana goes east and west.
+A large door is to the south.
+A sign has been posted outside the door.
+~
+rf 2097152
+st 2
+an 81
+e 8130
+ede
+Looking east, you see more of the passage.
+~
+s 8126
+sde
+A large door blocks the way to the south.
+~
+snm door
+slo 1
+w 8129
+wde
+Looking west, you see more of the passage.
+~
+ed sign
+The sign reads:
+                  WARNING!
+Only those brave of heart and high of level
+should attempt to enter the Tower of Nirvana.
+~
+
+$room
+vn 8132
+nm A Junction in the passage
+de
+Here, passages lead off in all cardinal directions.
+~
+rf 8
+st 0
+an 81
+n 8133
+nde
+Looking north, you spy a small room in the distance.
+~
+e 8135
+ede
+Eastward, the passage continues in the darkness.
+~
+s 8134
+sde
+South of here is a small room.
+~
+w 8126
+wde
+West, you spy an intersection.
+~
+
+$room
+vn 8133
+nm The office of the Octon
+de
+You are in a small room. The only exit is south.
+~
+rf 8
+st 0
+an 81
+s 8132
+sde
+Looking south, you see an intersection.
+~
+
+$room
+vn 8134
+nm A small room
+de
+The only exit is north.
+~
+rf 8
+st 0
+an 81
+n 8132
+nde
+Looking north, you spy an intersection.
+~
+
+$room
+vn 8135
+nm A passageway
+de
+Exits lead in all cardinal directions.
+~
+rf 8
+st 0
+an 81
+n 8136
+nde
+Looking north, you spy an average-sized room.
+~
+e 8138
+ede
+Looking east, you can make out a large room.
+~
+s 8137
+sde
+Looking south, you can see an average room.
+~
+w 8132
+wde
+Looking west, you can see an intersection ahead.
+~
+
+$room
+vn 8136
+nm Lair of a Hexton
+de
+You are in a room that is in complete disrepair.  Items are thrown throughout
+the room making them worthless piles of junk.
+The only exit is back south.
+~
+rf 8
+st 0
+an 81
+s 8135
+sde
+Looking south, you can make out a passage.
+~
+
+$room
+vn 8137
+nm Office of a Hexton
+de
+A makeshift desk forms the center of this room.  The only exit is north.
+~
+rf 8
+st 0
+an 81
+n 8135
+nde
+Looking north, you can make out a hallway.
+~
+
+$room
+vn 8138
+nm Office of a Secundus
+de
+You are standing in an office of one of the Viceroys of the Plane of Nirvana.
+The occupant doesn't look real thrilled with your presence.  The only exit is
+west.
+~
+rf 8
+st 0
+an 81
+w 8135
+wde
+Looking west, you can see a long hallway.
+~
+
+$room
+vn 8139
+nm A Junction in the hallway
+de
+You are standing in a junction. Exits lead in all the cardinal directions.
+~
+rf 8
+st 0
+an 81
+n 8140
+nde
+To the north, you spy a small room.
+~
+e 8126
+ede
+To the east, you see a quadruple junction.
+~
+s 8141
+sde
+To the south you see a small room.
+~
+w 8142
+wde
+To the west, the passageway continues.
+~
+
+$room
+vn 8140
+nm Office of an Octon
+de
+You see a messy room with papers scattered everywhere.
+The only exit leads back to the south.
+~
+rf 8
+st 0
+an 81
+s 8139
+sde
+To the south you can make out a junction.
+~
+
+$room
+vn 8141
+nm Office of a Septon
+de
+A neat and tidy room, it appears to be inhabited by a neatness freak.  The only
+exit lies to the north.
+~
+rf 8
+st 0
+an 81
+n 8139
+nde
+To the north you see a junction.
+~
+
+$room
+vn 8142
+nm An east-west passage
+de
+An east-west passage crosses a north-south passage here.
+~
+rf 8
+st 0
+an 81
+n 8143
+nde
+You can see a room to the north.
+~
+e 8139
+ede
+To the east you can see a junction.
+~
+s 8144
+sde
+To the south you can make out an average-sized room.
+~
+w 8145
+wde
+To the west you can see what appears to be a cavernous room.
+~
+
+$room
+vn 8143
+nm The Barracks
+de
+A dusty room, with an almost intolerable odor, the barracks are being inspected
+by a Hexton and his personal entourage.
+The only exit lies to the south.
+~
+rf 8
+st 0
+an 81
+s 8142
+sde
+To the south you can see a junction.
+~
+
+$room
+vn 8144
+nm The Commander's Post
+de
+You have stumbled onto the office of the Commander of the forces in the Plane
+of Nirvana.  The room is well furnished and a sense of courage and bravery
+overtakes you as you enter the room.  The only exit lies to the north.
+~
+rf 8
+st 0
+an 81
+n 8142
+nde
+To the north you can visualize a junction of passages.
+~
+
+$room
+vn 8145
+nm The chamber of the second Secundus
+de
+This huge room is furnished with the finest, and a personal legion guards the
+Secundus. The only exit is to the east.
+~
+rf 8
+st 0
+an 81
+e 8142
+ede
+To the east you can see a junction.
+~
+
+$room
+vn 8146
+nm A Passageway
+de
+You are in a well-lit passage.  A sense of foreboding danger envelops you.
+Exits lead in all cardinal directions.
+~
+rf 8
+st 0
+an 81
+n 8147
+nde
+To the north you can see a small chamber.
+~
+e 8149
+ede
+To the east, the passage continues.
+~
+s 8148
+sde
+To the south, a chamber can be seen.
+~
+w 8122
+wde
+To the west, a large tunnel can be found.
+~
+
+$room
+vn 8147
+nm Chamber of the Octon
+de
+A small room, sparsely furnished, it leaves you with a sense of fear.  The
+only exit is to the south.
+~
+rf 8
+st 0
+an 81
+s 8146
+sde
+To the south you can see a passage.
+~
+
+$room
+vn 8148
+nm Chamber of the Nonaton
+de
+You have entered the chamber of the principal law and order overseers.  The
+only exit lies to the north.
+~
+rf 8
+st 0
+an 81
+n 8146
+nde
+To the north you can see a passageway.
+~
+
+$room
+vn 8149
+nm End of the passageway
+de
+You have reached the end of a long east-west passage.  The passage continues to
+the west, and rooms lie to the north, south, and east.
+~
+rf 8
+st 0
+an 81
+n 8150
+nde
+To the north you can see a room.
+~
+e 8152
+ede
+To the east you can make out a large chamber.
+~
+s 8151
+sde
+To the south, a room can be seen.
+~
+w 8146
+wde
+To the west, the passageway continues.
+~
+
+$room
+vn 8150
+nm Chamber of a Hexton
+de
+You have entered the chamber of a Hexton.  Trophies adorn the walls, some of
+which are human. The only exit is to the south.
+~
+rf 8
+st 0
+an 81
+s 8149
+sde
+To the south you can see a passageway.
+~
+
+$room
+vn 8151
+nm Chamber of a Hexton
+de
+You have entered a room where you are not very popular. The only exit lies
+northbound.
+~
+rf 8
+st 0
+an 81
+n 8149
+nde
+To the north you can see a passage.
+~
+
+$room
+vn 8152
+nm Chamber of the Secundus
+de
+A large cavernous room, this chamber serves as the sleeping quarters for the
+third Secundus, Viceroy to Primus. The only exit lies to the west.
+~
+rf 8
+st 0
+an 81
+w 8149
+wde
+To the west you can see a passageway.
+~
+
+$room
+vn 8153
+nm A passageway
+de
+You are in a passageway where you may go in any cardinal direction.
+~
+rf 8
+st 0
+an 81
+n 8154
+nde
+To the north lies a small chamber.
+~
+e 8122
+ede
+To the east, a main passage forms a junction.
+~
+s 8155
+sde
+To the south, you can spot a small room.
+~
+w 8159
+wde
+To the west, the passageway continues.
+~
+
+$room
+vn 8154
+nm A small chamber
+de
+You are in a small cramped chamber.  The only exit lies to the south.
+~
+rf 8
+st 0
+an 81
+s 8153
+sde
+To the south you can see a passage.
+~
+
+$room
+vn 8155
+nm A cramped room
+de
+You are in a small, crowded room.  The only exit appears to lie to the north.
+~
+rf 8
+st 0
+an 81
+n 8153
+nde
+To the north, you can see a passageway.
+~
+
+$room
+vn 8156
+nm A large room
+de
+You have entered a room where you are not wanted.  The only exit lies to the
+south.
+~
+rf 8
+st 0
+an 81
+s 8159
+sde
+To the south you can visualize an east-west passage.
+~
+
+$room
+vn 8157
+nm A room
+de
+You have entered a room where there was obviously a hurried move going on.
+The only exit lies to the north.
+~
+rf 8
+st 0
+an 81
+n 8159
+nde
+To the north you can make out a passageway.
+~
+
+$room
+vn 8158
+nm Chamber of The First Secundus
+de
+You have disturbed the rest of the First Viceroy to Primus the Prime, The
+Secundus.  He does not look like a happy camper. The only exit lies to the
+east.
+~
+rf 8
+st 0
+an 81
+e 8159
+ede
+To the east you can spot a hallway.
+~
+
+$room
+vn 8159
+nm Junction in the hallway
+de
+Exits lead off in all of the cardinal directions.
+~
+rf 8
+st 0
+an 81
+n 8156
+nde
+To the north lies a large chamber.
+~
+e 8153
+ede
+To the east, the passage continues.
+~
+s 8157
+sde
+To the south, a small chamber can be found.
+~
+w 8158
+wde
+To the west lies a monstrous room.
+~
+
+
+$native RESETS END_NATIVE_RESETS
+*
+* Nirvana originally written by Forstall for Rivers of Mud.
+* Modifications by Andersen for 4th Realm.
+* Further equipment by Yaz for 4th Realm
+*
+M 0 8100 10 8102        tridrones
+M 0 8100 10 8113
+M 0 8100 10 8129
+M 0 8100 10 8127
+M 0 8100 10 8103
+*
+M 0 8101 9 8101         quadrones
+M 0 8101 9 8128
+M 0 8101 9 8112
+*
+M 0 8102 6 8111         pentadrones
+M 0 8102 6 8131
+M 0 8102 6 8138
+M 0 8102 6 8145
+M 0 8102 6 8158
+M 0 8102 6 8152
+*
+M 0 8103 1 8155         decaton
+*
+M 0 8104 1 8148         nonaton
+*
+M 0 8105 4 8140         octons
+M 0 8105 4 8133
+M 0 8105 4 8154
+M 0 8105 4 8147
+*
+M 0 8106 2 8141         septon
+M 0 8106 2 8134
+*
+M 0 8107 8 8143         hextons
+M 0 8107 8 8144
+M 0 8107 8 8136
+M 0 8107 8 8137
+M 0 8107 8 8150
+M 0 8107 8 8151
+M 0 8107 8 8156
+M 0 8107 8 8157
+*
+M 0 8108 4 8122         quintons
+M 0 8108 4 8116
+M 0 8108 4 8125
+M 0 8108 4 8117
+*
+M 0 8109 4 8119         tertians
+M 0 8109 4 8124
+M 0 8109 4 8118
+M 0 8109 4 8121
+*
+M 0 8110 4 8138         secundi
+M 0 8110 4 8145
+M 0 8110 4 8158
+M 0 8110 4 8152
+*
+M 0 8111 1 8120         Primus
+E 1 8100 80 16          Realms sword
+E 1 8101 8 5            Radiant Vest
+E 1 8102 8 6            Radiant Helm
+E 1 8103 8 10           Radiant Sleeves
+E 1 8104 3 11           Radiant Shield
+*
+D 0 8107 3 1            Close doors leading into the tower
+D 0 8108 1 1
+D 0 8112 3 1
+D 0 8113 1 1
+D 0 8126 0 1
+D 0 8131 2 1
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M 8100 spec_thief               Tridrone
+M 8106 spec_cast_cleric         Septon
+M 8107 spec_cast_cleric         Hexton
+M 8108 spec_cast_cleric         Quinton
+M 8109 spec_cast_mage           Tertian
+M 8110 spec_cast_mage           Secundus
+M 8111 spec_cast_mage           Primus
+S
+END_NATIVE_SPECIALS
+

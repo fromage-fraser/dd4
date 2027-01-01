@@ -1,6 +1,5 @@
-#AREA   Raff~    Dangerous Neighborhood~
+#AREA Raff~ Dangerous Neighborhood~
 5 15 0 100
-
 
 #MOBILES
 #2101
@@ -104,8 +103,6 @@ His fangs are blood-stained from hearty meals of ... steak?!
 < dog~ common~
 MobWeight 30
 #0
-
-
 
 #OBJECTS
 #2101
@@ -258,8 +255,6 @@ A single gold coin shines brilliantly in your palm.
 ~
 #0
 
-
-
 #ROOMS
 #2101
 A Dark Alleyway~
@@ -272,15 +267,16 @@ Another section of graffiti says "Raff Rules!"
 There is a boulevard to the east and Wall Road East is to the west.
 ~
 21 5 1
-D3
-~
-~
-0 -1 2172
-D1
+D 1
 ~
 ~
 0 -1 2102
+D 3
+~
+~
+0 -1 2172
 S
+
 #2102
 Beginning of White Dragon Boulevard~
 This section of town has been overrun by the Ogre gang. Even the police
@@ -291,19 +287,20 @@ to the west and the street continues east. An overgrown lot is to the
 south.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2103
-D2
+D 2
 ~
 ~
 0 -1 2109
-D3
+D 3
 ~
 ~
 0 -1 2101
 S
+
 #2103
 Along White Dragon Boulevard~
 Everywhere you look you see signs of recent violence. Patches of blood
@@ -312,19 +309,20 @@ and there. An overgrown lot is to the south. White Dragon Boulevard
 leads east and west.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2104
-D2
+D 2
 ~
 ~
 0 -1 2110
-D3
+D 3
 ~
 ~
 0 -1 2102
 S
+
 #2104
 White Dragon Boulevard at Armory~
 Only gang members dare wander the streets here.
@@ -332,19 +330,20 @@ What used to be the armory lies to the south.  White Dragon Boulevard
 leads east and west.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2105
-D2
+D 2
 ~
 ~
 0 -1 2111
-D3
+D 3
 ~
 ~
 0 -1 2103
 S
+
 #2105
 White Dragon Blvd.~
 Black Dragon Avenue used to run south from here but the way has been
@@ -352,15 +351,16 @@ blocked by the toppling of a building into the street. White Dragon
 Boulevard continues east and west.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2106
-D3
+D 3
 ~
 ~
 0 -1 2104
 S
+
 #2106
 Corner of Ice and White Dragon~
 Ice Dragon Way leads south from here. It used to run the whole length of
@@ -368,19 +368,20 @@ the neighborhood and was lined with beautiful crystal sculptures. White
 Dragon Boulevard leads east and west from here.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2107
-D2
+D 2
 ~
 ~
 0 -1 2113
-D3
+D 3
 ~
 ~
 0 -1 2105
 S
+
 #2107
 White Dragon Boulevard~
 A once majestic inn with a white marble facade lies to the south.
@@ -388,30 +389,32 @@ Unfortunately, it has fallen into disrepair and decay.  You can continue
 east or west.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2108
-D3
+D 3
 ~
 ~
 0 -1 2106
 S
+
 #2108
 Corner of Bronze and White Dragon~
 This is the north-east corner of the neighborhood. White Dragon
 Boulevard heads west and Bronze Dragon Street heads south.
 ~
 21 0 1
-D2
+D 2
 ~
 ~
 0 -1 2115
-D3
+D 3
 ~
 ~
 0 -1 2107
 S
+
 #2109
 An over-grown lot~
 A huge building was going to be built here, but they gave the
@@ -419,15 +422,16 @@ project up when violence took over the town.  Now it is just a
 weed-strewn plot of land.  The lot continues east and there is a road north.
 ~
 21 0 2
-D0
+D 0
 ~
 ~
 0 -1 2102
-D1
+D 1
 ~
 ~
 0 -1 2110
 S
+
 #2110
 East end of an over-grown plot of land~
 This was planned to be a park, but the developer was scared out
@@ -436,19 +440,20 @@ park was started to the south.  The lot continues west and there
 is a street to the north.
 ~
 21 0 2
-D0
+D 0
 ~
 ~
 0 -1 2103
-D2
+D 2
 ~
 ~
 0 -1 2116
-D3
+D 3
 ~
 ~
 0 -1 2109
 S
+
 #2111
 Armory~
 Well actually, this is what USED to be the armory.  The equipment has
@@ -457,30 +462,32 @@ building has been bashed down, allowing you to go south.  White
 Dragon Boulevard is north.
 ~
 21 8 1
-D0
+D 0
 ~
 ~
 0 -1 2104
-D2
+D 2
 ~
 ~
 0 -1 2117
 S
+
 #2112
 A Bend in the Way~
 Ice Dragon Way bends east and south from here.  You notice a lot of
 blood dried into the dirt here.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2113
-D2
+D 2
 ~
 ~
 0 -1 2118
 S
+
 #2113
 Ice Dragon Bend~
 Ice Dragon Way bends to the north and west here.  There are footprints
@@ -488,19 +495,20 @@ here.  They seem to indicate a large struggle took place here
 recently.  What used to be the town Magic shop is to the east.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2106
-D1
+D 1
 ~
 ~
 0 -1 2114
-D3
+D 3
 ~
 ~
 0 -1 2112
 S
+
 #2114
 The remains of the magic shop~
 The wizard was tough but he couldn't take on 50 of them at once.  So he
@@ -509,34 +517,36 @@ The front door leads west back out to the street.  There is a back
 door leading to another street to the east.
 ~
 21 8 1
-D1
+D 1
 ~
 ~
 0 -1 2115
-D3
+D 3
 ~
 ~
 0 -1 2113
 S
+
 #2115
 Bronze Dragon Street at wizard's back door~
 Bronze Dragon Street goes north and south. The back door to what remains
 of the magic shop is west.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2108
-D2
+D 2
 ~
 ~
 0 -1 2120
-D3
+D 3
 ~
 ~
 0 -1 2114
 S
+
 #2116
 Dracolich Plaza~
 They began construction of a pleasant plaza here. You wouldn't have
@@ -546,15 +556,16 @@ ground. There is a shortcut to the east and an overgrown lot of land to
 the north.
 ~
 21 0 2
-D0
+D 0
 ~
 ~
 0 -1 2110
-D1
+D 1
 ~
 ~
 0 -1 2117
 S
+
 #2117
 Shortcut~
 This is a shortcut between Dracolich Plaza and the center of town.
@@ -562,19 +573,20 @@ Dracolich Plaza is to the west and the shortcut continues south. To the
 north you can clamber through the smashed back wall of the armory.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2111
-D2
+D 2
 ~
 ~
 0 -1 2121
-D3
+D 3
 ~
 ~
 0 -1 2116
 S
+
 #2118
 Ice Dragon Way~
 Several smashed crystal statues line the Way here.  You begin to wonder
@@ -582,19 +594,20 @@ who smashed them, and with what.  The Way bends out of sight to the north
 and continues south.  To the east is a courtyard.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2112
-D1
+D 1
 ~
 ~
 0 -1 2119
-D2
+D 2
 ~
 ~
 0 -1 2122
 S
+
 #2119
 Courtyard North~
 Once it was the courtyard of a beautiful building complex.  But alas,
@@ -603,44 +616,47 @@ you wonder how many people have died here too.  The courtyard extends
 to the south and there is a road to the west.
 ~
 21 8 1
-D2
+D 2
 ~
 ~
 0 -1 2123
-D3
+D 3
 ~
 ~
 0 -1 2118
 S
+
 #2120
 Bronze Dragon Street~
 There used to be a gate out to the east here which led to distant lands.
 The gate has rusted permanently shut.  The street goes north and south.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2115
-D2
+D 2
 ~
 ~
 0 -1 2125
 S
+
 #2121
 Shortcut~
 The shortcut extends north.  There is a street to the east.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2117
-D1
+D 1
 ~
 ~
 0 -1 2122
 S
+
 #2122
 Ice Dragon Way~
 The Way continues north and intersects with Yellow Dragon Road to the
@@ -648,19 +664,20 @@ south. For some reason, you somehow realize that there is a shortcut to
 the west that leads to Dracolich Plaza.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2118
-D2
+D 2
 ~
 ~
 0 -1 2127
-D3
+D 3
 ~
 ~
 0 -1 2121
 S
+
 #2123
 Courtyard South~
 Once full of lush green plants, it is now barren of growth.  A set of
@@ -669,15 +686,16 @@ stairs 3-15.  The courtyard extends north and there is a street to
 the south.
 ~
 21 8 1
-D0
+D 0
 ~
 ~
 0 -1 2119
-D2
+D 2
 ~
 ~
 0 -1 2128
 S
+
 #2124
 Old Abandoned Warehouse~
 Once the center of a lucrative storage business, it has fallen to
@@ -686,86 +704,91 @@ Ogre gang.  The gang leader runs his reign of terror from here.
 There is a wooden door barely on the hinges to the east.
 ~
 21 9 1
-D1
+D 1
 ~
 wooden door east~
 1 -1 2125
 S
+
 #2125
 Bronze Dragon Street at Warehouse~
 The street runs north and south.  There is an old wooden door leading
 to a warehouse to the west.  The warehouse LOOKS abandoned. . .
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2120
-D2
+D 2
 ~
 ~
 0 -1 2130
-D3
+D 3
 ~
 wooden door west~
 1 -1 2124
 S
+
 #2126
 Yellow Dragon Road~
 Yellow Dragon Road is the southern boundary of Ogre Territory. The road
 extends east. You enter No Man's Land to the south.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2127
-D2
+D 2
 ~
 ~
 0 -1 2131
 S
+
 #2127
 Yellow Dragon Road~
 The road runs east and west.  Ice Dragon Way leads north from here.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2122
-D1
+D 1
 ~
 ~
 0 -1 2128
-D3
+D 3
 ~
 ~
 0 -1 2126
 S
+
 #2128
 Yellow Dragon Road~
 The road continues east and west. There is a courtyard to the north. You
 enter No Man's Land to the south.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2123
-D1
+D 1
 ~
 ~
 0 -1 2129
-D2
+D 2
 ~
 ~
 0 -1 2133
-D3
+D 3
 ~
 ~
 0 -1 2127
 S
+
 #2129
 Yellow Dragon Road~
 There is a barred window to the north. There appears to be a light
@@ -773,34 +796,36 @@ coming from the cracks around it. The road extends east and west from
 here. Or you can enter No Man's Land south from here.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2130
-D2
+D 2
 ~
 ~
 0 -1 2134
-D3
+D 3
 ~
 ~
 0 -1 2128
 S
+
 #2130
 Yellow Dragon Road~
 Bronze Dragon Street intersects here and runs north.  Yellow Dragon ends
 here but continues to the west.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2125
-D3
+D 3
 ~
 ~
 0 -1 2129
 S
+
 #2131
 NO MAN'S LAND~
 A few yellow kerbstones poke through the rubble at your feet. Yellow
@@ -808,19 +833,20 @@ Dragon Road is just north of here. To the east and south lies No Man's
 Land, where the two gangs usually start their fights.
 ~
 21 0 5
-D0
+D 0
 ~
 ~
 0 -1 2126
-D1
+D 1
 ~
 ~
 0 -1 2132
-D2
+D 2
 ~
 ~
 0 -1 2136
 S
+
 #2132
 NO MAN'S LAND~
 Somebody's painted an ogre on the wall to the north. Somebody else has
@@ -828,19 +854,20 @@ knocked most of its teeth out with a brick. You pick your way over the
 loose masonry. No Man's Land continues east, west and south.
 ~
 21 0 5
-D1
+D 1
 ~
 ~
 0 -1 2133
-D2
+D 2
 ~
 ~
 0 -1 2137
-D3
+D 3
 ~
 ~
 0 -1 2131
 S
+
 #2133
 NO MAN'S LAND~
 A trail of boot prints cuts straight through the dust and broken paving
@@ -848,23 +875,24 @@ from Yellow Dragon Road to the north. Follow it south and you'll come
 out on Hector Street. Heaps of rubble stretch away to the east and west.
 ~
 21 0 5
-D0
+D 0
 ~
 ~
 0 -1 2128
-D1
+D 1
 ~
 ~
 0 -1 2134
-D2
+D 2
 ~
 ~
 0 -1 2138
-D3
+D 3
 ~
 ~
 0 -1 2132
 S
+
 #2134
 NO MAN'S LAND~
 Through the bars of a window beyond Yellow Dragon Road you catch a
@@ -872,23 +900,24 @@ glimmer of light. You can scramble north to the road from here. No Man's
 Land continues east, west and south.
 ~
 21 0 5
-D0
+D 0
 ~
 ~
 0 -1 2129
-D1
+D 1
 ~
 ~
 0 -1 2135
-D2
+D 2
 ~
 ~
 0 -1 2139
-D3
+D 3
 ~
 ~
 0 -1 2133
 S
+
 #2135
 NO MAN'S LAND~
 At the eastern end of No Man's Land a heap of broken stone rises almost
@@ -896,15 +925,16 @@ to the rooftops. The only way around it is to the south. You can also
 head back west along the rubble.
 ~
 21 0 5
-D2
+D 2
 ~
 ~
 0 -1 2140
-D3
+D 3
 ~
 ~
 0 -1 2134
 S
+
 #2136
 NO MAN'S LAND~
 A narrow track winds between two piles of bricks and comes out at the
@@ -912,19 +942,20 @@ bend in Hector Street to the south. North and east, the ground is so
 badly torn up that it's hard to tell where the street used to be.
 ~
 21 0 5
-D0
+D 0
 ~
 ~
 0 -1 2131
-D1
+D 1
 ~
 ~
 0 -1 2137
-D2
+D 2
 ~
 ~
 0 -1 2141
 S
+
 #2137
 NO MAN'S LAND~
 Someone has tried to patch the paving with broken roof tiles. You find
@@ -932,19 +963,20 @@ out how well that worked when one tips up under your heel. A wall blocks
 the way south towards the old bakery. You can go north, east or west.
 ~
 21 0 5
-D0
+D 0
 ~
 ~
 0 -1 2132
-D1
+D 1
 ~
 ~
 0 -1 2138
-D3
+D 3
 ~
 ~
 0 -1 2136
 S
+
 #2138
 NO MAN'S LAND~
 From here you can see straight down Achilles Avenue across Hector Street
@@ -952,23 +984,24 @@ to the south. Boot prints lead north through the rubble towards Yellow
 Dragon Road. No Man's Land continues east and west.
 ~
 21 0 5
-D0
+D 0
 ~
 ~
 0 -1 2133
-D1
+D 1
 ~
 ~
 0 -1 2139
-D2
+D 2
 ~
 ~
 0 -1 2143
-D3
+D 3
 ~
 ~
 0 -1 2137
 S
+
 #2139
 NO MAN'S LAND~
 A few bright specks glitter in the rubble below the ruined jeweller's
@@ -976,19 +1009,20 @@ shop. Just broken glass. There's no way through to the south, but you
 can pick your way north, east or west.
 ~
 21 0 5
-D0
+D 0
 ~
 ~
 0 -1 2134
-D1
+D 1
 ~
 ~
 0 -1 2140
-D3
+D 3
 ~
 ~
 0 -1 2138
 S
+
 #2140
 NO MAN'S LAND~
 Two gangs have painted their names on opposite sides of the same broken
@@ -996,38 +1030,40 @@ wall. The last of the rubble gives way to Hector Street to the south. No
 Man's Land stretches away to the north and west.
 ~
 21 0 5
-D0
+D 0
 ~
 ~
 0 -1 2135
-D2
+D 2
 ~
 ~
 0 -1 2145
-D3
+D 3
 ~
 ~
 0 -1 2139
 S
+
 #2141
 Bend in Hector Street~
 Hector Street bends to the east and the south here. "No Man's Land"
 entrance is to the north.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2136
-D1
+D 1
 ~
 ~
 0 -1 2142
-D2
+D 2
 ~
 ~
 0 -1 2146
 S
+
 #2142
 Hector Street at Bakery~
 Hector Street runs east and west. The Bakery used to be to the south but
@@ -1035,15 +1071,16 @@ the entrance is sealed off. Probably just a bunch of stale pies in there
 anyways.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2143
-D3
+D 3
 ~
 ~
 0 -1 2141
 S
+
 #2143
 Another corner of Hector and Achilles streets~
 Achilles Avenue heads to the south and Hector runs east and west. There
@@ -1051,23 +1088,24 @@ is an entrance to "No Man's Land" to the north. On the southwest corner
 of this intersection, it looks like a building was recently burned down.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2138
-D1
+D 1
 ~
 ~
 0 -1 2144
-D2
+D 2
 ~
 ~
 0 -1 2147
-D3
+D 3
 ~
 ~
 0 -1 2142
 S
+
 #2144
 Hector Street at Jeweler~
 Once a bright spot in the town, it now looks like one of the
@@ -1075,15 +1113,16 @@ hardest hit by the violence.  The building could collapse at any
 moment.  The street continues east and west.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2145
-D3
+D 3
 ~
 ~
 0 -1 2143
 S
+
 #2145
 Corner of Ajax and Hector~
 There is a grand fountain to the east but the water doesn't look good to
@@ -1091,19 +1130,20 @@ drink. Ajax Street heads south and Hector goes back west. "No Man's
 Land" is to the north.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2140
-D2
+D 2
 ~
 ~
 0 -1 2149
-D3
+D 3
 ~
 ~
 0 -1 2144
 S
+
 #2146
 Hector Street~
 The street is full of garbage here.  An odd building lies to the west,
@@ -1111,15 +1151,16 @@ but you don't seem to be able to find a way into it.  The street
 runs north and south here.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2141
-D2
+D 2
 ~
 ~
 0 -1 2150
 S
+
 #2147
 Achilles Avenue~
 The town bards sang of the victory parades that used to pass along this
@@ -1127,15 +1168,16 @@ route.  It was once a major way through the center of town.  The street
 goes south to a bend and north to an intersection.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2143
-D2
+D 2
 ~
 ~
 0 -1 2152
 S
+
 #2148
 A small ruined chapel~
 This was a small temple built to honor the minor gods and goddesses.
@@ -1144,11 +1186,12 @@ defilement is that it is the hangout of the Troll gang.  There is a street to
 the east through a rusty metal door.
 ~
 21 9 1
-D1
+D 1
 ~
 rusted door metal~
 1 -1 2149
 S
+
 #2149
 Ajax Avenue at chapel~
 The temple to honor the minor gods is through a rusty metal door
@@ -1156,19 +1199,20 @@ to the west.  The street continues north and south.  You hear the
 muffled sounds of screams coming from the chapel.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2145
-D2
+D 2
 ~
 ~
 0 -1 2154
-D3
+D 3
 ~
 rusted door metal~
 1 -1 2148
 S
+
 #2150
 First intersection of Hector and Achilles~
 There is a large statue here depicting a battle between two great
@@ -1178,19 +1222,20 @@ You can head east along the cemetery fence or south down Achilles
 Avenue.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2146
-D1
+D 1
 ~
 ~
 0 -1 2151
-D2
+D 2
 ~
 ~
 0 -1 2156
 S
+
 #2151
 Hector street~
 A large open space, possibly a cemetery, lies to the south.
@@ -1199,34 +1244,36 @@ which prevents you from entering the area.  The street
 continues east and west.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2152
-D3
+D 3
 ~
 ~
 0 -1 2150
 S
+
 #2152
 A bend in the road~
 Achilles Avenue bends to the north and west here.  There
 is also a narrow alley to the south.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2147
-D2
+D 2
 ~
 ~
 0 -1 2157
-D3
+D 3
 ~
 ~
 0 -1 2151
 S
+
 #2153
 What is left of the weaponshop~
 It doesn't even look like those punks gave the weaponsmith a
@@ -1236,11 +1283,12 @@ It looks like a great deal of carnage happened here.  The way
 out to the east leads out onto a street.
 ~
 21 8 0
-D1
+D 1
 ~
 ~
 0 -1 2154
 S
+
 #2154
 Ajax street at Weaponshop (or whats left of it)~
 Ajax Street runs north and south. To the west you can step into what's
@@ -1248,19 +1296,20 @@ left of the weapon shop. The stables used to be to the east, but I bet
 all the horses are dead or gone.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2149
-D2
+D 2
 ~
 ~
 0 -1 2159
-D3
+D 3
 ~
 ~
 0 -1 2153
 S
+
 #2155
 Khan Park~
 Not really a "park" as you and I would think of it but it seems queerly
@@ -1270,34 +1319,36 @@ constructed here. There is a street to the east and another to the
 south.
 ~
 21 0 2
-D1
+D 1
 ~
 ~
 0 -1 2156
-D2
+D 2
 ~
 ~
 0 -1 2162
 S
+
 #2156
 Achilles avenue at entrance to park~
 A ... park?! lies to the west.  The street runs south to an
 intersection and curves to the north.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2150
-D2
+D 2
 ~
 ~
 0 -1 2163
-D3
+D 3
 ~
 ~
 0 -1 2155
 S
+
 #2157
 A bend in Ajax~
 The road bends south and east here. You barely notice a small alley
@@ -1305,19 +1356,20 @@ leading north. Some kind of tunnel entrance is to the west but it has
 been crushed under its own weight.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2152
-D1
+D 1
 ~
 ~
 0 -1 2158
-D2
+D 2
 ~
 ~
 0 -1 2164
 S
+
 #2158
 Ajax street~
 A once prideful guildhouse was on the northeast corner of this
@@ -1325,34 +1377,36 @@ intersection. Most of the walls and ceiling have long since been
 demolished. An inn/pub is to the south. Ajax Street runs east and west.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2159
-D2
+D 2
 ~
 ~
 0 -1 2165
-D3
+D 3
 ~
 ~
 0 -1 2157
 S
+
 #2159
 Curve in the road~
 The street goes north or west from here.  A narrow street once
 headed southeast from here.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2154
-D3
+D 3
 ~
 ~
 0 -1 2158
 S
+
 #2160
 A wide alleyway~
 The sides of the alleyway have been vandalized many times.
@@ -1364,11 +1418,12 @@ In another spot it says "now entering Troll territory..."
 A major road lies to the east.
 ~
 21 5 1
-D1
+D 1
 ~
 ~
 0 -1 2161
 S
+
 #2161
 Alexander Road~
 You see many gang members walking around looking for
@@ -1378,15 +1433,16 @@ homes are boarded up and uninhabitable.  The road continues
 east and west.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2162
-D3
+D 3
 ~
 ~
 0 -1 2160
 S
+
 #2162
 Alexander Street at park entrance~
 Alexander Road leads west towards a wide alley. Khan Park lies to the
@@ -1394,34 +1450,36 @@ north and a passage between two buildings leads to another street to the
 south.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2155
-D2
+D 2
 ~
 ~
 0 -1 2166
-D3
+D 3
 ~
 ~
 0 -1 2161
 S
+
 #2163
 Achilles Avenue~
 Achilles Avenue runs north and south. You sense you are deep within
 Troll gang territory, and a chill goes up your spine.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2156
-D2
+D 2
 ~
 ~
 0 -1 2167
 S
+
 #2164
 Ajax Street~
 Ajax Street runs north and south. You can see a sinister black
@@ -1429,15 +1487,16 @@ wrought-iron fence to the west. You wonder if it's keeping you out, or
 the ghouls in?
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2157
-D2
+D 2
 ~
 ~
 0 -1 2169
 S
+
 #2165
 The inn/pub~
 The inn actually looks fairly functional despite its lack of repair. The
@@ -1446,15 +1505,16 @@ sometimes. It looks as if the beer is still on tap!!! A hallway leads
 south and you spy a street through the doorway to the north.
 ~
 21 8 0
-D0
+D 0
 ~
 ~
 0 -1 2158
-D2
+D 2
 ~
 ~
 0 -1 2170
 S
+
 #2166
 Solomon Street~
 This street forms the southern boundary of Troll territory.  The
@@ -1462,34 +1522,36 @@ street extends far to the east.  There is also a pathway between
 buildings which leads to another street to the north.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2162
-D1
+D 1
 ~
 ~
 0 -1 2167
 S
+
 #2167
 Intersection of Achilles and Solomon~
 Solomon Street is to the east and west. The other part of the T is
 Achilles Avenue, starting here and winding to the north.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2163
-D1
+D 1
 ~
 ~
 0 -1 2168
-D3
+D 3
 ~
 ~
 0 -1 2166
 S
+
 #2168
 Solomon Street~
 A wrought-iron fence blocks off what used to be an entrance to the
@@ -1498,15 +1560,16 @@ entering. You feel you should stick with the "lesser" evils along the
 road to the east and west.
 ~
 21 0 1
-D1
+D 1
 ~
 ~
 0 -1 2169
-D3
+D 3
 ~
 ~
 0 -1 2167
 S
+
 #2169
 Intersection of Ajax and Solomon~
 The two roads meet at a corner here.  Ajax runs north and
@@ -1514,19 +1577,20 @@ Solomon heads west.  An inn/pub is through a back doorway
 to the east.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2164
-D1
+D 1
 ~
 ~
 0 -1 2170
-D3
+D 3
 ~
 ~
 0 -1 2168
 S
+
 #2170
 Hallway~
 The hallway heads back north to the main part of the inn/pub. The stairs
@@ -1534,30 +1598,32 @@ leading up to the guest rooms here do not seem advisable to climb. A
 doorway empties out into Solomon Street to the west.
 ~
 21 9 0
-D0
+D 0
 ~
 ~
 0 -1 2165
-D3
+D 3
 ~
 ~
 0 -1 2169
 S
+
 #2171
 Wall Road~
 The road extends south along the inside of the wall surrounding
 the city.  You spy a city gate to the north.
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 3041
-D2
+D 2
 ~
 ~
 0 -1 2172
 S
+
 #2172
 Wall Road~
 Wall Road extends north along the inside of the city wall. A dark alley
@@ -1565,23 +1631,21 @@ lies to the east. To the south, you see the colors and hear the sounds
 of a circus!!
 ~
 21 0 1
-D0
+D 0
 ~
 ~
 0 -1 2171
-D1
+D 1
 ~
 ~
 0 -1 2101
-D2
+D 2
 You see a circus forming!
 ~
 ~
 0 0 4401
 S
 #0
-
-
 
 #RESETS
 D 0 2124 1 1        /* closes the door out from the warehouse */
@@ -1740,7 +1804,5 @@ E 1 2102 30 5       /* equips gang member with jacket (body) */
 M 0 2102 25 2169    /* loads troll gang member */
 E 1 2102 30 5       /* equips gang member with jacket (body) */
 S
-
-
 
 #$

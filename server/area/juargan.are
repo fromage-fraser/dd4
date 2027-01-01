@@ -1,4 +1,4 @@
-#AREA     Anon~  Kingdom of Juargan~
+#AREA Anon~ Kingdom of Juargan~
 45 65 35 100
 
 #MOBILES
@@ -136,8 +136,6 @@ MobHeight 130
 MobSize 0
 #0
 
-
-
 #OBJECTS
 #4700
 key small~
@@ -239,8 +237,6 @@ A small pick lies here on the ground.~
 25~ 31~ 90~ 112~
 10 100 46
 #0
-
-
 
 #ROOMS
 #4700
@@ -1480,8 +1476,6 @@ D5
 S
 #0
 
-
-
 #RESETS
 O 1 4709 100 4752       ; forge to a Blacksmith's Home
 M 0 4700 10 4705           *A couple of miners.
@@ -1563,7 +1557,5 @@ D 0 4770 1 2
 D 0 4700 4 1
 D 0 4772 5 1
 S
-
-
 
 #$

@@ -1,6 +1,5 @@
-#AREA   Copper~  Plains of the North~
+#AREA Copper~ Plains of the North~
 1 20 0 100
-
 
 #MOBILES
 #300
@@ -129,8 +128,6 @@ but so far they haven't succeeded.
 8 8 2
 < dragon_hatchling~ common~
 #0
-
-
 
 #OBJECTS
 #300
@@ -303,367 +300,380 @@ A rabbit's small incisor teeth lie here.~
 0 0 0
 #0
 
-
-
 #ROOMS
 #300
 Path in the plains~
-   You are walking on a path situated in the rough plains.
+You are walking on a path situated in the rough plains.
 You feel the strong winds blow through your hair as you study
 the beautiful landscape here. The path continues east, north
 and west to the plains, while you see the path around Midgaard
 to the south.
 ~
 3 0 2
-D0
+D 0
 You see the grassy plains.
 ~
 ~
 0 -1 315
-D1
+D 1
 You notice nothing special, except that the path in the plains continues.
 ~
 ~
 0 -1 301
-D2
+D 2
 Towards the south you notice the city wall of Midgaard.
 ~
 ~
 0 -1 3904
-D3
+D 3
 You see the grassy plains.
 ~
 ~
 0 -1 316
 S
+
 #301
 Path in the plains~
-   You are walking on a path situated in the rough plains.
+You are walking on a path situated in the rough plains.
 You feel the strong winds blow through your hair as you study
 the beautiful landscape here. The path continues east and west.
 ~
 3 0 2
-D1
+D 1
 You notice nothing special, except that the path in the plains continues.
 ~
 ~
 0 -1 302
-D3
+D 3
 You notice nothing special, except that the path in the plains continues.
 ~
 ~
 0 -1 300
 S
+
 #302
 Path in the plains~
-   You are walking on a path situated in the rough plains.
+You are walking on a path situated in the rough plains.
 You feel the strong winds blow through your hair as you study
 the beautiful landscape here. The path continues north and west.
 ~
 3 0 2
-D0
+D 0
 You notice nothing special, except that the path in the plains continues.
 ~
 ~
 0 -1 303
-D3
+D 3
 You notice nothing special, except that the path in the plains continues.
 ~
 ~
 0 -1 301
 S
+
 #303
 Path in the plains~
-   You are walking on a path situated in the rough plains.
+You are walking on a path situated in the rough plains.
 You feel the strong winds blow through your hair as you study
 the beautiful landscape here. The path leads north and south.
 To the east and the west you see grassy plains.
 ~
 3 0 2
-D0
+D 0
 You notice nothing special, except that the path in the plains continues.
 ~
 ~
 0 -1 304
-D1
+D 1
 To the east you notice the grassy plains.
 ~
 ~
 0 -1 317
-D2
+D 2
 You notice nothing special, except that the path in the plains continues.
 ~
 ~
 0 -1 302
-D3
+D 3
 To the west you can see more of the beautiful grassy plains.
 ~
 ~
 0 -1 315
 S
+
 #304
 Path in the plains~
-   You are walking on a path situated in the rough plains.
+You are walking on a path situated in the rough plains.
 You feel the strong winds blow through your hair as you study
 the beautiful landscape here. The path leads north and south.
 ~
 3 0 2
-D0
+D 0
 The path continues north, where the first foothills rise from the plains.
 ~
 ~
 0 -1 305
-D2
+D 2
 The path leads south towards the town.
 ~
 ~
 0 -1 303
 S
+
 #305
 Path in the plains~
-   You are walking on a path situated in the rough plains.
+You are walking on a path situated in the rough plains.
 You feel the strong winds blow through your hair as you observe the
 beautiful landscape here. To the east and west you see the grassy plains.
 The path extends into small foothills to the north and also continues south.
 ~
 3 0 2
-D0
+D 0
 The path continues into the small foothills.
 ~
 ~
 0 -1 306
-D1
+D 1
 You see the grassy plains here.
 ~
 ~
 0 -1 321
-D2
+D 2
 The path continues towards Midgaard.
 ~
 ~
 0 -1 304
-D3
+D 3
 You see the grassy plains here.
 ~
 ~
 0 -1 320
 S
+
 #306
 Path in the foothills~
-   The path winds through the low foothills to the east and south. A cool
+The path winds through the low foothills to the east and south. A cool
 breeze blows from the north, carrying the scent of fresh water.
 ~
 3 0 2
-D0
+D 0
 Clear water glints in a hollow among the hills.
 ~
 ~
 0 -1 326
-D1
+D 1
 The path continues east through the foothills.
 ~
 ~
 0 -1 307
-D2
+D 2
 The path winds south towards the plains.
 ~
 ~
 0 -1 305
 S
+
 #307
 Path in the foothills~
-   You are walking on a path situated in the small foothills.
+You are walking on a path situated in the small foothills.
 The wind is more intense than average here, but feels nice. You 
 can follow the path east or west.
 ~
 3 0 2
-D1
+D 1
 The path continues in the foothills.
 ~
 ~
 0 -1 308
-D3
+D 3
 To the west the path takes a bend southwards.
 ~
 ~
 0 -1 306
 S
+
 #308
 Path in the foothills~
-   You are walking on a narrow path in the foothills.
+You are walking on a narrow path in the foothills.
 You feel the strong winds blow through your hair as you study
 the beautiful landscape here. The path goes north and west.
 ~
 3 0 2
-D0
+D 0
 The path meets an east-west track just to the north.
 ~
 ~
 0 -1 309
-D3
+D 3
 To the west you can see the path continues.
 ~
 ~
 0 -1 307
 S
+
 #309
 Path in the foothills~
-   You are walking on a path in the foothills. To the west you sense 
+You are walking on a path in the foothills. To the west you sense 
 a certain freshness and the path continues south and east.
 ~
 3 0 2
-D1
+D 1
 You see the path continues in the foothills.
 ~
 ~
 0 -1 310
-D2
+D 2
 You see the path continues in the foothills.
 ~
 ~
 0 -1 308
-D3
+D 3
 You see grassy plains and crystal clear water.
 ~
 ~
 0 -1 326
 S
+
 #310
 Path in the foothills~
-  You are walking on a long path in the east-west direction.
+You are walking on a long path in the east-west direction.
 The surroundings are green, vegetated foothills.  You can force 
 your way through some dense plants to the north.
 ~
 3 0 2
-D0
+D 0
 You can't really see much through the vegetation on the foothills.
 ~
 ~
 0 -1 327
-D1
+D 1
 To the east you notice that the path continues towards a T-intersection.
 ~
 ~
 0 -1 311
-D3
+D 3
 You just see the path through the foothills.
 ~
 ~
 0 -1 309
 S
+
 #311
 Path in the foothills~
-   You are walking on the long, narrow path through the foothills.
+You are walking on the long, narrow path through the foothills.
 To your east you see a T-intersection and to the west the path
 continues for some distance.
 ~
 3 0 2
-D1
+D 1
 You can go to the T-intersection this way.
 ~
 ~
 0 -1 312
-D3
+D 3
 You see a long path through the plains.
 ~
 ~
 0 -1 310
 S
+
 #312
 The path intersection~
-   You are standing at the intersection of 3 paths. To the west 
+You are standing at the intersection of 3 paths. To the west 
 you can follow a long, narrow path through the foothills. To the 
 north a wide path leads to the Village of Ofcol and an ancient 
 path leads towards the south.
 ~
 3 0 2
-D0
+D 0
 The wide road to Ofcol runs here.
 ~
 ~
 0 -1 313
-D2
+D 2
 Here is a partially hidden, ancient-looking path.
 ~
 ~
 0 -1 332
-D3
+D 3
 You see a long, narrow path running through the foothills.
 ~
 ~
 0 -1 311
 S
+
 #313
 Road to Ofcol~
-   You stand on a wide road marked with trail signs. Ofcol lies to the
+You stand on a wide road marked with trail signs. Ofcol lies to the
 north and a T-intersection to the south. You can climb into the foothills
 to the west. Those to the east are too steep to climb.
 ~
 3 0 2
-D0
+D 0
 The road continues towards Ofcol.
 ~
 ~
 0 -1 314
-D2
+D 2
 You can see the T-intersection to the south.
 ~
 ~
 0 -1 312
-D3
+D 3
 You think you can climb these foothills.
 ~
 ~
 0 -1 327
 S
+
 #314
 Outside Ofcol~
-   You are standing outside the village of Ofcol.
+You are standing outside the village of Ofcol.
 The village looks very small, but still a nice and safe 
 place to stay. You may enter the city to the north or journey 
 towards the T-intersection to the south.
 ~
 3 0 2
-D0
+D 0
 You notice a sign saying : Stranger we welcome you to the
                            peaceful city of Ofcol.
 ~
 ~
 0 -1 5550
-D2
+D 2
 Here you see the road go towards the intersection.
 ~
 ~
 0 -1 313
 S
+
 #315
 Gallow hill~
-   You walk in the grassy plains. On this little hill you can see
+You walk in the grassy plains. On this little hill you can see
 two gallows, with rotting human tissue hanging from the ropes.
 There is a sign here.
 ~
 3 0 4
-D0
+D 0
 The plains extend far to the north.
 ~
 ~
 0 -1 320
-D1
+D 1
 To the east you can see a small path in the plains.
 ~
 ~
 0 -1 303
-D2
+D 2
 To the south you can see a small path in the plains.
 ~
 ~
 0 -1 300
-D3
+D 3
 The plains extend far to the west.
 ~
 ~
 0 -1 318
-D4
+D 4
 You see a magical moongate here!
 ~
 moongate~
@@ -680,201 +690,210 @@ The sign says:
                                     -- the Powers that Be.
 ~
 S
+
 #316
 Grassy plains~
-   You walk in the grassy plains among the herbs which grow here. The wind is
+You walk in the grassy plains among the herbs which grow here. The wind is
 strong and rough. Far to the north you can see the foothills and further on,
 beyond them, mountain peaks are visible.
 ~
 3 0 2
-D0
+D 0
 The plains extend far to the north.
 ~
 ~
 0 -1 318
-D1
+D 1
 A small path crosses the grass to the east.
 ~
 ~
 0 -1 300
 S
+
 #317
 Grassy plains~
-   You walk in the grassy plains among the herbs which grow here. The wind is
+You walk in the grassy plains among the herbs which grow here. The wind is
 strong and rough. Far to the north you can see the foothills, and further on
 still mountain peaks are visible. The city of Midgaard is to the south but so 
 are some VERY steep slopes.
 ~
 3 0 2
-D1
+D 1
 The plains extend far to the east.
 ~
 ~
 0 -1 338
-D2
+D 2
 The slope drops away sharply. You could slide down, but you'd never climb
 back up.
 ~
 ~
 0 -1 345
-D3
+D 3
 A small path is running through the plains.
 ~
 ~
 0 -1 303
 S
+
 #318
 Grassy plains~
-   You walk in the beautiful grassy plains. The wind is strong and rough.
+You walk in the beautiful grassy plains. The wind is strong and rough.
 Far to the north you can see the foothills and further on mountain peaks
 are visible.
 ~
 3 0 2
-D0
+D 0
 The plains extend far to the north.
 ~
 ~
 0 -1 319
-D1
+D 1
 The plains extend far to the east.
 ~
 ~
 0 -1 315
-D2
+D 2
 The plains extend far to the south.
 ~
 ~
 0 -1 316
 S
+
 #319
 Grassy plains~
-   A rough wind sweeps through the herbs growing in the grass. To the
+A rough wind sweeps through the herbs growing in the grass. To the
 north you can see the foothills, with mountain peaks rising beyond them.
 ~
 3 0 2
-D0
+D 0
 The plains rise into low foothills. Something peeks out from behind a
 hill to the north.
 ~
 ~
 0 -1 330
-D1
+D 1
 The plains extend far to the east.
 ~
 ~
 0 -1 320
-D2
+D 2
 The plains extend far to the south.
 ~
 ~
 0 -1 318
 S
+
 #320
 Grassy plains~
-  You walk in some grassy plains. The wind is strong and rough. To the
+You walk in some grassy plains. The wind is strong and rough. To the
 north you can see the foothills and further on mountain peaks are visible.
 ~
 3 0 2
-D0
+D 0
 The plains extend into small foothills to the north.
 ~
 ~
 0 -1 322
-D1
+D 1
 East of here you see a winding path in the plains.
 ~
 ~
 0 -1 305
-D2
+D 2
 The plains extend far to the south.
 ~
 ~
 0 -1 315
-D3
+D 3
 The plains extend far to the west.
 ~
 ~
 0 -1 319
 S
+
 #321
 Grassy plains~
 You walk in the grassy plains. The wind is fairly strong.
 ~
 3 0 2
-D2
+D 2
 The plains extend far to the south.
 ~
 ~
 0 -1 338
-D3
+D 3
 A small path is running through the plains.
 ~
 ~
 0 -1 305
 S
+
 #322
 Grassy foothills~
-   You walk in the grassy foothills north of the plains. The wind is rough.
+You walk in the grassy foothills north of the plains. The wind is rough.
 To the north you can see foothills and just behind them mountain peaks
 are visible.
 ~
 3 0 4
-D0
+D 0
 The small foothills extend into foothills far to the north.
 ~
 ~
 0 -1 324
-D2
+D 2
 The small foothills extend into plains far to the south.
 ~
 ~
 0 -1 320
-D3
+D 3
 The small foothills extend far to the west.
 ~
 ~
 0 -1 330
 S
+
 #323
 The steep foothills~
-   You walk in the steep foothills. It is rather hard to move here.
+You walk in the steep foothills. It is rather hard to move here.
 To the north you can see a grassy valley with wild flowers.
 ~
 3 0 4
-D0
+D 0
 You see a path toward the valley.
 ~
 ~
 0 0 7800
-D1
+D 1
 The foothills extend far to the east.
 ~
 ~
 0 -1 324
-D2
+D 2
 On the horizon you can see the City of Midgaard.
 ~
 ~
 0 -1 330
 S
+
 #324
 The steep foothills~
-   You are walking in the steep foothills. It is rather hard to move here.
+You are walking in the steep foothills. It is rather hard to move here.
 To the north you can see the mountains towering over you.  Pine trees
 grow here.
 ~
 3 0 4
-D1
+D 1
 The foothills extend far to the east.
 ~
 ~
 0 -1 325
-D2
+D 2
 The foothills slope down to the south. Midgaard lies on the horizon.
 ~
 ~
 0 -1 322
-D3
+D 3
 The foothills extend far to the west.
 ~
 ~
@@ -884,116 +903,121 @@ pine tree trees pines~
 The all-too-quiet trees suggest that something roams these woods.
 ~
 S
+
 #325
 The steep foothills~
-   You are walking in the steep foothills. It is rather hard to move 
+You are walking in the steep foothills. It is rather hard to move 
 here. Further to the north you can see the mountains towering over you.
 The shadow of a giant tree is cast over the path here. Several pine 
 trees grow here.
 ~
 3 0 4
-D1
+D 1
 The foothills extend into smaller hills far to the east.
 ~
 ~
 0 -1 326
-D3
+D 3
 The foothills extend far to the west.
 ~
 ~
 0 -1 324
 S
+
 #326
 The pool in the foothills~
-   You are standing by a pool in the small foothills. It is clear and cold.
+You are standing by a pool in the small foothills. It is clear and cold.
 A steep slope rises up into the foothills to the north. Behind them: the 
 mountains.
 ~
 3 0 4
-D0
+D 0
 ~
 ~
 0 -1 19001
-D1
+D 1
 To the east you notice a small path in the foothills.
 ~
 ~
 0 -1 309
-D2
+D 2
 To the south a path winds its way south into the plains.
 ~
 ~
 0 -1 306
-D3
+D 3
 The foothills extend far to the west.
 ~
 ~
 0 -1 325
-E
-pool~
-   The pool is crystal clear, but as you look into it you notice that
-you can't see the bottom of it... it must be pretty deep.
-~
-D5
+D 5
 The pool appears to have no bottom.  You may enter it if you wish.
 ~
 ~
 0 -1 346
+E
+pool~
+The pool is crystal clear, but as you look into it you notice that
+you can't see the bottom of it... it must be pretty deep.
+~
 S
+
 #327
 The foothills~
-   You are walking in some foothills. It is rather hard to move here.
+You are walking in some foothills. It is rather hard to move here.
 Further to the north you can see the mountains towering over you.
 Several pine trees grow here.
 ~
 3 0 4
-D1
+D 1
 To the east you notice a small path in the foothills.
 ~
 ~
 0 -1 313
-D2
+D 2
 To the south a steep slope runs down to a small path in the foothills.
 ~
 ~
 0 -1 310
 S
+
 #330
 In front of hut in foothills~
-   You are standing in the foothills. To the west, well-hidden among the small
+You are standing in the foothills. To the west, well-hidden among the small
 foothills and pines, you see a small hut. To the north you can see
 the foothills, and a pine forest. Further on, mountain peaks are visible.
 ~
 3 0 4
-D0
+D 0
 The steep foothills look hard to climb.
 ~
 ~
 0 -1 323
-D1
+D 1
 The foothills extend far to the east.
 ~
 ~
 0 -1 322
-D2
+D 2
 The foothills give way to open plains to the south.
 ~
 ~
 0 -1 319
-D3
+D 3
 A ramshackle hut stands among the pines. Perhaps a hermit lives there.
 ~
 door~
 1 -1 331
 S
+
 #331
 Hermit's hut~
-   You are inside the hermit's hut. It is old and ramshackle, but 
+You are inside the hermit's hut. It is old and ramshackle, but 
 keeps its owner from the rough winds and dangerous beasts of the
 plains and foothills. There is a small fireplace here.
 ~
 3 8 0
-D1
+D 1
 Through the door you can see the foothills.
 ~
 door~
@@ -1003,69 +1027,73 @@ fireplace~
 The hermit cooks here.
 ~
 S
+
 #332
 The ancient path~
 You are following an ancient path. The path is covered with leaves and twigs.
 To the north you see the T-intersection and the path continues south.
 ~
 3 0 3
-D0
+D 0
 As you look to the north you see a T-intersection.
 ~
 ~
 0 -1 312
-D2
+D 2
 The ancient path continues through the plains.
 ~
 ~
 0 -1 333
 S
+
 #333
 The ancient path~
-  You are standing on the ancient path which runs north and south.
+You are standing on the ancient path which runs north and south.
 The path is hardly visible here.
 ~
 3 0 3
-D0
+D 0
 You see the ancient path.
 ~
 ~
 0 -1 332
-D2
+D 2
 You trace the path carefully and see no immediate dangers.
 ~
 ~
 0 -1 334
 S
+
 #334
 The ancient path~
-  You are standing on the ancient path which runs north and south.
+You are standing on the ancient path which runs north and south.
 The path is hardly visible here.
 ~
 3 0 3
-D0
+D 0
 You see the ancient path.
 ~
 ~
 0 -1 333
-D2
+D 2
 You trace the path carefully and see no immediate dangers.
 ~
 ~
 0 -1 335
 S
+
 #335
 The ancient path~
-   The path runs north and east from here.  You notice some markers placed
+The path runs north and east from here.  You notice some markers placed
 along the side of the path.
 ~
 3 0 3
-D0
+D 0
 You see the ancient path winding its way north from here. Looks safe.
 ~
 ~
 0 -1 334
-D1
+D 1
 Further ahead you see a bridge over a small creek.
 ~
 ~
@@ -1076,18 +1104,19 @@ The markers seem like normal stones, but the way they are
 arranged makes you think there is something special about them.
 ~
 S
+
 #336
 The wooden bridge~
-   You have stepped upon a wooden bridge. It looks old but safe to cross.
+You have stepped upon a wooden bridge. It looks old but safe to cross.
 It is made of a wood you haven't seen before.
 ~
 3 0 1
-D1
+D 1
 The path continues, further ahead you notice some rock formations.
 ~
 ~
 0 -1 337
-D3
+D 3
 The ancient path leads west and turns north further ahead.
 ~
 ~
@@ -1098,19 +1127,20 @@ The rock formations are made of 7 huge, monolithic stones, placed
 in a symbolic circle. You notice it's possible to enter the ring.
 ~
 S
+
 #337
 The ancient path~
-   The bridge lies behind you to the west. The closer you get to the
+The bridge lies behind you to the west. The closer you get to the
 stones in the east, the larger they loom. Each stands about fifteen feet
 tall and is almost perfectly rectangular.
 ~
 3 0 3
-D1
+D 1
 To the east you enter the ring of stones. You wonder if it's safe.
 ~
 ~
 0 -1 339
-D3
+D 3
 To the west the ancient path leads across the wooden bridge.
 ~
 ~
@@ -1121,6 +1151,7 @@ The rock formations are made of seven huge monoliths placed in a circle.
 You notice it's possible to enter the ring.
 ~
 S
+
 #338
 Grassy plains~
 You walk in the grassy plains among the herbs which grow here. The wind is
@@ -1128,30 +1159,31 @@ strong and rough. Far to the north you can see the foothills and further on
 mountain peaks are visible.
 ~
 3 0 2
-D0
+D 0
 The plains extend far to the north.
 ~
 ~
 0 -1 321
-D3
+D 3
 The plains extend far to the west.
 ~
 ~
 0 -1 317
 S
+
 #339
 The Stones of G'harne~
-   Seven black monoliths tower fifteen feet above you. A huge altar
+Seven black monoliths tower fifteen feet above you. A huge altar
 stands in the middle of the ring. The ground is thick with dirt, yet the
 altar is spotless. The ancient path leads west.
 ~
 3 0 2
-D3
+D 3
 You see the ancient path and the wooden bridge here.
 ~
 ~
 0 -1 337
-D5
+D 5
 You see a tunnel down there.
 ~
 ~
@@ -1175,23 +1207,24 @@ You see druids pouring blood over herbs on an altar like this one.
 There are people summoning giant worms into existence with dark spells.
 ~
 S
+
 #340
 Dark smelly tunnels~
-   You stand in a gloomy tunnel beneath the altar of G'harne. Slime coats
+You stand in a gloomy tunnel beneath the altar of G'harne. Slime coats
 the walls, and scraps of rotting flesh fill the air with an unbearable
 stench. The tunnel leads south and west. You might be able to squeeze up
 into the fresh air.
 ~
-3 1|8 5
-D2
+3 9 5
+D 2
 ~
 ~
 0 -1 341
-D3
+D 3
 ~
 ~
 0 -1 342
-D4
+D 4
 You welcome the sight of fresh air.
 ~
 ~
@@ -1204,6 +1237,7 @@ as all you really want to do is vomit.
 You vomit.
 ~
 S
+
 #341
 Dead end of tunnel~
 The tunnel ends here. Close examination reveals a large crack 
@@ -1212,23 +1246,24 @@ Perhaps once it was possible to pass through it? The tunnel
 continues to the north.
 ~
 3 8 5
-D0
+D 0
 ~
 ~
 0 -1 340
 S
+
 #342
 Dark smelly tunnels~
-   The gloomy tunnel runs east and west. Small scraps of rotting flesh
+The gloomy tunnel runs east and west. Small scraps of rotting flesh
 cling to the slimy walls. The stench is unbearable.
 ~
-3 1|8 5
-D1
+3 9 5
+D 1
 The tunnel continues in this direction.
 ~
 ~
 0 -1 340
-D3
+D 3
 The tunnel continues in this direction.
 ~
 ~
@@ -1241,19 +1276,20 @@ as all you really want to do is vomit.
 You vomit.
 ~
 S
+
 #343
 Dark smelly tunnels~
-   You stand in a narrow tunnel beneath the plains. To the west the
+You stand in a narrow tunnel beneath the plains. To the west the
 stench grows stronger, and the coating of slime on the walls grows
 thicker. You cannot tell what else is mixed in with it.
 ~
-3 1|8 5
-D1
+3 9 5
+D 1
 The unbearable stench is less intense in this direction.
 ~
 ~
 0 -1 342
-D3
+D 3
 The tunnel seems to let out into some kind of cave.
 ~
 ~
@@ -1263,14 +1299,15 @@ slime substance~
 BWADR! ...
 ~
 S
+
 #344
 The Hall of G'harne~
-   You stand in the hall of G'harne. The walls are covered with strange
+You stand in the hall of G'harne. The walls are covered with strange
 carvings, depicting human sacrifices and people worshipping giant worms.
 Slime and gore fill the room.
 ~
 3 8 5
-D1
+D 1
 It looks like a good idea just to run in this direction.
 ~
 ~
@@ -1280,6 +1317,7 @@ slime gore~
 You puke.
 ~
 S
+
 #345
 Steep slope~
 You try to climb down the slope.
@@ -1293,39 +1331,39 @@ You've fallen, and you can't get up!
 ~
 3 4 2
 S
+
 #346
 In the cold, clear pool~
-   You are swimming in the cold, clear pool.  It seems to go down forever!
+You are swimming in the cold, clear pool.  It seems to go down forever!
 ~
-8 4|131072 8
-D4
+8 131076 8
+D 4
 ~
 ~
 0 -1 326
-D5
+D 5
 You can't see a bottom!
 ~
 ~
 0 -1 347
 S
+
 #347
 In the cold, clear pool~
-   You are swimming in the cold, clear pool.  It seems to go down forever!
+You are swimming in the cold, clear pool.  It seems to go down forever!
 ~
-8 4|131072 8
-D4
+8 131076 8
+D 4
 ~
 ~
 0 -1 346
-D5
+D 5
 You can't see a bottom!
 ~
 ~
 0 -1 346
 S
 #0
-
-
 
 #RESETS
 O 0 300 10 327 load timian
@@ -1356,13 +1394,9 @@ G 1 303 2        give sorbus blood
 O 0 309 30 331  Rabbit roast by sorbus
 S
 
-
-
 #SPECIALS
 M   300 spec_cast_druid
 M   350 spec_cast_mage
 S
-
-
 
 #$

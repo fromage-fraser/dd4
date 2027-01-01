@@ -1,4 +1,4 @@
-#AREA   Gezhp~  Mud School~
+#AREA Gezhp~ Mud School~
 1 5 0 100
 
 #AREA_SPECIAL
@@ -9,7 +9,6 @@ exp_mod 125
 $
 
 #MOBILES
-
 #3700
 trainer loremaster master~
 the Loremaster~
@@ -461,9 +460,7 @@ The wolf bares its fangs and emits a fearsome low growl.
 
 #0
 
-
 #OBJECTS
-
 #3700
 iron mace~
 a heavy iron mace~
@@ -813,9 +810,7 @@ It looks like a simple bow used by rangers.
 
 #0
 
-
 #ROOMS
-
 #3700
 Floating in Space~
 You float in the inky darkness of space.  Far beneath you sits an immense
@@ -1885,17 +1880,7 @@ The Imp says "Enter the portal to return to the Mud School."
 S
 #0
 
-
-#SPECIALS
-
-M 3710  spec_cast_adept         Cleric
-M 3700  spec_cast_psionicist    Loremaster
-
-S
-
-
 #RESETS
-
 D 0 3707 3 1        Close hatch in obstacle course
 D 0 3708 2 1        Close trapdoor in obstacle course
 O 0 3718 1 3710     Portal to obstacle course
@@ -1961,14 +1946,17 @@ M 0 3714 4 3732
 M 0 3715 2 3734     woofpalBITE --[ DOGGY STYLE ]-- you!
 S
 
+#SHOPS
+3711    1 15 17 19 9 100 100 0 23
+0
+
+#SPECIALS
+M 3710  spec_cast_adept         Cleric
+M 3700  spec_cast_psionicist    Loremaster
+
+S
 
 #SPECIALS
 S
-
-
-#SHOPS
-
-3711    1 15 17 19 9 100 100 0 23
-0
 
 #$

@@ -204,7 +204,6 @@ of boar and a tankard of spring water.
 MobWeight 95
 #0
 
-
 #OBJECTS
 #960
 seat klinga~
@@ -421,7 +420,6 @@ This round wooden shield has a reinforced rim and a sturdy handgrip.
 ~
 
 #0
-
 
 #ROOMS
 #960
@@ -700,7 +698,6 @@ and is believed to have once been one of the highest gods.~
 S
 #0
 
-
 #RESETS
 D 1 960 0 2         ; The yard. Lock North
 D 1 962 2 2         ; Inside the wooden hall. Lock South
@@ -729,11 +726,9 @@ S
 963 0 0 0 0 0 100 100 0 23                      cook
 0
 
-
 #SPECIALS
 M  960 spec_clan_guard                  valkyrie
 M  961 spec_cast_adept                  heid
 S
-
 
 #$

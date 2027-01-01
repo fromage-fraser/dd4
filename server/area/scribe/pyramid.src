@@ -1,0 +1,2444 @@
+$area
+bv 0
+au Andi
+ti The Great Pyramid
+ls 5
+us 35
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#2600
+asp snake~
+A horrible asp~
+A small, poisonous asp slithers over your feet.
+~
+The asp is a small, smooth-scaled snake the colour of worn pottery.
+The poison bite of this snake has felled many a mighty pharaoh.
+~
+1|32|64 0 0 S
+5 14 8 5d5+50 1d6+1
+0 1000
+8 8 0
+< asp~ common~
+#2601
+cobra snake~
+A hooded cobra snake~
+A cobra snake rears up and opens its fearsome hood.
+~
+The cobra snake waves back and forth before you, its hood displaying brilliant
+colours designed to serve notice to its prey that it is about to strike.
+~
+1|32|64 0 0 S
+7 13 7 7d7+70 2d4+2
+0 2000
+8 8 0
+< cobra~ common~
+#2602
+mongoose~
+A wily little mongoose~
+A small mongoose slinks along the ground, hunting snakes.
+~
+The mongoose is a small carnivorous mammal, a quick hunter of nasty poisonous snakes.
+She sniffs you and appears to be looking for food in your hand.
+~
+1|64 512 10 S
+11 10 6 11d11+110 3d5+3
+0 10000
+8 8 2
+< mongoose~ common~
+#2603
+pyramid watcher~
+A pyramid watcher~
+The pyramid watcher protects the tombs from intruders.
+~
+The pyramid watcher has made a pledge to destroy any would-be looters of
+the tombs of the pharaohs.  He is clad from head to foot in utilitarian
+sand-coloured clothing.
+~
+1|2 0 250 S
+8 12 5 8d8+80 2d6+2
+0 3750
+8 8 1
+< human~ common~
+#2604
+thief tomb~
+A tomb thief~
+A sneaky tomb thief moves about in search of treasure.
+~
+The thief brushes against you briefly, then slinks back into the shadows.
+~
+1|64|128 32768 -250 S
+10 10 5 10d10+100 2d6+3
+0 9000
+8 8 1
+< human~ common~
+#2605
+ali baba thief~
+Ali Baba~
+Ali Baba is here, hunting for the pharaoh's tomb.
+~
+You see a tall, full-bearded man with a mischievous glint in his eye.  Ali Baba
+has made his life from stealing things from others, including many items stolen
+recently from under the nose of the hapless guardians of this pyramid.  Someday
+he might get caught, but not today...
+~
+1|4|64 32768 -300 S
+18 2 0 18d18+180 3d8+2
+0 30000
+8 8 1
+< human~ rare~
+MobHeight 190
+MobWeight 90
+#2606
+magic carpet~
+The magic carpet~
+A small woven carpet lies under your feet.
+~
+The carpet is simply beautiful, made from intricately woven silken material.
+It seems to rise up at the touch of your feet.  Wait, it is rising, a few feet
+above the ground!  In fact, it seems to be ALIVE!
+~
+1|2 8|512 500 S
+9 11 7 9d9+90 2d5+2
+0 6000
+8 8 0
+< animated_carpet~ common~
+#2607
+mummy corpse~
+A mummy~
+A mummy reaches for you, disturbed by your presence.
+~
+You only see the disfigured, rotting features of decaying human flesh,
+animated by the distempered spirit of a long-deceased person.
+~
+1|64 512 -600 S
+12 8 4 12d12+120 1d6+6
+0 15000
+8 8 0
+< mummy~ common~
+#2608
+sand man sandman~
+A sandman~
+A sandman rises up from the desert floor.
+~
+The sandman is exactly that -- some sort of strange being formed from the sands
+of the desert floor.  It seems quite large and strong and at home in the heat
+and sandy winds.
+~
+1|64 512 0 S
+14 6 2 14d14+140 2d7+4
+0 18000
+8 8 1
+< sandman~ common~
+#2609
+efreeti efreet~
+The efreeti~
+The efreeti stands here, sheathed in a column of fire.
+~
+The efreeti is a mighty being formed from living fire.  He gazes down at you
+with disdain and scorn, arms folded across his mighty chest.
+~
+1|2|32 8|512 -600 S
+20 0 -1 20d20+200 4d6+4
+64 40000
+8 8 1
+< efreeti~ common~
+#2610
+caryatid column~
+A caryatid~
+A sandstone column stands here, carved into a feminine figure.
+~
+The column has been carved into a set of four shapely women, each facing
+outward into the room.  The sandstone of the caryatid is smooth with age,
+but you can still make out a deadly stone sword in the hands of each figure.
+~
+1|2 512 0 S
+24 -4 -3 24d24+240 4d6+8
+1024|2048|4096|8192|32768|131072 100000
+8 8 2
+< caryatid_column~ common~
+MobHeight 240
+MobWeight 1200
+MobSize 2
+#2611
+djinn genie~
+The djinn~
+The djinn issues forth from the confines of a small lamp.
+~
+The djinn is a mighty being formed from the air itself and frequently
+imprisoned in a small lamp, used to do the bidding of those who find him.
+He smiles down at you congenially, arms folded across his blue-tinged
+skin, and strokes his goatee.
+~
+1|2 512 600 S
+28 -8 -6 28d28+280 6d6+12
+0 310000
+8 8 1
+< djinni~ common~
+#2612
+hieracosphinx sphinx~
+A hieracosphinx~
+A hieracosphinx looks at you cunningly.
+~
+The hieracosphinx are cunning, small, but nasty creatures, having the heads
+of birds, mighty wingspans, and a full set of four paws to rend their victims
+to pieces.  They tend to be quite jealous of the sharper wits of their older
+cousins.
+~
+1|32|64 512 -200 S
+15 5 3 15d15+150 1d10+5
+0 21000
+8 8 1
+< hieracosphinx~ common~
+MobHeight 180
+MobWeight 200
+MobLength 300
+#2613
+gynosphinx sphinx~
+A gynosphinx~
+A gynosphinx sits here, befuddled by a riddle.
+~
+The gynosphinx is a crafty but gentle creature, having the body of a
+beautiful dark-skinned woman from the waist up, a feathery set of wings
+and the hind legs of a mighty cat.  Right now she is confused, having
+just heard a puzzling riddle from a cousin criosphinx.
+~
+1|2 8 100 S
+19 1 0 19d19+190 2d10+10
+4|4096|32768|65536|2097152|8388608|8796093022208 35000
+8 8 2
+< gynosphinx~ common~
+MobWeight 180
+MobLength 0
+#2614
+criosphinx sphinx~
+A criosphinx~
+A criosphinx calmly watches you.
+~
+The criosphinx is a calm and friendly creature, having the head of a ram atop
+the body of a well-furred feline with eagle-like wings.  He delights in riddles
+and in poking occasional fun at his easily-confused lesser cousins.
+~
+1|2 8 300 S
+23 -3 -2 23d23+230 3d10+15
+0 80000
+8 8 1
+< criosphinx~ common~
+#2615
+androsphinx sphinx~
+An androsphinx~
+A mighty androsphinx tosses its lion-like mane.
+~
+The mighty androsphinx is a huge creature, with the body of a lion whose
+face  is quite man-like, perhaps even handsome, and a massive pair of feathered
+wings.  Tales are told of pharaohs that were rendered permanently deaf by the
+mighty roar of this sphinx.
+~
+1|2 8 400 S
+27 -7 -6 27d27+270 4d10+20
+0 200000
+8 8 1
+< androsphinx~ elite~
+#2616
+great sphinx~
+The great sphinx~
+A mighty sphinx rests here in the sand, dormant now for centuries.
+The great sphinx appears to be indestructible!
+~
+The great sphinx towers tens of feet above you, resting here in a state of
+dormancy.  It has become almost indistinguishable from the sand that surrounds
+it, although you can still make out the features of the handsome face that once
+advised many rulers.
+~
+1|2 8|16|128|8192 500 S
+41 -21 -20 41e41+410 5d10+25
+128 1500000
+8 8 0
+< androsphinx~ boss~
+MobHeight 1000
+MobWeight 30000
+MobLength 1800
+#2617
+ramses mummy~
+Ramses the Damned~
+You have awakened the mighty servant to the pharaohs, Ramses.
+~
+As your light spills over his face and body, you can see his features begin
+to fill out, swell, and harden, until an apparently healthy man stands before
+you, clad only in the raiments he was left in when he last slept.  His hair is
+a soft black, his skin a deep chocolate, and his tall frame is totally still,
+his chest not even moving to breathe.
+~
+1|2 8|16|128|512|8192 150 S
+38 -18 -18 38r38+380 8d5+40
+64 1000000
+8 8 1
+< mummy~ boss~
+MobHeight 190
+MobWeight 80
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#2600
+egyptian mace~
+an egyptian mace~
+A hieroglyph-engraved mace has been left here.~
+~
+5 0 8193
+0~ 0~ 0~ 7~
+10 800 50
+E
+egyptian mace~
+The mace is formed from solid brass, and engraved in strange hieroglyphs.
+~
+#2601
+sand robes~
+sand-coloured robes~
+Sand-coloured robes lie here.~
+~
+9 0 1025
+4~ 0~ 0~ 0~
+5 500 40
+E
+sand robes~
+The robes are coloured a sandy off-white, and are in fact caked and covered
+with sand as well.  You don't seem to be able to remove all of the sand, no
+matter how much you try.
+~
+#2602
+obsidian dirk~
+an obsidian dirk~
+A flat dirk made of chipped obsidian lies here.~
+~
+5 64 8193
+0~ 0~ 0~ 11~
+8 1000 100
+A
+2 1
+A
+18 1
+A
+19 1
+E
+obsidian dirk~
+The blade of the dirk is black, glassy obsidian, chipped razor sharp.
+~
+#2603
+cloth turban~
+a dirty cloth turban~
+A dirty cloth turban has been forgotten here.~
+~
+9 64 17
+5~ 0~ 0~ 0~
+10 1500 250
+A
+2 1
+A
+13 5
+E
+cloth turban~
+The turban used to be white cloth, now it is covered with oil and dirt from
+the head and hair of its previous owner, who must not have bathed much.
+~
+#2604
+cloth wrappings~
+some cloth wrappings~
+Long cloth wrappings lie on the ground in a pile.~
+~
+9 0 9
+5~ 0~ 0~ 0~
+15 1250 175
+E
+cloth wrappings~
+The cloth wrappings are old, wrinkled, and stink of embalming fluid.
+~
+#2605
+bottle fluid~
+a bottle of embalming fluid~
+A dusty bottle lies here on the ground.~
+~
+10 0 1
+5~ poison~ ~ ~
+5 250 50
+E
+bottle fluid~
+The bottle is dusty and the fluid has a strange sickly-sweet smell to it.
+~
+#2606
+jar formaldehyde~
+a jar of formaldehyde~
+A small jar lies here on the ground.~
+~
+10 0 1
+10~ cure light~ ~ ~
+6 300 60
+E
+jar formaldehyde~
+The jar is sticky and smells really bad.
+~
+#2607
+ball fire~
+a small hot ball of fire~
+A little ball of fire hovers in the air before your eyes.~
+~
+1 1|64 16385
+0~ 0~ -1~ 0~
+10 3500 500
+A
+13 10
+A
+14 50
+E
+ball fire~
+The ball of fire is hot to the touch and very very bright.
+~
+#2608
+stone scimitar~
+a stone scimitar~
+A curved scimitar made of stone rests on the ground.~
+~
+5 2|64 8193
+0~ 0~ 0~ 3~
+18 10000 750
+A
+18 2
+A
+19 3
+E
+stone scimitar~
+The scimitar is formed from solid stone, chipped and carved to perfection,
+with a sharp, cold blade that is marred only by a few nicks here and there.
+~
+#2609
+stone key~
+a stone key~
+A stone key has been dropped here.~
+~
+18 0 1
+2610~ 0~ 0~ 0~
+15 10 50
+E
+stone key~
+The key is made from stone, but is otherwise unremarkable.
+~
+#2610
+stone sarcophagus~
+a mighty stone sarcophagus~
+A mighty stone sarcophagus lies in the center of the tomb.~
+~
+15 0 0
+500~ 15~ 2609~ 0~
+5000 5000 5000
+E
+stone sarcophagus~
+The sarcophagus is engraved on the sides with the images of pharaohs,
+great wars fought long ago, mighty pyramids being constructed...
+
+A raised image atop the sarcophagus is formed in the visage of one of
+the mighty pharaohs, painted in gold and studded with precious gems.
+
+You see a small keyhole in the side of the sarcophagus.
+~
+#2611
+dust~
+some ancient dust~
+A small pile of dust is being scattered by the breeze.~
+~
+13 0 1
+0~ 0~ 0~ 0~
+1 1 1
+E
+dust~
+The dust is old.  As you sift it through your hands you find tiny chips
+of aged bone inside -- it must be the ancient remains of something.
+~
+#2612
+scarab~
+a small emerald scarab~
+A small emerald scarab lies here on the ground.~
+~
+18 0 1
+2626~ 0~ 0~ 0~
+5 4500 500
+E
+scarab~
+The scarab is intricately detailed, down to the tiny hairs on its
+insectile legs and the faceting of the emeralds in its eyes.
+~
+#2613
+lamp~
+the lamp~
+A small, tarnished, battered lamp has been dropped here.~
+~
+4 1|2|64|1024 16385
+25~ 5~ 5~ fly~
+10 25000 600
+A
+17 -5
+A
+18 1
+E
+lamp~
+The lamp is quite old and tarnished.  You rub at it to get some of the
+grime off, but it doesn't seem like anybody is home.
+~
+#2614
+ankh~
+an ankh~
+A small brass ankh has been left here.~
+~
+9 256|1024 16385
+7~ 0~ 0~ 0~
+9 10000 300
+A
+3 1
+A
+4 2
+E
+ankh~
+The ankh is a small brass symbol of an ancient religion.
+It glows with a soft bright light that is soothing to you.
+~
+#2615
+book riddles~
+a book of riddles~
+A medium-sized parchment book with well-worn pages lies here.~
+~
+2 0 1
+21~ identify~ know alignment~ faerie fog~
+15 7500 250
+E
+book riddles~
+The book has well-worn pages, containing many befuddling riddles
+to surprise, confuse, and amuse you.  You find yourself bewildered
+by its contents and put it down to sort your head out.
+~
+#2616
+lion paw~
+a lion's paw~
+The mighty paw of a lion-like creature has been dropped here.~
+~
+5 64 8193
+0~ 0~ 0~ 5~
+20 18000 600
+A
+5 1
+A
+18 4
+A
+19 3
+E
+lion paw~
+The massive paw has straps on it formed of bronze, so that it will
+fit snugly over your hand.  As you put it on, it melds with your hand,
+becoming an extension of your arm.
+~
+#2617
+answer~
+the answer~
+A small piece of parchment covered in hieroglyphics lies here.~
+~
+18 0 16385
+2658~ 0~ 0~ 0~
+1 1 1
+E
+answer hieroglyphics~
+You cannot decipher the strange hieroglyphics that cover the
+sheet of parchment.
+~
+#2618
+treasure~
+the treasure of the sphinx~
+The massive treasure of the sphinx lies here in a big pile.~
+~
+20 0 1
+23~ 13~ 9~ 21~
+50 0 0
+E
+treasure~
+The treasure is incredibly large, filled with gold coins and valuables, more
+wealth than you could ever possibly imagine accumulated in one place.
+~
+#2619
+pile sand~
+a pile of sand~
+You see a small pile of sand.~
+~
+20 0 1
+7~ 2~ 5~ 13~
+40 0 0
+E
+pile sand~
+You think you see some coins and valuables glinting amongst the grains of sand.
+~
+#2620
+curse mummy~
+the curse of the mummy~
+Some fortunate soul has escaped the mummy's curse, for now.~
+~
+13 16|64|128|4096|2305843009213693952 16385
+0~ 0~ 0~ 0~
+1 500 50
+A
+1 -3
+A
+2 -3
+A
+5 -3
+A
+13 -50
+A
+14 -100
+E
+curse mummy~
+Rumour has it that whomever disturbs the grave of the mummy shall be
+cursed for all eternity, and that the descendants of that person shall
+likewise be cursed for ten generations to follow.
+~
+#2621
+small elixir~
+a small elixir~
+A small glass elixir lies under your feet.~
+~
+10 64 1
+30~ giant strength~ stone skin~ sanctuary~
+2 10000 500
+E
+small elixir~
+The elixir is deceptively small.  Something tells you that its
+contents are truly quite potent.  Perhaps too potent for ordinary
+mortals to attempt to consume.
+~
+#2622
+golden mask~
+a golden mask~
+A beautiful, intricately detailed mask has been forgotten here.~
+~
+9 64 17
+10~ 0~ 0~ 0~
+10 15000 750
+A
+12 25
+A
+13 10
+A
+14 100
+A
+24 -1
+E
+golden mask~
+This beautiful mask was shaped from solid gold and magically enchanted
+to perfectly fit the face of any who choose to wear it, its golden features
+and turquoise highlights even moving to match the expressions of the face
+of the wearer.
+~
+#2623
+diamond~
+the diamond~
+~
+~
+13 0 1
+0~ 0~ 0~ 0~
+5 0 0
+E
+diamond~
+Aha!
+
+You see a multifaceted gemstone, which strangely reflects no
+light, making it very hard to see when it lies on the ground.
+~
+#2624
+sun wand~
+a blazing sun wand~
+A small length of brass shines here with its own light.~
+~
+3 1|64 16385
+35~ 25~ 25~ harm~
+10 25000 1000
+A
+21 -5
+A
+24 -5
+E
+sun wand~
+This small brass shaft is a holy weapon used by the ancient people of
+this land to defend against the deadliest of foes.  It shines with the
+brilliant blazing light of the sun.
+~
+#2625
+sandy ring~
+a sandy-coloured ring~
+A small sandy-coloured ring has been carelessly dropped here.~
+~
+9 2|64 3
+8~ 0~ 0~ 0~
+5 20000 750
+A
+3 1
+A
+12 50
+E
+sandy ring~
+The ring is small, smooth, sandy-coloured and unremarkable, save that
+it gives off a continuous low humming noise that tickles your fingertips.
+~
+#2626
+golden sphinx~
+a small golden sphinx~
+A small golden sphinx glints in the light.~
+~
+8 64 16385
+0~ 0~ 0~ 0~
+5 50000 750
+A
+4 2
+E
+golden sphinx~
+The golden sphinx is incredibly detailed and very small, fitting easily
+into the palm of your hand.  You can even make out the expression
+of wisdom and peace on its face.
+~
+#2627
+spinhxian leggings~
+a pair of sphinxian leggings~
+Massive leggings formed from the body of a sphinx stand here.~
+~
+9 64|1024 33
+10~ 0~ 0~ 0~
+20 20000 500
+A
+1 3
+A
+14 200
+E
+sphinxian leggings~
+These magically fashioned leggings impart the strength and stamina
+of the mightiest of the ancient sphinxes.  You feel ancient power
+emanating from them; they seem to be almost alive.
+~
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 2600
+nm The Great Eastern Desert
+de
+A vast desert stretches for miles, the sands constantly shifting around you.
+Rising out of the sand to the east you see a mighty pyramid.
+~
+rf 0
+st 10
+an 26
+n 2600
+nde
+Nothing but sand as far as the eye can see.
+~
+e 2601
+ede
+The sands of the desert continue onward towards the pyramid.
+~
+s 2600
+sde
+Nothing but sand as far as the eye can see.
+~
+w 5056
+wde
+Across the hot burning sands you see a small oasis and some tents.
+~
+ed pyramid
+The massive pyramid rises out of the sand, a monument to long-dead pharaohs.
+~
+
+$room
+vn 2601
+nm At the Base of the Pyramid
+de
+The mighty pyramid towers above you out of the hot desert sands, made from
+huge blocks of stone that have been coated over with a rough sandy plaster-like
+substance.  The face of the pyramid is steep, but you think you might be able
+to climb it.
+~
+rf 0
+st 10
+an 26
+w 2600
+wde
+To the west you see the hot sands of the Great Eastern Desert.
+~
+u 2602
+ude
+The steep slope of the pyramid rises up before you.
+~
+ed pyramid
+You wonder how anyone could have built such a massive thing out in this heat.
+~
+
+$room
+vn 2602
+nm Climbing the Great Pyramid
+de
+Hot air rises off the sides of the pyramid, and the wind chokes you with a
+flurry of sand and dust.  So far you have made it halfway up the side.  The
+walls of the pyramid are quite steep.
+~
+rf 0
+st 10
+an 26
+n 2603
+nde
+If you are daring you could try to skirt around to the northern side.
+~
+s 2604
+sde
+If you are daring you could try to skirt around to the southern side.
+~
+u 2607
+ude
+It looks too dangerous to try to climb any higher.
+~
+d 2601
+dde
+Far below you are the burning sands of the desert.
+~
+ed pyramid
+You wonder how anyone could have built such a massive thing out in this heat.
+~
+
+$room
+vn 2603
+nm Climbing the Great Pyramid
+de
+Hot air rises off the sides of the pyramid, and the wind chokes you with a
+flurry of sand and dust.  The walls of the pyramid are quite steep, and you
+are having trouble keeping from sliding down into the sands below.
+~
+rf 0
+st 10
+an 26
+e 2605
+ede
+If you are daring you could try to skirt around to the eastern side.
+~
+w 2602
+wde
+If you are daring you could try to skirt around to the western side.
+~
+u 2607
+ude
+It looks too dangerous to try to climb any higher.
+~
+d 2607
+dde
+This side of the pyramid has a dangerous drop before the sandy floor.
+~
+ed pyramid
+You wonder how anyone could have built such a massive thing out in this heat.
+~
+
+$room
+vn 2604
+nm Climbing the Great Pyramid
+de
+Hot air rises off the sides of the pyramid, and the wind chokes you with a
+flurry of sand and dust.  The walls of the pyramid are quite steep, and you
+are having trouble keeping from sliding down into the sands below.
+~
+rf 0
+st 10
+an 26
+e 2605
+ede
+If you are daring you could try to skirt around to the eastern side.
+~
+w 2602
+wde
+If you are daring you could try to skirt around to the western side.
+~
+u 2607
+ude
+It looks too dangerous to try to climb any higher.
+~
+d 2607
+dde
+This side of the pyramid has a dangerous drop before the sandy floor.
+~
+ed pyramid
+You wonder how anyone could have built such a massive thing out in this heat.
+~
+
+$room
+vn 2605
+nm Climbing the Great Pyramid
+de
+Here on the eastern side of the pyramid there is a little more shelter
+from the heat and wind. The stones are less slippery here. You think you
+might even be able to reach the top.
+~
+rf 0
+st 10
+an 26
+n 2603
+nde
+If you are daring you could try to skirt around to the northern side.
+~
+s 2604
+sde
+If you are daring you could try to skirt around to the southern side.
+~
+u 2606
+ude
+You see the apex of the pyramid many yards above you.
+~
+d 2607
+dde
+This side of the pyramid has a dangerous drop before the sandy floor.
+~
+ed pyramid
+You wonder how anyone could have built such a massive thing out in this heat.
+~
+
+$room
+vn 2606
+nm The Apex of the Great Pyramid
+de
+Bathed in sweat, you have managed to reach the summit of the great pyramid.
+The four sides of the pyramid slope sharply down into the hot sands in all four
+cardinal directions.
+   A plaque has been set into the sandy stones beneath your feet.
+~
+rf 0
+st 10
+an 26
+n 2607
+nde
+The north side of the pyramid slopes down into the sands.
+It looks really dangerous.  I wouldn't go that way.
+~
+e 2605
+ede
+The east side of the pyramid slopes down into the sands.
+~
+s 2607
+sde
+The south side of the pyramid slopes down into the sands.
+It looks really dangerous.  I wouldn't go that way.
+~
+w 2607
+wde
+The west side of the pyramid slopes down into the sands.
+It looks really dangerous.  I wouldn't go that way.
+~
+d 2608
+dde
+You see some sandy stones pressed closely together to form a hard surface.
+~
+dnm stones
+dlo 1
+ed stones
+As you look closer you can make out a crack in the center of the stones
+beneath your feet.  With some effort you might be able to lift that
+section up and get inside!
+~
+ed plaque
+The plaque reads:
+This area (Great Pyramid) written for any Merc 2.0 standard mud by Andersen.
+~
+
+$room
+vn 2607
+nm Climbing the Great Pyramid
+de
+Here the elements have carved away at the sides of the pyramid quite a
+bit.  You aren't so sure of your footing any more...
+
+Suddenly the wind picks up, and you lose your balance!
+You tumble down the side of the pyramid, certain you're about to die!
+
+SPLAT.
+~
+rf 4
+st 10
+an 26
+
+$room
+vn 2608
+nm A Ladder
+de
+You are climbing an ancient ladder that leads down into the depths of
+the pyramid.  The air around is thick with layers of dust and a strange
+musty smell.  Thin shafts of light shine through the stones
+of the ceiling above you.
+~
+rf 12
+st 0
+an 26
+u 2606
+ude
+You see the sandy stones of the ceiling.
+~
+unm stones
+ulo 1
+d 2609
+dde
+You see a small dusty chamber.
+~
+ed stones
+As you look closer you can make out a crack in the center of the stones
+above your head.  With some effort you might be able to lift that
+section up and get outside!
+~
+
+$room
+vn 2609
+nm A Musty Chamber
+de
+You are standing in a dank, musty chamber just inside the pyramid.
+Footprints and other strange marks are set into the dusty floor here.
+It would seem that some of the tenants of this monument are still alive.
+   Exits lead in all directions.   The door to the west is covered with
+inscriptions.
+~
+rf 8
+st 0
+an 26
+n 2612
+nde
+You see a tiny crawlway raised about three feet off the ground.
+~
+e 2639
+ede
+A dust-covered hallway leads off to the east.
+~
+s 2624
+sde
+You see a small crack in the wall through which you might be able to slide.
+~
+w 2610
+wde
+You see a large stone door, covered in sigils and hieroglyphs.
+~
+wnm door stone
+wlo 1
+u 2608
+ude
+A small rickety ladder leads up.
+~
+ed door stone
+The stone door is covered in strange inscriptions and hieroglyphs that warn
+you not to proceed any further.
+~
+ed sigils hieroglyphs inscriptions writing
+You cannot understand the strange glyphs that cover the door, but most of
+them seem to depict scenes of fire and massive creatures of apparently
+tremendous strength.  You have a feeling that the glyphs are serving as a
+warning.
+~
+
+$room
+vn 2610
+nm The Fire Pool
+de
+This room is dominated by a massive raised pool that is filled with
+not water but flames of intense heat.  The multicoloured flames lick out
+at you, searching for things to burn.
+   A narrow stone ledge runs west along the rim of the pool.  Flames
+sweep across it and into a small chamber.
+~
+rf 262156
+st 0
+an 26
+e 2609
+ede
+You see a large stone door.
+~
+enm door stone
+elo 1
+w 2611
+wde
+You see a small chamber filled with fire.
+~
+
+$room
+vn 2611
+nm The Chamber of the Efreet
+de
+The ledge opens into a small stone chamber.
+Here the flames are nearly as high as your head, singeing your face and
+evaporating your sweat instantaneously.
+~
+rf 262152
+st 0
+an 26
+e 2610
+ede
+The ledge leads east along the rim of the fire pool.
+~
+
+$room
+vn 2612
+nm A Tiny Crawlway
+de
+You have to go down onto your hands and knees to fit inside this tiny
+space.  The crawlway is thick with sand and dust, and markings of the
+passage of other creatures.
+~
+rf 9
+st 0
+an 26
+n 2613
+nde
+The crawlway continues to the north.
+~
+s 2609
+sde
+The crawlway ends to the south in a musty chamber.
+~
+u 2637
+ude
+A small hole above your head leads into a dank chamber.
+~
+
+$room
+vn 2613
+nm A Tiny Crawlway
+de
+You are on your hands and knees, inside a small crawlway that winds
+through the inside of the pyramid.  The crawlway is thick with sand, dust,
+and markings of the passage of other creatures.
+~
+rf 9
+st 0
+an 26
+s 2612
+sde
+The crawlway continues to the south.
+~
+w 2614
+wde
+The crawlway continues to the west.
+~
+
+$room
+vn 2614
+nm A Tiny Crawlway
+de
+You are on your hands and knees, inside a small crawlway that winds
+through the inside of the pyramid.  The crawlway is thick with sand, dust,
+and markings of the passage of other creatures.
+~
+rf 9
+st 0
+an 26
+e 2613
+ede
+The crawlway continues to the east.
+~
+w 2615
+wde
+The crawlway gets a little tighter to the west.
+~
+
+$room
+vn 2615
+nm A Tightening in the Crawlway
+de
+Here you are forced to slide on your belly through a particularly tight
+section of the crawlway, as the stones of the pyramid close together
+about you.  Below you is a small, slippery-looking hole that plummets into
+blackness.
+~
+rf 9
+st 0
+an 26
+e 2614
+ede
+The crawlway gets a little larger to the east.
+~
+s 2616
+sde
+The crawlway continues to diminish in size to the south.
+~
+d 2617
+dde
+The hole looks very slippery and very dark.
+~
+
+$room
+vn 2616
+nm The Crawlway's End
+de
+The crawlway shrinks away to nothing as the sandy stones of the pyramid
+close together into a space through which only a snake could fit.   There is
+barely enough space to turn around and make your way back through the tiny
+crawlway to the north.
+~
+rf 9
+st 0
+an 26
+n 2615
+nde
+The crawlway gets a little larger to the north.
+~
+
+$room
+vn 2617
+nm A Slippery Hole
+de
+The sides of this hole are slippery-smooth.  You lower yourself in, and
+proceed to move downward... when suddenly you lose your purchase!
+
+You fall for what seems like an eternity, and smash into the stones below...
+
+Under the Hole
+   You are in a small chamber underneath the slippery hole, far below
+the pyramid now.   The floor is strewn with bones.  To the south is a
+small rocky crevasse.
+~
+rf 13
+st 0
+an 26
+s 2619
+sde
+You see a rocky crevasse that proceeds deep under the pyramid.
+~
+ed u up
+The hole looks far too slippery to climb back up.
+~
+ed bones
+The bones have whitened and cracked in the dry air, apparently the remains
+of adventurers, thieves, and creatures that did not survive the fall.
+~
+
+$room
+vn 2618
+nm Under the Hole
+de
+You are in a small chamber underneath the slippery hole, far below
+the pyramid now.   The floor is strewn with bones.  To the south is a
+small rocky crevasse.
+~
+rf 9
+st 0
+an 26
+s 2619
+sde
+You see a rocky crevasse that proceeds deep under the pyramid.
+~
+ed u up
+The hole looks far too slippery to climb back up.
+~
+ed bones
+The bones have whitened and cracked in the dry air, apparently the remains
+of adventurers, thieves, and creatures that did not survive the fall.
+~
+
+$room
+vn 2619
+nm A Rough Crevasse
+de
+You are now exploring deep within a strange rocky crevasse that plunges
+down into the rock on which the pyramid was constructed.  To the south you
+see the flickering light of a fire, and the crevasse proceeds downward.
+~
+rf 8
+st 0
+an 26
+n 2618
+nde
+You see a small stone chamber littered with bones.
+~
+s 2620
+sde
+You see the flickering light of a small fire.
+~
+d 2621
+dde
+The crevasse continues downward into total darkness.
+~
+ed rough
+As you look through the rough terrain, your eyes catch a small glint of light!
+~
+
+$room
+vn 2620
+nm A Small Fire
+de
+Here a small fire burns in a nook in the rocks, providing some warmth and
+comforting light in the cold, dark, dry air.
+
+Standing here is a strange-looking old man, who stares at you balefully.
+~
+rf 8
+st 0
+an 26
+n 2619
+nde
+You see a massive crevasse that plunges into darkness.
+~
+ed man old
+The old man looks like he has been trapped down here far too long, and
+has begun to lose his mind.  He moves about slowly, cackling to himself.
+
+He turns to you and shouts, 'nope measse!  nope measse!', then turns
+back and stares into the fire.
+
+'What a strange person,' you think to yourself.
+~
+
+$room
+vn 2621
+nm Down the Crevasse
+de
+The crevasse proceeds downward into the dark depths of the earth.
+The air about you is now cold and quite dry, and your light source
+gutters in a cool breeze that wafts up from below.
+~
+rf 9
+st 0
+an 26
+u 2619
+ude
+It is too dark for you to see any further along the crevasse.
+~
+d 2622
+dde
+It is too dark for you to see any further along the crevasse.
+~
+
+$room
+vn 2622
+nm At the Crevasse's End
+de
+Here the crevasse comes to an abrupt end.  A chilling wind howls
+at your face from a black shape to the south, but the light from your
+source is too dim to see exactly what it is.
+~
+rf 9
+st 0
+an 26
+s 2623
+sde
+You see a strange-looking black shape.
+~
+snm sesame
+slo 8
+ske 2623
+u 2621
+ude
+It is too dark for you to see anything along the crevasse.
+~
+ed black shape
+Wind howls about your ears like the roar of a tiger.  As your eyes
+adjust to the light the shape to the south almost seems to take the
+form of a massive animal head.
+~
+ed tiger head animal sesame
+You are now certain that the wind is the cold breath of some unearthly
+giant animal, whose voice rumbles lowly on the breeze, and whose
+massive jaws could easily swallow you whole.
+
+You move closer for a better look, when suddenly a pair of eyes flashes.
+A cold voice echoes: 'SEEK YE THE DIAMOND... IN THE ROUGH...'
+
+... Then all is silent.
+~
+
+$room
+vn 2623
+nm The Vault of the Lamp
+de
+The jaws of the massive stone tiger part wide to reveal a great vault.
+An arched ceiling lies far above your head... and all about you is a low
+guttural rumbling noise and a chill wind.
+
+Giant heaps of ancient treasure, gold coins, and valuables surround you
+on all sides.
+~
+rf 8388617
+st 0
+an 26
+n 2622
+nde
+Through the jaws of the tiger you see the blackness of the crevasse.
+~
+nnm mouth jaws sesame
+nlo 8
+nke 2623
+ed treasure gold coins valuables
+You reach for some of the tasty goodies, when you hear a loud rumbling
+sound and see a bright flash of light...
+
+Then the words: 'TAKE ONLY THE LAMP... TOUCH NOTHING ELSE.'
+
+... All is silent once again.
+~
+
+$room
+vn 2624
+nm A Crack in the Wall
+de
+You exhale, and squeeze yourself into the narrow crack in the wall.
+Dust fills your eyes as you disturb it, and chunks of mortar and stone
+mixed with a touch of sand fall on you as you scrape your way through.
+~
+rf 9
+st 0
+an 26
+n 2609
+nde
+You see a musty chamber.
+~
+s 2625
+sde
+You see a tomb.
+~
+
+$room
+vn 2625
+nm A Looted Tomb
+de
+The floor of this small tomb is littered with the lids of
+smashed sarcophagi, bits of treasure dropped by thieves and
+looters, and corpses pulled from their resting places.
+~
+rf 8
+st 0
+an 26
+n 2624
+nde
+You see a small crack in the wall through which you might be able to slide.
+~
+e 2633
+ede
+To the east is another tomb.
+~
+w 2626
+wde
+To the west is another tomb.
+~
+
+$room
+vn 2626
+nm A Demolished Tomb
+de
+This tomb has been utterly destroyed by thieves and looters in search of
+the treasures of the pharaohs.  Nothing of interest remains in this room,
+except a large stone coffin that leans against the western wall.
+~
+rf 8
+st 0
+an 26
+e 2625
+ede
+To the east is another tomb.
+~
+w 2627
+wde
+You see a large stone coffin.
+~
+wnm coffin lid
+wlo 2
+wke 2612
+ed coffin lid
+The coffin is sculpted into the form of a man, standing several heads above
+you, and clad in the garments of pharaohs.  It has apparently been untouched
+by the ravages of time and the activities of looters.  Several markings on the
+side indicate spots where unsuccessful attempts were made to open the coffin.
+
+You can't see any way to open it.
+~
+ed man garments pharaoh
+As you look closer at the figure sculpted into the stone coffin you notice a
+small marking carved into its chest.  It looks like a scarab or small beetle
+would fit into the small space, if properly sized.
+
+Hmm.
+~
+
+$room
+vn 2627
+nm A Stairway
+de
+You stand now at the head of a stairway that goes down into darkness.
+The steps and walls are smooth sandy stone, covered with a thick layer
+of dust.  Some inscriptions are carved into the wall here.
+~
+rf 9
+st 0
+an 26
+e 2626
+ede
+You see the backside of the coffin lid, featureless stone.
+~
+enm coffin lid
+elo 2
+d 2628
+dde
+It is too dark to see down the stairway.
+~
+ed inscriptions
+You blow dust away from the inscriptions to read:
+'Beware the curse of the mummy.'
+~
+ed coffin lid
+On this side the coffin lid is smooth featureless stone.
+~
+
+$room
+vn 2628
+nm A Stairway
+de
+You are on a stairway that disappears into darkness in both directions.
+The smooth, uneven steps of the stairway have not been travelled in what
+appears to be centuries.
+~
+rf 9
+st 0
+an 26
+u 2627
+ude
+It is too dark to see up the stairway.
+~
+d 2629
+dde
+It is too dark to see down the stairway.
+~
+
+$room
+vn 2629
+nm A Stairway
+de
+You stand now at the base of the uneven stairway.  The walls, floor,
+and ceiling of this small landing are covered with strange hieroglyphics.
+~
+rf 9
+st 0
+an 26
+s 2630
+sde
+You see a seam in the stone wall.
+~
+snm stone wall
+slo 1
+u 2628
+ude
+It is too dark to see up the stairway.
+~
+ed walls floor ceiling hieroglyphics
+The hieroglyphics are covered with a thick layer of dust.  You clear the
+dust away with your hand, and find that you cannot comprehend them.
+~
+
+$room
+vn 2630
+nm The Ancient Hall
+de
+Here the air is deathly still, motes of dust thickly obscuring your
+vision.  Several stone statues line the walls of the hall, depicting the
+gods of an ancient society.  Strange glyphs and sigils cover the walls, a
+peculiar pictorial form of written language that you don't understand.
+   Some steps lead to a raised dais to the south.
+~
+rf 9
+st 0
+an 26
+n 2629
+nde
+You see a seam in the stone wall.
+~
+nnm stone wall
+nlo 1
+s 2631
+sde
+You see a small raised dais.
+~
+ed writings glyphs sigils hieroglyphics symbols
+You don't understand the meaning of these symbols.
+~
+
+$room
+vn 2631
+nm A Raised Dais
+de
+You are at the southern end of the ancient hall, the dust and darkness
+absorbing your light so that you cannot see past the steps of the dais.
+A low pedestal rests here.  You see something written into the face of it.
+~
+rf 9
+st 0
+an 26
+n 2630
+nde
+You cannot see past the steps of the dais.
+~
+d 2632
+dde
+You see a seam in the stone floor.
+~
+dnm tomb floor
+dlo 1
+ed pedestal writings
+The writings are covered in sand and worn nearly away by the passage
+of time: 'I am Ramses the Damned, once counsellor and aide to the mightiest
+of pharaohs and queens of this land.  Much time has passed since I last
+walked the earth.  Disturb my rest at your peril.'
+~
+
+$room
+vn 2632
+nm The Tomb of Ramses
+de
+You stand in an empty tomb, a cubicle no more than ten feet to a side.
+~
+rf 9
+st 0
+an 26
+u 2631
+ude
+That leads back the way you came.
+~
+unm tomb ceiling
+ulo 1
+
+$room
+vn 2633
+nm A Ransacked Tomb
+de
+This tomb has been completely ransacked and destroyed by the actions
+of pyramid thieves and looters.  The floor is littered with junk.
+~
+rf 8
+st 0
+an 26
+e 2634
+ede
+To the east is a low-ceilinged tunnel.
+~
+w 2625
+wde
+To the west is another tomb.
+~
+
+$room
+vn 2634
+nm A Tunnel
+de
+The low-ceilinged tunnel runs east-west.
+~
+rf 9
+st 0
+an 26
+e 2635
+ede
+You cannot see into the darkness of the low tunnel.
+~
+w 2633
+wde
+You see a tomb.
+~
+
+$room
+vn 2635
+nm A Fork in the Tunnel
+de
+Here the tunnel forks off through a gaping hole down in the
+southern wall, continuing onward to the east and west as well.
+~
+rf 9
+st 0
+an 26
+e 2636
+ede
+You cannot see into the darkness of the low tunnel.
+~
+w 2634
+wde
+You cannot see into the darkness of the low tunnel.
+~
+d 2646
+dde
+Through the hole you see rubble and sand.
+~
+ed s south hole
+The hole is low, at the floor of the southern wall.
+~
+
+$room
+vn 2636
+nm A Tunnel
+de
+The low-ceilinged tunnel makes a turn to the west and ends
+to the north as it spills out into a dusty hallway.
+~
+rf 9
+st 0
+an 26
+n 2642
+nde
+The mouth of the tunnel is stone that has been torn away by looters.
+~
+w 2635
+wde
+You cannot see into the darkness of the low tunnel.
+~
+
+$room
+vn 2637
+nm A Dank Chamber
+de
+This chamber has a dank, dusty, musty smell to it.  Small footprints
+in the dust betray the recent passage of some sort of creatures.  A hole
+in the floor lies to the west and a stairway is to the east.
+~
+rf 8
+st 0
+an 26
+e 2638
+ede
+You see a spiral stone stairway.
+~
+w 2612
+wde
+You see only blackness through the hole in the floor.
+~
+
+$room
+vn 2638
+nm A Spiral Stairway
+de
+Some dusty, broken stone stairs here spiral slowly in a constricted
+space down towards a dusty hallway.
+~
+rf 8
+st 0
+an 26
+u 2637
+ude
+The stairs spiral up into a dank chamber.
+~
+d 2641
+dde
+The stairs spiral down into a dusty hallway.
+~
+
+$room
+vn 2639
+nm A Dust-Covered Hallway
+de
+This hallway is covered with dust that has accumulated over the
+centuries that the pyramid has stood.  Small markings and footprints
+in the dust betray the recent passage of others -- perhaps thieves?
+~
+rf 8
+st 0
+an 26
+e 2640
+ede
+The hallway proceeds to the east towards a strange smell.
+~
+w 2609
+wde
+A musty smell drifts along the hallway from the west.
+~
+
+$room
+vn 2640
+nm A Smelly Chamber
+de
+This small chamber has a sickly putrescent smell to it, the
+smell of formaldehyde and other ointments used to preserve the
+corpses of those who died ages ago.
+~
+rf 8
+st 0
+an 26
+e 2641
+ede
+You see a dusty hallway.
+~
+w 2639
+wde
+You see a dusty hallway.
+~
+
+$room
+vn 2641
+nm A Dust-Covered Hallway
+de
+This hallway is covered with a thick, choking dust that rises
+up to obscure your light source and sting your eyes.  Small marks
+and footprints in the dust betray the recent passage of others.
+~
+rf 8
+st 0
+an 26
+e 2642
+ede
+The hallway turns to the north.
+~
+w 2640
+wde
+You smell something peculiar over there.
+~
+u 2638
+ude
+A tightly spiralling stone stairway leads up.
+~
+
+$room
+vn 2642
+nm A Turn in the Hallway
+de
+You are standing in an elbow turn in a dust-covered stone hallway
+that ends to the north and continues to the west.  To the south
+the stones of the pyramid have been torn asunder by thieves, making
+a low-ceilinged tunnel.
+~
+rf 8
+st 0
+an 26
+n 2643
+nde
+The hallway ends to the north.
+~
+s 2636
+sde
+The tunnel is dark.
+~
+w 2641
+wde
+The dust-covered hallway continues to the west.
+~
+
+$room
+vn 2643
+nm A Dead End
+de
+The dust-covered hallway has come to an abrupt end at a stony,
+featureless wall.  Here and there are signs of the recent passage
+of others in the dust.
+~
+rf 8
+st 0
+an 26
+s 2642
+sde
+The dusty hall continues to the south.
+~
+d 2644
+dde
+The floor is quite dusty, and made of stone.  You see some cracks.
+~
+dnm floor
+dlo 1
+ed cracks
+The cracks look like you might be able to pull away some pieces of
+the floor, perhaps even fit your body through the space you make.
+~
+
+$room
+vn 2644
+nm The Tomb Entrance
+de
+You are in a small, dark chamber that has stood undisturbed for
+many years.  To the north stands a massive stone tomb, which is
+covered in hieroglyphics and gold-lined carvings that mark it as the
+final resting place of the mighty pharaohs of this land.
+~
+rf 13
+st 0
+an 26
+n 2645
+nde
+You see the tomb of the pharaohs.
+~
+nnm tomb
+nlo 1
+u 2643
+ude
+The stone ceiling has some cracks in it, through which a dim light streams.
+~
+unm ceiling
+ulo 1
+ed tomb
+The tomb looks like it has stood for many years, much like the pyramid
+which encloses it.  It is covered in small hieroglyphics.
+~
+ed hieroglyphics carvings
+The markings indicate that this tomb is indeed the tomb of the greatest
+pharaohs of the ancient civilization that built this massive pyramid.
+~
+
+$room
+vn 2645
+nm The Tomb of the Pharaohs
+de
+Great golden sarcophagi line the walls of this massive tomb.  It has
+withstood the passage of time intact, untouched by the hands of thieves
+and looters.  The treasures taken by the pharaohs to their graves still
+lie before your feet.
+~
+rf 9
+st 0
+an 26
+s 2644
+sde
+That way leads back out of the tomb.
+~
+snm tomb
+slo 1
+ed treasures
+The treasures are dusty and fragile, but still seem quite valuable.
+You decide not to take them out of respect for the ancient dead.
+~
+
+$room
+vn 2646
+nm A Rubble-Strewn Hallway
+de
+This hallway formerly had a beautiful arch to the ceiling, now
+collapsed under the weight of the slowly settling stones of the
+pyramid.  Now, a massive pile of rubble leads up into a hole high
+in the northern portion of the hallway.  To the south, through the
+rubble and fallen stones you see a sandstone crypt.
+~
+rf 13
+st 0
+an 26
+s 2647
+sde
+You see a sandstone crypt.
+~
+u 2635
+ude
+From here you see only darkness.
+~
+
+$room
+vn 2647
+nm A Sandstone Crypt
+de
+This small crypt is lit by a hole in the wall to the south, through
+which sand pours from the desert outside.  A hot wind blows in from the
+desert, drying your skin instantly.  To the east and north the arched
+hallway continues.
+~
+rf 8
+st 0
+an 26
+n 2646
+nde
+The arched hallway collapses into rubble shortly to the north.
+~
+e 2648
+ede
+You see a beautifully arched hallway.
+~
+s 2653
+sde
+You see a lot of sand.
+~
+
+$room
+vn 2648
+nm An Arched Hall
+de
+This hallway has a beautiful arch to it, formed painstakingly and
+exquisitely out of the sandy stones of the pyramid.  The dust that
+covers most of the rest of the pyramid interior is not present here,
+scoured away by the blowing of the desert winds that howl about
+your ears.
+~
+rf 8
+st 0
+an 26
+e 2649
+ede
+The arched hall proceeds to the east, making a sharp southward turn.
+~
+w 2647
+wde
+The arched hall proceeds into a sandstone crypt.
+~
+
+$room
+vn 2649
+nm An Arched Hall
+de
+This hallway has a beautiful arch to it, formed painstakingly and
+exquisitely out of the sandy stones of the pyramid.  To the east is
+a small, golden-coloured crypt, and the hall proceeds to the south
+and north.
+~
+rf 8
+st 0
+an 26
+n 2648
+nde
+The arched hall proceeds to the north, making a sharp westward turn.
+~
+e 2650
+ede
+A small golden crypt lies to the east.
+~
+s 2651
+sde
+The arched hall proceeds to the south.
+~
+
+$room
+vn 2650
+nm A Golden Crypt
+de
+You stand inside a small crypt with walls and ceiling made of
+golden bricks that obscure the large sandy stones of the pyramid.
+Small rugs and tapestries are scattered about the floor here, and
+they appear to have been used recently.
+~
+rf 8
+st 0
+an 26
+w 2649
+wde
+You see an arched hall.
+~
+ed rug rugs tapestry tapestries
+The rugs and tapestries are very fine and worn with age, their colours
+now faded.  They depict scenes of life in an ancient desert city.
+~
+ed bricks
+The small golden bricks are very smooth and also quite soft.
+~
+
+$room
+vn 2651
+nm An Arched Hall
+de
+This hallway has a beautiful arch to it, formed painstakingly and
+exquisitely out of the sandy stones of the pyramid.  The arched
+hall proceeds to the north and ends to the south in a small vault.
+~
+rf 8
+st 0
+an 26
+n 2649
+nde
+The arched hall continues to the north.
+~
+s 2652
+sde
+You see a small vault from which a shining light issues.
+~
+
+$room
+vn 2652
+nm A Shining Vault
+de
+The stones of this pyramid vault seem to shine from within. As you look
+closer, you see tiny glass-like flecks in the stone, each catching and
+reflecting your light.
+~
+rf 8
+st 0
+an 26
+n 2651
+nde
+You see a hall with a beautifully arched ceiling.
+~
+ed particles glass
+The glassy particles reflect and refract your light source in a myriad
+of dazzling colours that dance across your eyes and make you giggle.
+~
+
+$room
+vn 2653
+nm A Massive Sand Dune
+de
+You stand now on a massive sand dune on the southern side of
+the pyramid.  At the foot of the sand dune to the north you see a
+small hole where the stones of the pyramid have collapsed.  Not
+far to the south is a massive roiling sandstorm; the wind from the
+storm howls and bites at your face even here.
+~
+rf 4
+st 10
+an 26
+n 2647
+nde
+You see a small hole leading back into the pyramid.
+~
+s 2654
+sde
+You see only a wall of whirling, blowing, dry sand.
+~
+ed sand dune sandstorm
+The sand is very white, and very sandy.  There sure is a lot of it.
+~
+
+$room
+vn 2654
+nm A Swirling Sandstorm
+de
+You are caught in the midst of a massive sandstorm.  Howling winds
+buffet you from all sides, and the sand tears at your skin, blinding
+you and choking you.  You have lost all sense of direction.
+~
+rf 0
+st 10
+an 26
+n 2653
+nde
+You see only a wall of whirling, blowing, dry sand.
+~
+e 2654
+ede
+You see only a wall of whirling, blowing, dry sand.
+~
+s 2655
+sde
+You see only a wall of whirling, blowing, dry sand.
+~
+w 2654
+wde
+You see only a wall of whirling, blowing, dry sand.
+~
+ed sand
+Sand is about all you CAN see right now.  Unfortunately, it isn't very
+interesting sand, only white, dry, and blowing all over the place.
+~
+
+$room
+vn 2655
+nm A Swirling Sandstorm
+de
+You are caught in the midst of a massive sandstorm.  Howling winds
+buffet you from all sides, and the sand tears at your skin, blinding
+you and choking you.  You have lost all sense of direction.
+~
+rf 0
+st 10
+an 26
+n 2654
+nde
+You see only a wall of whirling, blowing, dry sand.
+~
+e 2655
+ede
+You see only a wall of whirling, blowing, dry sand.
+~
+s 2656
+sde
+You see only a wall of whirling, blowing, dry sand.
+~
+w 2655
+wde
+You see only a wall of whirling, blowing, dry sand.
+~
+ed sand
+Sand is about all you CAN see right now.  Unfortunately, it isn't very
+interesting sand, only white, dry, and blowing all over the place.
+~
+
+$room
+vn 2656
+nm A Swirling Sandstorm
+de
+You are caught in the midst of a massive sandstorm.  Howling winds
+buffet you from all sides, and the sand tears at your skin, blinding
+you and choking you.  You have lost all sense of direction.
+~
+rf 0
+st 10
+an 26
+n 2655
+nde
+You see only a wall of whirling, blowing, dry sand.
+~
+e 2656
+ede
+You see only a wall of whirling, blowing, dry sand.
+~
+s 2657
+sde
+You see only a wall of whirling, blowing, dry sand.
+~
+w 2656
+wde
+You see only a wall of whirling, blowing, dry sand.
+~
+ed sand
+Sand is about all you CAN see right now.  Unfortunately, it isn't very
+interesting sand, only white, dry, and blowing all over the place.
+~
+
+$room
+vn 2657
+nm A Swirling Sandstorm
+de
+You are caught in the midst of a massive sandstorm.  Howling winds
+buffet you from all sides, and the sand tears at your skin, blinding
+you and choking you.  You have lost all sense of direction.
+~
+rf 0
+st 10
+an 26
+n 2656
+nde
+You see only a wall of whirling, blowing, dry sand.
+~
+e 2657
+ede
+You see only a wall of whirling, blowing, dry sand.
+~
+s 2658
+sde
+You see only a wall of whirling, blowing, dry sand.
+~
+w 2657
+wde
+You see only a wall of whirling, blowing, dry sand.
+~
+ed sand
+Sand is about all you CAN see right now.  Unfortunately, it isn't very
+interesting sand, only white, dry, and blowing all over the place.
+~
+
+$room
+vn 2658
+nm A Massive Sand Dune
+de
+Somehow you managed to make your way through the howling winds
+of the sandstorm, and clamber up on this sand dune.  You can see the
+storm to the north of you, and presumably the pyramid is somewhere
+beyond it.  Nothing but flat, featureless, open dunes of sand lie in
+every other direction.
+~
+rf 0
+st 10
+an 26
+n 2657
+nde
+You see only a wall of whirling, blowing, dry sand.
+~
+s 2659
+sde
+On the southern side of the sand dune is a small hole in the sand.
+For some reason you seem unable to get to it.
+~
+snm riddle
+slo 2
+ske 2617
+ed sand dune
+The sand is very white, and very sandy.  There sure is a lot of it.
+~
+ed riddle
+A vision forms before your eyes, in glowing hieroglyphic symbols.
+~
+ed hieroglyphics symbols
+Like most of the ancient hieroglyphics of this land, the symbols are
+totally incomprehensible to you.  Perhaps the Sphinx has the answer
+to this ancient riddle.
+~
+
+$room
+vn 2659
+nm Through the Hole in the Sand
+de
+You squeeze through the small hole in the sand and land in a small
+white chamber.  Above you is the mouth of a sandy chute.  You can climb it
+back to the dune on the pyramid side of the storm.
+~
+rf 13
+st 0
+an 26
+u 2653
+ude
+You see a sand dune.
+~
+
+
+$native RESETS END_NATIVE_RESETS
+* This area was written by Andersen for any Merc 2.0 standard mud.
+* It is also compatible to some extent with standard Diku format,
+* requiring removal of the '|' construct in all bit values and some
+* tinkering with the #SPECIALS and #RESETS sections.
+*
+* The entrance to the pyramid is intended to be in the Great Eastern
+* Desert.  A modification to the appropriate room is included with
+* the accompanying pyramid.readme file.
+*
+* I hope you enjoy it.  I enjoyed writing it.
+*      - Andersen
+*
+* 2-d maze for rooms 54 to 57 (sandstorm)
+  R 0 2654 4
+  R 0 2655 4
+  R 0 2656 4
+  R 0 2657 4
+* Close all the doors, and lock some of them
+ D 0 2606 5 1     Close the stone atop the pyramid from above
+ D 0 2608 4 1     from below
+ D 0 2609 3 1     Close the door to the fire pool from the outside
+ D 0 2610 1 1     from the inside
+ D 0 2622 2 2     LOCK the entrance to the vault of the lamp from the outside
+ D 0 2623 0 2     from the inside
+ D 0 2626 3 2     LOCK the coffin lid from the outside
+ D 0 2627 1 2     from the inside (note that this has no key#, locking you IN :)
+ D 0 2629 2 1     Close the stone into the ancient hall from the outside
+ D 0 2630 0 1     from the inside
+ D 0 2631 5 1     Close the stone into the tomb of Ramses from above
+ D 0 2632 4 1     from below
+ D 0 2643 5 1     Close the floor into the tomb of the pharaohs
+ D 0 2644 4 1     Close the ceiling out of the tomb of the pharaohs
+ D 0 2644 0 1     Close the tomb of the pharaohs from the outside
+ D 0 2645 2 1     from the inside
+ D 0 2658 2 2     LOCK the entrance to the hole in the sand
+* it's a one-way door so we don't need to do it from the inside
+* Load some asps
+ M 0 2600 6 2602
+ M 0 2600 6 2605
+ M 0 2600 6 2613
+ M 0 2600 6 2640
+* Load some cobras
+ M 0 2601 4 2603
+ M 0 2601 4 2641
+* Load some mongooses (mongeese?)
+ M 0 2602 3 2606
+ M 0 2602 3 2616
+ M 0 2602 3 2626
+* Load some pyramid watchers (thanks for the idea, Mahatma!)
+ M 0 2603 6 2609
+ E 0 2600 0 16      One gets an egyptian mace
+ M 0 2603 6 2609
+ E 0 2601 0 12      The other gets sand-colored robings
+ M 0 2603 6 2637
+ E 0 2600 0 16
+ M 0 2603 6 2637
+ E 0 2601 0 12
+ M 0 2603 6 2640
+ E 0 2600 0 16
+ M 0 2603 6 2640
+ E 0 2601 0 12
+* Load some tomb thieves
+ M 0 2604 6 2625
+ E 0 2602 0 16      Each wields an obsidian dagger
+ M 0 2604 6 2626
+ E 0 2602 0 16
+ M 0 2604 6 2633
+ E 0 2602 0 16
+ M 0 2604 6 2634
+ E 0 2602 0 16
+ M 0 2604 6 2635
+ E 0 2602 0 16
+ M 0 2604 6 2642
+ E 0 2602 0 16
+* Load Ali Baba
+ M 0 2605 1 2643
+ E 0 2603 0 6       He wears a cloth turban
+ E 0 2602 0 16      And wields an obsidian dagger
+* Load the magic carpet (apologies to Disney and the makers of _Aladdin_)
+ M 0 2606 1 2623
+* Load some mummies
+ M 0 2607 4 2625
+ E 0 2604 0 5       Each wears cloth wrappings
+ G 0 2606 0     This one carries a jar of formaldehyde
+ M 0 2607 4 2625
+ E 0 2604 0 5
+ G 0 2605 0     This one carries a bottle of embalming fluid
+ M 0 2607 4 2637
+ E 0 2604 0 5
+ M 0 2607 4 2641
+ E 0 2604 0 5
+* Load some sand men
+ M 0 2608 4 2654
+ M 0 2608 4 2655
+ M 0 2608 4 2656
+ M 0 2608 4 2657
+* Load the efreet
+ M 0 2609 1 2611
+ E 0 2607 0 0       He holds a ball of flame
+* Load the caryatids
+ M 0 2610 2 2645
+ E 0 2608 0 16      Each wields a stone scimitar
+ M 0 2610 2 2645
+ E 0 2608 0 16      Each wields a stone scimitar
+ G 0 2609 0     Give the second one a stone key
+* Note: the second one was given the key to require that BOTH be killed
+* at some time for the key to be reloaded.  This way if players only kill the
+* second one, the first one will be loaded sans key on the next reset.
+* Of course, this won't really FORCE the previous players to kill both, but
+* it is more balanced than always fighting only the first caraytid.
+* And also the treasure of the pharaohs
+ O 0 2610 0 2645    The stone sarcophagus
+ P 0 2611 0 2610    Dust
+ P 0 2612 0 2610    The scarab (key to the coffin lid in room #26)
+* Load the djinn (all the power in the world, and an itty bitty living space)
+ M 0 2611 1 2623
+ E 0 2613 0 17      He holds the lamp
+* Load some hieracosphinxes
+ M 0 2612 3 2648
+ M 0 2612 3 2649
+ M 0 2612 3 2651
+* Load some gynosphinxes
+ M 0 2613 2 2650
+ M 0 2613 2 2650
+ G 0 2614 0     Give the second one an ankh
+* Load some criosphinxes
+ M 0 2614 2 2652
+ M 0 2614 2 2652
+ G 0 2615 0     Give the second one a book of riddles
+* Load the mighty androsphinx
+ M 0 2615 1 2647
+ G 0 2616 0     Give him a lion's paw
+* Load the great sphinx
+ M 0 2616 1 2658
+ G 0 2617 0         He carries the answer (key to room #59)
+* And also his treasure
+ O 0 2618 0 2659    The treasure of the sphinx
+ O 0 2624 0 2659    A sun wand
+ O 0 2625 0 2659    A sandy ring
+ O 0 2626 0 2659    A small golden sphinx
+ O 0 2627 0 2659    Sphinxian leggings
+* Load Ramses (apologies to Anne Rice, hope I did ok with him)
+ M 0 2617 1 2632
+ G 0 2619 0     Pile of sand (money money)
+ G 0 2620 0     He carries the curse of the mummy
+ G 0 2621 0     as well as 2 small elixirs
+ G 0 2621 0
+ E 0 2622 0 6       He wears the golden mask
+* Almost forgot, the 'diamond in the rough'
+ O 0 2623 0 2619    Key to room #23, loaded in #19 (ROUGH crevasse)
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M 2601 spec_poison_bite
+M 2604 spec_thief
+M 2605 spec_thief
+M 2609 spec_breath_fire_anatomical
+N 2611 1 spec_cast_mage
+N 2611 2 spec_breath_gas_anatomical
+N 2611 3 none
+P 2611 70 30 0
+M 2613 spec_cast_cleric
+N 2614 1 spec_cast_cleric
+N 2614 2 spec_horn_gore
+N 2614 3 none
+P 2614 70 30 0
+N 2616 1 spec_cast_cleric
+N 2616 2 spec_breath_any_anatomical
+N 2616 3 spec_terrifying_roar
+P 2616 50 30 20
+N 2617 1 spec_cast_cleric
+N 2617 2 spec_mummy
+N 2617 3 none
+P 2617 70 30 0
+S
+END_NATIVE_SPECIALS
+

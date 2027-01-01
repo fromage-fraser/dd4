@@ -152,7 +152,6 @@ by its hood, all you can see are two glowing red eyes.
 < lemming_folk~ common~
 #0
 
-
 #OBJECTS
 #29950
 pickaxe~
@@ -992,7 +991,6 @@ D5
 S
 #0
 
-
 #RESETS
 *
 D 1 29958 0 1           ; Before the carpenter's workshop Close North
@@ -1076,11 +1074,9 @@ O 1 29964 1 29967           key to the top of the climbing wall
 I 29965 12 29961 1          lemming pickaxe to floor
 S
 
-
 #SPECIALS
 M  29955 spec_cleric_adept      the lemming doctor
 M  29959 spec_cast_mage         a lemming mage
 S
-
 
 #$

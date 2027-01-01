@@ -15,10 +15,10 @@ about anything.
 0 0
 0 0 1
 >all_greet_prog 100~
-   say What's the password?
+say What's the password?
 ~
 >speech_prog p I don't know.~
-   say Exactly.
+say Exactly.
    mpoload 26017
    unlock north
    open north
@@ -40,20 +40,20 @@ the most wicked little thing you've ever seen.
 0 0
 0 0 0
 >all_greet_prog 100~
-   say {bRiddle! I have! Yes yes, I have! Want to hear?{x
+say {bRiddle! I have! Yes yes, I have! Want to hear?{x
 ~
 >speech_prog p Yes.~
-   say {b'I am a Master Thief and am never caught. I am a Master Thief
+say {b'I am a Master Thief and am never caught. I am a Master Thief
    say {b'and yet am always found. I am a Master Thief and yet I break
    say {b'no laws. I am?'......... Well? You know answer?
 ~
 >speech_prog p Yeah.~
-   say {b'I am a Master Thief and am never caught. I am a Master Thief
+say {b'I am a Master Thief and am never caught. I am a Master Thief
    say {b'and yet am always found. I am a Master Thief and yet I break
    say {b'no laws. I am?'......... Well? You know answer?
 ~
 >speech_prog p Death.~
-   say {b And you go POOF!{x
+say {b And you go POOF!{x
    cackle
    mptransfer $n 26021
 ~
@@ -74,14 +74,14 @@ He is cloaked from head to foot in dark garb and you can't make out any of his f
 64 0
 0 0 1
 >all_greet_prog 100~
-   mpecho Out of the silence a barely audible whisper rises up from the figure.
+mpecho Out of the silence a barely audible whisper rises up from the figure.
    say {dThe Challenge awaits......
    say {dIf you are a true Hero, speak the solution to this:
    say {dI am a window, I am a lamp, I am clouded, I am shining, and I am
    say {dcoloured. I say much, but I have no words. I am?{x
 ~
 >speech_prog p Eye.~
-   if level($n) < 100
+if level($n) < 100
    say {dYou have not earned the right to attempt the Test.{x
    else
    say {dGood luck wise one...you may wish to LOOK around in a second...
@@ -89,7 +89,7 @@ He is cloaked from head to foot in dark garb and you can't make out any of his f
    endif
 ~
 >speech_prog p A eye.~
-   if level($n) < 100
+if level($n) < 100
    say {dYou have not earned the right to attempt the Test.{x
    else
    say {dGood luck wise one...you may wish to LOOK around in a second...
@@ -97,7 +97,7 @@ He is cloaked from head to foot in dark garb and you can't make out any of his f
    endif
 ~
 >speech_prog p An eye.~
-   if level($n) < 100
+if level($n) < 100
    say {dYou have not earned the right to attempt the Test.{x
    else
    say {dGood luck wise one...you may wish to LOOK around in a second...
@@ -105,7 +105,7 @@ He is cloaked from head to foot in dark garb and you can't make out any of his f
    endif
 ~
 >speech_prog p Eyes.~
-   if level($n) < 100
+if level($n) < 100
    say {dYou have not earned the right to attempt the Test.{x
    else
    say {dGood luck wise one...you may wish to LOOK around in a second...
@@ -170,7 +170,7 @@ blah blah cant see him (note to self: REMEMBER TO FLAG WIZINVIS!)
 0 0
 0 0 1
 >speech_prog p I can not do it.~
-   mptransfer $n 26004
+mptransfer $n 26004
 ~
 |
 < script_controller~ common~
@@ -334,7 +334,7 @@ He appears to be proficient in what he's doing and knows it.
 0 0
 0 0 1
 >fight_prog 42~
-   dirt $n
+dirt $n
 ~
 |
 < human~ common~
@@ -410,7 +410,7 @@ He looks..well, rather small. But he radiates...danger.
 0 0
 0 0 1
 >death_prog 100~
-   mpecho {gThe master combatant's teacher guffaws at your 'victory'..{x
+mpecho {gThe master combatant's teacher guffaws at your 'victory'..{x
    mpgoto 26153
    mpmload 26023
    mpforce master mpoload 26090
@@ -463,18 +463,18 @@ has small eyes and hovers a little above the ground.
 0 0
 0 0 1
 >all_greet_prog 100~
-   say Solve the following 'word puzzle'
+say Solve the following 'word puzzle'
    say (M.D. + M.D.)= ?
 ~
 >speech_prog p A paradox.~
-   say Wisely done.
+say Wisely done.
    mpoload 26037
    unlock east
    open east
    mpjunk key
 ~
 >speech_prog p Paradox.~
-   say Wisely done.
+say Wisely done.
    mpoload 26037
    unlock east
    open east
@@ -496,7 +496,7 @@ tear you apart, so why are you stopping to look at him? RUN!
 0 0
 0 0 1
 >fight_prog 40~
-   cast 'dispel magic' $n
+cast 'dispel magic' $n
 ~
 >fight_prog 20~
 if isnpc($n)
@@ -505,13 +505,13 @@ or subclass($n) != 12
 endif
 ~
 >fight_prog 30~
-   cast 'prismatic spray' $n
+cast 'prismatic spray' $n
 ~
 >fight_prog 30~
-   headbutt
+headbutt
 ~
 >fight_prog 10~
-   cast blindness $n
+cast blindness $n
 ~
 |
 < human~ boss~
@@ -570,7 +570,7 @@ you don't have time to think about, as it's trying to swallow you!
 0 0
 0 0 0
 >death_prog 100~
-   mpoload 26038
+mpoload 26038
 ~
 |
 < budong~ common~
@@ -608,7 +608,7 @@ has small eyes and hovers a little above the ground.
 0 0
 0 0 1
 >all_greet_prog 100~
-   say {YEnter the portal. And hope you end up at the next test.{x
+say {YEnter the portal. And hope you end up at the next test.{x
 ~
 |
 < moogle~ common~
@@ -626,18 +626,18 @@ has small eyes and hovers a little above the ground.
 0 0
 0 0 1
 >all_greet_prog 100~
-   say {YTo go on, you must answer this: When Hesad the illusionist dies
+say {YTo go on, you must answer this: When Hesad the illusionist dies
    say {Ywhat do you and his body get sucked through?{x
 ~
 >speech_prog p A gateway.~
-   say {YCorrect.{x
+say {YCorrect.{x
    mpoload 26039
    unlock east
    open east
    mpjunk key
 ~
 >speech_prog p Gateway.~
-   say {YCorrect.{x
+say {YCorrect.{x
    mpoload 26039
    unlock east
    open east
@@ -659,7 +659,7 @@ has small eyes and hovers a little above the ground.
 0 0
 0 0 2
 >all_greet_prog 100~
-   say {MLet your actions speak for you. Dispose of one of them.{x
+say {MLet your actions speak for you. Dispose of one of them.{x
 ~
 |
 < moogle~ common~
@@ -677,7 +677,7 @@ has small eyes and hovers a little above the ground.
 0 0
 0 0 2
 >all_greet_prog 100~
-   say {BTime to see how determined you are. Once you go east,
+say {BTime to see how determined you are. Once you go east,
    say {Byou will DIE. Yes, die. So, proceed if you're willing
    say {Bto make the sacrifice.{x
 ~
@@ -712,7 +712,7 @@ has small eyes and hovers a little above the ground.
 0 0
 0 0 1
 >all_greet_prog 100~
-   say {dOften talked of, never seen,
+say {dOften talked of, never seen,
    say {dEver coming, never been,
    say {dDaily looked for, never here,
    say {dStill approaching, coming near,
@@ -724,7 +724,7 @@ has small eyes and hovers a little above the ground.
    say {dThis poem is about what?
 ~
 >speech_prog p Tomorrow.~
-   say {dThat is right.{x
+say {dThat is right.{x
    mpoload 26043
    unlock east
    open east
@@ -746,14 +746,14 @@ has small eyes and hovers a little above the ground.
 0 0
 0 0 1
 >all_greet_prog 100~
-   say You're at the last test. It's a rather simple one.
+say You're at the last test. It's a rather simple one.
    say The gods and a certain individual gifted you with
    say this bit of a journey. And you're about to get
    say some pretty decent loot, too. So, some verbal
    say appreciation would be welcome...
 ~
 >speech_prog p Thank you.~
-   say You're welcome.
+say You're welcome.
    say Oh, you really want to MAKE SURE YOU HAVE AT LEAST 4 OPEN
    say SPOTS IN YOUR INVENTORY before you ask for your rewards.
    mpoload 26044
@@ -762,7 +762,7 @@ has small eyes and hovers a little above the ground.
    mpjunk key
 ~
 >speech_prog p Thanks.~
-   say You're welcome.
+say You're welcome.
    say Oh, you really want to MAKE SURE YOU HAVE AT LEAST 4 OPEN
    say SPOTS IN YOUR INVENTORY before you ask for your rewards.
    mpoload 26044
@@ -771,7 +771,7 @@ has small eyes and hovers a little above the ground.
    mpjunk key
 ~
 >speech_prog p Thanks a lot.~
-   say You're welcome.
+say You're welcome.
    say Oh, you really want to MAKE SURE YOU HAVE AT LEAST 4 OPEN
    say SPOTS IN YOUR INVENTORY before you ask for your rewards.
    mpoload 26044
@@ -795,10 +795,10 @@ high pitched screech-like sounds.
 0 0
 0 0 0
 >all_greet_prog 100~
-   say (roughly translated){c <<Good job. You want prize now?>{x
+say (roughly translated){c <<Good job. You want prize now?>{x
 ~
 >speech_prog any yes yes. yeah yeah.~
-   mpoload 26034
+mpoload 26034
    mpoload 26034
    give ring $n
    give ring $n
@@ -809,7 +809,6 @@ high pitched screech-like sounds.
    mpecho {cThe vorc twitches its ears.{x
    mptransfer $n 26002
 ~
-
 |
 < vorc~ common~
 
@@ -826,7 +825,7 @@ he looks to be decently armed, if not really expecting any trouble.
 0 0
 0 0 1
 >rand_prog 10~
-   say {rFor the king!{x
+say {rFor the king!{x
 ~
 |
 < human~ common~
@@ -844,7 +843,7 @@ she looks to be decently armed, if not really expecting any trouble.
 0 0
 0 0 2
 >rand_prog 10~
-   say {rFor the queen!{x
+say {rFor the queen!{x
 ~
 |
 < human~ common~
@@ -989,13 +988,13 @@ fine powder that occasionally falls off him. Could that be......old equipment?
 0 0
 0 0 1
 >fight_prog 60~
-   mpecho The disintegration monster's disintegrate misses you.
+mpecho The disintegration monster's disintegrate misses you.
 ~
 >fight_prog 10~
-   cast disintegrate $n
+cast disintegrate $n
 ~
 >death_prog 100~
-   mpoload 26042
+mpoload 26042
 ~
 |
 < medium_humanoid~ common~
@@ -1014,7 +1013,7 @@ as long as possible.
 0 0
 0 0 1
 >death_prog 100~
-   mpecho {yYou are not worthy!{x
+mpecho {yYou are not worthy!{x
    mppurge
    mptransfer all 26004
 ~
@@ -1034,7 +1033,7 @@ man's left side as he lies bleeding.
 0 0
 0 0 2
 >death_prog 100~
-   mpecho {rCurse you! You're worthy to go forward!{x
+mpecho {rCurse you! You're worthy to go forward!{x
    mpoload 26041
 ~
 |
@@ -1094,12 +1093,12 @@ he could leave at any time he wished.
 0 0
 0 0 1
 >rand_prog 5~
-   mpecho Nykkard suddenly winks out of existence!
+mpecho Nykkard suddenly winks out of existence!
    mpgoto 26118
    mpecho Nykkard suddenly winks into existence!
 ~
 >rand_prog 28~
-   mpecho Nykkard suddenly winks out of existence!
+mpecho Nykkard suddenly winks out of existence!
    mpgoto 26130
    mpecho Nykkard suddenly winks into existence!
 ~
@@ -1119,7 +1118,7 @@ just a tad of Dwarf thrown in.
 0 0
 0 0 1
 >rand_prog 1~
-   yell Dwarves rule!
+yell Dwarves rule!
 ~
 |
 < dwarf~ elite~
@@ -1152,11 +1151,11 @@ It's a medium sized brown dog wearing a glowing collar.
 0 0
 0 0 1
 >all_greet_prog 100~
-   mpecho Milo wags his tail as he spots you.
+mpecho Milo wags his tail as he spots you.
    cast 'complete heal'
 ~
 >give_prog tug war rope~
-   lick $n
+lick $n
    mpoload 26047
    give collar $n
    mpjunk rope
@@ -1205,7 +1204,7 @@ immediate surroundings slightly. It seems to look pleased with itself.
 0 0
 0 0 1
 >rand_prog 15~
-   emote ices its immediate vicinity.
+emote ices its immediate vicinity.
 ~
 |
 < ice_wibble~ common~
@@ -1223,7 +1222,7 @@ Otherwise, it's a normal old caterpillar.
 0 0
 0 0 0
 >rand_prog 1~
-   mpecho Suddenly, the caterpillar goes crazy, thrashing the ground!
+mpecho Suddenly, the caterpillar goes crazy, thrashing the ground!
    mpforce all rest
 ~
 |
@@ -1256,10 +1255,10 @@ has small eyes and hovers a little above the ground.
 0 0
 0 0 1
 >all_greet_prog 100~
-   say Choose. Go on or Gold. Pick up your choice and hand it to me.
+say Choose. Go on or Gold. Pick up your choice and hand it to me.
 ~
 >give_prog shiny key~
-   say You pass.
+say You pass.
    mpoload 26040
    unlock east
    open east
@@ -1267,7 +1266,7 @@ has small eyes and hovers a little above the ground.
    mpjunk key
 ~
 >give_prog pile gleaming gold~
-   say You have not the will to go on.
+say You have not the will to go on.
    mptransfer $n 26004
 ~
 |
@@ -1286,11 +1285,10 @@ he looks to be decently armed, if not really expecting any trouble.
 0 0
 0 0 1
 >rand_prog 10~
-   say {rFor the king!{x
+say {rFor the king!{x
 ~
 |
 < human~ common~
-
 #0
 
 #OBJECTS
@@ -2346,14 +2344,14 @@ D 0
 ~
 ~
 0 -1 26005
-D 2
-~
-door steel~
-1 -1 26001
 D 1
 ~
 ~
 0 -1 26004
+D 2
+~
+door steel~
+1 -1 26001
 D 3
 ~
 ~
@@ -2427,14 +2425,14 @@ D 0
 ~
 door cyan~
 1 -1 26084
-D 2
-~
-~
-0 -1 26006
 D 1
 ~
 ~
 0 -1 26009
+D 2
+~
+~
+0 -1 26006
 D 3
 ~
 ~
@@ -2710,7 +2708,7 @@ S
 An {yorange{x door blocks your way. It appears to be locked tight. Given its
 colour, though, it's obvious the doors are colour-coded with their keys.
 ~
-0 4|8 0
+0 12 0
 D 0
 ~
 door orange~
@@ -2727,14 +2725,14 @@ You've finally made it into the castle proper. Or at least a hallway.
 Portraits line the walls and servants line the hall itself.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 26020
 D 1
 ~
 ~
 0 -1 26022
+D 2
+~
+~
+0 -1 26020
 D 3
 ~
 ~
@@ -2873,14 +2871,14 @@ The hallway goes south and east, as do the servants. They seem to be
 everywhere and it kind of creeps you out.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 26029
 D 1
 ~
 ~
 0 -1 26031
+D 2
+~
+~
+0 -1 26029
 S
 
 #26031
@@ -3028,7 +3026,7 @@ A staircase is here that leads to another floor of the castle.  You swear to
 level this whole place if there's a servant anywhere  in sight once you reach
 the next floor.
 ~
-0 4|8 0
+0 12 0
 D 2
 ~
 ~
@@ -3049,7 +3047,7 @@ You reach the second floor, ready to cleave the first servant you see in
 half...and stop dead. At first you can't understand what you're seeing, then
 you figure it's better than more bloody servants and walk forward.
 ~
-0 4|8 0
+0 12 0
 D 0
 ~
 ~
@@ -3070,14 +3068,14 @@ D 0
 ~
 ~
 0 -1 26054
-D 2
-~
-~
-0 -1 26040
 D 1
 ~
 ~
 0 -1 26042
+D 2
+~
+~
+0 -1 26040
 D 3
 ~
 ~
@@ -3187,7 +3185,7 @@ D 1
 ~
 ~
 0 -1 26046
-D3
+D 3
 ~
 ~
 0 -1 26048
@@ -3237,14 +3235,14 @@ D 0
 ~
 ~
 0 -1 26059
-D 2
-~
-~
-0 -1 26049
 D 1
 ~
 ~
 0 -1 26051
+D 2
+~
+~
+0 -1 26049
 S
 
 #26051
@@ -3274,14 +3272,14 @@ The arena is everywhere. As are the people in it. Seems almost every inch of
 it is occupied by someone training.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 26047
 D 1
 ~
 ~
 0 -1 26053
+D 2
+~
+~
+0 -1 26047
 D 3
 ~
 ~
@@ -3316,14 +3314,14 @@ This time you are ready to dodge past whatever comes your way but nothing
 does. You are sure this just means something bad is going to happen soon.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 26041
 D 1
 ~
 ~
 0 -1 26055
+D 2
+~
+~
+0 -1 26041
 D 3
 ~
 ~
@@ -3357,14 +3355,14 @@ The arena runs all around in all directions, except of course up or down. The
 arena appears to be flat to aid footing.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 26043
 D 1
 ~
 ~
 0 -1 26057
+D 2
+~
+~
+0 -1 26043
 D 3
 ~
 ~
@@ -3422,14 +3420,14 @@ D 0
 ~
 ~
 0 -1 26076
-D 2
-~
-~
-0 -1 26050
 D 1
 ~
 ~
 0 -1 26060
+D 2
+~
+~
+0 -1 26050
 S
 
 #26060
@@ -3442,14 +3440,14 @@ D 0
 ~
 ~
 0 -1 26074
-D 2
-~
-~
-0 -1 26051
 D 1
 ~
 ~
 0 -1 26061
+D 2
+~
+~
+0 -1 26051
 D 3
 ~
 ~
@@ -3481,14 +3479,14 @@ D 0
 ~
 ~
 0 -1 26073
-D 2
-~
-~
-0 -1 26053
 D 1
 ~
 ~
 0 -1 26063
+D 2
+~
+~
+0 -1 26053
 D 3
 ~
 ~
@@ -3529,14 +3527,14 @@ D 0
 ~
 ~
 0 -1 26070
-D 2
-~
-~
-0 -1 26055
 D 1
 ~
 ~
 0 -1 26065
+D 2
+~
+~
+0 -1 26055
 D 3
 ~
 ~
@@ -3569,14 +3567,14 @@ D 0
 ~
 ~
 0 -1 26069
-D 2
-~
-~
-0 -1 26057
 D 1
 ~
 ~
 0 -1 26067
+D 2
+~
+~
+0 -1 26057
 D 3
 ~
 ~
@@ -3626,14 +3624,14 @@ skill of the thing in front of you with that dagger he's throwing around with
 practised ease.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 26066
 D 1
 ~
 ~
 0 -1 26068
+D 2
+~
+~
+0 -1 26066
 D 3
 ~
 ~
@@ -3646,14 +3644,14 @@ Yet again you find another person in here. This time though, they're not
 fighting but sitting quietly.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 26064
 D 1
 ~
 ~
 0 -1 26069
+D 2
+~
+~
+0 -1 26064
 D 3
 ~
 ~
@@ -3686,14 +3684,14 @@ D 0
 ~
 ~
 0 -1 26077
-D 2
-~
-~
-0 -1 26063
 D 1
 ~
 ~
 0 -1 26071
+D 2
+~
+~
+0 -1 26063
 D 3
 ~
 ~
@@ -3706,14 +3704,14 @@ The arena provides a place for many people to practise. The person here seems
 to be taking advantage of this fact with great skill.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 26062
 D 1
 ~
 ~
 0 -1 26072
+D 2
+~
+~
+0 -1 26062
 D 3
 ~
 ~
@@ -3726,14 +3724,14 @@ The arena is massive. As are some of the people in it. The thing in front of
 you fits that bill. It seems to be crushing rocks with its hands.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 26060
 D 1
 ~
 ~
 0 -1 26073
+D 2
+~
+~
+0 -1 26060
 D 3
 ~
 ~
@@ -3763,14 +3761,14 @@ and south. The corner is occupied by a woman with a short sword moving with an
 air of mastery.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 26059
 D 1
 ~
 ~
 0 -1 26075
+D 2
+~
+~
+0 -1 26059
 S
 
 #26077
@@ -3778,7 +3776,7 @@ The teacher of the beginning combatants~
 The teacher of the beginning combatants stands here, surveying your every
 move.
 ~
-0 4|8 0
+0 12 0
 D 0
 ~
 ~
@@ -3842,7 +3840,7 @@ You appear in a simple stone room. A sign on the wall reads:
 {rTo quit from a test room, say {x"{gI can not do it.{x"{r
 In Purgatory and the judgement room, you must find your own way out.{x
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -3868,7 +3866,7 @@ S
 Test of combat~
 The test of combat awaits you.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -3879,7 +3877,7 @@ S
 Test of thought~
 The test of thought awaits you.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -3890,14 +3888,14 @@ S
 Test of luck~
 The test of luck awaits you.
 ~
-0 8|8192 0
+0 8200 0
 S
 
 #26091
 Test of endurance~
 The test of endurance awaits you.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -3908,7 +3906,7 @@ S
 Test of knowledge~
 The test of knowledge awaits you.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -3919,7 +3917,7 @@ S
 Test of will~
 The test of will awaits you.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -3930,7 +3928,7 @@ S
 Test of morals~
 The test of morals awaits you.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -3941,7 +3939,7 @@ S
 Test of determination~
 The test of determination awaits you.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -3953,7 +3951,7 @@ Healer~
 A room to briefly take a respite from the test. It's covered in
 a calming essence and even seems to have a healer.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -3964,7 +3962,7 @@ S
 Test of disintegration~
 The test of disintegration awaits you.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -3975,7 +3973,7 @@ S
 The test of deduction~
 The test of deduction awaits you.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -3986,7 +3984,7 @@ S
 Test of gratitude~
 The test of gratitude awaits you.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -3998,7 +3996,7 @@ The prize~
 You made it! Congratulations! Here are the rewards for your efforts.
 You earned them.
 ~
-0 8|8192 0
+0 8200 0
 S
 
 #26101
@@ -4027,14 +4025,14 @@ D 0
 ~
 ~
 0 -1 26105
-D 2
-~
-~
-0 -1 26101
 D 1
 ~
 ~
 1 -1 26103
+D 2
+~
+~
+0 -1 26101
 D 3
 ~
 door armoury armory~
@@ -4075,14 +4073,14 @@ D 0
 ~
 ~
 0 -1 26142
-D 2
-~
-~
-0 -1 26102
 D 1
 ~
 ~
 1 -1 26107
+D 2
+~
+~
+0 -1 26102
 D 3
 ~
 ~
@@ -4131,14 +4129,14 @@ D 0
 ~
 ~
 0 -1 26111
-D 2
-~
-~
-0 -1 26142
 D 1
 ~
 ~
 1 -1 26109
+D 2
+~
+~
+0 -1 26142
 D 3
 ~
 ~
@@ -4167,14 +4165,14 @@ This room is also used to store things. Swords, shields and various other
 pieces of equipment are stacked along the walls.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 26140
 D 1
 ~
 ~
 1 -1 26108
+D 2
+~
+~
+0 -1 26140
 S
 
 #26111
@@ -4183,19 +4181,19 @@ You come to the end of the hallway. To the east and west are lavatories,
 while to the north you see a guard posted in front of a staircase that
 you assume leads up to another level.
 ~
-0 4|8 0
+0 12 0
 D 0
 ~
 ~
 0 -1 26114
-D 2
-~
-~
-0 -1 26108
 D 1
 ~
 ~
 1 -1 26113
+D 2
+~
+~
+0 -1 26108
 D 3
 ~
 ~
@@ -4231,7 +4229,7 @@ Stairs up~
 These stairs lead up to the private 4th level. A guard posted at the foot
 of them assures it stays private. At least, in theory.
 ~
-0 4|8 0
+0 12 0
 D 2
 ~
 ~
@@ -4328,14 +4326,14 @@ D 0
 ~
 door royal~
 1 26018 26122
-D 2
-~
-~
-0 -1 26116
 D 1
 ~
 ~
 1 -1 26121
+D 2
+~
+~
+0 -1 26116
 D 3
 ~
 ~
@@ -4361,14 +4359,14 @@ large {Gemerald{x held by a guard along with a sign that reads: "{RDO NOT
 TOUCH. PROPERTY OF THE KING AND QUEEN.{X"
 ~
 0 8 0
-D 2
-~
-door royal~
-1 -1 26120
 D 1
 ~
 ~
 1 -1 26123
+D 2
+~
+door royal~
+1 -1 26120
 D 3
 ~
 ~
@@ -4415,14 +4413,14 @@ D 0
 ~
 ~
 0 -1 26124
-D 2
-~
-~
-0 -1 26129
 D 1
 ~
 ~
 8 26019 26127
+D 2
+~
+~
+0 -1 26129
 D 3
 ~
 ~
@@ -4476,14 +4474,14 @@ D 0
 ~
 ~
 0 -1 26125
-D 2
-~
-~
-8 26019 26131
 D 1
 ~
 ~
 8 26019 26130
+D 2
+~
+~
+8 26019 26131
 D 3
 ~
 ~
@@ -4527,16 +4525,16 @@ You can see nothing but more mist.
 ~
 ~
 0 -1 26135
-D 2
-You can see nothing but more mist.
-~
-~
-0 -1 26133
 D 1
 You can see nothing but more mist.
 ~
 ~
 0 -1 26134
+D 2
+You can see nothing but more mist.
+~
+~
+0 -1 26133
 D 3
 You can barely make out a figure through the mist.
 ~
@@ -4572,12 +4570,12 @@ You can see nothing but more mist.
 ~
 ~
 0 -1 26132
-D 2
+D 1
 You can see nothing but more mist.
 ~
 ~
 0 -1 26133
-D 1
+D 2
 You can see nothing but more mist.
 ~
 ~
@@ -4611,12 +4609,12 @@ You can see nothing but more mist.
 ~
 ~
 0 -1 26134
-D 2
+D 1
 You can see nothing but more mist.
 ~
 ~
 0 -1 26134
-D 1
+D 2
 You can see nothing but more mist.
 ~
 ~
@@ -4650,16 +4648,16 @@ You can see nothing but more mist.
 ~
 ~
 0 -1 26135
-D 2
-You can see nothing but more mist.
-~
-~
-0 -1 26132
 D 1
 You can see nothing but more mist.
 ~
 ~
 0 -1 26135
+D 2
+You can see nothing but more mist.
+~
+~
+0 -1 26132
 D 3
 You can see nothing but more mist.
 ~
@@ -4737,14 +4735,14 @@ D 0
 ~
 ~
 0 -1 26110
-D 2
-~
-~
-0 -1 26106
 D 1
 ~
 ~
 0 -1 26142
+D 2
+~
+~
+0 -1 26106
 S
 
 #26141
@@ -4779,14 +4777,14 @@ D 0
 ~
 ~
 0 -1 26108
-D 2
-~
-~
-0 -1 26105
 D 1
 ~
 ~
 0 -1 26141
+D 2
+~
+~
+0 -1 26105
 D 3
 ~
 ~
@@ -4835,14 +4833,14 @@ before coming to a locked door. A single torch provides light, but it's
 a oddly {wwhite{x light. You decide it must be magical.
 ~
 0 8 0
-D 2
-~
-~
-8 26027 26146
 D 1
 ~
 ~
 0 -1 26144
+D 2
+~
+~
+8 26027 26146
 S
 
 #26146
@@ -4938,7 +4936,7 @@ S
 Master Combatants Teacher's Room~
 This is where the master combatants teacher loads himself.
 ~
-0 4|1024 0
+0 1028 0
 S
 #0
 

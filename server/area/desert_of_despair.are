@@ -1,4 +1,4 @@
-#AREA   Danath~  Desert of Despair~
+#AREA Danath~ Desert of Despair~
 -2 -2 0 100
 
 #MOBILES
@@ -73,7 +73,6 @@ Small but deadly this snake could kill you with its venom easy.
 MobWeight 0
 MobLength 60
 #0
-
 
 #OBJECTS
 #18100
@@ -150,7 +149,6 @@ Cool water bubbles up from a spring beneath the palms.~
 1000 0 0
 #0
 
-
 #ROOMS
 #18100
 Desert~
@@ -158,120 +156,128 @@ You arrive at the edge of a desert.  You can return west to the
 wastelands or head east through the dunes.
 ~
 0 4 10
-D1
+D 1
 ~
 ~
 0 -1 18101
-D3
+D 3
 ~
 ~
 0 -1 509
 S
+
 #18101
 Desert~
 Even the lightest breeze lifts the sand here. The dunes are forever
 changing shape.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18102
-D3
+D 3
 ~
 ~
 0 -1 18100
 S
+
 #18102
 Desert~
 Even the lightest breeze lifts the sand here. The dunes are forever
 changing shape.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18103
-D2
+D 2
 ~
 ~
 0 -1 18101
 S
+
 #18103
 Desert~
 Even the lightest breeze lifts the sand here. The dunes are forever
 changing shape.
 ~
 0 0 10
-D1
+D 1
 ~
 ~
 0 -1 18104
-D2
+D 2
 ~
 ~
 0 -1 18102
 S
+
 #18104
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
 weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
-D2
+D 2
 ~
 ~
 0 -1 18105
-D3
+D 3
 ~
 ~
 0 -1 18103
 S
+
 #18105
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
 weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18104
-D1
+D 1
 ~
 ~
 0 -1 18106
 S
+
 #18106
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
 weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18107
-D3
+D 3
 ~
 ~
 0 -1 18105
 S
+
 #18107
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
 weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18108
-D2
+D 2
 ~
 ~
 0 -1 18106
 S
+
 #18108
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
@@ -279,143 +285,152 @@ weren't for the odd rock, you'd swear you were standing still. To the east
 you can see broken furniture through the doorway of a little adobe hut.
 ~
 0 0 10
-D1
+D 1
 ~
 ~
 0 -1 18128
-D2
+D 2
 ~
 ~
 0 -1 18107
-D3
+D 3
 ~
 ~
 0 -1 18109
 S
+
 #18109
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
 weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18110
-D1
+D 1
 ~
 ~
 0 -1 18108
 S
+
 #18110
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
 weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18111
-D2
+D 2
 ~
 ~
 0 -1 18109
 S
+
 #18111
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
 weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18112
-D2
+D 2
 ~
 ~
 0 -1 18110
 S
+
 #18112
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
 weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18138
-D1
+D 1
 ~
 ~
 0 -1 18113
-D2
+D 2
 ~
 ~
 0 -1 18111
 S
+
 #18113
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
 weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
-D2
+D 2
 ~
 ~
 0 -1 18114
-D3
+D 3
 ~
 ~
 0 -1 18112
 S
+
 #18114
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
 weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18113
-D1
+D 1
 ~
 ~
 0 -1 18115
 S
+
 #18115
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
 weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18116
-D3
+D 3
 ~
 ~
 0 -1 18114
 S
+
 #18116
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
 weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18117
-D2
+D 2
 ~
 ~
 0 -1 18115
 S
+
 #18117
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
@@ -423,15 +438,16 @@ weren't for the odd rock, you'd swear you were standing still. A pyramid
 rises out of the sand a short way to the east.
 ~
 0 0 10
-D1
+D 1
 ~
 ~
 0 -1 18118
-D2
+D 2
 ~
 ~
 0 -1 18116
 S
+
 #18118
 Pyramid in desert~
 The sand has half buried this huge pyramid. Legend has it that great
@@ -440,15 +456,16 @@ halls. If only you could find the entrance! Perhaps the gods have hidden
 it from you. The trail turns here, running west and south.
 ~
 0 0 10
-D2
+D 2
 ~
 ~
 0 -1 18119
-D3
+D 3
 ~
 ~
 0 -1 18117
 S
+
 #18119
 Desert~
 Sand swirls about your feet as the wind eats away at the high dunes.
@@ -456,34 +473,36 @@ Through the haze to the north you can make out the great stone blocks of a
 pyramid.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18118
-D2
+D 2
 ~
 ~
 0 -1 18120
 S
+
 #18120
 Desert~
 Sand, sand and more sand. Every dune looks just like the last. If it
 weren't for the odd rock, you'd swear you were standing still.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18119
-D1
+D 1
 ~
 ~
 0 -1 18146
-D3
+D 3
 ~
 ~
 0 -1 18121
 S
+
 #18121
 Desert~
 There doesn't seem to be any way out of this desert. You could wander
@@ -491,15 +510,16 @@ around here for forty years and never find the way out. Right now you'd
 kill for a cool drink of water.
 ~
 0 0 10
-D1
+D 1
 ~
 ~
 0 -1 18120
-D3
+D 3
 ~
 ~
 0 -1 18122
 S
+
 #18122
 Desert~
 You stumble as your feet sink into a patch of soft sand. The heat is
@@ -507,30 +527,32 @@ astounding. Can anything live here? Through the shimmer to the south, you
 can just make out a Bedouin camp.
 ~
 0 0 10
-D1
+D 1
 ~
 ~
 0 -1 18121
-D2
+D 2
 ~
 ~
 0 -1 18123
 S
+
 #18123
 Outside a Bedouin camp~
 A large Bedouin camp lies just to the south. You'll find water there, and
 perhaps something to eat. Little puffs of sand rise with every step.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18122
-D2
+D 2
 ~
 ~
 0 -1 18124
 S
+
 #18124
 Bedouin camp~
 Tents line both sides of the street, which runs east into the camp.
@@ -538,15 +560,16 @@ Intruders are common here and everyone seems to be armed. You check to
 make sure your wallet is still with you.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18123
-D1
+D 1
 ~
 ~
 0 -1 18125
 S
+
 #18125
 Bedouin camp~
 The street runs east and west through the camp. A woman is cooking in the
@@ -554,23 +577,24 @@ tent to the north. It's simple fare, but it smells wonderful. To the
 south, palms shade the cool waters of an oasis.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18129
-D1
+D 1
 ~
 ~
 0 -1 18126
-D2
+D 2
 ~
 ~
 0 -1 18130
-D3
+D 3
 ~
 ~
 0 -1 18124
 S
+
 #18126
 Bedouin camp~
 People brush past as they go about their business. Though you're a
@@ -578,15 +602,16 @@ stranger, they treat you with respect. The street runs west into the camp
 and turns north here towards the desert.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18127
-D3
+D 3
 ~
 ~
 0 -1 18125
 S
+
 #18127
 Edge of a Bedouin camp~
 Just to the south, people bustle about the Bedouin camp. The shade of
@@ -594,15 +619,16 @@ those tents looks awfully inviting after the heat of the desert. The smell
 of camel dung hangs in the air. What have you just stepped in?
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18131
-D2
+D 2
 ~
 ~
 0 -1 18126
 S
+
 #18128
 Adobe hut~
 A broken table and a few battered chairs lie abandoned in this one-room
@@ -610,11 +636,12 @@ adobe hut. The shelves where food was once stored are bare. The doorway
 opens onto the dunes to the west.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 -1 18108
 S
+
 #18129
 Bedouin tent~
 You stand quietly watching the Bedouin woman cook, waiting patiently for
@@ -622,11 +649,12 @@ her to finish. For such a small camp, there are an awful lot of people
 making an awful lot of noise out on the street to the south.
 ~
 0 8 0
-D2
+D 2
 ~
 ~
 0 -1 18125
 S
+
 #18130
 Oasis~
 Shade, at last! The sun has given you a pounding headache. You sit back
@@ -634,143 +662,152 @@ under the palms and slip your feet into the spring. Cool water rushes over
 your toes.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18125
-D5
+D 5
 ~
 ~
 1 -1 18140
 S
+
 #18131
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
 and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18132
-D2
+D 2
 ~
 ~
 0 -1 18127
 S
+
 #18132
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
 and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18133
-D2
+D 2
 ~
 ~
 0 -1 18131
 S
+
 #18133
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
 and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
-D1
+D 1
 ~
 ~
 0 -1 18134
-D2
+D 2
 ~
 ~
 0 -1 18132
-D3
+D 3
 ~
 ~
 0 -1 18144
 S
+
 #18134
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
 and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
-D1
+D 1
 ~
 ~
 0 -1 18135
-D3
+D 3
 ~
 ~
 0 -1 18133
 S
+
 #18135
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
 and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18136
-D3
+D 3
 ~
 ~
 0 -1 18134
 S
+
 #18136
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
 and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
-D1
+D 1
 ~
 ~
 0 -1 18137
-D2
+D 2
 ~
 ~
 0 -1 18135
 S
+
 #18137
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
 and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 4 10
-D0
+D 0
 ~
 ~
 0 -1 13600
-D3
+D 3
 ~
 ~
 0 -1 18136
 S
+
 #18138
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
 and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
-D1
+D 1
 ~
 ~
 0 -1 18142
-D2
+D 2
 ~
 ~
 0 -1 18112
-D3
+D 3
 ~
 ~
 0 -1 18139
 S
+
 #18139
 Break in the sand dunes~
 The dunes dwindle and the wind dies away as you reach the edge of the
@@ -778,56 +815,60 @@ desert. A narrow, overgrown trail leads north across the bleak plains. To
 the east lie the sands.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 8800
-D1
+D 1
 ~
 ~
 0 -1 18138
 S
+
 #18140
 Secret pool~
 The pool at the oasis is just above you. A narrow tunnel cut through the
 solid rock runs east beneath the desert.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 18141
-D4
+D 4
 ~
 ~
 0 -1 18130
 S
+
 #18141
 Secret~
 Treasure! Gold and gems glitter in heaps along the walls. A large chest
 rests against the far wall. The tunnel leads back west.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 -1 18140
 S
+
 #18142
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
 and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
-D2
+D 2
 ~
 ~
 0 -1 18143
-D3
+D 3
 ~
 ~
 0 -1 18138
 S
+
 #18143
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
@@ -835,84 +876,88 @@ and reshaping them as you watch. Pockets of soft sand slow you down. Rocks
 litter the ground here. An opening between them leads south.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18142
-D2
+D 2
 ~
 ~
 0 -1 450
 S
+
 #18144
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
 and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
-D1
+D 1
 ~
 ~
 0 -1 18133
-D2
+D 2
 ~
 ~
 0 -1 18145
 S
+
 #18145
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
 and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18144
 S
+
 #18146
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
 and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
-D2
+D 2
 ~
 ~
 0 -1 18147
-D3
+D 3
 ~
 ~
 0 -1 18120
 S
+
 #18147
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
 and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 18146
-D3
+D 3
 ~
 ~
 0 -1 18148
 S
+
 #18148
 Desert~
 The wind howls over the high dunes, sweeping sand down their long slopes
 and reshaping them as you watch. Pockets of soft sand slow you down.
 ~
 0 0 10
-D1
+D 1
 ~
 ~
 0 -1 18147
 S
 #0
-
 
 #RESETS
 O 0 18107 1 18130          spring at the oasis
@@ -934,12 +979,10 @@ M 1 18102 5 18119           a snake to Desert.
 M 1 18104 8 18144           an asp to Desert.
 S
 
-
 #SPECIALS
 M  18100 spec_warrior           A Bedouin man.
 M  18102 spec_poison_bite            a snake
 M  18104 spec_poison_bite            an asp
 S
-
 
 #$

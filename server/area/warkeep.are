@@ -1,4 +1,4 @@
-#AREA   Yaegar~ The Keep of the Warlock~
+#AREA Yaegar~ The Keep of the Warlock~
 70 90 40 100
 
 #HELPS
@@ -14,7 +14,6 @@ yourself pitted against many heinous foes in your journey.
 ~
 
 0 $~
-
 
 #MOBILES
 #15900
@@ -316,7 +315,6 @@ the keep.
 8 8 0
 < otyugh~ common~
 #0
-
 
 #OBJECTS
 #15900
@@ -773,7 +771,6 @@ An ore chisel rests here.~
 0~ 0~ 0~ 2~
 3 0 0
 #0
-
 
 #ROOMS
 #15900
@@ -1507,7 +1504,6 @@ D0
 S
 #0
 
-
 #RESETS
 D 1 15901 3 1
 D 1 15904 0 1
@@ -1698,7 +1694,6 @@ O 1 15936 1 15913
 *
 S
 
-
 #SPECIALS
 M  15900 spec_cast_archmage         the warlock Baragar
 M  15901 spec_cast_archmage         the witch Alara
@@ -1715,6 +1710,5 @@ M  15914 spec_poison_bite            a savage war dog
 M  15915 spec_thief         an assassin
 M  15916 spec_cast_mage         the assassin Dagar
 S
-
 
 #$

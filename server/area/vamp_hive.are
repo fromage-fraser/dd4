@@ -1,4 +1,4 @@
-#AREA   Owl and Thorne~   The Vampyre Hive~
+#AREA Owl and Thorne~ The Vampyre Hive~
 50 80 40 100
 
 #AREA_SPECIAL
@@ -1471,7 +1471,6 @@ MobHeight 180
 MobWeight 55
 
 #0
-
 
 #OBJECTS
 #25600
@@ -3059,7 +3058,6 @@ You suspect magic.  Black magic.
 ~
 
 #0
-
 
 #ROOMS
 #25600
@@ -8004,11 +8002,9 @@ D 1 25816 2 1
 D 1 25817 2 1
 S
 
-
 #SHOPS
 25631 2 0 0 0 0 0 100 0 23          (mobile is from another zone)
 0
-
 
 #SPECIALS
 M  25609 spec_fido              the spy recruit
@@ -8042,6 +8038,5 @@ M  25672 spec_cast_priestess    the female elf
 M  25674 spec_mast_vampire      the Overseer
 
 S
-
 
 #$

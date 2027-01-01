@@ -1,8 +1,7 @@
-#AREA   Boom~    Shaolin Temple~
+#AREA Boom~ Shaolin Temple~
 15 25 0 100
 
 #MOBILES
-
 #20101
 monk child~
 A monk child~
@@ -235,10 +234,7 @@ Looking at his best in his fine clothing, he looks rather wealthy.
 < human~ common~
 #0
 
-
-
 #OBJECTS
-
 #20101
 candle lighted~
 a lighted candle~
@@ -594,10 +590,7 @@ A
 2 1
 #0
 
-
-
 #ROOMS
-
 #20101
 Mountain Stairs~
 A flight of stairs carved into the mountain leads up.
@@ -1420,7 +1413,6 @@ G 0 20106 0             bun
 S
 
 #SPECIALS
-
 M 20102 spec_cast_cleric
 M 20105 spec_cast_mage          monk guard
 M 20106 spec_cast_mage          inner demon
@@ -1436,6 +1428,4 @@ M 20116 spec_breath_any         jinshen
 M 20117 spec_thief              guest
 S
 
-
 #$
-

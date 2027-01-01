@@ -1,0 +1,662 @@
+$area
+bv 0
+au Envy
+ti Purgatory
+ls -2
+us -2
+le 0
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+safe
+ambient ambient/area/purgator.mp3
+ambient_vol 25
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native RECALL END_NATIVE_RECALL
+401
+END_NATIVE_RECALL
+
+
+$native MOBILES END_NATIVE_MOBILES
+#401
+dead reaper~
+The Reaper of the Dead~
+The Reaper of the Dead is here to decide your fate.
+~
+Ever-smiling, he doesn't seem to mind being stuck here for eternity.
+~
+2|512|9223372036854775808 8|32|128|8192|8388608 -1000 S
+50 0 0 0d0+0 0d0+0
+16|64|256|262144|524288|1048576|70368744177664|140737488355328 0
+8 8 1
+>all_greet_prog 100~
+c 'giant strength' $n
+mpoload 401 1
+give tear $n
+mpforce $n quaff tear
+~
+>fight_prog 5~
+   shout You cannot kill me! I AM DEATH!
+~
+|
+< apocalyptic_avatar~ common~
+MobHeight 200
+MobWeight 0
+#402
+lost soul~
+A lost soul~
+A lost soul wanders around.
+~
+Just another poor soul who cannot find its way out of here. You better quit
+wasting time if you don't want to end up like it.
+~
+64|512 0 0 S
+1 0 0 0d0+0 0d0+0
+32 0
+8 8 0
+
+< ghost~ common~
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#401
+tear potion drop~
+a drop of elves' tear~
+A small drop of clear liquid is drying up fast on the ground.~
+~
+10 64 1
+30~ detect invis~ ~ ~
+5 0 0
+
+#402
+book judgement~
+a Book of Judgement~
+A blaze of white light hangs in the air.~
+~
+3 64 1|16384
+36~ 50~ 50~ heal~
+10 0 0
+A
+12 50
+A
+17 -5
+
+#403
+scythe~
+a Scythe of Death~
+A long curving blade fixed to a long wooden pole lies here.~
+~
+5 2|64 1|8192
+50~ 100~ 0~ 1~
+20 0 0
+A
+18 9
+A
+19 9
+A
+5 -12
+
+#404
+portal~
+the portal~
+A softly glowing portal leads from the Underworld.~
+~
+33 1 0
+3054~ -1~ 0~ 1000~
+500000 0 0
+
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 401
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  Better find your corpse fast!
+~
+rf 9224
+st 0
+an 4
+u 410
+d 410
+
+$room
+vn 402
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 406
+e 403
+s 410
+w 405
+u 414
+d 414
+
+$room
+vn 403
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 407
+e 404
+s 411
+w 402
+u 415
+d 415
+
+$room
+vn 404
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 408
+e 405
+s 412
+w 403
+u 416
+d 416
+
+$room
+vn 405
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 409
+e 402
+s 413
+w 404
+u 417
+d 417
+
+$room
+vn 406
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 410
+e 407
+s 402
+w 409
+u 418
+d 418
+
+$room
+vn 407
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 411
+e 408
+s 403
+w 406
+u 419
+d 419
+
+$room
+vn 408
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 412
+e 409
+s 404
+w 407
+u 420
+d 420
+
+$room
+vn 409
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 413
+e 406
+s 405
+w 408
+u 421
+d 421
+
+$room
+vn 410
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 402
+e 411
+s 406
+w 413
+u 401
+uke 0
+d 401
+dke 0
+
+$room
+vn 411
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 403
+e 412
+s 407
+w 410
+u 423
+d 423
+
+$room
+vn 412
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 404
+e 413
+s 408
+w 411
+u 424
+d 424
+
+$room
+vn 413
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 405
+e 410
+s 409
+w 412
+u 425
+d 425
+
+$room
+vn 414
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+A small note is posted here.
+~
+rf 9224
+st 0
+an 4
+n 418
+e 415
+w 417
+u 402
+d 402
+ed note
+The note reads:
+
+As a reward for taking the trouble to read this, here's a little hint.
+To find your corpse, try going north twice.
+
+
+                                Signed,
+                                        Boom.
+~
+
+$room
+vn 415
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 419
+e 416
+s 423
+w 414
+u 403
+d 403
+
+$room
+vn 416
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 420
+e 417
+s 424
+w 415
+u 404
+d 404
+
+$room
+vn 417
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 421
+e 414
+s 425
+w 416
+u 405
+d 405
+
+$room
+vn 418
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 422
+e 419
+s 414
+w 421
+u 406
+d 406
+
+$room
+vn 419
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 423
+e 420
+s 415
+w 418
+u 407
+d 407
+
+$room
+vn 420
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 424
+e 421
+s 416
+w 419
+u 408
+d 408
+
+$room
+vn 421
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+A small note is posted here.
+~
+rf 9224
+st 0
+an 4
+n 425
+e 418
+s 417
+w 420
+u 409
+d 409
+ed note
+The note reads:
+
+As a reward for taking the trouble to read this, here's a little hint.
+To find your corpse, try going east, then north.
+
+
+                                Signed,
+                                        EMAD.
+~
+
+$room
+vn 422
+nm The Purgatory
+de
+This place looks different.  You have a feeling you're nearly there.  Better
+not waste any more time.  You're cold, hungry and very naked ... and your
+corpse is rotting!
+A note is posted here.
+~
+rf 9224
+st 0
+an 4
+n 426
+e 423
+s 418
+ed note
+Hint: try going north!
+
+EMAD
+~
+
+$room
+vn 423
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 415
+e 424
+s 419
+w 422
+u 411
+d 411
+
+$room
+vn 424
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+~
+rf 9224
+st 0
+an 4
+n 416
+e 425
+s 420
+w 423
+u 412
+d 412
+
+$room
+vn 425
+nm The Purgatory
+de
+White mist fills the air.  You can't tell where you are or what lies around
+you.  In the distance, you hear the screams and wails of other suffering
+souls.  You feel cold, hungry and hopelessly lost.
+A small note is posted here.
+~
+rf 9224
+st 0
+an 4
+n 417
+s 421
+w 424
+u 413
+d 413
+ed note
+The note reads:
+
+As a reward for taking the trouble to read this, here's a little hint.
+To find your corpse, try going west three times.
+
+
+                                Signed,
+                                        Boom.
+~
+
+$room
+vn 426
+nm The Purgatory
+de
+Yes!  You've finally found your way through this godforsaken place.  Up
+ahead, a tall, dark figure presides over a pile of cadavers.
+~
+rf 9230
+st 0
+an 4
+e 427
+
+$room
+vn 427
+nm The Judgement Room
+de
+This is where you'll face your final judgement.  Your fate depends on your
+past karma.  You silently curse yourself for being such a jerk when you were
+alive.  With tears in your eyes, you beg for mercy and search desperately
+for your corpse.  Good luck!
+A sign is posted here.
+~
+rf 9224
+st 0
+an 4
+ed sign
+The sign reads:
+
+Please remember to take your invisible items.  We will not be responsible
+for any losses due to your own negligence.  Don't say we didn't warn you!
+
+Type 'enter portal' to leave the Underworld.
+~
+
+
+$native RESETS END_NATIVE_RESETS
+* Death Reaper (shopkeeper)
+M 0 401 1 427
+E 0 403 0 16            scythe
+E 0 402 0 17            book of judgement
+G 0 401 0               a drop of elves' tear (detect invis potion)
+* lost souls
+M 0 402 3 407
+M 0 402 3 425
+R 0 401 6               Randomize the mail room
+R 0 410 6               Randomize one other room
+I 404 1000 427 1        Portal
+S
+END_NATIVE_RESETS
+
+
+$native SHOPS END_NATIVE_SHOPS
+401 0 0 0 0 0   100 0   0 23    sells detect invis potion (elves' tear)
+
+0
+END_NATIVE_SHOPS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M 401  spec_cast_adept      Death Reaper double as healer
+S
+END_NATIVE_SPECIALS
+

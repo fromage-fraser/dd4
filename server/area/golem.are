@@ -1,4 +1,4 @@
-#AREA   Brant~   Golem Settlement~
+#AREA Brant~ Golem Settlement~
 80 100 60 100
 
 #AREA_SPECIAL
@@ -192,7 +192,6 @@ you steal none of his wares.
 MobHeight 195
 MobWeight 110
 #0
-
 
 #OBJECTS
 #20400
@@ -500,7 +499,6 @@ A
 A
 18 25
 #0
-
 
 #ROOMS
 #20400
@@ -1047,7 +1045,6 @@ wall brick~
 S
 #0
 
-
 #RESETS
 D 1 20431 1 1
 D 1 20432 3 1
@@ -1172,12 +1169,10 @@ M 1 20413 1 20428
  G 1 20422 0
 S
 
-
 #SHOPS
 20406 9 5 10 26 2 100 100 0 23
 20413 5 9 26 10 2 125 100 0 23
 0
-
 
 #SPECIALS
 M  20401 spec_warrior
@@ -1193,6 +1188,5 @@ M  20409 spec_cast_cleric_helper        the golem cleric
 M  20410 spec_thief                     the golem thief
 M  20412 spec_thief                     the destroyer
 S
-
 
 #$

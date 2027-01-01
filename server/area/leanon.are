@@ -1,4 +1,4 @@
-#AREA   Danath~  Lea'Non~
+#AREA Danath~ Lea'Non~
 -2 -2 0 100
 
 #MOBILES
@@ -109,7 +109,6 @@ Lean and thin, almost wraithlike, this slave has a hidden strength that makes hi
 MobWeight 55
 #0
 
-
 #OBJECTS
 #18200
 creek~
@@ -216,7 +215,6 @@ A
 A
 19 12
 #0
-
 
 #ROOMS
 #18200
@@ -1268,7 +1266,6 @@ room west~
 S
 #0
 
-
 #RESETS
 O 1 18200 100 18219                     a creek to A room
 *
@@ -1326,17 +1323,14 @@ M 1 18204 1 18229                       A roaming bandit to Plains
 M 1 18204 1 18232                       A roaming bandit to Plains
 S
 
-
 #SHOPS
 18203 5 9 8 19 1 75 125 0 23                    an old man
 0
-
 
 #SPECIALS
 M  18203 spec_cast_adept                        an old man
 M  18205 spec_poison_bite                       a giant field snake
 M  18206 spec_warrior                           the cave beast
 S
-
 
 #$

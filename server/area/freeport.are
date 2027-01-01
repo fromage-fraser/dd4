@@ -1,4 +1,4 @@
-#AREA   Lok~     Freeport~
+#AREA Lok~ Freeport~
 -2 -2 0 100
 
 #AREA_SPECIAL
@@ -21,7 +21,6 @@ pass their way. In turn he gets a cut from the booty.
 ~
 
 0 $~
-
 
 #MOBILES
 #29101
@@ -621,7 +620,6 @@ warmly.
 < human~ common~
 #0
 
-
 #OBJECTS
 #29101
 key old~
@@ -969,7 +967,6 @@ A mattock forged by forest rangers has been placed here.~
 17~ 49~ 146~ 80~
 1 10000 80
 #0
-
 
 #ROOMS
 #29101
@@ -2487,7 +2484,6 @@ Shipper's Lane~
 S
 #0
 
-
 #RESETS
 O 1 29135 100 29151
 M 1 29101 2 29140           Blue Lizard
@@ -2619,7 +2615,6 @@ G 1 554 100
 G 1 555 100
 S
 
-
 #SHOPS
 29111 22 0 0 0 0 130 70 6 17                Shipbuilder buys boats
 29116 17 19 0 0 0 150 75 0 23               Lefty sells food and drink
@@ -2630,13 +2625,11 @@ S
 29136 52 53 54 28 0 135 85 0 23              Grindle sells smokeables, pipes, pipe cleaners
 0
 
-
 #SPECIALS
 M  29130 spec_poison Blacksail uses poison
 M  29131 spec_poison Oglethorpe uses poison
 M  29132 spec_poison Mourning uses poison
 M  29134 spec_cast_psionicist
 S
-
 
 #$

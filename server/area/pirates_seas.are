@@ -1,4 +1,4 @@
-#AREA   Lok~     The Seas of the Pirate Lords~
+#AREA Lok~ The Seas of the Pirate Lords~
 -2 -2 0 100
 
 #AREA_SPECIAL
@@ -26,7 +26,6 @@ to be wandering marauders of the high seas.
 ~
 
 0 $~
-
 
 #MOBILES
 #17001
@@ -184,7 +183,6 @@ seem wise in the ways of the world and look happy to offer advice.
 < human~ rare~
 #0
 
-
 #OBJECTS
 #17001
 map strange~
@@ -331,7 +329,6 @@ A beautiful set of dreadlocks lies on the ground.~
 0~ 0~ 0~ 0~
 5 0 0
 #0
-
 
 #ROOMS
 #17001
@@ -3619,7 +3616,6 @@ The surface~
 S
 #0
 
-
 #RESETS
 * Random area of ocean
 R 1 17054 4
@@ -3704,15 +3700,12 @@ G 1 17098 0  a spliff
 G 1 17097 0  a banana boat
 S
 
-
 #SHOPS
 17099 4 0 0 0 0 150 75 0 23  Rastas sell reefer
 0
 
-
 #SPECIALS
 M  17009 spec_cast_mage                         The siren
 S
-
 
 #$

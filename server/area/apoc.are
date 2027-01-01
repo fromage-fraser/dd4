@@ -1,4 +1,4 @@
-#AREA   Steihl~  Apocalypse Now~
+#AREA Steihl~ Apocalypse Now~
 55 100 0 100
 
 #MOBILES
@@ -219,26 +219,26 @@ your direction, he snorts and charges at you.
 < apocalyptic_steed~ common~
 #0
 
-
 #OBJECTS
 #5600
 boots barren famine~
 the Barren Boots of Famine~
 The ground withers beneath a pair of boots.~
 ~
-9 32|64|4096 1|64
+9 4192 65
 15~ 1~ 6~ 11~
 13 0 0
 A
 19 10
 A
 5 -10
+
 #5601
 war armour armor bloody~
 the Bloody Armour of War~
 A bloody red breastplate with spikes on it is lying here.~
 ~
-9 32|64|4096 1|8
+9 4192 9
 18~ 1~ 6~ 11~
 200 0 0
 A
@@ -247,12 +247,13 @@ A
 18 6
 A
 1 5
+
 #5602
 diseased gloves pestilence~
 the Diseased Gloves of Pestilence~
 A pair of gloves crawling with insects and disease lies here.~
 ~
-9 32|64|4096 1|128
+9 4192 129
 15~ 1~ 6~ 11~
 10 0 0
 A
@@ -261,12 +262,13 @@ A
 5 -5
 A
 19 5
+
 #5603
 robe black death~
 the Black Robe of Death~
 A black robe reeking of death is piled in the corner.~
 ~
-9 32|64|4096 1|1024
+9 4192 1025
 18~ 1~ 6~ 11~
 50 0 0
 A
@@ -281,52 +283,57 @@ A
 5 -7
 A
 9 100
+
 #5604
 scythe death~
 the Scythe of Death~
 A scythe radiating cold stands in the corner.~
 ~
-5 64|128|4096 1|8192
+5 4288 8193
 0~ 85~ 100~ 1~
 30 0 0
 A
 5 -5
 A
 19 6
+
 #5605
 sword war~
 the Bloody Sword of War~
 An enormous sword covered with blood is stuck in the ground.~
 ~
-5 64|128|4096 1|8192
+5 4288 8193
 0~ 85~ 100~ 3~
 30 0 0
 A
 19 9
 A
 18 9
+
 #5606
 sword~
 a sword~
 A sword rests here.~
 ~
-5 0 1|8192
+5 0 8193
 0~ 50~ 70~ 3~
 5 0 0
+
 #5607
 key dirty~
 a dirty key~
 A dirty key rests here.~
 ~
-18 32 1|16384
+18 32 16385
 5602~ 1~ 6~ 11~
 5 0 0
+
 #5608
 belt apocalypse~
 the Belt of the Apocalypse~
 A belt of four colours swirling together lies here.~
 ~
-9 32|64|4096 1|2048
+9 4192 2049
 20~ 1~ 6~ 11~
 14 0 0
 A
@@ -337,12 +344,13 @@ A
 12 500
 A
 13 150
+
 #5609
 robe black death~
 the Black Robe of Death~
 A black robe reeking of death is piled in the corner.~
 ~
-9 32|64|4096 1|1024
+9 4192 1025
 18~ 1~ 6~ 11~
 50 0 0
 A
@@ -357,12 +365,13 @@ A
 5 -7
 A
 9 100
+
 #5610
 belt apocalypse~
 the Belt of the Apocalypse~
 A belt of four colours swirling together lies here.~
 ~
-9 32|64|4096 1|2048
+9 4192 2049
 20~ 1~ 6~ 11~
 14 0 0
 A
@@ -374,7 +383,6 @@ A
 A
 13 150
 #0
-
 
 #ROOMS
 #5600
@@ -1830,7 +1838,6 @@ deserve it.
 S
 #0
 
-
 #RESETS
 D 1 5602 1 2            ; Before the brown mists. Lock East
 D 1 5613 1 2            ; A room Lock East
@@ -1913,7 +1920,6 @@ O 1 5610 100 5654          The Belt of the Apocalypse to The
 *                           End of it All.
 S
 
-
 #SPECIALS
 M  5600 spec_breath_any_anatomical            Famine
 M  5601 spec_cast_priestess        War
@@ -1925,6 +1931,5 @@ M  5609 spec_breath_fire_anatomical           The Horse of War
 M  5610 spec_breath_acid_anatomical           The Horse of Famine
 M  5611 spec_breath_gas_anatomical            The Horse of Pestilence
 S
-
 
 #$

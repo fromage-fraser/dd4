@@ -1,4 +1,4 @@
-#AREA    Caw~     Kerofk~
+#AREA Caw~ Kerofk~
 -2 -2 0 100
 
 #AREA_SPECIAL
@@ -12,7 +12,6 @@ A Huang's Web-o-Rama Productions.
 ~
 
 0 $~
-
 
 #MOBILES
 #30200
@@ -1014,7 +1013,6 @@ related inquiries.
 < human~ common~
 
 #0
-
 
 #OBJECTS
 #30200
@@ -4565,7 +4563,6 @@ D2
 0 0 30211
 S
 #0
-
 
 #RESETS
 O 1 30247 2 30354               /*well*/

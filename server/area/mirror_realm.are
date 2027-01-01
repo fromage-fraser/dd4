@@ -1,4 +1,4 @@
-#AREA   Merrima~  Mirror Realm~
+#AREA Merrima~ Mirror Realm~
 20 50 0 100
 
 #HELPS
@@ -1086,7 +1086,6 @@ you to have a seat and listen.
 < medium_humanoid~ common~
 
 #0
-
 
 #OBJECTS
 #19001
@@ -2996,7 +2995,6 @@ A stout staff lies on the ground here.~
 30~ 10~ 10~ sanctuary~
 20 0 0
 #0
-
 
 #ROOMS
 #19001
@@ -6537,7 +6535,6 @@ door~
 S
 #0
 
-
 #RESETS
 D 1 19031 2 1                   ; Close south on the return side
 D 1 19043 3 1                   ; Close west on the return side
@@ -6988,7 +6985,6 @@ O 1 19166 100 19169                    the heart key to The Honeymoon Suite
 O 1 19167 100 19169                    the wine bottle to The Honeymoon
 S
 
-
 #SHOPS
 19024 3 2 10 4 26 125 75 0 23                   the wizard
 19026 0 0 0 0 0 100 100 0 23                    Lauraine the barkeep
@@ -7000,7 +6996,6 @@ S
 19044 23 19 12 13 15 200 25 0 23                        (mobile is from another zone)
 19050 0 0 0 0 0 100 100 0 23                    (mobile is from another zone)
 0
-
 
 #SPECIALS
 M  19002 spec_breath_frost                      a withered knight
@@ -7040,6 +7035,5 @@ M  19066 spec_cast_undead                       the Black Master
 M  19067 spec_cast_undead                       the Black Master
 M  19068 spec_cast_adept                        Jerry Garcia
 S
-
 
 #$

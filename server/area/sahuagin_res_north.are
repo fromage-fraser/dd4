@@ -1231,23 +1231,24 @@ east-west. You can also head upwards, towards the huge, looming area of darkness
 in the water above.{x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27405
-D1
+D 1
 ~
 ~
 0 -1 27401
-D2
+D 2
 ~
 gate~
 8 -1 27389
-D4
+D 4
 ~
 ~
 0 -1 27698
 S
+
 #27399
 Sahuagin Living Quarters, Ground Level~
 {GThis is an upmarket sahuagin residential dwelling, equipped with all the
@@ -1262,16 +1263,17 @@ are too small to be used by adult sahuagin, and there are a number of
 (currently unoccupied) egg incubators lying about. From here you can travel
 north, out to Shargon Avenue, or up, to the top level of the dwelling.{x
 ~
-0 8|262144 12
-D0
+0 262152 12
+D 0
 ~
 ~
 0 -1 27404
-D4
+D 4
 ~
 ~
 0 -1 27699
 S
+
 #27400
 Sahuagin Hatchery, Ground Level~
 {GThis is a luxurious sahuagin hatchery, equipped with everything required to
@@ -1284,16 +1286,17 @@ temperature for the hatchlings taking shape inside them.
 From here you can travel north, out to Shargon Avenue, or up, to the top
 level of the hatchery.{x
 ~
-0 8|262144 12
-D0
+0 262152 12
+D 0
 ~
 ~
 0 -1 27403
-D4
+D 4
 ~
 ~
 0 -1 27700
 S
+
 #27401
 Sahuagin Living Quarters, Ground Level~
 {GThis is an upmarket sahuagin residential dwelling, equipped with all the
@@ -1311,16 +1314,17 @@ medium-sized but quite capable-looking forge is also set into the eastern wall.
 From here you can travel west, out to the northern end of Residential Bridge
 Road, or up, to the top level of the building.{x
 ~
-0 8|128 12
-D3
+0 136 12
+D 3
 ~
 ~
 0 -1 27398
-D4
+D 4
 ~
 ~
 0 -1 27701
 S
+
 #27402
 Sahuagin Living Quarters, Ground Level~
 {GThis is an upmarket sahuagin residential dwelling, equipped with all the
@@ -1335,15 +1339,16 @@ weapons hang on hooks about its ancient and decayed walls. From here you can
 travel north, out to Shargon Avenue, or up, to the top level of the dwelling.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27407
-D4
+D 4
 ~
 ~
 0 -1 27702
 S
+
 #27403
 Shargon Avenue West, Lower~
 {CYou stand on well-maintained sandy street on Shargon Avenue, amongst the
@@ -1354,23 +1359,24 @@ Shargon Avenue continues east. You may also head upwards, towards a huge,
 looming area of darkness in the water above. {x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27408
-D1
+D 1
 ~
 ~
 0 -1 27404
-D2
+D 2
 ~
 ~
 0 -1 27400
-D4
+D 4
 ~
 ~
 0 -1 27703
 S
+
 #27404
 Shargon Avenue, Lower~
 {CYou stand on a well-maintained sandy street on Shargon Avenue, amongst the
@@ -1381,23 +1387,24 @@ wealthy-looking residential dwelling lies south of here. You may also head
 upwards, towards a huge, looming area of darkness in the water above. {x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27405
-D2
+D 2
 ~
 ~
 0 -1 27399
-D3
+D 3
 ~
 ~
 0 -1 27403
-D4
+D 4
 ~
 ~
 0 -1 27704
 S
+
 #27405
 Intersection of Shargon Avenue and Koywxy Close, Lower~
 {CYou stand on a well-maintained sandy street at the intersection of Shargon
@@ -1408,27 +1415,28 @@ bridge road to the southern residential canton. You may also head upwards,
 towards a huge, looming area of darkness in the water above. {x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27410
-D1
+D 1
 ~
 ~
 0 -1 27406
-D2
+D 2
 ~
 ~
 0 -1 27398
-D3
+D 3
 ~
 ~
 0 -1 27404
-D4
+D 4
 ~
 ~
 0 -1 27705
 S
+
 #27406
 Shargon Avenue, Lower~
 {CYou stand on Shargon Avenue, on a well-maintained sandy street amongst the
@@ -1438,23 +1446,24 @@ continues to the west and east.  You can also head upwards, towards a huge,
 looming area of darkness in the water above. {x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27411
-D1
+D 1
 ~
 ~
 0 -1 27407
-D3
+D 3
 ~
 ~
 0 -1 27405
-D4
+D 4
 ~
 ~
 0 -1 27706
 S
+
 #27407
 Shargon Avenue East, Lower~
 {CYou stand at the easternmost end of Shargon Avenue, on a sandy street
@@ -1465,23 +1474,24 @@ Way Bridge Road lies north. You can also head upwards, towards a huge,
 looming area of darkness in the water above. {x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27412
-D2
+D 2
 ~
 ~
 0 -1 27402
-D3
+D 3
 ~
 ~
 0 -1 27406
-D4
+D 4
 ~
 ~
 0 -1 27707
 S
+
 #27408
 Sahuagin Living Quarters, Ground Level~
 {GThis is an upmarket sahuagin residential dwelling, equipped with all the
@@ -1497,15 +1507,16 @@ here you may travel south, out to Shargon Avenue, or up, to the top level of
 the dwelling.{x
 ~
 0 8 12
-D2
+D 2
 ~
 ~
 0 -1 27403
-D4
+D 4
 ~
 ~
 0 -1 27708
 S
+
 #27409
 Sahuagin Living Quarters, Ground Level~
 {GThis is an upmarket sahuagin residential dwelling, equipped with all the
@@ -1522,15 +1533,16 @@ From here you can travel east, out to Koywxy Close, or up, to the top level
 of the dwelling.{x
 ~
 0 8 12
-D1
+D 1
 ~
 ~
 0 -1 27410
-D4
+D 4
 ~
 ~
 0 -1 27709
 S
+
 #27410
 Koywxy Close, Lower~
 {CYou stand in a well-maintained sandy street on Koywxy Close, amongst the
@@ -1541,23 +1553,24 @@ of here. You may also head upwards, towards a huge, looming area of darkness
 in the water above. {x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27414
-D2
+D 2
 ~
 ~
 0 -1 27405
-D3
+D 3
 ~
 ~
 0 -1 27409
-D4
+D 4
 ~
 ~
 0 -1 27710
 S
+
 #27411
 Sahuagin Living Quarters, Ground Level~
 {GThis is an upmarket sahuagin residential dwelling, equipped with all the
@@ -1573,15 +1586,16 @@ armour hang on hooks about its ancient walls. From here you can travel
 south, out to Shargon Avenue, or up, to the top level of the dwelling.{x
 ~
 0 8 12
-D2
+D 2
 ~
 ~
 0 -1 27406
-D4
+D 4
 ~
 ~
 0 -1 27711
 S
+
 #27412
 Stately Way Bridge Road, Lower~
 {CYou stand at the western end of a short east-west road on the sandy ocean
@@ -1593,19 +1607,20 @@ and into the Ota'ar Dar canals, or you can swim up, towards a huge, looming area
 of darkness in the water above. {x
 ~
 0 0 12
-D1
+D 1
 ~
 gate~
 8 -1 27418
-D2
+D 2
 ~
 ~
 0 -1 27407
-D4
+D 4
 ~
 ~
 0 -1 27712
 S
+
 #27413
 Sahuagin Living Quarters, Ground Level~
 {GThis is an upmarket sahuagin residential dwelling, equipped with all the
@@ -1622,15 +1637,16 @@ religious nature.  From here you can travel east, out to Koywxy Close, or up,
 towards the top level of the dwelling.{x
 ~
 0 8 12
-D1
+D 1
 ~
 ~
 0 -1 27414
-D4
+D 4
 ~
 ~
 0 -1 27713
 S
+
 #27414
 Koywxy Close North, Lower~
 {CYou stand at the end of a well-maintained sandy street named Koywxy Close,
@@ -1642,23 +1658,24 @@ already of a very high quality). You may also head upwards, towards a huge,
 looming area of darkness in the water above. {x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27416
-D2
+D 2
 ~
 ~
 0 -1 27410
-D3
+D 3
 ~
 ~
 0 -1 27413
-D4
+D 4
 ~
 ~
 0 -1 27714
 S
+
 #27415
 Northern Residential Canton's Baron's Hatchery~
 {GThis is the Baron's hatchery, well-equipped with all things required to
@@ -1670,12 +1687,13 @@ temperature for his hatchlings taking shape inside them.
 
 From here you can travel north, to the Baron's wives' quarters.{x
 ~
-0 8|262144 12
-D0
+0 262152 12
+D 0
 ~
 ~
 0 -1 27417
 S
+
 #27416
 Northern Residential Canton's Baron's Dwelling, Foyer~
 {GThis dwelling, very grand for a sahuagin, is where the Baron of this
@@ -1691,19 +1709,20 @@ From here you can travel east, to other rooms in the Baron's abode, south out
 to Koywxy Close, or up, towards the top level of the dwelling.{x
 ~
 0 8 12
-D1
+D 1
 ~
 ~
 0 -1 27417
-D2
+D 2
 ~
 ~
 0 -1 27414
-D4
+D 4
 ~
 ~
 0 -1 27716
 S
+
 #27417
 Northern Residential Canton's Baron's Dwelling, Wives' Quarters~
 {GThis room in the Baron's dwelling is where he keeps his wives, in close
@@ -1717,15 +1736,16 @@ and furnishings in the room are of generally high quality.
 From here you may travel south or west, to other rooms in the Baron's abode.{x
 ~
 0 8 12
-D2
+D 2
 ~
 ~
 0 -1 27415
-D3
+D 3
 ~
 ~
 0 -1 27416
 S
+
 #27698
 Residential Bridge North Road, Upper~
 {cYou are at the northern end of a long north-south bridge road, about 4 metres
@@ -1739,23 +1759,24 @@ Dar canal system, or you can swim up, towards a huge, looming area of darkness
 in the water above.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27705
-D2
+D 2
 ~
 gate~
 8 -1 27689
-D4
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27398
 S
+
 #27699
 Sahuagin Living Quarters, Upper Level~
 {gThis is the upper level of an upmarket sahuagin residential dwelling, and
@@ -1770,16 +1791,17 @@ items festoon the remaining walls.
 From here you can travel down, to the entrance of the dwelling, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
-0 8|262144 12
-D4
+0 262152 12
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27399
 S
+
 #27700
 Sahuagin Hatchery, Upper Level~
 {gThis is the upper level of an upper-class sahuagin hatchery, equipped with
@@ -1792,16 +1814,17 @@ them.
 From here you can travel down, to the entrance of the hatchery, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
-0 8|262144 12
-D4
+0 262152 12
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27400
 S
+
 #27701
 Sahuagin Living Quarters, Upper Level~
 {gThis is the upper level of an upmarket sahuagin residential dwelling, and
@@ -1815,15 +1838,16 @@ From here you can travel down, to the entrance of the dwelling, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D4
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27401
 S
+
 #27702
 Sahuagin Living Quarters, Upper Level~
 {gThis is the upper level of an upmarket sahuagin residential dwelling, and
@@ -1837,15 +1861,16 @@ From here you can travel down, to the entrance of the dwelling, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D4
+D 4
 ~
 ~
 0 -1 27128
-D5
+D 5
 ~
 ~
 0 -1 27402
 S
+
 #27703
 Shargon Avenue West, Upper~
 {cYou find yourself on Shargon Avenue, about 4 metres above the ocean floor,
@@ -1855,19 +1880,20 @@ no way of getting through them. Shargon Avenue continues east, and you may also
 head upwards, towards a huge, looming area of darkness in the water above.{x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27704
-D4
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27403
 S
+
 #27704
 Shargon Avenue, Upper~
 {cYou find yourself on Shargon Avenue, about 4 metres above the ocean floor,
@@ -1877,23 +1903,24 @@ Close in an intersection just to the east of here. You may also head upwards,
 towards a huge, looming area of darkness in the water above.{x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27705
-D3
+D 3
 ~
 ~
 0 -1 27703
-D4
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27404
 S
+
 #27705
 Intersection of Shargon Avenue and Koywxy Close, Upper~
 {cYou are at the intersection of Shargon Avenue and Koywxy Close, about 4
@@ -1904,31 +1931,32 @@ south, and Koywxy Close continues to your north. You can also head upwards,
 towards a huge, looming area of darkness in the water above.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27710
-D1
+D 1
 ~
 ~
 0 -1 27706
-D2
+D 2
 ~
 ~
 0 -1 27698
-D3
+D 3
 ~
 ~
 0 -1 27704
-D4
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27405
 S
+
 #27706
 Shargon Avenue, Upper~
 {cYou are in Shargon Avenue, about 4 metres above the ocean floor, amongst
@@ -1938,23 +1966,24 @@ and you can also head upwards, towards a huge, looming area of darkness in the
 water above.{x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27707
-D3
+D 3
 ~
 ~
 0 -1 27705
-D4
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27406
 S
+
 #27707
 Shargon Avenue East, Upper~
 {cYou find yourself at the easternmost end of Shargon Avenue, about 4 metres
@@ -1964,23 +1993,24 @@ west, and the western end of Stately Way Bridge Road lies north. You can also
 head upwards, towards a huge, looming area of darkness in the water above.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27712
-D3
+D 3
 ~
 ~
 0 -1 27706
-D4
+D 4
 ~
 ~
 0 -1 27128
-D5
+D 5
 ~
 ~
 0 -1 27407
 S
+
 #27708
 Sahuagin Living Quarters, Upper Level~
 {gThis is the upper level of an upmarket sahuagin residential dwelling, and looks
@@ -1994,15 +2024,16 @@ From here you can travel down, to the entrance of the dwelling, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D4
+D 4
 ~
 ~
 0 -1 27128
-D5
+D 5
 ~
 ~
 0 -1 27408
 S
+
 #27709
 Sahuagin Living Quarters, Upper Level~
 {gThis is the upper level of a sahuagin residential dwelling, and looks to be
@@ -2017,15 +2048,16 @@ From here you can travel down, to the entrance of the dwelling, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D4
+D 4
 ~
 ~
 0 -1 27128
-D5
+D 5
 ~
 ~
 0 -1 27409
 S
+
 #27710
 Koywxy Close, Upper~
 {cYou find yourself in Koywxy Close, about 4 metres above the ocean floor,
@@ -2036,23 +2068,24 @@ head upwards from here, towards a huge, looming area of darkness in the water
 above.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27714
-D2
+D 2
 ~
 ~
 0 -1 27705
-D4
+D 4
 ~
 ~
 0 -1 27128
-D5
+D 5
 ~
 ~
 0 -1 27410
 S
+
 #27711
 Sahuagin Living Quarters, Upper Level~
 {gThis is the upper level of an upmarket sahuagin residential dwelling, and
@@ -2067,15 +2100,16 @@ From here you can travel down, to the entrance of the dwelling, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D4
+D 4
 ~
 ~
 0 -1 27128
-D5
+D 5
 ~
 ~
 0 -1 27411
 S
+
 #27712
 Stately Way Bridge Road, Upper~
 {cYou are at the western end of a short east-west road, about 4 metres above
@@ -2089,23 +2123,24 @@ system, or you can swim up, towards a huge, looming area of darkness in the
 water above.{x
 ~
 0 0 8
-D1
+D 1
 ~
 gate~
 8 -1 27718
-D2
+D 2
 ~
 ~
 0 -1 27707
-D4
+D 4
 ~
 ~
 0 -1 27128
-D5
+D 5
 ~
 ~
 0 -1 27412
 S
+
 #27713
 Sahuagin Living Quarters, Upper Level~
 {gThis is the upper level of an upmarket sahuagin residential dwelling, and
@@ -2120,15 +2155,16 @@ From here you can travel down, to the entrance of the dwelling, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D4
+D 4
 ~
 ~
 0 -1 27128
-D5
+D 5
 ~
 ~
 0 -1 27413
 S
+
 #27714
 Koywxy Close North, Upper~
 {cYou find yourself at the northern end of Koywxy Close, about 4 metres
@@ -2138,19 +2174,20 @@ south, and you may also head upwards from here, towards a huge, looming area
 of darkness in the water above.{x
 ~
 0 0 8
-D2
+D 2
 ~
 ~
 0 -1 27710
-D4
+D 4
 ~
 ~
 0 -1 27128
-D5
+D 5
 ~
 ~
 0 -1 27414
 S
+
 #27715
 Northern Residential Canton's Baron's Dwelling, Baron's Quarters~
 {gThis room is in the upper level of the Northern Residential Canton's Baron's
@@ -2161,16 +2198,17 @@ over his years-long course of executing his office.
 From here you can travel north, to the Baron's reception room, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
-0 4|8 12
-D0
+0 12 12
+D 0
 ~
 ~
 0 -1 27717
-D4
+D 4
 ~
 ~
 0 -1 27128
 S
+
 #27716
 Northern Residential Canton's Baron's Dwelling, Brood Quarters~
 {gThis room is in the upper level of the Northern Residential Canton's Baron's
@@ -2187,19 +2225,20 @@ From here you can travel down, to the foyer, east, to the Baron's reception room
 or up, towards a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D1
+D 1
 ~
 ~
 0 -1 27717
-D4
+D 4
 ~
 ~
 0 -1 27128
-D5
+D 5
 ~
 ~
 0 -1 27416
 S
+
 #27717
 Northern Residential Canton's Baron's Dwelling, Reception Room~
 {gThis room is in the upper level of the Northern Residential Canton's Baron's
@@ -2213,15 +2252,15 @@ From here you can travel south or west, to other rooms in the Baron's dwelling,
 or up, towards a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D2
+D 2
 ~
 ~
 0 -1 27715
-D3
+D 3
 ~
 ~
 0 -1 27716
-D4
+D 4
 ~
 ~
 0 -1 27128

@@ -1,6 +1,5 @@
-#AREA   Copper~  Chapel Catacombs~
+#AREA Copper~ Chapel Catacombs~
 15 25 0 100
-
 
 #MOBILES
 #3400
@@ -336,8 +335,6 @@ currents circle its insubstantial body, carrying whispers of hatred and death.
 MobHeight 350
 #0
 
-
-
 #OBJECTS
 #3400
 candlestick~
@@ -668,8 +665,6 @@ key silver~
 for the altar...
 ~
 #0
-
-
 
 #ROOMS
 #3405
@@ -1880,8 +1875,6 @@ lid coffin~
 S
 #0
 
-
-
 #RESETS
 * Maze
 R 0 3410 4
@@ -2024,14 +2017,10 @@ D 0 3464 1 1         close secret door in catacombs
 *
 S
 
-
-
 #SPECIALS
 M  3405 spec_cast_cleric
 M  3412 spec_cast_mage
 M  3414 spec_cast_mage
 S
-
-
 
 #$

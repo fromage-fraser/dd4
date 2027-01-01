@@ -1,0 +1,1920 @@
+$area
+bv 0
+au Raff
+ti Elemental Canyon
+ls 5
+us 30
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#9201
+mountain climber mountainclimber~
+the mountain climber~
+A mountain climber is making the same trek that you are.
+~
+He wants to see what's on the other side of the mountain too.
+~
+4|64 0 500 S
+3 16 8 10d5+15 1d6+1
+0 500
+8 8 1
+< human~ common~
+#9202
+cyclops~
+the cyclops~
+A hungry cyclops snarls at you!
+~
+He looks like he's about to have dinner (maybe it's you?).
+~
+2|32|64 128 -700 S
+22 0 -5 1d4+1100 1d4+25
+0 80000
+8 8 1
+< cyclops~ rare~
+#9203
+tiny elemental~
+a tiny elemental~
+A tiny elemental form wanders about.
+~
+Rather small for an elemental form, looks like a reject.
+~
+64 0 0 S
+1 20 9 1d20+0 1d3+1
+32 100
+8 8 0
+< mixed_elemental~ common~
+MobHeight 30
+MobSize 0
+#9204
+elemental guardian~
+the elemental guardian~
+The elemental guardian of the canyon.
+~
+You can't tell which kind of elemental it is, maybe it's a bit o' all of them?
+~
+2 0 0 S
+20 5 -5 0d0+1000 4d4+5
+0 100000
+8 8 0
+< mixed_elemental~ rare~
+#9205
+small elemental~
+a small elemental~
+A small, rather non-descript elemental.
+~
+A small elemental, a resident of the canyon.
+~
+2|64 0 0 S
+5 16 5 0d0+60 2d4+0
+0 800
+8 8 0
+< mixed_elemental~ common~
+MobHeight 100
+MobSize 0
+#9206
+medium elemental~
+a medium elemental~
+A medium-sized elemental.
+~
+A medium elemental, a resident of the canyon.
+~
+2|64 0 10 S
+10 11 2 10d10+125 2d6+1
+32 4000
+8 8 0
+< mixed_elemental~ common~
+#9207
+large elemental~
+a large elemental~
+A large elemental.
+~
+A large elemental, a resident of the canyon.~
+2|64 0 20 S
+15 6 0 10d10+190 2d8+2
+32 21000
+8 8 0
+< mixed_elemental~ common~
+MobHeight 300
+MobSize 2
+#9208
+earth elemental ruler~
+the Earth Ruler~
+The Ruler of the earth elementals.
+~
+He looks as old as the earth itself.  He seems to know all the
+secrets and knowledge of the Earth.  You can't really tell where
+he begins and the rock wall ends.
+~
+2 128 0 S
+30 -2 -13 30e30+1000 2d6+25
+0 400000
+8 8 1
+< earth_elemental~ elite~
+#9209
+fire elemental ruler~
+the Fire Ruler~
+The Ruler of the fire elementals.
+~
+As you look at him he seems to blend in with the fire in his throne.
+~
+2 128 0 S
+30 -5 -10 30e30+1000 4d5+5
+32 300000
+8 8 1
+< fire_elemental~ elite~
+#9210
+air elemental ruler~
+The Air Ruler~
+The Ruler of the air elementals.
+~
+As you peer at him you seem to be looking at the sky itself.
+~
+2 128 0 S
+30 0 -10 30d30+1000 9d3+9
+0 350000
+8 8 1
+< air_elemental~ elite~
+MobHeight 300
+#9211
+lightning elemental ruler~
+The Lightning Ruler~
+The Ruler of the lightning elementals.
+~
+As you examine him there is a blinding flash of light and a deafening boom!
+You rub your eyes and look and the ruler is there grinning at you.
+~
+2 128 0 S
+30 0 -6 30e30+1000 4d6+15
+0 350000
+8 8 1
+< lightning_elemental~ elite~
+#9212
+water elemental ruler~
+The Water Ruler~
+The Ruler of the water elementals.
+~
+As you look at him he changes to mist, which swirls around you.  Just
+as you get scared, it reforms in elemental form.
+~
+2 128 0 S
+30 0 -10 30e30+1000 7d3+5
+0 350000
+8 8 1
+< water_elemental~ elite~
+#9214
+water puddle elemental~
+a puddle~
+A small puddle of water elemental.
+~
+It trickles along the ground and gets your feet wet.
+~
+64 0 0 S
+8 13 3 10d10+200 2d5+1
+32 4000
+8 8 0
+< water_mote~ common~
+#9215
+fire flame elemental~
+a flame~
+A small flickering flame elemental.
+~
+It smolders along the grass aimlessly.
+~
+64 0 0 S
+4 17 6 5d10+0 2d4+0
+32 500
+8 8 0
+< fire_mote~ common~
+#9216
+snowflake snow flake ice elemental~
+a small snowflake~
+A frozen snowflake water elemental.
+~
+It looks a little blue.
+~
+64 0 520 S
+3 19 8 1d5+30 1d5+0
+32 200
+8 8 0
+< ice_mote~ common~
+#9217
+pebble rock earth stone elemental~
+a small rock~
+A small rock.
+~
+It seems to be a small living pebble!
+~
+64 0 0 S
+3 18 6 4d10+5 1d6+1
+32 350
+8 8 0
+< stone_mote~ common~
+#9218
+spark lightning energy elemental~
+a small spark~
+A small spark of electricity fizzles here.
+~
+Zipping from place to place at the speed of light is tough work.
+~
+64 0 0 S
+4 16 6 10d5+0 1d8+1
+32 500
+8 8 0
+< lightning_mote~ common~
+#9219
+acid blob elemental~
+a small blob of acid~
+A small blob of acid eats away at the stone aimlessly.
+~
+The magical blob of acid is a cross between lightning and water.
+~
+64 0 0 S
+9 11 2 1d10+120 5d2+2
+32 4000
+8 8 0
+< acid_elemental~ common~
+#9220
+lava elemental~
+a lava beast~
+A lava beast spews from place to place.
+~
+The magical lava beast is a cross between fire and earth.
+~
+64 0 0 S
+8 13 3 1d10+120 5d2+2
+0 4000
+8 8 0
+< lava_elemental~ common~
+#9221
+mud elemental~
+a mud monster~
+A mud monster slops around.
+~
+The magical mud monster is a cross between water and earth.
+~
+64 0 0 S
+7 14 4 1d12+86 2d4+1
+0 1000
+8 8 0
+< mud_elemental~ common~
+#9222
+mist elemental~
+an elemental mist~
+The air is magically misty here.
+~
+The magical mist is a cross between water and air.
+~
+64 0 0 S
+6 16 50 6d10+20 1d8+0
+32 1000
+8 8 0
+< mist_elemental~ common~
+#9223
+particle elemental~
+a particle~
+A sub-atomic particle is too small for you to see.
+~
+The magical manifestation of energy.
+~
+64 0 0 S
+5 16 6 5d4+70 1d5+5
+32 800
+8 8 0
+< energy_mote~ common~
+#9224
+dust elemental~
+a dust cloud~
+A dust cloud blowing by makes you sneeze.
+~
+The magical dust cloud is a cross between air and earth.
+~
+64 0 0 S
+6 15 4 9d9+4 1d8+1
+32 980
+8 8 0
+< dust_elemental~ common~
+#9225
+eddie eddy elemental~
+an eddie~
+A small eddy current swirls junk around here.
+~
+The magical eddy current is a manifestation of an air elemental.
+~
+64 0 0 S
+2 19 8 5d5+0 1d6+0
+32 150
+8 8 0
+< air_eddy~ common~
+#9226
+blue flame~
+the Blue Flame~
+The Blue Flame burns mysteriously here.
+~
+As you look you see what seems to be a face and almost a
+humanoid figure somehow trapped in the fire.
+~
+2|64 0 -100 S
+26 -3 -4 1d100+550 6d3+12
+32 100000
+8 8 0
+< element_bound_humanoid~ common~
+MobResists 1
+#9227
+magneto~
+the Magneto~
+The Magneto considers zapping you for the heck of it.
+~
+A humanoid figure seems to be trapped in the field of the Magneto.
+~
+2|64 0 -150 S
+22 0 -8 3d10+350 3d8+5
+32 75000
+8 8 0
+< element_bound_humanoid~ common~
+MobResists 4
+#9228
+ice bandit~
+the Ice Bandit~
+The Ice Bandit strikes cold fear in your heart.
+~
+A humanoid figure encased in ice but still apparently alive.
+~
+2|64|128 32768 -250 S
+24 -2 -9 2d10+480 2d8+13
+0 150000
+8 8 0
+< element_bound_humanoid~ common~
+MobWeight 100
+MobResists 2
+#9229
+rock monster~
+the Rock Monster~
+The Rock Monster considers you in stoney silence.
+~
+A humanoid figure trapped in stone seems alive.
+~
+2|64 0 -310 S
+23 0 -6 40d10+550 3d8+4
+0 60000
+8 8 0
+< element_bound_humanoid~ common~
+MobWeight 225
+MobResists 32|64
+#9230
+hurricane~
+the Hurricane~
+A Hurricane rages across the sky.
+~
+A humanoid figure is trapped in the rushing wind.
+~
+2|64 32768|524288 -10 S
+28 -4 -7 0d0+700 4d6+6
+0 350000
+8 8 0
+< element_bound_humanoid~ common~
+MobResists 8192
+#9231
+magician~
+an elemental magician~
+An elemental magician seeks magical stones for a spell.
+~
+The elemental magician has come here in search of the fabled
+Stone of Surrender which can be used to render opponents senseless.
+~
+2|64 2 -50 S
+17 6 2 1d11+200 3d5+3
+0 30000
+8 8 0
+< human~ common~
+#9232
+rainbow warrior~
+a rainbow warrior~
+A warrior of the Rainbow Cult swears his loyalty.
+~
+The Rainbow Cult has received special powers for their service to
+the elemental forces.
+~
+64 0 150 S
+18 1 0 0d0+340 3d6+4
+0 35000
+8 8 0
+< human~ common~
+#9233
+illusionist~
+an illusionist~
+The illusionist seeks the aid of the elemental forces.
+~
+He seeks their aid for a powerful new spell of deception.
+
+~
+2|64 0 -50 S
+12 10 3 10d6+150 2d7+0
+0 13900
+8 8 1
+< human~ common~
+#9234
+alchemist~
+an alchemist~
+An alchemist wanders by in search of magical herbs.
+~
+Rare herbs are rumored to grow only in the canyon.
+~
+64 0 -50 S
+13 8 1 1d2+270 2d7+1
+0 15000
+8 8 0
+< human~ common~
+#9235
+baby rainbow dragon~
+a baby rainbow dragon~
+A baby rainbow dragon plays among the elements here.
+~
+It's only a baby by dragon standards.
+~
+2|64 0 0 S
+16 4 -1 0d0+400 1d16+6
+0 25000
+8 8 0
+< dragon_hatchling~ common~
+#9236
+imp~
+a little imp~
+A little imp runs along being annoying.
+~
+The little bugger steals stuff and is generally obnoxious.
+~
+4|64|128 32768|65536 -500 S
+5 15 1 1d10+100 1d4+3
+0 1000
+8 8 0
+< imp~ common~
+#9237
+HUGE elemental~
+a HUGE elemental~
+A HUGE elemental form stands here.
+~
+HUGE, need I say more?
+~
+2|64 0 30 S
+20 1 0 0d0+750 3d6+4
+128 40000
+8 8 0
+< mixed_elemental~ common~
+MobHeight 600
+MobSize 2
+#9238
+vendor~
+the elixir vendor~
+A vendor is willing to sell you elixirs.
+~
+The vendor leans on his cart, holding a hooded lantern and peering at you.
+~
+2|64|32768 0 900 S
+130 -20 -10 0d0+10000 0d0+300
+0 1
+8 8 1
+< human~ common~
+#9239
+small elemental~
+a small elemental~
+A small, rather non-descript elemental.
+~
+A small elemental, a resident of the canyon.
+~
+2|64 0 0 S
+5 16 5 0d0+60 2d4+0
+0 800
+8 8 0
+< mixed_elemental~ common~
+MobHeight 100
+MobSize 0
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#9201
+ring earth~
+the earth ring~
+A dark ring which seems to absorb all the light around it lies here.~
+~
+8 256 3
+0~ 0~ 0~ 0~
+5 100000 2000
+A
+3 1
+A
+4 1
+#9202
+breastplate stoney breast plate~
+a stoney breastplate~
+A breastplate made of the stone from deep within the earth lies here.~
+~
+9 0 9
+10~ 0~ 0~ 0~
+70 200000 4000
+A
+5 1
+#9203
+dagger fiery~
+a fiery dagger~
+A dagger made of fire crackles mysteriously here.~
+~
+5 1 8193
+0~ 4~ 4~ 11~
+2 100000 2000
+A
+19 4
+#9204
+cape flame flaming red~
+a flame red cape~
+A cape made of ethereal red fiber lies neatly folded on the ground here.~
+~
+9 1 5
+11~ 0~ 0~ 0~
+3 100000 2000
+A
+19 1
+#9205
+boots wind~
+the wind boots~
+A pair of boots that look fast standing still are here.~
+~
+9 64 65
+10~ 0~ 0~ 0~
+1 100000 2000
+A
+2 2
+#9206
+helmet hurricane~
+a humming hurricane helmet~
+A helmet that looks like it has weathered many storms has been set here.~
+~
+9 2 17
+9~ 0~ 0~ 0~
+4 200000 4000
+A
+23 -4
+#9207
+sword lightning bolt~
+a sparking lightning sword~
+A lightning bolt fashioned into a sword spits sparks here.~
+~
+5 3 8193
+0~ 6~ 3~ 3~
+10 100000 2000
+A
+18 3
+A
+19 2
+#9208
+shield electric~
+an electric shield~
+A shield made entirely of energy buzzes here.~
+~
+9 2 513
+11~ 0~ 0~ 0~
+8 1000000 2000
+A
+1 -1
+A
+5 1
+#9209
+girth icy~
+an icy girth~
+A girth made of magical ice has been left here.~
+~
+9 0 2049
+10~ 0~ 0~ 0~
+10 100000 1000
+A
+5 -2
+#9210
+cloak waterfall~
+a waterfall cloak~
+A cloak fashioned from a small magical waterfall is here.~
+~
+9 0 1025
+10~ 0~ 0~ 0~
+6 100000 2000
+A
+12 25
+A
+18 -2
+#9211
+amulet elemental~
+an elemental amulet~
+An amulet depicting fire, water, lightning, earth, and air lies here.~
+~
+9 1 5
+7~ 0~ 0~ 0~
+1 100000 5000
+A
+23 -5
+#9212
+bracelet elemental~
+an elemental bracelet~
+A bracelet made of elemental magic lies here.~
+~
+9 0 4097
+4~ 0~ 0~ 0~
+4 100000 4000
+A
+13 25
+#9213
+armbands platinum bands~
+some platinum arm bands~
+A pair of platinum arm bands, once worn by the Cyclops, lie here.~
+~
+9 0 257
+9~ 0~ 0~ 0~
+4 10000 1000
+A
+1 1
+#9214
+legbands platinum bands~
+some platinum leg bands~
+A pair of platinum leg bands, once worn by the Cyclops, lie here.~
+~
+9 0 33
+9~ 0~ 0~ 0~
+4 10000 1000
+A
+2 1
+#9215
+wand~
+elemental wand of fire~
+A fire wand lies forgotten on the ground.~
+~
+3 1 16385
+15~ 3~ 3~ fireball~
+7 1900 200
+#9216
+staff ice~
+an ice staff~
+An ice staff lies forgotten on the ground.~
+~
+4 1 16385
+21~ 3~ 3~ frost breath~
+7 1900 200
+#9217
+staff earthquake~
+elemental staff of earthquake~
+An earthquake staff lies forgotten on the ground.~
+~
+4 1 16385
+7~ 3~ 3~ earthquake~
+7 1900 200
+#9218
+wand air wind~
+elemental wand of wind and air~
+An air wand lies forgotten on the ground.~
+~
+3 1 16385
+11~ 1~ 1~ gas breath~
+7 1900 200
+#9219
+wand~
+elemental wand of lightning~
+A lightning wand lies forgotten on the ground.~
+~
+3 1 16385
+9~ 1~ 1~ lightning bolt~
+7 1900 200
+#9220
+stone club~
+a stone club~
+A large stone club lies on the ground.~
+~
+5 0 8193
+0~ 1~ 12~ 7~
+16 1000 10
+A
+19 3
+#9221
+lode load lodestone loadstone stone~
+a lodestone~
+A dull red rock lies here amid the weeds.~
+~
+3 0 16385
+19~ 2~ 2~ harm~
+2 5000 175
+#9222
+lava lamp~
+a lava lamp~
+A lantern which glows with a red glowing light has been dumped.~
+~
+1 1 1
+0~ 0~ 1000~ 0~
+4 500 1
+#9223
+energy scroll~
+an energy scroll~
+A scroll of energy replacement lies here.~
+~
+2 2 1
+19~ cure critical~ refresh~ ~
+1 2100 120
+#9224
+water jug~
+a water jug~
+A large but surprisingly light jug of water stands here.~
+~
+17 0 1
+150~ 150~ 0~ 0~
+5 100 100
+#9225
+dust~
+magic dust~
+A pile of dust of appearance has gathered here.~
+~
+26 0 1
+20~ detect invis~ ~ ~
+1 100 1
+#9226
+flame lance~
+a flame lance~
+A lance of blue flame burns the ground around it.~
+~
+5 1|134217728 8193
+0~ 2~ 15~ 3~
+14 5000 500
+A
+13 -20
+A
+18 2
+#9227
+icicle dagger ice~
+an icicle~
+A glowing icicle dagger lies here amid a patch of frost.~
+~
+5 1 8193
+0~ 7~ 3~ 11~
+1 19000 900
+A
+19 2
+A
+1 -1
+#9228
+avalanche~
+the Avalanche~
+An avalanche is about to crush you!~
+~
+5 0 8193
+0~ 1~ 30~ 6~
+16 20100 900
+A
+18 -1
+#9229
+star morning~
+the Morning Star~
+A chain with a star on the end lies here.~
+~
+5 1 8193
+0~ 6~ 3~ 11~
+11 8200 900
+A
+23 -5
+A
+17 -3
+#9230
+shock whip~
+the shock whip~
+A whip hums innocently to itself.~
+~
+5 2 8193
+0~ 4~ 4~ 2~
+10 10000 900
+A
+19 3
+A
+1 -2
+#9231
+elixir anti~
+anti-cyclops elixir~
+An elixir to ward off cyclopi has been bought then left behind here.~
+~
+10 0 1
+15~ invis~ ~ ~
+1 10 10
+#9232
+lightning bolt~
+a bolt of lightning~
+A bolt of lightning whizzes about the room!~
+~
+5 64 1|8192
+0~ 5~ 5~ 6~
+8 100 100
+A
+18 5
+#9233
+lantern~
+a hooded brass lantern~
+A hooded brass lantern has been left here.~
+~
+1 0 1|16384
+0~ 0~ 100~ 0~
+4 60 0
+E
+lantern~
+It is a large and robust but somewhat battered oil lantern made from brass,
+equipped with a handle to make it handy and a hood to protect its flame.
+Some letters have been scratched on its bottom.
+~
+E
+letters~
+They say, "Use 'hold lantern' to activate."
+~
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 9201
+nm A Mountain Path
+de
+You are on a mountain path which ascends a steep mountainside.  The trail
+curves around the mountain so that you cannot really see what lies ahead.
+You do sense great power though coming from the area behind the mountain.
+~
+rf 0
+st 5
+an 92
+n 5267
+u 9202
+
+$room
+vn 9202
+nm A Mountain Path
+de
+You are on a rocky mountain path leading up and around a steep mountainside.
+You sense a glow from the area beyond the mountain, which you cannot see yet.
+~
+rf 0
+st 5
+an 92
+u 9203
+d 9201
+
+$room
+vn 9203
+nm Mountainside Tombs
+de
+There are a few stone heaps here and there, the tombs of those who did not
+last the arduous journey up the mountain.  Curiously you notice a few
+uncovered bodies which don't seem to have died of exhaustion.  A vendor
+stands here, leaning on his cart. The path climbs around a blind curve.
+~
+rf 0
+st 5
+an 92
+u 9204
+d 9202
+ed heaps stones tombs
+You are sure glad that YOU aren't under one of those piles!
+Many of the tombstones have the same name on them, 'Raff'.  He must come
+here a lot.
+~
+ed bodies body dead
+They look as if their necks have been broken and their flesh, chewed.
+~
+
+$room
+vn 9204
+nm A Blind Curve on the Mountain Path.
+de
+This looks like a normal mountain path, but it is NOT!  This section of the
+path is inhabited by a huge (and of course, man-eating) Cyclops.  The path
+makes its final ascent to an overlook.
+~
+rf 0
+st 5
+an 92
+u 9205
+d 9203
+
+$room
+vn 9205
+nm Vista
+de
+This is a stunning vista overlooking a canyon.  There is a sign here that says:
+
+    BEHOLD -- ELEMENTAL CANYON
+
+Fire leaps up from firepits in the western part of the canyon.  The sky looks
+funny, and the air seems hazy to the northeast.  Electricity sparks
+intermittently in the northwest.  To the east you see a strong, magic-looking
+river flowing through the canyon.  Also to the east you spy a cave entrance
+leading into the canyon wall.  The path descends to the north to another
+overlook.
+~
+rf 4
+st 5
+an 92
+n 9206
+d 9204
+
+$room
+vn 9206
+nm The Overlook
+de
+You see various elemental servants wandering around the canyon.  The noise of
+humming coming from the canyon gets louder.  The path makes a steep descent
+into the canyon here.
+~
+rf 0
+st 5
+an 92
+s 9205
+d 9207
+
+$room
+vn 9207
+nm Entrance to Elemental Canyon
+de
+You are awed by the sounds and sights of great powers at work here.
+Elemental servants bustle back and forth doing the bidding of the elemental
+rulers.  You see a crossroads to the north, and you can climb up to
+the overlook here.
+~
+rf 0
+st 3
+an 92
+n 9209
+u 9206
+
+$room
+vn 9208
+nm The Floor of the Canyon
+de
+Various elemental forms wander the floor of the canyon.  Some seem to be
+going about their business, while others seem to have no business at all.
+In general, it is calm, yet there is always an incessant buzz of things
+going on about.  The canyon continues north and east.
+~
+rf 0
+st 3
+an 92
+n 9211
+e 9209
+
+$room
+vn 9209
+nm Elemental Gateway
+de
+The canyon floor stretches north between two high mesas.  A cave mouth
+opens in the eastern wall, just beyond the next stretch of open ground.
+To the northeast, a stream threads its way towards a glistening bay.
+Fire flickers among the rocks to the northwest.  South lies the path
+back to the overlook.
+    Elemental creatures of every shape and size hurry past you.
+~
+rf 0
+st 3
+an 92
+n 9212
+e 9210
+s 9207
+w 9208
+
+$room
+vn 9210
+nm The Floor of the Canyon
+de
+Various elemental forms wander the floor of the canyon.  Some seem to be
+going about their business, while others seem to have no business at
+all.  In general, it is calm, yet there is always an incessant buzz of
+things going on about.  The canyon floor extends north and west.  There is a
+cave mouth set into the canyon wall to the east.
+~
+rf 0
+st 3
+an 92
+n 9213
+e 9220
+w 9209
+
+$room
+vn 9211
+nm The Floor of the Canyon
+de
+Various elemental forms wander the floor of the canyon.  Some seem to be
+going about their business, while others seem to have no business at
+all.  In general, it is calm, yet there is always an incessant buzz of
+things going on about.  The canyon floor extends off to the north, east,
+and south.
+~
+rf 0
+st 3
+an 92
+n 9214
+e 9212
+s 9208
+
+$room
+vn 9212
+nm The Floor of the Canyon
+de
+Various elemental forms wander the floor of the canyon.  Some seem to be
+going about their business, while others seem to have no business at
+all.  In general, it is calm, yet there is always an incessant buzz of
+things going on about.  The canyon floor extends in all directions.
+~
+rf 0
+st 3
+an 92
+n 9215
+e 9213
+s 9209
+w 9211
+
+$room
+vn 9213
+nm The Floor of the Canyon
+de
+Various elemental forms wander the floor of the canyon.  Some seem to be
+going about their business, while others seem to have no business at
+all.  In general, it is calm, yet there is always an incessant buzz of
+things going on about.  The canyon floor extends north, south, and west.
+A path follows a stream to the east.
+~
+rf 0
+st 3
+an 92
+n 9216
+e 9228
+s 9210
+w 9212
+
+$room
+vn 9214
+nm The Floor of the Canyon
+de
+Various elemental forms wander the floor of the canyon.  Some seem to be
+going about their business, while others seem to have no business at
+all.  In general, it is calm, yet there is always an incessant buzz of
+things going on about. The canyon floor extends north, east, and south.
+To the west a garden is on fire.
+~
+rf 0
+st 3
+an 92
+n 9217
+e 9215
+s 9211
+w 9237
+
+$room
+vn 9215
+nm The Floor of the Canyon
+de
+Various elemental forms wander the floor of the canyon.  Some seem to be
+going about their business, while others seem to have no business at
+all.  In general, it is calm, yet there is always an incessant buzz of
+things going on about.  The canyon floor extends in all directions.
+~
+rf 0
+st 3
+an 92
+n 9218
+e 9216
+s 9212
+w 9214
+
+$room
+vn 9216
+nm The Floor of the Canyon
+de
+Various elemental forms wander the floor of the canyon.  Some seem to be
+going about their business, while others seem to have no business at
+all.  In general, it is calm, yet there is always an incessant buzz of
+things going on about.  The canyon floor extends north, south and west.
+~
+rf 0
+st 3
+an 92
+n 9219
+s 9213
+w 9215
+
+$room
+vn 9217
+nm The Floor of the Canyon
+de
+Various elemental forms wander the floor of the canyon.  Some seem to be
+going about their business, while others seem to have no business at
+all.  In general, it is calm, yet there is always an incessant buzz of
+things going on about. The canyon floor extends east and south.  You can
+climb a rise in the canyon floor to the north.
+~
+rf 0
+st 3
+an 92
+n 9253
+e 9218
+s 9214
+
+$room
+vn 9218
+nm The Floor of the Canyon
+de
+Various elemental forms wander the floor of the canyon.  Some seem to be
+going about their business, while others seem to have no business at
+all.  In general, it is calm, yet there is always an incessant buzz of
+things going on about.  The canyon floor extends east, south, and west.
+~
+rf 0
+st 3
+an 92
+e 9219
+s 9215
+w 9217
+
+$room
+vn 9219
+nm The Floor of the Canyon
+de
+Various elemental forms wander the floor of the canyon.  Some seem to be
+going about their business, while others seem to have no business at
+all.  In general, it is calm, yet there is always an incessant buzz of
+things going on about.  The canyon floor extends south and west.  You can
+climb a rise in the canyon floor to the north.
+~
+rf 0
+st 3
+an 92
+n 9254
+s 9216
+w 9218
+
+$room
+vn 9220
+nm Dark Cave
+de
+You notice a path winding east among some huge boulders.  You feel a powerful
+source of energy from that direction.
+~
+rf 9
+st 0
+an 92
+e 9221
+w 9210
+
+$room
+vn 9221
+nm Darker Caves
+de
+You can barely see your way even with a light source.  The rocks of the cave
+are even darker than the darkness.  You hear a powerful humming all around
+you.  Cave paths lead east, south and west.  It's hard to tell exactly where
+they go in the gloom.
+~
+rf 9
+st 0
+an 92
+e 9222
+s 9223
+w 9220
+
+$room
+vn 9222
+nm Darker Caves
+de
+You can barely see your way even with a light source.  The rocks of the cave
+are even darker than the darkness.  You hear a powerful humming all around
+you.  Cave paths go south and west roughly; it's hard to tell exactly when you
+can't see where you are going.
+~
+rf 9
+st 0
+an 92
+s 9224
+w 9221
+
+$room
+vn 9223
+nm Darker Caves
+de
+You can barely see your way even with a light source.  The rocks of the cave
+are even darker than the darkness.  You hear a powerful humming all around you.
+Cave paths go north, south and east roughly; it's hard to tell exactly when
+you can't see where you are going.
+~
+rf 9
+st 0
+an 92
+n 9221
+e 9224
+s 9225
+
+$room
+vn 9224
+nm Darker Caves
+de
+You can barely see your way even with a light source.  The rocks of the cave
+are even darker than the darkness.  You hear a powerful humming all around you.
+Cave paths go north, south and west roughly, it's hard to tell exactly when you
+can't see where you are going.
+~
+rf 9
+st 0
+an 92
+n 9222
+s 9226
+w 9223
+
+$room
+vn 9225
+nm Darkest Caves
+de
+Your light doesn't even seem to work here.  Even magical light sources seem
+only to illuminate about a foot ahead of you.  You suddenly realize that the
+path has descended quite a bit but you didn't notice before because of the
+darkness.  You sense a great presence some way to the east.
+~
+rf 9
+st 0
+an 92
+n 9223
+e 9226
+
+$room
+vn 9226
+nm Darkest Caves
+de
+Your light doesn't even seem to work here.  Even magical light sources seem
+only to illuminate about a foot ahead of you.  You suddenly realize that the
+path has descended quite a bit but you didn't notice before because of the
+darkness.  You sense a great presence directly to the east.
+~
+rf 9
+st 0
+an 92
+n 9224
+e 9227
+w 9225
+
+$room
+vn 9227
+nm Earth Chamber
+de
+This is the abode of the Earth Ruler.  He decides about earthquakes,
+landslides, and avalanches.  The Earth Ruler sits upon a huge marble throne
+carved into the wall.
+~
+rf 9
+st 0
+an 92
+w 9226
+ed marble throne
+The ruler notices your stare, and doesn't like it one bit!  The whole
+earth seems to shake with his emotion.
+~
+
+$room
+vn 9228
+nm By the River
+de
+The water in the river seems to bubble and froth with magic.  Though it
+splashes playfully on you, it does not seem wet.  The path leads north closer
+to the water.  To the west you see a crossroads.
+~
+rf 0
+st 3
+an 92
+n 9229
+w 9213
+
+$room
+vn 9229
+nm In the River
+de
+The path runs straight into the river.  Though you walk along in
+water up to your knees, you do not seem to get wet.  To the north the river
+deepens into a broad bay.  The bank lies to the south.
+~
+rf 0
+st 6
+an 92
+n 9230
+s 9228
+
+$room
+vn 9230
+nm Elemental Bay
+de
+The water is crystal clear here and you can see the bottom of the bay 30 feet
+below you.  Then you realize you are walking on the water itself.  Truly
+magical water indeed.  Though you splash through the bay you do not get wet.
+~
+rf 0
+st 6
+an 92
+n 9233
+e 9231
+s 9229
+
+$room
+vn 9231
+nm Elemental Bay
+de
+The water is crystal clear here and you can see the bottom of the bay 30 feet
+below you.  Then you realize you are walking on the water itself.  Truly
+magical water indeed.  Though you splash through the bay you do not get wet.
+~
+rf 0
+st 6
+an 92
+n 9234
+e 9232
+w 9230
+
+$room
+vn 9232
+nm Elemental Bay
+de
+The water is crystal clear here and you can see the bottom of the bay 30 feet
+below you.  Then you realize you are walking on the water itself.  Truly
+magical water indeed.  Though you splash through the bay you do not get wet.
+~
+rf 0
+st 6
+an 92
+n 9235
+w 9231
+
+$room
+vn 9233
+nm Elemental Bay
+de
+The water is crystal clear here and you can see the bottom of the bay 30 feet
+below you.  Then you realize you are walking on the water itself.  Truly
+magical water indeed.  Though you splash through the bay you do not get wet.
+~
+rf 0
+st 6
+an 92
+e 9234
+s 9230
+
+$room
+vn 9234
+nm Elemental Bay
+de
+The water is crystal clear here and you can see the bottom of the bay 30 feet
+below you.  Then you realize you are walking on the water itself.  Truly
+magical water indeed.  Though you splash through the bay you do not get wet.
+~
+rf 0
+st 6
+an 92
+e 9235
+s 9231
+w 9233
+
+$room
+vn 9235
+nm Elemental Bay
+de
+The water is crystal clear here and you can see the bottom of the bay 30 feet
+below you.  Then you realize you are walking on the water itself.  Truly
+magical water indeed.  Though you splash through the bay you do not get wet.
+Below you, a pale light shines from a chamber on the floor of the bay.
+~
+rf 0
+st 6
+an 92
+s 9232
+w 9234
+d 9236
+
+$room
+vn 9236
+nm Water Chamber
+de
+This chamber was magically created here on the floor of the bay.  It looks
+like it's been here for a long, long time.  Though you are 'under water' there
+is no difficulty breathing normally, and oddly you do not feel the pressure of
+the water above you.
+~
+rf 8
+st 6
+an 92
+u 9235
+
+$room
+vn 9237
+nm A Fiery Pathway
+de
+You tread carefully along a path which dips and turns among geysers of fire.
+Miniature volcanoes spew lava in rivers.  The fire is hot but not altogether
+dangerous.  The path extends east and south.
+~
+rf 0
+st 5
+an 92
+e 9214
+s 9238
+
+$room
+vn 9238
+nm A Fiery Pathway
+de
+You tread carefully along a path which dips and turns among pits of fire and
+beds of coals.  A garden to the west glows with an everlasting fire.
+~
+rf 0
+st 5
+an 92
+n 9237
+w 9242
+
+$room
+vn 9242
+nm The Burning Gardens
+de
+Everywhere around you the landscape is afire; the rocks, the shrubs and even
+the air seems to be aflame.  Curiously, the magical fire does not seem to
+consume its hosts.  A path leads east among some fire pits.
+Blue flames dance in a chamber to the west.
+~
+rf 0
+st 5
+an 92
+e 9238
+w 9245
+
+$room
+vn 9245
+nm The Fire Chamber
+de
+The fire ruler sits upon a throne made of blue flame.  Little flickers of
+flame dance to and fro for the entertainment of the ruler.
+~
+rf 0
+st 3
+an 92
+e 9242
+
+$room
+vn 9246
+nm Electric Pathway
+de
+The pathway glows and hums because of the electricity pulsing through it.
+It seems almost soothing to your weary feet.  To the north there is a
+sunken-in area.  A path leads east also.
+~
+rf 0
+st 3
+an 92
+n 9248
+e 9253
+
+$room
+vn 9247
+nm The Electric Playground
+de
+Though there is a seemingly carefree atmosphere here, you sense that
+something much more important takes place nearby.  The electric playground
+extends north and east.
+~
+rf 0
+st 4
+an 92
+n 9249
+e 9248
+
+$room
+vn 9248
+nm The Electric Playground
+de
+Though there is a seemingly carefree atmosphere here, you sense that
+something much more important takes place nearby.  There is an electric
+path heading away south.  The playground extends north and west.
+~
+rf 0
+st 4
+an 92
+n 9250
+s 9246
+w 9247
+
+$room
+vn 9249
+nm The Electric Playground
+de
+Though there is a seemingly carefree atmosphere here, you sense that
+something much more important takes place nearby.  The playground continues
+south and east.
+~
+rf 0
+st 4
+an 92
+e 9250
+s 9247
+
+$room
+vn 9250
+nm The Electric Playground
+de
+Though there is a seemingly carefree atmosphere here, you sense that
+something much more important takes place nearby.  The playground is
+south and west.  Something more important catches your eye to the east.
+~
+rf 0
+st 4
+an 92
+e 9251
+s 9248
+w 9249
+
+$room
+vn 9251
+nm Lightning Causeway
+de
+Up a set of stairs carved into the hill you see intermittent flashes of
+lightning.  A continuous hum also comes from that direction.  To the west
+is the electric playground.
+~
+rf 0
+st 4
+an 92
+w 9250
+u 9252
+
+$room
+vn 9252
+nm Lightning Chamber
+de
+There is some sort of control panel here. Apparently the Lightning Ruler
+observes and controls electric forces from here.  A set of steps carved into
+the hill lead down to a causeway.
+~
+rf 8
+st 0
+an 92
+d 9251
+
+$room
+vn 9253
+nm Mesa West
+de
+An electric path starts to the west.  The mesa continues to the east.
+Or you can climb down to the canyon floor to the south.
+~
+rf 0
+st 4
+an 92
+e 9254
+s 9217
+w 9246
+
+$room
+vn 9254
+nm Mesa East
+de
+The path ends in a sheer drop to the north.  You would have to fly
+to go any further that way.  The mesa continues to the west.
+Or you can climb down to the canyon floor to the south.
+~
+rf 0
+st 4
+an 92
+n 9255
+s 9219
+w 9253
+
+$room
+vn 9255
+nm Floating in Air
+de
+The mesa falls away to the south.  A hundred feet below you, the floor
+of the canyon shimmers in the heat.  A powerful updraft tugs at you.
+There is nothing but open air to the north and east.
+~
+rf 0
+st 9
+an 92
+n 9257
+e 9256
+s 9254
+
+$room
+vn 9256
+nm Floating in Air
+de
+You look down and see the ground 100 feet below you.  The wind whispering
+in your ear seems to reassure you that this is fine.  To the north
+you spy a portal of sorts.  To the west is more thin air.
+~
+rf 0
+st 9
+an 92
+n 9258
+w 9255
+
+$room
+vn 9257
+nm Floating in Air
+de
+You look down and see the ground 100 feet below you.  The wind whispering
+in your ear seems to reassure you that this is fine.  To the east
+you spy a portal of sorts.  To the south is more thin air.
+~
+rf 0
+st 9
+an 92
+e 9258
+s 9255
+
+$room
+vn 9258
+nm Floating in Air
+de
+You look down and see the ground 100 feet below you.  The wind whispering
+in your ear seems to reassure you that this is fine. There is a portal
+hanging in midair here. It is to the east.  You can float south or west
+if you'd like.
+~
+rf 0
+st 9
+an 92
+e 9259
+s 9256
+w 9257
+ed portal
+Through the portal you see a tunnel.
+~
+
+$room
+vn 9259
+nm Windy Tunnel
+de
+A fierce wind rushes through this tunnel from a chamber to the east.
+To the west, a portal opens straight onto empty sky.
+~
+rf 8
+st 0
+an 92
+e 9260
+w 9258
+ed portal
+Through the portal you see nothing but sky.
+~
+
+$room
+vn 9260
+nm Air Chamber
+de
+Tiny tornadoes come and go and dance along the ground here.  At the back
+of the chamber you notice a huge throne made of swirling clouds.
+A tunnel leads west.
+~
+rf 8
+st 0
+an 92
+w 9259
+ed throne clouds
+Although the cloud throne appears solid enough to sit on, I wouldn't try
+it if I were you!
+~
+
+
+$native RESETS END_NATIVE_RESETS
+* Name of Zone: The Elemental Canyon
+* Creator: Raff
+* Contact: masson@me.rochester.edu
+* Files: ele_cany.wld, ele_cany.mons, ele_cany.obj, ele_cany.shop,
+* ele_cany.zone, ele_cany.doc
+* Suggested level: all (1-30) *
+*   This is an attempt at an all-levels area. please do what you see
+*   fit to keep it that way.  The original canyon was small but
+*   very popular. This is a revised, expanded edition of the original.
+*   changes from the original include: 4 monsters changed, 25 monsters
+*   added, 27 rooms added, and 17 objects added.
+*
+* Geography:  The entrance is to the north, the map then proceeds up a
+* mountain and then down into the canyon on the other side.
+*
+* Suggestions:  For an added "spark" you can make the lightning sword cast
+* lightning bolt every few rounds (doing this you might decrease its
+* damage to 3d4 or something).  Also, to "turn up the heat" a bit the
+* fiery dagger could be made to burn on contact sometimes (burning hands
+* spell)  The elemental rulers are tough and are meant to be that way.  If
+* you wish to change them don't make them TOO easy please.  They also work
+* nicely if they breathe appropriate dragon breath or cast appropriate
+* spells.
+*
+* thanks
+* -Raff the Mud Trivia Master and Patron God of Warriors
+M 0 9201 3 9201
+M 0 9201 3 9202
+G 1 9231 30
+M 0 9201 3 9203
+M 0 9238 1 9203
+G 1 9231 30
+E 1 9233 0 0
+M 0 9202 1 9204
+E 1 9213 10 10
+E 1 9214 10 7
+M 0 9204 1 9209
+E 1 9211 8 3
+E 1 9212 8 14
+M 0 9208 1 9227
+E 1 9201 6 1
+E 1 9202 6 5
+M 0 9209 1 9245
+E 1 9203 6 16
+E 1 9204 6 3
+M 0 9210 1 9260
+E 1 9205 6 8
+E 1 9206 6 6
+M 0 9211 1 9252
+E 1 9207 6 16
+E 1 9208 6 11
+M 0 9212 1 9236
+E 1 9209 6 13
+E 1 9210 6 12
+M 0 9203 8 9208
+M 0 9203 8 9210
+M 0 9203 8 9217
+M 0 9203 8 9219
+G 1 9225 10
+M 0 9203 8 9215
+M 0 9203 8 9215
+M 0 9203 8 9218
+M 0 9205 7 9218
+M 0 9205 5 9207
+M 0 9205 5 9250
+M 0 9205 5 9209
+M 0 9205 5 9234
+* Separate template so ordinary elemental resets cannot block the jug carrier.
+M 0 9239 1 9222
+G 1 9224 10
+M 0 9206 4 9246
+M 0 9206 4 9212
+E 1 9221 10 17
+M 0 9206 4 9254
+M 0 9206 4 9225
+E 1 9219 7 17
+M 0 9207 5 9218
+M 0 9207 5 9260
+E 1 9220 16 16
+M 0 9207 5 9242
+M 0 9207 5 9209
+M 0 9207 5 9218
+G 1 9223 10
+M 0 9226 1 9238
+E 1 9226 10 16
+M 0 9227 1 9238
+E 1 9230 10 16
+M 0 9228 1 9242
+E 1 9227 10 16
+M 0 9229 1 9242
+E 1 9228 10 16
+M 0 9230 1 9242
+E 1 9229 10 16
+M 0 9231 5 9216
+E 1 9215 10 17
+M 0 9231 5 9211
+E 1 9215 10 17
+M 0 9232 4 9209
+E 1 9220 16 16
+M 0 9232 4 9208
+E 1 9232 99 16
+M 0 9233 4 9253
+M 0 9233 4 9218
+M 0 9233 4 9255
+M 0 9234 6 9230
+E 1 9218 10 17
+M 0 9234 6 9238
+E 1 9217 10 17
+M 0 9235 2 9249
+M 0 9235 2 9257
+G 1 9216 10
+M 0 9236 7 9202
+M 0 9236 7 9207
+M 0 9236 7 9237
+M 0 9236 7 9220
+M 0 9236 7 9228
+M 0 9236 7 9246
+M 0 9236 7 9255
+M 0 9214 8 9233
+E 1 9216 5 17
+M 0 9214 8 9234
+M 0 9214 8 9235
+G 1 9224 10
+M 0 9214 8 9230
+M 0 9214 8 9231
+M 0 9214 8 9232
+M 0 9214 8 9236
+M 0 9214 8 9236
+M 0 9215 6 9242
+M 0 9215 6 9245
+E 1 9215 5 17
+M 0 9215 6 9242
+E 1 9215 5 17
+M 0 9215 6 9242
+M 0 9215 6 9245
+M 0 9215 6 9245
+M 0 9217 8 9221
+M 0 9217 8 9222
+M 0 9217 8 9223
+E 1 9217 5 17
+M 0 9217 8 9224
+M 0 9217 8 9225
+M 0 9217 8 9227
+E 1 9220 16 16
+M 0 9217 8 9227
+M 0 9217 8 9226
+M 0 9218 8 9247
+M 0 9218 8 9248
+M 0 9218 8 9249
+M 0 9218 8 9250
+E 1 9219 7 17
+M 0 9218 8 9251
+M 0 9218 8 9252
+E 1 9218 7 17
+M 0 9218 8 9252
+M 0 9218 8 9246
+M 0 9225 8 9255
+E 1 9218 7 17
+M 0 9225 8 9256
+M 0 9225 8 9257
+M 0 9225 8 9258
+M 0 9225 8 9259
+M 0 9225 8 9260
+M 0 9225 8 9260
+M 0 9225 8 9255
+G 1 9225 10
+M 0 9219 4 9228
+M 0 9219 4 9229
+M 0 9219 4 9238
+M 0 9219 4 9246
+M 0 9216 4 9232
+M 0 9216 4 9232
+M 0 9216 4 9212
+M 0 9216 4 9225
+M 0 9220 4 9238
+M 0 9220 4 9242
+M 0 9220 4 9220
+E 1 9222 10 0
+M 0 9220 4 9221
+M 0 9221 4 9222
+M 0 9221 4 9222
+M 0 9221 4 9231
+M 0 9221 4 9231
+M 0 9222 4 9232
+M 0 9222 4 9213
+M 0 9222 4 9255
+M 0 9222 4 9254
+M 0 9223 4 9248
+M 0 9223 4 9253
+M 0 9223 4 9221
+M 0 9223 4 9210
+E 1 9221 10 17
+M 0 9224 4 9227
+M 0 9224 4 9222
+G 1 9225 10
+M 0 9224 4 9259
+M 0 9224 4 9257
+S
+END_NATIVE_RESETS
+
+
+$native SHOPS END_NATIVE_SHOPS
+ 9238    0  0  0  0  0   105  15     0 23   ; Elixir Vendor
+0
+END_NATIVE_SHOPS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M 9202 spec_cast_cleric
+M 9204 spec_elemental_burst
+M 9207 spec_elemental_burst
+M 9208 spec_cast_cleric
+M 9209 spec_fire_surge
+M 9210 spec_gas_cloud
+M 9211 spec_lightning_discharge
+M 9212 spec_acid_spray
+M 9219 spec_acid_spray
+M 9223 spec_lightning_discharge
+M 9224 spec_thief
+M 9225 spec_thief
+M 9226 spec_fire_surge
+M 9227 spec_lightning_discharge
+M 9228 spec_breath_frost_anatomical
+M 9230 spec_gas_cloud
+M 9231 spec_cast_mage
+M 9232 spec_cast_cleric
+M 9233 spec_cast_mage
+M 9234 spec_thief
+M 9235 spec_breath_any_anatomical
+M 9236 spec_thief
+M 9237 spec_elemental_burst
+M 9238 spec_cast_mage
+S
+END_NATIVE_SPECIALS
+

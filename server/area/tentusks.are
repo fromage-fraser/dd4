@@ -1,4 +1,4 @@
-#AREA   Gezhp~   TenTusks~
+#AREA Gezhp~ TenTusks~
 20 40 0 100
 
 #MOBILES
@@ -807,7 +807,6 @@ A water elemental has been summoned.
 < water_elemental~ common~
 
 #0
-
 
 #OBJECTS
 #25400
@@ -1636,7 +1635,6 @@ Four Tusks.  What door does it open, and where does this door lead...?
 ~
 #0
 
-
 #ROOMS
 #25400
 Forest Path~
@@ -1645,45 +1643,48 @@ air about you.  A narrow, overgrown path winds through the firs and oaks in
 a westerly direction.
 ~
 0 4 3
-D1
+D 1
 ~
 ~
 0 -1 6137
-D3
+D 3
 ~
 ~
 0 -1 25401
 S
+
 #25401
 Forest Path~
 The overgrown path winds east and south through the trees.  The under
 growth and scrub grows steadily denser as you travel into the forest.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 25400
-D2
+D 2
 ~
 ~
 0 -1 25402
 S
+
 #25402
 Forest Path~
 You make your way up a gentle rise, hacking the bramble that crowds the
 forest floor.  You may head north or south from here.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 25401
-D2
+D 2
 ~
 ~
 0 -1 25403
 S
+
 #25403
 Forest Path~
 You stand on the top of a forested hill.  The trees here are more widely
@@ -1692,45 +1693,48 @@ down the hill; the forest is too dense for you to travel in any other
 direction.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 25402
-D3
+D 3
 ~
 ~
 0 -1 25404
 S
+
 #25404
 Forest Path~
 The path winds through the ancient trees.  You can head east and south from
 here.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 25403
-D2
+D 2
 ~
 ~
 0 -1 25405
 S
+
 #25405
 Forest Path~
 The path through the forest begins to rise sharply to the south.  You can
 head north from here, or climb up the forested hill south of here.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 25404
-D2
+D 2
 ~
 ~
 0 -1 25406
 S
+
 #25406
 Circle of Stones~
 You emerge from the tree line on to the top of a modest hill, the forest a
@@ -1740,45 +1744,48 @@ and stand covered with lichen.  You can head down the northern and southern
 faces of the hill.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 25405
-D2
+D 2
 ~
 ~
 0 -1 25407
 S
+
 #25407
 Forest Path~
 You hack your way through the dense forest.  You travel east and north from
 here.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 25406
-D1
+D 1
 ~
 ~
 0 -1 25408
 S
+
 #25408
 Forest Path~
 The forest is dark and damp, the trees truly monstrous.  An overgrown cliff
 rises directly east, or you can head back into lighter forest to the west.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 25409
-D3
+D 3
 ~
 ~
 0 -1 25407
 S
+
 #25409
 Granite Cliffs~
 A sheer cliff face rises to the east.  Crawling plants cling to the bare
@@ -1787,11 +1794,11 @@ remarkably flat and perfectly smooth, so much so that it is unlikely to
 have been the result of natural weathering.
 ~
 0 4 2
-D1
+D 1
 ~
 door gate cliff granite rock~
 1 -1 25410
-D3
+D 3
 ~
 ~
 0 -1 25408
@@ -1803,6 +1810,7 @@ with no external handles, locks or hinges.  It may be possible to force it
 open by pushing into the cliff face.
 ~
 S
+
 #25410
 Musty Tunnel~
 A narrow tunnel has been carved into the granite mountain, and disappears
@@ -1810,32 +1818,34 @@ eastwards into the gloom.  The air is stale and musty, and thick dust
 covers the rough floor.  Empty torch brackets are bolted to the walls at
 regular intervals.  The westward portal will return you to the wilderness.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 25411
-D3
+D 3
 ~
 door gate cliff granite rock~
 1 -1 25409
 S
+
 #25411
 Musty Tunnel~
 The dank tunnel continues into the mountain, opening into a larger chamber
 east from here and returning westwards.  Water dribbles down the walls of
 the passage from several long fissures.
 ~
-0 1|4|8 0
-D1
+0 13 0
+D 1
 ~
 ~
 0 -1 25412
-D3
+D 3
 ~
 ~
 0 -1 25410
 S
+
 #25412
 Musty Chamber~
 You stand in a large room cut from the rock.  The walls are featureless apart
@@ -1844,35 +1854,37 @@ small passage leading south from the chamber; a wider tunnel can be entered
 through an archway in the northern wall.  The air is thick and stale, and you
 are beginning to pant and sweat.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25416
-D2
+D 2
 ~
 ~
 0 -1 25413
-D3
+D 3
 ~
 ~
 0 -1 25411
 S
+
 #25413
 Narrow Tunnel~
 A narrow tunnel connects the large chamber to the north with a smaller room
 through an archway to the south.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25412
-D2
+D 2
 ~
 ~
 0 -1 25414
 S
+
 #25414
 Small Chamber~
 This small chamber appears to have served as some sort of guard room.
@@ -1882,16 +1894,17 @@ attached to the hammer leads into a small hole in the wall.  The outline of
 a stone trapdoor can be traced in the centre of the floor, although no
 latches or handles are visible.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25413
-D5
+D 5
 ~
 trapdoor stone door~
 8 -1 25415
 S
+
 #25415
 Dark Room~
 This is a dummy room, you should not be able to read this.  If you can, I'm
@@ -1900,38 +1913,41 @@ Door... or do you?  I suggest switching into a fido and terrorising players
 at the Temple Altar.  Hehe, the look on their faces... <<cackle>
 Love and kisses, Geshp ;)  (p.s. and where ARE my hankies?)
 ~
-0 1|4 0
+0 5 0
 S
+
 #25416
 Wide Tunnel~
 This wide passage wanders roughly northwards.  You can return to the first
 chamber through an archway south of here.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25417
-D2
+D 2
 ~
 ~
 0 -1 25412
 S
+
 #25417
 Wide Tunnel~
 The passage opens into another chamber to the north, while returning south.
 The floor of the tunnel is covered in several shallow puddles.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25418
-D2
+D 2
 ~
 ~
 0 -1 25416
 S
+
 #25418
 Chamber~
 Splintered wooden and rusted metal junk litter the floor of this small
@@ -1939,48 +1955,51 @@ room.  Water streams down from the ceiling in several places, and the air
 is dank and cold.  A small door has been cut into the east wall, and a
 tunnel leads south.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 door~
 1 -1 25419
-D2
+D 2
 ~
 ~
 0 -1 25417
 S
+
 #25419
 Passage~
 This small connecting tunnel opens west through a solid door and east
 through a wide archway.  Water up to a foot deep in places covers the
 floor.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 25420
-D3
+D 3
 ~
 door~
 1 -1 25418
 S
+
 #25420
 Damp Chamber~
 Running water can be heard faintly from below as you stand in this cold,
 damp chamber.  A circular shaft has been cut into the floor of the room;
 the rusted top of an iron ladder can be seen above the gloom of the tunnel.
 ~
-0 1|8 0
-D3
+0 9 0
+D 3
 ~
 ~
 0 -1 25419
-D5
+D 5
 ~
 ladder down~
 0 -1 25421
 S
+
 #25421
 Ladder~
 Water flows from cracks in the walls of this narrow shaft.  The iron ladder
@@ -1988,16 +2007,17 @@ you are clinging to is badly rusted but appears to take your weight easily.
 You can climb back out of the shaft into the chamber above, or down into
 the gloom below.
 ~
-0 1|4|8|2048 0
-D4
+0 2061 0
+D 4
 ~
 ~
 0 -1 25420
-D5
+D 5
 ~
 ~
 0 -1 25422
 S
+
 #25422
 Submerged Hall~
 You stand at the northern end of a large hall.  The room south of here is
@@ -2007,100 +2027,106 @@ and you guess that the water is quite deep at the end of the chamber, hidden
 in the gloom before you.  You can head back up the ladder, east through a
 small archway, or south into the submerged hall.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 25427
-D2
+D 2
 The water looks shallow enough for you to wade through.
 ~
 water south~
 0 -1 25423
-D4
+D 4
 ~
 ~
 0 -1 25421
 S
+
 #25423
 Murky Water~
 You wade through the murky water covering the hall.  Dry ground lies north,
 while you can continue into the water to the south, although it looks to be a
 lot deeper there.
 ~
-0 1|8 6
-D0
+0 9 6
+D 0
 ~
 ~
 0 -1 25422
-D2
+D 2
 The water looks to be quite deep to the south.
 ~
 water south~
 0 -1 25424
 S
+
 #25424
 Murky Water~
 Water pours into the ancient hall through large cracks in the ceiling,
 which is becoming lower the further south you progress.  The hall returns
 northwards and appears to end just south from here.
 ~
-0 1|8 6
-D0
+0 9 6
+D 0
 The water looks quite deep to the north.
 ~
 water north~
 0 -1 25423
-D2
+D 2
 The water looks very deep to the south.
 ~
 water south~
 0 -1 25425
 S
+
 #25425
 Murky Water~
 You have reached the southern end of the submerged hall.  The cracked ceiling
 lies not more than a few feet above you.  You can head back north or risk
 diving down into the water below you.
 ~
-0 1|8 6
-D0
+0 9 6
+D 0
 The water looks quite deep to the north.
 ~
 water north~
 0 -1 25424
-D5
+D 5
 The water is too murky to make out what lies beneath you.
 ~
 water down~
 0 -1 25426
 S
+
 #25426
 Murky Water~
 You dive under the water to the bottom of the hall.  You can vaguely make out
 pieces of stone rubble and rusted metal lying on the floor.
 ~
-0 1|8 12
-D4
+0 9 12
+D 4
 ~
 ~
 0 -1 25425
 S
+
 #25427
 Flooded Passage~
 This connecting passage has become flooded.  The submerged hall lies west,
 and you can make out a stone door directly east.
 ~
-0 1|8 7
-D1
+0 9 7
+D 1
 ~
 door stone~
 1 -1 25428
-D3
+D 3
 ~
 ~
 0 -1 25422
 S
+
 #25428
 Great Hall~
 You stand in a large hall, smooth pillars rising stoutly to the vaulted
@@ -2108,32 +2134,34 @@ ceiling far above you.  The sound of dripping water echoes loudly
 throughout the room, which spreads north.  A door to the west returns you
 to the flooded passage.
 ~
-0 1|4|8 0
-D0
+0 13 0
+D 0
 ~
 ~
 0 -1 25429
-D3
+D 3
 ~
 door stone~
 1 -1 25427
 S
+
 #25429
 Great Hall~
 You stand at the northern end of the hall.  A gigantic iron door stands
 closed to the north: the portal has no handles or locks, but is covered in
 glyphs and strange writing.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 door iron gate~
 8 25405 25430
-D2
+D 2
 ~
 ~
 0 -1 25428
 S
+
 #25430
 Hall of the Portals~
 This corridor appears to have remained undisturbed for centuries.  Thick dust
@@ -2141,51 +2169,53 @@ carpets the floor and a tangle of cobwebs hangs from the roof.  Archways lead
 west and east of here, with a faint light spreading into the corridor from
 each.  The hall continues to the north, with the great door directly south.
 ~
-0 4|8 0
-D0
+0 12 0
+D 0
 ~
 ~
 0 -1 25431
-D1
+D 1
 A smoky haze can be seen to the east.
 ~
 east~
 0 -1 25435
-D2
+D 2
 ~
 door iron gate~
 8 -1 25429
-D3
+D 3
 A sickly smell rises from the western arch.
 ~
 west~
 0 -1 25436
 S
+
 #25431
 Hall of the Portals~
 The great hall continues north and south.  Two archways head west and east,
 faint light throbbing from each.
 ~
-0 4|8 0
-D0
+0 12 0
+D 0
 ~
 ~
 0 -1 25432
-D1
+D 1
 Mud and dirt lie within the eastern portal.
 ~
 east~
 0 -1 25434
-D2
+D 2
 ~
 ~
 0 -1 25430
-D3
+D 3
 Thin vapours spread from the western arch.
 ~
 west~
 0 -1 25437
 S
+
 #25432
 Hall of the Portals~
 You have reached the northern end of the great hall.  The northern wall is
@@ -2193,37 +2223,39 @@ dominated by a large door: no handles or latches can be seen, although a
 large keyhole lies in its centre.  Archways open west and east, with the hall
 returning to the south.  A crackling portal rises to the north.
 ~
-0 4|8 0
-D0
+0 12 0
+D 0
 ~
 portal~
 8 25425 25556
-D1
+D 1
 Snow and ice lie within the eastern portal.
 ~
 east~
 0 -1 25433
-D2
+D 2
 ~
 ~
 0 -1 25431
-D3
+D 3
 The air to the west is increasingly warmer.
 ~
 west~
 0 -1 25438
 S
+
 #25433
 The Snow Gate~
 You stand before an oval mirror, its surface frozen solid and clouded
 over.  There seems to be no way through the icy gate.
 ~
-0 4|8 0
-D3
+0 12 0
+D 3
 ~
 ~
 0 -1 25432
 S
+
 #25434
 The Mud Gate~
 An ugly stone archway has been set into the eastern wall.  Foul smelling
@@ -2231,16 +2263,17 @@ mud oozes between the rock pillars, dribbling onto the floor and
 occasionally bubbling.  You can step eastwards into the gate or return
 westwards to the main hall.
 ~
-0 4|8 0
-D1
+0 12 0
+D 1
 ~
 ~
 0 -1 25489
-D3
+D 3
 ~
 ~
 0 -1 25431
 S
+
 #25435
 The Smoke Gate~
 An ancient oak doorway is filled with thick, grey smoke.  Wisps of vapour
@@ -2248,16 +2281,17 @@ spread slowly into the room from the portal; your throat begins to burn and
 it is becoming increasingly harder to breathe.  You may step east into the
 gate or return west to the main hall.
 ~
-0 4|8 0
-D1
+0 12 0
+D 1
 ~
 ~
 0 -1 25466
-D3
+D 3
 ~
 ~
 0 -1 25430
 S
+
 #25436
 The Slime Gate~
 Putrid green and brown filth oozes from the ancient wooden door frame that
@@ -2265,16 +2299,17 @@ dominates the western wall.  The smell is unbearable and makes you gag, so
 bad is the smell of rot and death.  You may head westwards into the gate or
 return east to the corridor.
 ~
-0 4|8 0
-D1
+0 12 0
+D 1
 ~
 ~
 0 -1 25430
-D3
+D 3
 ~
 ~
 0 -1 25439
 S
+
 #25437
 The Gas Gate~
 An immense metal portal rises westwards, surrounded by an intense glowing
@@ -2282,12 +2317,13 @@ field of magical energies.  The air is charged with electricity, and
 gaseous vapours spill out into the room.  However, the portal resists
 your entry.
 ~
-0 4|8 0
-D1
+0 12 0
+D 1
 ~
 ~
 0 -1 25431
 S
+
 #25438
 The Magma Gate~
 The heat radiating from a gigantic wall of molten rock to the west is
@@ -2295,16 +2331,17 @@ intense and almost unbearable.  A rusted iron frame borders a rippling
 window of magma that undulates and bubbles before you.  You can force
 yourself westwards into the gate or return east to the corridor.
 ~
-0 4|8 0
-D1
+0 12 0
+D 1
 ~
 ~
 0 -1 25432
-D3
+D 3
 ~
 ~
 0 -1 25539
 S
+
 #25439
 Swamp~
 You stand knee-deep in a thick, muddy swamp.  Sickly reeds grown in small,
@@ -2313,23 +2350,24 @@ air is thick with gigantic insects, and it is oppressively hot.  The swamp
 spreads out forever in every direction.
 ~
 0 4 11
-D0
+D 0
 ~
 ~
 0 -1 25456
-D1
+D 1
 ~
 ~
 0 -1 25440
-D2
+D 2
 ~
 ~
 0 -1 25444
-D3
+D 3
 ~
 ~
 0 -1 25454
 S
+
 #25440
 Swamp~
 You stand knee-deep in a thick, muddy swamp.  Sickly reeds grown in small,
@@ -2338,23 +2376,24 @@ air is thick with gigantic insects, and it is oppressively hot.  The swamp
 spreads out forever in every direction.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25457
-D1
+D 1
 ~
 ~
 0 -1 25441
-D2
+D 2
 ~
 ~
 0 -1 25445
-D3
+D 3
 ~
 ~
 0 -1 25439
 S
+
 #25441
 Quagmire~
 Thick, putrid filth rises almost to your waist, the smell of rot
@@ -2362,19 +2401,20 @@ overwhelming in this horrible quagmire.  The mire spreads north, west and
 south.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25458
-D2
+D 2
 ~
 ~
 0 -1 25446
-D3
+D 3
 ~
 ~
 0 -1 25440
 S
+
 #25442
 Mangroves~
 A dense forest of mangroves surrounds you, a tangled mass of tough and
@@ -2384,15 +2424,16 @@ travel east and north from here; the trees to the west and south are so
 dense that you can not progress any further in those directions.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25453
-D1
+D 1
 ~
 ~
 0 -1 25443
 S
+
 #25443
 Swamp~
 You stand knee-deep in a thick, muddy swamp.  Sickly reeds grown in small,
@@ -2402,23 +2443,24 @@ spreads out forever in every direction, with a forest of gnarled mangroves
 rising to the west.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25454
-D1
+D 1
 ~
 ~
 0 -1 25444
-D2
+D 2
 ~
 ~
 0 -1 25447
-D3
+D 3
 ~
 ~
 0 -1 25442
 S
+
 #25444
 Swamp~
 You stand knee-deep in a thick, muddy swamp.  Sickly reeds grown in small,
@@ -2427,23 +2469,24 @@ air is thick with gigantic insects, and it is oppressively hot.  The swamp
 spreads out forever in every direction.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25439
-D1
+D 1
 ~
 ~
 0 -1 25445
-D2
+D 2
 ~
 ~
 0 -1 25448
-D3
+D 3
 ~
 ~
 0 -1 25443
 S
+
 #25445
 Swamp~
 You stand knee-deep in a thick, muddy swamp.  Sickly reeds grown in small,
@@ -2452,38 +2495,40 @@ air is thick with gigantic insects, and it is oppressively hot.  The swamp
 spreads out forever in every direction.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25440
-D1
+D 1
 ~
 ~
 0 -1 25446
-D2
+D 2
 ~
 ~
 0 -1 25449
-D3
+D 3
 ~
 ~
 0 -1 25444
 S
+
 #25446
 Quagmire~
 Thick, putrid filth rises almost to your waist, the smell of rot
 overwhelming in this horrible quagmire.  The mire spreads north and west.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25441
-D3
+D 3
 ~
 ~
 0 -1 25445
 S
+
 #25447
 Marsh~
 Swamp grasses and masses of tall reeds emerge from the muddy surface of the
@@ -2491,19 +2536,20 @@ marsh.  Unseen creatures hoot and growl from the distance.  You can travel
 north, east and south from here.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25443
-D1
+D 1
 ~
 ~
 0 -1 25448
-D2
+D 2
 ~
 ~
 0 -1 25450
 S
+
 #25448
 Marsh~
 Swamp grasses and masses of tall reeds emerge from the muddy surface of the
@@ -2511,19 +2557,20 @@ marsh.  Unseen creatures hoot and growl from the distance.  You can travel
 north, east and west from here.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25444
-D1
+D 1
 ~
 ~
 0 -1 25449
-D3
+D 3
 ~
 ~
 0 -1 25447
 S
+
 #25449
 Marsh~
 Swamp grasses and masses of tall reeds emerge from the muddy surface of the
@@ -2531,19 +2578,20 @@ marsh.  Unseen creatures hoot and growl from the distance.  You can travel
 north, west and south from here.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25445
-D2
+D 2
 ~
 ~
 0 -1 25451
-D3
+D 3
 ~
 ~
 0 -1 25448
 S
+
 #25450
 Marsh~
 Swamp grasses and masses of tall reeds emerge from the muddy surface of the
@@ -2553,15 +2601,16 @@ hangs in the air to the west, an ancient stone hallway is barely visible on
 the other side of this portal.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25447
-D3
+D 3
 ~
 ~
 0 -1 25436
 S
+
 #25451
 Marsh~
 Swamp grasses and masses of tall reeds emerge from the muddy surface of the
@@ -2569,15 +2618,16 @@ marsh.  Unseen creatures hoot and growl from the distance.  Marsh lies to the
 north, while a huge, twisted tree rises to the east.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25449
-D1
+D 1
 ~
 ~
 0 -1 25452
 S
+
 #25452
 Giant Tree~
 A truly monstrous tree grows from a mound of solid earth rising from the
@@ -2587,15 +2637,16 @@ and dying leaves hanging from the thinner twigs.  You can head west into
 the marsh, or climb up the tree into the thick nest of branches above you.
 ~
 0 0 11
-D3
+D 3
 ~
 ~
 0 -1 25451
-D4
+D 4
 ~
 ~
 0 -1 25464
 S
+
 #25453
 Mangroves~
 A dense forest of mangroves surrounds you, a tangled mass of tough and
@@ -2605,15 +2656,16 @@ travel east and south from here; the trees to the west and north are so
 dense that you can not progress any further in those directions.
 ~
 0 0 11
-D1
+D 1
 ~
 ~
 0 -1 25454
-D2
+D 2
 ~
 ~
 0 -1 25442
 S
+
 #25454
 Swamp~
 You stand knee-deep in a thick, muddy swamp.  Sickly reeds grown in small,
@@ -2623,23 +2675,24 @@ spreads out forever in every direction, with gnarled mangroves rising to
 the west.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25455
-D1
+D 1
 ~
 ~
 0 -1 25439
-D2
+D 2
 ~
 ~
 0 -1 25443
-D3
+D 3
 ~
 ~
 0 -1 25453
 S
+
 #25455
 Swamp~
 You stand knee-deep in a thick, muddy swamp.  Sickly reeds grown in small,
@@ -2648,19 +2701,20 @@ air is thick with gigantic insects, and it is oppressively hot.  The swamp
 spreads east and south, with a small patch of mangrove forest to the north.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25460
-D1
+D 1
 ~
 ~
 0 -1 25456
-D2
+D 2
 ~
 ~
 0 -1 25454
 S
+
 #25456
 Swamp~
 You stand knee-deep in a thick, muddy swamp.  Sickly reeds grown in small,
@@ -2669,19 +2723,20 @@ air is thick with gigantic insects, and it is oppressively hot.  The swamp
 spreads west, south and east.
 ~
 0 0 11
-D1
+D 1
 ~
 ~
 0 -1 25457
-D2
+D 2
 ~
 ~
 0 -1 25439
-D3
+D 3
 ~
 ~
 0 -1 25455
 S
+
 #25457
 Swamp~
 You stand knee-deep in a thick, muddy swamp.  Sickly reeds grown in small,
@@ -2690,23 +2745,24 @@ air is thick with gigantic insects, and it is oppressively hot.  The swamp
 spreads west, south and east; a tall cliff rises to the north.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25461
-D1
+D 1
 ~
 ~
 0 -1 25458
-D2
+D 2
 ~
 ~
 0 -1 25440
-D3
+D 3
 ~
 ~
 0 -1 25456
 S
+
 #25458
 Quagmire~
 Thick, putrid filth rises almost to your waist, the smell of rot
@@ -2714,23 +2770,24 @@ overwhelming in this horrible quagmire.  The mire spreads to the west and
 south, while steep cliffs rise north and east of here.
 ~
 0 0 11
-D0
+D 0
 ~
 ~
 0 -1 25462
-D1
+D 1
 ~
 ~
 0 -1 25459
-D2
+D 2
 ~
 ~
 0 -1 25441
-D3
+D 3
 ~
 ~
 0 -1 25457
 S
+
 #25459
 Cliff Face~
 Steep, smooth cliffs tower to the east; they rise sharply and disappear
@@ -2738,15 +2795,16 @@ into the low clouds above you.  It would be impossible for you to climb
 more than a dozen feet.  You can head north and west from here.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 25463
-D3
+D 3
 ~
 ~
 0 -1 25458
 S
+
 #25460
 Mangroves~
 A dense forest of mangroves surrounds you, a tangled mass of tough and
@@ -2755,11 +2813,12 @@ fill the air with a sickly sweet odour that makes you feel ill.  The
 vegetation is so dense that you can only return south into the swamp.
 ~
 0 0 11
-D2
+D 2
 ~
 ~
 0 -1 25455
 S
+
 #25461
 Cliff Face~
 Steep, smooth cliffs tower to the north; they rise sharply and disappear
@@ -2767,15 +2826,16 @@ into the low clouds above you.  It would be impossible for you to climb
 more than a dozen feet.  You can head south and east from here.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 25462
-D2
+D 2
 ~
 ~
 0 -1 25457
 S
+
 #25462
 Cliff Face~
 Steep, smooth cliffs tower to the north; they rise sharply and disappear into
@@ -2784,23 +2844,24 @@ a dozen feet.  You can head east, south and west from here, and the entrance
 to a small cave lies north.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 25465
-D1
+D 1
 ~
 ~
 0 -1 25463
-D2
+D 2
 ~
 ~
 0 -1 25458
-D3
+D 3
 ~
 ~
 0 -1 25461
 S
+
 #25463
 Cliff Face~
 Steep, smooth cliffs tower to the east; they rise sharply and disappear
@@ -2808,15 +2869,16 @@ into the low clouds above you.  It would be impossible for you to climb
 more than a dozen feet.  You can head south and west from here.
 ~
 0 0 3
-D2
+D 2
 ~
 ~
 0 -1 25459
-D3
+D 3
 ~
 ~
 0 -1 25462
 S
+
 #25464
 Gnarled Branches~
 Covered with scratches, you force your way up through the mass of branches
@@ -2826,23 +2888,25 @@ in diameter has been made here: it is filled with filth and small
 skeletons.
 ~
 0 0 3
-D5
+D 5
 ~
 ~
 0 -1 25452
 S
+
 #25465
 Slimy cave~
 You stand in a small, dark cave.  The rough rock walls are covered in
 slime, and water trickles from stalactites hanging from the roof.  The only
 exit is through the opening to the south.
 ~
-0 1|8 0
-D2
+0 9 0
+D 2
 ~
 ~
 0 -1 25462
 S
+
 #25466
 Impenetrable Fog~
 A thick, grey fog envelops you; you can see no more than a few feet in front
@@ -2850,23 +2914,24 @@ of you.  As you stumble through the thick clouds, you hear distant, eerie
 shrieks and calls.
 ~
 0 1 3
-D0
+D 0
 ~
 ~
 0 -1 25468
-D1
+D 1
 ~
 ~
 0 -1 25471
-D2
+D 2
 ~
 ~
 0 -1 25473
-D3
+D 3
 ~
 ~
 0 -1 25470
 S
+
 #25467
 Impenetrable Fog~
 A thick, grey fog envelops you; you can see no more than a few feet in front
@@ -2875,19 +2940,20 @@ shrieks and calls.  An intense circle of light hangs in the air to the north;
 you can make out the inside of an ancient hallway in its murky depths.
 ~
 0 1 3
-D0
+D 0
 ~
 ~
 0 -1 25435
-D1
+D 1
 ~
 ~
 0 -1 25468
-D2
+D 2
 ~
 ~
 0 -1 25470
 S
+
 #25468
 Impenetrable Fog~
 A thick, grey fog envelops you; you can see no more than a few feet in front
@@ -2895,19 +2961,20 @@ of you.  As you stumble through the thick clouds, you hear distant, eerie
 shrieks and calls.
 ~
 0 1 3
-D1
+D 1
 ~
 ~
 0 -1 25469
-D2
+D 2
 ~
 ~
 0 -1 25466
-D3
+D 3
 ~
 ~
 0 -1 25467
 S
+
 #25469
 Impenetrable Fog~
 A thick, grey fog envelops you; you can see no more than a few feet in front
@@ -2915,15 +2982,16 @@ of you.  As you stumble through the thick clouds, you hear distant, eerie
 shrieks and calls.
 ~
 0 1 3
-D2
+D 2
 ~
 ~
 0 -1 25471
-D3
+D 3
 ~
 ~
 0 -1 25468
 S
+
 #25470
 Impenetrable Fog~
 A thick, grey fog envelops you; you can see no more than a few feet in front
@@ -2931,19 +2999,20 @@ of you.  As you stumble through the thick clouds, you hear distant, eerie
 shrieks and calls.
 ~
 0 1 3
-D0
+D 0
 ~
 ~
 0 -1 25467
-D1
+D 1
 ~
 ~
 0 -1 25466
-D2
+D 2
 ~
 ~
 0 -1 25472
 S
+
 #25471
 Impenetrable Fog~
 A thick, grey fog envelops you; you can see no more than a few feet in front
@@ -2951,19 +3020,20 @@ of you.  As you stumble through the thick clouds, you hear distant, eerie
 shrieks and calls.
 ~
 0 1 3
-D0
+D 0
 ~
 ~
 0 -1 25469
-D2
+D 2
 ~
 ~
 0 -1 25474
-D3
+D 3
 ~
 ~
 0 -1 25466
 S
+
 #25472
 Impenetrable Fog~
 A thick, grey fog envelops you; you can see no more than a few feet in front
@@ -2971,15 +3041,16 @@ of you.  As you stumble through the thick clouds, you hear distant, eerie
 shrieks and calls.
 ~
 0 1 3
-D0
+D 0
 ~
 ~
 0 -1 25470
-D1
+D 1
 ~
 ~
 0 -1 25473
 S
+
 #25473
 Impenetrable Fog~
 A thick, grey fog envelops you; you can see no more than a few feet in front
@@ -2987,19 +3058,20 @@ of you.  As you stumble through the thick clouds, you hear distant, eerie
 shrieks and calls.
 ~
 0 1 3
-D0
+D 0
 ~
 ~
 0 -1 25466
-D1
+D 1
 ~
 ~
 0 -1 25474
-D3
+D 3
 ~
 ~
 0 -1 25472
 S
+
 #25474
 Impenetrable Fog~
 A thick, grey fog envelops you; you can see no more than a few feet in front
@@ -3007,19 +3079,20 @@ of you.  As you stumble through the thick clouds, you hear distant, eerie
 shrieks and calls.
 ~
 0 1 3
-D0
+D 0
 ~
 ~
 0 -1 25471
-D2
+D 2
 ~
 ~
 0 -1 25475
-D3
+D 3
 ~
 ~
 0 -1 25473
 S
+
 #25475
 Stone Fortress~
 Stumbling through the fog, you come suddenly against a large iron door to
@@ -3027,63 +3100,67 @@ the south.  It appears to be the entrance to a large stone fortress which
 rises up through the smoky gloom.  A strange, circular symbol surrounded
 by runic writings has been engraved on the surface of the metal gate.
 ~
-0 1|4 3
-D0
+0 5 3
+D 0
 ~
 ~
 0 -1 25474
-D2
+D 2
 ~
 door iron gate~
 1 -1 25476
 S
+
 #25476
 Entrance Chamber~
 You stand in the foyer of the fortress, a small, bare room made somewhat
 smaller by the low height of the wooden ceiling.  Haze filled archways lead
 west, south and east, while the main door opens north into the fog.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 door iron gate~
 1 -1 25475
-D1
+D 1
 ~
 ~
 0 -1 25478
-D2
+D 2
 ~
 ~
 0 -1 25479
-D3
+D 3
 ~
 ~
 0 -1 25477
 S
+
 #25477
 Guard Room~
 Weapon racks flank a small wooden desk propped against the west wall of
 this small guardroom.  A muted alarm bell hangs connected to a small rope
 that is threaded through a hole in the eastern wall.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 25476
 S
+
 #25478
 Barracks~
 Several low wooden bunks have been arranged in a row within this barracks.
 A small fire burns in a grate, filling the room with pungent smoke.
 ~
-0 1|8 0
-D3
+0 9 0
+D 3
 ~
 ~
 0 -1 25476
 S
+
 #25479
 Great Hall~
 A wide wooden table stands in the middle of this large hall.  It is covered
@@ -3091,69 +3168,73 @@ with toppled tankards, dirty plates and cutlery.  A staircase leads up
 through an archway to the east, while the main entrance to the fortress is
 north.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25476
-D1
+D 1
 ~
 ~
 0 -1 25480
 S
+
 #25480
 Stairwell~
 Narrow stone stairs spiral upwards here, while a large hall lies west.
 ~
-0 1|8 0
-D3
+0 9 0
+D 3
 ~
 ~
 0 -1 25479
-D4
+D 4
 ~
 ~
 0 -1 25481
 S
+
 #25481
 Stairwell~
 A narrow spiral staircase winds down from here, while an archway west
 opens into a large, narrow common room.
 ~
-0 1|8 0
-D3
+0 9 0
+D 3
 ~
 ~
 0 -1 25482
-D5
+D 5
 ~
 ~
 0 -1 25480
 S
+
 #25482
 Common Room~
 You step into a comfortably furnished common room, filled with soft sedan
 chairs and several small tables.  Tattered rugs and skins cover the wooden
 floor, and a smoky fire blazes from a bronze fire place.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25484
-D1
+D 1
 ~
 ~
 0 -1 25481
-D2
+D 2
 ~
 ~
 0 -1 25483
-D3
+D 3
 ~
 ~
 0 -1 25485
 S
+
 #25483
 Armoury~
 Weapon cabinets stand against the wall of this armoury, and several items
@@ -3161,54 +3242,58 @@ of armour and weaponry are scattered about the floor.  Faded maps and
 tables have been attached to the walls: you cannot understand the jagged
 text.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25482
 S
+
 #25484
 Laboratory~
 Metal junk and glassware clutters a large bench that spreads about the west,
 north and east sides of the room.  Many books and pamphlets lie stacked in
 piles, and many charts have been plastered to the walls.
 ~
-0 1|8|256 0
-D2
+0 265 0
+D 2
 ~
 ~
 0 -1 25482
 S
+
 #25485
 Stairwell~
 A spiral staircase winds up into the gloom.  A large common room lies
 eastwards through an arch.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 25482
-D4
+D 4
 ~
 ~
 0 -1 25486
 S
+
 #25486
 Stairwell~
 The spiral staircase winds down below.  An archway to the south opens out
 into a large observatory with a ceiling made entirely of glass.
 ~
-0 1|4|8 0
-D2
+0 13 0
+D 2
 ~
 ~
 0 -1 25487
-D5
+D 5
 ~
 ~
 0 -1 25485
 S
+
 #25487
 Observatory~
 You stand on the roof of the fortress, which has been converted into a huge
@@ -3219,27 +3304,29 @@ stairwell to the north leads down into the building, while a small hut with
 a closed door stands to the east.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 -1 25486
-D1
+D 1
 ~
 door hut~
 1 -1 25488
 S
+
 #25488
 Control Room~
 This small hut serves as a control room of some sort, with a small panel
 lined with buttons and knobs controlling the positioning of the huge
 telescope in the observatory.
 ~
-0 1|8 0
-D3
+0 9 0
+D 3
 ~
 door hut~
 1 -1 25487
 S
+
 #25489
 Mudflats~
 You stand knee deep in an expansive mud flat that stretches about you every
@@ -3249,23 +3336,24 @@ continues north and west, while several mudpools lie directly south.  An
 enormous geyser spurts hot water high into the air to the east.
 ~
 0 4 4
-D0
+D 0
 ~
 ~
 0 -1 25494
-D1
+D 1
 ~
 ~
 0 -1 25498
-D2
+D 2
 ~
 ~
 0 -1 25500
-D3
+D 3
 ~
 ~
 0 -1 25497
 S
+
 #25490
 Burrow Entrance~
 The mud here smells worse than ever.  Dominating this area of the mudflats
@@ -3276,19 +3364,20 @@ can head east or south along the flats, or dare to head down into the
 burrow.
 ~
 0 0 4
-D1
+D 1
 ~
 ~
 0 -1 25491
-D2
+D 2
 ~
 ~
 0 -1 25493
-D5
+D 5
 ~
 ~
 0 -1 25502
 S
+
 #25491
 Mudflats~
 You wade through the thick, stinking mud, which steams in several places.
@@ -3296,19 +3385,20 @@ Dirty puddles float on the surface of the filth.  You can travel west and
 south along the flats, or eastwards to several mudpools.
 ~
 0 0 4
-D1
+D 1
 ~
 ~
 0 -1 25492
-D2
+D 2
 ~
 ~
 0 -1 25494
-D3
+D 3
 ~
 ~
 0 -1 25490
 S
+
 #25492
 Hot Pools~
 Steam rises from the surface of several greenish hotpools sitting in stone
@@ -3317,15 +3407,16 @@ water must be boiling.  You can head west or south from here along the
 mudflats.
 ~
 0 0 4
-D2
+D 2
 ~
 ~
 0 -1 25495
-D3
+D 3
 ~
 ~
 0 -1 25491
 S
+
 #25493
 Mudflats~
 You wade through the thick, stinking mud, which steams in several places.
@@ -3333,19 +3424,20 @@ Dirty puddles float on the surface of the filth.  You can travel north,
 east and south along the flats.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 25490
-D1
+D 1
 ~
 ~
 0 -1 25494
-D2
+D 2
 ~
 ~
 0 -1 25497
 S
+
 #25494
 Mudflats~
 You wade through the thick, stinking mud, which steams in several places.
@@ -3353,23 +3445,24 @@ Dirty puddles float on the surface of the filth.  You can travel north,
 south, east and west along the flats.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 25491
-D1
+D 1
 ~
 ~
 0 -1 25495
-D2
+D 2
 ~
 ~
 0 -1 25489
-D3
+D 3
 ~
 ~
 0 -1 25493
 S
+
 #25495
 Mudflats~
 You wade through the thick, stinking mud, which steams in several places.
@@ -3378,23 +3471,24 @@ while mud pools bubble to the north.  A large pond can be seen to the east,
 while a gigantic geyser spurts water high into the air to the south.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 25492
-D1
+D 1
 ~
 ~
 0 -1 25496
-D2
+D 2
 ~
 ~
 0 -1 25498
-D3
+D 3
 ~
 ~
 0 -1 25494
 S
+
 #25496
 Grimy Pond~
 You arrive at a large body of still, dirty water, clouded with mud and
@@ -3403,15 +3497,16 @@ thousand insects swarm about its fetid surface.  You can head west and
 south along the flats.
 ~
 0 0 6
-D2
+D 2
 ~
 ~
 0 -1 25499
-D3
+D 3
 ~
 ~
 0 -1 25495
 S
+
 #25497
 Mudflats~
 You wade through the thick, stinking mud, which steams in several places.
@@ -3419,15 +3514,16 @@ Dirty puddles float on the surface of the filth.  You can travel north and
 east along the flats.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 25493
-D1
+D 1
 ~
 ~
 0 -1 25489
 S
+
 #25498
 Geyser~
 An impressive geyser shoots torrents of scalding hot water high into the
@@ -3439,23 +3535,23 @@ You can head west, north and east along the flats, or south towards some
 hot pools; the basin of the geyser beckons from below.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 25495
-D1
+D 1
 ~
 ~
 0 -1 25499
-D2
+D 2
 ~
 ~
 0 -1 25501
-D3
+D 3
 ~
 ~
 0 -1 25489
-D5
+D 5
 The pool of water below looks boiling hot; it would be dangerous to
 climb down into the heart of the geyser, in fact, it would be unlikely
 that you would survive...
@@ -3463,6 +3559,7 @@ that you would survive...
 ~
 0 -1 25527
 S
+
 #25499
 Mudflats~
 You wade through the thick, stinking mud, which steams in several places.
@@ -3470,15 +3567,16 @@ Dirty puddles float on the surface of the filth.  You can travel north to a
 large body of water, or westwards towards a gigantic geyser.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 25496
-D3
+D 3
 ~
 ~
 0 -1 25498
 S
+
 #25500
 Hot Pools~
 Steam rises from the surface of several greenish hotpools sitting in stone
@@ -3488,20 +3586,21 @@ the west, the dark outline of a dungeon corridor framed within.  You can
 head west through the portal, or travel north or east along the flats.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 25489
-D1
+D 1
 ~
 ~
 0 -1 25501
-D3
+D 3
 A circle of white light hangs in the air before you.
 ~
 ~
 0 -1 25434
 S
+
 #25501
 Hot Pools~
 Steam rises from the surface of several greenish hotpools sitting in stone
@@ -3510,31 +3609,33 @@ water must be boiling.  You can head west along the pools, or north towards
 a large geyser.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 25498
-D3
+D 3
 ~
 ~
 0 -1 25500
 S
+
 #25502
 Mud Burrow~
 You stand in the central shaft of a large subterranean burrow, which
 disappears down into the gloom.  Muffled noises and shuffling echo along
 the tunnel, the smooth mud walls covered in a strange, sticky fungus.
 ~
-0 1|4|8 0
-D4
+0 13 0
+D 4
 ~
 ~
 0 -1 25490
-D5
+D 5
 ~
 ~
 0 -1 25503
 S
+
 #25503
 Mud Burrow~
 You stand in the central shaft of a large subterranean burrow, which
@@ -3542,84 +3643,89 @@ disappears down into the gloom.  Muffled noises and shuffling echo along
 the tunnel, the smooth mud walls covered in a strange, sticky fungus.
 A small tunnel can be accessed through an opening in the east wall here.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 25504
-D4
+D 4
 ~
 ~
 0 -1 25502
-D5
+D 5
 ~
 ~
 0 -1 25509
 S
+
 #25504
 Muddy Tunnel~
 Thick, stinking mud oozes from the rounded walls of this muddy passageway.
 Sloppy, knee deep filth covering the floor makes your passage slow and
 tiring.  You can head west or east.
 ~
-0 1|4|8 0
-D1
+0 13 0
+D 1
 ~
 ~
 0 -1 25505
-D3
+D 3
 ~
 ~
 0 -1 25503
 S
+
 #25505
 Muddy Tunnel~
 Thick, stinking mud oozes from the rounded walls of this muddy passageway.
 Sloppy, knee deep filth covering the floor makes your passage slow and
 tiring.  You can head west or east.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 25506
-D3
+D 3
 ~
 ~
 0 -1 25504
 S
+
 #25506
 Muddy Tunnel~
 Thick, stinking mud oozes from the rounded walls of this muddy passageway.
 Sloppy, knee deep filth covering the floor makes your passage slow and
 tiring.  You can head west or down from here.
 ~
-0 1|8 0
-D3
+0 9 0
+D 3
 ~
 ~
 0 -1 25505
-D5
+D 5
 ~
 ~
 0 -1 25507
 S
+
 #25507
 Muddy Tunnel~
 Thick, stinking mud oozes from the rounded walls of this muddy passageway.
 Sloppy, knee deep filth covering the floor makes your passage slow and
 tiring.  You can head up or south from here.
 ~
-0 1|8 0
-D2
+0 9 0
+D 2
 ~
 ~
 0 -1 25508
-D4
+D 4
 ~
 ~
 0 -1 25506
 S
+
 #25508
 Nest~
 Stinking filth lines the walls of this small chamber hollowed from the
@@ -3627,12 +3733,13 @@ surrounding mud.  All manner of carcasses and mounds of rot and offal have
 been collected and arranged into piles; the smell is simply unbearable.
 You can return through a small opening in the north wall.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25507
 S
+
 #25509
 Mud Burrow~
 You stand in the central shaft of a large subterranean burrow, which
@@ -3640,20 +3747,21 @@ disappears down into the gloom.  Muffled noises and shuffling echo along
 the tunnel, the smooth mud walls covered in a strange, sticky fungus.
 A small tunnel opens in the western wall here.
 ~
-0 1|8 0
-D3
+0 9 0
+D 3
 ~
 ~
 0 -1 25511
-D4
+D 4
 ~
 ~
 0 -1 25503
-D5
+D 5
 ~
 ~
 0 -1 25510
 S
+
 #25510
 Mud Burrow~
 You stand in the central shaft of a large subterranean burrow, which
@@ -3662,88 +3770,93 @@ the tunnel, the smooth mud walls covered in a strange, sticky fungus.
 You can enter a smaller tunnel running horizontally from an opening in the
 southern wall here.
 ~
-0 1|8 0
-D2
+0 9 0
+D 2
 ~
 ~
 0 -1 25519
-D4
+D 4
 ~
 ~
 0 -1 25509
-D5
+D 5
 ~
 ~
 0 -1 25518
 S
+
 #25511
 Muddy Tunnel~
 Thick, stinking mud oozes from the rounded walls of this muddy passageway.
 Sloppy, knee deep filth covering the floor makes your passage slow and
 tiring.  You can head west or east from here.
 ~
-0 1|4|8 0
-D1
+0 13 0
+D 1
 ~
 ~
 0 -1 25509
-D3
+D 3
 ~
 ~
 0 -1 25512
 S
+
 #25512
 Tunnel Junction~
 Thick, stinking mud oozes from the rounded walls of this muddy passageway.
 Sloppy, knee deep filth covering the floor makes your passage slow and
 tiring.  You can head north, south or east from here.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25516
-D1
+D 1
 ~
 ~
 0 -1 25511
-D2
+D 2
 ~
 ~
 0 -1 25513
 S
+
 #25513
 Muddy Tunnel~
 Thick, stinking mud oozes from the rounded walls of this muddy passageway.
 Sloppy, knee deep filth covering the floor makes your passage slow and
 tiring.  You can travel north or upwards.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25512
-D4
+D 4
 ~
 ~
 0 -1 25514
 S
+
 #25514
 Muddy Tunnel~
 Thick, stinking mud oozes from the rounded walls of this muddy passageway.
 Sloppy, knee deep filth covering the floor makes your passage slow and
 tiring.  You can head downwards or to the south.
 ~
-0 1|8 0
-D2
+0 9 0
+D 2
 ~
 ~
 0 -1 25515
-D5
+D 5
 ~
 ~
 0 -1 25513
 S
+
 #25515
 Nest~
 Stinking filth lines the walls of this small chamber hollowed from the
@@ -3751,28 +3864,30 @@ surrounding mud.  All manner of carcasses and mounds of rot and offal have
 been collected and arranged into piles; the smell is simply unbearable.
 You can return through a small opening in the north wall.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25514
 S
+
 #25516
 Muddy Tunnel~
 Thick, stinking mud oozes from the rounded walls of this muddy passageway.
 Sloppy, knee deep filth covering the floor makes your passage slow and
 tiring.  You can travel north or south.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25517
-D2
+D 2
 ~
 ~
 0 -1 25512
 S
+
 #25517
 Nest~
 Stinking filth lines the walls of this small chamber hollowed from the
@@ -3780,60 +3895,64 @@ surrounding mud.  All manner of carcasses and mounds of rot and offal have
 been collected and arranged into piles; the smell is simply unbearable.
 You can return through a small opening in the south wall.
 ~
-0 1|8 0
-D2
+0 9 0
+D 2
 ~
 ~
 0 -1 25516
 S
+
 #25518
 Mud Burrow~
 You stand in the central shaft of a large subterranean burrow, which
 disappears down into the gloom.  Muffled noises and shuffling echo along
 the tunnel, the smooth mud walls covered in a strange, sticky fungus.
 ~
-0 1|8 0
-D4
+0 9 0
+D 4
 ~
 ~
 0 -1 25510
-D5
+D 5
 ~
 ~
 0 -1 25522
 S
+
 #25519
 Muddy Tunnel~
 Thick, stinking mud oozes from the rounded walls of this muddy passageway.
 Sloppy, knee deep filth covering the floor makes your passage slow and
 tiring.  You can head north or south from here.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25510
-D2
+D 2
 ~
 ~
 0 -1 25520
 S
+
 #25520
 Muddy Tunnel~
 Thick, stinking mud oozes from the rounded walls of this muddy passageway.
 Sloppy, knee deep filth covering the floor makes your passage slow and
 tiring.  You can head north or south.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25519
-D2
+D 2
 ~
 ~
 0 -1 25521
 S
+
 #25521
 Nest~
 Stinking filth lines the walls of this small chamber hollowed from the
@@ -3841,28 +3960,30 @@ surrounding mud.  All manner of carcasses and mounds of rot and offal have
 been collected and arranged into piles; the smell is simply unbearable.
 You can return through a small opening in the north wall.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25520
 S
+
 #25522
 Mud Burrow~
 You stand in the central shaft of a large subterranean burrow, which
 disappears down into the gloom.  Muffled noises and shuffling echo along
 the tunnel, the smooth mud walls covered in a strange, sticky fungus.
 ~
-0 1|4|8 0
-D4
+0 13 0
+D 4
 ~
 ~
 0 -1 25518
-D5
+D 5
 ~
 ~
 0 -1 25523
 S
+
 #25523
 Central Nest~
 Stinking filth lines the walls of this larger chamber hollowed from the
@@ -3871,20 +3992,21 @@ been collected and arranged into piles; the smell is simply unbearable.
 The nest continues east and south from here, while a small opening is
 visible in the roof.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 25524
-D2
+D 2
 ~
 ~
 0 -1 25525
-D4
+D 4
 ~
 ~
 0 -1 25522
 S
+
 #25524
 Central Nest~
 Stinking filth lines the walls of this larger chamber hollowed from the
@@ -3892,16 +4014,17 @@ surrounding mud.  All manner of carcasses and mounds of rot and offal have
 been collected and arranged into piles; the smell is simply unbearable.
 The nest continues west and south from here.
 ~
-0 1|8 0
-D2
+0 9 0
+D 2
 ~
 ~
 0 -1 25526
-D3
+D 3
 ~
 ~
 0 -1 25523
 S
+
 #25525
 Central Nest~
 Stinking filth lines the walls of this larger chamber hollowed from the
@@ -3909,16 +4032,17 @@ surrounding mud.  All manner of carcasses and mounds of rot and offal have
 been collected and arranged into piles; the smell is simply unbearable.
 The nest continues north and east from here.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25523
-D1
+D 1
 ~
 ~
 0 -1 25526
 S
+
 #25526
 Central Nest~
 Stinking filth lines the walls of this larger chamber hollowed from the
@@ -3926,23 +4050,25 @@ surrounding mud.  All manner of carcasses and mounds of rot and offal have
 been collected and arranged into piles; the smell is simply unbearable.
 The nest continues west and north from here.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 25524
-D3
+D 3
 ~
 ~
 0 -1 25525
 S
+
 #25527
 Steaming Hot Pool~
 Scalding hot water boils furiously in this hot water basin, heated from
 volcanic fires inside caverns far beneath the surface of the landscape.
 ~
-0 1|4 0
+0 5 0
 S
+
 #25528
 Wastelands~
 Sharp and jagged rock juts upwards in rough, uneven formation, making your
@@ -3951,15 +4077,16 @@ ancient lava rise twenty feet, the wind whipping through the narrow valleys
 that you must march through.  You can head south and east from here.
 ~
 0 0 4
-D1
+D 1
 ~
 ~
 0 -1 25529
-D2
+D 2
 ~
 ~
 0 -1 25533
 S
+
 #25529
 Wastelands~
 Sharp and jagged rock juts upwards in rough, uneven formation, making your
@@ -3969,19 +4096,20 @@ that you must march through.  You can head west and east through the
 wastelands, or begin to climb a large volcano that rises to the south.
 ~
 0 0 10
-D1
+D 1
 ~
 ~
 0 -1 25530
-D2
+D 2
 ~
 ~
 0 -1 25534
-D3
+D 3
 ~
 ~
 0 -1 25528
 S
+
 #25530
 Wastelands~
 Sharp and jagged rock juts upwards in rough, uneven formation, making your
@@ -3991,19 +4119,20 @@ that you must march through.  You can head west and east through the
 wastelands, or begin to climb a large volcano that rises to the south.
 ~
 0 0 10
-D1
+D 1
 ~
 ~
 0 -1 25531
-D2
+D 2
 ~
 ~
 0 -1 25535
-D3
+D 3
 ~
 ~
 0 -1 25529
 S
+
 #25531
 Sea of Magma~
 A gigantic sea of magma and molten clag heaves and swells to the north; it
@@ -4012,19 +4141,20 @@ forms move in and out of the magma in the distant horizon.  You can head
 west, south or east from here.
 ~
 0 0 2
-D1
+D 1
 ~
 ~
 0 -1 25532
-D2
+D 2
 ~
 ~
 0 -1 25536
-D3
+D 3
 ~
 ~
 0 -1 25530
 S
+
 #25532
 Sea of Magma~
 A gigantic sea of magma and molten clag heaves and swells to the north; it
@@ -4034,20 +4164,21 @@ west or south from here.  A curious circle of white light hangs in the air
 to the east.
 ~
 0 0 2
-D1
+D 1
 A circle of white light hangs in the air.
 ~
 ~
 0 -1 25438
-D2
+D 2
 ~
 ~
 0 -1 25537
-D3
+D 3
 ~
 ~
 0 -1 25531
 S
+
 #25533
 Wastelands~
 Sharp and jagged rock juts upwards in rough, uneven formation, making your
@@ -4057,19 +4188,20 @@ that you must march through.  You can head north and south through the
 wastelands, or begin to climb a large volcano that rises to the east.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 25528
-D1
+D 1
 ~
 ~
 0 -1 25534
-D2
+D 2
 ~
 ~
 0 -1 25538
 S
+
 #25534
 Volcanic Slopes~
 You march up the sides of a titanic cone volcano.  Thick black smoke
@@ -4078,23 +4210,24 @@ You can skirt east and south about the face of the volcano, or head north
 or west into the wastelands.
 ~
 0 0 5
-D0
+D 0
 ~
 ~
 0 -1 25529
-D1
+D 1
 ~
 ~
 0 -1 25535
-D2
+D 2
 ~
 ~
 0 -1 25539
-D3
+D 3
 ~
 ~
 0 -1 25533
 S
+
 #25535
 Volcanic Slopes~
 You march up the sides of a titanic cone volcano.  Thick black smoke
@@ -4103,23 +4236,24 @@ You can skirt west and east about the face of the volcano, head north
 into the wastelands or south up to the crater.
 ~
 0 0 5
-D0
+D 0
 ~
 ~
 0 -1 25530
-D1
+D 1
 ~
 ~
 0 -1 25536
-D2
+D 2
 ~
 ~
 0 -1 25540
-D3
+D 3
 ~
 ~
 0 -1 25534
 S
+
 #25536
 Volcanic Slopes~
 You march up the sides of a titanic cone volcano.  Thick black smoke
@@ -4128,23 +4262,24 @@ You can skirt west and south about the face of the volcano, or head north
 or east into the wastelands.
 ~
 0 0 5
-D0
+D 0
 ~
 ~
 0 -1 25531
-D1
+D 1
 ~
 ~
 0 -1 25537
-D2
+D 2
 ~
 ~
 0 -1 25541
-D3
+D 3
 ~
 ~
 0 -1 25535
 S
+
 #25537
 Magma River~
 A thick magma river rolls slowly from the massive sea of lava in the
@@ -4152,19 +4287,20 @@ north.  You can travel north and south along the banks of the river, or
 head west up the face of a large volcano.
 ~
 0 0 2
-D0
+D 0
 ~
 ~
 0 -1 25532
-D2
+D 2
 ~
 ~
 0 -1 25542
-D3
+D 3
 ~
 ~
 0 -1 25536
 S
+
 #25538
 Wastelands~
 Sharp and jagged rock juts upwards in rough, uneven formation, making your
@@ -4174,19 +4310,20 @@ that you must march through.  You can head north and south through the
 wastelands, or begin to climb a large volcano that rises to the east.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 25533
-D1
+D 1
 ~
 ~
 0 -1 25539
-D2
+D 2
 ~
 ~
 0 -1 25543
 S
+
 #25539
 Volcanic Slopes~
 You stand on the sides of a titanic cone volcano.  Thick black smoke
@@ -4195,23 +4332,24 @@ You can skirt north and south about the face of the volcano, head west
 into the wastelands or climb east up to the crater.
 ~
 0 0 5
-D0
+D 0
 ~
 ~
 0 -1 25534
-D1
+D 1
 ~
 ~
 0 -1 25540
-D2
+D 2
 ~
 ~
 0 -1 25544
-D3
+D 3
 ~
 ~
 0 -1 25538
 S
+
 #25540
 Mouth of the Volcano~
 You reach the summit of the volcano, which is very active, pouring out
@@ -4219,23 +4357,24 @@ smoke.  The crater is full of bubbling lava, which foams and shoots flaming
 boulders miles into the air.
 ~
 0 0 5
-D0
+D 0
 ~
 ~
 0 -1 25535
-D1
+D 1
 ~
 ~
 0 -1 25541
-D2
+D 2
 ~
 ~
 0 -1 25545
-D3
+D 3
 ~
 ~
 0 -1 25539
 S
+
 #25541
 Volcanic Slopes~
 You march up the sides of a titanic cone volcano.  Thick black smoke billows
@@ -4244,23 +4383,24 @@ north and south about the face of the volcano, head east to the magma river
 or climb west up to the crater.
 ~
 0 0 5
-D0
+D 0
 ~
 ~
 0 -1 25536
-D1
+D 1
 ~
 ~
 0 -1 25542
-D2
+D 2
 ~
 ~
 0 -1 25546
-D3
+D 3
 ~
 ~
 0 -1 25540
 S
+
 #25542
 Magma River~
 A thick magma river rolls slowly from the massive sea of lava in the
@@ -4268,19 +4408,20 @@ north.  You can travel north and south along the banks of the river, or
 head west up the face of a large volcano.
 ~
 0 0 2
-D0
+D 0
 ~
 ~
 0 -1 25537
-D2
+D 2
 ~
 ~
 0 -1 25547
-D3
+D 3
 ~
 ~
 0 -1 25541
 S
+
 #25543
 Wastelands~
 Sharp and jagged rock juts upwards in rough, uneven formation, making your
@@ -4290,15 +4431,16 @@ that you must march through.  You can head north through the wastelands,
 or begin to climb a large volcano that rises to the east.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 25538
-D1
+D 1
 ~
 ~
 0 -1 25544
 S
+
 #25544
 Volcanic Slopes~
 You march up the sides of a titanic cone volcano.  Thick black smoke
@@ -4307,23 +4449,24 @@ You can skirt north and east about the face of the volcano, or head west
 or south into the wastelands.
 ~
 0 0 5
-D0
+D 0
 ~
 ~
 0 -1 25539
-D1
+D 1
 ~
 ~
 0 -1 25545
-D2
+D 2
 ~
 ~
 0 -1 25548
-D3
+D 3
 ~
 ~
 0 -1 25543
 S
+
 #25545
 Volcanic Slopes~
 You march up the sides of a titanic cone volcano.  Thick black smoke billows
@@ -4332,23 +4475,24 @@ west and east about the face of the volcano, head south to the wooden bridge
 or climb north up to the crater.
 ~
 0 0 5
-D0
+D 0
 ~
 ~
 0 -1 25540
-D1
+D 1
 ~
 ~
 0 -1 25546
-D2
+D 2
 ~
 ~
 0 -1 25549
-D3
+D 3
 ~
 ~
 0 -1 25544
 S
+
 #25546
 Volcanic Slopes~
 You march up the sides of a titanic cone volcano.  Thick black smoke
@@ -4357,23 +4501,24 @@ You can skirt west and north about the face of the volcano, or head east
 or south into the wastelands.
 ~
 0 0 5
-D0
+D 0
 ~
 ~
 0 -1 25541
-D1
+D 1
 ~
 ~
 0 -1 25547
-D2
+D 2
 ~
 ~
 0 -1 25550
-D3
+D 3
 ~
 ~
 0 -1 25545
 S
+
 #25547
 Magma River~
 A thick magma river rolls slowly from the massive sea of lava in the
@@ -4381,15 +4526,16 @@ north.  You can travel north along the banks of the river, or head west up
 the face of a large volcano.
 ~
 0 0 2
-D0
+D 0
 ~
 ~
 0 -1 25542
-D3
+D 3
 ~
 ~
 0 -1 25546
 S
+
 #25548
 Canyon~
 A deep west-east running canyon falls steeply to the south; it drops many
@@ -4397,38 +4543,40 @@ hundreds of feet below and is quite wide.  It would be impossible to
 travel down here, although you see a long wooden bridge to the east.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 25544
-D1
+D 1
 ~
 ~
 0 -1 25549
 S
+
 #25549
 Wooden Bridge~
 A wooden bridge extends across a deep west-east running canyon, reaching a
 large solidified lava flow that spills from the other side of the canyon.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 25545
-D1
+D 1
 ~
 ~
 0 -1 25550
-D2
+D 2
 ~
 ~
 0 -1 25551
-D3
+D 3
 ~
 ~
 0 -1 25548
 S
+
 #25550
 Canyon~
 A deep west-east running canyon falls steeply to the south; it drops many
@@ -4436,15 +4584,16 @@ hundreds of feet below and is quite wide.  It would be impossible to
 travel down here, although you see a long wooden bridge to the west.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 25546
-D3
+D 3
 ~
 ~
 0 -1 25549
 S
+
 #25551
 Lava Flow~
 An ancient, eroded lava flow spills into the barren valley.  A large rock
@@ -4452,30 +4601,32 @@ plateau is visible south from here, above more of the flow.  A long wooden
 bridge returns north across the canyon.
 ~
 0 0 10
-D0
+D 0
 ~
 ~
 0 -1 25549
-D2
+D 2
 ~
 ~
 0 -1 25552
 S
+
 #25552
 Lava Flow~
 The lava flow rises up against a rock plateau to the south.  A ring of
 upright stones stands upon the plateau, while the lava flow returns north.
 ~
 0 4 10
-D0
+D 0
 ~
 ~
 0 -1 25551
-D2
+D 2
 ~
 ~
 0 -1 25553
 S
+
 #25553
 Stone Circle~
 Several large stone uprights have been arranged upon the uneven surface of
@@ -4484,30 +4635,32 @@ A small path wanders westwards up a sharp rise, while a blazing wicker
 statue in the shape of a man burns fiercely to the east.
 ~
 0 8192 2
-D0
+D 0
 ~
 ~
 0 -1 25552
-D1
+D 1
 ~
 ~
 0 -1 25555
-D3
+D 3
 ~
 ~
 0 -1 25554
 S
+
 #25554
 Sacrificial Table~
 A low set stone table stands within a rough circle of small boulders; lines
 of burning torches arranged about its perimeter.
 ~
 0 8192 2
-D1
+D 1
 ~
 ~
 0 -1 25553
 S
+
 #25555
 Wicker Man~
 A twenty foot tall wicker cage in the shape of a man has been erected and
@@ -4515,69 +4668,72 @@ set alight here.  Charred and burning bodies can be seen within the body
 and head of the sacrificial offering.
 ~
 0 8192 2
-D3
+D 3
 ~
 ~
 0 -1 25553
 S
+
 #25556
 The Nexus~
 The blue-green haze of the Nexus surrounds you like thick, cloying smoke.
 Crackling portals rise to the north and south.
 ~
 0 0 0
-D0
+D 0
 ~
 portal~
 8 25424 25557
-D2
+D 2
 ~
 portal~
 8 25425 25432
 S
+
 #25557
 The Nexus~
 The blue-green haze of the Nexus surrounds you like thick, cloying smoke.
 Crackling portals rise to the north and south.
 ~
 0 0 0
-D0
+D 0
 ~
 portal~
 8 25423 25558
-D2
+D 2
 ~
 portal~
 8 25424 25556
 S
+
 #25558
 The Nexus~
 The blue-green haze of the Nexus surrounds you like thick, cloying smoke.
 Crackling portals rise to the north and south.
 ~
 0 0 0
-D0
+D 0
 ~
 portal~
 8 25441 25559
-D2
+D 2
 ~
 portal~
 8 25423 25557
 S
+
 #25559
 The Nexus~
 The blue-green haze of the Nexus surrounds you like thick, cloying smoke.
 A crackling portal rises to the south.
 ~
 0 0 0
-D2
+D 2
 ~
 portal~
 8 25441 25558
 S
 #0
-
 
 #RESETS
 D 1 25409 1 1                   ; Granite Cliffs Close East
@@ -4996,7 +5152,6 @@ D 1 25558 2 2                   ; The Nexus Lock South
 D 1 25559 2 2                   ; The Nexus Lock South
 S
 
-
 #SPECIALS
 M  25400 spec_cast_druid                a druid
 M  25401 spec_cast_mage                 a treant
@@ -5017,6 +5172,5 @@ M 25408 none                       keep the damaged statue without a caster role
 M 25422 spec_cast_electric          the Weathermonger
 M 25423 spec_cast_mage              the Astrologer
 S
-
 
 #$

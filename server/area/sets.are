@@ -1,4 +1,4 @@
-#AREA   Brutus~    Sets~
+#AREA Brutus~ Sets~
 -3 -3 2700 2799
 
 #AREA_SPECIAL
@@ -8,7 +8,6 @@ safe
 $
 
 #MOBILES
-
 #2700
 skeleton skelpilot bones~
 a skeleton test creature~
@@ -510,26 +509,7 @@ A tiny black pulsing thing.~
 
 #0
 
-
-
-#ROOMS
-#2700
-The Void~
-You are floating in nothing.
-~
-0 4|8|1024 9
-S
-
-
-#0
-
-
-#RESETS
-
-S
-
 #OBJECT_SETS
-
 #2702
 uncommon crow~
 The Smithy's Set of the Crow.
@@ -593,8 +573,19 @@ magical effect.<0>
 A 1 2
 #0
 
-#SPECIALS
+#ROOMS
+#2700
+The Void~
+You are floating in nothing.
+~
+0 1036 9
+S
+#0
 
+#RESETS
+S
+
+#SPECIALS
 S
 
 #$

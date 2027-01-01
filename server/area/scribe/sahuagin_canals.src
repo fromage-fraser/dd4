@@ -1,0 +1,6459 @@
+$area
+bv 0
+au Owl
+ti Ota'ar Dar Canals
+ls 30
+us 60
+le 20
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+exp_mod 107
+reset_msg {cA cold current washes briskly through the canal system.{x
+~
+music music/area/sahuagin_canals.mp3
+music_vol 20
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native RECALL END_NATIVE_RECALL
+27347
+END_NATIVE_RECALL
+
+
+$native MOBILES END_NATIVE_MOBILES
+#27267
+giant starfish~
+a giant starfish~
+<94>A giant starfish floats through the water, hunting for gastropods and limpets.<0>
+~
+The giant starfish has a dense body with tan-coloured, thick arms. Its arms
+contain blunt spines that are bluish in colour with purple tips that are swollen
+and surrounded by brown fuzz and pedicellariae that have a plier-like shape.
+You'd guess it'd be 5 feet in diameter. It's minding its own business searching
+for large gastropods and limpets it can use its flexible stomach to pry open
+and absorb.
+~
+2116 9223372036854784000  0 S
+35 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+>greet_prog 5~
+mpecho <94>A giant starfish suddenly launches itself at you!<0>
+mpkill $n
+~
+>entry_prog 5~
+if ispc($r)
+    mpecho <94>A giant starfish suddenly launches itself at you!<0>
+    mpkill $r
+endif
+~
+|
+< giant_starfish~ common~
+MobHeight 25
+MobWeight 50
+MobLength 152
+MobSize 1
+
+#27268
+giant starfish~
+a giant starfish~
+<94>A giant starfish floats through the water, hunting for gastropods and limpets.<0>
+~
+The giant starfish has a dense body with tan-coloured, thick arms. Its arms
+contain blunt spines that are bluish in colour with purple tips that are swollen
+and surrounded by brown fuzz and pedicellariae that have a plier-like shape.
+You'd guess it'd be 5 feet in diameter. It's minding its own business searching
+for large gastropods and limpets it can use its flexible stomach to pry open
+and absorb.
+~
+2116 9223372036854784000  0 S
+35 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>greet_prog 5~
+mpecho <94>A giant starfish suddenly launches itself at you!<0>
+mpkill $n
+~
+>entry_prog 5~
+if ispc($r)
+    mpecho <94>A giant starfish suddenly launches itself at you!<0>
+    mpkill $r
+endif
+~
+|
+< giant_starfish~ common~
+MobHeight 25
+MobWeight 50
+MobLength 152
+MobSize 1
+
+#27269
+pilot whale~
+a pilot whale~
+<243>A pilot whale swims about, looking for deep-sea squid.<0>
+~
+The pilot whale is mostly dark grey, with lighter grey patches behind his
+dorsal fin, under his chin, behind his eye, and on his belly.  His dorsal
+fin is set forward on the back and sweeps backwards. Larger and more
+robust than most dolphins, pilot whales have a distinctive large, bulbous
+melon. This guy is deep-diving to try and find some squid, one of his
+favourite snacks.
+~
+64 8704 0 S
+36 0 0 0d0+0 0d0+0
+128 0
+8 8 1
+< dolphin~ common~
+MobHeight 0
+MobWeight 2300
+MobLength 600
+MobSize 2
+
+#27270
+pilot whale~
+a pilot whale~
+<243>A pilot whale swims about, looking for deep-sea squid.<0>
+~
+The pilot whale is mostly dark grey, with lighter grey patches behind her
+dorsal fin, under her chin, behind her eye, and on her belly.  Her dorsal
+fin is set forward on the back and sweeps backwards. Larger and more
+robust than most dolphins, pilot whales have a distinctive large, bulbous
+melon. This pilot whale is deep-diving to try and find some squid, one of
+her favourite snacks.
+~
+64 8704 0 S
+36 0 0 0d0+0 0d0+0
+128 0
+8 8 2
+< dolphin~ common~
+MobHeight 0
+MobWeight 1300
+MobLength 450
+MobSize 2
+
+#27271
+minke whale~
+a minke whale~
+<61>A minke whale cruises the depths for krill.<0>
+~
+While small for a baleen whale, the minke whale is still nearly 30 feet long
+and weighs almost 7 tons. This one is cruising for krill, though he'd be happy
+to take herring or capelin if there were none to be found.
+~
+64 8704 0 S
+37 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 6800
+MobLength 900
+MobSize 2
+
+#27272
+minke whale~
+a minke whale~
+<61>A minke whale cruises the depths for krill.<0>
+~
+While small for a baleen whale, the minke whale is still nearly 30 feet long
+and weighs almost 7 tons. This one is cruising for krill, though she'd be happy
+to take herring or capelin if there were none to be found.
+~
+64 8704 0 S
+37 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 6800
+MobLength 900
+MobSize 2
+
+#27273
+baiji pale dolphin~
+a baiji~
+<159>A pale, odd-looking dolphin swims about here.<0>
+~
+The baiji is pale blue to gray on her back, and white on her belly. She has a
+long and slightly upturned beak and a low and triangular dorsal fin. You also
+notice her eyes are much smaller than those of most of the dolphins you've seen.
+~
+64 33280 0 S
+38 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< dolphin~ common~
+MobHeight 0
+MobWeight 120
+MobLength 230
+MobSize 1
+
+#27274
+dolphin baiji pale odd~
+a baiji~
+<159>A pale, odd-looking dolphin swims about here.<0>
+~
+The baiji is pale blue to gray on his back, and white on his belly. He has a
+long and slightly upturned beak and a low and triangular dorsal fin. You also
+notice his eyes are much smaller than those of most of the dolphins you've seen.
+~
+64 33280 0 S
+38 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< dolphin~ common~
+MobHeight 0
+MobWeight 90
+MobLength 210
+MobSize 1
+
+#27275
+right whale~
+a right whale~
+<237>A huge right whale tunnels obliviously through the water.<0>
+~
+This right whale is easily 15 metres long. She has an extremely thick body,
+and large, broad and blunt pectoral flippers. A filter-feeder, she cruises
+obliviously through the water, paying no attention to you at all.
+~
+64 8704 0 S
+40 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 50000
+MobLength 1500
+MobSize 2
+
+#27276
+spectacled porpoise~
+a spectacled porpoise~
+<250>A spectacled porpoise frolicks about in the deep.<0>
+~
+This spectacled porpoise has a black dorsal region which is sharply delineated
+from his white belly, and an obvious dark eye patch. He looks like he's having
+a lot of fun just frolicking about.
+~
+192 512 0 S
+39 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< dolphin~ common~
+MobHeight 0
+MobWeight 100
+MobLength 220
+MobSize 1
+
+#27277
+spectacled porpoise~
+a spectacled porpoise~
+<250>A spectacled porpoise frolicks about in the deep.<0>
+~
+This spectacled porpoise has a lightish-grey dorsal region which is delineated
+from her white belly, and an obvious dark eye patch. She looks like she's
+having a lot of fun just frolicking about.
+~
+192 512 0 S
+39 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< dolphin~ common~
+MobHeight 0
+MobWeight 80
+MobLength 200
+MobSize 1
+
+#27278
+fin whale~
+a fin whale~
+<247>A huge fin whale barrels through the water, filter-feeding.<0>
+~
+The huge fin whale's body is long and slender, coloured brownish-grey with a
+paler underside.  It is known as the greyhound of the sea for its speed and
+elegance. It's not very interested in you, and won't attack unless you
+provoke it.
+~
+64 8704 0 S
+35 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 45000
+MobLength 2200
+MobSize 2
+
+#27279
+fin whale~
+a fin whale~
+<247>A huge fin whale barrels through the water, filter-feeding.<0>
+~
+The huge fin whale's body is long and slender, coloured brownish-grey with a
+paler underside.  It is known as the greyhound of the sea for its speed and
+elegance.  It's not very interested in you, and won't attack unless you
+provoke it.
+~
+64 8704 0 S
+35 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 55000
+MobLength 2400
+MobSize 2
+
+#27280
+sperm whale~
+a sperm whale~
+<59>A sperm whale hunts in the ocean deep.<0>
+~
+The sperm whale is the largest toothed whale, and this one looks to be at
+least 20 metres long.  With a huge head and a mouth full of large, conical
+teeth, it busies itself searching for the giant squid that are its favourite
+meal.
+~
+64 8704 0 S
+38 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< sperm_whale~ common~
+MobHeight 0
+MobWeight 50000
+MobLength 2000
+MobSize 2
+
+#27281
+sperm whale~
+a sperm whale~
+<59>A sperm whale hunts in the ocean deep.<0>
+~
+The sperm whale is the largest toothed whale, and this one looks to be at
+least 11 metres long but mature--meaning it is probably a female.  With a
+huge head and a mouth full of large, conical teeth, it busies itself
+searching for the giant squid that are its favourite meal.
+~
+64 8704 0 S
+38 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< sperm_whale~ common~
+MobHeight 0
+MobWeight 14000
+MobLength 1100
+MobSize 2
+
+#27282
+female nixie~
+a female nixie~
+<121>A female nixie regards you with unabashed curiosity.<0>
+~
+Nixies are an aquatic race of sprite, quite small and elven in appearance.
+This one has pale green skin, dark green hair, webbed fingers and toes,
+pointed ears, and wide, silvery eyes.  She stands about 4 feet tall, and
+is wearing colourful clothing made out of seaweed, shells, and pearls.
+~
+8392768 1082696364 0 S
+41 0 0 0d0+0 0d0+0
+4294967296 0
+8 8 2
+< nixie~ common~
+MobHeight 122
+MobWeight 25
+MobLength 0
+MobSize 0
+
+#27283
+male nixie~
+a male nixie~
+<121>A male nixie regards you with curiosity and some trepidation.<0>
+~
+Nixies are an aquatic race of sprite, quite small and elven in appearance.
+This one has pale green skin, dark green hair, webbed fingers and toes,
+pointed ears, and wide, silvery eyes.  He stands about 4 feet tall, and is
+wearing a loincloth made out of colourful seaweed.
+~
+8392768 1082171948 0 S
+41 0 0 0d0+0 0d0+0
+4294967296 0
+8 8 1
+< nixie~ common~
+MobHeight 122
+MobWeight 25
+MobLength 0
+MobSize 0
+
+#27284
+froghemoth hideous froglike monstrosity elephant-sized~
+the froghemoth~
+<58>The elephant-sized froghemoth is VERY displeased by your intrusion.<0>
+~
+A hideous froghemoth stands before you, and it looks hungry. These
+elephant-sized amphibious predators have four tentacles, three eyes,
+and six tons of bad attitude.
+~
+102 544 0 S
+45 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>all_greet_prog 100~
+mpecho {GThe hideous froghemoth lunges at you, its tentacles flailing!{x
+mpkill $n
+~
+>rand_prog 3~
+mpasound ::RIBBIT::
+~
+>rand_prog 3~
+mpasound You hear something slimy slithering over rock.
+~
+>death_prog 100~
+	mpecho {WWith your final blow, you sever one of the froghemoth's tentacles!{x
+	mpoload 27412
+~
+|
+< froghemoth~ rare~
+MobHeight 300
+MobWeight 6000
+MobLength 600
+MobSize 2
+
+#27285
+bowhead whale~
+a bowhead whale~
+<240>A bowhead whale strains zooplankton from the sea water.<0>
+~
+The bowhead whale has a large, robust, dark-coloured body and a white
+chin/lower jaw. It has a massive triangular skull, which it uses to break
+through ice to breathe. This one is looking for zooplankton, which it strains
+using the massive baleen plates inside its huge mouth.
+~
+64 8704 0 S
+40 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 70000
+MobLength 1600
+MobSize 2
+
+#27286
+bowhead whale~
+a bowhead whale~
+<240>A bowhead whale strains zooplankton from the sea water.<0>
+~
+The bowhead whale has a large, robust, dark-coloured body and a white
+chin/lower jaw. It has a massive triangular skull, which it uses to break
+through ice to breathe. This one is looking for zooplankton, which it strains
+using the massive baleen plates inside its huge mouth.
+~
+64 8704 0 S
+40 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 80000
+MobLength 1750
+MobSize 2
+
+#27287
+humpback whale~
+a humpback whale~
+<24>A humpback whale moves purposefully through the water.<0>
+~
+The humpback is a very large, bulky whale with a thin rostrum and
+proportionally long flippers, each around one-third of its body length.
+It has a short dorsal fin and its head is covered with bumps full of
+nerves that serve as sensory organs.
+~
+64 8704 0 S
+41 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< baleen_whale~ common~
+MobHeight 0
+MobWeight 30000
+MobLength 1500
+MobSize 2
+
+#27288
+ocean sunfish fish~
+an ocean sunfish~
+<96>A large, round, flattened fish swims past.<0>
+~
+The caudal fin of the ocean sunfish is replaced by a rounded clavus, creating
+the ocean sunfish's distinct truncated shape. Its body is flattened laterally,
+giving it a long oval shape when seen head-on. The pectoral fins are small and
+fan-shaped, while the dorsal fin and the anal fin are lengthened, often making
+the fish as tall as it is long.  This one looks to be nearly 3 metres tall.
+~
+64 8704 0 S
+43 0 0 0d0+0 0d0+0
+2147483648 0
+8 8 2
+< large_fish~ common~
+MobHeight 300
+MobWeight 1000
+MobLength 280
+MobSize 2
+
+#27289
+giant gar alligator~
+a giant gar~
+<65>A massive, sleek alligator gar torpedoes through the deep.<0>
+~
+The body of this alligator gar is torpedo-shaped and olive in colour (fading
+to a lighter gray on the ventral surface). Her scales are ganoid, which are
+bone-like, rhomboidal-shaped scales with serrated edges, which are covered
+by an enamel-like substance making them nearly impenetrable and excellent
+protection against predation. Unlike other gar species, the upper jaw of an
+alligator gar like this has a dual row of large, sharp teeth that are used
+to impale and hold prey. This is a stalking, ambush predator, primarily
+a piscivore, but they also prepared to ambush and eat waterfowl and small
+mammals found floating on the water's surface.
+~
+100 33312 0 S
+45 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< giant_alligator_gar~ common~
+MobHeight 0
+MobWeight 150
+MobLength 300
+MobSize 2
+
+#27290
+locathah hunter~
+a locathah hunter~
+<166>A locathah hunter is here, tracking his prey.<0>
+~
+This locathah has fine, ochre scales covering his body. His fish-like head
+features large eyes, a toothless mouth,  and small fins where ears would
+normally be. Instead of hair, he has a dorsal fin and flukes.  Usually
+locathah hunt with seals; there's likely to be one around here someplace.
+~
+192 8421920 125 S
+42 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< locathah~ common~
+MobHeight 150
+MobWeight 60
+MobLength 0
+MobSize 1
+
+#27291
+hunting seal~
+a hunting seal~
+<94>A hunting seal swims about, looking distressed and angry.<0>
+~
+This seal swims about anxiously, looking both distressed and aggressive.
+It might pay not to get too close.
+~
+100 8397344 50 S
+42 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+>rand_prog 5~
+mpasound You hear a distressed whining sound.
+~
+|
+< seal~ common~
+MobHeight 0
+MobWeight 90
+MobLength 170
+MobSize 1
+
+#27292
+sea zombie~
+a sea zombie~
+<70>A sea zombie lumbers through the water, groaning.<0>
+~
+Once the corpse of a drowned human, the sea zombie looks bloated; his
+discoloured flesh is foul with putrefaction. His eye-sockets are empty,
+his lips are blackened, and his tongue protrudes hideously. You notice his
+body is encrusted with barnacles.
+~
+64 1073743420 -545 S
+40 0 0 0d0+0 0d0+0
+32 0
+8 8 1
+>rand_prog 3~
+mpasound GroOOooooOan...
+~
+|
+< sea_zombie~ common~
+MobHeight 183
+MobWeight 85
+MobLength 0
+MobSize 1
+
+#27293
+sea zombie~
+a sea zombie~
+<106>A sea zombie lumbers through the water, groaning.<0>
+~
+Once the corpse of a drowned human, the sea zombie looks bloated; her
+discoloured flesh is foul with putrefaction. Her eye-sockets are empty,
+her lips are blackened, and her tongue protrudes hideously. You notice her
+body is encrusted with small starfish.
+~
+64 1073743420 -530 S
+40 0 0 0d0+0 0d0+0
+32 0
+8 8 2
+>rand_prog 3~
+mpasound gRoOOooooOaN...
+~
+|
+< sea_zombie~ common~
+MobHeight 183
+MobWeight 85
+MobLength 0
+MobSize 1
+
+#27294
+zin snake pale blue~
+a Zin~
+<159>A large, pale blue snake swims gracefully through the current.<0>
+~
+It is a large, pale blue--nearly transparent--snake that is covered in a very
+unusual mosaic pattern.  It has a very sly and mischievous look about it.
+~
+8388672 1073775164 -125 S
+43 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>rand_prog 1~
+say How do you make a pool table laugh? Tickle its balls!
+~
+>rand_prog 1~
+say Why did the sperm cross the road? Because I put on the wrong sock this morning.
+~
+>rand_prog 1~
+say Why does a mermaid wear seashells? Because she outgrew her B-shells!
+~
+>rand_prog 1~
+say What did the leper say to the hooker? Keep the tip.
+~
+>rand_prog 1~
+say Did you know that diarrhea was hereditary? Yep.  It runs in your genes!
+~
+>rand_prog 1~
+say What do you get when you cross a dick with a potato? A dictator!
+~
+|
+< zin~ common~
+MobHeight 0
+MobWeight 40
+MobLength 275
+MobSize 1
+
+#27295
+zin snake pale green~
+a Zin~
+<157>A large, pale green snake swims gracefully through the current.<0>
+~
+It is a large, pale green--nearly transparent--snake that is covered in a very
+unusual mosaic pattern. It has a very sly and mischievous look about it.
+~
+8388672 1073775164 -125 S
+43 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+>rand_prog 1~
+say What do you call an expert fisherman? A Master Baiter.
+~
+>rand_prog 1~
+say Why can't you hear rabbits having sex? Because they have cotton balls.
+~
+>rand_prog 1~
+say How do you make your girlfriend scream during sex? Call and tell her about it.
+~
+>rand_prog 1~
+say What's the difference between hungry and horny? Where you stick the cucumber.
+~
+>rand_prog 1~
+say What does the sign on an out-of-business brothel say? Beat it. We're closed.
+~
+>rand_prog 1~
+say If your Uncle Jack was on his roof, and he wanted you to help him down, would you help your Uncle Jack off?
+~
+|
+< zin~ common~
+MobHeight 0
+MobWeight 40
+MobLength 275
+MobSize 1
+
+#27296
+water drake silvery-blue elemental ~
+a water drake~
+<110>A silvery-blue elemental drake swims about here.<0>
+~
+Draconic in form and about 3.7 metres long, he has silvery-blue scales that
+appear more fish-like than reptilian.
+~
+64 568 -100 S
+45 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< elemental_water_drake~ common~
+MobHeight 90
+MobWeight 450
+MobLength 370
+MobSize 2
+
+#27297
+water drake silvery-blue elemental ~
+a water drake~
+<110>A silvery-blue elemental drake swims about here.<0>
+~
+Draconic in form and about 3.7 metres long, she has silvery-blue scales that
+appear more fish-like than reptilian.
+~
+64 568 -85 S
+45 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< elemental_water_drake~ common~
+MobHeight 90
+MobWeight 450
+MobLength 370
+MobSize 2
+
+#27298
+kappa hard-shelled humanoid creature~
+a kappa~
+<28>A small, hard-shelled humanoid creature glowers at you.<0>
+~
+The creature is of small-humanoid size and has a stooped stance; his main
+distinguishing feature is a hard shell that covers his back. His head is flat
+and pudgy, and his webbed hands end in sharp claws.
+~
+64 512 -210 S
+47 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< kappa~ common~
+MobHeight 61
+MobWeight 9
+MobLength 0
+MobSize 0
+
+#27299
+kappa hard-shelled humanoid creature~
+a kappa~
+<28>A small, hard-shelled humanoid creature glowers at you.<0>
+~
+The creature is of small-humanoid size and has a stooped stance; her main
+distinguishing feature is a hard shell that covers her back. Her head is flat
+and pudgy, and her webbed hands end in sharp claws.
+~
+64 512 -235 S
+47 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< kappa~ common~
+MobHeight 61
+MobWeight 9
+MobLength 0
+MobSize 0
+
+#27300
+giant squid huge~
+a giant squid~
+<206>A huge squid propels itself through the brine.<0>
+~
+This gigantic squid is over 12 metres long and quite capable of defending
+itself against most predators with its enormous tentacles and large beak.
+It doesn't look interested in you, and you'd imagine it's focused more on
+evading the larger toothed-whale predators it has down here.
+~
+68 544 0 S
+50 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+>hitprcnt_prog 10~
+    mpecho <317><7>A huge cloud of black ink forms in the water.<0>
+    flee
+    flee
+    flee
+    hide
+~
+>rand_prog 1~
+vis
+~
+|
+< giant_squid~ common~
+MobHeight 0
+MobWeight 500
+MobLength 1250
+MobSize 2
+
+#27301
+giant lobster~
+a giant lobster~
+<124>A giant lobster swims through the gloom.<0>
+~
+This 20-foot monster crustacean has a long body with a muscular tail and a
+pair of huge, frightening-looking claws.  It doesn't seem interested in your
+presence and will probably leave you alone if you don't harass it.
+~
+68 512 0 S
+45 0 0 0d0+0 0d0+0
+128 0
+8 8 2
+< giant_lobster~ common~
+MobHeight 150
+MobWeight 3000
+MobLength 610
+MobSize 2
+
+#27302
+giant lobster~
+a giant lobster~
+<124>A particularly large giant lobster swims through the gloom.<0>
+~
+This 22-foot monster crustacean has a long body with a muscular tail and a
+pair of huge, frightening-looking claws.  It seems particularly confident for
+a lobster, and you surmise it is a male who has been frequently successful in
+combat with other lobsters, and has thus risen to the top of the lobster
+dominance hierarchy on the back of the bucketfuls of serotonin flowing through
+its (relatively) tiny brain.
+
+It doesn't seem interested in your presence, though, and will probably leave
+you alone if you don't harass it.
+~
+68 512 -200 S
+45 0 0 0d0+0 0d0+0
+128 0
+8 8 1
+< giant_lobster~ common~
+MobHeight 160
+MobWeight 4000
+MobLength 670
+MobSize 2
+
+#27303
+vodyanoi creature large lumbering~
+a vodyanoi~
+<58>A large, lumbering creature grumps about irritably.<0>
+~
+This is a vodyanoi, a creature related to the umber hulk but somewhat larger
+and water-dwelling. It has slimy green skin, webbed hands and feet, and
+powerful mandibles.  They have a reputation as an evil and violent creature,
+but this one's attention doesn't seem to have turned to you... yet.
+
+~
+64 0 -1000 S
+47 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>greet_prog 10~
+mpecho A <58>vodyanoi<0> lunges for you with its powerful mandibles!
+mpkill $n
+~
+>entry_prog 10~
+if ispc($r)
+    mpecho A <58>vodyanoi<0> lunges at you suddenly!
+    mpkill $r
+endif
+~
+>death_prog 70~
+	mpecho {RWhen the vodyanoi dies, a swarm of electric eels rush to its corpse!{x
+	mpmload 27252
+	mpmload 27252
+	mpmload 27252
+	mpmload 27252
+~
+|
+< vodyanoi~ common~
+MobHeight 275
+MobWeight 900
+MobLength 0
+MobSize 2
+
+#27304
+merrow male~
+a male merrow~
+<76>A large male merrow stares at you, furious at the intrusion!<0>
+~
+He has black teeth and nails, webbed hands and feet, a long, thick neck, an
+underbite, and sloping shoulders. He does not seem pleased to see you.
+~
+98 4194816 -1000 S
+49 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< merrow~ common~
+MobHeight 275
+MobWeight 160
+MobLength 0
+MobSize 2
+
+#27305
+female merrow~
+a female merrow~
+<76>A large female merrow stares at you, furious at the intrusion!<0>
+~
+She has black teeth and nails, webbed hands and feet, a long, thick neck, an
+underbite, and sloping shoulders. She is also covered in tattoos that seem
+mainly to depict acts of death and destruction.
+
+~
+98 512 -1000 S
+49 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< merrow~ common~
+MobHeight 275
+MobWeight 160
+MobLength 0
+MobSize 2
+
+#27306
+eel-like creature aboleth~
+an aboleth~
+<20>A huge, eel-like creature slithers through the abyssal depths.<0>
+~
+It resembles a bizarre eel, with a long, tubular body, a tail at one end, two
+fins near the head, and another along the back. Its mouth is lamprey-like, and
+filled with serrated, jawless teeth. You feel afraid just being in its presence,
+and have a strong intuition that it might be best to leave it alone.
+
+~
+8407104 1084752444 -730 S
+50 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+< aboleth~ common~
+MobHeight 0
+MobWeight 1600
+MobLength 610
+MobSize 2
+
+#27307
+yurian lobster male~
+a yurian male~
+<96>A bizarre humanoid lobster creature scuttles about.<0>
+~
+He resembles a lobster the size of a human being, walking on two humanoid legs
+but also able to swim like a lobster. His face is similar to that of a human,
+though encased in chitinous armor and with eyes on stalks.
+
+~
+64 512 125 S
+50 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< yurian~ common~
+MobHeight 175
+MobWeight 90
+MobLength 0
+MobSize 1
+
+#27308
+yurian lobster female~
+a yurian female~
+<96>A bizarre humanoid lobster creature scuttles about.<0>
+~
+She resembles a lobster the size of a human being, walking on two humanoid legs
+but also able to swim like a lobster. Her face is similar to that of a human,
+though encased in chitinous armor and with eyes on stalks.
+
+~
+64 512 135 S
+50 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< yurian~ common~
+MobHeight 175
+MobWeight 90
+MobLength 0
+MobSize 1
+
+#27309
+chuul horrible mix crustacean insect serpent~
+a chuul~
+<154>A horrible mix of crustacean, insect, and serpent scuttles about here.<0>
+~
+It is a chuul, which has been described as "a horrible mix of crustacean,
+insect, and serpent", but most closely resembles an 8-foot-tall yellow-green
+lobster, weighing around 300 kilograms with four long legs, two large claws,
+a strong protective exoskeleton, a fan-like tail, and a mass of poisonous
+tentacles around its mouth.  Yikes.
+~
+64 512 -850 S
+52 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< chuul~ common~
+MobHeight 244
+MobWeight 300
+MobLength 300
+MobSize 2
+
+#27310
+chuul horrible mix crustacean insect serpent~
+a chuul~
+<154>A horrible mix of crustacean, insect, and serpent scuttles about here.<0>
+~
+It is a chuul, which has been described as "a horrible mix of crustacean,
+insect, and serpent", but most closely resembles an 8-foot-tall yellow-green
+lobster, weighing around 300 kilograms with four long legs, two large claws,
+a strong protective exoskeleton, a fan-like tail, and a mass of poisonous
+tentacles around its mouth.  Yikes.
+~
+64 512 -800 S
+52 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< chuul~ common~
+MobHeight 244
+MobWeight 300
+MobLength 300
+MobSize 2
+
+#27311
+giant sea leech~
+a giant sea leech~
+<53>A giant sea leech pulses and wiggles about.<0>
+~
+It similar in all morphological respects to a regular sea leech--wormlike with
+large suckers at both ends--but huge.  You'd hate to have it feasting on you.
+~
+68 513 -147 S
+53 0 0 0d0+0 0d0+0
+33554562 0
+8 8 0
+< giant_leech~ common~
+MobHeight 40
+MobWeight 150
+MobLength 400
+MobSize 2
+
+#27312
+laghathti~
+a laghathti~
+<21>A spherical mass of writhing tentacles radiates pure evil.<0>
+~
+This is a laghathti, a kind of cephalopodan obyrith demon.  It has a loose
+resemblance to octopuses, but that comparison in no way captures its alien
+appearance. For one, it seemingly has no core; what passes for a body is
+really just a spherical mass of writhing tendrils, roughly 8 feet in diameter.
+Aside from that, its form consists of twelve, midnight-blue tentacles. Five
+of them have a pale underside riddled with hundreds of tiny mouths, another
+five are slimmer and ended in wide, paddle-like fins, and the other two are
+shorter, stronger, and end in long, crocodilian jaws from which the creature's
+high-pitched wails emanate.
+~
+8390720 1074266685 -1000 S
+54 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+>rand_prog 3~
+mpasound A high-pitched wail echoes through the deep water.
+~
+>rand_prog 3~
+mpasound You hear a hideous high-pitched wailing in the distance.
+~
+|
+< laghathti~ common~
+MobHeight 0
+MobWeight 350
+MobLength 244
+MobSize 2
+
+#27313
+reekmurk dark ink cloud~
+a reekmurk~
+<317><12>A dark, inky cloud floats past you.<0>
+~
+The reekmurk is a huge, rare aquatic ooze, found usually in deep oceans.  It
+gains its name from its appearance and horrible smell.  It resembles nothing
+so much as a drifting cloud of ink, though can move surprisingly fast when it
+wants to.
+~
+2240 32769 0 S
+55 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+< reekmurk~ common~
+MobHeight 0
+MobWeight 0
+MobLength 600
+MobSize 2
+
+#27314
+uzollru giant centipede~
+an uzollru~
+<49>What looks like a huge, giant centipede swims here.<0>
+~
+This uzollru has the vague appearance of a giant centipede with dozens of
+spiny flippers rather than legs. Its head resembles that of a sea anemone with
+a bulging red eye at the center and five long tentacles extending from behind
+the eye in a radial pattern around it. On both sides of its head are gigantic
+arms like those of a lobster ending in tremendous, barbed claws.
+~
+68 1073742380 -1000 S
+56 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< uzollru~ common~
+MobHeight 0
+MobWeight 0
+MobLength 0
+MobSize 2
+
+#27315
+marid warrior humanoid~
+a Marid warrior~
+<32>A <33>v<69>e<105>r<104>y<68> t<67>a<31>l<30>l<29>, <30>f<31>i<32>s<33>h<69>-<105>l<104>i<68>k<67>e <31>h<30>u<31>m<32>a<33>n<69>o<105>i<104>d <68>r<67>e<31>g<30>a<31>r<32>d<33>s<69> y<105>o<104>u<68> h<67>a<31>u<30>g<31>h<32>t<33>i<69>l<105>y<104>.<0>
+~
+This is a Marid, an aquatic genie. He is perhaps 16 or 17 feet tall, unclothed,
+and with a skin colour containing a variety of blue hues, which seem to change
+with  his mood. A very impressive creature, he seems to be waiting for you to
+say something to him.  Perhaps flattery?
+~
+18496 1092100798 -35 S
+57 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>speech_prog p endless wave upon the sea of fate~
+say It is so rare to find someone with good manners! For you.
+    mpoload 27402 57
+    give pearls $n
+~
+|
+< marid~ common~
+MobHeight 500
+MobWeight 1000
+MobLength 0
+MobSize 2
+
+#27316
+marid humanoid~
+a Marid~
+<32>A <33>v<69>e<105>r<104>y<68> t<67>a<31>l<30>l<29>, <30>f<31>i<32>s<33>h<69>-<105>l<104>i<68>k<67>e <31>h<30>u<31>m<32>a<33>n<69>o<105>i<104>d <68>r<67>e<31>g<30>a<31>r<32>d<33>s<69> y<105>o<104>u<68> h<67>a<31>u<30>g<31>h<32>t<33>i<69>l<105>y<104>.<0>
+~
+This is a Marid, an aquatic genie. She is perhaps 15 or 16 feet tall, unclothed,
+and with a skin colour containing a variety of blue hues, which seem to change
+with her mood. She crackles with magical energy.
+
+A very impressive creature, she seems to be waiting for you to say something
+to her.  Perhaps flattery?
+~
+18496 1092100798 -60 S
+57 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+>speech_prog p endless wave upon the sea of fate~
+say Hmph, very nice.  About time one of you learned some manners.
+    mpoload 27401 57
+    give coral $n
+~
+|
+< marid~ common~
+MobHeight 470
+MobWeight 800
+MobLength 0
+MobSize 2
+
+#27317
+dragon turtle fearsome huge~
+a dragon turtle~
+<28>A huge, fearsome turtle-like creature lurks here.<0>
+~
+This is a dragon turtle, a huge, terrifying turtle that is indeed distantly
+related to dragons. It has a long tail and neck with large, taloned flippers,
+and a massive shell that must be 7 metres in diameter, which is covered in
+wicked, jagged protrusions.  An ambush predator, it has been lurking here for
+many hours, waiting for someone foolish enough to venture within its reach.
+~
+16486 71311904 -35 S
+58 0 0 0d0+0 0d0+0
+541065248 0
+8 8 2
+>rand_prog 3~
+mpasound You hear what sounds like a VERY large animal shifting its weight around.
+~
+>rand_prog 3~
+mpasound ::rumble::
+~
+>rand_prog 3~
+mpasound You hear the sharp hiss of expelled steam.
+~
+>fight_prog 5~
+bubble $n
+~
+|
+< dragon_turtle~ elite~
+MobHeight 350
+MobWeight 25000
+MobLength 1200
+MobSize 2
+
+#27318
+large black dragon Arlauthra~
+Arlauthra~
+Arlauthra the black dragon regards you with simmering fury.
+~
+Arlauthra the black dragon has been a bane upon the domain for decades now,
+and now you stand before him, ready to mete out justice at long last.  He
+appears abnormally slender in comparison to other chromatic dragons--wiry,
+but not gaunt. His wicked horns protrude from the sides of his head and wrap
+around, projecting forward. A large frill adorns the upper part of its neck.
+He smells like nothing so much as rotting vegetation and foul water. He must
+be 5 metres tall and 25 metres long. He is not at all pleased to see you here.
+~
+16482 1086332948 -1000 S
+60 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>rand_prog 3~
+    mpasound A hideous reptilian screeching comes from the rocky island.
+~
+>rand_prog 3~
+    mpasound You hear the sound of some huge beast moving around.
+~
+>rand_prog 3~
+    mpasound The acidic burbling of some huge creature fills the air.
+~
+>fight_prog 10~
+    swallow $n
+~
+>act_prog p rakes the earth~
+mpecho {RArlauthra bellows in indignation!{x
+mpasound A hideous reptilian screeching comes from the rocky island.
+murder $n
+~
+>act_prog p gouges the ground~
+mpecho {RArlauthra bellows in indignation!{x
+mpasound A hideous reptilian screeching comes from the rocky island.
+murder $n
+~
+>act_prog p digs into the ground~
+mpecho {RArlauthra bellows in indignation!{x
+mpasound A hideous reptilian screeching comes from the rocky island.
+murder $n
+~
+|
+< adult_black_dragon~ boss~
+MobHeight 500
+MobWeight 5000
+MobLength 2500
+MobSize 2
+
+#27319
+giant limpet~
+a giant limpet~
+<103>A giant limpet is here, clinging resolutely to a rock.<0>
+~
+Limpets are a kind of aquatic snail with a conical shell shape and a
+strong, muscular foot. This might be the largest one you've ever seen--it
+must be 2 metres across!
+~
+66 9223372036854915136  0 S
+41 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< giant_limpet~ common~
+MobHeight 75
+MobWeight 300
+MobLength 200
+MobSize 2
+
+#27320
+coral reef~
+a coral reef~
+<48>A <168>beautiful <144>coral <107>reef <254>is <63>here, <228>shimmering <6>with <60>a <181>thousand <87>colours.<0>
+~
+A coral reef is an underwater ecosystem characterized by reef-building corals.
+This reef was formed by colonies of coral polyps held together by calcium
+carbonate. Like most coral reefs, this one was built from stony corals, whose
+polyps cluster in groups.  It really is beautiful.
+~
+6210 9223372036854784321  0 S
+49 0 0 0d0+0 0d0+0
+384 0
+8 8 0
+< coral_colony~ common~
+MobHeight 0
+MobWeight 0
+MobLength 0
+MobSize 2
+
+#27321
+giant sea cucumber~
+a giant sea cucumber~
+<143>A giant sea cucumber is here, scavenging on the ocean floor.<0>
+~
+Sea cucumbers are marine animals with a leathery skin and an elongated body
+containing a single, branched gonad, and are found on sea floors the world
+over. This one is several metres long.
+~
+70 9223372036854775809  0 S
+36 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< sea_cucumber~ common~
+MobHeight 30
+MobWeight 150
+MobLength 300
+MobSize 2
+
+#27322
+polyp colony coral~
+a polyp colony~
+<99>A colony of coral polyps sways in the ocean current.<0>
+~
+Many thousands of tiny coral polyps have joined together to form a colony here.
+They sway in the ocean currents as they wait for morsels of food to fall into
+their mouths.
+~
+6210 9223372036854775873  0 S
+42 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+< coral_colony~ common~
+MobHeight 0
+MobWeight 0
+MobLength 0
+MobSize 1
+
+#27323
+zoanthid network coral~
+a zoanthid network~
+<222>A stolonal network of zoanthids coats the surrounding coral here.<0>
+~
+Zoanthids are an order of cnidarians commonly found in coral reefs, the deep
+sea and many other marine environments around the world. They come in a variety
+of different colonizing formations and in numerous colors; these ones are a
+rather delicate yellow colour, and exist as a large 'mat' created from small
+pieces of sediment, sand and rock.
+~
+6210 9223372036854775873 0 S
+49 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+< coral_colony~ common~
+MobHeight 0
+MobWeight 0
+MobLength 0
+MobSize 2
+
+#27324
+viperfish deep sea deep-sea fish~
+a viperfish~
+<27>A fearsome-looking deep sea fish roams the tunnel network.<0>
+~
+This unusually large viperfish has long, needle-like teeth and a hinged lower
+jaw.  It cruises through deep-sea tunnels, looking for smaller fish and
+crustaceans to feed upon.
+~
+68 512 0 S
+36 0 0 0d0+0 0d0+0
+17179869184 0
+8 8 1
+< large_fish~ common~
+MobHeight 0
+MobWeight 5
+MobLength 60
+MobSize 0
+MobAttackParts 17179869184
+
+#27325
+giant bat vampire form~
+a giant vampire bat~
+<94>A giant winged form looms before you.<0>
+~
+The giant vampire bat hisses and screeches as it swoops through the air on its
+great leathery wings.
+~
+64 552 0 S
+56 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< giant_bat~ common~
+MobHeight 0
+MobWeight 35
+MobLength 150
+MobSize 2
+
+#27326
+giant vampire bat~
+a giant vampire bat~
+<58>A giant vampire bat swoops through the subterranean darkness.<0>
+~
+You catch a glimpse of the huge bat's hideous leering visage as it swoops past
+your head. You recoil in horror.
+~
+64 552 0 S
+56 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< giant_bat~ common~
+MobHeight 0
+MobWeight 35
+MobLength 150
+MobSize 2
+
+#27515
+statelywayguardian~
+statelywayguardian~
+~
+This guy will unlock the west bridge to the prince's canton if a player enters
+his square with a baron token or amulet.
+
+~
+69698 1082688060 1000 S
+104 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>all_greet_prog 100~
+if carrying($n) == 27499
+or carrying($n) == 27016
+or carrying($n) == 27536
+or carrying($n) == 27564
+or carrying($n) == 27463
+or carrying($n) == 27584
+    mpecho {WThe great gates flash as you approach them.{x
+    mpoload 27624
+    unlock gate
+    mpjunk princescantonkey
+endif
+~
+|
+< script_controller~ common~
+MobHeight 0
+MobWeight 0
+MobLength 0
+MobSize 0
+
+#27516
+princescrossguardian~
+princescrossguardian~
+~
+This guy will unlock the south bridge to the prince's canton if a player enters
+his square with a baron token or amulet.
+
+~
+69698 1082688060 1000 S
+104 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>all_greet_prog 100~
+if carrying($n) == 27499
+or carrying($n) == 27016
+or carrying($n) == 27536
+or carrying($n) == 27564
+or carrying($n) == 27463
+or carrying($n) == 27584
+    mpecho {WThe great gates flash as you approach them.{x
+    mpoload 27624
+    unlock gate
+    mpjunk princescantonkey
+endif
+~
+|
+< script_controller~ common~
+MobHeight 0
+MobWeight 0
+MobLength 0
+MobSize 0
+
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#27372
+krill heap~
+a heap of partially-digested krill~
+A wet heap of krill is here.~
+~
+19 0 1|16384
+35~ 0~ 0~ 0~
+3 0 0
+E
+krill heap~
+Krill are small crustaceans of the order Euphausiacea, and are found in all the
+world's oceans. What you have here is a big, wet heap of them in various stages
+of digestion.  They're probably edible, but... not delicious.
+~
+#27373
+jaws teeth large conical~
+jaws full of large conical teeth~
+Your large, conical teeth protrude from your fearsome jaws.~
+~
+5 67108864 0
+1~ 0~ 0~ 10~
+1 0 0
+#27374
+teak javelin~
+a teak javelin~
+A javelin carved out of teak wood is here.~
+~
+5 134217728 1|8192
+0~ 0~ 0~ 11~
+2 0 0
+A
+18 8
+A
+19 2
+E
+teak javelin~
+Looks like it probably belongs to a nixe--you know they make their wooden
+weapons out of teak, for its high resistance to water and craking.  It's
+carefully crafted, but is otherwise not especially remarkable.
+~
+#27375
+small sharp dagger~
+a small, sharp dagger~
+A small, sharp dagger has been left here.~
+~
+5 16384 1|8192
+0~ 0~ 0~ 2~
+1 0 0
+E
+small sharp dagger~
+To judge by its size and make, you suspect it belonged to a nixie. It's
+coated with a foul-smelling substance.~
+#27376
+seaweed loincloth~
+a seaweed loincloth~
+A loincloth made out of brightly-coloured seaweed is here.~
+~
+9 0 1|2048
+0~ 0~ 0~ 0~
+2 0 0
+A
+17 -5
+A
+2 2
+#27377
+seaweed body wrap~
+a seaweed body wrap~
+A tight whole-body wrap made of colourful seaweed is here.~
+~
+9 0 1|8
+0~ 0~ 0~ 0~
+5 0 0
+A
+17 -15
+#27378
+pearl strings bracelet~
+a pearl string bracelet~
+A bracelet made of strings of pearls lies here.~
+~
+8 1|64 1|256
+0~ 0~ 0~ 0~
+1 0 0
+A
+12 0
+#27379
+tongue~
+a long tongue, tipped with spiky protrusions~
+A huge tongue tipped with spikes is here.~
+~
+5 67108864 0
+1~ 0~ 0~ 11~
+1 0 0
+#27380
+smooth tentacles~
+powerful, smooth tentacles~
+The huge tentacles of some aquatic monster are here.~
+~
+5 67108864 0
+3~ 0~ 0~ 4~
+1 0 0
+#27382
+murderous claws~
+murderous claws~
+A large pair of claws has been left here.~
+~
+5 67108864 0
+3~ 15~ 20~ 8~
+1 10000 0
+A
+19 5
+#27383
+broken collar~
+a broken collar~
+A broken collar lies here.~
+~
+9 0 1|4|8192
+0~ 0~ 0~ 0~
+2 0 0
+A
+17 -5
+E
+broken collar~
+The collar looks like one used by locathah hunters to keep their hunting
+beasts under control.  It is broken.
+~
+#27384
+belaying pin~
+a belaying pin~
+A belaying pin has been left here.~
+~
+5 0 1|8192
+0~ 0~ 0~ 7~
+3 0 0
+A
+18 8
+E
+belaying pin~
+It is a short rod made of wood that was inserted into holes bored through
+a ship's rail.
+~
+#27385
+rusty short sword~
+a rusty short sword~
+A very rusty short sword has been left here.~
+~
+5 0 1|8192
+0~ 0~ 0~ 3~
+6 0 0
+A
+18 7
+#27386
+translucent egg yolk shell thin~
+a translucent egg yolk~
+A very pale egg yolk in a thin shell is here.~
+~
+10 1|16|32|64 1|16384
+43~ sanctuary~ heal~ ~
+1 0 0
+E
+translucent egg yolk shell thin~
+It looks very unnatural and feels strange and unpleasant to hold.
+You suspect magic.
+~
+#27387
+tough outer shell~
+a tough outer shell~
+The tough outer shell of some large aquatic creature lies here.~
+~
+9 4096|274877906944 1|8
+0~ 0~ 0~ 0~
+20 0 0
+A
+17 -30
+A
+5 3
+A
+14 -100
+A
+2 -2
+A
+19 3
+A
+18 -2
+#27388
+sharp beak~
+a sharp beak~
+The sharp beak of some aquatic creature is here.~
+~
+5 67108864 1|8192
+1~ 0~ 0~ 10~
+4 0 0
+#27389
+kappa head bowl~
+a kappa's head bowl~
+The head bowl of a kappa lies here.~
+~
+10 64 1|16384
+35~ power heal~ armor~ inertial barrier~
+2 0 0
+E
+kappa head bowl~
+The head bowl of a kappa contains magic-infused waters, which are the source
+of their magical powers.~
+#27390
+huge mandibles~
+huge mandibles~
+The mandibles of some monstrous creature lie here.~
+~
+5 67108864 0
+1~ 15~ 20~ 10~
+1 10000 0
+A
+19 8
+#27391
+treasure pile~
+a treasure pile~
+<214>A pile of treasure has been heaped here.<0>~
+~
+20 1 1|16384
+314~ 55~ 28~ 3~
+15 0 0
+M 2
+
+#27392
+rotting corpse sahuagin~
+the rotting corpse of a sahuagin~
+The rotting corpse of a sahuagin lies here, tied to a patch of kelp.~
+~
+23 0 1
+0~ 0~ 0~ 0~
+85 0 0
+E
+rotting corpse sahuagin~
+The corpse is well-decayed.  Sufficiently so, in fact, it's a bit of a struggle
+at first to figure out what kind of creature it is.  It has been tied to a
+patch of kelp, which keeps it from being cast adrift in the ocean currents.
+Perhaps it serves as some sort of marker?
+~
+
+#27393
+crude longspear~
+a crude longspear~
+A crude longspear has been discarded here.~
+~
+5 134217728 1|8192
+0~ 0~ 0~ 2~
+4 0 59
+A
+19 6
+E
+crude longspear~
+Crudely-made, but quite deadly.~
+#27394
+ivory horns~
+ivory horns~
+A pair of ivory horns have been dropped here.~
+~
+8 0 1|16
+0~ 0~ 0~ 0~
+2 0 0
+#27395
+pinchers~
+pinchers~
+A large pair of pinchers has been severed from a creature and left here.~
+~
+5 67108864 0
+3~ 15~ 20~ 8~
+1 10000 0
+A
+19 5
+#27396
+leech egg~
+a giant leech egg~
+<98>A huge purple egg sac lies here.<0>~
+~
+26 0 1|16384
+55~ cell adjustment~ heal~ heal~
+3 0 0
+#27397
+midnight-blue tentacles~
+tentacles~
+<4>A hideous mass of midnight-blue tentacles has been severed from a creature and left here.<0>~
+~
+5 67108864 0
+3~ 15~ 20~ 12~
+1 10000 0
+A
+19 5
+#27398
+bladder laghathti blood~
+a bladder of laghathti blood~
+The bloody bladder of some large sea creature lies here.~
+~
+10 16|64 1|16384
+53~ stabilise~ intellect fortress~ mental barrier~
+1 0 0
+#27399
+inky-black black inky stone~
+an inky-black stone~
+<17>An <21>inky-black stone<0> <17>has been left here.<0>~
+~
+9 16|64|274877906944 1|32768
+0~ 0~ 0~ 0~
+1 0 0
+A
+13 55
+#27400
+bulging red eye~
+a bulging red eye~
+The bulging red eye of some hideous sea-creature lies here.~
+~
+9 16|64|512|137438953472 1|16384
+0~ 0~ 0~ 0~
+30 0 0
+A
+1 8
+A
+5 6
+A
+32 -1
+A
+37 -1
+A
+40 -1
+E
+bulging red eye~
+This huge, hideous red eye belongs to some sort of sea monster, you are sure.
+Holding it makes you feels powerful in a variety of ways.
+~
+#27401
+pile rare corals~
+a pile of rare corals~
+A pile of rare corals is here.~
+~
+8 0 1|16384
+0~ 0~ 0~ 0~
+2 0 0
+#27402
+strings pearls~
+strings of valuable pearls~
+Strings of valuable pearls lie here.~
+~
+8 0 1|16384
+0~ 0~ 0~ 0~
+4 0 0
+E
+strings pearls~
+The pearls are very beautiful, and of the finest quality you have seen.~
+#27403
+large sabre~
+a large sabre~
+A very large sabre has been discarded here.~
+~
+5 1|64|512|1024|16777216|274877906944 1|8192
+0~ 0~ 0~ 1~
+14 0 0
+A
+24 -15
+A
+27 -1
+A
+3 3
+A
+4 2
+#27404
+large leathery egg~
+a large leathery egg~
+A large leathery egg is here.~
+~
+10 64|2048 1|16384
+53~ sanctuary~ heal~ protection~
+5 0 0
+E
+large leathery egg~
+This very large leathery egg has a thin, quite fragile shell, and appears
+mostly liquid inside.  It would be easy to make a small incision and drink
+from it... if you think that's a good idea.~
+#27405
+horns Arlauthra~
+horns of Arlauthra~
+The wicked, curved horns of a black dragon have been left here.~
+~
+9 16|64|65536|274877906944 1|16
+0~ 0~ 0~ 0~
+12 0 0
+A
+19 9
+A
+18 6
+A
+17 -10
+A
+4 2
+A
+4 0
+#27406
+powerful tail~
+a powerful tail~
+The large tail of a black dragon has been severed and left here.~
+~
+5 67108864 1|8192
+6~ 0~ 0~ 4~
+5000 0 0
+A
+19 20
+A
+18 20
+A
+17 -50
+#27407
+sharp coral outgrowths~
+sharp coral outgrowths~
+Sharp coral formations lie here.~
+~
+5 16384|16777216 1|8192
+0~ 0~ 0~ 14~
+25 0 0
+#27408
+coral polyps~
+coral polyps~
+A handful of coral polyps have been left here.~
+~
+26 0 1|16384
+47~ cure poison~ detect hidden~ infravision~
+1 0 0
+#27412
+froghemoth tentacle~
+a froghemoth's tentacle~
+The huge, severed tentacle of a froghemoth lies here.~
+~
+5 0 1|16384
+0~ 0~ 0~ 4~
+1 0 0
+#27413
+bright green vial~
+a bright green vial~
+A bright green vial has been left here.~
+~
+10 0 1|16384
+40~ power heal~ inertial barrier~ combat mind~
+1 500 0
+
+#27624
+princescantonkey~
+princescantonkey~
+princescantonkey.~
+~
+18 0 1|16384
+27418~ 0~ 0~ 0~
+1 0 0
+
+#27625
+pile treasure~
+a pile of treasure~
+A partially-unearthed pile of treasure is here.~
+~
+7 0 1
+100~ 1~ 400~ 400~
+1 10000 7500
+
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 27244
+nm Arena Way Westbridge, Lower
+de
+<14>You stand on the bridge that connects Ota'ar Dar's arena canton to its military
+<87>canton. The arena canton gates lie to the south, while the imposing military
+<123>canton gates loom northward. To the east and west you may venture into the
+<159>deep canal system which separates Ota'ar Dar's cantons from each other, or you
+can head upwards, towards the huge, looming area of darkness in the water above.
+
+A large SIGN has been nailed to the arena canton gates.<0>
+~
+rf 0
+st 12
+n 27284
+nnm gate
+nlo 8
+e 27248
+s 27235
+snm gate
+slo 8
+w 27246
+u 27544
+ed note sign letter writing notice
+O===============================O
+| Be it known the Arena is for  |
+| the enjoyment of Ota'ar Dar   |
+| CITIZENS only. Visitors are   |
+| likely to find themselves     |
+| unwilling participants in the |
+| games, should they fail to    |
+| heed this generous warning.   |
+|                               |
+| --The Prince                  |
+O===============================O
+~
+
+$room
+vn 27246
+nm Ota'ar Dar Military/Arena Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the north, and its arena canton, to the south. The high canal
+<252>walls prevent access from here to either canton, but you may travel west, further
+<254>along the canal system, upwards, towards the huge, looming area of darkness in the
+water above, or to the east, where you can see the bridge that connects the cantons
+to each other. You see a large crack in the canal floor at your feet.<0>
+~
+rf 0
+st 12
+e 27244
+w 27247
+u 27546
+d 27851
+dnm crack
+dlo 10
+ed crack floor feet
+The crack looks like it might just be wide enough for you to squeeze yourself through.
+~
+
+$room
+vn 27247
+nm Ota'ar Dar Military/Arena Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, at the western end of a deep canal
+<250>between Ota'ar Dar's military canton, to the north, and its arena canton, to
+<252>the south. The high canal walls prevent access to either canton from here,
+<254>but you may travel west or east along the canal or upwards, towards the huge,
+looming area of darkness in the water above. You also notice what looks like the
+entrance to an underground cave to the south--a large opening has been carved
+through the canal walls and into the sea bedrock.<0>
+~
+rf 0
+st 12
+e 27246
+s 27813
+w 29218
+u 27547
+
+$room
+vn 27248
+nm Ota'ar Dar Military/Arena Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the northwest, and its arena canton, to the south and east.
+<252>The high canal walls prevent access from here to either canton, but you may travel
+<254>north, further along the canal system, upwards, towards the huge, looming area of
+darkness in the water above, or to the west, where you see the bridge that connects the
+cantons to each other.<0>
+~
+rf 0
+st 12
+n 27249
+w 27244
+u 27548
+
+$room
+vn 27249
+nm Ota'ar Dar Military/Arena Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the north and west, and its arena canton, to the southeast.
+<252>The high canal walls prevent access from here to either canton, but you may travel
+<254>east or south, further along the canal system, or upwards, towards the huge, looming
+area of darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27250
+s 27248
+u 27549
+
+$room
+vn 27250
+nm Ota'ar Dar Military/Arena Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the north, and its arena canton, to the south.  The high
+<252>canal walls prevent access from here to either canton, but you may travel east
+<254>or west, further along the canal system, or upwards, towards the huge, looming
+area of darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27251
+w 27249
+u 27550
+
+$room
+vn 27251
+nm Ota'ar Dar Military/Arena Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the northwest, and its arena canton, to the south and east.
+<252>The high canal walls prevent access from here to either canton, but you may
+<254>travel north or west, further along the canal system, or upwards, towards the
+huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27252
+w 27250
+u 27551
+
+$room
+vn 27252
+nm Ota'ar Dar Military/Arena Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the north and west, and its arena canton, to the southeast.
+<252>The high canal walls prevent access from here to either canton, but you may
+<254>travel south or east, further along the canal system, or upwards, towards the
+huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27253
+s 27251
+u 27552
+
+$room
+vn 27253
+nm Ota'ar Dar Canals South Junction, Lower
+de
+<248>You are at the bottom of the ocean floor, in the large canal junction that
+<250>exists between Ota'ar Dar's military, arena, market, and southern residential
+<252>cantons. The high canal walls prevent access from here to any of the cantons,
+<254>but you can still travel north, west, or east, further along the canal system,
+or upwards, towards the  huge, looming area of darkness in the water above.<0>
+~
+rf 65540
+st 12
+n 27259
+e 27254
+w 27252
+u 27553
+
+$room
+vn 27254
+nm Ota'ar Dar Canals South Junction, Lower
+de
+<248>You are at the bottom of the ocean floor, in the large canal junction that
+<250>exists between Ota'ar Dar's military, arena, market, and southern residential
+<252>cantons. The high canal walls prevent access from here to any of the cantons,
+<254>but you can still travel north, west, or east, further along the canal system,
+or upwards, towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27260
+e 27255
+w 27253
+u 27554
+
+$room
+vn 27255
+nm Ota'ar Dar Market/Arena Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market canton, to the north and east, and its arena canton, to the southwest.
+<252>The high canal walls prevent access from here to either canton, but you may
+<254>travel south or west, further along the canal system, or upwards, towards the
+huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+s 27256
+w 27254
+u 27555
+
+$room
+vn 27256
+nm Ota'ar Dar Market/Arena Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market canton, to the northeast, and its arena canton, to the south and west.
+<252>The high canal walls prevent access from here to either canton, but you may
+<254>travel north or east, further along the canal system, or upwards, towards the
+huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27255
+e 27257
+u 27556
+
+$room
+vn 27257
+nm Ota'ar Dar Market/Arena Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market canton, to the north and east, and its arena canton, to the southwest.
+<252>The high canal walls would usually prevent access from here to either canton,
+<254>but seem a little lower to the east--perhaps you could climb or fly over it
+to the market canton from here? You may also travel south or west, further along
+the canal system, or upwards, towards the huge, looming area of darkness in the
+water above.<0>
+~
+rf 0
+st 12
+e 27308
+enm wall
+elo 9
+s 27258
+w 27256
+u 27557
+
+$room
+vn 27258
+nm Ota'ar Dar Market/Arena Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market canton, to the northeast, and its arena canton, to the south and west.
+<252>The high canal walls prevent access from here to either canton, but you may
+<254>travel north, further along the canal system, east, in the direction of the
+bridge linking the market and arena cantons, or upwards, towards the huge, looming
+area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27257
+e 27307
+u 27558
+
+$room
+vn 27259
+nm Ota'ar Dar Canals South Junction, Lower
+de
+<248>You are at the bottom of the ocean floor, in the large canal junction that
+<250>exists between Ota'ar Dar's military, arena, market, and southern residential
+<252>cantons. The high canal walls prevent access from here to any of the cantons,
+<254>but you can still travel north, south, or east, further along the canal system,
+or upwards, towards the  huge, looming area of darkness in the water above.<0>
+~
+rf 65540
+st 12
+n 27261
+e 27260
+s 27253
+u 27559
+
+$room
+vn 27260
+nm Ota'ar Dar Canals South Junction, Lower
+de
+<248>You are at the bottom of the ocean floor, in the large canal junction that
+<250>exists between Ota'ar Dar's military, arena, market, and southern residential
+<252>cantons. The high canal walls prevent access from here to any of the cantons,
+<254>but you can still travel north, south, or west, further along the canal system,
+or upwards, towards the  huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27262
+s 27254
+w 27259
+u 27560
+
+$room
+vn 27261
+nm Ota'ar Dar Canals South Junction, Lower
+de
+<248>You are at the bottom of the ocean floor, in the large canal junction that
+<250>exists between Ota'ar Dar's military, arena, market, and southern residential
+<252>cantons. The high canal walls prevent access from here to any of the cantons,
+<254>but you can still travel west, east, or south further along the canal system,
+or upwards, towards the  huge, looming area of darkness in the water above.<0>
+~
+rf 65540
+st 12
+e 27262
+s 27259
+w 27267
+u 27561
+
+$room
+vn 27262
+nm Ota'ar Dar Canals South Junction, Lower
+de
+<248>You are at the bottom of the ocean floor, in the large canal junction that
+<250>exists between Ota'ar Dar's military, arena, market, and southern residential
+<252>cantons. The high canal walls prevent access from here to any of the cantons,
+<254>but you can still travel west, east, or south, further along the canal system,
+or upwards, towards the  huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27263
+s 27260
+w 27261
+u 27562
+
+$room
+vn 27263
+nm Ota'ar Dar Market/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market canton, to the south and east, and its southern residential canton, to
+<252>the northwest. The high canal walls prevent access from here to either canton,
+<254>but you may travel north or west, further along the canal system, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27264
+w 27262
+u 27563
+
+$room
+vn 27264
+nm Ota'ar Dar Market/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market canton, to the east, and its southern residential canton, to the west.
+<252>The high canal walls prevent access from here to either canton, but you may
+<254>travel north or south, further along the canal system, or upwards, towards the
+huge, looming area of darkness in the water above. You notice a narrow grate
+choked with seaweed in the eastern wall of the canal.<0>
+~
+rf 0
+st 12
+n 27265
+e 27846
+ede
+The grate looks like it might be wide enough for you to squeeze through, with
+all the seaweed cleared out of it.
+~
+enm grate
+elo 10
+s 27263
+u 27564
+ed narrow grate choked seaweed
+Upon close inspection, the grate looks like it might be wide enough for you to
+squeeze through, with all the seaweed cleared out of it.
+~
+
+$room
+vn 27265
+nm Ota'ar Dar Market/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market canton, to the southeast, and its southern residential canton, to the
+<252>north and west. The high canal walls prevent access from here to either canton,
+<254>but you may travel east or south, further along the canal system, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27266
+s 27264
+u 27565
+
+$room
+vn 27266
+nm Ota'ar Dar Market/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market canton, to the south and east, and its southern residential canton,
+<252>to the northwest. The high canal walls prevent access from here to either
+<254>canton, but you may travel west, further along the canal system, north, in the
+direction of the bridge linking the market and southern residential cantons, or
+upwards, towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27353
+w 27265
+u 27566
+
+$room
+vn 27267
+nm Ota'ar Dar Military/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the south and west, and its southern residential canton,
+<252>to the northeast. The high canal walls prevent access from here to either
+<254>canton, but you may travel east or north, further along the canal system, or
+upwards, towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27268
+e 27261
+u 27567
+
+$room
+vn 27268
+nm Ota'ar Dar Military/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the southwest, and its southern residential canton, to the
+<252>north and east. The high canal walls prevent access from here to either canton,
+<254>but you may travel south and west, further along the canal system, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+s 27267
+w 27269
+u 27568
+
+$room
+vn 27269
+nm Ota'ar Dar Military/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the south and west, and its southern residential canton, to
+<252>the northeast. The high canal walls prevent access from here to either canton,
+<254>but you may travel north and east, further along the canal system, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27270
+e 27268
+u 27569
+
+$room
+vn 27270
+nm Ota'ar Dar Military/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the southwest, and its southern residential canton, to the
+<252>north and east. The high canal walls prevent access from here to either canton,
+<254>but you may travel south and west, further along the canal system, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+s 27269
+w 27271
+u 27570
+
+$room
+vn 27271
+nm Ota'ar Dar Military/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the south and west, and its southern residential canton, to
+<252>the northeast. The high canal walls prevent access from here to either canton,
+<254>but you may travel north and east, further along the canal system, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27272
+e 27270
+u 27571
+
+$room
+vn 27272
+nm Ota'ar Dar Military/Southern Residential/Old City Centre Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the southwest, its southern residential canton, to the
+<252>east, and the old city centre, to the north. The high canal walls and the old
+<254>city's fortifications prevent access from here to the old city centre or either
+<254>canton, but you may travel south and west, further along the canal system, or
+upwards, towards the huge, looming area of darkness in the water above. To the
+north you see the bridge that connects Ota'ar Dar's southern residential canton
+to the old city centre, but a large iron grate prevents access to it from here.<0>
+~
+rf 0
+st 12
+s 27271
+w 27273
+u 27572
+
+$room
+vn 27273
+nm Ota'ar Dar Military/Old City Centre Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the south, and the old city centre, to the north. The high
+<252>canal walls and the old city's fortifications prevent access from here to the
+<254>old city centre or the military canton, but you may travel east and west,
+further along the canal system, or upwards, towards the huge, looming area of
+darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27272
+w 27274
+u 27573
+
+$room
+vn 27274
+nm Ota'ar Dar Military/Old City Centre Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the southeast, and the old city centre, to the north and
+<252>west. The high canal walls and the old city's fortifications prevent access
+<254>from here to the old city centre or the military canton, but you may travel
+east and south, further along the canal system, or upwards, towards the huge,
+looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27273
+s 27275
+u 27574
+
+$room
+vn 27275
+nm Ota'ar Dar Military/Old City Centre Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>military canton, to the south and east, and the old city centre, to the west.
+<252>The high canal walls and the old city's fortifications prevent access from
+<254>here to the old city centre or the military canton, but you may travel north,
+further along the canal system, or upwards, towards the huge, looming area of
+darkness in the water above. To the west you see the bridge that connects
+Ota'ar Dar's military canton to the old city centre, but a large iron grate
+prevents access to it from here.<0>
+~
+rf 0
+st 12
+n 27274
+u 27575
+
+$room
+vn 27307
+nm Arena Way Eastbridge, Lower
+de
+<14>You stand on the bridge that connects Ota'ar Dar's arena canton to its market
+<87>canton. The arena canton gates lie to the south, while the market canton gates
+<123>rise to the north. To the east you may venture into the deep canal system
+<159>which separates Ota'ar Dar's cantons from each other, or you can head upwards,
+towards the huge, looming area of darkness in the water above.  To the east a huge
+iron grate prevents travel out into the open ocean.
+
+A large SIGN has been nailed to the arena canton gates.<0>
+~
+rf 0
+st 12
+n 27308
+nnm gate
+nlo 8
+s 27243
+snm gate
+slo 8
+w 27258
+u 27607
+ed note sign letter writing notice
+O===============================O
+| Be it known the Arena is for  |
+| the enjoyment of Ota'ar Dar   |
+| CITIZENS only. Visitors are   |
+| likely to find themselves     |
+| unwilling participants in the |
+| games, should they fail to    |
+| heed this generous warning.   |
+|                               |
+| --The Prince                  |
+O===============================O
+~
+
+$room
+vn 27354
+nm Ota'ar Dar Market/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market canton, to the east, and its southern residential canton, to the west.
+<252>The high canal walls prevent access from here to either canton, but you may
+<254>travel north, further along the canal system, south, in the direction of the
+bridge linking the market and southern residential cantons, or upwards, towards
+the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27355
+s 27353
+u 27654
+
+$room
+vn 27355
+nm Ota'ar Dar Market/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market canton, to the east, and its southern residential canton, to the west.
+<252>The high canal walls prevent access from here to either canton, but you may
+<254>travel north or south, further along the canal system, or upwards, towards the
+huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27356
+s 27354
+u 27655
+
+$room
+vn 27356
+nm Ota'ar Dar Canals Central Junction, Lower
+de
+<248>You are at the bottom of the ocean floor, in the small canal junction that
+<250>exists between Ota'ar Dar's southern residential, northern residential, market,
+<252>and prince's cantons. The high canal walls prevent access from here to any of
+<254>the cantons, but you can still travel north, south, east, or west further along
+the canal system, or upwards, towards the huge, looming area of darkness in the water above.<0>
+~
+rf 65540
+st 12
+n 27363
+e 27359
+s 27355
+w 27357
+u 27656
+
+$room
+vn 27357
+nm Ota'ar Dar Northern/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern and southern residential cantons. The high canal walls prevent access
+<252>from here to either canton, but you may travel north, west, or east further
+<254>along the canal system, or upwards, towards the huge, looming area of darkness
+in the water above.<0>
+~
+rf 0
+st 12
+n 27362
+e 27356
+w 27358
+u 27657
+
+$room
+vn 27358
+nm Ota'ar Dar Northern/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern and southern residential cantons. The high canal walls prevent access
+<252>from here to either canton, but you may travel north or east further along the
+<254>canal system, west towards the bridge connecting the two cantons, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27361
+e 27357
+w 27388
+u 27658
+
+$room
+vn 27359
+nm Ota'ar Dar Market/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market and prince's cantons. The high canal walls prevent access from here to
+<252>either canton, but you may travel north, west, or east further along the canal
+<254>system, or upwards, towards the huge, looming area of darkness in the water
+above.<0>
+~
+rf 0
+st 12
+n 27364
+e 27360
+w 27356
+u 27659
+
+$room
+vn 27360
+nm Ota'ar Dar Market/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market and prince's cantons. The high canal walls prevent access from here to
+<252>either canton, but you may travel north or west further along the canal
+<254>system, east, towards the bridge that connects the two cantons, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27365
+e 27419
+w 27359
+u 27660
+
+$room
+vn 27361
+nm Ota'ar Dar Northern/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern and southern residential cantons. The high canal walls prevent access
+<252>from here to either canton, but you may travel south or east further along the
+<254>canal system, west towards the bridge connecting the two cantons, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27362
+s 27358
+w 27389
+u 27661
+
+$room
+vn 27362
+nm Ota'ar Dar Northern/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern and southern residential cantons. The high canal walls prevent access
+<252>from here to either canton, but you may travel south, west, or east further
+<254>along the canal system, or upwards, towards the huge, looming area of darkness
+in the water above.<0>
+~
+rf 0
+st 12
+e 27363
+s 27357
+w 27361
+u 27662
+
+$room
+vn 27363
+nm Ota'ar Dar Canals Central Junction, Lower
+de
+<248>You are at the bottom of the ocean floor, in the small canal junction that
+<250>exists between Ota'ar Dar's southern residential, northern residential, market,
+<252>and prince's cantons. The high canal walls prevent access from here to any of
+<254>the cantons, but you can still travel north, south, east or west further along
+the canal system, or upwards, towards the huge, looming area of darkness in the
+water above.<0>
+~
+rf 65540
+st 12
+n 27366
+e 27364
+s 27356
+w 27362
+u 27663
+
+$room
+vn 27364
+nm Ota'ar Dar Market/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market and prince's cantons. The high canal walls prevent access from here to
+<252>either canton, but you may travel south, west, or east further along the canal
+<254>system, or upwards, towards the huge, looming area of darkness in the water
+above.<0>
+~
+rf 0
+st 12
+e 27365
+s 27359
+w 27363
+u 27664
+
+$room
+vn 27365
+nm Ota'ar Dar Market/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market and prince's cantons. The high canal walls prevent access from here to
+<252>either canton, but you may travel south or west further along the canal
+<254>system, east, towards the bridge that connects the two cantons, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27420
+s 27360
+w 27364
+u 27665
+
+$room
+vn 27366
+nm Ota'ar Dar Northern Residential/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern residential and prince's cantons. The high canal walls prevent access
+<252>from here to either canton, but you may travel north or south further along
+<254>the canal system, or upwards, towards the huge, looming area of darkness in
+the water above.<0>
+~
+rf 0
+st 12
+n 27367
+s 27363
+u 27666
+
+$room
+vn 27367
+nm Ota'ar Dar Northern Residential/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern residential and prince's cantons. The high canal walls prevent access
+<252>from here to either canton, but you may travel south, further along the canal
+<254>system, north, towards the bridge that connects the two cantons, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27418
+s 27366
+u 27667
+
+$room
+vn 27388
+nm Residential Bridge South, Lower
+de
+<14>You stand on the long bridge that connects Ota'ar Dar's northern residential
+<87>canton to its southern one. The southern residential gates lie to your immediate
+<123>south, while the bridge continues north towards the northern ones. To the east
+<159>and west you may venture into the deep canal system which separates Ota'ar Dar's
+cantons from each other, or you can head upwards, towards the huge, looming area of
+darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27389
+e 27358
+s 27385
+snm gate
+slo 8
+w 27390
+u 27688
+
+$room
+vn 27389
+nm Residential Bridge North, Lower
+de
+<14>You stand on the long bridge that connects Ota'ar Dar's northern residential
+<87>canton to its southern one. The northern residential gates lie to your immediate
+<123>north, while the bridge continues south towards the southern ones. To the east
+<159>and west you may venture into the deep canal system which separates Ota'ar Dar's
+cantons from each other, or you can head upwards, towards the huge, looming area of
+darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27398
+nnm gate
+nlo 8
+e 27361
+s 27388
+w 27397
+u 27689
+
+$room
+vn 27390
+nm Ota'ar Dar Northern/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern and southern residential cantons. The high canal walls prevent access
+<252>from here to either canton, but you may travel north or west further along the
+<254>canal system, east towards the bridge connecting the two cantons, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27397
+e 27388
+w 27391
+u 27690
+
+$room
+vn 27391
+nm Ota'ar Dar Northern/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern and southern residential cantons. The high canal walls prevent access
+<252>from here to either canton, but you may travel north, west, or east further
+<254>along the canal system, or upwards, towards the huge, looming area of darkness
+in the water above.<0>
+~
+rf 0
+st 12
+n 27396
+e 27390
+w 27392
+u 27691
+
+$room
+vn 27392
+nm Ota'ar Dar Old City Centre/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>southern residential canton and the old city centre. The high canal walls and
+<252>the old city's fortifications prevent access from here to the canton or the old
+<254>city centre, but you may travel north, south or east, further along the canal
+system, or upwards, towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27394
+e 27391
+s 27393
+u 27692
+
+$room
+vn 27393
+nm Ota'ar Dar Old City Centre/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>southern residential canton and the old city centre. The high canal walls and
+<252>the old city's fortifications prevent access from here to the canton or the old
+<254>city centre, but you may travel north, further along the canal system, or
+upwards, towards the huge, looming area of darkness in the water above.  To the
+south you see the bridge that connects the southern residential canton to the
+old city centre, but a large iron grate prevents access to it from here.<0>
+~
+rf 0
+st 12
+n 27392
+u 27693
+
+$room
+vn 27394
+nm Ota'ar Dar Old City Centre/Northern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern residential canton and the old city centre. The high canal walls and
+<252>the old city's fortifications prevent access from here to the canton or the old
+<254>city centre, but you may travel north, south or east, further along the canal
+system, or upwards, towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27395
+e 27396
+s 27392
+u 27694
+
+$room
+vn 27395
+nm Ota'ar Dar Old City Centre/Northern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern residential canton and the old city centre. The high canal walls and
+<252>the old city's fortifications prevent access from here to the canton or the old
+<254>city centre, but you may travel south, further along the canal system, or
+upwards, towards the huge, looming area of darkness in the water above.  To the
+north you see the bridge that connects Ota'ar Dar's northern residential canton
+to the old city centre, but a large iron grate prevents access to it from here.<0>
+~
+rf 0
+st 12
+s 27394
+u 27695
+
+$room
+vn 27396
+nm Ota'ar Dar Northern/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern and southern residential cantons. The high canal walls prevent access
+<252>from here to either canton, but you may travel south, west, or east further
+<254>along the canal system, or upwards, towards the huge, looming area of darkness
+in the water above.<0>
+~
+rf 0
+st 12
+e 27397
+s 27391
+w 27394
+u 27696
+
+$room
+vn 27397
+nm Ota'ar Dar Northern/Southern Residential Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern and southern residential cantons. The high canal walls prevent access
+<252>from here to either canton, but you may travel south or west further along the
+<254>canal system, east towards the bridge connecting the two cantons, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27389
+s 27390
+w 27396
+u 27697
+
+$room
+vn 27418
+nm Stately Way Bridge, Lower
+de
+<14>You stand on the bridge that connects the prince's canton to the northern
+<87>residential canton. The prince's impressive canton gates lie to the east,
+<123>while the northern residential ones rise to the west. To the north and
+<159>south you may venture into the deep canal system which separates Ota'ar
+Dar's cantons from each other, or you can head upwards, towards the huge,
+looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27444
+e 27439
+enm gate
+elo 8
+eke 27624
+s 27367
+w 27412
+wnm gate
+wlo 8
+u 27718
+
+$room
+vn 27419
+nm Prince's Cross Bridge South, Lower
+de
+<14>You stand on the bridge that connects the prince's canton to the market
+<87>canton. The prince's impressive canton gates lie some distance to the north,
+<123>while the southern market ones are immediately to your south. To the west
+<159>and east you may venture into the deep canal system which separates Ota'ar
+Dar's cantons from each other, or you can head upwards, towards the huge,
+looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27420
+e 27421
+s 27349
+snm gate
+slo 8
+w 27360
+u 27719
+
+$room
+vn 27420
+nm Prince's Cross Bridge North, Lower
+de
+<14>You stand on the bridge that connects the prince's canton to the market
+<87>canton. The prince's very impressive and imposing canton gates lie
+<123>immediately to the north, while the southern market ones are some distance
+<159>from here, to your south. To the west and east you may venture into the
+deep canal system which separates Ota'ar Dar's cantons from each other, or you
+can head upwards, towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27427
+nnm gate
+nlo 8
+nke 27624
+e 27424
+s 27419
+w 27365
+u 27720
+
+$room
+vn 27421
+nm Ota'ar Dar Market/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market and prince's cantons. The high canal walls prevent access from here to
+<252>either canton, but you may travel north or east further along the canal
+<254>system, west, towards the bridge that connects the two cantons, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27424
+e 27422
+w 27419
+u 27721
+
+$room
+vn 27422
+nm Ota'ar Dar Market/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market and prince's cantons. The high canal walls prevent access from here to
+<252>either canton, but you may travel north, west, or east further along the canal
+<254>system, or upwards, towards the huge, looming area of darkness in the water
+above.<0>
+~
+rf 0
+st 12
+n 27425
+e 27423
+w 27421
+u 27722
+
+$room
+vn 27423
+nm Ota'ar Dar Market/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market and prince's cantons. The high canal walls prevent access from here to
+<252>either canton, but you may travel north or west further along the canal system,
+<254>or upwards, towards the huge, looming area of darkness in the water above. To
+the immediate east a huge iron grate has been installed to block access to the open
+ocean.<0>
+~
+rf 0
+st 12
+n 27426
+w 27422
+u 27723
+
+$room
+vn 27424
+nm Ota'ar Dar Market/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market and prince's cantons. The high canal walls prevent access from here to
+<252>either canton, but you may travel south or east further along the canal
+<254>system, west, towards the bridge that connects the two cantons, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27425
+s 27421
+w 27420
+u 27724
+
+$room
+vn 27425
+nm Ota'ar Dar Market/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market and prince's cantons. The high canal walls prevent access from here to
+<252>either canton, but you may travel aouth, west, or east further along the canal
+<254>system, or upwards, towards the huge, looming area of darkness in the water
+above.<0>
+~
+rf 0
+st 12
+e 27426
+s 27422
+w 27424
+u 27725
+
+$room
+vn 27426
+nm Ota'ar Dar Market/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>market and prince's cantons. The high canal walls prevent access from here to
+<252>either canton, but you may travel south or west further along the canal system,
+<254>or upwards, towards the huge, looming area of darkness in the water above. To
+the immediate east a huge iron grate has been installed to block access to
+the open ocean, and there is a very large and filthy puddle of mud at your
+feet that looks to have been recently disturbed.<0>
+~
+rf 0
+st 12
+s 27423
+w 27425
+u 27726
+d 27810
+dde
+What looked like a filthy puddle of mud turns out to be an obscured narrow
+entrance to some sort of underwater cavern.  You could squeeze down there,
+you think.
+~
+dnm puddle mud filthy
+dlo 10
+ed puddle mud filthy
+What looked like a filthy puddle of mud turns out to be an obscured narrow
+entrance to some sort of underwater cavern.  You could squeeze down there,
+you think.
+~
+
+$room
+vn 27444
+nm Ota'ar Dar Northern Residential/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern residential and prince's cantons. The high canal walls prevent access
+<252>from here to either canton, but you may travel west, further along the canal
+<254>system, south, towards the bridge that connects the two cantons, or upwards,
+towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+s 27418
+w 27445
+u 27744
+
+$room
+vn 27445
+nm Ota'ar Dar Northern Residential/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern residential and prince's cantons. The high canal walls prevent access
+<252>from here to either canton, but you may travel north or east, further along
+<254>the canal system, or upwards, towards the huge, looming area of darkness in
+the water above.<0>
+~
+rf 0
+st 12
+n 27446
+e 27444
+u 27745
+
+$room
+vn 27446
+nm Ota'ar Dar Northern Residential/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern residential and prince's cantons. The high canal walls prevent access
+<252>from here to either canton, but you may travel north or south, further along
+<254>the canal system, or upwards, towards the huge, looming area of darkness in
+the water above.<0>
+~
+rf 0
+st 12
+n 27447
+s 27445
+u 27746
+
+$room
+vn 27447
+nm Ota'ar Dar Northern Residential/Prince's Canton Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern residential and prince's cantons. The high canal walls prevent access
+<252>from here to either canton, but you may travel west or south, further along
+<254>the canal system, or upwards, towards the huge, looming area of darkness in
+the water above.<0>
+~
+rf 0
+st 12
+s 27446
+w 27448
+u 27747
+
+$room
+vn 27448
+nm Ota'ar Dar/Omu Canals North Junction, Lower
+de
+<248>You are at the bottom of the ocean floor, in the large canal junction that
+<250>exists between Ota'ar Dar's northern residential canton, prince's canton, and
+<252>the Grung city of Omu. The high canal walls prevent access from here to any of
+<254>the cantons or Omu, but you can still travel north, west, or east further along
+the canal system, or upwards, towards the huge, looming area of darkness in the
+water above.<0>
+~
+rf 0
+st 12
+n 27459
+e 27447
+w 27449
+u 27748
+
+$room
+vn 27449
+nm Ota'ar Dar/Omu Canals North Junction, Lower
+de
+<248>You are at the bottom of the ocean floor, in the large canal junction that
+<250>exists between Ota'ar Dar's northern residential canton, prince's canton, and
+<252>the Grung city of Omu. The high canal walls prevent access from here to any of
+<254>the cantons or Omu, but you can still travel north, west, or east further along
+the canal system, or upwards, towards the huge, looming area of darkness in the
+water above.<0>
+~
+rf 0
+st 12
+n 27460
+e 27448
+w 27450
+u 27749
+
+$room
+vn 27450
+nm Ota'ar Dar Northern Residential/Omu Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern residential canton and the Grung city of Omu. The high canal walls
+<252>prevent access from here to either canton, but you may travel east or south,
+<254>further along the canal system, or upwards, towards the huge, looming area of
+darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27449
+s 27451
+u 27750
+
+$room
+vn 27451
+nm Ota'ar Dar Northern Residential/Omu Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern residential canton and the Grung city of Omu. The high canal walls
+<252>prevent access from here to either canton, but you may travel north or west,
+<254>further along the canal system, or upwards, towards the huge, looming area of
+darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27450
+w 27452
+u 27751
+
+$room
+vn 27452
+nm Ota'ar Dar Northern Residential/Omu Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern residential canton and the Grung city of Omu. The high canal walls
+<252>prevent access from here to either canton, but you may travel east or south,
+<254>further along the canal system, or upwards, towards the huge, looming area of
+darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27451
+s 27453
+u 27752
+
+$room
+vn 27453
+nm Ota'ar Dar Northern Residential/Omu Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern residential canton and the Grung city of Omu. The high canal walls
+<252>prevent access from here to either canton, but you may travel north or west,
+<254>further along the canal system, or upwards, towards the huge, looming area of
+darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27452
+w 27454
+u 27753
+
+$room
+vn 27454
+nm Ota'ar Dar Northern Residential/Omu Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern residential canton and the Grung city of Omu. The high canal walls
+<252>prevent access from here to either canton, but you may travel east or south,
+<254>further along the canal system, or upwards, towards the huge, looming area of
+darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27453
+s 27455
+u 27754
+
+$room
+vn 27455
+nm Ota'ar Dar Northern Residential/Omu/Old City Centre Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>northern residential canton, the Grung city of Omu, and the centre of the old
+<252>city. The high canal walls and the old city's fortifications prevent access
+<254>from here to the canton, Omu, or the old city centre itself, but you may travel
+north or west, further along the canal system, or upwards, towards the huge,
+looming area of darkness in the water above.  To the south you see the bridge
+that connects the old city centre to Ota'ar Dar's northern residential canton,
+but a large iron grate prevents access to it from here.<0>
+~
+rf 0
+st 12
+n 27454
+w 27456
+u 27755
+
+$room
+vn 27456
+nm Omu/Old City Centre Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between the Grung
+<250>city of Omu and the centre of the old city. The high canal walls and the old
+<252>city's fortifications prevent access from here to Omu or the old city centre
+<254>itself, but you may travel west or east, further along the canal system, or
+upwards, towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27455
+w 27457
+u 27756
+
+$room
+vn 27457
+nm Omu/Old City Centre Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between the Grung
+<250>city of Omu and the centre of the old city. The high canal walls and the old
+<252>city's fortifications prevent access from here to Omu or the old city centre
+<254>itself, but you may travel north or east, further along the canal system, or
+upwards, towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27458
+e 27456
+u 27757
+
+$room
+vn 27458
+nm Omu/Old City Centre Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between the Grung
+<250>city of Omu and the centre of the old city. The high canal walls and the old
+<252>city's fortifications prevent access from here to Omu or the old city centre
+<254>itself, but you may travel south, further along the canal system, or upwards,
+towards the huge, looming area of darkness in the water above.  To the west you
+see the bridge that connects Omu to the old city centre, but a large iron grate
+seals off access to it from here.<0>
+~
+rf 0
+st 12
+s 27457
+u 27758
+
+$room
+vn 27459
+nm Ota'ar Dar/Omu Canals North Junction, Lower
+de
+<248>You are at the bottom of the ocean floor, in the large canal junction that
+<250>exists between Ota'ar Dar's northern residential canton, prince's canton, and
+<252>the Grung city of Omu. The high canal walls prevent access from here to any of
+<254>the cantons or Omu, but you can still travel north, south, or west further along
+the canal system, or upwards, towards the huge, looming area of darkness in the
+water above.<0>
+~
+rf 65536
+st 12
+n 27461
+s 27448
+w 27460
+u 27759
+
+$room
+vn 27460
+nm Ota'ar Dar/Omu Canals North Junction, Lower
+de
+<248>You are at the bottom of the ocean floor, in the large canal junction that
+<250>exists between Ota'ar Dar's northern residential canton, prince's canton, and
+<252>the Grung city of Omu. The high canal walls prevent access from here to any of
+<254>the cantons or Omu, but you can still travel north, south, or east further along
+the canal system, or upwards, towards the huge, looming area of darkness in the
+water above.<0>
+~
+rf 65536
+st 12
+n 27466
+e 27459
+s 27449
+u 27760
+
+$room
+vn 27461
+nm Ota'ar Dar/Omu Canals North Junction, Lower
+de
+<248>You are at the bottom of the ocean floor, in the large canal junction that
+<250>exists between Ota'ar Dar's northern residential canton, prince's canton, and
+<252>the Grung city of Omu. The high canal walls prevent access from here to any of
+<254>the cantons or Omu, but you can still travel south, west, or east further along
+the canal system, or upwards, towards the huge, looming area of darkness in the
+water above.<0>
+~
+rf 0
+st 12
+e 27462
+s 27459
+w 27466
+u 27761
+
+$room
+vn 27462
+nm Ota'ar Dar Prince's Canton/Omu Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>prince's canton and the Grung city of Omu. The high canal walls prevent access
+<252>from here to the canton or to Omu, but you may travel north or west, further along
+<254>the canal system, or upwards, towards the huge, looming area of darkness in
+the water above.<0>
+~
+rf 0
+st 12
+n 27463
+w 27461
+u 27762
+
+$room
+vn 27463
+nm Ota'ar Dar Prince's Canton/Omu Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>prince's canton and the Grung city of Omu. The high canal walls prevent access
+<252>from here to the canton or to Omu, but you may travel south or east, further along
+<254>the canal system, or upwards, towards the huge, looming area of darkness in
+the water above.<0>
+~
+rf 0
+st 12
+e 27464
+s 27462
+u 27763
+
+$room
+vn 27464
+nm Ota'ar Dar Prince's Canton/Omu Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>prince's canton and the Grung city of Omu. The high canal walls prevent access
+<252>from here to the canton or to Omu, but you may travel north or west, further along
+<254>the canal system, or upwards, towards the huge, looming area of darkness in
+the water above.<0>
+~
+rf 0
+st 12
+n 27465
+w 27463
+u 27764
+
+$room
+vn 27465
+nm Ota'ar Dar Prince's Canton/Omu Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between Ota'ar Dar's
+<250>prince's canton and the Grung city of Omu. The high canal walls prevent access
+<252>from here to the canton or to Omu, but you may travel south, further along the
+<254>canal system, or upwards, towards the huge, looming area of darkness in the
+water above.
+
+To your immediate east you see the bridge that connects the prince's
+canton to Omu, but a large iron grate seals it off from the canal. You also
+notice, covering the bottom of the eastern bridge support structure, a large
+quantity of seaweed that seems to have been recently disturbed.<0>
+~
+rf 0
+st 12
+e 27817
+ede
+The mass of seaweed covers a huge cavemouth at the bottom of the bridge.
+~
+enm seaweed disturbed structure support east
+elo 10
+s 27464
+u 27765
+ed seaweed disturbed structure support east
+The mass of seaweed covers a huge cavemouth at the bottom of the bridge. It
+would be easy enough to clear it away and enter the cave.
+~
+
+$room
+vn 27466
+nm Ota'ar Dar/Omu Canals North Junction, Lower
+de
+<248>You are at the bottom of the ocean floor, in the large canal junction that
+<250>exists between Ota'ar Dar's northern residential canton, prince's canton, and
+<252>the Grung city of Omu. The high canal walls prevent access from here to any of
+<254>the cantons or Omu, but you can still travel south, west, or east further along
+the canal system, or upwards, towards the huge, looming area of darkness in the
+water above.<0>
+~
+rf 0
+st 12
+e 27461
+s 27460
+w 27467
+u 27766
+
+$room
+vn 27467
+nm Omu Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between the two
+<250>major cantons of the Grung city of Omu. The high canal walls prevent access
+<252>to Omu, but you may travel north or east, further along the canal system, or
+<254>upwards, towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 27468
+e 27466
+u 27767
+
+$room
+vn 27468
+nm Omu Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between the two
+<250>major cantons of the Grung city of Omu. The high canal walls prevent access
+<252>to Omu, but you may travel south or west further along the canal system, or
+<254>upwards, towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+s 27467
+w 27469
+u 27768
+
+$room
+vn 27469
+nm Omu Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between the two
+<250>major cantons of the Grung city of Omu. The high canal walls prevent access
+<252>to Omu, but you may travel east or west, further along the canal system, or
+<254>upwards, towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+e 27468
+w 27470
+u 27769
+
+$room
+vn 27470
+nm Omu Canal, Lower
+de
+<248>You are at the bottom of the ocean floor, in a deep canal between the two
+<250>major cantons of the Grung city of Omu. The high canal walls prevent access
+<252>to Omu, but you may travel north and east, further along the canal system, or
+<254>upwards, towards the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 12
+n 28447
+e 27469
+u 27770
+
+$room
+vn 27544
+nm Arena Way Westbridge, Upper
+de
+<21>You float about 4 metres above the bridge that connects Ota'ar Dar's arena
+<27>canton to its military canton. The upper arena canton gates lie to the south,
+<33>while the imposing military canton gates loom northward. To the east and west
+<39>you may venture into the upper part of the deep canal system which separates
+<45>Ota'ar Dar's cantons from each other, the ocean floor lies downwards, or you
+can swim up, directly into the huge, looming area of dark water above your head.
+
+A large SIGN has been nailed to the arena canton gates.<0>
+~
+rf 0
+st 8
+n 27584
+nnm gate military
+nlo 8
+e 27548
+s 27535
+snm gate arena
+slo 8
+w 27546
+u 27148
+d 27244
+ed note sign letter writing notice
+O===============================O
+| Be it known the Arena is for  |
+| the enjoyment of Ota'ar Dar   |
+| CITIZENS only. Visitors are   |
+| likely to find themselves     |
+| unwilling participants in the |
+| games, should they fail to    |
+| heed this generous warning.   |
+|                               |
+| --The Prince                  |
+O===============================O
+~
+
+$room
+vn 27546
+nm <252>Ota'ar Dar Military/Arena Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar Dar's
+<238>military canton, to the north, and its arena canton, to the south. The high canal
+<241>walls prevent access from here to either canton, but you may travel west, further
+<244>along the canal system, downwards, towards the coean floor, upwards, directly into
+<246>the huge, looming area of dark water above your head, or to the east, where
+you can see the area above the bridge that connects the cantons to each other.<0>
+~
+rf 0
+st 8
+e 27544
+w 27547
+u 27148
+d 27246
+
+$room
+vn 27547
+nm <252>Ota'ar Dar Military/Arena Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar Dar's
+<238>military canton, to the north, and its arena canton, to the south. The high canal
+<241>walls prevent access from here to either canton, but you may travel west or east
+<244>through the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27546
+w 29318
+u 27148
+d 27247
+
+$room
+vn 27548
+nm <252>Ota'ar Dar Military/Arena Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar Dar's
+<238>military canton, to the northwest, and its arena canton, to the south and east.
+<241>The high canal walls prevent access from here to either canton, but you may travel
+<244>north, further along the canal system, downwards, towards the ocean floor, upwards,
+<246>directly into the huge, looming area of dark water above your head, or to the west,
+where you can see the area above the bridge that connects the cantons to each other.<0>
+~
+rf 0
+st 8
+n 27549
+w 27544
+u 27148
+d 27248
+
+$room
+vn 27549
+nm <252>Ota'ar Dar Military/Arena Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar Dar's
+<238>military canton, to the north and west, and its arena canton, to the southeast.
+<241>The high canal walls prevent access from here to either canton, but you may travel
+<244>east or south, further along the canal system, downwards, towards the ocean floor,
+<246>or upwards, directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27550
+s 27548
+u 27149
+d 27249
+
+$room
+vn 27550
+nm <252>Ota'ar Dar Military/Arena Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar Dar's
+<238>military canton, to the north, and its arena canton, to the south. The high canal
+<241>walls prevent access from here to either canton, but you may travel east or west,
+<244>further along the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27551
+w 27549
+u 27149
+d 27250
+
+$room
+vn 27551
+nm <252>Ota'ar Dar Military/Arena Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar Dar's
+<238>military canton, to the northwest, and its arena canton, to the south and east.
+<241>The high canal walls prevent access from here to either canton, but you may travel
+<244>north or west, further along the canal system, downwards, towards the ocean floor,
+<246>or upwards, directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27552
+w 27550
+u 27149
+d 27251
+
+$room
+vn 27552
+nm <252>Ota'ar Dar Military/Arena Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar Dar's
+<238>military canton, to the north and west, and its arena canton, to the southeast.
+<241>The high canal walls prevent access from here to either canton, but you may travel
+<244>south or east, further along the canal system, downwards, towards the ocean floor,
+<246>or upwards, directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27553
+s 27551
+u 27145
+d 27252
+
+$room
+vn 27553
+nm <252>Ota'ar Dar Canals South Junction, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in the large canal junction
+<238>that exists between Ota'ar Dar's military, arena, market, and southern
+<241>residential cantons. The high canal walls prevent access from here to any of
+<244>the cantons, but you can still travel north, west, or east, further along the
+<246>canal system, downwards, towards the ocean floor, or upwards, directly into
+the huge, looming area of dark water above your head.<0>
+~
+rf 4
+st 8
+n 27559
+e 27554
+w 27552
+u 27145
+d 27253
+
+$room
+vn 27554
+nm <252>Ota'ar Dar Canals South Junction, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in the large canal junction
+<238>that exists between Ota'ar Dar's military, arena, market, and southern
+<241>residential cantons. The high canal walls prevent access from here to any of
+<244>the cantons, but you can still travel north, west, or east, further along the
+<246>canal system, downwards, towards the ocean floor, or upwards, directly into
+the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27560
+e 27555
+w 27553
+u 27145
+d 27254
+
+$room
+vn 27555
+nm <252>Ota'ar Dar Market/Arena Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market canton, to the north and east, and its arena canton, to the
+<241>southwest. The high canal walls prevent access from here to either canton, but
+<244>you may travel south or west, further along the canal system, downwards,
+<246>towards the ocean floor, or upwards, directly into the huge, looming area of
+dark water above your head.<0>
+~
+rf 0
+st 8
+s 27556
+w 27554
+u 27145
+d 27255
+
+$room
+vn 27556
+nm <252>Ota'ar Dar Market/Arena Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market canton, to the northeast, and its arena canton, to the south and
+<241>west. The high canal walls prevent access from here to either canton, but
+<244>you may travel north or east, further along the canal system, downwards,
+<246>towards the ocean floor, or upwards, directly into the huge, looming area of
+dark water above your head.<0>
+~
+rf 0
+st 8
+n 27555
+e 27557
+u 27149
+d 27256
+
+$room
+vn 27557
+nm <252>Ota'ar Dar Market/Arena Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market canton, to the north and east, and its arena canton, to the
+<241>southwest. The high canal walls prevent access from here to the arena canton,
+<244>but the wall to the east looks a little lower than usual--perhaps you could
+<246>climb or fly over it? You may also travel south or west, further along the
+canal system, downwards, towards the ocean floor, or upwards, directly into the
+huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27608
+enm wall
+elo 9
+s 27558
+w 27556
+u 27149
+d 27257
+
+$room
+vn 27558
+nm <252>Ota'ar Dar Market/Arena Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market canton, to the northeast, and its arena canton, to the south and
+<241>west. The high canal walls prevent access from here to either canton, but
+<244>you may travel north, further along the canal system, downwards, towards the
+<246>ocean floor, upwards, directly into the huge, looming area of dark water above
+your head, or east, where you can see the area above the bridge that connects the
+cantons to each other.<0>
+~
+rf 0
+st 8
+n 27557
+e 27607
+u 27148
+d 27258
+
+$room
+vn 27559
+nm <252>Ota'ar Dar Canals South Junction, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in the large canal junction
+<238>that exists between Ota'ar Dar's military, arena, market, and southern
+<241>residential cantons. The high canal walls prevent access from here to any of
+<244>the cantons, but you can still travel north, south, or east, further along the
+<246>canal system, downwards, towards the ocean floor, or upwards, directly into
+the huge, looming area of dark water above your head.<0>
+~
+rf 4
+st 8
+n 27561
+e 27560
+s 27553
+u 27144
+d 27259
+
+$room
+vn 27560
+nm <252>Ota'ar Dar Canals South Junction, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in the large canal junction
+<238>that exists between Ota'ar Dar's military, arena, market, and southern
+<241>residential cantons. The high canal walls prevent access from here to any of
+<244>the cantons, but you can still travel north, south, or west, further along the
+<246>canal system, downwards, towards the ocean floor, or upwards, directly into the
+huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27562
+s 27554
+w 27559
+u 27144
+d 27260
+
+$room
+vn 27561
+nm <252>Ota'ar Dar Canals South Junction, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in the large canal junction
+<238>that exists between Ota'ar Dar's military, arena, market, and southern
+<241>residential cantons. The high canal walls prevent access from here to any of
+<244>the cantons, but you can still travel east, south, or west, further along the
+<246>canal system, downwards, towards the ocean floor, or upwards, directly into the
+huge, looming area of dark water above your head.<0>
+~
+rf 4
+st 8
+e 27562
+s 27559
+w 27567
+u 27147
+d 27261
+
+$room
+vn 27562
+nm <252>Ota'ar Dar Canals South Junction, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in the large canal junction
+<238>that exists between Ota'ar Dar's military, arena, market, and southern
+<241>residential cantons. The high canal walls prevent access from here to any of
+<244>the cantons, but you can still travel east, south, or west, further along the
+<246>canal system, downwards, towards the ocean floor, or upwards, directly into the
+huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27563
+s 27560
+w 27561
+u 27147
+d 27262
+
+$room
+vn 27563
+nm <252>Ota'ar Dar Market/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market canton, to the south and east, and its southern residential
+<241>canton, to the northwest. The high canal walls prevent access from here to
+<244>either canton, but you may travel north or west, further along the canal
+<246>system, downwards, towards the ocean floor, or upwards, directly into the
+huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27564
+w 27562
+u 27147
+d 27263
+
+$room
+vn 27564
+nm <252>Ota'ar Dar Market/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market canton, to the east, and its southern residential canton, to the
+<241>west. The high canal walls prevent access from here to either canton, but you
+<244>may travel north or south, further along the canal system, downwards, towards
+<246>the ocean floor, or upwards, directly into the huge, looming area of dark water
+above your head.<0>
+~
+rf 0
+st 8
+n 27565
+s 27563
+u 27134
+d 27264
+
+$room
+vn 27565
+nm <252>Ota'ar Dar Market/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market canton, to the southeast, and its southern residential canton, to
+<241>the north and west. The high canal walls prevent access from here to either
+<244>canton, but you may travel east or south, further along the canal system,
+<246>downwards, towards the ocean floor, or upwards, directly into the huge, looming
+area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27566
+s 27564
+u 27135
+d 27265
+
+$room
+vn 27566
+nm <252>Ota'ar Dar Market/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market canton, to the south and east, and its southern residential
+<241>canton, to the northwest. The high canal walls prevent access from here to
+<244>either canton, but you may travel west, further along the canal system,
+<246>upwards, directly into the huge, looming area of dark water above your head,
+downwards, towards the ocean floor, or north, to the area above the bridge
+connecting the two cantons.<0>
+~
+rf 0
+st 8
+n 27653
+w 27565
+u 27135
+d 27266
+
+$room
+vn 27567
+nm <252>Ota'ar Dar Military/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's military canton, to the south and west, and its southern residential
+<241>canton, to the northeast. The high canal walls prevent access from here to
+<244>either canton, but you may travel north or east, further along the canal
+<246>system, downwards, towards the ocean floor, or upwards, directly into the huge,
+looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27568
+e 27561
+u 27147
+d 27267
+
+$room
+vn 27568
+nm <252>Ota'ar Dar Military/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's military canton, to the southwest, and its southern residential canton,
+<241>to the north and east. The high canal walls prevent access from here to
+<244>either canton, but you may travel south or west, further along the canal
+<246>system, downwards, towards the ocean floor, or upwards, directly into the huge,
+looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+s 27567
+w 27569
+u 27134
+d 27268
+
+$room
+vn 27569
+nm <252>Ota'ar Dar Military/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's military canton, to the south and west, and its southern residential
+<241>canton, to the northeast. The high canal walls prevent access from here to
+<244>either canton, but you may travel north or east, further along the canal
+<246>system, downwards, towards the ocean floor, or upwards, directly into the huge,
+looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27570
+e 27568
+u 27134
+d 27269
+
+$room
+vn 27570
+nm <252>Ota'ar Dar Military/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's military canton, to the southwest, and its southern residential canton,
+<241>to the north and east. The high canal walls prevent access from here to
+<244>either canton, but you may travel south or west, further along the canal
+<246>system, downwards, towards the ocean floor, or upwards, directly into the
+huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+s 27569
+w 27571
+u 27135
+d 27270
+
+$room
+vn 27571
+nm <252>Ota'ar Dar Military/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's military canton, to the south and west, and its southern residential
+<241>canton, to the northeast. The high canal walls prevent access from here to
+<244>either canton, but you may travel north or east, further along the canal
+<246>system, downwards, towards the ocean floor, or upwards, directly into the huge,
+looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27572
+e 27570
+u 27135
+d 27271
+
+$room
+vn 27572
+nm <252>Ota'ar Dar Military/Southern Residential/Old City Centre Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's military canton, to the southwest, its southern residential canton, to
+<241>the east, and the old city centre, to the north. The high canal walls prevent
+<244>access from here to the old city centre or either canton, but you may travel
+<246>south or west, further along the canal system, downwards, towards the ocean
+floor, or upwards, directly into the huge, looming area of dark water above
+your head. To the north you see the area above the bridge that connects the
+southern residential canton to the old city centre, but a large iron grate
+prevents access to it from here.<0>
+~
+rf 0
+st 8
+s 27571
+w 27573
+u 27136
+d 27272
+
+$room
+vn 27573
+nm <252>Ota'ar Dar Military/Old City Centre Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's military canton, to the south, and the old city centre, to the north.
+<241>The high canal walls prevent access from here to the old city centre or the
+<244>canton, but you may travel east or west, further along the canal system,
+<246>downwards, towards the ocean floor, or upwards, directly into the huge, looming
+area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27572
+w 27574
+u 27136
+d 27273
+
+$room
+vn 27574
+nm <252>Ota'ar Dar Military/Old City Centre Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's military canton, to the southeast, and the old city centre, to the north
+<241>and west. The high canal walls prevent access from here to the old city centre
+<244>or the canton, but you may travel east or south, further along the canal
+<246>system, downwards, towards the ocean floor, or upwards, directly into the huge,
+looming area of dark water above your head. <0>
+~
+rf 0
+st 8
+e 27573
+s 27575
+u 27136
+d 27274
+
+$room
+vn 27575
+nm <252>Ota'ar Dar Military/Old City Centre Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's military canton, to the south and east, and the old city centre, to the
+<241>west. The high canal walls prevent access from here to the old city centre
+<244>or the canton, but you may travel north, further along the canal system,
+<246>downwards, towards the ocean floor, or upwards, directly into the huge, looming
+area of dark water above your head. To the west you see the area above the bridge
+that connects Ota'ar Dar's military canton to the old city centre, but a large iron
+grate prevents access to it from here.<0>
+~
+rf 0
+st 8
+n 27574
+u 27135
+d 27275
+
+$room
+vn 27607
+nm Arena Way Eastbridge, Upper
+de
+<21>You float about 4 metres above the bridge that connects Ota'ar Dar's arena
+<27>canton to its market canton. The upper market canton gates lie to the north,
+<33>while the arena canton gates loom southward. To the west you may venture
+<39>into the upper part of the deep canal system which separates Ota'ar Dar's
+<45>cantons from each other, you can swim upwards, directly into the huge, looming
+area of dark water above you, or head downwards, towards the ocean floor.
+To the east a huge iron grate prevents travel out into the open ocean.
+
+A large SIGN has been nailed to the arena canton gates.<0><0>
+~
+rf 0
+st 8
+n 27608
+nnm gate
+nlo 8
+s 27543
+snm gate
+slo 8
+w 27558
+u 27139
+d 27307
+ed note sign letter writing notice
+O===============================O
+| Be it known the Arena is for  |
+| the enjoyment of Ota'ar Dar   |
+| CITIZENS only. Visitors are   |
+| likely to find themselves     |
+| unwilling participants in the |
+| games, should they fail to    |
+| heed this generous warning.   |
+|                               |
+| --The Prince                  |
+O===============================O
+~
+
+$room
+vn 27653
+nm Malana Bridge, Upper
+de
+<21>You float about 4 metres above the bridge that connects Ota'ar Dar's southern
+<27>residential canton to its market canton. The upper market canton gates lie to ,
+<33>the east while the southern residential canton gates loom westward. To the north
+<39>and south you may venture into the upper part of the deep canal system which
+<45>separates Ota'ar Dar's cantons from each other, you can go downwards, towards
+the ocean floor, or you can swim upwards, directly into the huge, looming area
+of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27654
+e 27636
+enm gate
+elo 8
+s 27566
+w 27668
+wnm gate
+wlo 8
+u 27135
+d 27353
+
+$room
+vn 27654
+nm <252>Ota'ar Dar Market/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market canton, to the east, and its southern residential canton, to the
+<241>west. The high canal walls prevent access from here to either canton, but you
+<244>may travel north, further along the canal system, downwards, towards the ocean
+<246>floor, upwards, directly into the huge, looming area of dark water above your
+head, or south, to the area above the bridge linking the two cantons.<0>
+~
+rf 0
+st 8
+n 27655
+s 27653
+u 27136
+d 27354
+
+$room
+vn 27655
+nm <252>Ota'ar Dar Market/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market canton, to the east, and its southern residential canton, to the
+<241>west. The high canal walls prevent access from here to either canton, but you
+<244>may travel north or south, further along the canal system, downwards, towards
+<246>the ocean floor, or upwards, directly into the huge, looming area of dark
+water above your head.<0>
+~
+rf 0
+st 8
+n 27656
+s 27654
+u 27132
+d 27355
+
+$room
+vn 27656
+nm <252>Ota'ar Dar Canals Central Junction, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in the small canal junction
+<238>that exists between Ota'ar Dar's southern residential, northern residential,
+<241>market, and prince's cantons. The high canal walls prevent access from here
+<244>to any of the cantons, but you can still travel north, south, east, or west
+<246>further along the canal system, downwards, towards the ocean floor, or upwards,
+directly into the huge, looming area of dark water above your head.<0>
+~
+rf 4
+st 8
+n 27663
+e 27659
+s 27655
+w 27657
+u 27128
+d 27356
+
+$room
+vn 27657
+nm <252>Ota'ar Dar Northern/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern and southern residential cantons. The high canal walls prevent
+<241>access from here to either canton, but you may travel north, west or east,
+<244>further along the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27662
+e 27656
+w 27658
+u 27128
+d 27357
+
+$room
+vn 27658
+nm <252>Ota'ar Dar Northern/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern and southern residential cantons. The high canal walls prevent
+<241>access from here to either canton, but you may travel north or east,
+<244>further along the canal system, downwards, towards the ocean floor, upwards,
+<246>directly into the huge, looming area of dark water above your head, or west,
+to the area above the bridge connecting the two cantons.<0>
+~
+rf 0
+st 8
+n 27661
+e 27657
+w 27688
+u 27128
+d 27358
+
+$room
+vn 27659
+nm <252>Ota'ar Dar Market/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market and prince's cantons. The high canal walls prevent access from
+<241>here to either canton, but you may travel north, west or east, further along
+<244>the canal system, downwards, towards the ocean floor, or upwards, directly into
+<246>the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27664
+e 27660
+w 27656
+u 27128
+d 27359
+
+$room
+vn 27660
+nm <252>Ota'ar Dar Market/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market and prince's cantons. The high canal walls prevent access from
+<241>here to either canton, but you may travel north or west, further along the
+<244>canal system, downwards, towards the ocean floor, upwards, directly into the
+<246>huge, looming area of dark water above your head, or east, to the area above
+the long bridge connecting the cantons.<0>
+~
+rf 0
+st 8
+n 27665
+e 27719
+w 27659
+u 27130
+d 27360
+
+$room
+vn 27661
+nm <252>Ota'ar Dar Northern/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern and southern residential cantons. The high canal walls prevent
+<241>access from here to either canton, but you may travel south or east,
+<244>further along the canal system, downwards, towards the ocean floor, upwards,
+<246>directly into the huge, looming area of dark water above your head, or west,
+to the area above the bridge connecting the two cantons.<0>
+~
+rf 0
+st 8
+e 27662
+s 27658
+w 27689
+u 27128
+d 27361
+
+$room
+vn 27662
+nm <252>Ota'ar Dar Northern/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern and southern residential cantons. The high canal walls prevent
+<241>access from here to either canton, but you may travel south, west or east,
+<244>further along the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27663
+s 27657
+w 27661
+u 27128
+d 27362
+
+$room
+vn 27663
+nm <252>Ota'ar Dar Canals Central Junction, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in the small canal junction
+<238>that exists between Ota'ar Dar's southern residential, northern residential,
+<241>market, and prince's cantons. The high canal walls prevent access from here
+<244>to any of the cantons, but you can still travel north, south, east, or west
+<246>further along the canal system, downwards, towards the ocean floor, or
+upwards, directly into the huge, looming area of dark water above your head.<0>
+~
+rf 4
+st 8
+n 27666
+e 27664
+s 27656
+w 27662
+u 27128
+d 27363
+
+$room
+vn 27664
+nm <252>Ota'ar Dar Market/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market and prince's cantons. The high canal walls prevent access from
+<241>here to either canton, but you may travel south, west or east, further along
+<244>the canal system, downwards, towards the ocean floor, or upwards, directly into
+<246>the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27665
+s 27659
+w 27663
+u 27128
+d 27364
+
+$room
+vn 27665
+nm <252>Ota'ar Dar Market/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market and prince's cantons. The high canal walls prevent access from
+<241>here to either canton, but you may travel south or west, further along the
+<244>canal system, downwards, towards the ocean floor, upwards, directly into the
+<246>huge, looming area of dark water above your head, or east, to the area above
+the long bridge connecting the cantons.<0>
+~
+rf 0
+st 8
+e 27720
+s 27660
+w 27664
+u 27130
+d 27365
+
+$room
+vn 27666
+nm <252>Ota'ar Dar Northern Residential/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern residential canton, to the west, and the prince's canton, to the
+<241>east. The high canal walls prevent access from here to either canton, but you
+<244>may travel north or south, further along the canal system, downwards, towards
+<246>the ocean floor, or upwards, directly into the huge, looming area of dark water
+above your head.<0>
+~
+rf 0
+st 8
+n 27667
+s 27663
+u 27128
+d 27366
+
+$room
+vn 27667
+nm <252>Ota'ar Dar Northern Residential/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern residential canton, to the west, and the prince's canton, to the
+<241>east. The high canal walls prevent access from here to either canton, but you
+<244>may travel south, further along the canal system, downwards, towards the ocean
+<246>floor, upwards, directly into the huge, looming area of dark water above your
+head, or north, to the area above the bridge connecting the cantons.<0>
+~
+rf 0
+st 8
+n 27718
+s 27666
+u 27128
+d 27367
+
+$room
+vn 27688
+nm Residential Bridge South, Upper
+de
+<21>You float about 4 metres above the long bridge that connects Ota'ar Dar's
+<27>southern and northern residential cantons to each other. The upper southern
+<33>residential gates lie to your immediate south, while the northern ones lie some
+<39>distance to the north. To the east and west you may venture into the upper part
+<45>of the deep canal system which separates Ota'ar Dar's cantons from each other,
+you may travel downwards, towards the ocean floor, or you can swim upwards,
+directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27689
+e 27658
+s 27685
+snm gate
+slo 8
+w 27690
+u 27128
+d 27388
+
+$room
+vn 27689
+nm Residential Bridge North, Upper
+de
+<21>You float about 4 metres above the long bridge that connects Ota'ar Dar's
+<27>southern and northern residential cantons to each other. The upper northern
+<33>residential gates lie to your immediate north, while the southern ones lie some
+<39>distance to the south. To the east and west you may venture into the upper part
+<45>of the deep canal system which separates Ota'ar Dar's cantons from each other,
+you can travel downwards, towards the ocean floor, or you can swim upwards,
+directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27698
+nnm gate
+nlo 8
+e 27661
+s 27688
+w 27697
+u 27128
+d 27389
+
+$room
+vn 27690
+nm <252>Ota'ar Dar Northern/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern and southern residential cantons. The high canal walls prevent
+<241>access from here to either canton, but you may travel north or west,
+<244>further along the canal system, downwards, towards the ocean floor, upwards,
+<246>directly into the huge, looming area of dark water above your head, or east,
+to the area above the bridge connecting the two cantons.<0>
+~
+rf 0
+st 8
+n 27697
+e 27688
+w 27691
+u 27128
+d 27390
+
+$room
+vn 27691
+nm <252>Ota'ar Dar Northern/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern and southern residential cantons. The high canal walls prevent
+<241>access from here to either canton, but you may travel north, west or east,
+<244>further along the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27696
+e 27690
+w 27692
+u 27128
+d 27391
+
+$room
+vn 27692
+nm Ota'ar Dar Old City Centre/Southern Residential Canton Canal, Upper
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's southern residential canton and the old city centre. The high canal walls
+<241>and the old city's fortifications prevent access from here to the canton or the
+<244>old city centre, but you may travel north, east or south, further along the
+<246>canal system, downwards, towards the ocean floor, or upwards, directly into the
+huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27694
+e 27691
+s 27693
+u 27128
+d 27392
+
+$room
+vn 27693
+nm Ota'ar Dar Old City Centre/Southern Residential Canton Canal, Upper
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's southern residential canton and the old city centre. The high canal walls
+<241>and the old city's fortifications prevent access from here to the canton or the
+<244>old city centre, but you may travel north, further along the canal system,
+<246>downwards, towards the ocean floor, or upwards, directly into the huge, looming
+area of dark water above your head. To the south you see the area above the
+bridge that connects the southern residential canton to the old city centre,
+but a large iron grate prevents access to it from here.<0>
+~
+rf 0
+st 8
+n 27692
+u 27132
+d 27393
+
+$room
+vn 27694
+nm Ota'ar Dar Old City Centre/Northern Residential Canton Canal, Upper
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern residential canton and the old city centre. The high canal walls
+<241>and the old city's fortifications prevent access from here to the canton or the
+<244>old city centre, but you may travel north, east or south, further along the
+<246>canal system, downwards, towards the ocean floor, or upwards, directly into
+the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27695
+e 27696
+s 27692
+u 27128
+d 27394
+
+$room
+vn 27695
+nm Ota'ar Dar Old City Centre/Northern Residential Canton Canal, Upper
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern residential canton and the old city centre. The high canal walls
+<241>and the old city's fortifications prevent access from here to the canton or the
+<244>old city centre, but you may travel south, further along the canal system,
+<246>downwards, towards the ocean floor, or upwards, directly into the huge,
+looming area of dark water above your head. To the north you see the area above
+the bridge that connects the northern residential canton to the old city
+centre, but a large iron grate prevents access to it from here.<0>
+~
+rf 0
+st 8
+s 27694
+u 27128
+d 27395
+
+$room
+vn 27696
+nm <252>Ota'ar Dar Northern/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern and southern residential cantons. The high canal walls prevent
+<241>access from here to either canton, but you may travel south, west or east,
+<244>further along the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27697
+s 27691
+w 27694
+u 27128
+d 27396
+
+$room
+vn 27697
+nm <252>Ota'ar Dar Northern/Southern Residential Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern and southern residential cantons. The high canal walls prevent
+<241>access from here to either canton, but you may travel south or west,
+<244>further along the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming  area of dark water above your head, or east,
+to the area above the bridge connecting the two cantons.<0>
+~
+rf 0
+st 8
+e 27689
+s 27690
+w 27696
+u 27128
+d 27397
+
+$room
+vn 27718
+nm Stately Way Bridge, Upper
+de
+<21>You float about 4 metres above the bridge that connects the prince's canton to
+<27>the northern residential canton. The prince's impressive canton gates lie to
+<33>the east, while the northern residential canton gates lie westward. To the north
+<39>and south you may venture into the upper part of the deep canal system which
+<45>separates Ota'ar Dar's cantons from each other, downwards, towards the ocean
+floor, or you can swim upwards, directly into the huge, looming area of dark water
+just above your head.<0>
+~
+rf 0
+st 8
+n 27744
+e 27739
+enm gate
+elo 8
+s 27667
+w 27712
+wnm gate
+wlo 8
+u 27128
+d 27418
+
+$room
+vn 27719
+nm Prince's Cross Bridge South, Upper
+de
+<21>You float about 4 metres above the long bridge that connects the prince's canton
+<27>to the market canton. The prince's impressive canton gates lie some distance to
+<33>the north, while the southern market ones are immediately to your south. To the
+<39>east and west you may venture into the upper part of the deep canal system that
+<45>separates Ota'ar Dar's cantons from each other, downwards, towards the ocean
+floor, or you can swim upwards, directly into the huge, looming area of dark
+water above your head.<0>
+~
+rf 0
+st 8
+n 27720
+e 27721
+s 27649
+snm gate
+slo 8
+w 27660
+u 27130
+d 27419
+
+$room
+vn 27720
+nm Prince's Cross Bridge North, Upper
+de
+<21>You float about 4 metres above the long bridge that connects the prince's canton
+<27>to the market canton. The prince's impressive canton gates lie immediately to
+<33>the north, while the southern market ones are some distance from here, to your
+<39>south. To the east and west you may venture into the upper part of the deep
+<45>canal system that separates Ota'ar Dar's cantons from each other, you can travel
+downwards, towards the ocean floor, or you can swim up, directly into the huge,
+looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27727
+nnm gate
+nlo 8
+e 27724
+s 27719
+w 27665
+u 27130
+d 27420
+
+$room
+vn 27721
+nm <252>Ota'ar Dar Market/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market and prince's cantons. The high canal walls prevent access from
+<241>here to either canton, but you may travel north or east, further along the
+<244>canal system, downwards, towards the ocean floor, or upwards, directly into the
+<246>huge, looming area of dark water above your head, or west, to the area above
+the long bridge connecting the cantons.<0>
+~
+rf 0
+st 8
+n 27724
+e 27722
+w 27719
+u 27130
+d 27421
+
+$room
+vn 27722
+nm <252>Ota'ar Dar Market/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market and prince's cantons. The high canal walls prevent access from
+<241>here to either canton, but you may travel north, west or east, further along the
+<244>canal system, downwards, towards the ocean floor, or upwards, directly into
+<246>the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27725
+e 27723
+w 27721
+u 27130
+d 27422
+
+$room
+vn 27723
+nm <252>Ota'ar Dar Market/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market and prince's cantons. The high canal walls prevent access from
+<241>here to either canton, but you may travel north or west, further along the
+<244>canal system, downwards, towards the ocean floor, or upwards, directly into the
+<246>huge, looming area of dark water above your head. To the immediate east a huge
+iron grate has been installed to block access to the open ocean.<0>
+~
+rf 0
+st 8
+n 27726
+w 27722
+u 27137
+d 27423
+
+$room
+vn 27724
+nm <252>Ota'ar Dar Market/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market and prince's cantons. The high canal walls prevent access from
+<241>here to either canton, but you may travel south or east, further along the
+<244>canal system, downwards, towards the ocean floor, or upwards, directly into the
+<246>huge, looming area of dark water above your head, or west, to the area above
+the long bridge connecting the cantons.<0>
+~
+rf 0
+st 8
+e 27725
+s 27721
+w 27720
+u 27130
+d 27424
+
+$room
+vn 27725
+nm <252>Ota'ar Dar Market/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market and prince's cantons. The high canal walls prevent access from
+<241>here to either canton, but you may travel south, west or east, further along the
+<244>canal system, downwards, towards the ocean floor, or upwards, directly into the
+<246>huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27726
+s 27722
+w 27724
+u 27130
+d 27425
+
+$room
+vn 27726
+nm <252>Ota'ar Dar Market/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's market and prince's cantons. The high canal walls prevent access from
+<241>here to either canton, but you may travel south or west, further along the
+<244>canal system, down to the ocean floor, or upwards, directly into the huge,
+<246>looming area of dark water above your head. To the immediate east a huge iron
+grate has been installed to block access to the open ocean.<0>
+~
+rf 0
+st 8
+s 27723
+w 27725
+u 27137
+d 27426
+
+$room
+vn 27744
+nm <252>Ota'ar Dar Northern Residential/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern residential canton, to the southwest, and the prince's canton,
+<241>to the north and east. The high canal walls prevent access from here to either
+<244>canton, but you may travel north, further along the canal system, downwards,
+<246>towards the ocean floor, upwards, directly into the huge, looming area of dark
+water above your head, or south, to the area above the bridge connecting the cantons.<0>
+~
+rf 0
+st 8
+s 27718
+w 27745
+u 27128
+d 27444
+
+$room
+vn 27745
+nm <252>Ota'ar Dar Northern Residential/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern residential canton, to the west and south, and the prince's
+<241>canton, to the northeast. The high canal walls prevent access from here to
+<244>either canton, but you may travel north or east, further along the canal
+<246>system, downwards, towards the ocean floor, or upwards, directly into the huge,
+looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27746
+e 27744
+u 27128
+d 27445
+
+$room
+vn 27746
+nm <252>Ota'ar Dar Northern Residential/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern residential canton, to the west, and the prince's canton, to
+<241>the east. The high canal walls prevent access from here to either canton, but
+<244>you may travel north or south, further along the canal system, downwards,
+<246>towards the ocean floor, or upwards, directly into the huge, looming area of
+dark water above your head.<0>
+~
+rf 0
+st 8
+n 27747
+s 27745
+d 27446
+
+$room
+vn 27747
+nm <252>Ota'ar Dar Northern Residential/Prince's Canton Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern residential canton, to the southwest, and the prince's canton,
+<241>to the north and east. The high canal walls prevent access from here to either
+<244>canton, but you may travel south or west, further along the canal system,
+<246>downwards, towards the ocean floor, or upwards, directly into the huge, looming
+area of dark water above your head.<0>
+~
+rf 0
+st 8
+s 27746
+w 27748
+u 27128
+d 27447
+
+$room
+vn 27748
+nm <252>Ota'ar Dar/Omu Canals North Junction, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in the large canal junction
+<238>that exists between Ota'ar Dar's northern residential canton, prince's canton,
+<241>and the Grung city of Omu. The high canal walls prevent access from here to any
+<244>of the cantons or Omu, but you can still travel north, west, or east further
+<246>along the canal system, downwards, towards the ocean floor, or upwards,
+directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27759
+e 27747
+w 27749
+u 27128
+d 27448
+
+$room
+vn 27749
+nm <252>Ota'ar Dar/Omu Canals North Junction, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in the large canal junction
+<238>that exists between Ota'ar Dar's northern residential canton, prince's canton,
+<241>and the Grung city of Omu. The high canal walls prevent access from here to any
+<244>of the cantons or Omu, but you can still travel north, west, or east further
+<246>along the canal system, downwards, towards the ocean floor, or upwards,
+directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27760
+e 27748
+w 27750
+u 27128
+d 27449
+
+$room
+vn 27750
+nm <252>Ota'ar Dar Northern Residential/Omu Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar Dar's
+<238>northern residential canton and the Grung city of Omu. The high canal walls
+<241>prevent access from here to either canton, but you may travel east or south,
+<244>further along the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27749
+s 27751
+u 27128
+d 27450
+
+$room
+vn 27751
+nm <252>Ota'ar Dar Northern Residential/Omu Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar Dar's
+<238>northern residential canton and the Grung city of Omu. The high canal walls
+<241>prevent access from here to either canton, but you may travel north or west,
+<244>further along the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27750
+w 27752
+d 27451
+
+$room
+vn 27752
+nm <252>Ota'ar Dar Northern Residential/Omu Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar Dar's
+<238>northern residential canton and the Grung city of Omu. The high canal walls
+<241>prevent access from here to either canton, but you may travel south or east,
+<244>further along the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27751
+s 27753
+u 27128
+d 27452
+
+$room
+vn 27753
+nm <252>Ota'ar Dar Northern Residential/Omu Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar Dar's
+<238>northern residential canton and the Grung city of Omu. The high canal walls
+<241>prevent access from here to either canton, but you may travel north or west,
+<244>further along the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27752
+w 27754
+u 27128
+d 27453
+
+$room
+vn 27754
+nm <252>Ota'ar Dar Northern Residential/Omu Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar Dar's
+<238>northern residential canton and the Grung city of Omu. The high canal walls
+<241>prevent access from here to either canton, but you may travel south or east,
+<244>further along the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27753
+s 27755
+u 27128
+d 27454
+
+$room
+vn 27755
+nm <252>Ota'ar Dar Northern Residential/Omu/Old City Centre Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's northern residential canton, the Grung city of Omu, and the centre of the
+<241>old city. The high canal walls and the old city's fortifications prevent access
+<244>from here to the canton, Omu, or the old city centre itself, but you may travel
+<246>north or west, further along the canal system, downwards, towards the ocean
+floor, or upwards, directly into the huge, looming area of darkness in the water
+above. To the south you see the bridge that connects the old city centre to
+Ota'ar Dar's northern residential canton, but a large iron grate prevents
+access to it from here.<0>
+~
+rf 0
+st 8
+n 27754
+w 27756
+u 27128
+d 27455
+
+$room
+vn 27756
+nm <252>Omu/Old City Centre Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between the
+<238>Grung city of Omu and the centre of the old city. The high canal walls and the
+<241>old city's fortifications prevent access from here to Omu, or the old city
+<244>centre itself, but you may travel east or west, further along the canal system,
+<246>downwards, towards the ocean floor, or upwards, directly into the huge, looming
+area of darkness in the water above.<0>
+~
+rf 0
+st 8
+e 27755
+w 27757
+d 27456
+
+$room
+vn 27757
+nm <252>Omu/Old City Centre Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between the
+<238>Grung city of Omu and the centre of the old city. The high canal walls and the
+<241>old city's fortifications prevent access from here to Omu, or the old city
+<244>centre itself, but you may travel north or east, further along the canal system,
+<246>downwards, towards the ocean floor, or upwards, directly into the huge, looming
+area of darkness in the water above.<0>
+~
+rf 0
+st 8
+n 27758
+e 27756
+u 27128
+d 27457
+
+$room
+vn 27758
+nm <252>Omu/Old City Centre Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between the
+<238>Grung city of Omu and the centre of the old city. The high canal walls and the
+<241>old city's fortifications prevent access from here to Omu, or the old city
+<244>centre itself, but you may travel south, further along the canal system,
+<246>downwards, towards the ocean floor, or upwards, directly into the huge, looming
+area of darkness in the water above. To the west you see the area above the
+bridge that connects Omu to the old city centre, but a large iron grate seals
+off access to it from here.<0>
+~
+rf 0
+st 8
+s 27757
+u 27128
+d 27458
+
+$room
+vn 27759
+nm <252>Ota'ar Dar/Omu Canals North Junction, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in the large canal junction
+<238>that exists between Ota'ar Dar's northern residential canton, prince's canton,
+<241>and the Grung city of Omu. The high canal walls prevent access from here to any
+<244>of the cantons or Omu, but you can still travel north, west, or south further
+<246>along the canal system, downwards, towards the ocean floor, or upwards,
+directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27761
+s 27748
+w 27760
+u 27128
+d 27459
+
+$room
+vn 27760
+nm <252>Ota'ar Dar/Omu Canals North Junction, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in the large canal junction
+<238>that exists between Ota'ar Dar's northern residential canton, prince's canton,
+<241>and the Grung city of Omu. The high canal walls prevent access from here to any
+<244>of the cantons or Omu, but you can still travel north, south, or east further
+<246>along the canal system, downwards, towards the ocean floor, or upwards,
+directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+n 27766
+e 27759
+s 27749
+u 27128
+d 27460
+
+$room
+vn 27761
+nm <252>Ota'ar Dar/Omu Canals North Junction, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in the large canal junction
+<238>that exists between Ota'ar Dar's northern residential canton, prince's canton,
+<241>and the Grung city of Omu. The high canal walls prevent access from here to any
+<244>of the cantons or Omu, but you can still travel south, west, or east further
+<246>along the canal system, downwards, towards the ocean floor, or upwards,
+directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27762
+s 27759
+w 27766
+u 27128
+d 27461
+
+$room
+vn 27762
+nm <252>Ota'ar Dar Prince's Canton/Omu Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's prince's canton and the Grung city of Omu. The high canal walls prevent
+<241>access from here to the canton or Omu, but you may travel north or west,
+<244>further along the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 8
+n 27763
+w 27761
+u 27128
+d 27462
+
+$room
+vn 27763
+nm <252>Ota'ar Dar Prince's Canton/Omu Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's prince's canton and the Grung city of Omu. The high canal walls prevent
+<241>access from here to the canton or Omu, but you may travel south or east,
+<244>further along the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 8
+e 27764
+s 27762
+u 27128
+d 27463
+
+$room
+vn 27764
+nm <252>Ota'ar Dar Prince's Canton/Omu Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's prince's canton and the Grung city of Omu. The high canal walls prevent
+<241>access from here to the canton or Omu, but you may travel north or west,
+<244>further along the canal system, downwards, towards the ocean floor, or upwards,
+<246>directly into the huge, looming area of darkness in the water above.<0>
+~
+rf 0
+st 8
+n 27765
+w 27763
+u 27128
+d 27464
+
+$room
+vn 27765
+nm <252>Ota'ar Dar Prince's Canton/Omu Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between Ota'ar
+<238>Dar's prince's canton and the Grung city of Omu. The high canal walls prevent
+<241>access from here to the canton or Omu, but you may travel south, further along
+<244>the canal system, downwards, towards the ocean floor, or upwards, directly into
+<246>the huge, looming area of darkness in the water above. To your immediate east
+you see the area above the bridge that connects the prince's canton to Omu, but
+a large iron grate seals it off from the canal.<0>
+~
+rf 0
+st 8
+s 27764
+u 27128
+d 27465
+
+$room
+vn 27766
+nm <252>Ota'ar Dar/Omu Canals North Junction, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in the large canal junction
+<238>that exists between Ota'ar Dar's northern residential canton, prince's canton,
+<241>and the Grung city of Omu. The high canal walls prevent access from here to any
+<244>of the cantons or Omu, but you can still travel south, west, or east further
+<246>along the canal system, downwards, towards the ocean floor, or upwards,
+directly into the huge, looming area of dark water above your head.<0>
+~
+rf 0
+st 8
+e 27761
+s 27760
+w 27767
+u 27128
+d 27466
+
+$room
+vn 27767
+nm <252>Omu Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between the two
+<238>major cantons of the Grung city of Omu. The high canal walls prevent access to
+<241>Omu from here, but you may travel north or east, further along the canal system,
+<244>downwards, towards the ocean floor, or upwards, directly into the huge, looming
+<246>area of darkness in the water above.<0>
+~
+rf 0
+st 8
+n 27768
+e 27766
+u 27128
+d 27467
+
+$room
+vn 27768
+nm <252>Omu Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between the two
+<238>major cantons of the Grung city of Omu. The high canal walls prevent access to
+<241>Omu from here, but you may travel south or west, further along the canal system,
+<244>downwards, towards the ocean floor, or upwards, directly into the huge, looming
+<246>area of darkness in the water above.<0>
+~
+rf 0
+st 8
+s 27767
+w 27769
+u 27128
+d 27468
+
+$room
+vn 27769
+nm <252>Omu Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between the two
+<238>major cantons of the Grung city of Omu. The high canal walls prevent access to
+<241>Omu from here, but you may travel east or west, further along the canal system,
+<244>downwards, towards the ocean floor, or upwards, directly into the huge, looming
+<246>area of darkness in the water above.<0>
+~
+rf 0
+st 8
+e 27768
+w 27770
+u 27128
+d 27469
+
+$room
+vn 27770
+nm <252>Omu Canal, Upper<0>
+de
+<237>You float about 4 metres above the ocean floor, in a deep canal between the two
+<238>major cantons of the Grung city of Omu. The high canal walls prevent access to
+<241>Omu from here, but you may travel north and east, further along the canal system,
+<244>downwards, towards the ocean floor, or upwards, directly into the huge, looming
+<246>area of darkness in the water above.<0>
+~
+rf 0
+st 8
+n 28747
+e 27769
+u 27128
+d 27470
+
+$room
+vn 27810
+nm <202>A Mud-filled Underwater Tunnel<0>
+de
+<130>The water is thick with mud down here, and you have to feel your way carefully
+<94>through the very cramped and uncomfortable tunnel.  You wonder idly what could
+have stirred up this much sediment--and be keeping it stirred-up?<0>
+~
+rf 2061
+st 12
+e 27811
+u 27426
+unm puddle mud
+ulo 1
+
+$room
+vn 27811
+nm <202>A Mud-filled Underwater Tunnel<0>
+de
+<130>The water is thick with mud down here, and you have to feel your way carefully
+<94>through the narrow tunnel. You step on something... crunchy.<0>
+~
+rf 525
+st 12
+n 27812
+w 27810
+ed something crunchy
+Feeling your feet you deduce that the crunchy thing is also slimy... like humanoid
+remains.
+~
+
+$room
+vn 27812
+nm <202>An Underwater Cavern<0>
+de
+<130>You stand in an underwater cavern measuring roughly 10 metres square.  Piles of
+<94>animal and humanoid remains litter the ground and evidence of the feeding
+habits of some large carnivorous beast are everywhere.<0>
+~
+rf 8
+st 12
+s 27811
+
+$room
+vn 27813
+nm <45>The Dark Entrance to an Undersea Cave<0>
+de
+<24>This roughly-hewn undersea cave entrance has been carved out of the solid rock
+canal walls and directly into the sea bedrock.  It must have taken considerable
+physical effort, and you wonder what sorts of undersea creatures might be
+capable of such a feat.  The cavemouth leads directly downwards from here, or
+you can swim north, into Ota'ar Dar's canal network.<0>
+~
+rf 13
+st 8
+n 27247
+d 27814
+
+$room
+vn 27814
+nm <45>A Tunnel in an Undersea Cave
+de
+<24>You stand in a dark underwater cave that looks to have been roughly carved out
+of the sea bedrock. You can swim up, where it seems a little lighter, or south,
+deeper into the cavern.<0>
+~
+rf 9
+st 8
+s 27815
+u 27813
+
+$room
+vn 27815
+nm <45>A Tunnel in an Undersea Cave
+de
+<24>You stand in a dark underwater cave that looks to have been roughly carved out
+of the sea bedrock. You can swim west or north from this point.  A faint glow comes
+from the west.<0>
+~
+rf 9
+st 12
+n 27814
+w 27816
+
+$room
+vn 27816
+nm <51>A Large Chamber in an Undersea Cave<0>
+de
+<31>You stand in a large underwater chamber crudely carved out of the deep sea
+bedrock.  Signs of recent habitation are everywhere; your guess would be this
+chamber is the home of multiple large, moderately-intelligent aquatic bipedal
+humanoids. Violent and carnivorous ones.<0>
+
+<32>You can't help but notice that some of the bedrock looks to have been excavated
+recently and filled back in.<0>
+~
+rf 9
+st 12
+e 27815
+
+$room
+vn 27817
+nm <161>Entrance to an Underwater Cave<0>
+de
+<53>You stand in the mouth of a very large underwater cave, hidden at the base of a
+<54>huge bridge structure. It must be at least 10 metres high and 40 metres wide.
+<55>It looks to have been almost burned out of the sea bedrock; all of the cave
+<56>walls look heavily scorched and scarred. The exit, to your west, has been
+<57>covered by a huge heap of seaweed, but you should be able to fight your way
+through it if you'd like to leave. You can also head east, deeper into the cave
+system.<0>
+~
+rf 13
+st 12
+e 27818
+w 27465
+
+$room
+vn 27818
+nm <161>A Large Underwater Tunnel<0>
+de
+<53>You stand in the middle of a very large underwater tunnel, perhaps 10 metres
+<54>tall and 40 metres wide. It looks to have been almost burned out of the sea
+<55>bedrock; all of the cave walls look heavily scorched and scarred. You can head
+<56>west, towards what looks like an exit, or head deeper into the cave system, to
+<57>your east.<0>
+~
+rf 9
+st 12
+e 27819
+w 27817
+
+$room
+vn 27819
+nm <161>A Large Underwater Tunnel<0>
+de
+<53>You stand in the middle of a very large underwater tunnel, perhaps 10 metres
+<54>tall and 40 metres wide. It looks to have been almost burned out of the sea
+<55>bedrock; all of the cave walls look heavily scorched and scarred. You can head
+<56>west and north from here.<0>
+~
+rf 9
+st 12
+n 27820
+w 27818
+
+$room
+vn 27820
+nm <161>A Large Underwater Tunnel<0>
+de
+<53>You stand in the middle of a very large underwater tunnel, perhaps 10 metres
+<54>tall and 40 metres wide. It looks to have been almost burned out of the sea
+<55>bedrock; all of the cave walls look heavily scorched and scarred. You can head
+<56>south and east from here.<0>
+~
+rf 9
+st 12
+e 27821
+s 27819
+
+$room
+vn 27821
+nm <161>A Large Underwater Tunnel<0>
+de
+<53>You stand in the middle of a very large underwater tunnel, perhaps 10 metres
+<54>tall and 40 metres wide. It looks to have been almost burned out of the sea
+<55>bedrock; all of the cave walls look heavily scorched and scarred. You can head
+<56>west and east from here.<0>
+~
+rf 9
+st 12
+e 27822
+w 27820
+
+$room
+vn 27822
+nm <161>A Large Underwater Tunnel<0>
+de
+<53>You stand in the middle of a very large underwater tunnel, perhaps 10 metres
+<54>tall and 40 metres wide. It looks to have been almost burned out of the sea
+<55>bedrock; all of the cave walls look heavily scorched and scarred. You can head
+<56>west and east from here.<0>
+~
+rf 9
+st 12
+e 27823
+w 27821
+
+$room
+vn 27823
+nm <161>A Large Underwater Tunnel<0>
+de
+<53>You stand in the middle of a very large underwater tunnel, perhaps 10 metres
+<54>tall and 40 metres wide. It looks to have been almost burned out of the sea
+<55>bedrock; all of the cave walls look heavily scorched and scarred. You can head
+<56>west and north from here. It seems to be a little less dark to the north.<0>
+~
+rf 9
+st 12
+n 27824
+w 27822
+
+$room
+vn 27824
+nm <197>Underwater Tunnel, Before a Huge Chamber<0>
+de
+<54>You stand in the middle of a very large underwater tunnel, perhaps 10 metres
+<55>tall and 40 metres wide. It looks to have been almost burned out of the sea
+<56>bedrock; all of the cave walls look heavily scorched and scarred. To the north
+<57>you can see that the tunnel opens out into a huge, well-lit, and partially-air
+<93>filled chamber, while south the tunnel is completely submerged, like this part
+is, and much darker.<0>
+~
+rf 12
+st 12
+n 27826
+s 27823
+
+$room
+vn 27825
+nm <51>Huge Cave Chamber, Southwest<0>
+de
+<61>You stand in a huge underground cave chamber, several hundred metres wide and
+<62>perhaps 30 metres high, which is fairly well-lit by many kinds of colourful
+<63>bioluminescent fungi and bacteria. The chamber is only partially submerged,
+<27>and looks like a rocky island (in the chamber's centre) encircled by a 'moat'
+<26> of seawater.  You can follow the 'moat' to the north or east from here.<0>
+~
+rf 8
+st 6
+n 27828
+e 27826
+
+$room
+vn 27826
+nm <51>Huge Cave Chamber, South<0>
+de
+<61>You stand in a huge underground cave chamber, several hundred metres wide and
+<62>perhaps 30 metres high, which is fairly well-lit by many kinds of colourful
+<63>bioluminescent fungi and bacteria. The chamber is only partially submerged,
+<27>and looks like a rocky island (in the chamber's centre) that is encircled by
+<26>a 'moat' of seawater.  You can head towards the 'island' to the north, follow
+<25>the 'moat' to the west or east, or head into the tunnel to your south, to exit
+the chamber.<0>
+~
+rf 8
+st 6
+n 27829
+e 27827
+s 27824
+w 27825
+
+$room
+vn 27827
+nm <51>Huge Cave Chamber, Southeast<0>
+de
+<61>You stand in a huge underground cave chamber, several hundred metres wide and
+<62>perhaps 30 metres high, which is fairly well-lit by many kinds of colourful
+<63>bioluminescent fungi and bacteria. The chamber is only partially submerged,
+<27>and looks like a rocky island (in the chamber's centre) encircled by a 'moat'
+<26> of seawater.  You can follow the 'moat' to the north or west from here.<0>
+~
+rf 8
+st 6
+n 27830
+w 27826
+
+$room
+vn 27828
+nm <51>Huge Cave Chamber, West<0>
+de
+<61>You stand in a huge underground cave chamber, several hundred metres wide and
+<62>perhaps 30 metres high, which is fairly well-lit by many kinds of colourful
+<63>bioluminescent fungi and bacteria. The chamber is only partially submerged,
+<27>and looks like a rocky island (in the chamber's centre) that is encircled by
+<26>a 'moat' of seawater. From here you can head towards the 'island' to the east,
+<25>or follow the 'moat' to the north or south.<0>
+~
+rf 8
+st 6
+n 27831
+e 27829
+s 27825
+
+$room
+vn 27829
+nm <40>Rocky Island in the Huge Cave Chamber<0>
+de
+<26>You stand on what seems like a small, rocky island, in a large cave chamber,
+<25>deep underground. The rock of the 'island' is heavily scorched and scarred, as
+<24>if by some fire or terrible corrosive liquid, and the ground is littered with
+<23>animal and humanoid remains in various stages of having been consumed, burned,
+<22>or dismembered. It doesn't feel like the sort of place you ought to spend a
+lot of time, if you can help it. <0><23>You notice the earth here has been recently
+disturbed.<0><22>
+
+The 'island' is surrounded by what looks like a moat. You can reach the water
+by going north, east, south or west.<0>
+~
+rf 12
+st 5
+n 27832
+e 27830
+s 27826
+w 27828
+
+$room
+vn 27830
+nm <51>Huge Cave Chamber, East<0>
+de
+<61>You stand in a huge underground cave chamber, several hundred metres wide and
+<62>perhaps 30 metres high, which is fairly well-lit by many kinds of colourful
+<63>bioluminescent fungi and bacteria. The chamber is only partially submerged,
+<27>and looks like a rocky island (in the chamber's centre) that is encircled by
+<26>a 'moat' of seawater. From here you can head towards the 'island' to the west,
+<25>or follow the 'moat' to the north or south.<0>
+~
+rf 8
+st 6
+n 27833
+s 27827
+w 27829
+
+$room
+vn 27831
+nm <51>Huge Cave Chamber, Northwest<0>
+de
+<61>You stand in a huge underground cave chamber, several hundred metres wide and
+<62>perhaps 30 metres high, which is fairly well-lit by many kinds of colourful
+<63>bioluminescent fungi and bacteria. The chamber is only partially submerged,
+<27>and looks like a rocky island (in the chamber's centre) encircled by a 'moat'
+<26> of seawater.  You can follow the 'moat' to the south or east from here.<0>
+~
+rf 8
+st 6
+e 27832
+s 27828
+
+$room
+vn 27832
+nm <51>Huge Cave Chamber, North<0>
+de
+<61>You stand in a huge underground cave chamber, several hundred metres wide and
+<62>perhaps 30 metres high, which is fairly well-lit by many kinds of colourful
+<63>bioluminescent fungi and bacteria. The chamber is only partially submerged,
+<27>and looks like a rocky island (in the chamber's centre) that is encircled by
+<26>a 'moat' of seawater.  You can head towards the 'island' to the south, follow
+<25>the 'moat' to the west or east, or head into the tunnel to your north, to exit
+the chamber.<0>
+~
+rf 8
+st 6
+n 27834
+e 27833
+s 27829
+w 27831
+
+$room
+vn 27833
+nm <51>Huge Cave Chamber, Northeast<0>
+de
+<61>You stand in a huge underground cave chamber, several hundred metres wide and
+<62>perhaps 30 metres high, which is fairly well-lit by many kinds of colourful
+<63>bioluminescent fungi and bacteria. The chamber is only partially submerged,
+<27>and looks like a rocky island (in the chamber's centre) encircled by a 'moat'
+<26> of seawater.  You can follow the 'moat' to the south or west from here.<0>
+~
+rf 8
+st 6
+s 27830
+w 27832
+
+$room
+vn 27834
+nm <197>Cave Tunnel, Before a Huge Chamber<0>
+de
+<54>You stand in the middle of a very large cave tunnel, perhaps 40 metres
+<55>wide with a ceiling that disappears too high up for you to make out from here.
+<56>It looks to have been almost burned out of the bedrock; all of the cave walls
+<57>look heavily scorched and scarred. To the south you can see that the tunnel
+<93>opens out into a huge, well-lit, and partially-submerged chamber; you might also
+be able to travel up from here towards the ceiling if you're able to fly or
+levitate.<0>
+~
+rf 12
+st 5
+s 27832
+u 27835
+
+$room
+vn 27835
+nm <161>In an Underground Shaft, Floating in the Air<0>
+de
+<53>You float in the air, in a rocky underground shaft that runs a great distance
+<54>up and down. While you can't see the top of the shaft from here, the floor is
+<55>only 10 metres or so below you, and you can fly (or fall!) down to it if you
+<56>wish.  Otherwise, you can try flying further up.<0>
+~
+rf 9
+st 9
+u 27836
+d 27834
+
+$room
+vn 27836
+nm <161>In an Underground Shaft, Floating in the Air<0>
+de
+<53>You float in the air, in a rocky underground shaft that runs a great distance
+<54>up and down. While you can't see the bottom of the shaft from here, you spy a
+<55>large rocky ledge only a few metres above that you think you could fly up to
+<56>without too much trouble, otherwise you can fly (or fall!) down deeper into
+the gloom.<0>
+~
+rf 9
+st 9
+u 27837
+d 27835
+
+$room
+vn 27837
+nm <161>On A Rocky Ledge, Perched Above a Deep Shaft<0>
+de
+<53>You are in an underground cave complex, on a rocky ledge that gives way to a
+<54>deep up/down shaft that barrels deep into the gloom just below you.  You can
+<55>jump down into it (hope you can fly!) or travel in a more horizontal fashion
+<56>into the cave to your east.<0>
+~
+rf 9
+st 5
+e 27838
+d 27836
+
+$room
+vn 27838
+nm <161>A Large Underground Tunnel<0>
+de
+<53>You stand in the middle of a very large underground tunnel, perhaps 10 metres
+<54>tall and 40 metres wide. It looks to have been almost burned out of the bedrock;
+<55>all of the cave walls look heavily scorched and scarred. You can head west and
+<56>east from here.<0>
+~
+rf 9
+st 5
+e 27839
+w 27837
+
+$room
+vn 27839
+nm <161>A Large Underground Tunnel<0>
+de
+<53>You stand in the middle of a very large underground tunnel, perhaps 10 metres
+<54>tall and 40 metres wide. It looks to have been almost burned out of the bedrock;
+<55>all of the cave walls look heavily scorched and scarred. You can head west and
+<56>north from here.<0>
+~
+rf 9
+st 5
+n 27840
+w 27838
+
+$room
+vn 27840
+nm <161>A Large Underground Tunnel<0>
+de
+<53>You stand in the middle of a very large underground tunnel, perhaps 10 metres
+<54>tall and 40 metres wide. It looks to have been almost burned out of the bedrock;
+<55>all of the cave walls look heavily scorched and scarred. You can head south and
+<56>north from here.<0>
+~
+rf 9
+st 5
+n 27841
+s 27839
+
+$room
+vn 27841
+nm <161>A Large Underground Tunnel<0>
+de
+<53>You stand in the middle of a very large underground tunnel, perhaps 10 metres
+<54>tall and 40 metres wide. It looks to have been almost burned out of the bedrock;
+<55>all of the cave walls look heavily scorched and scarred. You can head south and
+<56>east from here.<0>
+~
+rf 9
+st 5
+e 27842
+s 27840
+
+$room
+vn 27842
+nm <161>A Large Underground Tunnel<0>
+de
+<53>You stand in the middle of a very large underground tunnel, perhaps 40 metres
+<54>wide, but with no ceiling you can see, just a sheer vertical shaft barrelling up
+<55>into the gloom. You can head west from here or try to fly into the shaft, to
+<56>see where it leads.<0>
+~
+rf 9
+st 5
+w 27841
+u 27843
+
+$room
+vn 27843
+nm <161>In an Underground Shaft, Floating in the Air<0>
+de
+<53>You float in the air, in a rocky underground shaft that runs some distance
+<54>up and down. The bottom of the shaft isn't too far below you.
+<55>A large rocky ledge juts out a few metres above you. You think you could
+<56>fly up to it without too much trouble.<0>
+~
+rf 9
+st 9
+u 27844
+d 27842
+
+$room
+vn 27844
+nm <161>On A Rocky Ledge, Perched Above a Shallow Shaft<0>
+de
+<53>You are in an underground cave complex, on a rocky ledge that gives way to a
+<54>shallow up/down shaft that travels down perhaps a few storeys below you. You can
+<55>jump down into it or travel to your east, where you notice it gets considerably
+<56>lighter.<0>
+~
+rf 8
+st 5
+e 27845
+d 27843
+
+$room
+vn 27845
+nm <161>A Large Cave Chamber<0>
+de
+<53>You stand in the middle of a large cave chamber, perhaps 10 metres tall and 40
+<54>metres wide. It looks to have been almost burned out of the mountain stone;
+<55>all of the chamber walls look heavily scorched and scarred. A huge stone boulder
+<56>seals the exit to the mountain path at the south end of the chamber, and you can
+also travel west, deeper into the cave system.<0>
+~
+rf 12
+st 5
+s 20104
+sde
+A huge stone set into the mountain.
+~
+snm stone boulder
+slo 2
+w 27844
+
+$room
+vn 27846
+nm {YEntrance to an Undersea Cave{x
+de
+{yYou stand in the partially-obscured, narrow entrance to an underwater tunnel system
+cut out of the ocean bedrock; the walls are covered in slime. It's dark here,
+and you'll have to feel around to figure out where you can go.{x
+~
+rf 8717
+st 12
+e 27847
+w 27264
+
+$room
+vn 27847
+nm {YUnder Sekolah's Depths{x
+de
+{yYou stand in an underwater tunnel cut out of the ocean bedrock; the walls are
+covered in slime. It's dark here, and you'll have to feel around to figure out
+where you can go.{x
+~
+rf 8201
+st 12
+n 27848
+w 27846
+
+$room
+vn 27848
+nm {YUnder Sekolah's Depths{x
+de
+{yYou stand in an underwater tunnel cut out of the ocean bedrock; the walls are
+covered in slime. It's dark here, and you'll have to feel around to figure out
+where you can go.{x
+~
+rf 8201
+st 12
+n 27849
+s 27847
+
+$room
+vn 27849
+nm {YUnder Sekolah's Depths{x
+de
+{yYou stand in an underwater tunnel cut out of the ocean bedrock; the walls are
+covered in slime. It's dark here, and you'll have to feel around to figure out
+where you can go.{x
+~
+rf 8201
+st 12
+n 27850
+s 27848
+
+$room
+vn 27850
+nm {YUnder Sekolah's Depths{x
+de
+{yYou stand in an underwater tunnel cut out of the ocean bedrock; the walls are
+covered in slime. It's dark here, and you'll have to feel around to figure out
+where you can go.{x
+~
+rf 8205
+st 12
+e 27800
+s 27849
+
+$room
+vn 27851
+nm <93><556>Under the Ota'ar Dar Canal<557><0>
+de
+<63>You stand in a narrow underwater tunnel cut out of the ocean bedrock;
+the walls are rough, close, and slimy. Your way is lit by pale bioluminescent
+globes affixed to the sides of the tunnel at regular intervals. The tunnel heads
+south from here, or you can squeeze through a narrow gap up, into the Ota'ar
+Dar canal system.<0>
+~
+rf 524
+st 12
+s 27852
+u 27246
+
+$room
+vn 27852
+nm <93><556>Under the Ota'ar Dar Arena<557><0>
+de
+<63>You stand in a narrow underwater tunnel cut out of the ocean bedrock;
+the walls are rough, close, and slimy. Your way is lit by pale bioluminescent
+globes affixed to the sides of the tunnel at regular intervals. The tunnel heads
+north and south from here.<0>
+~
+rf 520
+st 12
+n 27851
+s 27853
+
+$room
+vn 27853
+nm <93><556>Under the Ota'ar Dar Arena<557><0>
+de
+<63>You stand in a narrow underwater tunnel cut out of the ocean bedrock;
+the walls are rough, close, and slimy. Your way is lit by pale bioluminescent
+globes affixed to the sides of the tunnel at regular intervals. The tunnel heads
+north and south from here.<0>
+~
+rf 520
+st 12
+n 27852
+s 27854
+
+$room
+vn 27854
+nm <93><556>Under the Ota'ar Dar Arena<557><0>
+de
+<63>You stand in a narrow underwater tunnel cut out of the ocean bedrock;
+the walls are rough, close, and slimy. Your way is lit by pale bioluminescent
+globes affixed to the sides of the tunnel at regular intervals. The tunnel heads
+north and west from here.<0>
+~
+rf 520
+st 12
+n 27853
+w 27855
+
+$room
+vn 27855
+nm <93><556>Under the Ota'ar Dar Arena<557><0>
+de
+<63>You stand in a narrow underwater tunnel cut out of the ocean bedrock;
+the walls are rough, close, and slimy. Your way is lit by pale bioluminescent
+globes affixed to the sides of the tunnel at regular intervals. The tunnel heads
+east from here, and you can also push your way up through a tight crack above
+your head.<0>
+~
+rf 520
+st 12
+e 27854
+u 27214
+
+
+$native RESETS END_NATIVE_RESETS
+*
+M 1 27267 2 27307			<94>a giant starfish<0> to Bridge to Market Canton
+*
+M 1 27267 2 27260			<94>a giant starfish<0> to Canton Canal
+*
+M 1 27268 1 27355			<94>a giant starfish<0> to Canton Canal
+*
+M 1 27269 2 27557			<245>a pilot whale<0> to Above Canton Canal
+*
+M 1 27269 2 27562			<245>a pilot whale<0> to Above Canton Canal
+*
+M 1 27270 1 27654			<245>a pilot whale<0> to Above Canton Canal
+*
+M 1 27271 3 27256			a minke whale to Canton Canal
+G 1 27372 100
+*
+M 1 27271 3 27560			a minke whale to Above Canton Canal
+*
+M 1 27271 3 27554			a minke whale to Above Canton Canal
+G 1 27372 100
+*
+M 1 27272 2 27563			a minke whale to Above Canton Canal
+*
+M 1 27272 2 27653			a minke whale to Malana Bridge, Upper
+G 1 27372 100
+*
+M 1 27273 1 27655			a baiji to Above Canton Canal
+*
+M 1 27274 1 27607			a baiji to Above Bridge to Market Canton
+*
+M 1 27275 1 27264			a right whale to Canton Canal
+*
+M 1 27276 1 27562			a spectacled porpoise to Above Canton Canal
+*
+M 1 27277 1 27554			a spectacled porpoise to Above Canton Canal
+*
+M 1 27278 2 27364			a fin whale to Canton Canal
+*
+M 1 27278 2 27423			a fin whale to Canton Canal
+*
+M 1 27279 2 27424			a fin whale to Canton Canal
+*
+M 1 27279 2 27360			a fin whale to Canton Canal
+*
+M 1 27280 2 27365			a sperm whale to Canton Canal
+E 1 27373 100 16
+*
+M 1 27280 2 27721			a sperm whale to Above Canton Canal
+E 1 27373 100 16
+*
+M 1 27281 1 27725			a sperm whale to Above Canton Canal
+E 1 27373 100 16
+*
+M 1 27283 2 27659			a male nixie to Above Canton Canal
+E 1 27376 100 13
+E 1 27374 100 16
+*
+M 1 27283 2 27725			a male nixie to Above Canton Canal
+E 1 27376 100 13
+E 1 27375 100 16
+*
+M 1 27282 2 27660			a female nixie to Above Canton Canal
+E 1 27377 100 5
+E 1 27378 100 10
+*
+M 1 27282 2 27724			a female nixie to Above Canton Canal
+E 1 27377 100 5
+E 1 27378 100 10
+*
+M 1 27284 1 27812			the froghemoth to An Underwater Cavern
+E 1 27379 100 16
+E 1 27380 100 18
+*
+M 1 27285 2 27267			a bowhead whale to Canton Canal
+*
+M 1 27285 2 27269			a bowhead whale to Canton Canal
+*
+M 1 27286 1 27275			a bowhead whale to Canton Canal
+*
+M 1 27287 2 27569			a humpback whale to Above Canton Canal
+*
+M 1 27287 2 27573			a humpback whale to Above Canton Canal
+*
+M 1 27288 2 27270			an ocean sunfish to Canton Canal
+*
+M 1 27288 2 27570			an ocean sunfish to Above Canton Canal
+*
+M 1 27289 2 27575			a giant gar to Above Canton Canal
+E 1 27234 100 16
+*
+M 1 27291 1 27269			a hunting seal to Canton Canal
+E 1 27383 100 3
+*
+M 1 27290 1 27269			a locathah hunter to Canton Canal
+*
+M 1 27292 2 27395			a sea zombie to Canton Canal
+*
+M 1 27292 2 27393			a sea zombie to Canton Canal
+E 1 27385 100 16
+*
+M 1 27293 2 27393			a sea zombie to Canton Canal
+E 1 27384 100 16
+*
+M 1 27293 2 27362			a sea zombie to Canton Canal
+*
+M 1 27294 1 27396			a Zin to Canton Canal
+G 1 27386 100
+*
+M 1 27295 1 27558			a Zin to Above Canton Canal
+G 1 27386 100
+*
+M 1 27296 2 27689			a water drake to Above Bridge to North Living Canton
+E 1 27234 100 16
+*
+M 1 27296 2 27691			a water drake to Above Canton Canal
+E 1 27234 100 16
+*
+M 1 27297 2 27662			a water drake to Above Canton Canal
+E 1 27234 100 16
+*
+M 1 27297 2 27693			a water drake to Above Canton Canal
+E 1 27234 100 16
+*
+M 1 27299 2 27697			a kappa to Above Canton Canal
+E 1 27387 100 5
+E 1 53 100 16
+*
+M 1 27299 2 27657			a kappa to Above Canton Canal
+E 1 27387 100 5
+E 1 53 100 16
+*
+M 1 27298 2 27391			a kappa to Canton Canal
+E 1 27387 100 5
+E 1 53 100 16
+G 1 27389 100
+*
+M 1 27298 2 27388			a kappa to Bridge to North Living Canton
+E 1 27387 100 5
+E 1 53 100 16
+*
+M 1 27300 3 27392			a giant squid to Canton Canal
+E 1 27388 100 16
+*
+M 1 27300 3 27394			a giant squid to Canton Canal
+E 1 27388 100 16
+*
+M 1 27300 3 27358			a giant squid to Canton Canal
+E 1 27388 100 16
+*
+M 1 27301 2 27247			a giant lobster to Canton Canal
+E 1 27382 100 16
+*
+M 1 27301 2 27244			a giant lobster to Bridge to Military Canton
+E 1 27382 100 16
+*
+M 1 27302 1 27252			a giant lobster to Canton Canal
+E 1 27382 100 16
+*
+M 1 27303 2 27248			a vodyanoi to Canton Canal
+E 1 27390 100 16
+*
+M 1 27303 2 27251			a vodyanoi to Canton Canal
+E 1 27390 100 16
+*
+I 27625 1 27816 1          Hoard to A Large Chamber in an Undersea Cave
+P 1 27391 0 27625           a treasure pile to hoard
+*
+O 1 27392 100 27813			the rotting corpse of a sahuagin to The Dark Entrance to an Undersea Cave
+*
+M 1 27304 1 27816			a male merrow to A Large Chamber in an Undersea Cave
+E 1 27393 100 16
+E 1 27394 100 6
+*
+M 1 27305 1 27816			a female merrow to A Large Chamber in an Undersea Cave
+E 1 27393 100 16
+*
+M 1 27306 1 27548			an aboleth to Above Canton Canal
+E 1 27234 100 16
+E 1 27380 100 18
+*
+M 1 27307 4 27458			a yurian male to Canton Canal
+E 1 27387 100 5
+E 1 27382 100 16
+*
+M 1 27307 4 27465			a yurian male to Canton Canal
+E 1 27387 100 5
+E 1 27382 100 16
+*
+M 1 27307 4 27470			a yurian male to Canton Canal
+E 1 27387 100 5
+E 1 27382 100 16
+*
+M 1 27307 4 27366			a yurian male to Canton Canal
+E 1 27387 100 5
+E 1 27382 100 16
+*
+M 1 27308 4 27457			a yurian female to Canton Canal
+E 1 27387 100 5
+E 1 27382 100 16
+*
+M 1 27308 4 27450			a yurian female to Canton Canal
+E 1 27387 100 5
+E 1 27382 100 16
+*
+M 1 27308 4 27469			a yurian female to Canton Canal
+E 1 27387 100 5
+E 1 27382 100 16
+*
+M 1 27308 4 27444			a yurian female to Canton Canal
+E 1 27387 100 5
+E 1 27382 100 16
+*
+M 1 27309 3 27453			a chuul to Canton Canal
+E 1 27387 100 5
+E 1 27395 100 16
+*
+M 1 27309 3 27446			a chuul to Canton Canal
+E 1 27387 100 5
+E 1 27395 100 16
+*
+M 1 27309 3 27459			a chuul to Canton Canal
+E 1 27387 100 5
+E 1 27395 100 16
+*
+M 1 27310 3 27467			a chuul to Canton Canal
+E 1 27387 100 5
+E 1 27395 100 16
+*
+M 1 27310 3 27462			a chuul to Canton Canal
+E 1 27387 100 5
+E 1 27395 100 16
+*
+M 1 27310 3 27367			a chuul to Canton Canal
+E 1 27387 100 5
+E 1 27395 100 16
+*
+M 1 27311 6 27749			a giant sea leech to Above Canton Canal
+G 1 27396 100
+*
+M 1 27311 6 27745			a giant sea leech to Above Canton Canal
+*
+M 1 27311 6 27666			a giant sea leech to Above Canton Canal
+G 1 27396 100
+*
+M 1 27311 6 27768			a giant sea leech to Above Canton Canal
+G 1 27396 100
+*
+M 1 27312 4 27756			a laghathti to Above Canton Canal
+E 1 27397 100 16
+G 1 27398 100
+*
+M 1 27312 4 27745			a laghathti to Above Canton Canal
+E 1 27397 100 16
+G 1 27398 100
+*
+M 1 27312 4 27765			a laghathti to Above Canton Canal
+E 1 27397 100 16
+G 1 27398 100
+*
+M 1 27312 4 27469			a laghathti to Above Canton Canal
+E 1 27397 100 16
+G 1 27398 100
+*
+M 1 27313 3 27764			a reekmurk to Above Canton Canal
+E 1 27399 100 19
+*
+M 1 27313 3 27769			a reekmurk to Above Canton Canal
+E 1 27399 100 19
+*
+M 1 27313 3 27766			a reekmurk to Above Canton Canal
+E 1 27399 100 19
+*
+M 1 27314 3 27768			an uzollru to Above Canton Canal
+E 1 27387 100 5
+E 1 27382 100 16
+E 1 27380 100 18
+E 1 27400 100 6
+*
+M 1 27314 3 27763			an uzollru to Above Canton Canal
+E 1 27387 100 5
+E 1 27382 100 16
+E 1 27380 100 18
+E 1 27400 100 6
+*
+M 1 27315 1 27745			a Marid warrior to Above Canton Canal
+E 1 27403 100 16
+G 1 27401 100
+*
+M 1 27314 3 27757			an uzollru to Above Canton Canal
+*
+M 1 27316 1 27749			a Marid warrior to Above Canton Canal
+G 1 27402 100
+*
+M 1 27317 1 27465			a dragon turtle to Canton Canal
+E 1 27382 100 16
+E 1 27373 100 18
+E 1 27387 100 5
+G 1 27404 100
+G 1 27404 100
+*
+M 1 27318 1 27829			Arlauthra to A room
+E 1 27405 100 6
+E 1 27234 100 16
+E 1 27406 100 18
+*
+I 27625 1 27829 1          Hoard to A Large Chamber in an Undersea Cave
+P 1 27391 100 27625			a treasure pile to hoard
+*
+M 1 27319 3 27363			a giant limpet to Canton Canal
+E 1 27387 100 5
+*
+M 1 27319 3 27363			a giant limpet to Canton Canal
+E 1 27387 100 5
+*
+M 1 27319 3 27363			a giant limpet to Canton Canal
+E 1 27387 100 5
+*
+M 1 27320 1 27356			a coral reef to Canton Canal
+E 1 27407 100 16
+G 1 27408 100
+G 1 27408 100
+*
+M 1 27321 1 27261			a giant sea cucumber to Canton Canal
+*
+M 1 27322 1 27259			a polyp colony to Canton Canal
+*
+M 1 27323 1 27253			a zoanthid network to Canton Canal
+*
+M 1 27324 2 27847			a viperfish to {YUnder Sekolah's Depths{x
+*
+M 1 27324 2 27849			a viperfish to {YUnder Sekolah's Depths{x
+*
+M 1 27325 3 27844			a vampire bat to On A Rocky Ledge, Perched Above a Shallow Shaft
+E 1 25604 100 16
+*
+M 1 27325 3 27842			a vampire bat to A Large Underground Tunnel
+E 1 25604 100 16
+*
+M 1 27325 3 27840			a vampire bat to A Large Underground Tunnel
+E 1 25604 100 16
+*
+M 1 27326 2 27838			a vampire bat to A Large Underground Tunnel
+E 1 25604 100 16
+*
+M 1 27326 2 27836			a vampire bat to In an Underground Shaft, Floating in the Air
+E 1 25604 100 16
+*
+M 1 27289 2 27832			a giant gar to Huge Cave Chamber, North
+E 1 27234 100 16
+*
+M 1 27311 6 27818			a giant sea leech to A Large Underwater Tunnel
+G 1 27396 100
+*
+M 1 27311 6 27823			a giant sea leech to A Large Underwater Tunnel
+G 1 27396 100
+*
+M 1 27515 1 27418           wizinvis mob to stately way bridge
+*
+M 1 27516 1 27420           wizinvis mob to prince's cross bridge
+*
+
+
+
+D 1 27244 0 1			; Arena Way Westbridge, Lower Close North
+D 1 27244 2 1			; Arena Way Westbridge, Lower Close South
+D 1 27307 0 1			; Arena Way Eastbridge, Lower Close North
+D 1 27307 2 1			; Arena Way Eastbridge, Lower Close South
+D 1 27419 2 1           ; Prince's Cross Bridge South, Close South
+D 1 27420 0 2           ; Prince's Cross Bridge North, Lock North
+D 1 27719 2 1           ; Prince's Cross Bridge South, Close South
+D 1 27720 0 2           ; Prince's Cross Bridge North, Lock North
+D 1 27388 2 2           ; Residential Bridge South, Lock South
+D 1 27389 0 1           ; Residential Bridge North, Close North
+D 1 27688 2 2           ; Residential Bridge South, Lock South
+D 1 27689 0 1           ; Residential Bridge North, Close North
+D 1 27418 1 2           ; Stately Way, Lock East
+D 1 27418 3 1           ; Stately Way, Close West
+D 1 27718 1 2           ; Stately Way, Lock East
+D 1 27718 3 1           ; Stately Way, Close West
+D 1 27607 0 1			; Arena Way Eastbridge, Upper Close North
+D 1 27607 2 1			; Arena Way Eastbridge, Upper Close South
+D 1 27544 0 1			; Arena Way Westbridge, Upper Close North
+D 1 27544 2 1			; Arena Way Westbridge, Upper Close South
+D 1 27653 1 1			; Malana Bridge, Upper Close East
+D 1 27653 3 1			; Malana Bridge, Upper Close West
+D 1 27845 2 1           ; Exit from dragon cave close south
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M  27283 none
+M  27299 none
+M  27300 none
+M  27284 spec_warrior               a froghemoth
+M  27290 spec_superwimpy            a locathah hunter
+M  27292 spec_cast_undead           a sea zombie
+M  27293 spec_cast_undead           a sea zombie
+M  27294 spec_cast_undead           a Zin
+M  27315 spec_warrior               a Marid warrior
+M  27316 spec_cast_water_sprite     a Marid caster
+M  27322 spec_poison			    a polyp colony
+S
+END_NATIVE_SPECIALS
+

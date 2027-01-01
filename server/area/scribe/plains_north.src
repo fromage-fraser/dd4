@@ -1,0 +1,1418 @@
+$area
+bv 0
+au Copper
+ti Plains of the North
+ls 1
+us 20
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#300
+druid Aruncus~
+Aruncus the Druid~
+Aruncus the Druid is walking around here, searching for herbs.
+~
+Aruncus is a tall, skinny druid with a face marked by nature.
+He seems to be at peace with himself and his surroundings.
+~
+192 8 -500 S
+13 8 2 13d13+130 3d5+2
+0 15000
+8 8 1
+< human~ common~
+MobHeight 190
+MobWeight 65
+#301
+hermit sorbus~
+Sorbus the Hermit~
+Sorbus the Hermit is sitting here, roasting a rabbit.
+~
+Sorbus bears the marks of a long, hard life in solitude.
+He is dressed in simple clothing and looks like he has little
+to say.
+~
+2 0 0 S
+4 16 6 4d4+40 1d9+2
+0 400
+6 6 1
+< human~ common~
+#303
+citizen~
+the citizen~
+There is a citizen of Ofcol here glaring at you... stranger!
+~
+He seems like a nice person with no interest in harming you or others.
+He wears normal, light clothing and has a forgettable face.
+~
+68 0 0 S
+6 15 6 6d6+60 2d4+2
+0 800
+8 8 1
+< human~ common~
+#304
+citizen~
+the citizen~
+There is a citizen of Ofcol here glaring at you... stranger!
+~
+She seems like a nice person with no interest in harming you or others.
+She wears a minimal amount of clothing and has very large... eyes.
+~
+68 0 0 S
+5 16 5 5d5+50 2d4+1
+0 600
+8 8 2
+< human~ common~
+#305
+worm Shudde-M'ell~
+Shudde-M'ell~
+Shudde-M'ell the Giant worm of G'harne is guarding his treasure.
+~
+Shudde-M'ell is about 15 ft long and is surrounded by an evil stench.
+The worm is the protector of the treasure of G'harne and has been so
+for as long as anyone can remember.
+~
+34 8 -1000 S
+24 -2 0 24e24+240 3d8+8
+0 75000
+8 8 1
+< giant_worm~ boss~
+#306
+luxan shopkeeper~
+Luxan~
+Luxan the Shopkeeper is here, eager to sell you anything.
+~
+Luxan is dressed in a strange jacket.
+He looks like a mean trader from the outskirts of Midgaard.
+His life seems to be totally occupied with trading.
+He looks very fit and capable of protecting his goods.
+~
+7 0 400 S
+23 0 0 1d1+30000 2d10+0
+0 80000
+8 8 1
+< human~ common~
+#308
+keeper innkeeper~
+the Innkeeper~
+An Innkeeper is here waiting for your order.
+~
+The Innkeeper looks skilled in brewing different beers and mixing the
+weirdest drinks known. He also looks very big.
+~
+3 0 -100 S
+23 0 0 1d1+30000 2d10+1
+0 80000
+8 8 1
+< human~ common~
+MobHeight 195
+MobWeight 120
+#309
+rabbit~
+the cute rabbit~
+A cute rabbit is here.
+~
+It is a small, furry creature with long ears and big feet.
+~
+64 0 0 S
+1 20 6 1d4+1 1d4+0
+0 50
+8 8 0
+< rabbit~ common~
+#350
+dragon pet~
+the pet dragon~
+Ravan's pet dragon is bouncing around here flapping her cute wings.
+~
+Ravan's pet dragon is about 3 feet tall with small pointy teeth.
+The small wings are desperately trying to lift her from the ground,
+but so far they haven't succeeded.
+~
+131 524416 1000 S
+10 0 0 10d10+100 10d10+0
+32 30000
+8 8 2
+< dragon_hatchling~ common~
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#300
+herbs herb timian~
+a small dusk of timian herbs~
+Herbs with small green leaves and tiny pink flowers are lying here.~
+~
+19 0 1
+1~ 0~ 0~ 0~
+1 5 1
+E
+herbs herb timian~
+This herb smells rather spicy; maybe you should try it?
+~
+#301
+herbs herb gyvel~
+a small dusk of black gyvel~
+Some black gyvel is lying here. It is dark green with black leaves and tiny blood-red flowers.~
+~
+19 0 1
+1~ 0~ 0~ 0~
+1 50 25
+E
+herbs herb gyvel~
+This herb smells rather special, but is it poisonous?
+~
+#302
+plant ivy~
+a small dusk of poison ivy~
+Some poison ivy is growing here.~
+~
+19 0 1
+1~ 0~ 0~ 1~
+1 5 100
+E
+plant ivy~
+This plant has dark green juicy leaves.
+You notice some small white thorns on it.~
+#303
+blood jar~
+a dark red jar~
+A small dark-red jar.~
+~
+17 0 1
+2~ 2~ 13~ 0~
+2 50 10
+E
+blood jar~
+The jar is made of dry clay, covered with markings suggesting its
+occult origin.
+~
+#304
+wild flowers~
+wild flowers~
+A bunch of pretty wild flowers is here.~
+~
+13 1024 16401
+0~ 0~ 0~ 0~
+1 10 50
+E
+wild flowers~
+These wild flowers are really pretty.
+They look like the sort of flowers you would wear in your hair.~
+#307
+amulet~
+a strange amulet~
+A strange-looking amulet is lying here, half covered with dust.~
+~
+9 192 5
+2~ 0~ 0~ 0~
+1 500 300
+E
+amulet~
+Judging from the nature symbols inscribed on the amulet, you suspect 
+it belonged to a druid.
+~
+A
+21 5
+#308
+staff stick druidic~
+a druidic staff~
+A staff with druidic marks has been left here.~
+~
+12 0 16385
+0~ 0~ 0~ 0~
+4 15 5
+E
+staff stick druidic~
+The staff is about 5 feet long and is engraved with mythical signs and figures.
+~
+#309
+rabbit roast wabbit~
+a rabbit roast~
+You see a delicious-looking rabbit roast.~
+~
+19 0 1
+24~ 0~ 0~ 0~
+5 40 10
+E
+roast rabbit wabbit~
+Well the rabbit looks rather dead.
+You guess that this once was a ferocious rabbit who has been transformed
+into a tasty wabbit woast.
+~
+#310
+template scroll~
+a strange template~
+A strange template made of an exotic green metal has been placed here.~
+~
+2 64 16385
+15~ sleep~ blindness~ fireball~
+1 15000 5000
+E
+template scroll metal~
+The template is made of an exotic green metal and looks
+centuries old.
+
+Inscribed upon it are these words:
+
+'Ep ep fi'hur G'harne
+ G'harne fhtagn Shudde-M'ell hyas Negg'h'
+
+Beneath the inscription horrifying death scenes are depicted.
+~
+#311
+potion clear~
+a clear potion~
+A clear potion wrapped in leather has been placed here.~
+~
+10 64 1
+20~ detect evil~ detect invis~ detect magic~
+2 2500 500
+E
+potion clear~
+When you look directly through the potion  you can see things that 
+would otherwise be hidden from you. The potion is certainly not of 
+this world.
+~
+E
+leather~
+The leather wrapped around the potion is old and decayed, originating
+from a creature unfamiliar to you.~
+#312
+scroll jhyfrdow~
+a scroll titled 'jhyfrdow'~
+An odd-looking scroll is here.~
+~
+2 0 1
+0~ ~ ~ ~
+1 500 200
+E
+scroll jhyfrdow~
+The scroll is titled 'jhyfrdow' and looks very old.
+As you examine it closer you notice primitive drawings of
+men performing some kind of a ritual.
+~
+E
+ritual men drawings~
+The drawing pictures people gathered round giant stone formations,
+worshipping a giant worm-like creature. It seems they are 
+sacrificing some of their own species.
+~
+#313
+rabbit teeth incisors~
+a rabbit's teeth~
+A rabbit's small incisor teeth lie here.~
+~
+5 67108864|137438953472 0
+1~ 0~ 0~ 10~
+0 0 0
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 300
+nm Path in the plains
+de
+You are walking on a path situated in the rough plains.
+You feel the strong winds blow through your hair as you study
+the beautiful landscape here. The path continues east, north
+and west to the plains, while you see the path around Midgaard
+to the south.
+~
+rf 0
+st 2
+an 3
+n 315
+nde
+You see the grassy plains.
+~
+e 301
+ede
+You notice nothing special, except that the path in the plains continues.
+~
+s 3904
+sde
+Towards the south you notice the city wall of Midgaard.
+~
+w 316
+wde
+You see the grassy plains.
+~
+
+$room
+vn 301
+nm Path in the plains
+de
+You are walking on a path situated in the rough plains.
+You feel the strong winds blow through your hair as you study
+the beautiful landscape here. The path continues east and west.
+~
+rf 0
+st 2
+an 3
+e 302
+ede
+You notice nothing special, except that the path in the plains continues.
+~
+w 300
+wde
+You notice nothing special, except that the path in the plains continues.
+~
+
+$room
+vn 302
+nm Path in the plains
+de
+You are walking on a path situated in the rough plains.
+You feel the strong winds blow through your hair as you study
+the beautiful landscape here. The path continues north and west.
+~
+rf 0
+st 2
+an 3
+n 303
+nde
+You notice nothing special, except that the path in the plains continues.
+~
+w 301
+wde
+You notice nothing special, except that the path in the plains continues.
+~
+
+$room
+vn 303
+nm Path in the plains
+de
+You are walking on a path situated in the rough plains.
+You feel the strong winds blow through your hair as you study
+the beautiful landscape here. The path leads north and south.
+To the east and the west you see grassy plains.
+~
+rf 0
+st 2
+an 3
+n 304
+nde
+You notice nothing special, except that the path in the plains continues.
+~
+e 317
+ede
+To the east you notice the grassy plains.
+~
+s 302
+sde
+You notice nothing special, except that the path in the plains continues.
+~
+w 315
+wde
+To the west you can see more of the beautiful grassy plains.
+~
+
+$room
+vn 304
+nm Path in the plains
+de
+You are walking on a path situated in the rough plains.
+You feel the strong winds blow through your hair as you study
+the beautiful landscape here. The path leads north and south.
+~
+rf 0
+st 2
+an 3
+n 305
+nde
+The path continues north, where the first foothills rise from the plains.
+~
+s 303
+sde
+The path leads south towards the town.
+~
+
+$room
+vn 305
+nm Path in the plains
+de
+You are walking on a path situated in the rough plains.
+You feel the strong winds blow through your hair as you observe the
+beautiful landscape here. To the east and west you see the grassy plains.
+The path extends into small foothills to the north and also continues south.
+~
+rf 0
+st 2
+an 3
+n 306
+nde
+The path continues into the small foothills.
+~
+e 321
+ede
+You see the grassy plains here.
+~
+s 304
+sde
+The path continues towards Midgaard.
+~
+w 320
+wde
+You see the grassy plains here.
+~
+
+$room
+vn 306
+nm Path in the foothills
+de
+The path winds through the low foothills to the east and south. A cool
+breeze blows from the north, carrying the scent of fresh water.
+~
+rf 0
+st 2
+an 3
+n 326
+nde
+Clear water glints in a hollow among the hills.
+~
+e 307
+ede
+The path continues east through the foothills.
+~
+s 305
+sde
+The path winds south towards the plains.
+~
+
+$room
+vn 307
+nm Path in the foothills
+de
+You are walking on a path situated in the small foothills.
+The wind is more intense than average here, but feels nice. You 
+can follow the path east or west.
+~
+rf 0
+st 2
+an 3
+e 308
+ede
+The path continues in the foothills.
+~
+w 306
+wde
+To the west the path takes a bend southwards.
+~
+
+$room
+vn 308
+nm Path in the foothills
+de
+You are walking on a narrow path in the foothills.
+You feel the strong winds blow through your hair as you study
+the beautiful landscape here. The path goes north and west.
+~
+rf 0
+st 2
+an 3
+n 309
+nde
+The path meets an east-west track just to the north.
+~
+w 307
+wde
+To the west you can see the path continues.
+~
+
+$room
+vn 309
+nm Path in the foothills
+de
+You are walking on a path in the foothills. To the west you sense 
+a certain freshness and the path continues south and east.
+~
+rf 0
+st 2
+an 3
+e 310
+ede
+You see the path continues in the foothills.
+~
+s 308
+sde
+You see the path continues in the foothills.
+~
+w 326
+wde
+You see grassy plains and crystal clear water.
+~
+
+$room
+vn 310
+nm Path in the foothills
+de
+You are walking on a long path in the east-west direction.
+The surroundings are green, vegetated foothills.  You can force 
+your way through some dense plants to the north.
+~
+rf 0
+st 2
+an 3
+n 327
+nde
+You can't really see much through the vegetation on the foothills.
+~
+e 311
+ede
+To the east you notice that the path continues towards a T-intersection.
+~
+w 309
+wde
+You just see the path through the foothills.
+~
+
+$room
+vn 311
+nm Path in the foothills
+de
+You are walking on the long, narrow path through the foothills.
+To your east you see a T-intersection and to the west the path
+continues for some distance.
+~
+rf 0
+st 2
+an 3
+e 312
+ede
+You can go to the T-intersection this way.
+~
+w 310
+wde
+You see a long path through the plains.
+~
+
+$room
+vn 312
+nm The path intersection
+de
+You are standing at the intersection of 3 paths. To the west 
+you can follow a long, narrow path through the foothills. To the 
+north a wide path leads to the Village of Ofcol and an ancient 
+path leads towards the south.
+~
+rf 0
+st 2
+an 3
+n 313
+nde
+The wide road to Ofcol runs here.
+~
+s 332
+sde
+Here is a partially hidden, ancient-looking path.
+~
+w 311
+wde
+You see a long, narrow path running through the foothills.
+~
+
+$room
+vn 313
+nm Road to Ofcol
+de
+You stand on a wide road marked with trail signs. Ofcol lies to the
+north and a T-intersection to the south. You can climb into the foothills
+to the west. Those to the east are too steep to climb.
+~
+rf 0
+st 2
+an 3
+n 314
+nde
+The road continues towards Ofcol.
+~
+s 312
+sde
+You can see the T-intersection to the south.
+~
+w 327
+wde
+You think you can climb these foothills.
+~
+
+$room
+vn 314
+nm Outside Ofcol
+de
+You are standing outside the village of Ofcol.
+The village looks very small, but still a nice and safe 
+place to stay. You may enter the city to the north or journey 
+towards the T-intersection to the south.
+~
+rf 0
+st 2
+an 3
+n 5550
+nde
+You notice a sign saying : Stranger we welcome you to the
+                           peaceful city of Ofcol.
+~
+s 313
+sde
+Here you see the road go towards the intersection.
+~
+
+$room
+vn 315
+nm Gallow hill
+de
+You walk in the grassy plains. On this little hill you can see
+two gallows, with rotting human tissue hanging from the ropes.
+There is a sign here.
+~
+rf 0
+st 4
+an 3
+n 320
+nde
+The plains extend far to the north.
+~
+e 303
+ede
+To the east you can see a small path in the plains.
+~
+s 300
+sde
+To the south you can see a small path in the plains.
+~
+w 318
+wde
+The plains extend far to the west.
+~
+u 2400
+ude
+You see a magical moongate here!
+~
+unm moongate
+ulo 1
+ed sign
+The sign says:
+
+  Loyal citizens of Midgaard.  These are the earthly remains of the
+  two heretics 'Dim' and 'Gamma' of this world. Having forged them-
+  selves to immortality, they called upon themselves the anger of the
+  implementers.  Let this be a lesson to all.
+
+                                    -- the Powers that Be.
+~
+
+$room
+vn 316
+nm Grassy plains
+de
+You walk in the grassy plains among the herbs which grow here. The wind is
+strong and rough. Far to the north you can see the foothills and further on,
+beyond them, mountain peaks are visible.
+~
+rf 0
+st 2
+an 3
+n 318
+nde
+The plains extend far to the north.
+~
+e 300
+ede
+A small path crosses the grass to the east.
+~
+
+$room
+vn 317
+nm Grassy plains
+de
+You walk in the grassy plains among the herbs which grow here. The wind is
+strong and rough. Far to the north you can see the foothills, and further on
+still mountain peaks are visible. The city of Midgaard is to the south but so 
+are some VERY steep slopes.
+~
+rf 0
+st 2
+an 3
+e 338
+ede
+The plains extend far to the east.
+~
+s 345
+sde
+The slope drops away sharply. You could slide down, but you'd never climb
+back up.
+~
+w 303
+wde
+A small path is running through the plains.
+~
+
+$room
+vn 318
+nm Grassy plains
+de
+You walk in the beautiful grassy plains. The wind is strong and rough.
+Far to the north you can see the foothills and further on mountain peaks
+are visible.
+~
+rf 0
+st 2
+an 3
+n 319
+nde
+The plains extend far to the north.
+~
+e 315
+ede
+The plains extend far to the east.
+~
+s 316
+sde
+The plains extend far to the south.
+~
+
+$room
+vn 319
+nm Grassy plains
+de
+A rough wind sweeps through the herbs growing in the grass. To the
+north you can see the foothills, with mountain peaks rising beyond them.
+~
+rf 0
+st 2
+an 3
+n 330
+nde
+The plains rise into low foothills. Something peeks out from behind a
+hill to the north.
+~
+e 320
+ede
+The plains extend far to the east.
+~
+s 318
+sde
+The plains extend far to the south.
+~
+
+$room
+vn 320
+nm Grassy plains
+de
+You walk in some grassy plains. The wind is strong and rough. To the
+north you can see the foothills and further on mountain peaks are visible.
+~
+rf 0
+st 2
+an 3
+n 322
+nde
+The plains extend into small foothills to the north.
+~
+e 305
+ede
+East of here you see a winding path in the plains.
+~
+s 315
+sde
+The plains extend far to the south.
+~
+w 319
+wde
+The plains extend far to the west.
+~
+
+$room
+vn 321
+nm Grassy plains
+de
+You walk in the grassy plains. The wind is fairly strong.
+~
+rf 0
+st 2
+an 3
+s 338
+sde
+The plains extend far to the south.
+~
+w 305
+wde
+A small path is running through the plains.
+~
+
+$room
+vn 322
+nm Grassy foothills
+de
+You walk in the grassy foothills north of the plains. The wind is rough.
+To the north you can see foothills and just behind them mountain peaks
+are visible.
+~
+rf 0
+st 4
+an 3
+n 324
+nde
+The small foothills extend into foothills far to the north.
+~
+s 320
+sde
+The small foothills extend into plains far to the south.
+~
+w 330
+wde
+The small foothills extend far to the west.
+~
+
+$room
+vn 323
+nm The steep foothills
+de
+You walk in the steep foothills. It is rather hard to move here.
+To the north you can see a grassy valley with wild flowers.
+~
+rf 0
+st 4
+an 3
+n 7800
+nde
+You see a path toward the valley.
+~
+nke 0
+e 324
+ede
+The foothills extend far to the east.
+~
+s 330
+sde
+On the horizon you can see the City of Midgaard.
+~
+
+$room
+vn 324
+nm The steep foothills
+de
+You are walking in the steep foothills. It is rather hard to move here.
+To the north you can see the mountains towering over you.  Pine trees
+grow here.
+~
+rf 0
+st 4
+an 3
+e 325
+ede
+The foothills extend far to the east.
+~
+s 322
+sde
+The foothills slope down to the south. Midgaard lies on the horizon.
+~
+w 323
+wde
+The foothills extend far to the west.
+~
+ed pine tree trees pines
+The all-too-quiet trees suggest that something roams these woods.
+~
+
+$room
+vn 325
+nm The steep foothills
+de
+You are walking in the steep foothills. It is rather hard to move 
+here. Further to the north you can see the mountains towering over you.
+The shadow of a giant tree is cast over the path here. Several pine 
+trees grow here.
+~
+rf 0
+st 4
+an 3
+e 326
+ede
+The foothills extend into smaller hills far to the east.
+~
+w 324
+wde
+The foothills extend far to the west.
+~
+
+$room
+vn 326
+nm The pool in the foothills
+de
+You are standing by a pool in the small foothills. It is clear and cold.
+A steep slope rises up into the foothills to the north. Behind them: the 
+mountains.
+~
+rf 0
+st 4
+an 3
+n 19001
+e 309
+ede
+To the east you notice a small path in the foothills.
+~
+s 306
+sde
+To the south a path winds its way south into the plains.
+~
+w 325
+wde
+The foothills extend far to the west.
+~
+d 346
+dde
+The pool appears to have no bottom.  You may enter it if you wish.
+~
+ed pool
+The pool is crystal clear, but as you look into it you notice that
+you can't see the bottom of it... it must be pretty deep.
+~
+
+$room
+vn 327
+nm The foothills
+de
+You are walking in some foothills. It is rather hard to move here.
+Further to the north you can see the mountains towering over you.
+Several pine trees grow here.
+~
+rf 0
+st 4
+an 3
+e 313
+ede
+To the east you notice a small path in the foothills.
+~
+s 310
+sde
+To the south a steep slope runs down to a small path in the foothills.
+~
+
+$room
+vn 330
+nm In front of hut in foothills
+de
+You are standing in the foothills. To the west, well-hidden among the small
+foothills and pines, you see a small hut. To the north you can see
+the foothills, and a pine forest. Further on, mountain peaks are visible.
+~
+rf 0
+st 4
+an 3
+n 323
+nde
+The steep foothills look hard to climb.
+~
+e 322
+ede
+The foothills extend far to the east.
+~
+s 319
+sde
+The foothills give way to open plains to the south.
+~
+w 331
+wde
+A ramshackle hut stands among the pines. Perhaps a hermit lives there.
+~
+wnm door
+wlo 1
+
+$room
+vn 331
+nm Hermit's hut
+de
+You are inside the hermit's hut. It is old and ramshackle, but 
+keeps its owner from the rough winds and dangerous beasts of the
+plains and foothills. There is a small fireplace here.
+~
+rf 8
+st 0
+an 3
+e 330
+ede
+Through the door you can see the foothills.
+~
+enm door
+elo 1
+ed fireplace
+The hermit cooks here.
+~
+
+$room
+vn 332
+nm The ancient path
+de
+You are following an ancient path. The path is covered with leaves and twigs.
+To the north you see the T-intersection and the path continues south.
+~
+rf 0
+st 3
+an 3
+n 312
+nde
+As you look to the north you see a T-intersection.
+~
+s 333
+sde
+The ancient path continues through the plains.
+~
+
+$room
+vn 333
+nm The ancient path
+de
+You are standing on the ancient path which runs north and south.
+The path is hardly visible here.
+~
+rf 0
+st 3
+an 3
+n 332
+nde
+You see the ancient path.
+~
+s 334
+sde
+You trace the path carefully and see no immediate dangers.
+~
+
+$room
+vn 334
+nm The ancient path
+de
+You are standing on the ancient path which runs north and south.
+The path is hardly visible here.
+~
+rf 0
+st 3
+an 3
+n 333
+nde
+You see the ancient path.
+~
+s 335
+sde
+You trace the path carefully and see no immediate dangers.
+~
+
+$room
+vn 335
+nm The ancient path
+de
+The path runs north and east from here.  You notice some markers placed
+along the side of the path.
+~
+rf 0
+st 3
+an 3
+n 334
+nde
+You see the ancient path winding its way north from here. Looks safe.
+~
+e 336
+ede
+Further ahead you see a bridge over a small creek.
+~
+ed markers
+The markers seem like normal stones, but the way they are
+arranged makes you think there is something special about them.
+~
+
+$room
+vn 336
+nm The wooden bridge
+de
+You have stepped upon a wooden bridge. It looks old but safe to cross.
+It is made of a wood you haven't seen before.
+~
+rf 0
+st 1
+an 3
+e 337
+ede
+The path continues, further ahead you notice some rock formations.
+~
+w 335
+wde
+The ancient path leads west and turns north further ahead.
+~
+ed rock formation formations
+The rock formations are made of 7 huge, monolithic stones, placed
+in a symbolic circle. You notice it's possible to enter the ring.
+~
+
+$room
+vn 337
+nm The ancient path
+de
+The bridge lies behind you to the west. The closer you get to the
+stones in the east, the larger they loom. Each stands about fifteen feet
+tall and is almost perfectly rectangular.
+~
+rf 0
+st 3
+an 3
+e 339
+ede
+To the east you enter the ring of stones. You wonder if it's safe.
+~
+w 336
+wde
+To the west the ancient path leads across the wooden bridge.
+~
+ed rock formation formations
+The rock formations are made of seven huge monoliths placed in a circle.
+You notice it's possible to enter the ring.
+~
+
+$room
+vn 338
+nm Grassy plains
+de
+You walk in the grassy plains among the herbs which grow here. The wind is
+strong and rough. Far to the north you can see the foothills and further on
+mountain peaks are visible.
+~
+rf 0
+st 2
+an 3
+n 321
+nde
+The plains extend far to the north.
+~
+w 317
+wde
+The plains extend far to the west.
+~
+
+$room
+vn 339
+nm The Stones of G'harne
+de
+Seven black monoliths tower fifteen feet above you. A huge altar
+stands in the middle of the ring. The ground is thick with dirt, yet the
+altar is spotless. The ancient path leads west.
+~
+rf 0
+st 2
+an 3
+w 337
+wde
+You see the ancient path and the wooden bridge here.
+~
+d 340
+dde
+You see a tunnel down there.
+~
+ed stones g'harne monolith
+The stones of G'harne tower fifteen feet over you.
+The giant stones are made of a material you haven't seen before.
+It resembles black marble, but somehow feels different.
+~
+ed altar sacrifice
+You move closer to examine the sacrifice altar of G'harne.
+The altar is about 3 feet high, 10 feet long and 4 feet wide.
+It has engraved pictures of death rituals and horrifying worms.
+~
+ed death rituals worms engraving picture
+The pictures are depicting evil rituals.
+You see druids pouring blood over herbs on an altar like this one.
+There are people summoning giant worms into existence with dark spells.
+~
+
+$room
+vn 340
+nm Dark smelly tunnels
+de
+You stand in a gloomy tunnel beneath the altar of G'harne. Slime coats
+the walls, and scraps of rotting flesh fill the air with an unbearable
+stench. The tunnel leads south and west. You might be able to squeeze up
+into the fresh air.
+~
+rf 9
+st 5
+an 3
+s 341
+w 342
+u 339
+ude
+You welcome the sight of fresh air.
+~
+ed meat rotting slime substance
+You try to examine the substance closer, but must refrain from this
+as all you really want to do is vomit.
+
+You vomit.
+~
+
+$room
+vn 341
+nm Dead end of tunnel
+de
+The tunnel ends here. Close examination reveals a large crack 
+in the rock wall to the south that has been manually sealed up.  
+Perhaps once it was possible to pass through it? The tunnel 
+continues to the north.
+~
+rf 8
+st 5
+an 3
+n 340
+
+$room
+vn 342
+nm Dark smelly tunnels
+de
+The gloomy tunnel runs east and west. Small scraps of rotting flesh
+cling to the slimy walls. The stench is unbearable.
+~
+rf 9
+st 5
+an 3
+e 340
+ede
+The tunnel continues in this direction.
+~
+w 343
+wde
+The tunnel continues in this direction.
+~
+ed meat rotting slime substance
+You try to examine the substance closer, but must refrain from this
+as all you really want to do is vomit.
+
+You vomit.
+~
+
+$room
+vn 343
+nm Dark smelly tunnels
+de
+You stand in a narrow tunnel beneath the plains. To the west the
+stench grows stronger, and the coating of slime on the walls grows
+thicker. You cannot tell what else is mixed in with it.
+~
+rf 9
+st 5
+an 3
+e 342
+ede
+The unbearable stench is less intense in this direction.
+~
+w 344
+wde
+The tunnel seems to let out into some kind of cave.
+~
+ed slime substance
+BWADR! ...
+~
+
+$room
+vn 344
+nm The Hall of G'harne
+de
+You stand in the hall of G'harne. The walls are covered with strange
+carvings, depicting human sacrifices and people worshipping giant worms.
+Slime and gore fill the room.
+~
+rf 8
+st 5
+an 3
+e 343
+ede
+It looks like a good idea just to run in this direction.
+~
+ed slime gore
+You puke.
+~
+
+$room
+vn 345
+nm Steep slope
+de
+You try to climb down the slope.
+>
+You slip!
+You fall and tumble.
+You hit your head HARD.
+You die.
+
+You've fallen, and you can't get up!
+~
+rf 4
+st 2
+an 3
+
+$room
+vn 346
+nm In the cold, clear pool
+de
+You are swimming in the cold, clear pool.  It seems to go down forever!
+~
+rf 131076
+st 8
+an 8
+u 326
+d 347
+dde
+You can't see a bottom!
+~
+
+$room
+vn 347
+nm In the cold, clear pool
+de
+You are swimming in the cold, clear pool.  It seems to go down forever!
+~
+rf 131076
+st 8
+an 8
+u 346
+d 346
+dde
+You can't see a bottom!
+~
+
+
+$native RESETS END_NATIVE_RESETS
+O 0 300 10 327 load timian
+O 0 301 10 319    -
+O 0 304 3 316  load flowers
+O 0 304 3 323    -
+O 0 304 3 338    -
+*
+M 0 305 1 344  Giant worm
+G 1 310 5       give template to worm
+G 1 311 5       Give potion to worm
+*
+M 0 309 10 324  rabbits
+E 1 313 0 16  equip rabbit teeth
+M 0 309 10 318     -
+E 1 313 0 16  equip rabbit teeth
+M 0 309 10 334     -
+E 1 313 0 16  equip rabbit teeth
+*
+M 0 300 1 323  load Aruncus
+E 1 308 2 17     equip Aruncus with staff
+E 1 307 2 3      amulet
+G 1 312 1       Give jhyfdrow scroll to Aruncus
+G 1 302 10      Give Poison ivy to Aruncus
+*
+M 0 301 1 331  Sorbus the hermit
+G 1 303 2        give sorbus blood
+O 0 309 30 331  Rabbit roast by sorbus
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M   300 spec_cast_druid
+M   350 spec_cast_mage
+S
+END_NATIVE_SPECIALS
+

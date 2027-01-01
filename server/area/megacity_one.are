@@ -1,4 +1,4 @@
-#AREA   Glop~ Mega-City One~
+#AREA Glop~ Mega-City One~
 50 75 0 100
 
 #MOBILES
@@ -181,7 +181,6 @@ A bite fighter is here with sharpened teeth and a bad attitude.
 < human~ common~
 MobAttackParts 17179869184
 #0
-
 
 #OBJECTS
 #8000

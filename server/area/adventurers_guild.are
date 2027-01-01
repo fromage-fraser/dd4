@@ -1,4 +1,4 @@
-#AREA   GezSacWrath~  Adventurer's Guild~
+#AREA GezSacWrath~ Adventurer's Guild~
 -2 -2 0 100
 
 #AREA_SPECIAL
@@ -257,13 +257,13 @@ great fame and rewards for the services of hardy adventurers.  The tall
 marble building opens to the east.  Broad steps lead down to the entrance
 of Dragonhoard Bank.  A large SIGN has been bolted to the wall.
 ~
-0 4|8|1024 0
-D1
+0 1036 0
+D 1
 The Guild Lobby lies directly ahead.
 ~
 ~
 0 -1 25301
-D5
+D 5
 The steps lead down to the entrance shared by the Guild and Dragonhoard Bank.
 ~
 ~
@@ -282,29 +282,30 @@ O===================================O
 O===================================O
 ~
 S
+
 #25301
 Guild Lobby~
 You stand in a large lobby, which is filled with people reading notices
 and having discussions.  A large central desk is occupied by a uniformed
 woman of some authority.  A large SIGN stands in front of the desk.
 ~
-0 8|1024 0
-D0
+0 1032 0
+D 0
 The Office for Junior Quests lies north.
 ~
 ~
 0 -1 25302
-D1
+D 1
 The Office for Intermediate Quests lies east.
 ~
 ~
 0 -1 25303
-D2
+D 2
 The Office for Senior Quests lies south.
 ~
 ~
 0 -1 25304
-D3
+D 3
 The entrance to the Guild lies to the west.
 ~
 ~
@@ -323,6 +324,7 @@ O==========================================O
 O==========================================O
 ~
 S
+
 #25302
 Lord Kurbistraht's Office~
 Bookcases and wooden cabinets line the walls of this office.  You also
@@ -330,13 +332,13 @@ see that there are stairs leading down into a dark room.  The tiled
 floor is dominated by a large wooden desk.  A large SIGN sits in front
 of the desk.
 ~
-0 8|1024 0
-D2
+0 1032 0
+D 2
 The busy lobby is just to the south.
 ~
 ~
 0 -1 25301
-D5
+D 5
 The stairs lead down to a dark corridor.  The guard turns away anyone over
 level 25.  Better take a light.
 ~
@@ -357,14 +359,15 @@ O=============================O
 O=============================O
 ~
 S
+
 #25303
 Saint Justinian's Office~
 Oil paintings and religious idols sit about this plush room.  Scented
 candles burn in ornate electrum holders.  A large SIGN contains elegant
 handwriting.
 ~
-0 8|1024 0
-D3
+0 1032 0
+D 3
 The lobby lies to the west.
 ~
 ~
@@ -382,14 +385,15 @@ O=============================O
 O=============================O
 ~
 S
+
 #25304
 Xiao Tsu's Office~
 Stuffed heads and a selection of cruel and evil-looking weapons hang on
 the walls of this room, which contains no furniture except for a modest
 desk and a large SIGN on the wall.
 ~
-0 8|1024 0
-D0
+0 1032 0
+D 0
 The lobby lies to the north.
 ~
 ~
@@ -404,23 +408,25 @@ O===============================O
 O===============================O
 ~
 S
+
 #25305
 the small corridor~
 You are standing in a dark, cramped corridor with a very large guard
 looking at you.   You feel the urge to move on.
 ~
-0 1|4|8|512|1024|8192 0
-D4
+0 9741 0
+D 4
 The stairs lead up to Lord Kurbistraht's office.
 ~
 ~
 0 -1 25302
-D5
+D 5
 The stairs lead down to the Questmaster's home.
 ~
 ~
 0 -1 25306
 S
+
 #25306
 The Questmaster's Home~
 It looks as if the Questmaster hasn't lifted a finger to tidy up in
@@ -428,15 +434,14 @@ weeks.  Empty ale bottles and half-eaten loaves of bread litter a long
 table.  The smell of sour ale and stale bread makes you feel queasy.
 A rat hides in the corner.
 ~
-0 4|8|1024|8192 0
-D4
+0 9228 0
+D 4
 The stairs climb to a cramped, dark corridor.
 ~
 ~
 0 -1 25305
 S
 #0
-
 
 #RESETS
 M 1 25300 1 25301
@@ -450,11 +455,9 @@ M 1 25305 1 25306           Suturb to The Questmaster's Home
 O 1 25304 100 25306         table to The Questmaster's Home
 S
 
-
 #SPECIALS
 M  25304 spec_cast_psionicist       the huge guard
 M  25305 spec_cast_psionicist       Simon
 S
-
 
 #$

@@ -1,5 +1,4 @@
 #AREA Samxin~ Gremlin Lair~
-
 1 5 0 100
 
 #AREA_SPECIAL
@@ -181,7 +180,6 @@ It's GIZMO! Don't get him wet, feed him after midnight and all that.
 
 #0
 
-
 #OBJECTS
 #130
 petrified bread stick~
@@ -334,7 +332,6 @@ A scroll is crumpled here.~
 1 0 0
 #0
 
-
 #ROOMS
 #130
 Entrance to the Gremlin Lair~
@@ -342,16 +339,17 @@ Small claw marks and tattered bits of various objects are scattered
 around this cave mouth...you think you hear shuffling and eerie cackling
 from farther into the cave.
 ~
-0 1|4 1
-D4
+0 5 1
+D 4
 ~
 ~
 0 -1 6008
-D5
+D 5
 ~
 ~
 0 -1 131
 S
+
 #131
 Farther into the Gremlin Lair~
 The claw marks and bits of destroyed items increase as you make your
@@ -359,34 +357,36 @@ way farther down into the cave. The little devils appear to have
 hollowed out room-like spaces from the tunnels.
 ~
 0 8 1
-D4
+D 4
 ~
 ~
 0 -1 130
-D5
+D 5
 ~
 ~
 0 -1 132
 S
+
 #132
 You're in!~
 The tunnel cave levels off here and tunnels lead off to the east and
 west.
 ~
 0 8 1
-D1
+D 1
 ~
 ~
 0 -1 134
-D3
+D 3
 ~
 ~
 0 -1 133
-D4
+D 4
 ~
 ~
 0 -1 131
 S
+
 #133
 Babies!~
 A cute, adorable and extremely {revil{w looking Baby Gremlin sits here
@@ -394,15 +394,16 @@ playing with a dead rat.  Every time something smashes in the room
 to the west, the little darling claps the rat's paws together.
 ~
 0 8 1
-D1
+D 1
 ~
 ~
 0 -1 132
-D3
+D 3
 ~
 ~
 0 -1 135
 S
+
 #134
 Babies!~
 A cute, adorable and extremely {revil{w looking Baby Gremlin sits here
@@ -410,15 +411,16 @@ playing with a dead rat.  It's picking tufts of stuffing out of the
 rat's fur.  A trail of the stuff leads east.
 ~
 0 8 1
-D1
+D 1
 ~
 ~
 0 -1 136
-D3
+D 3
 ~
 ~
 0 -1 132
 S
+
 #135
 The "play" room.~
 This room appears to be where the baby gremlins do their "playing".
@@ -426,30 +428,32 @@ There are vast amounts of broken items and {ydead{w animals spread
 across the room...and a bunch of babies playing with them.
 ~
 0 8 1
-D0
+D 0
 ~
 ~
 0 -1 138
-D1
+D 1
 ~
 ~
 0 -1 133
-D2
+D 2
 ~
 ~
 0 -1 137
 S
+
 #136
 The Play Ground.~
 Countless broken toys lie scattered about the room.
 Among the remains you spot the {gsevered{w head of a teddy bear.
 ~
 0 8 1
-D3
+D 3
 ~
 ~
 0 -1 134
 S
+
 #137
 A crevice~
 High overhead a crevice in the ceiling opens to the sky.  By day
@@ -457,43 +461,46 @@ the {ysunlight{w pouring through it is almost blinding.  A mighty
 knight stands beneath the opening, preparing for battle.
 ~
 0 4 5
-D0
+D 0
 ~
 ~
 0 -1 135
 S
+
 #138
 A clean room~
 You enter this room and are surprised to find it is relatively clean
 compared to the other parts of this gremlin infested place...somehow,
 this worries you.
 ~
-0 1|4|8 1
-D2
+0 13 1
+D 2
 ~
 ~
 0 -1 135
-D3
+D 3
 ~
 ~
 0 -1 139
 S
+
 #139
 The "stairwell"~
 Now you see why the babies give this place and the room to the east
 such a wide berth.  A much larger gremlin stands guard at the top
 of a hole.  A few crude steps lead down into the tunnels below.
 ~
-0 1|4|8 1
-D1
+0 13 1
+D 1
 ~
 ~
 0 -1 138
-D5
+D 5
 ~
 ~
 0 -1 140
 S
+
 #140
 The 2nd level~
 As you climb/slide down the primitive stairs you arrive at this place.
@@ -501,30 +508,32 @@ The gremlins here appear to be slightly larger than the ones above.
 Looks like they feel the babies can take care of themselves (and
 hopefully any intruders).
 ~
-0 1|4|8 1
-D1
+0 13 1
+D 1
 ~
 ~
 0 -1 141
-D4
+D 4
 ~
 ~
 0 -1 139
 S
+
 #141
 The 2nd level continues~
 The 2nd level of this hell hole continues off to the east.
 ~
-0 1|8 1
-D1
+0 9 1
+D 1
 ~
 ~
 0 -1 142
-D3
+D 3
 ~
 ~
 0 -1 140
 S
+
 #142
 {rAAAAAAHHHHHHHHHHHH{W!!!!!!!!!!!!!{x~
 As you make your way into this room, the air is suddenly filled with
@@ -532,62 +541,66 @@ an echo of what sounds like a human crying out in extreme pain. After
 the bone-chilling cry subsides, you check to make sure your weapon is
 at the ready.
 ~
-0 1|8 1
-D1
+0 9 1
+D 1
 ~
 ~
 0 -1 143
-D3
+D 3
 ~
 ~
 0 -1 141
 S
+
 #143
 A draft of wind....~
 A draft of wind that somehow made its way down to this place softly
 brushes by you, raising goose bumps along your flesh.
 ~
-0 1|8 1
-D1
+0 9 1
+D 1
 ~
 ~
 0 -1 144
-D3
+D 3
 ~
 ~
 0 -1 142
 S
+
 #144
 Nothing....or not~
 This room is completely bare....except for the {rblood{w and {bdead{w
 and {ydying{w creatures that are occupying it.
 ~
-0 1|4|8 1
-D1
+0 13 1
+D 1
 ~
 ~
 0 -1 145
-D3
+D 3
 ~
 ~
 0 -1 143
 S
+
 #145
 The 2nd "stairwell"~
 It looks like these tunnels run yet another level deeper and that the
 gremlins get yet another size larger. The biggest gremlin you've seen
 so far sits here guarding the way down to the next level.
 ~
-0 1|4|8 1
-D3
+0 13 1
+D 3
 ~
 ~
 0 -1 144
-D5
+D 5
 ~
 ~
 0 -1 146
 S
+
 #146
 Welcome to the 3rd level!~
 You make your way down the sorry excuse for stairs and find
@@ -595,16 +608,17 @@ yourself in.......{YSURPRISE!{x {wAnother gremlin room. This
 time it looks like you've found the level where the mommy and
 daddy gremlins reside.
 ~
-0 1|4|8 1
-D3
+0 13 1
+D 3
 ~
 ~
 0 -1 147
-D4
+D 4
 ~
 ~
 0 -1 145
 S
+
 #147
 {rJeremiah's "throne room"{x~
 You come upon a room with a frayed banner hanging from the roof that
@@ -612,68 +626,72 @@ proclaims this place "Jer3rnI@HZ room". What appears to be a {ygolden{w
 throne sits in the middle of the room with what must be Jeremiah himself
 on top of it.
 ~
-0 1|8 1
-D1
+0 9 1
+D 1
 ~
 ~
 0 -1 146
-D3
+D 3
 ~
 ~
 0 -1 148
 S
+
 #148
 {rKLANG! THUD! KLANG! THUD! KLANG! THUD! KLANG! THUD!{x~
 You enter this room and the air around you is filled with the echoes of
 metal clashing with metal followed by a wet thud....you're definitely
 a wee-bit scared now....definitely.
 ~
-0 1|8 1
-D1
+0 9 1
+D 1
 ~
 ~
 0 -1 147
-D3
+D 3
 ~
 ~
 0 -1 149
 S
+
 #149
 tiny~
 This room is barely tall enough for you to stand in, though the gremlins
 don't seem to suffer from this problem..of course, they're a lot smaller
 than you..most of them anyway.
 ~
-0 1|8 1
-D1
+0 9 1
+D 1
 ~
 ~
 0 -1 148
-D3
+D 3
 ~
 ~
 0 -1 150
 S
+
 #150
 BIG~
 This room, in contrast to the last, is unusually large. Many gremlins
 must gather here as there seems to be an even more abundant amount of
 mess in here than elsewhere.
 ~
-0 1|8 1
-D0
+0 9 1
+D 0
 ~
 secret door~
 1 -1 162
-D1
+D 1
 ~
 ~
 0 -1 149
-D3
+D 3
 ~
 ~
 0 -1 151
 S
+
 #151
 The 3rd "stairwell"~
 You come upon the 3rd stairwell and a sense of something...
@@ -682,16 +700,17 @@ you... this stairwell, unlike the others, is unguarded. It seems
 the other gremlins avoid the next lower level without the need of
 a "helper". The question is though, WHY?
 ~
-0 1|4|8 1
-D1
+0 13 1
+D 1
 ~
 ~
 0 -1 150
-D5
+D 5
 ~
 ~
 0 -1 152
 S
+
 #152
 Empty, Coins and Trash~
 At first all you can see is the usual rubbish and bits of carcass.
@@ -700,44 +719,46 @@ Four thin trails of them lead away, one to a door in the north wall
 and the others into passages to the east, south and west.  Beneath
 your feet is another door.  The stairs lead back up.
 ~
-0 1|4|8 1
-D0
+0 13 1
+D 0
 ~
 ~
 1 -1 153
-D1
+D 1
 ~
 ~
 0 -1 155
-D2
+D 2
 ~
 ~
 0 -1 154
-D3
+D 3
 ~
 ~
 0 -1 156
-D4
+D 4
 ~
 ~
 0 -1 151
-D5
+D 5
 ~
 ~
 1 -1 157
 S
+
 #153
 Boos's room~
 Everything in this room is covered in trash! Rats scurry around chewing
 on the trash and occasionally your boots. In the middle of the room sits
 Boos. "{rKILL! KILL!{w" he bellows as he spots you.
 ~
-0 1|8 1
-D2
+0 9 1
+D 2
 ~
 ~
 1 -1 152
 S
+
 #154
 Boose's room~
 Dead center in this room is a large gremlin cramming food into his
@@ -747,23 +768,25 @@ After a second the Gremlin stops and turns to you.
 "{gKill!{w". "{gKill..{w" comes from the gremlin. "{gYou will die
 touch food!{w" "{gNo come closer!!{w"
 ~
-0 1|8 1
-D0
+0 9 1
+D 0
 ~
 ~
 0 -1 152
 S
+
 #155
 Boozes's room~
 "{yEeek{w". "{yDddn{w". "{yXxxs{w". This gremlin is apparently trying to
 speak, but failing miserably.
 ~
-0 1|8 1
-D3
+0 9 1
+D 3
 ~
 ~
 0 -1 152
 S
+
 #156
 Booz's room~
 X's and o's of {rblood{w adorn the walls of this room. Everywhere you
@@ -774,42 +797,45 @@ waste is Booz himself. Upon your entry he rises up and {ygrowls{w.
 Suddenly, you wonder what the hell you were thinking coming down here
 at all.
 ~
-0 1|8 1
-D1
+0 9 1
+D 1
 ~
 ~
 0 -1 152
 S
+
 #157
 On the way to see King Boo~
 This tunnel is the largest you've seen yet. It must be the way to King Boo.
 There's writing all over the walls that proclaim this "Boos tvnil".
 ~
-0 1|4|8 1
-D2
+0 13 1
+D 2
 ~
 ~
 0 -1 158
-D4
+D 4
 ~
 ~
 1 -1 152
 S
+
 #158
 {rBlood{x~
 You notice there's {rblood{w smeared across the floor as if someone
 or something was dragged across here fairly recently.
 ~
-0 1|8 1
-D0
+0 9 1
+D 0
 ~
 ~
 0 -1 157
-D2
+D 2
 ~
 ~
 0 -1 159
 S
+
 #159
 Closed doors~
 You come to the end of the large tunnel and notice two things.
@@ -818,16 +844,17 @@ you notice the {rblood{w that is on the ground and slightly smeared
 on the closed doors.
 You simply just can't WAIT to open them can you?
 ~
-0 1|8 1
-D0
+0 9 1
+D 0
 ~
 ~
 0 -1 158
-D2
+D 2
 ~
 ~
 1 -1 160
 S
+
 #160
 King Boo's residence~
 You're in {WKing Boo's{x {wplace. This is made evident by the amount of
@@ -835,41 +862,42 @@ money, trash and just about everything else you've seen while in this
 place being in extreme abundance compared to the rest of the rooms you've
 been in. The fact that King Boo himself is here is a big clue too.
 ~
-0 1|8 1
-D0
+0 9 1
+D 0
 ~
 ~
 1 -1 159
-D3
+D 3
 ~
 door~
 2 144 161
 S
+
 #161
 {rA storage space.......or a cell?{x~
 This appears to be an empty room. There's nothing in it at first glance
 then you notice the body lying against the wall to the side..could this
 be {GXevlin{w?
 ~
-0 1|8|8192 5
-D1
+0 8201 5
+D 1
 ~
 ~
 1 -1 160
 S
+
 #162
 Gizmo's Room~
 Before you stands Gizmo. You think you've heard that name from
 somewhere before, but you aren't sure. This place seems safe and calm.
 ~
-0 4|8|1024 5
-D2
+0 1036 5
+D 2
 ~
 secret door~
 1 -1 150
 S
 #0
-
 
 #RESETS
 *
@@ -975,11 +1003,9 @@ M 1 133 5 148                   a Female {gGremlin{x to {rKLANG! THUD! KLANG! TH
 M 1 133 5 149                   a Female {gGremlin{x to tiny
 S
 
-
 #SPECIALS
 M  136 spec_fido                Booz the Gremlin
 M  142 spec_cast_adept          Gizmo
 S
-
 
 #$

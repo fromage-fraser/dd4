@@ -1,4 +1,4 @@
-#AREA   Anon~    Great Eastern Desert~
+#AREA Anon~ Great Eastern Desert~
 10 20 0 100
 
 #AREA_SPECIAL
@@ -246,8 +246,6 @@ Don't mess with this animal.
 8 8 0
 < camel~ common~
 #0
-
-
 
 #OBJECTS
 #5000
@@ -549,8 +547,6 @@ A purple worm's severed tail stinger lies here.~
 6~ 2~ 4~ 16~
 10 0 0
 #0
-
-
 
 #ROOMS
 #5001
@@ -1399,8 +1395,6 @@ D4
 S
 #0
 
-
-
 #RESETS
 R 0 5024 4       Maze!
 R 0 5025 4
@@ -1490,8 +1484,6 @@ P 1 5013 50 5010           (tattered map)
 *
 S
 
-
-
 #SPECIALS
 N 5010 2 spec_breath_fire_anatomical
 P 5010 70 30 0
@@ -1499,7 +1491,5 @@ N 5014 1 spec_cast_cleric
 N 5014 2 spec_myconid_spores
 P 5014 70 30 0
 S
-
-
 
 #$

@@ -1,0 +1,214 @@
+$area
+bv 0
+au Alfa
+ti Ofcol
+ls -2
+us -2
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 5550
+nm Village street
+de
+Small houses line the village street.  Only a few people are about,
+but there's always a knot of villagers in the square to the north.
+To the south, the street widens into the road out of Ofcol.
+~
+rf 0
+st 1
+an 51
+n 5551
+nde
+The street leads north between the houses towards the square.
+~
+s 314
+sde
+The road leads south towards the T-junction.
+~
+
+$room
+vn 5551
+nm Village street
+de
+The village street leads north to the square and south to the road
+out of Ofcol.  A narrow alley runs east between the houses.
+~
+rf 0
+st 1
+an 51
+n 5552
+nde
+A few villagers are chatting in the square.
+~
+e 5553
+ede
+The small alley looks relatively peaceful.
+~
+s 5550
+sde
+The street widens into the road out of Ofcol.
+~
+
+$room
+vn 5552
+nm Village square
+de
+The people of Ofcol gather here to trade, catch up on gossip and
+generally enjoy themselves.  Luxan's shop stands to the west and the
+Local Inn to the north.  The village street leads south.
+~
+rf 0
+st 1
+an 51
+n 5556
+nde
+A sign above the door reads "The Local Inn".
+~
+s 5551
+sde
+You see the village street of Ofcol.
+~
+w 5555
+wde
+A sign outside the little shop reads "Luxan's Mixed Shop".
+~
+
+$room
+vn 5553
+nm The small alley
+de
+This quiet alley runs west to the village street.  A small room lies
+to the south.  To the east, the alley opens onto the busy junction of
+Raff Way and Impy Way in New Ofcol.
+~
+rf 0
+st 1
+an 51
+e 601
+ede
+Raff Way meets Impy Way just across the boundary in New Ofcol.
+~
+eke 0
+s 5554
+sde
+It looks like the future site of a training room.
+~
+w 5551
+wde
+You notice nothing but the village street.
+~
+
+$room
+vn 5554
+nm The future training room
+de
+This is the future site of a training room.  The only exit is north
+leading to the small alley.
+~
+rf 8
+st 0
+an 51
+n 5553
+nde
+You are able to see the small alley, really not very interesting.
+~
+
+$room
+vn 5555
+nm Luxan's mixed shop
+de
+You are standing in a small shop, filled with all kinds of goods.
+Here you might be able to find just the thing you're looking for.
+The only exit leads east to the village square.
+~
+rf 8
+st 0
+an 51
+e 5552
+ede
+A few villagers are chatting in the square.
+~
+
+$room
+vn 5556
+nm The Local Inn
+de
+The peaceful citizens of Ofcol gather here for a drink, or five if
+their throats are dry.  Judging by the crowd at the bar, Ofcol must
+be a very dry place indeed.  The only exit leads south to the square.
+~
+rf 8
+st 0
+an 51
+s 5552
+sde
+A few villagers are chatting in the square.
+~
+
+$room
+vn 5577
+nm Ravan's hideout
+de
+This place is a small, cosy place where no one disturbs you all
+the time. The room has little decoration except for some pictures
+on the wall.
+You notice that there are no exits from this room.
+~
+rf 0
+st 0
+an 55
+ed pictures picture decoration
+These pictures show the friend's and foe's of Ravan.
+They are easy to separate, as most of the foe's have the letters
+R.I.P. inscripted underneath them.
+~
+ed foe foes enemies
+There is only one picture yet... Dim.
+It pictures him hanging from a gallow, north of the town.
+It has the letters R.I.P. inscripted underneath.
+~
+ed friend friends
+The list include such prominent names as : God, Lottie, Kurgan,
+Ezzard, Mike, Sprocket and Stormbringer.
+~
+
+
+$native RESETS END_NATIVE_RESETS
+M 0 303 5 5556  citizen
+M 0 303 5 5550     -
+M 0 304 5 5553  citizen female
+M 0 304 5 5552     -
+*
+E 1 3020 99 16
+*
+M 0 306 1 5555   Luxan the shopkeeper
+G 1 304 100        wild flowers
+G 1 3030 100        torch
+*
+M 0 308 1 5556   Inn-keeper passing out drinks
+G 1 3000 100        Something to sell
+G 1 3001 100           -
+*
+* M 0 350 1 5577   Ravan's pet dragon
+S
+END_NATIVE_RESETS
+
+
+$native SHOPS END_NATIVE_SHOPS
+  306    1 10 11 19  0   120   60    0 23   ; Luxan
+  308    0  0  0  0  0   110  100    0 23   ; Ofcol Innkeeper
+0
+END_NATIVE_SHOPS
+

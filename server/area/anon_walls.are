@@ -1,4 +1,4 @@
-#AREA   Yaegar~ The Walls of Anon~
+#AREA Yaegar~ The Walls of Anon~
 45 60 0 100
 
 #MOBILES
@@ -276,7 +276,6 @@ The dock master is far too busy to speak to you.
 8 8 1
 < human~ common~
 #0
-
 
 #OBJECTS
 #31200
@@ -792,7 +791,6 @@ A
 18 4
 #0
 
-
 #ROOMS
 #31200
 Inside the Guard Tower~
@@ -805,15 +803,16 @@ corner. A fire burns merrily away in a hearth to the east, the smoke
 escaping through a small shaft that runs up one side of the turret.
 ~
 0 8 0
-D2
+D 2
 ~
 ~
 1 0 31016
-D4
+D 4
 ~
 ~
 0 -1 31202
 S
+
 #31201
 Inside the Guard Tower~
 You are standing inside the southern guard tower at the west gate. This
@@ -826,15 +825,16 @@ guards were called away in a hurry, for they left their winnings behind. A
 spiral staircase winds its way up to the next floor in one corner.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 0 31016
-D4
+D 4
 ~
 ~
 0 -1 31207
 S
+
 #31202
 Inside the North Tower, West Gatehouse~
 You are standing inside the north tower at the west gatehouse. Doors lead
@@ -842,23 +842,24 @@ north into the passages that run through the city walls, and south into the
 gatehouse proper. A staircase winds its way up to the next floor.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 0 31203
-D2
+D 2
 ~
 ~
 1 0 31216
-D4
+D 4
 ~
 ~
 0 -1 31226
-D5
+D 5
 ~
 ~
 0 -1 31200
 S
+
 #31203
 Inside the Western City Wall~
 You are making your way along a narrow corridor that runs through the
@@ -871,15 +872,16 @@ claustrophobic.
 A door leads south into the north tower, west gatehouse.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 -1 31204
-D2
+D 2
 ~
 ~
 1 0 31202
 S
+
 #31204
 Inside the Western City Wall~
 You are making your way along a narrow corridor that runs through the
@@ -890,15 +892,16 @@ for any signs of attack. After a while you begin to feel slightly
 claustrophobic.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 -1 31205
-D2
+D 2
 ~
 ~
 0 -1 31203
 S
+
 #31205
 Inside the Western City Wall~
 You are making your way along a narrow corridor that runs through the
@@ -911,15 +914,16 @@ claustrophobic.
 A door leads north into the northwest tower.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 -1 31206
-D2
+D 2
 ~
 ~
 0 -1 31204
 S
+
 #31206
 Northwest Tower~
 This massive circular tower rises at the northwest corner of the city walls.
@@ -930,24 +934,25 @@ to the east and south allow you to enter the passages that run through the
 bowels of the walls, and a staircase allows you to proceed up or down
 through the tower.
 ~
-0 4|8 0
-D1
+0 12 0
+D 1
 ~
 ~
 1 0 31230
-D2
+D 2
 ~
 ~
 1 0 31205
-D4
+D 4
 ~
 ~
 0 -1 31256
-D5
+D 5
 ~
 ~
 0 -1 31252
 S
+
 #31207
 Inside the South Tower, West Gatehouse~
 You are standing inside the south tower at the west gatehouse. A door to
@@ -957,23 +962,24 @@ the battlements and down to the guardroom. A pile of old weapons lies in
 one corner, waiting to be removed.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 0 31216
-D2
+D 2
 ~
 ~
 1 0 31208
-D4
+D 4
 ~
 ~
 0 -1 31227
-D5
+D 5
 ~
 ~
 0 -1 31201
 S
+
 #31208
 Inside the Western City Wall~
 You are making your way along a narrow corridor that runs through the
@@ -986,15 +992,16 @@ claustrophobic.
 A door leads north into the south tower, west gatehouse.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 0 31207
-D2
+D 2
 ~
 ~
 0 -1 31209
 S
+
 #31209
 Inside the Western City Wall~
 You are making your way along a narrow corridor that runs through the
@@ -1005,15 +1012,16 @@ for any signs of attack. After a while you begin to feel slightly
 claustrophobic.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 -1 31208
-D2
+D 2
 ~
 ~
 0 -1 31210
 S
+
 #31210
 Inside the Western City Wall~
 You are making your way along a narrow corridor that runs through the
@@ -1026,15 +1034,16 @@ claustrophobic.
 A door leads south into the southwest tower.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 -1 31209
-D2
+D 2
 ~
 ~
 1 0 31211
 S
+
 #31211
 Southwest Tower~
 This massive circular tower rises at the southwest corner of the city walls.
@@ -1048,24 +1057,25 @@ through the tower.
 You hear the ringing of metal against metal coming from below, and feel a
 sudden wave of heat, as if from a furnace.
 ~
-0 4|8 0
-D0
+0 12 0
+D 0
 ~
 ~
 1 0 31210
-D1
+D 1
 ~
 ~
 1 0 31241
-D4
+D 4
 ~
 ~
 0 -1 31258
-D5
+D 5
 ~
 ~
 0 -1 31254
 S
+
 #31212
 Inside the Guard Tower~
 You are standing inside the northern guard tower at the east gate. This
@@ -1079,15 +1089,16 @@ hearth to the east, the smoke escaping through a small shaft that runs up one
 side of the turret.
 ~
 0 8 0
-D2
+D 2
 ~
 ~
 1 0 31017
-D4
+D 4
 ~
 ~
 0 -1 31214
 S
+
 #31213
 Inside the Guard Tower~
 You are standing inside the southern guard tower at the east gate. This
@@ -1100,15 +1111,16 @@ hearth to the east, the smoke escaping through a small shaft that runs up one
 side of the turret. A small cat purrs contentedly near the fire.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 0 31017
-D4
+D 4
 ~
 ~
 0 -1 31215
 S
+
 #31214
 Inside the North Tower, East Gatehouse~
 You are standing inside the north tower at the east gatehouse. Doors lead
@@ -1117,23 +1129,24 @@ gatehouse proper. A staircase winds its way up to the next floor. The eastern
 wall is crossletted, allowing you to gaze out upon the sea.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 0 31218
-D2
+D 2
 ~
 ~
 1 0 31217
-D4
+D 4
 ~
 ~
 0 -1 31228
-D5
+D 5
 ~
 ~
 0 -1 31212
 S
+
 #31215
 Inside the South Tower, East Gatehouse~
 You are standing inside the south tower at the east gatehouse. Doors lead
@@ -1143,19 +1156,19 @@ wall is crossletted, allowing you to gaze out upon the sea.
 There is some writing on the wall here.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 0 31217
-D2
+D 2
 ~
 ~
 1 0 31222
-D4
+D 4
 ~
 ~
 0 -1 31229
-D5
+D 5
 ~
 ~
 0 -1 31213
@@ -1175,6 +1188,7 @@ The writing says-
  free". (The Tempest, Epilogue)
 ~
 S
+
 #31216
 The Gatehouse~
 You are standing in the gatehouse that houses the great western mithril
@@ -1185,15 +1199,16 @@ is crossletted for archers, and through it you can see the plains of
 western Anon, and beyond them an impenetrable mountain range.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 0 31202
-D2
+D 2
 ~
 ~
 1 0 31207
 S
+
 #31217
 The Gatehouse~
 You are standing in the gatehouse that houses the great eastern mithril
@@ -1203,15 +1218,16 @@ to pour boiling oil upon any who manage to breach the gate. The eastern wall
 is crossletted for archers, and through it you can view the sea.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 0 31214
-D2
+D 2
 ~
 ~
 1 0 31215
 S
+
 #31218
 Inside the Eastern City Wall~
 You are making your way along a narrow corridor that runs through the
@@ -1224,15 +1240,16 @@ claustrophobic.
 A door leads south into the north tower, east gatehouse.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 -1 31219
-D2
+D 2
 ~
 ~
 1 0 31214
 S
+
 #31219
 Inside the Eastern City Wall~
 You are making your way along a narrow corridor that runs through the
@@ -1243,15 +1260,16 @@ for any signs of attack. After a while you begin to feel slightly
 claustrophobic.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 -1 31220
-D2
+D 2
 ~
 ~
 0 -1 31218
 S
+
 #31220
 Inside the Eastern City Wall~
 You are making your way along a narrow corridor that runs through the
@@ -1264,15 +1282,16 @@ claustrophobic.
 A door leads north into northeast tower.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 -1 31221
-D2
+D 2
 ~
 ~
 0 -1 31219
 S
+
 #31221
 Northeast Tower~
 This massive circular tower rises at the northeast corner of the city walls.
@@ -1283,24 +1302,25 @@ to the west and south allow you to enter the passages that run through the
 bowels of the walls, and a staircase allows you to proceed up or down
 through the tower.
 ~
-0 4|8 0
-D2
+0 12 0
+D 2
 ~
 ~
 1 0 31220
-D3
+D 3
 ~
 ~
 1 0 31240
-D4
+D 4
 ~
 ~
 0 -1 31257
-D5
+D 5
 ~
 ~
 0 -1 31253
 S
+
 #31222
 Inside the Eastern City Wall~
 You are making your way along a narrow corridor that runs through the
@@ -1313,15 +1333,16 @@ claustrophobic.
 A door leads north into the south tower of the east gatehouse.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 0 31215
-D2
+D 2
 ~
 ~
 0 -1 31223
 S
+
 #31223
 Inside the Eastern City Wall~
 You are making your way along a narrow corridor that runs through the
@@ -1332,15 +1353,16 @@ for any signs of attack. After a while you begin to feel slightly
 claustrophobic.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 -1 31222
-D2
+D 2
 ~
 ~
 0 -1 31224
 S
+
 #31224
 Inside the Eastern City Wall~
 You are making your way along a narrow corridor that runs through the
@@ -1353,15 +1375,16 @@ claustrophobic.
 A door leads south into southeast tower.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 -1 31223
-D2
+D 2
 ~
 ~
 1 -1 31225
 S
+
 #31225
 Southeast Tower~
 This massive circular tower rises at the southeast corner of the city walls.
@@ -1372,24 +1395,25 @@ to the west and north allow you to enter the passages that run through the
 bowels of the walls, and a staircase allows you to proceed up or down
 through the tower.
 ~
-0 4|8 0
-D0
+0 12 0
+D 0
 ~
 ~
 1 0 31224
-D3
+D 3
 ~
 ~
 1 0 31251
-D4
+D 4
 ~
 ~
 0 -1 31259
-D5
+D 5
 ~
 ~
 0 -1 31255
 S
+
 #31226
 North Tower, Western Gatehouse~
 You are in the north tower, western gatehouse. The staircase you have been
@@ -1397,23 +1421,24 @@ using continues up and down through the tower. Doors lead north and south
 onto the battlements.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 0 31270
-D2
+D 2
 ~
 ~
 1 0 31268
-D4
+D 4
 ~
 ~
 0 -1 31260
-D5
+D 5
 ~
 ~
 0 -1 31202
 S
+
 #31227
 South Tower, Western Gatehouse~
 You are in the south tower, western gatehouse. The staircase you have been
@@ -1421,23 +1446,24 @@ using continues up and down through the tower. Doors lead north and south
 onto the battlements.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 0 31268
-D2
+D 2
 ~
 ~
 1 0 31271
-D4
+D 4
 ~
 ~
 0 -1 31261
-D5
+D 5
 ~
 ~
 0 -1 31207
 S
+
 #31228
 North Tower, Eastern Gatehouse~
 You are in the north tower, eastern gatehouse. The staircase you have been
@@ -1445,23 +1471,24 @@ using continues up and down through the tower. Doors lead north and south
 onto the battlements.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 0 31272
-D2
+D 2
 ~
 ~
 1 0 31269
-D4
+D 4
 ~
 ~
 0 -1 31262
-D5
+D 5
 ~
 ~
 0 -1 31214
 S
+
 #31229
 South Tower, Eastern Gatehouse~
 You are in the south tower, eastern gatehouse. The staircase you have been
@@ -1469,23 +1496,24 @@ using continues up and down through the tower. Doors lead north and south
 onto the battlements.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 1 0 31269
-D2
+D 2
 ~
 ~
 1 0 31273
-D4
+D 4
 ~
 ~
 0 -1 31263
-D5
+D 5
 ~
 ~
 0 -1 31215
 S
+
 #31230
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1496,15 +1524,16 @@ intervals, and regularly patrolled by squads of crossbowmen.
 A door leads west into northwest tower.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31231
-D3
+D 3
 ~
 ~
 1 0 31206
 S
+
 #31231
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1513,15 +1542,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31232
-D3
+D 3
 ~
 ~
 0 -1 31230
 S
+
 #31232
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1530,15 +1560,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31233
-D3
+D 3
 ~
 ~
 0 -1 31231
 S
+
 #31233
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1547,15 +1578,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31234
-D3
+D 3
 ~
 ~
 0 -1 31232
 S
+
 #31234
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1564,15 +1596,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31235
-D3
+D 3
 ~
 ~
 0 -1 31233
 S
+
 #31235
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1581,15 +1614,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31236
-D3
+D 3
 ~
 ~
 0 -1 31234
 S
+
 #31236
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1598,15 +1632,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31237
-D3
+D 3
 ~
 ~
 0 -1 31235
 S
+
 #31237
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1615,15 +1650,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31238
-D3
+D 3
 ~
 ~
 0 -1 31236
 S
+
 #31238
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1632,15 +1668,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31239
-D3
+D 3
 ~
 ~
 0 -1 31237
 S
+
 #31239
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1649,15 +1686,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31240
-D3
+D 3
 ~
 ~
 0 -1 31238
 S
+
 #31240
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1668,15 +1706,16 @@ intervals, and regularly patrolled by squads of crossbowmen.
 A door leads east into northeast tower.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 1 -1 31221
-D3
+D 3
 ~
 ~
 0 -1 31239
 S
+
 #31241
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1687,15 +1726,16 @@ intervals, and regularly patrolled by squads of crossbowmen.
 A door leads west into southwest tower.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31242
-D3
+D 3
 ~
 ~
 1 0 31211
 S
+
 #31242
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1704,15 +1744,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31243
-D3
+D 3
 ~
 ~
 0 -1 31241
 S
+
 #31243
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1721,15 +1762,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31244
-D3
+D 3
 ~
 ~
 0 -1 31242
 S
+
 #31244
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1738,15 +1780,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31245
-D3
+D 3
 ~
 ~
 0 -1 31243
 S
+
 #31245
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1755,15 +1798,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31246
-D3
+D 3
 ~
 ~
 0 -1 31244
 S
+
 #31246
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1772,15 +1816,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31247
-D3
+D 3
 ~
 ~
 0 -1 31245
 S
+
 #31247
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1789,15 +1834,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31248
-D3
+D 3
 ~
 ~
 0 -1 31246
 S
+
 #31248
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1806,15 +1852,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31249
-D3
+D 3
 ~
 ~
 0 -1 31247
 S
+
 #31249
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1823,15 +1870,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31250
-D3
+D 3
 ~
 ~
 0 -1 31248
 S
+
 #31250
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1840,15 +1888,16 @@ the shorter eastern and western versions, is crossletted at regular
 intervals, and regularly patrolled by squads of crossbowmen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 31251
-D3
+D 3
 ~
 ~
 0 -1 31249
 S
+
 #31251
 Within the Walls~
 You are advancing along the long narrow passage that runs through the
@@ -1859,15 +1908,16 @@ intervals, and regularly patrolled by squads of crossbowmen.
 A door to the east leads into southeast tower.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 1 -1 31225
-D3
+D 3
 ~
 ~
 0 -1 31250
 S
+
 #31252
 Base of Northwest Tower~
 You have reached the bottom of Northwest tower, the huge tower at the
@@ -1875,12 +1925,13 @@ northwestern corner of the walls of the City of Anon. It appears to serve
 as some sort of storage area, being as it is full of weapons and armor.
 There are no visible exits, besides the staircase back up.
 ~
-0 1|4|8 0
-D4
+0 13 0
+D 4
 ~
 ~
 0 -1 31206
 S
+
 #31253
 Base of Northeast Tower~
 This room is dusty and full of cobwebs. It probably hasn't been entered in
@@ -1888,133 +1939,140 @@ ages. Coughing, you make your way through a jumble of debris, looking for
 another exit, but you find none. You do spy several torn scraps of what
 looks like scrolls scattered about, though.
 ~
-0 1|4|8 0
-D4
+0 13 0
+D 4
 ~
 ~
 0 -1 31221
 S
+
 #31254
 Base of Southwest Tower~
 This chamber serves as quarters for the wall guard smith. He spends most of
 his day down here in this smithy, repairing the damaged equipment of the
 guards. Mind you don't disturb him, he's busy enough.
 ~
-0 8|128 0
-D4
+0 136 0
+D 4
 ~
 ~
 0 -1 31211
 S
+
 #31255
 Base of Southeast Tower~
 This room is full of boxes, each box loaded with preserved food
 to be used in case of a siege. It smells rather pungent in here,
 but a lot of the odor goes out the narrow windows along the wall.
 ~
-0 1|4|8 0
-D4
+0 13 0
+D 4
 ~
 ~
 0 -1 31225
 S
+
 #31256
 Northwest Tower~
 You are inside the northwest tower of the walls of Anon. Up from here are
 the offices of some of the guard officers and other personnel. Doors lead
 east and south out onto the battlements.
 ~
-0 4|8 0
-D1
+0 12 0
+D 1
 ~
 ~
 1 0 31286
-D2
+D 2
 ~
 ~
 1 0 31276
-D4
+D 4
 ~
 ~
 0 -1 31308
-D5
+D 5
 ~
 ~
 0 -1 31206
 S
+
 #31257
 Northeast Tower~
 You are inside the northeast tower of the walls of Anon. It looks as if
 nobody has cleaned it in ages. A bolted iron trapdoor blocks the staircase
 leading up. How odd...
 ~
-0 1|4|8 0
-D2
+0 13 0
+D 2
 ~
 ~
 1 0 31285
-D3
+D 3
 ~
 ~
 1 0 31296
-D4
+D 4
 As you look closer, you notice the door is lined with silver runes...
 ~
 door trapdoor up~
 7 31224 31311
-D5
+D 5
 ~
 ~
 0 -1 31221
 S
+
 #31258
 Southwest Tower~
 You are inside the southwest tower of the walls of Anon. Up from here are
 the offices of some of the guard officers and other personnel. Doors lead
 east and north out onto the battlements.
 ~
-0 4|8 0
-D0
+0 12 0
+D 0
 ~
 ~
 1 0 31279
-D1
+D 1
 ~
 ~
 1 0 31297
-D4
+D 4
 ~
 ~
 0 -1 31309
-D5
+D 5
 ~
 ~
 0 -1 31211
 S
+
 #31259
 Southeast Tower~
 You are inside the southeast tower of the walls of Anon. Up from here are
 the offices of some of the guard officers and other personnel. Doors lead
 west and north out onto the battlements.
 ~
-0 4|8 0
-D0
+0 12 0
+D 0
 ~
 ~
 1 0 31282
-D3
+D 3
 ~
 ~
 1 0 31307
-D4
+D 4
 ~
 ~
 0 -1 31310
-D5
+D 5
 ~
 ~
 0 -1 31225
 S
+
 #31260
 North Tower, West Gatehouse~
 Guards nod briefly at you, with slight curiosity as you advance up into
@@ -2023,15 +2081,16 @@ judging by the neatly-made beds and clothes racks. A trapdoor in the ceiling
 leads up to the roof of the tower.
 ~
 0 8 0
-D4
+D 4
 ~
 trapdoor door~
 1 0 31264
-D5
+D 5
 ~
 ~
 0 -1 31226
 S
+
 #31261
 South Tower, West Gatehouse~
 Guards nod briefly at you, with slight curiosity as you advance up into
@@ -2040,15 +2099,16 @@ judging by the neatly-made beds and clothes racks. A trapdoor in the ceiling
 leads up to the roof of the tower.
 ~
 0 8 0
-D4
+D 4
 ~
 trapdoor door~
 1 0 31265
-D5
+D 5
 ~
 ~
 0 -1 31227
 S
+
 #31262
 North Tower, East Gatehouse~
 Guards nod briefly at you, with slight curiosity as you advance up into
@@ -2057,15 +2117,16 @@ judging by the neatly-made beds and clothes racks. A trapdoor in the ceiling
 leads up to the roof of the tower.
 ~
 0 8 0
-D4
+D 4
 ~
 trapdoor door~
 1 0 31267
-D5
+D 5
 ~
 ~
 0 -1 31228
 S
+
 #31263
 South Tower, East Gatehouse~
 Guards nod briefly at you, with slight curiosity as you advance up into
@@ -2074,15 +2135,16 @@ judging by the neatly-made beds and clothes racks. A trapdoor in the ceiling
 leads up to the roof of the tower.
 ~
 0 8 0
-D4
+D 4
 ~
 trapdoor door~
 1 0 31266
-D5
+D 5
 ~
 ~
 0 -1 31229
 S
+
 #31264
 The Roof of the Tower~
 You are standing on the roof of the tower. Looking around, you can see the
@@ -2093,11 +2155,12 @@ the southwest lies more fields, leading down to the seas of the pirate lords.
 A trapdoor leads back down into the tower.
 ~
 0 0 1
-D5
+D 5
 ~
 trapdoor door~
 1 0 31260
 S
+
 #31265
 The Roof of the Tower~
 You are standing on the roof of the tower. Looking around, you can see the
@@ -2108,11 +2171,12 @@ the south lies more fields, leading down to the seas of the pirate lords.
 A trapdoor leads back down into the tower.
 ~
 0 0 1
-D5
+D 5
 ~
 trapdoor door~
 1 0 31261
 S
+
 #31266
 The Roof of the Tower~
 You are standing on the roof of the tower. Looking around, you can see the
@@ -2124,11 +2188,12 @@ in the distance.
 A trapdoor leads back down into the tower.
 ~
 0 0 1
-D5
+D 5
 ~
 trapdoor door~
 1 0 31263
 S
+
 #31267
 The Roof of the Tower~
 You are standing on the roof of the tower. Looking around, you can see the
@@ -2140,11 +2205,12 @@ in the distance.
 A trapdoor leads back down into the tower.
 ~
 0 0 1
-D5
+D 5
 ~
 trapdoor door~
 1 0 31262
 S
+
 #31268
 Atop the Gatehouse~
 You are standing on the short section of the battlements that runs between
@@ -2152,15 +2218,16 @@ the north and south towers of the western gatehouse. Below, you can see
 travellers making their way into and out of the city.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 1 0 31226
-D2
+D 2
 ~
 ~
 1 0 31227
 S
+
 #31269
 Atop the Gatehouse~
 You are standing on the short section of the battlements that runs between
@@ -2168,15 +2235,16 @@ the north and south towers of the eastern gatehouse. Below, you can see
 travellers making their way into and out of the city.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 1 0 31228
-D2
+D 2
 ~
 ~
 1 0 31229
 S
+
 #31270
 Heading Along the Battlements~
 You are heading along the northern half of the battlements on the western
@@ -2185,15 +2253,16 @@ wall. Looking west, you can see far across the plains.
 A door to the south leads into the north tower, western gatehouse.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 31274
-D2
+D 2
 ~
 ~
 1 0 31226
 S
+
 #31271
 Heading Along the Battlements~
 You are heading along the southern half of the battlements on the western
@@ -2204,15 +2273,16 @@ their work.
 A door to the north leads into the southern tower, western gatehouse.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 1 0 31227
-D2
+D 2
 ~
 ~
 0 -1 31277
 S
+
 #31272
 Heading Along the Battlements~
 You are heading along the northern half of the battlements on the eastern
@@ -2223,15 +2293,16 @@ see the city of Freeport in the distance.
 A door to the south leads into the northern tower, eastern gatehouse.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 31283
-D2
+D 2
 ~
 ~
 1 0 31228
 S
+
 #31273
 Heading Along the Battlements~
 You are heading along the southern half of the battlements on the eastern
@@ -2241,15 +2312,16 @@ east. You can see the city of Freeport on its island in the distance.
 A door to the north leads into the southern tower, eastern gatehouse.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 1 0 31229
-D2
+D 2
 ~
 ~
 0 -1 31280
 S
+
 #31274
 Heading Along the Battlements~
 You are heading along the northern half of the battlements on the western
@@ -2257,15 +2329,16 @@ wall. Looking west, you can see far across the plains. To the southwest
 the plains lead down to the seas of the pirate lords.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 31276
-D2
+D 2
 ~
 ~
 0 -1 31270
 S
+
 #31275
 The Anon Docks~
 This collection of buildings serves as the dock for the city by which a
@@ -2276,19 +2349,20 @@ Circuit Road lies to the north. The warehouses are west of here, and a
 pier stretches out into the water to the south.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 31028
-D2
+D 2
 ~
 ~
 0 -1 31278
-D3
+D 3
 ~
 ~
 0 -1 31281
 S
+
 #31276
 Heading Along the Battlements~
 You are heading along the northern half of the battlements on the western
@@ -2298,15 +2372,16 @@ you can see the edge of the seas of the pirate lords.
 A door leads into northwest tower north of here.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 1 -1 31256
-D2
+D 2
 ~
 ~
 0 -1 31274
 S
+
 #31277
 Heading Along the Battlements~
 You are heading along the southern half of the battlements on the western
@@ -2315,15 +2390,16 @@ observation of the land and the city, and you admire their dedication to
 their work.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 31271
-D2
+D 2
 ~
 ~
 0 -1 31279
 S
+
 #31278
 The Pier~
 Several small punts and a couple of larger scows are moored at the jetty
@@ -2332,15 +2408,16 @@ one of the scows. They grunt in greeting as you watch.
 The pier runs north to the docks. The shallows lie just to the south.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 31275
-D2
+D 2
 ~
 ~
 0 -1 17161
 S
+
 #31279
 Heading Along the Battlements~
 You are heading along the southern half of the battlements on the western
@@ -2351,15 +2428,16 @@ their work.
 A door to the south leads into southwest tower.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 31277
-D2
+D 2
 ~
 ~
 1 -1 31258
 S
+
 #31280
 Heading Along the Battlements~
 You are heading along the southern half of the battlements on the eastern
@@ -2368,15 +2446,16 @@ pirate lords to the southeast. In the middle, seemingly stranded, is the
 city of Freeport on its small island.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 31273
-D2
+D 2
 ~
 ~
 0 -1 31282
 S
+
 #31281
 Warehouses~
 You are standing outside several warehouses. Most of them are boarded up and
@@ -2384,15 +2463,16 @@ empty. However, there is one to the south that appears to be still in use.
 A lane leads east between the buildings to the docks.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31275
-D2
+D 2
 ~
 ~
 1 31238 31284
 S
+
 #31282
 Heading Along the Battlements~
 You are heading along the southern half of the battlements on the eastern
@@ -2403,15 +2483,16 @@ in the center, with boats constantly leaving and arriving.
 A door to the south leads into southeast tower.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 31280
-D2
+D 2
 ~
 ~
 1 -1 31259
 S
+
 #31283
 Heading Along the Battlements~
 You are heading along the northern half of the battlements on the eastern
@@ -2419,15 +2500,16 @@ wall. To the far east you can see the edge of the Haon Dor across the seas
 of the pirate lords.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 31285
-D2
+D 2
 ~
 ~
 0 -1 31272
 S
+
 #31284
 A Warehouse~
 This warehouse is filled with general goods such as coils of rope, piles of
@@ -2435,12 +2517,13 @@ cheap cloth, barrels of ale and wine, lanterns, flasks of oil, jars of
 spices and dried meats. There is a sweet aroma in the air.
 A broad door in the north wall leads back outside.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 1 31238 31281
 S
+
 #31285
 Heading Along the Battlements~
 You are heading along the northern half of the battlements on the eastern
@@ -2450,12 +2533,12 @@ of the pirate lords.
 A door to the north leads into the northeast tower. A sign is tacked to it.
 ~
 0 0 1
-D0
+D 0
 The sign reads- "Keep out! By order of the Marshal"
 ~
 door~
 1 -1 31257
-D2
+D 2
 ~
 ~
 0 0 31283
@@ -2464,6 +2547,7 @@ door sign~
 The sign says- "Keep Out! By order of the Marshal"
 ~
 S
+
 #31286
 Heading Along the Battlements~
 You are heading along the huge northern wall of the City of Anon. This wall
@@ -2474,15 +2558,16 @@ blowing sands of the Dark Desert.
 A door leads west into northwest tower.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31287
-D3
+D 3
 ~
 ~
 1 0 31256
 S
+
 #31287
 Heading Along the Battlements~
 You are heading along the huge northern wall of the City of Anon. This wall
@@ -2491,15 +2576,16 @@ protecting the northern aspect of the city from the constant winds and
 blowing sands of the Dark Desert.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31288
-D3
+D 3
 ~
 ~
 0 -1 31286
 S
+
 #31288
 Heading Along the Battlements~
 You are heading along the huge northern wall of the City of Anon. This wall
@@ -2508,15 +2594,16 @@ protecting the northern aspect of the city from the constant winds and
 blowing sands of the Dark Desert.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31289
-D3
+D 3
 ~
 ~
 0 -1 31287
 S
+
 #31289
 Heading Along the Battlements~
 You are heading along the huge northern wall of the City of Anon. This wall
@@ -2525,15 +2612,16 @@ protecting the northern aspect of the city from the constant winds and
 blowing sands of the Dark Desert.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31290
-D3
+D 3
 ~
 ~
 0 -1 31288
 S
+
 #31290
 Heading Along the Battlements~
 You are heading along the huge northern wall of the City of Anon. This wall
@@ -2542,15 +2630,16 @@ protecting the northern aspect of the city from the constant winds and
 blowing sands of the Dark Desert.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31291
-D3
+D 3
 ~
 ~
 0 -1 31289
 S
+
 #31291
 Heading Along the Battlements~
 You are heading along the huge northern wall of the City of Anon. This wall
@@ -2559,15 +2648,16 @@ protecting the northern aspect of the city from the constant winds and
 blowing sands of the Dark Desert.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31292
-D3
+D 3
 ~
 ~
 0 -1 31290
 S
+
 #31292
 Heading Along the Battlements~
 You are heading along the huge northern wall of the City of Anon. This wall
@@ -2576,15 +2666,16 @@ protecting the northern aspect of the city from the constant winds and
 blowing sands of the Dark Desert.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31293
-D3
+D 3
 ~
 ~
 0 -1 31291
 S
+
 #31293
 Heading Along the Battlements~
 You are heading along the huge northern wall of the City of Anon. This wall
@@ -2593,15 +2684,16 @@ protecting the northern aspect of the city from the constant winds and
 blowing sands of the Dark Desert.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31294
-D3
+D 3
 ~
 ~
 0 -1 31292
 S
+
 #31294
 Heading Along the Battlements~
 You are heading along the huge northern wall of the City of Anon. This wall
@@ -2610,15 +2702,16 @@ protecting the northern aspect of the city from the constant winds and
 blowing sands of the Dark Desert.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31295
-D3
+D 3
 ~
 ~
 0 -1 31293
 S
+
 #31295
 Heading Along the Battlements~
 You are heading along the huge northern wall of the City of Anon. This wall
@@ -2627,15 +2720,16 @@ protecting the northern aspect of the city from the constant winds and
 blowing sands of the Dark Desert.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31296
-D3
+D 3
 ~
 ~
 0 -1 31294
 S
+
 #31296
 Heading Along the Battlements~
 You are heading along the huge northern wall of the City of Anon. This wall
@@ -2646,12 +2740,12 @@ blowing sands of the Dark Desert.
 A door leads east into northeast tower. There is a sign tacked to it.
 ~
 0 0 1
-D1
+D 1
 The sign says- "Keep Out! By order of the Marshal"
 ~
 door~
 1 -1 31257
-D3
+D 3
 ~
 ~
 0 -1 31295
@@ -2660,6 +2754,7 @@ door sign~
 The sign says- "Keep Out! By order of the Marshal"
 ~
 S
+
 #31297
 Heading Along the Battlements~
 You are strolling along the vast southern wall of the City of Anon, enjoying
@@ -2671,15 +2766,16 @@ You smile, relax and enjoy the walk.
 A door to the west leads into southwest tower.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31298
-D3
+D 3
 ~
 ~
 1 0 31258
 S
+
 #31298
 Heading Along the Battlements~
 You are strolling along the vast southern wall of the City of Anon, enjoying
@@ -2689,15 +2785,16 @@ due to the fact that this side of the city faces the sea to the south.
 You smile, relax and enjoy the walk.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31299
-D3
+D 3
 ~
 ~
 0 -1 31297
 S
+
 #31299
 Heading Along the Battlements~
 You are strolling along the vast southern wall of the City of Anon, enjoying
@@ -2707,15 +2804,16 @@ due to the fact that this side of the city faces the sea to the south.
 You smile, relax and enjoy the walk.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31300
-D3
+D 3
 ~
 ~
 0 -1 31298
 S
+
 #31300
 Heading Along the Battlements~
 You are strolling along the vast southern wall of the City of Anon, enjoying
@@ -2725,15 +2823,16 @@ due to the fact that this side of the city faces the sea to the south.
 You smile, relax and enjoy the walk.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31301
-D3
+D 3
 ~
 ~
 0 -1 31299
 S
+
 #31301
 Heading Along the Battlements~
 You are strolling along the vast southern wall of the City of Anon, enjoying
@@ -2743,15 +2842,16 @@ due to the fact that this side of the city faces the sea to the south.
 You smile, relax and enjoy the walk.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31302
-D3
+D 3
 ~
 ~
 0 -1 31300
 S
+
 #31302
 Heading Along the Battlements~
 You are strolling along the vast southern wall of the City of Anon, enjoying
@@ -2761,15 +2861,16 @@ due to the fact that this side of the city faces the sea to the south.
 You smile, relax and enjoy the walk.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31303
-D3
+D 3
 ~
 ~
 0 -1 31301
 S
+
 #31303
 Heading Along the Battlements~
 You are strolling along the vast southern wall of the City of Anon, enjoying
@@ -2779,15 +2880,16 @@ due to the fact that this side of the city faces the sea to the south.
 You smile, relax and enjoy the walk.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31304
-D3
+D 3
 ~
 ~
 0 -1 31302
 S
+
 #31304
 Heading Along the Battlements~
 You are strolling along the vast southern wall of the City of Anon, enjoying
@@ -2797,15 +2899,16 @@ due to the fact that this side of the city faces the sea to the south.
 You smile, relax and enjoy the walk.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31305
-D3
+D 3
 ~
 ~
 0 -1 31303
 S
+
 #31305
 Heading Along the Battlements~
 You are strolling along the vast southern wall of the City of Anon, enjoying
@@ -2815,15 +2918,16 @@ due to the fact that this side of the city faces the sea to the south.
 You smile, relax and enjoy the walk.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31306
-D3
+D 3
 ~
 ~
 0 -1 31304
 S
+
 #31306
 Heading Along the Battlements~
 You are strolling along the vast southern wall of the City of Anon, enjoying
@@ -2833,15 +2937,16 @@ due to the fact that this side of the city faces the sea to the south.
 You smile, relax and enjoy the walk.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 31307
-D3
+D 3
 ~
 ~
 0 -1 31305
 S
+
 #31307
 Heading Along the Battlements~
 You are strolling along the vast southern wall of the City of Anon, enjoying
@@ -2853,15 +2958,16 @@ You smile, relax and enjoy the walk.
 A door to the east leads into southeast tower.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 1 -1 31259
-D3
+D 3
 ~
 ~
 0 -1 31306
 S
+
 #31308
 Northwest Tower~
 This room serves as the quarters of the commanders of the north and west
@@ -2870,15 +2976,16 @@ a mirror and two footlockers. A few weapons are neatly arranged on one wall,
 and a throw rug lies near the staircase.
 ~
 0 8 0
-D4
+D 4
 ~
 ~
 0 -1 31312
-D5
+D 5
 ~
 ~
 0 -1 31256
 S
+
 #31309
 Southwest Tower~
 This room serves as quarters to the Knights of the Grand and Holy Order of
@@ -2887,16 +2994,17 @@ anything, with two small cots arranged near an altar bearing a chalice and
 a ewer. A tapestry hangs on one wall, depicting knights receiving blessings
 from the priestess of Anon.
 ~
-0 8|4194304 0
-D4
+0 4194312 0
+D 4
 ~
 ~
 0 -1 31314
-D5
+D 5
 ~
 ~
 0 -1 31258
 S
+
 #31310
 Southeast Tower~
 This room serves as the quarters of the commanders of the south and east
@@ -2905,15 +3013,16 @@ a mirror and two footlockers. A few weapons are neatly arranged on one wall,
 and a throw rug lies near the staircase.
 ~
 0 8 0
-D4
+D 4
 ~
 ~
 0 -1 31316
-D5
+D 5
 ~
 ~
 0 -1 31259
 S
+
 #31311
 A Dusty Chamber~
 This room has an evil feel to it. The smashed furniture, bloodstains and
@@ -2923,16 +3032,17 @@ get the distinct feeling that this place is haunted.
 An iron trapdoor at your feet leads back down to the battlements. Dust
 lies thick on the stairs that climb to the next floor.
 ~
-0 1|8|8192 0
-D4
+0 8201 0
+D 4
 ~
 ~
 0 -1 31318
-D5
+D 5
 ~
 door trapdoor down~
 1 31224 31257
 S
+
 #31312
 The Top of Northwest Tower~
 This room is the quarters of the Guards Provost-Marshal. He is a rather
@@ -2942,15 +3052,16 @@ but useless to you. Then again, maybe not...
 A short flight of steps leads up to a trapdoor in the ceiling.
 ~
 0 8 0
-D4
+D 4
 ~
 trapdoor door~
 1 0 31313
-D5
+D 5
 ~
 ~
 0 -1 31308
 S
+
 #31313
 The Roof of Northwest Tower~
 The Marshal uses this area as a relaxation area. There is a deckchair and
@@ -2960,11 +3071,12 @@ magazines.
 A trapdoor leads back down into the tower.
 ~
 0 0 1
-D5
+D 5
 ~
 trapdoor door~
 1 0 31312
 S
+
 #31314
 The Battlemages' Quarters~
 Here reside the battlemages currently in the employ of the City. As they
@@ -2974,15 +3086,16 @@ none of them are magical.
 A short flight of steps leads up to a trapdoor in the ceiling.
 ~
 0 8 0
-D4
+D 4
 ~
 trapdoor door~
 1 0 31315
-D5
+D 5
 ~
 ~
 0 -1 31309
 S
+
 #31315
 The Roof of Southwest Tower~
 This roof is totally featureless. Peering through the crenelations, you
@@ -2992,11 +3105,12 @@ far in the distance.
 A trapdoor leads back down into the tower.
 ~
 0 0 1
-D5
+D 5
 ~
 trapdoor door~
 1 0 31314
 S
+
 #31316
 The Healing Chambers~
 In this room, generous priests and priestesses of Anon give up their time
@@ -3004,16 +3118,17 @@ to tend to the illnesses of the city guards. They will tend to others'
 injuries as well, for a fee. Such is the way of Anon.
 A short flight of steps leads up to a trapdoor in the ceiling.
 ~
-0 8|4194304 0
-D4
+0 4194312 0
+D 4
 ~
 trapdoor door~
 1 0 31317
-D5
+D 5
 ~
 ~
 0 -1 31310
 S
+
 #31317
 The Roof of Southeast Tower~
 This roof has been recently swept clean, and a stone altar erected to the
@@ -3022,12 +3137,13 @@ onto the altar at all times during the day. The effect is quite splendid.
 You feel totally at ease in this place.
 A trapdoor leads back down into the tower.
 ~
-0 1024|4194304 0
-D5
+0 4195328 0
+D 5
 ~
 trapdoor door~
 1 0 31316
 S
+
 #31318
 A Dusty Chamber~
 This room has an evil feel to it. The smashed furniture, bloodstains and
@@ -3037,16 +3153,17 @@ get the distinct feeling that this place is haunted.
 The stairs descend to another dusty chamber. Above you, a trapdoor
 leads out onto the roof.
 ~
-0 1|8|8192 0
-D4
+0 8201 0
+D 4
 ~
 trapdoor door~
 1 31224 31319
-D5
+D 5
 ~
 ~
 0 -1 31311
 S
+
 #31319
 The Roof of the Cursed Northeast Tower~
 This roof has not been visited in a long time. The trapdoor is covered in
@@ -3054,14 +3171,13 @@ silvery mystic runes, as is the stone around it. A chill wind blows here,
 at all times, and birds have been known to die when flying too close. It
 is truly a cursed place.
 ~
-0 1|8192 1
-D5
+0 8193 1
+D 5
 ~
 trapdoor door~
 1 31224 31318
 S
 #0
-
 
 #RESETS
 M 1 31200 4 31272           ; east wall guard
@@ -3406,7 +3522,6 @@ D 1 31284 0 1               ; lock up the warehouse muhahaaahahh
 D 1 31281 2 2               ; close it from the inside
 S
 
-
 #SPECIALS
 M  31200 spec_guard         an east wall guard
 M  31201 spec_guard         a south wall guard
@@ -3424,6 +3539,5 @@ M  31212 spec_warrior       smithymeister!
 M  31214 spec_cast_adept    a ghost
 M  31215 spec_cast_adept    a priestess of Anon
 S
-
 
 #$

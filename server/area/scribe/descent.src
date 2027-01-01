@@ -1,0 +1,5200 @@
+$area
+bv 0
+au Strahd
+ti Descent to Hell
+ls 30
+us 45
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#10401
+Guardian guard~
+the Guardian of Hell~
+A Guardian of Hell stands here keeping you the hell out.
+~
+The guardian is a stone devil. A hideous creation from the dark laboratories
+of hell. Its black eyes stare into your soul with a hunger that makes you
+shiver. The guardian stands motionless before you, its rough grey skin
+looks impervious to normal weapons.
+~
+1|2|64 568 -900 S
+55 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< stone_devil~ rare~
+
+#10402
+pile coins~
+the pile of gold coins~
+A pile of gold coins lies on the ground.
+~
+A large sparkly pile of gold coins.
+~
+1|2|64 512 -800 S
+35 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< animated_treasure~ common~
+MobHeight 40
+MobLength 120
+MobWeight 250
+MobSize 1
+
+#10403
+male dee demon~
+the male Dee~
+The male demon Dee lies on the bed here waiting to please you.
+~
+This is the most handsome male you have ever seen. His naked body
+makes your mouth water.
+~
+1|2|32|64 512 -1000 S
+46 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< incubus~ common~
+
+#10404
+female dee demon~
+the female Dee~
+The female demon Dee lies on the bed here waiting to please you.
+~
+This is the most beautiful female you have ever seen. The curves of her
+naked body make you sweat, and babble uncontrollably.
+~
+1|2|64 512 -1000 S
+45 2 2 1d1+30000 1d8+32
+0 80000
+8 8 2
+< succubus~ common~
+
+#10405
+bar gold~
+the gold bar~
+A shiny gold bar lies on the ground.
+~
+This gold bar must be worth bucks!
+~
+1|2|64 512 -800 S
+37 2 2 1d1+30000 1d8+32
+0 80
+8 8 0
+< animated_treasure~ common~
+
+#10406
+chicken pot pie~
+a scrumpious chicken pot pie~
+A yummy looking chicken pot pie is here on the ground.
+~
+You see a golden crusted pot pie filled with chicken and vegetables.
+~
+1|2|64 512 -800 S
+42 2 2 1d1+30000 1d8+32
+0 800
+8 8 0
+< animated_food~ common~
+
+#10407
+beef pot pie~
+a yummy beef pot pie~
+A yummy looking beef pot pie is here on the ground.
+~
+You see a golden crusted pot pie filled with beef and vegetables.
+~
+1|2|64 512 -800 S
+42 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< animated_food~ common~
+
+#10408
+vegetable pot pie~
+a yummy vegetable pot pie~
+A yummy looking vegetable pot pie is here on the ground.
+~
+You see a golden crusted pot pie filled with vegetables.
+~
+1|2|64 512 -800 S
+42 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< animated_food~ common~
+
+#10409
+damned soul~
+a damned soul~
+A damned soul wanders aimlessly here.
+~
+You see a faint silhouette of a person. Looking closely at it you can barely
+make out features that would identify it as the person it was in life.
+~
+1|64 512 -700 S
+32 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< damned_soul~ common~
+
+#10410
+tortured soul~
+a tortured soul~
+A tortured soul screams out in pain.
+~
+You see a unrecognizable person going through unheard of and
+indescribable torture. It screams out at you in pain and terror.
+~
+1|2|32|64 512 -800 S
+34 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< human~ common~
+MobWeight 55
+
+#10411
+half-eaten person~
+the half-eaten person~
+A half-eaten person lies here writhing in agony.
+~
+This poor soul looks as if he has been chewed on and been spit out.
+It writhes in agony and pain as it gasps frantically for Death to answer
+its desperate plea...
+~
+1|2|64 512 -757 S
+26 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ common~
+MobWeight 45
+
+#10412
+living wall~
+the living wall~
+A wall stands here. Its surface seems to move and come to life...
+~
+The wall consist of greying and sinewy flesh - faces, hands,
+broken bones, feet, and toes jutting from the surface. You hear low moans
+of horror, pain, and sorrow issuing from the walls.
+~
+1|2|64 512 -1000 S
+55 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< living_wall~ common~
+
+#10413
+skeletal warrior~
+skeletal warrior~
+A skeletal warrior wanders the planes of hell.
+~
+Rotting flesh and gore drops from the bones of this creature.
+Its decaying eyes stare at you intently as it sees only you
+delicious and juicy brain.
+~
+1|32|64 512 -743 S
+40 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< skeleton~ common~
+
+#10414
+bloody severed arm~
+bloody severed arm~
+A bloody severed arm lies here.
+~
+The blood arm of some poor luckless indivudual. The stench of the
+gore covered limb makes you want to retch.
+~
+1|2|64 512 -884 S
+33 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< animated_severed_arm~ common~
+
+#10415
+bloody severed foot~
+bloody severed foot~
+A bloody severed foot lies here.
+~
+This bloody foot definitely wasn't a lucky one.
+~
+1|2|64 512 -800 S
+33 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< animated_severed_foot~ common~
+
+#10416
+bloody severed nose~
+bloody severed nose~
+A bloody severed nose lies here.
+~
+I wonder how the person that lost this smells...hopefully not as bad as
+this nose does...
+~
+1|2|64 512 -800 S
+23 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< animated_severed_nose~ common~
+
+#10417
+blood~
+the blood from the fountain~
+The blood in the fountain gurgles merrily.
+~
+You see gallons and gallons of thick red blood gurgling in the fountain.
+~
+1|2|32|64 512 -950 S
+25 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< animated_blood~ common~
+
+#10418
+Lost soul~
+the lost soul~
+A lost soul stands here looking lost.
+~
+This soul is definitely clueless to where it is. He holds a ticket
+that reads #14349023402342039840293481234900049.
+~
+1|2|64 512 -500 S
+24 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< damned_soul~ common~
+
+#10419
+crispy critter~
+crispy critter~
+A crispy critter is here being burned to death.
+~
+This once used to be a person. Now it is only a charred and smoking
+hulk that is being burned for eternity...It screams out as the flames lick
+at its body and devour its flesh...
+~
+1|2|32|64 512 -800 S
+24 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< human~ common~
+MobWeight 45
+
+#10420
+pile bones skeleton~
+pile of bones~
+A decaying pile of bones lies here on the ground.
+~
+Stringy bits of flesh blow gently in the breeze. The bones rattle as you walk
+by them.
+~
+1|2|32|64 512 -700 S
+27 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< bone_heap~ common~
+
+#10421
+manes sub-demon~
+the manes~
+A manes is here wandering the planes of hell looking for something to kill.
+~
+A gruesome sub-demon who used to be a mortal. It is a semi-intelligent
+creature who attacks anyone they encounter with nails and teeth. They are
+often fed upon by Demon lords and princes. Their green and red blotched
+skin gives them a diseased and decaying look. They somewhat resemble
+shadows or ghasts.
+~
+1|32|64 512 -900 S
+32 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< manes~ common~
+
+#10422
+prisoner raiden~
+the prisoner Raiden~
+The prisoner of hell, Raiden sits here for eternity.
+~
+This is a sad individual. He smells strongly of the rotten food that has been
+thrown at him. He sits here chained to the wall; banished to hell forever by
+the God.
+~
+1|2|64 512 -1000 S
+25 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ common~
+MobWeight 60
+
+#10423
+prisoner hell~
+a prisoner in hell~
+A sad looking individual sits here awaiting torture.
+~
+She is sad looking indeed. Cuts and scraps all over her. Many scars
+and burns cover her face and arms.
+~
+1|2|64 512 -800 S
+28 2 2 1d1+30000 1d8+32
+0 80000
+8 8 2
+< human~ common~
+MobHeight 165
+MobWeight 55
+
+#10424
+prisoner hell~
+a prisoner in hell~
+A sad looking individual sits here awaiting torture.
+~
+He is sad looking indeed. Cuts and scraps all over him. Many scars
+and burns cover his face and arms. One of his arms is broken at the
+forearm and hangs limply by his side.
+~
+1|2|64 512 -800 S
+28 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ common~
+MobWeight 65
+
+#10425
+demonguard demon guard~
+demonguard~
+A demonguard patrols the planes of hell.
+~
+This very large demon stands before you licking its daggerlike teeth.
+Yellow spittle runs down the scales of his blackened skin.
+~
+1|32|64 512 -800 S
+40 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< scaled_demon~ common~
+
+#10426
+burning fool~
+the burning fool~
+A burning fool is here, crisping away.
+~
+You can barely make out anything on it. All you can make out is the flames
+of hell consuming it and the smell of burning flesh.
+~
+1|2|64 512 -900 S
+22 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< human~ common~
+MobWeight 50
+
+#10427
+construction worker male~
+male construction worker~
+A construction worker is here welding pipework.
+~
+He is the typical construction worker. T-shirt, jeans, yellow hard hat.
+As you look closer at the hard hat you notice
+it says, '4th DEMONsion Construction Co.'
+~
+1|2|64 512 -666 S
+25 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 85
+
+#10428
+construction worker female~
+female construction worker~
+A construction worker is here riveting framework.
+~
+She is the typical construction worker. T-shirt, jeans, yellow hard hat.
+As you look closer at the hard hat you notice
+it says, '4th DEMONsion Construction Co.'
+~
+1|2|64 512 -666 S
+26 2 2 1d1+30000 1d8+32
+0 80000
+8 8 2
+< human~ common~
+MobHeight 170
+MobWeight 70
+
+#10429
+construction worker female~
+female construction worker~
+A construction worker is here cutting structural steel.
+~
+She is the typical construction worker. T-shirt, jeans, yellow hard hat.
+As you look closer at the hard hat you notice
+it says, '4th DEMONsion Construction Co.'
+~
+1|2|64 512 -666 S
+26 2 2 1d1+30000 1d8+32
+0 80000
+8 8 2
+< human~ common~
+MobHeight 170
+MobWeight 70
+
+#10430
+fire devil~
+fire devil~
+A fire devil stands here with a box of matches lighting up poor souls.
+~
+It is an undescribly grotesque creature. Its pale green-yellow skin erupts
+with blisters and puss. As you look at it, it smiles at you with sharp blood
+covered teeth. This is definetly a face only a mother could love.
+~
+1|2|32|64 512 -1000 S
+38 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< decaying_demon~ common~
+MobHeight 200
+MobWeight 100
+MobSize 1
+
+#10431
+wall fire~
+wall of fire~
+A wall of fire is here, creeping slowly across the room.
+~
+It is simply a large door sized wall of fire. It slowly inches across the room
+burning everything in its path; Including the poor souls that are chained to
+various posts around the room.
+~
+1|2|64 512 -600 S
+46 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< fire_hazard~ common~
+MobHeight 200
+MobLength 100
+
+#10432
+hell hound~
+hell hound~
+A hell hound runs free through the halls of hell.
+~
+This freak of a canine is rusty red to red brown in color. Its eyes glow an
+ghastly red. Its sooty black teeth and tongue are covered with green spittle
+that runs down its  dung covered coat.
+~
+1|2|32|64 65576 -900 S
+35 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< hell_hound~ common~
+
+#10433
+frozen body~
+frozen body~
+A frozen body lies here on the ground.
+~
+As you look at the corpse you recoil as you notice its eyes still move.
+They stare intently from its bluish face as if pleading for your help.
+~
+1|2|64 512 -900 S
+27 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< human~ common~
+MobWeight 65
+
+#10434
+ice devil~
+ice devil~
+A Greater Ice Devil stands here cheerfully freezing souls..
+~
+This devil is a mix of bug, bird, humanoid, and who knows what else.
+Its multifaceted eyes stare everywhere. It goes about its business of
+slowly and painfully freezing the damned souls, quickly thawing them
+and then starting over. Every couple of minutes it takes time out to
+break an apendage off of a nearby soul and beat the soul with it.
+~
+1|2|32|64 512 -1000 S
+52 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< ice_devil~ elite~
+
+#10435
+trapped soul ice~
+soul trapped under the ice~
+A soul trapped under the ice gasps desperately for air.
+~
+This poor soul has been incased in ice; almost as if it is caught under an
+iceflow. It desperatly gasps for air for a few minutes and then seems to
+die for a second before it is restored and begins thrashing about again.
+~
+1|2|64 512 -789 S
+29 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< human~ common~
+MobWeight 65
+
+#10436
+half frozen body~
+half frozen body~
+A half frozen body hangs here on a meat hook.
+~
+A large meat hook is imbedded deep withing the back of the body. You
+see small white maggots eating away at the body. The flesh seems to
+move and wriggle with a life of its own...
+~
+1|2|64 512 -876 S
+31 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< human~ common~
+MobWeight 60
+
+#10437
+killer penguin~
+killer penguin~
+A small penguin waddles around here on the ice.
+~
+What a cute little penguin....wait why is it looking at you that way...
+HEY! penguins don't have teeth!
+~
+1|2|32|64 512 -876 S
+32 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< killer_penguin~ common~
+
+#10438
+I-scream worker~
+I-scream worker~
+An I-scream worker runs from machine to machine.
+~
+It moves about so frantically you can't really get a chance to look at it.
+It runs about screaming, 'I SCREAM, YOU SCREAM!
+WE ALL SCREAM FOR I SCREAM!!!'
+~
+1|2|64 512 -706 S
+42 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< human~ common~
+MobWeight 65
+
+#10439
+Ice Screamer~
+Ice Screamer~
+An Ice Screamer is here yelling into empty cartons.
+~
+He is dressed in a white jumpsuit with the words,
+
+'Eye Spleen I Screamery'
+
+written on it in large yellow letters.
+~
+1|2|64 512 -706 S
+42 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ common~
+MobWeight 70
+
+#10440
+Construction Foreman Demonic~
+Demonic Foreman~
+A Demonic Foreman sits here looking at blueprints.
+~
+This huge demon has somehow managed to fit himself into
+a oversized orange jumpsuit. The words,
+
+'4th DEMONsion Construction Co.' are written on the
+back in large black letters.
+He seems none to happy to see you.
+~
+1|2|32|64 552 -1000 S
+43 2 2 1d1+30000 1d8+32
+128 80000
+8 8 1
+< demon~ rare~
+MobHeight 320
+MobWeight 450
+MobSize 2
+
+#10441
+Secretary of Hell~
+Secretary of Hell~
+The Secretary of Hell sits here watching the phones ring.
+~
+This very sexy secretary seems to be just sitting here amusing herself
+by watching the little lights on the telephone blink. She is oblivious
+to your presence and seems fascinated by the phones.
+~
+1|2|64 552 -700 S
+43 2 2 1d1+30000 1d8+32
+0 80000
+8 8 2
+< human~ common~
+MobHeight 170
+MobWeight 60
+
+#10442
+office worker hell~
+office worker from hell~
+An office worker from hell is here looking for a boss to piss off.
+~
+Just looking at them makes your blood boil.
+AAAAAAAAAAaaaaaaaaaaaarrrrrrrrgggggghhhhh!!!!!!!!!!!
+~
+1|2|32|64 552 -1000 S
+43 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< human~ common~
+
+#10443
+records worker~
+records worker~
+A records worker is here filing bad reports.
+~
+You see a rather plain looking office personnel here filing a file on someone.
+~
+1|2|64 552 -1000 S
+41 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< human~ common~
+MobWeight 70
+
+#10444
+santa claus~
+Santa Claus~
+Santa Claus is here checking who has been naughty...
+~
+Its a jolly old man, with red cheeks and a rolly poley belly and a laugh
+as jolly as you can get.
+~
+1|2|64 552 1000 S
+43 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 120
+
+#10445
+high priest hell~
+High Priest of Hell~
+The High Priest of Hell is here eating 'I Scream'.
+~
+The dark black robes hide most of his features, but you can barely make
+out his emaciated face beneath his hood.
+~
+1|2|32|64 552 -1000 S
+53 2 2 1e1+30000 1d8+32
+0 80000
+8 8 1
+< human~ elite~
+MobHeight 180
+MobWeight 55
+
+#10446
+bowl blood~
+a bowl of blood~
+A bowl of blood sits here on the altar.
+~
+It is a wooden bowl filled with blood and bits of flesh.
+~
+1|2|32|64 552 -900 S
+28 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< animated_blood_bowl~ common~
+
+#10447
+jury member~
+jury member~
+A jury member sits here with a guilty sign, waiting for a trial to begin.
+~
+It seems to be a lesser demon disguised as mortal. Fair trial...not likely.
+~
+1|2|64 552 -800 S
+40 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< demon~ common~
+
+#10448
+Judge Whopper~
+Judge Whopper~
+Judge Whopper sits here trying to think of a painful sentence.
+~
+This is the High Judge of Hell. He has never found anyone innocent,
+and is notorious for his painful and harsh punishments.
+~
+1|2|64 552 -1000 S
+52 2 2 1e1+30000 1d8+32
+0 80000
+8 8 1
+< human~ elite~
+MobHeight 180
+MobWeight 95
+
+#10449
+lawyer hell~
+Lawyer from Hell~
+The Lawyer from Hell sits here playing games on his laptop computer.
+~
+Slimy, sleezy and has very sharp teeth...a lawyer all right...
+~
+1|2|32|64 552 -1000 S
+53 2 2 1d1+30000 1d8+32
+17179869184 80000
+8 8 0
+< human~ common~
+MobHeight 180
+MobWeight 70
+
+#10450
+complaints officer~
+Complaints Officer~
+The Complaints Officer is here watching her favorite soap opera.
+~
+She seems not to notice you; But is absorbed in her favorite soap,
+
+'As The Hell Burns'
+
+~
+1|2|64 552 -1000 S
+41 2 2 1d1+30000 1d8+32
+0 80000
+8 8 2
+< human~ common~
+MobHeight 170
+MobWeight 65
+
+#10451
+bastard hiramoto~
+bastard hiramoto~
+The Bastard Hiramoto stands here trying to learn Kung Fu from a book.
+~
+He looks at you and says, 'I think my Kung Fu is no good'
+and then goes back to practicing.
+
+He is known to buy anything....and sell anything people sell him.
+~
+1|2|64 552 -600 S
+41 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ common~
+MobWeight 70
+
+#10452
+maintenance worker~
+maintenance worker~
+A maintenance worker is here fixing stuff.
+~
+He is in a yellow jumpsuit with a large nuclear warning symbol on the back.
+~
+1|2|64 552 -750 S
+40 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ common~
+MobWeight 80
+
+#10453
+weeds~
+weeds~
+A weed is growing out of the cement here.
+~
+You see a nasty yellow and purple weed.
+~
+1|2|64 552 -1000 S
+30 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< hell_weed~ common~
+
+#10454
+stanley~
+Stanley~
+Stanley stands here waiting to sell you one of his wonderful figurines.
+~
+He is a crafty old fart who looks about 1000 years old. But his figurines
+are pretty well known. He was rumored to disappear around Solace
+100 years ago.
+~
+1|2|64 552 -700 S
+44 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ common~
+MobHeight 170
+MobWeight 60
+
+#10455
+half eaten horse carcass~
+half eaten horse carcass~
+A half eaten horse carcass is here being digested.
+~
+This is what used to be a horse....maybe...its hard to tell; half of it has
+been digested already.
+~
+1|2|64 552 -800 S
+27 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< horse_carcass~ common~
+
+#10456
+stomach dragon~
+stomach dragon~
+A stomach dragon is here digesting Big Mouth's food.
+~
+A large brown and green slime covered reptile. It seems to move around
+to each food item and proceed to barf acid all over it.
+~
+1|2|64 552 -900 S
+43 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< stomach_dragon~ common~
+
+#10457
+rancid turkey leg~
+rancid turkey leg~
+A rancid turkey leg sits in a pool of slime here.
+~
+Its one of those really nasty pieces of food in the refrigerator that
+disappears and you wonder if it just walked away....
+~
+1|2|64 552 -900 S
+21 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< animated_food~ common~
+MobHeight 8
+
+#10458
+reactor specialist~
+reactor specialist~
+A reactor specialist sits here checking on the reactor core.
+~
+He is dressed in a black jumpsuit with a large nuclear warning symbol on
+the back.
+~
+1|2|32|64 512 -900 S
+42 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 80
+
+#10459
+reactor worker~
+reactor worker~
+A reactor worker sits here monitoring various screens.
+~
+He is dressed in a black jumpsuit with a large lighting bolt symbol on
+the back.
+~
+1|2|64 512 -900 S
+37 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ common~
+
+#10460
+homer simpson~
+Homer Simpson~
+Homer Simpson sits here eating donuts.
+~
+A balding fat man with jelly stains on his uniform.
+He suddenly spills his coffee and shouts out, 'DOH!'
+Warning lights blink rapidly as the coffee shorts out the control panel.
+Homer calmly stands up and unplugs the control panel and sits down
+for a nap.
+~
+1|2|64 512 -900 S
+42 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ common~
+MobHeight 183
+MobWeight 110
+
+#10461
+Devils food cake~
+devils food cake~
+A nice slice of devils food cake is here waiting to be eaten.
+~
+Mmmmmm...don't you just want to take a bite?
+~
+1|2|64 512 -900 S
+32 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< animated_food~ common~
+MobHeight 12
+MobLength 25
+
+#10462
+mad cook~
+mad cook~
+A mad cook is here cooking up a storm.
+~
+He spots you and screams, 'Git awa froom mi food!'
+
+'I'll kill you!'
+~
+1|2|32|64 512 -900 S
+42 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ common~
+MobHeight 180
+MobWeight 95
+
+#10463
+frantic lady~
+frantic lady~
+A frantic lady is here tearing her hair out looking for a sale.
+~
+~
+1|64 512 -600 S
+39 2 2 1d1+30000 1d8+32
+0 80000
+8 8 2
+< human~ common~
+MobHeight 165
+MobWeight 55
+
+#10464
+nuclear technician~
+nuclear technician~
+A nuclear technician is here fiddling with his rad suit.
+~
+~
+1|2|64 512 -850 S
+42 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ common~
+
+#10465
+stray proton~
+stray proton~
+A stray proton is here wizzing about.
+~
+~
+1|2|32|64 512 -850 S
+32 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< proton_hazard~ common~
+
+#10466
+radiation~
+radiation~
+Radiation is here doing unknown things to you.
+~
+~
+1|2|32|64 512 -1000 S
+43 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< radiation_hazard~ common~
+
+#10467
+chief engineer hell~
+the Chief Engineer of Hell~
+The Chief Engineer of Hell is here playing with the panic button.
+~
+He kinda reminds you a an old Bart Simpson. He seems to be enjoying
+the panic button at the moment; Chuckling happily as workers below on
+the reactor floor frantically check dials and gauges while flashing lights
+and sirens sound.
+~
+1|2|64 512 -1000 S
+54 2 2 1d1+30000 1d8+32
+0 80000
+8 8 1
+< human~ elite~
+MobHeight 178
+MobWeight 80
+
+#10468
+Greater Fire Demon~
+Greater Fire Demon~
+A Greater Fire Demon stands here laughing at each scream he hears..
+~
+This large black scaled demon laughs merrily as he watches poor souls
+scream out in pain. He pokes and picks at the flesh of the damned who
+were unlucky enough to be tortured close to him. His black taloned
+nails rip slowly through their flesh, as he cackles with glee at the
+sounds of their unending pain...
+~
+1|2|64 512 -1000 S
+56 2 2 1e1+30000 1d8+32
+0 80000
+8 8 1
+< scaled_demon~ elite~
+MobWeight 250
+MobImmunes 1
+
+#10469
+frozen side beef~
+side of frozen beef~
+A frozen side of beef hangs here on a hook.
+~
+This enormous carcass looks as if it came from a small dragon or a very
+large cow.
+~
+1|2|64 512 -675 S
+29 2 2 1d1+30000 1d8+32
+0 80
+8 8 0
+< meat_carcass~ common~
+
+#10470
+guard dog~
+guard dog~
+A guard dog sits here guarding the break room.
+~
+A vicious looking pit bull / demon dog mix is here slobering on the donuts.
+~
+1|2|32|64 512 -900 S
+35 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< dog~ common~
+MobWeight 30
+MobSize 1
+
+#10471
+juicy steak~
+juicy steak~
+A mouth watering juicy steak is here steaming.
+~
+Mmmmmmm.....steak....mmmmmm...you feel your mouth start to water.
+~
+1|2|64 512 -900 S
+32 2 2 1d1+30000 1d8+32
+0 80000
+8 8 0
+< animated_food~ common~
+MobHeight 5
+MobLength 25
+
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#10401
+wicked trident~
+a wicked looking trident~
+A wicked looking trident is stuck into the ground here.~
+~
+5 1|16|64|512 1|8192
+0~ 10~ 75~ 2~
+7 20 8
+
+#10402
+black leather whip~
+a black leather whip~
+A black leather whip lies on the ground here.~
+~
+5 2|16|512 1|8192
+0~ 10~ 50~ 4~
+7 20 8
+
+#10403
+hickey maker~
+hickey maker~
+A hickey maker lies on the ground here making a soft sucking sound.~
+~
+5 0 1|8192
+0~ 10~ 80~ 12~
+7 20 8
+
+#10404
+sword farslayer~
+a black hilted sword called, "Farslayer"~
+A black hilted sword with engravings on the blade lies here.~
+~
+5 2|32|64|128|512|4096 1|8192
+0~ 1~ 100~ 11~
+7 10000 100
+E
+sword~
+The blade of the sword is a full meter long, and straight as an arrow, with
+lightly fluted sides. Both edges keened down to perfect lines, invisibly
+sharp. Perfection like this could of only been forged by a god. The black
+hilt is contrasted only by the faint symbol of a white arrow.
+Apon the blade is engraved a poem:
+
+                      Farslayer howls across the world
+                      For thy heart, for thy heart, who hast wronged me!
+                      Vengeance is his who casts the blade
+                      Yet he will in the end no triumph see.
+
+~
+A
+13 -10
+A
+14 -20
+A
+18 7
+A
+19 7
+
+#10405
+angel's skull~
+angel's skull~
+An angel's skull lies here on the ground.~
+~
+9 0 1|16
+20~ 0~ 0~ 0~
+4 20 8
+
+#10406
+rotting flesh~
+rotting flesh~
+Some rotting flesh lies here in a pile.~
+~
+9 0 1|8
+15~ 0~ 0~ 0~
+3 20 8
+
+#10407
+sword vorpal blade~
+vorpal blade~
+A magnificently crafted blade lies here humming softly.~
+~
+5 0 1|8192
+0~ 1~ 40~ 1~
+6 20 8
+
+#10408
+flaming claw~
+flaming claw~
+A flaming claw lies here burning brightly.~
+~
+5 0 1|8192
+0~ 1~ 70~ 5~
+4 20 8
+
+#10409
+Demonskin~
+demonskin~
+A black scaley pile of demonskin lies here.~
+~
+9 0 1|8
+17~ 0~ 0~ 0~
+4 20 8
+
+#10410
+demon teeth~
+demon teeth~
+A bunch of very sharp slimy teeth lie here.~
+~
+5 0 1|8192
+0~ 1~ 73~ 10~
+1 20 8
+
+#10411
+burning flesh~
+burning flesh~
+A pile of burning flesh lies here.~
+~
+9 0 1|256
+14~ 0~ 0~ 0~
+5 20 8
+
+#10412
+rivet gun~
+rivet gun~
+A rivet gun loaded with hot rivets lies here.~
+~
+3 0 1|16384
+4~ 3~ 3~ general purpose~
+7 20 8
+
+#10413
+circular saw~
+circular saw~
+A circular saw lies here humming.~
+~
+5 2 1|8192
+0~ 1~ 78~ 1~
+7 20 8
+
+#10414
+box matches~
+box of matches~
+A box of matches lies here ready to light something.~
+~
+4 1 1|16384
+4~ 10~ 10~ flamestrike~
+2 20 8
+
+#10415
+bloody black talon~
+bloody black talon~
+A severed bloody black talon lies here.~
+~
+5 16|64 1|8192
+0~ 1~ 85~ 5~
+6 20 8
+
+#10416
+jar of blood~
+jar of blood~
+A dark jar of blood lies here.~
+~
+10 0 1
+50~ teleport~ remove curse~ refresh~
+1 20 8
+
+#10417
+hell hound teeth~
+hell hound teeth~
+The bloody teeth of a hell hound sit here.~
+~
+5 0 1|8192
+0~ 1~ 80~ 10~
+2 20 8
+
+#10418
+icy bottle~
+icy bottle~
+An icy bottle sits here sits on the floor.~
+~
+10 0 1
+47~ create water~ create spring~ faerie fog~
+1 20 8
+
+#10419
+ice spear~
+ice spear~
+A spear made out of ice lies here.~
+~
+5 134217728 1|8192
+0~ 1~ 90~ 11~
+5 20 8
+
+#10420
+large meat hook~
+large meat hook~
+A large meat hook is stuck into the ground.~
+~
+5 0 1|8192
+0~ 1~ 84~ 4~
+3 20 8
+
+#10421
+meat~
+meat~
+A chuck of meat lies here.~
+~
+19 0 1
+30~ 0~ 0~ 0~
+2 20 8
+
+#10422
+blueprint~
+blueprint~
+A construction blueprint lies on the ground.~
+~
+19 0 1|16384
+31~ 0~ 0~ 0~
+1 20 8
+
+#10423
+electric eraser~
+electric eraser~
+A electric eraser lies on the ground waiting an erasermate.~
+~
+5 0 1|8192
+0~ 1~ 83~ 0~
+1 20 8
+
+#10424
+spectacles~
+spectacles~
+A set of spectacles lies here on the ground. Don't step on them.~
+~
+9 0 1|16
+15~ 0~ 0~ 0~
+1 20 8
+A
+3 2
+
+#10425
+unholy symbol~
+unholy symbol~
+A sinistar looking symbol of evil lies here smoldering.~
+~
+3 0 1|16384
+53~ 100~ 100~ cure poison~
+2 20 8
+
+#10426
+unholy robe pile cloth~
+unholy robe~
+A stinking pile of cloth lies here.~
+~
+9 16|512 1|1024
+20~ 0~ 0~ 0~
+4 20 8
+A
+12 100
+
+#10427
+sharp teeth lawyer~
+sharp teeth of a lawyer~
+A set of sharp evil looking teeth lie here. Probably a lawyer's.~
+~
+5 64 1|8192
+0~ 10~ 90~ 0~
+2 20 8
+
+#10428
+golden ring~
+golden ring~
+A golden ring lies on the ground here.~
+~
+20 0 1|2
+0~ 0~ 50~ 0~
+1 20 8
+
+#10429
+engagement ring~
+engagement ring~
+An engagement ring lies here.~
+~
+20 0 1|2
+0~ 0~ 70~ 0~
+1 20 8
+
+#10430
+prenuptial agreement~
+prenuptial agreement~
+A prenuptial agreement lies here.~
+~
+2 0 1
+51~ cure blindness~ detect evil~ shield~
+1 20 8
+
+#10431
+ionic torque wrench~
+ionic torque wrench~
+You see an ionic torque wrench on the ground.~
+~
+5 0 1
+0~ 1~ 67~ 7~
+3 20 8
+
+#10432
+figurine horse~
+figurine of a horse~
+You see a small figurine of a horse on the ground.~
+~
+9 1|64 1|16384
+0~ 0~ 0~ 0~
+3 20 8
+A
+14 20
+
+#10433
+figurine winged horse pegasus~
+figurine of a winged horse~
+You see a small figurine of a winged horse on the ground.~
+~
+3 1|64 1|16384
+54~ 50~ 50~ summon~
+3 20 8
+A
+14 25
+
+#10434
+figurine dark horse nightmare~
+figurine of a nightmare~
+You see a small figurine of a dark horse on the ground.~
+~
+3 1|64 1|16384
+54~ 50~ 50~ teleport~
+3 20 8
+A
+14 30
+
+#10435
+figurine black dragon~
+figurine of a black dragon~
+You see a small figurine of a black dragon on the ground.~
+~
+3 1|64 1|16384
+54~ 10~ 10~ weaken~
+3 20 8
+A
+14 35
+
+#10436
+figurine red dragon~
+figurine of a red dragon~
+You see a small figurine of a red dragon on the ground.~
+~
+3 1|64 1|16384
+54~ 10~ 10~ mass invis~
+3 20 8
+A
+14 35
+
+#10437
+figurine white dragon~
+figurine of a white dragon~
+You see a small figurine of a white dragon on the ground.~
+~
+3 1|64 1|16384
+54~ 10~ 10~ acid blast~
+3 20 8
+A
+14 35
+
+#10438
+figurine green dragon~
+figurine of a green dragon~
+You see a small figurine of a green dragon on the ground.~
+~
+3 1|64 1|16384
+54~ 10~ 10~ gas breath~
+3 20 8
+A
+14 35
+
+#10439
+figurine blue dragon~
+figurine of a blue dragon~
+You see a small figurine of a blue dragon on the ground.~
+~
+3 1|64 1|16384
+54~ 10~ 10~ faerie fire~
+3 20 8
+A
+14 35
+
+#10440
+geiger counter~
+geiger counter~
+You see a geiger counter here.~
+~
+3 1 1|16384
+52~ 10~ 10~ remove curse~
+2 20 8
+
+#10441
+photon displacement matrix~
+photon displacement matrix~
+You see a photon displacement matrix on the ground.~
+~
+5 1|2 1|8192
+0~ 10~ 90~ 6~
+7 20 8
+
+#10442
+black jumpsuit~
+black jumpsuit~
+You see a black jumpsuit on the ground.~
+~
+9 1 1|8
+25~ 0~ 0~ 0~
+4 20 8
+
+#10443
+antacid pill~
+antacid pill~
+You see an antacid pill here.~
+~
+26 0 1
+54~ pass door~ refresh~ ~
+1 20 8
+
+#10444
+manes claw claws~
+mane's claws~
+The severed claws of a sub-demon lie here, twitching.~
+~
+5 0 1|8192
+0~ 1~ 40~ 5~
+4 20 8
+
+#10445
+welding torch~
+welding torch~
+A welding torch sits on the ground here.~
+~
+5 0 1|8192
+0~ 1~ 78~ 0~
+7 20 8
+
+#10446
+blond wig~
+blond wig~
+A blond wig lies on the ground.~
+~
+9 0 1|16
+12~ 0~ 0~ 0~
+2 20 8
+
+#10447
+yellow jumpsuit nuclear symbol~
+yellow jumpsuit~
+You see a yellow jumpsuit with a nuclear warning symbol.~
+~
+9 0 1|8
+20~ 0~ 0~ 0~
+3 20 8
+
+#10448
+cleaver~
+cleaver~
+You see a nasty looking cleaver stuck in the ground.~
+~
+5 0 1|8192
+0~ 20~ 80~ 1~
+6 20 8
+
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 10401
+nm Stone Archway
+de
+This is an ancient stone archway. Various faces of demons and other grim
+pictures are painted onto it. Stone gargoyles and demons glare down at
+you from atop the arch.
+There is a bronze plaque above the archway.
+~
+rf 9
+st 0
+an 104
+n 10082
+nde
+You see a closet.
+~
+w 10402
+wde
+It's too dark to see.
+~
+ed plaque
+***************
+Descent to Hell
+***************
+
+You just GO TO HELL!!!!
+*chuckle*
+
+Made for levels 30-45
+
+Brought to you by Strahd
+~
+
+$room
+vn 10402
+nm Ancient Room
+de
+You are standing in a large stone room. Feels like a crypt. Ancient murals
+of Hell and punishment cover the walls. Stairs in the middle of the room
+lead down into darkness. From the stairway you can smell brimstone and
+sulfur. To the west it looks as if there is a shrine.
+~
+rf 9
+st 0
+an 104
+e 10401
+ede
+It is too dark to see.
+~
+w 10418
+wde
+You see an ancient shrine.
+~
+d 10403
+dde
+You see a dark stairway.
+~
+
+$room
+vn 10403
+nm Dark Stairway
+de
+You are standing at the bottom of  long dark stairway. The smell of
+brimstone and sulfur choke you. Screams of pain and terror fill the air.
+Stone faces carved into the walls seem to laugh at you.
+Maybe this is not such a good idea after all....
+~
+rf 9
+st 0
+an 104
+w 10404
+wde
+It's too dark to see.
+~
+u 10402
+ude
+You see a dark stairway.
+~
+
+$room
+vn 10404
+nm Landing
+de
+This landing has been scorched as if a large brushfire swept through it.
+Bits of ash and burnt vegetation covers everything. The walls and floor
+are flawlessly smooth and the ceiling is covered with carved faces and
+ancient symbols and runes. Great black iron gates tower over you to the
+west.
+~
+rf 9
+st 0
+an 104
+e 10403
+ede
+It's too dark to see.
+~
+w 10405
+wde
+You see the Gates of Hell
+~
+wnm gates
+wlo 1
+ed gates
+These black iron gates are covered with grotesque faces and other
+creatures in various poses and acts of violence and lust. The gates
+seem to make your blood run cold...
+~
+
+$room
+vn 10405
+nm Gateway to Hell
+de
+You stand next to the very gateway of Hell. You are surrounded by the
+sounds of torture and pain. Screams pierce the air and rattle your nerves.
+Displays of the treats of Hell are in all directions. Great black iron
+gates tower over you to the east.
+~
+rf 9
+st 0
+an 104
+n 10416
+nde
+It's too smoky to see.
+~
+e 10404
+ede
+The Gates of Hell
+~
+enm gates
+elo 1
+s 10426
+sde
+It's too smoky to see.
+~
+w 10406
+wde
+It's too smoky to see.
+~
+ed gates
+These black iron gates are covered with grotesque faces and other
+creatures in various poses and acts of violence and lust. The gates
+seem to make your blood run cold...
+~
+
+$room
+vn 10406
+nm Hall of the Damned
+de
+This hallway is a monument to the millions of damned souls in hell.
+The walls are made up of various body parts and other unidentifiable
+things. Many of the faces that make up the wall scream out to you for
+help. Their arms desperately grasp at your clothing as you pass.
+~
+rf 9
+st 0
+an 104
+n 10415
+nde
+It's too smoky to see.
+~
+e 10405
+ede
+It's too smoky to see.
+~
+s 10425
+sde
+It's too smoky to see.
+~
+w 10407
+wde
+It's too smoky to see.
+~
+
+$room
+vn 10407
+nm Hall of the Damned
+de
+This hallway is a monument to the millions of damned souls in hell.
+The walls are made up of various body parts and other unidentifiable
+things. Many of the faces that make up the wall scream out to you for
+help. Their arms desperately grasp at your clothing as you pass.
+~
+rf 9
+st 0
+an 104
+n 10414
+nde
+It's too smoky to see.
+~
+e 10406
+ede
+It's too smoky to see.
+~
+s 10424
+sde
+It's too smoky to see.
+~
+w 10408
+wde
+It's too smoky to see.
+~
+
+$room
+vn 10408
+nm Hall of the Damned
+de
+This hallway is a monument to the millions of damned souls in hell.
+The walls are made up of various body parts and other unidentifiable
+things. Many of the faces that make up the wall scream out to you for
+help. Their arms desperately grasp at your clothing as you pass.
+~
+rf 9
+st 0
+an 104
+n 10413
+nde
+It's too smoky to see.
+~
+e 10407
+ede
+It's too smoky to see.
+~
+s 10423
+sde
+It's too smoky to see.
+~
+w 10409
+wde
+It's too smoky to see.
+~
+
+$room
+vn 10409
+nm Hall of the Damned
+de
+This hallway is a monument to the millions of damned souls in hell.
+The walls are made up of various body parts and other unidentifiable
+things. Many of the faces that make up the wall scream out to you for
+help. Their arms desperately grasp at your clothing as you pass.
+~
+rf 9
+st 0
+an 104
+n 10412
+nde
+It's too smoky to see.
+~
+e 10408
+ede
+It's too smoky to see.
+~
+s 10422
+sde
+It's too smoky to see.
+~
+w 10410
+wde
+It's too smoky to see.
+~
+d 10421
+dde
+You see a dark stairway leading down.
+~
+dnm stairs
+
+$room
+vn 10410
+nm Hall of the Damned
+de
+This hallway is a monument to the millions of damned souls in hell.
+The walls are made up of various body parts and other unidentifiable
+things. Many of the faces that make up the wall scream out to you for
+help. Their arms desperately grasp at your clothing as you pass.
+~
+rf 9
+st 0
+an 104
+n 10411
+nde
+It's too smoky to see.
+~
+e 10409
+ede
+It's too smoky to see.
+~
+
+$room
+vn 10411
+nm Mural of the Dead
+de
+You stand before a large mural. The mural depicts mountains of dead
+bodies piled up to the sky. The mural covers the whole north wall from
+floor to ceiling. You can almost smell the stench of decaying flesh.
+~
+rf 9
+st 0
+an 104
+e 10412
+ede
+It's too smoky to see.
+~
+s 10410
+sde
+It's too smoky to see.
+~
+
+$room
+vn 10412
+nm Living Walls
+de
+The walls here actually consist of greying and sinewy flesh - faces, hands,
+broken bones, feet, and toes jutting from the surface. You hear low moans
+of horror, pain, and sorrow issuing from the walls.
+~
+rf 9
+st 0
+an 104
+e 10413
+ede
+It's too smoky to see.
+~
+s 10409
+sde
+It's too smoky to see.
+~
+w 10411
+wde
+It's too smoky to see.
+~
+
+$room
+vn 10413
+nm Trapped souls
+de
+There are many souls trapped behind the walls of this room. Almost as if
+trapped beneath the surface of a frozen lake. Even the floor and ceiling
+show the screaming faces behind them.
+~
+rf 9
+st 0
+an 104
+e 10414
+ede
+It's too smoky to see.
+~
+s 10408
+sde
+It's too smoky to see.
+~
+w 10412
+wde
+It's too smoky to see.
+~
+
+$room
+vn 10414
+nm Tortured Beings
+de
+This room is filled with instruments of torture. Beings of all shapes and
+sizes are being brought to the thresholds of pain and beyond. Some are
+being sliced into thousands of pieces. Others stretched until it seems as if
+they are made of rubber. All caught in an unending play of agony.
+~
+rf 9
+st 0
+an 104
+e 10415
+ede
+It's too smoky to see.
+~
+s 10407
+sde
+It's too smoky to see.
+~
+w 10413
+wde
+It's too smoky to see.
+~
+
+$room
+vn 10415
+nm Gluttony
+de
+Before you is a room filled with all sorts of food. The smell of pastries and
+Hamburger assault your senses. All sorts of food lay everywhere you look.
+Cookies, twinkies, steak, prime rib, almost anything you can think of, call
+out to you. You suddenly feel VERY hungry.
+~
+rf 9
+st 0
+an 104
+e 10416
+ede
+It's too smoky to see.
+~
+s 10406
+sde
+It's too smoky to see.
+~
+w 10414
+wde
+It's too smoky to see.
+~
+
+$room
+vn 10416
+nm Greed
+de
+What luck! A room full of treasure. Gold, diamonds, riches beyond
+imagination! Wait! You suddenly feel as if it is all slowly disappearing.
+Someone is taking your treasure. They have no right! It is yours! You
+found it first. Let them go get their own treasures!
+You see a door to the east.
+~
+rf 9
+st 0
+an 104
+e 10417
+ede
+You see a bedroom door.
+~
+enm door
+elo 1
+s 10405
+sde
+It's too smoky to see.
+~
+w 10415
+wde
+It's too smoky to see.
+~
+
+$room
+vn 10417
+nm Bedroom.
+de
+This is a small bedroom. It is well furnished and a drastic change from
+the room you just stepped out of. A bed stands against the far wall. Two
+figures that look like cherubs are carved into the headboard, with the
+words 'DEE & DEE' written below them. The door to the bedroom is to the
+west.
+~
+rf 9
+st 0
+an 104
+w 10416
+wde
+You see a bedroom door.
+~
+wnm door
+wlo 1
+
+$room
+vn 10418
+nm Ancient Shrine
+de
+This is an ancient abandon shrine of some unknown god. It has been
+vandalized and torn apart. What used to be the shrine has been reduced to
+a large pile of stone and other debris. Various runes and demonic faces
+have been spray painted on the walls and floor. Nailed to the ceiling are
+an assortment of skeletons. All seem to have been dead for a very long
+time. All surfaces of the room are covered with dried blood and dust.
+~
+rf 9
+st 0
+an 104
+e 10402
+ede
+It is too dark to see.
+~
+
+$room
+vn 10419
+nm Room full of Body Parts.
+de
+The room is filled with piles of arms, legs, heads, and other unidentifiable
+parts of many different creatures. The stench is overwhelming. The body
+parts seem to wiggle and scream as you get closer. They are still alive!!
+~
+rf 9
+st 0
+an 104
+e 10420
+ede
+It is too dark to see.
+~
+s 10429
+sde
+It is too dark to see.
+~
+
+$room
+vn 10420
+nm Fountain of Blood.
+de
+This room is made of a rough black stone. The walls seem to ooze black
+sludge. In the middle of the room stands a stone fountain of a demon spitting
+blood.
+~
+rf 9
+st 0
+an 104
+s 10430
+sde
+It is too dark to see.
+~
+w 10419
+wde
+It is too dark to see.
+~
+
+$room
+vn 10421
+nm Bloody Stairway.
+de
+You are standing on a very slippy stairway. The walls and stairs are
+covered with blood and gore. Pieces of goo and ooze drip from the
+ceiling overhead. You almost slip a couple times on the stairway.
+The stench here is overwhelming.
+~
+rf 9
+st 0
+an 104
+u 10409
+ude
+It is too dark to see.
+~
+d 10431
+dde
+It is too dark to see.
+~
+
+$room
+vn 10422
+nm Ancient Room
+de
+This is a very old and dusty room. It looks empty except for a few shards
+of bone and flesh.
+~
+rf 9
+st 0
+an 104
+n 10409
+nde
+It is too dark to see.
+~
+e 10423
+ede
+It is too dark to see.
+~
+
+$room
+vn 10423
+nm Room of Lost Souls
+de
+This looks like a waiting room or sorts. Dust and cobwebs are everywhere.
+Wooden benches line the walls. A digital number sign is posted on the wall.
+It currently reads, 'Now Serving Number 1'.
+A ticket dispenser is bolted to the wall.
+~
+rf 9
+st 0
+an 104
+n 10408
+nde
+It is too dark to see.
+~
+e 10424
+ede
+It is too dark to see.
+~
+w 10422
+wde
+It is too dark to see.
+~
+ed dispenser
+This is one of those red ticket dispensers that never seem to work right.
+~
+
+$room
+vn 10424
+nm Room of Lost Souls
+de
+This looks like a waiting room or sorts. Dust and cobwebs are everywhere.
+Wooden benches line the walls. A digital number sign is posted on the wall.
+It currently reads, 'Now Serving Number 1'.
+A ticket dispenser is bolted to the wall.
+~
+rf 9
+st 0
+an 104
+n 10407
+nde
+It is too dark to see.
+~
+e 10425
+ede
+It is too dark to see.
+~
+w 10423
+wde
+It is too dark to see.
+~
+ed dispenser
+This is one of those red ticket dispensers that never seem to work right.
+~
+
+$room
+vn 10425
+nm Pit of Fire
+de
+You enter a plain stone room with a large fire pit in the center of it.
+As you look closer at the pit you realize that hundreds of people are being
+burned inside it. They Scream out to you. The noise is deafening. Several
+minor imps and workers push more people into the pit, whistling while
+~
+rf 8
+st 0
+an 104
+n 10406
+nde
+It is too dark to see.
+~
+e 10426
+ede
+It is too dark to see.
+~
+w 10424
+wde
+It is too dark to see.
+~
+
+$room
+vn 10426
+nm Blackened Hallway
+de
+This dark hallway looks as if it was made by a lavaworm...All the surfaces
+in it are melted and burnt. The smell of brimstone and sulfur fill the air.
+~
+rf 9
+st 0
+an 104
+n 10405
+nde
+It is too dark to see.
+~
+e 10427
+ede
+It is too dark to see.
+~
+w 10425
+wde
+It is too dark to see.
+~
+
+$room
+vn 10427
+nm Blackened Hallway
+de
+This dark hallway looks as if it was made by a lavaworm...All the surfaces
+in it are melted and burnt. The smell of brimstone and sulfur fill the air.
+~
+rf 9
+st 0
+an 104
+e 10428
+ede
+It is too dark to see.
+~
+w 10426
+wde
+It is too dark to see.
+~
+
+$room
+vn 10428
+nm Blood Room
+de
+You enter the room and are immediately assaulted by the smell of rotting
+flesh and blood. The walls are covered with the crimson fluid as it runs
+down from the ceiling.
+~
+rf 9
+st 0
+an 104
+e 10429
+ede
+It is too dark to see.
+~
+w 10427
+wde
+It is too dark to see.
+~
+
+$room
+vn 10429
+nm Living Walls
+de
+The walls here actually consist of greying and sinewy flesh - faces, hands,
+broken bones, feet, and toes jutting from the surface. You hear low moans
+of horror, pain, and sorrow issuing from the walls.
+~
+rf 9
+st 0
+an 104
+n 10419
+nde
+It is too dark to see.
+~
+e 10430
+ede
+It is too dark to see.
+~
+w 10428
+wde
+It is too dark to see.
+~
+
+$room
+vn 10430
+nm Skeleton Factory
+de
+This is probably where they make all the skeletons for nightmares and
+graveyards. The room is simply littered with bones. A poster on the
+wall reads, "Remember ....the head bone is connected to the neck bone.."
+The poster continues on...but it seems to get very technical and boring..
+~
+rf 9
+st 0
+an 104
+n 10420
+nde
+It is too dark to see.
+~
+w 10429
+wde
+It is too dark to see.
+~
+
+$room
+vn 10431
+nm Bottom of Stairway
+de
+You are standing at the bottom of a bloody stairway. Or at least you
+thought it was a stairway. All you can see now is a painting of one on the
+wall. Evil runes are carved into the stone floor. A hallway leads east.
+~
+rf 9
+st 0
+an 104
+e 10432
+ede
+It is too dark to see.
+~
+
+$room
+vn 10432
+nm Stone Hall
+de
+This is a roughly carved hallway. The air here is damp and musty. You
+hear the sound of something dripping in the distance. Your footsteps
+echo down the hall as you walk. There is a strange and deathly silence
+that fills these halls...
+The hall continues to the south and the west.
+~
+rf 9
+st 0
+an 104
+s 10442
+sde
+It is too dark to see.
+~
+w 10431
+wde
+It is too dark to see.
+~
+
+$room
+vn 10433
+nm Cell
+de
+The cell is very damp and very musty. The walls are covered with moisture
+and dirt. The smell of urine is very potent here.
+The steel bars to the cell are to the south.
+~
+rf 9
+st 0
+an 104
+s 10443
+sde
+You see bars
+~
+snm bars
+slo 1
+
+$room
+vn 10434
+nm Stone Hall
+de
+This is a roughly carved hallway. The air here is damp and musty. You
+hear the sound of something dripping in the distance. Your footsteps
+echo down the hall as you walk. There is a strange and deathly silence
+that fills these halls...
+The hallway continues to the east and the south.
+~
+rf 9
+st 0
+an 104
+e 10435
+ede
+It is too dark to see.
+~
+s 10444
+sde
+It is too dark to see.
+~
+
+$room
+vn 10435
+nm Stone Hall
+de
+This is a roughly carved hallway. The air here is damp and musty. You
+hear the sound of something dripping in the distance. Your footsteps
+echo down the hall as you walk. There is a strange and deathly silence
+that fills these halls...
+To the south you see the steel bars of a cell.
+~
+rf 9
+st 0
+an 104
+e 10436
+ede
+It is too dark to see.
+~
+s 10445
+sde
+You see the steel bars of a cell.
+~
+snm bars
+slo 1
+w 10434
+wde
+It is too dark to see.
+~
+
+$room
+vn 10436
+nm Stone Hall
+de
+This is a roughly carved hallway. The air here is damp and musty. You
+hear the sound of something dripping in the distance. Your footsteps
+echo down the hall as you walk. There is a strange and deathly silence
+that fills these halls...
+The hallway continues to the south and the west.
+~
+rf 9
+st 0
+an 104
+s 10446
+sde
+It is too dark to see.
+~
+w 10435
+wde
+It is too dark to see.
+~
+
+$room
+vn 10437
+nm Cell
+de
+The cell is very damp and very musty. The walls are covered with moisture
+and dirt. The smell of urine is very potent here.
+The steel bars to the cell are to the south.
+~
+rf 9
+st 0
+an 104
+s 10447
+sde
+You see bars
+~
+snm bars
+slo 1
+
+$room
+vn 10438
+nm Stone Hall
+de
+This is a roughly carved hallway. The air here is damp and musty. You
+hear the sound of something dripping in the distance. Your footsteps
+echo down the hall as you walk. There is a strange and deathly silence
+that fills these halls...
+The hallway continues to the south and the east.
+~
+rf 9
+st 0
+an 104
+e 10439
+ede
+It is too dark to see.
+~
+s 10448
+sde
+It is too dark to see.
+~
+
+$room
+vn 10439
+nm Stone Hall
+de
+This is a roughly carved hallway. The air here is damp and musty. You hear
+the sound of something dripping in the distance. Your footsteps echo down
+the hall as you walk. There is a strange and deathly silence that fills
+these halls... The hallway continues west. Steel bars close off the cells
+to the east and south. A dark stairway leads down.
+~
+rf 9
+st 0
+an 104
+e 10440
+ede
+You see the steel bars to a cell.
+~
+enm bars
+elo 1
+s 10449
+sde
+You see the steel bars to a cell.
+~
+snm bars
+slo 1
+w 10438
+wde
+It is too dark to see.
+~
+d 10450
+dde
+You see a dark stairway down....
+~
+
+$room
+vn 10440
+nm Cell
+de
+The cell is very damp and very musty. The walls are covered with moisture
+and dirt. The smell of urine is very potent here.
+The steel bars to the cell are to the west.
+~
+rf 9
+st 0
+an 104
+w 10439
+wde
+You see bars
+~
+wnm bars
+wlo 1
+
+$room
+vn 10441
+nm Hidden Room
+de
+Ancient torture equipment stands gathering dust in this long-forgotten
+room. Most of it was probably replaced by modern, high-tech devices.
+Someone must have kept the old stuff for sentimental reasons.
+~
+rf 9
+st 0
+an 104
+s 10451
+sde
+It's too dark to see.
+~
+
+$room
+vn 10442
+nm Stone Hall
+de
+This is a roughly carved hallway. The air here is damp and musty. You
+hear the sound of something dripping in the distance. Your footsteps
+echo down the hall as you walk. There is a strange and deathly silence
+that fills these halls...
+The hallway continues to the north and east.
+~
+rf 9
+st 0
+an 104
+n 10432
+nde
+It's too dark to see.
+~
+e 10443
+ede
+It's too dark to see.
+~
+
+$room
+vn 10443
+nm Stone Hall
+de
+This is a roughly carved hallway. The air here is damp and musty. You
+hear the sound of something dripping in the distance. Your footsteps
+echo down the hall as you walk. There is a strange and deathly silence
+that fills these halls...
+The hallway continues to the east and west.
+The bars to a cell are to the north.
+~
+rf 9
+st 0
+an 104
+n 10433
+nde
+You see bars to a cell.
+~
+nnm bars
+nlo 1
+e 10444
+ede
+It's too dark to see.
+~
+w 10442
+wde
+It's too dark to see.
+~
+
+$room
+vn 10444
+nm Stone Hall
+de
+This is a roughly carved hallway. The air here is damp and musty. You
+hear the sound of something dripping in the distance. Your footsteps
+echo down the hall as you walk. There is a strange and deathly silence
+that fills these halls...
+The hallway continues to the north and west.
+~
+rf 9
+st 0
+an 104
+n 10434
+nde
+It's too dark to see.
+~
+w 10443
+wde
+It's too dark to see.
+~
+
+$room
+vn 10445
+nm Cell
+de
+The cell is very damp and very musty. The walls are covered with moisture
+and dirt. The smell of urine is very potent here.
+The steel bars to the cell are to the north.
+~
+rf 9
+st 0
+an 104
+n 10435
+nde
+You see bars
+~
+nnm bars
+nlo 1
+
+$room
+vn 10446
+nm Stone Hall
+de
+This is a roughly carved hallway. The air here is damp and musty. You
+hear the sound of something dripping in the distance. Your footsteps
+echo down the hall as you walk. There is a strange and deathly silence
+that fills these halls...
+The hallway continues to the north and east.
+~
+rf 9
+st 0
+an 104
+n 10436
+nde
+It's too dark to see.
+~
+e 10447
+ede
+It's too dark to see.
+~
+
+$room
+vn 10447
+nm Stone Hall
+de
+This is a roughly carved hallway. The air here is damp and musty. You
+hear the sound of something dripping in the distance. Your footsteps
+echo down the hall as you walk. There is a strange and deathly silence
+that fills these halls...
+The hallway continues to the east and west.
+You see bars to a cell to the north.
+~
+rf 9
+st 0
+an 104
+n 10437
+nde
+You see bars to a cell.
+~
+nnm bars
+nlo 1
+e 10448
+ede
+It's too dark to see.
+~
+w 10446
+wde
+It's too dark to see.
+~
+
+$room
+vn 10448
+nm Stone Hall
+de
+This is a roughly carved hallway. The air here is damp and musty. You
+hear the sound of something dripping in the distance. Your footsteps
+echo down the hall as you walk. There is a strange and deathly silence
+that fills these halls...
+The hallway continues to the north and west.
+~
+rf 9
+st 0
+an 104
+n 10438
+nde
+It's too dark to see.
+~
+w 10447
+wde
+It's too dark to see.
+~
+
+$room
+vn 10449
+nm Cell
+de
+The cell is very damp and very musty. The walls are covered with moisture
+and dirt. The smell of urine is very potent here.
+The steel bars to the cell are to the north.
+~
+rf 9
+st 0
+an 104
+n 10439
+nde
+You see bars
+~
+nnm bars
+nlo 1
+
+$room
+vn 10450
+nm Hot Stairs
+de
+You are standing on a long stairway. The air around you is heavy and hot.
+The stone walls are hot to the touch and your sweat sizzles as it hits the
+ground. Cool air flows out from a crack in the wall to the east.
+The smell of brimstone and smoke is all around you.
+The stairs continue down.
+~
+rf 9
+st 0
+an 104
+e 10451
+ede
+A narrow crack opens into a passage.
+~
+u 10439
+ude
+It is too dark to see.
+~
+d 10461
+dde
+It is too dark to see.
+~
+
+$room
+vn 10451
+nm Crack in Wall
+de
+This is a rather large crack in the wall. On closer inspection it appears to be
+a passageway that was closed off long ago. It was probably reopened by
+an earthquake or something.
+An ancient passageway continues to the north.
+Hot gusts of air come from the west.
+~
+rf 9
+st 0
+an 104
+n 10441
+nde
+It is too dark to see.
+~
+w 10450
+wde
+It is too dark to see.
+~
+
+$room
+vn 10452
+nm Stone Arch
+de
+A large stone arch stands before you, decorated with runes you cannot
+decipher. It looks as though it has been closed up for a long time. To the
+east is a hallway of fire. To the south you see a large metal door with
+the words, 'FOREMAN' written on the door. There is a dark stairway down in
+the corner of the room.
+~
+rf 9
+st 0
+an 104
+e 10453
+ede
+You see a hall of fire.
+~
+s 10462
+sde
+You see the Foreman's office.
+~
+slo 1
+d 10463
+dde
+You see a dark stairway down.
+~
+
+$room
+vn 10453
+nm Hall of Fire
+de
+You are standing in a hallway made of fire. The walls are ablaze with
+yellow and blue flames. The smell of the hot air and sulfur burn your
+lungs as you inhale, and dry your mouth as you exhale. The stone floor
+burns at your feet and hungrily drinks up every drop of sweat as they
+fall from your body.
+The hall of fire continues to the east.
+You see a stone archway to the west.
+~
+rf 9
+st 0
+an 104
+e 10454
+ede
+You see a hall of fire.
+~
+w 10452
+wde
+You see a stone archway.
+~
+
+$room
+vn 10454
+nm Hall of Fire
+de
+You are standing in a hallway made of fire. The walls are ablaze with
+yellow and blue flames. The smell of the hot air and sulfur burn your
+lungs as you inhale, and dry your mouth as you exhale. The stone floor
+burns at your feet and hungrily drinks up every drop of sweat as they
+fall from your body.
+The hall of fire continues to the south and west.
+~
+rf 9
+st 0
+an 104
+s 10464
+sde
+You see a hall of fire.
+~
+w 10453
+wde
+You see a stone archway.
+~
+
+$room
+vn 10455
+nm Construction Area
+de
+This part of Hell seems to be under repair. Workers are fixing and replacing
+what look like various gas mains and other pipework. You can see many
+gas lines and electrical conduits within the dismantled walls. Partially
+hidden fire sprinklers are being installed in the ceilings.
+You see more construction to the east and south.
+~
+rf 9
+st 0
+an 104
+e 10456
+ede
+You see a construction area.
+~
+s 10465
+sde
+You see a construction area.
+~
+
+$room
+vn 10456
+nm Construction Area
+de
+This part of Hell seems to be under repair. Workers are fixing and replacing
+what look like various gas mains and other pipework. You can see many
+gas lines and electrical conduits within the dismantled walls. Partially
+hidden fire sprinklers are being installed in the ceilings.
+You see more construction to the east and west.
+~
+rf 9
+st 0
+an 104
+e 10457
+ede
+You see a construction area.
+~
+w 10455
+wde
+You see a construction area.
+~
+
+$room
+vn 10457
+nm Construction Area
+de
+This part of Hell seems to be under repair. Workers are fixing and replacing
+what look like various gas mains and other pipework. You can see many
+gas lines and electrical conduits within the dismantled walls. Partially
+hidden fire sprinklers are being installed in the ceilings.
+You see more construction to the south and west.
+~
+rf 9
+st 0
+an 104
+s 10467
+sde
+You see a construction area.
+~
+w 10456
+wde
+You see a construction area.
+~
+
+$room
+vn 10458
+nm Hall of Fire
+de
+You are standing in a hallway made of fire. The walls are ablaze with
+yellow and blue flames. The smell of the hot air and sulfur burn your
+lungs as you inhale, and dry your mouth as you exhale. The stone floor
+burns at your feet and hungrily drinks up every drop of sweat as they
+fall from your body.
+The hall of fire continues to the east and south.
+~
+rf 9
+st 0
+an 104
+e 10459
+ede
+You see a hall of fire.
+~
+s 10468
+sde
+You see a hall of fire.
+~
+
+$room
+vn 10459
+nm Hall of Fire
+de
+You are standing in a hallway made of fire. The walls are ablaze with
+yellow and blue flames. The smell of the hot air and sulfur burn your
+lungs as you inhale, and dry your mouth as you exhale. The stone floor
+burns at your feet and hungrily drinks up every drop of sweat as they
+fall from your body.
+The hall of fire continues to the west.
+A room full of fire pits lies to the east.
+A wall of fire crackles merrily to the south.
+~
+rf 9
+st 0
+an 104
+e 10460
+ede
+You see a room full of fire pits.
+~
+s 10469
+sde
+You see a wall of fire.
+~
+w 10458
+wde
+You see a hall of fire.
+~
+
+$room
+vn 10460
+nm Fire Pits of Hades
+de
+This room is filled with many small fire pits. Countless damned souls are
+being burnt and roasted within the the white flames that erupt from the
+many pits. Wailing and screams of pain chill your bones in this hot room.
+To the south you see a lake of fire.
+A fire hall lies to the west.
+~
+rf 9
+st 0
+an 104
+s 10470
+sde
+You see a lake of fire.
+~
+w 10459
+wde
+You see a hall of fire.
+~
+
+$room
+vn 10461
+nm Fire Mural
+de
+An enormous mural covers the walls of this room. Pictures of burning
+bodies and tortured souls seem to be the main theme of the art. Bright
+reds and hot blues are emphasized throughout the mural. As you stare at it
+the characters within it seem to move and struggle in pain. The hot air
+around you smells of sulfur and methane. To the south you see a stone
+hallway. Hot air blows in at you from the doorway. The air stirs up the
+methane and steals your breath. You choke and gag...
+~
+rf 9
+st 0
+an 104
+s 10471
+sde
+You see a stone hallway.
+~
+
+$room
+vn 10462
+nm Foreman's Office
+de
+You stand in a crudely constructed office. Blueprints and change orders are
+scattered everywhere. A metal filing cabinet stands in the corner. Before
+you stands a stone table covered with blueprints. On the wall is a
+construction plaque that reads, "4th DEMONsion Construction"
+~
+rf 9
+st 0
+an 104
+n 10452
+nde
+You see the door to the office.
+~
+nlo 1
+
+$room
+vn 10463
+nm Cold Stairway
+de
+You stand on a cold stone stairway. Hot air blows down from above.
+Freezing gusts from below bite at your skin and make you shiver. Icicles
+drip slowly from the ceiling onto the frosted stone floor.
+~
+rf 9
+st 0
+an 104
+u 10452
+ude
+It is too dark to see.
+~
+d 10472
+dde
+It is too dark to see.
+~
+
+$room
+vn 10464
+nm Hall of Fire
+de
+You are standing in a hallway made of fire. The walls are ablaze with
+yellow and blue flames. The smell of the hot air and sulfur burn your
+lungs as you inhale, and dry your mouth as you exhale. The stone floor
+burns at your feet and hungrily drinks up every drop of sweat as they
+fall from your body.
+The hall of fire continues to the north and east.
+~
+rf 9
+st 0
+an 104
+n 10454
+nde
+You see a hall of fire.
+~
+e 10465
+ede
+You see a wall of fire.
+~
+
+$room
+vn 10465
+nm Construction Area
+de
+This part of Hell seems to be under repair. Workers are fixing and replacing
+what look like various gas mains and other pipework. You can see many
+gas lines and electrical conduits within the dismantled walls. Partially
+hidden fire sprinklers are being installed in the ceilings.
+You see more construction to the north and east.
+A hall of fire is to the west.
+~
+rf 9
+st 0
+an 104
+n 10455
+nde
+You see a construction area.
+~
+e 10466
+ede
+You see a construction area.
+~
+w 10464
+wde
+You see a Hall of fire.
+~
+
+$room
+vn 10466
+nm Construction Area
+de
+This part of Hell seems to be under repair. Workers are fixing and replacing
+what look like various gas mains and other pipework. You can see many
+gas lines and electrical conduits within the dismantled walls. Partially
+hidden fire sprinklers are being installed in the ceilings.
+You see more construction to the east and west.
+~
+rf 9
+st 0
+an 104
+e 10467
+ede
+You see a construction area.
+~
+w 10465
+wde
+You see a construction area.
+~
+
+$room
+vn 10467
+nm Construction Area
+de
+This part of Hell seems to be under repair. Workers are fixing and replacing
+what look like various gas mains and other pipework. You can see many
+gas lines and electrical conduits within the dismantled walls. Partially
+hidden fire sprinklers are being installed in the ceilings.
+You see more construction to the north and west.
+A hall of fire lies to the east.
+~
+rf 9
+st 0
+an 104
+n 10457
+nde
+You see a construction area.
+~
+e 10468
+ede
+You see a hall of fire.
+~
+w 10466
+wde
+You see a construction area.
+~
+
+$room
+vn 10468
+nm Hall of Fire
+de
+You are standing in a hallway made of fire. The walls are ablaze with
+yellow and blue flames. The smell of the hot air and sulfur burn your
+lungs as you inhale, and dry your mouth as you exhale. The stone floor
+burns at your feet and hungrily drinks up every drop of sweat as they
+fall from your body.
+The hall of fire continues to the north.
+There are loud noises of construction to the west.
+~
+rf 9
+st 0
+an 104
+n 10458
+nde
+You see a hall of fire.
+~
+w 10467
+wde
+You see a construction area.
+~
+
+$room
+vn 10469
+nm Wall of Fire
+de
+This large room is cut in into sections by small walls of fire. The walls
+to move slowly changing the layout of the room. As you examine the room
+further you notice various posts around the room to which people are
+chained to. The firewalls seem to move in patterns that leave the poor
+people directly in the path of the oncoming fire. The walls seem to creep
+ever so slowly towards them. The people blister and scream as the fire gets
+closer. Their deaths seem like minutes of agony and pain, and even as they
+burst into flames they seem incapable of grasping the merciful attention of
+death...
+To the north you see a hall of fire.
+To the east you see a lake of fire.
+~
+rf 9
+st 0
+an 104
+n 10459
+nde
+You see a hall of fire.
+~
+e 10470
+ede
+You see a Lake of fire.
+~
+
+$room
+vn 10470
+nm Lake of Fire
+de
+You stand one the shore of a large lake of fire. The smoke and heat fill
+this enormous room. You can barely make out shapes of something moving
+within the dancing flames of blue and gold.
+~
+rf 9
+st 0
+an 104
+n 10460
+nde
+It is too smoky to see.
+~
+e 10471
+ede
+It is too smoky to see.
+~
+w 10469
+wde
+It is too smoky to see.
+~
+
+$room
+vn 10471
+nm Hot Hall
+de
+The stone floor below you heats your feet uncomfortably. The ceiling and
+walls glow a dull red and you sweat uncomfortably under the heat.
+~
+rf 9
+st 0
+an 104
+n 10461
+nde
+You see a Mural Room.
+~
+w 10470
+wde
+It is too smoky to see.
+~
+
+$room
+vn 10472
+nm Icy Landing
+de
+This landing is made entirely of ice. Its walls bear carvings of battle and
+hunting scenes in bas-relief. These carved scenes show ice devils slaying
+angels, hunting mortals and other gruesome pictures.
+To the east you see a room of ice.
+~
+rf 9
+st 0
+an 104
+e 10541
+ede
+You see a room of ice.
+~
+
+$room
+vn 10473
+nm Ice Room
+de
+You are standing in a room of ice. Icicles of every size hang from the
+ceiling. Some shake with every sound. Your reflection off the ice walls
+seems to dance and wiggle as you move about. To the south you see more of
+the frozen room. The ice room continues west towards the landing.
+~
+rf 9
+st 0
+an 104
+s 10483
+sde
+You see a room of ice.
+~
+w 10541
+wde
+You see a room of ice.
+~
+
+$room
+vn 10474
+nm Meat Locker
+de
+You are standing in what looks like a meat locker. Rows of beef and other
+meats hang from large steel hooks. You also notice that many of the
+things hanging from the hooks are corpses of people. They reach out to
+you as you pass them as if to plead for help from their frozen mouths.
+The meat locker continues to the east and south.
+~
+rf 9
+st 0
+an 104
+e 10475
+ede
+You see more of the Meat locker
+~
+s 10484
+sde
+You see more of the Meat locker
+~
+
+$room
+vn 10475
+nm Meat Locker
+de
+Rows of beef and other meats hang from large steel hooks. You notice that
+many of the things hanging from the hooks are corpses of people. They
+reach out to you as you pass them as if to plead for help from their frozen
+mouths.
+The meat locker continues to the south and west.
+There is a freezer door to the east.
+~
+rf 9
+st 0
+an 104
+e 10476
+ede
+You see a freezer door.
+~
+enm freezer
+elo 1
+s 10485
+sde
+You see more of the Meat locker
+~
+w 10474
+wde
+You see more of the meat locker.
+~
+
+$room
+vn 10476
+nm Penguin Room
+de
+This is what appears to be a replica of an iceberg. Penguins waddle about
+the room pecking at many poor souls half trapped in the icy floor. You
+seem to be outside, as the walls are painted to seem as if you are standing
+on a vast icy slab with nothing but ocean around you.
+The iceberg continues to the south and east.
+There is a freezer door to the west.
+~
+rf 9
+st 0
+an 104
+e 10477
+ede
+You see lots and lots of ice.
+~
+s 10486
+sde
+You see lots and lots of ice.
+~
+w 10475
+wde
+You see a freezer door.
+~
+wnm door freezer
+wlo 1
+
+$room
+vn 10477
+nm Penguin Room
+de
+This is what appears to be a replica of an iceberg. Penguins waddle about
+the room pecking at many poor souls half trapped in the icy floor. You
+seem to be outside, as the walls are painted to seem as if you are
+standing on a vast icy slab with nothing but ocean around you. The iceberg
+continues to the south and west.
+~
+rf 9
+st 0
+an 104
+s 10487
+sde
+You see lots and lots of ice.
+~
+w 10476
+wde
+You see lots and lots of ice.
+~
+
+$room
+vn 10478
+nm Ice Creamery
+de
+You appear to be standing in an ice-creamery. Many ice-cream workers run
+frantically around tending to the various machines.
+The factory continues to the east and south.
+~
+rf 9
+st 0
+an 104
+e 10479
+ede
+You see lots of ice-cream machines.
+~
+s 10488
+sde
+You see lots of ice-cream machines.
+~
+
+$room
+vn 10479
+nm Ice Creamery
+de
+You appear to be standing in an ice-creamery. There seems to be a
+group of people here shouting into containers and then quickly covering
+them. How odd...
+The factory continues to the south and west.
+There is a steel door to the east.
+~
+rf 9
+st 0
+an 104
+e 10480
+ede
+You see a steel door.
+~
+enm door steel
+elo 1
+s 10489
+sde
+You see lots of ice-cream machines.
+~
+w 10478
+wde
+You see lots of ice-cream machines.
+~
+
+$room
+vn 10480
+nm White Marble Hall
+de
+You are standing in a white marble hallway. It is dry and clean. Many
+portraits of demons and devils in business suits adorn the walls on either
+side of you.
+The hall continues to the south.
+To the west is a steel door.
+~
+rf 9
+st 0
+an 104
+s 10490
+sde
+You see a marble hallway.
+~
+w 10479
+wde
+You see a steel door.
+~
+wnm door steel
+wlo 1
+
+$room
+vn 10481
+nm Refrigerator Room
+de
+This room is filled with giant refrigerators. All of them have no doors and
+their contents have spilled onto the floor.
+The only exit is east.
+~
+rf 9
+st 0
+an 104
+e 10482
+ede
+You see a room of ice.
+~
+
+$room
+vn 10482
+nm Ice Room
+de
+You are standing in a room of ice. Icicles of every size hang from the
+ceiling. Some shake with every sound. Your reflection off the ice walls
+seems to dance and wiggle as you move about.
+To the north and east you see more of the frozen room.
+To the west you see a room full of refrigerators.
+~
+rf 9
+st 0
+an 104
+n 10541
+nde
+You see a room of ice.
+~
+e 10483
+ede
+You see a room of ice.
+~
+w 10481
+wde
+You see a room full of refrigerators.
+~
+
+$room
+vn 10483
+nm Ice Room
+de
+You are standing in a room of ice. Icicles of every size hang from the
+ceiling. Some shake with every sound. Your reflection off the ice walls
+seems to dance and wiggle as you move about.
+To the north and west you see more of the frozen room.
+To the east you see a freezer door.
+~
+rf 9
+st 0
+an 104
+n 10473
+nde
+You see a room of ice.
+~
+e 10484
+ede
+You see a freezer door.
+~
+enm door freezer
+elo 1
+w 10482
+wde
+You see a room of ice.
+~
+
+$room
+vn 10484
+nm Meat Locker
+de
+You stand in a large meat locker. Chunks of meat hang on the wall and
+larger corpses hang from steel hooks. Frozen blood and other
+unrecognizable pieces are littered on the floor.
+The meat locker continues to the north and east.
+There is a freezer door to the west.
+~
+rf 9
+st 0
+an 104
+n 10474
+nde
+You see more of the Meat locker
+~
+e 10485
+ede
+You see more of the Meat locker
+~
+w 10483
+wde
+You see a freezer door.
+~
+wnm door freezer
+wlo 1
+
+$room
+vn 10485
+nm Meat Locker
+de
+Rows of beef and other meats hang from large steel hooks.
+The meat locker continues to the north and west.
+~
+rf 9
+st 0
+an 104
+n 10475
+nde
+You see more of the Meat locker
+~
+w 10484
+wde
+You see more of the Meat locker
+~
+
+$room
+vn 10486
+nm Penguin Room
+de
+This is what appears to be a replica of an iceberg. Penguins waddle about
+the room pecking at many poor souls half trapped in the icy floor. You
+seem to be outside, as the walls are painted to seem as if you are standing
+on a vast icy slab with nothing but ocean around you.
+The iceberg continues to the north and east.
+~
+rf 9
+st 0
+an 104
+n 10476
+nde
+You see lots and lots of ice.
+~
+e 10487
+ede
+You see lots and lots of ice.
+~
+
+$room
+vn 10487
+nm Penguin Room
+de
+This is what appears to be a replica of an iceberg. Penguins waddle about
+the room pecking at many poor souls half trapped in the icy floor. You
+seem to be outside, as the walls are painted to seem as if you are standing
+on a vast icy slab with nothing but ocean around you.
+The iceberg continues to the north and west.
+You can hear sounds of machinery to the east.
+~
+rf 9
+st 0
+an 104
+n 10477
+nde
+You see lots and lots of ice.
+~
+e 10488
+ede
+You see a dark passageway.
+~
+w 10486
+wde
+The iceberg continues west.
+~
+
+$room
+vn 10488
+nm Ice-Creamery
+de
+You walk into part of an ice-cream factory. Many different types of
+ice-cream and other desserts are made by these machines. Above one
+of the machines a sign reads, 'Eye Spleen I Screamery'.
+The factory continues to the north and east.
+You can hear sounds of penguins to the west.
+~
+rf 9
+st 0
+an 104
+n 10478
+nde
+You see lots of ice-cream machines.
+~
+e 10489
+ede
+You see lots of ice-cream machines.
+~
+w 10487
+wde
+You see a dark passageway.
+~
+
+$room
+vn 10489
+nm Ice-Creamery
+de
+You stand amidst dozens of ice-cream machines. Workers rush about from
+machine to machine, adjusting dials and checking gauges. The factory
+continues to the north and west.
+~
+rf 9
+st 0
+an 104
+n 10479
+nde
+You see lots of ice-cream machines.
+~
+w 10488
+wde
+You see lots of ice-cream machines.
+~
+
+$room
+vn 10490
+nm Marble Hall
+de
+You are walking down a white marble hallway. Large portraits of demons
+and devils adorn the walls on either side of you. As you look again you
+realize that they aren't demons and devils after all, but lawyers....well ok...
+depends on your point of view...
+The hallway continues to the north.
+There is an office to the south.
+~
+rf 9
+st 0
+an 104
+n 10480
+nde
+You see a white marble hallway.
+~
+s 10500
+sde
+You see an office.
+~
+
+$room
+vn 10491
+nm Records Hall
+de
+This hallway is actually an enormous records library. Millions of records
+are kept here detailing the status of people's lives. These are confidential
+files and only authorized personnel are allowed to view them.
+The records room continues to the east.
+~
+rf 9
+st 0
+an 104
+e 10492
+ede
+You see rows and rows of records.
+~
+
+$room
+vn 10492
+nm Records Hall
+de
+This hallway is actually an enormous records library. Millions of records
+are kept here detailing the status of people's lives. These are confidential
+files and only authorized personnel are allowed to view them.
+The records room continues to the east and west.
+There is another hallway to the south.
+~
+rf 9
+st 0
+an 104
+e 10493
+ede
+You see rows and rows of records.
+~
+s 10502
+sde
+You see the Halls of Judgement.
+~
+w 10491
+wde
+You see rows and rows of records.
+~
+
+$room
+vn 10493
+nm Records Hall
+de
+This hallway is actually an enormous records library. Millions of records
+are kept here detailing the status of people's lives. These are confidential
+files and only authorized personnel are allowed to view them.
+The records room continues to the east and west.
+~
+rf 9
+st 0
+an 104
+e 10494
+ede
+You see rows and rows of records.
+~
+w 10492
+wde
+You see rows and rows of records.
+~
+
+$room
+vn 10494
+nm Records Hall
+de
+This hallway is actually an enormous records library. Millions of records
+are kept here detailing the status of people's lives. These are confidential
+files and only authorized personnel are allowed to view them.
+The records room continues to the west.
+~
+rf 9
+st 0
+an 104
+w 10493
+wde
+You see rows and rows of records.
+~
+
+$room
+vn 10495
+nm Small Altar
+de
+This is the private prayer room of the high priest. A small altar stands
+against the west wall. Evil symbols and pictures are plastered everywhere.
+The new propaganda posters for hell are posted behind the altar.
+You see a blackened hall to the east.
+~
+rf 4194313
+st 0
+an 104
+e 10496
+ede
+You see a blackened hallway.
+~
+ed poster
+Don't go to heaven....They're boring....
+
+***GO TO HELL!!!****
+
+You'll be damned if you don't  ;)
+~
+
+$room
+vn 10496
+nm Blackened Hall
+de
+This hall looks as if it was burned out recently. The walls are charred and
+smoking. Ashes and bits of burnt timber crunch under your feet as you
+walk down the hall. A sign on the wall reads, 'No Non-smoking Please'.
+The hall continues to the south.
+There is a stone door to the east and a prayer room to the west.
+~
+rf 9
+st 0
+an 104
+e 10497
+ede
+You see a stone door.
+~
+enm door stone
+elo 1
+s 10506
+sde
+You see a blackened hall.
+~
+w 10495
+wde
+You see a prayer room.
+~
+
+$room
+vn 10497
+nm Office of the High Priest
+de
+This is the office of the High Priest of Hell. A black stone desk stands
+before you. The office is lavishly furnished with gold, gems and many
+antiques. A large portrait of a demons face is on the wall behind his desk.
+You see a stone door to the west.
+~
+rf 9
+st 0
+an 104
+w 10496
+wde
+You see a stone door.
+~
+wnm door stone
+wlo 1
+
+$room
+vn 10498
+nm Blackened Hall
+de
+This hall looks as if it was burned out recently. The walls are charred and
+smoking. Ashes and bits of burnt timber crunch under your feet as you
+walk down the hall. A sign on the wall reads, 'No Non-smoking Please'.
+The hall continues to the east and south.
+~
+rf 9
+st 0
+an 104
+e 10499
+ede
+You see a blackened hall.
+~
+s 10508
+sde
+You see a blackened hall.
+~
+
+$room
+vn 10499
+nm Blackened Hall
+de
+This hall looks as if it was burned out recently. The walls are charred and
+smoking. Ashes and bits of burnt timber crunch under your feet as you
+walk down the hall. A sign on the wall reads, 'No Non-smoking Please'.
+The hall continues to the west.
+A glass door is to the east.
+~
+rf 9
+st 0
+an 104
+e 10500
+ede
+You see a glass door.
+~
+enm door glass
+elo 1
+w 10498
+wde
+You see a blackened hall.
+~
+
+$room
+vn 10500
+nm Administration of Hell
+de
+This is the entrance to the Administration offices of Hell. The
+secretary's desk sits quietly in the middle of the room. A metal door to
+the south is labelled 'Authorized Personnel Only'. To the west is a large
+glass door. The marble hall lies to the north. A sign is posted beside the
+stairs leading down.
+~
+rf 9
+st 0
+an 105
+n 10490
+nde
+You see a marble hall.
+~
+s 10510
+sde
+You see a metal door.
+~
+snm door metal
+slo 1
+w 10499
+wde
+You see a glass door.
+~
+wnm door glass
+wlo 1
+d 10509
+dde
+You see a stairway down.
+~
+dnm stairway
+ed sign
+****ATTENTION***
+The Abyss is CLOSED for construction.
+
+We will open for your painful pleasures
+
+soon....
+
+-Strahd-
+~
+
+$room
+vn 10501
+nm Halls of Judgement
+de
+You are standing in the Halls of Judgement. There are many alcoves
+which contain different methods of torture. Each more grotesque than
+the one before it. On the wall a plaque reads, 'If you are here...You are
+Guilty...You have been judged...sound fair? Too bad..'
+The hall continues to the east.
+The Courtroom is to the south.
+~
+rf 9
+st 0
+an 105
+e 10502
+ede
+You see the Halls of Judgement.
+~
+s 10511
+sde
+You see the Court of Hell.
+~
+
+$room
+vn 10502
+nm Halls of Judgement
+de
+You are standing in the Halls of Judgement. There are many alcoves
+which contain different methods of torture. Each more grotesque than
+the one before it.
+The hall continues to the east and west.
+The hall of records is to the north.
+~
+rf 9
+st 0
+an 105
+n 10492
+nde
+You see the Hall of Records.
+~
+e 10503
+ede
+You see the Halls of Judgement.
+~
+w 10501
+wde
+You see the Halls of Judgement.
+~
+
+$room
+vn 10503
+nm Halls of Judgement
+de
+You are standing in the Halls of Judgement. There are many alcoves
+which contain different methods of torture. Each more grotesque than
+the one before it.
+The hall continues to the east and west.
+The Office of Complaints is to the south.
+~
+rf 9
+st 0
+an 105
+e 10504
+ede
+You see the Halls of Judgement.
+~
+s 10513
+sde
+You see the Office of Complaints.
+~
+w 10502
+wde
+You see the Halls of Judgement.
+~
+
+$room
+vn 10504
+nm Halls of Judgement
+de
+You are standing in the Halls of Judgement. There are many alcoves
+which contain different methods of torture. Each more grotesque than
+the one before it.
+The hall continues to the east and west.
+~
+rf 9
+st 0
+an 105
+e 10505
+ede
+You see the Halls of Judgement.
+~
+w 10503
+wde
+You see the Halls of Judgement.
+~
+
+$room
+vn 10505
+nm Halls of Judgement
+de
+You are standing in the Halls of Judgement. There are many alcoves
+which contain different methods of torture. Each more grotesque than
+the one before it.
+The hall continues to the east and west.
+~
+rf 9
+st 0
+an 105
+e 10506
+ede
+You see the Halls of Judgement.
+~
+w 10504
+wde
+You see the Halls of Judgement.
+~
+
+$room
+vn 10506
+nm Blackened Hall
+de
+This hall looks as if it was burned out recently. The walls are charred and
+smoking. Ashes and bits of burnt timber crunch under your feet as you
+walk down the hall. A sign on the wall reads, 'No Non-smoking Please'.
+There are exits in all directions.
+~
+rf 9
+st 0
+an 105
+n 10496
+nde
+You see a blackened hall.
+~
+e 10507
+ede
+You see a blackened hall.
+~
+s 10516
+sde
+You see the hallway of the Mall from Hell .
+~
+w 10505
+wde
+You see the Halls of Judgement.
+~
+
+$room
+vn 10507
+nm Blackened Hall
+de
+This hall looks as if it was burned out recently. The walls are charred and
+smoking. Ashes and bits of burnt timber crunch under your feet as you
+walk down the hall. A sign on the wall reads, 'No Non-smoking Please'.
+The hallway continues to the east and west.
+~
+rf 9
+st 0
+an 105
+e 10508
+ede
+You see a blackened hall.
+~
+w 10506
+wde
+You see a blackened hall.
+~
+
+$room
+vn 10508
+nm Blackened Hall
+de
+This hall looks as if it was burned out recently. The walls are charred and
+smoking. Ashes and bits of burnt timber crunch under your feet as you
+walk down the hall. A sign on the wall reads, 'No Non-smoking Please'.
+The hallway continues to the north and west.
+~
+rf 9
+st 0
+an 105
+n 10498
+nde
+You see a blackened hall.
+~
+w 10507
+wde
+You see a blackened hall.
+~
+
+$room
+vn 10509
+nm Stairs to the Abyss
+de
+These dark stairs are made out of the bones of the damned. They rattle
+softly as you tread upon them as if to cry out in protest. The air is filled
+with the wailing of lost souls and the blood-curdling screams of the
+punished.
+~
+rf 9
+st 0
+an 105
+d 10518
+dde
+You see the eternal darkness of the Abyss.
+~
+
+$room
+vn 10510
+nm Maintenance Walkway
+de
+This is a maintenance accessway. You walk on a metal catwalk hundreds of
+feet above the floor. The catwalk sways unsteadily as you walk on it.
+The catwalk continues to the south.
+To the north is a steel door.
+~
+rf 9
+st 0
+an 105
+n 10500
+nde
+You see a steel door.
+~
+nnm door steel
+nlo 1
+s 10520
+sde
+You see a maintenance walkway.
+~
+
+$room
+vn 10511
+nm Court Room
+de
+These are the Courts of Hell. Here you are convicted, sentenced and
+punished. And no...you don't get a trial. You don't deserve one. The
+courtroom is filled with spectators and jury members. They seem to have no
+real reason to be here since there isn't going to be a trial. They jeer
+and boo you as you stand in the middle of the courtroom. The Halls of
+Judgement lie to the north. Behind the judge's bench, a wooden doorway
+leads south.
+~
+rf 9
+st 0
+an 105
+n 10501
+nde
+You see the Halls of Judgement.
+~
+s 10521
+sde
+You see a large wooden door.
+~
+
+$room
+vn 10512
+nm Lawyers Office
+de
+As you look around you, you realize you've entered a lawyer's office. Now
+you know you are in Hell....Everything in this office seems to be made of
+snakeskin. This is the only lawyer's office in hell, so if you don't  like them
+you're out of luck. But then again...if you are in hell...you must've run
+out of luck a while ago.
+To the east is the Office of Complaints.
+To the south you see a courtyard.
+~
+rf 9
+st 0
+an 105
+e 10513
+ede
+You see the Office of Complaints.
+~
+s 10522
+sde
+You see a courtyard.
+~
+
+$room
+vn 10513
+nm Office of Complaints
+de
+This is a relatively small office. There is a large hole in the wall where
+a clerk usually sits and takes complaints about hell. As you peek behind
+the counter you see a large paper shredder and a lot of shredded
+complaints. A sign over the clerk's desk reads, 'Hours: 12:00am - 12:01am'
+To the west is a lawyer's office. To the north you see the Halls of
+Judgement.
+~
+rf 9
+st 0
+an 105
+n 10503
+nde
+You see the Halls of Judgement.
+~
+w 10512
+wde
+You see a lawyer's office
+~
+
+$room
+vn 10514
+nm Pawn Shop
+de
+You are standing in Hiramoto's Buy & Sell. This poor bastard has
+been damned to hell to serve the public for eternity. He will buy most
+anything you have, since business is slow. Not many people visit
+Hell. The store is filled with worthless junk. Piles of aluminum balls,
+and bottle cap collections fill the corners of the room. Thing of
+every description lie about the store.
+To the east you see the Mall from Hell.
+~
+rf 9
+st 0
+an 105
+e 10515
+ede
+You see the Mall from Hell.
+~
+
+$room
+vn 10515
+nm Hallway of The Mall from Hell
+de
+This is definitely the Mall from hell...there are no stores! Only in hell
+would they have a mall with no stores. Hiramoto's Buy & Sell lies to the
+west. The hall continues east and south.
+~
+rf 9
+st 0
+an 105
+e 10516
+ede
+You see the Mall from Hell.
+~
+s 10525
+sde
+You see the Mall from Hell.
+~
+w 10514
+wde
+You see Hiramoto's Buy & Sell.
+~
+
+$room
+vn 10516
+nm Hallway of The Mall from Hell
+de
+This is definitely the Mall from hell...there are no stores!
+Only in hell would they have a mall with no stores.
+To the north you see a blackened hallway.
+To the east you see the office of Big Mouth.
+The hallway continues to the west.
+~
+rf 9
+st 0
+an 105
+n 10506
+nde
+You see a blackened hall.
+~
+e 10517
+ede
+You see the office of Big Mouth.
+~
+w 10515
+wde
+You see the hallways of the Mall from Hell.
+~
+
+$room
+vn 10517
+nm The Office of Big Mouth
+de
+This is the office of Big Mouth, head demon of Hell's Administration. The
+room is decorated with posters of naked women and autographed pictures of
+famous tortured souls. Behind a large oaken desk sleeps Big Mouth. This
+mouth looks large enough to step into if it were open. You wonder what
+this guy eats...
+~
+rf 9
+st 0
+an 105
+w 10516
+wde
+You see the hallways of the Mall from Hell.
+~
+d 10526
+dde
+You see Big Mouth's mouth.
+~
+dnm mouth big mouth's
+dlo 1
+
+$room
+vn 10518
+nm Stairs to the Abyss
+de
+These dark stairs are made out of the bones of the damned. They rattle
+softly as you tread upon them as if to cry out in protest. The air is filled
+with the wailing of lost souls and the blood-curdling screams of the
+punished.
+~
+rf 9
+st 0
+an 105
+d 10527
+dde
+You see the eternal darkness of the Abyss.
+~
+
+$room
+vn 10519
+nm Maintenance Walkway
+de
+This is a maintenance accessway. You walk on a metal catwalk hundreds of
+feet above the floor. The catwalk sways unsteadily as you walk on it.
+The catwalk continues to the east and south.
+~
+rf 9
+st 0
+an 105
+e 10520
+ede
+You see a maintenance walkway.
+~
+s 10529
+sde
+You see a maintenance walkway.
+~
+
+$room
+vn 10520
+nm Maintenance Walkway
+de
+This is a maintenance accessway. You walk on a metal catwalk hundreds of
+feet above the floor. The catwalk sways unsteadily as you walk on it.
+The catwalk continues to the north and west.
+~
+rf 9
+st 0
+an 105
+n 10510
+nde
+You see a maintenance walkway.
+~
+w 10519
+wde
+You see a maintenance walkway.
+~
+
+$room
+vn 10521
+nm Judge's Chambers
+de
+These are the private chambers of the High Judge of Hell. He has a cushy
+job and his office reflects that. Golden torches light the walls with
+dancing blue and yellow flames. The judge's black crystal desk sparkles in
+the torchlight.
+~
+rf 8
+st 0
+an 105
+n 10511
+nde
+You see the Courtroom of Hell.
+~
+
+$room
+vn 10522
+nm Courtyard
+de
+This courtyard is barren and neglected. Small weeds grow up between
+the concrete slabs. An old defunct fountain sputters with a grey-brown
+ooze.
+A lawyer's office is to the north.
+The courtyard continues to the east and south.
+~
+rf 9
+st 0
+an 105
+n 10512
+nde
+You see a lawyer's office.
+~
+e 10523
+ede
+You see more of the courtyard.
+~
+s 10532
+sde
+You see more of the courtyard.
+~
+
+$room
+vn 10523
+nm Courtyard
+de
+This courtyard is barren and neglected. Small weeds grow up between
+the concrete slabs. An old defunct fountain sputters with a grey-brown
+ooze.
+The courtyard continues to the west and south.
+Stanley's Magical Steeds is to the east.
+~
+rf 9
+st 0
+an 105
+e 10524
+ede
+You see Stanley's Magical Steeds store.
+~
+s 10533
+sde
+You see more of the courtyard.
+~
+w 10522
+wde
+You see more of the courtyard.
+~
+
+$room
+vn 10524
+nm Stanley's Magical Steeds
+de
+This is the shop of Stanley. He used to be an old mage selling cursed
+trinkets at the town of Solace. He has recently set up shop in hell selling
+magical figurines. Each figurine is in the shape of some sort of steed.
+Some are recognizable and some are not. Rumor has it that Stanley made
+a deal with a devil....so I guess his lease is up in seven years.....
+A courtyard is to the west.
+To the south you see the Mall from Hell.
+~
+rf 9
+st 0
+an 105
+s 10534
+sde
+You see a hallway of the Mall from Hell.
+~
+w 10523
+wde
+You see an abandon courtyard.
+~
+
+$room
+vn 10525
+nm Hallway of The Mall from Hell
+de
+This is definitely the Mall from hell...there are no stores!
+Only in hell would they have a mall with no stores.
+The hallway continues to the north and south.
+~
+rf 9
+st 0
+an 105
+n 10515
+nde
+You see a hall of the Mall from Hell.
+~
+s 10535
+sde
+You see a hall of the Mall from Hell.
+~
+
+$room
+vn 10526
+nm Inside Big Mouth's Stomach
+de
+You are standing inside Big Mouth's stomach. It is roomy in here. Small
+animals and other odds and ends lie about the stomach. Is that a dragon
+you see? Nah...couldn't be...
+~
+rf 9
+st 0
+an 105
+u 10517
+ude
+You see Big Mouth's throat.
+~
+unm mouth big mouth's throat
+ulo 1
+
+$room
+vn 10527
+nm Stairs to the Abyss
+de
+These dark stairs are made out of the bones of the damned. They rattle
+softly as you tread upon them as if to cry out in protest. The air is filled
+with the wailing of lost souls and the blood-curdling screams of the
+punished.
+~
+rf 9
+st 0
+an 105
+d 10536
+dde
+You see the eternal darkness of the Abyss.
+~
+
+$room
+vn 10528
+nm Reactor Control Room
+de
+This is the reactor control room of hell. From here the workers control
+the main reactor and power supply for all of hell and the abyss. Workers
+stroll back and forth, from station to station monitoring the reactor core.
+A large glass window look out on to the reactor floor below.
+There are some stairs down to the reactor floor to the south.
+There is a maintenance room to the east.
+~
+rf 9
+st 0
+an 105
+e 10529
+ede
+You see a maintenance room.
+~
+s 10538
+sde
+You see stairs down to the reactor floor.
+~
+
+$room
+vn 10529
+nm Maintenance Room
+de
+You are standing in the primary maintenance room of hell. Tools of all
+shapes and sizes are neatly hung on the walls, each with its own painted-on
+silhouette behind it.
+To the west is the reactor control room.
+To the east is the break room.
+To the north is a maintenance walkway.
+To the south is the secondary control room.
+~
+rf 9
+st 0
+an 105
+n 10519
+nde
+You see a maintenance walkway.
+~
+e 10530
+ede
+You see a break room.
+~
+s 10539
+sde
+You see the secondary control room.
+~
+w 10528
+wde
+You see the reactor control room.
+~
+
+$room
+vn 10530
+nm Break Room
+de
+This is the break room for the maintenance workers. tables are filled with
+donuts and coffee. As a cruel joke, the cheif engineer has posted his guard
+dogs to guard the room so that no one can take a break.
+To the west is the primary maintenance room.
+To the south is the chief engineer's office.
+~
+rf 9
+st 0
+an 105
+s 10540
+sde
+You see the chief engineer's office.
+~
+w 10529
+wde
+You see the primary maintenance room.
+~
+
+$room
+vn 10531
+nm Hell's Kitchen
+de
+Welcome to Hell's kitchen, where everything is delicious....you just can't
+have any....This is where the many foods of the world of Farside are made.
+The chefs are usually very busy, but they always have extra time to torture
+a guest....
+To the east is a courtyard.
+~
+rf 9
+st 0
+an 105
+e 10532
+ede
+You see an abandon courtyard.
+~
+
+$room
+vn 10532
+nm Courtyard
+de
+This courtyard is barren and neglected. Small weeds grow up between
+the concrete slabs. An old defunct fountain sputters with a grey-brown
+ooze.
+The courtyard continues to the north and east.
+You see a kitchen to the west.
+~
+rf 9
+st 0
+an 105
+n 10522
+nde
+You see more of the courtyard.
+~
+e 10533
+ede
+You see more of the courtyard.
+~
+w 10531
+wde
+You see a kitchen.
+~
+
+$room
+vn 10533
+nm Courtyard
+de
+This courtyard is barren and neglected. Small weeds grow up between
+the concrete slabs. An old defunct fountain sputters with a grey-brown
+ooze.
+The courtyard continues to the north and west.
+~
+rf 9
+st 0
+an 105
+n 10523
+nde
+You see more of the courtyard.
+~
+w 10532
+wde
+You see more of the courtyard.
+~
+
+$room
+vn 10534
+nm Hallway of The Mall from Hell
+de
+This is definitely the Mall from hell...there are no stores!
+Only in hell would they have a mall with no stores.
+The hallway continues to the east.
+Stanley's magic steeds are to the north.
+~
+rf 9
+st 0
+an 105
+n 10524
+nde
+You see Stanley's Magic Steeds.
+~
+e 10535
+ede
+You see a hall of the Mall from Hell.
+~
+
+$room
+vn 10535
+nm Hallway of The Mall from Hell
+de
+This is definitely the Mall from hell...there are no stores!
+Only in hell would they have a mall with no stores.
+The hallway continues to the north and west.
+~
+rf 9
+st 0
+an 105
+n 10525
+nde
+You see a hall of the Mall from Hell.
+~
+w 10534
+wde
+You see a hall of the Mall from Hell.
+~
+
+$room
+vn 10536
+nm Stairs to the Abyss
+de
+These dark stairs are made out of the bones of the damned. They rattle
+softly as you tread upon them as if to cry out in protest. The air is
+filled with the wailing of lost souls and the blood-curdling screams of
+the punished. You can't seem to find the Abyss...you seem to recall seeing
+a sign....now what did it say again?...... A fiery portal burns to the
+south.
+~
+rf 9
+st 0
+an 105
+s 14693
+sde
+You see a fiery portal.
+~
+
+$room
+vn 10537
+nm Inside the Reactor Core
+de
+You are standing on the inside of the reactor core. Actually you seem to
+be floating in the plasma energy of the reactor. You can see the core
+chamber fall off into the distance as it seems to be bottomless. Nuclear
+particles and other strange things whiz by you at blinding speeds.
+You see a maintenance hatch to the east.
+~
+rf 9
+st 0
+an 105
+e 10538
+ede
+You see a maintenance hatch.
+~
+enm hatch maintenance reactor core
+elo 1
+
+$room
+vn 10538
+nm Reactor Room Floor
+de
+The room is taken up almost entirely by the enormous reactor core. The
+core pulses rhythmically as it generates the heat and power for the entire
+region of hell. Many workers in orange jumpsuits run frantically around
+with geiger counters and plasma torches fixing breaches in the core.
+You see a reactor core maintenance hatch to the west.
+A stairway to the control room is to the north.
+~
+rf 9
+st 0
+an 105
+n 10528
+nde
+You see the stairs to the control room.
+~
+w 10537
+wde
+You see a reactor core maintenance hatch.
+~
+wnm hatch maintenance reactor core
+wlo 1
+
+$room
+vn 10539
+nm Secondary Control Room
+de
+This is the secondary control room for the reactor core. It is usually used in
+emergencies when the primary control room is contaminated or damaged.
+It isn't used very often since the primary control room is in perfect
+working order.
+~
+rf 9
+st 0
+an 105
+n 10529
+nde
+You see the primary maintenance room.
+~
+
+$room
+vn 10540
+nm Office of the Chief Engineer
+de
+This office belongs to the chief engineer of hell. Blueprints and pencils
+are scattered about the room. The air is heavy with the smell of amonia
+and sweat. A display of the reactor core is mounted into the wall.
+One wall is completely filled with monitors, each showing various
+status reports for the reactor core.
+~
+rf 9
+st 0
+an 105
+n 10530
+nde
+You see the break room.
+~
+
+$room
+vn 10541
+nm Ice Room
+de
+You are standing in a room of ice. Icicles of every size hang from the
+ceiling. Some shake with every sound. Your reflection off the ice walls
+seems to dance and wiggle as you move about.
+~
+rf 9
+st 0
+an 105
+e 10473
+ede
+You see a room of ice.
+~
+s 10482
+sde
+You see a room of ice.
+~
+w 10472
+wde
+You see a room of ice.
+~
+
+
+$native RESETS END_NATIVE_RESETS
+*
+M 0 10401 2 10405        Guardian of Hell
+E 1 10401 80 16             Equipt wicked trident
+*
+M 0 10401 2 10405        Guardian of Hell
+E 1 10401 80 16             Equipt wicked trident
+*
+M 0 10402 1 10416        Pile of gold coins (mob)
+M 0 10405 1 10416        bar gold (mob)
+*
+M 0 10403 1 10417        male dee demon
+E 1 10402 80 16             Equipt black leather whip
+*
+M 0 10404 1 10417        female dee demon
+E 1 10403 80 16             Equipt hickey maker
+*
+M 0 10406 1 10415        chicken pot pie
+M 0 10407 1 10415        beef pot pie
+M 0 10408 1 10415        vegetable pot pie
+*
+M 0 10409 6 10406        damned soul
+M 0 10409 6 10408        damned soul
+M 0 10409 6 10410        damned soul
+*
+M 0 10410 2 10413        tortured soul
+*
+M 0 10411 1 10414        half-eaten person
+*
+M 0 10412 2 10412        living wall
+G 1 10405 8                    Give Angel's Skull
+*
+M 0 10412 2 10429        living wall
+G 1 10404 8                    Give Farslayer
+*
+M 0 10413 2 10426        skeletal warrior
+E 1 10406 80 5               Wear rotting flesh
+E 1 10407 80 16             Equipt vorpal blade
+*
+M 0 10413 2 10428        skeletal warrior
+E 1 10406 80 5               Wear rotting flesh
+E 1 10407 80 16             Equipt vorpal blade
+*
+M 0 10414 1 10419        bloody severed arm
+M 0 10415 1 10419        bloody severed foot
+M 0 10416 1 10419        bloody severed nose
+*
+M 0 10417 1 10420        blood from the fountain
+*
+M 0 10418 4 10423        Lost soul
+*
+M 0 10418 4 10424        Lost soul
+*
+M 0 10419 1 10425        crispy critter
+E 1 10408 80 16             Equipt flaming claw
+*
+M 0 10420 2 10430        pile bones skeleton
+*
+M 0 10421 2 10445        manes sub-demon
+E 1 10444 80 16             Equipt manes claws
+*
+M 0 10421 2 10440        manes sub-demon
+E 1 10444 80 16             Equipt manes claws
+*
+M 0 10422 1 10433        prisoner raiden
+*
+M 0 10423 1 10437        prisoner hell
+*
+M 0 10424 1 10449        prisoner hell2
+*
+M 0 10425 3 10442        demonguard demon guard
+E 1 10409 80 5               Wear Demonskin
+E 1 10410 80 16             Equipt demon teeth
+*
+M 0 10425 3 10436        demonguard demon guard
+E 1 10409 80 5               Wear Demonskin
+E 1 10410 80 16             Equipt demon teeth
+*
+M 0 10425 3 10438        demonguard demon guard
+E 1 10409 80 5               Wear Demonskin
+E 1 10410 80 16             Equipt demon teeth
+*
+M 0 10426 2 10470        burning fool
+E 1 10411 80 10              Wear burning flesh
+*
+M 0 10426 2 10460        burning fool
+E 1 10411 80 10              Wear burning flesh
+*
+M 0 10427 2 10467        construction worker male
+E 1 10445 80 16             Equipt welding torch
+M 0 10428 3 10467        construction worker female
+E 1 10412 80 16             Equipt rivit gun
+*
+M 0 10427 2 10456        construction worker male
+E 1 10445 80 16             Equipt welding torch
+M 0 10428 3 10456        construction worker female
+E 1 10412 80 16             Equipt rivit gun
+*
+M 0 10429 1 10465        construction worker female circular saw
+E 1 10413 80 16             Equipt circular saw
+M 0 10428 3 10456        construction worker female
+E 1 10412 80 16             Equipt rivit gun
+*
+M 0 10430 1 10470        fire devil
+E 1 10414 80 16             Equipt box matches
+*
+M 0 10468 1 10460        Greater Fire Demon
+E 1 10415 80 16             Equipt bloody black talon
+G 1 10416 8                   Give jar of blood
+*
+M 0 10431 1 10469        wall of fire
+*
+M 0 10432 1 10454        hell hound
+E 1 10417 80 16             Equipt hell hound teeth
+*
+M 0 10433 1 10541        frozen body
+G 1 10418 8                   Give icy bottle
+*
+M 0 10434 1 10483        ice devil
+E 1 10419 80 16             Equipt ice spear
+*
+M 0 10435 1 10473        trapped soul ice
+*
+M 0 10436 2 10484        half frozen body
+E 1 10420 80 16             Equipt large meat hook
+*
+M 0 10469 2 10474        frozen side beef
+G 1 10421 8                   Give meat
+*
+M 0 10436 2 10475        half frozen body
+E 1 10420 80 16             Equipt large meat hook
+*
+M 0 10469 2 10485        frozen side beef
+G 1 10421 8                   Give meat
+*
+M 0 10437 4 10476        killer penguin
+M 0 10437 4 10477        killer penguin
+M 0 10437 4 10486        killer penguin
+M 0 10437 4 10487        killer penguin
+*
+M 0 10438 2 10488        I-scream worker
+M 0 10438 2 10478        I-scream worker
+*
+M 0 10439 1 10479        I-scream worker
+*
+M 0 10440 1 10462        Construction Foreman Demonic
+G 1 10422 17                   Give blueprint
+*
+M 0 10441 1 10500        Secretary of Hell
+E 1 10446 80 6               Wear blond wig
+*
+M 0 10442 2 10498        office worker hell
+E 1 10423 80 16             Equipt electric eraser
+M 0 10442 2 10506        office worker hell
+E 1 10423 80 16             Equipt electric eraser
+*
+M 0 10443 3 10491        records worker
+M 0 10443 3 10492        records worker
+M 0 10443 3 10493        records worker
+*
+M 0 10444 1 10494        Santa Claus
+E 1 10424 80 6               Wear spectacles
+*
+M 0 10445 1 10497        High Priest of Hell
+E 1 10425 80 17             Hold unholy symbol
+E 1 10426 80 12             Wear unholy robe
+*
+M 0 10446 1 10495        a bowl of blood
+*
+M 0 10447 6 10511        jury member
+*
+M 0 10448 1 10521        Judge Whopper
+*
+M 0 10449 1 10512        Lawyer from Hell
+E 1 10427 80 16             Equipt sharp teeth of a lawyer
+*
+M 0 10450 1 10513        Complaints Officer
+*
+M 0 10451 1 10514        bastard hiramoto
+G 1 10428 8                   Give golden ring
+G 1 10429 8                   Give engagement ring
+G 1 10430 8                   Give prenumptual agreement
+*
+M 0 10452 3 10520        maintenance worker
+E 1 10431 80 16             Equipt ionic torque wrench
+E 1 10447 80 5               Wear yellow jumpsuit
+*
+M 0 10452 3 10519        maintenance worker
+E 1 10431 80 16             Equipt ionic torque wrench
+E 1 10447 80 5               Wear yellow jumpsuit
+*
+M 0 10452 3 10529        maintenance worker
+E 1 10431 80 16             Equipt ionic torque wrench
+E 1 10447 80 5               Wear yellow jumpsuit
+*
+M 0 10453 2 10522       weeds
+M 0 10453 2 10533       weeds
+*
+M 0 10454 1 10524       Stanley
+G 1 10432 8                   Give figurine horse
+G 1 10433 8                   Give figurine of a winged horse
+G 1 10434 8                   Give figurine of a nightmare
+G 1 10435 8                   Give figurine black dragon
+G 1 10436 8                   Give figurine red dragon
+G 1 10437 8                   Give figurine white dragon
+G 1 10438 8                   Give figurine green dragon
+G 1 10439 8                   Give figurine blue dragon
+*
+M 0 10455 1 10526       half eaten horse carcass
+M 0 10456 1 10526       stomach dragon
+M 0 10457 1 10526       rancid turkey leg
+*
+M 0 10458 1 10528       reactor specialist
+E 1 10440 80 17            Equipt geiger counter
+E 1 10442 80 5              Wear black jumpsuit
+*
+M 0 10459 1 10528       reactor worker
+E 1 10441 80 16            Equipt photon displacement matrix
+E 1 10442 80 5              Wear black jumpsuit
+*
+M 0 10460 1 10539       Homer Simpson
+*
+M 0 10471 1 10531       juicy steak
+M 0 10461 1 10531       Devils food cake
+M 0 10462 1 10531       mad cook
+E 1 10448 80 16            Equipt cleaver
+*
+M 0 10463 2 10535       frantic lady
+M 0 10463 2 10515       frantic lady
+*
+M 0 10464 1 10538       nuclear technician
+E 1 10442 80 5              Wear black jumpsuit
+*
+M 0 10466 2 10538       radiation
+*
+M 0 10465 1 10537       stray proton
+M 0 10466 2 10537       radiation
+*
+M 0 10467 1 10540       Chief Engineer of Hell
+G 1 10443 8                   Give antacid pill
+*
+M 0 10470 2 10530       guard dog
+*
+*
+*
+* *DOORS*
+*
+D 0 10404 3 1          Close gate from outside
+D 0 10405 1 1          Close jail from inside
+*
+D 0 10416 1 1          Close bedroom door from outside
+D 0 10417 3 1          Close bedroom door from inside
+*
+D 0 10443 0 1          Close cell bars from outside
+D 0 10433 2 1          Close cell bars from inside
+*
+D 0 10435 2 1          Close cell bars from outside
+D 0 10445 0 1          Close cell bars from inside
+*
+D 0 10447 0 1          Close cell bars from outside
+D 0 10437 2 1          Close cell bars from inside
+*
+D 0 10439 2 1          Close cell bars from outside
+D 0 10449 0 1          Close cell bars from inside
+*
+D 0 10439 1 1          Close cell bars from outside
+D 0 10440 3 1          Close cell bars from inside
+*
+D 0 10452 2 1          Close Foreman's office from outside
+D 0 10462 0 1          Close Foreman's office from inside
+*
+D 0 10476 3 1          Close Freezer from outside
+D 0 10475 1 1          Close Freezer  from inside
+*
+D 0 10479 1 1          Close Steel Door from outside
+D 0 10480 3 1          Close Steel Door from inside
+*
+D 0 10483 1 1          Close freezer from outside
+D 0 10484 3 1          Close freezer  from inside
+*
+D 0 10496 1 1          Close Stone door from outside
+D 0 10497 3 1          Close Stone door from inside
+*
+D 0 10499 1 1          Close Glass door from outside
+D 0 10500 3 1          Close Glass door from inside
+*
+D 0 10500 2 1          Close Metal door from outside
+D 0 10510 0 1          Close Metal door from inside
+*
+D 0 10538 3 1          Close Maint. Hatch from outside
+D 0 10537 1 1          Close Maint. Hatch from inside
+*
+D 0 10082 2 1          Close book cover
+*
+S
+END_NATIVE_RESETS
+
+
+$native SHOPS END_NATIVE_SHOPS
+10451   5  2  9  4  3    110 75  0 23   ; Hiramoto
+10454   0  0  0  0  0    110 75  0 23   ; Stanley
+0
+END_NATIVE_SHOPS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M 10430 none
+M 10447 none
+M  10401 spec_cast_judge                Guardian of Hell
+M  10402 spec_thief                     Pile of Coins (mob)
+M  10403 spec_demon                     Male dee demon
+M  10404 spec_demon                     Female dee demon
+M  10405 spec_thief                     gold bar (mob)
+M  10411 spec_cast_undead               half-eaten person
+M  10412 spec_cast_undead               living wall
+M  10413 spec_warrior                   warrior
+M  10421 spec_fido                      manes
+M  10422 spec_fido                      Prisoner Raiden
+M  10434 spec_breath_frost_anatomical              ice devil
+M  10439 spec_breath_frost_anatomical              Ice Screamer
+M  10440 spec_demon                     Demonic foreman
+M  10442 spec_thief                     office worker from hell
+M  10445 spec_cast_cleric               High Priest of Hell
+M  10448 spec_cast_judge                Judge Whopper
+M  10470 spec_fido                      guard dog
+*
+*
+*
+*
+**************************NOTES************************
+*
+* THIS AREA RESERVES VNUM 10401-10600
+* Slots allotted are 104 & 105
+* And is Connected at vnum #10401 to
+* #10082 ( kid's closet in the farmer's house)
+*
+*
+*
+*
+*
+*
+* Add following connect points to Crystalmir lake: kid's closet (#10082)
+* In Kids closet add door.
+*
+*                      D1
+*                      You see an evil book.
+*                      ~
+*                      book~
+*                      1 -1 10401
+*
+*
+*
+*****************************DATE 1/30/94***************
+* BUG FIXES 1/30/94 Minor bug fixes.
+*
+*
+S
+END_NATIVE_SPECIALS
+

@@ -1,0 +1,127 @@
+$area
+bv 0
+au Brutus
+ti Gods Zone
+ls 5
+us 35
+le 0
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+hidden
+no_quest
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native MOBILES END_NATIVE_MOBILES
+#19900
+pony~
+the pony~
+A small pony stands here grazing.
+~
+You see a small grey horse standing no higher than 4 feet. Although small, it
+looks very sturdy, and will be able to carry a heavy load.
+~
+2228224 0 0 S
+15 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< horse~ common~
+MobHeight 120
+MobWeight 250
+MobLength 180
+MobSize 1
+#19901
+horse~
+the horse~
+A black horse grazes here.
+~
+This majestic animal is easily as high as you. It will make an excellent mount,
+as you judge it to be very hard working.
+~
+2228224 0 0 S
+25 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< horse~ common~
+#19902
+pegasus~
+the pegasus~
+A white pegasus stands motionless here.
+~
+This mythical beast is pure white. Its large wings are tucked up into its
+large muscular body. Its ability to fly will make this beast an excellent
+mount.
+~
+2228224 520 0 S
+40 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< pegasus~ common~
+#19903
+silver dragon~
+the silver dragon~
+A silver dragon rests on its hindquarters here.
+~
+A large silver dragon returns your examination. Its huge muscular body is
+covered by silver scales, its wings are currently folded into its body. Its
+large jaw is currently closed; however you notice a wisp of vapour escaping from
+its nostrils.
+~
+2149711872 0 0 S
+60 0 0 0d0+0 0d0+0
+32 0
+8 8 1
+< adult_silver_dragon~ common~
+#19904
+HUGE wolf~
+the HUGE wolf~
+A HUGE wolf snarls as you approach.
+~
+A HUGE brown wolf, with a thick shaggy coat bares its powerful fangs. A
+powerful ally this beast would make.
+~
+2097152 524808 0 S
+45 0 0 0d0+0 0d0+0
+128 0
+8 8 1
+< great_wolf~ common~
+MobHeight 180
+MobWeight 400
+MobLength 330
+MobSize 2
+#19905
+greater demon~
+a greater demon~
+A greater demon glares menacingly at you.
+~
+A hideous native of the Abyss, this huge demon delights in dispensing death and
+destruction wherever it goes. While having no true ruler, a sufficiently powerful
+(and evil!) magic-user might hold one temporarily under his sway.
+~
+2097152 1082134056 -1000 S
+46 0 0 0d0+0 0d0+0
+34360000656 0
+8 8 1
+< winged_demon~ common~
+MobHeight 350
+MobWeight 400
+#19906
+lesser demon~
+a lesser demon~
+A lesser demon glares menacingly at you.
+~
+A hideous native of the Abyss, this demon delights in dispensing death and
+destruction wherever it goes. While having no true ruler, a sufficiently powerful
+(and evil!) magic-user might hold one temporarily under his sway.
+~
+2097152 1082134056 -1000 S
+46 0 0 0d0+0 0d0+0
+34360000528 0
+8 8 1
+< winged_demon~ common~
+#0
+END_NATIVE_MOBILES
+

@@ -1,0 +1,1144 @@
+$area
+bv 0
+au Samxin
+ti Immquest 2
+ls 0
+us 100
+le 0
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+no_quest hidden
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native HELPS END_NATIVE_HELPS
+101 MOBQUEST~
+To start a hunt, GOTO 755 and type the following line, including the period.
+say Start a mob quest.
+
+The Mob Scatterer makes ten trips through the portal. Each time he finds
+a suitable room, he leaves a creature there carrying a trophy. Take the
+trophies to Ben the Trapper in the Plains of the South. Ben pays in money,
+tokens and pieces. See {WHELP IMMQUEST{x for the rewards.
+~
+0 $~
+END_NATIVE_HELPS
+
+
+$mob
+vn 755
+nm Mob scatterer
+sh the Mob Scatterer
+lo The Mob Scatterer wants to scatter some mobs around.
+de
+To scatter mobs, say "Start a mob quest."
+~
+act 66114
+aff 552
+al 0
+bf 128
+lv 1
+sx 1
+archetype ogre
+rnk common
+weight 220
+mp speech_prog p Start a mob quest.
+if isimmort($n)
+else
+break
+endif
+if rand(10)
+mpscatter 756 754
+mpgoto 755
+else
+if rand(10)
+mpscatter 757 755
+mpgoto 755
+else
+if rand(10)
+mpscatter 758 756
+mpgoto 755
+else
+if rand(10)
+mpscatter 770 757
+mpgoto 755
+else
+if rand(10)
+mpscatter 759 758
+mpgoto 755
+else
+if rand(10)
+mpscatter 760 759
+mpgoto 755
+else
+if rand(10)
+mpscatter 761 760
+mpgoto 755
+else
+if rand(10)
+mpscatter 762 761
+mpgoto 755
+else
+if rand(10)
+mpscatter 763 762
+mpgoto 755
+else
+if rand(10)
+mpscatter 764 763
+mpgoto 755
+else
+if rand(10)
+mpscatter 765 764
+mpgoto 755
+else
+if rand(10)
+mpscatter 766 765
+mpgoto 755
+else
+if rand(10)
+mpscatter 767 766
+mpgoto 755
+else
+if rand(10)
+mpscatter 768 767
+mpgoto 755
+else
+mpscatter 769 768
+mpgoto 755
+endif
+~
+mp speech_prog p Start a mob quest.
+if isimmort($n)
+else
+break
+endif
+if rand(10)
+mpscatter 756 754
+mpgoto 755
+else
+if rand(10)
+mpscatter 757 755
+mpgoto 755
+else
+if rand(10)
+mpscatter 758 756
+mpgoto 755
+else
+if rand(10)
+mpscatter 770 757
+mpgoto 755
+else
+if rand(10)
+mpscatter 759 758
+mpgoto 755
+else
+if rand(10)
+mpscatter 760 759
+mpgoto 755
+else
+if rand(10)
+mpscatter 761 760
+mpgoto 755
+else
+if rand(10)
+mpscatter 762 761
+mpgoto 755
+else
+if rand(10)
+mpscatter 763 762
+mpgoto 755
+else
+if rand(10)
+mpscatter 764 763
+mpgoto 755
+else
+if rand(10)
+mpscatter 765 764
+mpgoto 755
+else
+if rand(10)
+mpscatter 766 765
+mpgoto 755
+else
+if rand(10)
+mpscatter 767 766
+mpgoto 755
+else
+if rand(10)
+mpscatter 768 767
+mpgoto 755
+else
+mpscatter 769 768
+mpgoto 755
+endif
+~
+mp speech_prog p Start a mob quest.
+if isimmort($n)
+else
+break
+endif
+if rand(10)
+mpscatter 756 754
+mpgoto 755
+else
+if rand(10)
+mpscatter 757 755
+mpgoto 755
+else
+if rand(10)
+mpscatter 758 756
+mpgoto 755
+else
+if rand(10)
+mpscatter 770 757
+mpgoto 755
+else
+if rand(10)
+mpscatter 759 758
+mpgoto 755
+else
+if rand(10)
+mpscatter 760 759
+mpgoto 755
+else
+if rand(10)
+mpscatter 761 760
+mpgoto 755
+else
+if rand(10)
+mpscatter 762 761
+mpgoto 755
+else
+if rand(10)
+mpscatter 763 762
+mpgoto 755
+else
+if rand(10)
+mpscatter 764 763
+mpgoto 755
+else
+if rand(10)
+mpscatter 765 764
+mpgoto 755
+else
+if rand(10)
+mpscatter 766 765
+mpgoto 755
+else
+if rand(10)
+mpscatter 767 766
+mpgoto 755
+else
+if rand(10)
+mpscatter 768 767
+mpgoto 755
+else
+mpscatter 769 768
+mpgoto 755
+endif
+~
+mp speech_prog p Start a mob quest.
+if isimmort($n)
+else
+break
+endif
+if rand(10)
+mpscatter 756 754
+mpgoto 755
+else
+if rand(10)
+mpscatter 757 755
+mpgoto 755
+else
+if rand(10)
+mpscatter 758 756
+mpgoto 755
+else
+if rand(10)
+mpscatter 770 757
+mpgoto 755
+else
+if rand(10)
+mpscatter 759 758
+mpgoto 755
+else
+if rand(10)
+mpscatter 760 759
+mpgoto 755
+else
+if rand(10)
+mpscatter 761 760
+mpgoto 755
+else
+if rand(10)
+mpscatter 762 761
+mpgoto 755
+else
+if rand(10)
+mpscatter 763 762
+mpgoto 755
+else
+if rand(10)
+mpscatter 764 763
+mpgoto 755
+else
+if rand(10)
+mpscatter 765 764
+mpgoto 755
+else
+if rand(10)
+mpscatter 766 765
+mpgoto 755
+else
+if rand(10)
+mpscatter 767 766
+mpgoto 755
+else
+if rand(10)
+mpscatter 768 767
+mpgoto 755
+else
+mpscatter 769 768
+mpgoto 755
+endif
+~
+mp speech_prog p Start a mob quest.
+if isimmort($n)
+else
+break
+endif
+if rand(10)
+mpscatter 756 754
+mpgoto 755
+else
+if rand(10)
+mpscatter 757 755
+mpgoto 755
+else
+if rand(10)
+mpscatter 758 756
+mpgoto 755
+else
+if rand(10)
+mpscatter 770 757
+mpgoto 755
+else
+if rand(10)
+mpscatter 759 758
+mpgoto 755
+else
+if rand(10)
+mpscatter 760 759
+mpgoto 755
+else
+if rand(10)
+mpscatter 761 760
+mpgoto 755
+else
+if rand(10)
+mpscatter 762 761
+mpgoto 755
+else
+if rand(10)
+mpscatter 763 762
+mpgoto 755
+else
+if rand(10)
+mpscatter 764 763
+mpgoto 755
+else
+if rand(10)
+mpscatter 765 764
+mpgoto 755
+else
+if rand(10)
+mpscatter 766 765
+mpgoto 755
+else
+if rand(10)
+mpscatter 767 766
+mpgoto 755
+else
+if rand(10)
+mpscatter 768 767
+mpgoto 755
+else
+mpscatter 769 768
+mpgoto 755
+endif
+~
+mp speech_prog p Start a mob quest.
+if isimmort($n)
+else
+break
+endif
+if rand(10)
+mpscatter 756 754
+mpgoto 755
+else
+if rand(10)
+mpscatter 757 755
+mpgoto 755
+else
+if rand(10)
+mpscatter 758 756
+mpgoto 755
+else
+if rand(10)
+mpscatter 770 757
+mpgoto 755
+else
+if rand(10)
+mpscatter 759 758
+mpgoto 755
+else
+if rand(10)
+mpscatter 760 759
+mpgoto 755
+else
+if rand(10)
+mpscatter 761 760
+mpgoto 755
+else
+if rand(10)
+mpscatter 762 761
+mpgoto 755
+else
+if rand(10)
+mpscatter 763 762
+mpgoto 755
+else
+if rand(10)
+mpscatter 764 763
+mpgoto 755
+else
+if rand(10)
+mpscatter 765 764
+mpgoto 755
+else
+if rand(10)
+mpscatter 766 765
+mpgoto 755
+else
+if rand(10)
+mpscatter 767 766
+mpgoto 755
+else
+if rand(10)
+mpscatter 768 767
+mpgoto 755
+else
+mpscatter 769 768
+mpgoto 755
+endif
+~
+mp speech_prog p Start a mob quest.
+if isimmort($n)
+else
+break
+endif
+if rand(10)
+mpscatter 756 754
+mpgoto 755
+else
+if rand(10)
+mpscatter 757 755
+mpgoto 755
+else
+if rand(10)
+mpscatter 758 756
+mpgoto 755
+else
+if rand(10)
+mpscatter 770 757
+mpgoto 755
+else
+if rand(10)
+mpscatter 759 758
+mpgoto 755
+else
+if rand(10)
+mpscatter 760 759
+mpgoto 755
+else
+if rand(10)
+mpscatter 761 760
+mpgoto 755
+else
+if rand(10)
+mpscatter 762 761
+mpgoto 755
+else
+if rand(10)
+mpscatter 763 762
+mpgoto 755
+else
+if rand(10)
+mpscatter 764 763
+mpgoto 755
+else
+if rand(10)
+mpscatter 765 764
+mpgoto 755
+else
+if rand(10)
+mpscatter 766 765
+mpgoto 755
+else
+if rand(10)
+mpscatter 767 766
+mpgoto 755
+else
+if rand(10)
+mpscatter 768 767
+mpgoto 755
+else
+mpscatter 769 768
+mpgoto 755
+endif
+~
+mp speech_prog p Start a mob quest.
+if isimmort($n)
+else
+break
+endif
+if rand(10)
+mpscatter 756 754
+mpgoto 755
+else
+if rand(10)
+mpscatter 757 755
+mpgoto 755
+else
+if rand(10)
+mpscatter 758 756
+mpgoto 755
+else
+if rand(10)
+mpscatter 770 757
+mpgoto 755
+else
+if rand(10)
+mpscatter 759 758
+mpgoto 755
+else
+if rand(10)
+mpscatter 760 759
+mpgoto 755
+else
+if rand(10)
+mpscatter 761 760
+mpgoto 755
+else
+if rand(10)
+mpscatter 762 761
+mpgoto 755
+else
+if rand(10)
+mpscatter 763 762
+mpgoto 755
+else
+if rand(10)
+mpscatter 764 763
+mpgoto 755
+else
+if rand(10)
+mpscatter 765 764
+mpgoto 755
+else
+if rand(10)
+mpscatter 766 765
+mpgoto 755
+else
+if rand(10)
+mpscatter 767 766
+mpgoto 755
+else
+if rand(10)
+mpscatter 768 767
+mpgoto 755
+else
+mpscatter 769 768
+mpgoto 755
+endif
+~
+mp speech_prog p Start a mob quest.
+if isimmort($n)
+else
+break
+endif
+if rand(10)
+mpscatter 756 754
+mpgoto 755
+else
+if rand(10)
+mpscatter 757 755
+mpgoto 755
+else
+if rand(10)
+mpscatter 758 756
+mpgoto 755
+else
+if rand(10)
+mpscatter 770 757
+mpgoto 755
+else
+if rand(10)
+mpscatter 759 758
+mpgoto 755
+else
+if rand(10)
+mpscatter 760 759
+mpgoto 755
+else
+if rand(10)
+mpscatter 761 760
+mpgoto 755
+else
+if rand(10)
+mpscatter 762 761
+mpgoto 755
+else
+if rand(10)
+mpscatter 763 762
+mpgoto 755
+else
+if rand(10)
+mpscatter 764 763
+mpgoto 755
+else
+if rand(10)
+mpscatter 765 764
+mpgoto 755
+else
+if rand(10)
+mpscatter 766 765
+mpgoto 755
+else
+if rand(10)
+mpscatter 767 766
+mpgoto 755
+else
+if rand(10)
+mpscatter 768 767
+mpgoto 755
+else
+mpscatter 769 768
+mpgoto 755
+endif
+~
+mp speech_prog p Start a mob quest.
+if isimmort($n)
+else
+break
+endif
+if rand(10)
+mpscatter 756 754
+mpgoto 755
+else
+if rand(10)
+mpscatter 757 755
+mpgoto 755
+else
+if rand(10)
+mpscatter 758 756
+mpgoto 755
+else
+if rand(10)
+mpscatter 770 757
+mpgoto 755
+else
+if rand(10)
+mpscatter 759 758
+mpgoto 755
+else
+if rand(10)
+mpscatter 760 759
+mpgoto 755
+else
+if rand(10)
+mpscatter 761 760
+mpgoto 755
+else
+if rand(10)
+mpscatter 762 761
+mpgoto 755
+else
+if rand(10)
+mpscatter 763 762
+mpgoto 755
+else
+if rand(10)
+mpscatter 764 763
+mpgoto 755
+else
+if rand(10)
+mpscatter 765 764
+mpgoto 755
+else
+if rand(10)
+mpscatter 766 765
+mpgoto 755
+else
+if rand(10)
+mpscatter 767 766
+mpgoto 755
+else
+if rand(10)
+mpscatter 768 767
+mpgoto 755
+else
+mpscatter 769 768
+mpgoto 755
+endif
+~
+
+$mob
+vn 756
+nm Morque
+sh the Morque
+lo {dThe Morque wants to rip your heart out.{x
+de
+It's {ddark{x with huge teeth.{x
+~
+act 0
+aff 552
+al 0
+bf 0
+lv 10
+sx 1
+archetype cave_beast
+rnk common
+
+$mob
+vn 757
+nm Falcor
+sh Falcor
+lo {MFalcor buzzes you before flying off.{x
+de
+It's {Mpink{x. And a Dragon.
+~
+act 0
+aff 552
+al 0
+bf 0
+lv 20
+sx 1
+archetype winged_dragon
+rnk common
+
+$mob
+vn 758
+nm Roldin imaginary friend
+sh Roldin the imaginary friend
+lo {BRoldin the imaginary friend tries to strangle you.{x
+de
+You can't see him, he's not real.
+~
+act 0
+aff 552
+al 0
+bf 281474976710656
+lv 30
+sx 1
+archetype manifested_double
+rnk common
+height 175
+
+$mob
+vn 759
+nm chupacabra
+sh a chupacabra
+lo {GA chupacabra steals your breath.{x
+de
+He's really small and dangerous.
+~
+act 0
+aff 552
+al 0
+bf 0
+lv 50
+sx 1
+archetype small_beast
+rnk common
+
+$mob
+vn 760
+nm Jeremy incubus
+sh Jeremy the incubus
+lo {CJeremy the incubus lures you with promises.{x
+de
+He's breath-taking and deadly.
+~
+act 0
+aff 552
+al 0
+bf 0
+lv 60
+sx 1
+archetype incubus
+rnk common
+
+$mob
+vn 761
+nm Erinyes
+sh an Erinyes
+lo {MAn Erinyes claws at you.{x
+de
+Its brass wings and sharp claws are the stuff of nightmares.
+~
+act 0
+aff 552
+al 0
+bf 0
+lv 70
+sx 2
+archetype erinyes
+rnk common
+
+$mob
+vn 762
+nm Chelsea succubus
+sh Chelsea the succubus
+lo {YChelsea the succubus seduces you with ease.{x
+de
+She's very alluring.
+~
+act 0
+aff 552
+al 0
+bf 0
+lv 80
+sx 2
+archetype succubus
+rnk common
+
+$mob
+vn 763
+nm Shiloh Siren
+sh Shiloh the siren
+lo {GShiloh the siren sings to you.{x
+de
+Her song works its way into your mind.
+~
+act 137438953472
+aff 552
+al 0
+bf 0
+lv 90
+sx 2
+archetype merfolk
+rnk common
+mp fight_prog 15
+c sonic $n
+~
+
+$mob
+vn 764
+nm Bone Golem
+sh a bone golem
+lo {WA bone golem lumbers toward you.{x
+de
+It's large and deadly.
+~
+act 0
+aff 552
+al 0
+bf 128
+lv 100
+sx 1
+archetype bone_golem
+rnk common
+height 250
+weight 85
+size 2
+
+$mob
+vn 765
+nm Heather banshee
+sh Heather the banshee
+lo {BHeather the banshee laughs at you.{x
+de
+Her voice is like needles.
+~
+act 0
+aff 552
+al 0
+bf 0
+lv 25
+sx 2
+archetype banshee
+rnk common
+
+$mob
+vn 766
+nm Boggart
+sh A boggart
+lo {GA boggart bobs around.{x
+de
+It changes forms as it sifts through your fears.
+~
+act 0
+aff 552
+al 0
+bf 0
+lv 5
+sx 1
+archetype small_humanoid
+rnk common
+height 95
+weight 18
+
+$mob
+vn 767
+nm cockatrice
+sh cockatrice
+lo {RA cockatrice stares at you.{x
+de
+It's snake-like with wings.
+~
+act 0
+aff 552
+al 0
+bf 0
+lv 75
+sx 1
+archetype cockatrice
+rnk common
+
+$mob
+vn 768
+nm hrulgin
+sh hrulgin
+lo {RA hrulgin tears at you.{x
+de
+A deadly flesh eating horse.
+~
+act 0
+aff 552
+al 0
+bf 0
+lv 45
+sx 1
+archetype hrulgin
+rnk common
+
+$mob
+vn 769
+nm Cretin
+sh Cretin
+lo {YCretin spouts off some nonsense.{x
+de
+He gibbers on about total nonsense and sounds like an utter fool.
+~
+act 0
+aff 552
+al 0
+bf 0
+lv 1
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 770
+nm pigmy
+sh a Pigmy
+lo {RA pigmy tries to cut you up.{x
+de
+He's really small and dangerous.
+~
+act 0
+aff 552
+al 0
+bf 0
+lv 40
+sx 1
+archetype small_humanoid
+rnk common
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#754
+morque skin~
+Morque's skin~
+Morque's skin has been ripped off his corpse.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#755
+Falcor skin~
+Falcor's skin~
+Falcor's skin has been ripped off his corpse.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#756
+Roldin soul~
+Roldin's soul~
+Roldin's soul has been torn from his nonexistent body.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#757
+pigmy head~
+a pigmy head~
+A pigmy's head spins around here.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#758
+chupacabra foot~
+a chupacabra's foot~
+A chupacabra's foot wiggles along.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#759
+jeremy blonde curls~
+Jeremy's blonde curls~
+Someone has scalped Jeremy and taken his blonde curls.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#760
+Erinyes brass wing~
+an Erinyes' brass wing~
+An Erinyes' brass wing clatters to the ground.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#761
+Chelsea black heart~
+Chelsea's black heart~
+Chelsea's black heart beats here.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#762
+Shiloh pretty little head~
+Shiloh's pretty little head~
+Shiloh's pretty little head rolls across the ground.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#763
+bone golem~
+a bone from a bone golem~
+A bone from a bone golem rattles on the ground.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#764
+voice vial~
+Heather's voice in a vial~
+Heather's voice is contained in this vial.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#765
+boggarts clothes~
+the boggart's clothes~
+The boggart's clothes smolder slightly.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#766
+cockatrice wings~
+the wings of the cockatrice~
+The wings of the cockatrice flap slightly.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#767
+hrulgin teeth~
+a set of hrulgin teeth~
+A set of hrulgin teeth have been torn out and thrown here.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#768
+Cretin pile shit~
+a pile of shit from Cretin~
+Cretin is so full of shit it's spilled out onto the ground.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#769
+quest mob light~
+the quest mob's light~
+it lights the way!~
+~
+1 1 1
+~ ~ -1~ ~
+1 0 0
+
+#770
+The Quest Portal~
+Where Will it GO?~
+The Quest Portal hangs in the air.~
+~
+33 1 0
+855~ 55859~ 0~ 100~
+100 0 0
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 755
+nm Mob Quest
+de
+The Mob Scatterer Mob sits in here until ordered to scatter mobs around the
+Domain for players to slaughter.
+~
+rf 8388616
+st 0
+
+
+$native RESETS END_NATIVE_RESETS
+M 0 755 1 755                   add the Mob Scatterer to Mob Quest
+E 0 769 0 0                         equip the quest mobs light (light)
+I 770 1 755 1                   Where Will it GO? to Mob Quest
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M 763 spec_siren_song
+S
+END_NATIVE_SPECIALS
+

@@ -1,0 +1,2649 @@
+$area
+bv 0
+au Owl
+ti The Abyss
+ls 15
+us 30
+le 5
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+ambient ambient/area/abyss.mp3
+ambient_vol 30
+reset_msg The abyss groans with ancient weight.
+~
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native HELPS END_NATIVE_HELPS
+101 ABYSS 'THE ABYSS'~
+This area is mostly a cursed, random maze that connects to several of the
+Midgaard sewer areas that mention the abyss. There are, however a few recallable
+rooms marked by the text 'This place doesn't feel quite so accursed as most of
+the Abyss,' so it shouldn't be too tough for players to get out if they end up
+here accidentally.  It's not a bad place to level if you can handle the
+maze/no-recall irritations, actually.
+
+-Owl
+~
+0 $~
+END_NATIVE_HELPS
+
+
+$mob
+vn 7500
+nm photophore blob glowing pulsing jelly
+sh a photophore
+lo {RA glowing, pulsing blob of jelly floats through the room.{x
+de
+This curious organism resembles nothing so much as a large, glowing
+spherical blob of jelly. It pulses and flashes blue and red before
+your eyes as it drifts through the room with no obvious means of
+locomotion.
+~
+act 4164
+aff 1
+al 0
+bf 0
+lv 15
+sx 0
+archetype photophore
+rnk common
+mp death_prog 100
+mpecho {wThe photophore explodes, jelly goes everywhere!{x
+mpoload 7500
+~
+
+$mob
+vn 7501
+nm mesopelag mottled shark-like creature
+sh a mesopelag
+lo {yA mottled, shark-like creature cruises about.{x
+de
+The mesopelag resembles a large catshark in appearance. Its body is
+covered with glowing spots, which complement the mottled, jaguar-like
+patterning on its skin. It regards you now with a hungry gleam in its
+empty black eyes as it cruises the Abyss in search of prey.
+~
+act 64
+aff 8388640
+al -275
+bf 0
+lv 16
+sx 1
+archetype mesopelag
+rnk common
+
+$mob
+vn 7502
+nm malacost large woodlouse
+sh a malacost
+lo {BWhat looks like a giant woodlouse swims through the blackness.{x
+de
+The malacost reminds you in appearance somewhat of a slater. That is,
+if you can imagine a slater the size of a large dog, flying impossibly
+through the air with a lazy swimming motion. The outer edges of its
+segmented body-plates glow an eerie blue-green in the darkness.
+~
+act 192
+aff 8704
+al 175
+bf 0
+lv 17
+sx 2
+archetype malacost
+rnk common
+mp death_prog 100
+mpecho {wThe malacost spasms and curls up into a ball, lifeless.{x
+~
+
+$mob
+vn 7503
+nm pycnogonid spider
+sh a pycnogonid
+lo {rA giant spider looms, teeth dripping with venom.{x
+de
+The pycnogonid is a huge flying spider with a legspan of perhaps two
+metres. Her striped legs flash blue and red as she looms before you in
+the darkness, teeth dripping with venom.
+~
+act 64
+aff 512
+al -620
+bf 0
+lv 18
+sx 2
+archetype pycnogonid
+rnk common
+
+$mob
+vn 7504
+nm anthozoa
+sh an anthozoa
+lo {mAn anthozoa hovers here, its tentacles beckoning.{x
+de
+This huge purple anthozoa resembles a terrestrial sea anemone, save for
+its unusual size, and the fact that it's hovering in the airy, inky gloom
+with no apparent means of support. It glows attractive shades of purple
+and blue. It looks hungry.
+~
+act 98
+aff 0
+al -25
+bf 0
+lv 19
+sx 0
+archetype anthozoa
+rnk common
+
+$mob
+vn 7505
+nm scyph creature oval-shaped
+sh a scyph
+lo {GAn oval-shaped creature with a domed shell lingers here.{x
+de
+The scyph is an oval-shaped limpet-like creature, about the size of
+a dolphin but with none of the personality. It glows with a brilliant
+green colour as it floats in space, apparently not too concerned
+about your presence and in no hurry to get anyplace.
+~
+act 66
+aff 65
+al 65
+bf 0
+lv 20
+sx 0
+archetype scyph
+rnk common
+
+$mob
+vn 7506
+nm siph algae cloud
+sh a cloud of siph
+lo {YA cloud of brilliant yellow algae drifts through the Abyss.{x
+de
+The siph is a colony composed of a brilliant yellow algae that drifts
+aimlessly, looking for the carrion of other Abyss-dwelling organisms
+to consume.
+~
+act 192
+aff 1048576
+al 0
+bf 0
+lv 22
+sx 0
+archetype siph
+rnk common
+mp death_prog 100
+mpecho {wThe siph cloud disperses into the Abyss.{x
+mpoload 7505
+~
+
+$mob
+vn 7507
+nm erenna jellyfish
+sh an erenna
+lo {CA flying jellyfish-like creature glides past you.{x
+de
+The erenna drifts past you here, its huge jellyfish-like body glowing
+with a bright blueish tinge. Its stingers hang down below its pulsating
+gelatinous body menacingly.
+~
+act 64
+aff 1048576
+al 0
+bf 0
+lv 23
+sx 0
+archetype erenna
+rnk common
+mp death_prog 100
+mpecho {wThe erenna's body implodes, leaving only its slimy heart.{x
+mpoload 7506
+~
+
+$mob
+vn 7508
+nm copepod shrimp
+sh a copepod
+lo {mA giant glowing shrimp paddles through the air.{x
+de
+The copepod is a bizarre species of giant, flying, bioluminescent shrimp.
+It glows with a dull pink aura as it paddles through the air, oblivious
+to your presence.
+~
+act 64
+aff 256
+al 26
+bf 0
+lv 21
+sx 2
+archetype copepod
+rnk common
+
+$mob
+vn 7509
+nm abralia squid green
+sh an abralia
+lo {gA green, squid-like creature jets through the air.{x
+de
+The abralia jets through the air backwards, squirting some kind of
+compressed gas out from amongst its tentacles. It glows with a dull
+green light.
+
+The abralia reminds you of nothing so much as a giant, airborne squid.
+
+It doesn't seem at all bothered by your presence; you wouldn't be
+surprised if you could jump on its back and ride it around without
+it being overly disturbed.
+~
+act 131136
+aff 512
+al -125
+bf 0
+lv 27
+sx 1
+archetype abralia
+rnk common
+mp death_prog 100
+mpecho {wThe abralia explodes in a cloud of blue ink!{x
+mpoload 7508
+~
+
+$mob
+vn 7510
+nm veranyi red maw teeth lure
+sh the veranyi
+lo {rA red lure wriggles above a huge, gaping maw, full of sharp teeth.{x
+de
+The veranyi is a gigantic fishlike predator. It hides away in dark corners, luring
+its unlucky prey into its gaping maw with a hypnotic, wriggling red lure.
+~
+act 98
+aff 8454696
+al -800
+bf 0
+lv 28
+sx 2
+archetype veranyi
+rnk rare
+
+$mob
+vn 7511
+nm calimedusae cuttlefish
+sh the calimedusae
+lo {cThe largest cuttlefish you've ever seen blasts towards you.{x
+de
+The calimedusae is a magical species of cuttlefish. Huge, green and hungry, it
+drifts in space here, considering you for its next meal.
+~
+act 98
+aff 512
+al -125
+bf 0
+lv 29
+sx 2
+archetype calimedusae
+rnk rare
+
+$mob
+vn 7512
+nm cyclothone eel
+sh the cyclothone
+lo {WA long, eellike creature patrols this area. It crackles with electrical energy.{x
+de
+The long, sinuous cyclothone resembles an electric eel in many respects, only it is much
+larger, flying, and covered with many luminous spots of various colours. It's a mean
+predator and will eat anything it thinks it can overpower with its vicious electric
+attack.
+~
+act 98
+aff 8422048
+al -675
+bf 0
+lv 30
+sx 1
+archetype cyclothone
+rnk elite
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#7500
+jelly jellied substance heap untidy strange~
+some strange jellied substance~
+A strange jellied substance has been splattered everywhere.~
+~
+13 1 1
+~ ~ ~ ~
+100 0 0
+E
+jelly jellied substance strange~
+The strange jellied substance pulses and glows blue and red in
+your hands. It smells truly awful.
+~
+
+#7501
+interlocking plates chitinous body-plates~
+interlocking chitinous plates~
+The interlocking chitinous body-plates of a malacost lie here.~
+~
+9 1 1|8
+~ ~ ~ ~
+15 0 0
+E
+interlocking plates chitinous body-plates~
+The interlocking chitinous plates of the malacost's armour look like
+they could be modified to be worn by a humanoid, providing some protection
+against damage inflicted in combat.
+~
+A
+17 -15
+
+#7502
+mass purple tentacles~
+a mass of purple tentacles~
+The slimy purple tentacles of an anthozoa lie here.~
+~
+5 1|67108864 1|8192
+3~ ~ ~ 4~
+10 0 0
+E
+mass purple tentacles~
+The anthozoa's slimy purple tentacles are hideous and useless. Why
+would you want them?
+~
+A
+19 2
+
+#7503
+domed shell glowing~
+{Ga glowing domed shell{x~
+{GThe glowing, domed shell of a scyph lies here.{x~
+~
+9 1 1|8
+~ ~ ~ ~
+30 0 0
+E
+domed shell glowing~
+The glowing domed shell of a scyph looks like it could be worn as
+armour by a humanoid without too much trouble. It looks quite
+resistant to damage.
+~
+A
+17 -35
+A
+2 -2
+
+#7504
+muscular foot~
+a muscular foot~
+The muscular foot of a scyph lies here, covered in mucus.~
+~
+5 1|67108864 1|8192
+4~ ~ ~ 12~
+12 0 0
+E
+muscular foot~
+This muscular "foot" is used by a scyph for feeding, locomotion, and
+affixing itself to surfaces. Apparently, for the species you encountered,
+also as a form of defence. It's covered in a thick mucus.
+~
+A
+19 3
+
+#7505
+yellow slime~
+some yellow slime~
+{yYou see some dirty yellow slime.{x~
+~
+28 1|64 1
+18~ fly~ cure critical~ ~
+1 0 0
+E
+yellow slime~
+This yellow slime is the remnants of a siph algae colony. It glows with
+magical energy.
+~
+
+#7506
+slimy heart erenna~
+the slimy heart of an erenna~
+{CThe slimy heart of an erenna lies here.{x~
+~
+26 1|2|64 1
+20~ pass door~ cure poison~ fly~
+1 0 0
+E
+slimy heart erenna~
+The slimy heart of an erenna glows and hums. It looks like it might be edible.
+~
+
+#7507
+poisonous stingers~
+{Cpoisonous stingers{x~
+{CThe poisonous stingers of an erenna lie here.{x~
+~
+5 1|16384|67108864 1|8192
+3~ ~ ~ 15~
+1 0 0
+E
+poisonous stingers~
+The poisonous stingers of an erenna glow with an eerie blue light.
+~
+
+#7508
+abralia ink~
+some abralia ink~
+{bA dark pool of ink lies before you.{x~
+~
+10 1 1
+27~ poison~ ~ ~
+1 0 0
+E
+abralia ink~
+The ink looks and smells foul. Best to leave it alone.
+~
+
+#7509
+gaping maw~
+gaping maw~
+The gaping maw of a veranyi lies here, full of sharp teeth.~
+~
+5 67108864 1|8192
+1~ ~ ~ 10~
+55 0 0
+E
+gaping maw~
+The veranyi's gaping maw is huge, and full of hundreds of sharp teeth. Brrrr.
+~
+A
+19 7
+A
+18 5
+
+#7510
+red lure~
+{Ra wriggling red lure{x~
+The red lure of a veranyi lies here, wriggling about.~
+~
+4 1|16 1|16384
+28~ 3~ 3~ inertial barrier~
+10 0 0
+E
+red lure~
+It feels magical. You wonder how to activate it.
+~
+
+#7511
+sharp beak~
+a sharp beak~
+The sharp beak of the largest cuttlefish you can imagine lies here.~
+~
+5 16777216|67108864 1|8192
+1~ ~ ~ 10~
+55 0 0
+E
+sharp beak~
+The beak of the cuttlefish looks like it could sever your limbs unproblematically.
+~
+A
+19 5
+A
+18 15
+
+#7512
+sparking oil~
+some sparking oil~
+A greasy oil sparks and shimmers here.~
+~
+10 0 1
+30~ heal~ ~ ~
+1 0 0
+E
+sparking oil~
+The sparking oil smells quite pleasant. It might even be drinkable.
+~
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 7500
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7501
+nde
+Cursed, impenetrable blackness.
+~
+e 7504
+ede
+Cursed, impenetrable blackness.
+~
+s 7502
+sde
+Cursed, impenetrable blackness.
+~
+w 7503
+wde
+Cursed, impenetrable blackness.
+~
+u 7399
+ude
+Cursed, impenetrable blackness.
+~
+d 7506
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7501
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7500
+nde
+Cursed, impenetrable blackness.
+~
+e 7504
+ede
+Cursed, impenetrable blackness.
+~
+s 7502
+sde
+Cursed, impenetrable blackness.
+~
+w 7503
+wde
+Cursed, impenetrable blackness.
+~
+u 7505
+ude
+Cursed, impenetrable blackness.
+~
+d 7506
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7502
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7501
+nde
+Cursed, impenetrable blackness.
+~
+e 7504
+ede
+Cursed, impenetrable blackness.
+~
+s 7500
+sde
+Cursed, impenetrable blackness.
+~
+w 7503
+wde
+Cursed, impenetrable blackness.
+~
+u 7505
+ude
+Cursed, impenetrable blackness.
+~
+d 7506
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7503
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7501
+nde
+Cursed, impenetrable blackness.
+~
+e 7504
+ede
+Cursed, impenetrable blackness.
+~
+s 7502
+sde
+Cursed, impenetrable blackness.
+~
+w 7500
+wde
+Cursed, impenetrable blackness.
+~
+u 7505
+ude
+Cursed, impenetrable blackness.
+~
+d 7506
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7504
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7507
+nde
+Cursed, impenetrable blackness.
+~
+e 7508
+ede
+Cursed, impenetrable blackness.
+~
+s 7502
+sde
+Cursed, impenetrable blackness.
+~
+w 7503
+wde
+Cursed, impenetrable blackness.
+~
+u 7505
+ude
+Cursed, impenetrable blackness.
+~
+d 7506
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7505
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness. This place doesn't
+feel quite so accursed as most of the Abyss.{x
+~
+rf 4
+st 9
+n 7507
+nde
+Cursed, impenetrable blackness.
+~
+e 7504
+ede
+Cursed, impenetrable blackness.
+~
+s 7508
+sde
+Cursed, impenetrable blackness.
+~
+w 7503
+wde
+Cursed, impenetrable blackness.
+~
+u 7509
+ude
+Cursed, impenetrable blackness.
+~
+d 7506
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7506
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7507
+nde
+Cursed, impenetrable blackness.
+~
+e 7504
+ede
+Cursed, impenetrable blackness.
+~
+s 7508
+sde
+Cursed, impenetrable blackness.
+~
+w 7509
+wde
+Cursed, impenetrable blackness.
+~
+u 7505
+ude
+Cursed, impenetrable blackness.
+~
+d 7510
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7507
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7504
+nde
+Cursed, impenetrable blackness.
+~
+e 7510
+ede
+Cursed, impenetrable blackness.
+~
+s 7508
+sde
+Cursed, impenetrable blackness.
+~
+w 7509
+wde
+Cursed, impenetrable blackness.
+~
+u 7505
+ude
+Cursed, impenetrable blackness.
+~
+d 7506
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7508
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7506
+nde
+Cursed, impenetrable blackness.
+~
+e 7509
+ede
+Cursed, impenetrable blackness.
+~
+s 7507
+sde
+Cursed, impenetrable blackness.
+~
+w 7505
+wde
+Cursed, impenetrable blackness.
+~
+u 7510
+ude
+Cursed, impenetrable blackness.
+~
+d 7511
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7509
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7507
+nde
+Cursed, impenetrable blackness.
+~
+e 7510
+ede
+Cursed, impenetrable blackness.
+~
+s 7508
+sde
+Cursed, impenetrable blackness.
+~
+w 7506
+wde
+Cursed, impenetrable blackness.
+~
+u 7511
+ude
+Cursed, impenetrable blackness.
+~
+d 7512
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7510
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7508
+nde
+Cursed, impenetrable blackness.
+~
+e 7511
+ede
+Cursed, impenetrable blackness.
+~
+s 7509
+sde
+Cursed, impenetrable blackness.
+~
+w 7507
+wde
+Cursed, impenetrable blackness.
+~
+u 7512
+ude
+Cursed, impenetrable blackness.
+~
+d 7513
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7511
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7510
+nde
+Cursed, impenetrable blackness.
+~
+e 7514
+ede
+Cursed, impenetrable blackness.
+~
+s 7512
+sde
+Cursed, impenetrable blackness.
+~
+w 7513
+wde
+Cursed, impenetrable blackness.
+~
+u 7508
+ude
+Cursed, impenetrable blackness.
+~
+d 7509
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7512
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7510
+nde
+Cursed, impenetrable blackness.
+~
+e 7514
+ede
+Cursed, impenetrable blackness.
+~
+s 7509
+sde
+Cursed, impenetrable blackness.
+~
+w 7513
+wde
+Cursed, impenetrable blackness.
+~
+u 7515
+ude
+Cursed, impenetrable blackness.
+~
+d 7511
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7513
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7511
+nde
+Cursed, impenetrable blackness.
+~
+e 7514
+ede
+Cursed, impenetrable blackness.
+~
+s 7512
+sde
+Cursed, impenetrable blackness.
+~
+w 7510
+wde
+Cursed, impenetrable blackness.
+~
+u 7515
+ude
+Cursed, impenetrable blackness.
+~
+d 7516
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7514
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7516
+nde
+Cursed, impenetrable blackness.
+~
+e 7511
+ede
+Cursed, impenetrable blackness.
+~
+s 7512
+sde
+Cursed, impenetrable blackness.
+~
+w 7513
+wde
+Cursed, impenetrable blackness.
+~
+u 7515
+ude
+Cursed, impenetrable blackness.
+~
+d 7517
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7515
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7516
+nde
+Cursed, impenetrable blackness.
+~
+e 7514
+ede
+Cursed, impenetrable blackness.
+~
+s 7517
+sde
+Cursed, impenetrable blackness.
+~
+w 7513
+wde
+Cursed, impenetrable blackness.
+~
+u 7512
+ude
+Cursed, impenetrable blackness.
+~
+d 7518
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7516
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7517
+nde
+Cursed, impenetrable blackness.
+~
+e 7514
+ede
+Cursed, impenetrable blackness.
+~
+s 7518
+sde
+Cursed, impenetrable blackness.
+~
+w 7519
+wde
+Cursed, impenetrable blackness.
+~
+u 7515
+ude
+Cursed, impenetrable blackness.
+~
+d 7513
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7517
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7516
+nde
+Cursed, impenetrable blackness.
+~
+e 7519
+ede
+Cursed, impenetrable blackness.
+~
+s 7515
+sde
+Cursed, impenetrable blackness.
+~
+w 7518
+wde
+Cursed, impenetrable blackness.
+~
+u 7520
+ude
+Cursed, impenetrable blackness.
+~
+d 7521
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7518
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7517
+nde
+Cursed, impenetrable blackness.
+~
+e 7520
+ede
+Cursed, impenetrable blackness.
+~
+s 7516
+sde
+Cursed, impenetrable blackness.
+~
+w 7519
+wde
+Cursed, impenetrable blackness.
+~
+u 7521
+ude
+Cursed, impenetrable blackness.
+~
+d 7522
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7519
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7517
+nde
+Cursed, impenetrable blackness.
+~
+e 7521
+ede
+Cursed, impenetrable blackness.
+~
+s 7519
+sde
+Cursed, impenetrable blackness.
+~
+w 7520
+wde
+Cursed, impenetrable blackness.
+~
+u 7522
+ude
+Cursed, impenetrable blackness.
+~
+d 7523
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7520
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7521
+nde
+Cursed, impenetrable blackness.
+~
+e 7523
+ede
+Cursed, impenetrable blackness.
+~
+s 7519
+sde
+Cursed, impenetrable blackness.
+~
+w 7522
+wde
+Cursed, impenetrable blackness.
+~
+u 7524
+ude
+Cursed, impenetrable blackness.
+~
+d 7525
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7521
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7520
+nde
+Cursed, impenetrable blackness.
+~
+e 7524
+ede
+Cursed, impenetrable blackness.
+~
+s 7522
+sde
+Cursed, impenetrable blackness.
+~
+w 7523
+wde
+Cursed, impenetrable blackness.
+~
+u 7525
+ude
+Cursed, impenetrable blackness.
+~
+d 7526
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7522
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7526
+nde
+Cursed, impenetrable blackness.
+~
+e 7524
+ede
+Cursed, impenetrable blackness.
+~
+s 7521
+sde
+Cursed, impenetrable blackness.
+~
+w 7523
+wde
+Cursed, impenetrable blackness.
+~
+u 7525
+ude
+Cursed, impenetrable blackness.
+~
+d 7527
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7523
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7528
+nde
+Cursed, impenetrable blackness.
+~
+e 7524
+ede
+Cursed, impenetrable blackness.
+~
+s 7527
+sde
+Cursed, impenetrable blackness.
+~
+w 7522
+wde
+Cursed, impenetrable blackness.
+~
+u 7525
+ude
+Cursed, impenetrable blackness.
+~
+d 7526
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7524
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7527
+nde
+Cursed, impenetrable blackness.
+~
+e 7523
+ede
+Cursed, impenetrable blackness.
+~
+s 7526
+sde
+Cursed, impenetrable blackness.
+~
+w 7528
+wde
+Cursed, impenetrable blackness.
+~
+u 7525
+ude
+Cursed, impenetrable blackness.
+~
+d 7529
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7525
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7527
+nde
+Cursed, impenetrable blackness.
+~
+e 7529
+ede
+Cursed, impenetrable blackness.
+~
+s 7526
+sde
+Cursed, impenetrable blackness.
+~
+w 7528
+wde
+Cursed, impenetrable blackness.
+~
+u 7524
+ude
+Cursed, impenetrable blackness.
+~
+d 7530
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7526
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7527
+nde
+Cursed, impenetrable blackness.
+~
+e 7529
+ede
+Cursed, impenetrable blackness.
+~
+s 7525
+sde
+Cursed, impenetrable blackness.
+~
+w 7528
+wde
+Cursed, impenetrable blackness.
+~
+u 7531
+ude
+Cursed, impenetrable blackness.
+~
+d 7530
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7527
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7528
+nde
+Cursed, impenetrable blackness.
+~
+e 7531
+ede
+Cursed, impenetrable blackness.
+~
+s 7526
+sde
+Cursed, impenetrable blackness.
+~
+w 7529
+wde
+Cursed, impenetrable blackness.
+~
+u 7532
+ude
+Cursed, impenetrable blackness.
+~
+d 7530
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7528
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7529
+nde
+Cursed, impenetrable blackness.
+~
+e 7531
+ede
+Cursed, impenetrable blackness.
+~
+s 7527
+sde
+Cursed, impenetrable blackness.
+~
+w 7530
+wde
+Cursed, impenetrable blackness.
+~
+u 7532
+ude
+Cursed, impenetrable blackness.
+~
+d 7533
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7529
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7531
+nde
+Cursed, impenetrable blackness.
+~
+e 7534
+ede
+Cursed, impenetrable blackness.
+~
+s 7528
+sde
+Cursed, impenetrable blackness.
+~
+w 7530
+wde
+Cursed, impenetrable blackness.
+~
+u 7533
+ude
+Cursed, impenetrable blackness.
+~
+d 7532
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7530
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7531
+nde
+Cursed, impenetrable blackness.
+~
+e 7534
+ede
+Cursed, impenetrable blackness.
+~
+s 7532
+sde
+Cursed, impenetrable blackness.
+~
+w 7533
+wde
+Cursed, impenetrable blackness.
+~
+u 7535
+ude
+Cursed, impenetrable blackness.
+~
+d 7529
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7531
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7530
+nde
+Cursed, impenetrable blackness.
+~
+e 7534
+ede
+Cursed, impenetrable blackness.
+~
+s 7532
+sde
+Cursed, impenetrable blackness.
+~
+w 7533
+wde
+Cursed, impenetrable blackness.
+~
+u 7535
+ude
+Cursed, impenetrable blackness.
+~
+d 7536
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7532
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7536
+nde
+Cursed, impenetrable blackness.
+~
+e 7534
+ede
+Cursed, impenetrable blackness.
+~
+s 7531
+sde
+Cursed, impenetrable blackness.
+~
+w 7533
+wde
+Cursed, impenetrable blackness.
+~
+u 7535
+ude
+Cursed, impenetrable blackness.
+~
+d 7537
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7533
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7537
+nde
+Cursed, impenetrable blackness.
+~
+e 7534
+ede
+Cursed, impenetrable blackness.
+~
+s 7538
+sde
+Cursed, impenetrable blackness.
+~
+w 7532
+wde
+Cursed, impenetrable blackness.
+~
+u 7535
+ude
+Cursed, impenetrable blackness.
+~
+d 7536
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7534
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7536
+nde
+Cursed, impenetrable blackness.
+~
+e 7537
+ede
+Cursed, impenetrable blackness.
+~
+s 7535
+sde
+Cursed, impenetrable blackness.
+~
+w 7533
+wde
+Cursed, impenetrable blackness.
+~
+u 7538
+ude
+Cursed, impenetrable blackness.
+~
+d 7539
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7535
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7539
+nde
+Cursed, impenetrable blackness.
+~
+e 7537
+ede
+Cursed, impenetrable blackness.
+~
+s 7503
+sde
+Cursed, impenetrable blackness.
+~
+w 7536
+wde
+Cursed, impenetrable blackness.
+~
+u 7502
+ude
+Cursed, impenetrable blackness.
+~
+d 7540
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7536
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness. This place doesn't
+feel quite so accursed as most of the Abyss.{x
+~
+rf 4
+st 9
+n 7537
+nde
+Cursed, impenetrable blackness.
+~
+e 7539
+ede
+Cursed, impenetrable blackness.
+~
+s 7538
+sde
+Cursed, impenetrable blackness.
+~
+w 7535
+wde
+Cursed, impenetrable blackness.
+~
+u 7535
+ude
+Cursed, impenetrable blackness.
+~
+d 7540
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7537
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness. This place doesn't
+feel quite so accursed as most of the Abyss.{x
+~
+rf 4
+st 9
+n 7538
+nde
+Cursed, impenetrable blackness.
+~
+e 7540
+ede
+Cursed, impenetrable blackness.
+~
+s 7539
+sde
+Cursed, impenetrable blackness.
+~
+w 7536
+wde
+Cursed, impenetrable blackness.
+~
+u 7536
+ude
+Cursed, impenetrable blackness.
+~
+d 7535
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7538
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness. This place doesn't
+feel quite so accursed as most of the Abyss.{x
+~
+rf 4
+st 9
+n 7533
+nde
+Cursed, impenetrable blackness.
+~
+e 7536
+ede
+Cursed, impenetrable blackness.
+~
+s 7539
+sde
+Cursed, impenetrable blackness.
+~
+w 7537
+wde
+Cursed, impenetrable blackness.
+~
+u 7535
+ude
+Cursed, impenetrable blackness.
+~
+d 7534
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7539
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness. This place doesn't
+feel quite so accursed as most of the Abyss.{x
+~
+rf 4
+st 9
+n 7532
+nde
+Cursed, impenetrable blackness.
+~
+e 7536
+ede
+Cursed, impenetrable blackness.
+~
+s 7534
+sde
+Cursed, impenetrable blackness.
+~
+w 7535
+wde
+Cursed, impenetrable blackness.
+~
+u 7537
+ude
+Cursed, impenetrable blackness.
+~
+d 7538
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7540
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8196
+st 9
+n 7542
+nde
+Cursed, impenetrable blackness.
+~
+e 7537
+ede
+Cursed, impenetrable blackness.
+~
+s 7538
+sde
+Cursed, impenetrable blackness.
+~
+w 7536
+wde
+Cursed, impenetrable blackness.
+~
+u 7541
+ude
+Cursed, impenetrable blackness.
+~
+d 7539
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7541
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7540
+nde
+Cursed, impenetrable blackness.
+~
+e 7557
+ede
+Cursed, impenetrable blackness.
+~
+s 7539
+sde
+Cursed, impenetrable blackness.
+~
+w 7538
+wde
+Cursed, impenetrable blackness.
+~
+u 7536
+ude
+Cursed, impenetrable blackness.
+~
+d 7542
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7542
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7543
+nde
+Cursed, impenetrable blackness.
+~
+e 7540
+ede
+Cursed, impenetrable blackness.
+~
+s 7544
+sde
+Cursed, impenetrable blackness.
+~
+w 7541
+wde
+Cursed, impenetrable blackness.
+~
+u 7545
+ude
+Cursed, impenetrable blackness.
+~
+d 7539
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7543
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7541
+nde
+Cursed, impenetrable blackness.
+~
+e 7545
+ede
+Cursed, impenetrable blackness.
+~
+s 7542
+sde
+Cursed, impenetrable blackness.
+~
+w 7544
+wde
+Cursed, impenetrable blackness.
+~
+u 7546
+ude
+Cursed, impenetrable blackness.
+~
+d 7540
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7544
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7541
+nde
+Cursed, impenetrable blackness.
+~
+e 7545
+ede
+Cursed, impenetrable blackness.
+~
+s 7542
+sde
+Cursed, impenetrable blackness.
+~
+w 7543
+wde
+Cursed, impenetrable blackness.
+~
+u 7546
+ude
+Cursed, impenetrable blackness.
+~
+d 7547
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7545
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7543
+nde
+Cursed, impenetrable blackness.
+~
+e 7546
+ede
+Cursed, impenetrable blackness.
+~
+s 7542
+sde
+Cursed, impenetrable blackness.
+~
+w 7554
+wde
+Cursed, impenetrable blackness.
+~
+u 7547
+ude
+Cursed, impenetrable blackness.
+~
+d 7548
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7546
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7543
+nde
+Cursed, impenetrable blackness.
+~
+e 7547
+ede
+Cursed, impenetrable blackness.
+~
+s 7542
+sde
+Cursed, impenetrable blackness.
+~
+w 7545
+wde
+Cursed, impenetrable blackness.
+~
+u 7548
+ude
+Cursed, impenetrable blackness.
+~
+d 7549
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7547
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7544
+nde
+Cursed, impenetrable blackness.
+~
+e 7548
+ede
+Cursed, impenetrable blackness.
+~
+s 7545
+sde
+Cursed, impenetrable blackness.
+~
+w 7546
+wde
+Cursed, impenetrable blackness.
+~
+u 7549
+ude
+Cursed, impenetrable blackness.
+~
+d 7550
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7548
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness. This place doesn't
+feel quite so accursed as most of the Abyss.{x
+~
+rf 4
+st 9
+n 7544
+nde
+Cursed, impenetrable blackness.
+~
+e 7547
+ede
+Cursed, impenetrable blackness.
+~
+s 7545
+sde
+Cursed, impenetrable blackness.
+~
+w 7546
+wde
+Cursed, impenetrable blackness.
+~
+u 7549
+ude
+Cursed, impenetrable blackness.
+~
+d 7550
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7549
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7545
+nde
+Cursed, impenetrable blackness.
+~
+e 7548
+ede
+Cursed, impenetrable blackness.
+~
+s 7546
+sde
+Cursed, impenetrable blackness.
+~
+w 7547
+wde
+Cursed, impenetrable blackness.
+~
+u 7550
+ude
+Cursed, impenetrable blackness.
+~
+d 7544
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7550
+nm The Abyss
+de
+{bYou are floating in endless, disorienting blackness.{x
+~
+rf 8192
+st 9
+n 7546
+nde
+Cursed, impenetrable blackness.
+~
+e 7549
+ede
+Cursed, impenetrable blackness.
+~
+s 7547
+sde
+Cursed, impenetrable blackness.
+~
+w 7548
+wde
+Cursed, impenetrable blackness.
+~
+u 7544
+ude
+Cursed, impenetrable blackness.
+~
+d 7551
+dde
+Cursed, impenetrable blackness.
+~
+ed blackness
+Completely impenetrable. It feels cursed and unnatural.
+~
+
+$room
+vn 7551
+nm The Abyss
+de
+{bThough dark, airy, and seemingly endless, this area feels strangely bounded;
+travel is only possible in certain directions. It also feels less accursed
+than most of the places you've seen in the Abyss.{x
+~
+rf 4
+st 9
+n 7550
+nde
+Impenetrable blackness.
+~
+s 7552
+sde
+Impenetrable blackness.
+~
+ed blackness
+Completely impenetrable.
+~
+
+$room
+vn 7552
+nm The Abyss
+de
+{bThough dark, airy, and seemingly endless, this area feels strangely bounded;
+travel is only possible in certain directions. It also feels less accursed
+than most of the places you've seen in the Abyss. You get a bad feeling when
+you look to the south.{x
+~
+rf 4
+st 9
+n 7551
+nde
+Impenetrable blackness.
+~
+s 7553
+sde
+You can't SEE anything, but a chill runs down your spine when you turn in
+this direction.
+~
+ed blackness
+Completely impenetrable.
+~
+
+$room
+vn 7553
+nm The Veranyi's Lair
+de
+{bThough your senses indicate that this place is as unbounded and endless as any
+other part of the Abyss some magic prevents you from leaving it in any direction
+but north. This area feels lived-in. Lived-in by something terrible and sinister.{x
+~
+rf 8192
+st 9
+n 7552
+nde
+Impenetrable blackness.
+~
+ed blackness
+Completely impenetrable.
+~
+
+$room
+vn 7554
+nm The Abyss
+de
+{bThough dark, airy, and seemingly endless, this area feels strangely bounded;
+travel is only possible in certain directions. It also feels less accursed
+than most of the places you've seen in the Abyss.{x
+~
+rf 4
+st 9
+e 7555
+ede
+Impenetrable blackness.
+~
+w 7545
+wde
+Impenetrable blackness.
+~
+ed blackness
+Completely impenetrable.
+~
+
+$room
+vn 7555
+nm The Abyss
+de
+{bThough dark, airy, and seemingly endless, this area feels strangely bounded;
+travel is only possible in certain directions. It also feels less accursed
+than most of the places you've seen in the Abyss. You get a bad feeling when
+you look to the east.{x
+~
+rf 4
+st 9
+e 7556
+w 7554
+ed blackness
+Completely impenetrable.
+~
+
+$room
+vn 7556
+nm The Calimedusae's Lair
+de
+{bThough your senses indicate that this place is as unbounded and endless as any
+other part of the Abyss some magic prevents you from leaving it in any direction
+but west. This area feels lived-in. Lived-in by something terrible and sinister.{x
+~
+rf 8192
+st 9
+w 7555
+wde
+Impenetrable blackness.
+~
+ed blackness
+Completely impenetrable.
+~
+
+$room
+vn 7557
+nm The Abyss
+de
+{bThough dark, airy, and seemingly endless, this area feels strangely bounded;
+travel is only possible in certain directions. It also feels less accursed
+than most of the places you've seen in the Abyss.{x
+~
+rf 4
+st 9
+u 7541
+ude
+Impenetrable blackness.
+~
+d 7558
+dde
+Impenetrable blackness.
+~
+ed blackness
+Completely impenetrable.
+~
+
+$room
+vn 7558
+nm The Abyss
+de
+{bThough dark, airy, and seemingly endless, this area feels strangely bounded;
+travel is only possible in certain directions. It also feels less accursed
+than most of the places you've seen in the Abyss. You get a bad feeling when
+you look down.{x
+~
+rf 4
+st 9
+u 7557
+ude
+Impenetrable blackness.
+~
+d 7559
+dde
+You can't SEE anything, but a chill runs down your spine when you turn in
+this direction.
+~
+ed blackness
+Completely impenetrable.
+~
+
+$room
+vn 7559
+nm The Cyclothone's Lair
+de
+{bThough your senses indicate that this place is as unbounded and endless as any
+other part of the Abyss some magic prevents you from leaving it in any direction
+but up. This area feels lived-in. Lived-in by something terrible and sinister.{x
+~
+rf 8192
+st 9
+u 7558
+ude
+Impenetrable blackness.
+~
+ed blackness
+Completely impenetrable.
+~
+
+
+$native RESETS END_NATIVE_RESETS
+R 0 7500 6                      randomise exits in The Abyss
+R 0 7501 6                      randomise exits in The Abyss
+R 0 7502 6                      randomise exits in The Abyss
+R 0 7503 6                      randomise exits in The Abyss
+R 0 7504 6                      randomise exits in The Abyss
+R 0 7505 6                      randomise exits in The Abyss
+R 0 7506 6                      randomise exits in The Abyss
+R 0 7507 6                      randomise exits in The Abyss
+R 0 7508 6                      randomise exits in The Abyss
+R 0 7509 6                      randomise exits in The Abyss
+R 0 7510 6                      randomise exits in The Abyss
+R 0 7511 6                      randomise exits in The Abyss
+R 0 7512 6                      randomise exits in The Abyss
+R 0 7513 6                      randomise exits in The Abyss
+R 0 7514 6                      randomise exits in The Abyss
+R 0 7515 6                      randomise exits in The Abyss
+R 0 7516 6                      randomise exits in The Abyss
+R 0 7517 6                      randomise exits in The Abyss
+R 0 7518 6                      randomise exits in The Abyss
+R 0 7519 6                      randomise exits in The Abyss
+R 0 7520 6                      randomise exits in The Abyss
+R 0 7521 6                      randomise exits in The Abyss
+R 0 7522 6                      randomise exits in The Abyss
+R 0 7523 6                      randomise exits in The Abyss
+R 0 7524 6                      randomise exits in The Abyss
+R 0 7525 6                      randomise exits in The Abyss
+R 0 7526 6                      randomise exits in The Abyss
+R 0 7527 6                      randomise exits in The Abyss
+R 0 7528 6                      randomise exits in The Abyss
+R 0 7529 6                      randomise exits in The Abyss
+R 0 7530 6                      randomise exits in The Abyss
+R 0 7531 6                      randomise exits in The Abyss
+R 0 7532 6                      randomise exits in The Abyss
+R 0 7533 6                      randomise exits in The Abyss
+R 0 7534 6                      randomise exits in The Abyss
+R 0 7535 6                      randomise exits in The Abyss
+R 0 7536 6                      randomise exits in The Abyss
+R 0 7537 6                      randomise exits in The Abyss
+R 0 7538 6                      randomise exits in The Abyss
+R 0 7539 6                      randomise exits in The Abyss
+R 0 7540 6                      randomise exits in The Abyss
+R 0 7541 6                      randomise exits in The Abyss
+R 0 7542 6                      randomise exits in The Abyss
+R 0 7543 6                      randomise exits in The Abyss
+R 0 7544 6                      randomise exits in The Abyss
+R 0 7545 6                      randomise exits in The Abyss
+R 0 7546 6                      randomise exits in The Abyss
+R 0 7547 6                      randomise exits in The Abyss
+R 0 7548 6                      randomise exits in The Abyss
+R 0 7549 6                      randomise exits in The Abyss
+R 0 7550 6                      randomise exits in The Abyss
+M 0 7500 4 7501                 add a photophore to The Abyss
+M 0 7500 4 7515                 add a photophore to The Abyss
+M 0 7500 4 7525                 add a photophore to The Abyss
+M 0 7500 4 7535                 add a photophore to The Abyss
+M 0 7501 4 7502                 add a mesopelag to The Abyss
+M 0 7501 4 7515                 add a mesopelag to The Abyss
+M 0 7501 4 7526                 add a mesopelag to The Abyss
+M 0 7501 4 7536                 add a mesopelag to The Abyss
+M 0 7502 4 7503                 add a malacost to The Abyss
+E 0 7501 0 5                        equip interlocking chitinous plates (body)
+M 0 7502 4 7516                 add a malacost to The Abyss
+E 0 7501 0 5                        equip interlocking chitinous plates (body)
+M 0 7502 4 7527                 add a malacost to The Abyss
+E 0 7501 0 5                        equip interlocking chitinous plates (body)
+M 0 7502 4 7537                 add a malacost to The Abyss
+E 0 7501 0 5                        equip interlocking chitinous plates (body)
+M 0 7503 2 7528                 add a pycnogonid to The Abyss
+M 0 7503 2 7538                 add a pycnogonid to The Abyss
+M 0 7504 3 7529                 add an anthozoa to The Abyss
+E 0 7502 0 16                       equip a mass of purple tentacles (wield)
+M 0 7504 3 7537                 add an anthozoa to The Abyss
+E 0 7502 0 16                       equip a mass of purple tentacles (wield)
+M 0 7504 3 7521                 add an anthozoa to The Abyss
+E 0 7502 0 16                       equip a mass of purple tentacles (wield)
+M 0 7505 3 7531                 add a scyph to The Abyss
+E 0 7503 0 5                        equip {Ga glowing domed shell{x (body)
+E 0 7504 0 16                       equip a muscular foot (wield)
+M 0 7505 3 7539                 add a scyph to The Abyss
+E 0 7503 0 5                        equip {Ga glowing domed shell{x (body)
+E 0 7504 0 16                       equip a muscular foot (wield)
+M 0 7505 3 7519                 add a scyph to The Abyss
+E 0 7503 0 5                        equip {Ga glowing domed shell{x (body)
+E 0 7504 0 16                       equip a muscular foot (wield)
+M 0 7506 2 7542                 add a cloud of siph to The Abyss
+M 0 7506 2 7546                 add a cloud of siph to The Abyss
+M 0 7507 2 7543                 add an erenna to The Abyss
+E 0 7507 0 16                       equip {Cpoisonous stingers{x (wield)
+M 0 7507 2 7547                 add an erenna to The Abyss
+E 0 7507 0 16                       equip {Cpoisonous stingers{x (wield)
+M 0 7508 2 7544                 add a copepod to The Abyss
+M 0 7508 2 7548                 add a copepod to The Abyss
+M 0 7509 1 7550                 add an abralia to the stronger end of the maze
+M 0 7510 1 7553                 add the veranyi to The Veranyi's Lair
+E 0 7509 0 16                       equip gaping maw (wield)
+E 0 7510 0 17                       equip {Ra wriggling red lure{x (hold)
+M 0 7511 1 7556                 add the calimedusae to The Calimedusae's Lair
+E 0 7511 0 16                       equip a sharp beak (wield)
+M 0 7512 1 7559                 add the cyclothone to The Cyclothone's Lair
+G 0 7512 0                          carry some sparking oil
+G 0 7512 0                          carry some sparking oil
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+S
+END_NATIVE_SPECIALS
+

@@ -29,18 +29,18 @@ The gypsy is tall with bronze skin and long black hair.  He has rugged
 features and gleaming eyes; his clothes are dirty and torn in places.
 Two sharp looking knives are tucked into his thick leather belt.
 ~
-2|512|4096|4194304 2|8|16|32|128|512|65536|8388608 0 S
+4198914 8454842 0 S
 60 0 0 0d0+0 0d0+0
 0 0
 0 0 1
 >death_prog 100~
-    mpecho CHAT Masters, I have failed you!   The Clan has been INVADED!
+mpecho CHAT Masters, I have failed you!   The Clan has been INVADED!
 ~
 |
-
 < human~ common~
 MobHeight 190
 MobWeight 85
+
 #530
 lyanka gypsy woman~
 Lyanka the Gypsy Witch~
@@ -50,12 +50,12 @@ Old and hunched, eyes sunken into her skull, Lyanka is eldest of the
 Travellers.  Far she has wandered, and deep is her lore and counsel.
 She sings the soft, sad songs of her displaced people.
 ~
-2|512|4096 128|8|32|8388608 0 S
+4610 8388776 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 2
 >speech_prog bless~
-    if clan($n) == trv
+if clan($n) == trv
         cast bless $n
         break
     else
@@ -63,17 +63,17 @@ She sings the soft, sad songs of her displaced people.
     endif
 ~
 >speech_prog bye~
-    if clan($n) == trv
+if clan($n) == trv
         mpecho The old woman reveals a secret opening in the tent wall and smuggles you out.
         mptransfer $n 514
         break
     endif
 ~
 |
-
 < human~ common~
 MobHeight 155
 MobWeight 50
+
 #532
 brishen gypsy man~
 Brishen the Gypsy Loremaster~
@@ -83,13 +83,13 @@ The middle-aged and thin-bodied gypsy has extensive lore and is keen to
 examine any article you bring him.  He can barely resist rummaging through
 your backpack.
 ~
-2|512|4096|1048740 0 0 S
+1053350 0 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
-
 < human~ common~
 MobWeight 60
+
 #533
 trv wizinvis guy~
 TRV wizinvis guy~
@@ -97,18 +97,18 @@ TRV wizinvis guy will drop the healing item
 ~
 Sleepy time for me.
 ~
-2|4096|65536 0 0 S
+69634 0 0 S
 500 0 0 0d0+0 0d0+0
 0 0
 0 0 0
 >rand_prog 100~
-    drop trv
+drop trv
     mpgoto 537
     meditate
 ~
 |
-
 < script_controller~ common~
+
 #534
 trv transfer guy~
 TRV transfer guy~
@@ -116,22 +116,22 @@ TRV transfer guy~
 ~
 {x
 ~
-2|4096|65536 0 0 S
+69634 0 0 S
 500 0 0 0d0+0 0d0+0
 0 0
 0 0 0
 >speech_prog friend~
-    mpecho The Gypsy nods and returns to his seat.
+mpecho The Gypsy nods and returns to his seat.
     mptransfer $n 532
 ~
 >speech_prog foe~
-    mpecho The Gypsy looks angry and utters a harsh-sounding chant!
+mpecho The Gypsy looks angry and utters a harsh-sounding chant!
     mpecho Your head spins and you feel disorientated.
     mptransfer $n 506
 ~
 |
-
 < script_controller~ common~
+
 #535
 trv close door guy~
 TRV close door guy~
@@ -139,12 +139,12 @@ TRV close door guy~
 ~
 {x
 ~
-2|4096|65536 0 0 S
+69634 0 0 S
 500 0 0 0d0+0 0d0+0
 0 0
 0 0 0
 >rand_prog 10~
-    close north
+close north
     close south
     close east
     close west
@@ -290,14 +290,14 @@ D 0
 ~
 tent door _healer~
 1 -1 533
-D 2
-~
-tent door _identify~
-1 -1 535
 D 1
 ~
 tent door _food~
 1 -1 536
+D 2
+~
+tent door _identify~
+1 -1 535
 D 3
 ~
 tent door _home~

@@ -21,7 +21,6 @@ maze/no-recall irritations, actually.
 ~
 0 $~
 
-
 #MOBILES
 #7500
 photophore blob glowing pulsing jelly~
@@ -33,7 +32,7 @@ spherical blob of jelly. It pulses and flashes blue and red before
 your eyes as it drifts through the room with no obvious means of
 locomotion.
 ~
-4|64|4096 1 0 S
+4164 1 0 S
 15 0 0 0d0+0 0d0+0
 0 0
 0 0 0
@@ -43,6 +42,7 @@ mpoload 7500
 ~
 |
 < photophore~ common~
+
 #7501
 mesopelag mottled shark-like creature~
 a mesopelag~
@@ -58,6 +58,7 @@ empty black eyes as it cruises the Abyss in search of prey.
 0 0
 0 0 1
 < mesopelag~ common~
+
 #7502
 malacost large woodlouse~
 a malacost~
@@ -68,7 +69,7 @@ if you can imagine a slater the size of a large dog, flying impossibly
 through the air with a lazy swimming motion. The outer edges of its
 segmented body-plates glow an eerie blue-green in the darkness.
 ~
-64|128 8704 175 S
+192 8704 175 S
 17 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -77,6 +78,7 @@ mpecho {wThe malacost spasms and curls up into a ball, lifeless.{x
 ~
 |
 < malacost~ common~
+
 #7503
 pycnogonid spider~
 a pycnogonid~
@@ -91,6 +93,7 @@ the darkness, teeth dripping with venom.
 0 0
 0 0 2
 < pycnogonid~ common~
+
 #7504
 anthozoa~
 an anthozoa~
@@ -101,11 +104,12 @@ its unusual size, and the fact that it's hovering in the airy, inky gloom
 with no apparent means of support. It glows attractive shades of purple
 and blue. It looks hungry.
 ~
-2|32|64 0 -25 S
+98 0 -25 S
 19 0 0 0d0+0 0d0+0
 0 0
 0 0 0
 < anthozoa~ common~
+
 #7505
 scyph creature oval-shaped~
 a scyph~
@@ -116,11 +120,12 @@ a dolphin but with none of the personality. It glows with a brilliant
 green colour as it floats in space, apparently not too concerned
 about your presence and in no hurry to get anyplace.
 ~
-2|64 65 65 S
+66 65 65 S
 20 0 0 0d0+0 0d0+0
 0 0
 0 0 0
 < scyph~ common~
+
 #7506
 siph algae cloud~
 a cloud of siph~
@@ -130,7 +135,7 @@ The siph is a colony composed of a brilliant yellow algae that drifts
 aimlessly, looking for the carrion of other Abyss-dwelling organisms
 to consume.
 ~
-64|128 1048576 0 S
+192 1048576 0 S
 22 0 0 0d0+0 0d0+0
 0 0
 0 0 0
@@ -140,6 +145,7 @@ mpoload 7505
 ~
 |
 < siph~ common~
+
 #7507
 erenna jellyfish~
 an erenna~
@@ -159,6 +165,7 @@ mpoload 7506
 ~
 |
 < erenna~ common~
+
 #7508
 copepod shrimp~
 a copepod~
@@ -173,6 +180,7 @@ to your presence.
 0 0
 0 0 2
 < copepod~ common~
+
 #7509
 abralia squid green~
 an abralia~
@@ -188,7 +196,7 @@ It doesn't seem at all bothered by your presence; you wouldn't be
 surprised if you could jump on its back and ride it around without
 it being overly disturbed.
 ~
-64|131072 512 -125 S
+131136 512 -125 S
 27 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -198,6 +206,7 @@ mpoload 7508
 ~
 |
 < abralia~ common~
+
 #7510
 veranyi red maw teeth lure~
 the veranyi~
@@ -206,11 +215,12 @@ the veranyi~
 The veranyi is a gigantic fishlike predator. It hides away in dark corners, luring
 its unlucky prey into its gaping maw with a hypnotic, wriggling red lure.
 ~
-2|32|64 8454696 -800 S
+98 8454696 -800 S
 28 0 0 0d0+0 0d0+0
 0 0
 0 0 2
 < veranyi~ rare~
+
 #7511
 calimedusae cuttlefish~
 the calimedusae~
@@ -219,11 +229,12 @@ the calimedusae~
 The calimedusae is a magical species of cuttlefish. Huge, green and hungry, it
 drifts in space here, considering you for its next meal.
 ~
-2|32|64 512 -125 S
+98 512 -125 S
 29 0 0 0d0+0 0d0+0
 0 0
 0 0 2
 < calimedusae~ rare~
+
 #7512
 cyclothone eel~
 the cyclothone~
@@ -234,7 +245,7 @@ larger, flying, and covered with many luminous spots of various colours. It's a 
 predator and will eat anything it thinks it can overpower with its vicious electric
 attack.
 ~
-2|32|64 8422048 -675 S
+98 8422048 -675 S
 30 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -450,16 +461,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7501
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7502
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7504
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7502
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -491,16 +502,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7500
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7502
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7504
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7502
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -532,16 +543,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7501
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7500
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7504
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7500
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -573,16 +584,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7501
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7502
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7504
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7502
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -614,16 +625,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7507
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7502
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7508
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7502
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -656,16 +667,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7507
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7508
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7504
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7508
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -697,16 +708,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7507
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7508
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7504
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7508
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -738,16 +749,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7504
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7508
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7510
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7508
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -779,16 +790,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7506
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7507
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7509
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7507
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -820,16 +831,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7507
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7508
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7510
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7508
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -861,16 +872,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7508
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7509
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7511
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7509
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -902,16 +913,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7510
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7512
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7514
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7512
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -943,16 +954,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7510
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7509
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7514
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7509
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -984,16 +995,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7511
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7512
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7514
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7512
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1025,16 +1036,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7516
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7512
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7511
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7512
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1066,16 +1077,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7516
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7517
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7514
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7517
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1107,16 +1118,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7517
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7518
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7514
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7518
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1148,16 +1159,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7516
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7515
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7519
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7515
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1189,16 +1200,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7517
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7516
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7520
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7516
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1230,16 +1241,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7517
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7519
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7521
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7519
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1271,16 +1282,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7521
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7519
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7523
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7519
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1312,16 +1323,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7520
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7522
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7524
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7522
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1353,16 +1364,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7526
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7521
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7524
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7521
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1394,16 +1405,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7528
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7527
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7524
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7527
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1435,16 +1446,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7527
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7526
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7523
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7526
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1476,16 +1487,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7527
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7526
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7529
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7526
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1517,16 +1528,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7527
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7525
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7529
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7525
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1558,16 +1569,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7528
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7526
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7531
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7526
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1599,16 +1610,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7529
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7527
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7531
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7527
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1640,16 +1651,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7531
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7528
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7534
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7528
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1681,16 +1692,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7531
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7532
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7534
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7532
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1722,16 +1733,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7530
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7532
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7534
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7532
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1763,16 +1774,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7536
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7531
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7534
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7531
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1804,16 +1815,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7537
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7538
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7534
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7538
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1845,16 +1856,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7536
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7535
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7537
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7535
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1886,16 +1897,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7539
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7503
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7537
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7503
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1928,16 +1939,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7537
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7538
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7539
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7538
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -1970,16 +1981,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7538
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7539
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7540
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7539
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -2012,16 +2023,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7533
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7539
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7536
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7539
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -2054,16 +2065,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7532
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7534
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7536
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7534
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -2089,22 +2100,22 @@ S
 The Abyss~
 {bYou are floating in endless, disorienting blackness.{x
 ~
-0 4|8192 9
+0 8196 9
 D 0
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7542
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7538
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7537
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7538
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -2136,16 +2147,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7540
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7539
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7557
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7539
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -2177,16 +2188,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7543
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7544
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7540
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7544
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -2218,16 +2229,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7541
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7542
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7545
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7542
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -2259,16 +2270,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7541
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7542
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7545
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7542
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -2300,16 +2311,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7543
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7542
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7546
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7542
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -2341,16 +2352,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7543
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7542
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7547
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7542
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -2382,16 +2393,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7544
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7545
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7548
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7545
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -2424,16 +2435,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7544
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7545
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7547
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7545
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -2465,16 +2476,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7545
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7546
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7548
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7546
 D 3
 Cursed, impenetrable blackness.
 ~
@@ -2506,16 +2517,16 @@ Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7546
-D 2
-Cursed, impenetrable blackness.
-~
-~
-0 -1 7547
 D 1
 Cursed, impenetrable blackness.
 ~
 ~
 0 -1 7549
+D 2
+Cursed, impenetrable blackness.
+~
+~
+0 -1 7547
 D 3
 Cursed, impenetrable blackness.
 ~

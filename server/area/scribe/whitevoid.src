@@ -1,0 +1,111 @@
+$area
+bv 0
+au Owl
+ti The White Void
+ls -2
+us -2
+le 70
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+hidden
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$room
+vn 25900
+nm In the White Void
+de
+You float in thin air in a completely white landscape, where you can see nothing
+but a dazzling white light in any direction you look. It's quite unnerving and you
+probably don't want to spend a lot of time here if you can avoid it.
+~
+rf 8196
+st 9
+n 30033
+e 25715
+s 30033
+w 25715
+u 30033
+d 25715
+
+$room
+vn 25901
+nm In the White Void
+de
+You float in thin air in a completely white landscape, where you can see nothing
+but a dazzling white light in any direction you look. It's quite unnerving and you
+probably don't want to spend a lot of time here if you can avoid it.
+~
+rf 8196
+st 9
+n 30257
+e 25716
+s 30257
+w 25716
+u 30257
+d 25716
+
+$room
+vn 25902
+nm In the White Void
+de
+You float in thin air in a completely white landscape, where you can see nothing
+but a dazzling white light in any direction you look. It's quite unnerving and you
+probably don't want to spend a lot of time here if you can avoid it.
+~
+rf 8196
+st 9
+n 31098
+e 25711
+s 31098
+w 25711
+u 31098
+d 25711
+
+$room
+vn 25903
+nm In the White Void
+de
+You float in thin air in a completely white landscape, where you can see nothing
+but a dazzling white light in any direction you look. It's quite unnerving and you
+probably don't want to spend a lot of time here if you can avoid it.
+~
+rf 8196
+st 9
+n 25710
+e 3138
+s 25710
+w 3138
+u 25710
+d 3138
+
+$room
+vn 25904
+nm In the White Void
+de
+You float in thin air in a completely white landscape, where you can see nothing
+but a dazzling white light in any direction you look. It's quite unnerving and you
+probably don't want to spend a lot of time here if you can avoid it.
+~
+rf 8196
+st 9
+n 25818
+e 3001
+s 25818
+w 3001
+u 25818
+d 3001
+
+
+$native RESETS END_NATIVE_RESETS
+R 1 25900 6         Randomize all exits in void
+R 1 25901 6         Randomize all exits in void
+R 1 25902 6         Randomize all exits in void
+R 1 25903 6         Randomize all exits in void
+R 1 25904 6         Randomize all exits in void
+S
+END_NATIVE_RESETS
+

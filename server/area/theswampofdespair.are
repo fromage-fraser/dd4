@@ -1,4 +1,4 @@
-#AREA   Thorne~  The Swamp of Despair~
+#AREA Thorne~ The Swamp of Despair~
 60 75 40 100
 
 #MOBILES
@@ -407,7 +407,6 @@ rather quickly that this one has no intentions of such niceties.
 8 8 0
 < djinni~ common~
 #0
-
 
 #OBJECTS
 #30400
@@ -1039,7 +1038,6 @@ A
 A
 14 100
 #0
-
 
 #ROOMS
 #30400
@@ -3550,7 +3548,6 @@ D3
 S
 #0
 
-
 #RESETS
 *
 M 1 30400 1 30454           the Blood Worm to A slimy burrow.
@@ -3684,12 +3681,10 @@ O 1 30442 100 30400         misty portal to entrance
 O 1 30443 100 30489         shadowy portal to bastion
 S
 
-
 #SPECIALS
 M  30411 spec_fido                  the Nighthunter
 M  30420 spec_demon                 the Nightwing
 M  30425 spec_cast_archmage         the Genie
 S
-
 
 #$

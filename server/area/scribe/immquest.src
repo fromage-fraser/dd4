@@ -1,0 +1,1882 @@
+$area
+bv 0
+au Samxin
+ti Immquest
+ls 0
+us 100
+le 0
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+hidden no_quest
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native HELPS END_NATIVE_HELPS
+101 IMMQUEST~
+To start a hunt, GOTO 372 (or use AT 372) and type:
+say Start a quest.
+Include the final period. Slog makes twenty trips through the quest portal,
+dropping one random piece per successful trip. Say it again for another batch.
+
+The possible tokens/pieces that are scattered are:
+
+A {g5{w point {wQuest Point{x token.  An {yequipment{w piece.{x [{r3{x]
+A {g10{w point {wQuest Point{x token. A {y3 intellectual practice{x {wpiece{x. [{r2{x]
+A {g15{w point {wQuest Point{x token. A {y20 platinum{x {wpiece{x [{r2{x]
+A {g20{w point {wQuest Point{x token. A {ypick two{x {wpiece{x [{r4{x]
+A {g30{w point {wQuest Point{x token. A {ypotion{x {wpiece{x [{r2{x]
+A {g15 {wFame Point {xtoken.
+                   A {yspecial{x {wpiece{x [{r5{x]
+
+The rewards for the tokens should be obvious. The ADDFAME command should be
+handy for setting fame, the ADDQP command for setting quest points.
+
+The equipment pieces can be turned in for any {RCURRENTLY EXISTING ITEM WITH
+'NORMAL' STATS{x. Such as a level 10 flamberge or a level 5 Amulet. But not a
+level 1 IQ vine. It's helpful if you happen to know what stuff pops at :)
+
+Intellectual pracs should be obvious as well.
+
+Ditto with the platinum pieces.
+
+Pick two pieces earn you your pick of any 2 DIFFERENT rewards.
+
+A potion piece earns 10,000XP...err, no, a potion. :) The following spells
+are {Rdisallowed{x in potions: {WComplete heal, globe, power heal, haste, fireshield,
+seraphic mantle and malefic immolation.{x
+
+Ben the Trapper in the Plains of the South can award the rename piece (18405).
+A non-Hero can redeem it for one item rename. Set the owner flag to their name.
+
+A special piece earns you 1 each of each of the other rewards.
+
+The pieces are named "/". The table below lists the ones Slog scatters. If you notice
+a token/piece with a different vnum do something nasty to everyone in the
+immediate area. Actual tokens being renamed to another type are harder to
+spot, so on the off chance you care enough to look here are vnums for each
+piece:
+
+5 QP Token - 384       Eq Piece - 375
+10 QP Token - 372      Int Prac Piece - 376
+15 QP Token - 373      20 Plat Piece - 377
+20 QP Token - 374      Pick 2 Piece - 378
+30 QP Token - 380      Potion Piece - 379
+15 FP Token - 383
+            Special Piece - 381
+
+Direct all questions/demands to Samxin. He may listen.
+
+See HELP MOBQUEST for a mob-type quest.
+~
+0 $~
+END_NATIVE_HELPS
+
+
+$mob
+vn 371
+nm Slog quest mob
+sh Slog The Quest Mob
+lo Slog The Quest Mob eagerly awaits the order to start.
+de
+To start a 'find the pieces and then turn them in for fabulous prizes' type
+"say Start a quest."
+~
+act 65602
+aff 552
+al 0
+bf 128
+lv 999
+sx 1
+archetype ogre
+rnk common
+weight 220
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+mp speech_prog p Start a quest.
+if isimmort($n)
+enter portal
+else
+break
+endif
+if inroom($i) == 372
+break
+endif
+if rand(10)
+mpoload 384 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 372 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 373 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 374 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 380 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 381 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 375 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 376 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 377 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 378 1
+drop /
+mpgoto 372
+get /
+else
+if rand(10)
+mpoload 379 1
+drop /
+mpgoto 372
+get /
+else
+mpoload 383 1
+drop /
+mpgoto 372
+get /
+endif
+~
+
+
+$obj
+vn 372
+nm /
+sh a {g10{w point {wQuest Point{x token
+lo A {g10{w point {wQuest Point{x token.
+ty 8
+ex 0
+we 1
+wg 1
+osl 0
+
+$obj
+vn 382
+nm The Quest Portal
+sh Where Will it GO?
+lo The Quest Portal hangs in the air.
+ty 33
+ex 1
+we 0
+wg 100
+osl 0
+v0 472
+v1 55476
+v2 0
+v3 100
+
+$obj
+vn 384
+nm /
+sh a {g5{w point {wQuest Point{x token
+lo A {g5{w point {wQuest Point{x token.
+ty 8
+ex 0
+we 1
+wg 1
+osl 0
+
+$obj
+vn 373
+nm /
+sh a {g15{w point {wQuest Point{x token
+lo A {g15{w point {wQuest Point{x token.
+ty 8
+ex 0
+we 1
+wg 1
+osl 0
+
+$obj
+vn 374
+nm /
+sh a {g20{w point {wQuest Point{x token
+lo a {g20{w point {wQuest Point{x token.
+ty 8
+ex 0
+we 1
+wg 1
+osl 0
+
+$obj
+vn 380
+nm /
+sh a {y30{x {wQuest Point{x token
+lo A {y30{x {wQuest Point{x token.
+ty 8
+ex 0
+we 1
+wg 1
+osl 0
+
+$obj
+vn 375
+nm /
+sh an {yequipment{w piece{x [{r3{x]
+lo An {yequipment{w piece.{x [{r3{x]
+ty 8
+ex 0
+we 1
+wg 1
+osl 0
+
+$obj
+vn 376
+nm /
+sh an {yintellectual practice{x {wpiece{x [{r2{x]
+lo An {yintellectual practice{x {wpiece{x. [{r2{x]
+ty 8
+ex 0
+we 1
+wg 1
+osl 0
+
+$obj
+vn 377
+nm /
+sh a {ymoney{x {wpiece{x [{r2{x]
+lo A {ymoney{x {wpiece{x. [{r2{x]
+ty 8
+ex 0
+we 1
+wg 1
+osl 0
+
+$obj
+vn 378
+nm /
+sh a {ypick two{x {wpiece{x [{r4{x]
+lo A {ypick two{x {wpiece{x. [{r4{x]
+ty 8
+ex 0
+we 1
+wg 1
+osl 0
+
+$obj
+vn 379
+nm /
+sh a {ypotion{x {wpiece{x [{r2{x]
+lo A {ypotion{x {wpiece{x. [{r2{x]
+ty 8
+ex 0
+we 1
+wg 1
+osl 0
+
+$obj
+vn 381
+nm /
+sh A {yspecial{x {wpiece{x [{r5{x]
+lo A {yspecial{x {wpiece{x. [{r5{x]
+ty 8
+ex 0
+we 1
+wg 1
+osl 0
+
+$obj
+vn 383
+nm /
+sh a {g15 {wFame Point {xtoken
+lo A {g15 {wFame Point {xtoken.
+ty 8
+ex 0
+we 1
+wg 1
+osl 0
+
+
+$room
+vn 372
+nm Quest Room
+de
+The Quest mob sits in here waiting for an imm to order him to start the quest.
+Exciting, no?
+~
+rf 8192
+st 1
+
+
+$native RESETS END_NATIVE_RESETS
+M 0 371 1 372                   add Slog The Quest Mob to Quest Room
+I 382 1 372 1                   Where Will it GO? to Quest Room
+S
+END_NATIVE_RESETS
+

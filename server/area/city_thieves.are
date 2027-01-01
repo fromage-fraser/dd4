@@ -1,4 +1,4 @@
-#AREA    Sneak~    City Of Thieves~
+#AREA Sneak~ City Of Thieves~
 30 50 0 100
 
 #MOBILES
@@ -694,7 +694,6 @@ has lost most of his teeth, and the few that remain are blackened and rotten.
 MobWeight 55
 
 #0
-
 
 #OBJECTS
 #23500
@@ -1499,7 +1498,6 @@ A solid pickaxe with a tempered-steel head and ash‐wood haft is here.~
 24~ 32~ 95~ 110~
 1 10000 50
 #0
-
 
 #ROOMS
 #23500
@@ -3436,7 +3434,6 @@ D1
 S
 #0
 
-
 #RESETS
 O 1 23588 100 23586     ; forge to A Stable
 D 1 23595 0 2           ; A Dark Tower Lock North
@@ -4001,7 +3998,6 @@ G 1 539 100
 *
 S
 
-
 #SHOPS
 23540 18 5 0 0 0 150 100 0 23           (mobile is from another zone)
 23505 2 3 19 0 0 400 100 0 23           (mobile is from another zone)
@@ -4012,7 +4008,6 @@ S
 23550 0 0 0 0 0 100 300 0 23            (mobile is from another zone)
 23554 52 53 54 0 0 350 90 0 23          Grub Hayden
 0
-
 
 #SPECIALS
 M  23500 spec_poison            the Spirit Stalker
@@ -4032,6 +4027,4 @@ M  23543 spec_guard             the city guard
 M  23550 spec_breath_any_anatomical        Sin
 S
 
-
 #$
-

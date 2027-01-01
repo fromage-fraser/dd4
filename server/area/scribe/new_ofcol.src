@@ -1,0 +1,3745 @@
+$area
+bv 0
+au Hatchet
+ti New Ofcol
+ls -2
+us -2
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#600
+cityguard guard~
+the Ofcol cityguard~
+An Ofcol cityguard is standing here, making sure there is no trouble.
+~
+This guard is surely a trained and skilled fighter.  He is fully armed and
+armoured, and he uses his equipment with a practised precision.  Luckily for
+you, this guard will only use his deadly skills for the good of the citizens of
+Ofcol.
+~
+4 8192 1000 S
+19 6 -4 18d18+180 1d4+12
+0 29000
+8 8 1
+< human~ common~
+#601
+marshall diana~
+Marshall Diana~
+Diana, the Marshall of Ofcol, stands here proudly.
+~
+Diana is a beautiful, powerfully built woman.  She wears platinum armour for
+three reasons.  The first is to show she is strong enough to withstand the
+weight.  The second is to show her rank of office.  The third is that platinum
+is the hardest metal she can find.  She is willing to defend Ofcol to her
+death.
+~
+2|16777216 8328 1000 S
+33 -10 -10 33e33+400 1d4+30
+0 200000
+8 8 2
+< human~ elite~
+MobWeight 90
+#602
+derrick captain guard cityguard~
+Captain Derrick~
+Derrick, Captain of the Guard, is here disciplining his guards.
+~
+Derrick is a very big man.  He has acquired this station, not by brains or
+charm, but by brute strength.  He had fought in three orc wars and is a
+descendent of a surviving cityguard of old Thalos.  He believes that everything
+has to be hard won to be kept, and that laxity is for the weak.
+~
+64 8|128|8192 1000 S
+27 -3 -7 27r27+270 1d4+20
+0 100000
+8 8 1
+< human~ rare~
+MobHeight 200
+MobWeight 125
+#603
+jacklyn captain guard cityguard~
+Captain Jacklyn~
+Jacklyn, Captain of the Citadel Guard, is here
+bringing her soldiers' morale up.
+~
+Jacklyn is pale and wiry, but then, so are most other witches.  The fact that
+Jacklyn is a mage and a warrior makes her the perfect captain of the citadel
+guards.  Jacklyn is very beautiful, but whether it is due to her pale softness
+or her magic, no one has ever found out.  She isn't very strong physically,
+but she need not be.
+~
+2|1024 8200 1000 S
+27 0 -8 27r27+180 1d4+17
+0 100000
+8 8 2
+< human~ rare~
+& 15 'teacher base'
+& 75 'evocation magiks'
+& 75 'protective magiks'
+& 75 'armed combat knowledge'
+& 75 'unarmed combat knowledge'
+& 75 'defense knowledge'
+& 75 'inner force'
+MobWeight 60
+#604
+jim blacksmith~
+Jim the Blacksmith~
+Jim the Blacksmith is here, selling his latest works of metal.
+~
+Jim is big and brawny, just like what you'd expect of a blacksmith.  He is
+smiling a very big smile, as he looks at your coins.  You wonder if he likes
+the metals or the value of the coins.
+~
+2|32768 8192 1000 S
+30 -5 -10 1d1+2000 1d4+25
+0 150000
+8 8 1
+< human~ common~
+MobHeight 190
+MobWeight 110
+#605
+sam~
+Sam~
+Sam is here, selling his leather works.
+~
+Sam is a middle-aged workman.  He looks tired, but never too tired to get that
+last sale from you.  He grins at you slightly.
+~
+2|32768 8192 1000 S
+30 -2 -10 1d1+2000 1d4+20
+0 120000
+8 8 1
+< human~ common~
+#606
+madam tracy~
+Madam Tracy~
+Madam Tracy is here, selling, buying, and repairing items.
+~
+Madam Tracy is a bit old, but not to the point of senility.  Besides, she knows
+the hard ways of this world and is ready for it.  She spends her time at the
+shop, trading and repairing things (for a tidy profit).
+~
+2|32768|262144 8192 1000 S
+20 1 -10 1d1+1500 1d4+15
+0 20000
+8 8 2
+< human~ common~
+#607
+marty~
+Marty~
+Marty the meat store owner is here, selling you his choice meats.
+~
+Marty is a big man.  He used to hunt the animals he sells, but now he lets his
+son, Jack, raise and slaughter the animals for him.  Marty still knows how to
+kill, though.
+~
+2|32768 8192 1000 S
+30 -5 -10 1d1+2000 1d4+20
+0 120000
+8 8 1
+< human~ common~
+MobHeight 190
+MobWeight 115
+#608
+elizabeth farmer~
+Farmer Elizabeth~
+Farmer Elizabeth is here, selling the latest crop.
+~
+Elizabeth is a very happy woman.  She can't believe the nice weather here in
+Ofcol, and the great vegetables this land produces is unbelievable to her too.
+Farmer Elizabeth smiles at you nicely, but you bet she is doing that just to
+get a good price off of you!
+~
+2 8192 1000 S
+20 1 -10 1d1+1000 1d4+15
+0 20000
+8 8 2
+< human~ common~
+#609
+granny jenkins~
+Granny Jenkins~
+Granny Jenkins is here, running the still.
+~
+Granny Jenkins is a feeble woman, but she knows her brew.  She might be very
+old, but she is still in charge of the still.  She cackles lightly at herself
+every time she tastes her whiskey, which is quite often!
+Granny Jenkins cackles again.
+~
+2 8192 500 S
+6 17 6 4d4+40 1d4+4
+0 500
+8 8 2
+< human~ common~
+MobWeight 50
+#610
+jack~
+Jack~
+Jack is here slaughtering away at the animals.
+~
+Jack is the son of Marty, and you can see the family resemblance (especially in
+their shared affinity for slaughtering animals.)  Jack leers at you as you
+enter.  "Came by to watch, eh?", he asks.
+~
+162 0 200 S
+12 8 -3 12d12+120 1d4+10
+0 10000
+8 8 1
+< human~ common~
+#611
+sara farmer~
+Farmer Sara~
+Farmer Sara is here, milking the cows.
+~
+Farmer Sara is all covered with bits of straw and grime, but underneath all
+that, she doesn't look that bad.  She smiles at you demurely, and goes back to
+her work.
+~
+130 0 800 S
+5 16 5 5d5+50 1d4+3
+0 600
+8 8 2
+< human~ common~
+#612
+chicken hen~
+a hen~
+A hen is here, squawking at your intrusion.
+~
+The hen has yellow feathers and small wings.  It looks like a chicken, if
+you've ever seen one.
+~
+128 0 0 S
+1 20 10 1d1+10 1d5+0
+0 50
+8 8 2
+< chicken~ common~
+#613
+cow~
+the cow~
+A cow is here, munching on grass.
+~
+The cow is here happily grazing.  It moos at you and goes back to grazing.
+~
+0 0 0 S
+5 16 5 5d5+50 1d8+3
+0 600
+8 8 2
+< cattle~ common~
+#614
+cow~
+the cow~
+A cow is here, waiting to be milked.
+~
+The cow is just standing here.  She moos at you and otherwise ignores you.
+~
+2 0 0 S
+5 16 5 5d5+50 1d8+3
+34359738368 600
+8 8 2
+< cattle~ common~
+MobAttackParts 34359738368
+#615
+horse young~
+the young horse~
+A young horse is here, grazing.
+~
+The horse whinnies at you, then runs around you a few times, then just goes
+back to grazing.
+~
+128|131072 0 0 S
+6 15 4 6d6+60 1d8+4
+0 750
+8 8 0
+< horse~ common~
+MobHeight 130
+MobWeight 250
+MobLength 200
+#616
+pig~
+the pig~
+A pig is playing here, getting itself and you dirty.
+~
+The pig looks dirty.  It snorts and sniffs at you, then goes back to its slop.
+~
+2 0 0 S
+4 17 6 4d4+40 1d4+3
+0 400
+8 8 0
+< pig~ common~
+#617
+citizen man~
+the citizen~
+A citizen is here, smiling at you.
+~
+The citizen smiles at you.  He is having a great day, and he wishes the same
+for you.  He looks at you strangely, though, wondering why you are so armed and
+armoured.
+~
+128 0 500 S
+5 16 5 5d5+50 1d6+3
+0 600
+8 8 1
+< human~ common~
+#618
+citizen woman~
+the citizen~
+A citizen is here, smiling at you.
+~
+The citizen smiles at you.  She is having a great day, and she wishes the same
+for you.  She looks at you strangely, though, wondering why you are so armed
+and armoured.
+~
+128 0 500 S
+5 16 5 5d5+50 1d6+3
+0 600
+8 8 2
+< human~ common~
+#619
+child boy~
+the boy~
+A boy is here, playing tag and other kids' games.
+~
+The little boy looks up at you and says, 'Hi.  Can I have a piece of candy?'
+He then smiles and runs away, remembering his game.
+~
+128 0 500 S
+3 18 7 3d3+30 1d4+2
+0 200
+8 8 1
+< human~ common~
+MobHeight 110
+MobWeight 20
+MobSize 0
+#620
+child girl~
+the girl~
+A girl is here, playing jump jacks and other kids' games.
+~
+The little girl looks up at you and says, 'Hi.  Can I have a pretty little
+coin?'  She then smiles and runs away, remembering her game.
+~
+128 0 500 S
+3 18 7 3d3+30 1d4+2
+0 200
+8 8 2
+< human~ common~
+MobHeight 110
+MobWeight 20
+MobSize 0
+#621
+maid woman~
+the maid~
+A maid is here, cleaning the house and preparing the next meal.
+~
+The maid startles at your presence.  'You are ruining my floors!  Wait till
+Master and Mistress come back.  You will get me in trouble!  Shoo!', she says.
+She hits you with her broom.
+~
+128 0 500 S
+5 16 5 5d5+50 1d6+3
+0 600
+8 8 2
+< human~ common~
+#622
+Nyles~
+Nyles the Bartender~
+Nyles the Bartender is here, ready to serve you up a good brew.
+~
+Nyles is a hefty guy, who looks like he's waiting for the next bar fight to
+join in.  He keeps an eye on you and his glasses, making sure you don't steal
+any.
+~
+2 8192 1000 S
+30 0 -15 30d30+3000 1d5+15
+0 100000
+8 8 1
+< human~ common~
+MobWeight 110
+#623
+cityguard guard~
+the Ofcol cityguard~
+An Ofcol cityguard is posted here to guard the gate.
+~
+This guard is surely a trained and skilled fighter.  He is fully armed and
+armoured, and he uses his equipment with a practised precision.  Luckily for
+you, this guard will only use his deadly skills for the good of the citizens of
+Ofcol.
+~
+2 8192 1000 S
+19 6 -4 18d18+180 1d4+12
+0 29000
+8 8 1
+< human~ common~
+#624
+bard~
+a bard~
+A bard is here, singing of the glories of Ofcol.
+~
+After years of travelling around the world, this bard has decided to stay in the
+peaceful city of Ofcol, and to sing of its unmatched glories.  He smiles at
+you, hinting toward a tip from you in ever a subtle way.
+~
+2 8192 800 S
+13 7 -3 13d13+130 1d4+8
+0 15000
+8 8 1
+< human~ common~
+#625
+servant~
+a servant~
+A servant is here, carrying the duties of the Keeper of the Golden Citadel.
+~
+The servant smiles good-naturedly at you, then goes on his duties.
+~
+64 8192 1000 S
+6 14 4 6d6+60 1d4+4
+0 800
+8 8 1
+< human~ common~
+#626
+squire~
+a squire~
+A squire is here, scurrying from duty to duty.
+~
+This young man smiles at you, but is too busy to chat.
+~
+64 8192 1000 S
+7 13 3 7d7+70 1d4+5
+0 1000
+8 8 1
+< human~ common~
+MobHeight 170
+MobWeight 60
+#627
+page~
+a page~
+A page is here, sending a message to his knight.
+~
+The page smiles for you, asking if he can do you a favour too.
+~
+64 8192 1000 S
+5 15 5 5d5+50 1d4+3
+0 600
+8 8 1
+< human~ common~
+#628
+priestess~
+the Priestess of Ofcol~
+The Priestess of Ofcol is here, blessing you
+with her beatific smile.
+~
+The Priestess of Ofcol is an old woman, perfectly at peace with herself and
+with the world.  She devotes all her time to help teach you the ways of her
+god, Bahamut.  The dragon symbol around her neck looks almost alive.
+~
+2|1024 8|128|8192 1000 S
+30 -10 -20 30d30+300 1d4+20
+0 120000
+8 8 2
+< human~ rare~
+& 31 'teacher base'
+& 85 'advanced healing magiks'
+#629
+chaplain Jerrold~
+Chaplain Jerrold~
+Jerrold, the chaplain of this Citadel, is here
+directing the activities of the people around here.
+~
+He smiles at you, with the enthusiasm of a little kid.  "What're you doing just
+STANDING here, young man?  Go help that other squire there!", he yells.  He
+turns to you and with a conspiratorial tone, whispers, "Kids!"
+~
+64 8|128|8192 1000 S
+20 0 -10 20d20+200 1d4+15
+0 50000
+8 8 1
+< human~ common~
+#630
+dragonlord lord dragon~
+a Dragonlord~
+A knight wearing the scales of a dragon stands here.
+~
+This person looks almost like a dragon itself.  His golden scales gleam with
+power.  He smiles at you with a vicious grin.  You're happy that he doesn't
+look upset at your presence.
+~
+2 8|128|8192 1000 S
+29 -9 -19 29d29+290 1d4+20
+0 120000
+8 8 1
+< gold_dragon_kin~ elite~
+#631
+dragon gold~
+The Ancient Gold Dragon~
+An old dragon shimmering with the colours of this
+cavern peers at you sleepily.
+~
+This dragon's head is taller than you.  He is annoyed at your disturbance, but
+realising that you're no danger to him, he ignores you.  He waves to one of
+his attendants to escort you away.
+~
+2|4 128|8192 1000 S
+37 -15 -25 37d37+370 1d4+30
+0 1000000
+8 8 1
+< ancient_gold_dragon~ boss~
+#632
+attendant~
+an attendant of the dragon~
+A person robed in gold is attending to the Keeper of the Citadel.
+~
+This elder servant to the Gold Dragon is very loyal to him, willing to risk
+his life for his liege.
+~
+2 8|8192 1000 S
+21 -1 -11 21d21+210 1d4+15
+0 50000
+8 8 1
+< human~ common~
+#633
+dragonknight knight dragon~
+a Dragonknight~
+A person dressed in the scales of a gold dragon
+stands here, guarding the Golden Citadel.
+~
+This person looks like a dragon itself.  His golden scales gleam with power.
+He smiles at you, showing very sharp teeth.
+~
+64 8|8192 1000 S
+21 -1 -11 21d21+210 1d4+15
+0 50000
+8 8 1
+< gold_dragon_kin~ rare~
+#634
+cityguard guard~
+the Ofcol cityguard~
+An Ofcol cityguard is posted here to guard the gate.
+~
+This guard is surely a trained and skilled fighter.  He is fully armed and
+armoured, and he uses his equipment with a practised precision.  Luckily for
+you, this guard will only use his deadly skills for the good of the citizens of
+Ofcol.
+~
+2 8192 1000 S
+19 6 -4 18d18+180 1d4+12
+0 29000
+8 8 1
+< human~ common~
+#635
+teller sluggish dragonhoard~
+a sluggish Dragonhoard teller~
+A sluggish Dragonhoard teller reclines here in a chair.
+~
+He acknowledges your presence with a lazy raise of his eyebrows, and looks
+about 30 seconds away from falling fast asleep.
+~
+2|64|524288 8|128|8192 1000 S
+20 0 -10 20d20+200 1d4+15
+0 50000
+8 8 1
+< human~ common~
+#636
+Martha~
+Martha~
+A bustling woman beams at you expectantly.
+~
+A large, red-cheeked, bustling woman, Martha has been the proprietor of this
+store since her husband Alistair died three years ago.  While not much of a
+smoker herself, she has extensive product knowledge, and a keen eye for a
+bargain.
+~
+2 8192 1000 S
+20 1 -10 1d1+1000 1d4+15
+0 20000
+8 8 2
+< human~ common~
+MobHeight 180
+MobWeight 110
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#600
+handaxe hand axe~
+a handaxe~
+A handaxe is on the floor here.~
+~
+5 0 1|8192
+0~ 1~ 8~ 3~
+10 100 20
+E
+handaxe hand axe~
+You see a finely made axe.  Iron, with a nice wooden shaft, this axe can
+withstand years of use.
+~
+#601
+meat cleaver~
+a meat cleaver~
+A sharp meat cleaver is just lying on the floor here!~
+~
+5 0 8193
+0~ 2~ 4~ 3~
+5 150 20
+E
+meat cleaver~
+This meat cleaver is made of good steel.
+~
+#602
+side meat beef~
+a side of beef~
+A side of beef is here on the floor.~
+~
+19 0 1
+24~ 0~ 0~ 0~
+10 50 10
+#603
+side meat pork~
+a side of pork~
+A side of pork is here on the floor.~
+~
+19 0 1
+23~ 0~ 0~ 0~
+10 45 10
+#604
+side meat horse~
+a side of horse~
+A side of horse is here on the floor.~
+~
+19 0 1
+30~ 0~ 0~ 0~
+12 60 12
+#605
+meat chicken~
+a defeathered chicken~
+A defeathered chicken is here on the floor.~
+~
+19 0 1
+16~ 0~ 0~ 0~
+5 30 6
+#606
+emerald ring~
+an emerald ring~
+An emerald ring is on the floor, gathering dust.~
+~
+8 64 3
+0~ 0~ 0~ 0~
+1 10000 10
+#607
+glass trinket~
+a glass trinket~
+A glass trinket is on the floor, gathering dust.~
+~
+8 0 16385
+0~ 0~ 0~ 0~
+1 100 10
+A
+24 -1
+#608
+golden necklace~
+a golden necklace~
+A golden necklace is on the floor, gathering dust.~
+~
+8 0 5
+0~ 0~ 0~ 0~
+2 10000 10
+A
+4 -1
+A
+9 10
+#609
+cabbage~
+a head of cabbage~
+Some fresh cabbage is here, get it while it lasts!~
+~
+19 0 1
+12~ 0~ 0~ 0~
+2 20 5
+#610
+lettuce~
+a head of lettuce~
+Some fresh lettuce is here, get it while it lasts!~
+~
+19 0 1
+12~ 0~ 0~ 0~
+2 20 5
+#611
+milk bottle~
+a bottle of milk~
+A glass bottle of milk is on a shelf here, fresh from the cow.~
+~
+17 0 1
+20~ 20~ 10~ 0~
+5 40 10
+#612
+apple~
+an apple~
+An apple is on the ground.~
+~
+19 0 1
+8~ 0~ 0~ 0~
+1 5 1
+#613
+corn~
+an ear of corn~
+An ear of corn is on the ground.~
+~
+19 0 1
+8~ 0~ 0~ 0~
+1 5 1
+#614
+hay pile~
+a pile of hay~
+There is a big pile of hay here.~
+~
+13 0 1
+0~ 0~ 0~ 0~
+20 0 50
+#615
+pitchfork fork~
+a pitchfork~
+A pitchfork is on the floor.~
+~
+5 0 8193
+0~ 3~ 3~ 11~
+10 50 10
+#616
+vest~
+a leather vest~
+A leather vest is on the floor.~
+~
+9 0 1|8
+2~ 0~ 0~ 0~
+10 50 10
+#617
+sleeves~
+some leather sleeves~
+Some leather sleeves are on the floor.~
+~
+9 0 1|256
+2~ 0~ 0~ 0~
+5 50 10
+#618
+leggings~
+some leather leggings~
+Some leather leggings are on the floor.~
+~
+9 0 1|32
+2~ 0~ 0~ 0~
+5 50 10
+#619
+boots~
+some leather boots~
+Some leather boots are on the floor.~
+~
+9 0 1|64
+2~ 0~ 0~ 0~
+5 50 10
+#620
+signet ring~
+an Ofcol signet ring~
+A shiny ring of gold is in the dirt.~
+~
+9 64 1|2
+6~ 0~ 0~ 0~
+1 1000 100
+A
+24 -1
+A
+13 5
+#621
+plate brass~
+brass plate~
+A pile of brass plates is against the wall here.~
+~
+9 64 1|8
+6~ 0~ 0~ 0~
+10 1000 100
+A
+24 -2
+A
+13 10
+#622
+helm brass~
+a brass helm~
+A brass helm is against the wall here.~
+~
+9 64 1|16
+6~ 0~ 0~ 0~
+10 1000 100
+A
+24 -1
+A
+13 5
+#623
+leggings brass~
+brass leggings~
+A pile of brass plates is against the wall here.~
+~
+9 64 1|32
+6~ 0~ 0~ 0~
+10 1000 100
+A
+24 -1
+A
+13 5
+#624
+boots brass~
+brass boots~
+Some brass boots are against the wall here.~
+~
+9 64 1|64
+6~ 0~ 0~ 0~
+10 1000 100
+A
+24 -1
+A
+13 5
+#625
+gauntlets brass~
+brass gauntlets~
+Some brass gauntlets are against the wall here.~
+~
+9 64 1|128
+6~ 0~ 0~ 0~
+10 1000 100
+A
+24 -1
+A
+13 5
+#626
+sleeves brass~
+brass sleeves~
+A pile of brass plates is against the wall here.~
+~
+9 64 1|256
+6~ 0~ 0~ 0~
+10 1000 100
+A
+24 -1
+A
+13 5
+#627
+shield brass~
+a brass shield~
+A big plate of brass is against the wall here.~
+~
+9 64 1|512
+6~ 0~ 0~ 0~
+10 1000 100
+A
+24 -1
+A
+13 5
+#628
+girth brass~
+a brass girth~
+A brass girth is against the wall here.~
+~
+9 64 1|2048
+6~ 0~ 0~ 0~
+10 1000 100
+A
+24 -1
+A
+13 5
+#629
+bracer brass~
+a brass bracer~
+A brass bracer is against the wall here.~
+~
+9 64 1|4096
+6~ 0~ 0~ 0~
+10 1000 100
+A
+24 -1
+A
+13 5
+#630
+claymore sword~
+a claymore~
+A VERY big sword is against the wall here.~
+~
+5 64 1|8192
+0~ 4~ 4~ 1~
+16 1000 100
+A
+18 -2
+A
+19 5
+#631
+plate silver~
+silver plate~
+A pile of silver plating and chain is on the floor.~
+~
+9 64|1024 1|8
+8~ 0~ 0~ 0~
+20 2000 100
+A
+12 10
+A
+1 1
+#632
+helm silver~
+a silver helm~
+A shiny helm is on the floor.~
+~
+9 64|1024 1|16
+8~ 0~ 0~ 0~
+20 2000 100
+A
+12 5
+A
+2 1
+#633
+leggings silver~
+silver leggings~
+Some shiny leggings are on the floor.~
+~
+9 64|1024 1|32
+8~ 0~ 0~ 0~
+20 2000 100
+A
+12 5
+A
+3 1
+#634
+boots silver~
+silver boots~
+Some shiny boots are on the floor.~
+~
+9 64|1024 1|64
+8~ 0~ 0~ 0~
+20 2000 100
+A
+12 5
+A
+4 1
+#635
+gauntlets silver~
+silver gauntlets~
+Some shiny gauntlets are on the floor.~
+~
+9 64|1024 1|128
+8~ 0~ 0~ 0~
+20 2000 100
+A
+12 5
+A
+5 1
+#636
+sleeves silver~
+silver sleeves~
+Some shiny sleeves are on the floor.~
+~
+9 64|1024 1|256
+8~ 0~ 0~ 0~
+20 2000 100
+A
+12 5
+A
+18 1
+#637
+shield silver~
+the silver shield~
+A shiny shield is on the floor.~
+~
+9 64|1024 1|512
+8~ 0~ 0~ 0~
+20 2000 100
+A
+12 5
+A
+17 -3
+#638
+girth silver~
+the silver girth~
+A shiny girth is on the floor.~
+~
+9 64|1024 1|2048
+8~ 0~ 0~ 0~
+20 2000 100
+A
+12 5
+A
+19 1
+#639
+plate platinum~
+platinum plate~
+A pile of silvery metal is on the floor.~
+~
+9 64|1024 1|8
+9~ 0~ 0~ 0~
+50 10000 100
+A
+13 15
+A
+5 2
+#640
+helmet platinum~
+the platinum helmet~
+A silvery helmet is on the floor.~
+~
+9 64|1024 1|16
+9~ 0~ 0~ 0~
+30 10000 100
+A
+12 10
+A
+4 2
+#641
+leggings platinum~
+platinum leggings~
+Some silvery leggings are on the floor.~
+~
+9 64|1024 1|32
+9~ 0~ 0~ 0~
+40 10000 100
+A
+13 10
+A
+2 2
+#642
+boots platinum~
+platinum boots~
+Some silvery boots are on the floor.~
+~
+9 64|1024 1|64
+9~ 0~ 0~ 0~
+40 10000 100
+A
+13 10
+A
+14 100
+#643
+gauntlets platinum~
+platinum gauntlets~
+A pair of silvery gauntlets are on the floor.~
+~
+9 64|1024 1|128
+9~ 0~ 0~ 0~
+40 10000 100
+A
+13 10
+A
+18 2
+#644
+sleeves platinum~
+platinum sleeves~
+A pair of silvery sleeves are on the floor.~
+~
+9 64|1024 1|256
+9~ 0~ 0~ 0~
+40 10000 100
+A
+13 10
+A
+1 2
+#645
+shield spiked platinum~
+the platinum spiked shield~
+A jagged, silvery shield is on the floor.~
+~
+9 64|1024 1|512
+9~ 0~ 0~ 0~
+40 10000 100
+A
+13 10
+A
+19 3
+#646
+girth platinum~
+the platinum girth~
+A silvery girth is on the floor.~
+~
+9 64|1024 1|2048
+9~ 0~ 0~ 0~
+40 10000 100
+A
+13 10
+A
+24 -5
+#647
+avenger holy sword~
+Holy Avenger~
+A glowing silvery sword is hovering here, ready to possess an owner.~
+~
+5 64|1024 1|8192
+0~ 5~ 6~ 1~
+25 10000 10000
+A
+18 1
+A
+19 6
+#648
+whiskey shot~
+a shot of whiskey~
+A shot of whiskey is on the table.~
+~
+17 0 1
+5~ 5~ 5~ 0~
+1 10 10
+#649
+ale quart~
+a quart of ale~
+A quart of ale is on the table.~
+~
+17 0 1
+50~ 50~ 3~ 0~
+8 20 20
+#650
+port brew quart~
+a quart of port brew~
+A quart of port brew is on the table.~
+~
+17 0 1
+50~ 50~ 4~ 0~
+8 20 20
+#651
+key citadel~
+the citadel key~
+A key is on the floor.~
+~
+18 0 1
+698~ 0~ 0~ 0~
+1 0 100
+#652
+symbol holy~
+the Holy Symbol of Bahamut~
+A very shiny symbol is on the floor.~
+~
+9 64|256|1024|2048 1|4
+8~ 0~ 0~ 0~
+5 1000 1000
+A
+12 10
+A
+4 2
+#653
+ranseur polearm~
+a ranseur~
+A heavy polearm is against the wall here, ready to inflict damage.~
+~
+5 64|1024|134217728 1|8192
+0~ 5~ 6~ 2~
+20 10000 10000
+A
+18 5
+A
+19 -1
+#654
+torso dragonscale golden~
+a golden dragonscale torso~
+A golden dragonscale torso is on the floor!~
+~
+9 64|1024 1|8
+9~ 0~ 0~ 0~
+25 5000 5000
+A
+17 -5
+A
+18 2
+#655
+dragonhelm golden~
+a golden dragonhelm~
+A golden dragonhelm is on the floor!~
+~
+9 64|1024 1|16
+9~ 0~ 0~ 0~
+10 5000 5000
+A
+17 -3
+A
+18 1
+#656
+leggings golden~
+golden dragonscale leggings~
+Some golden dragonscale leggings are on the floor!~
+~
+9 64|1024 1|32
+9~ 0~ 0~ 0~
+10 5000 5000
+A
+17 -3
+A
+18 1
+#657
+boots golden~
+golden dragonscale boots~
+Some golden dragonscale boots are on the floor!~
+~
+9 64|1024 1|64
+9~ 0~ 0~ 0~
+10 5000 5000
+A
+17 -3
+A
+18 1
+#658
+gauntlets golden~
+golden dragonscale gauntlets~
+Some golden dragonscale gauntlets are on the floor!~
+~
+9 64|1024 1|128
+9~ 0~ 0~ 0~
+10 5000 5000
+A
+17 -3
+A
+18 1
+#659
+sleeves golden~
+golden dragonscale sleeves~
+Some golden dragonscale sleeves are on the floor!~
+~
+9 64|1024 1|256
+9~ 0~ 0~ 0~
+10 5000 5000
+A
+17 -3
+A
+18 1
+#660
+shield golden~
+a golden dragonscale shield~
+A golden dragonscale shield is on the floor!~
+~
+9 64|1024 1|512
+9~ 0~ 0~ 0~
+10 5000 5000
+A
+17 -3
+A
+18 1
+#661
+girth golden~
+a golden dragonscale girth~
+A golden dragonscale girth is on the floor!~
+~
+9 64|1024 1|2048
+9~ 0~ 0~ 0~
+10 5000 5000
+A
+17 -3
+A
+18 1
+#662
+claw golden~
+the Golden Claw~
+A huge golden claw is on the floor~
+~
+5 64|1024 1|8192
+0~ 5~ 5~ 5~
+20 5000 5000
+A
+19 6
+#663
+orb dragonorb~
+the Gold Dragon Orb~
+A very large pearl-like sphere is in the center of this room.~
+~
+4 64|1024|2048 1|16384
+14~ 10~ 10~ heal~
+30 100000 100000
+A
+3 3
+A
+4 3
+#664
+robe golden~
+a golden robe~
+A golden robe is on the floor.~
+~
+9 64|1024 1|1024
+9~ 0~ 0~ 0~
+10 5000 5000
+A
+3 2
+#665
+house key~
+a house key~
+A house key is on the floor.~
+~
+18 0 1
+625~ 0~ 0~ 0~
+1 0 0
+#666
+broom~
+a broom~
+A broom is against the wall here.~
+~
+5 0 1|8192
+0~ 2~ 3~ 7~
+8 100 10
+A
+18 3
+A
+19 -3
+#667
+chest~
+a chest~
+A chest is on the floor here.~
+~
+15 0 1
+100~ 0~ 0~ 0~
+10 100 20
+#668
+spade iron-tipped iron tipped~
+an iron-tipped spade~
+A sturdy spade bound with thin iron stands here.~
+~
+6 0 1|16384
+31~ 14~ 43~ 140~
+1 10000 20
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 600
+nm Granny's Still Room
+de
+You are in Granny Jenkins' still room.  The smell of whiskey is heady, and
+the bottles of it on the floor make your mouth water and your mind swirl.  You
+also see a very large still.  So THIS is why there are so many grain fields!
+The exit is to the east.
+~
+rf 8
+st 0
+an 6
+e 616
+ede
+You see the storage shed.
+~
+enm door
+elo 1
+
+$room
+vn 601
+nm The Big Intersection
+de
+You are at the busy intersection of Raff Way and Impy Way.  Crowds of
+people hurry past you on their daily errands.  Raff Way runs east towards the
+Golden Citadel.  A small alley leads west into Ofcol.  Impy Way runs north
+and south.
+~
+rf 1028
+st 1
+an 6
+n 625
+nde
+Impy Way continues north.
+~
+nke 0
+e 666
+ede
+Raff Way continues east.
+~
+eke 0
+s 602
+sde
+Impy Way continues south.
+~
+ske 0
+w 5553
+wde
+A small alley leads west into Ofcol.
+~
+wke 0
+
+$room
+vn 602
+nm Impy Way
+de
+You are on Impy Way.  You can see a leather shop east and a blacksmith
+west.  To the north you see a big intersection, and Impy Way continues south.
+~
+rf 0
+st 1
+an 6
+n 601
+nde
+You see the big intersection.
+~
+nke 0
+e 604
+ede
+You see the leather shop.
+~
+eke 0
+s 605
+sde
+Impy Way continues south.
+~
+ske 0
+w 603
+wde
+You see the blacksmith.
+~
+wke 0
+
+$room
+vn 603
+nm The Blacksmith
+de
+You are in a black and smelly room.  Pieces of metal are strewn all over
+the floor, and a wave of heat from a big furnace hits you.  An anvil sits on
+one side of the room, and on the other side is a workbench.  The exit is east.
+~
+rf 136
+st 0
+an 6
+e 602
+ede
+You see Impy Way.
+~
+eke 0
+
+$room
+vn 604
+nm The Leather Shop
+de
+You are in a brown and smelly room.  Pieces of leather are strewn all over
+the floor.  The smell of burnt hide assaults your nose.  You can tell by the
+looks that the tanning is done VERY CLOSE to here!   A table is near the
+entrance.  The exit is west.
+~
+rf 8
+st 0
+an 6
+w 602
+wde
+You see Impy Way.
+~
+wke 0
+
+$room
+vn 605
+nm Impy Way
+de
+You are on Impy Way.  To the east is a meat store, and to the west is a
+pawn shop.  Impy Way continues north and south.  People are rushing around you
+to go to these stores.
+~
+rf 0
+st 1
+an 6
+n 602
+nde
+Impy Way continues North.
+~
+nke 0
+e 607
+ede
+You see the Meat Store.
+~
+eke 0
+s 608
+sde
+Impy Way continues south.
+~
+ske 0
+w 606
+wde
+You see the Pawn Shop.
+~
+wke 0
+
+$room
+vn 606
+nm The Pawn & Repair Shop
+de
+You are in a little shop filled with a lot of knick-knacks and trinkets.
+There is a display case full of little treasures that you are sure that you
+or any other little kid would like to touch!  As well as pawning items, you
+can also get items repaired here, as Madam Tracy is a competent tinker.  The
+exit is east.
+~
+rf 8
+st 0
+an 6
+e 605
+ede
+You see Impy Way.
+~
+eke 0
+
+$room
+vn 607
+nm The Meat Store
+de
+You are in a meat store.  Hanging on hooks are meats of many kinds of
+animals.  In the background, you can hear the sound of blade against flesh.
+It smells like meat here (which is not a good smell).  The exit is west.
+~
+rf 8
+st 0
+an 6
+w 605
+wde
+You see Impy Way.
+~
+wke 0
+
+$room
+vn 608
+nm Impy Way
+de
+You are on Impy Way.  To the east is Farmer's Market, and to the west is
+Nyles' House of Ale.  Impy Way runs north and ends south of here.  You can hear
+the sound of housewives gossiping at the market.
+~
+rf 0
+st 1
+an 6
+n 605
+nde
+Impy Way continues north.
+~
+nke 0
+e 610
+ede
+You see the Farmer's Market.
+~
+eke 0
+s 611
+sde
+You see the end of Impy Way.
+~
+ske 0
+w 609
+wde
+You see Nyles' House of Ale.
+~
+wke 0
+
+$room
+vn 609
+nm Nyles' House of Ale
+de
+This is a very busy bar, with everyone holding homemade bottles of ale.
+You see even the more genteel folk here, laughing along with Nyles, who
+offers you a quart of ale too.
+~
+rf 8
+st 0
+an 6
+e 608
+ede
+You see Impy Way.
+~
+eke 0
+
+$room
+vn 610
+nm Farmer's Market
+de
+You see many carts filled with fruits and vegetables.  Many farmers are
+all trying to sell you their produce, each saying theirs is better.  The exit
+is west.
+~
+rf 8
+st 0
+an 6
+w 608
+wde
+You see Impy Way.
+~
+wke 0
+
+$room
+vn 611
+nm The End of Impy Way
+de
+You are at the end of Impy and of the city part of Ofcol.  To the east is
+a dirt road leading toward the farm animals.  West from here are fields.  Impy
+Way continues north.
+~
+rf 0
+st 1
+an 6
+n 608
+nde
+Impy Way continues north.
+~
+nke 0
+e 668
+ede
+You see the dirt road.
+~
+eke 0
+w 612
+wde
+You see the fields.
+~
+wke 0
+
+$room
+vn 612
+nm Fields
+de
+You are in a corn field.  You can't see far, since the corn stalks are
+taller than you are.  You remember that the end of Impy Way is east of here,
+and you think you see a building to the north.  The field continues south and
+west.
+~
+rf 0
+st 2
+an 6
+n 616
+nde
+You think you see a building north of here.
+~
+nke 0
+e 611
+ede
+You remember that the end of Impy Way is east.
+~
+eke 0
+s 613
+sde
+You can make a path to the fields south.
+~
+ske 0
+w 615
+wde
+You can make a path to the fields west.
+~
+wke 0
+
+$room
+vn 613
+nm Fields
+de
+You are among fruit trees in a field.  You see many apple and orange
+trees.  You can make out the corn fields north and some vegetable patches west.
+The sight of the fruit makes your mouth water.
+~
+rf 0
+st 2
+an 6
+n 612
+nde
+You see the corn fields.
+~
+nke 0
+w 614
+wde
+You see the vegetable fields.
+~
+wke 0
+
+$room
+vn 614
+nm Fields
+de
+You are among the vegetable fields.  You see many cabbage and lettuce
+patches, along with tomato bushes and potato plants.  To the east are some
+fruit trees, and north are some wheat fields.
+~
+rf 0
+st 2
+an 6
+n 615
+nde
+You see the wheat fields.
+~
+nke 0
+e 613
+ede
+You see the fruit trees.
+~
+eke 0
+
+$room
+vn 615
+nm Fields
+de
+You are among the wheat fields.  The gentle caress of the wheat and the
+cool shadow from the tall stalks and scarecrow lull you to sleep and dream of
+a little girl and little dog from a faraway place.  To the east are the corn
+stalks, and south of you are the vegetable patches.
+~
+rf 0
+st 2
+an 6
+e 612
+ede
+You see the corn fields.
+~
+eke 0
+s 614
+sde
+You see the vegetable patches.
+~
+ske 0
+
+$room
+vn 616
+nm The Shed
+de
+You are in the storage shed.  Bales of wheat, corn and hay are piled
+against the wall, and some vegetables are in carts.  You see a small door in
+the west wall.  The main exit is south.
+~
+rf 8
+st 0
+an 6
+s 612
+sde
+You see the corn fields.
+~
+ske 0
+w 600
+wde
+You see the door.
+~
+wnm door
+wlo 1
+
+$room
+vn 617
+nm Slaughterhouse
+de
+You are in the slaughterhouse, where all the animals are slaughtered so
+that they can be sold or their skins be tanned.  The scream of dying animals
+makes your stomach churn.  The exit is to the west.
+~
+rf 8
+st 0
+an 6
+w 668
+wde
+You see the dirt road.
+~
+wke 0
+
+$room
+vn 618
+nm Dirt Road
+de
+You are on a dirt road.  To the east is a barn, and you see a big chicken
+coop south of you.  The dirt road continues north and west.
+~
+rf 0
+st 2
+an 6
+n 668
+nde
+You see the dirt road.
+~
+nke 0
+e 620
+ede
+You see the barn.
+~
+eke 0
+s 619
+sde
+You see the chicken coop.
+~
+snm coop door
+slo 1
+w 621
+wde
+You see the dirt road.
+~
+wke 0
+
+$room
+vn 619
+nm Chicken Coop
+de
+You are in the chicken coop.  The smell of chickens and chicken droppings
+makes you gasp.  The exit is north.
+~
+rf 8
+st 0
+an 6
+n 618
+nde
+You can sense the fresh air.
+~
+nnm coop door
+nlo 1
+
+$room
+vn 620
+nm Barn
+de
+You are in a barn.  There are some cows here, munching on mounds of hay.
+The cows are milked here and the milk is bottled in the barn.  You see the
+exit west.
+~
+rf 8
+st 0
+an 6
+w 618
+wde
+You see the dirt road.
+~
+wke 0
+
+$room
+vn 621
+nm Dirt Road
+de
+You are on a dirt road.  To the north and south, you see some grass
+fields.  There is a pigsty west, and the dirt road continues east.
+~
+rf 0
+st 2
+an 6
+n 622
+nde
+You see some grass fields.
+~
+nke 0
+e 618
+ede
+You see the dirt road.
+~
+eke 0
+s 623
+sde
+You see some grass fields.
+~
+ske 0
+w 624
+wde
+You see the pigsty.
+~
+wke 0
+
+$room
+vn 622
+nm Grass Field
+de
+You are in a grass field.  Fences block the way north, east, and west.
+The dirt road is to the south.
+~
+rf 0
+st 2
+an 6
+s 621
+sde
+You see the dirt road.
+~
+ske 0
+
+$room
+vn 623
+nm Grass Field
+de
+You are in a grass field.  Fences block the way south, east, and west.
+The dirt road is to the north.
+~
+rf 0
+st 2
+an 6
+n 621
+nde
+You see the dirt road.
+~
+nke 0
+
+$room
+vn 624
+nm Pig Sty
+de
+For some reason, you are in a pig sty.  You wonder why you are standing
+in muck.  You come to your senses and spot the dirt road to the east.
+~
+rf 0
+st 2
+an 6
+e 621
+ede
+You see the dry dirt road.
+~
+eke 0
+
+$room
+vn 625
+nm Impy Way
+de
+You are on Impy Way.  East and west of you are big houses.  Impy Way
+continues north and reaches a big intersection south.  Children are running
+from house to house.
+~
+rf 0
+st 1
+an 6
+n 632
+nde
+Impy Way continues north.
+~
+nke 0
+e 626
+ede
+You see a big house.
+~
+enm door
+elo 1
+eke 665
+s 601
+sde
+You see a big intersection.
+~
+ske 0
+w 629
+wde
+You see a big house.
+~
+wnm door
+wlo 1
+wke 665
+
+$room
+vn 626
+nm Big House
+de
+You are in a big house.  Evidently, the owners of this house are richer
+than the average citizen, since there is more than one room to this house.  A
+door leads to the kitchen east, and a bedroom is upstairs.  The exit is to the
+west.
+~
+rf 8
+st 0
+an 6
+e 628
+ede
+You see the kitchen.
+~
+eke 0
+w 625
+wde
+You see Impy Way.
+~
+wnm door
+wlo 1
+wke 665
+u 627
+ude
+You see the bedroom.
+~
+uke 0
+
+$room
+vn 627
+nm Bedroom
+de
+You are in the bedroom.  There isn't much of interest except for a bed and
+a closet.  The stairs lead back down.
+~
+rf 8
+st 0
+an 6
+d 626
+dde
+You see the main room of the house.
+~
+dke 0
+
+$room
+vn 628
+nm Kitchen
+de
+You are in a kitchen.  There isn't much of interest here.  The main room
+is west of here.
+~
+rf 8
+st 0
+an 6
+w 626
+wde
+You see the main room of the house.
+~
+wke 0
+
+$room
+vn 629
+nm Big House
+de
+You are in a big house.  Evidently, the owners of this house are richer
+than the average citizen, since there is more than one room to this house.  A
+door leads to the kitchen west, and a bedroom is upstairs.  The exit is to the
+east.
+~
+rf 8
+st 0
+an 6
+e 625
+ede
+You see Impy Way.
+~
+enm door
+elo 1
+eke 665
+w 631
+wde
+You see the kitchen.
+~
+wke 0
+u 630
+ude
+You see the bedroom.
+~
+uke 0
+
+$room
+vn 630
+nm Bedroom
+de
+You are in the bedroom.  There isn't much of interest except for a bed and
+a closet.  The stairs lead back down.
+~
+rf 8
+st 0
+an 6
+d 629
+dde
+You see the main room of the house.
+~
+dke 0
+
+$room
+vn 631
+nm Kitchen
+de
+You are in a kitchen.  There isn't much of interest here.  The main room
+is east of here.
+~
+rf 8
+st 0
+an 6
+e 629
+ede
+You see the main room of the house.
+~
+eke 0
+
+$room
+vn 632
+nm Impy Way
+de
+You are on Impy Way.  Houses are to the east and west of here.  Impy Way
+continues north and south.  There are many people walking along the streets.
+~
+rf 0
+st 1
+an 6
+n 637
+nde
+Impy Way continues north.
+~
+nke 0
+e 633
+ede
+You see a house.
+~
+enm door
+elo 1
+s 625
+sde
+Impy Way continues south.
+~
+ske 0
+w 635
+wde
+You see a house.
+~
+wnm door
+wlo 1
+
+$room
+vn 633
+nm House
+de
+You are in a house.  The living room and kitchen are all bundled into
+this room.  There is a bedroom south of here.  The exit is west.
+~
+rf 8
+st 0
+an 6
+s 634
+sde
+You see the bedroom.
+~
+ske 0
+w 632
+wde
+You see Impy Way.
+~
+wnm door
+wlo 1
+
+$room
+vn 634
+nm Bedroom
+de
+You are in a bedroom.  There isn't much of interest here except for a bed
+and a dresser.  The main room of the house is north of here.
+~
+rf 8
+st 0
+an 6
+n 633
+nde
+You see the main room of the house.
+~
+nke 0
+
+$room
+vn 635
+nm House
+de
+You are in a house.  The living room and kitchen are all bundled into
+this room.  There is a bedroom south of here.  The exit is east.
+~
+rf 8
+st 0
+an 6
+e 632
+ede
+You see Impy Way.
+~
+enm door
+elo 1
+s 636
+sde
+You see the bedroom.
+~
+ske 0
+
+$room
+vn 636
+nm Bedroom
+de
+You are in a bedroom.  There isn't much of interest here except for a bed
+and a dresser.  The main room of the house is north of here.
+~
+rf 8
+st 0
+an 6
+n 635
+nde
+You see the main room of the house.
+~
+nke 0
+
+$room
+vn 637
+nm Impy Way
+de
+You are on Impy Way.  Houses are to the east and west of here.  Impy Way
+continues south.  To the north is a big intersection.  There are many people
+walking along the streets.
+~
+rf 0
+st 1
+an 6
+n 642
+nde
+You see a big intersection.
+~
+nke 0
+e 638
+ede
+You see a house.
+~
+enm door
+elo 1
+s 632
+sde
+Impy Way continues south.
+~
+ske 0
+w 640
+wde
+You see a house.
+~
+wnm door
+wlo 1
+
+$room
+vn 638
+nm House
+de
+You are in a house.  The living room and kitchen are all bundled into
+this room.  There is a bedroom south of here.  The exit is west.
+~
+rf 8
+st 0
+an 6
+s 639
+sde
+You see the bedroom.
+~
+ske 0
+w 637
+wde
+You see Impy Way.
+~
+wnm door
+wlo 1
+
+$room
+vn 639
+nm Bedroom
+de
+You are in a bedroom.  There isn't much of interest here except for a bed
+and a dresser.  The main room of the house is north of here.
+~
+rf 8
+st 0
+an 6
+n 638
+nde
+You see the main room of the house.
+~
+nke 0
+
+$room
+vn 640
+nm House
+de
+You are in a house.  The living room and kitchen are all bundled into
+this room.  There is a bedroom south of here.  The exit is east.
+~
+rf 8
+st 0
+an 6
+e 637
+ede
+You see Impy Way.
+~
+enm door
+elo 1
+s 641
+sde
+You see the bedroom.
+~
+ske 0
+
+$room
+vn 641
+nm Bedroom
+de
+You are in a bedroom.  There isn't much of interest here except for a bed
+and a dresser.  The main room of the house is north of here.
+~
+rf 8
+st 0
+an 6
+n 640
+nde
+You see the main room of the house.
+~
+nke 0
+
+$room
+vn 642
+nm The Big Intersection
+de
+You are at the intersection of Impy Way and Swiftest Way.  To the north
+of you is a big house.  Swiftest Way runs east and west, and Impy Way
+continues south.  There are quite a few people at this intersection.
+~
+rf 0
+st 1
+an 6
+n 643
+nde
+You see the big house.
+~
+nnm door
+nlo 1
+nke 665
+e 646
+ede
+Swiftest Way continues east.
+~
+eke 0
+s 637
+sde
+Impy Way continues south.
+~
+ske 0
+w 649
+wde
+Swiftest Way continues west.
+~
+wke 0
+
+$room
+vn 643
+nm Big House
+de
+You are in a big house.  Evidently, the owners of this house are richer
+than the average citizen, since there is more than one room to this house.  A
+door leads to the kitchen north, and a bedroom is upstairs.  The exit is to
+the south.
+~
+rf 8
+st 0
+an 6
+n 645
+nde
+You see the kitchen.
+~
+nke 0
+s 642
+sde
+You see Impy Way.
+~
+snm door
+slo 1
+ske 665
+u 644
+ude
+You see the bedroom.
+~
+uke 0
+
+$room
+vn 644
+nm Bedroom
+de
+You are in the bedroom.  There isn't much of interest except for a bed
+and a closet.  The stairs lead back down.
+~
+rf 8
+st 0
+an 6
+d 643
+dde
+You see the main room of the house.
+~
+dke 0
+
+$room
+vn 645
+nm Kitchen
+de
+You are in a kitchen.  There isn't much of interest here.  The main room
+is east of here.
+~
+rf 8
+st 0
+an 6
+s 643
+sde
+You see the main room of the house.
+~
+ske 0
+
+$room
+vn 646
+nm Swiftest Way
+de
+You are on Swiftest Way, the commoner's residential area.  Small houses
+are north and south of you.  Swiftest Way continues east, and west is a big
+intersection.
+~
+rf 0
+st 1
+an 6
+n 652
+nde
+You see a small house.
+~
+nke 0
+e 647
+ede
+Swiftest Way continues east.
+~
+eke 0
+s 653
+sde
+You see a small house.
+~
+ske 0
+w 642
+wde
+You see a big intersection.
+~
+wke 0
+
+$room
+vn 647
+nm Swiftest Way
+de
+You are on Swiftest Way, the commoner's residential area.  Small houses
+are north and south of you.  Swiftest Way continues east and west.
+~
+rf 0
+st 1
+an 6
+n 654
+nde
+You see a small house.
+~
+nke 0
+e 648
+ede
+You see the end of Swiftest Way.
+~
+eke 0
+s 655
+sde
+You see a small house.
+~
+ske 0
+w 646
+wde
+Swiftest Way continues west.
+~
+wke 0
+
+$room
+vn 648
+nm End of Swiftest Way
+de
+You are on Swiftest Way, the commoner's residential area.  Small houses
+are north, south, and east of you.  Swiftest Way continues west.
+~
+rf 0
+st 1
+an 6
+n 656
+nde
+You see a small house.
+~
+nke 0
+e 657
+ede
+You see a small house.
+~
+eke 0
+s 658
+sde
+You see a small house.
+~
+ske 0
+w 647
+wde
+Swiftest Way continues west.
+~
+wke 0
+
+$room
+vn 649
+nm Swiftest Way
+de
+You are on Swiftest Way, the commoner's residential area.  Small houses
+are north and south of you.  Swiftest Way continues west, and to the east you
+see a big intersection.
+~
+rf 0
+st 1
+an 6
+n 659
+nde
+You see a small house.
+~
+nke 0
+e 642
+ede
+You see the big intersection.
+~
+eke 0
+s 660
+sde
+You see a small house.
+~
+ske 0
+w 650
+wde
+Swiftest Way continues west.
+~
+wke 0
+
+$room
+vn 650
+nm Swiftest Way
+de
+You are on Swiftest Way, the commoner's residential area.  Small houses
+are north and south of you.  Swiftest Way continues east and west.
+~
+rf 0
+st 1
+an 6
+n 661
+nde
+You see a small house.
+~
+nke 0
+e 649
+ede
+Swiftest Way continues east.
+~
+eke 0
+s 662
+sde
+You see a small house.
+~
+ske 0
+w 651
+wde
+You see the end of Swiftest Way.
+~
+wke 0
+
+$room
+vn 651
+nm The end of Swiftest Way
+de
+You are on Swiftest Way, the commoner's residential area.  Small houses
+are north, south, and west of you.  Swiftest Way continues east.
+~
+rf 0
+st 1
+an 6
+n 663
+nde
+You see a small house.
+~
+nke 0
+e 650
+ede
+Swiftest Way continues east.
+~
+eke 0
+s 664
+sde
+You see a small house.
+~
+ske 0
+w 665
+wde
+You see a small house.
+~
+wke 0
+
+$room
+vn 652
+nm Small House
+de
+You are in a small house, owned by a commoner of Ofcol.  There isn't much
+of value here to you, but you'd bet that the owner really cherishes the pile
+of stuff here.  The exit is to the south.
+~
+rf 8
+st 0
+an 6
+s 646
+sde
+You see Swiftest Way.
+~
+ske 0
+
+$room
+vn 653
+nm Small House
+de
+You are in a small house, owned by a commoner of Ofcol.  There isn't much
+of value here to you, but you'd bet that the owner really cherishes the pile
+of stuff here.  The exit is to the north.
+~
+rf 8
+st 0
+an 6
+n 646
+nde
+You see Swiftest Way.
+~
+nke 0
+
+$room
+vn 654
+nm Small House
+de
+You are in a small house, owned by a commoner of Ofcol.  There isn't much
+of value here to you, but you'd bet that the owner really cherishes the pile
+of stuff here.  The exit is to the south.
+~
+rf 8
+st 0
+an 6
+s 647
+sde
+You see Swiftest Way.
+~
+ske 0
+
+$room
+vn 655
+nm Small House
+de
+You are in a small house, owned by a commoner of Ofcol.  There isn't much
+of value here to you, but you'd bet that the owner really cherishes the pile
+of stuff here.  The exit is to the north.
+~
+rf 8
+st 0
+an 6
+n 647
+nde
+You see Swiftest Way.
+~
+nke 0
+
+$room
+vn 656
+nm Small House
+de
+You are in a small house, owned by a commoner of Ofcol.  There isn't much
+of value here to you, but you'd bet that the owner really cherishes the pile
+of stuff here.  The exit is to the south.
+~
+rf 8
+st 0
+an 6
+s 648
+sde
+You see the end of Swiftest Way.
+~
+ske 0
+
+$room
+vn 657
+nm Small House
+de
+You are in a small house, owned by a commoner of Ofcol.  There isn't much
+of value here to you, but you'd bet that the owner really cherishes the pile
+of stuff here.  The exit is to the west.
+~
+rf 8
+st 0
+an 6
+w 648
+wde
+You see the end of Swiftest Way.
+~
+wke 0
+
+$room
+vn 658
+nm Small House
+de
+You are in a small house, owned by a commoner of Ofcol.  There isn't much
+of value here to you, but you'd bet that the owner really cherishes the pile
+of stuff here.  The exit is to the north.
+~
+rf 8
+st 0
+an 6
+n 648
+nde
+You see the end of Swiftest Way.
+~
+nke 0
+
+$room
+vn 659
+nm Small House
+de
+You are in a small house, owned by a commoner of Ofcol.  There isn't much
+of value here to you, but you'd bet that the owner really cherishes the pile
+of stuff here.  The exit is to the south.
+~
+rf 8
+st 0
+an 6
+s 649
+sde
+You see Swiftest Way.
+~
+ske 0
+
+$room
+vn 660
+nm Small House
+de
+You are in a small house, owned by a commoner of Ofcol.  There isn't much
+of value here to you, but you'd bet that the owner really cherishes the pile
+of stuff here.  The exit is to the north.
+~
+rf 8
+st 0
+an 6
+n 649
+nde
+You see Swiftest Way.
+~
+nke 0
+
+$room
+vn 661
+nm Small House
+de
+You are in a small house, owned by a commoner of Ofcol.  There isn't much
+of value here to you, but you'd bet that the owner really cherishes the pile
+of stuff here.  The exit is to the south.
+~
+rf 8
+st 0
+an 6
+s 650
+sde
+You see Swiftest Way.
+~
+ske 0
+
+$room
+vn 662
+nm Small House
+de
+You are in a small house, owned by a commoner of Ofcol.  There isn't much
+of value here to you, but you'd bet that the owner really cherishes the pile
+of stuff here.  The exit is to the north.
+~
+rf 8
+st 0
+an 6
+n 650
+nde
+You see Swiftest Way.
+~
+nke 0
+
+$room
+vn 663
+nm Small House
+de
+You are in a small house, owned by a commoner of Ofcol.  There isn't much
+of value here to you, but you'd bet that the owner really cherishes the pile
+of stuff here.  The exit is to the south.
+~
+rf 8
+st 0
+an 6
+s 651
+sde
+You see the end of Swiftest Way.
+~
+ske 0
+
+$room
+vn 664
+nm Small House
+de
+You are in a small house, owned by a commoner of Ofcol.  There isn't much
+of value here to you, but you'd bet that the owner really cherishes the pile
+of stuff here.  The exit is to the north.
+~
+rf 8
+st 0
+an 6
+n 651
+nde
+You see the end of Swiftest Way.
+~
+nke 0
+
+$room
+vn 665
+nm Small House
+de
+You are in a small house, owned by a commoner of Ofcol.  There isn't much
+of value here to you, but you'd bet that the owner really cherishes the pile
+of stuff here.  The exit is to the east.
+~
+rf 8
+st 0
+an 6
+e 651
+ede
+You see the end of Swiftest Way.
+~
+eke 0
+
+$room
+vn 666
+nm Raff Way
+de
+You are on Raff Way.  To the west, you can see a big intersection.  To
+the east, you see Raff Way continue toward the Golden Citadel.  There are
+beautiful flowers growing along the road here, making this more of a garden
+than a road.  To the south, you see the local office of Dragonhoard Bank,
+while a tidy "Pipes and Smokeables" store lies north.
+~
+rf 0
+st 1
+an 6
+n 801
+nde
+A "Pipes and Smokeables" store.
+~
+nke 0
+e 667
+ede
+Raff Way continues east.
+~
+eke 0
+s 800
+sde
+The Ofcol branch of Dragonhoard Bank.
+~
+ske 0
+w 601
+wde
+You see the big intersection.
+~
+wke 0
+
+$room
+vn 667
+nm Raff Way
+de
+You are on Raff Way.  Raff Way continues west to the city of Ofcol.  To
+the east, you see Raff Way continue toward the Golden Citadel.  There are
+beautiful flowers growing along the road here, making this more of a garden
+than a road.
+~
+rf 0
+st 1
+an 6
+e 699
+ede
+You see the entrance of the Golden Citadel.
+~
+eke 0
+w 666
+wde
+Raff Way continues west.
+~
+wke 0
+
+$room
+vn 668
+nm Dirt Road
+de
+You are on a dirt road.  To the east is a large building with a bad smell
+emanating from it.  To the west is the end of Impy Way, and this road continues
+south.
+~
+rf 0
+st 2
+an 6
+e 617
+ede
+You see the large building with the bad smell.
+~
+eke 0
+s 618
+sde
+The dirt road continues south.
+~
+ske 0
+w 611
+wde
+You see the end of Impy Way.
+~
+wke 0
+
+$room
+vn 669
+nm The Temple of Ofcol
+de
+You are in the Temple of Ofcol.  Golden tiles cover the floor, and solid
+gold columns reach the twelve-foot ceiling of this vast chamber.  Servants in
+golden livery wander this place, making even the most ragged messenger boy
+look richer than you are.  Exits lead to the anterooms in the cardinal
+directions.
+~
+rf 4195336
+st 0
+an 6
+n 670
+nke 0
+e 672
+eke 0
+s 673
+ske 0
+w 671
+wke 0
+
+$room
+vn 670
+nm The Anteroom to the Temple of Ofcol
+de
+You are in an anteroom to the Temple of Ofcol.  Gold tiles cover the
+floor, and servants in golden livery pass you by peaceably.  The temple is to
+the south, and to the north is a hallway.  A stairway leads up.
+~
+rf 4194312
+st 0
+an 6
+n 675
+nke 0
+s 669
+ske 0
+u 686
+uke 0
+
+$room
+vn 671
+nm The Anteroom to the Temple of Ofcol
+de
+You are in an anteroom to the Temple of Ofcol.  Gold tiles cover the
+floor, and servants in golden livery pass you by peaceably.  The temple is to
+the east, and to the west is a hallway.  A stairway leads up.
+~
+rf 4194312
+st 0
+an 6
+e 669
+eke 0
+w 679
+wke 0
+u 687
+uke 0
+
+$room
+vn 672
+nm The Anteroom to the Temple of Ofcol
+de
+You are in an anteroom to the Temple of Ofcol.  Gold tiles cover the
+floor, and servants in golden livery pass you by peaceably.  The temple is to
+the west, and to the east is a hallway.  A stairway leads up.
+~
+rf 4194312
+st 0
+an 6
+e 680
+eke 0
+w 669
+wke 0
+u 689
+uke 0
+
+$room
+vn 673
+nm The Anteroom to the Temple of Ofcol
+de
+You are in an anteroom to the Temple of Ofcol.  Gold tiles cover the
+floor, and servants in golden livery pass you by peaceably.  The temple is to
+the north, and to the south is a hallway.  A stairway leads up.
+~
+rf 4194312
+st 0
+an 6
+n 669
+nke 0
+s 684
+ske 0
+u 690
+uke 0
+
+$room
+vn 674
+nm A Hallway of the Golden Citadel
+de
+You are in a hallway of the Golden Citadel.  Gold tiles cover the floors,
+and rich golden tapestries drape the walls.  Servants in golden livery pass you
+by peaceably.  Exits lead east and south.
+~
+rf 8
+st 0
+an 6
+e 675
+eke 0
+s 677
+ske 0
+
+$room
+vn 675
+nm A Hallway of the Golden Citadel
+de
+You are in a hallway of the Golden Citadel.  Gold tiles cover the floors,
+and rich golden tapestries drape the walls.  Servants in golden livery pass you
+by peaceably.  Exits lead east, west, and south.
+~
+rf 8
+st 0
+an 6
+e 676
+eke 0
+s 670
+ske 0
+w 674
+wke 0
+
+$room
+vn 676
+nm A Hallway of the Golden Citadel
+de
+You are in a hallway of the Golden Citadel.  Gold tiles cover the floors,
+and rich golden tapestries drape the walls.  Servants in golden livery pass you
+by peaceably.  Exits lead west and south.
+~
+rf 8
+st 0
+an 6
+s 678
+ske 0
+w 675
+wke 0
+
+$room
+vn 677
+nm A Hallway of the Golden Citadel
+de
+You are in a hallway of the Golden Citadel.  Gold tiles cover the floors,
+and rich golden tapestries drape the walls.  Servants in golden livery pass you
+by peaceably.  Exits lead north and south.
+~
+rf 8
+st 0
+an 6
+n 674
+nke 0
+s 679
+ske 0
+
+$room
+vn 678
+nm A Hallway of the Golden Citadel
+de
+You are in a hallway of the Golden Citadel.  Gold tiles cover the floors,
+and rich golden tapestries drape the walls.  Servants in golden livery pass you
+by peaceably.  Exits lead north and south.
+~
+rf 8
+st 0
+an 6
+n 676
+nke 0
+s 680
+ske 0
+
+$room
+vn 679
+nm A Hallway of the Golden Citadel
+de
+You are in a hallway of the Golden Citadel.  Gold tiles cover the floors,
+and rich golden tapestries drape the walls.  Servants in golden livery pass you
+by peaceably.  Exits lead to the cardinal directions, with the east leading
+toward the Temple of Ofcol, and west leading toward the City of Ofcol.
+~
+rf 8
+st 0
+an 6
+n 677
+nke 0
+e 671
+eke 0
+s 681
+ske 0
+w 698
+wke 0
+
+$room
+vn 680
+nm A Hallway of the Golden Citadel
+de
+You are in a hallway of the Golden Citadel.  Gold tiles cover the floors,
+and rich golden tapestries drape the walls.  Servants in golden livery pass you
+by peaceably.  Exits lead west, north and south.
+~
+rf 8
+st 0
+an 6
+n 678
+nke 0
+s 682
+ske 0
+w 672
+wke 0
+
+$room
+vn 681
+nm A Hallway of the Golden Citadel
+de
+You are in a hallway of the Golden Citadel.  Gold tiles cover the floors,
+and rich golden tapestries drape the walls.  Servants in golden livery pass you
+by peaceably.  Exits lead north and south.
+~
+rf 8
+st 0
+an 6
+n 679
+nke 0
+s 683
+ske 0
+
+$room
+vn 682
+nm A Hallway of the Golden Citadel
+de
+You are in a hallway of the Golden Citadel.  Gold tiles cover the floors,
+and rich golden tapestries drape the walls.  Servants in golden livery pass you
+by peaceably.  Exits lead north and south.
+~
+rf 8
+st 0
+an 6
+n 680
+nke 0
+s 685
+ske 0
+
+$room
+vn 683
+nm A Hallway of the Golden Citadel
+de
+You are in a hallway of the Golden Citadel.  Gold tiles cover the floors,
+and rich golden tapestries drape the walls.  Servants in golden livery pass you
+by peaceably.  Exits lead north and east.
+~
+rf 8
+st 0
+an 6
+n 681
+nke 0
+e 684
+eke 0
+
+$room
+vn 684
+nm A Hallway of the Golden Citadel
+de
+You are in a hallway of the Golden Citadel.  Gold tiles cover the floors,
+and rich golden tapestries drape the walls.  Servants in golden livery pass you
+by peaceably.  Exits lead east, west, and north.
+~
+rf 8
+st 0
+an 6
+n 673
+nke 0
+e 685
+eke 0
+w 683
+wke 0
+
+$room
+vn 685
+nm A Hallway of the Golden Citadel
+de
+You are in a hallway of the Golden Citadel.  Gold tiles cover the floors,
+and rich golden tapestries drape the walls.  Servants in golden livery pass you
+by peaceably.  Exits lead west and north.
+~
+rf 8
+st 0
+an 6
+n 682
+nke 0
+w 684
+wke 0
+
+$room
+vn 686
+nm An Upper Chamber of the Golden Citadel
+de
+You are in one of the upper chambers of the Golden Citadel.  The
+decorations of this place surpass even those of the first floor.  Gold tiles
+etched with platinum cover the floor, walls and the ceiling.  The lights from
+numerous torches reflect from these shimmering planes, giving the illusion
+that you are standing in a gem.  Stairways lead up and down, and the hall
+leads south.
+~
+rf 8
+st 0
+an 6
+s 688
+ske 0
+u 691
+uke 0
+d 670
+dke 0
+
+$room
+vn 687
+nm An Upper Chamber of the Golden Citadel
+de
+You are in one of the upper chambers of the Golden Citadel.  The
+decorations of this place surpass even those of the first floor.  Gold tiles
+etched with platinum cover the floor, walls and the ceiling.  The lights from
+numerous torches reflect from these shimmering planes, giving the illusion
+that you are standing in a gem.  Stairways lead up and down, and the hall
+leads east.
+~
+rf 8
+st 0
+an 6
+e 688
+eke 0
+u 692
+uke 0
+d 671
+dke 0
+
+$room
+vn 688
+nm The Hall of the DragonLords
+de
+You are in a vast hall, filled with the commanders of the Golden Citadel.
+Golden tiles etched with platinum cover the floors, and weapons of all types
+are mounted on the walls of this meeting hall.  Surrounding a solid gold table
+are three sons of the Keeper of the Golden Citadel.  They smile at you and ask
+you to join them in lunch.  Exits lead to the cardinal directions.
+~
+rf 4194312
+st 0
+an 6
+n 686
+nke 0
+e 689
+eke 0
+s 690
+ske 0
+w 687
+wke 0
+
+$room
+vn 689
+nm An Upper Chamber of the Golden Citadel
+de
+You are in one of the upper chambers of the Golden Citadel.  The
+decorations of this place surpass even those of the first floor.  Gold tiles
+etched with platinum cover the floor, walls and the ceiling.  The lights from
+numerous torches reflect from these shimmering planes, giving the illusion
+that you are standing in a gem.  Stairways lead up and down, and the hall
+leads west.
+~
+rf 8
+st 0
+an 6
+w 688
+wke 0
+u 694
+uke 0
+d 672
+dke 0
+
+$room
+vn 690
+nm An Upper Chamber of the Golden Citadel
+de
+You are in one of the upper chambers of the Golden Citadel.  The
+decorations of this place surpass even those of the first floor.  Gold tiles
+etched with platinum cover the floor, walls and the ceiling.  The lights from
+numerous torches reflect from these shimmering planes, giving the illusion
+that you are standing in a gem.  Stairways lead up and down, and the hall
+leads north.
+~
+rf 8
+st 0
+an 6
+n 688
+nke 0
+u 695
+uke 0
+d 673
+dke 0
+
+$room
+vn 691
+nm A Top Chamber of the Golden Citadel
+de
+You are in one of the top chambers of the Golden Citadel.  The room
+looks like a dragon's hoard.  The whole room is carved out of pure gold, and
+gems of all types glitter from the walls, ceiling, even the floor.  It is
+obvious that this room was not meant for you to intrude upon.  A staircase
+leads back down, and a doorway leads south.
+~
+rf 8
+st 0
+an 6
+s 693
+ske 0
+d 686
+dke 0
+
+$room
+vn 692
+nm A Top Chamber of the Golden Citadel
+de
+You are in one of the top chambers of the Golden Citadel.  The room
+looks like a dragon's hoard.  The whole room is carved out of pure gold, and
+gems of all types glitter from the walls, ceiling, even the floor.  It is
+obvious that this room was not meant for you to intrude upon.  A staircase
+leads back down, and a doorway leads east.
+~
+rf 8
+st 0
+an 6
+e 693
+eke 0
+d 687
+dke 0
+
+$room
+vn 693
+nm The Dragon Chamber
+de
+You are in a vast chamber carved from gold and platinum.  Gems the size of
+a man's fist protrude from the walls, ceiling, and the floor, making your step
+painful.  A broad shaft opens above you.  In the
+center of this chamber, you see a great wealth of coins, and on top of that
+pile of coins, you see a golden dragon squinting at you.  Exits lead to the
+cardinal directions to the anterooms.  You can climb up into the shaft.
+
+There is a mystical pattern drawn on the ground here.
+~
+rf 4195336
+st 0
+an 6
+n 691
+nke 0
+e 694
+eke 0
+s 695
+ske 0
+w 692
+wke 0
+u 696
+uke 0
+
+$room
+vn 694
+nm A Top Chamber of the Golden Citadel
+de
+You are in one of the top chambers of the Golden Citadel.  The room
+looks like a dragon's hoard.  The whole room is carved out of pure gold, and
+gems of all types glitter from the walls, ceiling, even the floor.  It is
+obvious that this room was not meant for you to intrude upon.  A staircase
+leads back down, and a doorway leads west.
+~
+rf 8
+st 0
+an 6
+w 693
+wke 0
+d 689
+dke 0
+
+$room
+vn 695
+nm A Top Chamber of the Golden Citadel
+de
+You are in one of the top chambers of the Golden Citadel.  The room
+looks like a dragon's hoard.  The whole room is carved out of pure gold, and
+gems of all types glitter from the walls, ceiling, even the floor.  It is
+obvious that this room was not meant for you to intrude upon.  A staircase
+leads back down, and a doorway leads north.
+~
+rf 8
+st 0
+an 6
+n 693
+nke 0
+d 690
+dke 0
+
+$room
+vn 696
+nm Above the Dragon Chamber
+de
+You are above the Dragon Chamber.  You curiously note that this shaft that
+connects the chamber to the sky is wide enough that even a dragon can fit
+through.  This shaft leads up and down.
+~
+rf 8
+st 0
+an 6
+u 697
+uke 0
+d 693
+dke 0
+
+$room
+vn 697
+nm In the Shaft from the Dragon Chamber
+de
+The shaft plunges back down towards the Dragon Chamber.  High above, the
+sky glimmers through a sheet of diamond.  There is no way through it.
+~
+rf 8
+st 0
+an 6
+d 696
+dke 0
+
+$room
+vn 698
+nm Inside the Entrance to the Golden Citadel
+de
+You are inside the entrance to the Golden Citadel.  Rich golden tapestries
+line the walls, and golden tiles cover the floors.  The exit to this citadel is
+to the west, while the citadel itself is to the east.
+~
+rf 8
+st 0
+an 6
+e 679
+eke 0
+w 699
+wnm gate door
+wlo 1
+wke 651
+
+$room
+vn 699
+nm Outside the Entrance to the Golden Citadel
+de
+You are outside the entrance to the Golden Citadel.  A great gate is to
+the east, marking the entranceway into the citadel.  The road also leads back
+west to Raff Way.
+~
+rf 1024
+st 1
+an 6
+e 698
+enm gate door
+elo 1
+eke 651
+w 667
+wke 0
+
+$room
+vn 800
+nm Dragonhoard Bank, Ofcol Branch
+de
+You stand in the large and imposing structure of the Ofcol branch of
+Dragonhoard Bank.  High, domed, richly decorated ceilings and polished wooden
+furniture of exceptional quality testify to the success of this branch and
+the wealth of its clients.
+~
+rf 24
+st 0
+an 6
+n 666
+nke 0
+
+$room
+vn 801
+nm Pipes and Smokeables
+de
+This tidy little shop sells an assortment of pipes, pipe-cleaning
+products, and smokeable substances.  While not showy, it feels comfortable,
+inviting, and well-cared for.
+~
+rf 8
+st 0
+an 8
+s 666
+ske 0
+
+
+$native RESETS END_NATIVE_RESETS
+*                       Doors to close and lock
+D 0 618 2 1
+D 0 619 0 1
+D 0 600 1 1
+D 0 616 3 1
+D 0 625 1 2
+D 0 626 3 2
+D 0 625 3 2
+D 0 629 1 2
+D 0 642 0 2
+D 0 643 2 2
+D 0 632 1 1
+D 0 632 3 1
+D 0 633 3 1
+D 0 635 1 1
+D 0 637 1 1
+D 0 637 3 1
+D 0 638 3 1
+D 0 640 1 1
+*
+M 0 600 8 608           Ofcol Cityguard
+E 1 620 99 1            Signet ring
+E 1 621 99 5            Brass plate
+E 1 630 99 16           Claymore
+E 1 622 99 6            Brass helm
+M 0 600 8 604           Ofcol Cityguard
+E 1 620 99 1            Signet ring
+E 1 621 99 5            Brass plate
+E 1 630 99 16           Claymore
+E 1 623 99 7            Brass leggings
+M 0 600 8 601           Ofcol Cityguard
+E 1 620 99 1            Signet ring
+E 1 621 99 5            Brass plate
+E 1 630 99 16           Claymore
+E 1 624 99 8            Brass boots
+M 0 600 8 650           Ofcol Cityguard
+E 1 620 99 1            Signet ring
+E 1 621 99 5            Brass plate
+E 1 630 99 16           Claymore
+E 1 625 99 9            Brass gauntlets
+M 0 600 8 642           Ofcol Cityguard
+E 1 620 99 1            Signet ring
+E 1 621 99 5            Brass plate
+E 1 630 99 16           Claymore
+E 1 626 99 10           Brass sleeves
+M 0 600 8 647           Ofcol Cityguard
+E 1 620 99 1            Signet ring
+E 1 621 99 5            Brass plate
+E 1 630 99 16           Claymore
+E 1 627 99 11           Brass shield
+M 0 600 8 667           Ofcol Cityguard
+E 1 620 99 1            Signet ring
+E 1 621 99 5            Brass plate
+E 1 630 99 16           Claymore
+E 1 628 99 13           Brass girth
+M 0 600 8 637           Ofcol Cityguard
+E 1 620 99 1            Signet ring
+E 1 621 99 5            Brass plate
+E 1 630 99 16           Claymore
+E 1 629 99 14           Brass bracer
+M 0 601 1 601           Marshal Diana
+E 1 620 99 1            Signet ring
+E 1 639 99 5            Platinum plate
+E 1 640 99 6            Platinum helm
+E 1 641 99 7            Platinum leggings
+E 1 642 99 8            Platinum boots
+E 1 643 99 9            Platinum gauntlets
+E 1 644 99 10           Platinum sleeves
+E 1 645 99 11           Spiked shield
+E 1 646 99 13           Platinum girth
+E 1 647 99 16           Holy Avenger
+M 0 602 1 669           Captain Derrick
+E 1 620 99 1            Signet ring
+E 1 631 99 5            Silver plate
+E 1 653 99 16           Ranseur
+E 1 632 99 6            Silver helm
+E 1 633 99 7            Silver leggings
+E 1 634 99 8            Silver boots
+E 1 635 99 9            Silver gauntlets
+E 1 626 99 10           Brass sleeves
+E 1 627 99 11           Brass shield
+E 1 628 99 13           Brass girth
+M 0 603 1 699           Captain Jacklyn
+E 1 620 99 1            Signet ring
+E 1 631 99 5            Silver Plate
+E 1 653 99 16           Ranseur
+E 1 632 99 6            Silver helm
+E 1 623 99 7            Brass leggings
+E 1 624 99 8            Brass boots
+E 1 625 99 9            Brass gauntlets
+E 1 636 99 10           Silver sleeves
+E 1 637 99 11           Silver shield
+E 1 638 99 13           Silver girth
+M 0 623 3 699           Sentinel Ofcol Outer Gate Guard
+E 1 620 99 1            Signet ring
+E 1 621 99 5            Brass plate
+E 1 630 99 16           Claymore
+E 1 627 99 11           Brass shield
+G 1 651 99              Key to the Citadel Gate
+M 0 623 3 699           Sentinel Ofcol Outer Gate Guard
+E 1 620 99 1            Signet ring
+E 1 621 99 5            Brass plate
+E 1 630 99 16           Claymore
+E 1 627 99 11           Brass shield
+G 1 651 99              Key to the Citadel Gate
+M 0 623 3 699           Sentinel Ofcol Outer Gate Guard
+E 1 620 99 1            Signet ring
+E 1 621 99 5            Brass plate
+E 1 630 99 16           Claymore
+E 1 627 99 11           Brass shield
+G 1 651 99              Key to the Citadel Gate
+M 0 634 3 698           Sentinel Ofcol Inner Gate Guard
+E 1 620 99 1            Signet ring
+E 1 621 99 5            Brass plate
+E 1 630 99 16           Claymore
+E 1 627 99 11           Brass shield
+G 1 651 99              Key to the Citadel Gate
+M 0 634 3 698           Sentinel Ofcol Inner Gate Guard
+E 1 620 99 1            Signet ring
+E 1 621 99 5            Brass plate
+E 1 630 99 16           Claymore
+E 1 627 99 11           Brass shield
+G 1 651 99              Key to the Citadel Gate
+M 0 634 3 698           Sentinel Ofcol Inner Gate Guard
+E 1 620 99 1            Signet ring
+E 1 621 99 5            Brass plate
+E 1 630 99 16           Claymore
+E 1 627 99 11           Brass shield
+G 1 651 99              Key to the Citadel Gate
+M 0 604 1 603           Jim the Blacksmith
+G 1 600 99              Hand Axe
+G 1 601 99              Cleaver
+G 1 615 99              Pitchfork
+G 1 667 99              Chest
+G 1 668 99              spade
+M 0 605 1 604           Sam the Leatherworker
+G 1 616 99              leather vest
+G 1 617 99              leather sleeves
+G 1 618 99              leather leggings
+G 1 619 99              leather boots
+M 0 606 1 606           Madam Tracy (pawn girl)
+G 1 606 99              Ring
+G 1 607 99              Trinket
+G 1 608 99              Necklace
+M 0 607 1 607           Marty the Meat Store Owner
+G 1 602 99              Beef
+G 1 603 99              Pork
+G 1 604 99              Horse
+G 1 605 99              Chicken
+M 0 622 1 609           Nyles the Bartender
+G 1 648 99              Whiskey
+G 1 649 99              Ale
+G 1 650 99              Port Brew
+M 0 608 1 610           Farmer Elizabeth
+G 1 609 99              Cabbage
+G 1 610 99              Lettuce
+G 1 611 99              Milk
+G 1 612 99              Apple
+G 1 613 99              Corn
+M 0 609 1 600           Granny Jenkins
+O 0 649 99 600          Ale
+M 0 610 1 617           Jack
+E 1 601 99 16           Wielding the Cleaver
+M 0 611 1 620           Sara the Farm Girl
+E 1 615 99 16           Wielding the Pitchfork
+O 0 614 99 620          Bunch of Hay
+O 0 611 99 620          Milk on the Floor
+M 0 612 4 619           Chicken
+M 0 612 4 619           Chicken
+M 0 612 4 619           Chicken
+M 0 612 4 619           Chicken
+M 0 613 3 623           Cows
+M 0 613 3 623           Cows
+M 0 613 3 623           Cows
+M 0 614 2 620           Cow to be milked
+M 0 614 2 620           Cow to be milked
+M 0 615 4 622           Horse
+M 0 615 4 622           Horse
+M 0 615 4 622           Horse
+M 0 615 4 622           Horse
+M 0 616 4 624           Pig
+M 0 616 4 624           Pig
+M 0 616 4 624           Pig
+M 0 616 4 624           Pig
+M 0 617 3 601           Citizen Man
+M 0 617 3 650           Citizen Man
+M 0 617 3 648           Citizen Man
+M 0 618 3 611           Citizen Woman
+M 0 618 3 666           Citizen Woman
+M 0 618 3 637           Citizen Woman
+M 0 619 2 661           Citizen Boy
+M 0 619 2 655           Citizen Boy
+M 0 620 2 635           Citizen Girl
+M 0 620 2 652           Citizen Girl
+M 0 624 1 609           Bard in Bar
+M 0 621 3 627           Maid in House
+G 1 665 99              Key to House
+E 1 666 99 16           Holding (Wielding) a Broom
+M 0 621 3 629           Maid in House
+G 1 665 99              Key to House
+E 1 666 99 16           Holding (Wielding) a Broom
+M 0 621 3 643           Maid in House
+G 1 665 99              Key to House
+E 1 666 99 16           Holding (Wielding) a Broom
+M 0 625 2 674           Servant
+M 0 625 2 673           Servant
+M 0 626 2 682           Squire
+M 0 626 2 683           Squire
+M 0 627 1 678           Page
+M 0 628 1 669           Priestess of the Temple
+E 1 620 99 1            Signet Ring
+E 1 664 99 12           Wearing a Golden Robe
+E 1 652 99 3            Wearing the Holy Symbol of Bahamut
+M 0 629 1 688           Chaplain
+E 1 664 99 12           Wearing a Golden Robe
+M 0 630 3 688           Dragonlord
+E 1 620 99 1            Signet Ring
+E 1 654 99 5            Gold Plate
+E 1 660 99 11           Gold Shield
+E 1 662 99 16           Gold Claw
+E 1 656 99 6            Gold Helm
+E 1 657 99 7            Gold Leggings
+M 0 630 3 688           Dragonlord
+E 1 620 99 1            Signet Ring
+E 1 654 99 5            Gold Plate
+E 1 660 99 11           Gold Shield
+E 1 662 99 16           Gold Claw
+E 1 657 99 8            Gold Boots
+E 1 658 99 9            Gold Gauntlets
+M 0 630 3 688           Dragonlord
+E 1 620 99 1            Signet Ring
+E 1 654 99 5            Gold Plate
+E 1 660 99 11           Gold Shield
+E 1 662 99 16           Gold Claw
+E 1 659 99 10           Gold Sleeves
+E 1 661 99 13           Gold Girth
+M 0 631 1 693           Gold Dragon
+G 1 620 99            Signet Ring
+G 1 662 99           Gold Claw
+G 1 663 99           Dragon Orb
+M 0 632 2 693           Attendant to Dragon
+E 1 620 99 1            Signet Ring
+E 1 664 99 12           Golden Robe
+M 0 632 2 693           Attendant to Dragon
+E 1 620 99 1            Signet Ring
+E 1 664 99 12           Golden Robe
+M 0 633 3 690           Dragonknight
+E 1 620 99 1            Signet Ring
+E 1 654 99 5            Gold Plate
+E 1 660 99 11           Gold Shield
+E 1 662 99 16           Gold Claw
+M 0 633 3 676           Dragonknight
+E 1 620 99 1            Signet Ring
+E 1 654 99 5            Gold Plate
+E 1 660 99 11           Gold Shield
+E 1 662 99 16           Gold Claw
+M 0 633 3 681           Dragonknight
+E 1 620 99 1            Signet Ring
+E 1 654 99 5            Gold Plate
+E 1 660 99 11           Gold Shield
+E 1 662 99 16           Gold Claw
+M 0 635 1 800           Dragonhoard clerk
+*
+M 1 636 1 801           Martha
+G 1 513 100
+G 1 514 100
+G 1 515 100
+G 1 516 100
+G 1 517 100
+*
+S
+END_NATIVE_RESETS
+
+
+$native SHOPS END_NATIVE_SHOPS
+  604   5  9 15  6  0   120  80  0 23; Jim the Blacksmith
+  605   9  0  0  0  0   120  80  0 23; Sam the Leatherworker
+  606   8 12 13  0  0   120  80  0 23; Madam Tracy
+  607   0 19  0  0  0   120  10  0 23; Marty the Butcher
+  608   0 17 19  0  0   120  10  0 23; Elizabeth the Grocer
+  622   0 17  0  0  0   120  10  0 23; Nyles the Bartender
+  636  52 53 54  0  0   120  80  0 23; Martha Tobacconist
+0
+END_NATIVE_SHOPS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M  600  spec_guard              Ofcol cityguard
+M  601  spec_cast_cleric        Marshal Diana
+M  602  spec_cast_cleric        Captain Derrick
+M  603  spec_cast_mage          Captain Jacklyn
+M  621  spec_janitor            Maid
+M  623  spec_guard              Ofcol outer gate guard
+M  634  spec_guard              Ofcol inner gate guard
+M  628  spec_cast_adept         Priestess of Ofcol
+M  629  spec_guard              Chaplain
+M  632  spec_cast_mage          Attendant to Gold Dragon
+S
+END_NATIVE_SPECIALS
+

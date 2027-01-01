@@ -1,4 +1,4 @@
-#AREA   Brant~ The Fortress of Goblins~
+#AREA Brant~ The Fortress of Goblins~
 40 60 25 100
 
 #MOBILES
@@ -450,7 +450,6 @@ permanent solution to the trespassing.
 8 8 0
 < goblin~ common~
 #0
-
 
 #OBJECTS
 #20300
@@ -912,7 +911,6 @@ cudgel wooden club heavy~
 The cudgel is used to keep unruly prisoners in line, as well as to indulge
 the jailer's predilection for sadism.~
 #0
-
 
 #ROOMS
 #20300
@@ -2475,7 +2473,6 @@ door~
 S
 #0
 
-
 #RESETS
 D 1 20300 0 1
 D 1 20300 2 1
@@ -2823,11 +2820,9 @@ M 1 20331 2 20367
 E 1 20340 0 16
 S
 
-
 #SPECIALS
 M  20317 spec_cast_adept            The healer
 M  20321 spec_breath_gas            The deformity
 S
-
 
 #$

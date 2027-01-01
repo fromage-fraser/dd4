@@ -1,0 +1,942 @@
+$area
+bv 0
+au Danath
+ti Forest
+ls 1
+us 10
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#18000
+Rabbit~
+Small rabbit~
+A small rabbit is here eating.
+~
+The rabbit is minding his own business so should you!
+~
+4|64|128 0 -500 S
+3 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< rabbit~ common~
+#18001
+kodiak bear~
+a Giant Kodiak bear~
+A giant Kodiak bear stands here chewing on a carcass.
+~
+The bear is not pleased to see you.
+~
+32|64 0 0 S
+10 0 0 0d0+0 0d0+0
+128 0
+8 8 1
+< brown_bear~ common~
+MobHeight 160
+MobWeight 800
+MobLength 330
+MobAttackParts 8589934592
+#18002
+mosquitoes mosquitos swarm~
+a swarm of mosquitoes~
+A swarm of mosquitoes is hungrily looking at you.
+~
+The mosquitoes look lean and in need of blood--YOURS!
+~
+32|64 0 -500 S
+10 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+< mosquito_swarm~ common~
+#18003
+wasps swarm~
+a swarm of wasps~
+A swarm of wasps is here attacking anything that enters here.
+~
+The wasps look mean and those stings could really hurt.
+~
+32|64 0 -500 S
+10 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+< wasp_swarm~ common~
+#18004
+stag~
+a stag~
+A magnificent stag stands here proud and strong.
+~
+The stag is beautiful, a twelve pointer, he has a few scars from many battles.
+~
+64 0 500 S
+8 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< stag~ common~
+#18005
+Badger~
+the badger~
+A small badger is shuffling about looking for food.
+~
+The badger looks like a fine specimen, a thick glossy coat on him.
+~
+64 0 0 S
+5 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< badger~ common~
+#18006
+Robyn~
+A Small Robin~
+A little bird flits from tree to tree getting insects for tea.
+~
+The robin is tiny about the size of your thumb.
+~
+64|128 0 0 S
+1 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< robin~ common~
+#18007
+man medicine~
+a medicine man~
+A medicine man is here making potions.
+~
+The medicine man has a small necklace of tiny bones around his neck.
+~
+64|128 128|524288 -600 S
+15 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< human~ rare~
+#18008
+lynx~
+the lynx~
+A lean cat prances around here, it seems surprised to see you.
+~
+The lynx has some scars from old battles and looks quite tough.
+~
+64 0 800 S
+6 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< lynx~ common~
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#18000
+claws bears~
+a pair of bears claws~
+Two large claws lie here.~
+~
+5 2|67108864 1|8192
+4~ 6~ 12~ 5~
+5 0 0
+A
+18 3
+A
+24 -10
+#18001
+bone necklace~
+a bone necklace~
+A little pile of bones on a string is on the ground.~
+~
+9 0 1|4
+3~ 1~ 6~ 11~
+5 0 0
+#18002
+toe big~
+a big toe~
+A big toe has been cut off someone's foot.~
+~
+13 0 1|16384
+0~ 1~ 6~ 11~
+5 0 0
+#18003
+coins~
+gold coins~
+Gold coins~
+~
+20 0 1
+0~ 0~ 200~ 0~
+5 0 0
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 18000
+nm Shadow Vale
+de
+Giant trees tower above you, their heavy foliage casting deep shadows
+across the path. The boots of wary travellers have worn a track through
+the vale. To the north you can just make out a rough trail through the
+brush.
+~
+rf 0
+st 3
+n 4513
+s 18001
+
+$room
+vn 18001
+nm Heavy Forest
+de
+You are standing in a heavy forest of old oaks.  There is a small spring
+trickling slowly from a small rock formation into a clear deep pool.  A barn
+owl has made his home above you.
+~
+rf 0
+st 3
+n 18000
+s 18002
+
+$room
+vn 18002
+nm Heavy Forest
+de
+The trees rise straight up around you, so tall you feel quite
+insignificant. Small animals scuttle through the undergrowth.
+~
+rf 0
+st 3
+n 18001
+s 18003
+
+$room
+vn 18003
+nm Heavy Forest
+de
+You are in a dark thickly forested area, with undergrowth wound heavily
+throughout the base of the tree.  The pathway is faint as little light is
+available to you.  Spider webs hang delicately down from low branches.
+~
+rf 0
+st 3
+n 18002
+s 18004
+
+$room
+vn 18004
+nm Heavy Forest
+de
+You are in a dark thickly forested area, with undergrowth wound heavily
+throughout the base of the trees.  A small game trail is wound through the
+undergrowth leading to a small river that is just visible off to the east.
+~
+rf 0
+st 3
+n 18003
+e 18031
+s 18034
+w 18005
+
+$room
+vn 18005
+nm Heavy Forest
+de
+You are in a dark thickly forested area, with undergrowth wound heavily
+throughout the base of the tree.  The pathway is faint as little light is
+available to you.  Dust is swirling here from a small draft.
+~
+rf 0
+st 3
+e 18004
+w 18006
+
+$room
+vn 18006
+nm Heavy Forest
+de
+You are in a dark thickly forested area, with undergrowth wound heavily
+throughout the base of the tree.  The pathway is faint as little light is
+available to you.  Your feet kick up little puffs of dust as you walk.
+~
+rf 0
+st 3
+e 18005
+s 18007
+
+$room
+vn 18007
+nm Heavy Forest
+de
+You are in a dark thickly forested area, with undergrowth wound heavily
+throughout the base of the tree.  A hideous face has been carved into one
+of the trees here. It looks like a human face has been turned inside out.
+~
+rf 0
+st 3
+n 18006
+s 18008
+
+$room
+vn 18008
+nm Heavy Forest
+de
+You are in a dark thickly forested area, with undergrowth wound heavily
+throughout the base of the trees.  The pathway is faint as little light is
+available to you. Small stones are scattered about here on the ground.
+~
+rf 0
+st 3
+n 18007
+s 18009
+
+$room
+vn 18009
+nm Heavy Forest
+de
+You are in a dark thickly forested area, with undergrowth wound heavily
+throughout the base of the trees.  The pathway is faint as little light is
+available to you.  A log has fallen across the path. You'll have to crawl
+under it to get past.
+~
+rf 0
+st 3
+n 18008
+w 18010
+
+$room
+vn 18010
+nm Heavy Forest
+de
+The forest floor here is matted with a thick blanket of leaves.  The
+undergrowth has wound itself heavily throughout the base of the trees.
+The pathway is faint as little light is available to you.
+~
+rf 0
+st 3
+e 18009
+w 18011
+
+$room
+vn 18011
+nm Heavy Forest
+de
+You are in a dark thickly forested area, with undergrowth wound heavily
+throughout the base of the trees.  The pathway is faint as little light is
+available to you.
+~
+rf 0
+st 3
+e 18010
+s 18012
+
+$room
+vn 18012
+nm Heavy Forest
+de
+You are in a dark thickly forested area, with undergrowth wound heavily
+throughout the base of the trees.  The pathway is faint as little light is
+available to you.
+~
+rf 0
+st 3
+n 18011
+s 18013
+
+$room
+vn 18013
+nm Heavy Forest
+de
+You are in a dark thickly forested area, with undergrowth wound heavily
+throughout the base of the trees.  The pathway is faint as little light is
+available to you.
+~
+rf 0
+st 3
+n 18012
+e 18017
+s 18014
+
+$room
+vn 18014
+nm Light Forest
+de
+Most of the trees here are young saplings. A few older trees stand among
+them, one twisted and gnarled where a twister caught it. Vines sweep down
+like hair from the branches.
+~
+rf 0
+st 3
+n 18013
+s 18015
+
+$room
+vn 18015
+nm Low Foothills
+de
+Branches and deadfall litter the ground at your feet. It looks as if a
+storm has ravaged the area recently. Little rivulets of rainwater have cut
+deep grooves in the steep trail.
+~
+rf 0
+st 4
+n 18014
+s 18016
+
+$room
+vn 18016
+nm Low Foothills
+de
+The path you are standing on here is sloped quite heavily making the path
+difficult for the unprepared.  Tread warily so you don't fall as it is a
+bumpy ride to the bottom. The pathway is split here in a three-way
+intersection.
+~
+rf 0
+st 4
+n 18015
+e 18048
+w 18047
+
+$room
+vn 18017
+nm Thick Oaks
+de
+Giant oak trees stand here in all their glory. Beneath them grow the young
+oaks that will take their place when the older ones perish.
+~
+rf 0
+st 3
+e 18018
+w 18013
+
+$room
+vn 18018
+nm Thick Oaks
+de
+The oak trees around you seem to have scars on them as if a big battle
+was fought here that has now been long since forgotten. In the undergrowth
+you can see the remains of old rusted weaponry.
+~
+rf 0
+st 3
+e 18019
+w 18017
+
+$room
+vn 18019
+nm Thick Oaks
+de
+The oak trees around you seem to have scars on them as if a big battle
+was fought here that has now been long since forgotten. In the undergrowth
+you can see the remains of old rusted weaponry.
+~
+rf 0
+st 3
+e 18020
+w 18018
+
+$room
+vn 18020
+nm Thick Oaks
+de
+Toadstools are growing alongside the trail here, taking your eyes away from
+the massive oaks, which tower above.  Squirrels dart from branch to branch
+collecting the acorns, storing them away for the approach of the colder
+months.
+~
+rf 0
+st 3
+n 18021
+w 18019
+
+$room
+vn 18021
+nm Thick oaks
+de
+A large branch from one of the many oak trees here hangs low down over
+the trail, if you wished you could just about reach it and climb up.  You
+hear acorns crunch under your feet as you walk.
+
+To the east you see a wooden homestead set amongst the trees. The door
+is quite small, probably only 5 feet high. You cannot see any windows to
+look inside.
+~
+rf 0
+st 3
+n 18022
+e 20500
+enm door front
+elo 1
+s 18020
+
+$room
+vn 18022
+nm Thick Oaks
+de
+The oaks that have grown here are very close together, some of them look
+like one huge tree. Over the years they have grown closer together and
+some have even grafted themselves in different places to one another.  A
+few squirrels are cheekily chattering away above you.
+~
+rf 0
+st 3
+n 18023
+s 18021
+
+$room
+vn 18023
+nm Intersection
+de
+You are standing at a four-way intersection. The trees crowd in on the
+narrow trails, but the ground is well trodden. Game comes through here
+regularly.
+~
+rf 0
+st 3
+n 18024
+e 18027
+ede
+The trail tips sharply away over a lip of wet moss. Loose stones rattle
+down the slope and out of sight.
+~
+s 18022
+w 18025
+
+$room
+vn 18024
+nm Dead End
+de
+Dead end. The trail just stops here. The trees and scrub are so thick that
+the only way out is south. A thick blanket of leaves covers the ground.
+~
+rf 0
+st 3
+s 18023
+
+$room
+vn 18025
+nm Forest
+de
+Vines bearing small white flowers wind among the sycamores. They make
+quite a pretty sight. Seedlings struggle up through the tangle towards the
+sun.
+~
+rf 0
+st 3
+e 18023
+w 18026
+
+$room
+vn 18026
+nm Forest
+de
+A small carcass lies here, giving off a thoroughly unpleasant smell. A
+hollow log nearby would make a wonderful home for a giant Kodiak bear.
+Maybe that's his kill you see.
+~
+rf 0
+st 3
+e 18025
+
+$room
+vn 18027
+nm Forest
+de
+Down, down, down you go! One step onto the wet moss and you've slid all
+the way to the bottom of the slope, just missing a pile of sharp rocks.
+There's no way you're going to climb back up there. Watch your step next
+time!
+~
+rf 0
+st 4
+s 18028
+
+$room
+vn 18028
+nm River bed
+de
+The old river bed is dry except for a few pools of rainwater teeming with
+mosquitoes. Watch out or you might get malaria. Better get the little
+beggars before they get you.
+~
+rf 0
+st 4
+n 18027
+s 18029
+
+$room
+vn 18029
+nm River bed
+de
+Uh oh, wasps! Hundreds of them! Look out!
+
+Wasps are everywhere. You must have stepped on their nest. Better run;
+they are very angry.
+~
+rf 0
+st 4
+n 18028
+s 18030
+
+$room
+vn 18030
+nm River bed
+de
+The river bed disappears beneath a shelf of solid rock. There's no way you
+can squeeze down the narrow chute the water once raced through. The path
+north leads back to the foot of that slippery slope. It's far too steep to
+climb.
+~
+rf 0
+st 4
+n 18029
+
+$room
+vn 18031
+nm Winding River
+de
+A small river rushes down a steep valley from the north and turns east.
+The stones along the bank are slick with moss and lichen. The water is
+deep and swift, and there doesn't seem to be any way across here.
+~
+rf 0
+st 3
+e 18032
+w 18004
+
+$room
+vn 18032
+nm Winding River
+de
+The rush of water almost drowns out the sounds of the forest. Small stones
+roll underfoot as you pick your way along the riverbank.
+~
+rf 0
+st 3
+e 18033
+w 18031
+
+$room
+vn 18033
+nm Winding River
+de
+A shallow ford makes it easy to cross the swift little river here. The
+water is so clear you can see small stones tumbling along the bottom.
+~
+rf 0
+st 3
+e 18054
+w 18032
+
+$room
+vn 18034
+nm Dark Forest
+de
+You are in a dark archway made of heavy foliage, with undergrowth wound
+heavily throughout the base of the trees.  The pathway is faint as little
+light is available to you.
+~
+rf 0
+st 3
+n 18004
+s 18035
+
+$room
+vn 18035
+nm Dark Forest
+de
+With undergrowth very thick throughout the forest floor and the trees so
+thick above you, it's not clear where the exits are.  The pathway is faint
+as little light is available to you.
+~
+rf 0
+st 3
+n 18034
+s 18036
+
+$room
+vn 18036
+nm Dark Forest
+de
+You are in a dark naturally made canopy, with undergrowth wound heavily
+throughout the base of the trees.  The pathway is faint as little light is
+available to you.
+~
+rf 0
+st 3
+n 18035
+s 18037
+
+$room
+vn 18037
+nm Dark Forest
+de
+The trees arch over the path, shutting out almost all the light. In the
+rotting leaves underfoot you can just make out the tracks of a large stag.
+~
+rf 0
+st 3
+n 18036
+e 18038
+
+$room
+vn 18038
+nm Dark Forest
+de
+You are in a dark thickly forested area, the undergrowth is wound heavily
+throughout the base of the trees, making leaving the path impossible. The
+pathway is faint as little light is available to you.
+~
+rf 0
+st 3
+e 18039
+w 18037
+
+$room
+vn 18039
+nm Dark forest
+de
+The trees here look very old and seem to be wilting from some disease. The
+stench of decomposing leaves hangs in the air. The whole place gives you
+the creeps.
+~
+rf 0
+st 3
+s 18040
+w 18038
+
+$room
+vn 18040
+nm Dying Forest
+de
+Death hangs in the air here. The carcasses of small game rot among the
+trees, most of them dead but still standing. Something weird is killing
+everything that comes here.
+~
+rf 0
+st 3
+n 18039
+s 18041
+
+$room
+vn 18041
+nm Dying Forest
+de
+You just about puke as the smell of rotting flesh and decomposing foliage
+hits your nostrils.  A great stag lies here, its body pierced by deep wounds.
+It put up a good fight.  Someone has carved evil markings into its hide.
+The World Ash looms to the east. A small cave opens to the south.
+~
+rf 0
+st 3
+n 18040
+e 9900
+ede
+You see a huge tree that radiates evil.
+~
+s 18042
+w 18043
+
+$room
+vn 18042
+nm Medicine man's Lair
+de
+Strange carvings are here in the walls of the small cave that has been
+hewn out of solid rock.  A small bed is in one corner with small jars
+holding body parts, leaves, roots and all sorts for making potions with.
+~
+rf 0
+st 0
+n 18041
+
+$room
+vn 18043
+nm Forest
+de
+You are in a thickly forested area, with undergrowth wound heavily
+throughout the base of the trees.  The pathway is faint as little light is
+available to you.
+~
+rf 0
+st 3
+e 18041
+w 18044
+
+$room
+vn 18044
+nm Forest
+de
+You are in a thickly forested area, with vines and creepers wound heavily
+throughout the base of the trees.  The pathway is faint as little light is
+available to you.  Small wisps of mist sway in the air before you.
+~
+rf 0
+st 3
+n 18045
+e 18043
+
+$room
+vn 18045
+nm Forest
+de
+A large oak towers before you. Huge branches shoot off at right angles.
+The sound of birds floats down from the branches above.  The tree is so
+high you can't see the top.
+~
+rf 0
+st 3
+s 18044
+w 18046
+
+$room
+vn 18046
+nm Forest
+de
+A massive deadfall blocks the old trail. The only way out is east. Someone
+has been making good use of the dry brush scattered about here.
+~
+rf 0
+st 3
+e 18045
+
+$room
+vn 18047
+nm Light Forest
+de
+A low rugged hill covered in Douglas fir is just off to the north the
+trail winds sort of up and around it.  You can see a burrow that probably
+is the home of a badger.
+~
+rf 0
+st 3
+n 18049
+e 18016
+
+$room
+vn 18048
+nm Light Forest
+de
+An abandoned hut is here with its roof caved in; over the years the
+weather became too much for the rotting wood.  A stone fireplace stands
+still at one end of the old hut. What remains of a sitting stool is half
+fallen from its fastening on the wall.
+~
+rf 0
+st 3
+w 18016
+
+$room
+vn 18049
+nm Light Forest
+de
+A single huge tree stands out towering above the rest of the forest here.
+You look up at it and stare in wonder and amazement that just one tree is
+bigger by far than all else. A small sign has been hand carved into the
+side of the tree, although something has made it almost illegible.
+~
+rf 0
+st 3
+s 18047
+w 18050
+ed Sign
+The road to  .........
+........ is .. place
+to rest their feet,
+...  ...  ......  .... ...
+fastest way
+<----------
+~
+
+$room
+vn 18050
+nm Light Forest
+de
+You stumble over the pile of rocks someone has placed right in the middle
+of the trail here. They are half hidden under moss and grass that is
+growing steadily up the sides.
+~
+rf 0
+st 3
+e 18049
+s 18051
+
+$room
+vn 18051
+nm Light Forest
+de
+The forest trail is quite wide here making it very easy for travel. The
+trees don't seem to have grown close at all probably due to a lot of
+wildlife making its way through here.
+~
+rf 0
+st 3
+n 18050
+s 18052
+
+$room
+vn 18052
+nm Light Forest
+de
+Small conifers grow in abundance here. Birds sing quietly to one another,
+and the forest feels peaceful. A centipede has made its home in a rotting
+log.
+~
+rf 0
+st 3
+n 18051
+w 18053
+
+$room
+vn 18053
+nm Light Forest
+de
+A small stand of kowhai trees is bright with yellow flowers. Blackberry
+thickets hem you in on two sides. The forest trail leads east, and a path
+to the south opens onto a rocky outcropping above Crystalmir Lake.
+~
+rf 0
+st 3
+e 18052
+s 10001
+
+$room
+vn 18054
+nm Cliff face
+de
+A sheer cliff rises some four hundred feet above you. Rocks have tumbled
+down the face over the years, forming quite a pile at its foot. There's no
+way past here.
+~
+rf 0
+st 4
+w 18033
+
+
+$native RESETS END_NATIVE_RESETS
+*
+M 1 18001 1 18026           a Giant Kodiak bear to Forest.
+E 1 18000 100 16
+*
+M 1 18002 3 18028           mosquito to River bed.
+*
+M 1 18003 5 18029           a swarm of wasps to River bed.
+*
+M 1 18005 1 18013           the badger. to Heavy Forest.
+O 1 18002 100 18042         a big toe to Medicine man' Lair.
+*
+M 1 18007 1 18042           a medicine man to Medicine man' Lair.
+E 1 18001 100 4
+G 1 18003 100
+*
+M 1 18006 2 18007           A Small Robin to Heavy Forest.
+*
+M 1 18008 1 18023           the lynx to Intersection.
+*
+* Dwarven Homestead resets both sides of the front door.
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M  18000 spec_breath_lightning          Small rabbit.
+M  18006 spec_breath_lightning          A Small Robin
+M  18007 spec_breath_any                a medicine man
+S
+END_NATIVE_SPECIALS
+

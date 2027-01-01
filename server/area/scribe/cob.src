@@ -1,0 +1,584 @@
+$area
+bv 0
+au Kiaransalee/Samxin
+ti COB HQ
+ls -4
+us -4
+le 0
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+no_quest
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native HELPS END_NATIVE_HELPS
+-1 COB 'COVEN OF BONE'~
+{x
+    Ages ago, those who practiced the Dark Arts were hunted and brutally
+executed. Those who managed to practice and live did so in extreme secrecy.
+Even the cautious practitioners were eventually discovered and slain. For
+safety, the necromancers, witches, and others who learned the ways of the Dark
+Arts banded together in small groups they called covens. Although these covens
+did survive longer than the individuals could, a handful of spell casters
+simply could not stand up against the number of soldiers and hunters cities
+could send against them. The covens were dispersed and destroyed one by one.
+Alenkia, head of the last remaining coven and possibly the most powerful witch
+of her time, sat in her underground chamber anticipating the moment the
+soldiers would storm their house. Without other option, she decided to use her
+dangerous trump card. She began carving a circle in the dirt, then carved
+arcane runes along the circumference. After her preparations were complete,
+she began chanting. After an hour of chanting, a wind swept through her
+chamber and a dark figure came into existence within the circle. The figure
+then revealed itself from the shadows. It stood about 7' tall, was completely
+covered by its black robe, and wielded an even taller scythe. Alenkia knew of
+this creature and recognized it to be the God of Death. Infuriated, Death
+screamed, demanding to know the reason for its summoning into the Prime
+Material Plane. Alenkia explained the situation calmly, and then asked for the
+power to overcome those who sought to destroy the practitioners of the Dark
+Arts. Death cackled and explained his offer...
+
+    That night, as expected, the clan house was attacked. A score of
+soldiers charged into the tunnel system, swords waving. A single man stood
+calmly at the end of the entrance hall. Beside him lay two corpses, those of
+other members of the coven. With a chant and a gesture, the corpse rose and
+charged at the attackers. Another spell  and the second corpse did the same.
+With each soldier slain by the powerful Vampires, a new one was raised. A single
+soldier stood out from the group, obviously more experienced and a better
+fighter. The fighter managed to fight his way through the crowd and charge at
+Alenkia. She threw a single spell and his body twisted to deformity as he
+dropped to the ground.
+
+    The newly empowered witch approached the helpless hero, and with a
+touch withered what little life was left away from him. That night all were
+slain except for one boy who was tortured then allowed free to tell his people
+of the power they now stood against. Many would-be bands of soldiers attacked
+the coven, but none prevailed. Many other practitioners of the Dark Arts
+learned the secrets that Alenkia had, and they now stood as a force to be
+reckoned with. The coven eventually dispersed through the generations, but the
+legends of their power endured. Rumors that they were simply hiding also
+endured. No more covens were ever formed, but every once in a while a
+practitioner of the Dark Arts was discovered, but rarely hunted or sought
+after.
+
+    Blackbane, the surviving ruler of the long dead Coven of Bone and a
+powerful Lich, sat contemplating in his chamber. He decided it was now time to
+bring back the legendary Coven of Bone. He informed Ythguan, an illithid lich,
+and they searched the realms for those who follow the Dark Arts...
+~
+0 $~
+END_NATIVE_HELPS
+
+
+$mob
+vn 480
+nm Ythguan Alhoon
+sh Ythguan the Alhoon
+lo Ythguan the Alhoon awaits your arrival.
+de
+A mauve-skinned humanoid. It has four mouth-tentacles and three-fingered
+hands. Its skin rots as though it were a corpse. Its ancient robes and
+garments have decayed to rags. One prominent symbol still endures the ages on
+its primary robe, however.
+~
+act 4198914
+aff 8454330
+al 0
+bf 0
+lv 60
+sx 1
+archetype alhoon
+rnk rare
+mp death_prog 100
+mpecho CHAT Masters, I have failed you!   The Clan has been INVADED!
+~
+
+$mob
+vn 481
+nm Blackbane
+sh Blackbane
+lo Blackbane the Lich stands here motionless.
+de
+The skin of this lich has completely decayed, leaving nothing but a skeleton.
+He has been adorned with many intricate garments and rich jewelry. The weight
+of a twisted staff, carved from petrified mushrooms, is held in Blackbane's
+hand. You catch a glint off something on his face...upon closer inspection
+you realize that several of his teeth have already been replaced with
+expensive gems. Several teeth are missing, leaving empty slots. Blackbane
+moves suddenly, scaring the hell out of you.
+~
+act 1048806
+aff 40
+al 0
+bf 0
+lv 100
+sx 1
+archetype lich
+rnk boss
+
+$mob
+vn 482
+nm Anatomist
+sh Anatomist
+lo The Anatomist works here, administering to the injured.
+de
+Although a powerful necromancer, he puts his powers of death to use to heal
+his fellow coven members. He is a tall, unnaturally thin human. He heals the
+injured, and animates those who die under his care. The light color of his
+robes covers most shades of gray.
+~
+act 8589942850
+aff 168
+al 0
+bf 0
+lv 100
+sx 1
+archetype human
+rnk common
+height 190
+weight 55
+mp speech_prog bless
+if clan($n) == cob
+cast bless $n
+else
+break
+endif
+~
+mp speech_prog bye
+if clan($n) == cob
+mpecho The Anatomist waves a thin hand at you and suddenly you are outside.
+mptransfer $n 18201
+else
+break
+endif
+~
+
+$mob
+vn 483
+nm COB wizinvis guy
+sh COB wizinvis guy
+lo COB wizinvis guy
+de
+He's invis. Wizinvis.
+~
+act 65602
+aff 40
+al 0
+bf 0
+lv 100
+sx 0
+archetype script_controller
+rnk common
+mp rand_prog 100
+drop skull
+mpgoto 537
+meditate
+~
+
+$mob
+vn 484
+nm Nroba
+sh Nroba
+lo The ancient witch Nroba oversees the clan here.
+de
+Probably the only Drow you've ever seen to show true hints of old age, Nroba
+tends to what remains of the ancient coven. Nroba appears malnourished and
+unclean. She rests patiently as if waiting for something, although these old
+tunnels doubtfully see any excitement. As you enter she glances at you with
+little interest, then returns to her reclusive meditation.
+~
+act 66
+aff 40
+al 0
+bf 0
+lv 100
+sx 2
+archetype drow
+rnk common
+height 145
+weight 35
+
+$mob
+vn 485
+nm smittie smitte zombie
+sh Smittie the Zombie
+lo Smittie the Zombie lugs a chest around here.
+de
+A rotting corpse wanders aimlessly about the coven house. He is, for some
+reason, dressed in ragged clothes. A faded nametag reads 'Smittie'. An
+encumberingly large chest rests on his back.
+~
+act 64
+aff 40
+al 0
+bf 0
+lv 35
+sx 1
+archetype zombie
+rnk common
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#480
+Psionic force~
+Psionic force~
+Psionic force is here.~
+~
+5 1 8192
+~ ~ ~ 8~
+1 0 0
+A
+19 50
+A
+18 50
+
+#481
+Tentacles~
+Tentacles~
+Tentacles.~
+~
+5 1|67108864 8192
+1~ ~ ~ 12~
+1 0 0
+A
+18 50
+A
+19 50
+
+#482
+adamantite chrysanthemum~
+an adamantite chrysanthemum~
+An adamantite chrysanthemum.~
+~
+18 2 1
+480~ ~ ~ ~
+1 0 0
+
+#483
+Rights Enlightened~
+The Rights of the Enlightened~
+The Rights of the Enlightened flutter in the air.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#484
+cob Ebony Skull~
+an Ebony Skull~
+An Ebony Skull sits among the injured.~
+~
+32 0 1|16384
+~ ~ ~ ~
+50 0 0
+
+#485
+brown mushrooms~
+brown mushrooms~
+Some brown mushrooms have been smashed here.~
+~
+19 0 1
+24~ ~ ~ 0~
+1 0 0
+
+#486
+Drider's silk water skins~
+Drider's silk water skins~
+Drider's silk water skins hang here.~
+~
+17 0 1
+10~ 10~ 0~ 0~
+1 0 0
+
+#487
+Ivory Skull~
+Ivory Skull~
+An Ivory Skull rests among the rubble.~
+~
+13 0 0
+~ ~ ~ ~
+1 0 0
+
+#488
+cob black stockings~
+some black stockings~
+Some black stockings lie crumpled here.~
+~
+9 0 1|32
+~ ~ ~ ~
+1 0 0
+A
+13 150
+
+#489
+cob Drider's Silk Leggings~
+Drider's Silk Leggings~
+Drider's Silk Leggings are folded here.~
+~
+9 0 1|32
+~ ~ ~ ~
+1 0 0
+A
+19 8
+A
+5 4
+
+#490
+cob Velvet sack Coven Emblem~
+a Velvet sack with a Coven Emblem~
+A Velvet sack with a Coven Emblem has been tossed here.~
+~
+15 0 1|65536
+11~ 0~ -1~ ~
+1 0 0
+A
+19 5
+
+#491
+cob Vines Ivy~
+Vines of Ivy~
+Some Vines of Ivy are here.~
+~
+9 0 1|256
+~ ~ ~ ~
+1 0 0
+A
+19 15
+A
+13 250
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 480
+nm Through the Hidden Tunnels...
+de
+Several empty tunnels lie behind a recent collapse. Veins of ore run through
+the walls. A thick mist hangs over the fungus on the floor, obscuring your
+view. As you approach, a dark figure emerges from the shadows, eyes glowing
+in the gloom. Behind the figure stands an ancient doorway inscribed with
+countless arcane symbols.
+~
+rf 12
+st 0
+n 481
+nlo 8
+nke 482
+u 18261
+
+$room
+vn 481
+nm In the Misty Cavern
+de
+Vision in this room is minimal. You manage to discern a large sarcophagus on
+the eastern wall. A long tunnel extends to the west. The smell of rotting
+flesh is thick about this room; it seems there is no sign of life anywhere.
+The ground is, oddly enough, soft and spongy.
+~
+rf 8
+st 0
+e 482
+enm sarcophagus
+elo 1
+s 480
+slo 1
+w 488
+
+$room
+vn 482
+nm In the Lich's Lair
+de
+Beyond the sarcophagus, a secret tunnel opens into a large cavern. No fungus
+grows here and the ground is hard. Thick shadows conceal the north wall.
+Against it stands a skeletal figure in ornate robes. You recognise a lich, a
+feared and ancient undead mage. He gives no sign that he has noticed your
+intrusion.
+~
+rf 8
+st 0
+n 483
+w 481
+wnm sarcophagus
+wlo 1
+
+$room
+vn 483
+nm A Narrow Tunnel
+de
+A closer look at the northern wall of the lich's lair revealed a narrow
+tunnel leading into the blackness. For some reason you decided to see where
+it led. To your dismay, the fungi and insects are back to torment you as you
+squeeze through the passage.
+~
+rf 8
+st 0
+n 484
+s 482
+
+$room
+vn 484
+nm The Anatomist's Cavern
+de
+The Anatomist tends to the wounded in this small cavern. His patients rest
+on cots under large blankets. Magical wards keep the rodents, insects,
+fungus and other minor nuisances at bay.
+~
+rf 8
+st 0
+s 483
+w 485
+
+$room
+vn 485
+nm A Secret Tunnel
+de
+The short tunnel leads east to the Anatomist's cavern. From there, its
+entrance blends into the pattern of the stone wall. A dim light falls across
+a wooden door to the west. The walls are crumbling, the ceiling is low and
+the ground feels soft and spongy.
+~
+rf 8
+st 0
+e 484
+w 486
+wlo 1
+
+$room
+vn 486
+nm End of the Hallway
+de
+A cave-in seals the north end of this musty hallway. A corridor continues
+south. No light escapes through the cracks of the crude wooden door to the
+east. To the west, the stones seem to shift as you approach. A closer look
+reveals a door cunningly disguised as part of the wall.
+~
+rf 8
+st 0
+e 485
+elo 1
+s 487
+w 489
+wlo 1
+
+$room
+vn 487
+nm The Musty Corridor
+de
+This corridor is musty and unused. The structure has deteriorated and doesn't
+look very sturdy. There are doors leading into unknown chambers to the east
+and the west. The corridor stretches north into the darkness, and south
+towards Nroba, the ancient witch and caretaker of the coven.
+~
+rf 8
+st 0
+n 486
+e 491
+elo 1
+s 488
+w 490
+wlo 1
+
+$room
+vn 488
+nm The Coven House
+de
+A furnished stone house built into the caverns is home to the ancient Coven
+of Bone. It looks ready to collapse at any moment. Most of the passages
+leading out of this room have already fallen in. A musty corridor leads
+north and a misty cavern lies to the east. Nroba, the ancient witch, spends
+most of her time here in contemplation or meditation. Rags on the floor
+serve as a bed, and she lives on the rodents and fungus she finds here.
+~
+rf 8
+st 0
+n 487
+e 481
+
+$room
+vn 489
+nm The Library
+de
+Rows of shelves tower above you, crammed with tattered books and scrolls.
+Their subjects range from the 'History of Solace' to spells such as
+'Spiritwrack'. You could easily lose yourself among the shelves. A crude
+wooden door to the east leads back to the hallway. From the other side it
+looks just like stone.
+~
+rf 8
+st 0
+e 486
+elo 1
+
+$room
+vn 490
+nm The Summoning Chamber
+de
+This small chamber consists of nothing other than arcane symbols carved
+and etched onto the floor. The small individual symbols together form a
+pentagram when viewed from overhead. This chamber is obviously used for
+summoning - more specifically, summoning the denizens of the Lower Planes.
+~
+rf 8
+st 0
+e 487
+elo 1
+
+$room
+vn 491
+nm Storage
+de
+Even by the standards of the coven, this room is a mess. The floor has
+disappeared beneath the clutter. Anything the coven members would rather
+leave behind ends up here.
+~
+rf 8
+st 0
+w 487
+wlo 1
+
+
+$native RESETS END_NATIVE_RESETS
+D 0 480 0 2                     lock north in Through the Hidden Tunnels...
+D 0 481 2 1                     close south in In the Misty Cavern
+D 0 481 1 1                     close east in In the Misty Cavern
+D 0 482 3 1                     close west in In the Lich's Lair
+D 0 485 3 1                     close west in A Secret Tunnel
+D 0 486 1 1                     close east in End of the Hallway
+D 0 486 3 1                     close west in End of the Hallway
+D 0 487 1 1                     close east in The Musty Corridor
+D 0 487 3 1                     close west in The Musty Corridor
+D 0 489 1 1                     close east in The Library
+D 0 490 1 1                     close east in The Summoning Chamber
+D 0 491 3 1                     close west in Storage
+M 0 480 1 480                   add Ythguan the Alhoon to Through the Hidden Tunnels...
+E 0 481 0 16                        equip Tentacles (wield)
+G 0 482 0                           carry an adamantite chrysanthemum
+M 0 481 1 482                   add Blackbane to In the Lich's Lair
+M 0 482 1 484                   add Anatomist to The Anatomist's Cavern
+M 0 483 1 484                   add COB wizinvis guy to The Anatomist's Cavern
+G 0 484 0                           carry an Ebony Skull
+M 0 484 1 488                   add Nroba to The Coven House
+G 0 485 0                           carry brown mushrooms
+G 0 486 0                           carry Drider's silk water skins
+M 0 485 1 481                   add Smittie the Zombie to In the Misty Cavern
+I 487 1 488 1                   Ivory Skull to The Coven House
+S
+END_NATIVE_RESETS
+
+
+$native SHOPS END_NATIVE_SHOPS
+484 19 17 0 0 0 125 75 1 23     shop run by Nroba
+0
+END_NATIVE_SHOPS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M 480 spec_clan_guard           Ythguan the Alhoon
+M 482 spec_cast_adept           Anatomist
+M 484 spec_cast_mage            Nroba
+S
+END_NATIVE_SPECIALS
+

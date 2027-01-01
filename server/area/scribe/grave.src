@@ -1,0 +1,982 @@
+$area
+bv 0
+au Alfa
+ti Graveyard
+ls 5
+us 10
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#3600
+henry gardener~
+Henry the Gardener~
+Henry the Gardener is sitting here, looking drunk.
+~
+He is a tall but bulky man in his late fifties.  His features are worn with
+decades of hard work and his somewhat crouched expression is one of deep
+sorrow and depression.  He is haunted by a memory of a lost paradise.
+~
+64 0 350 S
+4 15 8 1d12+48 1d6+1
+0 800
+6 6 1
+< human~ common~
+MobHeight 185
+MobWeight 95
+#3601
+zombie~
+the rotting zombie~
+A rotting zombie is staggering towards you with outstretched hands.
+~
+Maggots crawl all over its decaying body.
+~
+34 512 -750 S
+4 16 5 2d6+60 1d8+2
+0 800
+8 8 1
+< zombie~ common~
+#3602
+ghoul~
+the ghastly ghoul~
+A ghastly ghoul is here.
+~
+It is a walking corpse with long fangs and long, sharp nails that most of
+resemble claws.  Its eyes are a dark yellow colour and glare hungrily at you.
+~
+34 512 -750 S
+6 15 4 2d6+72 1d10+2
+0 1500
+8 8 1
+< ghoul~ common~
+#3603
+skeleton~
+a dusty skeleton~
+A dusty skeleton lies here.
+~
+The dusty bones are almost brown.  It must have been buried for a very long
+time.
+~
+34 512 -750 S
+3 17 7 1d12+36 1d6+2
+0 600
+8 8 1
+< skeleton~ common~
+#3604
+skeleton~
+a dusty skeleton~
+A dusty skeleton lies here.
+~
+The dusty bones are almost brown.  It must have been buried for a very long
+time.
+~
+32 512 -750 S
+3 17 7 1d12+36 1d6+2
+0 600
+8 8 1
+< skeleton~ common~
+#3605
+zombie~
+the rotting zombie~
+A rotting zombie is staggering towards you with outstretched hands.
+~
+Maggots crawl all over its decaying body.
+~
+32 512 -750 S
+4 16 5 2d6+60 1d8+2
+0 800
+8 8 1
+< zombie~ common~
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#3600
+candlestick~
+a candlestick~
+A pewter candlestick is standing here.~
+~
+1 0 16385
+0~ 0~ 24~ 0~
+5 150 50
+E
+candlestick~
+It is a rather old-looking three-armed candlestick made from pewter.  Its
+candles are a yellowish white colour.
+~
+#3601
+brandy bottle~
+a brandy bottle~
+A brandy bottle is lying here.~
+~
+17 0 1
+10~ 10~ 5~ 0~
+2 50 10
+E
+brandy bottle~
+The bottle is a special 'Dragon Blood' brandy bottle.  Its neck is shaped
+like a small dragon's head.  Bottles like these are often worth a small
+amount money, even when empty.
+~
+#3602
+brandy bottle~
+a brandy bottle~
+A brandy bottle is lying here.~
+~
+17 0 1
+10~ 0~ 5~ 0~
+2 50 10
+E
+brandy bottle~
+The bottle is a special 'Dragon Blood' brandy bottle.  Its neck is shaped
+like a small dragon's head.  Bottles like these are often worth some money,
+even when empty.
+~
+#3603
+wheelbarrow~
+a wheelbarrow~
+A green-painted wheelbarrow is standing here.~
+~
+22 0 1
+0~ 0~ 0~ 0~
+100 100 100
+E
+wheelbarrow~
+It is a heavy wheelbarrow made from solid oaken planks that have been painted
+a dark, green colour.
+~
+#3604
+shovel~
+a shovel~
+A shovel is lying here.~
+~
+6 0 8193
+25~ 16~ 39~ 83~
+8 30 10
+E
+shovel~
+It is a large metal shovel with a solid wooden handle.
+~
+#3605
+rake~
+a rake~
+A rake is lying here.~
+~
+6 0 8193
+26~ 15~ 40~ 85~
+8 30 10
+E
+rake~
+It is a large metal rake with a solid wooden handle.
+~
+#3610
+skeleton~
+a dusty skeleton~
+A dusty skeleton lies here.~
+~
+12 0 1
+0~ 0~ 0~ 0~
+15 0 0
+E
+skeleton~
+The dusty bones are almost brown.  It must have been buried for a very long
+time.
+A dusty skeleton is in an excellent condition.
+~
+#3611
+amethyst gem~
+a amethyst~
+A large, beautifully polished amethyst has been left here.~
+~
+8 0 16385
+0~ 0~ 0~ 0~
+1 3000 40
+E
+amethyst~
+It has a very deep purple colour.
+~
+#3612
+pendant silver~
+a silver pendant~
+A silver pendant has been left here.~
+~
+9 0 1|4
+4~ 0~ 0~ 0~
+1 400 80
+E
+pendant silver~
+It resembles Thor's hammer and appears to be made of solid silver.
+~
+#3613
+dagger silver~
+a silver dagger~
+A long silver dagger is lying here.~
+pierce~
+5 8589934592 8193
+0~ 2~ 4~ 11~
+1 100 20
+E
+dagger silver~
+It has a long, sharp blade that is made entirely from silver.  A small rune
+has been engraved on the blade next to the hilt.
+~
+A
+19 1
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 3600
+nm A Gravel Road on the Graveyard
+de
+You are on a well-kept gravel road that leads north-south through the
+graveyard.  On both sides of the road grow dark evergreen trees.  An iron
+grate is to the north and narrow gravel paths lead east and west.
+~
+rf 0
+st 2
+an 36
+n 3129
+nde
+Through the solid iron bars you see the Concourse.
+~
+nnm grate
+nlo 1
+nke 3121
+e 3650
+ede
+The gravel path leads eastwards between the dark evergreen trees.
+~
+s 3601
+sde
+The gravel road continues southwards.
+~
+w 3606
+wde
+The gravel path leads westwards between the dark evergreen trees.
+~
+
+$room
+vn 3601
+nm A Gravel Road on the Graveyard
+de
+You are on a well-kept gravel road that leads north-south through the
+graveyard.  On both sides of the road grow dark evergreen trees.
+~
+rf 0
+st 2
+an 36
+n 3600
+nde
+The gravel road continues northwards.
+~
+s 3602
+sde
+The gravel road continues southwards.
+~
+
+$room
+vn 3602
+nm A Gravel Road on the Graveyard
+de
+You are on a well-kept gravel road that leads north-south through the
+graveyard.  On both sides of the road grow dark evergreen trees.
+~
+rf 0
+st 2
+an 36
+n 3601
+nde
+The gravel road continues northwards.
+~
+s 3603
+sde
+The gravel road continues southwards.
+~
+
+$room
+vn 3603
+nm A Gravel Road on the Graveyard
+de
+You are on a well-kept gravel road that leads north-south through the
+graveyard.  On both sides of the road grow dark evergreen trees.
+~
+rf 0
+st 2
+an 36
+n 3602
+nde
+The gravel road continues northwards.
+~
+s 3604
+sde
+The gravel road continues southwards to an open space before a small
+building.
+~
+
+$room
+vn 3604
+nm In front of the Chapel
+de
+You are on an open space before a small chapel.  A gravel road leads north
+through the graveyard and the chapel entrance is to the south.  Narrow gravel
+paths lead east and west between the evergreens.
+~
+rf 0
+st 2
+an 36
+n 3603
+nde
+The gravel road continues northwards.
+~
+e 3638
+ede
+The gravel path leads eastwards between the dark evergreen trees.
+~
+s 3405
+sde
+The chapel door is made of dark wood.
+~
+snm door
+slo 1
+w 3618
+wde
+The gravel path leads westwards between the dark evergreen trees.
+~
+
+$room
+vn 3606
+nm A Gravel Path on the Graveyard
+de
+You are on a gravel path winding its way between dark evergreen trees on
+the graveyard.  The path leads east and south.  An old tomb is here.
+~
+rf 0
+st 2
+an 36
+e 3600
+ede
+The gravel path continues eastwards towards a gravel road.
+~
+s 3608
+sde
+The gravel path continues southwards.
+~
+d 3607
+dnm tomb stone
+dlo 1
+ed tomb stone
+It is a large rectangular slab of dark grey stone that has been placed face
+up in the ground.  The name has been erased by the ravages of time.
+~
+
+$room
+vn 3607
+nm In a dusty Tomb
+de
+You are in a dark burial chamber beneath a large tombstone.
+The only exit appears to be up.
+~
+rf 9
+st 0
+an 36
+u 3606
+unm tomb stone
+ulo 1
+
+$room
+vn 3608
+nm A Gravel Path on the Graveyard
+de
+You are on a gravel path winding its way between dark evergreen trees on
+the graveyard.  The path leads north and west.  An old tomb is here.
+~
+rf 0
+st 2
+an 36
+n 3606
+nde
+The gravel path continues northwards.
+~
+w 3610
+wde
+The gravel path continues westwards.
+~
+d 3609
+dnm tomb stone
+dlo 1
+ed tomb stone
+It is a large rectangular slab of dark grey stone that has been placed face
+up in the ground.  The name has been erased by the ravages of time.
+~
+
+$room
+vn 3609
+nm In a dusty Tomb
+de
+You are in a dark burial chamber beneath a large tombstone.
+The only exit appears to be up.
+~
+rf 9
+st 0
+an 36
+u 3608
+unm tomb stone
+ulo 1
+
+$room
+vn 3610
+nm A Gravel Path on the Graveyard
+de
+You are on a gravel path winding its way between dark evergreen trees on
+the graveyard.  The path leads east and south.  An old tomb is here.
+~
+rf 0
+st 2
+an 36
+e 3608
+ede
+The gravel path continues eastwards.
+~
+s 3612
+sde
+The gravel path continues southwards.
+~
+d 3611
+dnm tomb stone
+dlo 1
+ed tomb stone
+It is a large rectangular slab of dark grey stone that has been placed face
+up in the ground.  The name has been erased by the ravages of time.
+~
+
+$room
+vn 3611
+nm In a dusty Tomb
+de
+You are in a dark burial chamber beneath a large tombstone.
+The only exit appears to be up.
+~
+rf 9
+st 0
+an 36
+u 3610
+unm tomb stone
+ulo 1
+
+$room
+vn 3612
+nm A Gravel Path on the Graveyard
+de
+You are on a gravel path winding its way between dark evergreen trees on
+the graveyard.  The path leads north and east.  A small shed is to the west.
+~
+rf 0
+st 2
+an 36
+n 3610
+nde
+The gravel path continues northwards.
+~
+e 3614
+ede
+The gravel path continues eastwards.
+~
+w 3613
+wde
+It is a small black-painted shed with a wooden door.
+~
+wnm door
+wlo 1
+
+$room
+vn 3613
+nm In a shed on the Graveyard
+de
+You are in a small shed that looks as if it is used to store all sorts of
+gardening equipment.  The only exit appears to be through a door to the east.
+~
+rf 8
+st 0
+an 36
+e 3612
+enm door
+elo 1
+
+$room
+vn 3614
+nm A Gravel Path on the Graveyard
+de
+You are on a gravel path winding its way between dark evergreen trees on
+the graveyard.  The path leads south and west.  An old tomb is here.
+~
+rf 0
+st 2
+an 36
+s 3616
+sde
+The gravel path continues southwards.
+~
+w 3612
+wde
+The gravel path continues westwards.
+~
+d 3615
+dnm tomb stone
+dlo 1
+ed tomb stone
+It is a large rectangular slab of dark grey stone that has been placed face
+up in the ground.  The name has been erased by the ravages of time.
+~
+
+$room
+vn 3615
+nm In a dusty Tomb
+de
+You are in a dark burial chamber beneath a large tombstone.
+The only exit appears to be up.
+~
+rf 9
+st 0
+an 36
+u 3614
+unm tomb stone
+ulo 1
+
+$room
+vn 3616
+nm A Gravel Path on the Graveyard
+de
+You are on a gravel path winding its way between dark evergreen trees on
+the graveyard.  The path leads north and south.  An old tomb is here.
+~
+rf 0
+st 2
+an 36
+n 3614
+nde
+The gravel path continues northwards.
+~
+s 3618
+sde
+The gravel path continues southwards.
+~
+d 3617
+dnm tomb stone
+dlo 1
+ed tomb stone
+It is a large rectangular slab of dark grey stone that has been placed face
+up in the ground.  The name has been erased by the ravages of time.
+~
+
+$room
+vn 3617
+nm In a dusty Tomb
+de
+You are in a dark burial chamber beneath a large tombstone.
+The only exit appears to be up.
+~
+rf 9
+st 0
+an 36
+u 3616
+unm tomb stone
+ulo 1
+
+$room
+vn 3618
+nm A Gravel Path on the Graveyard
+de
+You are on a gravel path winding its way between dark evergreen trees on
+the graveyard.  The path leads north and east.  An old tomb is here.
+~
+rf 0
+st 2
+an 36
+n 3616
+nde
+The gravel path continues northwards.
+~
+e 3604
+ede
+The gravel path continues eastwards towards a building of some sort.
+~
+d 3619
+dnm tomb stone
+dlo 1
+ed tomb stone
+It is a large rectangular slab of dark grey stone that has been placed face
+up in the ground.  The name has been erased by the ravages of time.
+~
+
+$room
+vn 3619
+nm In a dusty Tomb
+de
+You are in a dark burial chamber beneath a large tombstone.
+The only exit appears to be up.
+~
+rf 9
+st 0
+an 36
+u 3618
+unm tomb stone
+ulo 1
+
+$room
+vn 3638
+nm A Gravel Path on the Graveyard
+de
+You are on a gravel path winding its way between dark evergreen trees on
+the graveyard.  The path leads north and west.  An old tomb is here.
+~
+rf 0
+st 2
+an 36
+n 3640
+nde
+The gravel path continues northwards.
+~
+w 3604
+wde
+The gravel path continues westwards towards a building of some sort.
+~
+d 3639
+dnm tomb stone
+dlo 1
+ed tomb stone
+It is a large rectangular slab of dark grey stone that has been placed face
+up in the ground.  The name has been erased by the ravages of time.
+~
+
+$room
+vn 3639
+nm In a dusty Tomb
+de
+You are in a dark burial chamber beneath a large tombstone.
+The only exit appears to be up.
+~
+rf 9
+st 0
+an 36
+u 3638
+unm tomb stone
+ulo 1
+
+$room
+vn 3640
+nm A Gravel Path on the Graveyard
+de
+You are on a gravel path winding its way between dark evergreen trees on
+the graveyard.  The path leads north and south.  An old tomb is here.
+~
+rf 0
+st 2
+an 36
+n 3642
+nde
+The gravel path continues northwards.
+~
+s 3638
+sde
+The gravel path continues southwards.
+~
+d 3641
+dnm tomb stone
+dlo 1
+ed tomb stone
+It is a large rectangular slab of dark grey stone that has been placed face
+up in the ground.  The name has been erased by the ravages of time.
+~
+
+$room
+vn 3641
+nm In a dusty Tomb
+de
+You are in a dark burial chamber beneath a large tombstone.
+The only exit appears to be up.
+~
+rf 9
+st 0
+an 36
+u 3640
+unm tomb stone
+ulo 1
+
+$room
+vn 3642
+nm A Gravel Path on the Graveyard
+de
+You are on a gravel path winding its way between dark evergreen trees on
+the graveyard.  The path leads east and south.  An old tomb is here.
+~
+rf 0
+st 2
+an 36
+e 3644
+ede
+The gravel path continues eastwards.
+~
+s 3640
+sde
+The gravel path continues southwards.
+~
+d 3643
+dnm tomb stone
+dlo 1
+ed tomb stone
+It is a large rectangular slab of dark grey stone that has been placed face
+up in the ground.  The name has been erased by the ravages of time.
+~
+
+$room
+vn 3643
+nm In a dusty Tomb
+de
+You are in a dark burial chamber beneath a large tombstone.
+The only exit appears to be up.
+~
+rf 9
+st 0
+an 36
+u 3642
+unm tomb stone
+ulo 1
+
+$room
+vn 3644
+nm A Gravel Path on the Graveyard
+de
+You are on a gravel path winding its way between dark evergreen trees on
+the graveyard.  The path leads north and west.  An old tomb is here.
+~
+rf 0
+st 2
+an 36
+n 3646
+nde
+The gravel path continues northwards.
+~
+w 3642
+wde
+The gravel path continues westwards.
+~
+d 3645
+dnm tomb stone
+dlo 1
+ed tomb stone
+It is a large rectangular slab of dark grey stone that has been placed face
+up in the ground.  The name has been erased by the ravages of time.
+~
+
+$room
+vn 3645
+nm In a dusty Tomb
+de
+You are in a dark burial chamber beneath a large tombstone.
+The only exit appears to be up.
+~
+rf 9
+st 0
+an 36
+u 3644
+unm tomb stone
+ulo 1
+
+$room
+vn 3646
+nm A Gravel Path on the Graveyard
+de
+You are on a gravel path winding its way between dark evergreen trees on
+the graveyard.  The path leads south and west.  An old tomb is here.
+~
+rf 0
+st 2
+an 36
+s 3644
+sde
+The gravel path continues southwards.
+~
+w 3648
+wde
+The gravel path continues westwards.
+~
+d 3647
+dnm tomb stone
+dlo 1
+ed tomb stone
+It is a large rectangular slab of dark grey stone that has been placed face
+up in the ground.  The name has been erased by the ravages of time.
+~
+
+$room
+vn 3647
+nm In a dusty Tomb
+de
+You are in a dark burial chamber beneath a large tombstone.
+The only exit appears to be up.
+~
+rf 9
+st 0
+an 36
+u 3646
+unm tomb stone
+ulo 1
+
+$room
+vn 3648
+nm A Gravel Path on the Graveyard
+de
+You are on a gravel path winding its way between dark evergreen trees on
+the graveyard.  The path leads north and east.  An old tomb is here.
+~
+rf 0
+st 2
+an 36
+n 3650
+nde
+The gravel path continues northwards.
+~
+e 3646
+ede
+The gravel path continues eastwards.
+~
+d 3649
+dnm tomb stone
+dlo 1
+ed tomb stone
+It is a large rectangular slab of dark grey stone that has been placed face
+up in the ground.  The name has been erased by the ravages of time.
+~
+
+$room
+vn 3649
+nm In a dusty Tomb
+de
+You are in a dark burial chamber beneath a large tombstone.
+The only exit appears to be up.
+~
+rf 9
+st 0
+an 36
+u 3648
+unm tomb stone
+ulo 1
+
+$room
+vn 3650
+nm A Gravel Path on the Graveyard
+de
+You are on a gravel path winding its way between dark evergreen trees on
+the graveyard.  The path leads south and west.  An old tomb is here.
+~
+rf 0
+st 2
+an 36
+s 3648
+sde
+The gravel path continues southwards.
+~
+w 3600
+wde
+The gravel path continues westwards towards a gravel road.
+~
+d 3651
+dnm tomb stone
+dlo 1
+ed tomb stone
+It is a large rectangular slab of dark grey stone that has been placed face
+up in the ground.  The name has been erased by the ravages of time.
+~
+
+$room
+vn 3651
+nm In a dusty Tomb
+de
+You are in a dark burial chamber beneath a large tombstone.
+The only exit appears to be up.
+~
+rf 9
+st 0
+an 36
+u 3650
+unm tomb stone
+ulo 1
+
+
+$native RESETS END_NATIVE_RESETS
+*
+D 0 3129 2 2          Lock graveyard from outside
+D 0 3600 0 2          Lock graveyard from inside
+D 0 3604 2 1          Close Chapel door from outside
+D 0 3405 0 1          Close Chapel door from inside
+*
+D 0 3606 5 1          Close Tomb 3607 from outside
+D 0 3607 4 1          Close Tomb 3607 from inside
+O 0 3610 13 3607        Skeleton
+D 0 3608 5 1          Close Tomb 3609 from outside
+D 0 3609 4 1          Close Tomb 3609 from inside
+M 0 3603 5 3609        Skeleton
+D 0 3610 5 1          Close Tomb 3611 from outside
+D 0 3611 4 1          Close Tomb 3611 from inside
+M 0 3603 5 3611        Skeleton
+O 0 3613 10 3611         Silver Dagger
+D 0 3612 3 1          Close Shed from outside
+D 0 3613 1 1          Close Shed from inside
+M 0 3600 1 3613         Henry the Gardener
+G 1 3601 1000           Brandy bottle (full)
+O 0 3602 1000 3613      Brandy bottle (empty)
+O 0 3603 1 3613         Wheelbarrow
+O 0 3604 1000 3613      Shovel
+O 0 3605 1000 3613      Rake
+D 0 3614 5 1          Close Tomb 3615 from outside
+D 0 3615 4 1          Close Tomb 3615 from inside
+O 0 3610 13 3615        Skeleton
+D 0 3616 5 1          Close Tomb 3617 from outside
+D 0 3617 4 1          Close Tomb 3617 from inside
+M 0 3602 1 3617         Ghoul
+G 1 3612 1000           Silver pendant
+D 0 3618 5 1          Close Tomb 3619 from outside
+D 0 3619 4 1          Close Tomb 3619 from inside
+O 0 3610 13 3619        Skeleton
+D 0 3638 5 1          Close Tomb 3639 from outside
+D 0 3639 4 1          Close Tomb 3639 from inside
+M 0 3603 5 3639        Skeleton
+D 0 3640 5 1          Close Tomb 3641 from outside
+D 0 3641 4 1          Close Tomb 3641 from inside
+O 0 3610 13 3641        Skeleton
+D 0 3642 5 1          Close Tomb 3643 from outside
+D 0 3643 4 1          Close Tomb 3643 from inside
+O 0 3610 5 3643        Skeleton
+D 0 3644 5 1          Close Tomb 3645 from outside
+D 0 3645 4 1          Close Tomb 3645 from inside
+M 0 3601 1 3645         Zombie
+G 1 3611 1000           Amethyst
+D 0 3646 5 1          Close Tomb 3647 from outside
+D 0 3647 4 1          Close Tomb 3647 from inside
+O 0 3610 13 3647        Skeleton
+D 0 3648 5 1          Close Tomb 3649 from outside
+D 0 3649 4 1          Close Tomb 3649 from inside
+M 0 3603 5 3649        Skeleton
+D 0 3650 5 1          Close Tomb 3651 from outside
+D 0 3651 4 1          Close Tomb 3651 from inside
+*
+M 0 3604 4 3606       random wandering skeletons
+M 0 3604 4 3604
+M 0 3604 4 3612
+M 0 3604 4 3640
+M 0 3605 3 3651       random wandering zombies
+M 0 3605 3 3644
+M 0 3605 3 3638
+*
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+S
+END_NATIVE_SPECIALS
+

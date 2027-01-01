@@ -1,7 +1,5 @@
-#AREA   Dylan~   Harpy Haven~
+#AREA Dylan~ Harpy Haven~
 45 55 40 100
-
-
 
 #MOBILES
 #9101
@@ -109,8 +107,6 @@ turn towards you, feeling as though they pierce your very soul.
 < green_hag~ elite~
 #0
 
-
-
 #OBJECTS
 #9101
 winged boots~
@@ -177,8 +173,6 @@ egg~
 You have heard that roc eggs have remarkable healing powers.  Wonder if it's true?~
 #0
 
-
-
 #ROOMS
 #9101
 A fluffy white cloud~
@@ -188,17 +182,18 @@ at the end of a mountainous trail.  Above you floats another small
 cloud, with a similarly odd texture.
 ~
 91 4 5
-D4
+D 4
 There is another cloud above you.  If you jump you might make it...
 ~
 ~
 0 -1 9102
-D5
+D 5
 You see a huge pile of rocks down below.
 ~
 ~
 0 -1 18540
 S
+
 #9102
 A fluffy white cloud~
 You find yourself standing on a small cloud.  The cloud feels kind
@@ -206,17 +201,18 @@ of spongy beneath your feet.  You find it hard to see anything in
 the distance as wisps of cloud blow over your face.
 ~
 91 0 5
-D1
+D 1
 There is another cloud east of you.
 ~
 ~
 0 -1 9103
-D5
+D 5
 There is another cloud below you.
 ~
 ~
 0 -1 9101
 S
+
 #9103
 A fluffy white cloud~
 You find yourself standing on a small cloud.  The cloud feels kind
@@ -224,22 +220,23 @@ of spongy beneath your feet.  You find it hard to see anything in
 the distance as wisps of cloud blow over your face.
 ~
 91 0 5
-D0
+D 0
 You can barely make out a cloud to the north.
 ~
 ~
 0 -1 9128
-D2
+D 2
 You see a cloud somewhere south of you.
 ~
 ~
 0 -1 9104
-D3
+D 3
 You see a cloud somewhere west of you.
 ~
 ~
 0 -1 9102
 S
+
 #9104
 A fluffy white cloud~
 You find yourself standing on a small cloud.  The cloud feels kind
@@ -247,17 +244,18 @@ of spongy beneath your feet.  You find it hard to see anything in
 the distance as wisps of cloud blow over your face.
 ~
 91 0 5
-D0
+D 0
 You can barely make out a cloud to the north.
 ~
 ~
 0 -1 9103
-D1
+D 1
 There is another cloud east of you.
 ~
 ~
 0 -1 9105
 S
+
 #9105
 A fluffy white cloud~
 You find yourself standing on a small cloud.  The cloud feels kind
@@ -265,17 +263,18 @@ of spongy beneath your feet.  You find it hard to see anything in
 the distance as wisps of cloud blow over your face.
 ~
 91 0 5
-D1
+D 1
 There is another cloud east of you.
 ~
 ~
 0 -1 9106
-D3
+D 3
 You spy a tiny cloud.
 ~
 ~
 0 -1 9104
 S
+
 #9106
 A fluffy white cloud~
 You find yourself standing on a small cloud.  The cloud feels kind
@@ -283,17 +282,18 @@ of spongy beneath your feet.  You find it hard to see anything in
 the distance as wisps of cloud blow over your face.
 ~
 91 0 5
-D0
+D 0
 You can barely make out a cloud to the north.
 ~
 ~
 0 -1 9107
-D3
+D 3
 You spy a tiny cloud.
 ~
 ~
 0 -1 9105
 S
+
 #9107
 A fluffy white cloud~
 You find yourself standing on a small cloud.  The cloud feels kind
@@ -301,22 +301,23 @@ of spongy beneath your feet.  You find it hard to see anything in
 the distance as wisps of cloud blow over your face.
 ~
 91 0 5
-D1
+D 1
 There is another cloud east of you.
 ~
 ~
 0 -1 9108
-D2
+D 2
 You see a cloud somewhere south of you.
 ~
 ~
 0 -1 9106
-D5
+D 5
 There is another cloud below you.
 ~
 ~
 0 -1 9126
 S
+
 #9108
 A fluffy white cloud~
 You find yourself standing on a small cloud.  The cloud feels kind
@@ -324,17 +325,18 @@ of spongy beneath your feet.  You find it hard to see anything in
 the distance as wisps of cloud blow over your face.
 ~
 91 0 5
-D1
+D 1
 A fluffy white cloud hangs above a dark storm to the east.
 ~
 ~
 0 -1 9109
-D3
+D 3
 You spy a tiny cloud.
 ~
 ~
 0 -1 9107
 S
+
 #9109
 A fluffy white cloud~
 You find yourself standing on a small cloud.  The cloud feels kind
@@ -342,39 +344,41 @@ of spongy beneath your feet.  You find it hard to see anything in
 the distance as wisps of cloud blow over your face.
 ~
 91 0 5
-D3
+D 3
 You spy a tiny cloud.
 ~
 ~
 0 -1 9108
-D5
+D 5
 An ominous storm cloud looms below you.
 ~
 ~
 0 -1 9110
 S
+
 #9110
 An ominous storm cloud~
 You find yourself in a storm.  Lightning flashes and thunder
 crashes, making you wish you were dry and warm.
 ~
 91 1 5
-D1
+D 1
 There is a crag, high and rocky.
 ~
 ~
 0 -1 9111
-D3
+D 3
 You spy a tiny cloud.
 ~
 ~
 0 -1 9125
-D4
+D 4
 There is another cloud above you.  If you jump you might make it...
 ~
 ~
 0 -1 9109
 S
+
 #9111
 High and perilous cliff~
 You are on a high and rocky cliff.  To the west you see a huge
@@ -383,16 +387,17 @@ before the storm hits.  You think you see a narrow trail leading
 to the south.
 ~
 91 0 5
-D2
+D 2
 ~
 ~
 0 -1 9112
-D3
+D 3
 An ominous storm cloud looms to the west.
 ~
 ~
 0 -1 9110
 S
+
 #9112
 Narrow rocky trail~
 A narrow trail leads down towards the mountain and north toward the
@@ -400,30 +405,32 @@ cliff.  It seems to fade in and out as it winds up the hill.
 Obviously, it has not been maintained in years.
 ~
 91 0 5
-D0
+D 0
 ~
 ~
 0 -1 9111
-D5
+D 5
 ~
 ~
 0 -1 9113
 S
+
 #9113
 Small valley~
 You are in a lush valley full of trees and other vegetation and the
 odd carcass or two.  The trail leads south and it leads up.
 ~
 91 0 3
-D2
+D 2
 ~
 ~
 0 -1 9114
-D4
+D 4
 ~
 ~
 0 -1 9112
 S
+
 #9114
 Small valley~
 You are in a lush valley full of trees and other vegetation and the
@@ -431,16 +438,17 @@ odd carcass or three.  The trail leads north and it leads down into
 a crevasse.
 ~
 91 0 3
-D0
+D 0
 ~
 ~
 0 -1 9113
-D5
+D 5
 The crevice looks a little slippery.
 ~
 ~
 0 -1 9115
 S
+
 #9115
 Deep, slippery crevice~
 The crevice is deep and a little dim and it is hard to make your
@@ -448,20 +456,21 @@ way around.  A mist makes everything a little damp and slippery.
 Better take your time climbing through here.
 ~
 91 0 5
-D2
+D 2
 ~
 ~
 0 -1 9117
-D3
+D 3
 The mist looks thicker in this direction.
 ~
 ~
 0 -1 9116
-D4
+D 4
 ~
 ~
 0 -1 9114
 S
+
 #9116
 Incredibly slippery crevice~
 The crevice is getting more and more slippery.  You are getting
@@ -472,47 +481,50 @@ just a smooth, flat, dew-covered rock that almost resembles a
 slide ...
 ~
 91 0 5
-D1
+D 1
 The way back to safety.
 ~
 ~
 0 -1 9115
-D5
+D 5
 Only fools would dare tread here!
 ~
 ~
 0 -1 9199
 S
+
 #9117
 Steep mountainside~
 From here, you can see forever.  Clouds, birds, the forest.
 Midgaard is far, far to the west.  What a postcard perfect view!
 ~
 91 0 5
-D0
+D 0
 ~
 ~
 0 -1 9115
-D4
+D 4
 ~
 ~
 0 -1 9118
 S
+
 #9118
 Steep mountainside~
 From here, you can see forever.  Clouds, birds, the forest.
 Midgaard is far, far to the west.  What a postcard perfect view!
 ~
 91 0 5
-D1
+D 1
 ~
 ~
 0 -1 9119
-D5
+D 5
 ~
 ~
 0 -1 9117
 S
+
 #9119
 Treacherous Cliff~
 The cliff is rocky and difficult to negotiate.  One wrong slip and
@@ -520,17 +532,18 @@ you could fall and break a leg or impale yourself or something else
 nasty.
 ~
 91 0 5
-D3
+D 3
 ~
 ~
 0 -1 9118
-D4
+D 4
 Above you is an almost vertical cliff.  It looks dangerous but
 climbable.
 ~
 ~
 0 -1 9120
 S
+
 #9120
 Cliff Face~
 You are more than a little nervous climbing on this almost vertical
@@ -538,33 +551,35 @@ cliff face.  You miraculously find places to grab onto and little
 ledges to rest on.  You see a small cave here.
 ~
 91 0 5
-D1
+D 1
 A dank, dark, smelly hole.
 ~
 ~
 0 -1 9121
-D4
+D 4
 A large ledge that looks pretty safe.
 ~
 ~
 0 -1 9122
-D5
+D 5
 ~
 ~
 0 -1 9119
 S
+
 #9121
 Dank, dark, smelly hole~
 This hole must have been used as a lair or nest.  There are
 feathers and bones everywhere and the floor is covered with
 something disgusting.
 ~
-91 9|1048576 5
-D3
+91 1048585 5
+D 3
 ~
 ~
 0 -1 9120
 S
+
 #9122
 Large, sturdy ledge~
 You are on a ledge above a steep cliff face.  You can climb down
@@ -572,45 +587,48 @@ if you want, but be careful!  After viewing the scenery, you notice
 two small caves here, one north and one west.
 ~
 91 0 5
-D0
+D 0
 ~
 ~
 0 -1 9124
-D3
+D 3
 ~
 ~
 0 -1 9123
-D5
+D 5
 ~
 ~
 0 -1 9120
 S
+
 #9123
 Absolutely disgusting lair~
 The stench in here is beyond foul.  There are feathers, bones and
 rotting carcasses everywhere.  This place is absolutely gross and
 you have to strain yourself not to lose your lunch.
 ~
-91 9|1048576 5
-D1
+91 1048585 5
+D 1
 Your only hope to keep your lunch down is to head this way...
 ~
 ~
 0 -1 9122
 S
+
 #9124
 Absolutely disgusting lair~
 The stench in here is beyond foul.  There are feathers, bones and
 rotting carcasses everywhere.  This place is absolutely gross and
 you have to strain yourself not to lose your lunch.
 ~
-91 9|1048576 5
-D2
+91 1048585 5
+D 2
 Your only hope to keep your lunch down is to head this way...
 ~
 ~
 0 -1 9122
 S
+
 #9125
 A fluffy white cloud~
 You find yourself standing on a small cloud.  The cloud feels kind
@@ -618,17 +636,18 @@ of spongy beneath your feet.  You find it hard to see anything in
 the distance as wisps of cloud blow over your face.
 ~
 91 0 5
-D1
+D 1
 An ominous storm cloud looms to the east.
 ~
 ~
 0 -1 9110
-D4
+D 4
 There is another cloud above you.  If you jump you might make it...
 ~
 ~
 0 -1 9126
 S
+
 #9126
 A fluffy white cloud~
 You find yourself standing on a small cloud.  The cloud feels kind
@@ -636,27 +655,28 @@ of spongy beneath your feet.  You find it hard to see anything in
 the distance as wisps of cloud blow over your face.
 ~
 91 0 5
-D0
+D 0
 A cirrus cloud hums peacefully to itself.
 ~
 ~
 0 -1 9131
-D3
+D 3
 You spy a tiny cloud.
 ~
 ~
 0 -1 9127
-D4
+D 4
 There is another cloud above you.  If you jump you might make it...
 ~
 ~
 0 -1 9107
-D5
+D 5
 There is another cloud below you.
 ~
 ~
 0 -1 9125
 S
+
 #9127
 A fluffy white cloud~
 You find yourself standing on a small cloud.  The cloud feels kind
@@ -664,22 +684,23 @@ of spongy beneath your feet.  You find it hard to see anything in
 the distance as wisps of cloud blow over your face.
 ~
 91 0 5
-D0
+D 0
 To the north you see an angry cloud lashing out.
 ~
 ~
 0 -1 9130
-D1
+D 1
 There is another cloud east of you.
 ~
 ~
 0 -1 9126
-D4
+D 4
 There is another cloud above you.  If you jump you might make it...
 ~
 ~
 0 -1 9128
 S
+
 #9128
 A fluffy white cloud~
 You find yourself standing on a small cloud.  The cloud feels kind
@@ -687,35 +708,37 @@ of spongy beneath your feet.  You find it hard to see anything in
 the distance as wisps of cloud blow over your face.
 ~
 91 0 5
-D2
+D 2
 You see a cloud somewhere south of you.
 ~
 ~
 0 -1 9103
-D5
+D 5
 There is another cloud below you.
 ~
 ~
 0 -1 9127
 S
+
 #9129
 Sleepy little cloud~
 This cloud is peacefully snoozing away, enjoying himself.  There
 is grumpy cloud to the east and a rather shy cloud north of here.
 ~
 91 0 5
-D0
+D 0
 The cloud to the north blushes and tries to hide when you look at
 it.
 ~
 ~
 0 -1 9132
-D1
+D 1
 The cloud to the east mutters and grumbles at you.
 ~
 ~
 0 -1 9130
 S
+
 #9130
 Grumpy little cloud~
 This cloud mutters and grumbles at you.  You have to jump quickly
@@ -723,45 +746,47 @@ to avoid a lightning bolt that passes by your toe.  Your aren't
 sure but you think you hear the cloud snicker.
 ~
 91 0 5
-D1
+D 1
 A happy little cloud is humming peacefully to itself.
 ~
 ~
 0 -1 9131
-D2
+D 2
 You see a cloud somewhere south of you.
 ~
 ~
 0 -1 9127
-D3
+D 3
 A sleepy little cloud to the west yawns and rolls over.  You hear
 snoring.
 ~
 ~
 0 -1 9129
 S
+
 #9131
 Happy little cloud~
 You hear the cloud humming a little song to itself, but you can't
 figure out the song.
 ~
 91 0 5
-D0
+D 0
 There is a pure white cloud north of you.  It is snowing!
 ~
 ~
 0 -1 9136
-D2
+D 2
 You see a cloud somewhere south of you.
 ~
 ~
 0 -1 9126
-D3
+D 3
 You see an angry little cloud muttering and grumbling to itself.
 ~
 ~
 0 -1 9130
 S
+
 #9132
 Bashful little cloud~
 This cloud blushes and tries to avoid your glance as you look at
@@ -769,50 +794,52 @@ your surroundings.  You decide that overall it is a peaceful little
 cloud.
 ~
 91 0 5
-D0
+D 0
 The cloud to the north sneezes!
 ~
 ~
 0 -1 9133
-D2
+D 2
 A sleepy little cloud to the south yawns and rolls over.  You hear
 snoring.
 ~
 ~
 0 -1 9129
-D3
+D 3
 An isolated little raincloud.
 ~
 ~
 0 -1 9142
 S
+
 #9133
 Sneezing little cloud~
 The cloud is wracked with sneezes.  For a moment you think it's
 an earthquake, until you remember where you are!
 ~
 91 0 5
-D0
+D 0
 ~
 ~
 0 -1 9145
-D1
+D 1
 This cloud is, like, totally lost, you know?
 ~
 ~
 0 -1 9134
-D2
+D 2
 The cloud to the south blushes and tries to hide when you look at
 it.
 ~
 ~
 0 -1 9132
-D3
+D 3
 You see a cirrus maximus cloud.
 ~
 ~
 0 -1 9143
 S
+
 #9134
 Dopey little cloud~
 This cloud is too busy daydreaming to watch where it's going.  It
@@ -820,34 +847,36 @@ doesn't even notice you landing on it.  It looks like it couldn't
 figure its way out of an open box.
 ~
 91 0 5
-D1
+D 1
 You see a very scientific cloud.
 ~
 ~
 0 -1 9135
-D3
+D 3
 The cloud sneezes!  Yuck.
 ~
 ~
 0 -1 9133
 S
+
 #9135
 Doc-like little cloud~
 The cloud looks at you through its Lennon-like specs and examines
 you quite scientifically.
 ~
 91 0 5
-D2
+D 2
 There is a pure white cloud south of you.  It is snowing!
 ~
 ~
 0 -1 9136
-D3
+D 3
 This cloud is, like, totally lost, you know?
 ~
 ~
 0 -1 9134
 S
+
 #9136
 Snowy, white cloud~
 You shiver as you stand here.  This beautiful, fluffy, pure white
@@ -855,37 +884,39 @@ cloud is snowing.  The snow is pure and sweet as it melts in your
 mouth.  What a nifty cloud to be on.
 ~
 91 0 5
-D0
+D 0
 You see a very scientific cloud.
 ~
 ~
 0 -1 9135
-D2
+D 2
 A happy, peaceful little cloud humming to itself.
 ~
 ~
 0 -1 9131
-D3
+D 3
 ~
 ~
 0 -1 9137
 S
+
 #9137
 Cold, damp cloud~
 Your mood grows grumpy as you find yourself cold and wet from this
 dismal cloud.  You notice a rock outcropping above you.
 ~
 91 1 5
-D1
+D 1
 There is a pure white cloud east of you.  It is snowing!
 ~
 ~
 0 -1 9136
-D4
+D 4
 ~
 ~
 0 -1 9138
 S
+
 #9138
 Mysterious rock outcropping~
 This rock outcropping just seems to hang in midair.  To the north
@@ -893,16 +924,17 @@ you see a house and if you ease yourself down, you can land on a
 rather damp, dismal cloud.  The door to the house is north.
 ~
 91 0 5
-D0
+D 0
 Eerie-looking house.
 ~
 door~
 1 -1 9139
-D5
+D 5
 ~
 ~
 0 -1 9137
 S
+
 #9139
 Foyer~
 Shadows play tricks on your eyes.  Every time you think you see
@@ -911,16 +943,17 @@ there.  The place is very dark.  Even with a torch, you have
 trouble making out the room to the east.
 ~
 91 9 0
-D1
+D 1
 ~
 ~
 0 -1 9140
-D2
+D 2
 The door leads back to the rocky outcropping.
 ~
 door~
 1 -1 9138
 S
+
 #9140
 Tower~
 You are in a musty old tower.  The smell of mold and mildew is
@@ -929,15 +962,16 @@ the wind or did someone (something?) make that noise.  To the west
 is the house and there is a stairway leading up into the tower.
 ~
 91 9 0
-D3
+D 3
 ~
 ~
 0 -1 9139
-D4
+D 4
 ~
 ~
 0 -1 9141
 S
+
 #9141
 Witch's Tower~
 Here you see strange things of arcane value.  There is a cauldron in the
@@ -945,22 +979,23 @@ corner bubbling madly, belching a foul brew that must have come from Hell.
 On shelves lie jars of strange creatures you have never seen before, or
 hope to again.  A picture of a very familiar temple hangs on the east wall.
 ~
-91 1|4|8|8192 0
-D1
+91 8205 0
+D 1
 ~
 picture~
 1 -1 3001
+D 5
+~
+~
+0 -1 9140
 E
 picture~
 The picture is on the east wall.  It is highly detailed, and you
 see some people you think you recognise walking around the temple in the
 picture.
 ~
-D5
-~
-~
-0 -1 9140
 S
+
 #9142
 Suspicious little raincloud~
 On second glance, this cloud doesn't seem much like a raincloud.
@@ -968,213 +1003,225 @@ A balloon sticks out of the top and you think you hear it humming
 something like, 'Tut, tut!  It looks like rain!'
 ~
 91 0 5
-D0
+D 0
 ~
 ~
 0 -1 9143
-D1
+D 1
 A bashful little cloud that tries to avoid your notice.
 ~
 ~
 0 -1 9132
 S
+
 #9143
 Cirrus maximus cloud.~
 This cloud looks like it is of the cirrus maximus genre of clouds.
 ~
 91 0 5
-D1
+D 1
 The cloud to the east sneezes!
 ~
 ~
 0 -1 9133
-D2
+D 2
 A suspicious little raincloud with a balloon.
 ~
 ~
 0 -1 9142
 S
+
 #9144
 Raging hurricane~
 You are buffeted and knocked about by the almost godlike strength
 of the raging hurricane.  It is hard to see and hear anything.
 Your only thought is to seek refuge from the storm.
 ~
-91 1|8192 5
-D0
+91 8193 5
+D 0
 ~
 ~
 0 -1 9148
-D5
+D 5
 ~
 ~
 0 -1 9146
 S
+
 #9145
 Raging hurricane~
 You are buffeted and knocked about by the almost godlike strength
 of the raging hurricane.  It is hard to see and hear anything.
 Your only thought is to seek refuge from the storm.
 ~
-91 1|8192 5
-D2
+91 8193 5
+D 2
 You see a sneezy little cloud.
 ~
 ~
 0 -1 9133
-D3
+D 3
 ~
 ~
 0 -1 9150
-D5
+D 5
 ~
 ~
 0 -1 9148
 S
+
 #9146
 Raging hurricane~
 You are buffeted and knocked about by the almost godlike strength
 of the raging hurricane.  It is hard to see and hear anything.
 Your only thought is to seek refuge from the storm.
 ~
-91 1|8192 5
-D0
+91 8193 5
+D 0
 ~
 ~
 0 -1 9147
-D1
+D 1
 ~
 ~
 0 -1 9144
 S
+
 #9147
 Raging hurricane~
 You are buffeted and knocked about by the almost godlike strength
 of the raging hurricane.  It is hard to see and hear anything.
 Your only thought is to seek refuge from the storm.
 ~
-91 1|8192 5
-D2
-~
-~
-0 -1 9146
-D1
+91 8193 5
+D 1
 ~
 ~
 0 -1 9148
+D 2
+~
+~
+0 -1 9146
 S
+
 #9148
 Raging hurricane~
 You are buffeted and knocked about by the almost godlike strength
 of the raging hurricane.  It is hard to see and hear anything.
 Your only thought is to seek refuge from the storm.
 ~
-91 1|8192 5
-D4
-~
-~
-0 -1 9145
-D2
+91 8193 5
+D 2
 ~
 ~
 0 -1 9144
-D3
+D 3
 ~
 ~
 0 -1 9147
+D 4
+~
+~
+0 -1 9145
 S
+
 #9149
 Raging hurricane~
 You are buffeted and knocked about by the almost godlike strength
 of the raging hurricane.  It is hard to see and hear anything.
 Your only thought is to seek refuge from the storm.
 ~
-91 1|8192 5
-D0
+91 8193 5
+D 0
 ~
 ~
 0 -1 9152
-D1
+D 1
 ~
 ~
 0 -1 9150
-D5
+D 5
 You see a cumulative nimbus cloud.
 ~
 ~
 0 -1 9157
 S
+
 #9150
 Raging hurricane~
 You are buffeted and knocked about by the almost godlike strength
 of the raging hurricane.  It is hard to see and hear anything.
 Your only thought is to seek refuge from the storm.
 ~
-91 1|8192 5
-D0
+91 8193 5
+D 0
 ~
 ~
 0 -1 9151
-D1
+D 1
 ~
 ~
 0 -1 9145
-D3
+D 3
 ~
 ~
 0 -1 9149
 S
+
 #9151
 Raging hurricane~
 You are buffeted and knocked about by the almost godlike strength
 of the raging hurricane.  It is hard to see and hear anything.
 Your only thought is to seek refuge from the storm.
 ~
-91 1|8192 5
-D2
+91 8193 5
+D 2
 ~
 ~
 0 -1 9150
-D3
+D 3
 ~
 ~
 0 -1 9152
 S
+
 #9152
 Raging hurricane~
 You are buffeted and knocked about by the almost godlike strength
 of the raging hurricane.  It is hard to see and hear anything.
 Your only thought is to seek refuge from the storm.
 ~
-91 1|8192 5
-D1
+91 8193 5
+D 1
 ~
 ~
 0 -1 9151
-D2
+D 2
 ~
 ~
 0 -1 9149
-D5
+D 5
 ~
 ~
 0 -1 9153
 S
+
 #9153
 Calm cloud~
 This cloud is just outside the hurricane.  It looks like it might
 get sucked in, but you feel safe for the moment.
 ~
 91 0 5
-D3
+D 3
 ~
 ~
 0 -1 9154
-D4
+D 4
 ~
 ~
 0 -1 9152
 S
+
 #9154
 Mountainside~
 You find yourself on the side of a huge granite mountain.  The air
@@ -1183,15 +1230,16 @@ is no plant life beyond moss and lichen in this lonely, barren
 place.
 ~
 91 0 5
-D1
+D 1
 ~
 ~
 0 -1 9153
-D3
+D 3
 ~
 ~
 0 -1 9155
 S
+
 #9155
 Mountainside~
 You find yourself on the side of a huge granite mountain.  The air
@@ -1200,69 +1248,74 @@ is no plant life beyond moss and lichen in this lonely, barren
 place.
 ~
 91 0 5
-D1
+D 1
 ~
 ~
 0 -1 9154
-D4
+D 4
 ~
 ~
 0 -1 9156
 S
+
 #9156
 Roc's Nest~
 You are standing in a nest.  It is huge, at least two spear-lengths
 wide.  Better hope mom isn't around!
 ~
 91 0 5
-D5
+D 5
 ~
 ~
 0 -1 9155
 S
+
 #9157
 Cumulative nimbus cloud.~
 This cloud looks like it belongs to the phylum of cumulative nimbus clouds.
 ~
 91 0 5
-D2
+D 2
 ~
 ~
 0 -1 9159
-D3
+D 3
 ~
 ~
 0 -1 9158
-D4
+D 4
 ~
 ~
 0 -1 9149
 S
+
 #9158
 Dark hidden cloud~
 This cloud looks like the perfect place to hide and rest.
 ~
-91 1|4|1024|65536 5
-D1
+91 66565 5
+D 1
 ~
 ~
 0 -1 9157
 S
+
 #9159
 Yet another cloud~
 You find yourself in yet another cloud.  Will the madness never
 end?  There is a rope ladder leading up.
 ~
 91 0 5
-D0
+D 0
 ~
 ~
 0 -1 9157
-D4
+D 4
 ~
 ~
 0 -1 9160
 S
+
 #9160
 Front gate~
 There is a gate here.  It is huge, towering over you.  It creaks
@@ -1270,17 +1323,18 @@ as it sways in the breeze.  To the south you see a huge lawn.
 There is a rope ladder leading down.
 ~
 91 4 2
-D2
+D 2
 You see a huge lawn.
 ~
 ~
 0 -1 9161
-D5
+D 5
 There is a rope ladder leading down.
 ~
 ~
 0 -1 9159
 S
+
 #9161
 Lawn~
 The lawn seems to stretch and stretch to the south and to the west.
@@ -1288,19 +1342,20 @@ North of you is a gate.  The grass is emerald green and luscious,
 obviously well cared for.
 ~
 91 0 2
-D0
+D 0
 ~
 ~
 0 -1 9160
-D2
+D 2
 ~
 ~
 0 -1 9163
-D3
+D 3
 ~
 ~
 0 -1 9162
 S
+
 #9162
 Croquet game~
 A croquet game has been set up and carelessly left out.  Whoever
@@ -1308,15 +1363,16 @@ was playing blue was in the lead before they quit.  Benches have
 been set up for spectators and players to enjoy themselves.
 ~
 91 0 2
-D1
+D 1
 ~
 ~
 0 -1 9161
-D2
+D 2
 ~
 ~
 0 -1 9164
 S
+
 #9163
 Huge, gorgeous fountain~
 An enormous golden fountain is here.  You see swans, angels,
@@ -1324,15 +1380,16 @@ gryphons and a host of other creatures in the fountain.  The
 fountain empties into a huge pool that looks quite inviting.
 ~
 91 0 2
-D0
+D 0
 ~
 ~
 0 -1 9161
-D3
+D 3
 ~
 ~
 0 -1 9164
 S
+
 #9164
 Patio~
 A huge patio overlooks the lawn area.  There are enough tables and
@@ -1341,19 +1398,20 @@ expensive, tasteful and elegant.  Stairs lead up to the main
 house.
 ~
 91 0 2
-D0
+D 0
 ~
 ~
 0 -1 9162
-D1
+D 1
 ~
 ~
 0 -1 9163
-D4
+D 4
 ~
 ~
 0 -1 9165
 S
+
 #9165
 Long stairway~
 This stairway is suspended on clouds.  It leads from the house to
@@ -1361,15 +1419,16 @@ the front lawn.  The banisters are made of ornate gold and silver
 inlays.
 ~
 91 0 2
-D4
+D 4
 ~
 ~
 0 -1 9166
-D5
+D 5
 ~
 ~
 0 -1 9164
 S
+
 #9166
 Front door~
 You stand at the front door of an immense, sprawling mansion made
@@ -1377,54 +1436,57 @@ of granite and marble.  The door is at least 10 feet high and is
 made of oak.
 ~
 91 0 2
-D1
+D 1
 ~
 ~
 0 -1 9173
-D2
+D 2
 You see an ornate oak door.
 ~
 oak door~
 2 -1 9177
-D3
+D 3
 ~
 ~
 0 -1 9167
-D5
+D 5
 ~
 ~
 0 -1 9165
 S
+
 #9167
 Lawn northwest of house~
 You stand just outside the northwest corner of the house.  You try
 to peek in a window, but it is a little too high to see anything.
 ~
 91 0 2
-D1
+D 1
 ~
 ~
 0 -1 9166
-D2
+D 2
 ~
 ~
 0 -1 9168
 S
+
 #9168
 Lawn west of house~
 You stand just outside the west side of the house.  You try to
 peek in a window, but it is a little too high to see anything.
 ~
 91 0 2
-D0
+D 0
 ~
 ~
 0 -1 9167
-D2
+D 2
 ~
 ~
 0 -1 9169
 S
+
 #9169
 Lawn southwest of house~
 You stand just outside the southwest corner of the house.  You try
@@ -1432,93 +1494,99 @@ to peek in a window, but it is a little too high to see anything.  A cool draugh
 the grass at your feet.
 ~
 91 0 2
-D0
+D 0
 ~
 ~
 0 -1 9168
-D1
+D 1
 ~
 ~
 0 -1 9170
-D5
+D 5
 ~
 ~
 0 -1 9174
 S
+
 #9170
 Lawn south of house~
 You stand just outside the south side of the house.  You try to
 peek in a window, but it is a little too high to see anything.
 ~
 91 0 2
-D1
+D 1
 ~
 ~
 0 -1 9171
-D3
+D 3
 ~
 ~
 0 -1 9169
 S
+
 #9171
 Lawn southeast of house~
 You stand just outside the southeast corner of the house.  You try
 to peek in a window, but it is a little too high to see anything.
 ~
 91 0 2
-D0
+D 0
 ~
 ~
 0 -1 9172
-D3
+D 3
 ~
 ~
 0 -1 9170
 S
+
 #9172
 Lawn east of house~
 You stand just outside the east side of the house.  You try to
 peek in a window, but it is a little too high to see anything.
 ~
 91 0 2
-D0
+D 0
 ~
 ~
 0 -1 9173
-D2
+D 2
 ~
 ~
 0 -1 9171
 S
+
 #9173
 Lawn northeast of house.~
 You stand just outside the northeast corner of the house.  You try
 to peek in a window, but it is a little too high to see anything.
 ~
 91 0 2
-D2
+D 2
 ~
 ~
 0 -1 9172
-D3
+D 3
 ~
 ~
 0 -1 9166
 S
+
 #9174
 Dirty, dusty tunnel~
 A dirty, dusty tunnel leads east.  A shaft opens onto the lawn above.
 ~
 91 9 0
-D1
+D 1
 ~
 ~
 0 -1 9175
-D4
+D 4
 ~
 ~
 0 -1 9169
 S
+
 #9175
 Basement~
 This seems like your average basement.  Old Christmas decorations,
@@ -1526,15 +1594,16 @@ suitcases, bicycles litter your way.  You hear the squeaking of
 rats in the corners.
 ~
 91 9 0
-D0
+D 0
 ~
 ~
 0 -1 9176
-D3
+D 3
 ~
 ~
 0 -1 9174
 S
+
 #9176
 Bottom of the stairs~
 You stand at the bottom of a long staircase leading up to the main
@@ -1542,15 +1611,16 @@ house.  To the south you can barely make out the accumulated
 clutter gathered throughout the years.
 ~
 91 9 0
-D2
+D 2
 ~
 ~
 0 -1 9175
-D4
+D 4
 ~
 ~
 0 -1 9177
 S
+
 #9177
 Foyer~
 "Magnificent" does not even begin to describe the foyer.  Lavishly
@@ -1561,24 +1631,25 @@ tastefully placed in ideal spots.  The door is at least 10 feet
 high and is made of oak.
 ~
 91 8 0
-D0
+D 0
 You see an ornate oak door.
 ~
 oak door~
 2 -1 9166
-D1
+D 1
 ~
 ~
 0 -1 9183
-D3
+D 3
 ~
 ~
 0 -1 9178
-D5
+D 5
 ~
 ~
 0 -1 9176
 S
+
 #9178
 Elegant hallway~
 You are in a long, sprawling hallway connecting the eastern and
@@ -1586,19 +1657,20 @@ western wings of the house.  There are several chairs and sofas in
 the hallway and some gorgeous, handwoven drapes.
 ~
 91 8 0
-D1
+D 1
 ~
 ~
 0 -1 9177
-D2
+D 2
 ~
 ~
 0 -1 9179
-D3
+D 3
 ~
 ~
 0 -1 9180
 S
+
 #9179
 Library~
 You are overwhelmed by the sheer number of books here.  The
@@ -1607,11 +1679,12 @@ even above the doorway.  There are chairs for sitting and reading
 and a desk for more intense studies.
 ~
 91 8 0
-D0
+D 0
 ~
 ~
 0 -1 9178
 S
+
 #9180
 Arboretum~
 A small indoor garden so that the residents don't have to go
@@ -1619,15 +1692,16 @@ outside to enjoy plants and commune with nature.  There are several
 trees, a small pond and flowers of every kind.
 ~
 91 12 0
-D1
+D 1
 ~
 ~
 0 -1 9178
-D2
+D 2
 ~
 ~
 0 -1 9181
 S
+
 #9181
 Western tower~
 You are in the bottom part of a tower.  A draft brings a chill to
@@ -1637,15 +1711,16 @@ you see that the window is closed.  An old, wooden staircase leads
 up into darkness.
 ~
 91 8 0
-D0
+D 0
 ~
 ~
 0 -1 9180
-D4
+D 4
 ~
 ~
 0 -1 9182
 S
+
 #9182
 Western tower~
 The tower creaks and groans, almost as if it were muttering to
@@ -1655,11 +1730,12 @@ to it.  You are surprised that you can't detect any dust or dirt,
 although there are a couple of cobwebs in the corner.
 ~
 91 9 0
-D5
+D 5
 ~
 ~
 0 -1 9181
 S
+
 #9183
 Elegant hallway~
 You are in a long, sprawling hallway connecting the eastern and
@@ -1667,19 +1743,20 @@ western wings of the house.  There are several chairs and sofas in
 the hallway and some gorgeous, handwoven drapes.
 ~
 91 8 0
-D1
+D 1
 ~
 ~
 0 -1 9185
-D3
-~
-~
-0 -1 9177
-D2
+D 2
 ~
 ~
 0 -1 9184
+D 3
+~
+~
+0 -1 9177
 S
+
 #9184
 Conservatory~
 Here was the rehearsal and recital room for the residents of the
@@ -1687,11 +1764,12 @@ estate.  There is a Steinway piano in the corner and various gilded
 instruments are on display in a glass cabinet.
 ~
 91 8 0
-D0
+D 0
 ~
 ~
 0 -1 9183
 S
+
 #9185
 Office~
 You find yourself in a lavish office.  The desk is absolutely huge,
@@ -1700,15 +1778,16 @@ mother of pearl.  A grandfather clock towers over the room,
 mechanically ticking and tocking the hours away.
 ~
 91 8 0
-D2
+D 2
 ~
 ~
 0 -1 9186
-D3
+D 3
 ~
 ~
 0 -1 9183
 S
+
 #9186
 Eastern tower~
 You are in the bottom part of a tower.  A draft brings a chill to
@@ -1718,15 +1797,16 @@ you see that the window is closed.  An old, wooden staircase leads
 up into darkness.
 ~
 91 8 0
-D0
+D 0
 ~
 ~
 0 -1 9185
-D4
+D 4
 ~
 ~
 0 -1 9187
 S
+
 #9187
 Eastern tower~
 The tower creaks and groans, almost as if it were muttering to
@@ -1736,11 +1816,12 @@ to it.  You are surprised that you can't detect any dust or dirt,
 although there are a couple of cobwebs in the corner.
 ~
 91 9 0
-D5
+D 5
 ~
 ~
 0 -1 9186
 S
+
 #9199
 Mid-Air~
 You slide down the moisture-covered rock, gaining speed as you
@@ -1754,10 +1835,7 @@ foolish hide.  Next time, pay attention!
 S
 #0
 
-
-
 #RESETS
-
 D 1 9138 0 1            ; To Foyer Close North
 D 1 9139 2 1            ; Foyer Close South
 R 0 9144 6
@@ -1827,14 +1905,10 @@ G 1 9101 20                     winged boots
 D 0 9141 1 1
 S
 
-
-
 #SPECIALS
 M  9102 spec_breath_gas
 M  9104 spec_cast_mage
 M  9107 spec_cast_undead
 S
-
-
 
 #$

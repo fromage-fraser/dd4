@@ -1,4 +1,4 @@
-#AREA   Madboy/Jammer~ Temple of Mrinthas~
+#AREA Madboy/Jammer~ Temple of Mrinthas~
 35 50 0 100
 
 #MOBILES
@@ -175,7 +175,6 @@ claws.
 
 < guardian_daemon~ elite~
 #0
-
 
 #OBJECTS
 #13001
@@ -639,7 +638,6 @@ A small, golden key rests here.~
 A
 12 50
 #0
-
 
 #ROOMS
 #13001
@@ -1903,7 +1901,6 @@ D5
 S
 #0
 
-
 #RESETS
 *
 *
@@ -2165,11 +2162,9 @@ D 1 13072 4 2                      ; Junction lock up
 *
 S
 
-
 #SHOPS
 13007 5 9 2 4 8 150 50 0 23               (local temple shopkeeper)
 0
-
 
 #SPECIALS
 M  13002 spec_guard                 An undead Temple Guard
@@ -2182,7 +2177,4 @@ M  13010 spec_guard                        Ready Temple Guards
 M  13011 spec_guard                        Ready Temple Sergeant
 S
 
-
 #$
-
-

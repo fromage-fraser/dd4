@@ -1,0 +1,1031 @@
+$area
+bv 0
+au Brutus
+ti The Arena
+ls -2
+us -2
+le 0
+ue 100
+
+
+$room
+vn 14200
+nm Path to the Arena
+de
+You stand on a stone path that leads to the Arena.  All around there is
+waste.  Withered trees hang bent beside the path and there is no sound apart
+from your footsteps.  The path extends to the west toward a large black
+building with no windows.  As you head toward the building a scream of agony
+echoes across the wasteland.
+~
+rf 32780
+st 0
+w 14246
+wde
+A huge black building.
+~
+
+$room
+vn 14201
+nm Junction
+de
+An entrance-way leads to a bridge just to the east.  The bridge runs over a
+moat of acid that surrounds a square battlefield.  You can head east across
+the bridge or north-south along a red hallway.
+~
+rf 32776
+st 0
+n 14202
+nde
+A red hallway.
+~
+e 14225
+ede
+A wooden bridge.
+~
+s 14224
+sde
+A red hallway.
+~
+
+$room
+vn 14202
+nm Hall of the Magi
+de
+You stand in a red hallway.  On both sides of the hall there is a picture
+depicting a battle scene.  Looking closer you see a mage conjure a
+fireball and hurl it at a gigantic warrior, whose scorched body lies
+before the mage. The mural has many slashes and claw marks on it from
+obviously angry warriors who feel outrage at this sight.
+~
+rf 32776
+st 0
+n 14203
+nde
+A red hallway.
+~
+s 14201
+sde
+An intersection.
+~
+
+$room
+vn 14203
+nm Hall of the Magi
+de
+You stand in a red hallway.  On both sides of the hall there is a picture
+depicting a battle scene.  Looking closer you see a mage conjure a
+fireball and hurl it at a gigantic warrior, whose scorched body lies
+before the mage. The mural has many slashes and claw marks on it from
+obviously angry warriors who feel outrage at this sight.
+~
+rf 32776
+st 0
+n 14204
+nde
+A corner
+~
+s 14202
+sde
+A red hallway.
+~
+
+$room
+vn 14204
+nm Corner
+de
+You stand on a corner in the Castle of Death.  Looking both south and east,
+the hall extends as far as you can see.  You sense another presence here, and
+hear death cries echo through the castle.  The only way out is to kill or be
+killed.
+~
+rf 32776
+st 0
+e 14205
+ede
+A white hallway.
+~
+s 14203
+sde
+A red hallway.
+~
+
+$room
+vn 14205
+nm Hallway of the Holy
+de
+This hall seems to commemorate the victories of the most holy of clerics.
+A painting is etched here on the wall.  It depicts a fight between the
+great Cleric Vyana and a huge giant warrior.  The warrior is surrounded by
+a pink aura, and the cleric by a white aura.  The giant seems scorched,
+probably by a column of flame called to earth by the cleric.  Vyana with
+her huge mace is now finishing off the giant with a strike to the crotch.
+~
+rf 32776
+st 0
+e 14206
+ede
+A white hallway.
+~
+w 14204
+wde
+A corner
+~
+
+$room
+vn 14206
+nm Hallway of the Holy
+de
+This hall seems to commemorate the victories of the most holy of clerics.
+A painting is etched here on the wall.  It depicts a fight between the
+great Cleric Vyana and a huge giant warrior.  The warrior is surrounded by
+a pink aura, and the cleric by a white aura.  The giant seems scorched,
+probably by a column of flame called to earth by the cleric.  Vyana with
+her huge mace is now finishing off the giant with a strike to the crotch.
+~
+rf 32776
+st 0
+e 14207
+ede
+An intersection
+~
+w 14205
+wde
+A white hallway.
+~
+
+$room
+vn 14207
+nm Junction
+de
+An entrance-way leads to a bridge just to the south.  The bridge runs over a
+moat of acid that surrounds a square battlefield.  You can head south across
+the bridge or west-east along a white hallway.
+~
+rf 32776
+st 0
+e 14208
+ede
+A white hallway.
+~
+s 14230
+sde
+A wooden bridge.
+~
+w 14206
+wde
+A white hallway.
+~
+
+$room
+vn 14208
+nm Hallway of the Holy
+de
+You stand in a white hallway dedicated to the gallant clerics who have
+triumphed in this hell-hole.  Depicted on the wall is a battle of magic.
+A human cleric and an elven mage exchange spells from across a large square
+surrounded by a green liquid.  The mage is down on one knee clutching his
+chest as a harm spell rips through him.  The fireball he has just sent
+injures the cleric, but the white aura that surrounds him prevents much of
+the damage.
+~
+rf 32776
+st 0
+e 14209
+ede
+A white hallway.
+~
+w 14207
+wde
+An intersection.
+~
+
+$room
+vn 14209
+nm Hallway of the Holy
+de
+You stand in a white hallway dedicated to the gallant clerics who have
+triumphed in this hell-hole.  Depicted on the wall is a battle of magic.
+A human cleric and an elven mage exchange spells from across a large square
+surrounded by a green liquid.  The mage is down on one knee clutching his
+chest as a harm spell rips through him.  The fireball he has just sent
+injures the cleric, but the white aura that surrounds him prevents much of
+the damage.
+~
+rf 32776
+st 0
+e 14210
+ede
+A corner.
+~
+w 14208
+wde
+A white hallway.
+~
+
+$room
+vn 14210
+nm Corner
+de
+You stand on a corner in the Castle of Death.  Looking both south and west,
+the hall extends as far as you can see.  You sense another presence here, and
+hear death cries echo through the castle.  The only way out is to kill or be
+killed.
+~
+rf 32776
+st 0
+s 14211
+sde
+A blue hallway.
+~
+w 14209
+wde
+A white hallway.
+~
+
+$room
+vn 14211
+nm Hallway of the Warrior
+de
+You stand in a blue hall dedicated to the legendary warriors who have
+overcome immense obstacles and triumphed in this Castle of Death.  A massive
+mural covers the wall here and to the north.  It shows a great battle
+between a group of warriors and magic-users.  Fireballs leap from one magic
+user's hand just as he is slain by a fighter dressed in obsidian.  Another
+fighter dressed in mithril slays a cleric whose column of flame shoots down
+from the Heavens above.  It seems the fighters are winning this war.
+~
+rf 32776
+st 0
+n 14210
+nde
+A corner
+~
+s 14212
+sde
+A blue hallway.
+~
+
+$room
+vn 14212
+nm Hallway of the Warrior
+de
+You stand in a blue hall dedicated to the legendary warriors who have
+overcome immense obstacles and triumphed in this Castle of Death.  A massive
+mural covers the wall here and to the north.  It shows a great battle
+between a group of warriors and magic-users.  Fireballs leap from one magic
+user's hand just as he is slain by a fighter dressed in obsidian.  Another
+fighter dressed in mithril slays a cleric whose column of flame shoots down
+from the Heavens above.  It seems the fighters are winning this war.
+~
+rf 32776
+st 0
+n 14211
+nde
+A blue hallway.
+~
+s 14213
+sde
+An intersection
+~
+
+$room
+vn 14213
+nm Four-way Junction
+de
+The blue hallway runs north and south.  To the west, a wooden bridge
+crosses the acid moat to the battlefield.  A dark tunnel leads east to the
+sign at the Arena entrance.
+~
+rf 32776
+st 0
+n 14212
+nde
+A blue hallway.
+~
+e 14247
+ede
+A dark tunnel.
+~
+s 14214
+sde
+A blue hallway.
+~
+w 14229
+wde
+A wooden bridge.
+~
+
+$room
+vn 14214
+nm Hallway of the Warrior
+de
+You stand in a blue hall dedicated to the legendary warriors who have
+overcome immense obstacles and triumphed in this Castle of Death.  A huge
+mural covers the wall, depicting a battle between three magic-users and a
+solitary dwarven warrior.  The fighter wields a large two-headed axe, and
+systematically slays the magic-users whilst taking damage from their
+fireballs.  This mural seems to be blackened, probably from a magic-user's
+fireball trying to erase this obviously embarrassing scene.
+~
+rf 32776
+st 0
+n 14213
+nde
+An intersection
+~
+s 14215
+sde
+A blue hallway.
+~
+
+$room
+vn 14215
+nm Hallway of the Warrior
+de
+You stand in a blue hall dedicated to the legendary warriors who have
+overcome immense obstacles and triumphed in this Castle of Death.  A huge
+mural covers the wall, depicting a battle between three magic-users and a
+solitary dwarven warrior.  The fighter wields a large two-headed axe, and
+systematically slays the magic-users whilst taking damage from their
+fireballs.  This mural seems to be blackened, probably from a magic-user's
+fireball trying to erase this obviously embarrassing scene.
+~
+rf 32776
+st 0
+n 14214
+nde
+A blue hallway.
+~
+s 14216
+sde
+A corner.
+~
+
+$room
+vn 14216
+nm Corner
+de
+You stand on a corner in the Castle of Death.  Looking both north and west,
+the hall extends as far as you can see.  You sense another presence here,
+and hear death cries echo through the castle.  The only way out is to kill or
+be killed.
+~
+rf 32776
+st 0
+n 14215
+w 14217
+
+$room
+vn 14217
+nm Hallway of the Cunning
+de
+You are standing in a pitch-black hallway dedicated to the great thieves who
+have triumphed in this castle.  The mural on this wall shows Venom's epic
+battle with the great ogre warrior Hothu.  Having injured Hothu with his
+backstab, Venom dodges the attacks of the larger slower warrior, tiring him
+and leaving him open for the finishing blows of the swift thief.  All
+thieves throughout the land pay tribute to this great battle as it proves
+that the cunning and swift can outdo the strong.
+~
+rf 32777
+st 0
+e 14216
+ede
+A corner.
+~
+w 14218
+
+$room
+vn 14218
+nm Hallway of the Cunning
+de
+You are standing in a pitch-black hallway dedicated to the great thieves who
+have triumphed in this castle.  The mural on this wall shows Venom's epic
+battle with the great ogre warrior Hothu.  Having injured Hothu with his
+backstab, Venom dodges the attacks of the larger slower warrior, tiring him
+and leaving him open for the finishing blows of the swift thief.  All
+thieves throughout the land pay tribute to this great battle as it proves
+that the cunning and swift can outdo the strong.
+~
+rf 32777
+st 0
+e 14217
+w 14219
+
+$room
+vn 14219
+nm Junction
+de
+An entrance-way leads to a bridge just to the north.  The bridge runs over a
+moat of acid that surrounds a square battlefield.  You can head north across
+the bridge or west-east along a black hallway.
+~
+rf 32777
+st 0
+n 14233
+nde
+A wooden bridge.
+~
+e 14218
+w 14220
+
+$room
+vn 14220
+nm Hallway of the Cunning
+de
+You are standing in a pitch-black hallway dedicated to the great thieves
+who have triumphed in this castle.  Casting your light upon the walls you
+see a large mural of how Jonty the Sly triumphed over two magic-users by
+swiftly placing his twin daggers in their backs simultaneously.  The
+detail of the painting is exquisite, and you take note of the pain shown
+on both magic-users' faces.
+~
+rf 32777
+st 0
+e 14219
+w 14221
+
+$room
+vn 14221
+nm Hallway of the Cunning
+de
+You are standing in a pitch-black hallway dedicated to the great thieves
+who have triumphed in this castle.  Casting your light upon the walls you
+see a large mural of how Jonty the Sly triumphed over two magic-users by
+swiftly placing his twin daggers in their backs simultaneously.  The
+detail of the painting is exquisite, and you take note of the pain shown
+on both magic-users' faces.
+~
+rf 32777
+st 0
+e 14220
+w 14222
+wde
+A corner
+~
+
+$room
+vn 14222
+nm The Corner
+de
+You stand on a corner in the Castle of Death.  Looking both north and
+east, the hall extends as far as you can see.  You sense another presence
+here, and hear death cries echo through the castle.  The only way out is
+to kill or be killed.
+~
+rf 32776
+st 0
+n 14223
+nde
+A red hallway.
+~
+e 14221
+
+$room
+vn 14223
+nm Hall of the Magi
+de
+You stand in a red hallway.  A tremendous multicoloured picture is spread
+across the wall here and just to the south.  It depicts a battle between
+two magic-users, one a cleric, the other a mage.  The mage's hands are
+spread wide and from them issues a spray of many colours, which strikes
+the cleric, sending him sprawling onto the ground.  The cleric's eyes are
+black, blinded by the powerful mage, who seems to be enjoying the pain he
+is inflicting upon the cleric.
+~
+rf 32776
+st 0
+n 14224
+nde
+A red hallway.
+~
+s 14222
+sde
+A corner.
+~
+
+$room
+vn 14224
+nm Hall of the Magi
+de
+You stand in a red hallway.  A tremendous multicoloured picture is spread
+across the wall here and just to the south.  It depicts a battle between
+two magic-users, one a cleric, the other a mage.  The mage's hands are
+spread wide and from them issues a spray of many colours, which strikes
+the cleric, sending him sprawling onto the ground.  The cleric's eyes are
+black, blinded by the powerful mage, who seems to be enjoying the pain he
+is inflicting upon the cleric.
+~
+rf 32776
+st 0
+n 14201
+nde
+An intersection.
+~
+s 14223
+sde
+A red hallway.
+~
+
+$room
+vn 14225
+nm Wooden Bridge
+de
+You stand on a wooden bridge.  It runs over a stream of acid that
+completely encircles a square battlefield to the east.  Looking down, you
+notice the thick green acid slowly consuming a corpse.  The acid hisses
+and a cloud of green smoke rises from the corpse, burning your eyes and
+throat.  You can proceed to the east to meet your maker, or back to the
+junction to the west.
+~
+rf 32768
+st 1
+e 14226
+ede
+The Arena.
+~
+w 14201
+wde
+An intersection.
+~
+
+$room
+vn 14226
+nm The Arena
+de
+You stand in the arena of this mighty castle.  Many a battle has been
+fought on this very ground.  The dirt beneath your feet is stained dark
+red and littered with bones.  The odd weapon can be seen as well as many
+corpses and limbs...  Just before you lie the smoking remains of a
+warrior, burnt to a crisp by a magic-user's fireball.
+~
+rf 32768
+st 2
+n 14237
+nde
+The Arena.
+~
+e 14227
+ede
+The centre of the Arena.
+~
+s 14234
+sde
+The Arena.
+~
+w 14225
+wde
+A wooden bridge
+~
+
+$room
+vn 14227
+nm Centre of the Arena
+de
+You stand in the arena of this mighty castle.  Many a battle has been
+fought on this very ground.  The dirt beneath your feet is stained dark
+red and littered with bones.  The odd weapon can be seen as well as many
+corpses and limbs...  In front of you lie the two halves of a body cleaved
+apart by a blow of immense strength.  In the centre of this arena you see
+a ladder leading down into a dark hole.
+~
+rf 32768
+st 2
+n 14231
+nde
+The Arena.
+~
+e 14228
+ede
+The Arena.
+~
+s 14232
+sde
+The Arena.
+~
+w 14226
+wde
+The Arena.
+~
+d 14239
+dde
+Too dark to tell, but it stinks down there.
+~
+
+$room
+vn 14228
+nm The Arena
+de
+You stand in the arena of this mighty castle.  Many a battle has been fought
+on this very ground.  Looking around the dirt beneath your feet has been
+stained a dark red, and many bones lie scattered around.  The odd weapon can
+be seen as well as many corpses and limbs...  Lying in a heap on the ground
+are the remains of a warrior with a dagger still lodged in his back.
+~
+rf 32768
+st 2
+n 14236
+nde
+The Arena.
+~
+e 14229
+ede
+A wooden bridge
+~
+s 14235
+sde
+The Arena.
+~
+w 14227
+wde
+The centre of the arena.
+~
+
+$room
+vn 14229
+nm Wooden Bridge
+de
+You stand on a wooden bridge.  It runs over a stream of acid that
+completely encircles a square battlefield to the west.  Looking down, you
+notice a human skull bobbing up and down in the green liquid.  You can
+proceed to the west to meet your maker, or back to the junction to the
+east.
+~
+rf 32768
+st 1
+e 14213
+ede
+An intersection.
+~
+w 14228
+wde
+The Arena.
+~
+
+$room
+vn 14230
+nm Wooden Bridge
+de
+You stand on a wooden bridge.  It runs over a stream of acid that
+completely encircles a square battlefield to the south.  Looking down, you
+see the blade of a long sword float by.  You can proceed to the south to
+meet your maker, or back to the junction to the north.
+~
+rf 32768
+st 1
+n 14207
+nde
+An intersection.
+~
+s 14231
+sde
+The Arena.
+~
+
+$room
+vn 14231
+nm The Arena
+de
+You stand in the arena of this mighty castle.  Many a battle has been
+fought on this very ground.  The dirt beneath your feet is stained dark
+red and littered with bones.  The odd weapon can be seen as well as many
+corpses and limbs...  Your stomach turns as you trip over a body, half of
+which has been eaten away by a blast of acid.
+~
+rf 32768
+st 2
+n 14230
+nde
+A wooden bridge.
+~
+e 14236
+ede
+The Arena.
+~
+s 14227
+sde
+The centre of the arena.
+~
+w 14237
+wde
+The Arena.
+~
+
+$room
+vn 14232
+nm The Arena
+de
+You stand in the arena of this mighty castle.  Many a battle has been fought
+on this very ground.  Looking around the dirt beneath your feet has been
+stained a dark red, and many bones lie scattered around.  The odd weapon can
+be seen as well as many corpses and limbs...  There is a black crispy
+substance lying at your feet surrounded by a lot of armor.  It seems some poor
+warrior has been disintegrated.
+~
+rf 32768
+st 2
+n 14227
+nde
+The centre of the arena.
+~
+e 14235
+ede
+The Arena.
+~
+s 14233
+sde
+A wooden bridge
+~
+w 14234
+wde
+The Arena.
+~
+
+$room
+vn 14233
+nm Wooden Bridge
+de
+You stand on a wooden bridge.  It runs over a stream of acid that
+completely encircles a square battlefield to the north.  Looking down, you
+watch the robes of a magic-user sink into the thick green acid.  You can
+proceed to the north to meet your maker, or back to the junction to the
+south.
+~
+rf 32768
+st 1
+n 14232
+nde
+The Arena.
+~
+s 14219
+sde
+An intersection
+~
+
+$room
+vn 14234
+nm The Arena
+de
+You stand in the arena of this mighty castle.  Many a battle has been fought
+on this very ground.  Looking around the dirt beneath your feet has been
+stained a dark red, and many bones lie scattered around.  The odd weapon can
+be seen as well as many corpses and limbs...  Squish!!  Looking down you see
+what you have stood in.  Some poor cleric has been disembowelled, and you have
+got intestine all over your boots.
+~
+rf 32768
+st 2
+n 14226
+nde
+The Arena.
+~
+e 14232
+ede
+The Arena.
+~
+
+$room
+vn 14235
+nm The Arena
+de
+You stand in the arena of this mighty castle.  Many a battle has been fought
+on this very ground.  Looking around the dirt beneath your feet has been
+stained a dark red, and many bones lie scattered around. The odd weapon can
+be seen as well as many corpses and limbs...  Your foot kicks someone's
+decapitated shrivelled head--you think it would make a great soccer ball.
+~
+rf 32768
+st 2
+n 14228
+nde
+The Arena.
+~
+w 14232
+wde
+The Arena.
+~
+
+$room
+vn 14236
+nm The Arena
+de
+You stand in the arena of this mighty castle.  Many a battle has been fought
+on this very ground.  Looking around the dirt beneath your feet has been
+stained a dark red, and many bones lie scattered around.  The odd weapon can
+be seen as well as many corpses and limbs...  You tread carefully, trying not
+to stand in the brains leaking from a gaping wound in a thief's skull.
+~
+rf 32768
+st 2
+s 14228
+sde
+The Arena.
+~
+w 14231
+wde
+The Arena.
+~
+
+$room
+vn 14237
+nm The Arena
+de
+You stand in the arena of this mighty castle.  Many a battle has been
+fought on this very ground.  The dirt beneath your feet is stained dark
+red and littered with bones.  The odd weapon can be seen as well as many
+corpses and limbs...  Some thief went berserk here, judging by the number
+of puncture wounds in the back of the mage lying at your feet.
+~
+rf 32768
+st 2
+e 14231
+ede
+The Arena.
+~
+s 14226
+sde
+The Arena.
+~
+
+$room
+vn 14238
+nm The Pit
+de
+You stand in a dark, damp smelly pit.
+~
+rf 4
+st 1
+
+$room
+vn 14239
+nm The Pit
+de
+You stand in a dark, damp smelly pit.  You can head in any direction, except
+down.  There is a ladder leading up to the arena.
+~
+rf 33289
+st 0
+n 14241
+e 14243
+s 14240
+w 14242
+u 14227
+
+$room
+vn 14240
+nm The Pit
+de
+This dark smelly hell hole churns your stomach.  Rats scurry beneath your
+feet, trying to escape with what they can.  This pit has been designed with
+one thing in mind... so that you can meet one-on-one with your opponent
+with no chance of double teaming.
+~
+rf 33289
+st 0
+n 14239
+e 14244
+w 14249
+
+$room
+vn 14241
+nm The Pit
+de
+This dark smelly hell hole churns your stomach.  Rats scurry beneath your
+feet, trying to escape with what they can.  This pit has been designed with
+one thing in mind... so that you can meet one-on-one with your opponent
+with no chance of double teaming.
+~
+rf 33289
+st 0
+e 14245
+s 14239
+w 14250
+
+$room
+vn 14242
+nm The Pit
+de
+This dark smelly hell hole churns your stomach.  Rats scurry beneath your
+feet, trying to escape with what they can.  This pit has been designed with
+one thing in mind... so that you can meet one-on-one with your opponent
+with no chance of double teaming.
+~
+rf 33289
+st 0
+n 14250
+e 14239
+s 14249
+
+$room
+vn 14243
+nm The Pit
+de
+This dark smelly hell hole churns your stomach.  Rats scurry beneath your
+feet, trying to escape with what they can.  This pit has been designed with
+one thing in mind... so that you can meet one-on-one with your opponent
+with no chance of double teaming.
+~
+rf 33289
+st 0
+n 14245
+s 14244
+w 14239
+
+$room
+vn 14244
+nm The Pit
+de
+This dark smelly hell hole churns your stomach.  Rats scurry beneath your
+feet, trying to escape with what they can.  This pit has been designed with
+one thing in mind... so that you can meet one-on-one with your opponent
+with no chance of double teaming.
+~
+rf 33289
+st 0
+n 14243
+w 14240
+
+$room
+vn 14245
+nm The Pit
+de
+This dark smelly hell hole churns your stomach.  Rats scurry beneath your
+feet, trying to escape with what they can.  This pit has been designed with
+one thing in mind... so that you can meet one-on-one with your opponent
+with no chance of double teaming.
+~
+rf 33289
+st 0
+s 14243
+w 14241
+
+$room
+vn 14246
+nm Entrance-way
+de
+A large sign hangs on the black wall of the Arena.  The only way back to
+the fight is through the narrow tunnel to the west.
+~
+rf 32772
+st 1
+w 14247
+wde
+A narrow tunnel leads back to the Arena.
+~
+ed sign
+{x                      Welcome to the Arena
+                In these four walls, anything goes.
+                 Here your friends are your enemies.
+                   Complaining is frowned upon
+                            And lastly:
+                May your stay here be ....... brief!
+~
+
+$room
+vn 14247
+nm Tunnel to the Arena
+de
+A sliver of light spills into this black tunnel from either end.  To the
+east you can make out the sign at the entrance.  To the west the tunnel
+opens onto a blue hallway and a bridge across the moat.
+~
+rf 32772
+st 1
+e 14246
+ede
+A large sign hangs by the entrance.
+~
+w 14213
+wde
+An intersection
+~
+
+$room
+vn 14249
+nm The Pit
+de
+This dark smelly hell hole churns your stomach.  Rats scurry beneath your
+feet, trying to escape with what they can.  This pit has been designed with
+one thing in mind... so that you can meet one-on-one with your opponent
+with no chance of double teaming.
+~
+rf 33289
+st 0
+n 14242
+e 14240
+
+$room
+vn 14250
+nm The Pit
+de
+This dark smelly hell hole churns your stomach.  Rats scurry beneath your
+feet, trying to escape with what they can.  This pit has been designed with
+one thing in mind... so that you can meet one-on-one with your opponent
+with no chance of double teaming.
+~
+rf 33289
+st 0
+e 14241
+s 14242
+

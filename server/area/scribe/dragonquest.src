@@ -1,0 +1,387 @@
+$area
+bv 0
+au Wrath
+ti DragonQuest
+ls 100
+us 100
+le 80
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#19200
+Asverna dragon wyrm~
+Asverna~
+Asverna, the Infernal Wyrm, radiates a loathsome foulness.
+~
+Conceived in Hell, the Wyrm Asverna has spent centuries hating and
+devouring all life.  Her veins are clogged with foul black blood,
+her mind is a locus of pain and evil, and her immense body is an
+unassailable fortress.  Her cruelty, hatefulness, agony, and her
+power cannot be rivalled.
+
+Asverna will go on and continue to hate ... but you will now end.
+~
+2|4|32|64|512|4096 8|32|16777216 -1000 S
+120 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+>all_greet_prog 100~
+    if ispc($n)
+        get all
+        wear all
+        emote lets out a deafening roar!
+        say Nice knowing you $n!
+        mpasound You hear $n screaming in terror!
+        mpat 3001 mpforce executioner mpecho CHAT I sense that $n has engaged Asverna in combat!
+        mpkill $n
+    endif
+~
+>death_prog 100~
+        mpat 3001 mpforce executioner mpecho CHAT Asverna has been defeated!
+~
+>rand_prog 9~
+    mpat 19201 mpecho You hear the loud snorting of a Dragon.
+    mpat 19202 mpecho You hear some loud shuffling to the north.
+    mpat 19203 mpecho You hear the deep breathing of something amongst the echoes of the cavern.
+    mpat 19204 mpecho You hear, faintly, the breathing of some large creature...
+~
+>rand_prog 25~
+    scream
+    wear claw
+~
+|
+< infernal_wyrm~ boss~
+#19201
+protector guardians dragon~
+the protector~
+A guardian of Asverna scans the area.
+~
+This guard is on the lookout for intruders, so you'd better hope that isn't you!
+~
+64|512 8|32|128|32768|524288 750 S
+111 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+>greet_prog 100~
+    if ispc($n)
+        say We have heard of you $n, now prepare for combat!
+        yell We are being invaded! Save Asverna!
+    endif
+~
+>rand_prog 3~
+    mpasound You hear something nearby...
+~
+|
+< draconian~ common~
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#19200
+Claw~
+a powerful Claw~
+Some very dangerous, powerful-looking claws are here.~
+~
+5 1|16384|67108864 0
+4~ 0~ 0~ 5~
+1 0 0
+A
+19 15
+A
+18 10
+A
+3 25
+A
+31 -1
+#19201
+wings asverna dragon~
+some Dragons Wings~
+The wings of a dragon have been left here.~
+~
+9 2 1|8
+0~ 0~ 0~ 0~
+25 0 0
+A
+27 1
+A
+18 12
+A
+19 12
+A
+13 200
+A
+1 4
+#19202
+claws feet dragon~
+some Dragons Claws~
+Some dragons claws lie here, forgotten.~
+~
+9 2 1|64
+0~ 0~ 0~ 0~
+25 0 0
+A
+19 15
+A
+17 25
+A
+2 -2
+#19203
+small axe~
+a small woodcutter's axe~
+A small axe, good for cutting trees away.~
+~
+5 2048 1|8192
+0~ 0~ 0~ 13~
+5 0 0
+#19204
+dagger~
+a small dagger~
+A small dagger is here.~
+~
+5 1|2|1024|4096|16384 1|8192
+0~ 0~ 0~ 11~
+11 0 0
+A
+18 25
+A
+17 -25
+#19206
+chain mail~
+chain mail~
+A pile of chain mail lies here.~
+~
+9 1|2048 1|1024
+0~ 0~ 0~ 0~
+32 0 0
+A
+17 -100
+A
+18 -15
+A
+13 150
+#19207
+key~
+key~
+key~
+~
+18 0 1|16384
+0~ 0~ 0~ 0~
+5 0 0
+#19208
+jewel quest famous~
+Jewel of Dragons~
+The most famous of all Jewels is here, its power is incomparable.~
+~
+8 1 1|16384
+0~ 0~ 0~ 0~
+35 0 0
+A
+1 25
+A
+2 -5
+A
+3 -5
+A
+4 -5
+A
+5 -5
+A
+24 -20
+#19209
+orb flaming~
+the infamous Orb of Asverna~
+An Orb floats, pulsing in the air.~
+~
+1 1 1
+0~ 0~ -1~ 0~
+1 0 0
+A
+25 1
+A
+12 100
+A
+13 150
+A
+3 -4
+A
+4 -4
+A
+1 4
+A
+2 4
+A
+19 15
+A
+18 15
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 19200
+nm Asverna's Lair
+de
+You have stumbled into the lair of Asverna, the lost Dragon that was thought to have been
+killed by Zyklor long ago, but who has been hibernating here, waiting for the time that she
+may rise again and rule the realm.
+~
+rf 8201
+st 0
+s 19201
+u 19208
+ude
+Light filters through a tangle of branches overhead.  You could cut
+a way up through them with a woodcutter's axe.
+~
+unm tree
+ulo 8
+uke 19203
+
+$room
+vn 19201
+nm A tight spot
+de
+The rock presses against your ribs as you squeeze along the passage.
+Heat rolls out of a cavern to the north in slow, regular waves.  Each
+one smells of brimstone.  To the south the passage bends out of sight.
+~
+rf 25097
+st 0
+n 19200
+s 19202
+
+$room
+vn 19202
+nm A tight spot
+de
+Here the passage turns between the east and the north.  A narrow crack
+runs up the wall at the bend.  You press your face to it, hoping for a
+breath of fresh air, and get a mouthful of hot dust for your trouble.
+~
+rf 8713
+st 0
+n 19201
+e 19203
+
+$room
+vn 19203
+nm A tight spot
+de
+A shelf of stone juts out at just the right height to catch you on the
+forehead.  Judging by the chips along its edge, you wouldn't be the
+first.  You can duck under it to the west or squeeze past it to the south.
+~
+rf 8713
+st 0
+s 19204
+w 19202
+
+$room
+vn 19204
+nm A tight spot
+de
+The floor dips into a shallow pool at the bend.  You have to turn
+sideways to follow the narrow ledge round it.  The ledge runs west
+towards a tangle of roots and north into the dark.
+~
+rf 8713
+st 0
+n 19203
+w 19205
+
+$room
+vn 19205
+nm A tight spot
+de
+Behind you, the branches have sprung back into place.  You push at
+them, but from this side they only bind more tightly together.  There
+is no going back.  A gap between the roots leads east.
+~
+rf 8713
+st 0
+e 19204
+
+$room
+vn 19206
+nm A small clearing
+de
+There's barely room for one person in this little clearing.  Branches
+snag your clothes at every turn and the leaves overhead blot out the
+sky.  To the east, young trees have grown across the mouth of a cave.
+Their trunks are bent like drawn bows.  Once you squeeze through, they'll
+spring shut behind you.  Take the woodcutter's axe and keep it with you.
+You'll need it to get out, and you can't recall from inside the cave.
+~
+rf 2061
+st 3
+e 19205
+ede
+The trees lean inwards.  Even if the way is open, you won't get back
+through from inside.  Keep the woodcutter's axe with you for the way out.
+~
+enm overgrown entranceway
+elo 8
+eke 19203
+s 19207
+
+$room
+vn 19207
+nm Forest
+de
+You are in a thickly forested area, with vines and creepers wound heavily throughout the
+base of the trees.  The pathway is faint, as little light is available to you.  Small wisps
+of mist float in the air before you.
+~
+rf 1
+st 3
+n 19206
+nde
+The path narrows to a gap between the trees.  You can just make out
+a tiny clearing beyond.
+~
+s 283
+sde
+The path winds south into the mists of Gloomy Forest.
+~
+
+$room
+vn 19208
+nm Top of the Trees
+de
+You haul yourself onto a broad branch and take a long, grateful breath
+of fresh air.  Far below, the mist curls through the forest.  The
+branches have closed over the lair and there's no way to climb down.
+If you can recall, this is the place to do it.
+~
+rf 1028
+st 3
+
+
+$native RESETS END_NATIVE_RESETS
+D 1 19206 1 2           ; A small clearing Lock East
+D 1 19200 4 2           ; Asvernas Lair Lock Up
+*
+M 1 19200 1 19200           Asverna to Asvernas Lair
+E 1 19209 100 0
+E 1 19201 100 5
+E 1 19202 100 8
+E 1 19200 100 16
+E 1 19200 100 18
+E 1 19208 100 17
+*
+M 1 19201 5 19201           the protector to a tight spot
+E 1 19206 100 12
+E 1 19204 100 16
+O 1 19203 100 19206         a small woodcutters axe to A small clearing
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M  19200 spec_breath_lightning_anatomical Asverna
+M  19201 spec_cast_mage             the protector
+S
+END_NATIVE_SPECIALS
+

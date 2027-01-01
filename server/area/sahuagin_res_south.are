@@ -704,7 +704,6 @@ endif
 < sahuagin_baron~ boss~
 #0
 
-
 #OBJECTS
 #27414
 sawlike rostrum~
@@ -1322,7 +1321,6 @@ to function as a symbol of rulership.
 ~
 #0
 
-
 #ROOMS
 #27368
 Malana Bridge Road, Lower~
@@ -1334,19 +1332,20 @@ onto Malana Bridge, or swim up towards a huge, looming area of darkness in
 the water above.{x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27382
-D1
+D 1
 ~
 gate~
 8 -1 27353
-D4
+D 4
 ~
 ~
 0 -1 27668
 S
+
 #27369
 Sahuagin Living Quarters, Ground Level~
 {GThis is a sahuagin residential dwelling, equipped with all the necessities
@@ -1360,15 +1359,16 @@ armour hang on hooks about its ancient and decayed walls. From here you can trav
 north, out to Ebberon Avenue, or up, to the top level of the dwelling.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27381
-D4
+D 4
 ~
 ~
 0 -1 27669
 S
+
 #27370
 Southern Residential Canton's Baron's Hatchery~
 {GThis is the Baron's hatchery, well-equipped with all things required to
@@ -1380,12 +1380,13 @@ temperature for his hatchlings taking shape inside them.
 
 From here you can travel south, to the Baron's wives' quarters.{x
 ~
-0 8|262144 12
-D2
+0 262152 12
+D 2
 ~
 ~
 0 -1 27371
 S
+
 #27371
 Southern Residential Canton's Baron's Dwelling, Wives' Quarters~
 {GThis room in the Baron's dwelling is where he keeps his wives, in close
@@ -1399,15 +1400,16 @@ and furnishings in the room are of generally high quality.
 From here you may travel north or west, to other rooms in the Baron's abode.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27370
-D3
+D 3
 ~
 ~
 0 -1 27372
 S
+
 #27372
 Southern Residential Canton's Baron's Dwelling, Foyer~
 {GThis dwelling, rather grand for a sahuagin, is where the Baron of this
@@ -1423,19 +1425,20 @@ From here you can travel east, to other rooms in the Baron's abode, north out
 to Ipheknisk Close, or up, towards the top level of the dwelling.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27373
-D1
+D 1
 ~
 ~
 0 -1 27371
-D4
+D 4
 ~
 ~
 0 -1 27672
 S
+
 #27373
 Ipheknisk Close South, Lower~
 {CYou stand at the end of a sandy street named Ipheknisk Close, amongst
@@ -1446,23 +1449,24 @@ looking somewhat grander than others you can see in the area. You may also
 head upwards, towards a huge, looming area of darkness in the water above. {x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27375
-D2
+D 2
 ~
 ~
 0 -1 27372
-D3
+D 3
 ~
 ~
 0 -1 27374
-D4
+D 4
 ~
 ~
 0 -1 27673
 S
+
 #27374
 Sahuagin Living Quarters, Ground Level~
 {GThis is a sahuagin residential dwelling, equipped with all the necessities
@@ -1479,15 +1483,16 @@ hissing sounds of sahuagin language. From here you can travel east, out to
 Ipheknisk Close, or up, towards the top level of the dwelling.{x
 ~
 0 8 12
-D1
+D 1
 ~
 ~
 0 -1 27373
-D4
+D 4
 ~
 ~
 0 -1 27674
 S
+
 #27375
 Ipheknisk Close, Lower~
 {CYou stand in a sandy street on Ipheknisk Close, amongst the inhabited ruins
@@ -1497,23 +1502,24 @@ entrance to a sahuagin residential dwelling lies west of here. You may also
 head upwards, towards a huge, looming area of darkness in the water above. {x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27380
-D2
+D 2
 ~
 ~
 0 -1 27373
-D3
+D 3
 ~
 ~
 0 -1 27376
-D4
+D 4
 ~
 ~
 0 -1 27675
 S
+
 #27376
 Sahuagin Living Quarters, Ground Level~
 {GThis is a sahuagin residential dwelling, equipped with all the necessities
@@ -1529,15 +1535,16 @@ From here you can travel east, out to Ipheknisk Close, or up, to the top level
 of the dwelling.{x
 ~
 0 8 12
-D1
+D 1
 ~
 ~
 0 -1 27375
-D4
+D 4
 ~
 ~
 0 -1 27676
 S
+
 #27377
 Sahuagin Living Quarters, Ground Level~
 {GThis is a sahuagin residential dwelling, equipped with all the necessities
@@ -1552,15 +1559,16 @@ and strong (and pungent) evidence of abysmal housekeeping. From here you may
 travel north, out to Ebberon Avenue, or up, to the top level of the dwelling.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27378
-D4
+D 4
 ~
 ~
 0 -1 27677
 S
+
 #27378
 Ebberon Avenue West, Lower~
 {CYou stand on a sandy street on Ebberon Avenue, amongst the inhabited ruins
@@ -1571,23 +1579,24 @@ east. You may also head upwards, towards a huge, looming area of darkness
 in the water above.{x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27383
-D1
+D 1
 ~
 ~
 0 -1 27379
-D2
+D 2
 ~
 ~
 0 -1 27377
-D4
+D 4
 ~
 ~
 0 -1 27678
 S
+
 #27379
 Ebberon Avenue, Lower~
 {CYou stand on a sandy street on Ebberon Avenue, amongst the inhabited
@@ -1598,23 +1607,24 @@ dwelling lies north of here. You may also head upwards, towards a huge,
 looming area of darkness in the water above. {x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27384
-D1
+D 1
 ~
 ~
 0 -1 27380
-D3
+D 3
 ~
 ~
 0 -1 27378
-D4
+D 4
 ~
 ~
 0 -1 27679
 S
+
 #27380
 Intersection of Ebberon Avenue and Ipheknisk Close, Lower~
 {CYou stand on a sandy street at the intersection of Ebberon Avenue and
@@ -1625,27 +1635,28 @@ bridge road to the northern residential canton. You may also head upwards,
 towards a huge, looming area of darkness in the water above. {x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27385
-D1
+D 1
 ~
 ~
 0 -1 27381
-D2
+D 2
 ~
 ~
 0 -1 27375
-D3
+D 3
 ~
 ~
 0 -1 27379
-D4
+D 4
 ~
 ~
 0 -1 27680
 S
+
 #27381
 Ebberon Avenue, Lower~
 {CYou stand on Ebberon Avenue, on a sandy street amongst the inhabited
@@ -1655,23 +1666,24 @@ west and east.  You can also head upwards, towards a huge, looming area of
 darkness in the water above. {x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27382
-D2
+D 2
 ~
 ~
 0 -1 27369
-D3
+D 3
 ~
 ~
 0 -1 27380
-D4
+D 4
 ~
 ~
 0 -1 27681
 S
+
 #27382
 Ebberon Avenue East, Lower~
 {CYou stand at the easternmost end of Ebberon Avenue, on a sandy street
@@ -1682,23 +1694,24 @@ Bridge Road lies south. You can also head upwards, towards a huge,
 looming area of darkness in the water above. {x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27387
-D2
+D 2
 ~
 ~
 0 -1 27368
-D3
+D 3
 ~
 ~
 0 -1 27381
-D4
+D 4
 ~
 ~
 0 -1 27682
 S
+
 #27383
 Sahuagin Hatchery, Ground Level~
 {GThis is a sahuagin hatchery, equipped with all the things required to
@@ -1711,16 +1724,17 @@ temperature for the hatchlings taking shape inside them.
 From here you can travel south, out to Ebberon Avenue, or up, to the top
 level of the hatchery.{x
 ~
-0 8|262144 12
-D2
+0 262152 12
+D 2
 ~
 ~
 0 -1 27378
-D4
+D 4
 ~
 ~
 0 -1 27683
 S
+
 #27384
 Sahuagin Living Quarters, Ground Level~
 {GThis is a sahuagin residential dwelling, equipped with all the necessities
@@ -1734,16 +1748,17 @@ seem too small to be used by adult sahuagin, and there are a number of
 (currently unoccupied) egg incubators lying about. From here you can travel
 south, out to Ebberon Avenue, or up, to the top level of the dwelling.{x
 ~
-0 8|262144 12
-D2
+0 262152 12
+D 2
 ~
 ~
 0 -1 27379
-D4
+D 4
 ~
 ~
 0 -1 27684
 S
+
 #27385
 Residential Bridge South Road, Lower~
 {CYou stand at the southern end of a long bridge road that connects Ota'ar Dar's
@@ -1754,23 +1769,24 @@ east-west. You can also head upwards, towards the huge, looming area of darkness
 in the water above.{x
 ~
 0 0 12
-D0
+D 0
 ~
 gate~
 8 -1 27388
-D1
+D 1
 ~
 ~
 0 -1 27386
-D2
+D 2
 ~
 ~
 0 -1 27380
-D4
+D 4
 ~
 ~
 0 -1 27685
 S
+
 #27386
 Sahuagin Living Quarters, Ground Level~
 {GThis is a sahuagin residential dwelling, equipped with all the necessities
@@ -1785,15 +1801,16 @@ and decayed walls. From here you can travel west, out to the southern end of
 Residential Bridge Road, or up, to the top level of the dwelling.{x
 ~
 0 8 12
-D3
+D 3
 ~
 ~
 0 -1 27385
-D4
+D 4
 ~
 ~
 0 -1 27686
 S
+
 #27387
 Sahuagin Living Quarters, Ground Level~
 {GThis is a sahuagin residential dwelling, equipped with all the necessities
@@ -1807,15 +1824,16 @@ weapons hang on hooks about its ancient and decayed walls. From here you can
 travel south, out to Ebberon Avenue, or up, to the top level of the dwelling.{x
 ~
 0 8 12
-D2
+D 2
 ~
 ~
 0 -1 27382
-D4
+D 4
 ~
 ~
 0 -1 27687
 S
+
 #27668
 Malana Bridge Road, Upper~
 {cYou are at the western end of a short east-west road, about 4 metres above
@@ -1827,23 +1845,24 @@ the gates onto Malana Bridge, or swim up towards a huge, looming area of
 darkness in the water above.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27682
-D1
+D 1
 ~
 gate~
 8 -1 27653
-D4
+D 4
 ~
 ~
 0 -1 27135
-D5
+D 5
 ~
 ~
 0 -1 27368
 S
+
 #27669
 Sahuagin Living Quarters, Upper Level~
 {gThis is the upper level of a sahuagin residential dwelling, and looks to be
@@ -1856,15 +1875,16 @@ From here you can travel down, to the entrance of the dwelling, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D4
+D 4
 ~
 ~
 0 -1 27135
-D5
+D 5
 ~
 ~
 0 -1 27369
 S
+
 #27670
 Southern Residential Canton's Baron's Dwelling, Baron's Quarters~
 {gThis room is in the upper level of the Southern Residential Canton's Baron's
@@ -1875,16 +1895,17 @@ over his years-long course of executing his office.
 From here you can travel south, to the Baron's reception room, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
-0 4|8 12
-D2
+0 12 12
+D 2
 ~
 ~
 0 -1 27671
-D4
+D 4
 ~
 ~
 0 -1 27134
 S
+
 #27671
 Southern Residential Canton's Baron's Dwelling, Reception Room~
 {gThis room is in the upper level of the Southern Residential Canton's Baron's
@@ -1898,19 +1919,20 @@ From here you can travel north or west, to other rooms in the Baron's dwelling,
 or up, towards a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27670
-D3
+D 3
 ~
 ~
 0 -1 27672
-D4
+D 4
 ~
 ~
 0 -1 27147
 S
+
 #27672
 Southern Residential Canton's Baron's Dwelling, Brood Quarters~
 {gThis room is in the upper level of the Southern Residential Canton's Baron's
@@ -1927,19 +1949,20 @@ From here you can travel down, to the foyer, east, to the Baron's reception room
 or up, towards a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D1
+D 1
 ~
 ~
 0 -1 27671
-D4
+D 4
 ~
 ~
 0 -1 27147
-D5
+D 5
 ~
 ~
 0 -1 27372
 S
+
 #27673
 Ipheknisk Close South, Upper~
 {cYou find yourself at the southern end of Ipheknisk Close, about 4 metres
@@ -1949,19 +1972,20 @@ and you may also head upwards from here, towards a huge, looming area of
 darkness in the water above.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27675
-D4
+D 4
 ~
 ~
 0 -1 27134
-D5
+D 5
 ~
 ~
 0 -1 27373
 S
+
 #27674
 Sahuagin Living Quarters, Upper Level~
 {gThis is the upper level of a sahuagin residential dwelling, and looks to be
@@ -1975,15 +1999,16 @@ From here you can travel down, to the entrance of the dwelling, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D4
+D 4
 ~
 ~
 0 -1 27134
-D5
+D 5
 ~
 ~
 0 -1 27374
 S
+
 #27675
 Ipheknisk Close, Upper~
 {cYou find yourself in Ipheknisk Close, about 4 metres above the ocean floor,
@@ -1994,23 +2019,24 @@ head upwards from here, towards a huge, looming area of darkness in the water
 above.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27680
-D2
+D 2
 ~
 ~
 0 -1 27673
-D4
+D 4
 ~
 ~
 0 -1 27135
-D5
+D 5
 ~
 ~
 0 -1 27375
 S
+
 #27676
 Sahuagin Living Quarters, Upper Level~
 {gThis is the upper level of a sahuagin residential dwelling, and looks to be
@@ -2025,15 +2051,16 @@ From here you can travel down, to the entrance of the dwelling, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D4
+D 4
 ~
 ~
 0 -1 27135
-D5
+D 5
 ~
 ~
 0 -1 27376
 S
+
 #27677
 Sahuagin Living Quarters, Upper Level~
 {gThis is the upper level of a sahuagin residential dwelling, and looks to be
@@ -2047,15 +2074,16 @@ From here you can travel down, to the entrance of the dwelling, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D4
+D 4
 ~
 ~
 0 -1 27135
-D5
+D 5
 ~
 ~
 0 -1 27377
 S
+
 #27678
 Ebberon Avenue West, Upper~
 {cYou find yourself on Ebberon Avenue, about 4 metres above the ocean floor,
@@ -2065,19 +2093,20 @@ no way of getting through them. Ebberon Avenue continues east, and you may also
 head upwards, towards a huge, looming area of darkness in the water above. {x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27679
-D4
+D 4
 ~
 ~
 0 -1 27136
-D5
+D 5
 ~
 ~
 0 -1 27378
 S
+
 #27679
 Ebberon Avenue, Upper~
 {cYou find yourself on Ebberon Avenue, about 4 metres above the ocean floor,
@@ -2087,23 +2116,24 @@ Close in an intersection just to the east of here. You may also head upwards,
 towards a huge, looming area of darkness in the water above.{x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27680
-D3
+D 3
 ~
 ~
 0 -1 27678
-D4
+D 4
 ~
 ~
 0 -1 27136
-D5
+D 5
 ~
 ~
 0 -1 27379
 S
+
 #27680
 Intersection of Ebberon Avenue and Ipheknisk Close, Upper~
 {cYou are at the intersection of Ebberon Avenue and Ipheknisk Close, about 4
@@ -2114,31 +2144,32 @@ can swim down to the sandy street or up towards a huge, looming area of
 darkness in the water above.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27685
-D1
+D 1
 ~
 ~
 0 -1 27681
-D2
+D 2
 ~
 ~
 0 -1 27675
-D3
+D 3
 ~
 ~
 0 -1 27679
-D4
+D 4
 ~
 ~
 0 -1 27136
-D5
+D 5
 ~
 ~
 0 -1 27380
 S
+
 #27681
 Ebberon Avenue, Upper~
 {cYou are in Ebberon Avenue, about 4 metres above the ocean floor, amongst
@@ -2148,23 +2179,24 @@ and you can also head upwards, towards a huge, looming area of darkness in the
 water above.{x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27682
-D3
+D 3
 ~
 ~
 0 -1 27680
-D4
+D 4
 ~
 ~
 0 -1 27136
-D5
+D 5
 ~
 ~
 0 -1 27381
 S
+
 #27682
 Ebberon Avenue East, Upper~
 {cYou find yourself at the easternmost end of Ebberon Avenue, about 4 metres
@@ -2174,23 +2206,24 @@ west, and the western end of Malana Bridge Road lies south. You can also
 head upwards, towards a huge, looming area of darkness in the water above.{x
 ~
 0 0 8
-D2
+D 2
 ~
 ~
 0 -1 27668
-D3
+D 3
 ~
 ~
 0 -1 27681
-D4
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27382
 S
+
 #27683
 Sahuagin Hatchery, Upper Level~
 {gThis is the upper level of a sahuagin hatchery, equipped with all the things
@@ -2202,16 +2235,17 @@ at an ideal temperature for the hatchlings taking shape inside them.
 From here you can travel down, to the entrance of the hatchery, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
-0 8|262144 12
-D4
+0 262152 12
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27383
 S
+
 #27684
 Sahuagin Living Quarters, Upper Level~
 {gThis is the upper level of a sahuagin residential dwelling, and looks to be
@@ -2225,16 +2259,17 @@ and various crude decorations festoon the remaining walls.
 From here you can travel down, to the entrance of the dwelling, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
-0 8|262144 12
-D4
+0 262152 12
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27384
 S
+
 #27685
 Residential Bridge South Road, Upper~
 {cYou are at the southern end of a long north-south bridge road, about 4 metres
@@ -2248,23 +2283,24 @@ Dar canal system, or you can swim up, towards a huge, looming area of darkness
 in the water above.{x
 ~
 0 0 8
-D0
+D 0
 ~
 gate~
 8 -1 27688
-D2
+D 2
 ~
 ~
 0 -1 27680
-D4
+D 4
 ~
 ~
 0 -1 27134
-D5
+D 5
 ~
 ~
 0 -1 27385
 S
+
 #27686
 Sahuagin Living Quarters, Upper Level~
 {gThis is the upper level of a sahuagin residential dwelling, and looks to be
@@ -2277,15 +2313,16 @@ From here you can travel down, to the entrance of the dwelling, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D4
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27386
 S
+
 #27687
 Sahuagin Living Quarters, Upper Level~
 {gThis is the upper level of a sahuagin residential dwelling, and looks to be
@@ -2298,11 +2335,11 @@ From here you can travel down, to the entrance of the dwelling, or up, towards
 a huge, looming area of darkness in the water above.{x
 ~
 0 8 12
-D4
+D 4
 ~
 ~
 0 -1 27132
-D5
+D 5
 ~
 ~
 0 -1 27387

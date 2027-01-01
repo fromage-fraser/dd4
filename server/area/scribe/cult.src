@@ -1,0 +1,1726 @@
+$area
+bv 0
+au Sandman
+ti Dragon Cult
+ls 5
+us 25
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#9800
+receptionist~
+the receptionist~
+A receptionist greets you with a knowing grin.
+~
+The Receptionist appears to be friendly.
+~
+2  0 0 S
+4 17 6 1d4+30 1d4+3
+0 400
+0 0 2
+< human~ common~
+#9801
+minor priest~
+the minor priest~
+A minor priest of the cult scuffles along.
+~
+The minor priest seems preoccupied.
+~
+64|128  8 -100 S
+12 17 6 1d4+30 1d4+3
+0 400
+0 0 1
+< human~ common~
+#9802
+robed priest~
+the robed priest~
+A robed priest is alarmed by your presence.
+~
+The robed priest is not to be trifled with.
+~
+32|64 8|16|32 -200 S
+14 17 6 1d4+30 1d4+3
+0 400
+0 0 1
+< human~ common~
+#9803
+draconian knight~
+the draconian knight~
+The draconian knight sees you and attacks!
+~
+The draconian knight's sole purpose is to kill you.
+~
+2|32|64 8|16|32 -400 S
+16 17 6 1d4+30 1d4+3
+0 400
+0 0 1
+< human~ rare~
+#9804
+high priestess~
+the High Priestess~
+The High Priestess is FURIOUS about your intrusion!
+~
+This is the High Priestess of the Dragon Cult, she would be
+quite beautiful if it weren't for her SCALES!
+~
+32|64 8|16|32 -600 S
+18 17 6 1d4+30 1d4+3
+4294967296 400
+0 0 2
+< human~ elite~
+#9805
+virgin sacrifice~
+a virgin sacrifice~
+A virgin weeping about her pending death is here.
+~
+This innocent, beautiful girl is waiting for some brave,
+handsome warrior to save her.
+~
+2  0 0 S
+3 17 6 1d4+30 1d4+3
+0 400
+0 0 2
+< human~ common~
+#9806
+dragon wyrmling~
+The Black Dragon Wyrmling~
+The Black Dragon Wyrmling wants to feed ON YOU.
+~
+The Black Dragon Wyrmling is the centre of this obscure Dragon Cult.
+It is vicious and has a nasty bite, so you better be ready!
+~
+2|4|32 128|512 -1000 S
+23 -15 -25 37d37+370 1d4+30
+0 1000000
+8 8 1
+< black_dragon_hatchling~ boss~
+#9807
+minor priest~
+the minor priest~
+A minor priest of the cult is in the bathroom "doing his duty"..
+~
+The minor priest seems preoccupied.
+~
+2|64 8 -100 S
+12 17 6 1d4+30 1d4+3
+0 400
+0 0 1
+< human~ common~
+#9808
+fanatic monk~
+a fanatic monk~
+A fanatic monk is here raving about the day of great black death!
+~
+The monk is sincere, if loony, and he has a look of terror in his
+eyes.
+~
+0 8 0 S
+6 17 6 1d4+30 1d4+3
+0 400
+0 0 1
+< human~ common~
+#9809
+bob director~
+Bob~
+Bob the PR Director greets you with the smile of a used car salesman.
+~
+Bob is about 6 feet tall and very lanky.  He wears a cheap polyester
+suit, his hair is slicked back, and he has quite a large gap
+between his front teeth, but that doesn't stop him from talking.
+Incidentally, he talks a lot.
+~
+2|64 8 -1000 S
+8 17 6 1d4+30 1d4+3
+0 400
+0 0 1
+< human~ common~
+MobHeight 183
+MobWeight 65
+#9810
+marie maid~
+Marie~
+Marie is here on her break sipping some coffee.
+~
+Marie is the maid of this fine institution, but she never seems very
+busy at all.  There are some places that she just won't clean, like
+that basement... it's really terrible down there.
+~
+2|64 8 200 S
+5 17 6 1d4+30 1d4+3
+0 400
+0 0 2
+< human~ common~
+#9811
+gale coordinator~
+Gale~
+Gale the office coordinator bustles around the office.
+~
+Gale looks very busy, she runs around the office to make sure
+everything runs well.  She might be attractive if she weren't so
+work oriented.  The boss knows this too, that's why he put all of
+the shelves that the papers go in on the ground.
+~
+64 8 -1000 S
+9 17 6 1d4+30 1d4+3
+0 400
+0 0 2
+< human~ common~
+#9812
+fred boss~
+Fred~
+Fred the boss of the office is here smoking a cheap cigar.
+~
+Fred is good at being boss, but there isn't much else he is good
+at at all.  He basically sits around in his office all day, occasionally
+yelling at people, and trying to look up Gale's dress.
+~
+2|64 8 -1000 S
+10 17 6 1d4+30 1d4+3
+0 400
+0 0 1
+< human~ common~
+#9813
+torturer~
+the Torturer~
+The Torturer is here ready to inflict great pain upon you.
+~
+Yuck! What an ugly sight, I'm surprised you looked!
+~
+2|32|64 8 -1000 S
+18 17 6 1d4+30 1d4+3
+0 400
+0 0 1
+< human~ rare~
+#9814
+jim sales director~
+Jim~
+Jim the sales Director eyes you like a hungry vulture.
+~
+Hello, I'm Jim.  Let me explain the organisation to you.  First, it
+costs nothing.......
+~
+2|64 8 -1000 S
+8 17 6 1d4+30 1d4+3
+0 400
+0 0 1
+< human~ common~
+#9815
+zombie~
+the Zombie~
+The Zombie hates everything alive, namely you.
+~
+The zombie is pretty fresh, not too much flesh has rotted off, but the
+guy who died and became a Zombie, he was very strong, so... this
+Zombie is nothing to be laughed at.
+~
+2|32|64 8 -1000 S
+15 17 6 1d4+30 1d4+3
+0 400
+0 0 1
+< zombie~ common~
+MobWeight 95
+#9816
+lich priest~
+the Lich Priest~
+The Lich Priest glares at you through dead eyes.
+~
+This is the living corpse of a once powerful priest of the cult.  In
+his quest for power he learned the ways of the mage and made himself a
+monstrosity.  He is a creature to be reckoned with, and unless the
+gods are in your favour he will probably kill you.
+~
+2|32|64 8|16|32|128 -1000 S
+34 17 6 1d4+30 1d4+3
+64 400
+0 0 1
+< lich~ boss~
+#9817
+monk old~
+An old monk~
+An old monk is here, attempting to sell you candy.
+~
+He has rotten teeth.
+~
+2|64 8 -200 S
+32 17 6 1d4+30 1d4+3
+0 400
+0 0 1
+< human~ common~
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#9825
+black key~
+a black key~
+You see a very important key here!~
+~
+18 0 1
+9850~ 0~ 0~ 0~
+1 0 0
+#9826
+primitive key~
+a primitive key~
+You see a primitive key here!~
+~
+18 0 1
+9865~ 0~ 0~ 0~
+1 0 0
+#9827
+skull key~
+a skull key~
+You see a skull key here!~
+~
+18 0 1
+9869~ 0~ 0~ 0~
+1 0 0
+#9828
+bone sword~
+a bone sword~
+A sharp looking peice of bone lies here.~
+~
+5 64|512 1|8192
+0~ 0~ 0~ 1~
+40 4000 0
+A
+1 1
+A
+2 1
+A
+3 -1
+A
+18 2
+A
+19 3
+#9829
+skull helm dragon~
+a helm made from a dragon's skull~
+The skull of a dragon lies here~
+~
+9 1 1|16
+0~ 0~ 0~ 0~
+15 4000 0
+A
+3 -1
+A
+5 1
+#9830
+dark robes~
+some dark robes~
+some dark robes lie here~
+~
+9 0 1|8
+0~ 0~ 0~ 0~
+5 1000 0
+A
+12 30
+#9831
+black pen~
+a black pen~
+A Black pen catches your eye~
+~
+5 0 1|8192
+0~ 0~ 0~ 11~
+8 300 0
+#9832
+evil black dagger~
+an evil looking black dagger~
+A black dagger is here radiating evil.~
+~
+5 16 1|8192
+0~ 0~ 0~ 11~
+10 300 0
+A
+19 3
+#9833
+black staff~
+a black staff~
+A long blackened stick is here~
+~
+5 16 1|8192
+0~ 0~ 0~ 7~
+10 300 0
+A
+18 3
+#9834
+heap scales black dragonscale robes~
+dragonscale robes~
+You see a shimering black heap of scales.~
+~
+9 16|64|512|2048 1|8
+0~ 0~ 0~ 0~
+20 5000 0
+A
+12 50
+A
+13 50
+A
+3 2
+A
+4 2
+#9835
+ornate robes~
+ornate robes~
+You see a pile of finely woven cloth.~
+~
+9 0 1|8
+0~ 0~ 0~ 0~
+20 5000 0
+A
+3 1
+A
+4 1
+#9836
+white dress torn~
+a torn white dress~
+A once pretty dress is lying here with holes torn in it.~
+~
+9 0 1|8
+0~ 0~ 0~ 0~
+5 10 0
+#9837
+rusty key~
+a rusty key~
+A hunk of metal is on the ground.~
+~
+18 0 1
+9884~ 0~ 0~ 0~
+1 0 0
+#9838
+cheap plaid pants pair~
+a pair of cheap plaid pants~
+Some really ugly pants are on the ground here.~
+~
+9 0 1|32
+0~ 0~ 0~ 0~
+5 1000 0
+#9839
+doughnut donut~
+a doughnut~
+There is a jam-filled doughnut here.~
+~
+19 0 1
+100~ 0~ 0~ 0~
+1 0 0
+#9840
+coffee~
+a cup of coffee~
+There is a piping-hot cup of coffee here.~
+~
+17 0 1
+15~ 15~ 12~ 0~
+1 0 0
+#9841
+dragon candy~
+Dragon Candy <<tm>~
+A piece of Dragon Candy lies here.~
+~
+26 0 1
+1~ blindness~ harm~ harm~
+1 0 0
+#9842
+dragon candy~
+Dragon Candy <<tm>~
+A piece of Dragon Candy lies here.~
+~
+26 0 1
+2~ bless~ cause light~ ~
+1 0 0
+#9843
+dragon candy~
+Dragon Candy <<tm>~
+A piece of Dragon Candy lies here.~
+~
+26 0 1
+3~ change sex~ teleport~ ~
+1 0 0
+#9844
+dragon candy~
+Dragon Candy <<tm>~
+A piece of Dragon Candy lies here.~
+~
+26 0 1
+5~ detect hidden~ detect invis~ detect magic~
+1 0 0
+#9845
+dragon candy~
+Dragon Candy <<tm>~
+A piece of Dragon Candy lies here.~
+~
+26 0 1
+33~ ~ ~ ~
+1 0 0
+#9846
+dragon candy~
+Dragon Candy <<tm>~
+A piece of Dragon Candy lies here.~
+~
+26 0 1
+17~ curse~ harm~ poison~
+1 0 0
+#9847
+dragon candy~
+Dragon Candy <<tm>~
+A piece of Dragon Candy lies here.~
+~
+26 0 1
+23~ refresh~ cure blindness~ cure poison~
+1 0 0
+#9848
+dragon candy~
+Dragon Candy <<tm>~
+A piece of Dragon Candy lies here.~
+~
+26 0 1
+28~ ~ ~ ~
+1 0 0
+#9850
+brochure~
+a brochure~
+A sharp looking brochure is lying here.~
+~
+8 128|4096 1|16384
+0~ 0~ 0~ 0~
+1 0 0
+E
+brochure~
+The brochure reads:
+      ____________________________________
+      | C U L T  O F  T H E  D R A G O N |
+      |                                  |
+      | Join today and you too can share |
+      | in the many benefits a cult      |
+      | member can have.                 |
+      | advantages like:                 |
+      |   - never having a heating bill  |
+      |   - those cool robes             |
+      |   - free virgin sacrifice        |
+      |     tickets!                     |
+      |   - a cool haircut               |
+      |                                  |
+      | For all this and more call       |
+      | 1-800-FOR-DRGN                   |
+      |                                  |
+      | Remember: vote no on 13          |
+      | Citizens of Midgaard ban on      |
+      | Draconian activity.  If you      |
+      | feel like we do, Kill the Mayor  |
+      | TODAY!                           |
+      |__________________________________|
+~
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 9850
+nm The Reception Area
+de
+This room is very barren.  There is a desk in the centre of the room which
+looks very functional.  There is one painting on the wall.  You can't quite
+make it out because it is what these new artist fools call abstract.  There
+is a small sign here and a door to the north.
+~
+rf 8
+st 0
+an 98
+n 9851
+nde
+A door leads into the temple.
+~
+nnm door
+nlo 1
+nke 9825
+s 3024
+sde
+You see a road.
+~
+ed painting
+You think it looks a bit like a dragon.
+~
+ed sign
+********  WARNING  ********
+This area is not for level grubbers.  It can be very
+dangerous, and you could die, and even lose your
+corpse.  It was designed to be a challenging area
+with many secrets and some cool EQ, but if you plan
+on an easy ride forget it, it's not here.
+- Sandman
+~
+
+$room
+vn 9851
+nm A dimly lit corridor
+de
+Except for the fact that there is not much light here, this corridor looks
+very plain.  To the south is the reception desk, and to the north the
+corridor continues.
+~
+rf 8
+st 0
+an 98
+n 9852
+nde
+The Corridor continues North.
+~
+s 9850
+sde
+A door leads into the Reception Area.
+~
+snm door
+slo 1
+ske 9825
+
+$room
+vn 9852
+nm Dragon Hall
+de
+The walls in this room are definitely lined with paintings of Dragons and
+battles with Dragons.  In the latter, it always appears the Dragons are
+winning.  To the north there is an office and to the south there is a
+corridor.
+~
+rf 12
+st 0
+an 98
+n 9853
+nde
+You see an office.
+~
+s 9851
+sde
+You see a corridor.
+~
+ed walls
+The walls have intricate paintings of dragons upon them.  You see none
+of the good dragons in the paintings though, they are all of famous evil
+dragons like Tiamat the Five-Headed.
+~
+
+$room
+vn 9853
+nm Tourist Office
+de
+Brochures everywhere!  Wow...  You wonder where they printed all of this
+because printing hasn't been invented yet.  To the south you see Dragon
+Hall.  There is a room to the west and a door to the east.  There is a very
+prominent plaque on the wall.
+~
+rf 8
+st 0
+an 98
+e 9880
+ede
+There is a door to the east.
+~
+enm door
+elo 1
+s 9852
+sde
+You see Dragon Hall.
+~
+w 9871
+wde
+You see the waiting room.
+~
+d 9854
+dde
+There is a trapdoor leading down.
+~
+dnm trapdoor
+dlo 1
+ed plaque
+The Dragon Cult Temple was created by Sandman,
+late one night, when he should have been studying
+for finals.  12/13/93
+
+Dragon Cult Temple revised & expanded
+Spring Break '94 by Sandman when he
+should have been his paper.
+~
+ed brochures
+The brochure reads:
+      ____________________________________
+      | C U L T  O F  T H E  D R A G O N |
+      |                                  |
+      | Join today and you too can share |
+      | in the many benefits a cult      |
+      | member can have.                 |
+      | advantages like:                 |
+      |   - never having a heating bill  |
+      |   - those cool robes             |
+      |   - free virgin sacrifice        |
+      |     tickets!                     |
+      |   - a cool haircut               |
+      |                                  |
+      | For all this and more call       |
+      | 1-800-FOR-DRGN                   |
+      |                                  |
+      | Remember: vote no on 13          |
+      | Citizens of Midgaard ban on      |
+      | Draconian activity.  If you      |
+      | feel like we do, Kill the Mayor  |
+      | TODAY!                           |
+      |__________________________________|
+~
+
+$room
+vn 9854
+nm A five-way intersection
+de
+Not much to say about this room.  There are exits north, south, east, west
+and up.  There is a bright light coming from the south.
+~
+rf 12
+st 0
+an 98
+n 9856
+nde
+There is an exit.
+~
+e 9857
+ede
+A hallway leads east.
+~
+s 9855
+sde
+You see a bright light.
+~
+w 9859
+wde
+You see a hallway.
+~
+u 9853
+ude
+As you look up you can see a trapdoor.
+~
+unm trapdoor
+ulo 1
+
+$room
+vn 9855
+nm A Shrine
+de
+So THIS is where the light came from.  There are candles everywhere.  In
+the centre of the room there is a shrine with a statue of a Dragon on top
+of it.  It appears to be a place of worship.  The only exit is to the
+north.
+~
+rf 8
+st 0
+an 98
+n 9854
+nde
+You see the intersection.
+~
+
+$room
+vn 9856
+nm The Tapestry Room
+de
+The walls of this room are covered with tapestries depicting, you guessed
+it, DRAGONS, of all sizes and colours.  You take a closer look and you see
+that the pictures are moving.  One tapestry stirs in a draught, though the
+air is still.  You feel uncomfortable here.  You had better leave.  The
+only obvious exit is to the south.
+~
+rf 8
+st 0
+an 98
+e 9886
+enm secret tapestry
+elo 10
+s 9854
+sde
+You see the intersection.
+~
+
+$room
+vn 9857
+nm A VERY ordinary hallway
+de
+This hallway is SO ordinary it almost BORES you to death.  The intersection
+lies to the west, a door to the east and a small shop to the north.
+~
+rf 8
+st 0
+an 98
+n 9892
+nde
+You see a small store.
+~
+e 9858
+ede
+You see a door.
+~
+enm door
+elo 1
+w 9854
+wde
+You see the intersection.
+~
+
+$room
+vn 9858
+nm The Bathroom
+de
+Well, even cultists have to take a dump every once in a while!  There is a
+horrible stench that is rising from the toilet.  You don't even want to
+think about what this guy had for lunch.  The only exit lies to the west.
+~
+rf 8
+st 0
+an 98
+w 9857
+wde
+You see a door.
+~
+wnm door
+wlo 1
+
+$room
+vn 9859
+nm A hallway
+de
+This portion of the hallway is lit by a strange glow that seems to be
+rising from the floor.  The farther you walk, the more you begin to sweat,
+which is very odd, because you are not hot at all.  The hallway leads both
+east and west.
+~
+rf 8
+st 0
+an 98
+e 9854
+ede
+You see the intersection.
+~
+w 9860
+wde
+You see a bend in the hallway.
+~
+
+$room
+vn 9860
+nm Bend in the hallway
+de
+You wonder what lies around the corner to the north.  You could always head
+back by going east.
+~
+rf 8
+st 0
+an 98
+n 9861
+nde
+Its too far to make out.
+~
+e 9859
+ede
+You see a hallway.
+~
+
+$room
+vn 9861
+nm A place of worship
+de
+This must be where the cultists conduct their ceremonies, glorifying the
+Dragon.  You are now treading on their sanctified ground.  Take care not to
+step in the centre where a circle is drawn in chalk upon the ground.  It
+seems this circle is the centre of attention of this entire room.  A
+staircase rises to the north, and the hallway lies to the south.  And to
+think the cult wanted you to join!
+~
+rf 8
+st 0
+an 98
+n 9894
+nde
+You see a staircase.
+~
+s 9860
+sde
+You still can run back to the hallway.
+~
+d 9862
+dde
+After searching you find a trapdoor.
+~
+dnm trapdoor
+dlo 1
+
+$room
+vn 9862
+nm Dark Room
+de
+This room is very dark.  There is a ladder leading up and an exit to the
+south.
+~
+rf 13
+st 0
+an 98
+s 9863
+sde
+It's too dark to see anything.
+~
+u 9861
+ude
+You see a trapdoor.
+~
+unm trapdoor
+ulo 1
+
+$room
+vn 9863
+nm The Inner Circle
+de
+This is where plans for the future of the Dragon Cult are made.  Only High
+Priests are allowed in here.  Oh, yeah, and someone else.  There are exits
+to the north, east and west.
+~
+rf 8
+st 0
+an 98
+n 9862
+nde
+It's very dark.
+~
+e 9864
+ede
+You see a room.
+~
+w 9865
+wde
+You see a corridor.
+~
+
+$room
+vn 9864
+nm Priests' Quarters
+de
+The Priests of the Dragon Cult sleep here.  The room is very neat and tidy,
+except for one large tile on the floor with dirt around the edges.  The
+only obvious way out is west.
+~
+rf 8
+st 0
+an 98
+w 9863
+wde
+You see the inner circle.
+~
+d 9887
+dde
+You see an opening in the floor.
+~
+dnm tile
+dlo 10
+
+$room
+vn 9865
+nm A foreboding corridor
+de
+Whew, this place really gives you the chills.  Exits lead east and west.
+There is a cell to the north.  You hear a soft weeping coming from the
+cell.
+~
+rf 9
+st 0
+an 98
+n 9866
+nde
+There is a cell door here.
+~
+nnm cell
+nlo 1
+nke 9826
+e 9863
+ede
+You see the inner circle.
+~
+w 9867
+wde
+It's not a safe place to go.
+~
+
+$room
+vn 9866
+nm The Cell
+de
+This dark, damp place is the cell where they keep the Virgin Sacrifices.
+Beyond the door to the south is a foreboding corridor.
+~
+rf 9
+st 0
+an 98
+s 9865
+sde
+You see a cell door.
+~
+snm cell
+slo 1
+
+$room
+vn 9867
+nm An even MORE foreboding corridor
+de
+You are really getting somewhere now.  You can tell by the knots forming in
+your stomach.  You can go east or, if you REALLY wish to go on, west.
+~
+rf 8
+st 0
+an 98
+e 9865
+ede
+It's the hallway you just came from.
+~
+w 9868
+wde
+Better not go that way.
+~
+wnm door
+wlo 1
+
+$room
+vn 9868
+nm The Chamber of the High Priestess
+de
+You have entered the bedchamber of the High Priestess.  Now you're in
+trouble.  The high priestess is rumoured to fornicate with Dragons.  Some
+even say that she is half Dragon herself...  but half-dragons and Dragons
+in Midgaard?  Impossible.
+~
+rf 8
+st 0
+an 98
+n 9869
+nde
+That way smells REALLY bad.
+~
+e 9867
+ede
+The foreboding hallway isn't NEARLY as foreboding as what lies beyond
+it.
+~
+enm door
+elo 1
+
+$room
+vn 9869
+nm A foul-smelling hallway
+de
+WHERE IS THAT AWFUL STENCH COMING FROM?
+WHAT COULD PRODUCE SUCH A SMELL?
+I don't know, but it must be BIG!  A steel door stands to the north.  The
+passage south smells much better.
+~
+rf 1048584
+st 0
+an 98
+n 9870
+nde
+You see A BIG STEEL DOOR.
+~
+nnm door
+nlo 1
+nke 9827
+s 9868
+sde
+You see the room in which the High Priestess resides.
+~
+
+$room
+vn 9870
+nm Chamber of the Wyrmling
+de
+You have discovered what the Cult was hiding.  If the Black Dragon Wyrmling
+didn't "tell" you himself, the gnawed bones and large piles of dragon dung
+should.  And they were intending on feeding another virgin to this horrible
+creature.  You shudder to think what this Wyrmling will be like if it ever
+grows up.  The only exit is to the south.
+~
+rf 8
+st 0
+an 98
+s 9869
+sde
+You see a BIG STEEL DOOR, probably meant to keep the Wyrmling IN.
+~
+snm door
+slo 1
+ske 9827
+
+$room
+vn 9871
+nm The Waiting Room
+de
+This room is filled with chairs, coffee tables and magazines.  You may sit
+and rest here until your appointment.  The office has a number of sales
+representatives who can help you, provided you made an appointment.  You
+did make an appointment, didn't you?  The tourist office is to the east and
+the main offices are to the north.  An evil glow seeps under the western
+door.
+~
+rf 8
+st 0
+an 98
+n 9872
+nde
+The main office.
+~
+e 9853
+ede
+You see the tourist office.
+~
+w 9873
+wde
+You see an evil glow.
+~
+wnm door
+wlo 1
+
+$room
+vn 9872
+nm Entranceway to the Main Office
+de
+As you enter this place, you feel it gets stranger and stranger.  People
+are running around in odd clothes, moving papers from one place to another.
+There is a shrill ringing sound, and then they pick up these things and
+hold them up to their ears and mouths.  This sort of place is not meant to
+exist.
+~
+rf 8
+st 0
+an 98
+n 9874
+nde
+You see a hallway in the office.
+~
+e 9878
+ede
+You see the middle of the office.
+~
+s 9871
+sde
+You see the waiting room.
+~
+w 9879
+wde
+You see a sales booth.
+~
+
+$room
+vn 9873
+nm A strange room
+de
+The door snaps shut and you are left standing, locked in a small, tight
+room...  It does not look like there is any way out so you may as well lie
+down on the rug that covers the floor.
+~
+rf 8200
+st 0
+an 98
+d 9866
+dnm trapdoor
+dlo 10
+ed rug
+It's pretty big, but it isn't nailed down or anything...
+Hey, do you think there could be something under it?
+~
+ed under
+Yep, you found it. A trapdoor!
+~
+
+$room
+vn 9874
+nm A hallway in the office
+de
+This is a pretty normal place in an odd sort of way.  The craftsmanship
+seems incredible compared to the Inns you've been to in the past, but all
+in all it is a very ordinary building.  There is a picture on the wall.
+South leads back to the main office.  The top of a staircase lies to the
+north.  To the west is a glass wall with an open door.  There is some
+lettering on the glass.
+~
+rf 8
+st 0
+an 98
+n 9893
+nde
+You see a staircase.
+~
+s 9872
+sde
+You see the main office.
+~
+w 9875
+wde
+You see Gale's office.
+~
+
+$room
+vn 9875
+nm Gale's Office
+de
+Gale's office is very neat and organised, almost to the point of obsession.
+It seems that she runs the organisation just as well as she runs her own
+office.  Gale is the backbone behind the business side of the organisation.
+The employees don't even bother with Fred, the boss.  They just come here.
+There is a desk here with some papers on it and some certificates on the
+wall.  The only way out is back to the east.
+~
+rf 8
+st 0
+an 98
+e 9874
+ede
+You see a hallway in the office.
+~
+
+$room
+vn 9876
+nm Fred's Office
+de
+What a mess!  Fred's office is the epitome of disarray.  There are papers,
+cigar butts and other random junk everywhere.  It's amazing that anything
+ever gets done in here.  Or maybe it isn't, because nothing ever really
+does get done in here.  A huge desk is in the middle of the room, and the
+only way out is south.
+~
+rf 8
+st 0
+an 98
+s 9878
+sde
+You see the middle of the office.
+~
+
+$room
+vn 9877
+nm The break room
+de
+This heavily used room has all the necessary components of a perfect break
+room.  Coffee, doughnuts and more coffee.  Marie spends lots of time in
+here, because she really doesn't have that much to do.  The only exit is
+south.
+~
+rf 8
+st 0
+an 98
+s 9882
+sde
+You see the copy room.
+~
+
+$room
+vn 9878
+nm The middle of the office
+de
+This is an area where the employees try to work on the various desks
+scattered around the room.  Unfortunately, this is also a major office
+intersection, so they really can't concentrate that well.  Fred observes
+this area from his office to the north.  The entrance lies west and there
+is a copy room to the east.
+~
+rf 8
+st 0
+an 98
+n 9876
+nde
+You see Fred's office
+~
+e 9882
+ede
+You see the copy room.
+~
+w 9872
+wde
+The entranceway to the office.
+~
+
+$room
+vn 9879
+nm A sales booth
+de
+This is a small room in which the salesman for the...  ummm...
+organisation will give you his pitch.  The furniture is nice but sterile,
+and there is nothing in the room that will distract your attention.
+Somehow you feel like a trapped animal in this room.  The only exit is
+east.
+~
+rf 8
+st 0
+an 98
+e 9872
+ede
+You see the entranceway to the office.
+~
+
+$room
+vn 9880
+nm A back hallway
+de
+This is a hallway for people to sneak around in.  It is not used very much,
+except by Fred and Marie who come in here to discuss cleaning sometimes.
+Oh, yeah, then Bob and Marie also use this back area too.  But never Bob
+and Fred.  Oh no, that would cause trouble.  Fred wouldn't mind using this
+hallway with Gale.  That wouldn't be bad at all, though secretly Gale wants
+to use it with Bob.  Bob doesn't know this and spends his time in here with
+Marie, wishing Marie looked like Cindy (no, there is no Cindy in this
+area).  Oh well, maybe this hallway is used a lot.
+~
+rf 8
+st 0
+an 98
+n 9881
+nde
+The hallway ends.
+~
+w 9853
+wde
+You see a door.
+~
+wnm door
+wlo 1
+
+$room
+vn 9881
+nm End of the hallway
+de
+This is the end of a back hallway that is used for dubious purposes.  There
+are doors north and west, and the hallway continues south.  A draught
+whistles beneath the northern door.
+~
+rf 8
+st 0
+an 98
+n 9885
+nde
+You see a rather important door.
+~
+nnm door
+nlo 1
+s 9880
+sde
+You see the beginning of the hallway where Fred and Marie are....
+~
+w 9882
+wde
+You see a door.
+~
+wnm door
+wlo 1
+
+$room
+vn 9882
+nm The copy room
+de
+This is the all-important room in the office, the copy room.  It contains a
+copy machine that seems to produce an aura of office supply awe.  There are
+all sorts of nifty office supplies here.  There is a desk in the corner.
+What, someone actually has their desk here?  Weird.  The middle of the
+office is west, the break room is north, and there is a door to the east.
+~
+rf 8
+st 0
+an 98
+n 9877
+nde
+You see the break room.
+~
+e 9881
+ede
+You see a door.
+~
+enm door
+elo 1
+w 9878
+wde
+You see the middle of the office.
+~
+
+$room
+vn 9883
+nm The dungeon
+de
+This is a dark, dismal cell.  It looks like the only way out is a locked
+door to the west.  The slide opens up about 15 feet above you, but it's way
+too slick to try and climb up.
+~
+rf 8
+st 0
+an 9
+w 9884
+wde
+You see a big rusty iron door.
+~
+wnm door
+wlo 1
+wke 9837
+
+$room
+vn 9884
+nm The torture chamber
+de
+All sorts of horrible implements of pain are strewn about the room.  A
+skeleton rots on a rack.  A scrape marks the floor by the northern wall.
+The only visible exit is the cell door to the east.
+~
+rf 8388616
+st 0
+an 98
+n 9886
+nnm secret
+nlo 10
+e 9883
+ede
+You see a big rusty iron door.
+~
+enm door
+elo 1
+eke 9837
+
+$room
+vn 9885
+nm sliding
+de
+AH! You're falling!  You managed to catch yourself about midway down
+the slide.  But there is really only one way to get out of this mess and
+that is to let the slide take you to wherever its destination is.  Or you
+could just sit here...
+~
+rf 8200
+st 0
+an 98
+d 9883
+dde
+Well you wish you knew.
+~
+
+$room
+vn 9886
+nm A secret passageway
+de
+This is a dark, damp passageway with spiders and cobwebs all around.  After
+all its twists and turns, the passage has a door to the south and another
+to the west.
+~
+rf 8
+st 0
+an 98
+s 9884
+sde
+You see the inside of a secret door.
+~
+snm secret
+slo 1
+w 9856
+wde
+You see the inside of a secret door.
+~
+wnm secret
+wlo 1
+
+$room
+vn 9887
+nm A Downward Tunnel
+de
+Something about this place is not right.  There is great danger below,
+and to continue further downward would be like flirting with death.  There
+is the stench of human flesh that rises into your nostrils, making you
+ill.  Whatever is downward, is not going to like your presence.  You can go
+up and down, though to go down you'd have to be a fool.
+~
+rf 13
+st 0
+an 98
+u 9864
+ude
+You see a dim light through the opening.
+~
+unm tile
+ulo 1
+d 9888
+dde
+It is too dark to see.
+~
+
+$room
+vn 9888
+nm Deeper into the pit
+de
+There is a great evil that radiates from the earth below.  It is very
+dark down there, an unnatural darkness.  Go back up while you still can.
+~
+rf 9
+st 0
+an 98
+u 9887
+ude
+It is too dark to see.
+~
+d 9889
+dde
+It is too dark to see.
+~
+
+$room
+vn 9889
+nm Before the Jaws of Dark Death
+de
+The mud on the eastern wall is cracked around the edges.  This is your last
+chance to turn away and leave the evil below.  It would not be cowardly to
+turn from danger such as this.  Go back and live to tell of this close
+encounter with death.
+~
+rf 9
+st 0
+an 98
+e 9890
+ede
+It is too dark to see.
+~
+enm mud
+elo 10
+u 9888
+ude
+It is too dark to see.
+~
+d 9891
+dde
+It is too dark to see.
+~
+
+$room
+vn 9890
+nm A hidden alcove
+de
+This small hidden area must have been the home to some sort of
+creature. It looks long abandoned.
+~
+rf 9
+st 0
+an 98
+w 9889
+wde
+It is too dark to see.
+~
+wnm mud
+wlo 1
+
+$room
+vn 9891
+nm The bottom of the pit
+de
+You look around and see torn human skeletons.  A damp chill sinks into your
+spine as you realise the full magnitude of what you've stumbled upon.  This
+is the home of a Lich, and a powerful one at that.
+~
+rf 9
+st 0
+an 98
+u 9889
+ude
+It is too dark to see.
+~
+
+$room
+vn 9892
+nm Candy Store
+de
+This is the cult's very own candy shop.  You might want to try it, but be
+careful.  Some of the candies are known for their strange effects.
+~
+rf 8
+st 0
+an 98
+s 9857
+sde
+You see the hallway.
+~
+
+$room
+vn 9893
+nm Top of the staircase
+de
+This is a staircase that leads downwards into another part of the temple.
+The walls change from the white office type walls to a dark stone wall.
+Perhaps that is a sign of what lies below.  Exits are south and down.
+~
+rf 12
+st 0
+an 98
+s 9874
+sde
+You see a hallway in the office.
+~
+d 9894
+dde
+You see the bottom of the staircase.
+~
+
+$room
+vn 9894
+nm Bottom of the staircase
+de
+The staircase ends here.  The room is quiet and dismal, but there are
+strange sounds, possibly chants coming from the south.  The only other way
+out is up.
+~
+rf 12
+st 0
+an 98
+s 9861
+sde
+It is too blurred to see anything of note.
+~
+u 9893
+ude
+You see the top of the staircase.
+~
+
+$room
+vn 9898
+nm Morpheus's Study
+de
+You have the rare pleasure of seeing Morpheus's study.  The room is small
+but not cramped.  There are reclining armchairs about the room.  The walls
+are composed of bookshelves which are filled with texts from far-off lands.
+~
+rf 3596
+st 0
+an 99
+
+$room
+vn 9899
+nm Sandman's Study
+de
+You have the rare pleasure of seeing Sandman's study.  The room is small
+but not cramped.  There are reclining armchairs about the room.  The walls
+are composed of bookshelves which are filled with texts from far-off lands.
+~
+rf 3596
+st 0
+an 99
+
+
+$native RESETS END_NATIVE_RESETS
+* DOORS
+D 0 9850 0 2
+D 0 9851 2 2
+D 0 9853 5 1
+D 0 9854 4 1
+D 0 9857 1 1
+D 0 9858 3 1
+D 0 9861 5 1
+D 0 9862 4 1
+D 0 9864 5 1
+D 0 9865 0 2
+D 0 9866 2 2
+D 0 9867 3 1
+D 0 9868 1 1
+D 0 9869 0 2
+D 0 9870 2 2
+D 0 9853 1 1
+D 0 9871 3 1
+D 0 9873 5 1
+D 0 9880 3 1
+D 0 9882 1 1
+D 0 9881 3 1
+D 0 9881 0 1
+D 0 9883 3 2
+D 0 9884 1 2
+D 0 9884 0 1
+D 0 9886 2 1
+D 0 9886 3 1
+D 0 9856 1 1
+D 0 9887 4 1
+D 0 9889 1 1
+D 0 9890 3 1
+* MOBS
+M 0 9800 1 9850     Receptionist
+E 1 9825 1 17          black key
+M 0 9801 7 9855     Minor Priest
+E 1 9830 1  5          robes
+E 1 9833 1 16          staff
+M 0 9801 7 9860     Minor Priest
+E 1 9830 1  5          robes
+E 1 9833 1 16          staff
+M 0 9801 7 9861     Minor Priest
+E 1 9830 1  5          robes
+M 0 9801 7 9861     Minor Priest
+E 1 9830 1  5          robes
+M 0 9802 4 9861     Robed Priest
+E 1 9832 1 16          evil black dagger
+E 1 9835 1  5          ornate robes
+M 0 9802 4 9863     Robed Priest
+E 1 9832 1 16          evil black dagger
+E 1 9835 1  5          ornate robes
+M 0 9802 4 9863     Robed Priest
+E 1 9835 1  5          ornate robes
+M 0 9803 1 9865     Draconian Knight
+G 1 9826 1           primitive key
+E 1 9828 1 16          bone sword
+E 1 9829 1  6          dragon skull
+M 0 9804 1 9868     High Priestess
+G 1 9827 1           skull key
+E 1 9834 1  5          shimmering robes
+M 0 9805 1 9866     Virgin
+E 1 9836 1  5          torn dress
+M 0 9806 1 9870     Black Dragon Wyrmling
+M 0 9807 1 9858     Minor Priest "doing his duty"
+M 0 9808 1 9850     Fanatic Monk
+E 1 9850 1 17          brochure
+M 0 9809 1 9853     Bob the PR director
+E 1 9831 1 16          black pen
+M 0 9810 1 9877     Marie the Maid
+M 0 9811 1 9875     Gale the office coordinator
+M 0 9812 1 9876     Fred the boss
+M 0 9813 1 9884     Torturer
+G 0 9837 1           rusty key
+M 0 9814 1 9879     Jim the sales director
+M 0 9815 1 9883     Zombie
+M 0 9816 1 9891     Lich Priest
+M 0 9817 1 9892     Old Monk (Store Keeper)
+G 1 9841 100           Dragon Candy <tm>
+G 1 9842 100           Dragon Candy <tm>
+G 1 9843 100           Dragon Candy <tm>
+G 1 9844 100           Dragon Candy <tm>
+G 1 9845 100           Dragon Candy <tm>
+G 1 9846 100           Dragon Candy <tm>
+G 1 9847 100           Dragon Candy <tm>
+G 1 9848 100           Dragon Candy <tm>
+O 0 9850 1 9853     brochure
+O 0 9839 1 9877     donuts
+O 0 9840 1 9877     coffee
+*
+* The Dragon Cult Temple by Sandman 1993
+* - revised 1994
+*
+* 47 rooms, 18 mobs, 25 objects
+*
+* for any questions email Sandman: lerner@usc.edu
+*
+* removed some silly super eq
+* Hatchet 4/21/94
+S
+END_NATIVE_RESETS
+
+
+$native SHOPS END_NATIVE_SHOPS
+9817       0  0  0  0  0         400 400         0  23 ; The Old Monk
+0
+END_NATIVE_SHOPS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M  9804  spec_cast_priestess
+M  9814  spec_fido
+N 9816 1 spec_lich
+N 9816 2 spec_cast_cleric
+N 9816 3 none
+P 9816 70 30 0
+S
+END_NATIVE_SPECIALS
+

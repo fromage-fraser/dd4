@@ -1,4 +1,4 @@
-#AREA   Mercutio~ Ancalador~
+#AREA Mercutio~ Ancalador~
 60 100 30 100
 
 #MOBILES
@@ -251,7 +251,6 @@ and malignant salves.
 8 8 1
 < human~ common~
 #0
-
 
 #OBJECTS
 #16800
@@ -658,7 +657,6 @@ should hang onto it since there could always be some use beyond your
 imagination.
 ~
 #0
-
 
 #ROOMS
 #16800
@@ -1719,7 +1717,6 @@ D1
 S
 #0
 
-
 #RESETS
 M 1 16800 4 16827        Zombie
 M 1 16800 4 16851        Zombie
@@ -1826,7 +1823,6 @@ D 1 16853 5 2           Altar To Darken Pit
 D 1 16854 4 2
 S
 
-
 #SPECIALS
 M 16802 spec_cast_undead
 M 16803 spec_thief
@@ -1836,6 +1832,5 @@ M 16809 spec_breath_fire_anatomical
 M 16812 spec_cast_undead
 M 16815 spec_cast_mage
 S
-
 
 #$

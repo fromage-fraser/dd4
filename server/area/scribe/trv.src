@@ -1,0 +1,437 @@
+$area
+bv 0
+au Shade and Gezhp
+ti The Gypsy Camp
+ls -4
+us -4
+le 0
+ue 100
+
+
+$native HELPS END_NATIVE_HELPS
+-1 TRV 'THE TRAVELLERS' TRAVELLERS~
+{x
+The Travellers (Clan TRV)
+
+The Travellers are a fellowship of wayfarers, wanderers, explorers and
+hunters who roam the great expanses of the 'Domain.  The libraries of the
+Travellers are vast and they are always looking for new maps, new magical
+items, and wondrous creations of magic and nature. They maintain centres
+of learning throughout the domain, and members freely pass on their
+knowledge in their areas of expertise.
+
+The Travellers' members pursue their own interests and are as diverse as
+nature itself, from explorers to librarians to barbarians.  They are bound
+together by interests in exploration, discovery and a love of the wild.
+~
+0 $~
+END_NATIVE_HELPS
+
+
+$mob
+vn 531
+nm bidshika gypsy man rogue
+sh Bidshika the Gypsy Rogue
+lo A rugged and unkempt gypsy man lurks in the shadows.
+de
+The gypsy is tall with bronze skin and long black hair.  He has rugged
+features and gleaming eyes; his clothes are dirty and torn in places.
+Two sharp looking knives are tucked into his thick leather belt.
+~
+act 4198914
+aff 8454842
+al 0
+bf 0
+lv 60
+sx 1
+archetype human
+rnk common
+height 190
+weight 85
+mp death_prog 100
+mpecho CHAT Masters, I have failed you!   The Clan has been INVADED!
+~
+
+$mob
+vn 530
+nm lyanka gypsy woman
+sh Lyanka the Gypsy Witch
+lo Lyanka's soft singing soothes you to sleep.
+de
+Old and hunched, eyes sunken into her skull, Lyanka is eldest of the
+Travellers.  Far she has wandered, and deep is her lore and counsel.
+She sings the soft, sad songs of her displaced people.
+~
+act 4610
+aff 8388776
+al 0
+bf 0
+lv 100
+sx 2
+archetype human
+rnk common
+height 155
+weight 50
+mp speech_prog bless
+if clan($n) == trv
+        cast bless $n
+        break
+    else
+        break;
+    endif
+~
+mp speech_prog bye
+if clan($n) == trv
+        mpecho The old woman reveals a secret opening in the tent wall and smuggles you out.
+        mptransfer $n 514
+        break
+    endif
+~
+
+$mob
+vn 532
+nm brishen gypsy man
+sh Brishen the Gypsy Loremaster
+lo Brishen rummages through a container of junk.
+de
+The middle-aged and thin-bodied gypsy has extensive lore and is keen to
+examine any article you bring him.  He can barely resist rummaging through
+your backpack.
+~
+act 1053350
+aff 0
+al 0
+bf 0
+lv 100
+sx 1
+archetype human
+rnk common
+weight 60
+
+$mob
+vn 533
+nm trv wizinvis guy
+sh TRV wizinvis guy
+lo TRV wizinvis guy will drop the healing item
+de
+Sleepy time for me.
+~
+act 69634
+aff 0
+al 0
+bf 0
+lv 500
+sx 0
+archetype script_controller
+rnk common
+mp rand_prog 100
+drop trv
+    mpgoto 537
+    meditate
+~
+
+$mob
+vn 534
+nm trv transfer guy
+sh TRV transfer guy
+lo {x
+de
+{x
+~
+act 69634
+aff 0
+al 0
+bf 0
+lv 500
+sx 0
+archetype script_controller
+rnk common
+mp speech_prog friend
+mpecho The Gypsy nods and returns to his seat.
+    mptransfer $n 532
+~
+mp speech_prog foe
+mpecho The Gypsy looks angry and utters a harsh-sounding chant!
+    mpecho Your head spins and you feel disorientated.
+    mptransfer $n 506
+~
+
+$mob
+vn 535
+nm trv close door guy
+sh TRV close door guy
+lo {x
+de
+{x
+~
+act 69634
+aff 0
+al 0
+bf 0
+lv 500
+sx 0
+archetype script_controller
+rnk common
+mp rand_prog 10
+close north
+    close south
+    close east
+    close west
+~
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#530
+trv lined fur-lined trousers~
+some fur-lined trousers~
+Fur-lined trousers sit in a heap on the ground.~
+~
+9 0 1|32
+~ ~ ~ ~
+5 0 0
+A
+13 150
+
+#531
+trv leg bindings leather~
+some leather leg bindings~
+A pair of leather leg bindings has been left here.~
+~
+9 0 1|32
+~ ~ ~ ~
+5 0 0
+A
+19 8
+A
+1 4
+
+#532
+trv gypsy brightly charms~
+some brightly coloured gypsy charms~
+Beautiful, brightly coloured gypsy charms lie here.~
+~
+9 0 1|256
+~ ~ ~ ~
+5 0 0
+A
+19 15
+A
+13 250
+
+#533
+trv handwoven pouch woven beltpouch~
+a handwoven pouch~
+You spot an attractive handwoven pouch.~
+~
+15 0 1|65536
+11~ 0~ -1~ ~
+1 0 0
+A
+19 5
+
+#534
+trv crystal ball~
+the Gypsy Witch's crystal ball~
+A flawless crystal ball shimmers and gleams.~
+~
+32 0 1|16384
+~ ~ ~ ~
+50 0 0
+
+#535
+sharp steel dagger~
+a sharp steel dagger~
+A sharp steel dagger sticks blade-first into the dirt.~
+~
+5 0 0
+~ ~ ~ 2~
+15 0 0
+A
+19 50
+A
+18 50
+
+#536
+hatchet hatchett~
+a small hatchet~
+You see a small hatchet on the ground.~
+~
+18 0 1|16384
+530~ ~ ~ ~
+20 0 0
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 530
+nm Approaching the Gypsy Encampment
+de
+Heading further into the woods you hear voices and the crackle of open
+fires further south.  Pushing aside thick branches you see a small grassy
+clearing in the distance; it is filled with brightly coloured tents.  You
+wonder whether to press further into the open.  Dark shadows move slowly
+amongst the trees nearby.
+~
+rf 0
+st 3
+n 516
+s 531
+snm foliage branches
+slo 8
+ske 536
+
+$room
+vn 531
+nm Gypsy Encampment
+de
+Four large tents are clustered together here at the centre of this grassy
+clearing.  A few tired horses are tethered to a nearby tree.  Smoke drifts
+lazily through vents in several of the tents, and you hear the deep murmur
+of voices within.  The ground is muddy in parts and you see many different
+footprints.
+     A bright fire burns between the lodgings; thick tree trunks have been
+arranged about it as seating.  A few ragged looking gypsies relax in front
+of the flames and talk quietly.  An older man with wild black hair stands
+up at your approach and asks, "Are you friend or foe?"
+~
+rf 0
+st 2
+n 530
+
+$room
+vn 532
+nm Gypsy Encampment
+de
+Four large tents are clustered together here at the centre of this grassy
+clearing.  A few tired horses are tethered to a nearby tree.  Smoke drifts
+lazily through vents in several of the tents, and you hear the deep murmur
+of voices within.  The ground is muddy in parts and you see many different
+footprints.
+     A bright fire burns between the lodgings; thick tree trunks have been
+arranged about it as seating.  A few ragged looking gypsies relax in front
+of the flames and talk quietly.  You can see entrances to the tents in
+every direction.
+~
+rf 0
+st 2
+n 533
+nnm tent door _healer
+nlo 1
+e 536
+enm tent door _food
+elo 1
+s 535
+snm tent door _identify
+slo 1
+w 534
+wnm tent door _home
+wlo 1
+
+$room
+vn 533
+nm Inside the Gypsy's Tent
+de
+The inside of Lyanka's tent is warm and filled with the pungent aroma of
+burning incense.  Plump cushions and soft furs cover the floor, and the
+atmosphere is very calm and relaxing.  The soft orange light from a small
+fire makes you want to curl up and go to sleep.  The door south will take
+you back to the clearing.
+~
+rf 8
+st 0
+s 532
+snm tent door
+slo 1
+
+$room
+vn 534
+nm Inside the Gypsy's Tent
+de
+Small unkempt children lie asleep under brightly woven blankets, the dying
+embers of a small fire casting a gentle heat throughout the tent.  An old
+gypsy woman sits quietly, watching over them.  Her keen eyes glance over
+you as you enter; her gaze is deep and steady.  You can leave through the
+door to the east.
+~
+rf 8
+st 0
+e 532
+enm tent door
+elo 1
+
+$room
+vn 535
+nm Inside the Gypsy's Tent
+de
+Sacks, small wooden chests, woven bags, baskets and pots are haphazardly
+stacked throughout the whole of this tent; there is barely room to move
+about.  Piles of apparent trash cover the floor.  Who could tell how
+valuable the contents of this storeroom might be, and where it was all
+stolen from?  You can head north back into the clearing from here.
+~
+rf 8
+st 0
+n 532
+nnm tent door
+nlo 1
+
+$room
+vn 536
+nm Inside the Gypsy's Tent
+de
+This tent is used for preparing and cooking food.  A large fire has been
+made in the centre of the floor, thin tendrils of grey smoke rising
+through vents in the roof of the tent.  Blackened pots sit perched in the
+flames, releasing rich, savoury aromas.  A small group of gypsy women tend
+the meal and talk quietly, laughing and occasionally singing.  The only
+way out appears to be to the west.
+~
+rf 8
+st 0
+w 532
+wnm tent door
+wlo 1
+
+$room
+vn 537
+nm Wizinvis Guy's Room
+de
+Wizinvis guy sleeps here after dropping item.
+~
+rf 8192
+st 0
+
+
+$native RESETS END_NATIVE_RESETS
+D 0 530 2 2                     lock south in Approaching the Gypsy Encampment
+R 0 532 4                       randomise exits in Gypsy Encampment
+D 0 532 0 1                     close north in Gypsy Encampment
+D 0 532 2 1                     close south in Gypsy Encampment
+D 0 532 1 1                     close east in Gypsy Encampment
+D 0 532 3 1                     close west in Gypsy Encampment
+D 0 533 2 0                     open south in Inside the Gypsy's Tent
+D 0 534 1 0                     open east in Inside the Gypsy's Tent
+D 0 535 0 0                     open north in Inside the Gypsy's Tent
+D 0 536 3 0                     open west in Inside the Gypsy's Tent
+M 0 530 1 533                   add Lyanka the Gypsy Witch to Inside the Gypsy's Tent
+M 0 531 1 530                   add Bidshika the Gypsy Rogue to Approaching the Gypsy Encampment
+E 0 535 0 16                        equip a sharp steel dagger (wield)
+E 0 535 0 18                        equip a sharp steel dagger (dual)
+G 0 536 0                           carry a small hatchet
+M 0 532 1 535                   add Brishen the Gypsy Loremaster to Inside the Gypsy's Tent
+M 0 534 1 531                   add TRV transfer guy to Gypsy Encampment
+M 0 533 1 533                   add TRV wizinvis guy to Inside the Gypsy's Tent
+G 0 534 0                           carry the Gypsy Witch's crystal ball
+M 0 535 1 532                   add TRV close door guy to Gypsy Encampment
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M 531 spec_clan_guard           Bidshika the Gypsy Rogue
+M 530 spec_cast_adept           Lyanka the Gypsy Witch
+M 532 spec_cast_psionicist      Brishen the Gypsy Loremaster
+S
+END_NATIVE_SPECIALS
+

@@ -1,4 +1,4 @@
-#AREA   Sneak~  Shadow Keep~
+#AREA Sneak~ Shadow Keep~
 10 30 0 100
 
 #MOBILES
@@ -335,7 +335,6 @@ The prisoner looks like he has no more skin left on his body unburnt.
 8 8 1
 < human~ common~
 #0
-
 
 #OBJECTS
 #16600
@@ -896,7 +895,6 @@ Duncan.
 King of Shadow keep.
 ~
 #0
-
 
 #ROOMS
 #16600
@@ -2617,7 +2615,6 @@ grate~
 S
 #0
 
-
 #RESETS
 *
 M 1 16600 2 16600                       A Shadow Wraith to A Dark Path
@@ -2920,7 +2917,6 @@ M 1 16626 1 16658            the prisoner to Torture Chambers
 E 1 16604 100 5
 S
 
-
 #SPECIALS
 M  16603 spec_poison_bite                     A Giant Rat
 M  16605 spec_guard                      A suit of armour
@@ -2936,6 +2932,5 @@ M  16620 spec_poison_palm                     the bodyguard
 M  16622 spec_poison_palm                     A mad Prisoner
 M  16623 spec_fido                       the hunting dog
 S
-
 
 #$

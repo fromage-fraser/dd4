@@ -1,4 +1,4 @@
-#AREA   Sandman~ Dwarven Day Care~
+#AREA Sandman~ Dwarven Day Care~
 1 5 0 100
 
 #AREA_SPECIAL
@@ -128,8 +128,6 @@ MobHeight 115
 MobWeight 45
 #0
 
-
-
 #OBJECTS
 #6600
 axe toy~
@@ -197,8 +195,6 @@ A toy gun with a sharp bayonet lies here.~
 5 1700 1000
 #0
 
-
-
 #ROOMS
 #6601
 The Dwarven Drop Off~
@@ -206,302 +202,318 @@ This is where the dwarven mommies and daddies come to drop off their
 annoying little brats.  You have the urge to leave.  There is a sign here.
 ~
 66 12 0
-D2
+D 0
+~
+~
+0 -1 6500
+D 2
 You see a large room full of noisy brats.
 ~
 ~
 1 -1 6602
-D0
-~
-~
-0 -1 6500
 E
 sign~
 This is an area for newbies, so have fun.  -- Sandman
 ~
 S
+
 #6602
 Day Care Center~
 You are in the north-east corner of the main part of the center.  Toys and
 toddlers are all over the room.  There is a kitchen to the east.
 ~
 66 8 0
-D0
+D 0
 You see the drop off.
 ~
 ~
 1 -1 6601
-D3
-You see a large room full of noisy brats.
-~
-~
-0 -1 6603
-D2
-You see a large room full of noisy brats.
-~
-~
-0 -1 6604
-D1
+D 1
 You see an extremely messy kitchen.
 ~
 ~
 0 -1 6626
+D 2
+You see a large room full of noisy brats.
+~
+~
+0 -1 6604
+D 3
+You see a large room full of noisy brats.
+~
+~
+0 -1 6603
 S
+
 #6603
 Day Care Center~
 You are in the north-west corner of the main part of the center.  Toys and
 toddlers are all over the room.  There is a bathroom to the west.
 ~
-66  8 0
-D1
+66 8 0
+D 1
 You see a large room full of noisy brats.
 ~
 ~
 0 -1 6602
-D2
+D 2
 You see a large room full of noisy brats.
 ~
 ~
 0 -1 6605
-D3
+D 3
 You see a messy bathroom.
 ~
 ~
 0 -1 6606
 S
+
 #6604
 Day Care Center~
 You are in the south-east corner of the main part of the center.  Toys and
 toddlers are all over the room.  There is a playground to the east.
 ~
 66 8 0
-D0
+D 0
 You see a large room full of noisy brats.
 ~
 ~
 0 -1 6602
-D1
+D 1
 You see the playground.
 ~
 ~
 0 -1 6610
-D3
+D 3
 You see a large room full of noisy brats.
 ~
 ~
 0 -1 6605
 S
+
 #6605
 Day Care Center~
 You are in the south-west corner of the main part of the center.  Toys and
 toddlers are all over the room.  There is a staircase to the west.
 ~
 66 8 0
-D0
+D 0
 You see a large room full of noisy brats.
 ~
 ~
 0 -1 6603
-D1
+D 1
 You see a large room full of noisy brats.
 ~
 ~
 0 -1 6604
-D3
+D 3
 You see a staircase leading down.
 ~
 ~
 0 -1 6607
 S
+
 #6606
 The Messy Bathroom~
 You hold your nose as you realize you have made the worst mistake of your
 life.  The air is rancid and the walls are stained.
 ~
 66 8 0
-D1
+D 1
 You see a large room full of noisy brats.
 ~
 ~
 0 -1 6603
 S
+
 #6607
 The Staircase~
 You stand on top of a staircase leading down, and wonder what mystery could
 lie down under.  Beware!
 ~
 66 8 0
-D1
+D 1
 You see a large room full of noisy brats.
 ~
 ~
 0 -1 6605
-D5
+D 5
 You see the entrance to something.
 ~
 ~
 0 -1 6612
 S
+
 #6608
 The Playground~
 You are in the north-west corner of the playground.
 ~
 66 0 2
-D1
+D 1
 You see the playground.
 ~
 ~
 0 -1 6609
-D2
+D 2
 You see the playground.
 ~
 ~
 0 -1 6610
 S
+
 #6609
 The Playground~
 You are in the north-east corner of the playground.
 ~
 66 0 2
-D2
+D 2
 You see the playground.
 ~
 ~
 0 -1 6611
-D3
+D 3
 You see the playground.
 ~
 ~
 0 -1 6608
 S
+
 #6610
 The Playground~
 You are in the south-west corner of the playground.
 ~
 66 0 2
-D0
+D 0
 You see the playground.
 ~
 ~
 0 -1 6608
-D1
+D 1
 You see the playground.
 ~
 ~
 0 -1 6611
-D3
+D 3
 You see a large room full of noisy brats.
 ~
 ~
 0 -1 6604
 S
+
 #6611
 The Playground~
 You are in the south-east corner of the playground.
 ~
 66 0 2
-D0
+D 0
 You see the playground.
 ~
 ~
 0 -1 6609
-D3
+D 3
 You see the playground.
 ~
 ~
 0 -1 6610
 S
+
 #6612
 Entrance to the Mini-Maze~
 You stand in the entrance to a small, but confusing maze.  You really hope
 that you don't get lost.
 ~
 66 13 0
-D1
+D 1
 ~
 ~
 0 -1 6613
-D4
+D 4
 You see some stairs.
 ~
 ~
 0 -1 6607
 S
+
 #6613
 Mini-Maze~
 You are in a small passage that looks just like every other one.
 ~
 66 9 0
-D3
-~
-~
-0 -1 6612
-D2
-~
-~
-0 -1 6615
-D1
+D 1
 ~
 ~
 0 -1 6614
+D 2
+~
+~
+0 -1 6615
+D 3
+~
+~
+0 -1 6612
 S
+
 #6614
 Mini-Maze~
 You are in a small passage that looks just like every other one.
 ~
 66 9 0
-D2
+D 2
 ~
 ~
 0 -1 6616
-D3
+D 3
 ~
 ~
 0 -1 6613
 S
+
 #6615
 Mini-Maze~
 You are in a small passage that looks just like every other one.
 ~
 66 9 0
-D0
+D 0
 ~
 ~
 0 -1 6613
-D1
+D 1
 ~
 ~
 0 -1 6616
 S
+
 #6616
 Mini-Maze~
 You are in a small passage that looks just like every other one.
 ~
 66 9 0
-D3
-~
-~
-0 -1 6615
-D0
+D 0
 ~
 ~
 0 -1 6614
-D2
+D 2
 ~
 ~
 0 -1 6624
+D 3
+~
+~
+0 -1 6615
 S
+
 #6624
 End of the Mini-Maze~
 You stand at the end of your journey.  There is a big sign here and you had
 better read it!
 ~
 66 9 0
-D0
+D 0
 ~
 ~
 0 -1 6616
-D2
+D 2
 ~
 ~
 0 -1 6631
@@ -511,32 +523,32 @@ If you are not level 6 or above, then don't go south!!!!  It is a dangerous
 area, but congrats for getting this far - Sandman
 ~
 S
+
 #6626
 Messy Kitchen~
 You stand in the kitchen and eating area of the day care center.  Pots and
 pans are everywhere, while the toddlers continue to create chaos.
 ~
 66 8 0
-D3
+D 3
 You see a large room full of noisy brats.
 ~
 ~
 0 -1 6602
 S
+
 #6631
 The End?~
 You have reached the final lair.  It is dominated by a huge five-headed
 dragon (actually an overgrown brat with a Halloween mask).
 ~
 66 9 0
-D0
+D 0
 ~
 ~
 0 -1 6624
 S
 #0
-
-
 
 #RESETS
 R 0 6613 4
@@ -599,8 +611,6 @@ M 0 6605 4 6606
 M 0 6601 3 6606
 S
 
-
-
 #SPECIALS
 M  6600 spec_thief
 M  6601 spec_thief
@@ -611,7 +621,5 @@ M  6605 spec_thief
 M  6606 spec_cast_cleric
 M  6608 spec_thief
 S
-
-
 
 #$

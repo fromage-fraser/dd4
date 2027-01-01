@@ -1,4 +1,4 @@
-#AREA  Owl~     Vale of the Vampyre~
+#AREA Owl~ Vale of the Vampyre~
 35 50 0 100
 
 #MOBILES
@@ -762,7 +762,6 @@ something in the dark and ominous forest.
 8 8 1
 < wolf~ common~
 #0
-
 
 #OBJECTS
 #20600
@@ -1938,7 +1937,6 @@ charged with the death energies of hundreds of vampire victims, shines forth a
 brilliant red light, causing incredible pain to a Vampyre's sensitive eyes.
 ~
 #0
-
 
 #ROOMS
 #20600
@@ -4689,7 +4687,6 @@ S
 20695 ambient/room/20695.mp3 15
 $
 
-
 #RESETS
 D 1 20606 3 1           ; Inside the oak tree Close West
 D 1 20623 3 1           ; Entrance to the wolves' den Close West
@@ -4957,7 +4954,6 @@ D 1 20741 4 2           ; Faraq's Chambers Lock Up
 M 1 20631 1 20650       ; the spy recruit wolf
 S
 
-
 #SPECIALS
 M  20603 spec_cast_adept        Zelda
 M  20604 spec_poison            the great wolf
@@ -4968,6 +4964,5 @@ M  20622 spec_fido              the hungry horse
 M  20623 spec_fido              the feral cat
 M  20628 spec_poison            the Man-bat
 S
-
 
 #$

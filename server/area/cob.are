@@ -72,7 +72,7 @@ hands. Its skin rots as though it were a corpse. Its ancient robes and
 garments have decayed to rags. One prominent symbol still endures the ages on
 its primary robe, however.
 ~
-2|512|4096|4194304 2|8|16|32|128|65536|8388608 0 S
+4198914 8454330 0 S
 60 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -80,8 +80,8 @@ its primary robe, however.
 mpecho CHAT Masters, I have failed you!   The Clan has been INVADED!
 ~
 |
-
 < alhoon~ rare~
+
 #481
 Blackbane~
 Blackbane~
@@ -95,12 +95,12 @@ you realize that several of his teeth have already been replaced with
 expensive gems. Several teeth are missing, leaving empty slots. Blackbane
 moves suddenly, scaring the hell out of you.
 ~
-2|64|1048740 8|32 0 S
+1048806 40 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
-
 < lich~ boss~
+
 #482
 Anatomist~
 Anatomist~
@@ -111,7 +111,7 @@ his fellow coven members. He is a tall, unnaturally thin human. He heals the
 injured, and animates those who die under his care. The light color of his
 robes covers most shades of gray.
 ~
-2|64|8192|8589934592 8|32|128 0 S
+8589942850 168 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -131,10 +131,10 @@ break
 endif
 ~
 |
-
 < human~ common~
 MobHeight 190
 MobWeight 55
+
 #483
 COB wizinvis guy~
 COB wizinvis guy~
@@ -142,7 +142,7 @@ COB wizinvis guy
 ~
 He's invis. Wizinvis.
 ~
-2|64|65536 8|32 0 S
+65602 40 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 0
@@ -152,8 +152,8 @@ mpgoto 537
 meditate
 ~
 |
-
 < script_controller~ common~
+
 #484
 Nroba~
 Nroba~
@@ -165,14 +165,14 @@ unclean. She rests patiently as if waiting for something, although these old
 tunnels doubtfully see any excitement. As you enter she glances at you with
 little interest, then returns to her reclusive meditation.
 ~
-2|64 8|32 0 S
+66 40 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 2
-
 < drow~ common~
 MobHeight 145
 MobWeight 35
+
 #485
 smittie smitte zombie~
 Smittie the Zombie~
@@ -182,7 +182,7 @@ A rotting corpse wanders aimlessly about the coven house. He is, for some
 reason, dressed in ragged clothes. A faded nametag reads 'Smittie'. An
 encumberingly large chest rests on his back.
 ~
-64 8|32 0 S
+64 40 0 S
 35 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -328,7 +328,7 @@ view. As you approach, a dark figure emerges from the shadows, eyes glowing
 in the gloom. Behind the figure stands an ancient doorway inscribed with
 countless arcane symbols.
 ~
-0 4|8 0
+0 12 0
 D 0
 ~
 ~
@@ -347,14 +347,14 @@ flesh is thick about this room; it seems there is no sign of life anywhere.
 The ground is, oddly enough, soft and spongy.
 ~
 0 8 0
-D 2
-~
-~
-1 -1 480
 D 1
 ~
 sarcophagus~
 1 -1 482
+D 2
+~
+~
+1 -1 480
 D 3
 ~
 ~
@@ -441,14 +441,14 @@ east. To the west, the stones seem to shift as you approach. A closer look
 reveals a door cunningly disguised as part of the wall.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 487
 D 1
 ~
 ~
 1 -1 485
+D 2
+~
+~
+0 -1 487
 D 3
 ~
 ~
@@ -467,14 +467,14 @@ D 0
 ~
 ~
 0 -1 486
-D 2
-~
-~
-0 -1 488
 D 1
 ~
 ~
 1 -1 491
+D 2
+~
+~
+0 -1 488
 D 3
 ~
 ~

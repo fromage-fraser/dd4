@@ -1,4 +1,4 @@
-#AREA Thorne~   Bastion of Shadows~
+#AREA Thorne~ Bastion of Shadows~
 80 100 0 100
 
 #AREA_SPECIAL
@@ -495,7 +495,6 @@ with black feathers sprouting from the top.
 8 8 0
 < giant_raven~ common~
 #0
-
 
 #OBJECTS
 #30600
@@ -5866,7 +5865,6 @@ stone~
 S
 #0
 
-
 #RESETS
 O 1 30662 100 30803         forge to The workshop
 *
@@ -6186,7 +6184,6 @@ O 1 30658 100 30792     ; clouded portal to shadow lord's chambers
 O 1 30659 100 30802     ; clouded portal to in the clouds
 S
 
-
 #SPECIALS
 M  30600 spec_cast_archmage         the Gargoyle
 M  30601 spec_fido                  the Hungry Demon
@@ -6212,6 +6209,5 @@ M  30625 spec_cast_archmage         the Fallen Angel
 M  30626 spec_cast_archmage         the Fallen Angel
 M  30628 spec_cast_psionicist       the Shadow Lord
 S
-
 
 #$

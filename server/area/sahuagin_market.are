@@ -4329,7 +4329,6 @@ about the haft, the last few turns concealing the mark of the Reavers.
 ~
 #0
 
-
 #ROOMS
 #27308
 Sekolah Way South, Lower~
@@ -7406,7 +7405,6 @@ S
 27477 52 53 54 0 0 100 60 0 23          Gresnyk the Tobacconist
 0
 
-
 #SPECIALS
 M  27233 spec_warrior 			        Ahomar
 M  27217 spec_warrior 			        A surly sahuagin warrior
@@ -7427,6 +7425,5 @@ M  27264 spec_sahuagin_cleric	        an acolyte of Sekolah
 M  27252 spec_cast_electric		        an electric eel
 M  27225 spec_cast_cleric               criosphinx
 S
-
 
 #$

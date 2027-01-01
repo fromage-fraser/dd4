@@ -73,7 +73,7 @@ Slog The Quest Mob eagerly awaits the order to start.
 To start a 'find the pieces and then turn them in for fabulous prizes' type
 "say Start a quest."
 ~
-2|64|65536 8|32|512 0 S
+65602 552 0 S
 999 0 0 0d0+0 0d0+0
 128 0
 0 0 1
@@ -1729,8 +1729,6 @@ A {g5{w point {wQuest Point{x token.~
 8 0 1
 ~ ~ ~ ~
 1 0 0
-
-
 
 #373
 /~

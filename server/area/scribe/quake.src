@@ -1,0 +1,5004 @@
+$area
+bv 0
+au Spitfire
+ti The Isle of Quake
+ls -2
+us -2
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#12001
+snake~
+the snake~
+A small snake slithers along the floor.
+~
+It looks harmless enough.
+~
+1 32 -500 S
+5 0 0 1d1+1 1d1+1
+0 0
+0 0 0
+< snake~ common~
+
+#12002
+snake huge~
+the huge snake~
+A huge snake lies on the floor waiting for someone to bite.
+~
+It's huge and scary.
+~
+35 32 -750 S
+20 0 0 1d1+1 1d1+1
+128 0
+0 0 0
+< giant_pit_viper~ common~
+MobLength 600
+MobWeight 80
+MobSize 2
+
+#12003
+parrot~
+the parrot~
+A parrot is here sitting on a branch.
+~
+It's big and colourful.
+~
+5 0 500 S
+8 0 0 1d1+1 1d1+1
+0 0
+0 0 0
+< macaw~ common~
+
+#12004
+cockatoo~
+the cockatoo~
+A white cockatoo is here sitting on a branch.
+~
+It's big and white.
+~
+5 0 500 S
+9 0 0 1d1+1 1d1+1
+0 0
+0 0 0
+< cockatoo~ common~
+
+#12005
+ant black~
+the black ant~
+A black ant runs on the ground carrying something.
+~
+It looks busy.
+~
+5 0 0 S
+5 0 0 1d1+1 1d1+1
+0 0
+0 0 0
+< ant~ common~
+
+#12006
+ant red~
+the red ant~
+A red ant runs on the ground carrying something.
+~
+It looks busy.
+~
+5 0 0 S
+5 0 0 1d1+1 1d1+1
+0 0
+0 0 0
+< ant~ common~
+
+#12007
+ant giant~
+the giant ant~
+A giant ant stands before you.
+~
+It looks absent-minded.
+~
+1 0 0 S
+15 0 0 1d1+1 1d1+1
+0 0
+0 0 0
+< giant_ant~ common~
+
+#12008
+shark~
+the shark~
+A shark swims before you.
+~
+It looks strong and dangerous.
+~
+3 0 -250 S
+12 0 0 1d1+1 1d1+1
+0 0
+0 0 0
+< shark~ common~
+
+#12009
+whale~
+the whale~
+A whale is swimming towards you.
+~
+It looks strong.
+~
+3 0 250 S
+18 0 0 1d1+1 1d1+1
+0 0
+0 0 0
+< blue_whale~ common~
+
+#12010
+fish jelly jelly-fish~
+the jelly-fish~
+A jelly-fish is swimming here.
+~
+It looks weak and slithery.
+~
+3 0 500 S
+4 0 0 1d1+1 1d1+1
+0 0
+0 0 0
+< jellyfish~ common~
+
+#12011
+fish~
+the fish~
+A fish is swimming here.
+~
+It looks weak.
+~
+3 0 500 S
+4 0 0 1d1+1 1d1+1
+0 0
+0 0 0
+< small_fish~ common~
+
+#12012
+dragon silver~
+the silver dragon~
+A silver dragon is standing here.
+~
+It's very beautiful but also very dangerous.
+~
+35 8192 -250 S
+30 0 0 1d1+1 1d1+1
+32 0
+0 0 0
+< adult_silver_dragon~ common~
+
+#12013
+cannibal~
+the cannibal~
+A cannibal is standing here waiting for fresh meat.
+~
+He looks very hungry.
+~
+65 0 0 S
+22 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+
+#12014
+cannibal chief~
+the chief cannibal~
+The chief cannibal is sitting here.
+~
+He's very fat.  He must have had a lot to eat.
+~
+3 0 0 S
+30 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ rare~
+MobWeight 140
+
+#12015
+bat~
+the bat~
+A bat hangs upside down from the ceiling.
+~
+It looks like it's sleeping.
+~
+129 0 -250 S
+8 0 0 1d1+1 1d1+1
+0 0
+0 0 0
+< bat~ common~
+MobLength 10
+
+#12016
+thief~
+the thief~
+A sneaky thief appears and disappears within the shadows.
+~
+He definitely knows what he's doing.  Trust him.
+~
+65 32770 0 S
+14 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+
+#12017
+cannibal~
+the cannibal~
+A cannibal is standing here selling rubbish.
+~
+He looks very happy.
+~
+3 0 500 S
+25 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+
+#12018
+fish jelly jelly-fish~
+the jelly-fish~
+A jelly-fish is lying here.  You better not step on it.
+~
+It looks weak and slithery.
+~
+3|137438953472 0 500 S
+3 0 0 1d1+1 1d1+1
+0 0
+0 0 0
+< jellyfish~ common~
+
+#12019
+monkey~
+the monkey~
+A monkey is sitting here.
+~
+She looks very pretty but has sharp teeth so watch out.
+~
+5 0 500 S
+10 0 0 1d1+1 1d1+1
+0 0
+0 0 2
+< monkey~ common~
+
+#12020
+gorilla aggressive~
+the aggressive gorilla~
+An aggressive gorilla is here attacking you!
+~
+He's very big and looks very strong.  You had better run away.
+~
+35 0 -500 S
+20 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< gorilla~ common~
+
+#12021
+crab~
+the crab~
+A crab crawls here on the beach.
+~
+It isn't big but has some dangerous looking pincers.
+~
+3 0 0 S
+8 0 0 1d1+1 1d1+1
+0 0
+0 0 0
+< small_crab~ common~
+
+#12022
+dragon baby silver~
+the silver baby dragon~
+A silver baby dragon is standing here.
+~
+It's very beautiful but also very dangerous.
+~
+3 0 0 S
+15 0 0 1d1+1 1d1+1
+32 0
+0 0 0
+< silver_dragon_wyrmling~ common~
+
+#12023
+lion mountain~
+the mountain lion~
+A mountain lion bares its teeth at the sight of more food.
+~
+He has huge claws and big teeth.
+~
+65 0 -100 S
+21 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< mountain_lion~ common~
+
+#12024
+bear~
+the bear~
+A bear stands before you, looking very hungry.
+~
+He has huge claws.
+~
+3 0 0 S
+25 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< brown_bear~ common~
+
+#12025
+cow~
+the cow~
+A cow is grazing here.
+~
+She looks very peaceful.
+~
+3 0 0 S
+10 0 0 1d1+1 1d1+1
+0 0
+0 0 2
+< cattle~ common~
+
+#12026
+wood cutter wood-cutter pete~
+Pete the wood-cutter~
+Pete the wood-cutter is standing here.
+~
+He is very big and very strong.  He has been cutting trees all his life.
+~
+65 0 0 S
+25 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+MobHeight 195
+MobWeight 110
+
+#12027
+eagle~
+the eagle~
+An eagle is here protecting her children.
+~
+She's very large and beautiful.
+~
+35 0 0 S
+15 0 0 1d1+1 1d1+1
+0 0
+0 0 2
+< eagle~ common~
+
+#12028
+baby eagle~
+the baby eagle~
+A baby eagle is here.
+~
+He's very beautiful.  One day he'll be as big as his mother.
+~
+3 0 0 S
+7 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< eaglet~ common~
+
+#12029
+druggist frances~
+Frances the druggist~
+Frances the druggist stands behind the counter.
+~
+She's very friendly, she will never harm a living thing.
+~
+3 0 900 S
+40 0 0 1d1+1 1d1+1
+0 0
+0 0 2
+< human~ common~
+
+#12030
+green-grocer green grocer patrick~
+Patrick the green-grocer~
+Patrick the green-grocer stands behind the counter.
+~
+He looks like the average guy.
+~
+3 0 900 S
+45 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+
+#12031
+tailor paul~
+Paul the tailor~
+Paul the tailor stands here looking at you.
+~
+He's very nicely dressed.
+~
+3 0 900 S
+43 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+
+#12032
+tavern-keeper keeper yves~
+Yves the tavern-keeper~
+Yves the tavern-keeper stands behind the bar.
+~
+A very tall and strong man.  I shouldn't mess with him.
+~
+3 0 900 S
+50 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+MobHeight 200
+MobWeight 110
+
+#12033
+coroner william~
+William the coroner~
+William the coroner stands here.
+~
+A small, skinny guy.  He has a very pale skin, just like his corpses.
+~
+3 0 900 S
+38 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+MobHeight 160
+MobWeight 50
+
+#12034
+armourer julian~
+Julian the armourer~
+Julian the armourer stands here.
+~
+A young but strong armourer.
+~
+3 0 900 S
+48 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+MobHeight 180
+MobWeight 90
+
+#12035
+weaponsmith smith steve~
+Steve the weaponsmith~
+Steve the weaponsmith stands here.
+~
+An old but strong weaponsmith.
+~
+3 0 900 S
+46 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+MobWeight 90
+
+#12036
+cityguard guard westreen~
+the Westreen cityguard~
+A Westreen cityguard stands here.
+~
+A big, strong, helpful, trustworthy guard.
+~
+69 8192 1000 S
+35 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+MobHeight 185
+MobWeight 95
+
+#12037
+cityguard guard westreen~
+the Westreen cityguard~
+A Westreen cityguard stands here guarding the city gate.
+~
+A big, strong, helpful, trustworthy guard.
+~
+3 8192 1000 S
+37 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+MobHeight 185
+MobWeight 95
+
+#12038
+judge belinda~
+Belinda the judge~
+Belinda the judge stands here.
+~
+She's a very wise judge.
+~
+65 0 1000 S
+42 0 0 1d1+1 1d1+1
+0 0
+0 0 2
+< human~ common~
+
+#12039
+housewife wife bea~
+Bea the housewife~
+Bea the housewife is here cleaning the house.
+~
+She likes to make everything clean.
+~
+7 0 750 S
+34 0 0 1d1+1 1d1+1
+0 0
+0 0 2
+< human~ common~
+
+#12040
+housewife wife jannet~
+Jannet the housewife~
+Jannet the housewife is here cleaning the house.
+~
+She likes to make everything clean.
+~
+7 0 750 S
+34 0 0 1d1+1 1d1+1
+0 0
+0 0 2
+< human~ common~
+
+#12041
+citizen~
+a citizen of Westreen~
+A citizen of Westreen is standing here.
+~
+She looks like an ordinary woman.
+~
+69 0 0 S
+30 0 0 1d1+1 1d1+1
+0 0
+0 0 2
+< human~ common~
+
+#12042
+citizen~
+a citizen of Westreen~
+A citizen of Westreen is standing here.
+~
+He looks like an ordinary guy.
+~
+69 0 0 S
+32 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+
+#12043
+mouse sorcerer~
+the great sorcerer~
+A harmless little white mouse is running around here.
+~
+A little and white mouse.  It can't harm you.
+~
+3 0 0 S
+50 0 0 1e1+1 1d1+1
+32 0
+0 0 0
+< mouse~ rare~
+
+#12044
+healer albertus~
+Albertus the healer~
+Albertus the healer is here.
+~
+A tall and powerful man.
+~
+3 136 1000 S
+55 0 0 1r1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+MobHeight 195
+MobWeight 100
+
+#12045
+teller dragonhoard sullen~
+a Dragonhoard teller~
+A sullen Dragonhoard teller stares at you expectantly.
+~
+He has a long-suffering expression on his face.  You doubt he enjoys his job
+much.
+~
+2|524288|16777216 0 0 S
+32 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+
+#12046
+Samuel tobacconist~
+Samuel the tobacconist~
+Samuel looks at you hopefully.
+~
+Samuel looks anxious and a bit distant.  Perhaps he has consumed too much of
+his own product.
+~
+16781314 0 0 S
+32 0 0 1d1+1 1d1+1
+0 0
+0 0 1
+< human~ common~
+
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#12001
+potion cyan~
+a cyan potion~
+A cyan potion has been left here.~
+~
+10 0 1
+25~ detect hidden~ detect invis~ ~
+1 0 0
+#12002
+claw dragon silver~
+a silver dragon claw~
+A silver dragon claw rests on the floor.~
+~
+5 1027 8193
+~ 8~ 29~ 5~
+18 0 0
+A
+18 4
+A
+19 6
+A
+2 -2
+#12003
+torch~
+a torch~
+A large torch hangs on the wall.~
+~
+1 0 65537
+~ ~ 100~ ~
+2 0 0
+#12004
+spear sharp~
+a sharp spear~
+A sharp spear lies here.~
+~
+5 65|134217728 8193
+~ 5~ 25~ 11~
+5 0 0
+#12005
+coins gold pile~
+a pile of gold coins~
+A pile of gold coins lies here.~
+~
+20 0 1
+0~ 0~ 8~ 0~
+1 0 0
+#12006
+dagger steel~
+a steel dagger~
+A steel dagger with a long blade lies here.~
+~
+5 0 8193
+~ 4~ 16~ 11~
+3 0 0
+A
+18 2
+#12007
+vest~
+a steel vest~
+You see a steel vest here.~
+~
+9 0 9
+8~ ~ ~ ~
+5 0 0
+A
+12 10
+A
+13 10
+#12008
+shield steel~
+a steel shield~
+A steel shield is lying on the ground.~
+~
+9 0 513
+8~ ~ ~ ~
+5 0 0
+A
+12 10
+A
+13 10
+#12009
+spear~
+a huge spear~
+A huge spear lies here.~
+~
+5 67|134217728 8193
+~ 10~ 25~ 11~
+6 0 0
+A
+18 4
+A
+19 4
+#12010
+crown diamond~
+a diamond crown~
+You see a diamond crown here.~
+~
+9 0 17
+6~ ~ ~ ~
+5 0 0
+A
+3 2
+A
+4 2
+#12011
+key steel~
+a steel key~
+A steel key has been left here.~
+~
+18 0 1
+12085~ ~ ~ ~
+1 0 0
+#12012
+diamond red~
+a red diamond~
+A red diamond has been left here.~
+~
+8 1 1
+350~ ~ ~ ~
+1 0 0
+#12013
+glass shiny~
+a shiny piece of glass~
+A shiny piece of glass has been left here.~
+~
+13 1 1
+~ ~ ~ ~
+1 0 0
+#12014
+pot cooking~
+a big cooking pot~
+A big cooking pot stands before you, big enough for you to fit in.~
+~
+15 0 1
+200~ ~ ~ ~
+40 0 0
+#12015
+chest~
+a big chest~
+A big chest stands here.~
+~
+15 0 1
+100~ 15~ 12021~ ~
+20 0 0
+#12016
+skirt rush rush-skirt~
+a rush-skirt~
+You see a rush-skirt here.~
+~
+9 0 2049
+5~ ~ ~ ~
+3 0 0
+A
+2 2
+A
+4 1
+#12017
+ring diamond~
+a diamond ring~
+You see a diamond ring here.~
+~
+9 0 3
+~ ~ ~ ~
+2 0 0
+A
+1 1
+A
+19 2
+#12018
+leggings bronze~
+a pair of bronze leggings~
+You see a pair of bronze leggings here.~
+~
+9 0 33
+4~ ~ ~ ~
+5 0 0
+A
+5 1
+#12019
+boots leather~
+a pair of leather boots~
+You see a pair of leather boots here.~
+~
+9 0 65
+4~ ~ ~ ~
+5 0 0
+A
+14 50
+A
+12 5
+#12020
+axe~
+a wood-cutter's axe~
+A wood-cutter's axe is lying here.~
+~
+5 1024 8193
+~ 8~ 22~ 13~
+12 0 0
+A
+18 2
+A
+19 2
+A
+1 1
+#12021
+key silver~
+a silver key~
+A silver key has been left here.~
+~
+18 0 1
+12015~ ~ ~ ~
+1 0 0
+#12022
+necklace diamond~
+a diamond necklace~
+You see diamond necklace here.~
+~
+9 0 5
+5~ ~ ~ ~
+4 0 0
+A
+3 2
+A
+5 -1
+A
+12 10
+#12023
+gloves black~
+a pair of black gloves~
+You see a pair of black gloves here.~
+~
+9 2048 129
+2~ ~ ~ ~
+3 0 0
+A
+1 1
+A
+19 1
+A
+3 -1
+#12024
+claw dragon silver small~
+a small silver dragon claw~
+A small silver dragon claw rests on the floor.~
+~
+5 1027 8193
+~ 5~ 15~ 5~
+9 0 0
+A
+18 2
+A
+19 3
+A
+2 -1
+#12025
+canoe small~
+a small canoe~
+A small canoe has been left here.~
+~
+22 0 1
+~ ~ ~ ~
+8 0 0
+#12026
+bottle beer~
+a bottle of beer~
+A beer bottle has been left here.~
+~
+17 0 1
+8~ 8~ 1~ ~
+8 0 0
+#12027
+bottle firebreather~
+a bottle of firebreather~
+A firebreather has been left here.~
+~
+17 0 1
+8~ 8~ 7~ ~
+8 0 0
+#12028
+sword silver small~
+a small silver sword~
+A small silver sword lies here.~
+~
+5 8589934592 8193
+~ 3~ 9~ 3~
+3 0 0
+A
+18 2
+#12029
+sword silver long~
+a long silver sword~
+A long silver sword has been left here.~
+~
+5 8589934592 8193
+~ 4~ 11~ 3~
+8 0 0
+A
+18 4
+A
+19 2
+#12030
+potion lavender~
+a lavender potion~
+A lavender potion has carelessly been left here.~
+~
+10 0 1
+20~ remove curse~ ~ ~
+1 0 0
+#12031
+pill green~
+a green pill~
+A green pill has carelessly been left here.~
+~
+26 0 1
+10~ cell adjustment~ ~ ~
+1 0 0
+#12032
+pants fashionable~
+a pair of fashionable pants~
+A pair of fashionable pants is lying on the ground.~
+~
+9 0 33
+3~ ~ ~ ~
+4 0 5
+A
+4 1
+#12033
+jacket fashionable~
+a fashionable jacket~
+A fashionable jacket lies on the ground.~
+~
+9 0 9
+3~ ~ ~ ~
+5 0 5
+A
+3 1
+#12034
+gloves heavy~
+a pair of heavy gloves~
+A pair of heavy gloves is lying on the ground.~
+~
+9 0 129
+3~ ~ ~ ~
+5 0 0
+A
+1 1
+#12035
+sleeves linen~
+a pair of linen sleeves~
+A pair of linen sleeves is lying on the ground.~
+~
+9 0 257
+3~ ~ ~ ~
+3 0 0
+A
+2 1
+#12036
+apple green~
+a green apple~
+A green apple has been left here.~
+~
+19 0 1
+20~ ~ ~ ~
+2 0 0
+#12037
+orange~
+an orange~
+An orange has been left here.~
+~
+19 0 1
+20~ ~ ~ ~
+2 0 0
+#12038
+carrot~
+a carrot~
+A carrot has been left here.~
+~
+19 0 1
+15~ ~ ~ ~
+2 0 0
+#12039
+claymore sword silver~
+a silver claymore~
+A silver claymore has been left here.~
+~
+5 8589934592 8193
+~ 10~ 30~ 3~
+10 0 0
+A
+19 5
+A
+5 1
+#12040
+plate~
+a steel plate~
+You see a steel plate lying here.~
+~
+9 0 9
+10~ ~ ~ ~
+5 0 0
+A
+12 10
+A
+13 25
+#12041
+steel helm~
+a steel helm~
+You see a steel helm lying here.~
+~
+9 0 17
+10~ ~ ~ ~
+5 0 0
+A
+1 2
+A
+3 2
+#12042
+wig~
+a judge's wig~
+You see a judge's wig lying here.~
+~
+9 0 17
+12~ ~ ~ ~
+3 0 0
+A
+4 3
+#12043
+carpet-beater beater~
+a carpet-beater~
+A carpet-beater has been left here.~
+~
+5 0 8193
+~ 15~ 30~ ~
+6 0 0
+A
+18 1
+A
+19 1
+#12044
+coffin~
+a wooden coffin~
+A wooden coffin lies here.~
+~
+15 0 1
+100~ 5~ ~ ~
+20 0 0
+#12045
+corpse~
+the corpse of a citizen of Westreen~
+The corpse of a citizen of Westreen lies here.~
+~
+23 0 1
+~ ~ ~ ~
+10 0 0
+#12046
+fountain water~
+a fountain~
+A purple fountain gushes forth here.~
+~
+25 0 0
+0~ 0~ 0~ 0~
+500 0 0
+E
+fountain~
+It is very nice.  Made from fine purple marble.
+~
+#12047
+reinforced digging fork~
+a reinforced digging fork~
+A heavy-duty fork with braced iron tines has been left here.~
+~
+6 0 1|16384
+22~ 37~ 112~ 100~
+1 10000 60
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 12000
+nm Small Haven
+de
+You enter a small haven from the hardships of your watery voyage.  You
+feel quite safe here.  You can smell the salty scent of a sea to the north
+and the river lies to the south.
+~
+rf 4
+st 3
+an 120
+n 12001
+nde
+You see a beach.
+~
+nke 0
+s 211
+sde
+You see the river.
+~
+ske 0
+
+$room
+vn 12001
+nm The beach
+de
+You are standing on the beach in the very hot sand.  In the distance you
+can see a beautiful island.
+~
+rf 0
+st 10
+an 120
+n 12002
+nde
+You see the sea.
+~
+s 12000
+sde
+You see a haven from your travels.
+~
+ske 0
+
+$room
+vn 12002
+nm In the sea
+de
+You are in the sea surrounded by tons of salt water.
+~
+rf 0
+st 7
+an 120
+n 12006
+nde
+You see water.
+~
+e 12003
+ede
+You see water.
+~
+s 12001
+sde
+You see the beach.
+~
+w 12006
+wde
+You see water.
+~
+
+$room
+vn 12003
+nm In the sea
+de
+You are in the sea surrounded by tons of salt water.
+~
+rf 0
+st 7
+an 120
+e 12004
+ede
+You see water.
+~
+s 12007
+sde
+You see water.
+~
+w 12002
+wde
+You see water.
+~
+
+$room
+vn 12004
+nm In the sea
+de
+You are in the sea surrounded by tons of salt water.
+~
+rf 0
+st 7
+an 120
+n 12005
+nde
+You see water.
+~
+e 12008
+ede
+You see water.
+~
+w 12003
+wde
+You see water.
+~
+
+$room
+vn 12005
+nm In the sea
+de
+You are in the sea surrounded by tons of salt water.
+~
+rf 0
+st 7
+an 120
+n 12007
+nde
+You see water.
+~
+e 12097
+ede
+You see water.
+~
+s 12004
+sde
+You see water.
+~
+w 12072
+wde
+You see water.
+~
+
+$room
+vn 12006
+nm In the sea
+de
+You are in the sea surrounded by tons of salt water.
+~
+rf 0
+st 7
+an 120
+e 12002
+ede
+You see water.
+~
+s 12002
+sde
+You see water.
+~
+w 12007
+wde
+You see water.
+~
+
+$room
+vn 12007
+nm In the sea
+de
+You are in the sea surrounded by tons of salt water.
+~
+rf 0
+st 7
+an 120
+n 12003
+nde
+You see water.
+~
+e 12006
+ede
+You see water.
+~
+s 12005
+sde
+You see water.
+~
+w 12008
+wde
+You see water.
+~
+
+$room
+vn 12008
+nm In the sea
+de
+You are in the sea surrounded by tons of salt water.  You see the island to
+the north.
+~
+rf 4
+st 7
+an 120
+n 12009
+nde
+You see the beach.
+~
+e 12007
+ede
+You see water.
+~
+w 12004
+wde
+You see water.
+~
+
+$room
+vn 12009
+nm The southern beach
+de
+You are on the southern beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12083
+nde
+You see the edge of the forest.
+~
+e 12012
+ede
+You see the beach.
+~
+s 12008
+sde
+You see the sea.
+~
+w 12010
+wde
+You see the beach.
+~
+
+$room
+vn 12010
+nm The south-western beach
+de
+You are on the south-western beach of the Isle of Quake.  There's a sign
+standing here.  The sand is so hot that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12157
+nde
+You see the forest.
+~
+e 12009
+ede
+You see the beach.
+~
+w 12011
+wde
+You see the beach.
+~
+ed sign
+To the north lies Westreen.  To get there you have to go through the forest of
+delusion.
+~
+
+$room
+vn 12011
+nm The south-western beach
+de
+You are on the south-western beach of the Isle of Quake.  The sand is so
+hot that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12082
+nde
+You see the edge of the forest.
+~
+e 12010
+ede
+You see the beach.
+~
+
+$room
+vn 12012
+nm The southern beach
+de
+You are on the southern beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.  To the north you see the house of Albertus.
+~
+rf 0
+st 10
+an 120
+n 12098
+nde
+You see the house of Albertus.
+~
+nnm door
+nlo 1
+e 12013
+ede
+You see the beach.
+~
+w 12009
+wde
+You see the beach.
+~
+
+$room
+vn 12013
+nm The southern beach
+de
+You are on the southern beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+e 12014
+ede
+You see the beach.
+~
+w 12012
+wde
+You see the beach.
+~
+
+$room
+vn 12014
+nm The southern beach
+de
+You are on the southern beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12016
+nde
+You see the edge of the forest.
+~
+w 12013
+wde
+You see the beach.
+~
+
+$room
+vn 12015
+nm The dense forest
+de
+You are in a very dark part of the forest.  You can hear the sound of drums to
+the north.
+~
+rf 1
+st 3
+an 120
+e 12016
+ede
+You see the edge of the forest.
+~
+
+$room
+vn 12016
+nm The edge of the forest
+de
+You are at the edge of the forest.
+~
+rf 1
+st 3
+an 120
+e 12017
+ede
+You see the beach.
+~
+s 12014
+sde
+You see the beach.
+~
+w 12015
+
+$room
+vn 12017
+nm The south-eastern beach
+de
+You are on the south-eastern beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12019
+e 12018
+ede
+You see the beach.
+~
+w 12016
+wde
+You see the edge of the forest.
+~
+
+$room
+vn 12018
+nm The south-eastern beach
+de
+You are on the south-eastern beach of the Isle of Quake.  You see a stream
+running from north to south into the sea.
+~
+rf 0
+st 10
+an 120
+n 12020
+nde
+You see the stream.
+~
+w 12017
+wde
+You see the beach.
+~
+
+$room
+vn 12019
+nm The forest
+de
+You are in a light part of the forest.
+~
+rf 0
+st 3
+an 120
+n 12022
+s 12017
+sde
+You see the beach.
+~
+
+$room
+vn 12020
+nm By the stream
+de
+You are in the forest by a little stream running southward to the sea.
+~
+rf 1
+st 3
+an 120
+n 12023
+nde
+You see the stream.
+~
+e 12021
+ede
+You see the beach.
+~
+s 12018
+sde
+You see the beach.
+~
+
+$room
+vn 12021
+nm The south-eastern beach
+de
+You are on the south-eastern beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12024
+nde
+You see the beach.
+~
+w 12020
+wde
+You see the stream.
+~
+
+$room
+vn 12022
+nm The forest
+de
+You are in a light part of the forest.  You can hear the sound of drums to
+the west.
+~
+rf 0
+st 3
+an 120
+e 12023
+ede
+You see the stream.
+~
+s 12019
+
+$room
+vn 12023
+nm By the stream
+de
+You are in the forest by a little stream running southward to the sea.
+~
+rf 1
+st 3
+an 120
+n 12028
+nde
+You see the stream.
+~
+s 12020
+sde
+You see the stream.
+~
+w 12022
+wde
+You see the forest.
+~
+
+$room
+vn 12024
+nm The south-eastern beach
+de
+You are on the south-eastern beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+e 12025
+ede
+You see the sea.
+~
+s 12021
+sde
+You see the beach.
+~
+
+$room
+vn 12025
+nm In the sea
+de
+You are in the sea surrounded by tons of salt water.
+~
+rf 0
+st 7
+an 120
+n 12026
+nde
+You see the beach.
+~
+e 12072
+ede
+You see water.
+~
+s 12097
+sde
+You see water.
+~
+w 12024
+wde
+You see the beach.
+~
+
+$room
+vn 12026
+nm The eastern beach
+de
+You are on the eastern beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12031
+nde
+You see the beach.
+~
+s 12025
+sde
+You see the sea.
+~
+w 12027
+
+$room
+vn 12027
+nm The forest
+de
+You are in a light part of the forest.
+~
+rf 0
+st 3
+an 120
+e 12026
+ede
+You see the beach.
+~
+w 12028
+wde
+You see the stream.
+~
+
+$room
+vn 12028
+nm By the stream
+de
+You are in the forest by a little stream running southward to the sea.
+~
+rf 1
+st 3
+an 120
+n 12029
+nde
+You see the stream.
+~
+e 12027
+s 12023
+sde
+You see the stream.
+~
+
+$room
+vn 12029
+nm By the stream
+de
+You are in the forest by a little stream running southward to the sea.
+~
+rf 1
+st 3
+an 120
+n 12034
+nde
+You see the stream.
+~
+e 12030
+s 12028
+sde
+You see the stream.
+~
+
+$room
+vn 12030
+nm The forest
+de
+You are in the forest.
+~
+rf 1
+st 3
+an 120
+n 12033
+e 12031
+ede
+You see the beach.
+~
+w 12029
+wde
+You see the stream.
+~
+
+$room
+vn 12031
+nm The eastern beach
+de
+You are on the eastern beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12032
+nde
+You see the beach.
+~
+s 12026
+sde
+You see the beach.
+~
+w 12030
+
+$room
+vn 12032
+nm The eastern beach
+de
+You are on the eastern beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+s 12031
+sde
+You see the beach.
+~
+w 12033
+
+$room
+vn 12033
+nm The forest
+de
+You are in a light part of the forest.
+~
+rf 0
+st 3
+an 120
+n 12043
+nde
+You see the beach.
+~
+e 12032
+ede
+You see the beach.
+~
+s 12030
+
+$room
+vn 12034
+nm By the stream
+de
+You are in the forest by a little stream running southward to the sea.
+~
+rf 1
+st 3
+an 120
+n 12044
+nde
+You see the waterfall.
+~
+s 12029
+sde
+You see the stream.
+~
+w 12036
+
+$room
+vn 12035
+nm The forest
+de
+You are in a dark part of the forest.  You can hear the sound of drums to
+the west.
+~
+rf 1
+st 3
+an 120
+n 12036
+w 12088
+wde
+You see a village.
+~
+
+$room
+vn 12036
+nm The forest
+de
+You are in a dark part of the forest.
+~
+rf 1
+st 3
+an 120
+n 12037
+e 12034
+ede
+You see the stream.
+~
+s 12035
+
+$room
+vn 12037
+nm The forest
+de
+You are in a dark part of the forest.
+~
+rf 1
+st 3
+an 120
+s 12036
+w 12038
+
+$room
+vn 12038
+nm The forest
+de
+You are in a part of the forest.
+~
+rf 1
+st 3
+an 120
+n 12039
+nde
+You see the beach.
+~
+e 12037
+
+$room
+vn 12039
+nm The northern beach
+de
+You are on the northern beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+e 12040
+ede
+You see the beach.
+~
+s 12038
+w 12047
+wde
+You see the beach.
+~
+
+$room
+vn 12040
+nm The north-eastern beach
+de
+You are on the north-eastern beach of the Isle of Quake.  The sand is so
+hot that you burn your feet.
+~
+rf 0
+st 10
+an 120
+e 12041
+ede
+You see the beach.
+~
+w 12039
+wde
+You see the beach.
+~
+
+$room
+vn 12041
+nm The north-eastern beach
+de
+You are on the north-eastern beach of the Isle of Quake.  The sand is so
+hot that you burn your feet.
+~
+rf 0
+st 10
+an 120
+e 12042
+ede
+You see the beach.
+~
+w 12040
+wde
+You see the beach.
+~
+
+$room
+vn 12042
+nm The north-eastern beach
+de
+You are on the north-eastern beach of the Isle of Quake.  The sand is so
+hot that you burn your feet.
+~
+rf 0
+st 10
+an 120
+s 12043
+sde
+You see the beach.
+~
+w 12041
+wde
+You see the beach.
+~
+
+$room
+vn 12043
+nm The north-eastern beach
+de
+You are on the north-eastern beach of the Isle of Quake.  The sand is so
+hot that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12042
+nde
+You see the beach.
+~
+s 12033
+
+$room
+vn 12044
+nm By the waterfall
+de
+You are in the forest by a beautiful waterfall.  A rainbow shimmers in the
+spray.  A glimmer of light flickers behind the falling water to the north.
+~
+rf 1
+st 3
+an 120
+n 12101
+nnm door
+nlo 1
+s 12034
+sde
+You see the stream.
+~
+
+$room
+vn 12045
+nm In the sea
+de
+You are in the sea surrounded by tons of salt water.
+~
+rf 0
+st 7
+an 120
+e 12046
+ede
+You see water.
+~
+w 12046
+wde
+You see water.
+~
+
+$room
+vn 12046
+nm In the sea
+de
+You are in the sea surrounded by tons of salt water.
+~
+rf 0
+st 7
+an 120
+n 12097
+nde
+You see water.
+~
+e 12045
+ede
+You see water.
+~
+s 12047
+sde
+You see the beach.
+~
+w 12045
+wde
+You see water.
+~
+
+$room
+vn 12047
+nm The northern beach
+de
+You are on the northern beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12046
+nde
+You see the sea.
+~
+e 12039
+ede
+You see the beach.
+~
+w 12048
+wde
+You see the beach.
+~
+
+$room
+vn 12048
+nm The northern beach
+de
+You are on the northern beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+e 12047
+ede
+You see the beach.
+~
+s 12049
+sde
+You see the edge of the forest.
+~
+w 12054
+wde
+You see the beach.
+~
+
+$room
+vn 12049
+nm The edge of the forest
+de
+You are at the edge of the forest.
+~
+rf 1
+st 3
+an 120
+n 12048
+nde
+You see the beach.
+~
+w 12053
+
+$room
+vn 12050
+nm The forest
+de
+You are in a dark part of the forest.  You can hear the sound of drums to
+the south.
+~
+rf 1
+st 3
+an 120
+s 12090
+sde
+You see a village.
+~
+w 12051
+
+$room
+vn 12051
+nm The forest
+de
+You are in a dark part of the forest.
+~
+rf 1
+st 3
+an 120
+n 12053
+e 12050
+s 12052
+w 12064
+
+$room
+vn 12052
+nm The forest
+de
+You are in a dark part of the forest.  You can hear the sound of drums to
+the east.
+~
+rf 1
+st 3
+an 120
+n 12051
+
+$room
+vn 12053
+nm The forest
+de
+You are in a part of the forest.
+~
+rf 1
+st 3
+an 120
+e 12049
+s 12051
+
+$room
+vn 12054
+nm The northern beach
+de
+You are on the northern beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+e 12048
+ede
+You see the beach.
+~
+w 12055
+wde
+You see the beach.
+~
+
+$room
+vn 12055
+nm The north-western beach
+de
+You are on the north-western beach of the Isle of Quake.  The sand is so
+hot that you burn your feet.
+~
+rf 0
+st 10
+an 120
+e 12054
+ede
+You see the beach.
+~
+w 12056
+wde
+You see the beach.
+~
+
+$room
+vn 12056
+nm The north-western beach
+de
+You are on the north-western beach of the Isle of Quake.  The sand is so
+hot that you burn your feet.
+~
+rf 0
+st 10
+an 120
+e 12055
+ede
+You see the beach.
+~
+s 12060
+w 12057
+wde
+You see the beach.
+~
+
+$room
+vn 12057
+nm The north-western beach
+de
+You are on the north-western beach of the Isle of Quake.  The sand is so
+hot that you burn your feet.
+~
+rf 0
+st 10
+an 120
+e 12056
+ede
+You see the beach.
+~
+s 12059
+
+$room
+vn 12058
+nm The north-western beach
+de
+You are on the north-western beach of the Isle of Quake.  The sand is so
+hot that you burn your feet.
+~
+rf 0
+st 10
+an 120
+e 12059
+s 12061
+sde
+You see the beach.
+~
+
+$room
+vn 12059
+nm The forest
+de
+You are in a light part of the forest.
+~
+rf 0
+st 3
+an 120
+n 12057
+nde
+You see the beach.
+~
+w 12058
+wde
+You see the beach.
+~
+
+$room
+vn 12060
+nm The forest
+de
+You are in a light part of the forest.
+~
+rf 0
+st 3
+an 120
+n 12056
+nde
+You see the beach.
+~
+s 12063
+
+$room
+vn 12061
+nm The north-western beach
+de
+You are on the north-western beach of the Isle of Quake.  The sand is so
+hot that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12058
+nde
+You see the beach.
+~
+e 12062
+s 12070
+sde
+You see the beach.
+~
+
+$room
+vn 12062
+nm The forest
+de
+You are in a light part of the forest.
+~
+rf 0
+st 3
+an 120
+e 12063
+s 12136
+sde
+You see a path.
+~
+w 12061
+wde
+You see the beach.
+~
+
+$room
+vn 12063
+nm The forest
+de
+You are in a dark part of the forest.
+~
+rf 1
+st 3
+an 120
+n 12060
+e 12064
+w 12062
+
+$room
+vn 12064
+nm The forest
+de
+You are in a dark part of the forest.
+~
+rf 1
+st 3
+an 120
+e 12051
+s 12065
+w 12063
+
+$room
+vn 12065
+nm The forest
+de
+You are in a dark part of the forest.
+~
+rf 1
+st 3
+an 120
+n 12064
+s 12066
+w 12145
+wde
+You see a path.
+~
+
+$room
+vn 12066
+nm The forest
+de
+You are in a dark part of the forest.
+~
+rf 1
+st 3
+an 120
+n 12065
+s 12075
+w 12067
+
+$room
+vn 12067
+nm The forest
+de
+You are in a dark part of the forest.
+~
+rf 1
+st 3
+an 120
+e 12066
+s 12074
+
+$room
+vn 12068
+nm The forest
+de
+You are in a light part of the forest.
+~
+rf 0
+st 3
+an 120
+s 12073
+sde
+You see the beach.
+~
+w 12069
+wde
+You see the beach.
+~
+
+$room
+vn 12069
+nm The western beach
+de
+You are on the western beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12070
+nde
+You see the beach.
+~
+e 12068
+
+$room
+vn 12070
+nm The western beach
+de
+You are on the western beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12061
+nde
+You see the beach.
+~
+s 12069
+sde
+You see the beach.
+~
+w 12071
+wde
+You see the sea.
+~
+
+$room
+vn 12071
+nm In the sea
+de
+You are in the sea surrounded by tons of salt water.
+~
+rf 0
+st 7
+an 120
+n 12072
+nde
+You see water.
+~
+e 12070
+ede
+You see the beach.
+~
+s 12072
+sde
+You see water.
+~
+w 12097
+wde
+You see water.
+~
+
+$room
+vn 12072
+nm In the sea
+de
+You are in the sea surrounded by tons of salt water.
+~
+rf 0
+st 7
+an 120
+n 12071
+nde
+You see water.
+~
+e 12005
+ede
+You see water.
+~
+s 12071
+sde
+You see water.
+~
+w 12025
+wde
+You see water.
+~
+
+$room
+vn 12073
+nm The western beach
+de
+You are on the western beach of the Isle of Quake.  The sand is so hot
+that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12068
+e 12074
+s 12080
+sde
+You see the beach.
+~
+
+$room
+vn 12074
+nm The forest
+de
+You are in a part of the forest.
+~
+rf 1
+st 3
+an 120
+n 12067
+w 12073
+wde
+You see the beach.
+~
+
+$room
+vn 12075
+nm The forest
+de
+You are in a very dark part of the forest.
+~
+rf 1
+st 3
+an 120
+n 12066
+e 12076
+
+$room
+vn 12076
+nm The forest
+de
+You are in a dark part of the forest.  You can hear the sound of drums to
+the east.
+~
+rf 1
+st 3
+an 120
+e 12084
+ede
+You see a village.
+~
+s 12077
+w 12075
+
+$room
+vn 12077
+nm The forest
+de
+You are in a dark part of the forest.
+~
+rf 1
+st 3
+an 120
+n 12076
+s 12083
+w 12078
+
+$room
+vn 12078
+nm The forest
+de
+You are in a dark part of the forest.
+~
+rf 1
+st 3
+an 120
+e 12077
+w 12079
+
+$room
+vn 12079
+nm The forest
+de
+You are in a dark part of the forest.
+~
+rf 1
+st 3
+an 120
+e 12078
+s 12082
+w 12080
+wde
+You see the beach.
+~
+
+$room
+vn 12080
+nm The south-western beach
+de
+You are on the south-western beach of the Isle of Quake.  The sand is so
+hot that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12073
+nde
+You see the beach.
+~
+e 12079
+s 12081
+sde
+You see the beach.
+~
+
+$room
+vn 12081
+nm The south-western beach
+de
+You are on the south-western beach of the Isle of Quake.  The sand is so
+hot that you burn your feet.
+~
+rf 0
+st 10
+an 120
+n 12080
+nde
+You see the beach.
+~
+e 12082
+
+$room
+vn 12082
+nm The forest
+de
+You are in a light part of the forest.
+~
+rf 0
+st 3
+an 120
+n 12079
+s 12011
+sde
+You see the beach.
+~
+w 12081
+wde
+You see the beach.
+~
+
+$room
+vn 12083
+nm The forest
+de
+You are in a light part of the forest.
+~
+rf 0
+st 3
+an 120
+n 12077
+s 12009
+sde
+You see the beach.
+~
+
+$room
+vn 12084
+nm Small path in the village
+de
+You are on a narrow path through the village.  The path turns from east to
+north.  A gap in the trees leads west into the forest.
+~
+rf 0
+st 1
+an 120
+n 12091
+nde
+You see a small path.
+~
+e 12085
+ede
+You see a small path.
+~
+w 12076
+
+$room
+vn 12085
+nm Small path in the village
+de
+You are on a narrow path through the village.  The path continues east and
+west.  The centre of the village is north, and a large cottage stands to the
+south.
+~
+rf 0
+st 1
+an 120
+n 12092
+nde
+You see the centre of the village.
+~
+e 12086
+ede
+You see a small path.
+~
+s 12096
+sde
+You see a cottage.
+~
+snm door chief cottage
+slo 1
+ske 12011
+w 12084
+wde
+You see a small path.
+~
+
+$room
+vn 12086
+nm Small path in the village
+de
+You are on a narrow path through the village.  The path turns west and
+north.
+~
+rf 0
+st 1
+an 120
+n 12087
+nde
+You see a small path.
+~
+w 12085
+wde
+You see a small path.
+~
+
+$room
+vn 12087
+nm Small path in the village
+de
+You are on a narrow path through the village.  The path runs north and
+south.  A cottage stands to the east and the centre of the village lies west.
+~
+rf 0
+st 1
+an 120
+n 12088
+nde
+You see a small path.
+~
+e 12095
+ede
+You see a cottage.
+~
+s 12086
+sde
+You see a small path.
+~
+w 12092
+wde
+You see the centre of the village.
+~
+
+$room
+vn 12088
+nm Small path in the village
+de
+You are on a narrow path through the village.  The path turns south and
+west.  To the east it disappears into the forest.
+~
+rf 0
+st 1
+an 120
+e 12035
+s 12087
+sde
+You see a small path.
+~
+w 12089
+wde
+You see a small path.
+~
+
+$room
+vn 12089
+nm Small path in the village
+de
+You are on a narrow path through the village.  The path runs east and
+west.  A cottage stands to the north and the cooking pot lies to the south.
+~
+rf 0
+st 1
+an 120
+n 12093
+nde
+You see a cottage.
+~
+e 12088
+ede
+You see a small path.
+~
+s 12092
+sde
+You see the centre of the village.
+~
+w 12090
+wde
+You see a small path.
+~
+
+$room
+vn 12090
+nm Small path in the village
+de
+You are on a narrow path through the village.  The path turns south and
+east.  The forest lies to the north.
+~
+rf 0
+st 1
+an 120
+n 12050
+e 12089
+ede
+You see a small path.
+~
+s 12091
+sde
+You see a small path.
+~
+
+$room
+vn 12091
+nm Small path in the village
+de
+You are on a narrow path through the village.  The path runs north and
+south.  A cottage stands west and the centre of the village lies east.
+~
+rf 0
+st 1
+an 120
+n 12090
+nde
+You see a small path.
+~
+e 12092
+ede
+You see the centre of the village.
+~
+s 12084
+sde
+You see a small path.
+~
+w 12094
+wde
+You see a cottage.
+~
+
+$room
+vn 12092
+nm The centre of the village
+de
+You are in the centre of the village.  This is the place where the cannibals
+do the cooking and eating.  A small path goes in every direction.
+~
+rf 0
+st 1
+an 120
+n 12089
+nde
+You see a small path.
+~
+e 12087
+ede
+You see a small path.
+~
+s 12085
+sde
+You see a small path.
+~
+w 12091
+wde
+You see a small path.
+~
+
+$room
+vn 12093
+nm In a cottage
+de
+You are in a cosy little cottage.
+~
+rf 8
+st 0
+an 120
+s 12089
+sde
+You see a small path.
+~
+
+$room
+vn 12094
+nm In a cottage
+de
+You are in a cosy little cottage.
+~
+rf 8
+st 0
+an 120
+e 12091
+ede
+You see a small path.
+~
+
+$room
+vn 12095
+nm In a cottage
+de
+You are in a cosy little cottage.  A square outline breaks the pattern of
+the floorboards.
+~
+rf 8
+st 0
+an 120
+w 12087
+wde
+You see a small path.
+~
+d 12135
+dnm door trapdoor
+dlo 1
+
+$room
+vn 12096
+nm In a big cottage
+de
+You are in a big cottage.
+~
+rf 8
+st 0
+an 120
+n 12085
+nde
+You see a small path.
+~
+nnm door chief cottage
+nlo 1
+nke 12011
+
+$room
+vn 12097
+nm In the sea
+de
+You are in the sea surrounded by tons of salt water.
+~
+rf 0
+st 7
+an 120
+n 12025
+nde
+You see water.
+~
+e 12071
+ede
+You see water.
+~
+s 12046
+sde
+You see water.
+~
+w 12005
+wde
+You see water.
+~
+
+$room
+vn 12098
+nm The house of Albertus
+de
+You are in the house of Albertus.  It's not a very big place.
+~
+rf 8
+st 0
+an 120
+s 12012
+sde
+You see the beach.
+~
+snm door
+slo 1
+
+$room
+vn 12101
+nm The large cave
+de
+You stand in a large cave.  Light seeps in from behind the waterfall to
+the south.  The cave continues down.
+~
+rf 9
+st 0
+an 121
+s 12044
+snm door
+slo 1
+d 12102
+
+$room
+vn 12102
+nm The large cave
+de
+You are in a large cave with passages leading east, west and up.  You
+notice a pile of bones in the corner.
+~
+rf 9
+st 0
+an 121
+e 12103
+w 12104
+u 12101
+ed pile bones
+The bones are human!
+~
+
+$room
+vn 12103
+nm The large cave
+de
+You are in the eastern end of the large cave.
+~
+rf 9
+st 0
+an 121
+w 12102
+
+$room
+vn 12104
+nm The large cave
+de
+You are in the western end of the large cave.  To the south you see a tunnel.
+~
+rf 9
+st 0
+an 121
+e 12102
+s 12105
+
+$room
+vn 12105
+nm The damp tunnel
+de
+You are in a damp tunnel.  Your clothes feel wet.  The tunnel continues
+south and west.  The large cave lies to the north.
+~
+rf 9
+st 0
+an 121
+n 12104
+s 12111
+w 12106
+
+$room
+vn 12106
+nm The damp tunnel
+de
+You are in a damp tunnel.  Your clothes feel wet.  The tunnel continues to the
+east and west.
+~
+rf 9
+st 0
+an 121
+e 12105
+w 12107
+
+$room
+vn 12107
+nm The damp tunnel
+de
+You are in a damp tunnel.  Your clothes feel wet.  The tunnel continues to the
+east and west.
+~
+rf 9
+st 0
+an 121
+e 12106
+w 12108
+
+$room
+vn 12108
+nm The damp tunnel
+de
+You are in a damp tunnel.  Your clothes feel wet.  The tunnel continues to the
+east and west.  To the south you see a cave.
+~
+rf 9
+st 0
+an 121
+e 12107
+s 12114
+w 12109
+
+$room
+vn 12109
+nm The damp tunnel
+de
+You are in a corner of a damp tunnel.  You can go east or south.
+~
+rf 9
+st 0
+an 40
+e 12108
+s 12115
+
+$room
+vn 12110
+nm The cave
+de
+You are in a cave.  To the west you see a tunnel.
+~
+rf 9
+st 0
+an 121
+w 12111
+
+$room
+vn 12111
+nm The tunnel
+de
+You are in a tunnel.  The tunnel continues west.  A damp passage leads
+north.  You can see a cave to the east.
+~
+rf 9
+st 0
+an 40
+n 12105
+nde
+You see a damp tunnel.
+~
+e 12110
+w 12112
+
+$room
+vn 12112
+nm The tunnel
+de
+You are in a corner of a tunnel.  You can go east or south.
+~
+rf 9
+st 0
+an 40
+e 12111
+s 12116
+
+$room
+vn 12113
+nm The small cave
+de
+You are in a small cave.  The cave continues to the west.
+~
+rf 9
+st 0
+an 121
+w 12114
+
+$room
+vn 12114
+nm The small cave
+de
+You are in a small cave.  The cave continues to the east. To the north you
+see a tunnel.
+~
+rf 9
+st 0
+an 121
+n 12108
+e 12113
+
+$room
+vn 12115
+nm The damp tunnel
+de
+You are in a damp tunnel.  Your clothes feel wet.  The tunnel continues to the
+north.  To the south you see a small tunnel.
+~
+rf 9
+st 0
+an 40
+n 12109
+s 12119
+
+$room
+vn 12116
+nm The tunnel
+de
+You are in a tunnel.  The tunnel continues to the north, south and west.
+~
+rf 9
+st 0
+an 40
+n 12112
+s 12134
+w 12117
+
+$room
+vn 12117
+nm The tunnel
+de
+You are in a tunnel.  The tunnel continues to the east and west.
+~
+rf 9
+st 0
+an 40
+e 12116
+w 12118
+
+$room
+vn 12118
+nm The tunnel
+de
+You are in a corner of a tunnel.  The tunnel continues to the east and south.
+~
+rf 9
+st 0
+an 40
+e 12117
+s 12129
+
+$room
+vn 12119
+nm The small tunnel
+de
+You are in a small tunnel.  You can go north, south and west.
+~
+rf 9
+st 0
+an 40
+n 12115
+s 12128
+w 12120
+
+$room
+vn 12120
+nm The small tunnel
+de
+You are in a small tunnel.  You can go east, west and south.
+~
+rf 9
+st 0
+an 40
+e 12119
+s 12127
+w 12121
+
+$room
+vn 12121
+nm The small tunnel
+de
+You are in a small tunnel.  The tunnel continues east and north.  To the west
+you see a cave.
+~
+rf 9
+st 0
+an 40
+n 12123
+e 12120
+w 12122
+
+$room
+vn 12122
+nm The smelly cave
+de
+You are in a smelly cave.  To the east you see a small tunnel.
+~
+rf 9
+st 0
+an 121
+e 12121
+
+$room
+vn 12123
+nm The small tunnel
+de
+You are in a small tunnel.  The tunnel continues south.  To the north you see
+a huge cave and to the east you see a smaller cave.
+~
+rf 9
+st 0
+an 40
+n 12125
+e 12124
+s 12121
+
+$room
+vn 12124
+nm The cave
+de
+You are in a cave.  To the west you see a small tunnel.
+~
+rf 9
+st 0
+an 121
+w 12123
+
+$room
+vn 12125
+nm The huge cave
+de
+You are in a huge cave.  There are bones lying all over the place.  To the
+north you see a cave and to the south you see a small tunnel.
+~
+rf 9
+st 0
+an 121
+n 12126
+s 12123
+ed bones
+The bones are human!
+~
+
+$room
+vn 12126
+nm The light cave
+de
+You are in a light cave.  To the south you see a huge cave.
+~
+rf 9
+st 0
+an 121
+s 12125
+
+$room
+vn 12127
+nm The small tunnel
+de
+You are in a small tunnel.  The tunnel continues north and east.  To the south
+you see a dark cave.
+~
+rf 9
+st 0
+an 40
+n 12120
+e 12128
+s 12130
+
+$room
+vn 12128
+nm The small tunnel
+de
+You are in a small tunnel.  The tunnel continues north and west.  To the east
+you see a bigger tunnel.
+~
+rf 9
+st 0
+an 40
+n 12119
+e 12129
+w 12127
+
+$room
+vn 12129
+nm The tunnel
+de
+You are in a tunnel.  The tunnel continues to the north and south.  To the
+west you see a small tunnel.
+~
+rf 9
+st 0
+an 40
+n 12118
+s 12131
+w 12128
+
+$room
+vn 12130
+nm The dark cave
+de
+You are in a dark cave.  To the north you see a small tunnel.
+~
+rf 9
+st 0
+an 121
+n 12127
+
+$room
+vn 12131
+nm The tunnel
+de
+You are in a corner of a tunnel.  You can go north and east.
+~
+rf 9
+st 0
+an 40
+n 12129
+e 12132
+
+$room
+vn 12132
+nm The tunnel
+de
+You are in a tunnel.  The tunnel continues to the east and west.
+~
+rf 9
+st 0
+an 40
+e 12133
+w 12131
+
+$room
+vn 12133
+nm The tunnel
+de
+You are in a corner of a tunnel.  You can go north and west.
+~
+rf 9
+st 0
+an 40
+n 12134
+w 12132
+
+$room
+vn 12134
+nm The tunnel
+de
+You are in a tunnel.  The tunnel continues to the north and south. To the east
+you see a cave.
+~
+rf 9
+st 0
+an 40
+n 12116
+e 12135
+s 12133
+
+$room
+vn 12135
+nm The dark cave
+de
+You are in a dark cave.  A tunnel leads west.  Overhead you can make out a
+trapdoor.
+~
+rf 9
+st 0
+an 121
+w 12134
+u 12095
+unm door trapdoor
+ulo 1
+
+$room
+vn 12136
+nm A path
+de
+This path leads up the side of the mountain.  To the north you see the forest.
+The path continues up the mountain.
+~
+rf 0
+st 2
+an 121
+n 12062
+nde
+You see the forest.
+~
+u 12137
+ude
+You see a path.
+~
+
+$room
+vn 12137
+nm A path
+de
+This path leads up the side of the mountain.  To the south you see a small
+path.  The path continues up the mountain.
+~
+rf 0
+st 4
+an 121
+s 12146
+sde
+You see a small path.
+~
+u 12138
+ude
+You see a path.
+~
+d 12136
+dde
+You see a path.
+~
+
+$room
+vn 12138
+nm A path
+de
+This path leads up the side of the mountain.  The path continues up the
+mountain.  You can see an eagle's nest to the north.
+~
+rf 0
+st 4
+an 121
+n 12155
+nde
+You see the eagle's nest.
+~
+u 12139
+ude
+You see the top of the mountain.
+~
+d 12137
+dde
+You see a path.
+~
+
+$room
+vn 12139
+nm The top of the mountain
+de
+You are standing at the top of the mountain.  It feels more like the top of
+the world.
+~
+rf 0
+st 4
+an 121
+e 12140
+d 12138
+dde
+You see a path.
+~
+
+$room
+vn 12140
+nm The top of the mountain
+de
+You are standing at the top of the mountain.  It feels more like the top of
+the world.  A small path is below you.
+~
+rf 0
+st 4
+an 121
+n 12141
+w 12139
+d 12148
+dde
+You see a small path.
+~
+
+$room
+vn 12141
+nm The top of the mountain
+de
+You are standing at the top of the mountain.  The summit stretches south.
+A steep path leads down.
+~
+rf 0
+st 4
+an 121
+s 12140
+d 12142
+dde
+You see a path.
+~
+
+$room
+vn 12142
+nm A path
+de
+This path leads up the side of the mountain.  The path continues up the
+mountain.
+~
+rf 0
+st 4
+an 121
+u 12141
+ude
+You see the top of the mountain.
+~
+d 12143
+dde
+You see a path.
+~
+
+$room
+vn 12143
+nm A path
+de
+This path leads up the side of the mountain.  To the east and north you see
+grassy plains.  The path continues south.
+~
+rf 0
+st 4
+an 121
+n 12152
+nde
+You see a grassy plain.
+~
+e 12154
+ede
+You see a grassy plain.
+~
+s 12144
+sde
+You see a path.
+~
+u 12142
+ude
+You see a path.
+~
+
+$room
+vn 12144
+nm A path
+de
+This path leads up the side of the mountain.  The path continues north.
+~
+rf 0
+st 4
+an 121
+n 12143
+nde
+You see a small path.
+~
+d 12145
+dde
+You see a path.
+~
+
+$room
+vn 12145
+nm A path
+de
+This path leads up the side of the mountain.  To the east you see the forest.
+The path continues up the mountain.
+~
+rf 0
+st 2
+an 121
+e 12065
+ede
+You see the forest.
+~
+u 12144
+ude
+You see a path.
+~
+
+$room
+vn 12146
+nm A small path
+de
+This path leads to a little hut.  To the north you see a path.  You see a
+little hut to your east.
+~
+rf 0
+st 2
+an 121
+n 12137
+nde
+You see a path.
+~
+e 12147
+ede
+You see a little hut.
+~
+enm door hut
+elo 1
+
+$room
+vn 12147
+nm Inside a little hut
+de
+You are in a little hut.  It looks like someone is living in this ruin.
+~
+rf 8
+st 0
+an 121
+w 12146
+wde
+You see a small path.
+~
+wnm door hut
+wlo 1
+
+$room
+vn 12148
+nm A small path
+de
+This path leads to a dark cave.  You see the top of the mountain above you.
+To your west you see a very dark cave.
+~
+rf 0
+st 2
+an 121
+w 12149
+wde
+You see a dark cave.
+~
+u 12140
+ude
+You see a path.
+~
+
+$room
+vn 12149
+nm The dark cave
+de
+You are in a dark cave that continues west.  To the east you notice some
+light.
+~
+rf 9
+st 0
+an 121
+e 12148
+w 12150
+
+$room
+vn 12150
+nm The dark cave
+de
+You are in a dark cave that bends from east to south.
+~
+rf 9
+st 0
+an 121
+e 12149
+s 12151
+
+$room
+vn 12151
+nm The dark cave
+de
+You are in a dark cave.  Bones lie scattered across the floor.
+~
+rf 9
+st 0
+an 121
+n 12150
+ed pile bones
+The bones are completely picked.
+~
+
+$room
+vn 12152
+nm The grassy plains
+de
+You are on a grassy plain.  To the south you see a path.
+~
+rf 0
+st 2
+an 121
+e 12153
+ede
+You see a grassy plain.
+~
+s 12143
+sde
+You see a path.
+~
+
+$room
+vn 12153
+nm The grassy plains
+de
+You are on a grassy plain.
+~
+rf 0
+st 2
+an 121
+s 12154
+sde
+You see a grassy plain.
+~
+w 12152
+wde
+You see a grassy plain.
+~
+
+$room
+vn 12154
+nm The grassy plains
+de
+You are on a grassy plain.  To the west you see a path.
+~
+rf 0
+st 2
+an 121
+n 12153
+nde
+You see a grassy plain.
+~
+w 12143
+wde
+You see a path.
+~
+
+$room
+vn 12155
+nm In the eagle's nest
+de
+You are in the eagle's nest.  To the south you see a path.
+~
+rf 0
+st 2
+an 121
+s 12138
+sde
+You see a path.
+~
+
+$room
+vn 12156
+nm The forest of delusion
+de
+You are in the forest of delusion.  Everything here isn't what it seems to be.
+~
+rf 1
+st 3
+an 121
+n 12159
+e 12157
+s 12162
+w 12158
+
+$room
+vn 12157
+nm The forest of delusion
+de
+You are in the forest of delusion.  Everything here isn't what it seems to be.
+~
+rf 1
+st 3
+an 121
+n 12160
+e 12158
+s 12010
+w 12156
+
+$room
+vn 12158
+nm The forest of delusion
+de
+You are in the forest of delusion.  Everything here isn't what it seems to be.
+~
+rf 1
+st 3
+an 121
+n 12161
+e 12156
+s 12164
+w 12157
+
+$room
+vn 12159
+nm The forest of delusion
+de
+You are in the forest of delusion.  Everything here isn't what it seems to be.
+~
+rf 1
+st 3
+an 121
+n 12162
+e 12160
+s 12156
+w 12161
+
+$room
+vn 12160
+nm The forest of delusion
+de
+You are in the forest of delusion.  Everything here isn't what it seems to be.
+A beautiful naked woman stands before you.
+~
+rf 1
+st 3
+an 121
+n 12163
+e 12161
+s 12157
+w 12159
+
+$room
+vn 12161
+nm The forest of delusion
+de
+You are in the forest of delusion.  Everything here isn't what it seems to be.
+~
+rf 1
+st 3
+an 121
+n 12164
+e 12159
+s 12158
+w 12160
+
+$room
+vn 12162
+nm The forest of delusion
+de
+You are in the forest of delusion.  Everything here isn't what it seems to be.
+~
+rf 1
+st 3
+an 121
+n 12156
+e 12163
+s 12159
+w 12164
+
+$room
+vn 12163
+nm The forest of delusion
+de
+You are in the forest of delusion.  Everything here isn't what it seems to be.
+~
+rf 1
+st 3
+an 121
+n 12165
+nde
+You see the entrance to Westreen.
+~
+e 12164
+s 12160
+w 12162
+
+$room
+vn 12164
+nm The forest of delusion
+de
+You are in the forest of delusion.  Everything here isn't what it seems to be.
+~
+rf 1
+st 3
+an 121
+n 12158
+e 12162
+s 12161
+w 12163
+
+$room
+vn 12165
+nm The entrance to Westreen
+de
+You stand before the gate of Westreen.  To the south lies the forest of
+delusion.
+~
+rf 0
+st 1
+an 121
+n 12166
+nde
+You see the city gate.
+~
+nnm gate
+nlo 1
+s 12163
+sde
+You see the forest.
+~
+ed gate
+It is a set of very big double doors made from hard wood.  They have been
+reinforced with large iron bands to make them even more sturdy.  One of the
+doors is equipped with a very big lock.
+~
+
+$room
+vn 12166
+nm Inside the gate of Westreen
+de
+You stand just inside the gate of Westreen.  To the north you see the Road
+Crossing.
+~
+rf 0
+st 1
+an 121
+n 12167
+nde
+You see the Road Crossing.
+~
+s 12165
+sde
+You see the city gate.
+~
+snm gate
+slo 1
+ed gate
+It is a set of very big double doors made from hard wood.  They have been
+reinforced with large iron bands to make them even more sturdy.  One of the
+doors is equipped with a very big lock.
+~
+
+$room
+vn 12167
+nm Road Crossing
+de
+You are at the road crossing.  In the middle you see a statue.  Blackbird Street
+lies north from here and Merchant Road lies east and west.
+~
+rf 1028
+st 1
+an 121
+n 12168
+nde
+You see Blackbird Street.
+~
+e 12172
+ede
+You see Merchant Road.
+~
+s 12166
+sde
+You see Blackbird Street.
+~
+w 12175
+wde
+You see Merchant Road.
+~
+ed statue
+What you see is the Westreender Keapman.
+~
+
+$room
+vn 12168
+nm Blackbird Street
+de
+You are on Blackbird Street.  To the south you can see the Road Crossing.
+The tavern lies east from here.  Blackbird Street continues north.
+~
+rf 0
+st 1
+an 121
+n 12169
+nde
+You see Blackbird Street.
+~
+e 12186
+ede
+You see the tavern.
+~
+enm door
+elo 1
+s 12167
+sde
+You see the Road Crossing.
+~
+
+$room
+vn 12169
+nm Blackbird Street
+de
+You are on Blackbird Street.  Blackbird Street continues north and south.
+~
+rf 0
+st 1
+an 121
+n 12170
+nde
+You see Blackbird Street.
+~
+e 12192
+ede
+You see a house.
+~
+enm door
+elo 1
+s 12168
+sde
+You see Blackbird Street.
+~
+w 12195
+wde
+You see a house.
+~
+wnm door
+wlo 1
+
+$room
+vn 12170
+nm Blackbird Street
+de
+You are on Blackbird Street.  Blackbird Street continues north and south.
+~
+rf 0
+st 1
+an 121
+n 12171
+nde
+You see the end of Blackbird Street.
+~
+s 12169
+sde
+You see Blackbird Street.
+~
+w 12194
+wde
+You see a house.
+~
+wnm door
+wlo 1
+
+$room
+vn 12171
+nm Northern end of Blackbird Street
+de
+You are on Blackbird Street.  Blackbird Street continues south.
+~
+rf 0
+st 1
+an 121
+e 12193
+ede
+You see a house.
+~
+enm door
+elo 1
+s 12170
+sde
+You see Blackbird Street.
+~
+
+$room
+vn 12172
+nm Merchant Road
+de
+You are on Merchant Road.  To the west you can see the Road Crossing.  South
+is the greengrocer's shop.  Merchant Road continues east.
+~
+rf 0
+st 1
+an 121
+e 12173
+ede
+You see Merchant Road.
+~
+s 12189
+sde
+You see the greengrocer's shop.
+~
+snm door
+slo 1
+w 12167
+wde
+You see the Road Crossing.
+~
+
+$room
+vn 12173
+nm Merchant Road
+de
+You are on Merchant Road.  To the north you see the druggist's shop, while a
+tobacconist lies south.  Merchant Road continues east and west.
+~
+rf 0
+st 1
+an 121
+n 12187
+nde
+You see the druggist's shop.
+~
+nnm door
+nlo 1
+e 12174
+ede
+You see the eastern end of Merchant Road.
+~
+s 12190
+sde
+You see a house.
+~
+snm door
+slo 1
+w 12172
+wde
+You see Merchant Road.
+~
+
+$room
+vn 12174
+nm Eastern end of Merchant Road
+de
+You are at the eastern end of Merchant Road.  To the south you see the
+tailor's shop.  Merchant Road continues west.
+~
+rf 0
+st 1
+an 121
+n 12188
+nde
+You see a house.
+~
+nnm door
+nlo 1
+s 12191
+sde
+You see the tailor's shop.
+~
+snm door
+slo 1
+w 12173
+wde
+You see Merchant Road.
+~
+
+$room
+vn 12175
+nm Merchant Road
+de
+You are on Merchant Road.  To the east you can see the Road Crossing.  North
+you see the weaponshop and south you see the armoury.  Merchant Road continues
+west.
+~
+rf 0
+st 1
+an 121
+n 12183
+nde
+You see the weaponshop.
+~
+nnm door
+nlo 1
+e 12167
+ede
+You see the Road Crossing.
+~
+s 12185
+sde
+You see the armoury.
+~
+snm door
+slo 1
+w 12176
+wde
+You see Merchant Road.
+~
+
+$room
+vn 12176
+nm Merchant Road
+de
+You are on Merchant Road.  To the south you see the auditorium.  Merchant Road
+continues east and west.
+~
+rf 0
+st 1
+an 121
+n 12182
+nde
+You see a house.
+~
+nnm door
+nlo 1
+e 12175
+ede
+You see Merchant Road.
+~
+s 12184
+sde
+You see the auditorium.
+~
+snm door
+slo 1
+w 12177
+wde
+You see the western end of Merchant Road.
+~
+
+$room
+vn 12177
+nm Western end of Merchant Road
+de
+You are at the western end of Merchant Road.  Thrush Street lies north.
+Merchant Road continues east.  Dragonhoard Bank stands to the south.
+~
+rf 0
+st 1
+an 121
+n 12178
+nde
+You see Thrush Street.
+~
+e 12176
+ede
+You see Merchant Road.
+~
+s 12200
+sde
+You see the Westreen branch of Dragonhoard Bank.
+~
+snm door bank
+slo 1
+
+$room
+vn 12178
+nm Thrush Street
+de
+You are on Thrush Street.  To the south you can see the western end of
+Merchant Road.  Thrush Street continues north.
+~
+rf 0
+st 1
+an 121
+n 12179
+nde
+You see Thrush Street.
+~
+s 12177
+sde
+You see the western end of Merchant Road.
+~
+w 12196
+wde
+You see a house.
+~
+wnm door
+wlo 1
+
+$room
+vn 12179
+nm Thrush Street
+de
+You are on Thrush Street.  Thrush Street continues north and south.
+~
+rf 0
+st 1
+an 121
+n 12180
+nde
+You see Thrush Street.
+~
+e 12199
+ede
+You see a big house.
+~
+enm door
+elo 1
+s 12178
+sde
+You see Thrush Street.
+~
+
+$room
+vn 12180
+nm Thrush Street
+de
+You are on Thrush Street.  Thrush Street continues north and south.
+~
+rf 0
+st 1
+an 121
+n 12181
+nde
+You see the northern end of Thrush Street.
+~
+s 12179
+sde
+You see Thrush Street.
+~
+w 12197
+wde
+You see a house.
+~
+wnm door
+wlo 1
+
+$room
+vn 12181
+nm Northern end of Thrush Street
+de
+You are on the northern end of Thrush Street.  Thrush Street continues south.
+~
+rf 0
+st 1
+an 121
+s 12180
+sde
+You see Thrush Street.
+~
+w 12198
+wde
+You see a house.
+~
+wnm door
+wlo 1
+
+$room
+vn 12182
+nm Inside a house
+de
+You are inside a little house.  To the south you see Merchant Road.
+~
+rf 8
+st 0
+an 121
+s 12176
+sde
+You see Merchant Road.
+~
+snm door
+slo 1
+
+$room
+vn 12183
+nm The weaponshop
+de
+You are inside the weaponshop.  They're selling all sorts of weapons here.
+There is a small note on the counter.
+~
+rf 8
+st 0
+an 121
+s 12175
+sde
+You see Merchant Road.
+~
+snm door
+slo 1
+ed note
+The note reads:
+
+  List  - Show which various items are in the store.
+  Buy   - Buy an item.
+  Value - The shopkeeper will tell how much he will pay for your item.
+  Sell  - Sell an item.
+~
+
+$room
+vn 12184
+nm The auditorium
+de
+You are inside the auditorium.  The smell of corpses fills the room.
+You don't like this place at all.
+~
+rf 8
+st 0
+an 121
+n 12176
+nde
+You see Merchant Road.
+~
+nnm door
+nlo 1
+
+$room
+vn 12185
+nm The armoury
+de
+You are inside the armoury.  There are all kinds of armours on the walls and in
+the window.
+On the wall is a small note.
+~
+rf 8
+st 0
+an 121
+n 12175
+nde
+You see Merchant Road.
+~
+nnm door
+nlo 1
+ed note
+The note reads:
+
+  List  - Show which various items are in the store.
+  Buy   - Buy an item.
+  Value - The shopkeeper will (free of charge) tell how much he will
+          pay for your item.
+  Sell  - Sell an item.
+~
+
+$room
+vn 12186
+nm The tavern
+de
+You are standing in the tavern.  The bar is set against the northern wall, old
+archaic writing, carvings and symbols cover its top.  A fireplace is built into
+the southern wall.
+A small sign with big letters is fastened to the bar.
+~
+rf 8
+st 0
+an 121
+w 12168
+wde
+You see Blackbird Street.
+~
+wnm door
+wlo 1
+ed sign
+The sign reads:
+Free instructions.
+
+   Buy  - Buy something (drinkable) from the tavern-keeper.
+   List - The tavern-keeper will show you all the different drinks, and
+          tell the price of each.
+~
+ed writing carving carvings symbols symbol
+Although it is very hard to understand, you think it looks a lot like beer,
+poems about beer, and small beer-mugs.
+~
+
+$room
+vn 12187
+nm The druggist's shop
+de
+You are inside the druggist's shop.  On the counter is a small note.
+~
+rf 8
+st 0
+an 121
+s 12173
+sde
+You see Merchant Road.
+~
+snm door
+slo 1
+ed note
+The note reads:
+
+  List  - Show which various items are in the store.
+  Buy   - Buy an item.
+  Value - The shopkeeper will (free of charge) tell how much he will
+          pay for your item.
+  Sell  - Sell an item.
+~
+
+$room
+vn 12188
+nm Inside a house
+de
+You are inside a little house.  To the south you see Merchant Road.
+~
+rf 8
+st 0
+an 121
+s 12174
+sde
+You see Merchant Road.
+~
+snm door
+slo 1
+
+$room
+vn 12189
+nm The greengrocer's shop
+de
+You are inside the greengrocer's shop.  A scent of fresh fruit and vegetables
+fills the room.
+On the counter is a small note.
+~
+rf 8
+st 0
+an 121
+n 12172
+nde
+You see Merchant Road.
+~
+nnm door
+nlo 1
+ed note
+The note reads:
+
+  List  - Show which various items are in the store.
+  Buy   - Buy an item.
+~
+
+$room
+vn 12190
+nm Samuel's Smokeables
+de
+You are inside a small tobacconist shop.  To the north you see Merchant Road.
+On the counter is a small note.
+~
+rf 8
+st 0
+an 121
+n 12173
+nde
+You see Merchant Road.
+~
+nnm door
+nlo 1
+ed note
+The note reads:
+
+  List  - Show which various items are in the store.
+  Buy   - Buy an item.
+~
+
+$room
+vn 12191
+nm The tailoring
+de
+You are inside the tailor's shop.  This is the place to be if you want
+modern and fashionable clothing.  On the door is a small note.
+~
+rf 8
+st 0
+an 121
+n 12174
+nde
+You see Merchant Road.
+~
+nnm door
+nlo 1
+ed note
+The note reads:
+
+  List  - Show which various items are in the store.
+  Buy   - Buy an item.
+~
+
+$room
+vn 12192
+nm Inside a house
+de
+You are inside a little house.  To the west you see Blackbird Street.
+~
+rf 8
+st 0
+an 121
+w 12169
+wde
+You see Blackbird Street.
+~
+wnm door
+wlo 1
+
+$room
+vn 12193
+nm Inside a house
+de
+You are inside a little house.  To the west you see Blackbird Street.
+~
+rf 8
+st 0
+an 121
+w 12171
+wde
+You see the northern end of Blackbird Street.
+~
+wnm door
+wlo 1
+
+$room
+vn 12194
+nm Inside a house
+de
+You are inside a little house.  To the east you see Blackbird Street.
+~
+rf 8
+st 0
+an 121
+e 12170
+ede
+You see Blackbird Street.
+~
+enm door
+elo 1
+
+$room
+vn 12195
+nm Inside a house
+de
+You are inside Jannet's home.  The place is very clean.  To the east you see
+Blackbird Street.
+~
+rf 8
+st 0
+an 121
+e 12169
+ede
+You see Blackbird Street.
+~
+enm door
+elo 1
+
+$room
+vn 12196
+nm Inside a house
+de
+You are inside a little house.  To the east you see Thrush Street.
+~
+rf 8
+st 0
+an 121
+e 12178
+ede
+You see Thrush Street.
+~
+enm door
+elo 1
+
+$room
+vn 12197
+nm Inside a house
+de
+You are inside Bea's home.  The place is very clean.  To the east you see
+Thrush Street.
+~
+rf 8
+st 0
+an 121
+e 12180
+ede
+You see Thrush Street.
+~
+enm door
+elo 1
+
+$room
+vn 12198
+nm Inside a house
+de
+You are inside a little house.  To the east you see Thrush Street.
+~
+rf 8
+st 0
+an 121
+e 12181
+ede
+You see the northern end of Thrush Street.
+~
+enm door
+elo 1
+
+$room
+vn 12199
+nm Inside judge Belinda's house
+de
+You are inside a big house.  The house is beautifully furnished, just as
+you'd like your own home to be.  To the west you see Thrush Street.
+~
+rf 8
+st 0
+an 121
+w 12179
+wde
+You see Thrush Street.
+~
+wnm door
+wlo 1
+
+$room
+vn 12200
+nm Dragonhoard Bank, Westreen Branch
+de
+You are inside the tastefully but sparsely decorated Westreen branch of
+Dragonhoard Bank.  Inside an imposing cashier's cage, a sullen teller waits
+for you to state your business.
+~
+rf 24
+st 0
+an 121
+n 12177
+nde
+You see the Western end of Merchant Road.
+~
+nnm door bank
+nlo 1
+
+
+$native RESETS END_NATIVE_RESETS
+D 0 12044 0 1           Close door behind waterfall
+D 0 12101 2 1           Close door from the other side
+*
+D 0 12095 5 1           Close door in cottage
+D 0 12135 4 1           Close door from the other side
+*
+D 0 12085 2 2           Close and lock door to cottage of the chief cannibal
+D 0 12096 0 2           Close and lock door from the other side
+*
+D 0 12146 1 1           Close door to the little hut
+D 0 12147 3 1           Close door from the other side
+*
+D 0 12165 0 1           Close gate of Westreen
+D 0 12166 2 1           Close gate from the other side
+*
+D 0 12200 0 1           Close door of Bank from inside
+D 0 12177 2 1           Close door of Bank from outside
+*
+M 0 12008 1 12005               A shark
+M 0 12009 1 12045               A whale
+M 0 12010 2 12003               A jelly-fish
+M 0 12010 2 12072               A jelly-fish
+M 0 12011 2 12007               A fish
+M 0 12011 2 12097               A fish
+M 0 12018 4 12012               A jelly-fish on the beach
+M 0 12018 4 12031               A jelly-fish on the beach
+M 0 12018 4 12040               A jelly-fish on the beach
+M 0 12018 4 12061               A jelly-fish on the beach
+O 0 12025 0 12001               A small canoe
+M 0 12021 4 12011               A crab
+M 0 12021 4 12018               A crab
+M 0 12021 4 12054               A crab
+M 0 12021 4 12069               A crab
+*
+M 0 12001 3 12028               A snake
+M 0 12001 3 12078               A snake
+M 0 12002 1 12052               A huge snake
+G 1 12001 0                Give cyan potion
+M 0 12003 3 12036               A parrot
+M 0 12003 3 12066               A parrot
+M 0 12004 3 12060               A cockatoo
+M 0 12004 3 12016               A cockatoo
+M 0 12005 4 12022               A black ant
+M 0 12006 4 12053               A red ant
+M 0 12019 3 12064               A monkey
+M 0 12019 3 12035               A monkey
+M 0 12020 1 12015               An aggressive gorilla
+*
+M 0 12012 1 12125               A silver dragon
+E 1 12002 0 16             Wield a silver claw
+G 1 12021 0                Give silver key
+O 0 12015 0 12126               A big chest
+P 1 12017 0 12015                  Put diamond ring in chest
+P 1 12018 0 12015                  Put bronze leggings in chest
+P 1 12019 0 12015                  Put leather boots in chest
+P 1 12023 0 12015                  Put black gloves in chest
+M 0 12022 1 12130               A silver baby dragon
+E 1 12024 0 16             Wield a small silver claw
+M 0 12005 4 12106               A black ant
+M 0 12005 4 12131               A black ant
+M 0 12006 4 12120               A red ant
+M 0 12006 4 12116               A red ant
+O 0 12003 0 12102               A torch
+O 0 12003 0 12134               A torch
+O 0 12003 0 12109               A torch
+M 0 12007 1 12110               A giant ant
+G 1 12005 0                Give some coins
+M 0 12015 4 12103               A bat
+M 0 12015 4 12118               A bat
+*
+M 0 12014 1 12096               The chief cannibal
+E 1 12009 0 16             Wield a huge spear
+E 1 12007 0 5              Wear a steel vest
+E 1 12008 0 11             Wear a steel shield
+E 1 12010 0 6              Wear a diamond crown
+E 1 12022 0 4              Wear a diamond necklace
+E 1 12016 0 13             Wear a rush-skirt
+M 0 12017 1 12094               The cannibal shopkeeper
+E 1 12016 0 13             Wear a rush-skirt
+G 1 12012 0                Give a red diamond
+G 1 12013 0                Give a shiny piece of glass
+M 0 12013 5 12092               A cannibal
+E 1 12004 0 16             Wield a sharp spear
+E 1 12016 0 13             Wear a rush-skirt
+G 1 12011 0                Give key to cottage of the chief cannibal
+M 0 12013 5 12095               A cannibal
+E 1 12004 0 16             Wield a sharp spear
+E 1 12016 0 13             Wear a rush-skirt
+M 0 12013 5 12086               A cannibal
+E 1 12004 0 16             Wield a sharp spear
+E 1 12016 0 13             Wear a rush-skirt
+G 1 12005 0                Give some coins
+M 0 12016 1 12089               A thief
+E 1 12006 0 16             Wield a steel dagger
+M 0 12044 1 12098               Albertus the healer
+*
+O 0 12014 0 12092               The cooking pot in the centre of the village
+*
+M 0 12026 1 12147               Pete the wood-cutter
+E 1 12020 0 16             Wield a wood-cutter's axe
+M 0 12024 1 12151               A bear
+M 0 12023 2 12140               A mountain lion
+M 0 12023 2 12142               A mountain lion
+M 0 12025 2 12153               A cow
+M 0 12025 2 12154               A cow
+M 0 12027 1 12155               An eagle
+M 0 12028 1 12155               A baby eagle
+*
+R 0 12156 4             Randomize exits
+R 0 12157 4             Randomize exits
+R 0 12158 4             Randomize exits
+R 0 12159 4             Randomize exits
+R 0 12160 4             Randomize exits
+R 0 12161 4             Randomize exits
+R 0 12162 4             Randomize exits
+R 0 12163 4             Randomize exits
+R 0 12164 4             Randomize exits
+*
+M 0 12029 1 12187               Frances the druggist
+E 1 12029 0 16             Wield a long silver sword
+G 1 12001 0                Give cyan potion
+G 1 12030 0                Give lavender potion
+G 1 12031 0                Give green pill
+M 0 12030 1 12189               Patrick the green-grocer
+E 1 12029 0 16             Wield a long silver sword
+G 1 12036 0                Give green apple
+G 1 12037 0                Give orange
+G 1 12038 0                Give carrot
+M 0 12031 1 12191               Paul the tailor
+E 1 12029 0 16             Wield a long silver sword
+E 1 12032 0 7              Wear fashionable pants
+E 1 12033 0 5              Wear fashionable jacket
+G 1 12032 0                Give fashionable pants
+G 1 12033 0                Give fashionable jacket
+M 0 12032 1 12186               Yves the tavern-keeper
+E 1 12029 0 16             Wield a long silver sword
+G 1 12026 0                Give bottle of beer
+G 1 12027 0                Give bottle of firebreather
+M 0 12033 1 12184               William the coroner
+E 1 12029 0 16             Wield a long silver sword
+M 0 12034 1 12185               Julian the armourer
+E 1 12029 0 16             Wield a long silver sword
+G 1 12034 0                Give heavy gloves
+G 1 12035 0                Give linen sleeves
+G 1 12047 0                Give a digging fork
+M 0 12035 1 12183               Steve the weaponsmith
+E 1 12029 0 16             Wield a long silver sword
+G 1 12028 0                Give small silver sword
+G 1 12029 0                Give long silver sword
+M 0 12037 2 12166               Westreen cityguard garding the city gate
+E 1 12039 0 16             Wield a silver claymore
+E 1 12040 0 5              Wear a steel plate
+E 1 12041 0 6              Wear a steel helm
+E 1 12008 0 11             Wear a steel shield
+M 0 12037 2 12166               Westreen cityguard garding the city gate
+E 1 12039 0 16             Wield a silver claymore
+E 1 12040 0 5              Wear a steel plate
+E 1 12041 0 6              Wear a steel helm
+E 1 12008 0 11             Wear a steel shield
+M 0 12036 4 12177               Westreen cityguard
+E 1 12039 0 16             Wield a silver claymore
+E 1 12040 0 5              Wear a steel plate
+E 1 12041 0 6              Wear a steel helm
+M 0 12036 4 12174               Westreen cityguard
+E 1 12039 0 16             Wield a silver claymore
+E 1 12040 0 5              Wear a steel plate
+E 1 12008 0 11             Wear a steel shield
+M 0 12036 4 12181               Westreen cityguard
+E 1 12039 0 16             Wield a silver claymore
+E 1 12040 0 5              Wear a steel plate
+E 1 12008 0 11             Wear a steel shield
+M 0 12036 4 12171               Westreen cityguard
+E 1 12039 0 16             Wield a silver claymore
+E 1 12040 0 5              Wear a steel plate
+E 1 12041 0 6              Wear a steel helm
+M 0 12038 1 12199               Belinda the judge
+E 1 12042 0 6              Wear a judge's wig
+G 1 12005 0                Give some coins
+M 0 12039 1 12197               Bea the housewife
+E 1 12043 0 16             Wield a carpet-beater
+G 1 12005 0                Give some coins
+M 0 12040 1 12195               Jannet the housewife
+E 1 12043 0 16             Wield a carpet-beater
+G 1 12005 0                Give some coins
+M 0 12041 4 12198               A citizen of Westreen
+G 1 12005 0                Give some coins
+M 0 12042 4 12196               A citizen of Westreen
+G 1 12005 0                Give some coins
+M 0 12041 4 12182               A citizen of Westreen
+G 1 12005 0                Give some coins
+M 0 12042 4 12188               A citizen of Westreen
+G 1 12005 0                Give some coins
+M 0 12041 4 12190               A citizen of Westreen
+G 1 12005 0                Give some coins
+M 0 12042 4 12194               A citizen of Westreen
+G 1 12005 0                Give some coins
+M 0 12041 4 12192               A citizen of Westreen
+G 1 12005 0                Give some coins
+M 0 12042 4 12193               A citizen of Westreen
+G 1 12005 0                Give some coins
+M 0 12043 1 12159               A little white mouse alias the great sorcerer
+O 0 12046 0 12167               A purple fountain
+M 0 12045 1 12200               A Dragonhoard teller to Dragonhoard Bank
+M 0 12046 1 12190               Samuel to the tobacconist
+G 1 540 100
+G 1 541 100
+G 1 542 100
+G 1 543 100
+G 1 544 100
+S
+END_NATIVE_RESETS
+
+
+$native SHOPS END_NATIVE_SHOPS
+ 12017   8  12  13  0  0         100 10   0 23  The cannibal
+ 12029   8  10  26  0  0         110 25   6 22  Frances the druggist
+ 12030   8   0   0  0  0         100 10   6 22  Patrick the green-grocer
+ 12031   8   0   0  0  0         100 10   6 22  Paul the tailor
+ 12032   8   0   0  0  0         100 10   0 23  Yves the tavern-keeper
+ 12034   8   9   6  0  0         125 50   6 22  Julian the armourer
+ 12035   8   5   0  0  0         125 50   6 22  Steve the weaponsmith
+ 12046  52  53  54  0  0         125 50   6 22  Samuel the tobacconist
+0
+END_NATIVE_SHOPS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M 12016 spec_thief
+M 12043 spec_cast_mage
+M 12044 spec_cast_adept
+S
+END_NATIVE_SPECIALS
+

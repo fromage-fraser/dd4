@@ -1,0 +1,799 @@
+$area
+bv 0
+au Danath
+ti Desert of Despair
+ls -2
+us -2
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#18100
+Bedouin man warrior~
+a Bedouin man~
+A Bedouin man walks about doing his work.
+~
+Tall and straight, this man is proud and strong.  Dark skin and a hooded
+cloak make his features hard to determine.
+~
+64 8|32|8192|32768 0 S
+10 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< human~ common~
+MobHeight 185
+MobWeight 85
+#18101
+woman bedouin~
+the woman~
+A Bedouin woman carries her day's work in a large basket here.
+~
+Tough and wry, this woman could keep any man going.  Although her skin is dry
+from the continuous heat of the sun, it is nothing a bit of Elizabeth Arden
+wouldn't see right.
+~
+4|64|128 0 100 S
+15 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< human~ common~
+#18102
+snake viper king~
+a snake~
+A king viper slithers across your path.
+~
+This snake has a deadly bite to it; large, dark-brown markings are striped across its back.
+~
+32|64|128 32768 -700 S
+10 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+< snake~ common~
+#18103
+bedouin child~
+a Bedouin child~
+A small child is here, playing with his toy sword.
+~
+Dressed in loose robes this little child could probably beat up on most kids his age.
+~
+64|128 0 400 S
+3 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< human~ common~
+MobHeight 100
+MobWeight 18
+MobSize 0
+#18104
+asp snake~
+an asp~
+A deadly asp is eyeing you up for tea.
+~
+Small but deadly this snake could kill you with its venom easy.
+~
+32|64|128 32768 -900 S
+7 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+< snake~ common~
+MobWeight 0
+MobLength 60
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#18100
+sword black jewelled~
+a sword~
+A black-hilted sword with a jewelled pommel lies here.~
+~
+5 0 1|8192
+0~ 6~ 25~ 3~
+10 0 0
+A
+18 2
+A
+19 1
+#18101
+cloak pockets~
+a small cloak with pockets~
+A small piece of brown, sack-like material.~
+~
+15 64 1|1024
+100~ 1~ -1~ 11~
+5 0 0
+A
+13 10
+A
+12 10
+#18102
+coins gold~
+gold coins~
+Some gold has been left here.~
+~
+20 1 1
+0~ 0~ 56~ 0~
+5 0 0
+#18103
+chest treasure~
+a treasure chest~
+A large chest is here.~
+~
+15 0 0
+1000~ 0~ -1~ 11~
+5 0 0
+#18104
+key~
+a key~
+A rabbit's foot on a small ring.~
+~
+18 0 1
+18103~ 1~ 6~ 11~
+5 0 0
+#18105
+belt leather~
+a leather belt~
+A leather belt with a shiny silver buckle lies here.~
+~
+9 0 1|2048
+4~ 1~ 6~ 11~
+5 0 0
+#18106
+boots low-heeled~
+a pair of low-heeled boots~
+A well-made pair of boots is here on the ground.~
+~
+9 0 1|64
+3~ 1~ 6~ 11~
+5 0 0
+#18107
+spring water pool fountain oasis~
+a clear spring~
+Cool water bubbles up from a spring beneath the palms.~
+~
+25 0 0
+0~ 1~ 0~ 0~
+1000 0 0
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 18100
+nm Desert
+de
+You arrive at the edge of a desert.  You can return west to the
+wastelands or head east through the dunes.
+~
+rf 4
+st 10
+e 18101
+w 509
+
+$room
+vn 18101
+nm Desert
+de
+Even the lightest breeze lifts the sand here. The dunes are forever
+changing shape.
+~
+rf 0
+st 10
+n 18102
+w 18100
+
+$room
+vn 18102
+nm Desert
+de
+Even the lightest breeze lifts the sand here. The dunes are forever
+changing shape.
+~
+rf 0
+st 10
+n 18103
+s 18101
+
+$room
+vn 18103
+nm Desert
+de
+Even the lightest breeze lifts the sand here. The dunes are forever
+changing shape.
+~
+rf 0
+st 10
+e 18104
+s 18102
+
+$room
+vn 18104
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
+~
+rf 0
+st 10
+s 18105
+w 18103
+
+$room
+vn 18105
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
+~
+rf 0
+st 10
+n 18104
+e 18106
+
+$room
+vn 18106
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
+~
+rf 0
+st 10
+n 18107
+w 18105
+
+$room
+vn 18107
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
+~
+rf 0
+st 10
+n 18108
+s 18106
+
+$room
+vn 18108
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still. To the east
+you can see broken furniture through the doorway of a little adobe hut.
+~
+rf 0
+st 10
+e 18128
+s 18107
+w 18109
+
+$room
+vn 18109
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
+~
+rf 0
+st 10
+n 18110
+e 18108
+
+$room
+vn 18110
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
+~
+rf 0
+st 10
+n 18111
+s 18109
+
+$room
+vn 18111
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
+~
+rf 0
+st 10
+n 18112
+s 18110
+
+$room
+vn 18112
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
+~
+rf 0
+st 10
+n 18138
+e 18113
+s 18111
+
+$room
+vn 18113
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
+~
+rf 0
+st 10
+s 18114
+w 18112
+
+$room
+vn 18114
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
+~
+rf 0
+st 10
+n 18113
+e 18115
+
+$room
+vn 18115
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
+~
+rf 0
+st 10
+n 18116
+w 18114
+
+$room
+vn 18116
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
+~
+rf 0
+st 10
+n 18117
+s 18115
+
+$room
+vn 18117
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still. A pyramid
+rises out of the sand a short way to the east.
+~
+rf 0
+st 10
+e 18118
+s 18116
+
+$room
+vn 18118
+nm Pyramid in desert
+de
+The sand has half buried this huge pyramid. Legend has it that great
+treasure lies inside, guarded by the evil spirits that haunt its long
+halls. If only you could find the entrance! Perhaps the gods have hidden
+it from you. The trail turns here, running west and south.
+~
+rf 0
+st 10
+s 18119
+w 18117
+
+$room
+vn 18119
+nm Desert
+de
+Sand swirls about your feet as the wind eats away at the high dunes.
+Through the haze to the north you can make out the great stone blocks of a
+pyramid.
+~
+rf 0
+st 10
+n 18118
+s 18120
+
+$room
+vn 18120
+nm Desert
+de
+Sand, sand and more sand. Every dune looks just like the last. If it
+weren't for the odd rock, you'd swear you were standing still.
+~
+rf 0
+st 10
+n 18119
+e 18146
+w 18121
+
+$room
+vn 18121
+nm Desert
+de
+There doesn't seem to be any way out of this desert. You could wander
+around here for forty years and never find the way out. Right now you'd
+kill for a cool drink of water.
+~
+rf 0
+st 10
+e 18120
+w 18122
+
+$room
+vn 18122
+nm Desert
+de
+You stumble as your feet sink into a patch of soft sand. The heat is
+astounding. Can anything live here? Through the shimmer to the south, you
+can just make out a Bedouin camp.
+~
+rf 0
+st 10
+e 18121
+s 18123
+
+$room
+vn 18123
+nm Outside a Bedouin camp
+de
+A large Bedouin camp lies just to the south. You'll find water there, and
+perhaps something to eat. Little puffs of sand rise with every step.
+~
+rf 0
+st 10
+n 18122
+s 18124
+
+$room
+vn 18124
+nm Bedouin camp
+de
+Tents line both sides of the street, which runs east into the camp.
+Intruders are common here and everyone seems to be armed. You check to
+make sure your wallet is still with you.
+~
+rf 0
+st 10
+n 18123
+e 18125
+
+$room
+vn 18125
+nm Bedouin camp
+de
+The street runs east and west through the camp. A woman is cooking in the
+tent to the north. It's simple fare, but it smells wonderful. To the
+south, palms shade the cool waters of an oasis.
+~
+rf 0
+st 10
+n 18129
+e 18126
+s 18130
+w 18124
+
+$room
+vn 18126
+nm Bedouin camp
+de
+People brush past as they go about their business. Though you're a
+stranger, they treat you with respect. The street runs west into the camp
+and turns north here towards the desert.
+~
+rf 0
+st 10
+n 18127
+w 18125
+
+$room
+vn 18127
+nm Edge of a Bedouin camp
+de
+Just to the south, people bustle about the Bedouin camp. The shade of
+those tents looks awfully inviting after the heat of the desert. The smell
+of camel dung hangs in the air. What have you just stepped in?
+~
+rf 0
+st 10
+n 18131
+s 18126
+
+$room
+vn 18128
+nm Adobe hut
+de
+A broken table and a few battered chairs lie abandoned in this one-room
+adobe hut. The shelves where food was once stored are bare. The doorway
+opens onto the dunes to the west.
+~
+rf 8
+st 0
+w 18108
+
+$room
+vn 18129
+nm Bedouin tent
+de
+You stand quietly watching the Bedouin woman cook, waiting patiently for
+her to finish. For such a small camp, there are an awful lot of people
+making an awful lot of noise out on the street to the south.
+~
+rf 8
+st 0
+s 18125
+
+$room
+vn 18130
+nm Oasis
+de
+Shade, at last! The sun has given you a pounding headache. You sit back
+under the palms and slip your feet into the spring. Cool water rushes over
+your toes.
+~
+rf 0
+st 10
+n 18125
+d 18140
+dlo 1
+
+$room
+vn 18131
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
+~
+rf 0
+st 10
+n 18132
+s 18127
+
+$room
+vn 18132
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
+~
+rf 0
+st 10
+n 18133
+s 18131
+
+$room
+vn 18133
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
+~
+rf 0
+st 10
+e 18134
+s 18132
+w 18144
+
+$room
+vn 18134
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
+~
+rf 0
+st 10
+e 18135
+w 18133
+
+$room
+vn 18135
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
+~
+rf 0
+st 10
+n 18136
+w 18134
+
+$room
+vn 18136
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
+~
+rf 0
+st 10
+e 18137
+s 18135
+
+$room
+vn 18137
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
+~
+rf 4
+st 10
+n 13600
+w 18136
+
+$room
+vn 18138
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
+~
+rf 0
+st 10
+e 18142
+s 18112
+w 18139
+
+$room
+vn 18139
+nm Break in the sand dunes
+de
+The dunes dwindle and the wind dies away as you reach the edge of the
+desert. A narrow, overgrown trail leads north across the bleak plains. To
+the east lie the sands.
+~
+rf 0
+st 10
+n 8800
+e 18138
+
+$room
+vn 18140
+nm Secret pool
+de
+The pool at the oasis is just above you. A narrow tunnel cut through the
+solid rock runs east beneath the desert.
+~
+rf 8
+st 0
+e 18141
+u 18130
+
+$room
+vn 18141
+nm Secret
+de
+Treasure! Gold and gems glitter in heaps along the walls. A large chest
+rests against the far wall. The tunnel leads back west.
+~
+rf 8
+st 0
+w 18140
+
+$room
+vn 18142
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
+~
+rf 0
+st 10
+s 18143
+w 18138
+
+$room
+vn 18143
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down. Rocks
+litter the ground here. An opening between them leads south.
+~
+rf 0
+st 10
+n 18142
+s 450
+
+$room
+vn 18144
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
+~
+rf 0
+st 10
+e 18133
+s 18145
+
+$room
+vn 18145
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
+~
+rf 0
+st 10
+n 18144
+
+$room
+vn 18146
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
+~
+rf 0
+st 10
+s 18147
+w 18120
+
+$room
+vn 18147
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
+~
+rf 0
+st 10
+n 18146
+w 18148
+
+$room
+vn 18148
+nm Desert
+de
+The wind howls over the high dunes, sweeping sand down their long slopes
+and reshaping them as you watch. Pockets of soft sand slow you down.
+~
+rf 0
+st 10
+e 18147
+
+
+$native RESETS END_NATIVE_RESETS
+O 0 18107 1 18130          spring at the oasis
+D 1 18130 5 1           ; Oasis. Close Down
+O 1 18103 100 18141         a treasure chest to Secret.
+P 1 18102 100 18103         gold coins to container chest treasure
+*
+M 1 18100 6 18124           A Bedouin man. to Bedouin camp.
+E 1 18106 100 8
+E 1 18105 100 13
+E 1 18100 100 16
+*
+M 1 18101 4 18126           the woman to Bedouin camp.
+*
+M 1 18103 5 18125           a Bedouin child to Bedouin camp.
+*
+M 1 18102 5 18119           a snake to Desert.
+*
+M 1 18104 8 18144           an asp to Desert.
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M  18100 spec_warrior           A Bedouin man.
+M  18102 spec_poison_bite            a snake
+M  18104 spec_poison_bite            an asp
+S
+END_NATIVE_SPECIALS
+

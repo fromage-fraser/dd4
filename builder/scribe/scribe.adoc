@@ -100,28 +100,46 @@ Scribe meets writing areas by hand and using MZF midway, providing full DD-serve
 
 === 2. Usage [[scribe-usage]]
 
-Producing an area file with Scribe involves the following steps:
+==== Editing an existing area
 
-==== 1. Source file is written
+Start with `server/area/scribe/<name>.src`. DD4 loads the generated
+`server/area/<name>.are`. An archived area keeps its source in
+`server/area/scribe/inactive/` and its output in `server/area/inactive/`.
+Older project notes describe which sources existed at the time. Every
+area now has a source, including the help files.
 
-The area source file contains all of the relevant information to be included in the final, correctly formatted area file. It is a text file with a simple, human-readable format that is easy to edit. Information can be added to the source file in any order.
+From the DD4 repository root, rebuild the areas you edited, check the
+result and include the sources and outputs together in your change.
 
-==== 2. Scribe is used to check the source file and write the area
-
-Scribe is used to process the area source file. It reads through the source file checking for obvious formatting errors and then validates this information, filling in any missing variables where it can. If there are serious errors then Scribe will indicate where they occur in the source file and then exit. If there are no serious errors, then the area is formatted and written to file.
-
-Scribe is a Perl script that is run from the command:
-
-`scribe.pl` _<source file> <destination file>_
-
-For example,
-
-[source, text]
+[source,shell]
 ----
-scribe.pl kahsis.src kahsis.are
+python builder/scribe/areas.py build eakos_city
+python builder/scribe/areas.py check
 ----
 
-Area files traditionally have the `.are` extension. Both source and destination files must be indicated for the script to run. Scribe will create a backup copy of any existing destination file.
+You can give either command several area names. A name such as
+`inactive/help_olc` selects an archived area. Use `build --all` to rebuild
+everything. If compilation fails, fix the source and try again. The build
+checks every selected source before replacing any area. The check command
+reports missing files and differences from a fresh compile, including
+formatting changes apart from platform line endings.
+
+To run the Perl compiler directly, give it both paths. To import a legacy
+area without a source, give the Python converter its area path. The
+converter puts the new source in the corresponding Scribe directory.
+
+[source,shell]
+----
+perl builder/scribe/scribe.pl server/area/scribe/kahsis.src server/area/kahsis.are
+python builder/scribe/are2src.py server/area/myarea.are
+----
+
+When you work with DD Builder, keep the area path set to `server/area`.
+An export with Scribe configured writes the pair in the right directories.
+An old area may include a room's original area number in `an` and an
+object's original cost in `cost`. Both default to zero. The object's shop
+level still uses `osl`. Leave these imported values alone unless you intend
+to change them.
 
 ==== Converting between area files and Scribe source [[scribe-bidirectional]]
 
@@ -136,7 +154,7 @@ Area to source:
 
 Source to area:
 
-    perl .\builder\scribe\scribe.pl .\server\area\omu_canals.src "$env:USERPROFILE\Downloads\omu_canals-generated.are"
+    perl .\builder\scribe\scribe.pl .\server\area\scribe\omu_canals.src "$env:USERPROFILE\Downloads\omu_canals-generated.are"
 
 To compile the reverse-converted source:
 
@@ -155,7 +173,7 @@ shops, weighted specials and the exact reset sequence. It does not
 flatten inherited defaults into each mob. Source comments, whitespace,
 keyword spelling and section order need not match the original source.
 An exported .are cannot recover comments that existed only in .src.
-Keep an existing authored .src when possible and update the pair.
+Keep the authored .src and rebuild its .are whenever you make a change.
 
 Ordinary mob, object and room fields are emitted as editable Scribe
 blocks when Scribe can reproduce the same data. Some older records
@@ -18765,7 +18783,7 @@ In PowerShell from C:\Games\dd4:
 
 To export the authored source directly:
 
-    perl .\builder\scribe\scribe.pl .\server\area\omu_central.src "$env:USERPROFILE\Downloads\omu_central-export.are"
+    perl .\builder\scribe\scribe.pl .\server\area\scribe\omu_central.src "$env:USERPROFILE\Downloads\omu_central-export.are"
 
 Use --force with the importer only when deliberately replacing its
 output. Both conversion directions are checked when a current .src
@@ -19788,12 +19806,12 @@ author's exact spacing or comments. Use a separate reverse output so
 the authored source is not accidentally replaced. From the project root:
 
 Linux:
-    perl builder/scribe/scribe.pl server/area/eakos_canals.src /tmp/eakos-forward.are
+    perl builder/scribe/scribe.pl server/area/scribe/eakos_canals.src /tmp/eakos-forward.are
     python3 builder/scribe/are2src.py /tmp/eakos-forward.are /tmp/eakos-roundtrip.src
     perl builder/scribe/scribe.pl /tmp/eakos-roundtrip.src /tmp/eakos-roundtrip.are
 
 PowerShell:
-    perl .\builder\scribe\scribe.pl .\server\area\eakos_canals.src "$env:USERPROFILE\Downloads\eakos-forward.are"
+    perl .\builder\scribe\scribe.pl .\server\area\scribe\eakos_canals.src "$env:USERPROFILE\Downloads\eakos-forward.are"
     python .\builder\scribe\are2src.py "$env:USERPROFILE\Downloads\eakos-forward.are" "$env:USERPROFILE\Downloads\eakos-roundtrip.src"
     perl .\builder\scribe\scribe.pl "$env:USERPROFILE\Downloads\eakos-roundtrip.src" "$env:USERPROFILE\Downloads\eakos-roundtrip.are"
 

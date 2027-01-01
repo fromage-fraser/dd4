@@ -1,6 +1,5 @@
-#AREA   Thorne~  The Frozen Lands~
+#AREA Thorne~ The Frozen Lands~
 70 85 45 100
-
 
 #MOBILES
 #18600
@@ -564,7 +563,6 @@ mptransfer qswdefrt
 |
 < script_controller~ common~
 #0
-
 
 #OBJECTS
 #18600
@@ -1180,7 +1178,6 @@ snowy portal~
 Wind and snow swirl within the portal.
 ~
 #0
-
 
 #ROOMS
 #18600
@@ -5024,7 +5021,6 @@ allowing no chance of scaling it.
 S
 #0
 
-
 #RESETS
 *
 M 1 18600 1 18661           the Fat Penguin to On the frozen lake
@@ -5145,13 +5141,11 @@ O 1 18634 100 18600
 M 1 18630 1 18650           wizinvis mob
 S
 
-
 #SPECIALS
 M  18623 spec_breath_frost          the Abominable Snowman
 M  18626 spec_breath_frost          the Lady of the Lake
 M  18627 spec_cast_adept            the White Witch
 M  18629 spec_cast_archmage         the Weather Mage
 S
-
 
 #$

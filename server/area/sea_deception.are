@@ -1,4 +1,4 @@
-#AREA   Grim~  The Sea of Deception~
+#AREA Grim~ The Sea of Deception~
 5 10 0 100
 
 #MOBILES
@@ -118,7 +118,6 @@ accept the quest, and it will begin."
 & 30 'witch base'
 #0
 
-
 #OBJECTS
 #18800
 herring fish~
@@ -188,7 +187,6 @@ They say, "Use 'hold lantern' to activate."
 ~
 #0
 
-
 #ROOMS
 #18800
 The bustling port of~
@@ -199,11 +197,12 @@ The port opens up to the wide open ocean to the west.
 You can head back to the safety of Terra Firma to the east.
 ~
 0 8192 7
-D3
+D 3
 ~
 ~
 0 -1 18801
 S
+
 #18801
 Caught in a rip !~
 You are being pulled further out to sea and there is nothing you can do
@@ -215,22 +214,24 @@ from under you just as they might pull out a rug.
 You're just going to have to ride it out and see where it leads.
 ~
 0 0 7
-D3
+D 3
 ~
 ~
 0 -1 18802
 S
+
 #18802
 Travelling along a great rip~
 You are racing westwards over the sea.  The rip has complete control of your
 vessel and you just have to hang on for the ride.
 ~
 0 0 7
-D3
+D 3
 ~
 ~
 0 -1 18803
 S
+
 #18803
 Calmer waters~
 You have reached calmer waters.
@@ -239,65 +240,68 @@ can't even see any sea birds - in fact, there are no signs of life at all.
 You can head in any direction.  Although you can't see anything anywhere.
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18806
-D1
+D 1
 ~
 ~
 0 -1 18804
-D2
+D 2
 ~
 ~
 0 -1 18818
-D3
+D 3
 ~
 ~
 0 -1 18814
 S
+
 #18804
 Out to sea~
 Ahh, there's nothing like the smell of the sea air and a light sea breeze to
 make you realise just how good it is to be alive.
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18805
-D1
+D 1
 ~
 ~
 0 -1 18810
-D2
+D 2
 ~
 ~
 0 -1 18819
-D3
+D 3
 ~
 ~
 0 -1 18803
 S
+
 #18805
 Out to sea~
-   Being out at sea was fun, until you realised you were completely lost.
+Being out at sea was fun, until you realised you were completely lost.
 Every way you turn, there's more water.
 ~
 0 0 7
-D1
+D 1
 ~
 ~
 0 -1 18809
-D2
+D 2
 ~
 ~
 0 -1 18804
-D3
+D 3
 ~
 ~
 0 -1 18806
 S
+
 #18806
 Out to sea~
 You are completely lost at sea.
@@ -305,36 +309,37 @@ The water here is fairly calm, but don't count on it staying that way for long.
 The weather out here can be fairly unpredictable.
 ~
 0 0 7
-D1
+D 1
 ~
 ~
 0 -1 18805
-D2
+D 2
 ~
 ~
 0 -1 18803
-D3
+D 3
 ~
 ~
 0 -1 18807
 S
+
 #18807
 Floating beside a dark Sloop~
-   You draw alongside the wreck of a dark sloop. You can't see anyone
+You draw alongside the wreck of a dark sloop. You can't see anyone
 aboard, but you keep a wary distance in case there are pirates about. A
 wooden plaque on the bow bears the name of the ship. Jagged rocks bar your
 way on one side.
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18806
-D1
+D 1
 ~
 ~
 0 -1 18814
-D2
+D 2
 ~
 ~
 0 -1 18808
@@ -345,6 +350,7 @@ The plaque is made of some kind of dark wood and is emblazoned with the name -
              "SKARAE"
 ~
 S
+
 #18808
 Lost at sea~
 You're completely lost.
@@ -352,38 +358,40 @@ The sea can take your life if you don't respect it.  Do you respect it?
 You can see nothing on the horizon but more sea.
 ~
 0 0 7
-D1
+D 1
 ~
 ~
 0 -1 18807
-D2
+D 2
 ~
 ~
 0 -1 18813
-D3
+D 3
 ~
 ~
 0 -1 18809
 S
+
 #18809
 Lost at sea~
-   Whichever way you steer, there's nothing ahead but more sea. Nothing to
+Whichever way you steer, there's nothing ahead but more sea. Nothing to
 do here but move on.
 ~
 0 0 7
-D1
+D 1
 ~
 ~
 0 -1 18808
-D2
+D 2
 ~
 ~
 0 -1 18810
-D3
+D 3
 ~
 ~
 0 -1 18805
 S
+
 #18810
 Out to sea~
 The sea here is, well, blue.
@@ -391,23 +399,24 @@ It's very blue.   And very big.   And very wet.
 You're very lost.
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18809
-D1
+D 1
 ~
 ~
 0 -1 18813
-D2
+D 2
 ~
 ~
 0 -1 18811
-D3
+D 3
 ~
 ~
 0 -1 18804
 S
+
 #18811
 Out to sea~
 Gee, what a surprise you're still at sea.  Being lost at sea is not good for
@@ -416,23 +425,24 @@ You can head north, towards the sea.  East towards the sea.  West towards the
 sea.  Or for a change, South towards the sea.
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18810
-D1
+D 1
 ~
 ~
 0 -1 18816
-D2
+D 2
 ~
 ~
 0 -1 18815
-D3
+D 3
 ~
 ~
 0 -1 18819
 S
+
 #18812
 Out to sea~
 The horizon is completely devoid of any sign of land or sea vessel.
@@ -441,23 +451,24 @@ you the impression that you are in a huge blue void with no way out.
 You can head in any direction.
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18816
-D1
+D 1
 ~
 ~
 0 -1 18828
-D2
+D 2
 ~
 ~
 0 -1 18808
-D3
+D 3
 ~
 ~
 0 -1 18815
 S
+
 #18813
 Out to sea~
 The horizon is completely devoid of any sign of land or sea vessel.
@@ -466,23 +477,24 @@ you the impression that you are in a huge blue void with no way out.
 You can head in any direction.
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18808
-D1
+D 1
 ~
 ~
 0 -1 18814
-D2
+D 2
 ~
 ~
 0 -1 18816
-D3
+D 3
 ~
 ~
 0 -1 18810
 S
+
 #18814
 Out to sea~
 Gee, what a surprise you're still at sea.  Being lost at sea is not good for
@@ -491,23 +503,24 @@ You can head north, towards the sea.  East towards the sea.  West towards the
 sea.  Or for a change, South towards the sea.
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18807
-D1
+D 1
 ~
 ~
 0 -1 18803
-D2
+D 2
 ~
 ~
 0 -1 18817
-D3
+D 3
 ~
 ~
 0 -1 18813
 S
+
 #18815
 Out to sea~
 The sea extends in all directions, and none of them seem to lead to anywhere but
@@ -515,23 +528,24 @@ to more sea.
 Nothing to do here but move on.
 ~
 0 4 7
-D0
+D 0
 ~
 ~
 0 -1 18811
-D1
+D 1
 ~
 ~
 0 -1 18812
-D2
+D 2
 ~
 ~
 0 -1 18809
-D3
+D 3
 ~
 ~
 0 -1 18820
 S
+
 #18816
 A powerful whirlpool~
 You are floating right beside a deadly whirlpool!
@@ -540,27 +554,28 @@ your death at the bottom of the ocean.
 On the other hand, it could be a great ride!
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18813
-D1
+D 1
 ~
 ~
 0 -1 18817
-D2
+D 2
 ~
 ~
 0 -1 18812
-D3
+D 3
 ~
 ~
 0 -1 18811
-D5
+D 5
 ~
 ~
 0 -1 18829
 S
+
 #18817
 Out to sea~
 The sea extends in all directions, and none of them seem to lead to anywhere but
@@ -568,46 +583,48 @@ to more sea.
 Nothing to do here but move on.
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18814
-D1
+D 1
 ~
 ~
 0 -1 18818
-D2
+D 2
 ~
 ~
 0 -1 18828
-D3
+D 3
 ~
 ~
 0 -1 18816
 S
+
 #18818
 Out to sea~
 Ahh, there's nothing like the smell of the sea air and a light sea breeze to
 make you realise just how good it is to be alive.
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18803
-D1
+D 1
 ~
 ~
 0 -1 18819
-D2
+D 2
 ~
 ~
 0 -1 18821
-D3
+D 3
 ~
 ~
 0 -1 18817
 S
+
 #18819
 Out to sea~
 You are completely lost at sea.
@@ -615,23 +632,24 @@ The water here is fairly calm, but don't count on it staying that way for long.
 The weather out here can be fairly unpredictable.
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18804
-D1
+D 1
 ~
 ~
 0 -1 18811
-D2
+D 2
 ~
 ~
 0 -1 18820
-D3
+D 3
 ~
 ~
 0 -1 18818
 S
+
 #18820
 Out to sea~
 You are completely lost at sea.
@@ -639,63 +657,66 @@ The water here is fairly calm, but don't count on it staying that way for long.
 The weather out here can be fairly unpredictable.
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18819
-D1
+D 1
 ~
 ~
 0 -1 18843
-D2
+D 2
 ~
 ~
 0 -1 18805
-D3
+D 3
 ~
 ~
 0 -1 18821
 S
+
 #18821
 Above a hazy outline~
-   The sea is unnaturally calm here. You can almost make out your reflection
+The sea is unnaturally calm here. You can almost make out your reflection
 on the surface. Something is in the water below you. It's about 8 feet long,
 and moving very rapidly towards you.
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18818
-D1
+D 1
 ~
 ~
 0 -1 18820
-D2
+D 2
 ~
 ~
 0 -1 18806
-D3
+D 3
 ~
 ~
 0 -1 18828
-D5
+D 5
 ~
 ~
 0 -1 18824
 S
+
 #18822
 Being sucked down the whirlpool !~
 You are powerless to stop the force of the whirlpool as it spins you around and
 around, drawing you closer to the bottom of the ocean.
 You just have to ride with it and pray you don't end up as fish food.
 ~
-0 4|8|8192 8
-D5
+0 8204 8
+D 5
 ~
 ~
 0 -1 18823
 S
+
 #18823
 Ocean floor~
 You are standing directly below a raging whirlpool!
@@ -706,24 +727,25 @@ of mud.
 To the west a cliff face towers upwards for about 75 metres. However, there is a
 crack just large enough for you to walk through.
 ~
-0 8|8192 12
-D0
+0 8200 12
+D 0
 ~
 ~
 0 -1 18838
-D1
+D 1
 ~
 ~
 0 -1 18836
-D2
+D 2
 ~
 ~
 0 -1 18840
-D3
+D 3
 ~
 ~
 0 -1 18825
 S
+
 #18824
 Diving Underwater~
 You hold your breath and dive underwater!
@@ -732,12 +754,13 @@ You open your eyes, but everything is blurry and the saltwater stings them. You
 quickly shut them again, but not before you glimpse a huge grey shark about to
 attack you!
 ~
-0 4|8|8192 8
-D4
+0 8204 8
+D 4
 ~
 ~
 0 -1 18821
 S
+
 #18825
 Exploring the ocean floor~
 You are following a faint path through the towering cliffs above you.
@@ -746,37 +769,39 @@ reach. The sea bottom turns to a sandy yellow and you kick up clouds of it as
 you walk further between the cliffs.
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 18823
-D2
+D 2
 ~
 ~
 0 -1 18826
 S
+
 #18826
 Exploring the ocean floor~
-   You come to a strange hole in the ground. Feeling the temperature of the
+You come to a strange hole in the ground. Feeling the temperature of the
 water go from cold to warm, you assume warm water must be coming from the
 hole in the ground. You can feel the current even though you can't see it.
 If you like you could jump up into the stream of hot water and catch a ride
 to the surface. Or else you can continue following the trail.
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 18825
-D3
+D 3
 ~
 ~
 0 -1 18827
-D4
+D 4
 ~
 ~
 0 -1 18828
 S
+
 #18827
 Exploring the ocean floor~
 The twisting path straightens out here.
@@ -784,15 +809,16 @@ All sorts of underwater wildlife are swimming around you, wondering what you are
 doing down here.
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 18826
-D3
+D 3
 ~
 ~
 0 -1 18833
 S
+
 #18828
 Out to sea~
 The deep blue sea beneath you is getting choppier.
@@ -800,23 +826,24 @@ There must be land of some sort nearby to cause this to happen.
 Scan around and have a look.
 ~
 0 0 7
-D0
+D 0
 ~
 ~
 0 -1 18817
-D1
+D 1
 ~
 ~
 0 -1 18821
-D2
+D 2
 ~
 ~
 0 -1 18807
-D3
+D 3
 ~
 ~
 0 -1 18834
 S
+
 #18829
 Being sucked down the whirlpool!~
 The whirlpool has you firmly in its grasp as it pulls you down into the murky
@@ -826,16 +853,17 @@ devastated.
 You are unable to swim back up, but you can see a weakening in the whirlpool to
 what you think is the east.
 ~
-0 4|8 8
-D1
+0 12 8
+D 1
 ~
 ~
 0 -1 18830
-D5
+D 5
 ~
 ~
 0 -1 18822
 S
+
 #18830
 Disorientated underwater~
 You are tossing and tumbling through the water, your heavy clothing making it
@@ -844,15 +872,16 @@ You can't tell up from down, you'll just have guess and hope you get it right
 before you have to gasp for breath underwater.
 ~
 0 8 8
-D4
+D 4
 ~
 ~
 0 -1 18831
-D5
+D 5
 ~
 ~
 0 -1 18832
 S
+
 #18831
 Disorientated underwater~
 The swirling of the whirlpool nearby is making it impossible for you to get your
@@ -862,15 +891,16 @@ The one thing you are sure of is that you need oxygen, and the sooner the
 better.
 ~
 0 8 8
-D4
+D 4
 ~
 ~
 0 -1 18818
-D5
+D 5
 ~
 ~
 0 -1 18830
 S
+
 #18832
 Disorientated underwater~
 The swirling of the whirlpool nearby is making it impossible for you to get your
@@ -880,15 +910,16 @@ The one thing you are sure of is that you need oxygen, and the sooner the
 better.
 ~
 0 8 8
-D4
+D 4
 ~
 ~
 0 -1 18830
-D5
+D 5
 ~
 ~
 0 -1 18833
 S
+
 #18833
 Exploring the ocean floor~
 The ground is soft and gluggy here, making it difficult to walk so most of your
@@ -899,19 +930,20 @@ A sudden updraught of warm water makes it possible to head to the surface from
 here.
 ~
 0 8 12
-D1
+D 1
 ~
 ~
 0 -1 18827
-D2
+D 2
 ~
 ~
 0 -1 18842
-D4
+D 4
 ~
 ~
 0 -1 18828
 S
+
 #18834
 A magical floating island~
 You have arrived on a beach of yellow sand.
@@ -920,16 +952,17 @@ any other landmass.
 You can head west into a circle of trees, or back east to try your luck in the
 sea.
 ~
-0 4|1024 10
-D1
+0 1028 10
+D 1
 ~
 ~
 0 -1 18828
-D3
+D 3
 ~
 ~
 0 -1 18835
 S
+
 #18835
 A circle of trees~
 The trees surrounding you form a perfect circle.
@@ -938,12 +971,13 @@ strange chemicals.
 You can't see any clear exit from the trees except for the one you
 came in from.
 ~
-0 1|1024|8192 2
-D1
+0 9217 2
+D 1
 ~
 ~
 0 -1 18834
 S
+
 #18836
 Stuck !~
 You're sinking into a pool of mud !
@@ -951,12 +985,13 @@ Your heavy armour is pulling you further and further down into the depths of
 the pool. Maybe there is a bottom and you'll be saved.  If there isn't, you're
 surely doomed.
 ~
-0 4|8192 12
-D5
+0 8196 12
+D 5
 ~
 ~
 0 -1 18837
 S
+
 #18837
 Sinking into oblivion~
 You sink over your head and into the mud.
@@ -965,6 +1000,7 @@ You're doomed !
 ~
 0 4 12
 S
+
 #18838
 Stuck !~
 You're sinking into a pool of mud !
@@ -973,11 +1009,12 @@ the pool. Maybe there is a bottom and you'll be saved.  If there isn't, you're
 surely doomed.
 ~
 0 4 12
-D5
+D 5
 ~
 ~
 0 -1 18839
 S
+
 #18839
 The bottom of the mud pit~
 Your feet touch the bottom of the mud pit just as the mud rises about your
@@ -985,11 +1022,12 @@ shoulders.
 You can pull yourself out of the pit and head south.
 ~
 0 4 12
-D2
+D 2
 ~
 ~
 0 -1 18823
 S
+
 #18840
 Stuck !~
 You're sinking into a pool of mud !
@@ -998,11 +1036,12 @@ the pool. Maybe there is a bottom and you'll be saved.  If there isn't, you're
 surely doomed.
 ~
 0 4 12
-D5
+D 5
 ~
 ~
 0 -1 18841
 S
+
 #18841
 The bottom of the mud pit~
 Your feet touch the bottom of the mud pit just as the mud rises about your
@@ -1010,11 +1049,12 @@ shoulders.
 You can pull yourself out of the pit and head north.
 ~
 0 4 12
-D0
+D 0
 ~
 ~
 0 -1 18823
 S
+
 #18842
 Exploring the ocean floor~
 The path comes to a dead end.
@@ -1022,11 +1062,12 @@ There is a giant wall of rock in front of you that climbs up almost to the
 surface.
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 18833
 S
+
 #18843
 Caught on a Tsunami!~
 From out of nowhere a tsunami forms and lifts you high in the air!
@@ -1035,54 +1076,56 @@ You wonder where it came from, as the sea has been calm throughout your
 journey so far.
 ~
 0 4 6
-D1
+D 1
 ~
 ~
 0 -1 18844
 S
+
 #18844
 Riding a tsunami~
-   Travelling at incredible speed over the surface of the sea is quite
+Travelling at incredible speed over the surface of the sea is quite
 exhilarating, but your ride must end soon as you can see land looming to the
 east. The wave is starting to break and foam is lashing your face.
 ~
 0 4 6
-D1
+D 1
 ~
 ~
 0 -1 18845
 S
+
 #18845
 Dumped by a tsunami~
-   CRAAAAASH !! The tsunami curls over and slams you back into the sea with
+CRAAAAASH !! The tsunami curls over and slams you back into the sea with
 the force of a god. You gasp for your breath as you break the surface of the
 water in the wake of the wave. Through the spray you glimpse a misty shore
 to the east.
 ~
 0 4 6
-D1
+D 1
 ~
 ~
 0 -1 18846
 S
+
 #18846
 A misty landfall~
-   You swim ashore on a relatively calm beach. Mist rolls across the bare
+You swim ashore on a relatively calm beach. Mist rolls across the bare
 sand. There's no sign of vegetation anywhere. The land stretches away to the
 east, disappearing into the haze.
 ~
 0 4 10
-D1
+D 1
 ~
 ~
 0 -1 5600
-D3
+D 3
 ~
 ~
 0 -1 18845
 S
 #0
-
 
 #RESETS
 R 1 18803 4                    ; Randomize Calmer Waters

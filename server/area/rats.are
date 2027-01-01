@@ -1,6 +1,5 @@
-#AREA   Hatchet~ The Rats' Lair~
+#AREA Hatchet~ The Rats' Lair~
 2 10 0 100
-
 
 #MOBILES
 #3801
@@ -257,8 +256,6 @@ This ooze looks like bad stuff, almost as if it's alive.
 8 8 0
 < green_ooze~ common~
 #0
-
-
 
 #OBJECTS
 #3801
@@ -629,8 +626,6 @@ Inspired by and dedicated to the fair lady Icaza
 by Hatchet 4/4/94
 ~
 #0
-
-
 
 #ROOMS
 #3801
@@ -1350,8 +1345,6 @@ from this room.
 S
 #0
 
-
-
 #RESETS
 *Doors*
 D 0 3801 4 1            Close the grate up
@@ -1482,8 +1475,6 @@ M 0 3803 1 3841         Sammy in Hatchet's room
 *
 S
 
-
-
 #SPECIALS
 M 3801 spec_poison_bite      small rat
 M 3802 spec_poison_bite      snigger
@@ -1498,7 +1489,5 @@ M 3812 spec_poison_bite      slavemaster
 M 3815 spec_cast_undead Hatchet
 M 3816 spec_cast_cleric Icaza
 S
-
-
 
 #$

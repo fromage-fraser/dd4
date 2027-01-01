@@ -1,6 +1,5 @@
-#AREA   Wench~   Dragon Tower~
+#AREA Wench~ Dragon Tower~
 5 50 0 100
-
 
 #MOBILES
 #2200
@@ -262,8 +261,6 @@ it might be a good idea to leave her alone.
 8 8 2
 < draconian~ elite~
 #0
-
-
 
 #OBJECTS
 #2200
@@ -637,8 +634,6 @@ A tarnished gold key lies here.~
 2229~ 0~ 0~ 0~
 1 500 1000
 #0
-
-
 
 #ROOMS
 #2201
@@ -1463,8 +1458,6 @@ to listen to the God of Laughs.
 S
 #0
 
-
-
 #RESETS
 M 0 2200 5 2241
 M 0 2200 5 2239
@@ -1577,8 +1570,6 @@ M 0 2220 1 2231         TIAMAT
 G 1 2298 50          her chromatic orb
 S
 
-
-
 #SPECIALS
 M 2200 spec_breath_any_anatomical
 M 2203 spec_cast_mage
@@ -1590,7 +1581,5 @@ M 2227 spec_thief
 M 2242 spec_thief
 M 2243 spec_breath_any_anatomical
 S
-
-
 
 #$

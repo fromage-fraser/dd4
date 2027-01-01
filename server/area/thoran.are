@@ -1,4 +1,4 @@
-#AREA   Xanax~   Thoran~
+#AREA Xanax~ Thoran~
 35 90 0 100
 
 #MOBILES
@@ -627,7 +627,6 @@ It looks exactly like a ghost. After all, a spectre is a ghost.
 < spectre~ common~
 #0
 
-
 #OBJECTS
 #26700
 lantern~
@@ -1078,7 +1077,6 @@ A pile of coins is lying here.~
 0 0 0
 #0
 
-
 #ROOMS
 #26700
 Syrus Road~
@@ -1086,15 +1084,16 @@ You are travelling along the road that leads to the city of Thoran. To the
 north you see the gates of Thoran.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 26701
-D2
+D 2
 ~
 ~
 0 0 272
 S
+
 #26701
 Gates of Thoran~
 Jutting from the impenetrable woods on both sides of the road, high stone
@@ -1102,15 +1101,16 @@ buttresses look up gray in the fog. Huge iron gates hang on the stonework.
 To the north and south Syrus Road continues.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 26702
-D2
+D 2
 ~
 ~
 0 0 26700
 S
+
 #26702
 Syrus Road~
 You are continuing along Syrus Road. It spans the entire length of the city.
@@ -1118,23 +1118,24 @@ To the north and south Syrus Road continues. To the east you see the Blood
 Tavern, and to the west you see Gildra's Mercantile.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 26705
-D1
+D 1
 ~
 ~
 0 0 26704
-D2
+D 2
 ~
 ~
 0 0 26701
-D3
+D 3
 ~
 ~
 0 0 26703
 S
+
 #26703
 Gildra's Mercantile~
 The sparse light from this building spills out from behind drawn heavy
@@ -1142,11 +1143,12 @@ curtains. A sign on the door creaks on its hinges, proclaiming this Gildra's
 Mercantile. To the east you see Syrus Road.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26702
 S
+
 #26704
 Blood Tavern~
 A single shaft of light thrusts into the main square, its brightness like a
@@ -1155,11 +1157,12 @@ precariously askew proclaiming this is the Blood Tavern. To the west you see
 Syrus Road.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26702
 S
+
 #26705
 Syrus Road~
 You are continuing along Syrus Road. To the north and south Syrus Road
@@ -1167,23 +1170,24 @@ continues. To the east you see the Burgomaster's home and to the west you
 see Yram's home.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 26708
-D1
+D 1
 ~
 ~
 0 0 26707
-D2
+D 2
 ~
 ~
 0 0 26702
-D3
+D 3
 ~
 ~
 0 0 26706
 S
+
 #26706
 Yram's Home~
 A moaning sob floats through the still gray streets, coloring your thoughts
@@ -1191,11 +1195,12 @@ with sadness. The sounds flow from this dark, two-story townhouse. To the
 east you see Syrus Road.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26705
 S
+
 #26707
 Burgomaster's Home~
 This is a weary looking mansion that squats behind a rusting iron fence. The
@@ -1203,87 +1208,93 @@ iron gates are twisted and torn. The right gate lies cast aside while the
 left swings crazily in the wind. To the west you see Syrus Road.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26705
 S
+
 #26708
 Syrus Road~
 You are continuing along Syrus Road. To the north and south the road
 continues. To the east you see a church and to the west you see a guest house.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 26711
-D1
+D 1
 ~
 ~
 0 0 26710
-D2
+D 2
 ~
 ~
 0 0 26705
-D3
+D 3
 ~
 ~
 0 0 26709
 S
+
 #26709
 Guest House~
 This house is roughly fifty square feet. It is the guest house of the
 Burgomaster's house. To the east you see Syrus Road.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26708
 S
+
 #26710
 Church~
 This is the church of the city of Thoran. The bell tower hangs to one side,
 its sweet tones silenced. Flickering light shines through holes burned
 through the roof shingles. To the west you see Syrus Road.
 ~
-0 8|4194304 0
-D3
+0 4194312 0
+D 3
 ~
 ~
 0 0 26708
 S
+
 #26711
 Syrus Road~
 You are continuing along Syrus Road. Syrus Road continues to the north and
 south. To the east you see a cemetery.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 26713
-D1
+D 1
 ~
 ~
 0 0 26712
-D2
+D 2
 ~
 ~
 0 0 26708
 S
+
 #26712
 Cemetery~
 This is the city's graveyard. For a town as large as this one there are
 surprisingly few graves. To the west you see Syrus Road.
 ~
 0 0 1
-D3
+D 3
 ~
 ~
 0 0 26711
 S
+
 #26713
 Syrus Road~
 You are continuing along Syrus Road. To the north you see the intersection
@@ -1291,94 +1302,100 @@ with Denar Road, to the south Syrus Road continues, to the east and west
 you see old, rundown houses.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 26716
-D1
+D 1
 ~
 ~
 0 0 26715
-D2
+D 2
 ~
 ~
 0 0 26711
-D3
+D 3
 ~
 ~
 0 0 26714
 S
+
 #26714
 Rundown House~
 This house is in great need of repair. You can't believe that anyone could
 possibly live here. To the east you see Syrus Road.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26713
 S
+
 #26715
 Rundown House~
 This house is in great need of repair. You can't believe that anyone could
 possibly live here. To the west you see Syrus Road.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26713
 S
+
 #26716
 Intersection of Syrus and Denar Road~
 This is the intersection of Syrus and Denar Road. Syrus Road continues to
 the north and south and Denar leads off to the east and west.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 26723
-D1
+D 1
 ~
 ~
 0 0 26717
-D2
+D 2
 ~
 ~
 0 0 26713
-D3
+D 3
 ~
 ~
 0 0 26719
 S
+
 #26717
 Denar Road~
 You are on Denar Road. It is the east-west road of the city. To the north you
 see a carriage house and to the west you see the intersection.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 26718
-D3
+D 3
 ~
 ~
 0 0 26716
 S
+
 #26718
 Carriage House~
 This is the carriage house. This is where the person that takes care of
 the horses in the town lives. To the south you see Denar Road.
 ~
 0 8 0
-D2
+D 2
 ~
 ~
 0 0 26717
 S
+
 #26719
 Denar Road~
 You are continuing along the east-west road of the city. To the north you see
@@ -1386,45 +1403,48 @@ a gypsy encampment, to the east you see the intersection and to the west
 Denar Road continues.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 26720
-D1
+D 1
 ~
 ~
 0 0 26716
-D3
+D 3
 ~
 ~
 0 0 26721
 S
+
 #26720
 Gypsy Encampment~
 On the far side of the clearing are several colorful wagons parked on the bank
 of a stream. To the south you see Denar Road.
 ~
 0 0 1
-D2
+D 2
 ~
 ~
 0 0 26719
 S
+
 #26721
 Denar Road~
 You are continuing along the east-west route of the city. To the north you
 see Madam Ave's Tent and to the east you see Denar Road.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 26722
-D1
+D 1
 ~
 ~
 0 0 26719
 S
+
 #26722
 Madam Ave's Tent~
 This tent is dimly illuminated in pools of red light. A small, low table
@@ -1432,26 +1452,28 @@ stands across from the doorway covered in a black velvet cloth. To the
 south you see Denar Road.
 ~
 0 8 0
-D2
+D 2
 ~
 ~
 0 0 26721
 S
+
 #26723
 Syrus Road~
 You are continuing along Syrus Road. To the south the road continues and to
 the north you see a courtyard.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 26724
-D2
+D 2
 ~
 ~
 0 0 26716
 S
+
 #26724
 Courtyard~
 This is a very beautiful courtyard. It is lined with pretty red and blue
@@ -1460,19 +1482,20 @@ see Syrus Road, to the east you see a beautiful garden, and to the north you
 see the entry to the castle.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 26726
-D1
+D 1
 ~
 ~
 0 0 26725
-D2
+D 2
 ~
 ~
 0 0 26723
 S
+
 #26725
 Garden~
 This garden is not as well tended as the courtyard. Its flowers are brown and
@@ -1480,15 +1503,16 @@ wilting. To the north you see a guest hall and to the west you see the
 courtyard.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 0 26727
-D3
+D 3
 ~
 ~
 0 0 26724
 S
+
 #26726
 Entry~
 The ornate massive doors hang open. Fluttering torches cast dim yellow
@@ -1496,19 +1520,20 @@ flickers of light from the entryway. To the east you see a guest hall, to the
 south you see the courtyard and to the west you see a carriage house.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26727
-D2
+D 2
 ~
 ~
 0 0 26724
-D3
+D 3
 ~
 ~
 0 0 26729
 S
+
 #26727
 Guest Hall~
 This is a neatly kept room with two small beds on one side of the room, a
@@ -1517,19 +1542,20 @@ yet another side of the room. To the north you see the dining hall, to the
 south you see the garden, and to the west you see the entry room.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26728
-D2
+D 2
 ~
 ~
 0 0 26725
-D3
+D 3
 ~
 ~
 0 0 26726
 S
+
 #26728
 Dining Hall~
 This room is HUGE! It is about 40X40 and has a ten foot long table in the
@@ -1537,11 +1563,12 @@ center of the room. You have never seen a kitchen table quite so big. To
 the south you see the guest hall.
 ~
 0 8 0
-D2
+D 2
 ~
 ~
 0 0 26727
 S
+
 #26729
 Carriage House~
 This is a small neatly kept room and not a house at all. You wonder why it is
@@ -1549,15 +1576,16 @@ called a house when it is inside the castle walls. To the east you see the
 entry room and to the west you see a chapel.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26726
-D3
+D 3
 ~
 ~
 0 0 26730
 S
+
 #26730
 Chapel~
 Thin colored light filters through broken and boarded up stained glass
@@ -1566,20 +1594,21 @@ floor in jumbled disarray, coated with centuries of dust. To the north you
 see the audience hall, to the east you see the carriage house and up you see
 the high tower stairs.
 ~
-0 8|4194304 0
-D0
+0 4194312 0
+D 0
 ~
 ~
 0 0 26735
-D1
+D 1
 ~
 ~
 0 0 26729
-D4
+D 4
 ~
 ~
 0 0 26731
 S
+
 #26731
 High Tower Stairs~
 The large gray flagstones of this spiraling staircase lead up around a twenty
@@ -1588,15 +1617,16 @@ even the ceiling. Heavy beams sag overhead from the centuries of weight. To
 the north you see the grand landing and down you see the chapel.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26732
-D5
+D 5
 ~
 ~
 0 0 26730
 S
+
 #26732
 Grand Landing~
 This is quite a large landing, about twenty foot long and forty foot wide.
@@ -1604,30 +1634,32 @@ To the north you see the servant's quarters, to the south you see the stairs,
 and to the west you see the tower hall.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26734
-D2
+D 2
 ~
 ~
 0 0 26731
-D3
+D 3
 ~
 ~
 0 0 26733
 S
+
 #26733
 Tower Hall~
 A mosaic floor stretches about into the darkness. You feel the tower's cold
 expanse weighing down on you. To the east you see the landing.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26732
 S
+
 #26734
 Servant Quarters~
 Broken furniture and torn cloth are strewn about this 20X40 foot room. Dim
@@ -1635,11 +1667,12 @@ illumination comes from the dirt-caked windows in the east and north walls.
 To the south you see the landing.
 ~
 0 8 0
-D2
+D 2
 ~
 ~
 0 0 26732
 S
+
 #26735
 Audience Hall~
 Dim light falls into this room in jagged shafts through the broken glass and
@@ -1649,31 +1682,33 @@ east you see the office of the accountant, and to the south you see the
 chapel.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26736
-D1
+D 1
 ~
 ~
 0 0 26737
-D2
+D 2
 ~
 ~
 0 0 26730
 S
+
 #26736
 King's Worship Place~
 This long balcony room overlooks a vast rubble-strewn room. Two large, ornate
 thrones stand in the middle of the balcony that is covered with dust. To the
 south you see the audience hall.
 ~
-0 8|4194304 0
-D2
+0 4194312 0
+D 2
 ~
 ~
 0 0 26735
 S
+
 #26737
 Office of the Accountant~
 Dusty scrolls and tomes line the walls of this room and are scattered across
@@ -1682,15 +1717,16 @@ To the east you see the maid's hall and to the west you see the audience
 hall.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26738
-D3
+D 3
 ~
 ~
 0 0 26735
 S
+
 #26738
 Maid's Hall~
 Stained yellow lace hangs neatly from eight canopied beds. At the foot of
@@ -1698,19 +1734,20 @@ each bed is a large chest. To the north you see the study, to the east you
 see the treasury, and to the west you see the office of the accountant.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26739
-D1
+D 1
 ~
 ~
 0 0 26740
-D3
+D 3
 ~
 ~
 0 0 26737
 S
+
 #26739
 Study~
 Three of the walls are lined with ancient books and the fourth wall contains
@@ -1718,26 +1755,28 @@ a large fireplace. To the north you see a bedchamber and to the south you
 see the maid's hall.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26741
-D2
+D 2
 ~
 ~
 0 0 26738
 S
+
 #26740
 Treasury~
 For a treasure room, this room is quite bare. It does not look to have been
 used for a very long time. To the west you see the maid's hall.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26738
 S
+
 #26741
 Bedchamber~
 Windows on the west wall are covered by bright red draperies, hanging stiffly
@@ -1746,15 +1785,16 @@ canopied in velvet. To the east you see the lounge and to the south you
 see the study.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26742
-D2
+D 2
 ~
 ~
 0 0 26739
 S
+
 #26742
 Lounge~
 A low ceiling supported by heavy beams seems to press down on this room.
@@ -1762,15 +1802,16 @@ Plush overstuffed chairs and couches are placed about the room. To the north
 you see a guest room and to the west you see a bedchamber.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26743
-D3
+D 3
 ~
 ~
 0 0 26741
 S
+
 #26743
 Guest Room~
 A huge bed sits in the center of this room, its four corner posts rising to a
@@ -1779,19 +1820,20 @@ about the room. To the north you see a hallway, to the south you see the
 lounge, and up you see a creepy room.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26745
-D2
+D 2
 ~
 ~
 0 0 26742
-D4
+D 4
 ~
 ~
 0 0 26744
 S
+
 #26744
 Cauldron~
 Through the darkness of this room you can just barely see green-glowing wisps
@@ -1799,11 +1841,12 @@ bubbling up from a huge black kettle. Electric sounds of cackling suddenly
 strike, sending a shiver up your spine. Down you see the guest room.
 ~
 0 8 0
-D5
+D 5
 ~
 ~
 0 0 26743
 S
+
 #26745
 Hallway~
 This hallway leads to the rooms of the servants. To the north the hallway
@@ -1811,23 +1854,24 @@ continues, to the east you see the servant's hall, to the west you see the
 wine cellar, and to the south you see the guest room.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26748
-D1
+D 1
 ~
 ~
 0 0 26746
-D2
+D 2
 ~
 ~
 0 0 26743
-D3
+D 3
 ~
 ~
 0 0 26747
 S
+
 #26746
 Servant's Hall~
 This hall stands in deadly silence. The low ceiling sags from heavy beams. A
@@ -1835,11 +1879,12 @@ fog clings to the floor in thick patches, obscuring everything less than three
 feet above the floor. To the west you see the hallway.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26745
 S
+
 #26747
 Wine Cellar~
 Arched frames of stone form a low wet ceiling over this wine cellar. Great
@@ -1847,11 +1892,12 @@ casks of wine line the walls, their bands rusting and their contents long
 since spilled on the floor. To the east you see the hallway.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26745
 S
+
 #26748
 Hallway~
 This hallway leads to the rooms most used by the servants. The hall continues
@@ -1859,23 +1905,24 @@ north and south, to the east you see the kitchen, and to the west you see
 the butler's quarters.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26751
-D1
+D 1
 ~
 ~
 0 0 26749
-D2
+D 2
 ~
 ~
 0 0 26745
-D3
+D 3
 ~
 ~
 0 0 26750
 S
+
 #26749
 Kitchen~
 This is where the maids, butlers and other servants cook and eat their meals.
@@ -1883,11 +1930,12 @@ It is of course not as well furnished as the main kitchen. To the west you
 see the hallway.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26748
 S
+
 #26750
 Butler's Quarters~
 This is the room where the butler sleeps during his off time. It is sparsely
@@ -1895,11 +1943,12 @@ furnished, only containing a small bed, a table, and one chair. To the east
 you see the hallway.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26748
 S
+
 #26751
 Hallway~
 This is the hallway leading to the rooms most often used by the servants. The
@@ -1907,34 +1956,36 @@ hallway continues south past the kitchen. To the east you see the guard's
 quarters, to the west you see an office, and down you see the dungeon hall.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26752
-D2
+D 2
 ~
 ~
 0 0 26748
-D3
+D 3
 ~
 ~
 0 0 26753
-D5
+D 5
 ~
 ~
 0 0 26754
 S
+
 #26752
 Guard's Quarters~
 This is where the guards spend their time when they are not guarding the
 royal family. To the west you see the hallway.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26751
 S
+
 #26753
 Office of Vengeance~
 This shadowy room is in perfect order. An old cot stands to one side, its
@@ -1943,11 +1994,12 @@ inkwell, and quill lying carefully in place. To the east you see the
 hallway.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26751
 S
+
 #26754
 Dungeon Hall~
 This is the hallway leading to all the crypts. A shiver runs up your spine
@@ -1955,19 +2007,20 @@ as you think about what you might find. To the east you see the torture room,
 to the south the hallway continues, and up leads back to another hallway.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26755
-D2
+D 2
 ~
 ~
 0 0 26756
-D4
+D 4
 ~
 ~
 0 0 26751
 S
+
 #26755
 Torture Room~
 This is where the owners of the castle would beat those who chose to disagree
@@ -1975,11 +2028,12 @@ with them. Several racks are about the room. To the west you see the dungeon
 hall.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26754
 S
+
 #26756
 Dungeon Hallway~
 This is the hallway leading to the crypts. A shiver runs up your spine as you
@@ -1987,45 +2041,48 @@ realize what you might see. East and west are crypts and north and south the
 hallway continues.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26754
-D1
+D 1
 ~
 ~
 0 0 26757
-D2
+D 2
 ~
 ~
 0 0 26759
-D3
+D 3
 ~
 ~
 0 0 26758
 S
+
 #26757
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the west you see the hallway.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26756
 S
+
 #26758
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the east you see the hallway.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26756
 S
+
 #26759
 Dungeon Hallway~
 This is the hallway leading to the crypts. A shiver runs up your spine as you
@@ -2033,45 +2090,48 @@ realize what you might see. East and west are crypts and north and south the
 hallway continues.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26756
-D1
+D 1
 ~
 ~
 0 0 26760
-D2
+D 2
 ~
 ~
 0 0 26762
-D3
+D 3
 ~
 ~
 0 0 26761
 S
+
 #26760
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the west you see the hallway.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26759
 S
+
 #26761
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the east you see the hallway.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26759
 S
+
 #26762
 Dungeon Hallway~
 This is the hallway leading to the crypts. A shiver runs up your spine as you
@@ -2079,45 +2139,48 @@ realize what you might see. East and west are crypts and north and south the
 hallway continues.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26759
-D1
+D 1
 ~
 ~
 0 0 26763
-D2
+D 2
 ~
 ~
 0 0 26765
-D3
+D 3
 ~
 ~
 0 0 26764
 S
+
 #26763
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the west you see the hallway.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26762
 S
+
 #26764
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the east you see the hallway.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26762
 S
+
 #26765
 Dungeon Hallway~
 This is the hallway leading to the crypts. A shiver runs up your spine as you
@@ -2125,45 +2188,48 @@ realize what you might see. East and west are crypts and north and south the
 hallway continues.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26762
-D1
+D 1
 ~
 ~
 0 0 26766
-D2
+D 2
 ~
 ~
 0 0 26768
-D3
+D 3
 ~
 ~
 0 0 26767
 S
+
 #26766
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the west you see the hallway.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26765
 S
+
 #26767
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the east you see the hallway.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26765
 S
+
 #26768
 Dungeon Hallway~
 This is the hallway leading to the crypts. A shiver runs up your spine as you
@@ -2171,45 +2237,48 @@ realize what you might see. East and west are crypts and north and south the
 hallway continues.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26765
-D1
+D 1
 ~
 ~
 0 0 26769
-D2
+D 2
 ~
 ~
 0 0 26771
-D3
+D 3
 ~
 ~
 0 0 26770
 S
+
 #26769
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the west you see the hallway.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26768
 S
+
 #26770
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the east you see the hallway.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26768
 S
+
 #26771
 Dungeon Hallway~
 This is the hallway leading to the crypts. A shiver runs up your spine as you
@@ -2217,45 +2286,48 @@ realize what you might see. East and west are crypts and north and south the
 hallway continues.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26768
-D1
+D 1
 ~
 ~
 0 0 26772
-D2
+D 2
 ~
 ~
 0 0 26774
-D3
+D 3
 ~
 ~
 0 0 26773
 S
+
 #26772
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the west you see the hallway.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26771
 S
+
 #26773
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the east you see the hallway.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26771
 S
+
 #26774
 Dungeon Hallway~
 This is the hallway leading to the crypts. A shiver runs up your spine as you
@@ -2263,45 +2335,48 @@ realize what you might see. East and west are crypts and north and south the
 hallway continues.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26771
-D1
+D 1
 ~
 ~
 0 0 26775
-D2
+D 2
 ~
 ~
 0 0 26777
-D3
+D 3
 ~
 ~
 0 0 26776
 S
+
 #26775
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the west you see the hallway.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26774
 S
+
 #26776
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the east you see the hallway.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26774
 S
+
 #26777
 Dungeon Hallway~
 This is the hallway leading to the crypts. A shiver runs up your spine as you
@@ -2309,45 +2384,48 @@ realize what you might see. East and west are crypts and north and south the
 hallway continues.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26774
-D1
+D 1
 ~
 ~
 0 0 26778
-D2
+D 2
 ~
 ~
 0 0 26780
-D3
+D 3
 ~
 ~
 0 0 26779
 S
+
 #26778
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the west you see the hallway.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26777
 S
+
 #26779
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the east you see the hallway.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26777
 S
+
 #26780
 Dungeon Hallway~
 This is the hallway leading to the crypts. A shiver runs up your spine as you
@@ -2355,45 +2433,48 @@ realize what you might see. East and west are crypts and north and south the
 hallway continues.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26777
-D1
+D 1
 ~
 ~
 0 0 26781
-D2
+D 2
 ~
 ~
 0 0 26783
-D3
+D 3
 ~
 ~
 0 0 26782
 S
+
 #26781
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the west you see the hallway.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26780
 S
+
 #26782
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the east you see the hallway.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26780
 S
+
 #26783
 Dungeon Hallway~
 This is the hallway leading to the crypts. A shiver runs up your spine as you
@@ -2401,41 +2482,44 @@ realize what you might see. East and west are crypts and north the hallway
 continues.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 0 26780
-D1
+D 1
 ~
 ~
 0 0 26784
-D3
+D 3
 ~
 ~
 0 0 26785
 S
+
 #26784
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the west you see the hallway.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 0 26783
 S
+
 #26785
 Crypt~
 The only thing that adorns this room is a cement bed and a prayer mat beside
 the bed. To the east you see the hallway.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 0 26783
 S
+
 #26786
 Xanax's Hideout~
 Yes, this is where Xanax goes to hide when the puny mortals start to get on
@@ -2443,10 +2527,9 @@ her nerves. There is a large desk strewn with papers in one corner of the
 room. Another corner is occupied with a TV and VCR, so she will have
 something to do when she is bored or too stressed out to mud.
 ~
-0 4|8 0
+0 12 0
 S
 #0
-
 
 #RESETS
 M 1 26700 3 26700         wolf
@@ -2582,12 +2665,10 @@ M 1 26746 2 26767         spectre
 M 1 26746 2 26779         spectre
 S
 
-
 #SHOPS
 26710 1 9 17 19 0 80 120 0 23    Gildra
 26712 19 0 0 0 0 80 120 0 23     Kira
 0
-
 
 #SPECIALS
 M  26702 spec_cast_psionicist       A gypsie
@@ -2599,6 +2680,5 @@ M  26732 spec_cast_archmage         witch
 M  26738 spec_cast_psionicist       A nightmare
 M  26739 spec_cast_undead           A zombie
 S
-
 
 #$

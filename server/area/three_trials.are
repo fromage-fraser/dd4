@@ -1,4 +1,4 @@
-#AREA   Jammer~  The Three Trials~
+#AREA Jammer~ The Three Trials~
 50 100 0 100
 
 #RECALL
@@ -248,6 +248,7 @@ endif
 |
 < humanoid_avatar~ common~
 #0
+
 #OBJECTS
 #13100
 Demonsword~
@@ -508,7 +509,6 @@ A
 A
 12 200
 #0
-
 
 #ROOMS
 #13100
@@ -2679,7 +2679,6 @@ D0
 S
 #0
 
-
 #RESETS
 *
 M 1 13102 6 13101                      the Dreadguard to The Entranceway
@@ -2860,7 +2859,6 @@ D 1 13202 0 1                          ; A dead end close north
 D 1 13203 0 1                          ; A dead end close north
 S
 
-
 #SPECIALS
 M  13101 spec_poison_contact                    An Assassin
 M  13103 spec_poison_contact                    A Raider
@@ -2871,6 +2869,5 @@ M  13186 spec_thief                     the Freebooter
 M  13188 spec_breath_any                        the Dread
 M  13192 spec_janitor                   the Janitor
 S
-
 
 #$

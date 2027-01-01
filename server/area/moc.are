@@ -29,16 +29,16 @@ Filleg attempts to disembowel you.
 Wearing a much mended uniform he looks to be in good fighting shape as he
 attempts to remove your limbs from your body.
 ~
-2|512|4096|4194304 2|8|16|32|128|32768|65536 0 S
+4198914 98490 0 S
 60 0 0 0d0+0 0d0+0
 0 0
 0 0 1
 >death_prog 100~
-    mpecho CHAT Masters, I have failed you!   The Clan has been INVADED!
+mpecho CHAT Masters, I have failed you!   The Clan has been INVADED!
 ~
 |
-
 < human~ common~
+
 #362
 cognizant bat Tab~
 A cognizant bat~
@@ -47,18 +47,18 @@ A cognizant bat informs you of your fate.
 It appears to be an ordinary bat, except it can talk and make threats. Other
 than that - totally ordinary.
 ~
-2|512|4096 8|32|2048|8388608 1000 S
+4610 8390696 1000 S
 60 0 0 0d0+0 0d0+0
 0 0
 0 0 1
 >all_greet_prog 100~
-   say Nice to see you, $n. Dark in here, no?
+say Nice to see you, $n. Dark in here, no?
    say Probably a good thing - this way you won't see your blood all over the place.
    mpecho The bat seems to grin at you and flex its little claws.
 ~
 |
-
 < talking_bat~ common~
+
 #363
 Dakar~
 Dakar~
@@ -66,12 +66,12 @@ Dakar seems to make a quick appraisal of your gear.
 ~
 Dakar has an extremely sharp eye and is keen on what's what and what's crap.
 ~
-2|512|4096|1048740 8|32|8388608|16777216 1000 S
+1053350 25165864 1000 S
 60 0 0 0d0+0 0d0+0
 0 0
 0 0 1
-
 < human~ common~
+
 #364
 Kooc~
 Kooc~
@@ -80,12 +80,12 @@ Kooc offers you some refreshment.
 Looking rather comfortable in this place Kooc moves around preparing this and
 eating that.
 ~
-2|512|4096 8|32|8192|8388608 0 S
+4610 8396840 0 S
 60 0 0 0d0+0 0d0+0
 0 0
 0 0 1
-
 < human~ common~
+
 #365
 magical spirit~
 a {Bmagical{X spirit~
@@ -94,15 +94,15 @@ a {Bmagical{X spirit~
 You try to make something out, but just can't. You see only
 empty air, yet you KNOW it's there.
 ~
-2|512|4096 8|32|8388608 0 S
+4610 8388648 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 2
 >all_greet_prog 100~
-   mpecho You feel as if you're not alone...
+mpecho You feel as if you're not alone...
 ~
 >speech_prog bless~
-            if clan($n) == moc
+if clan($n) == moc
                 cast bless $n
                 break
             else
@@ -110,15 +110,15 @@ empty air, yet you KNOW it's there.
             endif
 ~
 >speech_prog bye~
-            if clan($n) == moc
+if clan($n) == moc
                 mpecho The world {ysh{Yim{x{ymers{x in your vision and then you find yourself outside the cave.
                 mptransfer $n 507
                 break
             endif
 ~
 |
-
 < magical_spirit~ common~
+
 #366
 moe wizinvis guy~
 MOC wizinvis guy~
@@ -126,12 +126,12 @@ MOC wizinvis guy drops the Kris.
 ~
 He's wizinvis, who cares?
 ~
-2|4096|65536 8|32|8388608 0 S
+69634 8388648 0 S
 500 0 0 0d0+0 0d0+0
 0 0
 0 0 1
 >rand_prog 100~
-    drop moc
+drop moc
     mpgoto 537
     meditate
 ~
@@ -278,19 +278,19 @@ S
 {dTotal darkness{x~
 You are engulfed in {dtotal darkness{x.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
 8 -1 362
-D 2
-~
-~
-8 -1 360
 D 1
 ~
 ~
 8 -1 361
+D 2
+~
+~
+8 -1 360
 D 3
 ~
 ~
@@ -307,14 +307,14 @@ D 0
 ~
 ~
 0 -1 365
-D 2
-~
-~
-0 -1 361
 D 1
 ~
 ~
 0 -1 364
+D 2
+~
+~
+0 -1 361
 D 3
 ~
 ~

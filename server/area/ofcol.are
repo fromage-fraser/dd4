@@ -1,145 +1,147 @@
-#AREA   Alfa~    Ofcol~
+#AREA Alfa~ Ofcol~
 -2 -2 0 100
-
 
 #MOBILES
 #0
 
-
-
 #OBJECTS
 #0
-
-
 
 #ROOMS
 #5550
 Village street~
-   Small houses line the village street.  Only a few people are about,
+Small houses line the village street.  Only a few people are about,
 but there's always a knot of villagers in the square to the north.
 To the south, the street widens into the road out of Ofcol.
 ~
 51 0 1
-D0
+D 0
 The street leads north between the houses towards the square.
 ~
 ~
 0 -1 5551
-D2
+D 2
 The road leads south towards the T-junction.
 ~
 ~
 0 -1 314
 S
+
 #5551
 Village street~
-   The village street leads north to the square and south to the road
+The village street leads north to the square and south to the road
 out of Ofcol.  A narrow alley runs east between the houses.
 ~
 51 0 1
-D0
+D 0
 A few villagers are chatting in the square.
 ~
 ~
 0 -1 5552
-D1
+D 1
 The small alley looks relatively peaceful.
 ~
 ~
 0 -1 5553
-D2
+D 2
 The street widens into the road out of Ofcol.
 ~
 ~
 0 -1 5550
 S
+
 #5552
 Village square~
-   The people of Ofcol gather here to trade, catch up on gossip and
+The people of Ofcol gather here to trade, catch up on gossip and
 generally enjoy themselves.  Luxan's shop stands to the west and the
 Local Inn to the north.  The village street leads south.
 ~
 51 0 1
-D0
+D 0
 A sign above the door reads "The Local Inn".
 ~
 ~
 0 -1 5556
-D2
+D 2
 You see the village street of Ofcol.
 ~
 ~
 0 -1 5551
-D3
+D 3
 A sign outside the little shop reads "Luxan's Mixed Shop".
 ~
 ~
 0 -1 5555
 S
+
 #5553
 The small alley~
-   This quiet alley runs west to the village street.  A small room lies
+This quiet alley runs west to the village street.  A small room lies
 to the south.  To the east, the alley opens onto the busy junction of
 Raff Way and Impy Way in New Ofcol.
 ~
 51 0 1
-D1
+D 1
 Raff Way meets Impy Way just across the boundary in New Ofcol.
 ~
 ~
 0 0 601
-D2
+D 2
 It looks like the future site of a training room.
 ~
 ~
 0 -1 5554
-D3
+D 3
 You notice nothing but the village street.
 ~
 ~
 0 -1 5551
 S
+
 #5554
 The future training room~
-   This is the future site of a training room.  The only exit is north
+This is the future site of a training room.  The only exit is north
 leading to the small alley.
 ~
 51 8 0
-D0
+D 0
 You are able to see the small alley, really not very interesting.
 ~
 ~
 0 -1 5553
 S
+
 #5555
 Luxan's mixed shop~
-   You are standing in a small shop, filled with all kinds of goods.
+You are standing in a small shop, filled with all kinds of goods.
 Here you might be able to find just the thing you're looking for.
 The only exit leads east to the village square.
 ~
 51 8 0
-D1
+D 1
 A few villagers are chatting in the square.
 ~
 ~
 0 -1 5552
 S
+
 #5556
 The Local Inn~
-   The peaceful citizens of Ofcol gather here for a drink, or five if
+The peaceful citizens of Ofcol gather here for a drink, or five if
 their throats are dry.  Judging by the crowd at the bar, Ofcol must
 be a very dry place indeed.  The only exit leads south to the square.
 ~
 51 8 0
-D2
+D 2
 A few villagers are chatting in the square.
 ~
 ~
 0 -1 5552
 S
+
 #5577
 Ravan's hideout~
-   This place is a small, cosy place where no one disturbs you all
+This place is a small, cosy place where no one disturbs you all
 the time. The room has little decoration except for some pictures
 on the wall.
 You notice that there are no exits from this room.
@@ -165,8 +167,6 @@ Ezzard, Mike, Sprocket and Stormbringer.
 S
 #0
 
-
-
 #RESETS
 M 0 303 5 5556  citizen
 M 0 303 5 5550     -
@@ -186,13 +186,9 @@ G 1 3001 100           -
 * M 0 350 1 5577   Ravan's pet dragon
 S
 
-
-
 #SHOPS
   306    1 10 11 19  0   120   60    0 23   ; Luxan
   308    0  0  0  0  0   110  100    0 23   ; Ofcol Innkeeper
 0
-
-
 
 #$

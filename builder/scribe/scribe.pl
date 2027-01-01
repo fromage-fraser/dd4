@@ -778,7 +778,10 @@ my @area_specials = qw /
 #  and reset data.
 #
 
-open(my $fh, '<', $source_file) or die "Couldn't open the source file `$source_file': $!\n";
+# Read either checkout convention. Git for Windows runs Perl as msys,
+# where writing newlines otherwise mixes LF headers with CRLF source text.
+my $area_mode = $^O =~ /^(?:MSWin32|msys|cygwin)$/ ? '>:crlf' : '>:raw';
+open(my $fh, '<:crlf', $source_file) or die "Couldn't open the source file `$source_file': $!\n";
 my @source = <$fh>;
 close $fh;
 
@@ -1078,7 +1081,7 @@ while (1) {
                 next;
             }
 
-            next if &add_field_data(\%obj, $field, $data, 'vn nm sh lo ty ex we wg osl v0 v1 v2 v3 trd trt trc eg mi mt');
+            next if &add_field_data(\%obj, $field, $data, 'vn nm sh lo ty ex we wg cost osl v0 v1 v2 v3 trd trt trc eg mi mt');
             print "    line $line: obj: unknown field '$field'\n";
         }
 
@@ -1211,7 +1214,7 @@ while (1) {
             }
 
             next if &add_field_data(\%room, $field, $data,
-                    'vn rf st nm n s e w u d rnd nnm snm enm wnm unm dnm ulo dlo wlo elo nlo slo nke ske wke eke uke dke
+                    'vn rf st an nm n s e w u d rnd nnm snm enm wnm unm dnm ulo dlo wlo elo nlo slo nke ske wke eke uke dke
                      nds sds eds wds uds dds am av mu mv');
             print "    line $line: room: unknown field '$field'\n";
         }
@@ -1280,7 +1283,7 @@ if (@native_files) {
             || @recall || @special || @mobs || @objs || @objsets
             || @rooms || @room_media || @addmobs || @helps
             || @addobjs || @shops || @games || $fatal;
-    open(my $native_output, '>', $destination_file)
+    open(my $native_output, $area_mode, $destination_file)
             or die "Could not write $destination_file: $!\n";
     print {$native_output} $native_files[0]->[1];
     close($native_output) or die "Could not close $destination_file: $!\n";
@@ -1290,7 +1293,7 @@ if (@native_files) {
 
 if ($fatal) {
     print "\nAborted\n";
-    exit 0;
+    exit 1;
 }
 
 
@@ -1791,6 +1794,12 @@ foreach (0 .. $#objs) {
     my %obj = @{$objs[$_]};
     my $err = "    obj, line $obj{'line'}:";
 
+    $obj{'cost'} = 0 unless exists $obj{'cost'};
+    if ($msg = &check_field_number(\%obj, 'cost')) {
+        print "$err $msg\n";
+        $obj_errors{$obj{'line'}}++;
+    }
+
     foreach (qw/we ex osl mi/) {
         $obj{$_} = 0 if (!exists $obj{$_} || $obj{$_} eq '');
     }
@@ -1940,6 +1949,12 @@ foreach (0 .. $#objsets) {
 foreach (0 .. $#rooms) {
     my %room = @{$rooms[$_]};
     my $err = "    room, line $room{'line'}:";
+
+    $room{'an'} = 0 unless exists $room{'an'};
+    if ($msg = &check_field_number(\%room, 'an')) {
+        print "$err $msg\n";
+        $room_errors{$room{'line'}}++;
+    }
 
     foreach (qw/rf st/) {
         $room{$_} = 0 if (!exists $room{$_} || $room{$_} eq '');
@@ -3276,7 +3291,7 @@ foreach my $native (@native_sections) {
 
 
 if ($area_errors || keys %recall_errors || keys %special_errors || keys %mob_errors
-        || keys %obj_errors || keys %room_errors || keys %addmob_errors
+        || keys %obj_errors || keys %objset_errors || keys %room_errors || keys %addmob_errors
         || keys %addobj_errors || keys %help_errors || keys %shop_errors
         || keys %game_errors) {
     sub errors($) {
@@ -3332,8 +3347,7 @@ if ($area_errors || keys %recall_errors || keys %special_errors || keys %mob_err
         print "    game, line $_: ", errors($game_errors{$_});
     }
 
-    exit 1 if keys %game_errors;
-    exit 0;
+    exit 1;
 }
 
 
@@ -3361,9 +3375,21 @@ if (-e "$destination_file") {
 
 print "Writing file...\n";
 
-open(AREA, ">$destination_file")
+open(AREA, $area_mode, $destination_file)
         || die "Couldn't create destination file: $!\n";
 
+
+# DD4 applies area rules when it reads rooms. A native section belongs
+# in the same place as one generated from ordinary Scribe fields.
+sub print_native {
+    my ($name, $sections) = @_;
+    for my $section (@$sections) {
+        next unless $section->[0] eq $name;
+        print AREA "#$name\n$section->[1]";
+        print AREA "\n" unless $section->[1] =~ /\n\z/;
+        print AREA "\n";
+    }
+}
 
 #  Print area header
 
@@ -3373,6 +3399,7 @@ print AREA "#AREA $area{'au'}~ $area{'ti'}~\n"
 
 #  Print recall
 
+print_native('RECALL', \@native_sections);
 if (@recall) {
     print AREA "#RECALL\n";
 
@@ -3385,6 +3412,7 @@ if (@recall) {
 
 #  Print area special
 
+print_native('AREA_SPECIAL', \@native_sections);
 if (@special) {
     print AREA "#AREA_SPECIAL\n";
 
@@ -3443,6 +3471,7 @@ if (@special) {
 
 #  Print helps
 
+print_native('HELPS', \@native_sections);
 if (@helps) {
     print AREA "#HELPS";
 
@@ -3457,6 +3486,7 @@ if (@helps) {
 
 #  Print mobs
 
+print_native('MOBILES', \@native_sections);
 if (@mobs) {
     print AREA "#MOBILES";
 
@@ -3544,8 +3574,10 @@ if (@mobs) {
 }
 
 
+print_native('MOBPROGS', \@native_sections);
 #  Print objects
 
+print_native('OBJECTS', \@native_sections);
 if (@objs) {
     print AREA "#OBJECTS";
 
@@ -3564,7 +3596,7 @@ if (@objs) {
         }
 
         print AREA "$obj{'we'}\n$obj{'v0'}~ $obj{'v1'}~ $obj{'v2'}~ "
-                . "$obj{'v3'}~\n$obj{'wg'} 0 $obj{'osl'}\n";
+                . "$obj{'v3'}~\n$obj{'wg'} $obj{'cost'} $obj{'osl'}\n";
 
         while ($obj{'ed'} && @{$obj{'ed'}}) {
             print AREA "E\n", shift @{$obj{'ed'}};
@@ -3587,6 +3619,7 @@ if (@objs) {
 
 #  Print objsets
 
+print_native('OBJECT_SETS', \@native_sections);
 if (@objsets) {
     print AREA "#OBJECT_SETS";
 
@@ -3608,6 +3641,7 @@ if (@objsets) {
 
 #  Print rooms
 
+print_native('ROOMS', \@native_sections);
 if (@rooms) {
     print AREA "#ROOMS";
 
@@ -3615,7 +3649,7 @@ if (@rooms) {
         my %room = @{$_};
 
         print AREA "\n#" . ($room{'vn'} + $area{'bv'})
-                . "\n$room{'nm'}~\n$room{'de'}~\n0 $room{'rf'} $room{'st'}\n";
+                . "\n$room{'nm'}~\n$room{'de'}~\n$room{'an'} $room{'rf'} $room{'st'}\n";
 
         foreach my $exit (qw/n e s w u d/) {
             if (exists $room{$exit}) {
@@ -3634,6 +3668,7 @@ if (@rooms) {
     print AREA "#0\n\n";
 }
 
+print_native('ROOMS_AMBIENT', \@native_sections);
 if (@room_media) {
     print AREA "#ROOMS_AMBIENT\n";
 
@@ -3644,8 +3679,10 @@ if (@room_media) {
     print AREA "\$\n\n";
 }
 
+print_native('EXITS_SFX', \@native_sections);
 #  Print resets
 
+print_native('RESETS', \@native_sections);
 if (@resets) {
     print AREA "#RESETS\n";
 
@@ -3658,6 +3695,7 @@ if (@resets) {
 
 #  Print games
 
+print_native('GAMES', \@native_sections);
 if (@games) {
     print AREA "#GAMES\n";
     foreach (@games) {
@@ -3670,6 +3708,7 @@ if (@games) {
 
 #  Print shops
 
+print_native('SHOPS', \@native_sections);
 if (@shops) {
     print AREA "#SHOPS\n";
     foreach (@shops) {
@@ -3682,6 +3721,7 @@ if (@shops) {
 
 #  Print specials
 
+print_native('SPECIALS', \@native_sections);
 if (@specials) {
     print AREA "#SPECIALS\n";
     foreach (@specials) {
@@ -3689,12 +3729,6 @@ if (@specials) {
         print AREA;
     }
     print AREA "S\n\n";
-}
-
-foreach my $native (@native_sections) {
-    print AREA "#$native->[0]\n$native->[1]";
-    print AREA "\n" unless $native->[1] =~ /\n\z/;
-    print AREA "\n";
 }
 
 print AREA "#\$\n";
@@ -3706,7 +3740,7 @@ if (close AREA) {
     print STDOUT "\nFinished\n";
 }
 else {
-    print STDOUT "\nFormatted area file not closed properly\n";
+    die "Could not close $destination_file: $!\n";
 }
 
 
