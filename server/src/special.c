@@ -123,6 +123,11 @@ DECLARE_SPEC_FUN( spec_banshee              );
 DECLARE_SPEC_FUN( spec_death_knight         );
 DECLARE_SPEC_FUN( spec_lich                 );
 DECLARE_SPEC_FUN( spec_dracolich            );
+DECLARE_SPEC_FUN( spec_triton_guard         );
+DECLARE_SPEC_FUN( spec_triton_conch         );
+DECLARE_SPEC_FUN( spec_triton_champion      );
+DECLARE_SPEC_FUN( spec_triton_gatewarden    );
+DECLARE_SPEC_FUN( spec_triton_architect     );
 DECLARE_SPEC_FUN( spec_guard                );
 DECLARE_SPEC_FUN( spec_janitor              );
 DECLARE_SPEC_FUN( spec_poison               );
@@ -288,11 +293,11 @@ SPEC_FUN *spec_lookup (const char *name )
         if (!str_cmp(name, "spec_manticore"))            return spec_manticore;
         if (!str_cmp(name, "spec_giant"))                return spec_giant;
         if (!str_cmp(name, "spec_clan_guard"))           return spec_clan_guard;
-        if (!str_cmp(name, "spec_triton_guard")) return spec_triton_guard;
-        if (!str_cmp(name, "spec_triton_conch")) return spec_triton_conch;
-        if (!str_cmp(name, "spec_triton_champion")) return spec_triton_champion;
-        if (!str_cmp(name, "spec_triton_gatewarden")) return spec_triton_gatewarden;
-        if (!str_cmp(name, "spec_triton_architect")) return spec_triton_architect;
+        if (!str_cmp(name, "spec_triton_guard"))         return spec_triton_guard;
+        if (!str_cmp(name, "spec_triton_conch"))         return spec_triton_conch;
+        if (!str_cmp(name, "spec_triton_champion"))      return spec_triton_champion;
+        if (!str_cmp(name, "spec_triton_gatewarden"))    return spec_triton_gatewarden;
+        if (!str_cmp(name, "spec_triton_architect"))     return spec_triton_architect;
         if (!str_cmp(name, "spec_guard"))                return spec_guard;
         if (!str_cmp(name, "spec_ghoul"))                return spec_ghoul;
         if (!str_cmp(name, "spec_ghast"))                return spec_ghast;
@@ -1428,7 +1433,7 @@ bool spec_executioner( CHAR_DATA *ch )
                 return TRUE;
         }
 
-        if (!undead_can_spawn_in_room(guard_index, ch->in_room))
+        if (!room_allows_spawn(guard_index, ch->in_room))
                 return TRUE;
 
         char_to_room(create_mobile(guard_index), ch->in_room);
@@ -2819,6 +2824,176 @@ void ghoul_touch_after_hit(CHAR_DATA *ch, CHAR_DATA *victim, int dt)
             ch, NULL, victim, TO_VICT);
         act("$N stiffens under $n's paralysing touch.",
             ch, NULL, victim, TO_NOTVICT);
+}
+
+/* The proof is personal, lasts ten minutes and disappears on logout. */
+static void end_triton_bout(CHAR_DATA *player, CHAR_DATA *champion, bool won)
+{
+        player->pcdata->in_bout = FALSE;
+        stop_fighting(champion, TRUE);
+        champion->hit = champion->max_hit;
+        if (won)
+        {
+                player->pcdata->monolith_pass = current_time + 600;
+                act("$n marks $N's wrist with white coral.",
+                    champion, NULL, player, TO_NOTVICT);
+                send_to_char("Orsan yields. He bows low and traces a band of white coral about your wrist.\n\r"
+                             "You have ten minutes to pass between the stones above before the mark fades.\n\r", player);
+        }
+        else
+                send_to_char("Orsan turns his spear aside and bows to you, as gravely as to a prince\n\r"
+                             "of his own blood. The bout is ended.\n\r", player);
+}
+
+void triton_challenge(CHAR_DATA *ch, const char *words)
+{
+        if (IS_NPC(ch) || !ch->in_room || ch->in_room->vnum != ROOM_VNUM_COURT_OF_PROOF)
+                return;
+        if (!str_cmp(words, "yield") && ch->pcdata->in_bout && ch->fighting
+        && mob_has_special(ch->fighting, spec_triton_champion))
+        {
+                end_triton_bout(ch, ch->fighting, FALSE);
+                return;
+        }
+        if (str_cmp(words, "challenge"))
+                return;
+        CHAR_DATA *m = find_ready_mob(ch->in_room, MOB_VNUM_TRITON_CHAMPION,
+                                      spec_triton_champion);
+        if (!m || ch->level < 80 || ch->position != POS_STANDING || ch->fighting
+        || is_noncorporeal_player(ch) || ch->hit <= ch->max_hit / 2 || IS_AFFECTED(ch, AFF_CHARM)
+        || IS_SET(ch->in_room->room_flags, ROOM_SAFE) || !can_see(m, ch))
+        {
+                send_to_char("The bout cannot begin. Consult the rules on the tablet and make sure\n\r"
+                             "the champion is free to face you.\n\r", ch);
+                return;
+        }
+        m->hit = m->max_hit;
+        send_to_char("Orsan touches the haft of his spear to his brow and steps inside the circle.\n\r"
+                     "The champion has sworn to stay his hand should you yield.\n\r", ch);
+        set_fighting(m, ch);
+        set_fighting(ch, m);
+        if (m->fighting != ch || ch->fighting != m)
+        {
+                stop_fighting(m, TRUE);
+                return;
+        }
+        ch->pcdata->in_bout = TRUE;
+}
+
+/* Check the blow and any reflected fire together, before either can kill.
+ * An extra attacker never wins passage for someone else. */
+bool triton_bout_over(CHAR_DATA *ch, CHAR_DATA *victim)
+{
+        if (!ch || !victim)
+                return FALSE;
+        CHAR_DATA *m = IS_NPC(ch) ? ch : victim;
+        CHAR_DATA *p = m == ch ? victim : ch;
+        if (!IS_NPC(m) || IS_NPC(p) || !p->pcdata || !p->pcdata->in_bout
+        || p->fighting != m || m->fighting != p || !mob_has_special(m, spec_triton_champion))
+                return FALSE;
+        if (p->hit > p->max_hit * 15 / 100 && m->hit > m->max_hit * 15 / 100)
+                return FALSE;
+        bool won = p->hit > p->max_hit * 15 / 100;
+        p->hit = UMAX(p->hit, UMAX(1, p->max_hit * 15 / 100));
+        for (CHAR_DATA *other = m->in_room->people; other; other = other->next_in_room)
+                if (!other->deleted && other != p && other->fighting == m)
+                        won = FALSE;
+        end_triton_bout(p, m, won);
+        return TRUE;
+}
+
+bool spec_triton_champion(CHAR_DATA *ch)
+{
+        if (!IS_AWAKE(ch) || ch->fighting || ch->hit >= ch->max_hit)
+                return FALSE;
+        ch->hit = ch->max_hit;
+        return TRUE;
+}
+
+bool spec_triton_gatewarden(CHAR_DATA *ch)
+{
+        if (!IS_AWAKE(ch) || !ch->fighting)
+                return FALSE;
+        do_kick(ch, "");
+        return TRUE;
+}
+
+bool spec_triton_architect(CHAR_DATA *ch)
+{
+        if (!IS_AWAKE(ch) || ch->fighting || number_bits(5))
+                return FALSE;
+        act("$n shuts one eye to sight along a silver plummet's line.", ch, NULL, NULL, TO_ROOM);
+        return TRUE;
+}
+
+bool spec_triton_guard(CHAR_DATA *ch)
+{
+        if (!IS_AWAKE(ch) || ch->fighting || IS_SET(ch->in_room->room_flags, ROOM_SAFE))
+                return FALSE;
+        for (CHAR_DATA *v = ch->in_room->people; v; v = v->next_in_room)
+        {
+                if (v->deleted || v == ch || IS_NPC(v) || !can_see(ch, v))
+                        continue;
+                CHAR_DATA *target = v->fighting;
+                if (!IS_SET(v->status, PLR_THIEF | PLR_KILLER)
+                && !(target && IS_NPC(target) && target->mobspec
+                     && !str_cmp(target->mobspec, "triton")
+                     && !mob_has_special(target, spec_triton_champion)))
+                        continue;
+                act("$n bars $N's path. 'Lay down your arms!'\n\r"
+                    "'By the Lord Commander's seal, I take you into the keeping of Eakos!'",
+                    ch, NULL, v, TO_ROOM);
+                multi_hit(ch, v, TYPE_UNDEFINED);
+                return TRUE;
+        }
+        return FALSE;
+}
+
+bool spec_triton_conch(CHAR_DATA *ch)
+{
+        CHAR_DATA *opponent = ch->fighting;
+        if (!IS_AWAKE(ch) || !opponent)
+                return spec_triton_guard(ch);
+        if (opponent->deleted || opponent->in_room != ch->in_room
+        || !get_eq_char(ch, WEAR_HOLD) || get_eq_char(ch, WEAR_HOLD)->pIndexData->vnum != OBJ_VNUM_TRITON_CONCH
+        || number_percent() > 20)
+                return FALSE;
+
+        int type = IS_NPC(opponent) ? mob_type_sn(opponent) : -1;
+        if (type >= 0 && type < MAX_MOB && IS_AFFECTED(opponent, AFF_SWIM)
+        && opponent->mobspec && str_cmp(opponent->mobspec, "giant_squid")
+        && !str_cmp(mob_table[type].species, "fish") && number_bits(1))
+        {
+                act("$n sounds a piercing alarm on a banded conch!", ch, NULL, NULL, TO_ROOM);
+                do_flee(opponent, "");
+                return TRUE;
+        }
+        for (CHAR_DATA *m = ch->in_room->people; m; m = m->next_in_room)
+                if (!m->deleted && IS_NPC(m) && m->pIndexData->vnum >= MOB_VNUM_TRITON_RESERVE_FIRST
+                && m->pIndexData->vnum <= MOB_VNUM_TRITON_RESERVE_LAST)
+                        return FALSE;
+        int vnum = number_range(MOB_VNUM_TRITON_RESERVE_FIRST,
+                                MOB_VNUM_TRITON_RESERVE_LAST);
+        MOB_INDEX_DATA *index = get_mob_index(vnum);
+        if (!index || index->count >= 2 || !room_allows_spawn(index, ch->in_room))
+                return FALSE;
+        CHAR_DATA *reserve = create_mobile(index);
+        /* The reserves answer the horn without passing through an area reset. */
+        OBJ_INDEX_DATA *harness = get_obj_index(OBJ_VNUM_TRITON_HARNESS);
+        if (harness)
+        {
+                OBJ_DATA *bands = create_object(harness, UMAX(1, reserve->level - 2),
+                                               "common", CREATED_NO_RANDOMISER);
+                if (bands)
+                {
+                        obj_to_char(bands, reserve);
+                        equip_char(reserve, bands, WEAR_BODY);
+                }
+        }
+        char_to_room(reserve, ch->in_room);
+        act("$n sounds the muster!\n\r$C surges out of the current!", ch, NULL, reserve, TO_ROOM);
+        multi_hit(reserve, opponent, TYPE_UNDEFINED);
+        return TRUE;
 }
 
 bool spec_guard( CHAR_DATA *ch )
@@ -5100,7 +5275,7 @@ bool spec_spectral_minion (CHAR_DATA* ch)
                 candidate = get_room_index(rooms[i]);
 
                 if (!candidate || candidate == ch->in_room
-                ||  !undead_can_enter_room(ch, candidate))
+                ||  !room_allows_entry(ch, candidate))
                         continue;
 
                 allowed[allowed_count++] = candidate;

@@ -2394,7 +2394,7 @@ void spell_astral_vortex(int sn, int level, CHAR_DATA *ch, void *vo)
         }
 
         /* Check whoever is travelling, not the person at the destination. */
-        if (!undead_can_travel_to_room(ch, location))
+        if (!room_allows_travel(ch, location))
         {
                 send_to_char("That room will not let you through.\n\r", ch);
                 return;
@@ -5977,9 +5977,11 @@ static MOB_INDEX_DATA *summon_template_for_room(CHAR_DATA *ch, int mob_vnum)
                 return NULL;
         }
 
-        if (!undead_can_spawn_in_room(index, ch->in_room))
+        if (!room_allows_spawn(index, ch->in_room))
         {
-                send_to_char("The room's ward prevents the summoning.\n\r", ch);
+                send_to_char(IS_SET(index->act, ACT_AQUATIC) && !room_is_water(ch->in_room)
+                    ? "That creature needs water. The summoning fails.\n\r"
+                    : "The room's ward prevents the summoning.\n\r", ch);
                 return NULL;
         }
 
@@ -8271,7 +8273,7 @@ void spell_summon(int sn, int level, CHAR_DATA *ch, void *vo)
                 return;
         }
 
-        if (!undead_can_travel_to_room(victim, ch->in_room))
+        if (!room_allows_travel(victim, ch->in_room))
         {
                 send_to_char("That room will not let them through.\n\r", ch);
                 return;
@@ -8590,7 +8592,7 @@ void spell_teleport(int sn, int level, CHAR_DATA *ch, void *vo)
                 ||  IS_SET(pRoomIndex->room_flags, ROOM_NO_RECALL)
                 ||  IS_SET(pRoomIndex->room_flags, ROOM_SOLITARY)
                 ||  IS_SET(pRoomIndex->room_flags, ROOM_CONE_OF_SILENCE)
-                ||  !undead_can_travel_to_room(victim, pRoomIndex))
+                ||  !room_allows_travel(victim, pRoomIndex))
                         continue;
 
                 if (mount
@@ -8736,7 +8738,7 @@ void spell_banish(int sn, int level, CHAR_DATA *ch, void *vo)
                 ||  IS_SET(room->room_flags, ROOM_NO_RECALL)
                 ||  IS_SET(room->room_flags, ROOM_SOLITARY)
                 ||  IS_SET(room->room_flags, ROOM_CONE_OF_SILENCE)
-                ||  !undead_can_travel_to_room(victim, room))
+                ||  !room_allows_travel(victim, room))
                         continue;
 
                 if (mount
@@ -12150,10 +12152,12 @@ void spell_animate_dead(int sn, int level, CHAR_DATA *ch, void *vo)
                 return;
         }
 
-        if (!undead_can_spawn_in_room(index, ch->in_room))
+        if (!room_allows_spawn(index, ch->in_room))
         {
                 send_to_char(
-                    "The room's ward prevents the animation; the corpse is undisturbed.\n\r",
+                    IS_SET(index->act, ACT_AQUATIC) && !room_is_water(ch->in_room)
+                    ? "That creature needs water. The corpse is undisturbed.\n\r"
+                    : "The room's ward prevents the animation; the corpse is undisturbed.\n\r",
                     ch);
                 return;
         }
@@ -13085,7 +13089,7 @@ void spell_mass_teleport(int sn, int level, CHAR_DATA *ch, void *vo)
                         if (!mass_teleport_traveller(ch, vch))
                                 continue;
 
-                        if (!undead_can_travel_to_room(vch, destination)
+                        if (!room_allows_travel(vch, destination)
                         ||  (vch->mount
                              && IS_SET(destination->room_flags, ROOM_NO_MOUNT)))
                                 break;

@@ -641,9 +641,11 @@ void do_transfer(CHAR_DATA *ch, char *argument)
 
         /* Only the target moves; its rider or mount stays behind. */
         if (location != victim->in_room
-        &&  !undead_can_enter_room(victim, location))
+        &&  !room_allows_entry(victim, location))
         {
-                send_to_char("That room bars undead. No transfer was made.\n\r", ch);
+                send_to_char(mob_needs_water(victim) && !room_is_water(location)
+                    ? "That creature needs water. No transfer was made.\n\r"
+                    : "That room bars undead. No transfer was made.\n\r", ch);
                 return;
         }
 
@@ -724,9 +726,11 @@ void do_at(CHAR_DATA *ch, char *argument)
 
         ROOM_INDEX_DATA *pending = ch->pcdata ? ch->pcdata->unseen_arrival : NULL;
         /* Only the caller visits; its rider or mount stays behind. */
-        if (location != original && !undead_can_enter_room(ch, location))
+        if (location != original && !room_allows_entry(ch, location))
         {
-                send_to_char("That room bars undead. The command was not run.\n\r", ch);
+                send_to_char(mob_needs_water(ch) && !room_is_water(location)
+                    ? "You need water. The command was not run.\n\r"
+                    : "That room bars undead. The command was not run.\n\r", ch);
                 return;
         }
 
@@ -818,9 +822,11 @@ void do_goto(CHAR_DATA *ch, char *argument)
         /* Refreshing the current room is not a new entry. */
         if (location != source)
         {
-                if (!undead_can_travel_to_room(ch, location))
+                if (!room_allows_travel(ch, location))
                 {
-                        send_to_char("That room bars undead. No one was moved.\n\r", ch);
+                        send_to_char(!room_is_water(location) && (mob_needs_water(ch) || mob_needs_water(mount))
+                            ? "Someone needs water. No one was moved.\n\r"
+                            : "That room bars undead. No one was moved.\n\r", ch);
                         return;
                 }
 
@@ -4749,9 +4755,11 @@ void do_mload(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if (!undead_can_spawn_in_room(pMobIndex, ch->in_room))
+        if (!room_allows_spawn(pMobIndex, ch->in_room))
         {
-                send_to_char("This room bars undead. No mobile was loaded.\n\r", ch);
+                send_to_char(IS_SET(pMobIndex->act, ACT_AQUATIC) && !room_is_water(ch->in_room)
+                    ? "That creature needs water. No mobile was loaded.\n\r"
+                    : "This room bars undead. No mobile was loaded.\n\r", ch);
                 return;
         }
 

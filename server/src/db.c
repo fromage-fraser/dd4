@@ -4092,7 +4092,7 @@ void reset_area(AREA_DATA *pArea)
                                 continue;
                         }
 
-                        if (!undead_can_spawn_in_room(pMobIndex, pRoomIndex))
+                        if (!room_allows_spawn(pMobIndex, pRoomIndex))
                         {
                                 mob = NULL;
                                 level = 0;

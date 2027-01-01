@@ -1315,7 +1315,7 @@ const struct social_type social_table[] =
 
         {"grimace",
          "You contort your face in disgust.",
-         "$n grimaces is disgust.",
+         "$n grimaces in disgust.",
          "You grimace in disgust at $M.",
          "$n grimaces in disgust at $N.",
          "$n grimaces in disgust at you.",
@@ -2914,7 +2914,7 @@ void interpret(CHAR_DATA *ch, char *argument)
         /*
          * Strip hide if affected
          */
-        
+
         if ((IS_AFFECTED(ch, AFF_HIDE)
         ||   is_affected(ch, gsn_hide)
         ||   is_affected(ch, gsn_chameleon_power))

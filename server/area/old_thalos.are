@@ -160,7 +160,7 @@ Dan the Barkeep stands by the counter wiping a glass.
 ~
 He looks at you, and says, 'What's your poison, stranger?'
 ~
-2 0 600 S
+2 512 600 S
 30 0 -10 30d30+300 1d6+20
 0 100000
 8 8 1
@@ -173,7 +173,7 @@ George the Butcher is here whacking away at a side of beef.
 Looking down at you with blood splattered all over his face and apron,
 he asks, 'How much you want?'
 ~
-2 0 600 S
+2 512 600 S
 30 0 -10 30d30+300 1d6+20
 0 100000
 8 8 1
@@ -185,7 +185,7 @@ Farmer Betty looks at you sweetly offering you some apples.
 ~
 She smiles at you meekly.
 ~
-2 0 650 S
+2 512 650 S
 30 0 -10 30d30+300 1d6+20
 0 100000
 8 8 2

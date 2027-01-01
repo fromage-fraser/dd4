@@ -919,7 +919,7 @@ static ROOM_INDEX_DATA *tournament_arrival_room(CHAR_DATA **travellers,
 
                 for (i = 0; i < count; i++)
                 {
-                        if (!undead_can_travel_to_room(travellers[i], candidate)
+                        if (!room_allows_travel(travellers[i], candidate)
                         ||  (travellers[i]->mount
                              && IS_SET(candidate->room_flags, ROOM_NO_MOUNT)))
                                 break;

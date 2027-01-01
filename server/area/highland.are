@@ -193,7 +193,7 @@ Nessy grins.
 Before you stands a reptilian sea monster of enormous size.
 You better not pick a fight with her!
 ~
-2 128 200 S
+2|137438953472 128 200 S
 24 0 0 0d0+0 0d0+0
 0 38000
 0 0 2
@@ -206,7 +206,7 @@ A small Nessy is sleeping here.
 A small replica of Nessy lies here sleeping contently. Don't disturb her!
 Even reptilian kids need their sleep.
 ~
-3 512 300 S
+3|137438953472 512 300 S
 20 0 0 0d0+0 0d0+0
 128 25000
 0 0 2

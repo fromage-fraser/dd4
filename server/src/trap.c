@@ -709,7 +709,7 @@ static void teleport_trap_victim(CHAR_DATA *victim, bool room_trap,
 
                 /* A same-room refresh is not a new arrival. */
                 if (destination != source
-                &&  (!undead_can_travel_to_room(victim, destination)
+                &&  (!room_allows_travel(victim, destination)
                      || (mount
                          && IS_SET(destination->room_flags, ROOM_NO_MOUNT))))
                         continue;
@@ -1103,7 +1103,7 @@ void trapdamage(CHAR_DATA *ch, OBJ_DATA *obj)
                     }
 
                     /* The trap still uses a charge, even if the spirit is barred. */
-                    if (!undead_can_spawn_in_room(index, ch->in_room))
+                    if (!room_allows_spawn(index, ch->in_room))
                     {
                             send_to_char("The room bars undead, so the spirit cannot appear.\n\r", ch);
                             break;

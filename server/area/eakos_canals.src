@@ -2176,23 +2176,33 @@ de
 Ota'ar Dar from each other, or you can head upwards, towards the huge, looming area
 of darkness in the water above.
 
-A large <14>SIGN<159> has been fastened to Eakos City's open gates.<0>
+A large <14>SIGN<159> has been fastened to Eakos City's gates.<0>
 ~
 st  underwater_ground
 rf  none
 
 ed  sign
-o--------------------------------------------------------------------o
-| The Southern Gate is open. Visitors report to customs in the west. |
-o--------------------------------------------------------------------o
+o-----------------------------------------------------------------o
+| OPEN WEST to enter Eakos City. Visitors must report to customs. |
+o-----------------------------------------------------------------o
+~
+ed  gate gates
+Two hippocampi rear upon the bronze leaves of the Eastern Gate. Wherever a
+hand might take hold of a rein, the green crust has worn away and the metal
+shines like gold.
 ~
 n   29208
 e   29207
 s   29204
 w   29421
 wde
-The gate stands open. Beyond it lies Eakos City.
+Two hippocampi rear upon the bronze leaves of the Eastern Gate. Wherever a
+hand might take hold of a rein, the green crust has worn away and the metal
+shines like gold.
 ~
+wnm gate gates city
+wlo door
+wds close
 u   29306
 
 $room
@@ -2356,22 +2366,32 @@ st  underwater_ground
 rf  no_mob
 
 ed  signs sign
-o--------------------------------------------------------------------o
-| Eakos City is open to the south. The northern gate remains closed. |
-o--------------------------------------------------------------------o
+o-------------------------------------------------------------------o
+| OPEN SOUTH to enter Eakos City. The northern gate remains barred. |
+o-------------------------------------------------------------------o
+~
+ed  gate gates
+The stone leaves of the Zhur-ka Gate are so finely polished that you can
+see the scales of the little silver fish reflected in them. A green cord
+runs through the jaws of a bronze serpent on either side of the arch.
 ~
 n   29214
 nde
 Imposing.  Glittering.  Fancy.
 ~
-nnm gates north
+nnm door north residential northgate
 nlo pick_bash_pass
 nds lock
 e   29215
 s   29439
 sde
-The gate stands open. Beyond it lies Eakos City.
+The stone leaves of the Zhur-ka Gate are so finely polished that you can
+see the scales of the little silver fish reflected in them. A green cord
+runs through the jaws of a bronze serpent on either side of the arch.
 ~
+snm gate gates city
+slo door
+sds close
 w   29213
 u   29314
 
@@ -3195,15 +3215,25 @@ st  underwater_ground
 rf  none
 
 ed  sign
-o------------------------------------------------------------o
-| Enter Eakos City to the east. The Pavilion remains closed. |
-o------------------------------------------------------------o
+o-------------------------------------------------------------o
+| OPEN EAST to enter Eakos City. The Pavilion remains closed. |
+o-------------------------------------------------------------o
+~
+ed  gate gates
+A great grille of black steel rides in two grooves cut into the basalt of
+the Vur'gath Gate. The stone is worn as smooth as glass where the weight
+of the grille bears upon it.
 ~
 n   29258
 e   29432
 ede
-The gate stands open. Beyond it lies Eakos City.
+A great grille of black steel rides in two grooves cut into the basalt of
+the Vur'gath Gate. The stone is worn as smooth as glass where the weight
+of the grille bears upon it.
 ~
+enm gate gates city
+elo door
+eds close
 u   29359
 
 $room
@@ -3366,23 +3396,33 @@ de
 each other, you may travel downwards, towards the ocean floor, or you can swim 
 upwards, directly into the huge, looming area of dark water above your head.
 
-A large <21>SIGN<45> has been fastened to Eakos City's open gates.<0>
+A large <21>SIGN<45> has been fastened to Eakos City's gates.<0>
 ~
 st  underwater
 rf  none
 
 ed  sign
-o--------------------------------------------------------------------o
-| The Southern Gate is open. Visitors report to customs in the west. |
-o--------------------------------------------------------------------o
+o-----------------------------------------------------------------o
+| OPEN WEST to enter Eakos City. Visitors must report to customs. |
+o-----------------------------------------------------------------o
+~
+ed  gate gates
+A pair of dolphins wrought in bronze leap over the crown of the Eastern Gate.
+From the mouths of the dolphins a little oil trickles down the great hinge
+pins, escaping now and then in a bright, quivering bead.
 ~
 n   29308
 e   29307
 s   29304
 w   29521
 wde
-The gate stands open. Beyond it lies Eakos City.
+A pair of dolphins wrought in bronze leap over the crown of the Eastern Gate.
+From the mouths of the dolphins a little oil trickles down the great hinge
+pins, escaping now and then in a bright, quivering bead.
 ~
+wnm gate gates city
+wlo door
+wds close
 u   27145
 d   29206
 
@@ -3553,22 +3593,32 @@ st  underwater
 rf  no_mob
 
 ed  signs sign
-o--------------------------------------------------------------------o
-| Eakos City is open to the south. The northern gate remains closed. |
-o--------------------------------------------------------------------o
+o-------------------------------------------------------------------o
+| OPEN SOUTH to enter Eakos City. The northern gate remains barred. |
+o-------------------------------------------------------------------o
+~
+ed  gate gates
+High on the Zhur-ka Gate a shoal of mother-of-pearl fish winds in and out
+of a net cut deep into the stone. A single fish has slipped the net and
+gleams in solitary splendour on the lintel.
 ~
 n   29314
 nde
 massive.  Fancy.  Intimidating.
 ~
-nnm gates north
+nnm door north residential northgate
 nlo pick_bash_pass
 nds lock
 e   29315
 s   29539
 sde
-The gate stands open. Beyond it lies Eakos City.
+High on the Zhur-ka Gate a shoal of mother-of-pearl fish winds in and out
+of a net cut deep into the stone. A single fish has slipped the net and
+gleams in solitary splendour on the lintel.
 ~
+snm gate gates city
+slo door
+sds close
 w   29313
 u   27147
 d   29214
@@ -4332,9 +4382,9 @@ st  underwater
 rf  no_mob
 
 ed  signs sign
-o-------------------------------------------------------------------o
-| Due to military tensions Eakos is currently closed to foreigners. |
-o-------------------------------------------------------------------o
+o--------------------------------------------------------------------o
+| Due to military tensions, both gates on this bridge remain closed. |
+o--------------------------------------------------------------------o
 ~
 n   29360
 e   29354
@@ -4462,15 +4512,25 @@ st  underwater
 rf  none
 
 ed  sign
-o------------------------------------------------------------o
-| Enter Eakos City to the east. The Pavilion remains closed. |
-o------------------------------------------------------------o
+o-------------------------------------------------------------o
+| OPEN EAST to enter Eakos City. The Pavilion remains closed. |
+o-------------------------------------------------------------o
+~
+ed  gate gates
+Two enormous chains vanish into the stone above the Vur'gath Gate. Here
+and there a link has been replaced, and the new steel shines like a
+silver coin amongst the dark and pitted links of the old.
 ~
 n   29358
 e   29532
 ede
-The gate stands open. Beyond it lies Eakos City.
+Two enormous chains vanish into the stone above the Vur'gath Gate. Here
+and there a link has been replaced, and the new steel shines like a
+silver coin amongst the dark and pitted links of the old.
 ~
+enm gate gates city
+elo door
+eds close
 u   27148
 d   29259
 

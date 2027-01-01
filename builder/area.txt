@@ -385,7 +385,17 @@ ACT_ flags:
     ACT_UNDEAD              BIT_30     Mob is undead. Various implications.
     ACT_FEAR_AURA           BIT_31     Visible combat opponents face one fear
                                        save per fight
+    ACT_AQUATIC             BIT_37     Only loads and travels in water
     ACT_UNKILLABLE          BIT_63     Cannot be killed. 'slay' still works
+
+An aquatic mobile can load and travel in water_swim, water_no_swim,
+underwater and underwater_ground. A swamp or a room with a fountain
+won't do. Flight doesn't let a fish leave the water.
+
+ACT_AQUATIC (137438953472) and AFF_SWIM are separate. A sea lion can
+swim and still come ashore. A shark inherits both flags. To let one
+particular shark come ashore, include 137438953472 in its ACT mask.
+This cancels the inherited restriction while keeping its swimming ability.
 
 The 'affected-flags' define more attributes of the mobile.
 
@@ -18581,10 +18591,16 @@ kind in the world. It can frighten swimming fish. Giant squid are immune.
 Leave 29445 to 29447 out of normal mobile resets.
 
 For a new crossing, give the portal a destination and level range as usual.
-Pair its object, room and warden in the crossings table in server/src/eakos.c.
-The special alone does not impose a fee. Keep the gate notice and the warden's
-greeting in step with the actual price. The orders table in triton_commission
-matches the recipient and offered object by vnum. Other items are handed back.
+In server/src/const.c, add the portal, room and warden to triton_crossings.
+Set the toll or key there too. The special alone does not impose a fee.
+Keep the gate notice and the warden's greeting in step with the actual price.
+
+The triton_orders table in the same file pairs each recipient and gift with
+a reward and a reply. Allow for the speaker's full short description, the
+verb and the quotes when you split a reply into lines of up to 80 characters.
+In server/src/act_obj.c, triton_commission hands back unwanted gifts and
+guarded_crossing checks passage. The five specials and the champion's bout
+are in server/src/special.c.
 
 Use hippocampus for a horse with a fish's tail. The fish body supplies the
 underwater anatomy and the archetype adds forelegs and hooves. Set mount

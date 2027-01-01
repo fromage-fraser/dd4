@@ -3889,12 +3889,28 @@ int hash(int key) {
   return key % TABLE_SIZE;
 }
 
-/* Insert a key-value pair into the hash table */
-void insert(HashTable *table, int key, int value) {
-  int index = hash(key);
-  Entry *entry = &table->entries[index];
-  entry->key = key;
-  entry->value = value;
+/* Two pieces of the same set can have vnums six apart. Look for the
+ * actual piece before counting a second copy or filling a free slot. */
+static Entry *set_piece_slot(HashTable *table, int key)
+{
+        int start = hash(key);
+        for (int i = 0; i < TABLE_SIZE; i++)
+        {
+                Entry *entry = &table->entries[(start + i) % TABLE_SIZE];
+                if (!entry->key || entry->key == key)
+                        return entry;
+        }
+        return NULL;
+}
+
+void insert(HashTable *table, int key, int value)
+{
+        Entry *entry = set_piece_slot(table, key);
+        if (entry)
+        {
+                entry->key = key;
+                entry->value = value;
+        }
 }
 
 void insert_with_duplicates(HashTable *table, int key, int value) {
@@ -3905,9 +3921,8 @@ void insert_with_duplicates(HashTable *table, int key, int value) {
 
 /* Check if a key is in the hash table */
 bool contains(HashTable *table, int key) {
-  int index = hash(key);
-  Entry *entry = &table->entries[index];
-  return entry->key == key;
+  Entry *entry = set_piece_slot(table, key);
+  return entry && entry->key == key;
 }
 
 /* print the has table */
@@ -4316,7 +4331,7 @@ bool undead_ward_repel_mobile(CHAR_DATA *ch)
                 ||  (IS_SET(ch->act, ACT_STAY_AREA)
                      && destination->area != source->area)
                 ||  room_is_private(destination)
-                ||  !undead_can_travel_to_room(ch, destination))
+                ||  !room_allows_travel(ch, destination))
                         continue;
 
                 if (IS_SET(pexit->exit_info, EX_CLOSED)
@@ -4339,10 +4354,34 @@ bool undead_ward_repel_mobile(CHAR_DATA *ch)
         return FALSE;
 }
 
-bool undead_can_enter_room(const CHAR_DATA *ch,
-                           const ROOM_INDEX_DATA *room)
+/* A marsh has wet ground. It still isn't open water. */
+bool room_is_water(const ROOM_INDEX_DATA *room)
+{
+        return room && (room->sector_type == SECT_WATER_SWIM
+                     || room->sector_type == SECT_WATER_NOSWIM
+                     || room->sector_type == SECT_UNDERWATER
+                     || room->sector_type == SECT_UNDERWATER_GROUND);
+}
+
+bool mob_needs_water(const CHAR_DATA *ch)
+{
+        return ch && IS_NPC(ch) && IS_SET(ch->act, ACT_AQUATIC);
+}
+
+/* A sea lion can swim ashore and back. Keep its natural swimming ability. */
+bool mob_swims_naturally(const CHAR_DATA *ch)
+{
+        return ch && IS_NPC(ch) && ch->pIndexData
+            && IS_SET(ch->pIndexData->affected_by, AFF_SWIM)
+            && IS_AFFECTED(ch, AFF_SWIM);
+}
+
+bool room_allows_entry(const CHAR_DATA *ch,
+                       const ROOM_INDEX_DATA *room)
 {
         if (!ch || ch->deleted || !room)
+                return FALSE;
+        if (mob_needs_water(ch) && !room_is_water(room))
                 return FALSE;
 
         /*
@@ -4354,21 +4393,20 @@ bool undead_can_enter_room(const CHAR_DATA *ch,
             || !room_blocks_undead(room);
 }
 
-bool undead_can_travel_to_room(const CHAR_DATA *ch,
-                               const ROOM_INDEX_DATA *room)
+bool room_allows_travel(const CHAR_DATA *ch,
+                        const ROOM_INDEX_DATA *room)
 {
-        if (!undead_can_enter_room(ch, room)
-        || !pet_habitat_allows(ch, room) || !pet_habitat_allows(ch->mount, room))
+        if (!room_allows_entry(ch, room))
                 return FALSE;
 
         /*
          * Check the mounted pair before moving either half, rather than
-         * leaving a rider on one side and an undead mount on the other.
+         * leaving a rider on one side and the mount on the other.
          */
         if (ch->mount
         &&  !ch->mount->deleted
         &&  ch->mount->in_room == ch->in_room
-        &&  !undead_can_enter_room(ch->mount, room))
+        &&  !room_allows_entry(ch->mount, room))
         {
                 return FALSE;
         }
@@ -4376,7 +4414,7 @@ bool undead_can_travel_to_room(const CHAR_DATA *ch,
         if (ch->rider
         &&  !ch->rider->deleted
         &&  ch->rider->in_room == ch->in_room
-        &&  !undead_can_enter_room(ch->rider, room))
+        &&  !room_allows_entry(ch->rider, room))
         {
                 return FALSE;
         }
@@ -4425,8 +4463,8 @@ bool mounted_travel_ready(CHAR_DATA *ch)
         return TRUE;
 }
 
-bool undead_can_spawn_in_room(const MOB_INDEX_DATA *index,
-                              const ROOM_INDEX_DATA *room)
+bool room_allows_spawn(const MOB_INDEX_DATA *index,
+                       const ROOM_INDEX_DATA *room)
 {
         if (!index || !room)
                 return FALSE;
@@ -4435,6 +4473,8 @@ bool undead_can_spawn_in_room(const MOB_INDEX_DATA *index,
          * index->act already includes inheritance and the area's XOR
          * changes, so use those resolved flags here.
          */
+        if (IS_SET(index->act, ACT_AQUATIC) && !room_is_water(room))
+                return FALSE;
         return !IS_SET(index->act, ACT_UNDEAD)
             || !room_blocks_undead(room);
 }
@@ -5510,6 +5550,7 @@ char *act_bit_name (unsigned long int vector)
         if ( vector & ACT_IS_HEALER             ) return "healer";
         if ( vector & ACT_PRIEST_SERVICES       ) return "priest_services";
         if ( vector & ACT_UNDEAD_HEALER         ) return "undead_healing";
+        if ( vector & ACT_AQUATIC               ) return "aquatic";
         if ( vector & ACT_IS_FAMOUS             ) return "famous";
         if ( vector & ACT_LOSE_FAME             ) return "lose_fame";
         if ( vector & ACT_WIZINVIS_MOB          ) return "wizinvis";

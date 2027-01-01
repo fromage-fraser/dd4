@@ -2435,6 +2435,45 @@ void do_drop(CHAR_DATA *ch, char *argument)
         }
 }
 
+/* A hand-in is identified by its prototype, never by a player-supplied name.
+ * A mistaken gift goes straight back, even if another player just finished. */
+static bool triton_commission(CHAR_DATA *ch, CHAR_DATA *mob, OBJ_DATA *gift)
+{
+        const struct triton_order *order;
+
+        if (!IS_NPC(mob) || IS_NPC(ch) || gift->deleted || gift->carried_by != mob)
+                return FALSE;
+        for (order = triton_orders; order->keeper; order++)
+        {
+                if (order->keeper != mob->pIndexData->vnum)
+                        continue;
+                OBJ_INDEX_DATA *index = get_obj_index(order->prize);
+                if (IS_AWAKE(mob) && !mob->fighting && !IS_AFFECTED(mob, AFF_CHARM)
+                && index && gift->pIndexData->vnum == order->item && !gift->contains)
+                {
+                        OBJ_DATA *reward = create_object(index, 70, "common", CREATED_NO_RANDOMISER);
+                        if (reward)
+                        {
+                                extract_obj(gift);
+                                obj_to_char(reward, ch);
+                                act("$n hands you $p.", mob, reward, ch, TO_VICT);
+                                for (size_t i = 0; i < sizeof order->thanks / sizeof order->thanks[0]; i++)
+                                {
+                                        if (!order->thanks[i] || mob->deleted || !mob->in_room)
+                                                break;
+                                        do_say(mob, (char *)order->thanks[i]);
+                                }
+                                return TRUE;
+                        }
+                }
+                obj_from_char(gift);
+                obj_to_char(gift, ch);
+                act("$n gently presses your gift back into your hands.", mob, gift, ch, TO_VICT);
+                return TRUE;
+        }
+        return FALSE;
+}
+
 void do_give(CHAR_DATA *ch, char *argument)
 {
         /*
@@ -3587,6 +3626,78 @@ void do_splash(CHAR_DATA *ch, char *argument)
             amount);
 }
 
+static OBJ_DATA *carried_crystal(CHAR_DATA *ch, int vnum)
+{
+        for (OBJ_DATA *o = ch->carrying; o; o = o->next_content)
+                if (!o->deleted && o->pIndexData->vnum == vnum
+                && o->wear_loc == WEAR_NONE && is_obj_owner(o, ch))
+                        return o;
+        return NULL;
+}
+
+static const struct triton_crossing *triton_gate(int portal)
+{
+        const struct triton_crossing *gate;
+
+        for (gate = triton_crossings; gate->portal; gate++)
+                if (gate->portal == portal)
+                        return gate;
+        return NULL;
+}
+
+/* Charge only after the ordinary portal checks have succeeded. */
+static bool guarded_crossing(CHAR_DATA *ch, OBJ_DATA *obj)
+{
+        const struct triton_crossing *c = triton_gate(obj->pIndexData->vnum);
+
+        if (!c)
+                return TRUE;
+
+        if (IS_NPC(ch) || ch->fighting || ch->position != POS_STANDING
+        || ch->in_room->vnum != c->room || obj->in_room != ch->in_room
+        || !find_ready_mob(ch->in_room, c->keeper, spec_triton_gatewarden))
+        {
+                send_to_char("The gate is closed. You and the warden must both be ready.\n\r", ch);
+                return FALSE;
+        }
+        if (c->trial)
+        {
+                if (ch->pcdata->monolith_pass <= current_time)
+                {
+                        send_to_char("The warden looks in vain for the champion's mark upon your wrist\n\r"
+                                     "and points to the tablet below.\n\r", ch);
+                        return FALSE;
+                }
+                ch->pcdata->monolith_pass = 0;
+                send_to_char("At a touch of the warden's finger the coral upon your wrist dissolves\n\r"
+                             "in a little cloud of white.\n\r", ch);
+        }
+        if (c->key && !(c->reusable && carried_crystal(ch, c->reusable)))
+        {
+                OBJ_DATA *key = carried_crystal(ch, c->key);
+                if (!key)
+                {
+                        send_to_char("Bring a prismatic crystal from the House of Attunement.\n\r", ch);
+                        return FALSE;
+                }
+                act("$p crumbles to a fine blue dust.", ch, key, NULL, TO_CHAR);
+                extract_obj(key);
+        }
+        if (c->gold)
+        {
+                char buf[128];
+                if (!coins_from_char((int64_t)c->gold * COIN_GOLD, ch))
+                {
+                        snprintf(buf, sizeof buf, "The warden requires %d gold for passage.\n\r", c->gold);
+                        send_to_char(buf, ch);
+                        return FALSE;
+                }
+                snprintf(buf, sizeof buf, "You pay the warden %d gold.\n\r", c->gold);
+                send_to_char(buf, ch);
+        }
+        return TRUE;
+}
+
 static void enter_portal(CHAR_DATA *ch, OBJ_DATA *obj, MOB_INDEX_DATA *quarry)
 {
         ROOM_INDEX_DATA *room = NULL;
@@ -3634,7 +3745,7 @@ static void enter_portal(CHAR_DATA *ch, OBJ_DATA *obj, MOB_INDEX_DATA *quarry)
                         &&  IS_SET(room->room_flags, ROOM_NO_DROP))
                                 room = NULL;
                         if (room && quarry && (room == ch->in_room
-                        || !undead_can_spawn_in_room(quarry, room)))
+                        || !room_allows_spawn(quarry, room)))
                                 room = NULL;
                         if (room)
                                 break;
@@ -3649,14 +3760,14 @@ static void enter_portal(CHAR_DATA *ch, OBJ_DATA *obj, MOB_INDEX_DATA *quarry)
                 return;
         }
 
-        if (ch->mount && (!pet_habitat_allows(ch->mount, room)
+        if (ch->mount && ((mob_needs_water(ch->mount) && !room_is_water(room))
                           || IS_SET(room->room_flags, ROOM_NO_MOUNT)))
         {
                 send_to_char("Your mount cannot go through that portal.\n\r", ch);
                 return;
         }
 
-        if (!undead_can_travel_to_room(ch, room))
+        if (!room_allows_travel(ch, room))
         {
                 send_to_char("That room will not let you through.\n\r", ch);
                 return;
@@ -3751,7 +3862,7 @@ void do_enter(CHAR_DATA *ch, char *argument)
                 return;
         }
 
-        if (!arg[0] && obj->pIndexData->vnum >= 29400 && obj->pIndexData->vnum <= 29404)
+        if (!arg[0] && triton_gate(obj->pIndexData->vnum))
         {
                 send_to_char("Name the gate to accept its terms and cross.\n\r", ch);
                 return;
@@ -3797,7 +3908,7 @@ void do_mpscatter(CHAR_DATA *ch, char *argument)
 
         enter_portal(ch, portal, quarry);
         if (ch->deleted || !ch->in_room || ch->in_room == home
-        || !undead_can_spawn_in_room(quarry, ch->in_room))
+        || !room_allows_spawn(quarry, ch->in_room))
                 return;
 
         carrier = create_mobile(quarry);
@@ -6551,9 +6662,11 @@ int get_cost(CHAR_DATA *keeper, OBJ_DATA *obj, bool fBuy)
         if (!fBuy && is_portkey(obj))
                 return 0;
 
-        /* Warp stones and Eakos crystals have fixed base prices and no buy-back. */
-        if (obj->pIndexData->vnum == 29405 || obj->pIndexData->vnum == 29406)
-                return fBuy ? (obj->pIndexData->vnum == 29405 ? 150 : 2500) * COIN_GOLD : 0;
+        /* The crystals have fixed asking prices. Shops buy them back like other treasure. */
+        if (fBuy && (obj->pIndexData->vnum == OBJ_VNUM_PRISMATIC_CRYSTAL
+                  || obj->pIndexData->vnum == OBJ_VNUM_ROYAL_CRYSTAL))
+                return (obj->pIndexData->vnum == OBJ_VNUM_PRISMATIC_CRYSTAL ? 150 : 2500) * COIN_GOLD;
+
         if (obj->pIndexData->vnum == OBJ_VNUM_WARP_STONE)
                 return fBuy ? 200 * COIN_GOLD : 0;
 
@@ -6788,9 +6901,11 @@ void do_buy(CHAR_DATA *ch, char *argument)
                         return;
                 }
 
-                if (!undead_can_spawn_in_room(pet->pIndexData, ch->in_room))
+                if (!room_allows_spawn(pet->pIndexData, ch->in_room))
                 {
-                        send_to_char("This room bars undead, so you cannot buy that pet here.\n\r", ch);
+                        send_to_char(IS_SET(pet->pIndexData->act, ACT_AQUATIC) && !room_is_water(ch->in_room)
+                            ? "That pet needs water. You cannot buy it here.\n\r"
+                            : "This room bars undead, so you cannot buy that pet here.\n\r", ch);
                         return;
                 }
 
@@ -6876,9 +6991,9 @@ void do_buy(CHAR_DATA *ch, char *argument)
 
                 if (cost <= 0)
                 {
-                        act("$n tells you 'I don't sell that -- try LIST.", keeper, NULL, ch, TO_VICT);
+                        act("$n tells you 'I have no such thing for sale. Would you care to see a list of my wares?'", keeper, NULL, ch, TO_VICT);
                         if (webgate_has_web_desc(ch))
-                                webgate_send_shop_inventory_safe(ch, keeper, "I don't sell that -- try LIST.");
+                                webgate_send_shop_inventory_safe(ch, keeper, "I have no such thing for sale. Would you care to see a list of my wares?");
                         return;
                 }
 

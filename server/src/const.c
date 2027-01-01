@@ -452,6 +452,41 @@ const struct song song_table[MAX_SONGS] =
         {"sustenance", "Rime of the Wearie Adventurer", "song of sustenance", 0},
         {"flight", "Ballad of the Pegasus", "song of flight", AFF_FLYING}};
 
+/* Portal, room, warden, gold, single-use key, reusable key, trial. */
+const struct triton_crossing triton_crossings[] =
+{
+        {29400, 29406, 29400,  25,     0,     0, FALSE},
+        {29401, 29508, 29401,  50,     0,     0, FALSE},
+        {29402, 29502, 29402,   0, OBJ_VNUM_PRISMATIC_CRYSTAL,
+                                    OBJ_VNUM_ROYAL_CRYSTAL, FALSE},
+        {29403, 29509, 29403,   0,     0,     0, TRUE },
+        {29404, 29419, 29404, 100,     0,     0, FALSE},
+        {0}
+};
+
+/* Who accepts each gift, what they give in return and what they say. */
+const struct triton_order triton_orders[] =
+{
+        {29406, 27402, OBJ_VNUM_PRISMATIC_CRYSTAL, {
+                "There! Do you hear how sweetly the stone sings now?",
+                "Take your crystal, my friend.",
+                "I shall set your name beside mine upon the arch."}},
+        {29407, 28712, 29435, {
+                "His seal! See where his pen caught in the fold...",
+                "He did reach Omu, then. Take the sash.",
+                "I should like to see his colours abroad once more."}},
+        {29422, 29408, 29436, {
+                "My plans! See what he has marked in brown?",
+                "Persana keep us, he knew where to strike.",
+                "Wear our silver badge with my blessing."}},
+        {29423, 17024, 29409, {
+                "Hold the lens to the light. There, beneath the lid.",
+                "Do you see a little sail?",
+                "Keep it, as I promised.",
+                "I have seen enough of that poor ship."}},
+        {0}
+};
+
 const struct pattern_points pattern_list[MAX_PATTERN] =
     {
         {0},

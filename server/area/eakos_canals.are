@@ -2048,7 +2048,7 @@ Ota'ar Dar / Eakos Southern Bridge, Lower~
 Ota'ar Dar from each other, or you can head upwards, towards the huge, looming area
 of darkness in the water above.
 
-A large <14>SIGN<159> has been fastened to Eakos City's open gates.<0>
+A large <14>SIGN<159> has been fastened to Eakos City's gates.<0>
 ~
 0 0 12
 D 0
@@ -2064,19 +2064,27 @@ D 2
 ~
 0 -1 29204
 D 3
-The gate stands open. Beyond it lies Eakos City.
+Two hippocampi rear upon the bronze leaves of the Eastern Gate. Wherever a
+hand might take hold of a rein, the green crust has worn away and the metal
+shines like gold.
 ~
-~
-0 -1 29421
+gate gates city~
+1 -1 29421
 D 4
 ~
 ~
 0 -1 29306
 E
 sign~
-o--------------------------------------------------------------------o
-| The Southern Gate is open. Visitors report to customs in the west. |
-o--------------------------------------------------------------------o
+o-----------------------------------------------------------------o
+| OPEN WEST to enter Eakos City. Visitors must report to customs. |
+o-----------------------------------------------------------------o
+~
+E
+gate gates~
+Two hippocampi rear upon the bronze leaves of the Eastern Gate. Wherever a
+hand might take hold of a rein, the green crust has worn away and the metal
+shines like gold.
 ~
 S
 
@@ -2295,17 +2303,19 @@ Large <14>SIGNS<159> have been fastened to the gates at both ends of the bridge.
 D 0
 Imposing.  Glittering.  Fancy.
 ~
-gates north~
+door north residential northgate~
 8 -1 29214
 D 1
 ~
 ~
 0 -1 29215
 D 2
-The gate stands open. Beyond it lies Eakos City.
+The stone leaves of the Zhur-ka Gate are so finely polished that you can
+see the scales of the little silver fish reflected in them. A green cord
+runs through the jaws of a bronze serpent on either side of the arch.
 ~
-~
-0 -1 29439
+gate gates city~
+1 -1 29439
 D 3
 ~
 ~
@@ -2316,9 +2326,15 @@ D 4
 0 -1 29314
 E
 signs sign~
-o--------------------------------------------------------------------o
-| Eakos City is open to the south. The northern gate remains closed. |
-o--------------------------------------------------------------------o
+o-------------------------------------------------------------------o
+| OPEN SOUTH to enter Eakos City. The northern gate remains barred. |
+o-------------------------------------------------------------------o
+~
+E
+gate gates~
+The stone leaves of the Zhur-ka Gate are so finely polished that you can
+see the scales of the little silver fish reflected in them. A green cord
+runs through the jaws of a bronze serpent on either side of the arch.
 ~
 S
 
@@ -3455,19 +3471,27 @@ D 0
 ~
 0 -1 29258
 D 1
-The gate stands open. Beyond it lies Eakos City.
+A great grille of black steel rides in two grooves cut into the basalt of
+the Vur'gath Gate. The stone is worn as smooth as glass where the weight
+of the grille bears upon it.
 ~
-~
-0 -1 29432
+gate gates city~
+1 -1 29432
 D 4
 ~
 ~
 0 -1 29359
 E
 sign~
-o------------------------------------------------------------o
-| Enter Eakos City to the east. The Pavilion remains closed. |
-o------------------------------------------------------------o
+o-------------------------------------------------------------o
+| OPEN EAST to enter Eakos City. The Pavilion remains closed. |
+o-------------------------------------------------------------o
+~
+E
+gate gates~
+A great grille of black steel rides in two grooves cut into the basalt of
+the Vur'gath Gate. The stone is worn as smooth as glass where the weight
+of the grille bears upon it.
 ~
 S
 
@@ -3704,7 +3728,7 @@ Ota'ar Dar / Eakos Southern Bridge, Upper~
 each other, you may travel downwards, towards the ocean floor, or you can swim 
 upwards, directly into the huge, looming area of dark water above your head.
 
-A large <21>SIGN<45> has been fastened to Eakos City's open gates.<0>
+A large <21>SIGN<45> has been fastened to Eakos City's gates.<0>
 ~
 0 0 8
 D 0
@@ -3720,10 +3744,12 @@ D 2
 ~
 0 -1 29304
 D 3
-The gate stands open. Beyond it lies Eakos City.
+A pair of dolphins wrought in bronze leap over the crown of the Eastern Gate.
+From the mouths of the dolphins a little oil trickles down the great hinge
+pins, escaping now and then in a bright, quivering bead.
 ~
-~
-0 -1 29521
+gate gates city~
+1 -1 29521
 D 4
 ~
 ~
@@ -3734,9 +3760,15 @@ D 5
 0 -1 29206
 E
 sign~
-o--------------------------------------------------------------------o
-| The Southern Gate is open. Visitors report to customs in the west. |
-o--------------------------------------------------------------------o
+o-----------------------------------------------------------------o
+| OPEN WEST to enter Eakos City. Visitors must report to customs. |
+o-----------------------------------------------------------------o
+~
+E
+gate gates~
+A pair of dolphins wrought in bronze leap over the crown of the Eastern Gate.
+From the mouths of the dolphins a little oil trickles down the great hinge
+pins, escaping now and then in a bright, quivering bead.
 ~
 S
 
@@ -3982,17 +4014,19 @@ Large <21>SIGNS<45> have been fastened to the gates at both ends of the bridge.<
 D 0
 massive.  Fancy.  Intimidating.
 ~
-gates north~
+door north residential northgate~
 8 -1 29314
 D 1
 ~
 ~
 0 -1 29315
 D 2
-The gate stands open. Beyond it lies Eakos City.
+High on the Zhur-ka Gate a shoal of mother-of-pearl fish winds in and out
+of a net cut deep into the stone. A single fish has slipped the net and
+gleams in solitary splendour on the lintel.
 ~
-~
-0 -1 29539
+gate gates city~
+1 -1 29539
 D 3
 ~
 ~
@@ -4007,9 +4041,15 @@ D 5
 0 -1 29214
 E
 signs sign~
-o--------------------------------------------------------------------o
-| Eakos City is open to the south. The northern gate remains closed. |
-o--------------------------------------------------------------------o
+o-------------------------------------------------------------------o
+| OPEN SOUTH to enter Eakos City. The northern gate remains barred. |
+o-------------------------------------------------------------------o
+~
+E
+gate gates~
+High on the Zhur-ka Gate a shoal of mother-of-pearl fish winds in and out
+of a net cut deep into the stone. A single fish has slipped the net and
+gleams in solitary splendour on the lintel.
 ~
 S
 
@@ -5200,9 +5240,9 @@ D 5
 0 -1 29254
 E
 signs sign~
-o-------------------------------------------------------------------o
-| Due to military tensions Eakos is currently closed to foreigners. |
-o-------------------------------------------------------------------o
+o--------------------------------------------------------------------o
+| Due to military tensions, both gates on this bridge remain closed. |
+o--------------------------------------------------------------------o
 ~
 S
 
@@ -5348,10 +5388,12 @@ D 0
 ~
 0 -1 29358
 D 1
-The gate stands open. Beyond it lies Eakos City.
+Two enormous chains vanish into the stone above the Vur'gath Gate. Here
+and there a link has been replaced, and the new steel shines like a
+silver coin amongst the dark and pitted links of the old.
 ~
-~
-0 -1 29532
+gate gates city~
+1 -1 29532
 D 4
 ~
 ~
@@ -5362,9 +5404,15 @@ D 5
 0 -1 29259
 E
 sign~
-o------------------------------------------------------------o
-| Enter Eakos City to the east. The Pavilion remains closed. |
-o------------------------------------------------------------o
+o-------------------------------------------------------------o
+| OPEN EAST to enter Eakos City. The Pavilion remains closed. |
+o-------------------------------------------------------------o
+~
+E
+gate gates~
+Two enormous chains vanish into the stone above the Vur'gath Gate. Here
+and there a link has been replaced, and the new steel shines like a
+silver coin amongst the dark and pitted links of the old.
 ~
 S
 
@@ -5586,20 +5634,26 @@ S
 $
 
 #RESETS
+D 0 29206 3 1                   close west in Ota'ar Dar / Eakos Southern Bridge, Lower
 D 0 29207 1 2                   lock east in Ota'ar Dar / Eakos Southern Bridge, Lower
 D 0 29214 0 2                   lock north in Zhur-ka Bridge, Lower
+D 0 29214 2 1                   close south in Zhur-ka Bridge, Lower
 D 0 29234 3 2                   lock west in Ota'ar Dar / Eakos Northern Bridge, Lower
 D 0 29235 1 1                   close east in Ota'ar Dar / Eakos Northern Bridge, Lower
 D 0 29254 1 2                   lock east in Ael'thir Bridge, Lower
 D 0 29254 3 2                   lock west in Ael'thir Bridge, Lower
 D 0 29258 0 2                   lock north in Northern end of Vur'gath Bridge, Lower
+D 0 29259 1 1                   close east in Southern end of Vur'gath Bridge, Lower
+D 0 29306 3 1                   close west in Ota'ar Dar / Eakos Southern Bridge, Upper
 D 0 29307 1 2                   lock east in Ota'ar Dar / Eakos Southern Bridge, Upper
 D 0 29314 0 2                   lock north in Zhur-ka Bridge, Upper
+D 0 29314 2 1                   close south in Zhur-ka Bridge, Upper
 D 0 29334 3 2                   lock west in Ota'ar Dar / Eakos Northern Bridge, Upper
 D 0 29335 1 1                   close east in Ota'ar Dar / Eakos Northern Bridge, Upper
 D 0 29354 1 2                   lock east in Ael'thir Bridge, Upper
 D 0 29354 3 2                   lock west in Ael'thir Bridge, Upper
 D 0 29358 0 2                   lock north in Northern end of Vur'gath Bridge, Upper
+D 0 29359 1 1                   close east in Southern end of Vur'gath Bridge, Upper
 M 0 29200 5 29202               add a giant sea slug to Ota'ar Dar / Eakos Canal, Lower
 G 0 29202 0                         carry thick grey slime
 M 0 29200 5 29202               add a giant sea slug to Ota'ar Dar / Eakos Canal, Lower

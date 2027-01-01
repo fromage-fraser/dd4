@@ -600,6 +600,16 @@ Syntax:  MPECHO                 <text_string>
     mpgoto $n and mpecho $I has arrived.  It is an effective way of quickly
     bringing guards to the scene of an attack.
 
+Aquatic mobiles
+
+    MPMLOAD checks the mobile's final ACT flags. Load an aquatic creature
+    in water_swim, water_no_swim, underwater or underwater_ground. A swamp
+    won't do. Check MSTAT <mobile> FULL if a flag was inherited or toggled.
+
+    MPGOTO and MPTRANSFER check the destination before moving a rider
+    and mount. An aquatic mount keeps both in the water. MPAT also checks
+    the room, even though the mobile would only be visiting for a moment.
+
 Syntax:  MPMLOAD <vnum>
      MPOLOAD <vnum> <level>
 

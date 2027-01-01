@@ -352,6 +352,16 @@ static bool mist_can_enter_room(CHAR_DATA *ch, const ROOM_INDEX_DATA *room)
         return FALSE;
 }
 
+static void explain_blocked_entry(CHAR_DATA *ch, const ROOM_INDEX_DATA *room)
+{
+        if (!room_is_water(room) && mob_needs_water(ch->mount))
+                send_to_char("That mount needs water. Dismount and stable it before going ashore.\n\r", ch);
+        else if (!room_is_water(room) && mob_needs_water(ch))
+                send_to_char("You cannot leave the water.\n\r", ch);
+        else
+                send_to_char("That room bars undead creatures from entering.\n\r", ch);
+}
+
 void move_char_reason(CHAR_DATA *ch, int door, TRAVEL_REASON reason)
 {
         bool fleeing = reason == TRIP_FLEE;
@@ -375,18 +385,23 @@ void move_char_reason(CHAR_DATA *ch, int door, TRAVEL_REASON reason)
                 return;
         }
 
-        if (!pet_habitat_allows(ch, to_room) || !pet_habitat_allows(ch->mount, to_room))
+        /* A hunt can take one step across an area boundary. Keep the
+         * city's watch and wildlife on their side of the canal bridges.
+         * The animals sold at the stables can follow their owners. */
+        if (IS_NPC(ch) && in_room->area != to_room->area
+        &&  in_room->area->low_r_vnum == 29400
+        &&  ch->pIndexData && ch->pIndexData->vnum >= in_room->area->low_m_vnum
+        &&  ch->pIndexData->vnum <= in_room->area->hi_m_vnum
+        &&  IS_SET(ch->act, ACT_STAY_AREA) && !IS_SET(ch->act, ACT_PET))
         {
-                send_to_char("That mount needs water. Dismount and stable it before going ashore.\n\r", ch);
+                ch->hunting = NULL;
                 return;
         }
 
         if (to_room != in_room
-        &&  !undead_can_travel_to_room(ch, to_room))
+        &&  !room_allows_travel(ch, to_room))
         {
-                send_to_char(
-                    "That room bars undead creatures from entering.\n\r",
-                    ch);
+                explain_blocked_entry(ch, to_room);
                 return;
         }
 
@@ -612,7 +627,7 @@ void move_char_reason(CHAR_DATA *ch, int door, TRAVEL_REASON reason)
                         }
 
                         if (to_room->sector_type == SECT_WATER_NOSWIM && !IS_AFFECTED(ch->mount, AFF_FLYING)
-                        && !(ch->mount->pet_shop == 29448 && IS_AFFECTED(ch->mount, AFF_SWIM)))
+                        && !mob_swims_naturally(ch->mount))
                         {
                                 found_boat = FALSE;
 
@@ -675,11 +690,9 @@ void move_char_reason(CHAR_DATA *ch, int door, TRAVEL_REASON reason)
                  * or the mounted pair, so check again before spending moves.
                  */
                 if (to_room != in_room
-                &&  !undead_can_travel_to_room(ch, to_room))
+                &&  !room_allows_travel(ch, to_room))
                 {
-                        send_to_char(
-                            "That room bars undead creatures from entering.\n\r",
-                            ch);
+                        explain_blocked_entry(ch, to_room);
                         return;
                 }
 
@@ -903,13 +916,11 @@ void move_char_reason(CHAR_DATA *ch, int door, TRAVEL_REASON reason)
         /*
          * Strip ordinary swimming when appropriate.
          *
-         * Raw/intrinsic swimming is deliberately removed in the same
-         * situations where the old code removed AFF_SWIM.  Explicit
-         * AFFECT_DATA providers such as Snake form, equipment and sets
-         * remain independently owned.
+         * Keep a mobile's natural Swim when it comes ashore. Snake form,
+         * equipment and sets still own their separate affects.
          */
 
-        if ((!IS_NPC(ch) || ch->pet_shop != 29448)
+        if (!mob_swims_naturally(ch)
         && (((IS_AFFECTED(ch, AFF_SWIM))
         ||    is_affected(ch, gsn_swim))
         &&   ch->form != FORM_SNAKE
@@ -934,7 +945,7 @@ void move_char_reason(CHAR_DATA *ch, int door, TRAVEL_REASON reason)
                 }
         }
 
-        if ((!IS_NPC(ch) || ch->pet_shop != 29448)
+        if (!mob_swims_naturally(ch)
         && (((IS_AFFECTED(ch, AFF_SWIM))
         ||    is_affected(ch, gsn_swim))
         &&   ch->level <= LEVEL_HERO)
@@ -2960,7 +2971,7 @@ static bool recall_destination_allowed(CHAR_DATA *ch,
                 return FALSE;
         }
 
-        if (!undead_can_travel_to_room(ch, location))
+        if (!room_allows_travel(ch, location))
         {
                 send_to_char("That room will not let you through.\n\r", ch);
                 return FALSE;
@@ -3115,7 +3126,7 @@ void do_recall(CHAR_DATA *ch, char *argument)
                         if (mob->rider || mob->mount)
                                 continue;
 
-                        if (!undead_can_travel_to_room(mob, location))
+                        if (!room_allows_travel(mob, location))
                         {
                                 act("$N cannot follow you into that room.",
                                     ch, NULL, mob, TO_CHAR);
@@ -3456,7 +3467,7 @@ void do_arena(CHAR_DATA *ch, char *argument)
                 candidate = get_room_index(vnum);
 
                 if (!candidate
-                ||  !undead_can_travel_to_room(ch, candidate)
+                ||  !room_allows_travel(ch, candidate)
                 ||  (mount && IS_SET(candidate->room_flags, ROOM_NO_MOUNT)))
                         continue;
 
@@ -4450,7 +4461,7 @@ void do_pattern(CHAR_DATA *ch, char *argument)
 
         mount = ch->mount;
 
-        if (!undead_can_travel_to_room(ch, location))
+        if (!room_allows_travel(ch, location))
         {
                 send_to_char("That pattern will not let you through.\n\r", ch);
                 return;

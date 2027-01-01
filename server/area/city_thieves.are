@@ -620,7 +620,7 @@ The vendor peddles his wares here.
 "Psst, have I got a deal for you!"
 "Look at my list of wares."
 ~
-66 0 0 S
+66 512 0 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1
@@ -632,7 +632,7 @@ A powerful man stands here.
 ~
 SIN and die!
 ~
-64 524288 0 S
+64 524288|512 0 S
 50 0 0 0d0+0 0d0+0
 0 0
 8 8 1

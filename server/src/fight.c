@@ -7928,7 +7928,7 @@ static void escape_rejoin_partner(CHAR_DATA *ch, ROOM_INDEX_DATA *source)
 
         if (partner->in_room == source
         &&  !IS_SET(ch->in_room->room_flags, ROOM_NO_MOUNT)
-        &&  undead_can_enter_room(partner, ch->in_room))
+        &&  room_allows_entry(partner, ch->in_room))
         {
                 stop_fighting(partner, TRUE);
                 GMCPSetArrival(partner->desc, source->vnum,
@@ -8044,7 +8044,7 @@ void do_flee(CHAR_DATA *ch, char *argument)
                 if (pexit->to_room != was_in
                 &&  (((ch->mount || ch->rider)
                       && IS_SET(pexit->to_room->room_flags, ROOM_NO_MOUNT))
-                     || !undead_can_travel_to_room(ch, pexit->to_room)))
+                     || !room_allows_travel(ch, pexit->to_room)))
                         continue;
 
                 /* Make it harder for mobs to flee; Gez 2000 */
@@ -8249,7 +8249,7 @@ void do_bomb(CHAR_DATA *ch, char *argument)
                 if (pexit->to_room != was_in
                 &&  (((ch->mount || ch->rider)
                       && IS_SET(pexit->to_room->room_flags, ROOM_NO_MOUNT))
-                     || !undead_can_travel_to_room(ch, pexit->to_room)))
+                     || !room_allows_travel(ch, pexit->to_room)))
                         continue;
 
                 if (IS_AFFECTED(ch, AFF_HOLD))
