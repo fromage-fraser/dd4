@@ -17,14 +17,14 @@ D 0
 ~
 ~
 0 -1 502
-D 2
-~
-~
-0 -1 31023
 D 1
 ~
 ~
 0 -1 501
+D 2
+~
+~
+0 -1 31023
 S
 
 #501
@@ -80,14 +80,14 @@ be a desolate basin surrounded by an impenetrable rocky barrier.
 a canyon lined with steep cliffs.
 ~
 0 0 2
-D 2
-~
-~
-0 -1 502
 D 1
 ~
 ~
 0 -1 510
+D 2
+~
+~
+0 -1 502
 D 3
 ~
 ~
@@ -125,14 +125,14 @@ salt lake.
 the salt lake.
 ~
 0 0 2
-D 2
-~
-~
-0 -1 504
 D 1
 ~
 ~
 0 -1 503
+D 2
+~
+~
+0 -1 504
 D 3
 ~
 ~
@@ -192,14 +192,14 @@ forest of rock.
 the waste.  The rock is just too dense to travel in any other direction.
 ~
 0 0 10
-D 2
-~
-~
-0 -1 507
 D 1
 ~
 ~
 0 -1 509
+D 2
+~
+~
+0 -1 507
 S
 
 #509
@@ -306,14 +306,14 @@ D 0
 ~
 ~
 0 -1 514
-D 2
-~
-~
-0 -1 512
 D 1
 ~
 ~
 0 -1 516
+D 2
+~
+~
+0 -1 512
 S
 
 #514
@@ -325,14 +325,14 @@ creatures that inhabit these woods.
      You can head east and south through the trees.
 ~
 0 0 3
-D 2
-~
-~
-0 -1 513
 D 1
 ~
 ~
 0 -1 515
+D 2
+~
+~
+0 -1 513
 S
 
 #515

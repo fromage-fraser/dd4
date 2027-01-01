@@ -1,0 +1,844 @@
+$area
+bv 0
+au Hakim
+ti Swamp
+ls -2
+us -2
+le 0
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+reset_msg {gA wet wind stirs the reeds and the swamp reclaims its paths.{x
+~
+reset_sound notify/area/swamp_conn_reset.mp3
+reset_sound_vol 55
+music music/area/swamp_conn.mp3
+music_vol 20
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native MOBILES END_NATIVE_MOBILES
+#31400
+ball light will wisp~
+Will o' the Wisp~
+A glowing ball of light is dancing playfully.
+~
+This glowing ball of light dances playfully in the swamp.  It is tough to
+focus on it.  You can almost hear a faint laughter coming from inside the ball
+as it begins to dance away from you.
+~
+64|128 8|32|512 0 S
+70 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+< will_o_wisp~ common~
+#31401
+log alligator~
+the alligator~
+A log is silently floating in the swamp.
+~
+Jaws snap as you near what you thought was just a log floating in the swampy
+waters.  Yellow eyes flick open and stare at you, firmly believing that you are
+his next meal.
+~
+32|64|128 8|32|512|32768 0 S
+50 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< crocodile~ common~
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#31400
+eight ball~
+the Eight Ball~
+A glowing black ball floats mystically in the air.~
+~
+1 1 1
+0~ 1~ -1~ 11~
+0 0 0
+A
+24 -20
+A
+18 100
+A
+19 100
+E
+eight ball~
+Looking at the round ball, you cannot find a single flaw on it.  Inside a small
+white circle on the ball is the number eight.
+~
+#31401
+pool cue~
+Hakim's Pool Cue~
+A heavy pool cue rolls around on the ground.~
+~
+5 64|128|4096 1|8192
+0~ 1000~ 1000~ 11~
+0 0 0
+A
+19 100
+A
+18 100
+A
+24 -20
+E
+pool cue~
+A long, straight pool cue lies here.  It seems fairly heavy to you.  The cue is
+completely black from one end to the other, with the exception of a blue chalk
+covered tip.
+~
+#31402
+misty portal~
+a misty portal~
+~~
+33 0 0
+30400~ -1~ 40~ 100~
+1 0 0
+E
+misty portal~
+The misty portal shimmers before your eyes.~
+#31403
+magical portal~
+a magical portal~
+A magical portal glows softly here.~
+~
+33 0 0
+30065~ -1~ 0~ 100~
+1 0 0
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 31400
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas
+rise slowly to the surface and release into the air.  Slipping away into
+the waters of the swamp is a dangerous snake.  It would be best to move
+quickly while stepping safely.  Southwards you spy the grand gates of
+Draagdim, and relative safety.
+~
+rf 5
+st 11
+n 31401
+s 28000
+
+$room
+vn 31401
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+n 31402
+s 31400
+
+$room
+vn 31402
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+~
+rf 1
+st 11
+n 31415
+e 31403
+s 31401
+
+$room
+vn 31403
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 1
+st 11
+e 31404
+w 31402
+
+$room
+vn 31404
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+n 31405
+w 31403
+
+$room
+vn 31405
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+~
+rf 1
+st 11
+e 31406
+s 31404
+
+$room
+vn 31406
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 1
+st 11
+n 31411
+e 31407
+w 31405
+
+$room
+vn 31407
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+e 31408
+w 31406
+
+$room
+vn 31408
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+~
+rf 1
+st 11
+s 31409
+w 31407
+
+$room
+vn 31409
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 1
+st 11
+n 31408
+e 31410
+
+$room
+vn 31410
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+
+A misty portal hangs above the water, wide enough for you to enter.
+~
+rf 5
+st 11
+w 31409
+
+$room
+vn 31411
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+~
+rf 1
+st 11
+e 31412
+s 31406
+
+$room
+vn 31412
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 1
+st 11
+e 31413
+w 31411
+
+$room
+vn 31413
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+n 31414
+w 31412
+
+$room
+vn 31414
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+~
+rf 5
+st 11
+s 31413
+
+$room
+vn 31415
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 1
+st 11
+n 31416
+s 31402
+w 31434
+
+$room
+vn 31416
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+e 31417
+s 31415
+
+$room
+vn 31417
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+~
+rf 1
+st 11
+n 31418
+w 31416
+
+$room
+vn 31418
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 1
+st 11
+n 31419
+s 31417
+
+$room
+vn 31419
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+n 31420
+s 31418
+w 31427
+
+$room
+vn 31420
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+~
+rf 1
+st 11
+n 31421
+s 31419
+
+$room
+vn 31421
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 1
+st 11
+e 31422
+s 31420
+
+$room
+vn 31422
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+e 31423
+w 31421
+
+$room
+vn 31423
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+~
+rf 1
+st 11
+s 31424
+w 31422
+
+$room
+vn 31424
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 1
+st 11
+n 31423
+e 31425
+
+$room
+vn 31425
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+n 31426
+w 31424
+
+$room
+vn 31426
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+
+To the north, the reeds give way to the thick undergrowth of a jungle.
+~
+rf 5
+st 11
+n 55101
+s 31425
+
+$room
+vn 31427
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 1
+st 11
+n 31428
+e 31419
+
+$room
+vn 31428
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+s 31427
+w 31429
+
+$room
+vn 31429
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+~
+rf 1
+st 11
+e 31428
+w 31430
+
+$room
+vn 31430
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 1
+st 11
+n 31433
+e 31429
+w 31431
+
+$room
+vn 31431
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+e 31430
+w 31432
+
+$room
+vn 31432
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+~
+rf 5
+st 11
+e 31431
+
+$room
+vn 31433
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while stepping safely.
+~
+rf 5
+st 11
+s 31430
+
+$room
+vn 31434
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+n 31435
+e 31415
+
+$room
+vn 31435
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+~
+rf 1
+st 11
+s 31434
+w 31436
+
+$room
+vn 31436
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 1
+st 11
+n 31442
+e 31435
+w 31437
+
+$room
+vn 31437
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+e 31436
+s 31438
+w 31442
+
+$room
+vn 31438
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+~
+rf 1
+st 11
+n 31437
+s 31439
+
+$room
+vn 31439
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 1
+st 11
+n 31438
+s 31440
+
+$room
+vn 31440
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+n 31439
+w 31441
+
+$room
+vn 31441
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+
+To the south, a muddy trail winds towards the mountains.
+~
+rf 5
+st 11
+e 31440
+s 16857
+
+$room
+vn 31442
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 5
+st 11
+e 31437
+s 31436
+w 31443
+
+$room
+vn 31443
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+n 31444
+e 31442
+
+$room
+vn 31444
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+~
+rf 1
+st 11
+n 31445
+s 31443
+
+$room
+vn 31445
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 1
+st 11
+s 31444
+w 31446
+
+$room
+vn 31446
+nm A swampy path
+de
+The swamp bubbles all around.  It is tough to tell in which direction solid
+ground lies.  The noises of the swamp echo from everywhere.  Off in the
+distance dances a glowing ball of light that seems always just out of reach.
+~
+rf 1
+st 11
+n 31447
+e 31445
+s 31448
+
+$room
+vn 31447
+nm A swampy path
+de
+The swamp is dark and ominous.  The sounds that you once heard have gone
+strangely silent.  It is nearly impossible to tell in which direction lies
+solid ground and which direction will lead to a swampy grave.
+The path seems to solidify to the north.
+~
+rf 5
+st 11
+n 20400
+s 31446
+
+$room
+vn 31448
+nm A swampy path
+de
+It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
+slowly to the surface and release into the air.  Slipping away into the waters
+of the swamp is a dangerous snake.  It would be best to move quickly while
+stepping safely.
+~
+rf 5
+st 11
+n 31446
+
+$room
+vn 31449
+nm Hakim's Pool Hall
+de
+Smoke fills this little dive.  Three pool tables fill the room, and at the far
+end of the tables stands a long bar.  Behind the bar is row upon row of bottles
+filled with various and sundry liquors.  Hanging on the western wall is a rack
+full of straight pool cues.  So, put down your quarters and get in line for
+the next game.
+~
+rf 17920
+st 0
+ed table
+The tables are covered with green felt that looks brand new.  A number of balls
+remain on this table, and it looks as if someone is close to winning.  A piece
+of chalk rests on the table.
+~
+ed balls
+The balls on the table are perfectly round and do not have a single chip in
+them.
+~
+ed chalk
+The chalk is blue and dusty.  A round hole is in the center of the piece.
+~
+ed cue cues
+The cues are amazingly straight for a pool hall.  Each one is unique in terms
+of its color and weight.
+~
+ed bar
+The bar is made of fine wood, and is polished smooth.  A glass of whisky sits
+on the bar.
+~
+ed row bottle bottles liquor
+Row upon row of bottles stand behind the bar.  You cannot read the labels from
+here, but it looks as if every imaginable type of alcohol is behind the bar.
+~
+
+
+$native RESETS END_NATIVE_RESETS
+*
+M 1 31401 5 31429           the alligator to A swampy path
+*
+M 1 31400 1 31429           Will o' the Wisp to A swampy path
+*
+M 1 31401 5 31413           the alligator to A swampy path
+*
+M 1 31401 5 31424           the alligator to A swampy path
+*
+M 1 31401 5 31440           the alligator to A swampy path
+*
+M 1 31401 5 31409           the alligator to A swampy path
+*
+O 0 31402 0 31410           misty portal to entrance to swamp of despair
+O 0 31403 0 31400
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M  31400 spec_wisp_lightning          Will o' the Wisp
+S
+END_NATIVE_SPECIALS
+

@@ -1,4 +1,4 @@
-#AREA   Lok~       The Isles of the Pirate Lords~
+#AREA Lok~ The Isles of the Pirate Lords~
 20 45 0 100
 
 #AREA_SPECIAL
@@ -878,7 +878,6 @@ just mindlessly butcher me.'
 < human~ common~
 #0
 
-
 #OBJECTS
 #17011
 tree banana~
@@ -1619,7 +1618,6 @@ A plain military sabre lies here.~
 0~ 0~ 0~ 3~
 3 0 0
 #0
-
 
 #ROOMS
 #17171
@@ -4279,7 +4277,6 @@ You will kick yourself when you climb this ladder.
 S
 #0
 
-
 #RESETS
 *
 * First Isle, Jungle Island
@@ -4527,12 +4524,10 @@ D 1 17297 1 2         Freezes solid the ice door
 D 1 17299 3 2         "
 S
 
-
 #SHOPS
 17012 13 22 0 0 0 125 75 0 23                  Shipwright buys boats
 17032 8 0 0 0 0 125 75 0 23 Shifty buys treasure
 0
-
 
 #SPECIALS
 M  17024 spec_fido             Crab eats corpses
@@ -4543,6 +4538,5 @@ M  17038 spec_fido             All sharks eat corpses
 M  17039 spec_fido             All sharks eat corpses
 M  17050 spec_cast_mage        Lord Vulture dabbles in magic
 S
-
 
 #$

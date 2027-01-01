@@ -1,0 +1,936 @@
+$area
+bv 0
+au Grim
+ti The Sea of Deception
+ls 5
+us 10
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#18800
+sailor young~
+a young sailor~
+A young sailor is here swimming through the ocean.
+~
+The sailor looks exhausted.
+He must have been shipwrecked, or maybe he was made to walk the plank...
+~
+4|64 67108864 0 S
+25 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< human~ common~
+#18801
+seagull gull~
+a seagull~
+A seagull swoops down towards you for a closer look.
+~
+Duck !
+Hmm, a seagull on a mission.
+~
+64 0 0 S
+15 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< seagull~ common~
+#18802
+dolphin~
+a friendly dolphin~
+A friendly dolphin swims along beside you in the sea.
+~
+Dolphins are so playful, this one comes right up to you and nuzzles your hand.
+Perhaps there's some fish around here you could feed it.
+~
+64 0 0 S
+20 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< dolphin~ common~
+#18803
+whale~
+a blue whale~
+A HUGE blue whale comes up for air beside you!
+~
+What a magnificent sight !
+The blue whale blasts air from its blowhole 5 or 6 meters up into the air!
+~
+64 0 0 S
+30 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< blue_whale~ common~
+#18804
+hammer head shark~
+a hammerhead shark~
+A hammer head shark attacks you!
+~
+Arrg, what a hassle!
+Getting attacked by sharks is not a good idea.
+~
+2|32|64 0 -300 S
+15 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< hammerhead_shark~ common~
+#18805
+small fish~
+a small fish~
+A small fish ogles you with its big eyes.
+~
+The fish is looking at you as if to say "What are you doing down here?"
+You wonder the same thing yourself.
+~
+2|64|128 0 100 S
+10 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< small_fish~ common~
+#18806
+dahij man~
+Dahij the prophet~
+A mystical looking man in a brown robe watches you carefully.
+~
+The man speaks as you walk closer to look at him --
+"My name is Dahij. I can see into the future. I see you many years from now as a
+powerful adventurer, wreaking havoc against the forces of evil."
+
+He points a finger at you and continues --
+"You have been chosen to perform a special deed. One that requires courage,
+strength, and more than a little cunning. All you have to do is say you will
+accept the quest, and it will begin."
+~
+2|8|64|1024|4096 8|32|128|512 0 S
+250 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< human~ common~
+& 28 'teacher base'
+& 85 'mental defense disciplines'
+& 85 'matter control disciplines'
+& 85 'energy control disciplines'
+& 85 'telepathy disciplines'
+& 85 'body control disciplines'
+& 85 'mana control disciplines'
+& 85 'evocation magiks'
+& 85 'protective magiks'
+& 85 'divination magiks'
+& 85 'summoning magiks'
+& 85 'enchantment magiks'
+& 85 'dark magiks'
+& 85 'death magiks'
+& 30 'infernalist base'
+& 30 'psionic base'
+& 30 'witch base'
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#18800
+herring fish~
+a tiny fish~
+A tiny fish flaps around.~
+~
+19 0 1|16384
+10~ 1~ 6~ 11~
+1 0 0
+#18801
+floating debris~
+debris from a ship~
+There is some floating debris from a ship here.~
+~
+13 0 1|16384
+0~ 1~ 6~ 11~
+10 0 0
+#18802
+hammer head~
+a hammer head~
+The head from a hammer head shark lies bleeding here.~
+~
+9 0 1|16
+0~ 1~ 6~ 11~
+3 0 0
+A
+13 5
+#18803
+gold coin~
+an intricately carved gold coin~
+There is a gold coin here, sparkling in the light.~
+~
+8 64 1|16384
+0~ 0~ 1~ 0~
+1 0 0
+E
+gold coin~
+There is a picture of some sort of water creature on one side and that of a
+gleaming pair of gloves on the other.
+
+~
+#18804
+gold coin~
+a beautiful golden coin~
+A flash of gold catches the corner of your eye.~
+~
+8 64 1|16384
+0~ 0~ 1~ 0~
+5 0 0
+#18805
+lantern~
+a hooded brass lantern~
+A hooded brass lantern has been left here.~
+~
+1 0 1|16384
+0~ 0~ 100~ 0~
+4 60 0
+E
+lantern~
+It is a large and robust but somewhat battered oil lantern made from brass,
+equipped with a handle to make it handy and a hood to protect its flame.
+Some letters have been scratched on its bottom.
+~
+E
+letters~
+They say, "Use 'hold lantern' to activate."
+~
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 18800
+nm The bustling port of
+de
+You are sailing out to sea.
+Be wary of unpredictable weather patterns and make sure you keep an eye on the
+sun to navigate your way over the ocean.
+The port opens up to the wide open ocean to the west.
+You can head back to the safety of Terra Firma to the east.
+~
+rf 8192
+st 7
+w 18801
+
+$room
+vn 18801
+nm Caught in a rip !
+de
+You are being pulled further out to sea and there is nothing you can do
+about it!
+
+The power of the rip is enormous.  It's as if something is pulling the sea out
+from under you just as they might pull out a rug.
+
+You're just going to have to ride it out and see where it leads.
+~
+rf 0
+st 7
+w 18802
+
+$room
+vn 18802
+nm Travelling along a great rip
+de
+You are racing westwards over the sea.  The rip has complete control of your
+vessel and you just have to hang on for the ride.
+~
+rf 0
+st 7
+w 18803
+
+$room
+vn 18803
+nm Calmer waters
+de
+You have reached calmer waters.
+The sea here is unnaturally flat and placid.   Something is very wrong.  You
+can't even see any sea birds - in fact, there are no signs of life at all.
+You can head in any direction.  Although you can't see anything anywhere.
+~
+rf 0
+st 7
+n 18806
+e 18804
+s 18818
+w 18814
+
+$room
+vn 18804
+nm Out to sea
+de
+Ahh, there's nothing like the smell of the sea air and a light sea breeze to
+make you realise just how good it is to be alive.
+~
+rf 0
+st 7
+n 18805
+e 18810
+s 18819
+w 18803
+
+$room
+vn 18805
+nm Out to sea
+de
+Being out at sea was fun, until you realised you were completely lost.
+Every way you turn, there's more water.
+~
+rf 0
+st 7
+e 18809
+s 18804
+w 18806
+
+$room
+vn 18806
+nm Out to sea
+de
+You are completely lost at sea.
+The water here is fairly calm, but don't count on it staying that way for long.
+The weather out here can be fairly unpredictable.
+~
+rf 0
+st 7
+e 18805
+s 18803
+w 18807
+
+$room
+vn 18807
+nm Floating beside a dark Sloop
+de
+You draw alongside the wreck of a dark sloop. You can't see anyone
+aboard, but you keep a wary distance in case there are pirates about. A
+wooden plaque on the bow bears the name of the ship. Jagged rocks bar your
+way on one side.
+~
+rf 0
+st 7
+n 18806
+e 18814
+s 18808
+ed wooden plaque
+The plaque is made of some kind of dark wood and is emblazoned with the name -
+
+             "SKARAE"
+~
+
+$room
+vn 18808
+nm Lost at sea
+de
+You're completely lost.
+The sea can take your life if you don't respect it.  Do you respect it?
+You can see nothing on the horizon but more sea.
+~
+rf 0
+st 7
+e 18807
+s 18813
+w 18809
+
+$room
+vn 18809
+nm Lost at sea
+de
+Whichever way you steer, there's nothing ahead but more sea. Nothing to
+do here but move on.
+~
+rf 0
+st 7
+e 18808
+s 18810
+w 18805
+
+$room
+vn 18810
+nm Out to sea
+de
+The sea here is, well, blue.
+It's very blue.   And very big.   And very wet.
+You're very lost.
+~
+rf 0
+st 7
+n 18809
+e 18813
+s 18811
+w 18804
+
+$room
+vn 18811
+nm Out to sea
+de
+Gee, what a surprise you're still at sea.  Being lost at sea is not good for
+your skin at all.
+You can head north, towards the sea.  East towards the sea.  West towards the
+sea.  Or for a change, South towards the sea.
+~
+rf 0
+st 7
+n 18810
+e 18816
+s 18815
+w 18819
+
+$room
+vn 18812
+nm Out to sea
+de
+The horizon is completely devoid of any sign of land or sea vessel.
+The sky is a deep blue and the sea beneath you is only a fraction darker, giving
+you the impression that you are in a huge blue void with no way out.
+You can head in any direction.
+~
+rf 0
+st 7
+n 18816
+e 18828
+s 18808
+w 18815
+
+$room
+vn 18813
+nm Out to sea
+de
+The horizon is completely devoid of any sign of land or sea vessel.
+The sky is a deep blue and the sea beneath you is only a fraction darker, giving
+you the impression that you are in a huge blue void with no way out.
+You can head in any direction.
+~
+rf 0
+st 7
+n 18808
+e 18814
+s 18816
+w 18810
+
+$room
+vn 18814
+nm Out to sea
+de
+Gee, what a surprise you're still at sea.  Being lost at sea is not good for
+your skin at all.
+You can head north, towards the sea.  East towards the sea.  West towards the
+sea.  Or for a change, South towards the sea.
+~
+rf 0
+st 7
+n 18807
+e 18803
+s 18817
+w 18813
+
+$room
+vn 18815
+nm Out to sea
+de
+The sea extends in all directions, and none of them seem to lead to anywhere but
+to more sea.
+Nothing to do here but move on.
+~
+rf 4
+st 7
+n 18811
+e 18812
+s 18809
+w 18820
+
+$room
+vn 18816
+nm A powerful whirlpool
+de
+You are floating right beside a deadly whirlpool!
+If you make a false move here you could be sucked into it and pulled down to
+your death at the bottom of the ocean.
+On the other hand, it could be a great ride!
+~
+rf 0
+st 7
+n 18813
+e 18817
+s 18812
+w 18811
+d 18829
+
+$room
+vn 18817
+nm Out to sea
+de
+The sea extends in all directions, and none of them seem to lead to anywhere but
+to more sea.
+Nothing to do here but move on.
+~
+rf 0
+st 7
+n 18814
+e 18818
+s 18828
+w 18816
+
+$room
+vn 18818
+nm Out to sea
+de
+Ahh, there's nothing like the smell of the sea air and a light sea breeze to
+make you realise just how good it is to be alive.
+~
+rf 0
+st 7
+n 18803
+e 18819
+s 18821
+w 18817
+
+$room
+vn 18819
+nm Out to sea
+de
+You are completely lost at sea.
+The water here is fairly calm, but don't count on it staying that way for long.
+The weather out here can be fairly unpredictable.
+~
+rf 0
+st 7
+n 18804
+e 18811
+s 18820
+w 18818
+
+$room
+vn 18820
+nm Out to sea
+de
+You are completely lost at sea.
+The water here is fairly calm, but don't count on it staying that way for long.
+The weather out here can be fairly unpredictable.
+~
+rf 0
+st 7
+n 18819
+e 18843
+s 18805
+w 18821
+
+$room
+vn 18821
+nm Above a hazy outline
+de
+The sea is unnaturally calm here. You can almost make out your reflection
+on the surface. Something is in the water below you. It's about 8 feet long,
+and moving very rapidly towards you.
+~
+rf 0
+st 7
+n 18818
+e 18820
+s 18806
+w 18828
+d 18824
+
+$room
+vn 18822
+nm Being sucked down the whirlpool !
+de
+You are powerless to stop the force of the whirlpool as it spins you around and
+around, drawing you closer to the bottom of the ocean.
+You just have to ride with it and pray you don't end up as fish food.
+~
+rf 8204
+st 8
+d 18823
+
+$room
+vn 18823
+nm Ocean floor
+de
+You are standing directly below a raging whirlpool!
+The weight of your armour is keeping you from floating back up to the surface.
+The ground underfoot is quite hard, but it gets softer to the north, south and
+east. Going in those directions could prove fatal if you fell into a deep pool
+of mud.
+To the west a cliff face towers upwards for about 75 metres. However, there is a
+crack just large enough for you to walk through.
+~
+rf 8200
+st 12
+n 18838
+e 18836
+s 18840
+w 18825
+
+$room
+vn 18824
+nm Diving Underwater
+de
+You hold your breath and dive underwater!
+The cold water splashes over your head as you swim down into the ocean.
+You open your eyes, but everything is blurry and the saltwater stings them. You
+quickly shut them again, but not before you glimpse a huge grey shark about to
+attack you!
+~
+rf 8204
+st 8
+u 18821
+
+$room
+vn 18825
+nm Exploring the ocean floor
+de
+You are following a faint path through the towering cliffs above you.
+You feel awed at nature's power to be able to create such things far from man's
+reach. The sea bottom turns to a sandy yellow and you kick up clouds of it as
+you walk further between the cliffs.
+~
+rf 0
+st 12
+e 18823
+s 18826
+
+$room
+vn 18826
+nm Exploring the ocean floor
+de
+You come to a strange hole in the ground. Feeling the temperature of the
+water go from cold to warm, you assume warm water must be coming from the
+hole in the ground. You can feel the current even though you can't see it.
+If you like you could jump up into the stream of hot water and catch a ride
+to the surface. Or else you can continue following the trail.
+~
+rf 0
+st 12
+n 18825
+w 18827
+u 18828
+
+$room
+vn 18827
+nm Exploring the ocean floor
+de
+The twisting path straightens out here.
+All sorts of underwater wildlife are swimming around you, wondering what you are
+doing down here.
+~
+rf 0
+st 12
+e 18826
+w 18833
+
+$room
+vn 18828
+nm Out to sea
+de
+The deep blue sea beneath you is getting choppier.
+There must be land of some sort nearby to cause this to happen.
+Scan around and have a look.
+~
+rf 0
+st 7
+n 18817
+e 18821
+s 18807
+w 18834
+
+$room
+vn 18829
+nm Being sucked down the whirlpool!
+de
+The whirlpool has you firmly in its grasp as it pulls you down into the murky
+depths of the ocean.
+Whatever method you were using to cross the vast ocean above has been totally
+devastated.
+You are unable to swim back up, but you can see a weakening in the whirlpool to
+what you think is the east.
+~
+rf 12
+st 8
+e 18830
+d 18822
+
+$room
+vn 18830
+nm Disorientated underwater
+de
+You are tossing and tumbling through the water, your heavy clothing making it
+difficult to swim.
+You can't tell up from down, you'll just have guess and hope you get it right
+before you have to gasp for breath underwater.
+~
+rf 8
+st 8
+u 18831
+d 18832
+
+$room
+vn 18831
+nm Disorientated underwater
+de
+The swirling of the whirlpool nearby is making it impossible for you to get your
+bearing right.  Up could be up, or it could be down.  You can't tell at the
+moment.
+The one thing you are sure of is that you need oxygen, and the sooner the
+better.
+~
+rf 8
+st 8
+u 18818
+d 18830
+
+$room
+vn 18832
+nm Disorientated underwater
+de
+The swirling of the whirlpool nearby is making it impossible for you to get your
+bearing right.  Up could be up, or it could be down.  You can't tell at the
+moment.
+The one thing you are sure of is that you need oxygen, and the sooner the
+better.
+~
+rf 8
+st 8
+u 18830
+d 18833
+
+$room
+vn 18833
+nm Exploring the ocean floor
+de
+The ground is soft and gluggy here, making it difficult to walk so most of your
+movement is a kind of jump-swim.
+A huge crevice prevents your travel west, while to the north it gets too dark to
+see.
+A sudden updraught of warm water makes it possible to head to the surface from
+here.
+~
+rf 8
+st 12
+e 18827
+s 18842
+u 18828
+
+$room
+vn 18834
+nm A magical floating island
+de
+You have arrived on a beach of yellow sand.
+This tiny island is just floating around in the ocean, as it isn't attached to
+any other landmass.
+You can head west into a circle of trees, or back east to try your luck in the
+sea.
+~
+rf 1028
+st 10
+e 18828
+w 18835
+
+$room
+vn 18835
+nm A circle of trees
+de
+The trees surrounding you form a perfect circle.
+There is a pungent odour in the air, as if someone has been burning
+strange chemicals.
+You can't see any clear exit from the trees except for the one you
+came in from.
+~
+rf 9217
+st 2
+e 18834
+
+$room
+vn 18836
+nm Stuck !
+de
+You're sinking into a pool of mud !
+Your heavy armour is pulling you further and further down into the depths of
+the pool. Maybe there is a bottom and you'll be saved.  If there isn't, you're
+surely doomed.
+~
+rf 8196
+st 12
+d 18837
+
+$room
+vn 18837
+nm Sinking into oblivion
+de
+You sink over your head and into the mud.
+You can't move at all as the mud is too thick and your armour is too bulky.
+You're doomed !
+~
+rf 4
+st 12
+
+$room
+vn 18838
+nm Stuck !
+de
+You're sinking into a pool of mud !
+Your heavy armour is pulling you further and further down into the depths of
+the pool. Maybe there is a bottom and you'll be saved.  If there isn't, you're
+surely doomed.
+~
+rf 4
+st 12
+d 18839
+
+$room
+vn 18839
+nm The bottom of the mud pit
+de
+Your feet touch the bottom of the mud pit just as the mud rises about your
+shoulders.
+You can pull yourself out of the pit and head south.
+~
+rf 4
+st 12
+s 18823
+
+$room
+vn 18840
+nm Stuck !
+de
+You're sinking into a pool of mud !
+Your heavy armour is pulling you further and further down into the depths of
+the pool. Maybe there is a bottom and you'll be saved.  If there isn't, you're
+surely doomed.
+~
+rf 4
+st 12
+d 18841
+
+$room
+vn 18841
+nm The bottom of the mud pit
+de
+Your feet touch the bottom of the mud pit just as the mud rises about your
+shoulders.
+You can pull yourself out of the pit and head north.
+~
+rf 4
+st 12
+n 18823
+
+$room
+vn 18842
+nm Exploring the ocean floor
+de
+The path comes to a dead end.
+There is a giant wall of rock in front of you that climbs up almost to the
+surface.
+~
+rf 0
+st 12
+n 18833
+
+$room
+vn 18843
+nm Caught on a Tsunami!
+de
+From out of nowhere a tsunami forms and lifts you high in the air!
+The big wave is speeding east across the ocean, taking you along for the ride.
+You wonder where it came from, as the sea has been calm throughout your
+journey so far.
+~
+rf 4
+st 6
+e 18844
+
+$room
+vn 18844
+nm Riding a tsunami
+de
+Travelling at incredible speed over the surface of the sea is quite
+exhilarating, but your ride must end soon as you can see land looming to the
+east. The wave is starting to break and foam is lashing your face.
+~
+rf 4
+st 6
+e 18845
+
+$room
+vn 18845
+nm Dumped by a tsunami
+de
+CRAAAAASH !! The tsunami curls over and slams you back into the sea with
+the force of a god. You gasp for your breath as you break the surface of the
+water in the wake of the wave. Through the spray you glimpse a misty shore
+to the east.
+~
+rf 4
+st 6
+e 18846
+
+$room
+vn 18846
+nm A misty landfall
+de
+You swim ashore on a relatively calm beach. Mist rolls across the bare
+sand. There's no sign of vegetation anywhere. The land stretches away to the
+east, disappearing into the haze.
+~
+rf 4
+st 10
+e 5600
+w 18845
+
+
+$native RESETS END_NATIVE_RESETS
+R 1 18803 4                    ; Randomize Calmer Waters
+R 1 18804 4         ; Randomize Out to sea
+R 1 18805 4         ; Randomize Out to sea
+R 1 18806 4         ; Randomize Out to sea
+R 1 18807 4         ; Randomize Floating beside a dark Sloop
+R 1 18808 4         ; Randomize Lost at sea
+R 1 18809 4         ; Randomize Lost at sea
+R 1 18810 4         ; Randomize Out to sea
+R 1 18811 4         ; Randomize Out to sea
+R 1 18812 4         ; Randomize Out to sea
+R 1 18813 4         ; Randomize Out to sea
+R 1 18814 4         ; Randomize Out to sea
+R 1 18815 4         ; Randomize Out to sea
+R 1 18816 4                     ; Randomize A powerful whirlpool
+R 1 18817 4         ; Randomize Out to sea
+R 1 18818 4         ; Randomize Out to sea
+R 1 18819 4         ; Randomize Out to sea
+R 1 18820 4         ; Randomize Out to sea
+R 1 18821 4                    ; Randomize Above a hazy outline
+R 1 18828 4                     ; Randomize Out to sea
+*
+M 1 18804 1 18824           a hammerhead shark to Diving Underwater
+G 1 18802 100                          Keep shark head as loot
+M 1 18800 1 18811           a young sailor to Out to sea
+M 1 18801 5 18805           a seagull to Out to sea
+M 1 18801 5 18805           a seagull to Out to sea
+M 1 18801 5 18818           a seagull to Out to sea
+E 1 18800 100 17                       give herring to seagull
+M 1 18801 5 18814           a seagull to Out to sea
+M 1 18801 5 18828           a seagull to Out to sea
+E 1 18800 100 17                       give herring to seagull
+*
+M 1 18802 2 18821           a friendly dolphin to Above a hazy outline
+M 1 18802 2 18810           a friendly dolphin to Out to sea
+M 1 18803 1 18819           a blue whale to Out to sea
+O 1 18801 100 18816         debris from a ship to A powerful whirlpool
+*
+R 1 18831 5                  ; Randomize Disorientated underwater
+R 1 18830 5                  ; Randomize Disorientated underwater
+R 1 18832 5                  ; Randomize Disorientated underwater
+M 1 18805 1 18830                      a small fish to Disorientated underwater
+*
+M 1 18806 1 18835                      Dahij the prophet to A circle of trees
+E 1 18805 0 0                give Dahij a light
+*
+O 1 18803 100 18826         an intricately carved gold coin to Exploring the ocean floor
+O 1 18804 100 18839                    a beautiful golden coin to The bottom of the mud pit
+M 1 18805 1 18827           a small fish to Exploring the ocean floor
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M 18806 spec_evil_evil_gezhp           Dahij is now a bad ass
+S
+END_NATIVE_SPECIALS
+

@@ -1,4 +1,4 @@
-#AREA   Madboy~  The Port of Draagdim~
+#AREA Madboy~ The Port of Draagdim~
 -2 -2 0 100
 
 #AREA_SPECIAL
@@ -10,7 +10,6 @@ $
 Madboy really does need help!~
 
 0 $~
-
 
 #MOBILES
 #28200
@@ -161,7 +160,6 @@ brow with a meaty hand and asks "Do you want a drink or what?"
 0 0
 8 8 1
 #0
-
 
 #OBJECTS
 #28200
@@ -380,7 +378,6 @@ A nildaeth is a small charm that is worn around the waists of Alaghi to give
 them strength in combat.
 ~
 #0
-
 
 #ROOMS
 #28200
@@ -1289,7 +1286,6 @@ D2
 S
 #0
 
-
 #RESETS
 *
 D 1 28209 5 1           ; Madboy's sea-veiw apartment. Close Down
@@ -1475,7 +1471,6 @@ G 1 28214 100
 G 1 28213 100
 S
 
-
 #SHOPS
 28201 9 8 0 0 0 85 125 0 23             (mobile is from another zone)
 28202 5 8 0 0 0 70 130 0 23             (mobile is from another zone)
@@ -1485,7 +1480,6 @@ S
 28210 5 3 2 10 8 35 250 0 23            (mobile is from another zone)
 0
 
-
 #SPECIALS
 M  28200 spec_cast_orb              Madboy's butler
 M  28201 spec_breath_fire           The armourer
@@ -1493,6 +1487,5 @@ M  28202 spec_cast_mage             Silvre Blayde
 M  28203 spec_cast_psionicist       Alvyn
 M  28208 spec_thief                 a thief
 S
-
 
 #$

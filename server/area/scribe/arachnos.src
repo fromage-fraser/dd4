@@ -1,0 +1,1310 @@
+$area
+bv 0
+au Mahatma
+ti Arachnos
+ls 5
+us 20
+le 0
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+reset_msg {mSilken strands tighten as unseen hunters return to their lairs.{x
+~
+reset_sound notify/area/arachnos_reset.mp3
+reset_sound_vol 55
+music music/area/arachnos.mp3
+music_vol 20
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native MOBILES END_NATIVE_MOBILES
+#6301
+spider young~
+the young spider~
+The young spider is ballooning by you.
+~
+He looks freshly hatched and sprightly.  His young fangs are just
+growing in as of late.
+~
+68 8 0 S
+5 17 8 5d4+50 2d4+1
+0 600
+8 8 1
+< web_spider~ common~
+MobHeight 8
+MobWeight 1
+MobLength 15
+FStepInside sfx.foley.mob.6301.inside~
+FStepCity sfx.foley.mob.6301.city~
+FStepField sfx.foley.mob.6301.field~
+FStepForest sfx.foley.mob.6301.forest~
+FStepHills sfx.foley.mob.6301.hills~
+FStepMountain sfx.foley.mob.6301.mountain~
+FStepDesert sfx.foley.mob.6301.desert~
+FStepSwamp sfx.foley.mob.6301.swamp~
+FStepWater sfx.foley.mob.6301.water~
+FStepUnderwater sfx.foley.mob.6301.underwater~
+FStepUnderwaterGround sfx.foley.mob.6301.underwater_ground~
+FStepAir sfx.foley.mob.6301.air~
+#6302
+dragon Yevaud~
+Yevaud~
+Yevaud the Usurper of Midgaard is here, grinning evilly at you.
+~
+Old, scaly, but still with a lot of bite in him left.
+~
+71 0 -1000 S
+24 2 0 24b24+240 4d6+3
+0 65100
+8 8 1
+< adult_green_dragon~ elite~
+#6303
+spider wolf~
+the Wolf Spider~
+The Wolf Spider is here, licking its bloody fangs.
+~
+The Wolf Spider is hairy, very hairy.
+~
+34 0 -300 S
+6 12 4 3d8+70 2d5+3
+0 2000
+8 8 2
+< hunting_spider~ common~
+FStepInside sfx.foley.mob.6303.inside~
+FStepCity sfx.foley.mob.6303.city~
+FStepField sfx.foley.mob.6303.field~
+FStepForest sfx.foley.mob.6303.forest~
+FStepHills sfx.foley.mob.6303.hills~
+FStepMountain sfx.foley.mob.6303.mountain~
+FStepDesert sfx.foley.mob.6303.desert~
+FStepSwamp sfx.foley.mob.6303.swamp~
+FStepWater sfx.foley.mob.6303.water~
+FStepUnderwater sfx.foley.mob.6303.underwater~
+FStepUnderwaterGround sfx.foley.mob.6303.underwater_ground~
+FStepAir sfx.foley.mob.6303.air~
+#6304
+orc~
+the orc~
+The orc is stuck in the web and he can't get out.
+~
+You notice an evil look in his eyes.
+~
+2 0 -400 S
+5 15 5 2d10+30 2d4+0
+0 600
+8 8 1
+< orc~ common~
+#6305
+wasp queen~
+the Queen Wasp~
+The Queen Wasp is here, thinking that you would make a tasty offering
+to her master.
+~
+You notice a glazed look in her eyes.
+~
+34 0 -800 S
+12 7 -3 12d12+120 2d8+5
+0 8000
+8 8 2
+< giant_wasp~ rare~
+#6306
+spider drone~
+the drone spider~
+The drone spider walks around doing her master's bidding.
+~
+An ordinary drone spider.
+~
+68 0 -300 S
+6 12 4 6d6+60 2d4+0
+0 800
+8 8 2
+< web_spider~ common~
+FStepInside sfx.foley.mob.6306.inside~
+FStepCity sfx.foley.mob.6306.city~
+FStepField sfx.foley.mob.6306.field~
+FStepForest sfx.foley.mob.6306.forest~
+FStepHills sfx.foley.mob.6306.hills~
+FStepMountain sfx.foley.mob.6306.mountain~
+FStepDesert sfx.foley.mob.6306.desert~
+FStepSwamp sfx.foley.mob.6306.swamp~
+FStepWater sfx.foley.mob.6306.water~
+FStepUnderwater sfx.foley.mob.6306.underwater~
+FStepUnderwaterGround sfx.foley.mob.6306.underwater_ground~
+FStepAir sfx.foley.mob.6306.air~
+#6307
+spider ethereal~
+the ethereal spider~
+The ethereal spider strides here, travelling to different worlds.
+~
+She winks in and out.
+~
+68 0 1000 S
+10 10 0 10d10+100 2d4+4
+0 4000
+8 8 2
+< phase_spider~ common~
+FStepInside sfx.foley.mob.6307.inside~
+FStepCity sfx.foley.mob.6307.city~
+FStepField sfx.foley.mob.6307.field~
+FStepForest sfx.foley.mob.6307.forest~
+FStepHills sfx.foley.mob.6307.hills~
+FStepMountain sfx.foley.mob.6307.mountain~
+FStepDesert sfx.foley.mob.6307.desert~
+FStepSwamp sfx.foley.mob.6307.swamp~
+FStepWater sfx.foley.mob.6307.water~
+FStepUnderwater sfx.foley.mob.6307.underwater~
+FStepUnderwaterGround sfx.foley.mob.6307.underwater_ground~
+FStepAir sfx.foley.mob.6307.air~
+#6308
+slave human~
+the slave of Arachnos~
+The slave works here relentlessly.
+~
+The slave does not mind you, but will fight like a warrior if attacked.
+~
+68 0 0 S
+8 13 1 8d8+80 2d8+1
+0 2000
+8 8 1
+< human~ common~
+#6309
+quasit~
+the quasit~
+The quasit blinks in and out, grinning at you.
+~
+Demoniac in nature, but more mischievous.  He twiddles his thumbs
+and creates a magical treasure!
+~
+132 32778 1000 S
+10 1 -7 10d10+100 1d8+3
+0 3000
+8 8 1
+< quasit~ common~
+#6310
+spider bird~
+the Bird Spider~
+The Bird Spider snaps its powerful jaws.
+~
+The Bird Spider has very powerful jaws.
+~
+34 0 -800 S
+14 7 -3 14d14+140 2d9+2
+0 8000
+8 8 2
+< giant_spider~ common~
+FStepInside sfx.foley.mob.6310.inside~
+FStepCity sfx.foley.mob.6310.city~
+FStepField sfx.foley.mob.6310.field~
+FStepForest sfx.foley.mob.6310.forest~
+FStepHills sfx.foley.mob.6310.hills~
+FStepMountain sfx.foley.mob.6310.mountain~
+FStepDesert sfx.foley.mob.6310.desert~
+FStepSwamp sfx.foley.mob.6310.swamp~
+FStepWater sfx.foley.mob.6310.water~
+FStepUnderwater sfx.foley.mob.6310.underwater~
+FStepUnderwaterGround sfx.foley.mob.6310.underwater_ground~
+FStepAir sfx.foley.mob.6310.air~
+#6311
+hermit~
+the Hermit~
+The Hermit sits here and warns, "Go back before it's too late!"
+~
+A dishevelled veteran warrior in disguise is what he is, but he
+means well.
+~
+6 8 -400 S
+7 13 5 3d10+80 2d5+0
+0 1500
+8 8 1
+< human~ common~
+#6312
+donjonkeeper~
+the Donjonkeeper~
+The Donjonkeeper eyes you and wonders how pure your soul is.
+~
+He delves deeper into you as you stare at him.
+~
+6 8 1000 S
+25 -1 -10 25d25+250 3d8+10
+0 65000
+8 8 1
+< human~ rare~
+#6313
+guardian~
+The guardian~
+The guardian is obviously not doing his job.
+~
+He looks like a lazy bum who sleeps half the time.
+~
+96 32768 250 S
+17 4 -7 17d17+170 2d8+10
+0 20000
+4 4 1
+< human~ common~
+#6314
+spider empress arachnos~
+Arachnos~
+Arachnos the Empress of Spiders welcomes you with an evil smile.
+~
+She is a very attractive spider with an ornate gown.  She tempts you
+into being one of her many slaves.  She does not possess the venomous
+fangs of normal spiders, but then, as you realise, she does not need
+them.
+~
+34 10 -1000 S
+26 -2 -8 26d26+260 1d8+20
+0 65000
+8 8 2
+< spider_empress~ boss~
+FStepInside sfx.foley.mob.6314.inside~
+FStepCity sfx.foley.mob.6314.city~
+FStepField sfx.foley.mob.6314.field~
+FStepForest sfx.foley.mob.6314.forest~
+FStepHills sfx.foley.mob.6314.hills~
+FStepMountain sfx.foley.mob.6314.mountain~
+FStepDesert sfx.foley.mob.6314.desert~
+FStepSwamp sfx.foley.mob.6314.swamp~
+FStepWater sfx.foley.mob.6314.water~
+FStepUnderwater sfx.foley.mob.6314.underwater~
+FStepUnderwaterGround sfx.foley.mob.6314.underwater_ground~
+FStepAir sfx.foley.mob.6314.air~
+#6315
+ki-rin~
+the Ki-Rin~
+The Ki-Rin smiles good-naturedly to you.
+~
+She is the last bastion of good in this realm.  Her mission is to
+someday free the slaves of the Empress.
+~
+6 8 1000 S
+26 0 -2 26d26+260 3d4+12
+0 50000
+8 8 2
+< ki_rin~ common~
+#6316
+dragon wormkin young~
+the young dragon wormkin~
+A wormkin with no teeth plays here.
+~
+Rather small, you almost feel sad in killing it.
+~
+3 8 1000 S
+10 2 0 10d10+120 2d6+3
+17179869184 3700
+8 8 1
+< wormkin~ common~
+MobHeight 20
+MobWeight 5
+MobLength 90
+MobSize 0
+MobAttackParts 17179869184
+#6317
+dragon wormkin medium~
+the medium dragon wormkin~
+A wormkin that has grown a bit stares at you inquisitively.
+~
+A medium-sized dragon--seems it hasn't killed anything yet by itself.
+~
+3 8 100 S
+13 2 -2 13d13+150 3d6+5
+0 9500
+8 8 1
+< wormkin~ common~
+#6318
+spider poisonous~
+the huge, poisonous spider~
+A huge, poisonous spider is here.
+~
+This disgusting creature is about the size of a human crawling on all fours.  It
+has eight hairy legs that give it a tremendous speed on almost any surface and
+sharp poisonous fangs to paralyse or kill its prey.
+~
+67 0 -350 S
+8 13 2 8d8+80 2d5+1
+0 2500
+8 8 0
+< venomous_spider~ common~
+FStepInside sfx.foley.mob.6318.inside~
+FStepCity sfx.foley.mob.6318.city~
+FStepField sfx.foley.mob.6318.field~
+FStepForest sfx.foley.mob.6318.forest~
+FStepHills sfx.foley.mob.6318.hills~
+FStepMountain sfx.foley.mob.6318.mountain~
+FStepDesert sfx.foley.mob.6318.desert~
+FStepSwamp sfx.foley.mob.6318.swamp~
+FStepWater sfx.foley.mob.6318.water~
+FStepUnderwater sfx.foley.mob.6318.underwater~
+FStepUnderwaterGround sfx.foley.mob.6318.underwater_ground~
+FStepAir sfx.foley.mob.6318.air~
+#6319
+queen spider~
+the Queen Spider~
+The huge, bulky Queen Spider is here.
+~
+This disgusting creature is about the size of a small elephant.  It has eight
+huge, hairy legs that would give it a tremendous speed on almost any surface
+if it wasn't so immensely fat.  Its large, bulbous eyes stare back at you.
+~
+67 8 -1000 S
+15 6 -4 15d15+150 2d8+2
+128 12000
+8 8 2
+< venomous_spider~ rare~
+MobHeight 220
+MobWeight 1800
+MobLength 350
+MobSize 2
+FStepInside sfx.foley.mob.6319.inside~
+FStepCity sfx.foley.mob.6319.city~
+FStepField sfx.foley.mob.6319.field~
+FStepForest sfx.foley.mob.6319.forest~
+FStepHills sfx.foley.mob.6319.hills~
+FStepMountain sfx.foley.mob.6319.mountain~
+FStepDesert sfx.foley.mob.6319.desert~
+FStepSwamp sfx.foley.mob.6319.swamp~
+FStepWater sfx.foley.mob.6319.water~
+FStepUnderwater sfx.foley.mob.6319.underwater~
+FStepUnderwaterGround sfx.foley.mob.6319.underwater_ground~
+FStepAir sfx.foley.mob.6319.air~
+#0
+END_NATIVE_MOBILES
+
+
+$obj
+vn 6303
+nm headdress pontiff's
+sh a pontiff's headdress
+lo A white cone-shaped head ornament with religious symbols lies here.
+ty 9
+ex 96
+we 17
+wg 5
+osl 5000
+cost 20000
+v0 6
+v1 0
+v2 0
+v3 0
+ap 4 3
+ap 17 -2
+
+$obj
+vn 6304
+nm visor black knight's
+sh a black knight's visor
+lo A black visor sits here.
+ty 9
+ex 96
+we 17
+wg 5
+osl 5000
+cost 20000
+v0 6
+v1 0
+v2 0
+v3 0
+ap 1 1
+ap 5 2
+
+$obj
+vn 6308
+nm coins gold
+sh a pile of gold coins
+lo A pile of gold coins is lying here.
+ty 20
+ex 0
+we 1
+wg 0
+osl 0
+v0 0
+v1 0
+v2 5
+v3 0
+
+$obj
+vn 6309
+nm potion ochre
+sh an ochre potion
+lo An ochre potion has been left here.
+ty 10
+ex 64
+we 1
+wg 2
+osl 300
+cost 1000
+v0 15
+v1 cure poison
+v2 cure critical
+v3 cure critical
+
+
+$room
+vn 6200
+nm On the spider web
+de
+You are balancing carefully on the giant sticky threads that hold the
+giant web in place.  A strand leads south towards the tree.  A cave of
+layered silk lies west of the junction.  Another silky strand continues to
+the north.
+~
+rf 9
+st 3
+an 61
+n 6203
+s 6133
+ed web
+The immense spider web moves softly.
+~
+
+$room
+vn 6201
+nm On the spider web
+de
+You are balancing carefully on the giant sticky threads that hold the
+giant web in place.  A strand leads north to a cave-like structure made
+from many layers of a spider web.
+~
+rf 9
+st 3
+an 61
+n 6134
+ed web
+The immense spider web moves softly.
+~
+
+$room
+vn 6202
+nm On the spider web
+de
+You are balancing carefully on the giant sticky threads that hold the
+giant web in place.  A strand leads east to a cave-like structure made
+from many layers of a spider web.
+~
+rf 9
+st 3
+an 61
+e 6134
+ed web
+The immense spider web moves softly.
+~
+
+$room
+vn 6203
+nm On the spider web
+de
+You are balancing carefully on the giant sticky threads that hold the
+giant web in place.  One silky strand leads south, another north.
+~
+rf 9
+st 3
+an 61
+n 6301
+s 6200
+ed web
+The immense spider web moves softly.
+~
+
+$room
+vn 6301
+nm Webbed Entrance
+de
+Sticky, sticky, sticky!  The ground is cluttered with leaves, decayed
+remains of webbed crickets, beetles, rats, dogs (?), and even humans.  You
+begin to wonder about what lies ahead.  The air is damp here, and even the
+little light that shines through the canopy seems absorbed into the
+webbing.
+~
+rf 4
+st 3
+an 63
+n 6302
+s 6203
+
+$room
+vn 6302
+nm Webby Passage
+de
+You find that footing here is very good, almost too good.  The
+limbs are coated with cobwebs and seem unusually strong for tree
+branches.  Paths lead in four directions.  The eastward path goes
+down a bit.
+~
+rf 0
+st 2
+an 63
+n 6304
+e 6305
+s 6301
+w 6303
+
+$room
+vn 6303
+nm Wasp Hive
+de
+Drones scuttle about in this room.  The cells on the walls
+are honeycomb in shape and many of the maggots and wasps you see
+have fang-marks on their bodies.  You sense some order in their markings.
+~
+rf 8
+st 0
+an 63
+e 6302
+
+$room
+vn 6304
+nm Webby Passage
+de
+Another webby passage, all sticky and wet.  Tiny ballooning
+spiders fill the air.  It seems that these young ones are newborns.
+~
+rf 0
+st 2
+an 63
+s 6302
+
+$room
+vn 6305
+nm Beneath the Busy Path
+de
+You hear the sounds of crawling arachnids above.  The rhythms of
+the footsteps suggest a primitive order in their movement.  The light
+seems brighter upwards.
+~
+rf 0
+st 2
+an 63
+w 6302
+u 6306
+
+$room
+vn 6306
+nm On the Busy Path
+de
+Spiders, spiders, everywhere!  It is almost ant-like in efficiency
+with one big difference.  The spiders here are carrying ant-corpses,
+as well as rats, wolves, and humans.
+~
+rf 0
+st 2
+an 63
+s 6307
+d 6305
+
+$room
+vn 6307
+nm On the Busy Path
+de
+Spiders, spiders, everywhere!  It is almost ant-like in efficiency
+with one big difference.  The spiders here are carrying ant-corpses,
+as well as cats, wolves, and humans.
+~
+rf 0
+st 2
+an 63
+n 6306
+e 6308
+
+$room
+vn 6308
+nm On the Busy Path
+de
+Spiders, spiders, everywhere!  It is almost ant-like in efficiency
+with one big difference.  The spiders here are carrying ant-corpses,
+as well as cats, dogs, and humans.
+~
+rf 0
+st 2
+an 63
+e 6309
+w 6307
+
+$room
+vn 6309
+nm A Split in the Path
+de
+As always, there is a split in the road.  One road is strewn
+with cricket feelers.  The other is well-kept and suitable for smooth
+travelling.  The webbing that was prevalent in earlier rooms is almost
+non-existent now.
+~
+rf 0
+st 2
+an 63
+n 6310
+s 6320
+w 6308
+
+$room
+vn 6310
+nm Fuzzy Tree Limb
+de
+You are on a "fuzzy" tree limb.  Interesting, since the branches seem
+to have "hairs" sprouting from their bark.  As you look closer you see
+millions of aphids covering each limb.
+~
+rf 0
+st 2
+an 63
+s 6309
+w 6311
+
+$room
+vn 6311
+nm Tree Trunk
+de
+You feel that you can rest here safely.  There is evidence of
+webbing here, but it is of a finer quality.
+~
+rf 0
+st 2
+an 63
+e 6310
+s 6312
+
+$room
+vn 6312
+nm Tree Lair Entrance
+de
+It seems the inhabitant of this place does not web her
+victims, as evidenced by the remains before you.  The area
+is cluttered with desiccated corpses, apparently bitten
+but unwebbed, and drained of their life juices.
+~
+rf 0
+st 2
+an 63
+n 6311
+w 6313
+
+$room
+vn 6313
+nm Wolf Spider Lair
+de
+Very dark, as all lairs of spiders are.  There is little here but the
+way out.  The wolf spider keeps no corpses here, but rather throws them
+out at her leisure.
+~
+rf 0
+st 2
+an 63
+e 6312
+
+$room
+vn 6320
+nm The Webless Path
+de
+Strange.  No webbing here.  In fact, no sounds whatsoever.  The fork
+lies to the north.  To the west, a taut strand stretches across a ravine.
+~
+rf 0
+st 2
+an 63
+n 6309
+w 6321
+
+$room
+vn 6321
+nm Above the Ravine
+de
+Stranger still.  Your feet get a real firm grip on the spider line.
+You are above a deep ravine.  This line connects you between two trees.
+Below you can see a prismatic web with lots of animal bones caught in it:
+some bear and small deer bones in fact.  No human skeletons are visible
+(yet).
+~
+rf 0
+st 2
+an 63
+e 6320
+s 6323
+d 6322
+
+$room
+vn 6322
+nm The Rainbow Web
+de
+This is the rainbow web--each strand, each link, a hue of violently
+sharp colours and contrasts.  The resident here seems to have a command
+of light as well.
+~
+rf 0
+st 2
+an 63
+u 6321
+
+$room
+vn 6323
+nm The Web Forest
+de
+The trees are no longer trees at all.  They are crooked shafts of
+silk, sticky to the touch.  It seems you have stepped into another world.
+~
+rf 0
+st 2
+an 63
+n 6321
+d 6324
+
+$room
+vn 6324
+nm The Slave Pit
+de
+You have entered the slave pit.  A voice blares in the distance,
+"Get back to work, maggots!"  Rails upon rails of mined gold and silver
+clutter the trail beneath you.
+~
+rf 0
+st 2
+an 63
+e 6325
+u 6323
+
+$room
+vn 6325
+nm The Tether Path
+de
+Another tether path just like the rest of them.  Golden orbs hang on
+either side, lighting the ever finer strands.
+~
+rf 0
+st 2
+an 63
+e 6326
+w 6324
+
+$room
+vn 6326
+nm A Road Crossing
+de
+Another shifty little strand of webs, almost ethereal in nature.
+~
+rf 0
+st 2
+an 63
+w 6325
+u 6327
+
+$room
+vn 6327
+nm A Leader Strand
+de
+This strand is weightier, more sturdy.  It shimmers as you step on
+it.  You are definitely not in the Midgaardian realms any more.  Just
+where you are you can't tell.  It feels like you're moving through ether.
+You can still get back down to firmer ground.
+~
+rf 0
+st 2
+an 63
+n 6328
+d 6326
+
+$room
+vn 6328
+nm The Entrance of the Ethereal Web
+de
+You are at the entrance to the ethereal web.  Flickering in and out,
+in and out, each strand reveals a different hue from black to green to
+blue.  Below you, the strands fade away.  You can see no way to climb back
+up.
+~
+rf 0
+st 2
+an 63
+s 6327
+d 6331
+
+$room
+vn 6330
+nm The Young Wormkin's Crib
+de
+A playpen of sorts, with maggots of wasps and other baby vermin
+lying about.  You feel that humans have been played with here too,
+and eaten later.  You sense that the maker of this place has
+an appetite for dragon meat, and uses this room as a breeding
+area.
+~
+rf 0
+st 2
+an 63
+s 6331
+
+$room
+vn 6331
+nm The Base of the Web
+de
+Large strands connect at this point.  The node shimmers and
+flickers within the ether.  You see many flying creatures--
+insects, pegasi, and dragon wormkins--navigate the dangerous
+passages of the web.  Exits go in many directions.
+~
+rf 0
+st 2
+an 63
+n 6330
+e 6332
+s 6333
+
+$room
+vn 6332
+nm Through the Trees
+de
+This part of the web intersects through the branches of some
+trees.  Various leaves and other debris that the many drones
+have not picked up yet lie here.
+~
+rf 0
+st 2
+an 63
+w 6331
+
+$room
+vn 6333
+nm Above the Clouds
+de
+You can see all of Midgaard in this ethereal web.  Many
+of the larger dragons that do wish to fly seem to fly
+away from the sticky strands of the web.
+~
+rf 0
+st 2
+an 63
+n 6331
+s 6334
+w 6335
+
+$room
+vn 6334
+nm On A Cloud
+de
+Rather thick in consistency.  You realise this is not a typical
+cloud, but it might be the nest of an aerial creature.
+~
+rf 0
+st 2
+an 63
+n 6333
+
+$room
+vn 6335
+nm A Link in the Ethereal Web
+de
+This is another link in the ethereal web.  Various creatures seem to
+get caught (or hypnotised) by its sticky strands.
+~
+rf 0
+st 2
+an 63
+e 6333
+w 6336
+
+$room
+vn 6336
+nm The Tenuous Strand
+de
+Very windy here since it goes up into the sky somewhat.
+Still, it's safe enough to move around.
+~
+rf 0
+st 2
+an 63
+e 6335
+s 6340
+w 6341
+
+$room
+vn 6340
+nm The Elder Wormkin's Room
+de
+A more mature wormkin seems to live here.  Various tomes of arcane
+lore clutter the area, along with shards of armour and weaponry.
+~
+rf 0
+st 2
+an 63
+n 6336
+
+$room
+vn 6341
+nm Another Tree Limb
+de
+Once again the web crosses another tree limb.  To the side you see
+the possible entrance to another creature's lair.
+~
+rf 0
+st 2
+an 63
+e 6336
+s 6342
+w 6345
+
+$room
+vn 6342
+nm The Bird Spider's Lair
+de
+This is a big game hunter among most spiders.  Crushed jewels and
+broken weapons suggest the inhabitant must have powerful jaws.  Beware!
+~
+rf 0
+st 2
+an 63
+n 6341
+
+$room
+vn 6345
+nm A Link in the Ethereal Web
+de
+This is another link in the ethereal web.  Various creatures seem to
+get caught (or hypnotised) by its sticky strands.
+~
+rf 0
+st 2
+an 63
+e 6341
+s 6350
+w 6346
+
+$room
+vn 6346
+nm The Quiet Tree Top
+de
+Here is a quiet tree top.
+~
+rf 0
+st 2
+an 63
+e 6345
+w 6347
+
+$room
+vn 6347
+nm On The Web
+de
+RRRRRRRRRRROOOOOOOOOOOOOAAAAAAAAAAAAAARR!  You hear the roar
+of a powerful beast.  Dragon, you think.  You shiver in your boots
+as you tiptoe on this section of the web.
+~
+rf 0
+st 2
+an 63
+e 6346
+s 6355
+
+$room
+vn 6350
+nm The Ki-Rin Chamber
+de
+A wise ki-rin was entrapped here many years ago.  It is from her
+that the ruler of this realm steals his magical strength.
+~
+rf 0
+st 2
+an 63
+n 6345
+
+$room
+vn 6355
+nm A Link in the Ethereal Web
+de
+This is another link in the ethereal web.  Various creatures seem to
+get caught (or hypnotised) by its sticky strands.  To the west you sense
+the heavy breathing of a fiery animal.
+~
+rf 0
+st 2
+an 63
+n 6347
+w 6360
+u 6365
+
+$room
+vn 6360
+nm Yevaud's Lair
+de
+Yevaud, the Usurper of Midgaard, resides here.  A voice cries
+out, "BEWARE, the Usurper of Midgaard lives here!  FLEE while you can!"
+But even Yevaud has his master...or so you deduce.
+~
+rf 0
+st 2
+an 63
+e 6355
+
+$room
+vn 6365
+nm A Link in the Ethereal Web
+de
+This is another link in the ethereal web.  Various creatures seem to
+get caught (or hypnotised) by its sticky strands.  A single spider line
+leads north.  Ghastly visions beckon to the south.  Both strands fray
+behind you as soon as you put any weight on them.  Above you looms the
+entrance to the lair of Arachnos.  The web continues below.
+~
+rf 0
+st 2
+an 63
+n 6371
+s 6366
+u 6390
+d 6355
+
+$room
+vn 6366
+nm Entrance to the Donjonkeep
+de
+At the end of the dark strand you see a torchlit chamber where the
+souls of unavenged adventurers come and gnash their teeth.  The howls and
+screams of many echo through the hallways.  You see one definite path
+ahead.
+~
+rf 0
+st 2
+an 63
+e 6367
+
+$room
+vn 6367
+nm The Guardian's Room
+de
+A chair sits here for a tireless guardian who ensures that no
+soul escapes.  The room is undecorated.
+~
+rf 8
+st 0
+an 63
+e 6368
+w 6366
+ed chair
+An ordinary chair, well used, glued to the ground by spiderweb.
+~
+
+$room
+vn 6368
+nm Realm of the Hopeless
+de
+Here you see many misguided souls who think they still live.
+They search for those who killed them without warrant, and seek the
+free souls of living beings to inhabit and perhaps adventure once
+more.
+~
+rf 0
+st 2
+an 63
+e 6369
+w 6367
+
+$room
+vn 6369
+nm Realm of the Hopeless
+de
+Here you see many misguided souls who think they still live.
+They search for those who killed them without warrant, and seek the
+free souls of living beings to inhabit and perhaps adventure once
+more.
+~
+rf 0
+st 2
+an 63
+e 6370
+w 6368
+
+$room
+vn 6370
+nm The Donjonkeep
+de
+No souls have ever lived in this place.  The wails of slaves
+and the howls of wolves are the only way you can describe the sounds
+you hear.  The walls are thin and wispy.  The only light you receive
+is the shimmering from the strand of the ethereal web you used to get
+here.
+~
+rf 8
+st 0
+an 63
+e 6371
+w 6369
+
+$room
+vn 6371
+nm The Single Spider Line
+de
+A single spider line supports you once more.  As you look across the
+ether you see a single shack up ahead with a light in the window.  You
+sense a great evil coming from the east and feel inclined to turn back.
+The strand leading back to the ethereal web has vanished.
+~
+rf 0
+st 2
+an 63
+e 6372
+w 6370
+
+$room
+vn 6372
+nm The Single Spider Line
+de
+A single spider line supports you once more.  The shack comes
+closer into view and you are even more inclined to go back now.
+~
+rf 0
+st 2
+an 63
+e 6373
+w 6371
+
+$room
+vn 6373
+nm The Hermit's Corner
+de
+Here you see evidence of a vagrant's abode.  The shack is to the
+east, if you dare enter it.  The strand ends at its threshold.  You get
+the sneaking feeling that anyone who steps inside will have to find
+another way out.  The skies above you darken and roar with the laughter of
+thunder.
+~
+rf 0
+st 2
+an 63
+e 6380
+w 6372
+
+$room
+vn 6380
+nm Mahatma's Inescapable Trap
+de
+Mahatma, that silly thief, is here, and he steals everything you
+have.  He says, 'Here, have a quick trip to the Temple of Midgaard.'
+He plunges a black dagger into your back ...
+~
+rf 12
+st 0
+an 63
+
+$room
+vn 6390
+nm The Entrance to the Arachnos' Lair
+de
+All strands inevitably lead here, the centre of the web, the entrance
+to Arachnos' Lair.
+~
+rf 0
+st 2
+an 63
+n 6391
+d 6365
+
+$room
+vn 6391
+nm The Sticky Chamber
+de
+You can still bail out since your knees are shaking from the
+anticipation (or is it fear?).  The sky is clear on this strand of web,
+surprisingly unsticky.  The strand does not vibrate like the others.  A
+few ballooning spiders pass by, cackling "You're gonna die, you're gonna
+fry.  Goodbye!"
+~
+rf 0
+st 2
+an 63
+n 6392
+s 6390
+
+$room
+vn 6392
+nm The Great Door
+de
+Before you stands a large, web-like door.  Various designs of ancient
+runes and names of Midgaard heroes are etched into the webwork.  Perhaps
+lists of victims?  You can't tell.
+~
+rf 8
+st 0
+an 63
+n 6399
+nnm door north
+nlo 1
+nke 0
+s 6391
+
+$room
+vn 6399
+nm The Lair of Arachnos
+de
+This is the lair of the Empress Spider, Arachnos.  A lavishly
+adorned rainbow web, her lair allows her to move to any universe
+she wishes by using her magical strands to the Prime Material Plane.
+Coffers upon coffers of gold, magical jewels and gems await.
+Unfortunately, Arachnos is a baggy spider too, and webs all her treasures
+to her beautiful silken body.
+~
+rf 0
+st 2
+an 63
+s 6392
+snm door south
+slo 1
+ske 0
+
+
+$native RESETS END_NATIVE_RESETS
+* Arachnos originally made by Mahatma (Mr. Melo)
+*
+M 0 6319 1 6134                 Queen Spider
+G 1 6308 10                     pile of gold coins
+M 0 6318 3 6134                 Poisonous spider
+G 1 6309 20                     ochre potion
+M 0 6318 3 6134                 Poisonous spider
+G 1 6309 20                     ochre potion
+M 0 6318 3 6134                 Poisonous spider
+G 1 6309 20                     ochre potion
+M 0 6301 10 6301                young spider
+M 0 6301 10 6306                young spider
+M 0 6301 10 6306                young spider
+M 0 6301 10 6304                young spider
+M 0 6305 1 6303                 wasp
+M 0 6310 1 6342                 bird spider
+M 0 6303 1 6313                 wolf spider
+M 0 6308 5 6308                 slave
+M 0 6308 5 6308                 slave
+M 0 6308 5 6308                 slave
+M 0 6308 5 6308                 slave
+M 0 6308 5 6308                 slave
+M 0 6309 2 6327                 quasit
+M 0 6307 5 6335                 ethereal spider
+M 0 6307 5 6333                 ethereal spider
+M 0 6304 1 6332                 stuck orc
+M 0 6306 3 6321                 drone spider
+* G 1 902 10                       give it a speckled potion
+M 0 6306 3 6331                 drone spider
+* G 1 902 10                       give it a speckled potion
+M 0 6311 1 6373                 Hermit
+* G 1 6302 2                      give him a wizard's hat
+*
+M 0 6315 1 6350                 Ki-Rin
+G 1 6309 10                        give an ochre potion
+G 1 6309 10                        give an ochre potion
+*
+M 0 6314 1 6399                 Arachnos
+G 1 6303 2                        give her a pontiff's headdress
+G 1 6304 2                        give her a black knight's visor
+*
+M 0 6312 1 6370                 Donjonkeeper
+G 1 6309 10                        give an ochre potion
+*
+M 0 6313 1 6367                 guardian
+M 0 6306 3 6330                 drone spider
+*
+M 0 6302 1 6360                 Yevaud
+G 1 6304 2                         give him a black knight's visor
+*
+M 0 6316 1 6330                 baby dragon
+*
+M 0 6317 1 6340                 elder wormkin
+*
+D 0 6392 0 2
+D 0 6399 2 2
+S
+END_NATIVE_RESETS
+

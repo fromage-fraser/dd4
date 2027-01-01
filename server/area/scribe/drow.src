@@ -1,0 +1,1420 @@
+$area
+bv 0
+au Anon
+ti Drow City
+ls 15
+us 25
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#5100
+goblin slave~
+the goblin slave~
+A goblin slave lies here asleep.
+~
+The defenseless goblin begs for mercy.
+~
+130 0 -450 S
+5 20 9 1d11+11 1d5+0
+0 100
+4 4 1
+< goblin~ common~
+#5101
+drow commoner~
+the drow commoner~
+A drow commoner walks on guard duty.
+~
+I doubt he is the type to give directions.
+~
+96 8 -1000 S
+10 12 0 1d10+130 12d1+5
+0 4750
+8 8 1
+< drow~ common~
+#5102
+drow noble warrior~
+the drow warrior noble~
+The drow warrior noble stands here guarding his home.
+~
+He looks angry!
+~
+34 8 -1000 S
+12 9 0 2d20+160 15d1+2
+0 11000
+8 8 1
+< drow~ common~
+#5103
+drow noble mage~
+the drow mage noble~
+The drow mage noble is here protecting his home.
+~
+The mage prepares to cast a spell ... at you!!
+~
+34 8 -1000 S
+15 8 2 1d12+190 8d2+2
+0 16000
+8 8 1
+< drow~ common~
+#5104
+drow priestess~
+the drow priestess~
+The drow priestess is here shouting orders.
+~
+I wouldn't want to get on her bad side!
+~
+34 8 -1000 S
+17 5 0 1d11+205 17d1+2
+0 19000
+8 8 2
+< drow~ common~
+#5105
+drow master~
+The drow master~
+The drow master stares at you angrily.
+~
+The drow master is ALWAYS ready for a fight.
+~
+34 8 -1000 S
+21 0 0 1d12+248 18d1+4
+0 40000
+8 8 1
+< drow~ rare~
+#5106
+drow weapons master~
+The weapons master~
+The drow weapons master is here shadow boxing.
+~
+He definitely knows his way around in combat.
+~
+34 8 -1000 S
+23 -2 -10 23d23+230 1d4+15
+0 90000
+8 8 1
+< drow~ elite~
+#5107
+drow matron mother~
+the matron mother~
+The matron mother of the house is standing here.
+~
+She looks really pissed off!
+~
+34 8 -1000 S
+24 0 -3 1d50+450 15d2+4
+0 90000
+8 8 2
+< drow~ elite~
+#5108
+drow matron mother~
+the matron mother~
+The matron mother of the 1st house is waiting for you.
+~
+She looks like she is about to rip your head off and eat it.
+~
+2|32 8|128 -1000 S
+25 0 -4 1d50+350 20d2+4
+0 90000
+8 8 2
+< drow~ boss~
+#5109
+yochlol~
+the yochlol~
+A yochlol forms out of a swirling mist.
+~
+The yochlol is not in a good mood.
+~
+2|32 8|128 -1000 S
+35 0 -9 25d2+2200 5d2+35
+32 100000
+8 8 2
+< yochlol~ boss~
+#5110
+drow guard~
+the drow guard~
+The drow guard is here staring at you ominously.
+~
+The drow guard blends so well with his environment, you barely see his form.
+~
+34 65536 -1000 S
+12 9 -2 12d12+120 1d4+5
+0 13000
+8 8 1
+< drow~ common~
+#5111
+drow scout~
+the drow scout~
+The drow scout is here sneaking among the shadows.
+~
+The drow scout blends so well with her environment, you barely see her form.
+~
+160 98304 -1000 S
+7 13 2 8d8+80 1d4+3
+0 4000
+8 8 2
+< drow~ common~
+#0
+END_NATIVE_MOBILES
+
+
+$obj
+vn 5100
+nm longsword commoner
+sh a commoner's longsword
+lo A commoner's longsword made of adamantite has been left here.
+ty 5
+ex 0
+we 8193
+wg 2
+osl 200
+cost 1000
+v0 0
+v1 2
+v2 6
+v3 3
+ap 18 1
+ap 19 1
+
+$obj
+vn 5101
+nm longsword noble
+sh a noble's longsword
+lo A drow noble's longsword made of adamantite lies here.
+ty 5
+ex 0
+we 8193
+wg 2
+osl 300
+cost 1500
+v0 0
+v1 3
+v2 5
+v3 3
+ap 18 2
+ap 19 2
+
+$obj
+vn 5102
+nm whip snake two-headed
+sh a snake headed whip
+lo A whip with two snakes heads lies here.
+ty 5
+ex 65
+we 8193
+wg 0
+osl 500
+cost 1750
+v0 0
+v1 2
+v2 6
+v3 4
+ap 18 2
+ap 19 2
+
+$obj
+vn 5103
+nm whip snake three-headed
+sh a snake headed whip
+lo A whip with three snake heads has been left here.
+ty 5
+ex 65
+we 8193
+wg 0
+osl 740
+cost 5000
+v0 0
+v1 2
+v2 7
+v3 4
+ap 18 2
+ap 19 2
+
+$obj
+vn 5104
+nm whip snake four-headed
+sh a snake headed whip
+lo A whip with four snake heads has been left here.
+ty 5
+ex 65
+we 8193
+wg 0
+osl 900
+cost 10250
+v0 0
+v1 2
+v2 8
+v3 4
+ap 18 2
+ap 19 2
+
+$obj
+vn 5105
+nm longsword black
+sh a black longsword
+lo A black longsword has been carelessly left here.
+ty 5
+ex 65
+we 8193
+wg 0
+osl 900
+cost 10250
+v0 0
+v1 3
+v2 6
+v3 3
+ap 18 2
+ap 19 2
+
+$obj
+vn 5106
+nm whip snake five-headed
+sh a snake headed whip
+lo A whip with five snake heads is lying here.
+ty 5
+ex 577
+we 8193
+wg 0
+osl 4000
+cost 12000
+v0 0
+v1 3
+v2 6
+v3 4
+ap 1 -1
+ap 3 -1
+
+$obj
+vn 5107
+nm whip snake six-headed
+sh a snake headed whip
+lo A whip with six snake heads has been dropped here.
+ty 5
+ex 577
+we 8193
+wg 0
+osl 5000
+cost 15000
+v0 0
+v1 4
+v2 5
+v3 4
+ap 1 -2
+ap 3 -2
+
+$obj
+vn 5108
+nm bracers iron
+sh a pair of bracers
+lo A pair of bracers has been dropped here.
+ty 9
+ex 65
+we 257
+wg 3
+osl 500
+cost 2000
+v0 2
+v1 0
+v2 0
+v3 0
+
+$obj
+vn 5109
+nm gauntlets iron
+sh a pair of gauntlets
+lo A pair of gauntlets has been dropped here.
+ty 9
+ex 1
+we 129
+wg 2
+osl 5000
+cost 10000
+v0 5
+v1 0
+v2 0
+v3 0
+ap 1 3
+
+$obj
+vn 5110
+nm wand blue silver
+sh a silvery blue wand
+lo A silvery blue wand has been dropped in the dirt.
+ty 3
+ex 64
+we 16385
+wg 1
+osl 600
+cost 4000
+v0 10
+v1 3
+v2 3
+v3 lightning bolt
+
+$obj
+vn 5111
+nm helmet helm
+sh a small helmet
+lo A small helmet lies up against a rock.
+ty 9
+ex 64
+we 17
+wg 5
+osl 4000
+cost 6000
+v0 1
+v1 0
+v2 0
+v3 0
+ap 3 3
+
+$obj
+vn 5112
+nm ring ruby
+sh a small ruby ring
+lo A small ruby ring lies in the dirt.
+ty 9
+ex 64
+we 3
+wg 1
+osl 6000
+cost 20000
+v0 0
+v1 0
+v2 0
+v3 0
+ap 13 25
+
+$obj
+vn 5113
+nm dagger sacrificial
+sh a spider shaped dagger
+lo A dagger with spider leg shaped blades lies on the ground.
+ty 5
+ex 576
+we 8193
+wg 2
+osl 1500
+cost 12000
+v0 0
+v1 3
+v2 4
+v3 11
+ap 18 3
+ap 19 3
+
+$obj
+vn 5114
+nm hat green
+sh a small bright green hat
+lo A small bright green hat lies in the dirt.
+ty 9
+ex 128
+we 17
+wg 1
+osl 600
+cost 2000
+v0 5
+v1 0
+v2 0
+v3 0
+ap 9 -15
+ap 17 -2
+
+$obj
+vn 5115
+nm pseudopod yochlol native
+sh a yochlol's pseudopods
+lo A severed bundle of yochlol pseudopods lies here.
+ty 5
+ex 137506062400
+we 8192
+wg 1
+osl 0
+v0 3
+v1 3
+v2 4
+v3 7
+
+
+$native ROOMS END_NATIVE_ROOMS
+#5100
+City Entrance~
+     You are at the entrance to a small underground city. A great adamantite
+gate lies open to the west allowing entrance into the city.
+~
+51 9 0
+D3
+A huge gate opens to the west allowing entrance into the city.~
+gate~
+0 0 5101
+D4
+A small hole in the ceiling leads up into darkness.~
+door~
+1 -1 5270
+E
+gate~
+A large adamantite gate with giant spider shaped emblems stands here.
+~
+E
+hole~
+A small hole that looks to have sealed at one time.
+~
+S
+#5101
+City street~
+     You walk along a highly ornate street going north-south. A large gate
+lies to the east while a building lies to the west.
+~
+51 9 0
+D0
+~
+~
+0 0 5123
+D1
+~
+~
+0 0 5100
+D2
+~
+~
+0 0 5102
+D3
+~
+~
+0 0 5122
+S
+#5102
+City street~
+     You walk along a highly ornate city street going north and west.
+~
+51 9 0
+D0
+~
+~
+0 0 5101
+D3
+~
+~
+0 0 5103
+S
+#5103
+City street~
+     You walk along a highly ornate city street going east-west. A large house
+stands to the south.
+~
+51 9 0
+D1
+~
+~
+0 0 5102
+D2
+~
+~
+0 0 5104
+D3
+~
+~
+0 0 5106
+S
+#5104
+3rd House~
+     You stand inside the 3rd house of the city; it is fairly well decorated
+by drow standards having a few statues, murals and such. A door leads to the
+south.
+~
+51 9 0
+D0
+~
+~
+0 0 5103
+D2
+~
+~
+1 -1 5105
+S
+#5105
+Throne Room~
+     The throne room of the 3rd house is about as decorated as the inner
+courtyard except with a blood covered altar in the center of the room.
+~
+51 9 0
+D0
+~
+~
+1 -1 5104
+S
+#5106
+City street~
+     You walk along a highly ornate city street going east-west. To the north
+is a large building.
+~
+51 9 0
+D0
+~
+~
+0 0 5118
+D1
+~
+~
+0 0 5103
+D3
+~
+~
+0 0 5107
+S
+#5107
+City street~
+     You walk along a highly ornate city street leading north and east. To the
+south is an extremely large house.
+~
+51 9 0
+D0
+~
+~
+0 0 5110
+D1
+~
+~
+0 0 5106
+D2
+~
+~
+0 0 5108
+S
+#5108
+2nd House~
+     You stand inside the 2nd house of the city. The room is highly decorated
+with statues of spiders and murals everywhere.
+~
+51 9 0
+D0
+~
+~
+0 0 5107
+D3
+~
+~
+1 -1 5109
+S
+#5109
+Throne Room~
+     The throne room of the 2nd house is just a little more decorative than
+the inner courtyard having an altar in the center of the room.
+~
+51 9 0
+D1
+~
+~
+1 -1 5108
+D5
+~
+trapdoor hatch~
+1 -1 5151
+S
+#5110
+Main Gate~
+     You are at the entrance to the 1st house of the city. A large gate, almost
+as big and elegant as the one at the entrance to the city, stands here.
+~
+51 9 0
+D0
+~
+~
+0 0 5114
+D2
+~
+~
+0 0 5107
+D3
+A large gate lies to the west.~
+gate~
+1 -1 5111
+S
+#5111
+1st House~
+     You stand in the inner courtyard of the 1st and largest house in the
+city. The room is extremely large and decorative. Murals and paintings hang
+on the walls depicting some battles and a spider queen.
+~
+51 9 0
+D1
+~
+gate~
+1 -1 5110
+D3
+~
+~
+0 0 5112
+S
+#5112
+Throne Room~
+     The throne room of the 1st house is in one word...awesome. It is so
+horrifying it is almost beautiful.
+~
+51 9 0
+D0
+~
+~
+1 -1 5113
+D1
+~
+~
+0 -1 5111
+S
+#5113
+Main Chamber~
+     This is the council chamber for the Matron Mother herself. A ring of
+chairs surrounds a huge table in the center of the room.
+~
+51 1|8 0
+D2
+~
+~
+1 -1 5112
+S
+#5114
+City street~
+     You walk along a highly ornate city street leading north-south and east.
+~
+51 9 0
+D0
+~
+~
+0 0 5115
+D1
+~
+~
+0 0 5117
+D2
+~
+~
+0 0 5110
+S
+#5115
+City street~
+     You walk along a highly ornate city street leading south. A building is
+to the west.
+~
+51 9 0
+D2
+~
+~
+0 0 5114
+D3
+~
+~
+1 -1 5116
+S
+#5116
+Cleric Academy~
+     This is the most lavish of the academies being that it is for the clerics.
+~
+51 9 0
+D1
+~
+~
+1 -1 5115
+S
+#5117
+City street~
+     You walk along a highly ornate city street going east-west. To the north
+is a giant temple.
+~
+51 9 0
+D0
+The entrance to the temple of Lloth.~
+~
+1 -1 5119
+D1
+~
+~
+0 0 5121
+D3
+~
+~
+0 0 5114
+S
+#5118
+Warrior's Academy~
+     This looks more like a barracks than a school.
+~
+51 9 0
+D2
+~
+~
+0 0 5106
+S
+#5119
+Entrance to the Temple of Lloth~
+     The temple is the largest building in the city. Even its doors are beyond
+imagination. Inside of the temple entrance, the walls are made of gold and
+adamantite.
+~
+51 9 0
+D2
+~
+~
+1 -1 5117
+D5
+~
+~
+0 0 5126
+S
+#5120
+Mage's Academy~
+     The fine furnishings of the mages' academy leave little doubt that the
+drow prize magic above physical strength.
+~
+51 9 0
+D2
+~
+~
+1 -1 5121
+S
+#5121
+City street~
+     An ornate street runs east and west here. The mages' academy stands to
+the north, and another street leads south to the slave chamber.
+~
+51 9 0
+D0
+~
+~
+1 -1 5120
+D1
+~
+~
+0 0 5123
+D2
+~
+~
+0 0 5122
+D3
+~
+~
+0 0 5117
+S
+#5122
+Slave Chamber~
+     The room is in shambles. Straw is strewn all about the room as beds for the
+unfortunate creatures who have fallen prey to drow imperialism.
+~
+51 9 0
+D0
+~
+~
+0 0 5121
+D1
+~
+~
+0 0 5101
+S
+#5123
+City street~
+     You walk along a highly ornate city street leading west and south. To the
+north is a relatively small house.
+~
+51 9 0
+D0
+~
+~
+1 -1 5124
+D2
+~
+~
+0 0 5101
+D3
+~
+~
+0 0 5121
+S
+#5124
+4th house~
+    You stand inside the 4th house of the city. Its inner courtyard is rather
+dull by drow standards and rather small as well.
+~
+51 9 0
+D1
+~
+~
+0 0 5125
+D2
+~
+~
+1 -1 5123
+S
+#5125
+Throne Room~
+     The throne room is basically similar to the inner courtyard in regards
+to decor. There is a small throne behind the altar but that is about it.
+~
+51 9 0
+D3
+~
+~
+0 0 5124
+S
+#5126
+Entrance Way~
+     You stand in the entrance way to the temple which opens up to the north
+into a large hallway going east and west. Small statues of spiders line the
+entrance way's walls.
+~
+51 9 0
+D0
+~
+~
+0 0 5127
+D4
+~
+~
+0 0 5119
+S
+#5127
+Hallway~
+     You are in a long hallway lined with adamantite. The walls are engraved
+with pictures of elves and spiders. The hallway continues east and west. As
+you look down the hallway you can make out one or two figures moving away
+from you. To the north is an obsidian stairway.
+~
+51 9 0
+D0
+~
+~
+0 0 5135
+D2
+~
+~
+0 0 5126
+D1
+~
+~
+0 0 5128
+D3
+~
+~
+0 0 5131
+S
+#5128
+Long Hallway~
+     You are in a long hallway lined with adamantite. The walls are engraved
+with pictures of elves and spiders. The hallway continues east and west. As you
+look down the hallway you can make out one or two figures moving away from you.
+~
+51 9 0
+D1
+~
+~
+0 0 5129
+D3
+~
+~
+0 0 5127
+S
+#5129
+Long Hallway~
+     You are in a long hallway lined with adamantite. The walls are engraved
+with pictures of elves and spiders. The hallway continues east and west. As you
+look down the hallway you can make out one or two figures moving away from you.
+To the north is a door.
+~
+51 9 0
+D0
+~
+~
+1 -1 5150
+D1
+~
+~
+0 0 5130
+D3
+~
+~
+0 0 5128
+S
+#5130
+Long Hallway~
+     You are in a long hallway lined with adamantite. The walls are engraved
+with pictures of elves and spiders. The hallway continues east and west. As you
+look down the hallway you can make out one or two figures moving away from you.
+~
+51 9 0
+D1
+~
+~
+0 0 5134
+D3
+~
+~
+0 0 5129
+S
+#5131
+Long Hallway~
+     You are in a long hallway lined with adamantite. The walls are engraved
+with pictures of elves and spiders. The hallway continues east and west. As you
+look down the hallway you can make out one or two figures moving away from you.
+~
+51 9 0
+D1
+~
+~
+0 0 5127
+D3
+~
+~
+0 0 5132
+S
+#5132
+Long Hallway~
+     You are in a long hallway lined with adamantite. The walls are engraved
+with pictures of elves and spiders. The hallway continues east and west. As you
+look down the hallway you can make out one or two figures moving away from you.
+To the south is a door.
+~
+51 9 0
+D1
+~
+~
+0 0 5131
+D2
+~
+~
+1 -1 5133
+D3
+~
+~
+0 0 5134
+S
+#5133
+Warrior's Barracks~
+     The room is a complete mess. None of the beds are made, clothes and other
+items have been left all about the room. Well drow warriors never were known
+for neatness.
+~
+51 9 0
+D0
+~
+~
+1 -1 5132
+S
+#5134
+Long Hallway~
+     You are in a long hallway lined with adamantite. The walls are engraved
+with pictures of elves and spiders. The hallway continues east and west. As you
+look down the hallway you can make out one or two figures moving away from you.
+~
+51 9 0
+D1
+~
+~
+0 0 5132
+D3
+~
+~
+0 0 5130
+S
+#5135
+Grand Stairway~
+     You are standing at the bottom of a giant obsidian and adamantite
+stairway. The edges are trimmed with gold.
+~
+51 9 0
+D2
+~
+~
+0 0 5127
+D4
+~
+~
+0 0 5136
+S
+#5136
+Grand Hallway~
+     You are standing in the middle of a grand hallway. The walls are
+of the purest adamantite with gold trim. Mosaics line the walls.
+~
+51 9 0
+D0
+~
+~
+0 0 5138
+D1
+~
+~
+1 -1 5137
+D5
+~
+~
+0 0 5135
+S
+#5137
+Mage's Barracks~
+     The mages' living quarters are clean apart from a few empty spell
+component jars. Cots line the walls. The only door is to the west.
+~
+51 9 0
+D3
+~
+~
+1 -1 5136
+S
+#5138
+Grand Hallway~
+     You are walking down a grand hallway, heavily decorated with adamantite
+and gold. A flight of stairs leads down, and a door opens to the west.
+~
+51 9 0
+D2
+~
+~
+0 0 5136
+D3
+~
+~
+1 -1 5139
+D5
+~
+~
+0 0 5140
+S
+#5139
+Cleric's Barracks~
+     The bed chamber is brightly decorated with spider shaped statues, murals
+and the like. Large beds line the floor making this a comfortable room to live
+in.
+~
+51 9 0
+D1
+~
+~
+1 -1 5138
+S
+#5140
+Grand Stairway~
+     You are climbing a set of obsidian stairs surrounded by adamantite
+walls. To the north is a set of large golden doors.
+~
+51 9 0
+D0
+~
+~
+1 -1 5141
+D4
+~
+~
+0 0 5138
+S
+#5141
+Main Chamber~
+     This is the south side of a large auditorium used for services by the
+drow priestesses. In the center is a large sacrificial pit and beyond that is
+an altar.
+~
+51 9 0
+D1
+~
+~
+0 0 5142
+D2
+~
+~
+1 -1 5140
+D3
+~
+~
+0 0 5144
+S
+#5142
+Eastern side of Chamber~
+     You are on the eastern side of the chamber overlooking the pit. To the
+east is an iron grille. The path north turns west towards the altar.
+~
+51 9 0
+D0
+~
+~
+0 0 5155
+D1
+~
+grille~
+1 -1 5146
+D3
+~
+~
+0 0 5141
+S
+#5143
+Sacrificial Pit~
+As you climb down into the pit, thousands of spiders swarm over you.
+The walls are too smooth to climb back up.
+
+Lloth thanks you for your sacrifice.
+
+You've fallen, and you can't get up!!!
+~
+51 12 0
+S
+#5144
+Western side of Chamber~
+     You are on the western side of the main chamber overlooking a sacrificial
+pit. To the north-east is an altar.
+~
+51 9 0
+D0
+~
+~
+0 0 5154
+D1
+~
+~
+0 0 5141
+S
+#5145
+The Altar~
+     You are standing in front of a freshly bloodstained altar. Engraved on
+the top of the altar is a giant spider with a human head. Looking down from
+the altar you see a large sacrificial pit. Its sheer walls offer no
+footholds.
+~
+51 9 0
+D0
+~
+~
+0 0 5148
+D1
+~
+~
+0 0 5155
+D3
+~
+~
+0 0 5154
+D5
+~
+~
+0 0 5143
+S
+#5146
+Slave Cells~
+     This is the main room to the cell chambers for the slaves to be
+sacrificed. You notice there are no guards around.
+~
+51 9 0
+D0
+~
+~
+1 -1 5147
+D3
+~
+grille~
+1 -1 5142
+S
+#5147
+Slave Pen~
+     Rotten meat and breads lie about the floor while shackles hang from the
+walls. The room reeks of death. You almost become nauseous and decide to
+leave the room since you were obviously too late to save the slave.
+~
+51 9 0
+D2
+~
+~
+1 -1 5146
+S
+#5148
+Dais~
+     You stand upon a dais behind the altar. Above you is an enormous illusion
+of a female drow turning into a giant spider and back again. There is a door
+to the west.
+~
+51 8201 0
+D2
+~
+~
+0 0 5145
+D3
+~
+~
+1 -1 5149
+S
+#5149
+The Treasury~
+     This is obviously only a temporary storage place for the collected
+treasure being rather bare.
+~
+51 9 0
+D1
+~
+~
+1 -1 5148
+S
+#5150
+Weaponsmaster's Chamber~
+     This one person bedchamber is very elegant. The owner must be held in
+high esteem to get this kind of treatment.
+~
+51 9 0
+D2
+~
+~
+1 -1 5129
+S
+#5151
+Secret Passage~
+You move along a small passage under the throne room. The passage
+continues to the west.
+~
+51 9 0
+D3
+~
+~
+1 -1 5152
+D4
+~
+trapdoor hatch~
+1 -1 5109
+S
+#5152
+Secret Passage~
+     You move along a small passage. You see dried blood on the walls and the
+occasional bone of a small humanoid creature. You also notice the odd chain
+and shackle as if prisoners have been transferred through here.
+~
+51 9 0
+D1
+~
+~
+1 -1 5151
+D3
+~
+~
+1 -1 5153
+S
+#5153
+Trap Door~
+     The passage ends at a bolted trap door. The bolts have rusted solid.
+~
+51 9 0
+D1
+~
+~
+1 -1 5152
+S
+#5154
+Western side of Chamber~
+     You are on the western side of the main chamber overlooking a sacrificial
+pit. To the east is an altar.
+~
+51 9 0
+D1
+~
+~
+0 0 5145
+D2
+~
+~
+0 0 5144
+S
+#5155
+Eastern side of Chamber~
+     You are on the eastern side of the main chamber overlooking a sacrificial
+pit. To the west is an altar.
+~
+51 9 0
+D2
+~
+~
+0 0 5142
+D3
+~
+~
+0 0 5145
+S
+#0
+END_NATIVE_ROOMS
+
+
+$native RESETS END_NATIVE_RESETS
+M 0 5100 15 5122           GOBLIN SLAVE
+*
+M 0 5101 10 5118           DROW COMMONER
+E 1 5100 50 16
+M 0 5101 10 5133
+E 1 5100 50 16
+*
+M 0 5102 4 5104            DROW WARRIOR
+E 1 5101 12 16
+M 0 5102 4 5124
+E 1 5101 12 16
+M 0 5102 4 5108
+E 1 5101 12 16
+M 0 5102 4 5111
+E 1 5101 12 16
+*
+M 0 5103 4 5104            DROW MAGE
+E 1 5102 4 16
+M 0 5103 4 5124
+E 1 5102 4 16
+M 0 5103 4 5108
+E 1 5102 4 16
+M 0 5103 4 5111
+E 1 5102 4 16
+*
+M 0 5104 4 5104            DROW PRIESTESS
+E 1 5103 4 16
+M 0 5104 4 5124
+E 1 5103 4 16
+M 0 5104 4 5108
+E 1 5103 4 16
+M 0 5104 4 5111
+E 1 5103 4 16
+*
+M 0 5105 3 5118            DROW MASTER
+E 1 5105 3 16
+E 1 5110 5 17
+M 0 5105 3 5120
+E 1 5104 2 16
+E 1 5110 5 17
+M 0 5105 3 5116
+E 1 5104 2 16
+E 1 5110 5 17
+*
+M 0 5106 2 5150            DROW WEAPONSMASTER
+E 1 5105 3 16
+E 1 5109 1 9
+M 0 5106 2 5101            (another) DROW WEAPONSMASTER
+E 1 5105 3 16
+*
+M 0 5107 3 5125            4TH MATRON MOTHER
+E 1 5104 3 16
+G 1 5114 3
+M 0 5107 3 5105            3RD MATRON MOTHER
+E 1 5104 3 16
+E 1 5111 2 6
+M 0 5107 3 5109            2ND MATRON MOTHER
+E 1 5104 3 16
+E 1 5108 2 10
+M 0 5108 1 5113            1ST MATRON MOTHER
+E 1 5104 1 16
+E 1 5112 1 1
+*
+M 0 5109 1 5148            YOCHLOL
+G 1 5113 1
+E 1 5115 1 16
+D 0 5100 4 1
+*
+D 0 5109 5 1
+D 0 5151 4 1
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M  5103 spec_cast_mage
+M  5104 spec_cast_cleric
+M  5107 spec_cast_cleric
+M  5108 spec_cast_cleric
+M  5109 spec_breath_any_anatomical
+S
+END_NATIVE_SPECIALS
+

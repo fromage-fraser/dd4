@@ -1,4 +1,4 @@
-#AREA  Owl~     Vampire Catacombs~
+#AREA Owl~ Vampire Catacombs~
 25 40 0 100
 
 #AREA_SPECIAL
@@ -1294,7 +1294,6 @@ endif
 |
 < human~ rare~
 #0
-
 
 #OBJECTS
 #9500
@@ -4542,7 +4541,6 @@ A workbench for magical crafting stands here.~
 1000 0 0
 #0
 
-
 #ROOMS
 #9500
 A dark corridor~
@@ -7277,15 +7275,12 @@ panel secret~
 S
 #0
 
-
 #EXITS_SFX
 9511 w lock sfx/door/lock_bolt1.mp3 75
 9511 w unlock sfx/door/unlock_bolt1.mp3 70
 9577 e lock sfx/door/lock_bolt1.mp3 75
 9577 e unlock sfx/door/unlock_bolt1.mp3 70
 $
-
-
 
 #RESETS
 O 1 9717 100 9533           magical bench to Velkyn's Laboratory
@@ -7791,12 +7786,10 @@ P 1 9604 100 9603           a charred corpse to container coal range antique
 P 1 9715 100 9610           a cache of gold coins to container alligator alligator's
 S
 
-
 #SHOPS
 9534 10 26 17 19 0 30 100 0 23          Scorpios the drug merchant
 9537 0 0 0 0 0 100 5000 0 23            sells the key to the galleria entrance
 0
-
 
 #SPECIALS
 M 9502 spec_vampire_thief
@@ -7823,6 +7816,5 @@ P 9549 70 30 0
 M  9550 spec_poison             a kitchenhand
 M  9552 spec_thief              the shadowthief
 S
-
 
 #$

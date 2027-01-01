@@ -1,4 +1,4 @@
-#AREA    Pinto~   Krondor~
+#AREA Pinto~ Krondor~
 -2 -2 0 100
 
 #AREA_SPECIAL
@@ -6,7 +6,6 @@ exp_mod 80
 $
 
 #HELPS
-
 1 STABLEMASTER~
 If you are reading this then you have either met or are planning to meet
 Kennan the Stablemaster located in Krondor.
@@ -1526,7 +1525,6 @@ MobWeight 50
 
 #0
 
-
 #OBJECTS
 #30000
 collar~
@@ -2685,7 +2683,6 @@ A hoe fashioned from gleaming black dragonbonme has been carelessly left here.~
 1 10000 95
 M 1
 #0
-
 
 #ROOMS
 #30000
@@ -5724,7 +5721,6 @@ You see the centre of the inner city market square.
 S
 #0
 
-
 #RESETS
 *         Room Vnum 5388 used as recall point (in Keep)
 *         Can not recall in player killing zones
@@ -6247,7 +6243,6 @@ I 30091 95 30024 1       Dragonbone hoe to Under the watchtower
 
 S
 
-
 #SHOPS
 30013 5 9 0 0 0 150 70 7 19         ; The armourer
 30014 1 8 12 13 22 150 65 7 19          ; Gryphon the smithy
@@ -6259,7 +6254,6 @@ S
 30066 0 0 0 0 0 100 100 0 23            the cobbler
 30080 52 53 54 0 0 100 85 0 23          Gillian the tobacconist
 0
-
 
 #SPECIALS
 M  30000 spec_breath_any_anatomical Nidhogg
@@ -6301,6 +6295,5 @@ M  30067 spec_guard               the Head hunter.
 M  30068 spec_cast_judge          the slayer
 M  30071 spec_cast_psionicist     Kennan
 S
-
 
 #$

@@ -1,4 +1,4 @@
-#AREA   Jammer~     The High Quarter~
+#AREA Jammer~ The High Quarter~
 -2 -2 0 100
 
 #AREA_SPECIAL
@@ -494,7 +494,6 @@ Firetongue is using:
 8 8 1
 
 #0
-
 
 #OBJECTS
 #28000
@@ -3179,7 +3178,6 @@ skins, and what looks to be a pair of dragon's eggs.
 S
 #0
 
-
 #RESETS
 D 1 28017 1 2         ; The entry hall Lock East
 D 1 28021 5 1                   ; Loft Close Down
@@ -3482,7 +3480,6 @@ D 1 28029 2 2                   ; The Park Lake Lock South
 D 1 28029 3 2                   ; The Park Lake Lock West
 S
 
-
 #SHOPS
 28007 19 0 0 0 0 200 100 8 19                   the Baker
 28008 8 0 0 0 0 175 80 9 17                     The Jeweller
@@ -3491,7 +3488,6 @@ S
 28016 5 9 0 0 0 190 35 7 19                     Jasmir
 28012 0 0 0 0 0 110 100 0 23                    Waiter
 0
-
 
 #SPECIALS
 M  28001 spec_guard                     the High Quarter Guard
@@ -3510,6 +3506,5 @@ M  28021 spec_cast_mage                 the Blue Mage
 M  28022 spec_thief                     the Minstrel
 M  28027 spec_cast_adept                                Jamuir
 S
-
 
 #$

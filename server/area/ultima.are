@@ -1,4 +1,4 @@
-#AREA Casret~  Ultima~
+#AREA Casret~ Ultima~
 5 30 0 100
 
 #MOBILES
@@ -1107,8 +1107,6 @@ The Boatseller sells... boats.
 
 #0
 
-
-
 #OBJECTS
 #2400
 mantra compassion mu~
@@ -1978,8 +1976,6 @@ A large forge dominates the room.~
 5~ 0~ 0~ 0~
 1000 0 0
 #0
-
-
 
 #ROOMS
 #2400
@@ -5625,4 +5621,3 @@ P 2447 50 50 0
 S
 
 #$
-

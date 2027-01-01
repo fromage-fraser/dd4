@@ -1,6 +1,5 @@
-#AREA   Istari~  Dark Wood~
+#AREA Istari~ Dark Wood~
 50 60 0 100
-
 
 #MOBILES
 #11200
@@ -278,7 +277,6 @@ mpecho The morepork's wing is torn from its body.
 < morepork~ common~
 #0
 
-
 #OBJECTS
 #11200
 dagger~
@@ -512,7 +510,6 @@ a mushroom is growing here.~
 60~ 1~ 6~ 0~
 5 0 0
 #0
-
 
 #ROOMS
 #11200
@@ -2085,7 +2082,6 @@ D2
 S
 #0
 
-
 #RESETS
 R 1 11201 4         ; Randomize The Light Forest
 R 1 11203 2         ; Randomize The darkening forest
@@ -2155,13 +2151,9 @@ O 1 11216 100 11220         lagoon to The lagoon
 O 1 11217 100 11291         a mushroom to A Clearing
 S
 
-
 #SPECIALS
 M  11204 spec_cast_orb              the crystal tree
 M  11210 spec_cast_undead           the Darkone
 S
 
-
 #$
-
-

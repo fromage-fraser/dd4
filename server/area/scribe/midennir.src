@@ -1,0 +1,1211 @@
+$area
+bv 0
+au Copper
+ti Miden'nir
+ls 5
+us 15
+le 0
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+exp_mod 115
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native MOBILES END_NATIVE_MOBILES
+#3500
+wyvern~
+the wyvern~
+A monstrous wyvern slowly circles just above your head.
+~
+This huge winged creature looks really menacing.  You are happy it doesn't
+APPEAR to be very hungry ... yet.
+~
+65 8 -200 S
+8 10 1 8d8+80 2d6+1
+0 3575
+8 8 0
+< wyvern~ common~
+#3501
+goblin mountain~
+the goblin~
+A mountain goblin is wandering about, mumbling to himself.
+~
+You see before you a small and twisted creature with knotted muscles.
+~
+96 0 -500 S
+6 15 6 4d4+60 1d8+4
+0 800
+8 8 1
+< goblin~ common~
+#3502
+boy small~
+the small boy~
+A small boy sits here, licking his wounds.
+~
+The poor boy has numerous cuts and scratches, but appears to be all right.
+He is apparently the only survivor of the ambush.
+~
+130 0 500 S
+4 17 6 1d12+47 1d8+0
+0 600
+5 5 1
+< human~ common~
+MobHeight 120
+MobWeight 25
+#3503
+innkeeper~
+the Innkeeper~
+The Innkeeper stands here, cleaning glasses.
+~
+The Innkeeper now spends most of his days waiting for customers, while the
+nights are spent watching out for goblins.  His inn is no longer the happy
+place that is used to be in days past.
+~
+66 0 400 S
+10 8 1 1d12+200 2d8+1
+0 7000
+8 8 1
+< human~ common~
+#3504
+bard~
+the bard~
+A sullen bard is here, drinking away his problems.
+~
+You can smell the alcohol on his breath from across the room.  This poor bard
+has been sitting here quite a while, drinking himself into oblivion.
+~
+66|1024 8 600 S
+8 13 3 1d12+110 2d6+0
+0 3750
+6 6 1
+< human~ common~
+& 25 'teacher base'
+& 85 'musicianship'
+#3505
+horseman dark~
+the dark horseman~
+A dark horseman lurks here, watching the trail.
+~
+The man is obviously an outlaw, and has no qualms about slashing you into
+little bits.
+~
+196 32768 -900 S
+8 12 4 1d12+97 1d5+7
+0 4000
+8 8 1
+< human~ common~
+#3506
+goblin lieutenant~
+the goblin lieutenant~
+A goblin lieutenant stands here, attempting to get his men in order.
+~
+The goblin lieutenant is rather angry, and looking for one of his men to
+beat up upon, but maybe you will do just fine ...
+~
+96 0 -600 S
+7 15 3 1d12+100 2d5+1
+0 2000
+8 8 1
+< goblin~ rare~
+#3507
+goblin leader~
+the goblin leader~
+The goblin leader surveys the room.
+~
+The leader doesn't look too happy that you have found him here.  He grabs
+for his shortsword and lunges for your neck.
+~
+102 8 -900 S
+9 10 1 1d12+120 2d5+3
+0 8000
+8 8 1
+< goblin~ elite~
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 3500
+nm The Plains
+de
+You are standing on the plains. This is a vast desolate place where the
+wind can howl undisturbed since nothing but you bars its way. However you
+are not the first to wander here. Before you somebody has left a small path.
+The path looks rather bewildered and is not the kind of path to lead to
+anywhere significant or important but it seems to have made up its mind to
+enter the hills far away north.
+~
+rf 0
+st 2
+an 30
+n 4000
+nke 0
+s 3501
+ske 0
+
+$room
+vn 3501
+nm The Lane
+de
+You are strolling along a pleasant, shady lane. The road is lined on both
+sides by tall, stately trees which lend the scene with a sense of quiet
+serenity. You can follow the road north or south.
+~
+rf 0
+st 1
+an 30
+n 3500
+nke 0
+s 3502
+ske 0
+
+$room
+vn 3502
+nm The Cross Roads
+de
+The roads cross here.  Midgaard is to the west.  To the east, you see the
+stately oaks and poplars of the holy grove.  A wide path leads south through
+the dwarven forest, and another path leads down.  To the north is a very
+desolate trail.
+~
+rf 0
+st 1
+an 30
+n 3501
+nke 0
+e 8904
+eke 0
+s 5261
+ske 0
+w 3503
+wke 0
+d 6500
+dke 0
+
+$room
+vn 3503
+nm City Entrance
+de
+You stand on the outskirts of a large city - Midgaard; the capital of this
+land. The road leads east into the peace and quiet - and dangers - of the
+forest; and to the west it becomes the main street of the town; surrounded by
+a confusion of shops, bars, and market places.  Another path wanders off to
+the south.
+~
+rf 4
+st 1
+an 30
+e 3502
+eke 0
+s 1501
+ske 0
+w 3053
+wke 0
+
+$room
+vn 3504
+nm The South Bridge
+de
+You are standing on a small, rickety bridge leading from the Midgaard
+City Dump, to the forest of Miden'nir (Goblinic for Green Blood). You can
+smell the Dump to the north, or go south where there is fresh air and
+greenery.
+~
+rf 0
+st 3
+an 35
+n 3030
+nde
+You can see the clutter of the City Dump.
+~
+nke 0
+s 3505
+sde
+If you go south, you will enter the Miden'nir.
+~
+ske 0
+ed credits credit author
++-------------------------------------------------+
+| This area originally written for Copper II DIKU |
+|   by ?                                          |
+| Modifications and alterations for MERCmud DIKU  |
+|   by VampLestat                        1 JAN 93 |
++-------------------------------------------------+
+~
+
+$room
+vn 3505
+nm The Trail to Miden'nir
+de
+You are in a light forest. A path leads south, but the passage to the
+east is easy enough. To the west, smoke can be seen rising above the
+treetops. The sprawl of Midgaard lies north of here.
+~
+rf 0
+st 3
+an 35
+n 3504
+nde
+To the north, you see the bridge to Midgaard.
+~
+nke 0
+e 3506
+ede
+More light forest.
+~
+eke 0
+s 3507
+sde
+This path cuts through the darkness of the Miden'nir.
+~
+ske 0
+w 3570
+wde
+The Woodsman's Inn.
+~
+wke 0
+
+$room
+vn 3506
+nm The Miden'nir
+de
+You are in a dark forest. A path leads east to the foot of the
+mountains. The trees thin out to the west, and the forest grows darker to
+the south.
+~
+rf 0
+st 3
+an 35
+e 3550
+s 3509
+sde
+The forest is darker to the south.
+~
+ske 0
+w 3505
+wde
+The forest gets lighter as you go west.
+~
+wke 0
+
+$room
+vn 3507
+nm The Miden'nir
+de
+The forest is deep here and the wind blows through the trees and
+through your hair. To the north, the forest gets lighter. However, the
+southern and western paths place you even deeper in the wood.
+~
+rf 0
+st 3
+an 35
+n 3505
+nde
+The forest is lighter in this direction.
+~
+nke 0
+s 3510
+sde
+More and darker woods.
+~
+ske 0
+w 3508
+wde
+There is a small path leading west.
+~
+wke 0
+
+$room
+vn 3508
+nm On a Small Path
+de
+A path is here, leading east and south through the dark woods of
+Miden'nir. Mountains slash the scenery to the west of here.
+~
+rf 0
+st 3
+an 35
+e 3507
+ede
+Wind-swept forest.
+~
+eke 0
+s 3511
+sde
+To the south, the trail continues.
+~
+ske 0
+
+$room
+vn 3509
+nm The Miden'nir
+de
+The trees of Miden'nir are lush and green, hiding the evil that lurks
+in these woods. The trees become too thick to the west, but you may go
+north, south or travel toward the mountains that lie east of here.
+~
+rf 0
+st 3
+an 35
+n 3506
+nde
+The trees lighten up a bit this way.
+~
+nke 0
+e 3512
+ede
+Huge grey mountains lie in this direction.
+~
+eke 0
+s 3514
+sde
+The forest continues.
+~
+ske 0
+
+$room
+vn 3510
+nm A Crossroads
+de
+Here footworn paths meet leading north, south and east. The trees seem to
+be closing in on you at this point, and you can barely see the sky
+through the thick branches above your head.
+~
+rf 0
+st 3
+an 35
+n 3507
+nde
+Trees as far as the eye can see.
+~
+nke 0
+e 3514
+ede
+There is an especially dark part of the forest this way.
+~
+eke 0
+s 3516
+sde
+There is an especially dark section of forest this way.
+~
+ske 0
+
+$room
+vn 3511
+nm The Trail
+de
+You are on a north-south trail through the woods. Impassable mountains
+loom to the west, and thick undergrowth bars your way to the east.
+~
+rf 0
+st 3
+an 35
+n 3508
+nde
+The trail bends to the north.
+~
+nke 0
+s 3515
+sde
+To the south, the path re-enters the forest.
+~
+ske 0
+
+$room
+vn 3512
+nm The Miden'nir
+de
+The trees of Miden'nir are lush and green, hiding the evil that lurks
+in these woods. You can go north towards the mountains, west into the
+forest or south between the trees. The steep slopes block your way east.
+~
+rf 0
+st 3
+an 35
+n 3550
+s 3513
+sde
+A light section of forest.
+~
+ske 0
+w 3509
+wde
+The forest continues here.
+~
+wke 0
+
+$room
+vn 3513
+nm The Miden'nir
+de
+The forest is dark, and becomes even darker west.  You sense
+that there is something evil hidden in these woods.  The forest gets
+lighter to the north.  The wind kicks up as you ponder your options.
+~
+rf 0
+st 3
+an 35
+n 3512
+nde
+There is a small clearing to the north.
+~
+nke 0
+w 3514
+wde
+It gets darker and thicker this way.
+~
+wke 0
+
+$room
+vn 3514
+nm Deep Forest
+de
+It is quite dark here, forest surrounds you. With each step, the forest
+seems to close around you, and get darker and more foreboding.  It might just
+be time to head back to somewhere safe.
+~
+rf 0
+st 3
+an 35
+n 3509
+nde
+More forest.
+~
+nke 0
+e 3513
+ede
+Lighter forest and mountains in the distance.
+~
+eke 0
+s 3517
+sde
+More trees.
+~
+ske 0
+w 3510
+wde
+The forest continues.
+~
+wke 0
+
+$room
+vn 3515
+nm Light Forest
+de
+The forest is light here and you can easily pick your way through the
+trail.  To the east, the forest becomes thick and darker. South, the trail
+continues.
+~
+rf 0
+st 3
+an 35
+n 3511
+nde
+A trail leading north-south.
+~
+nke 0
+e 3516
+ede
+The trees get thicker as you go east.
+~
+eke 0
+s 3518
+sde
+More trees and some small hills.
+~
+ske 0
+
+$room
+vn 3516
+nm Muddy Ground
+de
+The ground is quite muddy here and puddles are all around. Your boots
+make a disgusting SQUISH as you walk here. You can go in any of the four
+cardinal directions from here. Hopefully, it will be drier.
+~
+rf 0
+st 11
+an 35
+n 3510
+nde
+The Miden'nir continues.
+~
+nke 0
+e 3517
+ede
+More trees.
+~
+eke 0
+s 3519
+sde
+The trees get VERY thick to the south. You can barely see...
+~
+ske 0
+w 3515
+wde
+Some light trees and daylight.
+~
+wke 0
+
+$room
+vn 3517
+nm Near the Mountains
+de
+The most prominent feature here is the mountains that lie to the east.
+You can only go north and west from here as the rocks stop all other
+movement.
+~
+rf 0
+st 3
+an 35
+n 3514
+nde
+Many trees to the north.
+~
+nke 0
+w 3516
+wde
+There is a bit of a slope downward to the west.
+~
+wke 0
+
+$room
+vn 3518
+nm The Fading Trail
+de
+The trail becomes nearly unpassable here. You can go north
+as the forest is relatively light. To the south, you can see a path.
+~
+rf 0
+st 3
+an 35
+n 3515
+nde
+You can see a trail this way.
+~
+nke 0
+s 3522
+sde
+Dark forests.
+~
+ske 0
+
+$room
+vn 3519
+nm The Dark Path
+de
+You are hemmed in by trees on either side of you. The path continues
+north and south. The undergrowth is much too thick to the west, but you can
+make your way east through the trees.
+~
+rf 0
+st 3
+an 35
+n 3516
+nde
+The forest gets lighter this way.
+~
+nke 0
+e 3520
+ede
+The forest continues.
+~
+eke 0
+s 3521
+sde
+There is a strong stench coming from this direction.
+~
+ske 0
+
+$room
+vn 3520
+nm The Dark Forest
+de
+You stomp your way through the underbrush. The dark forest of
+Miden'nir gets pretty thick here, and the branches high above your head are
+so thick that they block out all direct sunlight. While it is much too
+thick to go further east, you might be able to make your way through the
+forest to the south and west.
+~
+rf 0
+st 3
+an 35
+s 3523
+sde
+The thick forest continues.
+~
+ske 0
+w 3519
+wde
+The thick forest continues.
+~
+wke 0
+
+$room
+vn 3521
+nm Carnage
+de
+Here, you see a gruesome sight. Blood is everywhere... on the trees and
+soaked into the ground. Two carcasses lie in front of you, seeming to look
+up at you. The forest is impassible to the south, but the other directions
+look ok.
+~
+rf 1
+st 3
+an 35
+n 3519
+nde
+Darkness...
+~
+nke 0
+e 3523
+ede
+Your light does not extend that far.
+~
+eke 0
+w 3522
+wde
+More dark forest.
+~
+wke 0
+ed carcass body corpse carcasses bodies corpses
+The corpses looked as if they have been pierced by a large, jagged
+spear. The damage these people sustained is simply amazing. Worse, the
+lips on the bodies are a light shade of blue, hinting at poison in
+their systems.
+~
+
+$room
+vn 3522
+nm Deep in the Forest of Miden'nir
+de
+There is a sickening stench here. It smells of blood and death.
+To the north, you catch glimpses of daylight. To the east, you
+simply cannot see. The trees are close and stifling.
+~
+rf 0
+st 3
+an 35
+n 3518
+nde
+You see daylight and a trail to follow.
+~
+nke 0
+e 3521
+ede
+The stench seems to becoming from this direction.
+~
+eke 0
+
+$room
+vn 3523
+nm The Dark Forest
+de
+The branches above you block out all direct sunlight, making the forest
+in this area rather dark.  The forest continues east, where it meets the
+mountains. The air is still and stuffy - a stench comes from the west and an
+ugly feeling causes the hair to rise on the back of your neck!
+~
+rf 0
+st 3
+an 35
+n 3520
+nde
+It appears to get much darker that direction.
+~
+nke 0
+e 3551
+w 3521
+wde
+The sky becomes lighter in this direction.
+~
+wke 0
+
+$room
+vn 3550
+nm At The Foot of The Mountains
+de
+You find yourself at the foot of the mountains, where it is much too
+steep to continue north or east. You see the lush, green forest of
+Miden'nir to the south and west.
+~
+rf 0
+st 5
+an 35
+s 3512
+sde
+The forest of Miden'nir spreads out before you.
+~
+w 3506
+wde
+The forest of Miden'nir spreads out before you.
+~
+
+$room
+vn 3551
+nm Deep in the Forest of Miden'nir
+de
+The branches above you block out all direct sunlight, making the forest
+in this area very dark.  The forest continues west, but mountains block
+further exploration in all other directions, except south, where you notice a
+small tunnel dug into the mountainside.
+~
+rf 1
+st 3
+an 35
+s 3552
+w 3523
+
+$room
+vn 3552
+nm A Tunnel in the Mountains
+de
+The walls of this tunnel were carved out many years ago by the goblins of
+this forest.  The floor is well worn, and continues south, into the
+mountain, or back north out into the forest.
+~
+rf 9
+st 0
+an 35
+n 3551
+nde
+Outside, you see the forest of Miden'nir.
+~
+s 3553
+sde
+The tunnel continues to the south.
+~
+
+$room
+vn 3553
+nm A Tunnel in the Mountains
+de
+The tunnel gets lighter to the north, presumably leading out, while to
+the south the passage gets smaller and smaller.  A small alcove has been
+carved into the east wall.
+~
+rf 9
+st 0
+an 35
+n 3552
+nde
+The tunnel gets wider in this direction.
+~
+e 3554
+ede
+You see a small alcove.
+~
+s 3555
+sde
+The tunnel gets smaller in this direction.
+~
+
+$room
+vn 3554
+nm A Small Alcove
+de
+A small alcove has been carved out here.  There are a bunch of twigs
+and leaves thrown into a pile here, probably serving as a bed.
+~
+rf 9
+st 0
+an 35
+w 3553
+wde
+You see the main passageway.
+~
+ed twigs leaves bed bead
+The twigs and leaves have all been piled together as a makeshift bed for
+some small humanoid.
+~
+
+$room
+vn 3555
+nm A Tunnel in the Mountains
+de
+As you explore further into the mountainside, the tunnel gets smaller and
+smaller to the south.  You almost have to hunch over to make your way thru
+this area.  A small archway to the south leads into a large chamber.
+~
+rf 9
+st 0
+an 35
+n 3553
+nde
+The tunnel continues north.
+~
+s 3556
+sde
+You see a small cavern.
+~
+
+$room
+vn 3556
+nm The Goblin Headquarters
+de
+The tunnel widens into a large (well, large for goblins) cavern that
+serves as the living quarters for the goblins of Miden'nir. The bones of
+numerous woodland creatures are strewn about the room, the remnants of a
+recent meal.
+~
+rf 9
+st 0
+an 35
+n 3555
+nde
+The tunnel heads north.
+~
+
+$room
+vn 3570
+nm The Front of the Inn
+de
+You are standing on a well-worn path which opens into a clearing.
+An old, wooden building is here with smoke billowing from its
+chimney. A painted sign is visible on the porch to the west. You
+could go north or south around the building or leave this place and
+return to the forest.
+~
+rf 0
+st 3
+an 4
+n 3571
+nde
+You can go north around the inn.
+~
+nke 0
+e 3505
+ede
+Back through the trees to the Miden'nir.
+~
+eke 0
+s 3572
+sde
+You can go south around the inn.
+~
+ske 0
+w 3574
+wde
+The front door of the inn beckons.
+~
+wke 0
+ed sign
+The sign reads:
+   The Woodsman
+~
+ed credits credit author
++-------------------------------------------------+
+| This zone originally written for Copper II DIKU |
+|   by ?                                          |
+| Modification and alterations for MERCmud DIKU   |
+|   by VampLestat                        1 JAN 93 |
++-------------------------------------------------+
+~
+
+$room
+vn 3571
+nm North of the Inn
+de
+You are standing north of the inn. Things don't look much different
+from this angle. The air here is filled with the smells of smoke and
+cooking. The only way back to the front porch is south.
+~
+rf 0
+st 3
+an 4
+s 3570
+sde
+You see the front of the Inn.
+~
+
+$room
+vn 3572
+nm South of the Inn
+de
+You are standing south of the inn. You could easily go north and enter
+through the front door, or west and to the rear of the establishment. You
+hear some muffled cries from a tiny trail leading south of here.
+~
+rf 0
+st 3
+an 4
+n 3570
+nde
+This way leads to the front of the inn.
+~
+nke 0
+s 3575
+sde
+The trail heads south.
+~
+ske 0
+w 3573
+wde
+This way leads to the back of the inn.
+~
+wke 0
+
+$room
+vn 3573
+nm Behind the Inn
+de
+You now stand behind the inn. The smell here is not so pleasant, as
+the keeper and his help throw a good deal of garbage here. A couple of
+piles of rubbish lie to the west, but you will smell the worse for meddling
+there. For a cleaner way out, head east around the inn.
+~
+rf 0
+st 3
+an 4
+e 3572
+ede
+You can go around the inn this way.
+~
+eke 0
+w 3578
+wde
+Only rats and fool adventurers play in garbage.
+~
+wke 0
+
+$room
+vn 3574
+nm The Woodsman Inn
+de
+You are in the common room of the Woodsman Inn. A thin haze of smoke
+sits in the air here. The inn is often empty, as the forest has become
+overrun by goblins of late, and it is no longer safe in these parts. The
+bar is just north of here, and the Bard's Table stands in a dim corner to
+the west. If you'd rather have your own table, one is empty to the south.
+The porch is to the east.
+~
+rf 12
+st 0
+an 4
+n 3576
+nde
+The bar is here, manned by the innkeeper.
+~
+nke 0
+e 3570
+ede
+You can leave now and return to fresher air.
+~
+eke 0
+s 3579
+sde
+An empty table is a rare commodity.
+~
+ske 0
+w 3577
+wke 0
+
+$room
+vn 3575
+nm The Ambush Point
+de
+This is an overgrown foot-trail south of the inn. You can head north
+towards the inn or follow the trail west, though you would be hard pressed
+to follow it far. A number of bushes are trampled and some medium-sized
+branches have been knocked down. Obviously there has been a battle here
+rather recently.
+~
+rf 0
+st 3
+an 4
+n 3572
+nde
+The inn lies to the north.
+~
+nke 0
+w 3581
+wde
+A trail thru the woods.
+~
+wke 0
+
+$room
+vn 3576
+nm The Bar
+de
+This is where people used to come and enjoy the food, drink and
+hospitality of the innkeeper, but as of late, he only serves the few
+adventurers that manage to survive a trip thru the forest. You can leave
+south and return to the common room.
+~
+rf 8
+st 0
+an 4
+s 3574
+sde
+You may retreat south back to the common room.
+~
+ske 0
+
+$room
+vn 3577
+nm The Bard's Table
+de
+You are in a darker corner in the Inn.  A large round table with a few
+wooden chairs sits here.  There is a large stain on the table, the remnants
+of a spilled drink.
+~
+rf 1032
+st 0
+an 4
+e 3574
+ede
+You see the main floor of the Inn to the east.
+~
+eke 0
+
+$room
+vn 3578
+nm Garbage dump
+de
+You stand knee deep in garbage.  YECCH!!! It smells terrible and who knows
+what vermin live in these piles of filth ...
+~
+rf 0
+st 3
+an 4
+e 3573
+ede
+You can return to cleaner lands this way.
+~
+eke 0
+
+$room
+vn 3579
+nm A Quieter Section of the Inn
+de
+There seems to be no one in this end of the Woodsman. It's a quiet
+place to sit and lick your wounds, if you can spare a moment.
+~
+rf 8
+st 0
+an 4
+n 3574
+nde
+You see the common room.
+~
+nke 0
+
+$room
+vn 3581
+nm On the Trail of the Horsemen
+de
+The path continues east and west of here. A side trail leads south to
+the highway. You notice fresh tracks in the soft ground that show the
+horsemen fled to the west.
+~
+rf 0
+st 3
+an 4
+e 3575
+ede
+Back to ambush point.
+~
+eke 0
+s 4501
+ske 0
+w 3582
+wde
+The trail continues.
+~
+
+$room
+vn 3582
+nm On the Trail of the Horsemen
+de
+The path continues east and south.  You notice fresh tracks in
+the soft ground that show the horsemen turned, and fled south.
+~
+rf 0
+st 3
+an 4
+e 3581
+ede
+The trail continues.
+~
+eke 0
+s 3583
+sde
+The tracks lead south.
+~
+
+$room
+vn 3583
+nm On the Trail of the Horsemen
+de
+The trail of the horsemen continues west and north along this path
+through the forest. The tracks are still fresh, so they must be near.
+~
+rf 0
+st 3
+an 4
+n 3582
+nde
+The trail continues.
+~
+w 3584
+wde
+The tracks lead west.
+~
+
+$room
+vn 3584
+nm A Dead End Trail
+de
+The tracks of the horsemen end here in a confusion of hoofprints. The
+horsemen must be nearby. A narrow path continues west between the trees,
+where the branches close in overhead.
+~
+rf 0
+st 3
+an 4
+e 3583
+ede
+Back along the trail.
+~
+eke 0
+w 16600
+
+
+$native RESETS END_NATIVE_RESETS
+M 0 3500 2 3521       Load Wyvern at Carnage  * This area written for *
+E 1 594 100 16      Equip the wyvern's native tail stinger
+M 0 3500 2 3521            Wyvern at Carnage  *   Copper II by ?      *
+E 1 594 100 16      Equip the wyvern's native tail stinger
+M 0 3501 8 3512       Load Goblin in forest   * Heavy Modificatios    *
+M 0 3501 8 3512            Goblin in forest   *   by VampLestat       *
+M 0 3501 8 3509            Goblin in forest   *   for Merc Mud        *
+M 0 3501 8 3506            Goblin in forest
+M 0 3501 8 3513            Goblin in forest
+M 0 3501 8 3556            Goblin in Cavern
+M 0 3506 4 3551       Load Lieutenant at Entrance
+M 0 3506 4 3556            Lieutenant at Cavern
+M 0 3507 1 3556       Load Leader at Cavern
+M 0 3502 1 3575       Load Small Boy at Ambush
+M 0 3503 1 3576       Load Innkeeper at Bar
+M 0 3504 1 3577       Load Bard at Table
+M 0 3505 4 3584       Load Horseman at End of Trail
+G 1 2114 100          give Horseman a single gold coin
+M 0 3505 4 3584       Horseman at End of Trail
+G 1 2114 100          give Horseman a single gold coin
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+S
+END_NATIVE_SPECIALS
+

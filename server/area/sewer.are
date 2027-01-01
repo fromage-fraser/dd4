@@ -1,4 +1,4 @@
-#AREA   Diku~    Sewer~
+#AREA Diku~ Sewer~
 5 20 0 100
 
 #AREA_SPECIAL
@@ -352,8 +352,6 @@ MobWeight 100
 MobLength 305
 MobSize 2
 #0
-
-
 
 #OBJECTS
 #7190
@@ -827,8 +825,6 @@ A
 A
 2 -1
 #0
-
-
 
 #ROOMS
 #7001
@@ -4710,8 +4706,6 @@ D3
 S
 #0
 
-
-
 #RESETS
 M 0 7001 12 7041            The mean bat
 M 0 7001 12 7025            The mean bat
@@ -4844,8 +4838,6 @@ M 0 7007 3 7422         Load Evil Wanderer
 M 0 7008 4 7401         Load Homonculus
 S
 
-
-
 #SPECIALS
 M  7006 spec_poison_bite
 M  7040 spec_breath_fire_anatomical
@@ -4861,7 +4853,5 @@ M  7202 spec_cast_mage
 M  7203 spec_poison_bite
 M  7204 spec_poison_bite
 S
-
-
 
 #$

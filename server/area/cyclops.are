@@ -1,4 +1,4 @@
-#AREA   Brutus~  Cyclops Caves~
+#AREA Brutus~ Cyclops Caves~
 35 55 20 100
 
 #AREA_SPECIAL
@@ -602,7 +602,6 @@ a great problem for you to overcome.
 MobHeight 229
 MobWeight 150
 #0
-
 
 #OBJECTS
 #14001
@@ -1447,7 +1446,6 @@ A large forge dominates the room.~
 15~ 0~ 0~ 0~
 1000 0 0
 #0
-
 
 #ROOMS
 #14001
@@ -3867,7 +3865,6 @@ The river disappears into the cave mouth - its course unknown.
 S
 #0
 
-
 #RESETS
 O 1 14079 100 14053         ; A forge to The smithy's cave
 D 1 14101 3 1               ; The pantry Close West
@@ -4190,7 +4187,6 @@ G 1 14066 100
 G 1 14065 100
 S
 
-
 #SPECIALS
 M 14011 spec_assassin
 M 14012 spec_cast_adept
@@ -4205,6 +4201,5 @@ M 14033 spec_cast_mage
 M 14034 spec_cast_archmage
 M 14038 spec_thief
 S
-
 
 #$

@@ -1,4 +1,4 @@
-#AREA   Yaegar~ Deathtrap Dungeon~
+#AREA Yaegar~ Deathtrap Dungeon~
 50 75 0 100
 
 #HELPS
@@ -13,7 +13,6 @@ proved to be.
 ~
 
 0 $~
-
 
 #MOBILES
 #17700
@@ -1073,7 +1072,6 @@ MobLength 1000
 MobWeight 4000
 
 #0
-
 
 #OBJECTS
 #17700
@@ -2651,7 +2649,6 @@ A long barbed tail lies here.~
 
 #0
 
-
 #ROOMS
 #17700
 The Streets Outside the Dungeon~
@@ -2665,11 +2662,11 @@ enter before you. Then it's your turn, and you stride purposefully into the
 dungeon, taking the first few steps of what is known as "The Walk".
 ~
 0 4 1
-D0
+D 0
 ~
 gate entrance door~
 1 -1 17701
-D2
+D 2
 ~
 ~
 0 -1 31011
@@ -2680,6 +2677,7 @@ snakes, demons and witches, all screaming soundlessly or leering evilly.
 You shiver and decide not to think about what this portends...
 ~
 S
+
 #17701
 Inside the Dungeon~
 You enter into the gloomy interior, walking along a damp earth floor that
@@ -2690,16 +2688,17 @@ eerily in this stony tunnel. Tiny insects, disturbed by your light and noise,
 scurry away into many tiny cracks and holes in the walls. The
 footprints of those who entered before you can be seen on the ground.
 ~
-0 1|4|8 0
-D0
+0 13 0
+D 0
 ~
 ~
 0 -1 17702
-D2
+D 2
 ~
 gate entrance door~
 1 -1 17700
 S
+
 #17702
 A Junction~
 You have reached a junction, where you may proceed east, west or south.  A
@@ -2707,68 +2706,72 @@ white arrow on the wall opposite the southern branch points west, and judging
 by the footprints several of your opponents decided to follow its silent
 advice- three pairs head in that direction. One pair, however, heads east.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17703
-D2
+D 2
 ~
 ~
 0 -1 17701
-D3
+D 3
 ~
 ~
 0 -1 17715
 S
+
 #17703
 An Eastern Path~
 You are heading along a narrow passage that runs east away from the entrance
 junction. At this point the corridor is quite damp and dark, and you have
 to proceed slowly.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17704
-D3
+D 3
 ~
 ~
 0 -1 17702
 S
+
 #17704
 A Bend in the Passage~
 At this point the passage bends, heading north and west. The passage to the
 west is damp and dark, while to the north it grows suddenly dry, hot even.
 You can feel a sudden wave of heat from the north.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17705
-D3
+D 3
 ~
 ~
 0 -1 17703
 S
+
 #17705
 A Hot Corridor~
 Proceeding along this dry corridor, you suddenly begin to sweat profusely as
 it grows unbearably hot. You steel yourself and rush onward to minimise the
 damage you may suffer from the heat.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17706
-D2
+D 2
 ~
 ~
 0 -1 17704
 S
+
 #17706
 Outside An Iron Door~
 Further along on the western wall there is an iron door, with an iron plate
@@ -2776,50 +2779,53 @@ at chest height which can be slid aside to allow one to gaze within. From
 the north you can hear grunting and cursing, while from the south comes a
 sudden wave of intense heat.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17709
-D2
+D 2
 ~
 ~
 0 -1 17705
-D3
+D 3
 Peering through the eyehole, you see a small room which contains a deep pit.
 It doesn't look to be very interesting.
 ~
 door west iron plate~
 1 0 17707
 S
+
 #17707
 A Pit Chamber~
 The center of this chamber is dominated by a deep pit, which you barely
 avoid falling into as you enter. It has plenty of finger and toe holds,
 however, should you wish to climb into (or out of) it.
 ~
-0 1|4|8 0
-D1
+0 13 0
+D 1
 ~
 door iron~
 1 0 17706
-D5
+D 5
 ~
 ~
 0 -1 17708
 S
+
 #17708
 A Pit~
 You are in a pit, whether by design or mishap. It is a crude affair, having
 been roughly carved from the earth using small shovels, if the marks in the
 earth are any indication.
 ~
-0 1|8 0
-D4
+0 9 0
+D 4
 ~
 ~
 0 -1 17707
 S
+
 #17709
 A Sudden Corner~
 Rounding the corner here, you find yourself in a position where you can head
@@ -2827,16 +2833,17 @@ west or south. There are tracks in the dirt here, Orcish by the look of them.
 There is also a faint Orcish odor here- perhaps you'd better remain alert in
 case the horrid humanoids lair near here...?
 ~
-0 1|8 0
-D2
+0 9 0
+D 2
 ~
 ~
 0 -1 17706
-D3
+D 3
 ~
 ~
 0 -1 17710
 S
+
 #17710
 A Long Corridor~
 The humidity has returned to the air in this section of the corridor, and
@@ -2844,21 +2851,22 @@ you can once again see footprints in the dirt- heading from the east to a
 door north of here. But they don't appear to lead out again... Ominous. You
 can see nothing else of interest besides the iron door.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 A heavy iron door, unlocked.
 ~
 door iron~
 1 0 17711
-D1
+D 1
 ~
 ~
 0 -1 17709
-D3
+D 3
 ~
 ~
 0 -1 17712
 S
+
 #17711
 A Horrid Fate...~
 You stumble into a debris-strewn chamber, gagging at the stench of death.
@@ -2867,12 +2875,13 @@ is impaled on a rather lethal trap, evidently one he triggered quite
 unknowingly (well, he wouldn't do it KNOWINGLY, would he now? tsk.) while
 heading for an alcove on the far wall...
 ~
-0 1|8 0
-D2
+0 9 0
+D 2
 ~
 door iron~
 1 0 17710
 S
+
 #17712
 A Junction~
 Paths head in all four cardinal directions at this point, with footprints
@@ -2880,24 +2889,25 @@ leading back and forth each way. You cannot see or hear anything from here,
 but the passage does appear to be lit far to the north, by what you cannot
 tell...
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17721
-D1
+D 1
 ~
 ~
 0 -1 17710
-D2
+D 2
 ~
 ~
 0 -1 17713
-D3
+D 3
 ~
 ~
 0 -1 17720
 S
+
 #17713
 A Long Corridor~
 This section of the corridor is particularly cold, dark and silent, and you
@@ -2905,84 +2915,89 @@ shiver as you consider your options. The ground is too hard and shrouded in
 darkness to yield any substantial tracks. From the south you suddenly hear
 a faint grunt, either of pain or anger, you aren't sure which.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17712
-D2
+D 2
 ~
 ~
 0 -1 17714
 S
+
 #17714
 A Cave~
 The passage widens sufficiently here to form a small cave, in which you spy
 the remains of a campfire and the bones of someone's recent meal. It
 suddenly occurs to you that the occupant may not be too far away...
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17713
-D2
+D 2
 ~
 ~
 0 -1 17715
 S
+
 #17715
 A Junction in the Wet Passageway~
 The footprints are clear in the muddy ground here- two pairs head west, and
 one pair heads north along the northern branch. A vile smell wafts from the
 north, and you crinkle your nose in disgust.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17714
-D1
+D 1
 ~
 ~
 0 -1 17702
-D3
+D 3
 ~
 ~
 0 -1 17716
 S
+
 #17716
 A Western Passageway~
 You are advancing along a passage that heads west away from the entrance
 junction, skirting two sets of muddy footprints that head westward. There is
 a large bell hanging here, which looks extremely heavy (and useless).
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17715
-D3
+D 3
 ~
 ~
 0 -1 17717
 S
+
 #17717
 A Bend~
 Here you may proceed north or east. Two sets of footprints head from the east
 round this bend to the north, from where you can hear a tremendous howling
 and snarling!
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17718
-D1
+D 1
 ~
 ~
 0 -1 17716
 S
+
 #17718
 A Dimly Lit Section of Corridor~
 At this point a dim light pervades the corridor from some distant crack in
@@ -2990,48 +3005,51 @@ the ceiling, illuminating a small circular area, which seems to be serving
 as some sort of fighting ground for two angry hobgoblins, battling over
 whatever is lying on the floor.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17719
-D2
+D 2
 ~
 ~
 0 -1 17717
 S
+
 #17719
 A Corner~
 The passage bends sharply here, heading off to the south and east. You see
 that both sets of tracks that you saw to the south continue east from here-
 evidently your opponents are making good time!
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17720
-D2
+D 2
 ~
 ~
 0 -1 17718
 S
+
 #17720
 Poles~
 A series of poles have been laid across the passageway here, and you must
 step between them to continue. Gingerly you do so, avoiding touching any-
 a gut feeling tells you that that would be a very bad thing to do...
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17712
-D3
+D 3
 ~
 ~
 0 -1 17719
 S
+
 #17721
 A Large Cavern~
 You have entered a large cavern, the floor of which is much drier than that
@@ -3040,32 +3058,34 @@ oriental deity rises in the center of the room. You may climb up it, to its
 head, where you spy two large gems which depict the idol's eyes, as well as
 two large stuffed birds, which seem almost alive somehow...
 ~
-0 1|4|8 0
-D0
+0 13 0
+D 0
 ~
 ~
 0 -1 17723
-D2
+D 2
 ~
 ~
 0 -1 17712
-D4
+D 4
 ~
 ~
 0 -1 17722
 S
+
 #17722
 Atop the Idol~
 As you near the top, you notice the birds move slightly, and you ready
 yourself for what could be a mad dash for the gems. Then, suddenly, they
 come to life with an angry squawk, and you know you are in trouble.
 ~
-0 1|8 0
-D5
+0 9 0
+D 5
 ~
 ~
 0 -1 17721
 S
+
 #17723
 A North South Passage~
 This passage heads north and south, disappearing into the darkness in
@@ -3074,31 +3094,33 @@ the ancient cracked wall. Listening at it, you hear nothing. In fact the
 only noise you can hear is a constant dripping far to the south, and a faint
 humming noise from the north.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17725
-D2
+D 2
 ~
 ~
 0 -1 17721
-D3
+D 3
 ~
 door metal~
 1 -1 17724
 S
+
 #17724
 An Empty Chamber~
 This bare room has a damp, earthy odor, and the mold and moisture you have
 encountered in other parts of the dungeon is even more prevalent here.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 door metal~
 1 0 17723
 S
+
 #17725
 The Passage Continues~
 The passage continues without event, running to the north and south as far
@@ -3106,15 +3128,16 @@ as you can see with your limited light source. There are at least two pairs
 of footprints in the dirt that covers the floor.
 ~
 0 0 0
-D0
+D 0
 ~
 ~
 0 -1 17726
-D2
+D 2
 ~
 ~
 0 -1 17723
 S
+
 #17726
 The Passage Continues~
 The passage continues without event, running to the north and south as far
@@ -3124,20 +3147,21 @@ of footprints in the dirt that covers the floor.
 From behind a door to the east you can hear a faint humming sound, as of
 bees, or other insects.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17729
-D1
+D 1
 ~
 door~
 1 0 17727
-D2
+D 2
 ~
 ~
 0 -1 17725
 S
+
 #17727
 A Chamber~
 This chamber is dominated by a large circular pit, which you could climb
@@ -3146,50 +3170,53 @@ about expectantly, looking for its source. You may wish you didn't find it.
 You see something moving about down in the pit, a squirming, wriggling mass
 of... something.
 ~
-0 1|8 0
-D3
+0 9 0
+D 3
 ~
 door~
 1 0 17726
-D5
+D 5
 Your torchlight does not penetrate deep enough into the darkness to be sure,
 but it looks like worms or grubs crawling around down there.
 ~
 pit~
 0 -1 17728
 S
+
 #17728
 A Breeding Pit~
 Some sort of giant insect, a fly or mosquito, has chosen to raise its many
 offspring in this damp, warm pit. Larvae crawl about all around you, their
 disgusting slimy ichor and stench making you feel rather nauseous.
 ~
-0 1|8|1048576 0
-D4
+0 1048585 0
+D 4
 ~
 ~
 0 -1 17727
 S
+
 #17729
 A Junction~
 At this point, there are three passages to the east, south and west, all
 stretching away into the dimness. From the west you can hear what sounds like
 rock being crushed, while to the south you can hear a faint humming.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17733
-D2
+D 2
 ~
 ~
 0 -1 17726
-D3
+D 3
 ~
 ~
 0 -1 17730
 S
+
 #17730
 Rock Grubs!~
 At this point, a massive rock grub has burst through the north wall,
@@ -3197,20 +3224,21 @@ collapsing the old stone sufficiently to allow it to enter the corridor from
 its tunnel. Slime-covered rocks and other debris litter the corridor. You
 may proceed east or west, or venture into its tunnel to the north...
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17731
-D1
+D 1
 ~
 ~
 0 -1 17729
-D3
+D 3
 ~
 ~
 0 -1 17732
 S
+
 #17731
 A Dead End~
 The tunnel ends after a short distance in a cave-in, and you see the bloated
@@ -3218,36 +3246,38 @@ corpse of a rock grub half-buried under the rubble. Evidently the rock grubs
 are not qualified excavators... But perhaps there is still another one
 around...?
 ~
-0 1|8 0
-D2
+0 9 0
+D 2
 ~
 ~
 0 -1 17730
 S
+
 #17732
 A Dead End~
 The passage ends at a sudden dead end, a newly-constructed brick wall barring
 further passage onwards. However, there may still be something of interest
 lying about...
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17730
 S
+
 #17733
 A Deep, Dark Pit~
 You have reached a point where a large pit gapes in the middle of the
 corridor. It is rather narrow, however, and you could easily jump across it,
 and continue east.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17734
-D3
+D 3
 ~
 ~
 0 -1 17729
@@ -3256,41 +3286,44 @@ pit~
 You are too scared to look down.
 ~
 S
+
 #17734
 A Turn~
 The passage turns at this point, heading north and west as far as you can
 see. A large pit looms to the west, while to the north you see a couple of
 doors on the western wall.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17735
-D3
+D 3
 ~
 ~
 0 -1 17733
 S
+
 #17735
 A North-South Passage~
 At this point there is a wooden door set in the west wall. No noise can be
 heard from whatever lurks within. The path continues north and south.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17737
-D2
+D 2
 ~
 ~
 0 -1 17734
-D3
+D 3
 ~
 door wooden~
 1 0 17736
 S
+
 #17736
 A...Museum~
 This room is littered with a variety of stone statues, depicting all types of
@@ -3300,12 +3333,13 @@ these replicas. The room is currently empty, the trialmaster who works here
 being called away on other business (lunch), and you think maybe it would
 be best if you were not present upon his return...
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 door wooden~
 1 0 17735
 S
+
 #17737
 A North-South Passage~
 At this point there is a wooden door set in the west wall. No noise can be
@@ -3313,20 +3347,21 @@ heard from whatever lurks within. A large "X" has been scrawled upon it in
 blood. The path continues north and south, though the path northward looks
 rather suspicious and barren...
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17738
-D2
+D 2
 ~
 ~
 0 -1 17735
-D3
+D 3
 ~
 door wooden~
 1 0 17740
 S
+
 #17738
 North~
 Ok. So you decided to head up here anyway. Well you proceed for several
@@ -3336,16 +3371,17 @@ from the north that grows steadily louder, and you think you can see something
 large and solid moving down the passageway toward you. Perhaps you'd better
 turn back...
 ~
-0 1|8|8192 0
-D0
+0 8201 0
+D 0
 ~
 ~
 0 -1 17739
-D2
+D 2
 ~
 ~
 0 -1 17737
 S
+
 #17739
 BOULDER DASH!~
 Ack! Haven't you seen Indiana Jones? You have just run smack into a huge
@@ -3354,8 +3390,9 @@ continuing down the corridor. You lay in its wake for a few minutes, very
 badly injured, before realizing you are too hurt to continue, and you will
 have to recall. Next time, be more careful, hmmm?
 ~
-0 1|4|8 0
+0 13 0
 S
+
 #17740
 A Chamber... Or a Crypt~
 This dark chamber is devoid of any items of interest, save for an alcove
@@ -3366,17 +3403,18 @@ A sudden crash from outside that sounds very much like a large boulder
 connecting with solid stone can suddenly be heard, and without even testing
 you get the feeling your eastern exit has been blocked...
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 door wooden~
 1 0 17737
-D3
+D 3
 The alcove is surrounded by what looks like a large crop of mushrooms.
 ~
 alcove~
 0 -1 17741
 S
+
 #17741
 The Alcove~
 You proceed down a short flight of steps into a rubbish-strewn cellar, and
@@ -3384,15 +3422,16 @@ on top of the rubbish grows a large crop of mushrooms. An archway on the
 opposite wall allows one to proceed west into a crystal-lit tunnel.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 17740
-D3
+D 3
 ~
 ~
 0 -1 17742
 S
+
 #17742
 The Tunnel~
 The tunnel ends here at a set of stone steps leading up to a trapdoor, from
@@ -3402,17 +3441,18 @@ brightly lit room instead of a gloomy dungeon, even though you may have to
 share it with aggressive humanoids.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 17741
-D4
+D 4
 Through the cracks you can see two Goblins sharpening and cleaning their
 weapons, chatting about girls, drinking and the tough trialmasters as they do.
 ~
 trapdoor trap door~
 1 0 17743
 S
+
 #17743
 The Guard Room~
 You emerge into a brightly-lit, sparsely furnished guard room. There are
@@ -3422,59 +3462,62 @@ surprisingly good order for Goblin quarters.
 Doors lead to the north and west, as well as back down.
 ~
 0 8 0
-D0
+D 0
 ~
 door passage~
 1 0 17745
-D3
+D 3
 ~
 door tunnel~
 1 0 17744
-D5
+D 5
 ~
 trapdoor trap~
 1 0 17742
 S
+
 #17744
 Another Tunnel~
 A rough-hewn tunnel runs east and west. The guard room lies behind the
 door to the east. To the west the tunnel bends north. There's a wooden
 door in the north wall here, too.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 door wooden~
 1 0 17747
-D1
+D 1
 ~
 door guardroom~
 1 0 17743
-D3
+D 3
 ~
 ~
 0 -1 17748
 S
+
 #17745
 An Ascending Tunnel~
 This passage heads steadily uphill to the north at a slight angle, before
 evening out near a door on the east wall, to which a hand has been nailed.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17749
-D1
+D 1
 The hand is human.
 ~
 door hand~
 1 0 17746
-D2
+D 2
 ~
 door guardroom~
 1 0 17743
 S
+
 #17746
 A Jail Cell~
 You have entered one of the Trialmasters' punishment cells. A man with one
@@ -3482,24 +3525,26 @@ hand missing has been chained to the far wall. You feel anger at their
 cruelty, but don't know if you want to get involved. Perhaps the prisoner
 may be able to tell you something useful, though?
 ~
-0 1|8 0
-D3
+0 9 0
+D 3
 ~
 door~
 1 0 17745
 S
+
 #17747
 A Game~
 You have entered a room containing several items of interest, which you
 may explore at leisure. You see what was once apparently a crossbow trap
 of some sort, though your entry doesn't seem to trigger it...
 ~
-0 1|8 0
-D2
+0 9 0
+D 2
 ~
 door wooden~
 1 0 17744
 S
+
 #17748
 A Gallery~
 At the bend, you gaze northward into what appears to be a gallery of mirrors,
@@ -3507,36 +3552,38 @@ while to the east lies damp, dark tunnel. There appears to be someone or
 something moving about to the north, and you suddenly feel rather uneasy.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 -1 17752
-D1
+D 1
 ~
 ~
 0 -1 17744
 S
+
 #17749
 A Pipe~
 You reach a bend in the passage, with passages heading south down a slope to
 a door, and west to a junction. To the east gapes the entrance to a
 smelly, slimy sewerage pipe, which you can enter if you wish *shudder*.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 Looks bad, smells bad.
 ~
 pipe~
 0 -1 17750
-D2
+D 2
 ~
 ~
 0 -1 17745
-D3
+D 3
 ~
 ~
 0 -1 17754
 S
+
 #17750
 Inside the Pipe~
 This slimy affair is barely more than a meter in diameter, and you are forced
@@ -3547,16 +3594,17 @@ purchase on the slimy walls to slow your descent and you would most certainly
 plummet far down into the murky depths. So NOW WOULD BE A GOOD TIME TO HEAD
 BACK!
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17751
-D3
+D 3
 ~
 ~
 0 -1 17749
 S
+
 #17751
 A Slimy Death~
 You ignore all your instincts and proceed deeper into the pipe. Suddenly, you
@@ -3566,8 +3614,9 @@ meters. You plummet screaming into the depths, and land with a soft squelch
 in a lake of sewerage. Dying, exhausted and filthy, you have no option but
 to be grateful you are still alive and recall.
 ~
-0 1|4|8 0
+0 13 0
 S
+
 #17752
 A Gallery~
 You are walking along a long corridor lined with hundreds of mirrors. The
@@ -3579,51 +3628,54 @@ really begin to realize you could be in serious trouble.
 A staircase fashioned of skulls allows one to proceed upward from this place.
 ~
 0 8 0
-D2
+D 2
 ~
 ~
 0 -1 17748
-D4
+D 4
 Like I said, totally composed of skulls.
 ~
 staircase~
 0 -1 17753
 S
+
 #17753
 A Bend~
 The passage turns east towards a junction. A staircase leads down
 to the mirrored gallery.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17754
-D5
+D 5
 ~
 ~
 0 -1 17752
 S
+
 #17754
 A Battle~
 Bloodstained walls and floors indicate that a battle took place only recently
 at this junction. Evidently some of your competitors have also made it this
 far. The passage to the north seems to be the one to take from here.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17755
-D1
+D 1
 ~
 ~
 0 -1 17749
-D3
+D 3
 ~
 ~
 0 -1 17753
 S
+
 #17755
 A Junction~
 You have reached a T-junction, with passages heading east, south and west.
@@ -3631,31 +3683,33 @@ The north wall is heavily decorated with gruesome murals depicting screaming
 humans being chased by foul demons. You shudder and decide which way to
 go.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17756
-D2
+D 2
 ~
 ~
 0 -1 17754
-D3
+D 3
 ~
 ~
 0 -1 17757
 S
+
 #17756
 A Dead End~
 A dead end with nothing to recommend it. Perhaps there IS something of
 interest left lying around, though...
 ~
-0 1|8 0
-D3
+0 9 0
+D 3
 ~
 ~
 0 -1 17755
 S
+
 #17757
 A Chasm~
 The passage ends at the lip of a narrow ravine here. You may proceed down
@@ -3663,20 +3717,21 @@ into the ravine, or back east. Suddenly, you hear voices from the west,
 across the ravine, and see crowds of cheering people, hailing you and telling
 you that you have made it through, and to come out and celebrate.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17755
-D3
+D 3
 ~
 ~
 0 -1 17758
-D5
+D 5
 ~
 ~
 0 -1 17759
 S
+
 #17758
 The End~
 With great joy, you leap across and run into the crowd, rejoicing in your
@@ -3686,68 +3741,73 @@ that you are locked in a small room littered with the bodies of those fooled
 before you. Cursing, you realize that you have been tricked by the Baron,
 and will have to recall and try again...
 ~
-0 1|4|8 0
+0 13 0
 S
+
 #17759
 A Ravine~
 You are standing at the bottom of a ravine. The only way onward from here
 is north- the climb back up is too arduous for someone of your limited
 mountaineering skills.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17760
 S
+
 #17760
 A Bend~
 You proceed along the tunnel to a sharp bend, where you can proceed east or
 south. You hear footsteps, grunting and heavy breathing coming from the east,
 and your nose detects the unmistakable odor of trolls.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17761
-D2
+D 2
 ~
 ~
 0 -1 17759
 S
+
 #17761
 Trolls n' Stuff~
 You stumble right into the lair of a rather large and angry troll. It has
 just discovered the corpse of one of its fellows, slain by one of yours,
 and it is in a rage!
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17762
-D3
+D 3
 ~
 ~
 0 -1 17760
 S
+
 #17762
 A Cavern~
 You enter a dimly-lit cavern, illuminated by the phosphorescent glow of some
 subterranean mold that can be seen between the many stalagmites and
 stalactites that grow here. There is a large oak door to the east of here.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 door oak~
 1 0 17763
-D3
+D 3
 ~
 ~
 0 -1 17761
 S
+
 #17763
 A Testing Chamber~
 You've entered a testing chamber, but the Trialmaster is nowhere to be
@@ -3755,15 +3815,16 @@ seen. The oak door leads back west to the cavern. A passage continues
 north.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 -1 17764
-D3
+D 3
 ~
 door oak~
 1 0 17762
 S
+
 #17764
 The Central Area~
 There are three doors and a southern passage leading from this room. There is
@@ -3771,25 +3832,26 @@ also an empty snake basket in the center of this room- where is its
 occupant...?
 ~
 0 8 0
-D0
+D 0
 ~
 gate trial~
 1 17826 17767
-D1
+D 1
 This door has "NO CROP IS" written upon it.
 ~
 door east~
 1 0 17766
-D2
+D 2
 ~
 ~
 0 -1 17763
-D3
+D 3
 This door has "RUIN MOAT" written upon it.
 ~
 door west~
 1 0 17765
 S
+
 #17765
 A Bloodstained Arena~
 The floor of this place is covered in bloodstained sand. You can smell the
@@ -3797,11 +3859,12 @@ scent of death, heavy on the air, and wonder if any or all of your
 competitors have met their ends here.
 ~
 0 8 0
-D1
+D 1
 ~
 door~
 1 -1 17764
 S
+
 #17766
 A Bloodstained Arena~
 The floor of this place is covered in bloodstained sand. You can smell the
@@ -3809,11 +3872,12 @@ scent of death, heavy on the air, and wonder if any or all of your
 competitors have met their ends here.
 ~
 0 8 0
-D3
+D 3
 ~
 door~
 1 -1 17764
 S
+
 #17767
 The Final Test~
 Here, there is a small but securely locked door leading back into the
@@ -3822,15 +3886,16 @@ give it to you in exchange for a gold coin, but would much rather have a
 good fight over it.
 ~
 0 8 0
-D0
+D 0
 ~
 door dungeon~
 1 17827 17768
-D2
+D 2
 ~
 door arena~
 1 17826 17764
 S
+
 #17768
 A Divided Tunnel~
 Paths run to the north and west from this point. Passage southward is blocked
@@ -3838,66 +3903,70 @@ by a door that cannot be opened from this side.
 
 You hear a faint buzzing coming from the west.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17775
-D3
+D 3
 ~
 ~
 0 -1 17769
 S
+
 #17769
 A Glass Door~
 You pass a glass door set in the north wall here. Looking through it, you
 see a swarm of nasty insects circling round a bejewelled crown that is resting
 in the center of the room. It looks very valuable.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 You see that the crown is totally encrusted with gems. The catch is how to
 get it out without being overwhelmed by the swarm...
 ~
 glass door crown~
 1 0 17770
-D1
+D 1
 ~
 ~
 0 -1 17768
-D3
+D 3
 ~
 ~
 0 -1 17771
 S
+
 #17770
 Insects~
 You are surrounded by thousands of biting, stinging insects of all
 descriptions. You curse and swat as you are constantly stung and more than
 once you have to remove insects from your hair and mouth.
 ~
-0 1|8 0
-D2
+0 9 0
+D 2
 ~
 door glass panel~
 1 0 17769
 S
+
 #17771
 A Long Passageway~
 You are travelling along a narrow passage, the walls of which are lined with
 deep cracks. You hear slow, shuffling footsteps approaching, and prepare to
 see who or what is coming.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17769
-D3
+D 3
 ~
 ~
 0 -1 17772
 S
+
 #17772
 A Junction~
 From this point you may head north, east or west. A faint buzzing is barely
@@ -3906,68 +3975,72 @@ water. To the west, you see a bend in the corridor, with a door on the west
 wall of the bend. You fancy you can hear cries for help emanating from this
 direction...
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17773
-D1
+D 1
 ~
 ~
 0 -1 17771
-D3
+D 3
 ~
 ~
 0 -1 17785
 S
+
 #17773
 A Pit Stop~
 At this point in the passage, a rather ugly chair has been placed in a
 recess. Deeply suspicious of everything in this place by now, you consider
 what you should do.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17774
-D2
+D 2
 ~
 ~
 0 -1 17772
 S
+
 #17774
 A Deep Pool~
 The passage heads down a small slope toward a deep, still pool. You may
 enter the pool if you wish, or you may head back up to the chair.
 ~
-0 1|8 0
-D2
+0 9 0
+D 2
 ~
 ~
 0 -1 17773
-D5
+D 5
 It appears safe enough.
 ~
 pool~
 0 -1 17796
 S
+
 #17775
 A Cobwebby Passage~
 You proceed along a section of corridor that is enshrouded in spider webs.
 As you cut and tear your way through them, you find yourself fervently
 hoping that you don't run into whatever made them...
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17776
-D2
+D 2
 ~
 ~
 0 -1 17768
 S
+
 #17776
 Two Doors...Or is it..~
 You enter a chamber with doors on the east and west walls. You can hear
@@ -3975,100 +4048,106 @@ nothing from behind the east door, but as you go to check the west door,
 you suddenly see, or think you see, it *move* somehow, and you instinctively
 draw your weapon.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 door~
 1 0 17777
-D2
+D 2
 ~
 ~
 0 -1 17775
 S
+
 #17777
 A Bend~
 You come to yet another of the many bends in the corridor in this place. To
 the north, you can see what looks like two fountains, while to the west the
 passage ends in a door.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17778
-D3
+D 3
 ~
 door~
 1 0 17776
 S
+
 #17778
 Fountain Room~
 This room contains two fountains, one on the east wall and one on the west,
 each of which is filled with clear fresh drinking water. Wondering what the
 dungeon has in store for you now, you cautiously approach.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17779
-D2
+D 2
 ~
 ~
 0 -1 17777
 S
+
 #17779
 Slime...~
 The walls of this section of corridor are covered in acidic green slime.
 Being in here even for a few seconds, you can feel it beginning to eat away
 at your clothes and skin. You exclaim in pain and hurry onwards.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17780
-D2
+D 2
 ~
 ~
 0 -1 17778
 S
+
 #17780
 More Slime...~
 The walls of this section of corridor are covered in acidic green slime.
 Being in here even for a few seconds, you can feel it beginning to eat away
 at your clothes and skin. You exclaim in pain and hurry onwards.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17781
-D2
+D 2
 ~
 ~
 0 -1 17779
 S
+
 #17781
 A Side Passage~
 At this point a narrow passage branches off this one, forming a junction
 where you may head north, west or south. There is a potent odor emanating
 from the south, while you can hear a crackling sound from the west.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17783
-D2
+D 2
 ~
 ~
 0 -1 17780
-D3
+D 3
 ~
 ~
 0 -1 17782
 S
+
 #17782
 An Energy Field~
 The corridor at this point is suffused with a barely visible energy field,
@@ -4076,11 +4155,12 @@ crackling and humming as it sparks about here. You hesitate before continuing,
 until you find that the field actually blocks the passage onward.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 17781
 S
+
 #17783
 The End of the Corridor~
 At this point any further passage forward is impossible. The north wall
@@ -4089,18 +4169,19 @@ enter if you wish. To the west, a set of ornate double doors stand partially
 open, and you think that you may be able to see what's inside if you look
 through the crack.
 ~
-0 1|8 0
-D2
+0 9 0
+D 2
 ~
 ~
 0 -1 17781
-D3
+D 3
 You see a dead warrior with his hand outstretched, clasping a huge diamond.
 The room appears deserted otherwise.
 ~
 door room west double ornate~
 1 0 17784
 S
+
 #17784
 The Story Falls Flat~
 As you enter, the door slams behind you, but you do not notice- your
@@ -4111,8 +4192,9 @@ descending upon you. With despair, you realize that your only option is to
 recall and try again, or be crushed to death by one of the Baron's favorite
 traps.
 ~
-0 1|4|8 0
+0 13 0
 S
+
 #17785
 Another Bend, Another Mob~
 I'm sick of writing it and you're sick of reading it. Yes, it's another
@@ -4120,22 +4202,23 @@ BEND. You can head north or east. You can hear someone crying for help
 from a door to the west. It is standing slightly ajar, allowing you to
 peek in if you wish.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17788
-D1
+D 1
 ~
 ~
 0 -1 17772
-D3
+D 3
 Peeking in, you see a cage covered with a heavy drape, and the cries are
 coming from behind this. Hmmm...
 ~
 door ajar west help whatever~
 1 0 17786
 S
+
 #17786
 A Strange Sight~
 Upon entering the room, you see a cage covered with a heavy drape. There is
@@ -4143,30 +4226,32 @@ a rope with which you can pull the drape back and thus enter the cage. The
 voice is crying louder now, as if the occupant knows you are here, crying
 for release.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 passage~
 1 0 17785
-D3
+D 3
 The drape is quite heavy and dirty. There are several holes in it around
 head height, as if tiny animals had been biting at it.
 ~
 drape cage west door~
 1 0 17787
 S
+
 #17787
 Inside the Cage~
 Oops. Upon entering the cage, you quickly notice that it was never in fact
 locked. Indeed, it is starting to look more and more like a trap. You ready
 your weapons and prepare to deal with whatever is lurking in here.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 drape cage door~
 1 0 17786
 S
+
 #17788
 Old Tunnels, New Tunnels~
 You may at this point head north or south along a long, narrow tunnel, or
@@ -4174,36 +4259,38 @@ west along a short one that ends in a bend to the north. You can see a door
 on the east wall to the north, and one on the west wall, at a bend to the
 east in the southern tunnel. From this end you can hear cries for help.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17791
-D2
+D 2
 ~
 ~
 0 -1 17785
-D3
+D 3
 ~
 ~
 0 -1 17789
 S
+
 #17789
 A Mysterious Corner~
 Rounding the bend here, you can hear high-pitched whispering and sniggering
 coming from the north. Wondering what sort of subterfuge or skullduggery is
 being perpetrated, you hesitate before continuing.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17790
-D1
+D 1
 ~
 ~
 0 -1 17788
 S
+
 #17790
 A Jolly Sight~
 You emerge into a long tunnel and suddenly find yourself overwhelmed by
@@ -4212,38 +4299,40 @@ underneath you. You feel hands groping at your possessions, and start to
 angrily force your way through. Perhaps a bit more of a physical deterrent
 is needed to be rid of these noisome pests, say, a sword to their heads?:)
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17794
-D2
+D 2
 ~
 ~
 0 -1 17789
 S
+
 #17791
 A Curtain~
 At this point, a brown velvet curtain hangs over an archway on the eastern
 wall. You cannot hear anything from behind it, though you may be able to
 peek through before you enter.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17795
-D1
+D 1
 You peek through and see a tightrope stretched across a deep chasm, and on
 the other side rests a magnificent winged helm.
 ~
 drape east door arch archway curtain~
 1 0 17792
-D2
+D 2
 ~
 ~
 0 -1 17788
 S
+
 #17792
 A Chasm~
 You step out onto a tightrope, almost losing your balance in surprise. It
@@ -4251,86 +4340,92 @@ stretches across a small chasm to a helm stuck on a pole on the far side.
 A few short steps will take you across to fetch it, should you wish.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 17793
-D3
+D 3
 ~
 drape arch archway door west curtain~
 1 0 17791
 S
+
 #17793
 The Far Side~
 You make it across without mishap, and can now grab the helm and be off.
 ~
 0 8 0
-D3
+D 3
 ~
 ~
 0 -1 17792
 S
+
 #17794
 A Corner~
 Here the passage turns, heading east toward a large chute, and south. To
 the south you can hear high-pitched whispering and sniggering, and it makes
 you feel both amused and uneasy.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17795
-D2
+D 2
 ~
 ~
 0 -1 17790
 S
+
 #17795
 A Chute~
 There is little of interest at this bend save for a chute, from which a
 horrid smell emanates. You CAN enter it if you so desire...
 ~
-0 1|8 0
-D2
+0 9 0
+D 2
 ~
 ~
 0 -1 17791
-D3
+D 3
 ~
 ~
 0 -1 17794
 S
+
 #17796
 In the Pool~
 You are swimming along a narrow underwater passage. A strong current suddenly
 grabs you and drags you forward!
 ~
-0 1|4|8|32768 6
-D0
+0 32781 6
+D 0
 ~
 ~
 0 -1 17797
-D4
+D 4
 ~
 ~
 0 -1 17774
 S
+
 #17797
 The Other Side~
 The current carries you under a wall and into another area. Up above you can
 see the surface, and you strike out for it.
 ~
-0 1|4|8 6
-D2
+0 13 6
+D 2
 ~
 ~
 0 -1 17796
-D4
+D 4
 ~
 ~
 0 -1 17798
 S
+
 #17798
 A New Corridor~
 You crawl from the pool onto a small stone ledge, and examine your immediate
@@ -4338,12 +4433,12 @@ surroundings. A long passageway stretches away to the north, as far as you
 can see, while to your immediate west there is a door, which is slightly
 ajar. You can hear sounds of a struggle coming from here.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17800
-D3
+D 3
 Peering through, you see a nubile female elf in the crushing grip of a huge
 Boa Constrictor. You recognize the girl as one of your competitors, and you
 pause to wonder if it would be prudent to save her or not...
@@ -4351,66 +4446,71 @@ pause to wonder if it would be prudent to save her or not...
 door ajar west~
 1 0 17799
 S
+
 #17799
 Snake Bowl~
 You enter the room and see a young elven thief rolling about, attempting to
 free herself of the crushing embrace of just about the biggest Boa anyone's
 ever seen. Neither of them has noticed your entry.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 door~
 1 0 17798
 S
+
 #17800
 A Long Corridor~
 You continue along this north-south corridor. It is rather plain and
 featureless, though you do see something interesting on the floor here...
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17801
-D2
+D 2
 ~
 ~
 0 -1 17798
 S
+
 #17801
 A Long Corridor~
 At this point, there is a wooden door set in the west wall. Listening at it,
 you hear nothing, not unusual in this place as you have already seen. You
 can hear what sounds like chanting coming from the north, though.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17803
-D2
+D 2
 ~
 ~
 0 -1 17800
-D3
+D 3
 You see nothing unusual. The handle turns easily.
 ~
 door west~
 1 0 17802
 S
+
 #17802
 A Treasure Room~
 A large wooden chest bound with iron sits on a stone base across the room.
 Your excitement fades as you spot the footprints leading to and from it
 in the dust. Still, it might be worth a look.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 door wooden~
 1 0 17801
 S
+
 #17803
 A Huge Cavern~
 The passage ends in a huge cavern, which is filled with a small tribe of
@@ -4419,15 +4519,16 @@ and don't seem to notice you. On the far side you see a bridge spanning a
 dark, deep river.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 -1 17804
-D2
+D 2
 ~
 ~
 0 -1 17801
 S
+
 #17804
 On the Bridge~
 This bridge spans a rather sinister-looking black river full of strange
@@ -4435,61 +4536,65 @@ fish, and you are glad you don't need to go in there. In front of you is a
 large iron door, which is securely locked. Hope you have the key...
 ~
 0 8 0
-D0
+D 0
 The door is quite strong and beyond your means to bash down or pick.
 ~
 iron door~
 1 17746 17805
-D2
+D 2
 ~
 ~
 0 -1 17803
 S
+
 #17805
 The Other Side~
 You slip through the door and find yourself in a short passage that runs
 north to a junction. You proceed.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17806
-D2
+D 2
 ~
 iron door~
 1 17746 17804
 S
+
 #17806
 A Junction~
 The side passages to the east and west go nowhere. You can head south to
 the iron door or north towards a bend. A voice calls from the north.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 ~
 0 -1 17807
-D2
+D 2
 ~
 ~
 0 -1 17805
 S
+
 #17807
 A Bend~
 The passage bends sharply to the east here. An old man crouched near a basket
 is visible there, while to the south you can see a junction.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17808
-D2
+D 2
 ~
 ~
 0 -1 17806
 S
+
 #17808
 The Only Way is Up~
 Here, an elderly man is selling people rides in his basket, taking them
@@ -4498,37 +4603,39 @@ He asks you not to kill him, for then you won't know the secret. Alternatively
 you can continue east or west.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 17809
-D3
+D 3
 ~
 ~
 0 -1 17807
-D4
+D 4
 The basket is affixed to a pulley which is pulled by someone quite strong
 up above.
 ~
 up basket~
 1 17829 17811
 S
+
 #17809
 Continuing East~
 You head east along a passage toward what looks like some sort of electrical
 field, though it only seems to stop people coming from the east to here,
 and you find you can pass through it without harm should you wish.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17782
-D3
+D 3
 ~
 ~
 0 -1 17808
 S
+
 #17810
 A Marble Hall~
 You enter a spacious marble hall, lined with elegant Doric columns that
@@ -4537,11 +4644,12 @@ from here save for a small chute in the far wall. However, you may not be
 here alone...
 ~
 0 8 0
-D2
+D 2
 ~
 ~
 0 -1 17816
 S
+
 #17811
 Ivy's Room~
 This room serves as the quarters of Poison Ivy, the brawn in the partnership
@@ -4549,16 +4657,17 @@ with the man downstairs. She hardly ever gets paid anything, and she seems
 awful upset about it...
 ~
 0 8 0
-D1
+D 1
 From behind the door you can hear barking...
 ~
 door~
 1 0 17812
-D5
+D 5
 ~
 basket~
 1 17829 17808
 S
+
 #17812
 The Corridor Ends~
 You find the corridor ends here in a flight of steps leading down. Something
@@ -4566,64 +4675,68 @@ large and hungry, probably rabid too, is down there. It is barking and
 howling, as if it has caught your scent and is anticipating the upcoming
 feast...
 ~
-0 1|8 0
-D3
+0 9 0
+D 3
 ~
 door~
 1 0 17811
-D5
+D 5
 ~
 ~
 0 -1 17813
 S
+
 #17813
 Dog Kennels~
 Here two large savage guard dogs are quartered by the Trialmasters to help
 track down runaway slaves. They haven't been used for quite some time, and
 are restless and hungry. Unfortunately for you.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 17814
-D4
+D 4
 ~
 ~
 0 -1 17812
 S
+
 #17814
 A-roarin'~
 The passage you are in turns suddenly northward, where it ends at a wooden
 door. From behind the door comes the most godawful roaring you have ever
 heard. Whatever lives behind there is big, bad and ANGRY!
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 door wooden~
 1 0 17815
-D3
+D 3
 ~
 ~
 0 -1 17813
 S
+
 #17815
 The Pit Fiend's Lair~
 You have stumbled into the lair of the Pit Fiend, a ten-metre green-skinned
 T-Rex with sharp enough teeth to crush rock and steel. It has seen you, and
 has decided to take out its frustration at its captivity on you.
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 door hall~
 1 0 17816
-D2
+D 2
 ~
 door passage~
 1 0 17814
 S
+
 #17816
 A Red Line~
 At this point, a large sign has been erected near a dotted red line on the
@@ -4638,15 +4751,16 @@ and below that-
 Looks like you better get rid of your weapons if you want your prize.
 ~
 0 8 0
-D0
+D 0
 ~
 ~
 0 -1 17810
-D2
+D 2
 ~
 door~
 1 0 17815
 S
+
 #17817
 The Pool of Slime~
 You emerge from the chute in a pool of fetid slime, in which lives quite
@@ -4654,12 +4768,13 @@ possibly the most repulsive creature you have ever seen. Unless you were
 extremely lucky and landed here just after someone else did it in. If you
 aren't lucky, you are going to have a heck of a fight on your hands!
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 door~
 1 0 17818
 S
+
 #17818
 A Marble Hall~
 You enter a spacious marble hall, lined with elegant Doric columns that
@@ -4668,15 +4783,16 @@ wall, leading (hopefully) to the exit! However, you may not be in here
 alone...
 ~
 0 8 0
-D0
+D 0
 ~
 gate iron~
 1 0 17819
-D2
+D 2
 ~
 door south~
 1 -1 17817
 S
+
 #17819
 The End is Nigh~
 You have reached the final chamber of the Dungeon! Congratulations. Few
@@ -4688,43 +4804,46 @@ If you don't have the right items needed to finish, you will have to recall
 and start again.
 ~
 0 8 0
-D0
+D 0
 ~
 door first~
 1 17720 17820
-D2
+D 2
 ~
 door iron~
 1 0 17818
 S
+
 #17820
 The Next Door~
 Well Done! You had the Emerald! Now, try the next door...
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 door second~
 1 17747 17821
-D2
+D 2
 ~
 door first~
 1 17720 17819
 S
+
 #17821
 The Final Door~
 Well Done! You had the Emerald and the Sapphire! Now, try the last door...
 ~
-0 1|8 0
-D0
+0 9 0
+D 0
 ~
 door final~
 1 17808 17822
-D2
+D 2
 ~
 door second~
 1 17747 17820
 S
+
 #17822
 The Exit!~
 Fabulous! You opened all three! You emerge into bright sunlight, and a crowd
@@ -4736,7 +4855,6 @@ proclaimed the conqueror of Deathtrap Dungeon!
 0 4 2
 S
 #0
-
 
 #RESETS
 D 1 17701 2 2
@@ -5061,11 +5179,9 @@ O 1 17831 1 17795
 O 1 17831 1 17810
 S
 
-
 #SHOPS
 17718 0 0 0 0 0 120 80 0 23
 0
-
 
 #SPECIALS
 M 17712 none
@@ -5089,6 +5205,5 @@ M  17742 spec_cast_judge                a giant spore ball
 M  17746 spec_fido                      a rock grub
 M  17749 spec_fido                      a pit fiend
 S
-
 
 #$

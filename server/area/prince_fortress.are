@@ -1,4 +1,4 @@
-#AREA   Hestia~ Prince's Fortress~
+#AREA Hestia~ Prince's Fortress~
 20 40 15 100
 
 #MOBILES
@@ -680,7 +680,6 @@ before you attack him.
 8 8 1
 < human~ common~
 #0
-
 
 #OBJECTS
 #29800
@@ -3775,7 +3774,6 @@ door treasury~
 S
 #0
 
-
 #RESETS
 D 1 8318 2 1            ; Old Marsh Close South
 D 1 29800 0 1           ; Inside the Portcullis Close North
@@ -4157,7 +4155,6 @@ E 1 29825 100 10
 E 1 29810 100 16
 S
 
-
 #SPECIALS
 M  29803 spec_breath_frost_anatomical          the merchant
 M  29814 spec_cast_cleric           the priest
@@ -4165,6 +4162,5 @@ M  29832 spec_cast_psionicist       Winster
 M  29836 spec_cast_mage             Crinnan
 M  29834 spec_cast_hooker           Milli
 S
-
 
 #$

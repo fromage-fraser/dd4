@@ -1,4 +1,4 @@
-#AREA   Lok~     Ambush~
+#AREA Lok~ Ambush~
 6 16 0 100
 
 #AREA_SPECIAL
@@ -23,7 +23,6 @@ in the room descriptions. There is a lot more to this area than meets the eye.
 ~
 
 0 $~
-
 
 #MOBILES
 #4501
@@ -429,7 +428,6 @@ The leader is trying to grab the pigeon.
 8 8 1
 < goblin~ elite~
 #0
-
 
 #OBJECTS
 #4501
@@ -1353,7 +1351,6 @@ The ground upon closer inspection appears to
 have something buried in it. Get digging?
 ~
 #0
-
 
 #ROOMS
 #4501
@@ -2619,7 +2616,6 @@ Into the clearing~
 S
 #0
 
-
 #RESETS
 O 1 4501 0 3581 Loads sign for Ambush area in midennir
 O 1 4503 0 4502 spring
@@ -2852,11 +2848,9 @@ D 1 4530 2 2
 D 1 4531 0 2
 S
 
-
 #SPECIALS
 M  4504 spec_fido           The war dog
 M  4521 spec_guard          Essabella
 S
-
 
 #$

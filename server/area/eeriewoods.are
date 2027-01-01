@@ -1,4 +1,4 @@
-#AREA   Thorne~   The Eerie Woods~
+#AREA Thorne~ The Eerie Woods~
 -2 -2 0 100
 
 #MOBILES
@@ -256,7 +256,6 @@ rest
 < elf~ rare~
 #0
 
-
 #OBJECTS
 #29000
 pipe~
@@ -501,7 +500,6 @@ A huge pile of coins gleams here.~
 200 0 0
 M 1
 #0
-
 
 #ROOMS
 #29000
@@ -2244,7 +2242,6 @@ Nothing but darkness.~
 S
 #0
 
-
 #RESETS
 D 1 29050 2 1   ;close south entrance to magic garden
 *
@@ -2305,11 +2302,9 @@ O 1 29019 100 29054         a small wooden chest to In a hut
 P 1 29021 100 29019         a huge pile of coins to container chest small wooden
 S
 
-
 #SHOPS
 29008 13 8 2 18 0 100 200 0 23          (local leprechaun shopkeeper)
 0
-
 
 #SPECIALS
 M  29008 spec_psionic_thief       the leprechaun
@@ -2317,6 +2312,5 @@ M  29009 spec_breath_frost_anatomical          the enchanted horse
 M  29010 spec_breath_frost_anatomical          the enchanted horse
 M  29011 spec_cast_cleric           the elven bard
 S
-
 
 #$

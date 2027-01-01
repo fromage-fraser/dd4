@@ -5,6 +5,9 @@ Information for area builders.
 > This document is work in progress!
 
 
+Edit `server/area/scribe/<name>.src` and [rebuild the area](scribe/README.md).
+The schema below describes the generated file the server reads.
+
 ## Area file schema
 
 Area files are stored in the _server/area/_ directory and use with file extension `.are`.

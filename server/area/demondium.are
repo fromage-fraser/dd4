@@ -1,6 +1,5 @@
-#AREA   Jago~   Demondium~
+#AREA Jago~ Demondium~
 60 90 0 100
-
 
 #RECALL
 21644
@@ -21,7 +20,6 @@ Level 2: Mines of Demondium
 It is not known what lies beyond those, as no adventurer has returned alive.~
 
 0 $~
-
 
 #MOBILES
 #21500
@@ -1601,7 +1599,6 @@ slowly decompose.
 
 #0
 
-
 #OBJECTS
 #21500
 goblin sword~
@@ -2861,7 +2858,6 @@ A partially-unearthed treasure hoard is here.~
 100~ 1~ 400~ 400~
 1 10000 7500
 #0
-
 
 #ROOMS
 #21500
@@ -10247,7 +10243,6 @@ Do not enter this place without my permission!
 S
 #0
 
-
 #RESETS
 *
 M 1 21500 1 21512                       the lost adventurer to Twisted tunnels
@@ -10852,7 +10847,6 @@ E 1 21551 100 16
 O 1 21527 100 21938                     a silver spoon to End of the Escape tunnel
 S
 
-
 #SPECIALS
 M  21506 spec_fido                      the rabid dog
 M  21508 spec_poison_bite                    the green snake
@@ -10893,6 +10887,5 @@ M 21583 none
 M 21584 none
 M 21585 none
 S
-
 
 #$

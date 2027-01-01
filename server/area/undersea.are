@@ -452,7 +452,6 @@ endif
 < sahuagin~ common~
 #0
 
-
 #OBJECTS
 #27000
 jaws~
@@ -709,7 +708,6 @@ Send my emissary back, unharmed, with news of your decision.
 -Elb'kl Ala"~
 #0
 
-
 #ROOMS
 #27000
 Below the Ocean Surface~
@@ -719,27 +717,28 @@ To the east it becomes too shallow to remain submerged, but you may travel in
 any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27001
-D2
+D 2
 ~
 ~
 0 -1 27011
-D3
+D 3
 ~
 ~
 0 -1 27007
-D4
+D 4
 ~
 ~
 0 -1 213
-D5
+D 5
 ~
 ~
 0 -1 27028
 S
+
 #27001
 Below the Ocean Surface~
 {CYou are just below the ocean's surface; it's fairly calm and quite light here.
@@ -748,27 +747,28 @@ To the east jagged coastal rocks prevent further movement, but you may travel in
 any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27002
-D2
+D 2
 ~
 ~
 0 -1 27000
-D3
+D 3
 ~
 ~
 0 -1 27006
-D4
+D 4
 ~
 ~
 0 -1 214
-D5
+D 5
 ~
 ~
 0 -1 27029
 S
+
 #27002
 Below the Ocean Surface~
 {CYou are just below the ocean's surface; it's fairly calm and quite light here.
@@ -777,27 +777,28 @@ To the east jagged coastal rocks prevent further movement, but you may travel in
 any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27003
-D2
+D 2
 ~
 ~
 0 -1 27001
-D3
+D 3
 ~
 ~
 0 -1 27005
-D4
+D 4
 ~
 ~
 0 -1 217
-D5
+D 5
 ~
 ~
 0 -1 27030
 S
+
 #27003
 Below the Frozen Ocean~
 {WYou are just below the frozen ocean's surface; it's fairly calm and quite light,
@@ -807,23 +808,24 @@ To the north huge blocks of ice block further passage, while to the east jagged
 coastal rocks prevent your movement. You may travel in any other direction.{x
 ~
 0 131072 8
-D2
+D 2
 ~
 ~
 0 -1 27002
-D3
+D 3
 ~
 ~
 0 -1 27004
-D4
+D 4
 ~
 ~
 0 -1 218
-D5
+D 5
 ~
 ~
 0 -1 27031
 S
+
 #27004
 Below the Frozen Ocean~
 {WYou are just below the frozen ocean's surface; it's fairly calm and quite light,
@@ -833,23 +835,24 @@ To the north and west huge blocks of ice block further passage. You may travel
 in any other direction.{x
 ~
 0 131072 8
-D1
+D 1
 ~
 ~
 0 -1 27003
-D2
+D 2
 ~
 ~
 0 -1 27005
-D4
+D 4
 ~
 ~
 0 -1 219
-D5
+D 5
 ~
 ~
 0 -1 27032
 S
+
 #27005
 Below the Ocean Surface~
 {CYou are just below the ocean's surface; it's fairly calm and quite light here.
@@ -857,31 +860,32 @@ Below the Ocean Surface~
 The sea hazes out in every direction you look; you may travel in any direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27004
-D1
+D 1
 ~
 ~
 0 -1 27002
-D2
+D 2
 ~
 ~
 0 -1 27006
-D3
+D 3
 ~
 ~
 0 -1 27010
-D4
+D 4
 ~
 ~
 0 -1 220
-D5
+D 5
 ~
 ~
 0 -1 27033
 S
+
 #27006
 Below the Ocean Surface~
 {CYou are just below the ocean's surface; it's fairly calm and quite light here.
@@ -889,31 +893,32 @@ Below the Ocean Surface~
 The sea hazes out in every direction you look; you may travel in any direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27005
-D1
+D 1
 ~
 ~
 0 -1 27001
-D2
+D 2
 ~
 ~
 0 -1 27007
-D3
+D 3
 ~
 ~
 0 -1 27009
-D4
+D 4
 ~
 ~
 0 -1 221
-D5
+D 5
 ~
 ~
 0 -1 27034
 S
+
 #27007
 Below the Ocean Surface~
 {CYou are just below the ocean's surface; it's fairly calm and quite light here.
@@ -921,31 +926,32 @@ Below the Ocean Surface~
 The sea hazes out in every direction you look; you may travel in any direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27006
-D1
+D 1
 ~
 ~
 0 -1 27000
-D2
+D 2
 ~
 ~
 0 -1 27014
-D3
+D 3
 ~
 ~
 0 -1 27008
-D4
+D 4
 ~
 ~
 0 -1 216
-D5
+D 5
 ~
 ~
 0 -1 27035
 S
+
 #27008
 Below the Ocean Surface~
 {CYou are just below the ocean's surface; it's fairly calm and quite light here.
@@ -954,27 +960,28 @@ To the west, a large land mass prevents further movement, but you may travel in
 any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27009
-D1
+D 1
 ~
 ~
 0 -1 27007
-D2
+D 2
 ~
 ~
 0 -1 27015
-D4
+D 4
 ~
 ~
 0 -1 229
-D5
+D 5
 ~
 ~
 0 -1 27036
 S
+
 #27009
 Below the Ocean Surface~
 {CYou are just below the ocean's surface; it's fairly calm and quite light here.
@@ -983,27 +990,28 @@ To the west, a large land mass prevents further movement, but you may travel in
 any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27010
-D1
+D 1
 ~
 ~
 0 -1 27006
-D2
+D 2
 ~
 ~
 0 -1 27008
-D4
+D 4
 ~
 ~
 0 -1 233
-D5
+D 5
 ~
 ~
 0 -1 27037
 S
+
 #27010
 Below the Ocean Surface~
 {CYou are just below the ocean's surface; it's fairly calm and quite light here.
@@ -1013,23 +1021,24 @@ shallow to remain submerged to the north. You may travel east, south, up, or dow
 from here.{x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27005
-D2
+D 2
 ~
 ~
 0 -1 27009
-D4
+D 4
 ~
 ~
 0 -1 234
-D5
+D 5
 ~
 ~
 0 -1 27038
 S
+
 #27011
 Below the Ocean Surface~
 {CYou are just below the ocean's surface; it's fairly calm and quite light here.
@@ -1038,27 +1047,28 @@ To the east jagged coastal rocks prevent further movement, but you may travel in
 any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27000
-D2
+D 2
 ~
 ~
 0 -1 27012
-D3
+D 3
 ~
 ~
 0 -1 27014
-D4
+D 4
 ~
 ~
 0 -1 215
-D5
+D 5
 ~
 ~
 0 -1 27039
 S
+
 #27012
 Below the Ocean Surface~
 {CYou are just below the ocean's surface; it's fairly calm and quite light here.
@@ -1067,23 +1077,24 @@ To the east a sheer cliff prevents further movement, and the water grows too
 agitated to the south to enter, but you may travel in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27011
-D3
+D 3
 ~
 ~
 0 -1 27013
-D4
+D 4
 ~
 ~
 0 -1 222
-D5
+D 5
 ~
 ~
 0 -1 27040
 S
+
 #27013
 Below the Ocean Surface~
 {CYou are just below the ocean's surface; it's fairly calm and quite light here.
@@ -1092,27 +1103,28 @@ To the south large chunks of undersea ice make the waters impassable, but you ma
 travel in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27014
-D1
+D 1
 ~
 ~
 0 -1 27012
-D3
+D 3
 ~
 ~
 0 -1 27016
-D4
+D 4
 ~
 ~
 0 -1 223
-D5
+D 5
 ~
 ~
 0 -1 27041
 S
+
 #27014
 Below the Ocean Surface~
 {CYou are just below the ocean's surface; it's fairly calm and quite light here.
@@ -1120,31 +1132,32 @@ Below the Ocean Surface~
 The sea hazes out in every direction you look; you may travel in any direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27007
-D1
+D 1
 ~
 ~
 0 -1 27011
-D2
+D 2
 ~
 ~
 0 -1 27013
-D3
+D 3
 ~
 ~
 0 -1 27015
-D4
+D 4
 ~
 ~
 0 -1 224
-D5
+D 5
 ~
 ~
 0 -1 27042
 S
+
 #27015
 Below the Stormy Ocean Surface~
 {BYou are just below the ocean's surface; it's rather dark here, and the sea is
@@ -1152,32 +1165,33 @@ very agitated, making movement exhausting.
 
 You detect no impediment to your travel in any direction.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27008
-D1
+D 1
 ~
 ~
 0 -1 27014
-D2
+D 2
 ~
 ~
 0 -1 27016
-D3
+D 3
 ~
 ~
 0 -1 27027
-D4
+D 4
 ~
 ~
 0 -1 226
-D5
+D 5
 ~
 ~
 0 -1 27043
 S
+
 #27016
 Below the Raging Ocean Surface~
 {BYou are just below the ocean's surface; it's very dark here, and the sea is
@@ -1186,32 +1200,33 @@ extremely agitated by the storm overhead, making movement exhausting.
 You detect no physical impediment to your travel in any direction, but expect
 quite a struggle.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27015
-D1
+D 1
 ~
 ~
 0 -1 27013
-D2
+D 2
 ~
 ~
 0 -1 27017
-D3
+D 3
 ~
 ~
 0 -1 27020
-D4
+D 4
 ~
 ~
 0 -1 225
-D5
+D 5
 ~
 ~
 0 -1 27044
 S
+
 #27017
 Below the Surface of the Yeats Sea~
 {CYou are just below the surface of the tropical Yeats sea; it's calm, warm,
@@ -1221,23 +1236,24 @@ To the south and east volcanic lava flows prevent your movement, but you may
 travel freely in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27016
-D3
+D 3
 ~
 ~
 0 -1 27018
-D4
+D 4
 ~
 ~
 0 -1 227
-D5
+D 5
 ~
 ~
 0 -1 27045
 S
+
 #27018
 Below the Surface of the Yeats Sea~
 {CYou are just below the surface of the tropical Yeats sea; it's calm, warm,
@@ -1246,31 +1262,32 @@ and very light here.
 The clear waters stretch out in all directions, you may travel where you wish.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27020
-D1
+D 1
 ~
 ~
 0 -1 27017
-D2
+D 2
 ~
 ~
 0 -1 27019
-D3
+D 3
 ~
 ~
 0 -1 27022
-D4
+D 4
 ~
 ~
 0 -1 231
-D5
+D 5
 ~
 ~
 0 -1 27046
 S
+
 #27019
 Below the Surface of the Yeats Sea~
 {CYou are just below the surface of the tropical Yeats sea; it's calm, warm,
@@ -1280,23 +1297,24 @@ To the south and east volcanic lava flows prevent your movement, but you may
 travel in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27018
-D3
+D 3
 ~
 ~
 0 -1 27021
-D4
+D 4
 ~
 ~
 0 -1 236
-D5
+D 5
 ~
 ~
 0 -1 27047
 S
+
 #27020
 Below the Surface of the Yeats Sea~
 {CYou are just below the surface of the tropical Yeats sea; it's calm, warm,
@@ -1306,31 +1324,32 @@ Clear water stretches away in every direction. To the east it grows darker
 and more turbulent.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27027
-D1
+D 1
 ~
 ~
 0 -1 27016
-D2
+D 2
 ~
 ~
 0 -1 27018
-D3
+D 3
 ~
 ~
 0 -1 27023
-D4
+D 4
 ~
 ~
 0 -1 228
-D5
+D 5
 ~
 ~
 0 -1 27048
 S
+
 #27021
 Below the Surface of the Yeats Sea~
 {CYou are just below the surface of the tropical Yeats sea; it's calm, warm,
@@ -1340,23 +1359,24 @@ To the south and west volcanic lava flows prevent your movement, but you may
 travel in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27022
-D1
+D 1
 ~
 ~
 0 -1 27019
-D4
+D 4
 ~
 ~
 0 -1 240
-D5
+D 5
 ~
 ~
 0 -1 27049
 S
+
 #27022
 Below the Surface of the Yeats Sea~
 {CYou are just below the surface of the tropical Yeats sea; it's calm, warm,
@@ -1365,31 +1385,32 @@ and very light here.
 The clear waters stretch out in all directions, you may travel where you wish.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27023
-D1
+D 1
 ~
 ~
 0 -1 27018
-D2
+D 2
 ~
 ~
 0 -1 27021
-D3
+D 3
 ~
 ~
 0 -1 27024
-D4
+D 4
 ~
 ~
 0 -1 237
-D5
+D 5
 ~
 ~
 0 -1 27050
 S
+
 #27023
 Below the Surface of the Yeats Sea~
 {CYou are just below the surface of the tropical Yeats sea; it's calm, warm,
@@ -1398,31 +1419,32 @@ and very light here.
 The clear waters stretch out in all directions, you may travel where you wish.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27026
-D1
+D 1
 ~
 ~
 0 -1 27020
-D2
+D 2
 ~
 ~
 0 -1 27022
-D3
+D 3
 ~
 ~
 0 -1 27025
-D4
+D 4
 ~
 ~
 0 -1 232
-D5
+D 5
 ~
 ~
 0 -1 27051
 S
+
 #27024
 Below the Surface of the Yeats Sea~
 {CYou are just below the surface of the tropical Yeats sea; it's calm, warm,
@@ -1432,23 +1454,24 @@ To the south and west steeply-rising underwater land prevents your movement,
 but you may travel in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27025
-D1
+D 1
 ~
 ~
 0 -1 27022
-D4
+D 4
 ~
 ~
 0 -1 241
-D5
+D 5
 ~
 ~
 0 -1 27052
 S
+
 #27025
 Below the Surface of the Yeats Sea~
 {CYou are just below the surface of the tropical Yeats sea; it's calm, warm,
@@ -1458,23 +1481,24 @@ Steep underwater banks block your way to the north and west. You can swim in
 any other direction.{x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27023
-D2
+D 2
 ~
 ~
 0 -1 27024
-D4
+D 4
 ~
 ~
 0 -1 238
-D5
+D 5
 ~
 ~
 0 -1 27054
 S
+
 #27026
 Below the Surface of the Yeats Sea~
 {CYou are just below the surface of the tropical Yeats sea; it's calm, warm,
@@ -1485,19 +1509,20 @@ north you can see the pilings of a small dock. You'll have to surface here
 to reach it.{x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27027
-D2
+D 2
 ~
 ~
 0 -1 27023
-D4
+D 4
 ~
 ~
 0 -1 235
 S
+
 #27027
 Below the Surface of the Yeats Sea~
 {CYou are just below the surface of the tropical Yeats sea; it's calm, warm,
@@ -1509,27 +1534,28 @@ may travel in any other direction.
 The waters grow dark and agitated to the east.{x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27015
-D2
+D 2
 ~
 ~
 0 -1 27020
-D3
+D 3
 ~
 ~
 0 -1 27026
-D4
+D 4
 ~
 ~
 0 -1 230
-D5
+D 5
 ~
 ~
 0 -1 27055
 S
+
 #27028
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface; it's calm here, but starting
@@ -1539,27 +1565,28 @@ To the east the ocean floor rises steeply to a river mouth, but you may travel
 in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27029
-D2
+D 2
 ~
 ~
 0 -1 27039
-D3
+D 3
 ~
 ~
 0 -1 27035
-D4
+D 4
 ~
 ~
 0 -1 27000
-D5
+D 5
 ~
 ~
 0 -1 27079
 S
+
 #27029
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface; it's calm here, but starting
@@ -1569,27 +1596,28 @@ To the east a steep coastal shelf prevents further movement, but you may travel
 in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27030
-D2
+D 2
 ~
 ~
 0 -1 27028
-D3
+D 3
 ~
 ~
 0 -1 27034
-D4
+D 4
 ~
 ~
 0 -1 27001
-D5
+D 5
 ~
 ~
 0 -1 27077
 S
+
 #27030
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface; it's calm here, but starting
@@ -1599,27 +1627,28 @@ To the east a steep coastal shelf prevents further movement, but you may travel
 in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27031
-D2
+D 2
 ~
 ~
 0 -1 27029
-D3
+D 3
 ~
 ~
 0 -1 27033
-D4
+D 4
 ~
 ~
 0 -1 27002
-D5
+D 5
 ~
 ~
 0 -1 27076
 S
+
 #27031
 In the Freezing Deep~
 {CYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -1629,23 +1658,24 @@ To the north, a huge ice wall blocks further passage, while to the east a
 coastal shelf prevents your movement. You may travel in any other direction.{x
 ~
 0 131072 8
-D2
+D 2
 ~
 ~
 0 -1 27030
-D3
+D 3
 ~
 ~
 0 -1 27032
-D4
+D 4
 ~
 ~
 0 -1 27003
-D5
+D 5
 ~
 ~
 0 -1 27075
 S
+
 #27032
 In the Freezing Deep~
 {CYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -1655,23 +1685,24 @@ To the north and west huge ice walls block further passage, but you may travel
 in any other direction.{x
 ~
 0 131072 8
-D1
+D 1
 ~
 ~
 0 -1 27031
-D2
+D 2
 ~
 ~
 0 -1 27033
-D4
+D 4
 ~
 ~
 0 -1 27004
-D5
+D 5
 ~
 ~
 0 -1 27073
 S
+
 #27033
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -1681,31 +1712,32 @@ The murky water is unobstructed in every direction as far as you can see; you
 may travel where you wish.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27032
-D1
+D 1
 ~
 ~
 0 -1 27030
-D2
+D 2
 ~
 ~
 0 -1 27034
-D3
+D 3
 ~
 ~
 0 -1 27038
-D4
+D 4
 ~
 ~
 0 -1 27005
-D5
+D 5
 ~
 ~
 0 -1 27072
 S
+
 #27034
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -1715,31 +1747,32 @@ The murky water is unobstructed in every direction as far as you can see; you
 may travel where you wish.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27033
-D1
+D 1
 ~
 ~
 0 -1 27029
-D2
+D 2
 ~
 ~
 0 -1 27035
-D3
+D 3
 ~
 ~
 0 -1 27037
-D4
+D 4
 ~
 ~
 0 -1 27006
-D5
+D 5
 ~
 ~
 0 -1 27074
 S
+
 #27035
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -1749,31 +1782,32 @@ The murky water is unobstructed in every direction as far as you can see; you
 may travel where you wish.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27034
-D1
+D 1
 ~
 ~
 0 -1 27028
-D2
+D 2
 ~
 ~
 0 -1 27042
-D3
+D 3
 ~
 ~
 0 -1 27036
-D4
+D 4
 ~
 ~
 0 -1 27007
-D5
+D 5
 ~
 ~
 0 -1 27078
 S
+
 #27036
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -1783,27 +1817,28 @@ To the west a large land mass prevents further movement, but you may travel in
 any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27037
-D1
+D 1
 ~
 ~
 0 -1 27035
-D2
+D 2
 ~
 ~
 0 -1 27043
-D4
+D 4
 ~
 ~
 0 -1 27008
-D5
+D 5
 ~
 ~
 0 -1 27069
 S
+
 #27037
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -1813,27 +1848,28 @@ To the west a large land mass prevents further movement, but you may travel in
 any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27038
-D1
+D 1
 ~
 ~
 0 -1 27034
-D2
+D 2
 ~
 ~
 0 -1 27036
-D4
+D 4
 ~
 ~
 0 -1 27009
-D5
+D 5
 ~
 ~
 0 -1 27070
 S
+
 #27038
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -1843,23 +1879,24 @@ To the west a large land mass prevents further movement, while a steep sandy
 shelf to the north prevents travel in that direction.{x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27033
-D2
+D 2
 ~
 ~
 0 -1 27037
-D4
+D 4
 ~
 ~
 0 -1 27010
-D5
+D 5
 ~
 ~
 0 -1 27071
 S
+
 #27039
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -1869,27 +1906,28 @@ To the east jagged coastal rocks prevent further movement, but you may travel
 in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27028
-D2
+D 2
 ~
 ~
 0 -1 27040
-D3
+D 3
 ~
 ~
 0 -1 27042
-D4
+D 4
 ~
 ~
 0 -1 27011
-D5
+D 5
 ~
 ~
 0 -1 27081
 S
+
 #27040
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -1899,23 +1937,24 @@ To the east a sheer cliff prevents further movement, and the water to your
 south is too agitated for you to enter, but you may travel in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27039
-D3
+D 3
 ~
 ~
 0 -1 27041
-D4
+D 4
 ~
 ~
 0 -1 27012
-D5
+D 5
 ~
 ~
 0 -1 27056
 S
+
 #27041
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -1925,27 +1964,28 @@ To the south a giant wall of ice prevents further movement, but you may travel
 in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27042
-D1
+D 1
 ~
 ~
 0 -1 27040
-D3
+D 3
 ~
 ~
 0 -1 27044
-D4
+D 4
 ~
 ~
 0 -1 27013
-D5
+D 5
 ~
 ~
 0 -1 27057
 S
+
 #27042
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -1955,31 +1995,32 @@ The murky water is unobstructed in every direction as far as you can see; you
 may travel where you wish.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27035
-D1
+D 1
 ~
 ~
 0 -1 27039
-D2
+D 2
 ~
 ~
 0 -1 27041
-D3
+D 3
 ~
 ~
 0 -1 27043
-D4
+D 4
 ~
 ~
 0 -1 27014
-D5
+D 5
 ~
 ~
 0 -1 27080
 S
+
 #27043
 {cThe Stormy Deep{x~
 {BYou are a fair way below the ocean's surface, but can tell a storm is raging
@@ -1988,32 +2029,33 @@ overhead. It's turbulent and dark here, making movement exhausting and difficult
 The roiling water is unobstructed in every direction as far as you can tell; you
 may travel where you wish.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27036
-D1
+D 1
 ~
 ~
 0 -1 27042
-D2
+D 2
 ~
 ~
 0 -1 27044
-D3
+D 3
 ~
 ~
 0 -1 27055
-D4
+D 4
 ~
 ~
 0 -1 27015
-D5
+D 5
 ~
 ~
 0 -1 27068
 S
+
 #27044
 {cThe Raging Deep{x~
 {BYou are a fair way below the ocean's surface, but can still tell a storm is
@@ -2023,32 +2065,33 @@ difficult.
 The churning water is unobstructed in every direction as far as you can tell;
 you may travel where you wish.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27043
-D1
+D 1
 ~
 ~
 0 -1 27041
-D2
+D 2
 ~
 ~
 0 -1 27045
-D3
+D 3
 ~
 ~
 0 -1 27048
-D4
+D 4
 ~
 ~
 0 -1 27016
-D5
+D 5
 ~
 ~
 0 -1 27058
 S
+
 #27045
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -2058,23 +2101,24 @@ To the south and east walls of hardened volcanic rock prevent further movement,
 but you may travel in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27044
-D3
+D 3
 ~
 ~
 0 -1 27046
-D4
+D 4
 ~
 ~
 0 -1 27017
-D5
+D 5
 ~
 ~
 0 -1 27059
 S
+
 #27046
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -2084,31 +2128,32 @@ The murky water is unobstructed in every direction as far as you can see;
 you may travel where you wish.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27048
-D1
+D 1
 ~
 ~
 0 -1 27045
-D2
+D 2
 ~
 ~
 0 -1 27047
-D3
+D 3
 ~
 ~
 0 -1 27050
-D4
+D 4
 ~
 ~
 0 -1 27018
-D5
+D 5
 ~
 ~
 0 -1 27060
 S
+
 #27047
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -2118,23 +2163,24 @@ To the south and east walls of hardened volcanic rock prevent further movement,
 but you may travel in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27046
-D3
+D 3
 ~
 ~
 0 -1 27049
-D4
+D 4
 ~
 ~
 0 -1 27019
-D5
+D 5
 ~
 ~
 0 -1 27061
 S
+
 #27048
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -2146,31 +2192,32 @@ may travel where you wish.
 The water grows noticeably darker and more agitated to the east.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27055
-D1
+D 1
 ~
 ~
 0 -1 27044
-D2
+D 2
 ~
 ~
 0 -1 27046
-D3
+D 3
 ~
 ~
 0 -1 27051
-D4
+D 4
 ~
 ~
 0 -1 27020
-D5
+D 5
 ~
 ~
 0 -1 27066
 S
+
 #27049
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -2180,23 +2227,24 @@ To the south and west walls of hardened volcanic rock prevent further movement,
 but you may travel in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27050
-D1
+D 1
 ~
 ~
 0 -1 27047
-D4
+D 4
 ~
 ~
 0 -1 27021
-D5
+D 5
 ~
 ~
 0 -1 27062
 S
+
 #27050
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -2206,31 +2254,32 @@ The murky water is unobstructed in every direction as far as you can see; you
 may travel where you wish.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27051
-D1
+D 1
 ~
 ~
 0 -1 27046
-D2
+D 2
 ~
 ~
 0 -1 27049
-D3
+D 3
 ~
 ~
 0 -1 27052
-D4
+D 4
 ~
 ~
 0 -1 27022
-D5
+D 5
 ~
 ~
 0 -1 27063
 S
+
 #27051
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -2240,27 +2289,28 @@ The bank rises steeply to the north, almost to the surface. The water is
 clear of obstacles in every other direction.{x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27048
-D2
+D 2
 ~
 ~
 0 -1 27050
-D3
+D 3
 ~
 ~
 0 -1 27054
-D4
+D 4
 ~
 ~
 0 -1 27023
-D5
+D 5
 ~
 ~
 0 -1 27065
 S
+
 #27052
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -2270,23 +2320,24 @@ To the south and west steep land banks prevent further movement, but you may
 travel in any other direction.{x
 ~
 0 0 8
-D0
+D 0
 ~
 ~
 0 -1 27054
-D1
+D 1
 ~
 ~
 0 -1 27050
-D4
+D 4
 ~
 ~
 0 -1 27024
-D5
+D 5
 ~
 ~
 0 -1 27053
 S
+
 #27053
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2296,23 +2347,24 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27064
-D1
+D 1
 ~
 ~
 0 -1 27063
-D4
+D 4
 ~
 ~
 0 -1 27052
-D5
+D 5
 ~
 ~
 0 -1 27122
 S
+
 #27054
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -2322,23 +2374,24 @@ To the north and west steep land banks prevent further movement, but you may
 travel in any other direction.{x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27051
-D2
+D 2
 ~
 ~
 0 -1 27052
-D4
+D 4
 ~
 ~
 0 -1 27025
-D5
+D 5
 ~
 ~
 0 -1 27064
 S
+
 #27055
 {CDeeper Down{x~
 {cYou are a fair way below the ocean's surface. It's calm here, but starting
@@ -2348,23 +2401,24 @@ A steep bank blocks your way to the north and west. The water grows dark and
 agitated to the east.{x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27043
-D2
+D 2
 ~
 ~
 0 -1 27048
-D4
+D 4
 ~
 ~
 0 -1 27027
-D5
+D 5
 ~
 ~
 0 -1 27067
 S
+
 #27056
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2374,23 +2428,24 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27081
-D3
+D 3
 ~
 ~
 0 -1 27057
-D4
+D 4
 ~
 ~
 0 -1 27040
-D5
+D 5
 ~
 ~
 0 -1 27115
 S
+
 #27057
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2400,27 +2455,28 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27080
-D1
+D 1
 ~
 ~
 0 -1 27056
-D3
+D 3
 ~
 ~
 0 -1 27058
-D4
+D 4
 ~
 ~
 0 -1 27041
-D5
+D 5
 ~
 ~
 0 -1 27116
 S
+
 #27058
 {BThe Raging Ocean Deep{x~
 {bYou are a long way down from the ocean surface. It's uncomfortably turbulent
@@ -2430,32 +2486,33 @@ investigate them.
 
 You must feel your way around.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27068
-D1
+D 1
 ~
 ~
 0 -1 27057
-D2
+D 2
 ~
 ~
 0 -1 27059
-D3
+D 3
 ~
 ~
 0 -1 27066
-D4
+D 4
 ~
 ~
 0 -1 27044
-D5
+D 5
 ~
 ~
 0 -1 27117
 S
+
 #27059
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2465,23 +2522,24 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27058
-D3
+D 3
 ~
 ~
 0 -1 27060
-D4
+D 4
 ~
 ~
 0 -1 27045
-D5
+D 5
 ~
 ~
 0 -1 27125
 S
+
 #27060
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2491,31 +2549,32 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27066
-D1
+D 1
 ~
 ~
 0 -1 27059
-D2
+D 2
 ~
 ~
 0 -1 27061
-D3
+D 3
 ~
 ~
 0 -1 27063
-D4
+D 4
 ~
 ~
 0 -1 27046
-D5
+D 5
 ~
 ~
 0 -1 27124
 S
+
 #27061
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2527,27 +2586,28 @@ You must feel your way around. From somewhere to the south comes a faint
 clacking sound, like claws tapping on stone.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27060
-D2
+D 2
 ~
 ~
 0 -1 27082
-D3
+D 3
 ~
 ~
 0 -1 27062
-D4
+D 4
 ~
 ~
 0 -1 27047
-D5
+D 5
 ~
 ~
 0 -1 27127
 S
+
 #27062
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2557,23 +2617,24 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27063
-D1
+D 1
 ~
 ~
 0 -1 27061
-D4
+D 4
 ~
 ~
 0 -1 27049
-D5
+D 5
 ~
 ~
 0 -1 27126
 S
+
 #27063
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2583,31 +2644,32 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27065
-D1
+D 1
 ~
 ~
 0 -1 27060
-D2
+D 2
 ~
 ~
 0 -1 27062
-D3
+D 3
 ~
 ~
 0 -1 27053
-D4
+D 4
 ~
 ~
 0 -1 27050
-D5
+D 5
 ~
 ~
 0 -1 27123
 S
+
 #27064
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2617,23 +2679,24 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D1
+D 1
 ~
 ~
 0 -1 27065
-D2
+D 2
 ~
 ~
 0 -1 27053
-D4
+D 4
 ~
 ~
 0 -1 27054
-D5
+D 5
 ~
 ~
 0 -1 27121
 S
+
 #27065
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2643,27 +2706,28 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D1
+D 1
 ~
 ~
 0 -1 27066
-D2
+D 2
 ~
 ~
 0 -1 27063
-D3
+D 3
 ~
 ~
 0 -1 27064
-D4
+D 4
 ~
 ~
 0 -1 27051
-D5
+D 5
 ~
 ~
 0 -1 27120
 S
+
 #27066
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2673,31 +2737,32 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27067
-D1
+D 1
 ~
 ~
 0 -1 27058
-D2
+D 2
 ~
 ~
 0 -1 27060
-D3
+D 3
 ~
 ~
 0 -1 27065
-D4
+D 4
 ~
 ~
 0 -1 27048
-D5
+D 5
 ~
 ~
 0 -1 27118
 S
+
 #27067
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2707,23 +2772,24 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D1
+D 1
 ~
 ~
 0 -1 27068
-D2
+D 2
 ~
 ~
 0 -1 27066
-D4
+D 4
 ~
 ~
 0 -1 27055
-D5
+D 5
 ~
 ~
 0 -1 27119
 S
+
 #27068
 {BThe Stormy Ocean Deep{x~
 {bYou are a long way down from the ocean surface. It's uncomfortably turbulent
@@ -2733,32 +2799,33 @@ investigate them.
 
 You must feel your way around.{x
 ~
-0 1|8192 8
-D0
+0 8193 8
+D 0
 ~
 ~
 0 -1 27069
-D1
+D 1
 ~
 ~
 0 -1 27080
-D2
+D 2
 ~
 ~
 0 -1 27058
-D3
+D 3
 ~
 ~
 0 -1 27067
-D4
+D 4
 ~
 ~
 0 -1 27043
-D5
+D 5
 ~
 ~
 0 -1 27112
 S
+
 #27069
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2768,27 +2835,28 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27070
-D1
+D 1
 ~
 ~
 0 -1 27078
-D2
+D 2
 ~
 ~
 0 -1 27068
-D4
+D 4
 ~
 ~
 0 -1 27036
-D5
+D 5
 ~
 ~
 0 -1 27111
 S
+
 #27070
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2798,27 +2866,28 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27071
-D1
+D 1
 ~
 ~
 0 -1 27074
-D2
+D 2
 ~
 ~
 0 -1 27069
-D4
+D 4
 ~
 ~
 0 -1 27037
-D5
+D 5
 ~
 ~
 0 -1 27106
 S
+
 #27071
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2830,27 +2899,28 @@ You must feel your way around. To the west, your fingers trace the edge of a
 huge opening in the rock.{x
 ~
 0 1 8
-D1
+D 1
 ~
 ~
 0 -1 27072
-D2
+D 2
 ~
 ~
 0 -1 27070
-D3
+D 3
 ~
 ~
 0 -1 27094
-D4
+D 4
 ~
 ~
 0 -1 27038
-D5
+D 5
 ~
 ~
 0 -1 27105
 S
+
 #27072
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2860,31 +2930,32 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27073
-D1
+D 1
 ~
 ~
 0 -1 27076
-D2
+D 2
 ~
 ~
 0 -1 27074
-D3
+D 3
 ~
 ~
 0 -1 27071
-D4
+D 4
 ~
 ~
 0 -1 27033
-D5
+D 5
 ~
 ~
 0 -1 27104
 S
+
 #27073
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2895,23 +2966,24 @@ could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D1
+D 1
 ~
 ~
 0 -1 27075
-D2
+D 2
 ~
 ~
 0 -1 27072
-D4
+D 4
 ~
 ~
 0 -1 27032
-D5
+D 5
 ~
 ~
 0 -1 27102
 S
+
 #27074
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2921,31 +2993,32 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27072
-D1
+D 1
 ~
 ~
 0 -1 27077
-D2
+D 2
 ~
 ~
 0 -1 27078
-D3
+D 3
 ~
 ~
 0 -1 27070
-D4
+D 4
 ~
 ~
 0 -1 27034
-D5
+D 5
 ~
 ~
 0 -1 27107
 S
+
 #27075
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2956,23 +3029,24 @@ could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D2
+D 2
 ~
 ~
 0 -1 27076
-D3
+D 3
 ~
 ~
 0 -1 27073
-D4
+D 4
 ~
 ~
 0 -1 27031
-D5
+D 5
 ~
 ~
 0 -1 27101
 S
+
 #27076
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -2982,27 +3056,28 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27075
-D2
+D 2
 ~
 ~
 0 -1 27077
-D3
+D 3
 ~
 ~
 0 -1 27072
-D4
+D 4
 ~
 ~
 0 -1 27030
-D5
+D 5
 ~
 ~
 0 -1 27103
 S
+
 #27077
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -3012,27 +3087,28 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27076
-D2
+D 2
 ~
 ~
 0 -1 27079
-D3
+D 3
 ~
 ~
 0 -1 27074
-D4
+D 4
 ~
 ~
 0 -1 27029
-D5
+D 5
 ~
 ~
 0 -1 27108
 S
+
 #27078
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -3042,31 +3118,32 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27074
-D1
+D 1
 ~
 ~
 0 -1 27079
-D2
+D 2
 ~
 ~
 0 -1 27080
-D3
+D 3
 ~
 ~
 0 -1 27069
-D4
+D 4
 ~
 ~
 0 -1 27035
-D5
+D 5
 ~
 ~
 0 -1 27110
 S
+
 #27079
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -3076,27 +3153,28 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27077
-D2
+D 2
 ~
 ~
 0 -1 27081
-D3
+D 3
 ~
 ~
 0 -1 27078
-D4
+D 4
 ~
 ~
 0 -1 27028
-D5
+D 5
 ~
 ~
 0 -1 27109
 S
+
 #27080
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -3106,31 +3184,32 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27078
-D1
+D 1
 ~
 ~
 0 -1 27081
-D2
+D 2
 ~
 ~
 0 -1 27057
-D3
+D 3
 ~
 ~
 0 -1 27068
-D4
+D 4
 ~
 ~
 0 -1 27042
-D5
+D 5
 ~
 ~
 0 -1 27113
 S
+
 #27081
 {cThe Ocean Deep{x~
 {BYou are a long way down from the ocean surface. It's eerily calm here, and
@@ -3140,27 +3219,28 @@ if you made an effort you could dive down a little deeper to investigate them.
 You must feel your way around.{x
 ~
 0 1 8
-D0
+D 0
 ~
 ~
 0 -1 27079
-D2
+D 2
 ~
 ~
 0 -1 27056
-D3
+D 3
 ~
 ~
 0 -1 27080
-D4
+D 4
 ~
 ~
 0 -1 27039
-D5
+D 5
 ~
 ~
 0 -1 27114
 S
+
 #27082
 {YEntrance to an Underwater Cave{x~
 {yYou bump into the gaping entrance to a dark, rocky underwater cavern. You
@@ -3169,16 +3249,17 @@ clacking sounds issue from deep within it.
 
 The cavern leads south. To the north lies the open sea.{x
 ~
-0 1|4|8|512 8
-D0
+0 525 8
+D 0
 ~
 ~
 0 -1 27061
-D2
+D 2
 ~
 ~
 0 -1 27083
 S
+
 #27083
 {YAn Underwater Cave{x~
 {yYou are in a dark, rocky underwater cavern that travels north and east.
@@ -3190,15 +3271,16 @@ To the north, the cavern lets out into the open sea, while east seems to
 lead to a larger, more open cave chamber.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27082
-D1
+D 1
 ~
 ~
 0 -1 27084
 S
+
 #27084
 {YLarge Chamber in an Underwater Cave{x~
 {yYou find yourself in the northwest corner of a large, rocky, underwater
@@ -3209,19 +3291,20 @@ To the west, the chamber narrows, while you can travel further into the
 chamber east and south of here.{x
 ~
 0 8 12
-D1
+D 1
 ~
 ~
 0 -1 27092
-D2
+D 2
 ~
 ~
 0 -1 27085
-D3
+D 3
 ~
 ~
 0 -1 27083
 S
+
 #27085
 {YLarge Chamber in an Underwater Cave{x~
 {yYou find yourself on the west side of a large, rocky, underwater cave
@@ -3232,19 +3315,20 @@ You can travel further into the chamber to the north, east, and south of
 here.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27084
-D1
+D 1
 ~
 ~
 0 -1 27091
-D2
+D 2
 ~
 ~
 0 -1 27086
 S
+
 #27086
 {YLarge Chamber in an Underwater Cave{x~
 {yYou find yourself in the southwest corner of a large, rocky, underwater
@@ -3254,15 +3338,16 @@ northeast.
 You can travel further into the chamber to the north and east of here.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27085
-D1
+D 1
 ~
 ~
 0 -1 27087
 S
+
 #27087
 {YLarge Chamber in an Underwater Cave{x~
 {yYou find yourself on the south side of a large, rocky, underwater cave
@@ -3273,19 +3358,20 @@ You can travel further into the chamber to the north, west, and east of
 here.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27091
-D1
+D 1
 ~
 ~
 0 -1 27088
-D3
+D 3
 ~
 ~
 0 -1 27086
 S
+
 #27088
 {YLarge Chamber in an Underwater Cave{x~
 {yYou find yourself in the southeast corner of a large, rocky, underwater
@@ -3295,15 +3381,16 @@ from the north.
 The chamber continues to the north and west.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27089
-D3
+D 3
 ~
 ~
 0 -1 27087
 S
+
 #27089
 {YLarge Chamber in an Underwater Cave{x~
 {yYou find yourself on the east side of a large, rocky, underwater cave
@@ -3314,19 +3401,20 @@ You can travel further into the chamber to the north, south, and west of
 here.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27090
-D2
+D 2
 ~
 ~
 0 -1 27088
-D3
+D 3
 ~
 ~
 0 -1 27091
 S
+
 #27090
 {YLarge Chamber in an Underwater Cave{x~
 {yYou find yourself in the northeast corner of a large, rocky, underwater
@@ -3336,20 +3424,21 @@ north.
 You can travel further into the chamber to the north, south, and west of
 here.{x
 ~
-0 4|8|512 12
-D0
+0 524 12
+D 0
 ~
 ~
 0 -1 27093
-D2
+D 2
 ~
 ~
 0 -1 27089
-D3
+D 3
 ~
 ~
 0 -1 27092
 S
+
 #27091
 {YLarge Chamber in an Underwater Cave{x~
 {yYou find yourself in the centre of a large, rocky, underwater cave chamber.
@@ -3359,23 +3448,24 @@ You can travel further into the chamber to the north, south, west, and east
 of here.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27092
-D1
+D 1
 ~
 ~
 0 -1 27089
-D2
+D 2
 ~
 ~
 0 -1 27087
-D3
+D 3
 ~
 ~
 0 -1 27085
 S
+
 #27092
 {YLarge Chamber in an Underwater Cave{x~
 {yYou find yourself on the north side of a large, rocky, underwater cave
@@ -3385,19 +3475,20 @@ northeast.
 The chamber continues to the south, west and east.{x
 ~
 0 8 12
-D1
+D 1
 ~
 ~
 0 -1 27090
-D2
+D 2
 ~
 ~
 0 -1 27091
-D3
+D 3
 ~
 ~
 0 -1 27084
 S
+
 #27093
 {YA Rocky Alcove{x~
 {yYou find yourself in a small alcove off a large underground cave chamber.
@@ -3408,12 +3499,13 @@ it.
 
 You can squeeze back out to the south.{x
 ~
-0 1|8|512|8192 12
-D2
+0 8713 12
+D 2
 ~
 ~
 0 -1 27090
 S
+
 #27094
 {YEntrance to a Large Underwater Cave{x~
 {yYou bump into the gaping entrance to a very large, dark, rocky underwater
@@ -3422,78 +3514,83 @@ it, but your curiosity is certainly piqued.
 
 The tunnel leads west into the rock. To the east lies the open sea.{x
 ~
-0 1|4|8|512 8
-D1
+0 525 8
+D 1
 ~
 ~
 0 -1 27071
-D3
+D 3
 ~
 ~
 0 -1 27095
 S
+
 #27095
 {YA Large Underwater Cave Tunnel{x~
 {yYou are inside a very large, dark, rocky underwater cave tunnel. You can
 travel north from here, deeper into the cave system, or return to the
 entrance, to your east.{x
 ~
-0 1|8 12
-D0
+0 9 12
+D 0
 ~
 ~
 0 -1 27096
-D1
+D 1
 ~
 ~
 0 -1 27094
 S
+
 #27096
 {YA Large Underwater Cave Tunnel{x~
 {yYou are inside a very large, dark, rocky underwater cave tunnel travelling
 north and south. North takes you deeper into the cave system, and going south
 will have you heading back outside it, to the open sea.{x
 ~
-0 1|8 12
-D0
+0 9 12
+D 0
 ~
 ~
 0 -1 27097
-D2
+D 2
 ~
 ~
 0 -1 27095
 S
+
 #27097
 {YA Large Underwater Cave Tunnel{x~
 {yYou are inside a very large, dark, rocky underwater cave tunnel that runs
 south and east.  It feels unnaturally quiet.{x
 ~
-0 1|8 12
-D1
+0 9 12
+D 1
 ~
 ~
 0 -1 27098
-D2
+D 2
 ~
 ~
 0 -1 27096
 S
+
 #27098
 {YA Large Underwater Cave Tunnel{x~
 {yYou are inside a very large, dark, rocky underwater cave tunnel that runs
 west and south.  It feels unnaturally quiet.{x
 ~
-0 1|8 12
-D2
+0 9 12
+D 2
 ~
 ~
 0 -1 27099
-D3
+D 3
 ~
 ~
 0 -1 27097
 S
+
 #27099
 {YA Large Underwater Cave Tunnel{x~
 {yYou are inside a very large, dark, rocky underwater cave tunnel that runs
@@ -3501,16 +3598,17 @@ north and east.  An unearthly silence dominates the environment, broken only
 by heavy, slithering sounds coming from your immediate east, where the tunnel
 looks to open up into an even larger chamber.{x
 ~
-0 1|8 12
-D0
+0 9 12
+D 0
 ~
 ~
 0 -1 27098
-D1
+D 1
 ~
 ~
 0 -1 27100
 S
+
 #27100
 {YA Huge Underwater Cave Chamber{x~
 {yYou stand inside a huge, rocky underwater cave chamber, covered in the
@@ -3520,14 +3618,13 @@ here to feast upon?
 
 The only way out is back through the tunnel to the west.{x
 ~
-0 1|4|8 12
-D3
+0 13 12
+D 3
 ~
 ~
 0 -1 27099
 S
 #0
-
 
 #RESETS
 *
@@ -3672,7 +3769,6 @@ E 1 27018 100 16
 G 1 27021 100
 S
 
-
 #SPECIALS
 M  27000 spec_fido			    the megalodon
 M  27001 spec_fido			    a vampire squid
@@ -3687,6 +3783,5 @@ M  27011 spec_poison			a jellyfish
 M  27015 spec_poison			a porcupinefish
 M  27018 spec_warrior			sahuagin warrior
 S
-
 
 #$

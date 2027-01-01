@@ -1,4 +1,4 @@
-#AREA   Gezhp~ The Foundry~
+#AREA Gezhp~ The Foundry~
 1 5 0 100
 
 #AREA_SPECIAL
@@ -181,7 +181,6 @@ MobSize 1
 
 #0
 
-
 #OBJECTS
 #101
 metal pipe piping~
@@ -342,7 +341,6 @@ A crafting test object sits here.~
 25~ 0~ 0~ 0~
 15 0 0
 #0
-
 
 #ROOMS
 #101
@@ -834,7 +832,6 @@ The floor is not far above you.
 S
 #0
 
-
 #RESETS
 D 1 109 1 1                 close door to pit room
 D 1 110 3 1                 close pit room door from inside
@@ -869,10 +866,8 @@ M 1 110 1 121               Hoobuk to the slave pen
 M 1 111 1 122               pit beast to the pit (sentinel, aggressive)
 S
 
-
 #SPECIALS
 M  111 spec_poison            Pit beast has poison bite
 S
-
 
 #$

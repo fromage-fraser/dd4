@@ -1,4 +1,4 @@
-#AREA   Binky~   The Circus~
+#AREA Binky~ The Circus~
 1 12 0 100
 
 #AREA_SPECIAL
@@ -10,8 +10,6 @@ $
 
 #HELPS
 0 $~
-
-
 
 #MOBILES
 #4400
@@ -497,7 +495,6 @@ He loves gambling and believes in the old adage 'there's one born every minute'.
 8 8 1
 < human~ common~
 #0
-
 
 #OBJECTS
 #4400
@@ -992,8 +989,6 @@ is quite valuable.
 
 ~
 #0
-
-
 
 #ROOMS
 #4401
@@ -1937,9 +1932,6 @@ THERE ARE NONE! YOU ARE UTTERLY DAMNED!
 S
 #0
 
-
-
-
 #RESETS
 *
 *   The Circus originally written by Binky
@@ -2144,13 +2136,8 @@ S
 4427     0 0 0 0 0         100 50         0 23  ; cotton candy vendor
 0
 
-
-
 #SPECIALS
 M 4451 spec_thief                                 midget
 S
 
-
-
 #$
-

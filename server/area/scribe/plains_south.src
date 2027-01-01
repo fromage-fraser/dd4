@@ -1,0 +1,1513 @@
+$area
+bv 0
+au Prozak
+ti Plains of the South
+ls 10
+us 100
+le 0
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+music music/area/plains_south.mp3
+music_vol 20
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native MOBILES END_NATIVE_MOBILES
+#18400
+rolling rock boulder~
+The rolling rock~
+A large boulder rolls towards you....and it's NOT stopping!
+~
+This oversized pebble moves with a mind of its own.
+~
+32|64 0 0 S
+10 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+< rolling_boulder~ common~
+#18401
+rolling rock boulder~
+The rolling rock~
+A large boulder rolls towards you....and it's NOT stopping!
+~
+This oversized pebble moves with a mind of its own.
+~
+32|64 0 0 S
+15 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+< rolling_boulder~ common~
+#18402
+crazed rabbit~
+A crazed Rabbit~
+A crazed rabbit hurtles through the grass.
+~
+This rabbit is several orders of magnitude SMALLER than you and still he
+attacks!  He must be on something.
+~
+32|64 0 0 S
+10 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< rabbit~ common~
+#18403
+crazed rabbit~
+A crazed Rabbit~
+A crazed rabbit hurtles through the grass.
+~
+This rabbit is several orders of magnitude SMALLER than you and still he
+attacks!  He must be on something.
+~
+32|64 0 0 S
+15 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< rabbit~ common~
+#18404
+king dead~
+The dead King~
+A long dead King moulders on his Bower.
+~
+This guy is not even skin and bones.... Dark magic ensures his eternal
+existence.
+~
+32|64 2|8|32|128|32768|65536 -1000 S
+60 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< lich~ boss~
+#18405
+carnivorous grass~
+The carnivorous grass~
+A tall clump of grass growls at you and attacks!?
+~
+This strange creature looks like a big bunch of spring onions with lots of
+little legs..... and since it's chewing on you, it must have teeth too!?
+~
+32|64 0 0 S
+10 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+< carnivorous_grass~ common~
+#18406
+carnivorous grass~
+The carnivorous grass~
+A tall clump of grass growls at you and attacks!?
+~
+This strange creature looks like a big bunch of spring onions with lots of
+little legs..... and since it's chewing on you, it must have teeth too!?
+~
+32|64 0 0 S
+15 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+< carnivorous_grass~ common~
+#18407
+Ben trapper~
+Ben the Trapper~
+Ben the trapper hunts the plains.
+~
+Ben The Trapper looks to have fought a lot of battles and removed a lot of
+dangers from the land. He appears to be on the hunt even now.
+~
+64|512|8388608|16777216 8|16|32|2048|65536|8388608|4194304 0 S
+300 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>give_prog morque skin~
+if number($o) == 754
+mpjunk skin
+mpoload 384 1
+give / $n
+mpoload 18403 1
+give plat $n
+drop all
+ if rand(7)
+mpoload 18405 1
+give / $n
+drop all
+endif
+else
+mpecho The trapper peers at the skin closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>give_prog falcor skin~
+if number($o) == 755
+mpjunk skin
+mpoload 372 1
+give / $n
+mpoload 18403 1
+give plat $n
+drop all
+ if rand(7)
+mpoload 18405 1
+give / $n
+drop all
+endif
+else
+mpecho The trapper peers at the skin closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>give_prog Roldin soul~
+if number($o) == 756
+mpjunk soul
+mpoload 373 1
+give / $n
+mpoload 18403 1
+give plat $n
+drop all
+ if rand(7)
+mpoload 18405 1
+give / $n
+drop all
+endif
+else
+mpecho The trapper peers at the soul closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>give_prog pigmy head~
+if number($o) == 757
+mpjunk head
+mpoload 374 1
+give / $n
+mpoload 18403 1
+give plat $n
+drop all
+ if rand(7)
+mpoload 18405 1
+give / $n
+drop all
+endif
+else
+mpecho The trapper peers at the head closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>give_prog chupacabra foot~
+if number($o) == 758
+mpjunk foot
+mpoload 380 1
+give / $n
+mpoload 18403 1
+give plat $n
+drop all
+ if rand(7)
+mpoload 18405 1
+give / $n
+drop all
+endif
+else
+mpecho The trapper peers at the foot closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>give_prog jeremy blonde curls~
+if number($o) == 759
+mpjunk curls
+mpoload 374 1
+give / $n
+mpoload 380 1
+give / $n
+mpoload 18403 1
+give plat $n
+drop all
+ if rand(7)
+mpoload 18405 1
+give / $n
+drop all
+endif
+else
+mpecho The trapper peers at the curls closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>give_prog Erinyes brass wing~
+if number($o) == 760
+mpjunk wing
+mpoload 380 1
+mpoload 380 1
+give / $n
+give / $n
+mpoload 383 1
+give / $n
+mpoload 18403 1
+give plat $n
+drop all
+ if rand(7)
+mpoload 18405 1
+give / $n
+drop all
+endif
+else
+mpecho The trapper peers at the wings closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>give_prog Chelsea black heart~
+if number($o) == 761
+mpjunk heart
+mpoload 383 1
+mpoload 383 1
+give / $n
+give / $n
+mpoload 380 1
+mpoload 380 1
+give / $n
+give / $n
+mpoload 28098 1
+give plat $n
+drop all
+ if rand(7)
+mpoload 18405 1
+give / $n
+drop all
+endif
+else
+mpecho The trapper peers at the heart closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>give_prog Shiloh pretty little head~
+if number($o) == 762
+mpjunk head
+mpoload 374 1
+mpoload 374 1
+give / $n
+give / $n
+mpoload 383 1
+mpoload 383 1
+give / $n
+give / $n
+mpoload 28098 1
+give plat $n
+drop all
+ if rand(7)
+mpoload 18405 1
+give / $n
+drop all
+endif
+else
+mpecho The trapper peers at the head closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>give_prog bone golem~
+if number($o) == 763
+mpjunk bone
+mpoload 380 1
+mpoload 380 1
+mpoload 380 1
+give / $n
+give / $n
+give / $n
+mpoload 383 1
+mpoload 383 1
+give / $n
+give / $n
+mpoload 28098 1
+give plat $n
+drop all
+ if rand(7)
+mpoload 18405 1
+give / $n
+drop all
+endif
+else
+mpecho The trapper peers at the bone closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>give_prog voice vial~
+if number($o) == 764
+mpjunk vial
+mpoload 372 1
+give / $n
+else
+mpecho The trapper peers at the vial closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>give_prog boggarts clothes~
+if number($o) == 765
+mpjunk clothes
+mpoload 384 1
+give / $n
+else
+mpecho The trapper peers at the clothes closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>give_prog cockatrice wings~
+if number($o) == 766
+mpjunk wing
+mpoload 380 1
+mpoload 380 1
+give / $n
+give / $n
+mpoload 28098 1
+give plat $n
+drop all
+ if rand(7)
+mpoload 18405 1
+give / $n
+drop all
+endif
+else
+mpecho The trapper peers at the wings closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>give_prog hrulgin teeth~
+if number($o) == 767
+mpjunk teeth
+mpoload 374 1
+give / $n
+mpoload 373 1
+give / $n
+else
+mpecho The trapper peers at the teeth closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>give_prog Cretin pile shit~
+if number($o) == 768
+mpjunk pile
+mpoload 383 1
+give / $n
+else
+mpecho The trapper peers at the pile closely.
+say Trying to cheat me, eh?
+give $o $n
+endif
+~
+>all_greet_prog 100~
+say Careful! Move slowly, I am {Rhunting.{x
+~
+>speech_prog p What are you hunting?~
+say Dangerous, vile creatures. There seems to be no end to them.
+mpecho Ben seems to size you up briefly.
+say You look as if you can handle yourself. Want to help rid the
+say Domain of a few horrors?
+~
+>speech_prog Yes Yeah~
+say Good. Here, take this list. It'll help you identify the
+say special dangers I'm looking for compared to the normal
+say hazards of everyday adventuring.
+mpoload 18404 1
+give list $n
+say Return to me once you've destroyed something on the list.
+~
+|
+< human~ common~
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#18400
+rock~
+a rock~
+A sturdy rock sits here.~
+~
+5 512|1024 1|8192
+0~ 1~ 6~ 8~
+5 0 0
+#18401
+pile bullion gold coins~
+a gleaming pile of coins~
+A huge pile of gold bullion rests at the feet of the Kings Bower.~
+~
+20 0 1
+0~ 0~ 81~ 0~
+5 0 0
+#18402
+stone~
+a dull grey stone~
+A dull grey stone sits here and acts stonish.~
+~
+9 1|32|64|1024|2048|274877906944 1|16384
+0~ 0~ 0~ 0~
+1 0 0
+A
+18 6
+A
+19 6
+A
+17 -50
+A
+13 100
+A
+1 5
+
+#18403
+platinum money~
+about 25 platinum coins~
+about 25 platinum coins rest here~
+~
+20 0 1
+0~ 0~ 0~ 25~
+1 0 0
+
+#18404
+hunters list~
+hunters list~
+A list of creatures to be hunted down.~
+~
+13 0 1|16384
+0~ 1~ 6~ 11~
+1 0 0
+E
+hunters list~
+This appears to be a list of creatures the trapper wants eliminated. It
+indicates the trapper is willing to reward anyone who does so. Proof of the
+kill will be required before any reward is given. The list is as follows:
+{W
+                The Morque               Chelsea the Succubus
+                Falcor                   Shiloh the Siren
+                Roldin                   A Bone Golem
+                A Pigmy                  Heather the Banshee
+                A Chupacabra             A Boggart
+                Jeremy the Incubus       A Cockatrice
+                The Erinyes              A Hrulgin
+{R                              Cretin{x
+~
+
+#18405
+/~
+a {yrename 1 item{x {wpiece{x [{r4{x]~
+A {yrename 1 item{x {wpiece{x [{r4{x]~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#18406
+trappers senses~
+{x~
+{x~
+~
+1 1 1
+~ ~ -1~ ~
+1 0 0
+
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 18400
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks although the plains seem to
+grow darker to the far north. The trail you are following heads north and south.
+~
+rf 0
+st 2
+n 20694
+s 18401
+
+$room
+vn 18401
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and south.
+~
+rf 0
+st 2
+n 18400
+s 18402
+
+$room
+vn 18402
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. Trails converge here from each of the cardinal
+directions.
+~
+rf 0
+st 2
+n 18401
+e 18403
+s 18430
+w 18429
+
+$room
+vn 18403
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads west and east.
+~
+rf 0
+st 2
+e 18404
+w 18402
+
+$room
+vn 18404
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. Trails converge here from each of the cardinal
+directions.
+~
+rf 0
+st 2
+n 18431
+e 18405
+s 18432
+w 18403
+
+$room
+vn 18405
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads west and east.
+~
+rf 0
+st 2
+e 18406
+w 18404
+
+$room
+vn 18406
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. Trails converge here from each of the cardinal
+directions.
+~
+rf 0
+st 2
+n 18433
+e 18434
+s 18407
+w 18405
+
+$room
+vn 18407
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and south.
+~
+rf 0
+st 2
+n 18406
+s 18408
+
+$room
+vn 18408
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. Trails converge here from each of the cardinal
+directions.
+~
+rf 0
+st 2
+n 18407
+e 18435
+s 18409
+w 18436
+
+$room
+vn 18409
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and south.
+~
+rf 0
+st 2
+n 18408
+s 18410
+
+$room
+vn 18410
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. Trails converge here from each of the cardinal
+directions.
+~
+rf 0
+st 2
+n 18409
+e 18439
+s 18445
+w 18411
+
+$room
+vn 18411
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads west and east.
+~
+rf 0
+st 2
+e 18410
+w 18412
+
+$room
+vn 18412
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. Trails converge here from each of the cardinal
+directions.
+~
+rf 0
+st 2
+n 18438
+e 18411
+s 18446
+w 18413
+
+$room
+vn 18413
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads west and east.
+~
+rf 0
+st 2
+e 18412
+w 18414
+
+$room
+vn 18414
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. Trails converge here from each of the cardinal
+directions.
+~
+rf 0
+st 2
+n 18467
+e 18413
+s 18415
+w 18419
+
+$room
+vn 18415
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and south.
+~
+rf 0
+st 2
+n 18414
+s 18416
+
+$room
+vn 18416
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. Trails converge here from each of the cardinal
+directions.
+~
+rf 0
+st 2
+n 18415
+e 18447
+s 18417
+w 18448
+
+$room
+vn 18417
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and south.
+~
+rf 0
+st 2
+n 18416
+s 18418
+
+$room
+vn 18418
+nm Above the Cliffs
+de
+You stand atop a high cliff overlooking a broad, fertile valley. You glimpse
+a town far across the valley floor. To the east, a pass runs between two
+mountain peaks. The trail back across the plain leads north.
+~
+rf 0
+st 2
+n 18417
+e 9925
+
+$room
+vn 18419
+nm A Steep Bank
+de
+The tall grass hides a sudden drop. You lose your footing and tumble down
+the steep bank. The slope continues west.
+~
+rf 0
+st 2
+w 18469
+
+$room
+vn 18420
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. Trails converge here from the west, north and
+south.
+~
+rf 0
+st 2
+n 18465
+s 18466
+w 18421
+
+$room
+vn 18421
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads west and east.
+~
+rf 0
+st 2
+e 18420
+w 18422
+
+$room
+vn 18422
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. Trails converge here from each of the cardinal
+directions.
+~
+rf 0
+st 2
+n 18423
+e 18421
+s 18449
+w 18450
+
+$room
+vn 18423
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and south.
+~
+rf 0
+st 2
+n 18424
+s 18422
+
+$room
+vn 18424
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. Trails converge here from each of the cardinal
+directions.
+~
+rf 0
+st 2
+n 18425
+e 18451
+s 18423
+w 18452
+
+$room
+vn 18425
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and south.
+~
+rf 0
+st 2
+n 18426
+s 18424
+
+$room
+vn 18426
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. Trails converge here from each of the cardinal
+directions.
+~
+rf 0
+st 2
+n 18459
+e 18427
+s 18425
+w 18453
+
+$room
+vn 18427
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads west and east.
+~
+rf 0
+st 2
+e 18428
+w 18426
+
+$room
+vn 18428
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. Trails converge here from each of the cardinal
+directions.
+~
+rf 0
+st 2
+n 18460
+e 18429
+s 18461
+w 18427
+
+$room
+vn 18429
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads west and east.
+~
+rf 0
+st 2
+e 18402
+w 18428
+
+$room
+vn 18430
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and south.
+~
+rf 0
+st 2
+n 18402
+s 18464
+
+$room
+vn 18431
+nm Grassy Plain
+de
+The trail you are standing on heads south.  In all other directions
+stretch the featureless grasslands.  With no landmarks to set your
+course by, you decide not to leave the trail.
+~
+rf 0
+st 2
+s 18404
+
+$room
+vn 18432
+nm Grassy Plain
+de
+The trail you are standing on heads north.  In all other directions
+stretch the featureless grasslands.  With no landmarks to set your
+course by, you decide not to leave the trail.
+~
+rf 0
+st 2
+n 18404
+
+$room
+vn 18433
+nm Grassy Plain
+de
+The trail you are standing on heads south.  In all other directions
+stretch the featureless grasslands.  With no landmarks to set your
+course by, you decide not to leave the trail.
+~
+rf 0
+st 2
+s 18406
+
+$room
+vn 18434
+nm Grassy Plain
+de
+The trail you are standing on heads west.  In all other directions
+stretch the featureless grasslands.  With no landmarks to set your
+course by, you decide not to leave the trail.
+~
+rf 0
+st 2
+w 18406
+
+$room
+vn 18435
+nm Grassy Plain
+de
+The trail runs west across the open grassland. To the east it narrows into a
+game trail and disappears among the trees.
+~
+rf 0
+st 2
+e 17500
+w 18408
+
+$room
+vn 18436
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads east and west.
+~
+rf 0
+st 2
+e 18408
+w 18437
+
+$room
+vn 18437
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads east and south.
+~
+rf 0
+st 2
+e 18436
+s 18438
+
+$room
+vn 18438
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and south.
+~
+rf 0
+st 2
+n 18437
+s 18412
+
+$room
+vn 18439
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads east and west.
+~
+rf 0
+st 2
+e 18440
+w 18410
+
+$room
+vn 18440
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads west and south.
+~
+rf 0
+st 2
+s 18441
+w 18439
+
+$room
+vn 18441
+nm Grassy Plain
+de
+The trail runs north and south through knee-high grass. Mountains cast long
+shadows across the plain. A narrow path winds east into a pass between the
+peaks.
+~
+rf 0
+st 2
+n 18440
+e 30346
+s 18442
+
+$room
+vn 18442
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  A patch of poppies is growing here and many of the flowers
+look heavily chewed. The trail you are following heads north and west.
+~
+rf 0
+st 2
+n 18441
+w 18443
+
+$room
+vn 18443
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads east and west,
+and there is a small trail leading to the south.
+~
+rf 0
+st 2
+e 18442
+s 10100
+w 18444
+
+$room
+vn 18444
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and east.
+~
+rf 0
+st 2
+n 18445
+e 18443
+
+$room
+vn 18445
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and south.
+~
+rf 0
+st 2
+n 18410
+s 18444
+
+$room
+vn 18446
+nm Grassy Plain
+de
+The trail you are standing on heads north.  In all other directions
+stretch the featureless grasslands.  With no landmarks to set your
+course by, you decide not to leave the trail.
+~
+rf 0
+st 2
+n 18412
+
+$room
+vn 18447
+nm Grassy Plain
+de
+The trail you are standing on heads west.  In all other directions
+stretch the featureless grasslands.  With no landmarks to set your
+course by, you decide not to leave the trail.
+~
+rf 0
+st 2
+w 18416
+
+$room
+vn 18448
+nm Grassy Plain
+de
+The trail you are standing on heads east.  In all other directions
+stretch the featureless grasslands.  With no landmarks to set your
+course by, you decide not to leave the trail.
+~
+rf 0
+st 2
+e 18416
+
+$room
+vn 18449
+nm Grassy Plain
+de
+The trail you are standing on heads north.  In all other directions
+stretch the featureless grasslands.  With no landmarks to set your
+course by, you decide not to leave the trail.
+~
+rf 0
+st 2
+n 18422
+
+$room
+vn 18450
+nm Grassy Plain
+de
+The trail you are standing on heads east.  In all other directions
+stretch the featureless grasslands.  With no landmarks to set your
+course by, you decide not to leave the trail.
+~
+rf 0
+st 2
+e 18422
+
+$room
+vn 18451
+nm Grassy Plain
+de
+The trail you are standing on heads west.  In all other directions
+stretch the featureless grasslands.  With no landmarks to set your
+course by, you decide not to leave the trail.
+~
+rf 0
+st 2
+w 18424
+
+$room
+vn 18452
+nm Grassy Plain
+de
+The trail crosses the open grassland to the east. To the west it leads into
+the shade of the tall vallenwood trees.
+~
+rf 0
+st 2
+e 18424
+w 10030
+
+$room
+vn 18453
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads east and west.
+~
+rf 0
+st 2
+e 18426
+w 18454
+
+$room
+vn 18454
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and east.
+~
+rf 0
+st 2
+n 18455
+e 18453
+
+$room
+vn 18455
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and south.
+~
+rf 0
+st 2
+n 18456
+s 18454
+
+$room
+vn 18456
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  A patch of poppies is growing here and many of the flowers
+look heavily chewed. The trail you are following heads east and south.
+~
+rf 0
+st 2
+e 18457
+s 18455
+
+$room
+vn 18457
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads east and west.
+~
+rf 0
+st 2
+e 18458
+w 18456
+
+$room
+vn 18458
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads west and south.
+~
+rf 0
+st 2
+s 18459
+w 18457
+
+$room
+vn 18459
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and south.
+~
+rf 0
+st 2
+n 18458
+s 18426
+
+$room
+vn 18460
+nm Grassy Plain
+de
+The trail you are standing on heads south.  In all other directions
+stretch the featureless grasslands.  With no landmarks to set your
+course by, you decide not to leave the trail.
+~
+rf 0
+st 2
+s 18428
+
+$room
+vn 18461
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and south.
+~
+rf 0
+st 2
+n 18428
+s 18462
+
+$room
+vn 18462
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads north and east.
+A deep ravine prevents you from heading south.
+~
+rf 0
+st 2
+n 18461
+e 18463
+
+$room
+vn 18463
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  There are no noticeable landmarks and the plains appear to
+stretch to the horizon. The trail you are following heads east and west.
+A deep ravine cuts off any travel to the south.
+~
+rf 0
+st 2
+e 18464
+w 18462
+
+$room
+vn 18464
+nm Grassy Plain
+de
+You are walking through knee-high grass covering a gently undulating
+landscape.  The trail you are following heads north and west. To the south
+lies a deep ravine and the remains of a tension bridge.  Only the tall
+anchor stones and some rotten planks remain.  Looks like you'll have to
+go around if you want to get to the other side.
+~
+rf 0
+st 2
+n 18430
+w 18463
+
+$room
+vn 18465
+nm Grassy Plain
+de
+The trail you are standing on heads south.  In all other directions
+stretch the featureless grasslands.  With no landmarks to set your
+course by, you decide not to leave the trail.
+~
+rf 0
+st 2
+s 18420
+
+$room
+vn 18466
+nm Grassy Plain
+de
+The trail you are standing on heads north.  In all other directions
+stretch the featureless grasslands.  With no landmarks to set your
+course by, you decide not to leave the trail.
+~
+rf 0
+st 2
+n 18420
+
+$room
+vn 18467
+nm Grassy Plain
+de
+The trail you are standing on heads south.  To the north lies a deep ravine
+and the remains of a tension bridge.  Only the tall anchor stones and some
+rotten planks remain.  Looks like you'll have to go around if you want to
+get to the other side.
+~
+rf 0
+st 2
+s 18414
+
+$room
+vn 18469
+nm Bottom of the Bank
+de
+Feeling a little worse-for-wear after your fall, you stagger to your feet.
+The bank to the east is far too unsteady to be climbed.  Trails converge
+here from the west, north and south.
+~
+rf 0
+st 2
+n 18465
+s 18466
+w 18421
+
+$room
+vn 18470
+nm Barrow Mound
+de
+The interior of this barrow mound is dank and musty.  Over the centuries
+since its construction any exterior sign of the mound's existence has been
+eroded away.
+~
+rf 12
+st 0
+
+
+$native RESETS END_NATIVE_RESETS
+*
+O 1 18401 100 18470                     A gleaming pile of coins to Barrow Mound
+*
+M 1 18402 4 18456                       A crazed Rabbit to Grassy Plain
+E 1 313 100 16                         (attached rabbit incisors)
+*
+M 1 18403 4 18442                       A crazed Rabbit to Grassy Plain
+E 1 313 100 16                         (attached rabbit incisors)
+*
+M 1 18403 4 18444                       A crazed Rabbit to Grassy Plain
+E 1 313 100 16                         (attached rabbit incisors)
+*
+M 1 18403 4 18410                       A crazed Rabbit to Grassy Plain
+E 1 313 100 16                         (attached rabbit incisors)
+*
+M 1 18403 4 18408                       A crazed Rabbit to Grassy Plain
+E 1 313 100 16                         (attached rabbit incisors)
+*
+M 1 18402 4 18458                       A crazed Rabbit to Grassy Plain
+E 1 313 100 16                         (attached rabbit incisors)
+*
+M 1 18402 4 18454                       A crazed Rabbit to Grassy Plain
+E 1 313 100 16                         (attached rabbit incisors)
+*
+M 1 18405 4 18428                       The carnivorous grass to Grassy Plain
+*
+M 1 18405 4 18404                       The carnivorous grass to Grassy Plain
+*
+M 1 18406 2 18422                       The carnivorous grass to Grassy Plain
+*
+M 1 18400 2 18420                       The rolling rock to Grassy Plain
+G 1 18400 100                         (rock, carried loot)
+*
+M 1 18401 4 18412                       The rolling rock to Grassy Plain
+G 1 18400 100                         (rock, carried loot)
+*
+M 1 18401 4 18408                       The rolling rock to Grassy Plain
+G 1 18400 100                         (rock, carried loot)
+*
+M 1 18401 4 18417                       The rolling rock to Grassy Plain
+G 1 18400 100                         (rock, carried loot)
+*
+M 1 18401 4 18467                       The rolling rock to Grassy Plain
+*
+M 1 18404 1 18470                       The dead King to Barrow Mound
+G 1 18402 100
+*
+M 1 18407 1 18400                       Ben the Trapper to Grassy Plains
+E 0 18406 0 0                           equip his light
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M  18404 spec_cast_psionicist           The dead King
+S
+END_NATIVE_SPECIALS
+

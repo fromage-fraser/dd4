@@ -1,11 +1,11 @@
 #AREA Owl~ Ota'ar Dar Arena/Jail~
 40 45 30 100
 
-#AREA_SPECIAL
-$
-
 #RECALL
 27347
+
+#AREA_SPECIAL
+$
 
 #MOBILES
 #27352
@@ -1337,7 +1337,6 @@ a symbol of rulership.
 ~
 #0
 
-
 #ROOMS
 #27200
 Ota'ar Dar Jail Cell~
@@ -1346,12 +1345,13 @@ underwater. The walls are crumbling and filthy, and its bars rusty, but it is
 robust and intact, and quite capable of containing and restraining anyone
 unfortunate enough to find themselves locked in it.  The only exit is north.{x
 ~
-0 4|8|8388608 12
-D0
+0 8388620 12
+D 0
 ~
 ~
 8 27469 27203
 S
+
 #27201
 Ota'ar Dar Jail Cell~
 {GYou are standing inside a small prison cell in Ota'ar Dar's jail, deep
@@ -1359,12 +1359,13 @@ underwater. The walls are crumbling and filthy, and its bars rusty, but it is
 robust and intact, and quite capable of containing and restraining anyone
 unfortunate enough to find themselves locked in it.  The only exit is north.{x
 ~
-0 4|8|8388608 12
-D0
+0 8388620 12
+D 0
 ~
 ~
 8 27469 27204
 S
+
 #27203
 Ota'ar Dar Jail Administration Area~
 <158>You stand in a wide corridor in Ota'ar Dar's jail that serves as its
@@ -1374,25 +1375,26 @@ up from here, and a door to the north leads out of the jail and to the arena's
 southern seating area. The administration area continues east.<0>
 ~
 0 8388608 12
-D0
+D 0
 ~
 ~
 8 27470 27207
-D1
+D 1
 ~
 ~
 0 -1 27204
-D2
+D 2
 You see a green froglike humanoid in the prison cell.
 ~
 ~
 8 27469 27200
-D4
+D 4
 You see a male and female with webbed hands and feet in the prison cell.
 ~
 ~
 8 27469 27503
 S
+
 #27204
 Ota'ar Dar Jail Administration Area~
 <158>You stand in a wide corridor in Ota'ar Dar's jail that serves as its
@@ -1401,25 +1403,26 @@ and an atmosphere of cruel efficiency permeates the space. Cells lie south and
 up from here. The administration area continues east and west.<0>
 ~
 0 8388608 12
-D1
+D 1
 ~
 ~
 0 -1 27205
-D2
+D 2
 A timid-looking sahuagin cringes in a prison cell.
 ~
 ~
 8 27469 27201
-D3
+D 3
 ~
 ~
 0 -1 27203
-D4
+D 4
 You see beautiful male and female sea elves in the cell.
 ~
 ~
 8 27469 27504
 S
+
 #27205
 Ota'ar Dar Jail Administration Area~
 <158>You stand in a wide corridor in Ota'ar Dar's jail that serves as its
@@ -1428,21 +1431,22 @@ and an atmosphere of cruel efficiency permeates the space. Cells lie east and
 up from here. The administration area continues west.<0>
 ~
 0 8388608 12
-D1
+D 1
 You see an air-filled cell containing miserable-looking humans.
 ~
 ~
 8 27469 27206
-D3
+D 3
 ~
 ~
 0 -1 27204
-D4
+D 4
 You see a sad but defiant female sahuagin in a prison cell.
 ~
 ~
 8 27469 27505
 S
+
 #27206
 Ota'ar Dar Air-Breather Jail Cell, Lower~
 {GYou are standing inside a medium-sized prison cell in Ota'ar Dar's jail.
@@ -1452,16 +1456,17 @@ of the cell are rusty, but it is robust and intact, and quite capable of
 containing and restraining its inhabitants.  The cell continues upwards.
 The door is to the west.{x
 ~
-0 8|8388608 0
-D3
+0 8388616 0
+D 3
 ~
 ~
 8 27469 27205
-D4
+D 4
 ~
 ~
 0 -1 27506
 S
+
 #27207
 Ota'ar Dar Arena Southern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the southern part
@@ -1474,19 +1479,19 @@ just to your south. The seats continue east, or you can swim up to the
 upper tier.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 8 27471 27214
-D1
+D 1
 ~
 ~
 0 -1 27208
-D2
+D 2
 ~
 ~
 8 27470 27203
-D4
+D 4
 ~
 ~
 0 -1 27507
@@ -1496,6 +1501,7 @@ With some effort you can make out a large, sandy arena in which heavily-armed
 gladiators are hacking each other to pieces. Fun!
 ~
 S
+
 #27208
 Ota'ar Dar Arena Southern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the southern part
@@ -1505,15 +1511,15 @@ that direction. From here you can wander through the lower seating area to the
 east and west, and you can also ascend, to the tier of spectator seating above.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27209
-D3
+D 3
 ~
 ~
 0 -1 27207
-D4
+D 4
 ~
 ~
 0 -1 27508
@@ -1523,6 +1529,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27209
 Ota'ar Dar Arena Southern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the southern part
@@ -1532,15 +1539,15 @@ that direction. From here you can wander through the lower seating area to the
 east and west, and you can also ascend, to the tier of spectator seating above.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27210
-D3
+D 3
 ~
 ~
 0 -1 27208
-D4
+D 4
 ~
 ~
 0 -1 27509
@@ -1550,6 +1557,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27210
 Ota'ar Dar Arena Southern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the southern part
@@ -1559,15 +1567,15 @@ that direction. From here you can wander through the lower seating area to the
 east and west, and you can also ascend, to the tier of spectator seating above.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27211
-D3
+D 3
 ~
 ~
 0 -1 27209
-D4
+D 4
 ~
 ~
 0 -1 27510
@@ -1577,6 +1585,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27211
 Ota'ar Dar Arena Southern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the southern part
@@ -1586,15 +1595,15 @@ that direction. From here you can wander through the lower seating area to the
 east and west, and you can also ascend, to the tier of spectator seating above.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27212
-D3
+D 3
 ~
 ~
 0 -1 27210
-D4
+D 4
 ~
 ~
 0 -1 27511
@@ -1604,6 +1613,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27212
 Ota'ar Dar Arena Southern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the southern part
@@ -1613,15 +1623,15 @@ that direction. From here you can wander through the lower seating area to the
 east and west, and you can also ascend, to the tier of spectator seating above.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27213
-D3
+D 3
 ~
 ~
 0 -1 27211
-D4
+D 4
 ~
 ~
 0 -1 27512
@@ -1631,6 +1641,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27213
 Ota'ar Dar Arena Southern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the southern part
@@ -1640,15 +1651,15 @@ that direction. From here you can wander through the lower seating area to the
 north and west, or swim up to the tier above.{x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27220
-D3
+D 3
 ~
 ~
 0 -1 27212
-D4
+D 4
 ~
 ~
 0 -1 27513
@@ -1658,6 +1669,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27214
 Ota'ar Dar Arena, Baron's Cubiculum, Lower~
 <129>You are standing in the lower section of seating in the baron's cubiculum, an
@@ -1674,19 +1686,19 @@ the usually-guarded door to the south.
 There is a large, but mostly-obscured crack in the flooring here.<0>
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27223
-D2
+D 2
 ~
 ~
 8 27471 27207
-D4
+D 4
 ~
 ~
 0 -1 27514
-D5
+D 5
 You see a large crack in the floor.  Perhaps wide enough to squeeze through?
 ~
 crack~
@@ -1697,6 +1709,7 @@ You have a glorious view of a large, sandy arena in which heavily-armed gladiato
 are hacking each other to pieces. Fun!
 ~
 S
+
 #27215
 Ota'ar Dar Arena Floor, Lower~
 <190>You are standing on the floor of a vast undersea arena, of the sort built for
@@ -1707,19 +1720,20 @@ prevent your exit west or south into the seated areas, but you can move north,
 east or directly up from your current location.<0>
 ~
 0 8192 12
-D0
+D 0
 ~
 ~
 0 -1 27224
-D1
+D 1
 ~
 ~
 0 -1 27216
-D4
+D 4
 ~
 ~
 0 -1 27515
 S
+
 #27216
 Ota'ar Dar Arena Floor, Lower~
 <190>You are standing on the floor of a vast undersea arena, of the sort built for
@@ -1730,23 +1744,24 @@ magical) prevent your exit south into the seated areas, but you can move
 north, west, east or directly up from your current location.<0>
 ~
 0 8192 12
-D0
+D 0
 ~
 ~
 0 -1 27225
-D1
+D 1
 ~
 ~
 0 -1 27217
-D3
+D 3
 ~
 ~
 0 -1 27215
-D4
+D 4
 ~
 ~
 0 -1 27516
 S
+
 #27217
 Ota'ar Dar Arena Floor, Lower~
 <190>You are standing on the floor of a vast undersea arena, of the sort built for
@@ -1757,23 +1772,24 @@ magical) prevent your exit south into the seated areas, but you can move
 north, west, east or directly up from your current location.<0>
 ~
 0 8192 12
-D0
+D 0
 ~
 ~
 0 -1 27226
-D1
+D 1
 ~
 ~
 0 -1 27218
-D3
+D 3
 ~
 ~
 0 -1 27216
-D4
+D 4
 ~
 ~
 0 -1 27517
 S
+
 #27218
 Ota'ar Dar Arena Floor, Lower~
 <190>You are standing on the floor of a vast undersea arena, of the sort built for
@@ -1784,23 +1800,24 @@ magical) prevent your exit south into the seated areas, but you can move
 north, west, east or directly up from your current location.<0>
 ~
 0 8192 12
-D0
+D 0
 ~
 ~
 0 -1 27227
-D1
+D 1
 ~
 ~
 0 -1 27219
-D3
+D 3
 ~
 ~
 0 -1 27217
-D4
+D 4
 ~
 ~
 0 -1 27518
 S
+
 #27219
 Ota'ar Dar Arena Floor, Lower~
 <190>You are standing on the floor of a vast undersea arena, of the sort built for
@@ -1811,19 +1828,20 @@ magical) prevent your exit south or east into the seated areas, but you can move
 north, west, or directly up from your current location.<0>
 ~
 0 8192 12
-D0
+D 0
 ~
 ~
 0 -1 27228
-D3
+D 3
 ~
 ~
 0 -1 27218
-D4
+D 4
 ~
 ~
 0 -1 27519
 S
+
 #27220
 Ota'ar Dar Arena Southern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the southern part
@@ -1834,15 +1852,15 @@ seating area to the east and south, and you can also ascend, to the tier of
 spectator seating above.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27221
-D2
+D 2
 ~
 ~
 0 -1 27213
-D4
+D 4
 ~
 ~
 0 -1 27520
@@ -1857,6 +1875,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27221
 Ota'ar Dar Arena Southern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the southern part
@@ -1866,15 +1885,15 @@ that direction. From here you can wander through the lower seating area to the
 east and west, and you can also ascend, to the tier of spectator seating above.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27222
-D3
+D 3
 ~
 ~
 0 -1 27220
-D4
+D 4
 ~
 ~
 0 -1 27521
@@ -1884,6 +1903,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27222
 Ota'ar Dar Arena Southern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the southern part
@@ -1893,15 +1913,15 @@ that direction. From here you can wander through the lower seating area to the
 north and west, and you can also ascend, to the tier of spectator seating above.{x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27231
-D3
+D 3
 ~
 ~
 0 -1 27221
-D4
+D 4
 ~
 ~
 0 -1 27522
@@ -1911,6 +1931,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27223
 Ota'ar Dar Arena, Baron's Cubiculum, Lower~
 <129>You are standing in the lower section of seating in the baron's cubiculum, an
@@ -1926,15 +1947,15 @@ door that lies in that direction.  You also can't help but notice a large portal
 covering the western wall.  Wonder where it goes?<0>
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 8 27471 27233
-D2
+D 2
 ~
 ~
 0 -1 27214
-D4
+D 4
 ~
 ~
 0 -1 27523
@@ -1944,6 +1965,7 @@ You have a glorious view of a large, sandy arena in which heavily-armed gladiato
 are hacking each other to pieces. Fun!
 ~
 S
+
 #27224
 Ota'ar Dar Arena Floor, Lower~
 <190>You are standing on the floor of a vast undersea arena, of the sort built
@@ -1954,19 +1976,20 @@ prevent your exit north or west into the seated areas, but you can move south,
 east, or directly up from your current location.<0>
 ~
 0 8192 12
-D1
+D 1
 ~
 ~
 0 -1 27225
-D2
+D 2
 ~
 ~
 0 -1 27215
-D4
+D 4
 ~
 ~
 0 -1 27524
 S
+
 #27225
 Ota'ar Dar Arena Floor, Lower~
 <190>You are standing on the floor of a vast undersea arena, of the sort built
@@ -1977,23 +2000,24 @@ prevent your exit north into the seated areas, but you can move south, west,
 east, or directly up from your current location.<0>
 ~
 0 8192 12
-D1
+D 1
 ~
 ~
 0 -1 27226
-D2
+D 2
 ~
 ~
 0 -1 27216
-D3
+D 3
 ~
 ~
 0 -1 27224
-D4
+D 4
 ~
 ~
 0 -1 27525
 S
+
 #27226
 Ota'ar Dar Arena Floor, Lower~
 <190>You are standing on the floor of a vast undersea arena, of the sort built for
@@ -2004,23 +2028,24 @@ prevent your exit north into the seated areas, but you can move south, west, eas
 or directly up from your current location.<0>
 ~
 0 8192 12
-D1
+D 1
 ~
 ~
 0 -1 27227
-D2
+D 2
 ~
 ~
 0 -1 27217
-D3
+D 3
 ~
 ~
 0 -1 27225
-D4
+D 4
 ~
 ~
 0 -1 27526
 S
+
 #27227
 Ota'ar Dar Arena Floor, Lower~
 <190>You are standing on the floor of a vast undersea arena, of the sort built for
@@ -2031,23 +2056,24 @@ prevent your exit north into the seated areas, but you can move south, west, eas
 or directly up from your current location.<0>
 ~
 0 8192 12
-D1
+D 1
 ~
 ~
 0 -1 27228
-D2
+D 2
 ~
 ~
 0 -1 27218
-D3
+D 3
 ~
 ~
 0 -1 27226
-D4
+D 4
 ~
 ~
 0 -1 27527
 S
+
 #27228
 Ota'ar Dar Arena Floor, Lower~
 <190>You are standing on the floor of a vast undersea arena, of the sort built
@@ -2057,27 +2083,28 @@ sort a quite some distance to the west.  You can move north, south, west, east,
 or directly up from your current location.<0>
 ~
 0 8192 12
-D0
+D 0
 ~
 ~
 0 -1 27238
-D1
+D 1
 ~
 ~
 0 -1 27229
-D2
+D 2
 ~
 ~
 0 -1 27219
-D3
+D 3
 ~
 ~
 0 -1 27227
-D4
+D 4
 ~
 ~
 0 -1 27528
 S
+
 #27229
 Ota'ar Dar Arena Floor, Lower~
 <190>You are standing on the floor of a vast undersea arena, of the sort built
@@ -2088,23 +2115,24 @@ magical) prevent your exit south into the seated areas, but you can move north,
 west, east, or directly up from your current location.<0>
 ~
 0 8192 12
-D0
+D 0
 ~
 ~
 0 -1 27239
-D1
+D 1
 ~
 ~
 0 -1 27230
-D3
+D 3
 ~
 ~
 0 -1 27228
-D4
+D 4
 ~
 ~
 0 -1 27529
 S
+
 #27230
 Ota'ar Dar Arena Floor, Lower~
 <190>You are standing on the floor of a vast undersea arena, of the sort built
@@ -2115,19 +2143,20 @@ magical) prevent your exit south and east into the seated areas, but you can mov
 north, west, or directly up from your current location.<0>
 ~
 0 8192 12
-D0
+D 0
 ~
 ~
 0 -1 27240
-D3
+D 3
 ~
 ~
 0 -1 27229
-D4
+D 4
 ~
 ~
 0 -1 27530
 S
+
 #27231
 Ota'ar Dar Arena Southern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the southern part
@@ -2138,15 +2167,15 @@ south, the antechamber to the arena lies east, a high wall blocks travel north,
 and you can also ascend, to the tier of spectator seating above.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27232
-D2
+D 2
 ~
 ~
 0 -1 27222
-D4
+D 4
 ~
 ~
 0 -1 27531
@@ -2156,6 +2185,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27232
 Ota'ar Dar Arena, Antechamber, Lower~
 {GYou are on the bottom level of the Ota'ar Dar arena's antechamber, where
@@ -2165,19 +2195,20 @@ when games are not in session.  From here you can travel west, to the southern
 seating area, or north and up, to other parts of the antechamber.{x
 ~
 0 4 12
-D0
+D 0
 ~
 ~
 0 -1 27242
-D3
+D 3
 ~
 ~
 0 -1 27231
-D4
+D 4
 ~
 ~
 0 -1 27532
 S
+
 #27233
 Ota'ar Dar Arena Northern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the northern part
@@ -2189,15 +2220,15 @@ the lower tier of the spectator seating, or ascend, to the upper tier of seating
 above you.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27234
-D2
+D 2
 ~
 ~
 8 27471 27223
-D4
+D 4
 ~
 ~
 0 -1 27533
@@ -2207,6 +2238,7 @@ With some effort, you can make out a large, sandy arena in which heavily-armed
 gladiators are hacking each other to pieces. Fun!
 ~
 S
+
 #27234
 Ota'ar Dar Arena Northern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the northern part
@@ -2216,15 +2248,15 @@ that direction. From here you can wander through the lower seating area to the
 east and west, and you can also ascend, to the tier of spectator seating above.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27235
-D3
+D 3
 ~
 ~
 0 -1 27233
-D4
+D 4
 ~
 ~
 0 -1 27534
@@ -2234,6 +2266,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27235
 Ota'ar Dar Arena Northern Spectator Entrance, Lower~
 {GYou are on the bottom level of the spectator seating in the northern part
@@ -2245,19 +2278,19 @@ east and west, try the gates out to the north, or ascend, to the tier of
 spectator seating above.{x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 8 -1 27244
-D1
+D 1
 ~
 ~
 0 -1 27236
-D3
+D 3
 ~
 ~
 0 -1 27234
-D4
+D 4
 ~
 ~
 0 -1 27535
@@ -2267,6 +2300,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27236
 Ota'ar Dar Arena Northern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the northern part
@@ -2276,15 +2310,15 @@ that direction. From here you can wander through the lower seating area to the
 east and west, and you can also ascend, to the tier of spectator seating above.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27237
-D3
+D 3
 ~
 ~
 0 -1 27235
-D4
+D 4
 ~
 ~
 0 -1 27536
@@ -2294,6 +2328,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27237
 Ota'ar Dar Arena Northern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the northern part
@@ -2303,15 +2338,15 @@ that direction. From here you can wander through the lower seating area to the
 north and west, and you can also ascend, to the tier of spectator seating above.{x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27276
-D3
+D 3
 ~
 ~
 0 -1 27236
-D4
+D 4
 ~
 ~
 0 -1 27537
@@ -2321,6 +2356,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27238
 Ota'ar Dar Arena Floor, Lower~
 <190>You are standing on the floor of a vast undersea arena, of the sort built
@@ -2330,19 +2366,20 @@ magical) prevent your exit north and west into the seated areas, but you can mov
 south, east, or directly up from your current location.<0>
 ~
 0 8192 12
-D1
+D 1
 ~
 ~
 0 -1 27239
-D2
+D 2
 ~
 ~
 0 -1 27228
-D4
+D 4
 ~
 ~
 0 -1 27538
 S
+
 #27239
 Ota'ar Dar Arena Floor Entrance/Exit~
 <190>You are standing on the floor of a vast undersea arena, of the sort built
@@ -2354,23 +2391,23 @@ floor. You should probably read the large brass SIGN above them.
 You can travel west, east, south, and up from this spot.<0>
 ~
 0 8192 12
-D0
+D 0
 ~
 ~
 8 27472 27278
-D1
+D 1
 ~
 ~
 0 -1 27240
-D2
+D 2
 ~
 ~
 0 -1 27229
-D3
+D 3
 ~
 ~
 0 -1 27238
-D4
+D 4
 ~
 ~
 0 -1 27539
@@ -2384,6 +2421,7 @@ sign~
  ========================================{x
 ~
 S
+
 #27240
 Ota'ar Dar Arena Floor, Lower~
 <190>You are standing on the floor of a vast undersea arena, of the sort built
@@ -2394,19 +2432,20 @@ prevents any movement east.  You can move south, west, or directly up from your
 current location.<0>
 ~
 0 8192 12
-D2
+D 2
 ~
 ~
 0 -1 27230
-D3
+D 3
 ~
 ~
 0 -1 27239
-D4
+D 4
 ~
 ~
 0 -1 27540
 S
+
 #27241
 Ota'ar Dar Arena, Eastern Entrance to Staging Zone~
 <81>You stand before the eastern entrance to Ota'ar Dar arena's staging zone,
@@ -2415,15 +2454,16 @@ A wide corridor leads north from here, deeper into the staging zone itself,
 while a heavy door opens east, into the arena antechamber.<0>
 ~
 0 4 12
-D0
+D 0
 ~
 ~
 0 -1 27280
-D1
+D 1
 ~
 ~
 8 -1 27242
 S
+
 #27242
 Ota'ar Dar Arena, Antechamber, Lower~
 {GYou are on the bottom level of the Ota'ar Dar arena's antechamber, where
@@ -2434,23 +2474,24 @@ of the arena's staging and northern seating areas, or either south or up, to
 other parts of the antechamber.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27243
-D2
+D 2
 ~
 ~
 0 -1 27232
-D3
+D 3
 ~
 ~
 8 -1 27241
-D4
+D 4
 ~
 ~
 0 -1 27542
 S
+
 #27243
 Ota'ar Dar Arena, Eastern Entrance, Lower~
 {GYou stand before the eastern entrance to the Ota'ar Dar arena canton, in the
@@ -2459,19 +2500,20 @@ Dar's canal system loom to the north, while you can also travel west, into
 the arena's antechamber, or up, to the top part of the gates.{x
 ~
 0 4 12
-D0
+D 0
 ~
 ~
 8 -1 27307
-D3
+D 3
 ~
 ~
 0 -1 27242
-D4
+D 4
 ~
 ~
 0 -1 27543
 S
+
 #27276
 Ota'ar Dar Arena Northern Spectator Seating, Lower~
 {GYou are on the bottom level of the spectator seating in the northern part
@@ -2483,15 +2525,15 @@ From here you can wander through the lower seating area to the south, head into
 the staging zone to the east, or ascend, to the tier of spectator seating above.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 8 -1 27277
-D2
+D 2
 ~
 ~
 0 -1 27237
-D4
+D 4
 ~
 ~
 0 -1 27576
@@ -2501,6 +2543,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking
 each other to pieces. Fun!
 ~
 S
+
 #27277
 Ota'ar Dar Arena, Western Entrance to Staging Zone~
 <81>You stand inside the western entrance to the Ota'ar Dar arena's staging zone,
@@ -2511,20 +2554,21 @@ northern seating area, up to one of the beast cages, and east further into
 the staging zone complex.<0>
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27278
-D3
+D 3
 ~
 ~
 8 -1 27276
-D4
+D 4
 You see a giant sea leech swimming in the cage above you.
 ~
 ~
 8 27473 27577
 S
+
 #27278
 Ota'ar Dar Arena, Staging Zone~
 <81>You stand in the middle of the Ota'ar Dar arena's staging zone, where
@@ -2535,28 +2579,29 @@ A wide corridor leads east, heading in the direction of the arena's eastern
 entrance. The huge gate to the arena itself lies south.<0>
 ~
 0 4 12
-D0
+D 0
 You see a huge vodyanoi stomping about in the cage to the north.
 ~
 ~
 8 27473 27281
-D1
+D 1
 ~
 ~
 0 -1 27279
-D2
+D 2
 ~
 ~
 8 27472 27239
-D3
+D 3
 ~
 ~
 0 -1 27277
-D4
+D 4
 ~
 ~
 0 -1 27578
 S
+
 #27279
 Ota'ar Dar Arena, Staging Zone~
 <81>You stand towards the east of the Ota'ar Dar arena's staging zone, where
@@ -2567,24 +2612,25 @@ A wide corridor leads east, heading in the direction of the arena's eastern
 entrance.<0>
 ~
 0 0 12
-D0
+D 0
 You see a huge, eel-like creature whipping its tail to and fro in the cage.
 ~
 ~
 8 27473 27282
-D1
+D 1
 ~
 ~
 0 -1 27280
-D3
+D 3
 ~
 ~
 0 -1 27278
-D4
+D 4
 ~
 ~
 0 -1 27579
 S
+
 #27280
 Ota'ar Dar Arena, Staging Zone~
 <81>You stand in the far east of the Ota'ar Dar arena's staging zone, where
@@ -2594,19 +2640,20 @@ south, heading in the direction of the arena's eastern entrance. Above you are
 the rooms where the gladiators prepare before entering the arena.<0>
 ~
 0 4 12
-D2
+D 2
 ~
 ~
 0 -1 27241
-D3
+D 3
 ~
 ~
 0 -1 27279
-D4
+D 4
 ~
 ~
 8 -1 27580
 S
+
 #27281
 Ota'ar Dar Arena, Beast Cage~
 <67>You stand inside a bare iron cage, build with very thick bars to hold
@@ -2615,11 +2662,12 @@ gladiators (and sometimes unfortunate prisoners) in the arena. The only
 possible exit lies south.<0>
 ~
 0 0 12
-D2
+D 2
 ~
 ~
 8 27473 27278
 S
+
 #27282
 Ota'ar Dar Arena, Beast Cage~
 <67>You stand inside a bare iron cage, build with very thick bars to hold
@@ -2628,11 +2676,12 @@ gladiators (and sometimes unfortunate prisoners) in the arena. The only
 possible exit lies south.<0>
 ~
 0 0 12
-D2
+D 2
 ~
 ~
 8 27473 27279
 S
+
 #27500
 Ota'ar Dar Jail Cell~
 {GYou are standing inside a medium-sized prison cell in Ota'ar Dar's jail, deep
@@ -2642,11 +2691,12 @@ unfortunate enough to find themselves locked in it. The cell continues north.
 That seems to be the only way out.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27503
 S
+
 #27501
 Ota'ar Dar Jail Cell~
 {GYou are standing inside a medium-sized prison cell in Ota'ar Dar's jail, deep
@@ -2656,11 +2706,12 @@ unfortunate enough to find themselves locked in it. The cell continues north.
 That seems to be the only way out.{x
 ~
 0 8 12
-D0
+D 0
 ~
 ~
 0 -1 27504
 S
+
 #27503
 Ota'ar Dar Jail Cell~
 {GYou are standing inside a medium-sized prison cell in Ota'ar Dar's jail, deep
@@ -2669,16 +2720,17 @@ robust and intact, and quite capable of containing and restraining anyone
 unfortunate enough to find themselves locked in it. The cell continues south,
 but the only way out is through the door below you.{x
 ~
-0 4|8|8388608 12
-D2
+0 8388620 12
+D 2
 ~
 ~
 0 -1 27500
-D5
+D 5
 ~
 ~
 8 27469 27203
 S
+
 #27504
 Ota'ar Dar Jail Cell~
 {GYou are standing inside a medium-sized prison cell in Ota'ar Dar's jail, deep
@@ -2687,16 +2739,17 @@ robust and intact, and quite capable of containing and restraining anyone
 unfortunate enough to find themselves locked in it. The cell continues south,
 but the only way out is through the door below you.{x
 ~
-0 4|8|8388608 12
-D2
+0 8388620 12
+D 2
 ~
 ~
 0 -1 27501
-D5
+D 5
 ~
 ~
 8 27469 27204
 S
+
 #27505
 Ota'ar Dar Jail Cell~
 {GYou are standing inside a small prison cell in Ota'ar Dar's jail, deep
@@ -2704,12 +2757,13 @@ underwater. The walls are crumbling and filthy, and its bars rusty, but it is
 robust and intact, and quite capable of containing and restraining anyone
 unfortunate enough to find themselves locked in it.  The only exit is down.{x
 ~
-0 4|8|8388608 12
-D5
+0 8388620 12
+D 5
 ~
 ~
 8 27469 27205
 S
+
 #27506
 Ota'ar Dar Air-Breather Jail Cell, Upper~
 {GYou are standing inside a medium-sized prison cell in Ota'ar Dar's jail.
@@ -2720,11 +2774,12 @@ containing and restraining its inhabitants.  The cell continues downwards; you
 can see an exit west at the bottom.{x
 ~
 0 8 0
-D5
+D 5
 ~
 ~
 0 -1 27206
 S
+
 #27507
 Ota'ar Dar Arena Southern Spectator Seating, Upper~
 {gYou are in the upper tier of spectator seating in the southern part of the
@@ -2738,15 +2793,15 @@ You may also swim east, continuing through the spectator seating, or directly
 up, into the huge, looming area of dark water above you.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27508
-D4
+D 4
 ~
 ~
 0 -1 27149
-D5
+D 5
 ~
 ~
 0 -1 27207
@@ -2756,6 +2811,7 @@ With some effort, you can make out a large, sandy arena in which heavily-armed
 gladiators are hacking each other to pieces. Fun!
 ~
 S
+
 #27508
 Ota'ar Dar Arena Southern Spectator Seating, Upper~
 {gYou are in the upper tier of spectator seating in the southern part of the
@@ -2768,19 +2824,19 @@ head downwards to the lower seating tier, or swim directly up, into the huge,
 looming area of dark water above you.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27509
-D3
+D 3
 ~
 ~
 0 -1 27507
-D4
+D 4
 ~
 ~
 0 -1 27149
-D5
+D 5
 ~
 ~
 0 -1 27208
@@ -2790,6 +2846,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking each
 other to pieces. Fun!
 ~
 S
+
 #27509
 Ota'ar Dar Arena Southern Spectator Seating, Upper~
 {gYou are in the upper tier of spectator seating in the southern part of the
@@ -2802,19 +2859,19 @@ head downwards to the lower seating tier, or swim directly up, into the huge,
 looming area of dark water above you.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27510
-D3
+D 3
 ~
 ~
 0 -1 27508
-D4
+D 4
 ~
 ~
 0 -1 27149
-D5
+D 5
 ~
 ~
 0 -1 27209
@@ -2824,6 +2881,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking each
 other to pieces. Fun!
 ~
 S
+
 #27510
 Ota'ar Dar Arena Southern Spectator Seating, Upper~
 {gYou are in the upper tier of spectator seating in the southern part of the
@@ -2836,19 +2894,19 @@ head downwards to the lower seating tier, or swim directly up, into the huge,
 looming area of dark water above you.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27511
-D3
+D 3
 ~
 ~
 0 -1 27509
-D4
+D 4
 ~
 ~
 0 -1 27149
-D5
+D 5
 ~
 ~
 0 -1 27210
@@ -2858,6 +2916,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking each
 other to pieces. Fun!
 ~
 S
+
 #27511
 Ota'ar Dar Arena Southern Spectator Seating, Upper~
 {gYou are in the upper tier of spectator seating in the southern part of the
@@ -2870,19 +2929,19 @@ head downwards to the lower seating tier, or swim directly up, into the huge,
 looming area of dark water above you.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27512
-D3
+D 3
 ~
 ~
 0 -1 27510
-D4
+D 4
 ~
 ~
 0 -1 27148
-D5
+D 5
 ~
 ~
 0 -1 27211
@@ -2892,6 +2951,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking each
 other to pieces. Fun!
 ~
 S
+
 #27512
 Ota'ar Dar Arena Southern Spectator Seating, Upper~
 {gYou are in the upper tier of spectator seating in the southern part of the
@@ -2904,19 +2964,19 @@ head downwards to the lower seating tier, or swim directly up, into the huge,
 looming area of dark water above you.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27513
-D3
+D 3
 ~
 ~
 0 -1 27511
-D4
+D 4
 ~
 ~
 0 -1 27148
-D5
+D 5
 ~
 ~
 0 -1 27212
@@ -2926,6 +2986,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking each
 other to pieces. Fun!
 ~
 S
+
 #27513
 Ota'ar Dar Arena Southern Spectator Seating, Upper~
 {gYou are in the upper tier of spectator seating in the southern part of the
@@ -2938,19 +2999,19 @@ head downwards to the lower seating tier, or swim directly up, into the huge,
 looming area of dark water above you.{x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27520
-D3
+D 3
 ~
 ~
 0 -1 27512
-D4
+D 4
 ~
 ~
 0 -1 27139
-D5
+D 5
 ~
 ~
 0 -1 27213
@@ -2960,6 +3021,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking each
 other to pieces. Fun!
 ~
 S
+
 #27514
 Ota'ar Dar Arena, Baron's Cubiculum, the Bisellium~
 <141>You are standing in the upper section of seating in the baron's cubiculum, an
@@ -2973,15 +3035,15 @@ A tier of seating lies below you, and more seating lies in the upper seating
 section to the north. You can also swim up into the dark water overhead.<0>
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27523
-D4
+D 4
 ~
 ~
 0 -1 27149
-D5
+D 5
 ~
 ~
 0 -1 27214
@@ -2991,6 +3053,7 @@ you have a perfect view of a large, sandy arena in which heavily-armed
 gladiators are hacking each other to pieces. Fun!
 ~
 S
+
 #27515
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3001,19 +3064,20 @@ box of some sort immediately to the west.  Invisible barriers of force
 north, east or directly down from your current location.<0>
 ~
 0 8192 8
-D0
+D 0
 ~
 ~
 0 -1 27524
-D1
+D 1
 ~
 ~
 0 -1 27516
-D5
+D 5
 ~
 ~
 0 -1 27215
 S
+
 #27516
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3024,23 +3088,24 @@ magical) prevent your exit south or up, but you can move north, east, west or
 directly down from your current location.<0>
 ~
 0 8192 8
-D0
+D 0
 ~
 ~
 0 -1 27525
-D1
+D 1
 ~
 ~
 0 -1 27517
-D3
+D 3
 ~
 ~
 0 -1 27515
-D5
+D 5
 ~
 ~
 0 -1 27216
 S
+
 #27517
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3051,23 +3116,24 @@ magical) prevent your exit south or up, but you can move north, east, west or
 directly down from your current location.<0>
 ~
 0 8192 8
-D0
+D 0
 ~
 ~
 0 -1 27526
-D1
+D 1
 ~
 ~
 0 -1 27518
-D3
+D 3
 ~
 ~
 0 -1 27516
-D5
+D 5
 ~
 ~
 0 -1 27217
 S
+
 #27518
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3078,23 +3144,24 @@ magical) prevent your exit south or up, but you can move north, east, west or
 directly down from your current location.<0>
 ~
 0 8192 8
-D0
+D 0
 ~
 ~
 0 -1 27527
-D1
+D 1
 ~
 ~
 0 -1 27519
-D3
+D 3
 ~
 ~
 0 -1 27517
-D5
+D 5
 ~
 ~
 0 -1 27218
 S
+
 #27519
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3105,19 +3172,20 @@ magical) prevent your exit south, east or up, but you can move north, west or
 directly down from your current location.<0>
 ~
 0 8192 8
-D0
+D 0
 ~
 ~
 0 -1 27528
-D3
+D 3
 ~
 ~
 0 -1 27518
-D5
+D 5
 ~
 ~
 0 -1 27219
 S
+
 #27520
 Ota'ar Dar Arena Southern Spectator Seating, Upper~
 {gYou are in the upper tier of spectator seating in the southern part of the
@@ -3130,19 +3198,19 @@ head downwards to the lower seating tier, or swim directly up, into the huge,
 looming area of dark water above you.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27521
-D2
+D 2
 ~
 ~
 0 -1 27513
-D4
+D 4
 ~
 ~
 0 -1 27148
-D5
+D 5
 ~
 ~
 0 -1 27220
@@ -3157,6 +3225,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking each
 other to pieces. Fun!
 ~
 S
+
 #27521
 Ota'ar Dar Arena Southern Spectator Seating, Upper~
 {gYou are in the upper tier of spectator seating in the southern part of the
@@ -3169,19 +3238,19 @@ head downwards to the lower seating tier, or swim directly up, into the huge,
 looming area of dark water above you.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27522
-D3
+D 3
 ~
 ~
 0 -1 27520
-D4
+D 4
 ~
 ~
 0 -1 27139
-D5
+D 5
 ~
 ~
 0 -1 27221
@@ -3191,6 +3260,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking each
 other to pieces. Fun!
 ~
 S
+
 #27522
 Ota'ar Dar Arena Southern Spectator Seating, Upper~
 {gYou are in the upper tier of spectator seating in the southern part of the
@@ -3203,19 +3273,19 @@ head downwards to the lower seating tier, or swim directly up, into the huge,
 looming area of dark water above you.{x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27531
-D3
+D 3
 ~
 ~
 0 -1 27521
-D4
+D 4
 ~
 ~
 0 -1 27139
-D5
+D 5
 ~
 ~
 0 -1 27222
@@ -3225,6 +3295,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking each
 other to pieces. Fun!
 ~
 S
+
 #27523
 Ota'ar Dar Arena, Baron's Cubiculum, Upper~
 <141>You are standing in the upper section of seating in the baron's cubiculum, an
@@ -3238,15 +3309,15 @@ A tier of seating lies below you, and the baron's throne lies in the section to
 the south. You can also swim up into the dark water overhead.<0>
 ~
 0 0 12
-D2
+D 2
 ~
 ~
 0 -1 27514
-D4
+D 4
 ~
 ~
 0 -1 27145
-D5
+D 5
 ~
 ~
 0 -1 27223
@@ -3256,6 +3327,7 @@ You have a glorious view of a large, sandy arena in which heavily-armed
 gladiators are hacking each other to pieces. Fun!
 ~
 S
+
 #27524
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3266,19 +3338,20 @@ box of some sort immediately to your west.  Invisible barriers of force
 south, east or directly down from your current location.<0>
 ~
 0 8192 8
-D1
+D 1
 ~
 ~
 0 -1 27525
-D2
+D 2
 ~
 ~
 0 -1 27515
-D5
+D 5
 ~
 ~
 0 -1 27224
 S
+
 #27525
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3289,23 +3362,24 @@ magical) prevent your exit north or up, but you can move south, west, east or
 directly down from your current location.<0>
 ~
 0 8192 8
-D1
+D 1
 ~
 ~
 0 -1 27526
-D2
+D 2
 ~
 ~
 0 -1 27516
-D3
+D 3
 ~
 ~
 0 -1 27524
-D5
+D 5
 ~
 ~
 0 -1 27225
 S
+
 #27526
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3316,23 +3390,24 @@ box of some sort a distance to your west.  Invisible barriers of force
 west, east or directly down from your current location.<0>
 ~
 0 8192 8
-D1
+D 1
 ~
 ~
 0 -1 27527
-D2
+D 2
 ~
 ~
 0 -1 27517
-D3
+D 3
 ~
 ~
 0 -1 27525
-D5
+D 5
 ~
 ~
 0 -1 27226
 S
+
 #27527
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3343,23 +3418,24 @@ box of some sort some distance to your west.  Invisible barriers of force
 west, east or directly down from your current location.<0>
 ~
 0 8192 8
-D1
+D 1
 ~
 ~
 0 -1 27528
-D2
+D 2
 ~
 ~
 0 -1 27518
-D3
+D 3
 ~
 ~
 0 -1 27526
-D5
+D 5
 ~
 ~
 0 -1 27227
 S
+
 #27528
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3370,27 +3446,28 @@ force (presumably magical) prevent your exit up, but you can move north, south,
 west, east or directly down from your current location.<0>
 ~
 0 8192 8
-D0
+D 0
 ~
 ~
 0 -1 27538
-D1
+D 1
 ~
 ~
 0 -1 27529
-D2
+D 2
 ~
 ~
 0 -1 27519
-D3
+D 3
 ~
 ~
 0 -1 27527
-D5
+D 5
 ~
 ~
 0 -1 27228
 S
+
 #27529
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3401,23 +3478,24 @@ box of some sort a great distance to your west.  Invisible barriers of force
 west, east or directly down from your current location.<0>
 ~
 0 8192 8
-D0
+D 0
 ~
 ~
 0 -1 27539
-D1
+D 1
 ~
 ~
 0 -1 27530
-D3
+D 3
 ~
 ~
 0 -1 27528
-D5
+D 5
 ~
 ~
 0 -1 27229
 S
+
 #27530
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3428,19 +3506,20 @@ box of some sort a very great distance to your west.  Invisible barriers of forc
 west, or directly down from your current location.<0>
 ~
 0 8192 8
-D0
+D 0
 ~
 ~
 0 -1 27540
-D3
+D 3
 ~
 ~
 0 -1 27529
-D5
+D 5
 ~
 ~
 0 -1 27230
 S
+
 #27531
 Ota'ar Dar Arena Southern Spectator Seating, Upper~
 {gYou are in the upper tier of spectator seating in the southern part of the
@@ -3454,19 +3533,19 @@ the arena's antechamber to the east, head downwards to the lower seating tier,
 or swim directly up, into the huge, looming area of dark water above you.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27532
-D2
+D 2
 ~
 ~
 0 -1 27522
-D4
+D 4
 ~
 ~
 0 -1 27139
-D5
+D 5
 ~
 ~
 0 -1 27231
@@ -3476,6 +3555,7 @@ You see a large, sandy arena in which heavily-armed gladiators are hacking each
 other to pieces. Fun!
 ~
 S
+
 #27532
 Ota'ar Dar Arena, Antechamber, Upper~
 {gYou are on the upper level of the Ota'ar Dar arena's antechamber, where
@@ -3486,23 +3566,24 @@ the southern seating area, north or down, to other parts of the antechamber, or
 directly up, into the dark, ominous area of water above your head.{x
 ~
 0 4 8
-D0
+D 0
 ~
 ~
 0 -1 27542
-D3
+D 3
 ~
 ~
 0 -1 27531
-D4
+D 4
 ~
 ~
 0 -1 27139
-D5
+D 5
 ~
 ~
 0 -1 27232
 S
+
 #27533
 Ota'ar Dar Arena Northern Spectator Seating, Upper~
 {gYou are in the upper tier of spectator seating in the northern part of the
@@ -3515,15 +3596,15 @@ You may also swim east, continuing through the upper tier of spectator seating,
 or directly up, into the huge, looming area of dark water above you.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27534
-D4
+D 4
 ~
 ~
 0 -1 27145
-D5
+D 5
 ~
 ~
 0 -1 27233
@@ -3533,6 +3614,7 @@ With some effort, you can make out a large, sandy arena in which heavily-armed
 gladiators are hacking each other to pieces. Fun!
 ~
 S
+
 #27534
 Ota'ar Dar Arena Northern Spectator Seating, Upper~
 {gYou are on the upper tier of the spectator seating in the northern part of the
@@ -3543,19 +3625,19 @@ down to the lower seating tier, and ascend, into the huge, looming area of dark
 water above you.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27535
-D3
+D 3
 ~
 ~
 0 -1 27533
-D4
+D 4
 ~
 ~
 0 -1 27145
-D5
+D 5
 ~
 ~
 0 -1 27234
@@ -3565,6 +3647,7 @@ You can make out a large, sandy arena in which heavily-armed gladiators are
 hacking each other to pieces. Fun!
 ~
 S
+
 #27535
 Ota'ar Dar Arena Northern Spectator Entrance, Upper~
 {gYou are on the upper level of the spectator seating in the northern part
@@ -3576,23 +3659,23 @@ east and west, try the gates out to the north, go down to the lower part of the
 gates, or ascend, into the huge, looming area of dark water above you.{x
 ~
 0 0 12
-D0
+D 0
 ~
 gate arena~
 8 -1 27544
-D1
+D 1
 ~
 ~
 0 -1 27536
-D3
+D 3
 ~
 ~
 0 -1 27534
-D4
+D 4
 ~
 ~
 0 -1 27145
-D5
+D 5
 ~
 ~
 0 -1 27235
@@ -3602,6 +3685,7 @@ You can make out a large, sandy arena in which heavily-armed gladiators are
 hacking each other to pieces. Fun!
 ~
 S
+
 #27536
 Ota'ar Dar Arena Northern Spectator Seating, Upper~
 {gYou are on the upper tier of the spectator seating in the northern part of the
@@ -3612,19 +3696,19 @@ down to the lower seating tier, and ascend, into the huge, looming area of dark
 water above you.{x
 ~
 0 0 12
-D1
+D 1
 ~
 ~
 0 -1 27537
-D3
+D 3
 ~
 ~
 0 -1 27535
-D4
+D 4
 ~
 ~
 0 -1 27145
-D5
+D 5
 ~
 ~
 0 -1 27236
@@ -3634,6 +3718,7 @@ You can make out a large, sandy arena in which heavily-armed gladiators are
 hacking each other to pieces. Fun!
 ~
 S
+
 #27537
 Ota'ar Dar Arena Northern Spectator Seating, Upper~
 {gYou are on the upper tier of the spectator seating in the northern part of the
@@ -3644,19 +3729,19 @@ and west, go down to the lower seating tier, and ascend, into the huge, looming
 area of dark water above you.{x
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27576
-D3
+D 3
 ~
 ~
 0 -1 27536
-D4
+D 4
 ~
 ~
 0 -1 27149
-D5
+D 5
 ~
 ~
 0 -1 27237
@@ -3666,6 +3751,7 @@ You can make out a large, sandy arena in which heavily-armed gladiators are
 hacking each other to pieces. Fun!
 ~
 S
+
 #27538
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3675,19 +3761,20 @@ tiers of seating lie to the north and south.  Invisible barriers of force
 east, or directly down from your current location.<0>
 ~
 0 8192 8
-D1
+D 1
 ~
 ~
 0 -1 27539
-D2
+D 2
 ~
 ~
 0 -1 27528
-D5
+D 5
 ~
 ~
 0 -1 27238
 S
+
 #27539
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3698,23 +3785,24 @@ west, east, or directly down from your current location. Below you are
 the mighty arena gates, the only obvious way into or out of the arena.<0>
 ~
 0 8192 8
-D1
+D 1
 ~
 ~
 0 -1 27540
-D2
+D 2
 ~
 ~
 0 -1 27529
-D3
+D 3
 ~
 ~
 0 -1 27538
-D5
+D 5
 ~
 ~
 0 -1 27239
 S
+
 #27540
 Ota'ar Dar Arena Floor, Upper~
 <187>You are about 4 metres above the floor of a vast undersea arena, of the sort
@@ -3724,19 +3812,20 @@ tiers of seating lie to the north and south.  Invisible barriers of force
 west, or directly down from your current location.<0>
 ~
 0 8192 8
-D2
+D 2
 ~
 ~
 0 -1 27530
-D3
+D 3
 ~
 ~
 0 -1 27539
-D5
+D 5
 ~
 ~
 0 -1 27240
 S
+
 #27541
 Ota'ar Dar Arena, Combatant Training Room~
 <67>You stand inside a relatively comfortable and well-appointed (if roughly
@@ -3746,15 +3835,16 @@ of training equipment that are here. The waiting room lies to the north.
 You can also swim up into the dark water overhead.<0>
 ~
 0 0 12
-D0
+D 0
 ~
 ~
 0 -1 27580
-D4
+D 4
 ~
 ~
 0 -1 27148
 S
+
 #27542
 Ota'ar Dar Arena, Antechamber, Upper~
 {gYou are on the upper level of the Ota'ar Dar arena's antechamber, where
@@ -3765,23 +3855,24 @@ arena entrance, south or down, to other parts of the antechamber, or directly
 up, into the dark, ominous area of water above your head.{x
 ~
 0 0 8
-D1
+D 1
 ~
 ~
 0 -1 27543
-D2
+D 2
 ~
 ~
 0 -1 27532
-D4
+D 4
 ~
 ~
 0 -1 27139
-D5
+D 5
 ~
 ~
 0 -1 27242
 S
+
 #27543
 Ota'ar Dar Arena, Eastern Entrance, Upper~
 {gYou are at the eastern entrance to the Ota'ar Dar arena canton, about 4 metres
@@ -3791,23 +3882,24 @@ the arena's antechamber, down to the lower part of the gates or directly up, int
 the dark, ominous area of water above your head.{x
 ~
 0 4 8
-D0
+D 0
 ~
 ~
 8 -1 27607
-D3
+D 3
 ~
 ~
 0 -1 27542
-D4
+D 4
 ~
 ~
 0 -1 27139
-D5
+D 5
 ~
 ~
 0 -1 27243
 S
+
 #27576
 Ota'ar Dar Arena Northern Spectator Seating, Upper~
 {gYou are on the upper tier of the spectator seating in the northern part of the
@@ -3818,15 +3910,15 @@ go down to the lower seating tier, and ascend, into the huge, looming area of da
 water above you.{x
 ~
 0 0 12
-D2
+D 2
 ~
 ~
 0 -1 27537
-D4
+D 4
 ~
 ~
 0 -1 27145
-D5
+D 5
 ~
 ~
 0 -1 27276
@@ -3836,6 +3928,7 @@ You can make out a large, sandy arena in which heavily-armed gladiators are
 hacking each other to pieces. Fun!
 ~
 S
+
 #27577
 Ota'ar Dar Arena, Beast Cage~
 <67>You stand inside a bare iron cage, build with very thick bars to hold
@@ -3844,11 +3937,12 @@ gladiators (and sometimes unfortunate prisoners) in the arena. The only
 possible exit lies downwards.<0>
 ~
 0 0 12
-D5
+D 5
 ~
 ~
 8 27473 27277
 S
+
 #27578
 Ota'ar Dar Arena, Staging Zone, Upper~
 <81>You stand in the upper part of the middle of the Ota'ar Dar arena's staging
@@ -3858,24 +3952,25 @@ lower central part of the staging zone lies just below you. The upper staging
 area continues east. You can also swim up into the dark water overhead.<0>
 ~
 0 0 8
-D0
+D 0
 You see a spherical mass of writhing tentacles radiating pure evil in the cage.
 ~
 ~
 8 27473 27581
-D1
+D 1
 ~
 ~
 0 -1 27579
-D4
+D 4
 ~
 ~
 0 -1 27149
-D5
+D 5
 ~
 ~
 0 -1 27278
 S
+
 #27579
 Ota'ar Dar Arena, Staging Zone, Upper~
 <81>You stand in the upper part of the middle of the Ota'ar Dar arena's staging
@@ -3885,24 +3980,25 @@ lower eastern part of the staging zone lies just below you. The upper staging
 area continues west. You can also swim up into the dark water overhead.<0>
 ~
 0 0 8
-D0
+D 0
 You see a massive, sleek alligator-like creature in the cage.
 ~
 ~
 8 27473 27582
-D3
+D 3
 ~
 ~
 0 -1 27578
-D4
+D 4
 ~
 ~
 0 -1 27149
-D5
+D 5
 ~
 ~
 0 -1 27279
 S
+
 #27580
 Ota'ar Dar Arena, Combatant Waiting Room~
 <67>You stand inside a relatively comfortable and well-appointed (if roughly
@@ -3913,19 +4009,20 @@ practice their skills while waiting.  You can also ascend upwards, into the
 dark, ominous body of water that lies above your head.<0>
 ~
 0 0 12
-D2
+D 2
 ~
 ~
 0 -1 27541
-D4
+D 4
 ~
 ~
 0 -1 27149
-D5
+D 5
 ~
 ~
 8 -1 27280
 S
+
 #27581
 Ota'ar Dar Arena, Beast Cage~
 <67>You stand inside a bare iron cage, build with very thick bars to hold
@@ -3934,11 +4031,12 @@ gladiators (and sometimes unfortunate prisoners) in the arena. The only
 possible exit lies south.<0>
 ~
 0 0 12
-D2
+D 2
 ~
 ~
 8 27473 27578
 S
+
 #27582
 Ota'ar Dar Arena, Beast Cage~
 <67>You stand inside a bare iron cage, build with very thick bars to hold
@@ -3947,7 +4045,7 @@ gladiators (and sometimes unfortunate prisoners) in the arena. The only
 possible exit lies south.<0>
 ~
 0 0 12
-D2
+D 2
 ~
 ~
 8 27473 27579
@@ -3955,7 +4053,6 @@ S
 #0
 
 #RESETS
-
 * Exits
 
 D 1 27200 0 2   ; Prison Cell Lock North

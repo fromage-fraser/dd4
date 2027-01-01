@@ -25,7 +25,7 @@ The Mob Scatterer wants to scatter some mobs around.
 ~
 To scatter mobs, say "Start a mob quest."
 ~
-2|64|512|65536 8|32|512 0 S
+66114 552 0 S
 1 0 0 0d0+0 0d0+0
 128 0
 0 0 1
@@ -690,7 +690,7 @@ the Morque~
 ~
 It's {ddark{x with huge teeth.{x
 ~
-0 8|32|512 0 S
+0 552 0 S
 10 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -703,7 +703,7 @@ Falcor~
 ~
 It's {Mpink{x. And a Dragon.
 ~
-0 8|32|512 0 S
+0 552 0 S
 20 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -716,7 +716,7 @@ Roldin the imaginary friend~
 ~
 You can't see him, he's not real.
 ~
-0 8|32|512 0 S
+0 552 0 S
 30 0 0 0d0+0 0d0+0
 281474976710656 0
 0 0 1
@@ -730,7 +730,7 @@ a chupacabra~
 ~
 He's really small and dangerous.
 ~
-0 8|32|512 0 S
+0 552 0 S
 50 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -743,7 +743,7 @@ Jeremy the incubus~
 ~
 He's breath-taking and deadly.
 ~
-0 8|32|512 0 S
+0 552 0 S
 60 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -756,7 +756,7 @@ an Erinyes~
 ~
 Its brass wings and sharp claws are the stuff of nightmares.
 ~
-0 8|32|512 0 S
+0 552 0 S
 70 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -769,7 +769,7 @@ Chelsea the succubus~
 ~
 She's very alluring.
 ~
-0 8|32|512 0 S
+0 552 0 S
 80 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -782,7 +782,7 @@ Shiloh the siren~
 ~
 Her song works its way into your mind.
 ~
-137438953472 8|32|512 0 S
+137438953472 552 0 S
 90 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -799,7 +799,7 @@ a bone golem~
 ~
 It's large and deadly.
 ~
-0 8|32|512 0 S
+0 552 0 S
 100 0 0 0d0+0 0d0+0
 128 0
 0 0 1
@@ -815,7 +815,7 @@ Heather the banshee~
 ~
 Her voice is like needles.
 ~
-0 8|32|512 0 S
+0 552 0 S
 25 0 0 0d0+0 0d0+0
 0 0
 0 0 2
@@ -828,7 +828,7 @@ A boggart~
 ~
 It changes forms as it sifts through your fears.
 ~
-0 8|32|512 0 S
+0 552 0 S
 5 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -843,7 +843,7 @@ cockatrice~
 ~
 It's snake-like with wings.
 ~
-0 8|32|512 0 S
+0 552 0 S
 75 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -856,7 +856,7 @@ hrulgin~
 ~
 A deadly flesh eating horse.
 ~
-0 8|32|512 0 S
+0 552 0 S
 45 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -869,7 +869,7 @@ Cretin~
 ~
 He gibbers on about total nonsense and sounds like an utter fool.
 ~
-0 8|32|512 0 S
+0 552 0 S
 1 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -882,12 +882,11 @@ a Pigmy~
 ~
 He's really small and dangerous.
 ~
-0 8|32|512 0 S
+0 552 0 S
 40 0 0 0d0+0 0d0+0
 0 0
 0 0 1
 < small_humanoid~ common~
-
 #0
 
 #OBJECTS
@@ -1051,7 +1050,7 @@ Mob Quest~
 The Mob Scatterer Mob sits in here until ordered to scatter mobs around the
 Domain for players to slaughter.
 ~
-0 8|8388608 0
+0 8388616 0
 S
 #0
 

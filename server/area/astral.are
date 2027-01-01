@@ -1,7 +1,6 @@
 #AREA Andi~ The Astral Plane~
 15 35 5 100
 
-
 #MOBILES
 #1900
 astral guardian~
@@ -307,8 +306,6 @@ The fire feeds on your skin like a living being, licking out at your hair.
 8 8 0
 < fire_hazard~ common~
 #0
-
-
 
 #OBJECTS
 #1900
@@ -735,8 +732,6 @@ rusted sword~
 This sword looks quite rusted, but that makes it nice and dangerous!
 ~
 #0
-
-
 
 #ROOMS
 #1900
@@ -3170,8 +3165,6 @@ begins to coalesce before you.
 19 1|2097152 9
 S
 #0
-
-
 
 #RESETS
 * Randomize the astral plane maze

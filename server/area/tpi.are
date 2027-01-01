@@ -1094,7 +1094,6 @@ He looks very, very old and very, very white.
 < human~ common~
 MobHeight 170
 MobWeight 60
-
 #0
 
 #OBJECTS
@@ -1875,7 +1874,7 @@ After a short climb you come to the citadel itself. The light here is nearly
 blinding and because of this you can barely make out the... guard you guess it
 must be.
 ~
-0 8192|262144|4194304 5
+0 4464640 5
 D 4
 ~
 ~
@@ -1891,7 +1890,7 @@ Inside the Citadel~
 The light makes it hard to see any detail of this place, but it seems to be
 simple yet grand in a way that's hard to describe.
 ~
-0 8192|262144|4194304 0
+0 4464640 0
 D 0
 ~
 ~
@@ -1908,7 +1907,7 @@ The room is splendid in its glory and elegant in its simplicity. It appears to
 be used to house the rare beings who are granted the privilege of witnessing
 the Light.
 ~
-0 8192|262144|4194304 0
+0 4464640 0
 D 1
 ~
 ~
@@ -1926,15 +1925,15 @@ your heart. You suddenly feel as if you are a rare occurrence in this place, a
 being walking among the Light. The hallway ends in a dazzling stairway that
 leads upwards.
 ~
-0 8192|262144|4194304 0
-D 2
-~
-~
-0 -1 56053
+0 4464640 0
 D 1
 ~
 ~
 0 -1 56056
+D 2
+~
+~
+0 -1 56053
 D 3
 ~
 ~
@@ -1951,7 +1950,7 @@ The room is splendid in its glory and elegant in its simplicity. It appears to
 be used to house the rare beings who are granted the privilege of witnessing
 the Light.
 ~
-0 8192|262144|4194304 0
+0 4464640 0
 D 3
 ~
 ~
@@ -1968,7 +1967,7 @@ As you step into this room you are blinded by the light as it pours in through
 the window, completely obliterating your vision. It is insanely bright and the
 burning is worse than in the rest of the place.
 ~
-0 8192|262144|4194304 0
+0 4464640 0
 D 1
 ~
 ~
@@ -1980,7 +1979,7 @@ Upper hallway~
 The hallway pulses with the brilliant light and leads to more strange and
 beautiful rooms in each direction.
 ~
-0 8192|262144|4194304 0
+0 4464640 0
 D 0
 ~
 ~
@@ -2005,7 +2004,7 @@ As you step into this room you are blinded by the light as it pours in through
 the window, completely obliterating your vision. It is insanely bright and the
 burning is worse than in the rest of the place.
 ~
-0 8192|262144|4194304 0
+0 4464640 0
 D 3
 ~
 ~
@@ -2017,7 +2016,7 @@ Bend~
 The hallway bends here and leads onwards towards a sense of power and pure
 righteousness.
 ~
-0 8192|262144|4194304 0
+0 4464640 0
 D 0
 ~
 ~
@@ -2033,15 +2032,15 @@ Upper hallway in the Citadel~
 The hallway runs east and west from this point. You feel the sense of
 dread and wonder increase as you gaze down each direction...
 ~
-0 8192|262144|4194304 0
-D 2
-~
-~
-0 -1 56058
+0 4464640 0
 D 1
 ~
 ~
 0 -1 56062
+D 2
+~
+~
+0 -1 56058
 D 3
 ~
 ~
@@ -2053,7 +2052,7 @@ Bend~
 The hallway bends to the north here and as you make the turn you are struck
 with the sudden feeling of...power.
 ~
-0 8192|262144|4194304 0
+0 4464640 0
 D 0
 ~
 ~
@@ -2069,15 +2068,15 @@ Entrance to the throne~
 The door to the east seems to be radiating light! After a moment you realize
 that the light is in fact coming from behind the door.
 ~
-0 8192|262144|4194304 0
-D 2
-~
-~
-0 -1 56060
+0 4464640 0
 D 1
 ~
 door~
 8 56053 56064
+D 2
+~
+~
+0 -1 56060
 E
 door~
 Light spills around its edges, brighter than the citadel itself.
@@ -2089,7 +2088,7 @@ Seat of Power~
 The very fabric of reality seems to be ablaze. The pure light courses
 throughout the room and what feels like into your very soul.
 ~
-0 8192|262144|4194304 0
+0 4464640 0
 D 0
 ~
 ~
@@ -2109,7 +2108,7 @@ Entrance to throne~
 The door to the west seems to be radiating light! After a moment you realize
 that the light is in fact coming from behind the door.
 ~
-0 8192|262144|4194304 0
+0 4464640 0
 D 2
 ~
 ~
@@ -2144,7 +2143,7 @@ The blackness is almost complete. You feel the life draining out of you.
 Below you, a fierce current sweeps down into the depths. You doubt you
 could swim back against it.
 ~
-0 1|8192|131072 6
+0 139265 6
 D 4
 ~
 ~
@@ -2161,7 +2160,7 @@ It is totally pitch black. The water seems to be pulling the life from you as
 it presses in. You can see nothing but the darkness that could very well be
 your grave.
 ~
-0 1|8192|131072 6
+0 139265 6
 D 0
 ~
 ~
@@ -2173,7 +2172,7 @@ In the grip of darkness~
 You move farther into the darkness and deeper into the grip of the biting
 cold.
 ~
-0 1|8192|131072 6
+0 139265 6
 D 2
 ~
 ~
@@ -2189,7 +2188,7 @@ An underwater cave~
 You sense rather than see that the way opens up into a large cave. You stare
 into the nothingness but can't make anything out.
 ~
-0 1|8192|131072 6
+0 139265 6
 D 1
 ~
 ~
@@ -2201,7 +2200,7 @@ The darkness intensifies~
 Unbelievably the darkness seems to deepen. The cold has gone beyond numbing
 and you feel frozen to your core.
 ~
-0 1|8192|131072 6
+0 139265 6
 D 0
 ~
 ~
@@ -2221,7 +2220,7 @@ The current rushes on~
 You are pulled along the current into the awaiting darkness. It feels as if
 it is trying to crush the life out of you.
 ~
-0 1|8192|131072 6
+0 139265 6
 D 0
 ~
 ~
@@ -2237,19 +2236,19 @@ A swirling current~
 The current swirls around the darkness, twisting you around in the blackness
 so that you lose all sense of direction.
 ~
-0 1|8192|131072 6
+0 139265 6
 D 0
 ~
 ~
 0 -1 56075
-D 2
-~
-~
-0 -1 56071
 D 1
 ~
 ~
 0 -1 56074
+D 2
+~
+~
+0 -1 56071
 D 3
 ~
 ~
@@ -2260,7 +2259,7 @@ S
 The current rushes on~
 You are pulled farther into the darkness and deeper into the crushing waters.
 ~
-0 1|8192|131072 6
+0 139265 6
 D 0
 ~
 ~
@@ -2276,7 +2275,7 @@ Wall of a reef~
 You slam into a wall that looms out of the darkness. Your senses reel as you
 spin through the darkness and you wish for just a glimmer of light.
 ~
-0 1|8192|131072 6
+0 139265 6
 D 2
 ~
 ~
@@ -2287,15 +2286,15 @@ S
 Current ends~
 The current suddenly lets you go and you sense something...near.
 ~
-0 1|8192|131072 6
-D 2
-~
-~
-0 -1 56072
+0 139265 6
 D 1
 ~
 ~
 0 -1 56077
+D 2
+~
+~
+0 -1 56072
 S
 
 #56077
@@ -2303,7 +2302,7 @@ A Hole Into Darkness~
 A hole opens up here, leading you don't know where. It seems to be pulling at
 you, slightly tugging at you to enter the blackest darkness yet.
 ~
-0 1|8192|131072 6
+0 139265 6
 D 1
 ~
 ~
@@ -2322,7 +2321,7 @@ S
 Current ends~
 The current suddenly lets you go and you sense something...near.
 ~
-0 1|8192|131072 6
+0 139265 6
 D 2
 ~
 ~
@@ -2338,7 +2337,7 @@ Pitch black hole~
 You must have fallen into the blackest void of all. You can't imagine
 light ever reaching this far down.
 ~
-0 1|8192|131072 6
+0 139265 6
 D 4
 ~
 ~
@@ -2354,7 +2353,7 @@ Hole widens~
 The hole widens here. You think. The darkness makes it impossible to tell for
 sure.
 ~
-0 1|8192|131072 6
+0 139265 6
 D 4
 ~
 ~
@@ -2370,7 +2369,7 @@ Chamber of {dDarkness{x~
 The darkness is totally beyond your comprehension now. The water tears at
 your being and you feel your soul cry out in pain.
 ~
-0 1|8192|131072 6
+0 139265 6
 D 0
 ~
 ~
@@ -2439,16 +2438,16 @@ You see misted trees ahead.
 ~
 ~
 0 -1 56087
-D 2
-The edge of the holt is ahead.
-~
-~
-0 -1 56082
 D 1
 A section of the holt is ahead.
 ~
 ~
 0 -1 56085
+D 2
+The edge of the holt is ahead.
+~
+~
+0 -1 56082
 D 3
 Some trees are ahead.
 ~
@@ -2485,16 +2484,16 @@ A magnificent tree is ahead.
 ~
 ~
 0 -1 56089
-D 2
-Some trees in the haze are ahead.
-~
-~
-0 -1 56083
 D 1
 Some misted trees are ahead.
 ~
 ~
 0 -1 56087
+D 2
+Some trees in the haze are ahead.
+~
+~
+0 -1 56083
 S
 
 #56087
@@ -2508,16 +2507,16 @@ A mediocre tree lies ahead.
 ~
 ~
 0 -1 56090
-D 2
-Some trees are ahead.
-~
-~
-0 -1 56084
 D 1
 An open clearing is head.
 ~
 ~
 0 -1 56088
+D 2
+Some trees are ahead.
+~
+~
+0 -1 56084
 D 3
 A pile of leaves is ahead.
 ~
@@ -2608,16 +2607,16 @@ An opening appears out of the trees and haze, forming what can only be
 described as a...hollow...in the surrounding press of trees and haze.
 ~
 0 8192 3
-D 2
-A magnificent tree is ahead.
-~
-~
-0 -1 56089
 D 1
 A hollow is ahead.
 ~
 ~
 0 -1 56093
+D 2
+A magnificent tree is ahead.
+~
+~
+0 -1 56089
 S
 
 #56093
@@ -2631,16 +2630,16 @@ A bright darkness is ahead.
 ~
 ~
 0 -1 56095
-D 2
-A mediocre tree is ahead.
-~
-~
-0 -1 56090
 D 1
 A hollow is ahead.
 ~
 ~
 0 -1 56094
+D 2
+A mediocre tree is ahead.
+~
+~
+0 -1 56090
 D 3
 A hollow is ahead.
 ~
@@ -2687,7 +2686,7 @@ Good Transition~
 You step into a blindingly bright room with a murky gray door in the north
 wall.
 ~
-0 8192|262144 0
+0 270336 0
 D 0
 ~
 door~
@@ -2705,7 +2704,7 @@ be a thinning of it. In fact, it looks as if there's a door made up of a
 soothing shift of soft colors. When you get closer you make out that it is
 indeed such a door.
 ~
-0 8192|131072 0
+0 139264 0
 D 0
 ~
 door~
@@ -2773,14 +2772,14 @@ D 0
 ~
 ~
 0 -1 56105
-D 2
-~
-~
-0 -1 56101
 D 1
 ~
 ~
 0 -1 56104
+D 2
+~
+~
+0 -1 56101
 D 3
 ~
 ~
@@ -2821,7 +2820,7 @@ Corridor in the Inn~
 This corridor of the inn leads to a door. The door looks ancient, even older
 than the inn. It appears to be quite sturdy, however.
 ~
-0 4|8 0
+0 12 0
 D 0
 ~
 door~
@@ -2874,14 +2873,14 @@ D 0
 ~
 ~
 0 -1 56109
-D 2
-~
-~
-0 -1 56107
 D 1
 ~
 ~
 0 -1 56110
+D 2
+~
+~
+0 -1 56107
 D 3
 ~
 ~
@@ -2895,14 +2894,14 @@ upper floor. To the east is Bubble and Trouble, and to the west is Thee Ye
 Olde Healer.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 56108
 D 1
 ~
 ~
 0 -1 56112
+D 2
+~
+~
+0 -1 56108
 D 3
 ~
 ~
@@ -2974,7 +2973,7 @@ the darkness and by the light of the torches on the walls you can make out
 several passageways leading off into each direction ahead. There doesn't
 appear to be any sign of life.
 ~
-0 1|4|8 0
+0 13 0
 D 0
 ~
 ~
@@ -2991,7 +2990,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3008,7 +3007,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 1
 ~
 ~
@@ -3025,7 +3024,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3046,19 +3045,19 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
 0 -1 56127
-D 2
-~
-~
-0 -1 56114
 D 1
 ~
 ~
 0 -1 56119
+D 2
+~
+~
+0 -1 56114
 D 3
 ~
 ~
@@ -3071,7 +3070,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3092,7 +3091,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 1
 ~
 ~
@@ -3109,7 +3108,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 1
 ~
 ~
@@ -3127,15 +3126,15 @@ Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling. You notice the water seems to be seeping into the south wall...
 odd.
 ~
-0 1|8 0
-D 2
-~
-~
-10 -1 56180
+0 9 0
 D 1
 ~
 ~
 0 -1 56123
+D 2
+~
+~
+10 -1 56180
 D 3
 ~
 ~
@@ -3160,7 +3159,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 3
 ~
 ~
@@ -3173,7 +3172,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 2
 ~
 ~
@@ -3186,7 +3185,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 1
 ~
 ~
@@ -3199,15 +3198,15 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
-D 2
-~
-~
-0 -1 56117
+0 9 0
 D 1
 ~
 ~
 0 -1 56127
+D 2
+~
+~
+0 -1 56117
 D 3
 ~
 ~
@@ -3220,7 +3219,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3241,15 +3240,15 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
-D 2
-~
-~
-0 -1 56119
+0 9 0
 D 1
 ~
 ~
 0 -1 56129
+D 2
+~
+~
+0 -1 56119
 S
 
 #56129
@@ -3258,7 +3257,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3275,7 +3274,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3288,7 +3287,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3305,7 +3304,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3322,7 +3321,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3339,7 +3338,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 1
 ~
 ~
@@ -3356,7 +3355,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3373,19 +3372,19 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
 0 -1 56145
-D 2
-~
-~
-0 -1 56127
 D 1
 ~
 ~
 0 -1 56137
+D 2
+~
+~
+0 -1 56127
 S
 
 #56137
@@ -3394,7 +3393,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 3
 ~
 ~
@@ -3407,7 +3406,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3424,19 +3423,19 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
 0 -1 56148
-D 2
-~
-~
-0 -1 56130
 D 1
 ~
 ~
 0 -1 56140
+D 2
+~
+~
+0 -1 56130
 S
 
 #56140
@@ -3445,7 +3444,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3466,7 +3465,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3483,7 +3482,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3500,7 +3499,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 1
 ~
 ~
@@ -3513,7 +3512,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3534,7 +3533,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 2
 ~
 ~
@@ -3547,7 +3546,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3564,7 +3563,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 2
 ~
 ~
@@ -3581,7 +3580,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 2
 ~
 ~
@@ -3594,7 +3593,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3611,7 +3610,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3628,15 +3627,15 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
-D 2
-~
-~
-0 -1 56142
+0 9 0
 D 1
 ~
 ~
 0 -1 56152
+D 2
+~
+~
+0 -1 56142
 S
 
 #56152
@@ -3645,7 +3644,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3662,15 +3661,15 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
-D 2
-~
-~
-0 -1 56144
+0 9 0
 D 1
 ~
 ~
 0 -1 56154
+D 2
+~
+~
+0 -1 56144
 S
 
 #56154
@@ -3679,7 +3678,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 1
 ~
 ~
@@ -3696,15 +3695,15 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
-D 2
-~
-~
-0 -1 56146
+0 9 0
 D 1
 ~
 ~
 0 -1 56156
+D 2
+~
+~
+0 -1 56146
 D 3
 ~
 ~
@@ -3717,7 +3716,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 3
 ~
 ~
@@ -3730,7 +3729,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3747,7 +3746,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 2
 ~
 ~
@@ -3764,7 +3763,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3781,7 +3780,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 1
 ~
 ~
@@ -3794,15 +3793,15 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
-D 2
-~
-~
-0 -1 56152
+0 9 0
 D 1
 ~
 ~
 0 -1 56162
+D 2
+~
+~
+0 -1 56152
 D 3
 ~
 ~
@@ -3815,7 +3814,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 1
 ~
 ~
@@ -3832,7 +3831,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 1
 ~
 ~
@@ -3849,7 +3848,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 1
 ~
 ~
@@ -3866,7 +3865,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 1
 ~
 ~
@@ -3883,7 +3882,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 2
 ~
 ~
@@ -3900,7 +3899,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3917,15 +3916,15 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
-D 2
-~
-~
-0 -1 56159
+0 9 0
 D 1
 ~
 ~
 0 -1 56169
+D 2
+~
+~
+0 -1 56159
 D 3
 ~
 ~
@@ -3938,7 +3937,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 2
 ~
 ~
@@ -3955,7 +3954,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3972,7 +3971,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -3989,7 +3988,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -4006,7 +4005,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -4023,7 +4022,7 @@ The maze's blank walls reveal nothing about which direction you should go.
 Occasionally you hear the sound of dripping water; it seems to be seeping from
 the ceiling.
 ~
-0 1|8 0
+0 9 0
 D 0
 ~
 ~
@@ -4035,7 +4034,7 @@ The Antediluvian Maze Exit~
 Finally. You have found the exit to the maze. Ahead you see a door with lights
 flashing behind it and you smell a rather unique odor.
 ~
-0 4|8 0
+0 12 0
 D 0
 ~
 ~
@@ -4072,14 +4071,14 @@ hunched over something his dog looks to have recently killed, studying it.
 When he hears you enter he rises up and turns to you.
 ~
 0 8 0
-D 2
-~
-door~
-1 -1 56176
 D 1
 ~
 ~
 11 -1 56178
+D 2
+~
+door~
+1 -1 56176
 S
 
 #56178
@@ -4089,7 +4088,7 @@ thankfully can't name hang from the ceiling. Dried and fresh blood seems to be
 everywhere and there appear to be dead bodies of various creatures and people
 in a number of the vile things!
 ~
-0 8|8192 0
+0 8200 0
 D 3
 ~
 ~

@@ -1,0 +1,1321 @@
+$area
+bv 0
+au Owl
+ti Ota'ar Dar Danger Zone
+ls 0
+us 100
+le 0
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+hidden
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native MOBILES END_NATIVE_MOBILES
+#28400
+triggermob28400~
+triggermob28400~
+triggermob28400
+~
+This mob is used to move players and trigger exit traps etc.
+~
+2|64|512|4096|65536|8388608|16777216|9223372036854775808 8|32|512 0 S
+60 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>move_prog 100 north~
+    mptransfer $n 28410
+    mpat $n mpechoat $n {/<16><315>Lightning crackles all around!<0>{/
+    mpat $n c 'lightning breath' $n
+    mpat $n mpechoat $n <0>
+    mpat $n mpforce $n look
+    peace
+~
+>move_prog 100 east~
+    mptransfer $n 28401
+    mpat $n mpforce $n look
+~
+>move_prog 100 south~
+    mptransfer $n 28490
+    mpat $n mpechoat $n {/<227><388>Flames erupt from the floor!<0>{/
+    mpat $n c 'fire breath' $n
+    mpat $n mpechoat $n <0>
+    mpat $n mpforce $n look
+    peace
+
+~
+>move_prog 100 west~
+    mptransfer $n 28409
+    mpat $n mpechoat $n {/<15><308>You are blasted by scalding steam!<0>{/
+    mpat $n c 'steam breath' $n
+    mpat $n mpechoat $n <0>
+    mpat $n mpforce $n look
+    peace
+~
+>speech_prog p your breath~
+    mpecho {WA mechanism under the stone grinds and whirrs. The slab points east.{x
+~
+>speech_prog breath~
+    mpecho {WA mechanism under the stone grinds and whirrs. The slab points east.{x
+~
+|
+#28401
+triggermob28401~
+triggermob28401~
+triggermob28401
+~
+This mob is used to move players and trigger exit traps etc.
+~
+2|64|512|4096|65536|8388608|16777216|9223372036854775808 8|32|512 0 S
+60 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>move_prog 100 north~
+    mptransfer $n 28411
+    mpat $n mpforce $n look
+~
+>move_prog 100 east~
+    mptransfer $n 28402
+    mpat $n mpechoat $n {/<233><454>A cloud of burning acid envelops you!<0>{/
+    mpat $n c 'acid breath' $n
+    mpat $n mpechoat $n <0>
+    mpat $n mpforce $n look
+    peace
+~
+>move_prog 100 south~
+    mptransfer $n 28491
+    mpat $n mpechoat $n {/<195><345>Dozens of icicles impale you!<0>{/
+    mpat $n c 'frost breath' $n
+    mpat $n mpechoat $n <0>
+    mpat $n mpforce $n look
+    peace
+~
+>move_prog 100 west~
+    mptransfer $n 28400
+    mpat $n mpechoat $n {/<226><502>A storm of fiery debris rains down on you!<0>{/
+    mpat $n c 'firestorm' $n
+    mpat $n mpechoat $n <0>
+    mpat $n mpforce $n look
+    peace
+~
+>speech_prog p a cloud~
+    mpecho {WA mechanism under the stone grinds and whirrs. The slab points north.{x
+~
+>speech_prog clouds~
+    mpecho {WA mechanism under the stone grinds and whirrs. The slab points north.{x
+~
+|
+#28402
+triggermob28402~
+triggermob28402~
+triggermob28402
+~
+This mob is used to move players and trigger exit traps etc.
+~
+2|64|512|4096|65536|8388608|16777216|9223372036854775808 8|32|512 0 S
+60 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>move_prog 100 north~
+    mptransfer $n 28412
+    mpat $n mpechoat $n {/<214><353>A horrible feeling of foulness descends upon you.<0>{/
+    mpat $n c hex $n
+    mpat $n mpechoat $n <0>
+    peace
+~
+>move_prog 100 east~
+    mptransfer $n 28403
+    mpat $n mpforce $n look
+~
+>move_prog 100 south~
+    mptransfer $n 28492
+    mpat $n mpechoat $n {/<52><482>You are assaulted by powerful magiks!<0>{/
+    mpat $n c 'prismatic spray' $n
+    mpat $n mpechoat $n {x
+    mpat $n mpforce $n look
+    peace
+~
+>move_prog 100 west~
+    mptransfer $n 28401
+    mpat $n mpechoat $n {/<226><466>Meteors hail down from the ceiling!<0>{/
+    mpat $n c 'meteor storm' $n
+    mpat $n mpechoat $n <0>
+    peace
+~
+>speech_prog nothing~
+    mpecho {WA mechanism under the stone grinds and whirrs. The slab points east.{x
+~
+|
+#28403
+triggermob28403~
+triggermob28403~
+triggermob28403
+~
+This mob is used to move players and trigger exit traps etc.
+~
+2|64|512|4096|65536|8388608|16777216|9223372036854775808 8|32|512 0 S
+60 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>move_prog 100 east~
+    mptransfer $n 28404
+    mpat $n mpechoat $n {/<190><364>Noxious fumes fill the water!<0>{/
+    mpat $n c 'gas breath' $n
+    mpat $n mpechoat $n {x
+    mpat $n mpforce $n look
+    peace
+~
+>move_prog 100 north~
+    mptransfer $n 28413
+    mpat $n mpforce $n look
+~
+>move_prog 100 south~
+    mptransfer $n 28493
+    mpat $n mpechoat $n {/<53><528>You feel the wrath of supernatural powers!<0>{/
+    mpat $n c 'wrath of god' $n
+    mpat $n mpechoat $n {x
+    mpat $n mpforce $n look
+    peace
+~
+>move_prog 100 west~
+    mptransfer $n 28402
+    mpat $n mpechoat $n {/<15><534>You feel your life force drain from your body!<0>{/
+    mpat $n c 'wither' $n
+    mpat $n mpechoat $n {x
+    peace
+~
+>speech_prog p night and day~
+    mpecho {WA mechanism under the stone grinds and whirrs. The slab points north.{x
+~
+|
+
+#0
+END_NATIVE_MOBILES
+
+
+$obj
+vn 28400
+nm spiked pauldron infantry
+sh an infantryman's spiked pauldron
+lo A infantryman's spiked pauldron is here.
+ty 9
+ex 0
+we 5
+wg 8
+osl 0
+v0 0
+v1 1
+v2 6
+v3 11
+ap 17 -15
+
+
+$room
+vn 28400
+nm In The Danger Zone
+de
+You stand in the middle of a cold stone floor in a vast underground, underwater
+room that stretches out in every direction as far as you can see. The low
+ceiling, whose stonework mirrors that of the floor, contributes to the almost
+tangible feeling of menace and oppression which permeates the environment.
+
+Some <555><16>writing<0> is carved into a stone slab on the floor.
+
+You can travel in any horizontal direction.<0>
+~
+rf 8
+st 12
+n 28410
+e 28401
+s 28490
+w 28409
+ed writing
+The writing on the slab reads:
+
+{W"Almost weightless, yet no man can hold me for long. What am I?"{x
+~
+
+$room
+vn 28401
+nm In The Danger Zone
+de
+You stand in the middle of a cold stone floor in a vast underground, underwater
+room that stretches out in every direction as far as you can see. The low
+ceiling, whose stonework mirrors that of the floor, contributes to the almost
+tangible feeling of menace and oppression which permeates the environment.
+
+Some <555><16>writing<0> is carved into a stone slab on the floor.
+
+You can travel in any horizontal direction.<0>
+~
+rf 8
+st 12
+n 28411
+e 28402
+s 28491
+w 28400
+ed writing
+The writing on the slab reads:
+
+{W"I fly without wings; I cry without eyes. Darkness follows me wherever I go. What am I?"{x
+~
+
+$room
+vn 28402
+nm In The Danger Zone
+de
+You stand in the middle of a cold stone floor in a vast underground, underwater
+room that stretches out in every direction as far as you can see. The low
+ceiling, whose stonework mirrors that of the floor, contributes to the almost
+tangible feeling of menace and oppression which permeates the environment.
+
+Some <555><16>writing<0> is carved into a stone slab on the floor.
+
+You can travel in any horizontal direction.<0>
+~
+rf 8
+st 12
+n 28412
+e 28403
+s 28492
+w 28401
+ed writing
+The writing on the slab reads:
+
+{W"The wealthy desire it, the poor have it already, and both die if they consume it. What am I?"{x
+~
+
+$room
+vn 28403
+nm In The Danger Zone
+de
+You stand in the middle of a cold stone floor in a vast underground, underwater
+room that stretches out in every direction as far as you can see. The low
+ceiling, whose stonework mirrors that of the floor, contributes to the almost
+tangible feeling of menace and oppression which permeates the environment.
+
+Some <555><16>writing<0> is carved into a stone slab on the floor.
+
+You can travel in any horizontal direction.<0>
+~
+rf 8
+st 12
+n 28413
+e 28404
+s 28493
+w 28402
+ed writing
+The writing on the slab reads:
+
+{W"The first falls but never breaks, the second breaks but never falls.  What are they? "{x
+~
+
+$room
+vn 28404
+nm In The Danger ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28414
+e 28405
+s 28494
+w 28403
+
+$room
+vn 28405
+nm In The Danger ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28415
+e 28406
+s 28495
+w 28404
+
+$room
+vn 28406
+nm In The Danger ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28416
+e 28407
+s 28496
+w 28405
+
+$room
+vn 28407
+nm In The Danger ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28417
+e 28408
+s 28497
+w 28406
+
+$room
+vn 28408
+nm In The Danger ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28418
+e 28409
+s 28498
+w 28407
+
+$room
+vn 28409
+nm In The Danger ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28419
+e 28408
+s 28499
+w 28400
+ed writing
+The writing on the slab reads:
+
+{W"I fly without wings; I cry without eyes. Darkness follows me wherever I go. What am I?"{x
+~
+
+$room
+vn 28410
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+e 28400
+
+$room
+vn 28411
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28401
+
+$room
+vn 28412
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28413
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28414
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28415
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28416
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28417
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28418
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28419
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28420
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28421
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28422
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28423
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28424
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28425
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28426
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28427
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28428
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28429
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28430
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28431
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28432
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28433
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28434
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28435
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28436
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28437
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28438
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28439
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28440
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28441
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28442
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28443
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28444
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28445
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28446
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28447
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28448
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28449
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28450
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28451
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28452
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28453
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28454
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28455
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28456
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28457
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28458
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28459
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28460
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28461
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28462
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28463
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28464
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28465
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28466
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28467
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28468
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28469
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28470
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28471
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28472
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28473
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28474
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28475
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28476
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28477
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28478
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28479
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28480
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28481
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28482
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28483
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28484
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28485
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28486
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28487
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28488
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28489
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28490
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+s 28400
+
+$room
+vn 28491
+nm In The Danger ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28401
+e 28492
+s 28481
+w 28490
+ed writing
+The writing on the slab reads:
+
+{W"I fly without wings; I cry without eyes. Darkness follows me wherever I go. What am I?"{x
+~
+
+$room
+vn 28492
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28400
+
+$room
+vn 28493
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28400
+
+$room
+vn 28494
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28400
+
+$room
+vn 28495
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28400
+
+$room
+vn 28496
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28400
+
+$room
+vn 28497
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28400
+
+$room
+vn 28498
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28400
+
+$room
+vn 28499
+nm In The ZoneUNDONE
+de
+Room untouched.
+~
+rf 8
+st 12
+n 28400
+
+
+$native RESETS END_NATIVE_RESETS
+* MOBILES
+M 1 28400 1 28400      ; triggermob28400 to Room 28400
+M 1 28401 1 28401      ; triggermob28401 to Room 28401
+M 1 28402 1 28402      ; triggermob28402 to Room 28402
+M 1 28403 1 28403      ; triggermob28402 to Room 28403
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+S
+END_NATIVE_SPECIALS
+

@@ -1,0 +1,1857 @@
+$area
+bv 0
+au Tyrst
+ti Wyvern's Tower
+ls 5
+us 20
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#1601
+killer frog~
+a killer frog~
+A killer frog rises up out of the water.
+~
+The killer frog looks ravenous.
+~
+2|32|64 0 -300 S
+5 16 6 5d5+55 1d5+4
+0 700
+8 8 0
+< killer_frog~ common~
+#1602
+stone gargoyle~
+the stone gargoyle~
+A stone gargoyle looms over you.
+~
+As you look, the figure seems to shift and move ...
+~
+2|32|64|128 0 -400 S
+9 13 1 9d9+90 4d3+2
+0 2500
+8 8 1
+< gargoyle~ common~
+#1603
+angry gargoyle~
+an angry gargoyle~
+An angry gargoyle glares at you.
+~
+He looks ready to attack!
+~
+4|32|64 0 -600 S
+10 12 1 10d10+100 4d3+3
+0 3000
+8 8 1
+< gargoyle~ common~
+#1604
+elite gargoyle~
+the elite gargoyle~
+An elite gargoyle guards this room against intrusion.
+~
+He snarls at you and says LEAVE OR DIE!
+~
+2|4 0 -600 S
+12 10 0 12d12+120 6d2+4
+0 5000
+8 8 1
+< gargoyle~ elite~
+#1605
+gargoyle shaman~
+the gargoyle shaman~
+The gargoyle shaman is here, preparing to do battle.
+~
+She says 'I can SEE you! I have been waiting ...'.
+~
+2|4|64 8|32 -900 S
+13 8 -1 13d13+130 6d3+4
+0 9000
+8 8 2
+< gargoyle~ rare~
+#1606
+carnivorous plant~
+a carnivorous plant~
+Amidst the jungle here, a huge Carnivorous plant reaches out to grab you!
+~
+The plant looks something like a Venus fly-trap, only MUCH larger.
+~
+2|32|64 0 0 S
+9 12 3 9d9+90 3d3+3
+0 2800
+8 8 0
+< giant_flytrap~ common~
+#1607
+gruesome ogre~
+a gruesome ogre~
+A huge, gruesome ogre is sprawled here, gnawing some strange meat.
+~
+It thinks that perhaps you would make a better meal.
+~
+2|4|32|64 0 -200 S
+10 12 2 10d10+100 4d2+4
+0 3500
+6 8 0
+< ogre~ common~
+#1608
+shadow~
+a shadow~
+A dark shadow moves about the room.
+~
+The Shadow is vaguely humanoid. Two glowing pinpoints look at you.
+~
+4|32|64 2|8 -1000 S
+10 12 0 10d10+100 4d3+4
+0 4000
+8 8 0
+< shadow~ common~
+#1609
+evil wight~
+an evil wight~
+An evil wight lurks in the shadows!
+~
+He glares at you savagely and charges!
+~
+2|4|32|64 8|32 -1000 S
+12 10 -2 12d12+120 6d2+3
+32 7000
+8 8 1
+< wight~ common~
+#1610
+burly minotaur~
+A burly minotaur~
+A burly minotaur watches you solemnly.
+~
+This powerful creature wonders whether to kill you or not ...
+~
+4|64 8 -600 S
+14 9 0 14d14+140 5d3+4
+0 11000
+8 8 1
+< minotaur~ common~
+MobWeight 300
+#1612
+savage minotaur~
+the savage minotaur~
+A bloodthirsty minotaur slowly counts his loot.
+~
+He looks up at you and screams 'SO! Coming to steal my hoard!'
+~
+2|4|32|64 8 -600 S
+15 8 0 15d15+150 5d3+5
+0 14000
+8 8 1
+< minotaur~ common~
+#1613
+minotaur captain~
+the captain~
+Sitting here in this room is the Minotaur Captain.
+~
+He looks at you, and a sinister grin slowly spreads on his face ...
+~
+2|4|32|64 8 -900 S
+17 5 -3 17d17+170 5d3+6
+0 18000
+8 8 1
+< minotaur~ elite~
+#1614
+black pudding~
+the black pudding~
+A huge black pudding fills the center of the room!!
+~
+It is a huge black blob that oozes about the room. It's heading toward YOU!
+~
+4|32|64 0 -1000 S
+15 9 0 15d15+150 8d2+5
+0 14000
+8 8 0
+< black_pudding~ common~
+#1615
+lesser golem~
+a lesser golem~
+A lesser Golem stands guarding the entrance.
+~
+The golem appears to be made of some kind of clay, enchanted to come to life!
+~
+2|64 8 0 S
+16 8 -2 16d16+160 8d2+7
+0 18000
+8 8 0
+< clay_golem~ common~
+#1616
+ancient wyvern~
+the ancient wyvern~
+An enormous, ancient wyvern stares down at your tiny form...
+~
+It thunders loudly 'I must protect my Master's wealth!'
+~
+4|32|64 8|32 -1000 S
+18 5 -2 18d18+180 10d2+8
+32 28000
+8 5 1
+< wyvern~ boss~
+MobHeight 300
+MobWeight 1200
+MobLength 1400
+#1617
+spectre~
+the spectre~
+A spectre has begun to materialize in front of you!
+~
+Terror fills your heart as you view this master of the undead.
+~
+4|64 2|8|128 -1000 S
+19 2 -8 19d19+190 8d3+7
+32 30000
+8 8 1
+
+< spectre~ elite~
+#1702
+trapper~
+a trapper~
+A trapper stands here, bartering his pelts.
+~
+The trapper is clad mostly in the fur of various animals he's caught.
+~
+2|4 0 0 S
+6 15 4 6d6+60 2d4+1
+0 800
+8 8 1
+< human~ common~
+#1704
+hunter~
+a hunter~
+A hunter rests in here, carrying a fresh kill.
+~
+The hunter is rugged and sturdy from his occupation.
+~
+2|4 0 0 S
+8 13 3 8d8+80 2d4+2
+0 1500
+5 8 1
+< human~ common~
+MobWeight 85
+#1706
+ranger~
+a ranger~
+A grim ranger reclines at a table.
+~
+The years of wandering have left the ranger hardened and strong.
+~
+2|4|64|1024 8 200 S
+12 11 0 12d12+120 3d4+3
+0 7500
+5 8 1
+< human~ common~
+& 30 'teacher base'
+& 85 'hunting arts'
+& 85 'herb lore'
+& 85 'knowledge'
+& 85 'archery knowledge'
+& 85 'armed combat knowledge'
+& 85 'dowse'
+& 85 'forage'
+MobWeight 80
+#1707
+ranger leader~
+a ranger leader~
+A leader of the Rangers is watching you solemnly.
+~
+This individual has quite a reputation at the local trading posts!
+~
+2|4 8 300 S
+15 7 -3 15d15+150 4d4+4
+0 14500
+8 8 1
+< human~ rare~
+#1708
+ranger lord~
+the Lord of the Rangers~
+The Lord of the Rangers catches your eye.
+~
+This seasoned ranger watches his surroundings with quiet confidence. Years
+in the wilderness have left their mark on his face and equipment.
+~
+2|4 8 400 S
+20 1 -9 20d20+200 6d4+5
+0 40000
+8 8 1
+< human~ elite~
+#1710
+male centaur~
+a centaur~
+A male centaur wanders about this area.
+~
+The centaur has the upper torso of a man and lower body of a horse.
+~
+4 0 200 S
+7 14 4 7d7+70 2d4+1
+0 1000
+8 8 1
+< centaur~ common~
+#1711
+female centaur~
+a centaur~
+A female centaur wanders about this area.
+~
+The centaur has the upper torso of a woman and lower body of a horse.
+~
+4 0 200 S
+7 14 4 7d7+70 2d4+1
+0 1000
+8 8 2
+< centaur~ common~
+#1712
+old centaur~
+an old centaur~
+An old centaur is resting in a corner.
+~
+This centaur has lived a full life.
+~
+4 0 200 S
+6 15 5 6d6+60 2d4+0
+0 800
+5 5 1
+< centaur~ common~
+#1714
+centaur elder~
+an elder centaur~
+One of the centaur elders is here, watching you.
+~
+The elders act as counselors and advisors to the chief.
+~
+2|4 2 200 S
+9 13 2 9d9+90 2d4+2
+0 3000
+8 8 1
+< centaur~ common~
+#1715
+centaur guard~
+a centaur guard~
+A strong centaur is standing guard here.
+~
+He appears to be blocking entrance to the next room.
+~
+2 2 200 S
+10 12 1 10d10+100 2d4+3
+0 4000
+8 8 1
+< centaur~ common~
+MobWeight 650
+#1716
+centaur chief~
+the centaur chief~
+The chief of the centaur villagers reclines here.
+~
+He has been the leader of this tribe for many years, and has acquired much
+wisdom.
+~
+2|4 2 200 S
+12 11 1 12b12+120 2d4+3
+0 7000
+5 8 1
+< centaur~ boss~
+#1720
+displacer beast~
+a displacer beast~
+A displacer beast is prowling nearby.
+~
+As you watch this strange creature, its position seems to flicker and shift.
+~
+128 0 0 S
+10 11 -3 10d10+100 4d3+2
+0 4500
+8 8 0
+< displacer_beast~ common~
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#1601
+rusty cleaver~
+a rusty cleaver~
+A rusty cleaver lies on a counter top.~
+~
+5 0 8193
+0~ 1~ 6~ 3~
+2 5 5
+#1602
+fine mace~
+the fine mace~
+There is a large mace of fine quality here.~
+~
+5 64 8193
+0~ 2~ 5~ 7~
+11 900 200
+A
+18 1
+#1603
+elven dagger~
+a long elven dagger~
+A long elven dagger made of adamantite is here.~
+~
+5 65 8193
+0~ 2~ 5~ 11~
+2 1000 250
+A
+18 2
+#1604
+steel broad sword~
+a steel broad sword~
+A fine steel broad sword is lying on the ground.~
+~
+5 65 8193
+0~ 2~ 6~ 3~
+12 1200 350
+A
+18 1
+A
+19 1
+#1606
+rod might~
+the rod of might~
+A Rod of Might is lying here.~
+~
+5 66 8193
+0~ 2~ 7~ 6~
+13 4000 550
+A
+18 2
+A
+1 1
+#1612
+black kite shield~
+a black kite shield~
+There is a large black kite shield lying here.~
+~
+9 65 513
+6~ 0~ 0~ 0~
+6 1000 150
+A
+24 1
+#1614
+commander helm~
+a commander's helm~
+A commander's helm rests on a table here.~
+~
+9 65 17
+7~ 0~ 0~ 0~
+4 2000 350
+E
+helm~
+This elegant helm is plated in mithril and silver.~
+A
+4 1
+#1615
+bracer mithril~
+a mithril bracer~
+A magical bracer made from mithril lies on the ground!~
+~
+9 66 257
+6~ 0~ 0~ 0~
+2 6500 1000
+A
+1 1
+#1616
+dark blue cloak~
+a dark blue cloak~
+A valuable cloak of dark blue cloth lies on the floor.~
+~
+9 65 5
+1~ 0~ 0~ 0~
+2 1600 1500
+A
+17 -6
+A
+12 5
+#1621
+dark red potion~
+a dark red potion~
+A dark red potion rests on the ground.~
+~
+10 65 16385
+9~ cure blindness~ cure critical~ cure deafness~
+1 450 150
+#1651
+bronze chest~
+a bronze chest~
+There is a sturdy bronze chest in the corner.~
+~
+15 0 1
+30~ 5~ -1~ 0~
+10 500 200
+#1652
+ale barrel~
+a barrel of ale~
+There is a small barrel in one corner.~
+~
+17 0 1
+5~ 2~ 3~ 0~
+8 10 10
+#1691
+key twin towers~
+the twin towers key~
+There is a shiny skeleton key on the ground here.~
+~
+18 0 1
+1~ 0~ 0~ 0~
+1 400 1000
+#1692
+strange key~
+a strange key~
+There is a very strange-looking key on the ground here.~
+~
+18 65 16385
+2~ 0~ 0~ 0~
+1 1200 2000
+E
+strange key~
+This key is of an unusual shape ... must go to an unusual lock!~
+A
+17 -5
+
+#1701
+short bow~
+a short bow~
+A short bow has been carelessly left here.~
+~
+5 1073741824 1|8192
+0~ 2~ 16~ 11~
+5 150 20
+E
+short bow~
+It looks like the bows used by rustic hunters.
+~
+#1702
+long bow~
+a long bow~
+A long bow has been foolishly abandoned here.~
+~
+5 65|1073741824 8193
+0~ 2~ 6~ 11~
+8 500 100
+E
+long bow~
+It looks like the bows used by rustic hunters.
+~
+A
+18 1
+#1703
+gnarled staff~
+a gnarled staff~
+A gnarled looking staff lies on the ground.~
+~
+5 65 8193
+0~ 2~ 6~ 7~
+7 800 120
+A
+13 5
+#1704
+ancient sword~
+an ancient long sword~
+An ancient long sword has been left here.~
+~
+5 66 8193
+0~ 2~ 8~ 3~
+10 10000 4000
+A
+18 3
+A
+19 3
+#1711
+fur cap~
+a fur cap~
+A fur cap lies here on the ground.~
+~
+9 0 17
+2~ 0~ 0~ 0~
+1 50 10
+#1712
+travelling boots~
+a pair of travelling boots~
+A sturdy pair of travelling boots lies here.~
+~
+9 64 65
+5~ 0~ 0~ 0~
+2 3500 700
+A
+14 10
+#1713
+bronze ring~
+a bronze ring~
+A ring of etched bronze gleams dimly on the ground.~
+~
+9 64 3
+3~ 0~ 0~ 0~
+1 2000 400
+A
+12 5
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 1601
+nm Rough East-West Path
+de
+You are on a very rough and overgrown path heading east-west over rugged
+terrain.  To the east the path passes between low hills.
+~
+rf 0
+st 4
+an 16
+e 1602
+ede
+The road heads into low hills this way.
+~
+eke 0
+w 1702
+wde
+The cross-roads and a trading post lie in this direction.
+~
+wke 0
+
+$room
+vn 1602
+nm Rough Path Between the Hills
+de
+Here the path passes between low hills. The going is very rough, but
+to the east the ground is smoother. In that direction, two towers
+loom above the hills.
+~
+rf 0
+st 4
+an 16
+e 1603
+ede
+You see a pair of tall towers in the distance.
+~
+eke 0
+w 1601
+wde
+The road continues.
+~
+wke 0
+
+$room
+vn 1603
+nm Path through an Open Area
+de
+You are on a path through an open area. East of here loom two tall towers,
+joined by a barbican and surrounded by a murky moat. West the path passes
+between low hills.
+~
+rf 4
+st 2
+an 16
+e 1604
+ede
+Two fantastic towers surrounded by a moat rise before you.
+~
+eke 0
+w 1602
+wde
+The road continues.
+~
+wke 0
+
+$room
+vn 1604
+nm West Side of Moat
+de
+You stand on the west bank of a moat that encircles two towers, each over
+fifty feet high. A landing lies directly east across the water. You could
+reach it by boat or fly across. A rugged path heads west, and another leads
+north to a cluster of low buildings.
+~
+rf 0
+st 2
+an 16
+n 1605
+nde
+A worn path leads to a cluster of low buildings.
+~
+nke 0
+e 1620
+ede
+The Towers loom directly over you, just beyond the moat.
+~
+eke 0
+w 1603
+wde
+An old, ill-kept road leads away to the west.
+~
+wke 0
+
+$room
+vn 1605
+nm Path North of Moat
+de
+You walk on a faint path heading south toward the west side of the moat,
+and north to three small buildings.
+~
+rf 0
+st 2
+an 16
+n 1606
+nde
+Several low buildings lie this way.
+~
+nke 0
+s 1604
+sde
+The path ends west of the moat.
+~
+ske 0
+
+$room
+vn 1606
+nm Cluster of Buildings
+de
+Small buildings crowd around you to the north, east and west. A sign over
+the eastern door reads 'House of Pancakes'. Someone has scratched a warning
+beneath it. 'Mind your head!'
+~
+rf 0
+st 1
+an 16
+n 1609
+nde
+There is an entrance to a building.
+~
+nke 0
+e 1607
+ede
+The sign reads 'House of Pancakes'. Beneath it, in a less practised hand,
+someone has added 'Mind your head!'
+~
+eke 0
+s 1605
+sde
+A path heads south toward the west side of the towers.
+~
+ske 0
+w 1608
+wde
+There is an entrance to a building here.
+~
+wke 0
+
+$room
+vn 1607
+nm House of Pancakes
+de
+The moment you step inside, the ceiling comes crashing down. It jams with an
+inch to spare. So THAT'S how they make the pancakes!
+
+The doorway has vanished. You may have to recall to get out of here.
+~
+rf 8
+st 0
+an 16
+
+$room
+vn 1608
+nm Old Store Room
+de
+You have entered what appears to be an old storeroom. Most of the items
+that were in here appear to have been ruined long ago.
+~
+rf 9
+st 0
+an 16
+e 1606
+eke 0
+
+$room
+vn 1609
+nm Empty Room
+de
+This room appears to be completely empty. The only exit seems to be the
+way you came.  There are some scratches around the floor.
+~
+rf 9
+st 0
+an 16
+s 1606
+ske 0
+d 1610
+dde
+You see a concealed opening leading down.
+~
+dke 0
+
+$room
+vn 1610
+nm Minotaur's Room
+de
+You have entered a secret chamber under the empty room. In this room is
+the worn but cared-for gear and trappings of some large humanoid.
+~
+rf 13
+st 0
+an 16
+u 1609
+uke 0
+
+$room
+vn 1620
+nm Western Moat
+de
+You are in the moat on the west side of the towers. A landing faces you on
+either bank. Deep-throated ribbits rise from the water all around you.
+~
+rf 0
+st 7
+an 16
+n 1621
+nke 0
+e 1623
+eke 0
+s 1622
+ske 0
+w 1604
+wke 0
+
+$room
+vn 1621
+nm Northern Moat
+de
+You are in the moat on the north side of the towers. There is no place to
+land here. Deep-throated ribbits rise from the water all around you.
+~
+rf 0
+st 7
+an 16
+s 1620
+ske 0
+
+$room
+vn 1622
+nm Southern Moat
+de
+You are in the moat on the south side of the towers. There is no place to
+land here. Deep-throated ribbits rise from the water all around you.
+~
+rf 0
+st 7
+an 16
+n 1620
+nke 0
+
+$room
+vn 1623
+nm Tower Foyer
+de
+You stand in a foyer overlooking the moat to the west. A broad doorway opens
+east into the grand lobby. Ornate stone gargoyles peer down at you from the
+walls. They look almost alive.
+~
+rf 9
+st 0
+an 16
+e 1624
+eke 0
+w 1620
+wke 0
+
+$room
+vn 1624
+nm The Grand Lobby
+de
+You have entered a vast lobby. The remains of once splendid furnishings lie
+mouldering beneath an ornate balcony. Lifelike stone gargoyles lean over the
+balustrade. A passage runs east under the balcony, and a broad doorway leads
+west to the foyer.
+~
+rf 9
+st 0
+an 16
+e 1625
+eke 0
+w 1623
+wke 0
+
+$room
+vn 1625
+nm Base of the Western Tower
+de
+You stand in the center of the Western tower's base. Torch brackets occupy
+the four corners of this huge room. Above each torch is a lifelike ornate
+stone gargoyle. Open doorways lead north and south. Passages run east and
+west.
+~
+rf 8
+st 0
+an 16
+n 1627
+nke 0
+e 1626
+eke 0
+s 1628
+ske 0
+w 1624
+wke 0
+
+$room
+vn 1626
+nm The Musty Corridor
+de
+You are walking along a musty east-west corridor joining the two towers.
+There are rooms on each side of the corridor, and openings at each end.
+~
+rf 9
+st 0
+an 16
+n 1629
+nke 0
+e 1631
+eke 0
+s 1630
+ske 0
+w 1625
+wke 0
+
+$room
+vn 1627
+nm Kitchen
+de
+You have entered what must once have been a kitchen. The rusting remains of
+various utensils lie on countertops. There is also an old wash basin and a
+pot-belly stove.  There is a door south, and a serving hatch east.
+~
+rf 9
+st 0
+an 16
+s 1625
+ske 0
+
+$room
+vn 1628
+nm Conservatory
+de
+You are in the tower's private conservatory. However, through years of neglect,
+the plants have grown into a hideous jungle.  The only exit is north.
+~
+rf 9
+st 0
+an 16
+n 1625
+nke 0
+
+$room
+vn 1629
+nm The Dining Hall
+de
+You have entered a fabulous dining hall.  The wrecked remains of a long table
+dominate the room. A horrible odor pervades the room, like some foul-smelling
+beast has been eating and shitting in here.  There is a serving hatch west and
+a door south.
+~
+rf 1048585
+st 0
+an 16
+s 1626
+ske 0
+
+$room
+vn 1630
+nm Art Gallery
+de
+You are in the ruined remains of an art gallery. Everything appears to
+have been stolen long ago, however.  The only exit is north.
+~
+rf 9
+st 1
+an 16
+n 1626
+nke 0
+
+$room
+vn 1631
+nm Base of the Eastern Tower
+de
+You stand at the base of the eastern tower. Torch brackets occupy the four
+corners of this huge room. A lifelike stone gargoyle crouches above each
+torch. Open doorways lead north and south, and a passage runs west. A spiral
+staircase leads up to the next level of the tower.
+~
+rf 8
+st 1
+an 16
+n 1632
+nke 0
+s 1633
+ske 0
+w 1626
+wke 0
+u 1635
+ude
+You see a spiral staircase leading up.
+~
+uke 0
+
+$room
+vn 1632
+nm The Common Room
+de
+Smashed tables and chairs litter what must once have been the tower's common
+room. A huge fire pit lies beneath the chimney in the middle of the room. A
+cold draught stirs the ashes from below. A doorway leads south.
+~
+rf 8
+st 0
+an 16
+s 1631
+ske 0
+d 1634
+dde
+Beneath the ashes at the bottom of the fire pit you can make out an iron
+grate.
+~
+dnm grate
+dlo 1
+
+$room
+vn 1633
+nm Servant's Quarters
+de
+You are in what once was the servant's quarters, as evidenced by the shabby
+belongings and decor. What little remains is rotting and of little value
+anyway.  The only exit is north.
+~
+rf 9
+st 0
+an 16
+n 1631
+nke 0
+
+$room
+vn 1634
+nm A Large Murky Cellar
+de
+You are in a large, murky cellar. An almost tangible air of horror pervades
+the room.  A thin layer of nitre covers the walls and ceiling.  Rotting
+furniture looms obliquely about the room.
+~
+rf 9
+st 1
+an 16
+u 1632
+ude
+An iron grate overhead leads up into the fire pit.
+~
+unm grate
+ulo 1
+
+$room
+vn 1635
+nm On the First Staircase
+de
+You are on a Spiral staircase connecting the first and second levels of
+the eastern tower. You can go up or down.
+~
+rf 9
+st 2
+an 16
+u 1636
+uke 0
+d 1631
+dke 0
+
+$room
+vn 1636
+nm Second Level of the Eastern Tower
+de
+You are in the center of the second level of the Eastern tower. This large
+room appears quite empty, except for the candelabras firmly fixed to the
+walls.  An opening leads westward, and a spiral staircase leads down.
+~
+rf 9
+st 1
+an 16
+w 1637
+wke 0
+d 1635
+dke 0
+
+$room
+vn 1637
+nm The Elegant Hall
+de
+You are in what was once an elegant hall, although everything is moldering now.
+The rotted remains of a plush carpet cover the floor, while several moldy
+tapestries adorn each side of the hall. Open doorways lead north and south,
+and passages run east and west.
+~
+rf 9
+st 0
+an 16
+n 1638
+nke 0
+e 1636
+eke 0
+s 1639
+ske 0
+w 1640
+wke 0
+
+$room
+vn 1638
+nm The Shaman's Room
+de
+You have entered an elegantly furnished room that looks to be still in use!
+Costly paintings and pieces of furniture are tastefully situated.  On the
+north wall is an altar to Knar, the ghastly patron of Gargoyles.  The only
+exit is south.
+~
+rf 8
+st 0
+an 16
+s 1637
+ske 0
+
+$room
+vn 1639
+nm The Library
+de
+This room appears to have been a library.  Empty book shelves line each wall.
+The only exit is north.
+~
+rf 9
+st 0
+an 16
+n 1637
+nke 0
+
+$room
+vn 1640
+nm Second Level of the Western Tower
+de
+You are in the centre of the western tower's second floor. A spiral
+staircase of 29 steps leads up to the third floor. Open doorways lead east
+and west. Except for a torch bracket in each corner, the room is barren.
+~
+rf 8
+st 1
+an 16
+e 1637
+eke 0
+w 1641
+wke 0
+u 1642
+ude
+You see the spiral staircase leading up.
+~
+uke 0
+
+$room
+vn 1641
+nm On the Balcony
+de
+You are on the balcony overlooking the Grand lobby.  You have a fabulous
+view of the entire room.  The only exit is the way you came in.
+~
+rf 8
+st 2
+an 16
+e 1640
+eke 0
+
+$room
+vn 1642
+nm The Spiral Stairs
+de
+You are on a large spiral staircase of 29 steps, leading between the
+second and third floors.  You can go up or down.
+~
+rf 8
+st 2
+an 16
+u 1643
+uke 0
+d 1640
+dke 0
+
+$room
+vn 1643
+nm Third Level of Western Tower
+de
+You stand in the center of the western tower's third floor.  This large room
+glows mysteriously with a strange light all its own.  From a door to the east
+comes a strange inky blackness.  A spiral staircase leads down.
+~
+rf 8
+st 1
+an 16
+e 1644
+elo 1
+d 1642
+dke 0
+
+$room
+vn 1644
+nm It's too dark to see anything!
+de
+It's too dark to see anything!
+~
+rf 9
+st 3
+an 16
+n 1645
+nlo 1
+e 1647
+elo 1
+s 1646
+slo 1
+w 1643
+wlo 1
+
+$room
+vn 1645
+nm The Armory
+de
+In this room, which has somehow evaded the ravages of time, are neatly stored
+racks of common weapons.  They appear to be quite ordinary; however, a chest
+in one corner catches your eye.  The only exit is the way you came in.
+~
+rf 9
+st 0
+an 16
+s 1644
+slo 1
+
+$room
+vn 1646
+nm The Officer's Quarters
+de
+You have entered a lavish but functional room decked out in a military style.
+Murals on the wall show battle scenes in which gargoyles, minotaurs, and huge,
+flying snake-like reptiles with poisonous tails fight humans and dwarves.
+Various objects in the room give evidence that it is occupied by individuals
+of authority.  The only door is north.
+~
+rf 9
+st 0
+an 16
+n 1644
+nlo 1
+
+$room
+vn 1647
+nm Third Level of Eastern Tower
+de
+You are in the center of the Eastern Tower's third floor.  The room you are in
+glows with a mysterious light that has no source.  In the center of the room a
+ladder climbs up to a hatchway in the ceiling.  The hatchway has a strange
+looking keyhole.  There is also a door to the west.
+~
+rf 8
+st 1
+an 16
+w 1644
+wlo 1
+u 1648
+ude
+A strange keyhole is set into the hatchway. The latch turns freely.
+~
+unm hatch hatchway
+ulo 1
+
+$room
+vn 1648
+nm Turret of the Eastern Tower
+de
+You stand in the turret of the eastern tower.  A huge hole has been
+made in the roof by some enormous beast, letting the daylight (or moonlight)
+in.  There is a hatchway in the floor, and an opening to the west leading out
+onto a catwalk.
+~
+rf 0
+st 1
+an 16
+w 1649
+wde
+There is a small opening this way.
+~
+wke 0
+d 1647
+dde
+An old hatchway in the floor leads down to the ladder. The latch turns
+freely.
+~
+dnm hatch hatchway
+dlo 1
+
+$room
+vn 1649
+nm On the Catwalk
+de
+You are outdoors on a catwalk between the turrets of the eastern and
+western towers.  There is a 40 foot drop to the north and south.  You have
+a fabulous view of the surrounding countryside, which consists of a bleak
+wilderness.  At the east end of the catwalk is a small opening leading
+inside the eastern turret.  At the western end, a strange mirror-like portal
+leads into the western turret.
+~
+rf 0
+st 3
+an 16
+e 1648
+eke 0
+w 1650
+wde
+A mirror-like portal glimmers, allowing entry into the western turret.
+~
+wke 0
+
+$room
+vn 1650
+nm Turret of the Western Tower
+de
+You are in the turret of the western tower.  You feel very strange here.
+Scattered about this room are a great many coins and valuable articles.
+Yet you can't get rid of a feeling of dread!  A mirror-like portal is in the
+western wall.
+~
+rf 9
+st 0
+an 16
+e 1649
+eke 0
+w 1651
+wde
+A mirror-like portal glimmers in this wall.
+~
+wke 0
+
+$room
+vn 1651
+nm On the Other Side
+de
+You are back on the catwalk between the two turrets. Below you, a murky city
+stretches as far as you can see. Strange smoke creeps along the ground
+instead of rising.
+
+To the east, the air shimmers like silvered glass. The western tower
+presents a solid wall, yet the shadow of the catwalk runs straight through
+it.
+~
+rf 0
+st 3
+an 16
+e 1650
+ede
+Beyond the shimmer you catch a glimpse of the turret you left behind.
+~
+eke 0
+w 1652
+wde
+A wisp of smoke slips through the stone without so much as a swirl.
+~
+wke 0
+
+$room
+vn 1652
+nm The Chamber
+de
+You are in a small carpeted chamber. A single chair faces a mirror on the
+eastern wall. In the glass, instead of your reflection, you see the catwalk
+hanging above the murky city.
+~
+rf 0
+st 0
+an 16
+e 1651
+ede
+Smoke drifts across the face of the mirror. The catwalk lies just beyond.
+~
+eke 0
+
+$room
+vn 1701
+nm Main Eastern Road
+de
+You are on the old Eastern Road in lightly timbered country. At the
+crossroads just ahead, a trail branches north and the road continues east.
+An old building stands south of the crossroads.
+~
+rf 0
+st 3
+an 17
+e 1702
+ede
+You see a crossroads and an old building.
+~
+eke 0
+w 5267
+wke 0
+
+$room
+vn 1702
+nm Crossroads to the Wilderness
+de
+The main road heads west towards more civilised country. The old Eastern
+Road continues east into the wilderness, and a simple trail heads north. A
+ramshackle building to the south serves as a trading post.
+~
+rf 4
+st 3
+an 17
+n 1704
+nde
+You see a trail leading north.
+~
+nke 0
+e 1601
+ede
+The old Eastern Road continues this way.
+~
+eke 0
+s 1703
+sde
+A ramshackle building serves as a trading post here.
+~
+ske 0
+w 1701
+wke 0
+
+$room
+vn 1703
+nm Trading Post
+de
+You are in a trading post just south of the crossroads, where rangers,
+trappers and hunters from the surrounding area come to buy, sell, and
+barter goods.
+~
+rf 8
+st 0
+an 17
+n 1702
+nde
+The doorway opens onto the crossroads.
+~
+nke 0
+
+$room
+vn 1704
+nm Trail north of crossroads
+de
+You are on a rough north-south trail. The crossroads and an old building lie
+to the south. To the north the trail continues towards a deep, dark forest.
+~
+rf 0
+st 3
+an 17
+n 1705
+nde
+The trail continues towards a deep, dark forest.
+~
+nke 0
+s 1702
+sde
+A major crossroads and a building lie in this direction.
+~
+ske 0
+
+$room
+vn 1705
+nm Trail south of forest
+de
+A dark forest looms just north of here. The rough trail continues south
+towards the crossroads.
+~
+rf 0
+st 3
+an 17
+n 1706
+nde
+The trail enters a dark forest of thick oaks this way.
+~
+nke 0
+s 1704
+sde
+The trail continues.
+~
+ske 0
+
+$room
+vn 1706
+nm Entrance to the forest
+de
+You stand at the entrance to a dark forest of huge black oaks and towering
+firs. The trail from the south continues north into the woods.
+~
+rf 0
+st 3
+an 17
+n 1707
+nde
+You see the trail continuing into the forest.
+~
+nke 0
+s 1705
+sde
+The trail leads back south out of the forest.
+~
+ske 0
+
+$room
+vn 1707
+nm Trail in Dark Oak Forest
+de
+The trail runs north and south through dense groves of black oak. Some of
+these trees are enormous. You hear rustling and other low noises in the
+undergrowth on either side of the trail.
+~
+rf 0
+st 4
+an 17
+n 1708
+nde
+You see the trail continue into thick, dark forest.
+~
+nke 0
+s 1706
+sde
+The edge of the forest is visible in this direction.
+~
+ske 0
+
+$room
+vn 1708
+nm Junction in Dark Forest
+de
+The trail from the south forks here, deep in a dark forest of huge oaks. One
+path leads west and the other east.
+~
+rf 0
+st 4
+an 17
+e 1720
+ede
+A path disappears into thick forest.
+~
+eke 0
+s 1707
+sde
+A path disappears into thick forest.
+~
+ske 0
+w 1709
+wde
+You see the path to the centaur village.
+~
+wke 0
+
+$room
+vn 1709
+nm Path to Centaur Village
+de
+You are on an east-west path in the forest.  Here the forest is mostly
+towering firs, not quite as dense as the oak groves that can be seen eastward.
+Westward, the trail heads toward a small clearing.
+~
+rf 4
+st 3
+an 17
+e 1708
+ede
+A path disappears into thick forest.
+~
+eke 0
+w 1710
+wde
+There is a small clearing in this direction.
+~
+wke 0
+
+$room
+vn 1710
+nm The East side of the Centaur Clearing
+de
+You are on the east side of a clearing.  Small primitive huts are scattered
+about the edges of this clearing.  Beyond these on all sides are towering
+fir trees.  A path leads east out of the clearing. The clearing continues to
+the west.
+~
+rf 0
+st 2
+an 17
+n 1712
+nde
+There is a hut here.
+~
+nke 0
+e 1709
+ede
+A path leads away through the forest.
+~
+eke 0
+s 1713
+sde
+There is a hut here.
+~
+ske 0
+w 1711
+wde
+You see the west side of the clearing.
+~
+wke 0
+
+$room
+vn 1711
+nm West side of the Centaur Clearing
+de
+You are on the west side of the clearing in the center of the Centaur village.
+Huts surround the clearing on all sides, and beyond are towering firs.  The
+clearing continues to the east.  To the west is a very large hut.
+~
+rf 0
+st 2
+an 17
+n 1714
+nde
+There is a hut here.
+~
+nke 0
+e 1710
+ede
+You see the east side of the clearing.
+~
+eke 0
+s 1715
+sde
+There is a hut here.
+~
+ske 0
+w 1716
+wde
+There is a hut here.
+~
+wke 0
+
+$room
+vn 1712
+nm A Centaur's Hut
+de
+You are inside a smallish hut, the home of a family of Centaurs.  The hut
+is sparsely furnished, mostly the trappings of survival.
+~
+rf 8
+st 0
+an 17
+s 1710
+sde
+The opening leads out onto the clearing.
+~
+ske 0
+
+$room
+vn 1713
+nm A Centaur's Hut
+de
+You are inside a smallish hut, the home of a family of Centaurs.  The hut
+is sparsely furnished, mostly the trappings of survival.
+~
+rf 8
+st 0
+an 17
+n 1710
+nde
+The opening leads out onto the clearing.
+~
+nke 0
+
+$room
+vn 1714
+nm A Centaur's Hut
+de
+You are inside a smallish hut, the home of a family of Centaurs.  The hut
+is sparsely furnished, mostly the trappings of survival.
+~
+rf 8
+st 0
+an 17
+s 1711
+sde
+The opening leads out onto the clearing.
+~
+ske 0
+
+$room
+vn 1715
+nm A Centaur's Hut
+de
+You are inside a smallish hut, the home of a family of Centaurs.  The hut
+is sparsely furnished, mostly the trappings of survival.
+~
+rf 8
+st 0
+an 17
+n 1711
+nde
+The opening leads out onto the clearing.
+~
+nke 0
+
+$room
+vn 1716
+nm Entrance to a Large Hut
+de
+You are in the entry foyer of a large hut.  A curtain separates this section
+of the hut from the next section to the west.  To the east is an opening out
+onto the clearing.
+~
+rf 8
+st 0
+an 17
+e 1711
+ede
+The opening leads out onto the clearing.
+~
+eke 0
+w 1717
+wde
+There is a curtain here separating this section from the next.
+~
+wke 0
+
+$room
+vn 1717
+nm Back of a Large Hut
+de
+You are in the back of a large hut.  A curtain separates this section from
+the front of the hut to the east.  This room is finely decorated, if
+somewhat primitive.  The decor suggests someone of authority lives here.
+~
+rf 8
+st 0
+an 17
+e 1716
+ede
+There is a curtain here separating this room from the front of the hut.
+~
+eke 0
+
+$room
+vn 1720
+nm Eastern Path in Dark Forest
+de
+You are on an east-west path through extremely old growths of oak.  The path
+is fairly faint here.  Undergrowth closes in so closely that little can
+be seen in any direction.
+~
+rf 0
+st 4
+an 17
+e 25200
+ede
+A path disappears into the scrub
+~
+w 1708
+wde
+The path continues west through thick forest.
+~
+wke 0
+
+
+$native RESETS END_NATIVE_RESETS
+* D 0 1647 4 2          ;Lock strange door
+* D 0 1648 5 2
+* D 0 1623 2 1          ;Close Main door
+* D 0 1624 4 1
+* D 0 1633 5 1          ;Close grate
+* D 0 1634 4 1
+O 0 1652 2 1608         ;Put barrel in storeroom
+O 0 1601 2 1627         ;Load rusty cleaver
+O 0 1651 1 1645         ;Load chest in Armory
+P 0 1603 1 1651         ;Put dagger in chest
+M 0 1601 2 1620         ;Load two frogs
+M 0 1601 2 1620
+M 0 1601 3 1621         ;Load 1 frog < 3 existing
+M 0 1601 3 1622         ;Load 1 frog < 3 existing
+M 0 1602 2 1623         ;Load 2 Stone gargoyles
+M 0 1602 2 1623
+M 0 1602 4 1624         ;Load 2 Stone gargoyles
+M 0 1602 4 1624
+M 0 1602 5 1625         ;Load a Stone gargoyle
+M 0 1602 6 1631         ;Load a Stone gargoyle
+M 0 1603 1 1630         ;Load Angry gargoyle
+M 0 1603 2 1632         ;Load Angry gargoyle
+M 0 1603 3 1637         ;Load Angry gargoyle
+M 0 1604 2 1636         ;Load 2 Elite gargoyles
+E 1 1604 10 16                  ;Equip them large spear
+M 0 1604 2 1636
+E 1 1604 10 16
+M 0 1604 2 1639         ;Load 2 Elite gargoyles
+M 0 1604 2 1639
+M 0 1605 1 1638         ;Load Gargoyle Shaman
+E 1 1602 6 16                   ;Equip her fine mace
+G 1 1621 3                     ;Keep her red potion in inventory
+M 0 1606 1 1628         ;Load Carn. Plant
+M 0 1607 1 1629         ;Load Ogre
+M 0 1608 4 1644         ;Load shadow < 4 existing
+M 0 1609 1 1634         ;Load the Wight
+E 1 1692 1 17                   ;Hold Strange key
+M 0 1610 2 1645         ;Load 2 Burly minotaurs
+M 0 1610 2 1645
+M 0 1612 1 1610         ;Load the Savage minotaur
+E 0 1604 5 16                   ;Equip him broad sword
+E 1 1612 3 11                   ;Equip him black shield
+M 0 1613 1 1646         ;Load Minotaur Captain
+E 1 1604 5 16                   ;Equip him broad sword
+E 1 1614 3 6                    ;Equip him Commander's helm
+M 0 1614 1 1643         ;Load Black Pudding
+M 0 1615 2 1647         ;Load Lesser Golem < 2 existing
+E 1 1606 2 16                   ;Equip him Might rod
+M 0 1616 1 1648         ;Load the Ancient Wyvern!
+G 1 1615 2                     ;Keep the armless wyvern's bracer as loot
+E 1 594 100 16                 ;Equip its native tail stinger
+G 1 1621 5                      ;Red potion in inv.
+M 0 1617 1 1650         ;Load the Spectre!
+E 1 1616 2 3                    ;Equip him blue cloak
+*
+*
+*
+M 0 1702 2 1703         ;Load 2 trappers
+E 1 1711 5 6                    ;Equip them cap
+M 0 1702 2 1703
+E 1 1711 5 6
+M 0 1704 2 1703         ;Load 2 Hunters
+M 0 1704 2 1703
+E 1 1701 10 16                  ;Equip one a short bow
+M 0 1706 1 1703         ;Load the Ranger
+E 1 1702 5 16                   ;Equip him long bow
+G 1 1621 5                      ;Red Potion in inv.
+M 0 1710 1 1704         ;Load male Centaur
+E 1 1701 10 16                  ;Equip him short bow
+M 0 1710 2 1708         ;Load another one
+E 1 1701 10 16                  ;Equip him short bow
+M 0 1710 3 1710         ;Load another, no bow
+M 0 1711 1 1706         ;Load female Centaur
+M 0 1711 2 1709         ;Load female Centaur
+M 0 1712 1 1710         ;Load Old Centaur
+M 0 1712 2 1712         ;Load Old Centaur
+M 0 1712 3 1713         ;Load Old Centaur
+M 0 1714 1 1711         ;Load Centaur Elder
+M 0 1714 2 1714         ;Load Centaur Elder
+M 0 1714 3 1715         ;Load Centaur Elder
+M 0 1715 2 1716         ;Load 2 Centaur Guards
+E 1 1604 10 16                  ;Equip them large spear
+M 0 1715 2 1716
+E 1 1604 10 16
+M 0 1716 1 1717         ;Load the Centaur Chief
+E 1 1713 1 2                    ;Equip him Bronze ring
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M  1605 spec_cast_cleric
+M  1616 spec_breath_any_anatomical
+M  1716 spec_cast_undead
+S
+END_NATIVE_SPECIALS
+

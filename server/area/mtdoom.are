@@ -1,4 +1,4 @@
-#AREA   Yaegar/Kurgan~ Mount Doom~
+#AREA Yaegar/Kurgan~ Mount Doom~
 60 85 0 100
 
 #AREA_SPECIAL
@@ -745,7 +745,6 @@ to you so she doesn't have to expend energy fighting.
 
 #0
 
-
 #OBJECTS
 #15700
 krothgar armor~
@@ -1409,7 +1408,6 @@ This key allows access to the upper levels.~
 15768~ 0~ 0~ 0~
 1 0 0
 #0
-
 
 #ROOMS
 #15700
@@ -3588,7 +3586,6 @@ D4
 S
 #0
 
-
 #RESETS
 *
 D 1 15725 4 1
@@ -3894,7 +3891,6 @@ M 1 15707 2 15806                 loads destriers
 *
 S
 
-
 #SPECIALS
 M  15701 spec_cast_judge                         krothgar
 M  15702 spec_executioner_local                        golem
@@ -3929,6 +3925,5 @@ M  15744 spec_cast_mage                          lich
 M  15745 spec_executioner_local                        stone golem
 M  15746 spec_poison_bite                             keeper
 S
-
 
 #$

@@ -1,4 +1,4 @@
-#AREA   Hakim~   Swamp~
+#AREA Hakim~ Swamp~
 -2 -2 0 100
 
 #AREA_SPECIAL
@@ -40,7 +40,6 @@ his next meal.
 8 8 1
 < crocodile~ common~
 #0
-
 
 #OBJECTS
 #31400
@@ -102,7 +101,6 @@ A magical portal glows softly here.~
 1 0 0
 #0
 
-
 #ROOMS
 #31400
 A swampy path~
@@ -112,16 +110,17 @@ the waters of the swamp is a dangerous snake.  It would be best to move
 quickly while stepping safely.  Southwards you spy the grand gates of
 Draagdim, and relative safety.
 ~
-0 1|4 11
-D0
+0 5 11
+D 0
 ~
 ~
 0 -1 31401
-D2
+D 2
 ~
 ~
 0 -1 28000
 S
+
 #31401
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -129,15 +128,16 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31402
-D2
+D 2
 ~
 ~
 0 -1 31400
 S
+
 #31402
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
@@ -145,19 +145,20 @@ strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31415
-D1
+D 1
 ~
 ~
 0 -1 31403
-D2
+D 2
 ~
 ~
 0 -1 31401
 S
+
 #31403
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -166,15 +167,16 @@ of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
 0 1 11
-D1
+D 1
 ~
 ~
 0 -1 31404
-D3
+D 3
 ~
 ~
 0 -1 31402
 S
+
 #31404
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -182,15 +184,16 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31405
-D3
+D 3
 ~
 ~
 0 -1 31403
 S
+
 #31405
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
@@ -198,15 +201,16 @@ strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
 ~
 0 1 11
-D1
+D 1
 ~
 ~
 0 -1 31406
-D2
+D 2
 ~
 ~
 0 -1 31404
 S
+
 #31406
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -215,19 +219,20 @@ of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31411
-D1
+D 1
 ~
 ~
 0 -1 31407
-D3
+D 3
 ~
 ~
 0 -1 31405
 S
+
 #31407
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -235,15 +240,16 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D1
+D 1
 ~
 ~
 0 -1 31408
-D3
+D 3
 ~
 ~
 0 -1 31406
 S
+
 #31408
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
@@ -251,15 +257,16 @@ strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
 ~
 0 1 11
-D2
+D 2
 ~
 ~
 0 -1 31409
-D3
+D 3
 ~
 ~
 0 -1 31407
 S
+
 #31409
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -268,15 +275,16 @@ of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31408
-D1
+D 1
 ~
 ~
 0 -1 31410
 S
+
 #31410
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -285,12 +293,13 @@ distance dances a glowing ball of light that seems always just out of reach.
 
 A misty portal hangs above the water, wide enough for you to enter.
 ~
-0 1|4 11
-D3
+0 5 11
+D 3
 ~
 ~
 0 -1 31409
 S
+
 #31411
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
@@ -298,15 +307,16 @@ strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
 ~
 0 1 11
-D1
+D 1
 ~
 ~
 0 -1 31412
-D2
+D 2
 ~
 ~
 0 -1 31406
 S
+
 #31412
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -315,15 +325,16 @@ of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
 0 1 11
-D1
+D 1
 ~
 ~
 0 -1 31413
-D3
+D 3
 ~
 ~
 0 -1 31411
 S
+
 #31413
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -331,27 +342,29 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31414
-D3
+D 3
 ~
 ~
 0 -1 31412
 S
+
 #31414
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
 strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
 ~
-0 1|4 11
-D2
+0 5 11
+D 2
 ~
 ~
 0 -1 31413
 S
+
 #31415
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -360,19 +373,20 @@ of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31416
-D2
+D 2
 ~
 ~
 0 -1 31402
-D3
+D 3
 ~
 ~
 0 -1 31434
 S
+
 #31416
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -380,15 +394,16 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D1
+D 1
 ~
 ~
 0 -1 31417
-D2
+D 2
 ~
 ~
 0 -1 31415
 S
+
 #31417
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
@@ -396,15 +411,16 @@ strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31418
-D3
+D 3
 ~
 ~
 0 -1 31416
 S
+
 #31418
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -413,15 +429,16 @@ of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31419
-D2
+D 2
 ~
 ~
 0 -1 31417
 S
+
 #31419
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -429,19 +446,20 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31420
-D2
+D 2
 ~
 ~
 0 -1 31418
-D3
+D 3
 ~
 ~
 0 -1 31427
 S
+
 #31420
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
@@ -449,15 +467,16 @@ strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31421
-D2
+D 2
 ~
 ~
 0 -1 31419
 S
+
 #31421
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -466,15 +485,16 @@ of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
 0 1 11
-D1
+D 1
 ~
 ~
 0 -1 31422
-D2
+D 2
 ~
 ~
 0 -1 31420
 S
+
 #31422
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -482,15 +502,16 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D1
+D 1
 ~
 ~
 0 -1 31423
-D3
+D 3
 ~
 ~
 0 -1 31421
 S
+
 #31423
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
@@ -498,15 +519,16 @@ strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
 ~
 0 1 11
-D2
+D 2
 ~
 ~
 0 -1 31424
-D3
+D 3
 ~
 ~
 0 -1 31422
 S
+
 #31424
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -515,15 +537,16 @@ of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31423
-D1
+D 1
 ~
 ~
 0 -1 31425
 S
+
 #31425
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -531,15 +554,16 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31426
-D3
+D 3
 ~
 ~
 0 -1 31424
 S
+
 #31426
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
@@ -548,16 +572,17 @@ solid ground and which direction will lead to a swampy grave.
 
 To the north, the reeds give way to the thick undergrowth of a jungle.
 ~
-0 1|4 11
-D0
+0 5 11
+D 0
 ~
 ~
 0 -1 55101
-D2
+D 2
 ~
 ~
 0 -1 31425
 S
+
 #31427
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -566,15 +591,16 @@ of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31428
-D1
+D 1
 ~
 ~
 0 -1 31419
 S
+
 #31428
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -582,15 +608,16 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D2
+D 2
 ~
 ~
 0 -1 31427
-D3
+D 3
 ~
 ~
 0 -1 31429
 S
+
 #31429
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
@@ -598,15 +625,16 @@ strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
 ~
 0 1 11
-D1
+D 1
 ~
 ~
 0 -1 31428
-D3
+D 3
 ~
 ~
 0 -1 31430
 S
+
 #31430
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -615,19 +643,20 @@ of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31433
-D1
+D 1
 ~
 ~
 0 -1 31429
-D3
+D 3
 ~
 ~
 0 -1 31431
 S
+
 #31431
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -635,39 +664,42 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D1
+D 1
 ~
 ~
 0 -1 31430
-D3
+D 3
 ~
 ~
 0 -1 31432
 S
+
 #31432
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
 strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
 ~
-0 1|4 11
-D1
+0 5 11
+D 1
 ~
 ~
 0 -1 31431
 S
+
 #31433
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
 slowly to the surface and release into the air.  Slipping away into the waters
 of the swamp is a dangerous snake.  It would be best to move quickly while stepping safely.
 ~
-0 1|4 11
-D2
+0 5 11
+D 2
 ~
 ~
 0 -1 31430
 S
+
 #31434
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -675,15 +707,16 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31435
-D1
+D 1
 ~
 ~
 0 -1 31415
 S
+
 #31435
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
@@ -691,15 +724,16 @@ strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
 ~
 0 1 11
-D2
+D 2
 ~
 ~
 0 -1 31434
-D3
+D 3
 ~
 ~
 0 -1 31436
 S
+
 #31436
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -708,19 +742,20 @@ of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31442
-D1
+D 1
 ~
 ~
 0 -1 31435
-D3
+D 3
 ~
 ~
 0 -1 31437
 S
+
 #31437
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -728,19 +763,20 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D1
+D 1
 ~
 ~
 0 -1 31436
-D2
+D 2
 ~
 ~
 0 -1 31438
-D3
+D 3
 ~
 ~
 0 -1 31442
 S
+
 #31438
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
@@ -748,15 +784,16 @@ strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31437
-D2
+D 2
 ~
 ~
 0 -1 31439
 S
+
 #31439
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -765,15 +802,16 @@ of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31438
-D2
+D 2
 ~
 ~
 0 -1 31440
 S
+
 #31440
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -781,15 +819,16 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31439
-D3
+D 3
 ~
 ~
 0 -1 31441
 S
+
 #31441
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
@@ -798,16 +837,17 @@ solid ground and which direction will lead to a swampy grave.
 
 To the south, a muddy trail winds towards the mountains.
 ~
-0 1|4 11
-D1
+0 5 11
+D 1
 ~
 ~
 0 -1 31440
-D2
+D 2
 ~
 ~
 0 -1 16857
 S
+
 #31442
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -815,20 +855,21 @@ slowly to the surface and release into the air.  Slipping away into the waters
 of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
-0 1|4 11
-D1
+0 5 11
+D 1
 ~
 ~
 0 -1 31437
-D2
+D 2
 ~
 ~
 0 -1 31436
-D3
+D 3
 ~
 ~
 0 -1 31443
 S
+
 #31443
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -836,15 +877,16 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31444
-D1
+D 1
 ~
 ~
 0 -1 31442
 S
+
 #31444
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
@@ -852,15 +894,16 @@ strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31445
-D2
+D 2
 ~
 ~
 0 -1 31443
 S
+
 #31445
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -869,15 +912,16 @@ of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
 0 1 11
-D2
+D 2
 ~
 ~
 0 -1 31444
-D3
+D 3
 ~
 ~
 0 -1 31446
 S
+
 #31446
 A swampy path~
 The swamp bubbles all around.  It is tough to tell in which direction solid
@@ -885,19 +929,20 @@ ground lies.  The noises of the swamp echo from everywhere.  Off in the
 distance dances a glowing ball of light that seems always just out of reach.
 ~
 0 1 11
-D0
+D 0
 ~
 ~
 0 -1 31447
-D1
+D 1
 ~
 ~
 0 -1 31445
-D2
+D 2
 ~
 ~
 0 -1 31448
 S
+
 #31447
 A swampy path~
 The swamp is dark and ominous.  The sounds that you once heard have gone
@@ -905,16 +950,17 @@ strangely silent.  It is nearly impossible to tell in which direction lies
 solid ground and which direction will lead to a swampy grave.
 The path seems to solidify to the north.
 ~
-0 1|4 11
-D0
+0 5 11
+D 0
 ~
 ~
 0 -1 20400
-D2
+D 2
 ~
 ~
 0 -1 31446
 S
+
 #31448
 A swampy path~
 It is difficult to find solid ground in this swamp.  Bubbles of swamp gas rise
@@ -922,12 +968,13 @@ slowly to the surface and release into the air.  Slipping away into the waters
 of the swamp is a dangerous snake.  It would be best to move quickly while
 stepping safely.
 ~
-0 1|4 11
-D0
+0 5 11
+D 0
 ~
 ~
 0 -1 31446
 S
+
 #31449
 Hakim's Pool Hall~
 Smoke fills this little dive.  Three pool tables fill the room, and at the far
@@ -936,7 +983,7 @@ filled with various and sundry liquors.  Hanging on the western wall is a rack
 full of straight pool cues.  So, put down your quarters and get in line for
 the next game.
 ~
-0 512|1024|16384 0
+0 17920 0
 E
 table~
 The tables are covered with green felt that looks brand new.  A number of balls
@@ -970,7 +1017,6 @@ here, but it looks as if every imaginable type of alcohol is behind the bar.
 S
 #0
 
-
 #RESETS
 *
 M 1 31401 5 31429           the alligator to A swampy path
@@ -989,10 +1035,8 @@ O 0 31402 0 31410           misty portal to entrance to swamp of despair
 O 0 31403 0 31400
 S
 
-
 #SPECIALS
 M  31400 spec_wisp_lightning          Will o' the Wisp
 S
-
 
 #$

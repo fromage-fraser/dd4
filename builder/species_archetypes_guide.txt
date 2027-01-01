@@ -225,9 +225,14 @@ fields, "inherit" is also available. Do not invent a Scribe field named after
 an internal trait, such as natural_armour or goblinoid_training: it isn't a
 supported individual override.
 
-If a .src exists, put the selection and overrides there and regenerate its
-.are. A change made only to generated output will disappear on regeneration.
-Keep the matching source and output together in the same proposed change.
+Put selections and overrides in server/area/scribe/<area>.src. Every
+area now has a source, even where older notes mention a missing one.
+An edit made only to the generated .are disappears on the next build.
+Keep both files in the same change. From the repository root, for example,
+rebuild Eakos City and check every pair with these commands.
+
+    python builder/scribe/areas.py build eakos_city
+    python builder/scribe/areas.py check
 
 
 4. UNDERSTAND THE GENERATED AREA FILE
@@ -1677,11 +1682,11 @@ C:\Games\dd4\builder\howtos.adoc
     Older unrelated Git examples do not override this project's current
     branch and user-application arrangement.
 
-C:\Games\dd4\server\area\<area>.src and <area>.are
-    Individual definitions, generated output, programmes, objects, resets,
-    services and room flags. Update matching pairs together where they exist.
+C:\Games\dd4\server\area\scribe\<area>.src
+    Edit individual definitions, programmes, objects, resets, services and
+    room flags here. Rebuild server\area\<area>.are afterwards.
 
-C:\Games\dd4\server\area\helpfile.are
+C:\Games\dd4\server\area\scribe\helpfile.src
     Brief CHANGES entries and relevant player/builder help. New player skills
     and spells require the additional help/learnability work they actually
     introduce; a new archetype name alone doesn't add a player skill.
@@ -6900,7 +6905,7 @@ Area to source:
 
 Source to area:
 
-    perl .\builder\scribe\scribe.pl .\server\area\omu_canals.src "$env:USERPROFILE\Downloads\omu_canals-generated.are"
+    perl .\builder\scribe\scribe.pl .\server\area\scribe\omu_canals.src "$env:USERPROFILE\Downloads\omu_canals-generated.are"
 
 To compile the reverse-converted source:
 
@@ -6919,7 +6924,7 @@ shops, weighted specials and the exact reset sequence. It does not
 flatten inherited defaults into each mob. Source comments, whitespace,
 keyword spelling and section order need not match the original source.
 An exported .are cannot recover comments that existed only in .src.
-Keep an existing authored .src when possible and update the pair.
+Keep the authored .src and rebuild its .are whenever you make a change.
 
 Ordinary mob, object and room fields are emitted as editable Scribe
 blocks when Scribe can reproduce the same data. Some older records
@@ -7178,7 +7183,7 @@ In PowerShell from C:\Games\dd4:
 
 To export the authored source directly:
 
-    perl .\builder\scribe\scribe.pl .\server\area\omu_central.src "$env:USERPROFILE\Downloads\omu_central-export.are"
+    perl .\builder\scribe\scribe.pl .\server\area\scribe\omu_central.src "$env:USERPROFILE\Downloads\omu_central-export.are"
 
 Use --force with the importer only when deliberately replacing its
 output. Both conversion directions are checked when a current .src
@@ -8135,12 +8140,12 @@ author's exact spacing or comments. Use a separate reverse output so
 the authored source is not accidentally replaced. From the project root:
 
 Linux:
-    perl builder/scribe/scribe.pl server/area/eakos_canals.src /tmp/eakos-forward.are
+    perl builder/scribe/scribe.pl server/area/scribe/eakos_canals.src /tmp/eakos-forward.are
     python3 builder/scribe/are2src.py /tmp/eakos-forward.are /tmp/eakos-roundtrip.src
     perl builder/scribe/scribe.pl /tmp/eakos-roundtrip.src /tmp/eakos-roundtrip.are
 
 PowerShell:
-    perl .\builder\scribe\scribe.pl .\server\area\eakos_canals.src "$env:USERPROFILE\Downloads\eakos-forward.are"
+    perl .\builder\scribe\scribe.pl .\server\area\scribe\eakos_canals.src "$env:USERPROFILE\Downloads\eakos-forward.are"
     python .\builder\scribe\are2src.py "$env:USERPROFILE\Downloads\eakos-forward.are" "$env:USERPROFILE\Downloads\eakos-roundtrip.src"
     perl .\builder\scribe\scribe.pl "$env:USERPROFILE\Downloads\eakos-roundtrip.src" "$env:USERPROFILE\Downloads\eakos-roundtrip.are"
 

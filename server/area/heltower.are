@@ -1,7 +1,8 @@
-#AREA Madboy~  Hel's Tower~
+#AREA Madboy~ Hel's Tower~
 30 60 0 100
 
-#RECALL 13073
+#RECALL
+ 13073
 
 #MOBILES
 #13500
@@ -225,9 +226,7 @@ light. Small shadows can be seen moving around inside its cloudy depths.
 < soul_gem~ common~
 #0
 
-
 #OBJECTS
-
 #13500
 
 Mace~
@@ -666,30 +665,20 @@ teeth~
 
 #0
 
-
-
 #ROOMS
-
 #13500
 The Portal~
 A mithril-bound door stands before you, ten feet high and four feet wide.
 The frame and lintel look like blood-red marble. There is a plaque on the
 door.
 ~
-
-0 4|8 0
-
-D0
-
+0 12 0
+D 0
 ~
 door mithril~
-
 8 13037 13501
-
 E
-
 Plaque~
-
 Beyond this door lies a NO RECALL zone. Recall now or enter at your own
 risk!
 
@@ -697,1303 +686,727 @@ You have been warned!
 
 Fitharn.
 ~
-
 S
 
 #13501
-
 The Entryway~
 You are standing in a short corridor that ends in a wall with a metal
 ladder attached to it. The ladder leads up into a chute in the roof.
 ~
-0 4|8|8192 0
-
-D2
-
+0 8204 0
+D 2
 ~
 door mithril~
-
 8 -1 13500
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13502
-
 S
 
 #13502
-
 The Mist~
-
 As you emerge from the chute, the air is full of a warm, thick, rolling
 mist that limits your vision to a few feet. The ground is broken and
 uneven, with loose rock all around. You can see no ceiling, but the entire
 area is dimly lit from above. Looking back you cannot make out the chute
 anywhere.
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13503
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13509
-
 S
 
 #13503
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13504
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13506
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13502
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13505
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13508
-
 S
 
 #13504
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13518
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13512
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13503
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13514
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13507
-
 S
 
 #13505
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13514
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13503
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13511
-
 S
 
 #13506
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13512
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13503
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13510
-
 S
 
 #13507
-
 The Mist~
-
 You are flying in the mist. The roof, above, is made of stone. A small
 portion of the roof glows, emitting an eerie light that illuminates this
 room.
 ~
-
-0 8|8192 9
-
-D0
-
+0 8200 9
+D 0
 ~
-
 ~
-
 0 -1 13524
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13521
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13508
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13528
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13504
-
 S
 
 #13508
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 9
-
-D0
-
+0 8200 9
+D 0
 ~
-
 ~
-
 0 -1 13507
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13510
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13509
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13511
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13503
-
 S
 
 #13509
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 9
-
-D0
-
+0 8200 9
+D 0
 ~
-
 ~
-
 0 -1 13508
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13502
-
 S
 
 #13510
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 9
-
-D0
-
+0 8200 9
+D 0
 ~
-
 ~
-
 0 -1 13521
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13508
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13506
-
 S
 
 #13511
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 9
-
-D0
-
+0 8200 9
+D 0
 ~
-
 ~
-
 0 -1 13528
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13508
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13505
-
 S
 
 #13512
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13520
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13513
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13506
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13504
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13521
-
 S
 
 #13513
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 0
-
-D3
-
+0 8200 0
+D 3
 ~
-
 ~
-
 0 -1 13512
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13522
-
 S
 
 #13514
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13517
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13504
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13505
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13515
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13528
-
 S
 
 #13515
-
 The Mist~
-
 You are surrounded by a thick mist. A large, metal stairway goes up into
 the mist here. On the stairway is a large nest.
 ~
-
-0 8|8192 0
-
-D1
-
+0 8200 0
+D 1
 ~
-
 ~
-
 0 -1 13514
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13516
-
 S
 
 #13516
-
 The Stairway~
-
 You are standing on a metal stairway that winds upward until the mist
 completely hides it from view. Mist surrounds you.
 ~
-
-0 4|8|8192 0
-
-D1
-
+0 8204 0
+D 1
 ~
-
 ~
-
 0 -1 13528
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13527
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13515
-
 S
 
 #13517
-
 The Mist~
-
 You are surrounded by a thick mist. There is a large outcropping of rock here.
 ~
-
-0 8|8192 0
-
-D1
-
+0 8200 0
+D 1
 ~
-
 ~
-
 0 -1 13518
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13514
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13526
-
 S
 
 #13518
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13519
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13520
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13504
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13517
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13524
-
 S
 
 #13519
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 0
-
-D2
-
+0 8200 0
+D 2
 ~
-
 ~
-
 0 -1 13518
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13525
-
 S
 
 #13520
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 0
-
-D2
-
+0 8200 0
+D 2
 ~
-
 ~
-
 0 -1 13512
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13518
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13523
-
 S
 
 #13521
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 9
-
-D0
-
+0 8200 9
+D 0
 ~
-
 ~
-
 0 -1 13523
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13522
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13510
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13507
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13512
-
 S
 
 #13522
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 9
-
-D3
-
+0 8200 9
+D 3
 ~
-
 ~
-
 0 -1 13521
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13513
-
 S
 
 #13523
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 9
-
-D2
-
+0 8200 9
+D 2
 ~
-
 ~
-
 0 -1 13521
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13524
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13520
-
 S
 
 #13524
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 9
-
-D0
-
+0 8200 9
+D 0
 ~
-
 ~
-
 0 -1 13525
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13523
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13507
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13526
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13518
-
 S
 
 #13525
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 9
-
-D2
-
+0 8200 9
+D 2
 ~
-
 ~
-
 0 -1 13524
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13519
-
 S
 
 #13526
-
 The Mist~
-
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 9
-
-D1
-
+0 8200 9
+D 1
 ~
-
 ~
-
 0 -1 13524
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13528
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13517
-
 S
 
 #13527
-
 The Wooded Maze~
 The staircase opens into a well-lit wood. The soil is rich brown loam, and
 the air is hot and humid. The ceiling hangs barely ten feet above your
 head. A narrow path leads east through the dense undergrowth. When you
 look back, the stairs have vanished.
 ~
-
-0 8|8192 3
-
-D1
-
+0 8200 3
+D 1
 ~
-
 ~
-
 0 -1 13529
-
 S
 
 #13528
-
 The Mist~
 You are surrounded by a thick mist.
 ~
-
-0 8|8192 9
-
-D0
-
+0 8200 9
+D 0
 ~
-
 ~
-
 0 -1 13526
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13507
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13511
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13516
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13514
-
 S
 
 #13529
-
 The Wooded Maze~
-
 You are standing in a maze of trees and undergrowth. There are paths
 leading in all cardinal directions.
 ~
-
-0 8|8192 3
-
-D0
-
+0 8200 3
+D 0
 ~
-
 ~
-
 0 -1 13531
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13530
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13540
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13527
-
 S
 
 #13530
-
 The Wooded Maze~
-
 You are standing in a maze of trees and undergrowth. There are paths
 leading in all cardinal directions.
 ~
-
-0 8|8192 3
-
-D0
-
+0 8200 3
+D 0
 ~
-
 ~
-
 0 -1 13532
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13535
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13538
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13529
-
 S
 
 #13531
-
 The Wooded Maze~
 You are standing in a maze of trees and undergrowth. Two paths lead away
 through the trees.
 ~
-
-0 8|8192 3
-
-D1
-
+0 8200 3
+D 1
 ~
-
 ~
-
 0 -1 13532
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13529
-
 S
 
 #13532
-
 The Wooded Maze~
-
 You are standing in a maze of trees and undergrowth. Paths lead off in all
 cardinal directions.
 ~
-
-0 8|8192 3
-
-D0
-
+0 8200 3
+D 0
 ~
-
 ~
-
 0 -1 13533
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13534
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13530
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13531
-
 S
 
 #13533
-
 The Wooded Maze~
-
 You are standing in a maze of trees and undergrowth. The path here is a
 dead end and the only exit is south.
 ~
-
-0 8|8192 3
-
-D2
-
+0 8200 3
+D 2
 ~
-
 ~
-
 0 -1 13532
-
 S
 
 #13534
-
 The Wooded Maze~
-
 You are standing in a maze of trees and undergrowth. Paths lead off to the
 west and south.
 ~
-
-0 8|8192 3
-
-D2
-
+0 8200 3
+D 2
 ~
-
 ~
-
 0 -1 13535
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13532
-
 S
 
 #13535
-
 The Hag's Garden~
 You are standing in a beautiful garden filled with red roses. Paths lead
 off in all cardinal directions.
 ~
-0 8|8192 3
-D0
+0 8200 3
+D 0
 ~
 ~
 0 -1 13534
-D1
+D 1
 ~
 ~
 0 -1 13536
-D2
+D 2
 ~
 ~
 0 -1 13537
-D3
+D 3
 ~
 ~
 0 -1 13530
@@ -2003,25 +1416,15 @@ S
 The Stairway~
 A wrought iron staircase leads upward through a hole in the low ceiling...
 ~
-
-0 4|8|8192 3
-
-D3
-
+0 8204 3
+D 3
 ~
-
 ~
-
 0 -1 13535
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13541
-
 S
 
 #13537
@@ -2029,600 +1432,350 @@ The Wooded Maze~
 You are standing in a maze of trees and undergrowth. A path winds away to
 the west. Another disappears into the trees.
 ~
-0 8|8192 3
-D0
-
+0 8200 3
+D 0
 ~
-
 ~
-
 0 -1 13535
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13538
-
 S
 
 #13538
-
 The Wooded Maze~
-
 You are standing in a maze of trees and undergrowth. Paths lead off in all
 cardinal directions.
 ~
-
-0 8|8192 3
-
-D0
-
+0 8200 3
+D 0
 ~
-
 ~
-
 0 -1 13530
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13537
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13539
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13540
-
 S
 
 #13539
-
 The Wooded Maze~
 The path ends here in a tangle of undergrowth. The only way out is north.
 ~
-
-0 8|8192 3
-
-D0
-
+0 8200 3
+D 0
 ~
-
 ~
-
 0 -1 13538
-
 S
 
 #13540
-
 The Wooded Maze~
-
 You are standing in a maze of trees and undergrowth. Paths lead off to the
 east and north.
 ~
-
-0 8|8192 3
-
-D0
-
+0 8200 3
+D 0
 ~
-
 ~
-
 0 -1 13529
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13538
-
 S
 
 #13541
-
 The Sea of Fire~
 The staircase ends on a stone landing. A narrow path runs west, a foot
 above a sea of fire, then forks north and south. Across the huge circular
 chamber stands a giant. A pile of corpses lies to his right. You doubt you
 could fly even halfway across before burning to a crisp.
 ~
-
-0 8|8192 0
-
-D3
-
+0 8200 0
+D 3
 ~
-
 ~
-
 0 -1 13542
-
 S
 
 #13542
-
 The Pathway~
-
 You are standing on a pathway above the sea of fire. The air is hot and it
 is hard to breathe. The path splits here, one going north and one, south.
 Going west, into the sea of fire, would be suicide!
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13549
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13541
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13544
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13543
-
 S
 
 #13543
-
 In the Sea of Fire~
-
 You are burning!
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13550
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13542
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13545
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13548
-
 S
 
 #13544
-
 The Pathway~
-
 You are standing on the pathway above the sea of fire. Here the path bends
 around to the west.
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13542
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13545
-
 S
 
 #13545
-
 The Pathway~
-
 You are standing on the pathway above the sea of fire. The path continues
 west. To the north and south the sea of fire rages and entering this would
 be suicide!
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13543
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13544
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13546
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13547
-
 S
 
 #13546
-
 In the Sea of Fire~
-
 You are burning!
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13545
-
 S
 
 #13547
-
 The Pathway~
-
 You are standing on a pathway above the sea of fire.
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13548
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13545
-
 S
 
 #13548
-
 The Pathway~
-
 You are standing on the pathway above the sea of fire. To the north and
 south, the path continues circling back to where you came from. To the west
 a wide path leads to the giant. There is a stairway behind him. To the east
 is the sea of fire. Heading in this direction would be suicide!
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13551
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13543
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13547
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13553
-
 S
 
 #13549
-
 The Pathway~
-
 You are standing on a pathway above the sea of fire. Here the path curves
 around to the west.
 ~
-
-0 8|8192 0
-
-D2
-
+0 8200 0
+D 2
 ~
-
 ~
-
 0 -1 13542
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13550
-
 S
 
 #13550
-
 The Pathway~
 You are standing on a pathway above the sea of fire. The path runs east
 and west. To the north and south the fire rages. Stepping off the path
 would be suicide!
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13552
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13549
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13543
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13551
-
 S
 
 #13551
-
 The Pathway~
-
 You are standing on the pathway above the sea of fire. The path here
 curves around to the south.
 ~
-
-0 8|8192 0
-
-D1
-
+0 8200 0
+D 1
 ~
-
 ~
-
 0 -1 13550
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13548
-
 S
 
 #13552
-
 In the Sea of Fire~
-
 You are burning!
 ~
-
-0 8|8192 0
-
-D2
-
+0 8200 0
+D 2
 ~
-
 ~
-
 0 -1 13550
-
 S
 
 #13553
-
 The Bodies~
-
 You are standing before a huge pile of bodies. Most have been smashed to
 pulp by the giant's huge club. To the west is the staircase. However, you
 can't get there because your feet have left the ground and you are slowly
 floating toward a hole in the roof.
 ~
-
-0 8|8192 0
-
-D4
-
+0 8200 0
+D 4
 ~
-
 ~
-
 0 -1 13554
-
 S
 
 #13554
-
 Falling Upwards!~
-
 You are falling upwards toward the hole in the roof! The staircase must
 have been a ruse!
 ~
-
-0 4|8|8192 0
-
-D4
-
+0 8204 0
+D 4
 ~
-
 ~
-
 0 -1 13555
-
 S
 
 #13555
-
 Splash!!~
 You splash into warm, salty, sea-green water. How can that be? You were
 falling UPWARDS! Struggling to stay afloat, you catch sight of a small
 island and a reef of sharp coral. The hole you came through closes behind
 you.
 ~
-
-0 4|8|8192 6
-
-D0
-
+0 8204 6
+D 0
 ~
-
 ~
-
 0 -1 13563
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13556
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13560
-
 S
 
 #13556
-
 In the water~
-
 You are swimming in the water. To the south is a small beach on a very
 small island.
 ~
-0 8|8192 6
-D2
+0 8200 6
+D 2
 ~
 ~
 0 -1 13558
-D5
+D 5
 ~
 ~
 0 -1 13568
@@ -2633,16 +1786,16 @@ In the water~
 You are swimming in the water. To the east is a small beach on a very
 small island.
 ~
-0 8|8192 6
-D1
+0 8200 6
+D 1
 ~
 ~
 0 -1 13558
-D2
+D 2
 ~
 ~
 0 -1 13561
-D5
+D 5
 ~
 ~
 0 -1 13569
@@ -2654,20 +1807,20 @@ You are standing on a small island built upon a reef. Looking around, you
 notice shark fins in the water. To the south is more of the small island.
 Other than that you are surrounded by water.
 ~
-0 4|8|8192 10
-D0
+0 8204 10
+D 0
 ~
 ~
 0 -1 13556
-D1
+D 1
 ~
 ~
 0 -1 13559
-D2
+D 2
 ~
 ~
 0 -1 13562
-D3
+D 3
 ~
 ~
 0 -1 13557
@@ -2679,801 +1832,455 @@ You are swimming in the water. To the west is a small beach on a tiny
 island. To the south, sharp spurs of coral make the reef impossible to
 climb.
 ~
-
-0 8|8192 6
-
-D3
-
+0 8200 6
+D 3
 ~
-
 ~
-
 0 -1 13558
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13570
-
 S
 
 #13560
-
 In the water~
-
 You are swimming in the water. Over to the east you see a small island.
 ~
-
-0 8|8192 6
-
-D1
-
+0 8200 6
+D 1
 ~
-
 ~
-
 0 -1 13561
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13571
-
 S
 
 #13561
-
 In the water~
-
 You are swimming in the water. To the east is a small beach on a very
 small island. All other directions are water.
 ~
-
-0 8|8192 6
-
-D0
-
+0 8200 6
+D 0
 ~
-
 ~
-
 0 -1 13557
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13562
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13564
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13560
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13572
-
 S
 
 #13562
-
 On the island~
 A lone palm tree grows here. Typical, you think. The island continues
 north. To the east, a reef of sharp pink coral bars your way. South and
 west lead back into the water.
 ~
-
-0 4|8|8192 10
-
-D0
-
+0 8204 10
+D 0
 ~
-
 ~
-
 0 -1 13558
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13565
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13561
-
 S
 
 #13563
-
 In the water~
-
 You are swimming in the water. Before you is an impassable reef of
 razor-sharp coral. The only exit is down underwater.
 ~
-
-0 8|8192 6
-
-D5
-
+0 8200 6
+D 5
 ~
-
 ~
-
 0 -1 13573
-
 S
 
 #13564
-
 In the water~
-
 You are swimming in the water.
 ~
-
-0 8|8192 6
-
-D0
-
+0 8200 6
+D 0
 ~
-
 ~
-
 0 -1 13561
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13565
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13574
-
 S
 
 #13565
-
 In the water~
-
 You are swimming in the water. To the north is a small beach on a very
 small island.
 ~
-
-0 8|8192 6
-
-D0
-
+0 8200 6
+D 0
 ~
-
 ~
-
 0 -1 13562
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13566
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13567
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13564
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13575
-
 S
 
 #13566
-
 In the water~
-
 You are swimming in the water. To the north is an impassable, razor-sharp
 coral reef.
 ~
-
-0 8|8192 6
-
-D3
-
+0 8200 6
+D 3
 ~
-
 ~
-
 0 -1 13565
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13576
-
 S
 
 #13567
-
 In the water~
-
 You are swimming in the water. Over to the north you see an island.
 ~
-
-0 8|8192 6
-
-D0
-
+0 8200 6
+D 0
 ~
-
 ~
-
 0 -1 13565
-
-D5
-
+D 5
 ~
-
 ~
-
 0 -1 13577
-
 S
 
 #13568
-
 Underwater~
-
 You are swimming beneath the surface of the water. Your vision is impaired
 by the murky water. To the south is an impassable reef of coral.
 ~
-
-0 8|8192|16384 8
-
-D4
-
+0 24584 8
+D 4
 ~
-
 ~
-
 0 -1 13556
-
 S
 
 #13569
-
 Underwater~
 You are swimming beneath the surface of the water. Your vision is slightly
 impaired by the murky water. To the east is an impassable reef of coral.
 ~
-
-0 8|8192|16384 8
-
-D2
-
+0 24584 8
+D 2
 ~
-
 ~
-
 0 -1 13572
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13557
-
 S
 
 #13570
-
 Underwater~
-
 You are swimming beneath the surface of the water. Your vision is slightly
 impaired by the murky water. To the west is an impassable reef of coral. To
 the south the coral has been hollowed out underneath.
 ~
-
-0 8|8192|16384 8
-
-D2
-
+0 24584 8
+D 2
 ~
-
 ~
-
 0 -1 13578
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13559
-
 S
 
 #13571
-
 Underwater~
-
 You are swimming beneath the surface of the water. Your vision is slightly
 impaired by the murky water.
 ~
-
-0 8|8192|16384 8
-
-D1
-
+0 24584 8
+D 1
 ~
-
 ~
-
 0 -1 13572
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13560
-
 S
 
 #13572
-
 Underwater~
-
 You are swimming beneath the surface of the water. Your vision is slightly
 impaired by the murky water. To the east is an impassable reef of coral.
 ~
-
-0 8|8192|16384 8
-
-D0
-
+0 24584 8
+D 0
 ~
-
 ~
-
 0 -1 13569
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13574
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13571
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13561
-
 S
 
 #13573
-
 Underwater~
-
 You are swimming beneath the surface of the water. Your vision is slightly
 impaired by the murky water.
 ~
-
-0 8|8192|16384 8
-
-D3
-
+0 24584 8
+D 3
 ~
-
 ~
-
 0 -1 13578
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13563
-
 S
 
 #13574
-
 Underwater~
-
 You are swimming beneath the surface of the water. Your vision is slightly
 impaired by the murky water.
 ~
-
-0 8|8192|16384 8
-
-D0
-
+0 24584 8
+D 0
 ~
-
 ~
-
 0 -1 13572
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13575
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13564
-
 S
 
 #13575
-
 Underwater~
-
 You are swimming beneath the surface of the water. Your vision is slightly
 impaired by the murky water. To the north is an impassable reef of coral.
 ~
-
-0 8|8192|16384 8
-
-D1
-
+0 24584 8
+D 1
 ~
-
 ~
-
 0 -1 13576
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13577
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13574
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13565
-
 S
 
 #13576
-
 Underwater~
-
 You are swimming beneath the surface of the water. Your vision is slightly
 impaired by the murky water.
 ~
-
-0 8|8192|16384 8
-
-D0
-
+0 24584 8
+D 0
 ~
-
 ~
-
 0 -1 13578
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13575
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13566
-
 S
 
 #13577
-
 Underwater~
-
 You are swimming beneath the surface of the water. Your vision is slightly
 impaired by the murky water.
 ~
-
-0 8|8192|16384 8
-
-D0
-
+0 24584 8
+D 0
 ~
-
 ~
-
 0 -1 13575
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13567
-
 S
 
 #13578
-
 The Leviathan's Lair~
-
 You are swimming beneath the coral reef. To the west is the entrance to a
 small underwater cavern formed of coral.
 ~
-
-0 1|8|8192|16384 8
-
-D0
-
+0 24585 8
+D 0
 ~
-
 ~
-
 0 -1 13570
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13573
-
-D2
-
+D 2
 ~
-
 ~
-
 0 -1 13576
-
-D3
-
+D 3
 ~
-
 ~
-
 0 -1 13579
-
 S
 
 #13579
-
 The Underwater Cavern~
-
 The cavern here bends to the north.
 ~
-
-0 1|8|8192|16384 12
-
-D0
-
+0 24585 12
+D 0
 ~
-
 ~
-
 0 -1 13580
-
-D1
-
+D 1
 ~
-
 ~
-
 0 -1 13578
-
 S
 
 #13580
-
 The Hatchway~
-
 The cavern ends here. Set in the floor of the cavern is an iron hatchway.
 ~
-
-0 1|8|8192|16384 12
-
-D2
-
+0 24585 12
+D 2
 ~
-
 ~
-
 0 -1 13579
-
-D5
-
+D 5
 ~
 hatch hatchway iron~
-
 1 -1 13581
-
 S
 
 #13581
-
 Hel's Chamber~
 You climb out of the hatchway. The last room must have been upside down!
 The hatch slams shut behind you. There is no handle on this side. To the
 north, a beautiful woman rises from her throne. She dangles a key before
 you. "Step forward and claim your prize," she says, drawing a huge sword.
 ~
-
-0 8|8192 0
-
-D0
-
+0 8200 0
+D 0
 ~
-
 ~
-
 0 -1 13582
-
 S
 
 #13582
-
 Hel's Chamber~
-
 Here you see an open chest to the right and a staircase leads up into the roof.
 ~
-
-0 8|8192 0
-
-D2
-
+0 8200 0
+D 2
 ~
-
 ~
-
 0 -1 13581
-
-D4
-
+D 4
 ~
-
 ~
-
 0 -1 13583
-
 S
 
 #13583
-
 The Fane of the Soul Gem~
 In the centre of this vast, domed chamber floats a milky white orb the
 size of a melon. It is the Soul Gem. A soothing voice speaks from within
 it. "Rest here and I shall heal thy wounds as best I am allowed. When thou
 art ready, RECALL and I shall send thee to the next part of thy quest."
 ~
-
-0 4|8|1024 0
-
-D5
-
+0 1036 0
+D 5
 ~
-
 ~
-
 0 -1 13582
 E
 soul gem~
 The Soul Gem draws you to it as it pulses periodically.
 ~
 S
-
 #0
 
-
-
-
-
 #RESETS
-
 *
 
 *
@@ -3718,10 +2525,6 @@ O 1 13510 3 13583            Staff of Daeron to The Fane of the Soul Gem
 
 S
 
-
-
-
-
 #SPECIALS
 M 13500 spec_fido
 M 13505 spec_fido
@@ -3736,11 +2539,4 @@ N 13504 2 spec_giant
 P 13504 50 50 0
 S
 
-
-
-
-
 #$
-
-
-

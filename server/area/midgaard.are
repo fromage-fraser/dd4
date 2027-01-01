@@ -1,4 +1,4 @@
-#AREA   Diku~    Midgaard~
+#AREA Diku~ Midgaard~
 -2 100 0 100
 
 #AREA_SPECIAL
@@ -2602,7 +2602,6 @@ The stopper keeps this holy water clean. A full vial holds enough for
 three normal splashes. A priest can refill it when it runs low.
 ~
 #0
-
 
 #ROOMS
 #3001
@@ -5374,7 +5373,6 @@ S
 3050 ambient/room/3050.mp3 25
 $
 
-
 #RESETS
 *
 * -- northern Midgaard --
@@ -5733,7 +5731,6 @@ M 1 3159 1 3048 ranger teacher to Lusty Ogre tavern
 *
 S
 
-
 #SHOPS
 3012 0 0 0 0 0 0 0 0 23                                  ; The Healer's holy supplies
 3000 2 3 4 10 0 105 15 0 23                             ; The Wizard
@@ -5757,7 +5754,6 @@ S
 3156 17 0 0 0 0 100 100 0 23                            ; waiter (brawler?)
 80 52 53 54 0 0 150 70 0 23                             ; The tobacconist
 0
-
 
 #SPECIALS
 M  3000 spec_cast_mage
@@ -5784,6 +5780,4 @@ M  3151 spec_cast_psionicist
 M  3152 spec_cast_psionicist
 S
 
-
 #$
-

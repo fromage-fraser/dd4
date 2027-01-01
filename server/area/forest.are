@@ -1,6 +1,5 @@
-#AREA   Danath~    Forest~
+#AREA Danath~ Forest~
 1 10 0 100
-
 
 #MOBILES
 #18000
@@ -117,7 +116,6 @@ The lynx has some scars from old battles and looks quite tough.
 < lynx~ common~
 #0
 
-
 #OBJECTS
 #18000
 claws bears~
@@ -157,7 +155,6 @@ Gold coins~
 5 0 0
 #0
 
-
 #ROOMS
 #18000
 Shadow Vale~
@@ -167,15 +164,16 @@ the vale. To the north you can just make out a rough trail through the
 brush.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 4513
-D2
+D 2
 ~
 ~
 0 -1 18001
 S
+
 #18001
 Heavy Forest~
 You are standing in a heavy forest of old oaks.  There is a small spring
@@ -183,30 +181,32 @@ trickling slowly from a small rock formation into a clear deep pool.  A barn
 owl has made his home above you.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18000
-D2
+D 2
 ~
 ~
 0 -1 18002
 S
+
 #18002
 Heavy Forest~
 The trees rise straight up around you, so tall you feel quite
 insignificant. Small animals scuttle through the undergrowth.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18001
-D2
+D 2
 ~
 ~
 0 -1 18003
 S
+
 #18003
 Heavy Forest~
 You are in a dark thickly forested area, with undergrowth wound heavily
@@ -214,15 +214,16 @@ throughout the base of the tree.  The pathway is faint as little light is
 available to you.  Spider webs hang delicately down from low branches.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18002
-D2
+D 2
 ~
 ~
 0 -1 18004
 S
+
 #18004
 Heavy Forest~
 You are in a dark thickly forested area, with undergrowth wound heavily
@@ -230,23 +231,24 @@ throughout the base of the trees.  A small game trail is wound through the
 undergrowth leading to a small river that is just visible off to the east.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18003
-D1
+D 1
 ~
 ~
 0 -1 18031
-D2
+D 2
 ~
 ~
 0 -1 18034
-D3
+D 3
 ~
 ~
 0 -1 18005
 S
+
 #18005
 Heavy Forest~
 You are in a dark thickly forested area, with undergrowth wound heavily
@@ -254,15 +256,16 @@ throughout the base of the tree.  The pathway is faint as little light is
 available to you.  Dust is swirling here from a small draft.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18004
-D3
+D 3
 ~
 ~
 0 -1 18006
 S
+
 #18006
 Heavy Forest~
 You are in a dark thickly forested area, with undergrowth wound heavily
@@ -270,15 +273,16 @@ throughout the base of the tree.  The pathway is faint as little light is
 available to you.  Your feet kick up little puffs of dust as you walk.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18005
-D2
+D 2
 ~
 ~
 0 -1 18007
 S
+
 #18007
 Heavy Forest~
 You are in a dark thickly forested area, with undergrowth wound heavily
@@ -286,15 +290,16 @@ throughout the base of the tree.  A hideous face has been carved into one
 of the trees here. It looks like a human face has been turned inside out.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18006
-D2
+D 2
 ~
 ~
 0 -1 18008
 S
+
 #18008
 Heavy Forest~
 You are in a dark thickly forested area, with undergrowth wound heavily
@@ -302,15 +307,16 @@ throughout the base of the trees.  The pathway is faint as little light is
 available to you. Small stones are scattered about here on the ground.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18007
-D2
+D 2
 ~
 ~
 0 -1 18009
 S
+
 #18009
 Heavy Forest~
 You are in a dark thickly forested area, with undergrowth wound heavily
@@ -319,15 +325,16 @@ available to you.  A log has fallen across the path. You'll have to crawl
 under it to get past.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18008
-D3
+D 3
 ~
 ~
 0 -1 18010
 S
+
 #18010
 Heavy Forest~
 The forest floor here is matted with a thick blanket of leaves.  The
@@ -335,15 +342,16 @@ undergrowth has wound itself heavily throughout the base of the trees.
 The pathway is faint as little light is available to you.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18009
-D3
+D 3
 ~
 ~
 0 -1 18011
 S
+
 #18011
 Heavy Forest~
 You are in a dark thickly forested area, with undergrowth wound heavily
@@ -351,15 +359,16 @@ throughout the base of the trees.  The pathway is faint as little light is
 available to you.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18010
-D2
+D 2
 ~
 ~
 0 -1 18012
 S
+
 #18012
 Heavy Forest~
 You are in a dark thickly forested area, with undergrowth wound heavily
@@ -367,15 +376,16 @@ throughout the base of the trees.  The pathway is faint as little light is
 available to you.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18011
-D2
+D 2
 ~
 ~
 0 -1 18013
 S
+
 #18013
 Heavy Forest~
 You are in a dark thickly forested area, with undergrowth wound heavily
@@ -383,19 +393,20 @@ throughout the base of the trees.  The pathway is faint as little light is
 available to you.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18012
-D1
+D 1
 ~
 ~
 0 -1 18017
-D2
+D 2
 ~
 ~
 0 -1 18014
 S
+
 #18014
 Light Forest~
 Most of the trees here are young saplings. A few older trees stand among
@@ -403,15 +414,16 @@ them, one twisted and gnarled where a twister caught it. Vines sweep down
 like hair from the branches.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18013
-D2
+D 2
 ~
 ~
 0 -1 18015
 S
+
 #18015
 Low Foothills~
 Branches and deadfall litter the ground at your feet. It looks as if a
@@ -419,15 +431,16 @@ storm has ravaged the area recently. Little rivulets of rainwater have cut
 deep grooves in the steep trail.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 18014
-D2
+D 2
 ~
 ~
 0 -1 18016
 S
+
 #18016
 Low Foothills~
 The path you are standing on here is sloped quite heavily making the path
@@ -436,34 +449,36 @@ bumpy ride to the bottom. The pathway is split here in a three-way
 intersection.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 18015
-D1
+D 1
 ~
 ~
 0 -1 18048
-D3
+D 3
 ~
 ~
 0 -1 18047
 S
+
 #18017
 Thick Oaks~
 Giant oak trees stand here in all their glory. Beneath them grow the young
 oaks that will take their place when the older ones perish.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18018
-D3
+D 3
 ~
 ~
 0 -1 18013
 S
+
 #18018
 Thick Oaks~
 The oak trees around you seem to have scars on them as if a big battle
@@ -471,15 +486,16 @@ was fought here that has now been long since forgotten. In the undergrowth
 you can see the remains of old rusted weaponry.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18019
-D3
+D 3
 ~
 ~
 0 -1 18017
 S
+
 #18019
 Thick Oaks~
 The oak trees around you seem to have scars on them as if a big battle
@@ -487,15 +503,16 @@ was fought here that has now been long since forgotten. In the undergrowth
 you can see the remains of old rusted weaponry.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18020
-D3
+D 3
 ~
 ~
 0 -1 18018
 S
+
 #18020
 Thick Oaks~
 Toadstools are growing alongside the trail here, taking your eyes away from
@@ -504,15 +521,16 @@ collecting the acorns, storing them away for the approach of the colder
 months.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18021
-D3
+D 3
 ~
 ~
 0 -1 18019
 S
+
 #18021
 Thick oaks~
 A large branch from one of the many oak trees here hangs low down over
@@ -524,19 +542,20 @@ is quite small, probably only 5 feet high. You cannot see any windows to
 look inside.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18022
-D1
+D 1
 ~
 door front~
 1 -1 20500
-D2
+D 2
 ~
 ~
 0 -1 18020
 S
+
 #18022
 Thick Oaks~
 The oaks that have grown here are very close together, some of them look
@@ -545,15 +564,16 @@ some have even grafted themselves in different places to one another.  A
 few squirrels are cheekily chattering away above you.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18023
-D2
+D 2
 ~
 ~
 0 -1 18021
 S
+
 #18023
 Intersection~
 You are standing at a four-way intersection. The trees crowd in on the
@@ -561,36 +581,38 @@ narrow trails, but the ground is well trodden. Game comes through here
 regularly.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18024
-D1
+D 1
 The trail tips sharply away over a lip of wet moss. Loose stones rattle
 down the slope and out of sight.
 ~
 ~
 0 -1 18027
-D2
+D 2
 ~
 ~
 0 -1 18022
-D3
+D 3
 ~
 ~
 0 -1 18025
 S
+
 #18024
 Dead End~
 Dead end. The trail just stops here. The trees and scrub are so thick that
 the only way out is south. A thick blanket of leaves covers the ground.
 ~
 0 0 3
-D2
+D 2
 ~
 ~
 0 -1 18023
 S
+
 #18025
 Forest~
 Vines bearing small white flowers wind among the sycamores. They make
@@ -598,15 +620,16 @@ quite a pretty sight. Seedlings struggle up through the tangle towards the
 sun.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18023
-D3
+D 3
 ~
 ~
 0 -1 18026
 S
+
 #18026
 Forest~
 A small carcass lies here, giving off a thoroughly unpleasant smell. A
@@ -614,11 +637,12 @@ hollow log nearby would make a wonderful home for a giant Kodiak bear.
 Maybe that's his kill you see.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18025
 S
+
 #18027
 Forest~
 Down, down, down you go! One step onto the wet moss and you've slid all
@@ -627,11 +651,12 @@ There's no way you're going to climb back up there. Watch your step next
 time!
 ~
 0 0 4
-D2
+D 2
 ~
 ~
 0 -1 18028
 S
+
 #18028
 River bed~
 The old river bed is dry except for a few pools of rainwater teeming with
@@ -639,15 +664,16 @@ mosquitoes. Watch out or you might get malaria. Better get the little
 beggars before they get you.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 18027
-D2
+D 2
 ~
 ~
 0 -1 18029
 S
+
 #18029
 River bed~
 Uh oh, wasps! Hundreds of them! Look out!
@@ -656,15 +682,16 @@ Wasps are everywhere. You must have stepped on their nest. Better run;
 they are very angry.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 18028
-D2
+D 2
 ~
 ~
 0 -1 18030
 S
+
 #18030
 River bed~
 The river bed disappears beneath a shelf of solid rock. There's no way you
@@ -673,11 +700,12 @@ north leads back to the foot of that slippery slope. It's far too steep to
 climb.
 ~
 0 0 4
-D0
+D 0
 ~
 ~
 0 -1 18029
 S
+
 #18031
 Winding River~
 A small river rushes down a steep valley from the north and turns east.
@@ -685,45 +713,48 @@ The stones along the bank are slick with moss and lichen. The water is
 deep and swift, and there doesn't seem to be any way across here.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18032
-D3
+D 3
 ~
 ~
 0 -1 18004
 S
+
 #18032
 Winding River~
 The rush of water almost drowns out the sounds of the forest. Small stones
 roll underfoot as you pick your way along the riverbank.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18033
-D3
+D 3
 ~
 ~
 0 -1 18031
 S
+
 #18033
 Winding River~
 A shallow ford makes it easy to cross the swift little river here. The
 water is so clear you can see small stones tumbling along the bottom.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18054
-D3
+D 3
 ~
 ~
 0 -1 18032
 S
+
 #18034
 Dark Forest~
 You are in a dark archway made of heavy foliage, with undergrowth wound
@@ -731,15 +762,16 @@ heavily throughout the base of the trees.  The pathway is faint as little
 light is available to you.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18004
-D2
+D 2
 ~
 ~
 0 -1 18035
 S
+
 #18035
 Dark Forest~
 With undergrowth very thick throughout the forest floor and the trees so
@@ -747,15 +779,16 @@ thick above you, it's not clear where the exits are.  The pathway is faint
 as little light is available to you.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18034
-D2
+D 2
 ~
 ~
 0 -1 18036
 S
+
 #18036
 Dark Forest~
 You are in a dark naturally made canopy, with undergrowth wound heavily
@@ -763,30 +796,32 @@ throughout the base of the trees.  The pathway is faint as little light is
 available to you.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18035
-D2
+D 2
 ~
 ~
 0 -1 18037
 S
+
 #18037
 Dark Forest~
 The trees arch over the path, shutting out almost all the light. In the
 rotting leaves underfoot you can just make out the tracks of a large stag.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18036
-D1
+D 1
 ~
 ~
 0 -1 18038
 S
+
 #18038
 Dark Forest~
 You are in a dark thickly forested area, the undergrowth is wound heavily
@@ -794,15 +829,16 @@ throughout the base of the trees, making leaving the path impossible. The
 pathway is faint as little light is available to you.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18039
-D3
+D 3
 ~
 ~
 0 -1 18037
 S
+
 #18039
 Dark forest~
 The trees here look very old and seem to be wilting from some disease. The
@@ -810,15 +846,16 @@ stench of decomposing leaves hangs in the air. The whole place gives you
 the creeps.
 ~
 0 0 3
-D2
+D 2
 ~
 ~
 0 -1 18040
-D3
+D 3
 ~
 ~
 0 -1 18038
 S
+
 #18040
 Dying Forest~
 Death hangs in the air here. The carcasses of small game rot among the
@@ -826,15 +863,16 @@ trees, most of them dead but still standing. Something weird is killing
 everything that comes here.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18039
-D2
+D 2
 ~
 ~
 0 -1 18041
 S
+
 #18041
 Dying Forest~
 You just about puke as the smell of rotting flesh and decomposing foliage
@@ -843,24 +881,25 @@ It put up a good fight.  Someone has carved evil markings into its hide.
 The World Ash looms to the east. A small cave opens to the south.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18040
-D1
+D 1
 You see a huge tree that radiates evil.
 ~
 ~
 0 -1 9900
-D2
+D 2
 ~
 ~
 0 -1 18042
-D3
+D 3
 ~
 ~
 0 -1 18043
 S
+
 #18042
 Medicine man's Lair~
 Strange carvings are here in the walls of the small cave that has been
@@ -868,11 +907,12 @@ hewn out of solid rock.  A small bed is in one corner with small jars
 holding body parts, leaves, roots and all sorts for making potions with.
 ~
 0 0 0
-D0
+D 0
 ~
 ~
 0 -1 18041
 S
+
 #18043
 Forest~
 You are in a thickly forested area, with undergrowth wound heavily
@@ -880,15 +920,16 @@ throughout the base of the trees.  The pathway is faint as little light is
 available to you.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18041
-D3
+D 3
 ~
 ~
 0 -1 18044
 S
+
 #18044
 Forest~
 You are in a thickly forested area, with vines and creepers wound heavily
@@ -896,15 +937,16 @@ throughout the base of the trees.  The pathway is faint as little light is
 available to you.  Small wisps of mist sway in the air before you.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18045
-D1
+D 1
 ~
 ~
 0 -1 18043
 S
+
 #18045
 Forest~
 A large oak towers before you. Huge branches shoot off at right angles.
@@ -912,26 +954,28 @@ The sound of birds floats down from the branches above.  The tree is so
 high you can't see the top.
 ~
 0 0 3
-D2
+D 2
 ~
 ~
 0 -1 18044
-D3
+D 3
 ~
 ~
 0 -1 18046
 S
+
 #18046
 Forest~
 A massive deadfall blocks the old trail. The only way out is east. Someone
 has been making good use of the dry brush scattered about here.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18045
 S
+
 #18047
 Light Forest~
 A low rugged hill covered in Douglas fir is just off to the north the
@@ -939,15 +983,16 @@ trail winds sort of up and around it.  You can see a burrow that probably
 is the home of a badger.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18049
-D1
+D 1
 ~
 ~
 0 -1 18016
 S
+
 #18048
 Light Forest~
 An abandoned hut is here with its roof caved in; over the years the
@@ -956,11 +1001,12 @@ still at one end of the old hut. What remains of a sitting stool is half
 fallen from its fastening on the wall.
 ~
 0 0 3
-D3
+D 3
 ~
 ~
 0 -1 18016
 S
+
 #18049
 Light Forest~
 A single huge tree stands out towering above the rest of the forest here.
@@ -969,11 +1015,11 @@ bigger by far than all else. A small sign has been hand carved into the
 side of the tree, although something has made it almost illegible.
 ~
 0 0 3
-D2
+D 2
 ~
 ~
 0 -1 18047
-D3
+D 3
 ~
 ~
 0 -1 18050
@@ -987,6 +1033,7 @@ fastest way
 <----------
 ~
 S
+
 #18050
 Light Forest~
 You stumble over the pile of rocks someone has placed right in the middle
@@ -994,15 +1041,16 @@ of the trail here. They are half hidden under moss and grass that is
 growing steadily up the sides.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18049
-D2
+D 2
 ~
 ~
 0 -1 18051
 S
+
 #18051
 Light Forest~
 The forest trail is quite wide here making it very easy for travel. The
@@ -1010,15 +1058,16 @@ trees don't seem to have grown close at all probably due to a lot of
 wildlife making its way through here.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18050
-D2
+D 2
 ~
 ~
 0 -1 18052
 S
+
 #18052
 Light Forest~
 Small conifers grow in abundance here. Birds sing quietly to one another,
@@ -1026,15 +1075,16 @@ and the forest feels peaceful. A centipede has made its home in a rotting
 log.
 ~
 0 0 3
-D0
+D 0
 ~
 ~
 0 -1 18051
-D3
+D 3
 ~
 ~
 0 -1 18053
 S
+
 #18053
 Light Forest~
 A small stand of kowhai trees is bright with yellow flowers. Blackberry
@@ -1042,15 +1092,16 @@ thickets hem you in on two sides. The forest trail leads east, and a path
 to the south opens onto a rocky outcropping above Crystalmir Lake.
 ~
 0 0 3
-D1
+D 1
 ~
 ~
 0 -1 18052
-D2
+D 2
 ~
 ~
 0 -1 10001
 S
+
 #18054
 Cliff face~
 A sheer cliff rises some four hundred feet above you. Rocks have tumbled
@@ -1058,13 +1109,12 @@ down the face over the years, forming quite a pile at its foot. There's no
 way past here.
 ~
 0 0 4
-D3
+D 3
 ~
 ~
 0 -1 18033
 S
 #0
-
 
 #RESETS
 *
@@ -1089,12 +1139,10 @@ M 1 18008 1 18023           the lynx to Intersection.
 * Dwarven Homestead resets both sides of the front door.
 S
 
-
 #SPECIALS
 M  18000 spec_breath_lightning          Small rabbit.
 M  18006 spec_breath_lightning          A Small Robin
 M  18007 spec_breath_any                a medicine man
 S
-
 
 #$

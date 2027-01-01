@@ -1,4 +1,4 @@
-#AREA   Strahd~  Town Of Solace~
+#AREA Strahd~ Town Of Solace~
 -2 -2 0 100
 
 #MOBILES
@@ -775,8 +775,6 @@ endif
 |
 < ghost~ common~
 #0
-
-
 
 #OBJECTS
 #10201
@@ -1923,10 +1921,7 @@ A wooden shovel carved from a single plank of oak is here.~
 1 10000 10
 #0
 
-
-
 #ROOMS
-
 #10201
 Gateway to Solace~
 This is the gateway to the town of Solace. It keeps the monsters out and
@@ -4417,8 +4412,6 @@ You see East Gullen Way.
 S
 #0
 
-
-
 #RESETS
 *
 M 0 10256 1 10319       Dragonhoard teller to Dragonhoard branch
@@ -5032,7 +5025,6 @@ M 10257 game_high_dice		1000000   8	0	/* Huckster     */
 S
 
 #SHOPS
-
  10208   0  0  0  0  0   105  15    0 23   ; Matt
  10209   0  0  0  0  0   110 100    6 17   ; The McBaker
  10210   0  0  0  0  0   110 100    6 17   ; Cookie Helper
@@ -5052,7 +5044,6 @@ S
 0
 
 #SPECIALS
-
 M  10201 spec_cast_mage     Captain
 M  10203 spec_cast_mage     Sergeant
 M  10223 spec_cast_mage     Molin
@@ -5106,7 +5097,5 @@ M  10218 spec_guard             Depository Guard
 *BUG FIX 2/4/94 6:45pmPST  Fixed pike,ob bracer, sword weights
 *
 S
-
-
 
 #$

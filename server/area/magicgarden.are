@@ -1,4 +1,4 @@
-#AREA   Thorne~   The Magic Garden~
+#AREA Thorne~ The Magic Garden~
 80 100 60 100
 
 #MOBILES
@@ -414,7 +414,6 @@ visitors to this magical garden and hoarding useless rubbish.
 8 8 1
 < leprechaun~ common~
 #0
-
 
 #OBJECTS
 #11300
@@ -879,7 +878,6 @@ A dragon's prayer lies here.~
 100~ 1~ 1~ complete healing~
 5 0 0
 #0
-
 
 #ROOMS
 #11300
@@ -3201,7 +3199,6 @@ D3
 S
 #0
 
-
 #RESETS
 D 1 11348 0 1  ;close north in entrance room
 *
@@ -3340,10 +3337,8 @@ O 1 11341 100 11405         ball of continual light to fairy queen's room
 
 S
 
-
 #SHOPS
 0
-
 
 #SPECIALS
 M  11321 spec_cast_adept        the fairy queen
@@ -3355,6 +3350,5 @@ M  11316 spec_cast_archmage     fairy
 M  11317 spec_cast_archmage     fairy
 M  11318 spec_cast_archmage     fairy
 S
-
 
 #$

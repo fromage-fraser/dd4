@@ -1,6 +1,5 @@
-#AREA   Anon~    Dwarven Kingdom~
+#AREA Anon~ Dwarven Kingdom~
 10 25 0 100
-
 
 #MOBILES
 #6500
@@ -221,8 +220,6 @@ There is a giant snake here.
 < giant_pit_viper~ common~
 #0
 
-
-
 #OBJECTS
 #6502
 key green~
@@ -385,8 +382,6 @@ There is a mining pick here.~
 40~ 14~ 40~ 145~
 1 300 13
 #0
-
-
 
 #ROOMS
 #6500
@@ -1200,8 +1195,6 @@ D1
 S
 #0
 
-
-
 #RESETS
 * Catacombs
 D 0 6527 5 1
@@ -1327,17 +1320,13 @@ E 1 6508 10 16
 M 0 6505 2 6520   lizard again
 S
 
-
-
-#SPECIALS
-M 6509 spec_cast_adept
-S
-
 #SHOPS
  6503    0  0  0  0  0   150  50     0 23   ; Hide and Tooth
  6504    0  0  0  0  0   150  50     0 23   ; Granitehead the Baker
 0
 
-
+#SPECIALS
+M 6509 spec_cast_adept
+S
 
 #$

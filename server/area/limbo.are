@@ -1,4 +1,4 @@
-#AREA   Diku~    Limbo~
+#AREA Diku~ Limbo~
 -3 -3 0 100
 
 #AREA_SPECIAL
@@ -2245,7 +2245,47 @@ a shimmering blue nexus~
 0 0 0
 #0
 
-
+#OBJECT_SETS
+#1
+Test Legendary~
+The long lost Legendary Set of the Immortals. But actually this is just a test.
+~
+89 90 91 92 93
+2 2 4 4 5
+A 34 -1
+A 27 -1
+A 14 100
+#2
+Test2 epic~
+The long lost epic Set of the Immortals. But actually this is just a test.
+~
+80 81 82 83 0
+2 2 3 4 0
+A 34 -1
+A 27 -1
+A 14 100
+#3
+uncommon crow~
+The Smithy's Set of the Crow
+Crow were the pseudo pets of the smiths, often seen perching across the smithy's
+forge in winter months basking in the heat of the forge, and scavenging any
+food scraps. An ancient forging process embues the essense of Crow into the
+armour sets allowing it to take on properties of the black feathered denizens.
+~
+42 43 0 0 0
+2 2 0 0 0
+A 27 -1
+#4
+rare huntsmith~
+<153>The huntsmith set traditionally was worn by smithies that frequented
+the battle front. Smithies were often called upon to participate in
+battle<0>.
+~
+45 46 47 0 0
+2 2 3 0 0
+A 19 12
+A 18 10
+#0
 
 #ROOMS
 #1
@@ -2691,7 +2731,6 @@ D3
 S
 #0
 
-
 #RESETS
 O 1 70 100 70                   Jammer's Guitar to Jammer's Studio
 O 1 72 100 71                   Madboy's Crayons to Madboy's Cell
@@ -2764,48 +2803,6 @@ P 1 568 0 580                   pipe in hoard for testing
 * P 1 570 0 580                   pipe in hoard for testing
 S
 
-#OBJECT_SETS
-#1
-Test Legendary~
-The long lost Legendary Set of the Immortals. But actually this is just a test.
-~
-89 90 91 92 93
-2 2 4 4 5
-A 34 -1
-A 27 -1
-A 14 100
-#2
-Test2 epic~
-The long lost epic Set of the Immortals. But actually this is just a test.
-~
-80 81 82 83 0
-2 2 3 4 0
-A 34 -1
-A 27 -1
-A 14 100
-#3
-uncommon crow~
-The Smithy's Set of the Crow
-Crow were the pseudo pets of the smiths, often seen perching across the smithy's
-forge in winter months basking in the heat of the forge, and scavenging any
-food scraps. An ancient forging process embues the essense of Crow into the
-armour sets allowing it to take on properties of the black feathered denizens.
-~
-42 43 0 0 0
-2 2 0 0 0
-A 27 -1
-#4
-rare huntsmith~
-<153>The huntsmith set traditionally was worn by smithies that frequented
-the battle front. Smithies were often called upon to participate in
-battle<0>.
-~
-45 46 47 0 0
-2 2 3 0 0
-A 19 12
-A 18 10
-#0
-
 #SPECIALS
 M  75 spec_grail                the Hunter
 M   1 spec_warrior              puff
@@ -2816,6 +2813,5 @@ N 5 3 none
 P 5 60 40 0
 * M  79 spec_bloodsucker          hootfiend
 S
-
 
 #$

@@ -1,0 +1,2645 @@
+$area
+bv 0
+au Strahd
+ti Crystalmir Lake
+ls 5
+us 15
+le 0
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+exp_mod 112
+reset_msg <32>A faint mist drifts over the water before dissolving in the air.<0>
+~
+reset_sound notify/area/crystal.mp3
+reset_sound_vol 55
+music music/area/crystal.mp3
+music_vol 20
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native MOBILES END_NATIVE_MOBILES
+#10001
+Goldmoon girl~
+Goldmoon~
+Goldmoon is singing a beautiful song here.
+~
+The girl's eyes are a bright sky blue; her skin is a buttery tan. Most
+striking of all is the flowing white gold of her hair. Plush white furs trim
+her woven cape. A single feather folds back along the right side of her head.
+
+Goldmoon looks back at you and says:
+
+"You have been chosen to perform a special deed. One that requires courage,
+strength, and more than a little cunning. All you have to do is say you will
+accept the quest, and it will begin."
+
+~
+3|8|512|1024|4096|16777216 128 900 S
+25 0 0 0d0+0 0d0+0
+0 0
+0 0 2
+< human~ rare~
+& 15 'teacher base'
+& 75 'healing magiks'
+& 75 'curative magiks'
+& 75 'protective magiks'
+& 75 'alteration magiks'
+& 75 'mana control disciplines'
+& 75 'divination magiks'
+& 75 'disease magiks'
+MobHeight 170
+MobWeight 52
+#10002
+Fewmaster Toede~
+Fewmaster Toede~
+The Fewmaster Toede is here.
+~
+Toede's wispy, white hair tops a very ugly face. His speckled gray skin,
+double chins, and pot belly all resemble those of a vicious little toad.
+~
+96 128 -900 S
+12 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< hobgoblin~ elite~
+MobHeight 165
+MobWeight 95
+#10003
+riverwind man~
+Riverwind~
+Riverwind the Ranger is standing here.
+~
+A black-haired ranger whose muscles surge with power.
+He looks travel-weary and tired, but happy to help.
+~
+64|512|1024 128 900 S
+30 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< human~ rare~
+& 15 'teacher base'
+& 75 'defense knowledge'
+& 75 'inner force'
+& 75 'archery knowledge'
+& 75 'dowse'
+& 75 'forage'
+MobHeight 201
+MobWeight 79
+#10004
+Baaz Draconian robed~
+Baaz Draconian~
+A robed figure is standing here.
+~
+It's hard to tell anything about the figure. It is concealed by its heavy robe
+and hood.
+~
+67 512 -750 S
+7 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< baaz_draconian~ common~
+#10005
+Farmer~
+The Farmer~
+The Farmer is standing here looking after his workers...
+~
+He looks like a farmer... go figure.
+~
+1 0 150 S
+10 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< human~ common~
+#10006
+Farm worker~
+Farm worker~
+A farm worker is here harvesting grain.
+~
+The worker is very busy... leave him alone.
+~
+64 0 125 S
+5 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< human~ common~
+#10007
+barracuda~
+Barracuda~
+There is a barracuda swimming around you...it looks hungry..
+~
+This is a very hungry-looking fish with BIG teeth...
+~
+34 0 20 S
+7 0 0 0d0+0 0d0+0
+0 0
+0 0 0
+< barracuda~ common~
+#10008
+Turtle Dragon~
+Turtle dragon~
+There is a very large Turtle dragon here.
+~
+This is a very big dragon. It looks more like a turtle than a dragon, though.
+Its blue-green scales glisten with moisture. Steam jets from its nostrils.
+It looks intently at you as if inspecting you before deciding to eat you.
+~
+99 8 -700 S
+27 0 0 0d0+0 0d0+0
+32 0
+0 0 0
+< dragon_turtle~ elite~
+#10009
+farmers guard dog~
+Farmers guarddog~
+The Farmer's guarddog is here guarding whatever he's suppose to guard.
+~
+This is a very mean-looking dog. And since it doesn't know you... I think he's
+thinking of biting you!
+~
+34 8 100 S
+7 0 0 0d0+0 0d0+0
+0 0
+0 0 1
+< dog~ common~
+#10010
+strange fish~
+strange fish~
+A fish is swimming merrily by...
+~
+Some unknown type of fish.
+~
+2|64 0 200 S
+5 0 0 0d0+0 0d0+0
+0 0
+0 0 0
+< small_fish~ common~
+#10011
+hobgoblin flunky~
+hobgoblin flunky~
+A small hobgoblin seems to be searching for something.
+~
+The hobgoblin screams at you, "Give me the blue crystal staff!"
+~
+68 0 -300 S
+6 12 6 6d6+60 2d4+0
+0 1000
+8 8 1
+< hobgoblin~ common~
+MobHeight 160
+MobWeight 60
+#10012
+White Stag~
+the White Stag~
+A beautiful white stag is here.
+~
+This is the White Stag. You can't believe you actually see it... it is supposed
+to be just a legend...
+~
+68 65536 -300 S
+17 12 6 6d6+60 2d4+0
+0 1000
+8 8 1
+< stag~ rare~
+#10013
+Old pooh bear~
+Old pooh bear~
+An old worn out winnie the pooh bear is here.
+~
+This is an old pooh bear. It looks as if it has been loved a little too much.
+~
+68 0 300 S
+5 18 9 2d5+19 1d5+1
+0 200
+6 8 1
+< animated_soft_toy~ common~
+#10014
+rat large~
+a large rat~
+A large rat is here eating grain.
+~
+You have the urge to kill this vile creature.
+I'm sure the farmers would appreciate it too.
+~
+4 0 -200 S
+5 17 6 3d4+48 1d8+0
+0 400
+8 8 1
+< rat~ common~
+MobHeight 15
+MobLength 35
+MobWeight 2
+#10015
+mouse field~
+a field mouse~
+A small mouse runs across your foot.
+~
+The mouse is a cute little creature.
+~
+6 0 100 S
+4 19 9 2d4+10 1d4+0
+0 100
+8 8 1
+< mouse~ common~
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#10001
+turtle dragon shell~
+Turtle Dragon Shell~
+A giant Turtle dragon shell lies here.~
+~
+9 1 1|1024
+14~ 0~ 0~ 0~
+20 0 0
+E
+turtle dragon shell~
+This is the giant shell of a Turtle dragon.
+~
+#10002
+farmers scythe~
+farming scythe~
+A farming scythe lies here.~
+~
+5 0 1|8192
+0~ 5~ 15~ 3~
+10 0 0
+E
+farming scythe~
+This scythe is used by the farmers to harvest their wheat.
+~
+#10003
+blue crystal staff~
+a blue crystal staff~
+A blue crystal staff lies here.~
+~
+4 3136 1|16384
+10~ 20~ 20~ cure critical~
+5 0 0
+E
+blue crystal staff~
+This staff is carved from a single piece of blue crystal. It is about five
+feet long and has a two-inch-diameter shaft. The ornamentally-bladed head of
+the staff bears a gem in its center.
+~
+#10004
+bright silver bracer~
+a bright silver bracer~
+A bright silver bracer lies here.~
+~
+9 512|8589934592 1|4096
+7~ 0~ 0~ 0~
+7 0 0
+E
+bright silver bracer~
+This is a bright silver bracer fitted with four gems. The inside of the
+band is engraved, "Firehawk, warrior of Que-shu"
+~
+A
+1 1
+A
+14 15
+A
+13 1
+#10005
+fire pit~
+fire pit~
+There is a fire pit here, still smoldering.~
+~
+15 0 0
+10000~ 0~ 0~ 0~
+0 0 0
+E
+fire pit~
+This is the smoldering fire pit of whoever's camp this was.
+~
+#10006
+house key ~
+house key~
+There is a house key on the ground.~
+~
+18 0 1
+10039~ 0~ 0~ 0~
+2 0 0
+E
+house key~
+This looks like someone's house key.
+~
+#10007
+coathanger~
+coathanger~
+There is a coathanger on the ground.~
+~
+18 0 1
+10044~ 0~ 0~ 0~
+2 0 0
+E
+coathanger~
+It looks like a coathanger... duh.
+~
+#10008
+silver longsword~
+silver longsword~
+There is a silver longsword on the ground.~
+~
+5 1024|8589934592 1|8192
+0~ 5~ 20~ 1~
+7 0 0
+E
+silver longsword~
+This silver longsword looks as if it has seen many battles.
+~
+A
+13 3
+A
+24 5
+#10009
+farmer longjohns~
+a farmer's longjohns~
+A pair of farmers' longjohns are lying here.~
+~
+9 0 1|8
+5~ 0~ 0~ 0~
+2 20 8
+E
+longjohns~
+It's a pair of longjohns... the kind a farmer would wear.
+~
+#10010
+ancient coins gold~
+a heap of ancient gold coins~
+Some ancient gold coins lie piled up in a heap on the floor.~
+~
+20 0 1
+0~ 0~ 25~ 0~
+0 0 0
+E
+coins~
+The coins seem to be gold.  From a Spanish shipwreck maybe?
+~
+#10011
+ancient coins gold~
+a heap of ancient gold coins~
+Some ancient gold coins lie piled up in a heap on the floor.~
+~
+20 0 1
+0~ 0~ 515~ 0~
+0 0 0
+E
+coins~
+The coins seem to be gold.  From a Spanish shipwreck maybe?
+~
+#10012
+grain~
+some grain~
+There is some grain here.~
+~
+19 0 1
+15~ 0~ 0~ 0~
+8 22 4
+#10013
+leather armor~
+leather armor~
+There is a suit of leather armor here.~
+~
+9 0 1|8
+2~ 0~ 0~ 0~
+5 100 20
+#10014
+chamorro dagger~
+Chamorro Dagger~
+There is a chamorro dagger lying here.~
+~
+5 0 1|8192
+0~ 5~ 12~ 2~
+5 0 0
+E
+chamorro dagger~
+A chamorro dagger, what else? It is engraved with "Made in Guam".
+~
+#10015
+Footman's Lance~
+a Footman's lance~
+There is a long, wicked-looking polearm lying here.~
+~
+5 134217728 1|8192
+0~ 7~ 15~ 11~
+20 0 0
+E
+footmans lance~
+This is a long polearm with detailed engravings on the shaft. The blade at the
+end of the pole is covered in various hooks and spikes, to maximize the amount
+of damage it inflicts.
+~
+#10016
+Humanskin vest~
+a Humanskin vest~
+A large pile of skin is lying here.~
+~
+9 0 1|8
+7~ 0~ 0~ 0~
+10 0 0
+E
+Human skin vest~
+This vest is made of multiple layers of human skin, stitched together.
+~
+#10017
+draconian helmet~
+a draconian helmet~
+A helmet made of leather and iron lies here.~
+~
+9 0 1|16
+4~ 0~ 0~ 0~
+4 0 0
+E
+draconian helmet~
+A crudely-constructed leather helmet, held together with large iron bands.
+~
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 10001
+nm Rock Outcropping
+de
+From this rock outcropping the valley below seems peaceful, untouched.
+Dense forests of pine carpet the mountainsides, broken only by thick aspen
+woods. The mountains, deep blue in the distance, circle the valley floor and
+form a soft highland bowl.
+
+There is a sign nailed to a nearby tree.
+~
+rf 0
+st 5
+an 100
+n 18053
+nde
+You see the edge of the forest.
+~
+d 10002
+dde
+You see a dusty road among the vallenwoods below.
+~
+ed sign
+**CRYSTALMIR LAKE**
+
+For those of you who enjoy Dragonlance.
+First of many Dragonlance areas.
+
+Original Story and Design:
+
+Tracy Hickman
+Harold Johnson
+Douglas Niles
+Michael Dobson
+
+Brought to you by  -- Strahd
+~
+
+$room
+vn 10002
+nm Road among the Vallenwoods.
+de
+This dusty road winds among the vallenwoods. The breeze rustles the leaves
+above your head, as if to speak to you. The road leads west to the gate of
+Solace and south among the trees. A rocky outcrop rises above you.
+~
+rf 0
+st 3
+an 100
+s 10029
+sde
+You see forest.
+~
+w 10003
+wde
+You see a town in the distance.
+~
+u 10001
+ude
+You see a rock outcropping.
+~
+
+$room
+vn 10003
+nm Entrance to the Town of Solace
+de
+A warm autumn breeze rustles the great vallenwood trees of Solace. The
+road that wanders through the trees blazes in the bright colors of autumn.
+The richly-stained buildings of Solace rest cradled overhead in the boughs
+of the trees.
+~
+rf 0
+st 1
+an 100
+n 10201
+nde
+You see the gateway to Solace.
+~
+nnm gate
+nlo 1
+nke 10306
+e 10002
+ede
+You see a road among the vallenwoods.
+~
+s 10022
+sde
+You see a road through the forest.
+~
+w 10004
+wde
+You see a lake shore.
+~
+
+$room
+vn 10004
+nm East shore of Crystalmir Lake
+de
+The blue of the autumn sky darkens on the deep stillness of the lake. The
+soft forests of giant vallenwood border the serene waters on the eastern,
+southern and western shores. To the north a patchwork of fields stretches
+toward the distant purple mountains.
+~
+rf 0
+st 2
+an 100
+n 10007
+nde
+You see a path along the lake.
+~
+e 10003
+ede
+You see a town in the distance.
+~
+s 10011
+sde
+You see a path that follows the lakeshore.
+~
+w 10005
+wde
+You see water.
+~
+
+$room
+vn 10005
+nm Middle of Crystalmir Lake
+de
+You are in the middle of Crystalmir lake. The water is so still it is like a
+thin sheet of glass.
+~
+rf 0
+st 6
+an 100
+n 10006
+nde
+You see north shore of lake.
+~
+e 10004
+ede
+You see east shore of lake.
+~
+s 10010
+sde
+You see south shore of lake.
+~
+w 10008
+wde
+You see west shore of lake.
+~
+d 10048
+dde
+You can't see much under the water.
+~
+
+$room
+vn 10006
+nm North shore of Crystalmir Lake
+de
+The blue of the autumn sky darkens on the deep stillness of the lake. The
+soft forests of giant vallenwood border the serene waters on the eastern,
+southern and western shores. To the north a patchwork of fields stretches
+toward the distant purple mountains.
+~
+rf 0
+st 2
+an 100
+n 10014
+nde
+You see fields of grain.
+~
+e 10007
+ede
+You see a path along the lake.
+~
+s 10005
+sde
+You see water.
+~
+w 10009
+wde
+You see a path along the lakeshore.
+~
+
+$room
+vn 10007
+nm Path along lake
+de
+You are walking along a path that follows the shore of the lake.
+~
+rf 0
+st 2
+an 100
+n 10013
+nde
+You see fields of grain.
+~
+s 10004
+sde
+You see the east shore of Crystalmir Lake.
+~
+w 10006
+wde
+You see the north shore of Crystalmir Lake.
+~
+
+$room
+vn 10008
+nm West shore of Crystalmir Lake
+de
+The blue of the autumn sky darkens on the deep stillness of the lake. The
+soft forests of giant vallenwood border the serene waters on the eastern,
+southern and western shores. To the north a patchwork of fields stretches
+toward the distant purple mountains.
+~
+rf 0
+st 2
+an 100
+n 10009
+nde
+You see a path along the lakeshore.
+~
+e 10005
+ede
+You see water.
+~
+s 10012
+sde
+You see a path that follows the lakeshore.
+~
+w 10021
+wde
+You see a rough path leading up a mountain.
+~
+
+$room
+vn 10009
+nm Path along the Lake
+de
+You are walking on a path that follows the shore of the lake.
+~
+rf 0
+st 2
+an 100
+n 10015
+nde
+You see the valley floor.
+~
+e 10006
+ede
+You see north shore of lake.
+~
+s 10008
+sde
+You see west shore of lake.
+~
+w 10019
+wde
+You see the canyon floor.
+~
+
+$room
+vn 10010
+nm South shore of Crystalmir Lake
+de
+The blue of the autumn sky darkens on the deep stillness of the lake. The
+soft forests of giant vallenwood border the serene waters on the eastern,
+southern and western shores. To the north a patchwork of fields stretches
+toward the distant purple mountains.
+~
+rf 0
+st 2
+an 100
+n 10005
+nde
+You see water.
+~
+e 10011
+ede
+You see a path that follows the lakeshore.
+~
+s 10025
+sde
+You see a rocky path into the mountains.
+~
+w 10012
+wde
+You see a path that follows the lakeshore.
+~
+
+$room
+vn 10011
+nm Path along the lakeshore
+de
+You are walking along a path that follows the shore of Crystalmir Lake.
+~
+rf 0
+st 2
+an 100
+n 10004
+nde
+You see the east shore of the lake.
+~
+e 10022
+ede
+You see a road winding through the forest.
+~
+w 10010
+wde
+You see the south shore of the lake.
+~
+
+$room
+vn 10012
+nm Path along the lakeshore
+de
+You are walking along a path that follows the shore of Crystalmir Lake.
+~
+rf 0
+st 2
+an 100
+n 10008
+nde
+You see the west shore of the lake.
+~
+e 10010
+ede
+You see the south shore of the lake.
+~
+
+$room
+vn 10013
+nm Nearfields
+de
+Here, farmers and their workers tread through fields of grain. The thick
+wheat falls smoothly before the flickering scythes.
+~
+rf 0
+st 2
+an 100
+n 10036
+nde
+You see fields of grain.
+~
+s 10007
+sde
+You see a path along the lakeshore.
+~
+w 10014
+wde
+You see fields of grain.
+~
+
+$room
+vn 10014
+nm Northfields
+de
+A sea of grain sweeps across the north flats. Stalks sag with ripened grain,
+ready for harvest. But no one is around to harvest the grains or tend the
+crops.
+~
+rf 0
+st 2
+an 100
+n 10031
+nde
+You see fields of grain.
+~
+e 10013
+ede
+You see fields of grain.
+~
+s 10006
+sde
+You see the shore of a lake.
+~
+w 10015
+wde
+You see the valley floor.
+~
+
+$room
+vn 10015
+nm Twin Flat
+de
+A broad mountain valley opens before you. To the northwest and southeast,
+thick vallenwoods flash yellow and scarlet against the bright autumn sky. A
+path leads west into the woods, another runs east to the fields and a third
+heads south to the shore of Crystalmir Lake. In the distance, a group of
+huddled men pulls a large cart slowly west down the Haven road. They sway
+rhythmically. Coarse, heavy robes completely conceal their features.
+~
+rf 0
+st 2
+an 100
+e 10014
+ede
+You see fields of grain.
+~
+s 10009
+sde
+You see a path along the lakeshore.
+~
+w 10016
+wde
+You see a trail into the forest.
+~
+
+$room
+vn 10016
+nm Jakanth Vale
+de
+Trails lead deeper into the woods, but even at its edge an unnatural
+stillness has settled on the place. The woods seem much the same, but
+there is a subtle difference, a heaviness in the air. Even the insects are
+silent.
+~
+rf 0
+st 3
+an 100
+n 10017
+nde
+You see a path in the forest.
+~
+e 10015
+ede
+You see the valley floor.
+~
+s 10019
+sde
+You see the canyon floor.
+~
+
+$room
+vn 10017
+nm Trail through forest
+de
+Heavily wrapped feet trod upon this trail a short time ago.
+You smell smoke.
+~
+rf 0
+st 3
+an 100
+s 10016
+sde
+You see an opening in the trees.
+~
+w 10018
+wde
+You see a trail winding through the forest.
+~
+
+$room
+vn 10018
+nm Smoldering Campsite
+de
+The campsite smells like burned hair. Charred bones lie in the ashes of the
+fire pit. The grass has been stamped down around the camp. Through the
+trees to the north you can see acres of rice fields, but there is no path
+that way. A trail leads west to a white temple and east into the forest.
+~
+rf 4
+st 3
+an 100
+e 10017
+ede
+You see a path winding through the forest.
+~
+w 10701
+
+$room
+vn 10019
+nm Sentinal Gap
+de
+Walls of granite soar on either side of the narrow canyon floor. A chilly
+breeze whistles and rumbles between the cliffs.
+~
+rf 0
+st 4
+an 100
+n 10016
+nde
+You see a path winding into the forest.
+~
+e 10009
+ede
+You see a path along the lakeshore.
+~
+s 10021
+sde
+You see a rough path leading up a mountain.
+~
+w 10020
+wde
+You see a path winding into the canyon.
+~
+
+$room
+vn 10020
+nm Twin Peaks Vale
+de
+The twin peaks, Tasin and Fasin, stand to either side of the Shadow Canyon,
+overlooking the north road to the city of Haven. In front of them, a lush
+mountain valley echoes with the sweet sounds of the forest.
+~
+rf 0
+st 2
+an 100
+e 10019
+ede
+You see the canyon floor.
+~
+w 18500
+wde
+A rocky path.
+~
+
+$room
+vn 10021
+nm Prayers Eye Peak
+de
+The flaming colors of fall surround you, and an autumn breeze ripples
+through your hair. To the southwest, the white-capped outline of Prayers
+Eye Peak soars in the distance. Barely visible from here, a sharp crack
+splits the peak as though it consisted of two hands pressed together.
+~
+rf 0
+st 5
+an 100
+n 10019
+nde
+You see the canyon floor.
+~
+e 10008
+ede
+You see the shore of a lake.
+~
+s 10028
+sde
+You see a rock path winding through the mountains.
+~
+
+$room
+vn 10022
+nm Road through the forest
+de
+This is a well travelled dirt road.
+~
+rf 0
+st 3
+an 100
+n 10003
+nde
+You see the entrance to a small town.
+~
+e 10029
+ede
+You see forest.
+~
+s 10023
+sde
+You see a stone bridge.
+~
+w 10011
+wde
+You see a path along the lakeshore.
+~
+
+$room
+vn 10023
+nm Stone bridge
+de
+The Solace Stream sparkles beneath an ancient stone bridge. Water tumbles
+out of the forest, over the rocks and towards the Southpass between the
+southern Sentinel Peaks. Roads wind north and east beneath the great
+vallenwoods. To the west, a path leads into a small grove.
+~
+rf 0
+st 4
+an 100
+n 10022
+nde
+You see a road winding through the forest.
+~
+e 10030
+ede
+You see forest.
+~
+w 10024
+wde
+You see a road winding through the forest.
+~
+
+$room
+vn 10024
+nm Small Grove
+de
+Suddenly, soft music begins. Its source is a slim, beautiful girl. Lyre in
+hand, she sits gracefully as she plays; nearby, a large plainsman raises
+a flute to his lips. Her voice clear as winter wind begins to sing...
+~
+rf 66564
+st 3
+an 100
+e 10023
+ede
+You see a stone bridge.
+~
+w 10025
+wde
+You see a rocky path into the mountains.
+~
+
+$room
+vn 10025
+nm Mountain Trail
+de
+This rocky trail begins the ascent into the mountains. To the north
+is Crystalmir Lake.
+~
+rf 0
+st 5
+an 100
+n 10010
+nde
+You see the shore of a lake.
+~
+e 10024
+ede
+You see a road winding through the forest.
+~
+w 10026
+wde
+You see a road winding through the mountains.
+~
+
+$room
+vn 10026
+nm In the Mountains
+de
+You are walking on a rocky trail that winds through the mountains. From
+here you can see the whole valley and Crystalmir Lake.
+~
+rf 0
+st 5
+an 100
+e 10025
+ede
+You see a rocky trail descending into the forest.
+~
+w 10027
+wde
+You see a road winding through the mountains.
+~
+
+$room
+vn 10027
+nm In the Mountains
+de
+You are walking on a rocky trail that winds through the mountains. From
+here you can see the whole valley and Crystalmir Lake.
+From here it almost looks as if there is something at the bottom of the lake.
+~
+rf 0
+st 5
+an 100
+n 10028
+nde
+You see a rocky trail winding through the mountains.
+~
+e 10026
+ede
+You see a rocky trail winding through the mountains.
+~
+
+$room
+vn 10028
+nm In the Mountains
+de
+You are walking on a rocky trail that winds through the mountains. From
+here you can see the whole valley and Crystalmir Lake.
+~
+rf 0
+st 5
+an 100
+n 10021
+nde
+You see a rocky trail winding through the mountains.
+~
+s 10027
+sde
+You see a rocky trail winding through the mountains.
+~
+
+$room
+vn 10029
+nm Among the Vallenwoods
+de
+You are walking among the peaceful vallenwoods. They sway in the
+breeze in a dance of autumn.
+~
+rf 0
+st 3
+an 100
+n 10002
+nde
+You see a small grove.
+~
+s 10030
+sde
+You see forest.
+~
+w 10022
+wde
+You see a road winding through the forest.
+~
+
+$room
+vn 10030
+nm Solace East Woods
+de
+The huge vallenwood trees tower above soft forest paths. Sunlight dapples
+the floor of the woods, and sparrows and squirrels quarrel overhead. The
+musty smell of fallen leaves rises through the fragrance of late wildflowers.
+~
+rf 0
+st 3
+an 100
+n 10029
+nde
+You see a forest.
+~
+e 18452
+ede
+You see a forest
+~
+w 10023
+wde
+You see a stone bridge.
+~
+
+$room
+vn 10031
+nm Northfields
+de
+A sea of grain sweeps across the north flats. Stalks sag with ripened grain,
+ready for harvest. But no one is around to harvest the grains or tend the
+crops.
+~
+rf 0
+st 2
+an 100
+n 10034
+nde
+You see fields of grain.
+~
+e 10036
+ede
+You see fields of grain.
+~
+s 10014
+sde
+You see fields of grain.
+~
+w 10032
+wde
+You see fields of grain.
+~
+
+$room
+vn 10032
+nm Northfields
+de
+A sea of grain sweeps across the north flats. Stalks sag with ripened grain,
+ready for harvest. But no one is around to harvest the grains or tend the
+crops.
+~
+rf 0
+st 2
+an 100
+n 10033
+nde
+You see fields of grain.
+~
+e 10031
+ede
+You see fields of grain.
+~
+s 10038
+sde
+You see fields of grain.
+~
+w 10038
+wde
+You see fields of grain.
+~
+
+$room
+vn 10033
+nm Northfields
+de
+A sea of grain sweeps across the north flats. Stalks sag with ripened grain,
+ready for harvest. But no one is around to harvest the grains or tend the
+crops.
+~
+rf 0
+st 2
+an 100
+e 10034
+ede
+You see fields of grain.
+~
+s 10032
+sde
+You see fields of grain.
+~
+w 10037
+wde
+You see fields of grain.
+~
+
+$room
+vn 10034
+nm Northfields
+de
+A sea of grain sweeps across the north flats. Stalks sag with ripened grain,
+ready for harvest. But no one is around to harvest the grains or tend the
+crops.
+~
+rf 0
+st 2
+an 100
+e 10035
+ede
+You see fields of grain.
+~
+s 10031
+sde
+You see fields of grain.
+~
+w 10033
+wde
+You see fields of grain.
+~
+
+$room
+vn 10035
+nm Northfields
+de
+A sea of grain sweeps across the north flats. Stalks sag with ripened grain,
+ready for harvest. But no one is around to harvest the grains or tend the
+crops.
+~
+rf 0
+st 2
+an 100
+e 10038
+ede
+You see fields of grain.
+~
+s 10036
+sde
+You see fields of grain.
+~
+w 10034
+wde
+You see fields of grain.
+~
+
+$room
+vn 10036
+nm Northfields
+de
+A sea of grain sweeps across the north flats. Stalks sag with ripened grain,
+ready for harvest. But no one is around to harvest the grains or tend the
+crops.
+~
+rf 0
+st 2
+an 100
+n 10035
+nde
+You see fields of grain.
+~
+e 10037
+ede
+You see fields of grain.
+~
+s 10013
+sde
+You see fields of grain.
+~
+w 10031
+wde
+You see fields of grain.
+~
+
+$room
+vn 10037
+nm Northfields
+de
+A sea of grain sweeps across the north flats. Stalks sag with ripened grain,
+ready for harvest. But no one is around to harvest the grains or tend the
+crops.
+~
+rf 0
+st 2
+an 100
+n 10038
+nde
+You see fields of grain.
+~
+e 10033
+ede
+You see fields of grain.
+~
+s 10039
+sde
+You see a house.
+~
+w 10036
+wde
+You see fields of grain.
+~
+
+$room
+vn 10038
+nm Northfields
+de
+A sea of grain sweeps across the north flats. Stalks sag with ripened grain,
+ready for harvest. But no one is around to harvest the grains or tend the
+crops.
+~
+rf 0
+st 2
+an 100
+n 10032
+nde
+You see fields of grain.
+~
+e 10032
+ede
+You see fields of grain.
+~
+s 10037
+sde
+You see fields of grain.
+~
+w 10035
+wde
+You see fields of grain.
+~
+
+$room
+vn 10039
+nm A Farmer's House
+de
+A typical farmer's house is here next to the endless fields of grain.
+~
+rf 0
+st 2
+an 100
+n 10037
+nde
+You see fields of grain
+~
+e 10040
+ede
+You see the farmer's house.
+~
+enm door
+elo 1
+eke 10006
+
+$room
+vn 10040
+nm Living Room
+de
+This is the living room of the farmer. You don't live here.
+And you don't know the farmer. Why are you here?
+~
+rf 12
+st 0
+an 100
+w 10039
+wde
+Front door.
+~
+wlo 1
+wke 10006
+u 10041
+ude
+You see stairs
+~
+
+$room
+vn 10041
+nm Top of Stairs
+de
+You are standing at the top of the stairs.
+There is a picture of Grandma on the wall.
+~
+rf 8
+st 0
+an 100
+n 10042
+nde
+You see a bedroom
+~
+e 10043
+ede
+You see a bedroom
+~
+d 10040
+dde
+You see stairs
+~
+ed picture
+It is a picture of Grandma....
+
+or is it Grandpa...?
+~
+
+$room
+vn 10042
+nm Bedroom
+de
+You are standing in the bedroom of the farmer.
+There are family pictures hanging on the walls.
+An antique bed sits in one corner of the room.
+~
+rf 8
+st 0
+an 100
+e 10044
+ede
+You see a bedroom closet.
+~
+elo 1
+s 10041
+sde
+You see the top of the stairs.
+~
+ed pictures
+That's strange...
+They all sorta look like pictures of like...
+
+Like....
+
+Farmers....
+
+Well, what did you expect?
+~
+
+$room
+vn 10043
+nm Kids Room
+de
+You are standing in the kids' bedroom.
+There are posters plastered to every inch of wall space.
+A bunk bed sits against the wall.
+You see a closet to the south.
+~
+rf 8
+st 0
+an 100
+s 10082
+sde
+You see a closet door.
+~
+snm door
+slo 1
+w 10041
+wde
+You see the top of the stairs.
+~
+ed posters
+They seem to be various posters
+of a purple dinosaur singing...
+
+There is an autograph on one poster.
+~
+ed autograph
+I LOVE you 'cause you
+are SUPERDYDUPERDY!!!
+
+Barney
+~
+
+$room
+vn 10044
+nm In the closet
+de
+You are standing in the bedroom closet. It smells of cedar blocks and
+mothballs. The latch on the door looks as if it might catch if the door
+swings shut.
+~
+rf 8200
+st 0
+an 100
+w 10042
+wde
+You see closet door.
+~
+wlo 1
+wke 10007
+ed cedar blocks
+Looks like cedar blocks.
+what did you expect ? Gold?
+This is a FARMER's house.
+~
+ed mothballs
+They look like white Malt balls...
+I wonder if they taste like it too?
+~
+
+$room
+vn 10048
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+~
+rf 7
+st 8
+an 100
+n 10055
+nde
+It's too dark to see.
+~
+e 10049
+ede
+It's too dark to see.
+~
+s 10051
+sde
+It's too dark to see.
+~
+w 10053
+wde
+It's too dark to see.
+~
+u 10005
+ude
+You see the surface of Crystalmir Lake.
+~
+
+$room
+vn 10049
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10056
+nde
+It's too dark to see.
+~
+e 10058
+ede
+It's too dark to see.
+~
+s 10050
+sde
+It's too dark to see.
+~
+w 10048
+wde
+It's too dark to see.
+~
+
+$room
+vn 10050
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10049
+nde
+It's too dark to see.
+~
+e 10059
+ede
+It's too dark to see.
+~
+s 10061
+sde
+It's too dark to see.
+~
+w 10051
+wde
+It's too dark to see.
+~
+
+$room
+vn 10051
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10048
+nde
+It's too dark to see.
+~
+e 10050
+ede
+It's too dark to see.
+~
+s 10062
+sde
+It's too dark to see.
+~
+w 10052
+wde
+It's too dark to see.
+~
+
+$room
+vn 10052
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10053
+nde
+It's too dark to see.
+~
+e 10051
+ede
+It's too dark to see.
+~
+s 10063
+sde
+It's too dark to see.
+~
+w 10065
+wde
+It's too dark to see.
+~
+
+$room
+vn 10053
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10054
+nde
+It's too dark to see.
+~
+e 10048
+ede
+It's too dark to see.
+~
+s 10052
+sde
+It's too dark to see.
+~
+w 10066
+wde
+It's too dark to see.
+~
+
+$room
+vn 10054
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10069
+nde
+It's too dark to see.
+~
+e 10055
+ede
+It's too dark to see.
+~
+s 10053
+sde
+It's too dark to see.
+~
+w 10067
+wde
+It's too dark to see.
+~
+
+$room
+vn 10055
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10070
+nde
+It's too dark to see.
+~
+e 10056
+ede
+It's too dark to see.
+~
+s 10048
+sde
+It's too dark to see.
+~
+w 10054
+wde
+It's too dark to see.
+~
+
+$room
+vn 10056
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10071
+nde
+It's too dark to see.
+~
+e 10057
+ede
+It's too dark to see.
+~
+s 10049
+sde
+It's too dark to see.
+~
+w 10055
+wde
+It's too dark to see.
+~
+
+$room
+vn 10057
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10072
+nde
+It's too dark to see.
+~
+e 10067
+ede
+It's too dark to see.
+~
+s 10058
+sde
+It's too dark to see.
+~
+w 10056
+wde
+It's too dark to see.
+~
+
+$room
+vn 10058
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10057
+nde
+It's too dark to see.
+~
+e 10073
+ede
+You see an opening in the lakebed.
+~
+s 10059
+sde
+It's too dark to see.
+~
+w 10049
+wde
+It's too dark to see.
+~
+
+$room
+vn 10059
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10058
+nde
+It's too dark to see.
+~
+s 10060
+sde
+It's too dark to see.
+~
+w 10050
+wde
+It's too dark to see.
+~
+
+$room
+vn 10060
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10059
+nde
+It's too dark to see.
+~
+e 10064
+ede
+It's too dark to see.
+~
+s 10072
+sde
+It's too dark to see.
+~
+w 10061
+wde
+It's too dark to see.
+~
+
+$room
+vn 10061
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10050
+nde
+It's too dark to see.
+~
+e 10060
+ede
+It's too dark to see.
+~
+s 10071
+sde
+It's too dark to see.
+~
+w 10062
+wde
+It's too dark to see.
+~
+
+$room
+vn 10062
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10051
+nde
+It's too dark to see.
+~
+e 10061
+ede
+It's too dark to see.
+~
+s 10070
+sde
+It's too dark to see.
+~
+w 10063
+wde
+It's too dark to see.
+~
+
+$room
+vn 10063
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10052
+nde
+It's too dark to see.
+~
+e 10062
+ede
+It's too dark to see.
+~
+s 10069
+sde
+It's too dark to see.
+~
+w 10064
+wde
+It's too dark to see.
+~
+
+$room
+vn 10064
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10065
+nde
+It's too dark to see.
+~
+e 10063
+ede
+It's too dark to see.
+~
+s 10068
+sde
+It's too dark to see.
+~
+w 10060
+wde
+It's too dark to see.
+~
+
+$room
+vn 10065
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10066
+nde
+It's too dark to see.
+~
+e 10052
+ede
+It's too dark to see.
+~
+s 10064
+sde
+It's too dark to see.
+~
+w 10074
+wde
+You see an opening in the lakebed.
+~
+
+$room
+vn 10066
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10067
+nde
+It's too dark to see.
+~
+e 10053
+ede
+It's too dark to see.
+~
+s 10065
+sde
+It's too dark to see.
+~
+
+$room
+vn 10067
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10068
+nde
+It's too dark to see.
+~
+e 10054
+ede
+It's too dark to see.
+~
+s 10066
+sde
+It's too dark to see.
+~
+w 10057
+wde
+It's too dark to see.
+~
+
+$room
+vn 10068
+nm Underwater
+de
+It is very dim here. There seems to be no way up and you hope you can hold
+your breath long enough to get out.
+~
+rf 7
+st 8
+an 100
+n 10064
+nde
+It's too dark to see.
+~
+e 10069
+ede
+It's too dark to see.
+~
+s 10067
+sde
+It's too dark to see.
+~
+w 10077
+wde
+There seems to be a small crack in the lakebed.
+~
+
+$room
+vn 10069
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10063
+nde
+It's too dark to see.
+~
+e 10070
+ede
+It's too dark to see.
+~
+s 10054
+sde
+It's too dark to see.
+~
+w 10068
+wde
+It's too dark to see.
+~
+
+$room
+vn 10070
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10062
+nde
+It's too dark to see.
+~
+e 10071
+ede
+It's too dark to see.
+~
+s 10055
+sde
+It's too dark to see.
+~
+w 10069
+wde
+It's too dark to see.
+~
+
+$room
+vn 10071
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+~
+rf 7
+st 8
+an 100
+n 10061
+nde
+It's too dark to see.
+~
+e 10072
+ede
+It's too dark to see.
+~
+s 10056
+sde
+It's too dark to see.
+~
+w 10070
+wde
+It's too dark to see.
+~
+
+$room
+vn 10072
+nm Underwater
+de
+It is very dim here. You can make out the faint surfaces of the lake floor
+and other rocks. You hope you can hold your breath long enough.
+It looks as if the surface of the lake is made of glass...
+In fact you can't break the surface!
+A watery portal lies to the east.
+~
+rf 7
+st 8
+an 100
+n 10060
+nde
+It's too dark to see.
+~
+e 14706
+ede
+A watery portal.
+~
+s 10057
+sde
+It's too dark to see.
+~
+w 10071
+wde
+It's too dark to see.
+~
+
+$room
+vn 10073
+nm Underwater Cave
+de
+Tiny bubbles of air cling to the roof of this flooded cave, too small to
+draw a breath from. The cave seems to continue deeper into the rock, but a
+rock slide blocks the way.
+~
+rf 7
+st 12
+an 100
+w 10058
+wde
+It's too dark to see.
+~
+ed rock slide
+There is no way you are going to clear away all the rocks.
+~
+
+$room
+vn 10074
+nm Underwater Passageway
+de
+A sliver of trapped air glints in a narrow crevice high above this flooded
+passageway, well out of reach. Something doesn't feel right. Maybe you
+should leave.
+~
+rf 7
+st 12
+an 100
+e 10065
+ede
+It's too dark to see.
+~
+w 10075
+wde
+It's too dark to see.
+~
+
+$room
+vn 10075
+nm Underwater Passageway
+de
+High above the flooded passage, you can see air trapped in the cracks of
+the rock. The cracks are too narrow to reach through. The water seems to be
+getting warmer to the south. Something is definitely wrong.
+~
+rf 7
+st 12
+an 100
+e 10074
+ede
+Underwater Passageway.
+~
+s 10076
+sde
+A very large cave entrance.
+~
+
+$room
+vn 10076
+nm Cave of the Turtle Dragon
+de
+This enormous cave is flooded. Through the murky water you can just make
+out great piles of bones that lie scattered across the floor. Deep
+scratches and claw marks cover the walls.
+~
+rf 7
+st 12
+an 100
+n 10075
+nde
+Underwater Passageway.
+~
+ed bones
+Mostly they are fish bones...
+But some of them look like humanoid bones...
+~
+
+$room
+vn 10077
+nm Narrow Crack in the rock.
+de
+This seems to be a crack caused by some earthquake or other natural event.
+The opening is large here, but seems to get smaller as it goes on.
+~
+rf 7
+st 12
+an 100
+e 10068
+ede
+It's too dark to see.
+~
+w 10078
+wde
+a very small tunnel.
+~
+
+$room
+vn 10078
+nm Small Tunnel
+de
+This is a small tunnel that seems to go deeper into the mountains.
+It is completely filled with water.
+Some light filters in through the muck to the east.
+~
+rf 7
+st 12
+an 100
+n 10080
+nde
+a very small tunnel.
+~
+e 10077
+ede
+Narrow crack.
+~
+s 10079
+sde
+a very small tunnel.
+~
+
+$room
+vn 10079
+nm Dead end
+de
+The tunnel seems to dead end here.
+There is nothing but mud and a small pocket of air.
+~
+rf 7
+st 2
+an 100
+n 10078
+nde
+a very small tunnel.
+~
+
+$room
+vn 10080
+nm Nest Entrance
+de
+This seems to be the entrance to a nest of some kind.
+The water here is very murky.
+~
+rf 7
+st 12
+an 100
+n 10081
+nde
+Barracuda nest.
+~
+s 10078
+sde
+A very small tunnel.
+~
+
+$room
+vn 10081
+nm Barracuda Nest
+de
+You have disturbed a barracuda nest. They are none too pleased and
+now plan to use you for their next feeding....
+~
+rf 7
+st 12
+an 100
+s 10080
+sde
+a small tunnel.
+~
+
+$room
+vn 10082
+nm Kids Closet.
+de
+You are standing in the kids' closet. There are piles of unwashed laundry
+and toys. An evil-looking book leans against the south wall.
+~
+rf 8
+st 0
+an 100
+n 10043
+nde
+You see the closet door.
+~
+nnm door
+nlo 1
+s 10401
+sde
+You see an evil book.
+~
+snm book evil
+slo 1
+
+
+$native EXITS_SFX END_NATIVE_EXITS_SFX
+10043 s open sfx/door/open_cupboard1.mp3 75
+10043 s close sfx/door/close_cupboard1.mp3 70
+10082 n open sfx/door/open_cupboard1.mp3 75
+10082 n close sfx/door/close_cupboard1.mp3 70
+$
+END_NATIVE_EXITS_SFX
+
+
+$native RESETS END_NATIVE_RESETS
+M 0 10001 1 10024       Goldmoon
+E 1 10003 14 17            Equipt with Blue Crystal Staff
+E 1 10013 14 5              Equipt with Leather armor
+*
+M 0 10002 1 10030       Fewmaster Toede
+E 1 10014 12 16            Equipt with Chamorro Dagger
+E 1 10013 12 5              Equipt with Leather armor
+*
+M 0 10003 1 10002       Riverwind
+E 1 10008 15 16            Equipt with Silver longsword
+E 1 10013 15 5              Equipt with Leather armor
+*
+M 0 10004 10 10015     Baaz Draconian
+E 1 10015 7 16              Equipt with footmans lance
+E 1 10016 7 5                Equipt with humanskin vest
+E 1 10017 7 6                Equipt with draconian helmet
+*
+M 0 10005 1 10013       The Farmer
+E 1 10002 10 16            Equipt with Farming Scythe
+E 1 10009 10 5              Equipt with Longjohns
+*
+M 0 10006 10 10013     farm workers
+E 1 10009 5 5                Equipt with Longjohns
+*
+M 0 10007 16 10069       Barracuda
+M 0 10007 16 10057       Barracuda
+M 0 10007 16 10081       Barracuda
+M 0 10007 16 10066       Barracuda
+M 0 10007 16 10078       Barracuda
+M 0 10007 16 10005       Barracuda
+*
+M 0 10008 1 10076        Turtle Dragon
+G 1 10001 20             Carries the harvestable Turtle Dragon Shell
+G 0 10010 0              Give Pile of ancient coins.
+*
+M 0 10009 2 10039        Farmer's Dog
+G 0 10006 0              Give house key
+*
+M 0 10010 40 10053       Strange Fish
+M 0 10010 40 10067       Strange Fish
+M 0 10010 40 10061       Strange Fish
+M 0 10010 40 10049       Strange Fish
+M 0 10010 40 10055       Strange Fish
+M 0 10010 40 10064       Strange Fish
+M 0 10010 40 10073       Strange Fish
+M 0 10010 40 10051       Strange Fish
+M 0 10010 40 10078       Strange Fish
+M 0 10010 40 10005       Strange Fish
+M 0 10010 40 10048       Strange Fish
+M 0 10010 40 10050       Strange Fish
+*
+M 0 10011 17 10029       Hobgoblins
+M 0 10011 17 10023       Hobgoblins
+M 0 10011 17 10022       Hobgoblins
+M 0 10011 17 10027       Hobgoblins
+*
+M 0 10012 1 10016       White Stag
+*
+M 0 10013 2 10043       Old Pooh Bear
+*
+M 0 10014 7 10035        large rat
+M 0 10014 7 10031        large rat
+M 0 10014 7 10038        large rat
+*
+M 0 10015 3 10037        Field mouse
+M 0 10015 3 10034        Field mouse
+*
+O 0 10005 1 10018        Place fire pit
+P 0 10004 1 10005        Put silver bracer in pit
+*
+D 0 10044 3 2                Close & Lock inside Closet door
+D 0 10042 1 1                Close outside Closet door
+O 0 10007 1 10042        Place coathanger
+*
+D 0 10082 0 1                Close inside kids Closet door
+D 0 10043 2 1                Close outside kids Closet door
+*
+D 0 10039 1 2                Close & Lock house door
+*
+R 0 10031 4                   Randomize Field exits
+R 0 10032 4                   Randomize Field exits
+R 0 10033 4                   Randomize Field exits
+R 0 10034 4                   Randomize Field exits
+R 0 10035 4                   Randomize Field exits
+R 0 10036 4                   Randomize Field exits
+R 0 10037 4                   Randomize Field exits
+R 0 10038 4                   Randomize Field exits
+*
+R 0 10053 4                   Randomize Lake exits
+R 0 10060 4                   Randomize Lake exits
+R 0 10050 4                   Randomize Lake exits
+R 0 10056 4                   Randomize Lake exits
+*
+O 0 10012 1 10036        Place grain
+O 0 10012 1 10034        Place grain
+O 0 10012 1 10038        Place grain
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+*
+M  10001 spec_cleric_adept      Goldmoon
+*
+M  10008 spec_breath_steam_anatomical  Turtle Dragon
+*
+M  10013 spec_thief                Pooh bear
+*
+*
+*
+* THIS AREA RESERVES VNUM 10000-10100
+* Slots alloted are 100
+* And is Connected at vnum #10001 to
+* #6000 ( Southern exit of Edge of forest: Midgaard)
+* 15 mobs, 17 objects, 81 rooms
+*
+*
+*
+*
+*
+*
+* For Future Connection to Area 'Descent to Hell'
+* In Kids closet add door.
+* D1
+* You see an evil book.
+* ~
+* book~
+* 1 -1 10401
+*
+*
+*
+*************************DATE 1/12/94**************************
+* UPDATED 1/14/94
+* BUG FIX 1/21/94 8:00PST       Fix fire pit so you can't pick it up.
+* ADD 1/30/94 2:00pm PST        Addition of conect point for Descent.are
+* BUG FIX 1/30/94 2:00pm PST    Fix for the mob trap in farmers house/yard
+* ADD 2/17/94 2:00pm PST        Addition of connect point for Yggdrasil
+*
+S
+END_NATIVE_SPECIALS
+

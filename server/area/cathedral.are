@@ -1,5 +1,14 @@
-#AREA   C.A.W.~  The Abandoned Cathedral~
+#AREA C.A.W.~ The Abandoned Cathedral~
 60 90 0 100
+
+#AREA_SPECIAL
+reset_msg {RA distant bell tolls, filling you with dread.{x
+~
+reset_sound notify/area/cathedral_reset.mp3
+reset_sound_vol 55
+music music/area/cathedral.mp3
+music_vol 20
+$
 
 #MOBILES
 #4300
@@ -235,7 +244,6 @@ looks up at you, smiles sadly, and then continues his song.
 8 8 1
 < ghost~ common~
 #0
-
 
 #OBJECTS
 #4300
@@ -534,15 +542,6 @@ An obsidian mace lies here.~
 0~ 2~ 4~ 7~
 5 120 0
 #0
-
-#AREA_SPECIAL
-reset_msg {RA distant bell tolls, filling you with dread.{x
-~
-reset_sound notify/area/cathedral_reset.mp3
-reset_sound_vol 55
-music music/area/cathedral.mp3
-music_vol 20
-$
 
 #ROOMS
 #4300
@@ -1919,7 +1918,6 @@ You see the grassy plains of Lea'Non.
 S
 #0
 
-
 #RESETS
 * Mobiles
 M 1 4300 1 4318        Isaac The Hunchback
@@ -2007,10 +2005,10 @@ D 1 4348 1 2
 *
 S
 
-
 #SPECIALS
 M  4303 spec_cast_cleric        Esmerelda
 M  4304 spec_cast_cleric        Evil Priest
 M  4306 spec_mast_vampire       Erich
 S
+
 #$

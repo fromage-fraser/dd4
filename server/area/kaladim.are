@@ -1,5 +1,4 @@
 #AREA Omega~ Kaladim~
-
 25 35 10 75
 
 #AREA_SPECIAL
@@ -170,7 +169,6 @@ The cave beast was sleeping, but now you have woken him!
 < cave_beast~ rare~
 #0
 
-
 #OBJECTS
 #9925
 old washer~
@@ -298,7 +296,6 @@ A
 19 6
 #0
 
-
 #ROOMS
 #9925
 Entrance to Kaladim~
@@ -308,80 +305,85 @@ Two huge piles of corpses stand before the entrance as a warning sign
 to stay away.
 ~
 0 0 2
-D1
+D 1
 ~
 ~
 0 -1 9926
-D3
+D 3
 ~
 ~
 0 -1 18418
 S
+
 #9926
 The ruins~
 The stench of decaying corpses rises from a deep green mist that hangs
 over the floor.  Something has left long scratches on the walls.
 ~
 0 0 2
-D1
+D 1
 ~
 ~
 0 -1 9927
-D3
+D 3
 ~
 ~
 0 -1 9925
 S
+
 #9927
 The ruins~
 Broken walls and heaps of rubble are all that remain of the buildings
 that once stood here.
 ~
 0 0 2
-D1
+D 1
 ~
 ~
 0 -1 9928
-D3
+D 3
 ~
 ~
 0 -1 9926
 S
+
 #9928
 The ruins~
 There are many passageways that lead in many different directions,
 but only one will lead to the monster that created this mass destruction.
 ~
 0 0 2
-D1
+D 1
 The door to the east is made of sturdy oak.
 It seems that termites have eaten away most
 of it.
 ~
 door oak~
 1 -1 9929
-D3
+D 3
 ~
 ~
 0 -1 9927
 S
+
 #9929
 A Shelter~
 There is a tiny shack still standing in this horrible place.  It looks
 like there might be refuge inside.
 ~
 0 525 1
-D1
+D 1
 Someone seems to have put this makeshift door together in a hurry,
 perhaps to keep something out.
 ~
 door makeshift~
 1 -1 9930
-D3
+D 3
 ~
 door oak~
 1 -1 9928
 S
+
 #9930
 The Shack~
 This is the living room of a tiny house. There is furniture scattered
@@ -389,23 +391,24 @@ within this room, but it seems that it may have been torn by some creature.
 It still seems like the spirits of the city remain here.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 -1 9931
-D1
+D 1
 ~
 ~
 0 -1 9933
-D2
+D 2
 ~
 ~
 0 -1 9932
-D3
+D 3
 ~
 door makeshift~
 1 -1 9929
 S
+
 #9931
 The Entertainment Room~
 There is a large pool table within this room and there are several paintings
@@ -413,206 +416,220 @@ on the wall.  There is a dartboard set up in the corner of this room and
 several chairs set against the wall.
 ~
 0 9 0
-D2
+D 2
 ~
 ~
 0 -1 9930
 S
+
 #9932
 Dining Room~
 A huge dining table appears before you.  There are many places set up on
 the table, but it doesn't seem the company enjoyed their dinner.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 -1 9930
 S
+
 #9933
 The Kitchen~
 There are many knives left out on the table that appears in this room.
 There is a counter on one side and a dishwasher on the other.
 ~
 0 9 0
-D2
+D 2
 ~
 ~
 0 -1 9934
-D3
+D 3
 ~
 ~
 0 -1 9930
 S
+
 #9934
 Stairwell~
 A huge spiral staircase winds up to the second floor and down to the
 basement.  The choice is yours, but your fate is already sealed.
 ~
 0 13 0
-D0
+D 0
 ~
 ~
 0 -1 9933
-D4
+D 4
 ~
 ~
 0 -1 9935
-D5
+D 5
 ~
 ~
 0 -1 9945
 S
+
 #9935
 Top of the stairwell~
 A small door stands at the top of the stairwell.  The people who lived
 here must have been tiny.
 ~
 0 13 0
-D3
+D 3
 The little door is made of solid cast iron.  You'll have to put your
 shoulder to it.
 ~
 door iron~
 1 -1 9936
-D5
+D 5
 ~
 ~
 0 -1 9934
 S
+
 #9936
 A Hallway~
 The aisle is narrow and the walls are low.  The hallway stretches a long
 way to the west.
 ~
 0 9 0
-D1
+D 1
 ~
 door iron~
 1 -1 9935
-D3
+D 3
 ~
 ~
 0 -1 9937
 S
+
 #9937
 The Hall~
 The hall continues west.  You can just make out a door in the distance.
 ~
 0 9 0
-D1
+D 1
 ~
 ~
 0 -1 9936
-D3
+D 3
 ~
 ~
 0 -1 9938
 S
+
 #9938
 The Hall~
 The hall stretches on.  You can see the distant door a little more
 clearly now.
 ~
 0 9 0
-D1
+D 1
 ~
 ~
 0 -1 9937
-D3
+D 3
 ~
 ~
 0 -1 9939
 S
+
 #9939
 The Hallway~
 The door draws closer as you follow the hall west.
 ~
 0 9 0
-D1
+D 1
 ~
 ~
 0 -1 9938
-D3
+D 3
 ~
 ~
 0 -1 9940
 S
+
 #9940
 The Hall~
 You feel like you are starting to get closer to the door.
 You can feel it pulsate from your position.
 ~
 0 9 0
-D1
+D 1
 ~
 ~
 0 -1 9939
-D2
+D 2
 ~
 ~
 0 -1 9941
 S
+
 #9941
 A Bend in the Hall~
 The hall bends here.  You're no longer sure where it leads, but you can
 still see the door.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 -1 9940
-D1
+D 1
 ~
 ~
 0 -1 9942
 S
+
 #9942
 The Hall~
 A huge wooden door stands to the east.  A brilliant shaft of light
 spills out from underneath it.
 ~
 0 9 0
-D1
+D 1
 Only one tree in the jungle yields wood sturdy enough for a door like
 this.
 ~
 door wooden~
 1 -1 9943
-D3
+D 3
 ~
 ~
 0 -1 9941
 S
+
 #9943
 The Bathroom~
 All that light, and it's a bathroom.  Somewhat discouraged, you notice
 another door to the south.
 ~
 0 9 0
-D2
+D 2
 ~
 door bedroom~
 1 -1 9944
-D3
+D 3
 Only one tree in the jungle yields wood sturdy enough for a door like
 this.
 ~
 door wooden~
 1 -1 9942
 S
+
 #9944
 A Tiny Bedroom~
 There are three tiny beds that lie in this room.  They look as if no
 one has slept within them for centuries.
 ~
 0 9 0
-D0
+D 0
 ~
 door bedroom~
 1 -1 9943
 S
+
 #9945
 The Basement~
 It is deep, dark and dank down here.  A sensation occurs that someone
@@ -620,76 +637,81 @@ is watching your every move.  You scan around and see the hallway
 leads in two directions, and the stairs lead back up.
 ~
 0 13 0
-D1
+D 1
 ~
 ~
 0 -1 9949
-D3
+D 3
 ~
 ~
 0 -1 9946
-D4
+D 4
 ~
 ~
 0 -1 9934
 S
+
 #9946
 The Basement~
 You see a screen door out to the porch to your west, but aren't
 sure what is to the south.  You'd better check it out.
 ~
 0 9 0
-D1
+D 1
 ~
 ~
 0 -1 9945
-D2
+D 2
 ~
 ~
 0 -1 9948
-D3
+D 3
 A screen door made of a wire mesh, wood and scrap.
 ~
 door screen~
 1 -1 9947
 S
+
 #9947
 The Porch~
 You stand on a wooden deck where you can see the sun set in the west.
 It is a beautiful sight that only some get to see.
 ~
 0 9 0
-D1
+D 1
 A screen door made of a wire mesh, wood and scrap.
 ~
 door screen~
 1 -1 9946
 S
+
 #9948
 A Crypt~
 Rows of coffins fill the family tomb.  You sense that your intrusion has
 disturbed the family.  Even in death they guard their home.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 -1 9946
 S
+
 #9949
 The Basement~
 This is a dark place where people haven't ventured in centuries.
 ~
 0 9 0
-D1
+D 1
 ~
 ~
 0 -1 9950
-D3
+D 3
 ~
 ~
 0 -1 9945
 S
+
 #9950
 Dark Corridor~
 There are stalagmites and stalactites rising and falling from the room.
@@ -697,86 +719,90 @@ There are tiny black creatures hanging off of them, but you are uncertain
 what they are.
 ~
 0 9 0
-D1
+D 1
 ~
 ~
 0 -1 9951
-D3
+D 3
 ~
 ~
 0 -1 9949
 S
+
 #9951
 A Cave~
 A red glow lights the cave.  It grows brighter to the east.
 ~
 0 9 0
-D1
+D 1
 ~
 ~
 0 -1 9952
-D3
+D 3
 ~
 ~
 0 -1 9950
 S
+
 #9952
 Dragon Cave~
 You're in a huge dragon's cave.  Where's the dragon?  Perhaps you'll
 find it down in the lair below.
 ~
 0 9 0
-D3
+D 3
 ~
 ~
 0 -1 9951
-D5
+D 5
 ~
 ~
 0 -1 9953
 S
+
 #9953
 Dragon's Lair~
 The dragon must have gone down to his lair for a snooze.
 Better catch him while he is sleeping.
 ~
 0 9 0
-D1
+D 1
 ~
 ~
 0 -1 9954
-D4
+D 4
 ~
 ~
 0 -1 9952
 S
+
 #9954
 Dragons Lair~
 The lair is larger than any you've ever seen.  It must be at least a
 mile long, but you sense you're getting very close to the dragon.
 ~
 0 9 0
-D2
+D 2
 ~
 ~
 0 -1 9955
-D3
+D 3
 ~
 ~
 0 -1 9953
 S
+
 #9955
 Dragons Lair~
 You found him, but he has risen from his nap and is not happy.
 ~
 0 9 0
-D0
+D 0
 ~
 ~
 0 -1 9954
 S
 #0
-
 
 #RESETS
 D 1 9928 1 1                    ; The ruins Close East

@@ -1,6 +1,5 @@
-#AREA   Vougon~  Gnome Village~
+#AREA Vougon~ Gnome Village~
 5 15 0 100
-
 
 #MOBILES
 #1500
@@ -344,7 +343,6 @@ in a pot.
 MobWeight 140
 #0
 
-
 #OBJECTS
 #1500
 key bloody~
@@ -555,8 +553,6 @@ A severed hermit crab pincer lies here.~
 3~ 1~ 6~ 8~
 1 0 0
 #0
-
-
 
 #ROOMS
 #1501
@@ -2100,8 +2096,6 @@ You see a small mine shaft.
 S
 #0
 
-
-
 #RESETS
 M 0 1502  3 1503
 E 1 1503 20 16
@@ -2270,8 +2264,6 @@ E 1 1525 100 16
 M 0 1520 6 1590
 S
 
-
-
 #SPECIALS
 M  1503 spec_cast_mage
 M  1505 spec_cast_cleric
@@ -2281,7 +2273,5 @@ M  1511 spec_poison_bite
 M  1513 spec_breath_acid_anatomical
 M  1519 spec_cast_mage
 S
-
-
 
 #$

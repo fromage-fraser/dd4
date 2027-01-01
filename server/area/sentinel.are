@@ -1,4 +1,4 @@
-#AREA   Prozak~  Sentinel Pass~
+#AREA Prozak~ Sentinel Pass~
 -2 -2 10 100
 
 #MOBILES
@@ -103,14 +103,13 @@ MobWeight 100
 MobLength 150
 #0
 
-
 #OBJECTS
 #18500
 mortalsbane~
 a smooth stone~
 A featureless grey stone sits here.~
 ~
-9 0 1|16384
+9 0 16385
 0~ 1~ 6~ 11~
 5 0 0
 A
@@ -122,7 +121,6 @@ A
 A
 13 10
 #0
-
 
 #ROOMS
 #18500
@@ -1294,7 +1292,6 @@ D4
 S
 #0
 
-
 #RESETS
 *
 M 1 18500 1 18571           The shadow to Forgotten Depths
@@ -1351,7 +1348,6 @@ D 1 18557 5 1
 D 1 16223 4 1
 S
 
-
 #SPECIALS
 M 18507 spec_horn_gore
 M  18500 spec_cast_psionicist       The shadow
@@ -1360,6 +1356,5 @@ M  18502 spec_fido                  The sasquatch
 M  18504 spec_fido                  The troglodyte
 M  18505 spec_elemental_burst            The cave slime
 S
-
 
 #$

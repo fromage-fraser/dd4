@@ -1,0 +1,1399 @@
+$area
+bv 0
+au Copper
+ti In the Air
+ls 5
+us 10
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#1000
+fairy dragon~
+A fairy dragon~
+A fairy dragon is fluttering around here looking for something to do...
+~
+It's a cute little multi-coloured dragon...about 2 foot long.
+It gracefully dances around your head.
+~
+65 16 500 S
+5 16 5 5d5+50 2d4+1
+0 900
+8 8 0
+< faerie_dragon~ common~
+#1001
+griffin~
+A griffin~
+A large black winged griffin swoops into an attack.
+~
+Golden-maned and black all over.  It's quite a beautiful creature if not
+for the fact it is hungry and is attacking you!
+~
+96 0 300 S
+8 14 4 1d1+104 2d5+2
+0 3750
+8 8 1
+< griffin~ common~
+#0
+END_NATIVE_MOBILES
+
+
+$obj
+vn 1001
+nm rose
+sh a red rose
+lo A red rose is lying on the ground.
+ty 9
+ex 0
+we 17
+wg 8
+osl 200
+v0 6
+v1 0
+v2 0
+v3 0
+ed rose
+This is no ordinary rose, as it is a gift from Dionysus to his
+dearest, Wendella.
+~
+
+
+$room
+vn 1001
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above the ground north of the city.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+e 1006
+ede
+More of the same.
+~
+eke 0
+s 1002
+sde
+More of the same.
+~
+ske 0
+u 1021
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1002
+nm In the air ...
+de
+You are flying!
+Currently you are about 20 meters above the inside wall of West Midgaard.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1001
+nde
+More of the same.
+~
+nke 0
+e 1007
+ede
+More of the same.
+~
+eke 0
+s 1003
+sde
+More of the same.
+~
+ske 0
+u 1022
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1003
+nm In the air ...
+de
+You are flying!
+Currently you are about 20 meters above the West Gate of Midgaard.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1002
+nde
+More of the same.
+~
+nke 0
+e 1008
+ede
+More of the same.
+~
+eke 0
+s 1004
+sde
+More of the same.
+~
+ske 0
+u 1023
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1004
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above Wall Road.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1003
+nde
+More of the same.
+~
+nke 0
+e 1009
+ede
+More of the same.
+~
+eke 0
+s 1005
+sde
+More of the same.
+~
+ske 0
+u 1024
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1005
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above Wall Road.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1004
+nde
+More of the same.
+~
+nke 0
+e 1010
+ede
+More of the same.
+~
+eke 0
+u 1025
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1006
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above the ground north of Midgaard.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+e 1011
+ede
+More of the same.
+~
+eke 0
+s 1007
+sde
+More of the same.
+~
+ske 0
+w 1001
+wde
+More of the same.
+~
+wke 0
+u 1026
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1007
+nm In the air ...
+de
+You are flying!
+Currently you are about 20 meters above the Magic Shop.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1006
+nde
+More of the same.
+~
+nke 0
+e 1012
+ede
+More of the same.
+~
+eke 0
+s 1008
+sde
+More of the same.
+~
+ske 0
+w 1002
+wde
+More of the same.
+~
+wke 0
+u 1027
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1008
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above Main Street.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1007
+nde
+More of the same.
+~
+nke 0
+e 1013
+ede
+More of the same.
+~
+eke 0
+s 1009
+sde
+More of the same.
+~
+ske 0
+w 1003
+wde
+More of the same.
+~
+wke 0
+u 1028
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1009
+nm In the air ...
+de
+You are flying!
+Currently you are about 20 meters above the Mage Guild Hall.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1008
+nde
+More of the same.
+~
+nke 0
+e 1014
+ede
+More of the same.
+~
+eke 0
+s 1010
+sde
+More of the same.
+~
+ske 0
+w 1004
+wde
+More of the same.
+~
+wke 0
+u 1029
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1010
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above Poor Alley.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1009
+nde
+More of the same.
+~
+nke 0
+e 1015
+ede
+More of the same.
+~
+eke 0
+w 1005
+wde
+More of the same.
+~
+wke 0
+u 1030
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1011
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above the ground north of Midgaard.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+e 1016
+ede
+More of the same.
+~
+eke 0
+s 1012
+sde
+More of the same.
+~
+ske 0
+w 1006
+wde
+More of the same.
+~
+wke 0
+u 1031
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1012
+nm In the air ...
+de
+You are flying!
+Currently you are about 20 meters above the Bakery.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1011
+nde
+More of the same.
+~
+nke 0
+e 1017
+ede
+More of the same.
+~
+eke 0
+s 1013
+sde
+More of the same.
+~
+ske 0
+w 1007
+wde
+More of the same.
+~
+wke 0
+u 1032
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1013
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above Main Street.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1012
+nde
+More of the same.
+~
+nke 0
+e 1018
+ede
+More of the same.
+~
+eke 0
+s 1014
+sde
+More of the same.
+~
+ske 0
+w 1008
+wde
+More of the same.
+~
+wke 0
+u 1033
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1014
+nm In the air ...
+de
+You are flying!
+Currently you are about 20 meters above the Armoury.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1013
+nde
+More of the same.
+~
+nke 0
+e 1019
+ede
+More of the same.
+~
+eke 0
+s 1015
+sde
+More of the same.
+~
+ske 0
+w 1009
+wde
+More of the same.
+~
+wke 0
+u 1034
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1015
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above Poor Alley.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1014
+nde
+More of the same.
+~
+nke 0
+e 1020
+ede
+More of the same.
+~
+eke 0
+w 1010
+wde
+More of the same.
+~
+wke 0
+u 1035
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1016
+nm In the air ...
+de
+You are flying!
+Currently you are about 10 meters above the temple spire of Midgaard.
+It seems like you can see forever!
+You see a shimmering portal to the north.
+~
+rf 0
+st 9
+an 30
+n 14719
+nde
+A shimmering portal.
+~
+s 1017
+sde
+More of the same.
+~
+ske 0
+w 1011
+wde
+More of the same.
+~
+wke 0
+u 1036
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1017
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above Temple Square.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1016
+nde
+More of the same.
+~
+nke 0
+s 1018
+sde
+More of the same.
+~
+ske 0
+w 1012
+wde
+More of the same.
+~
+wke 0
+u 1037
+ude
+More of the same.
+~
+uke 0
+d 3057
+dde
+Far below, the broad steps of the temple lead down into Temple Square.
+~
+dke 0
+
+$room
+vn 1018
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above Market Square.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1017
+nde
+More of the same.
+~
+nke 0
+s 1019
+sde
+More of the same.
+~
+ske 0
+w 1013
+wde
+More of the same.
+~
+wke 0
+u 1038
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1019
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above Market Square and Common Square.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1018
+nde
+More of the same.
+~
+nke 0
+s 1020
+sde
+More of the same.
+~
+ske 0
+w 1014
+wde
+More of the same.
+~
+wke 0
+u 1039
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1020
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above ground, overlooking Common Square.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1019
+nde
+More of the same.
+~
+nke 0
+w 1015
+wde
+More of the same.
+~
+wke 0
+u 1040
+ude
+More of the same.
+~
+uke 0
+
+$room
+vn 1021
+nm In the air ...
+de
+You are flying!
+Currently you are about 60 meters above the ground just north of Midgaard.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+e 1026
+ede
+More of the same.
+~
+eke 0
+s 1022
+sde
+More of the same.
+~
+ske 0
+d 1001
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1022
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above the western wall of Midgaard.
+The West Gate is just to the south.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1021
+nde
+More of the same.
+~
+nke 0
+e 1027
+ede
+More of the same.
+~
+eke 0
+s 1023
+sde
+More of the same.
+~
+ske 0
+d 1002
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1023
+nm In the air ...
+de
+You are flying!
+Currently you are about 60 meters above the West Gate of Midgaard.
+A shimmering rainbow arches high above you.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1022
+nde
+More of the same.
+~
+nke 0
+e 1028
+ede
+More of the same.
+~
+eke 0
+s 1024
+sde
+More of the same.
+~
+ske 0
+u 1900
+ude
+You see a shimmering rainbow above you.
+~
+uke 0
+d 1003
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1024
+nm In the air ...
+de
+You are flying!
+Currently you are about 60 meters above Wall Road.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1023
+nde
+More of the same.
+~
+nke 0
+e 1029
+ede
+More of the same.
+~
+eke 0
+s 1025
+sde
+More of the same.
+~
+ske 0
+d 1004
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1025
+nm In the air ...
+de
+You are flying!
+Currently you are about 60 meters above Wall Road.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1024
+nde
+More of the same.
+~
+nke 0
+e 1030
+ede
+More of the same.
+~
+eke 0
+d 1005
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1026
+nm In the air ...
+de
+You are flying!
+Currently you are about 60 meters above the ground north of Midgaard.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+e 1031
+ede
+More of the same.
+~
+eke 0
+s 1027
+sde
+More of the same.
+~
+ske 0
+w 1021
+wde
+More of the same.
+~
+wke 0
+d 1006
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1027
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above the Magic Shop.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1026
+nde
+More of the same.
+~
+nke 0
+e 1032
+ede
+More of the same.
+~
+eke 0
+s 1028
+sde
+More of the same.
+~
+ske 0
+w 1022
+wde
+More of the same.
+~
+wke 0
+d 1007
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1028
+nm In the air ...
+de
+You are flying!
+Currently you are about 60 meters above Main Street.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1027
+nde
+More of the same.
+~
+nke 0
+e 1033
+ede
+More of the same.
+~
+eke 0
+s 1029
+sde
+More of the same.
+~
+ske 0
+w 1023
+wde
+More of the same.
+~
+wke 0
+d 1008
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1029
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above the Mage Guild Hall.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1028
+nde
+More of the same.
+~
+nke 0
+e 1034
+ede
+More of the same.
+~
+eke 0
+s 1030
+sde
+More of the same.
+~
+ske 0
+w 1024
+wde
+More of the same.
+~
+wke 0
+d 1009
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1030
+nm In the air ...
+de
+You are flying!
+Currently you are about 60 meters above Poor Alley.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1029
+nde
+More of the same.
+~
+nke 0
+e 1035
+ede
+More of the same.
+~
+eke 0
+w 1025
+wde
+More of the same.
+~
+wke 0
+d 1010
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1031
+nm In the air ...
+de
+You are flying!
+Currently you are about 60 meters above the ground north of Midgaard.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+e 1036
+ede
+More of the same.
+~
+eke 0
+s 1032
+sde
+More of the same.
+~
+ske 0
+w 1026
+wde
+More of the same.
+~
+wke 0
+d 1011
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1032
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above the Bakery and the Clerics' Guild.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1031
+nde
+More of the same.
+~
+nke 0
+e 1037
+ede
+More of the same.
+~
+eke 0
+s 1033
+sde
+More of the same.
+~
+ske 0
+w 1027
+wde
+More of the same.
+~
+wke 0
+d 1012
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1033
+nm In the air ...
+de
+You are flying!
+Currently you are about 60 meters above Main Street.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1032
+nde
+More of the same.
+~
+nke 0
+e 1038
+ede
+More of the same.
+~
+eke 0
+s 1034
+sde
+More of the same.
+~
+ske 0
+w 1028
+wde
+More of the same.
+~
+wke 0
+d 1013
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1034
+nm In the air ...
+de
+You are flying!
+Currently you are about 40 meters above the Armoury.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1033
+nde
+More of the same.
+~
+nke 0
+e 1039
+ede
+More of the same.
+~
+eke 0
+s 1035
+sde
+More of the same.
+~
+ske 0
+w 1029
+wde
+More of the same.
+~
+wke 0
+d 1014
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1035
+nm In the air ...
+de
+You are flying!
+Currently you are about 60 meters above Poor Alley.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1034
+nde
+More of the same.
+~
+nke 0
+e 1040
+ede
+More of the same.
+~
+eke 0
+w 1030
+wde
+More of the same.
+~
+wke 0
+d 1015
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1036
+nm In the air ...
+de
+You are flying!
+Currently you are about 30 meters above the temple spire.
+High above the spire, the roofs of a great city gleam through a break
+in the clouds.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+s 1037
+sde
+More of the same.
+~
+ske 0
+w 1031
+wde
+More of the same.
+~
+wke 0
+u 904
+ude
+You see a magnificent city!
+~
+uke 0
+d 1016
+dde
+You see the temple spire.
+~
+dke 0
+
+$room
+vn 1037
+nm In the air ...
+de
+You are flying!
+Currently you are about 60 meters above Temple Square.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1036
+nde
+More of the same.
+~
+nke 0
+s 1038
+sde
+More of the same.
+~
+ske 0
+w 1032
+wde
+More of the same.
+~
+wke 0
+d 1017
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1038
+nm In the air ...
+de
+You are flying!
+Currently you are about 60 meters above Market Square.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1037
+nde
+More of the same.
+~
+nke 0
+s 1039
+sde
+More of the same.
+~
+ske 0
+w 1033
+wde
+More of the same.
+~
+wke 0
+d 1018
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1039
+nm In the air ...
+de
+You are flying!
+Currently you are about 60 meters above Market Square and Common Square.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1038
+nde
+More of the same.
+~
+nke 0
+s 1040
+sde
+More of the same.
+~
+ske 0
+w 1034
+wde
+More of the same.
+~
+wke 0
+d 1019
+dde
+More of the same.
+~
+dke 0
+
+$room
+vn 1040
+nm In the air ...
+de
+You are flying!
+Currently you are about 60 meters above Common Square and the Dump.
+It seems like you can see forever!
+~
+rf 0
+st 9
+an 30
+n 1039
+nde
+More of the same.
+~
+nke 0
+w 1035
+wde
+More of the same.
+~
+wke 0
+d 1020
+dde
+More of the same.
+~
+dke 0
+
+
+$native RESETS END_NATIVE_RESETS
+M 0 1000 10 1005        fairy dragon in sky
+M 0 1000 10 1022        ''
+M 0 1000 10 1019        ''
+M 0 1001  3 1034       Griffin
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+S
+END_NATIVE_SPECIALS
+

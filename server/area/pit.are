@@ -1,4 +1,4 @@
-#AREA   Madboy/Jammer~  The Pit!~
+#AREA Madboy/Jammer~ The Pit!~
 40 70 40 70
 
 #AREA_SPECIAL
@@ -20,7 +20,6 @@ unmoved by his victory and the seeds of death he's sown."
 Judas Priest - "The Sentinel"~
 
 0 $~
-
 
 #MOBILES
 #13700
@@ -245,7 +244,6 @@ endif
 |
 < mastodon~ common~
 #0
-
 
 #OBJECTS
 #13700
@@ -778,7 +776,6 @@ A small pile of coins rests here.~
 4~ 7~ 6~ 0~
 5 0 0
 #0
-
 
 #ROOMS
 #13700
@@ -1656,7 +1653,6 @@ You may recall here.~
 S
 #0
 
-
 #RESETS
 D 1 13700 4 1                ; The dark tunnel Close Up
 D 1 13706 0 2                ; The waiting area Lock North
@@ -1756,11 +1752,9 @@ D 1 13703 0 2             ; The spectators area Lock North
 D 1 13717 1 2                  ; The Bog - The closed portcullis Lock East
 S
 
-
 #SHOPS
 13705 5 9 8 0 0 75 150 0 23       (the Pit arms dealer)
 0
-
 
 #SPECIALS
 M  13700 spec_breath_acid_anatomical           the Pit Official
@@ -1770,6 +1764,5 @@ M  13703 spec_cast_psionicist       Painkiller
 M  13704 spec_cast_psionicist       The Sentinel
 M  13705 spec_breath_acid_anatomical           the arms dealer
 S
-
 
 #$

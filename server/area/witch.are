@@ -363,16 +363,16 @@ A Woody Path
 ~
 ~
 0 -1 10102
-D 2
-A Woody Path
-~
-~
-0 -1 10108
 D 1
 A Woody Path
 ~
 ~
 0 -1 10104
+D 2
+A Woody Path
+~
+~
+0 -1 10108
 S
 
 #10104
@@ -642,16 +642,16 @@ A Woody Path
 ~
 ~
 0 -1 10122
-D 2
-A Woody Path
-~
-~
-0 -1 10118
 D 1
 An Overgrown Path
 ~
 ~
 0 -1 10116
+D 2
+A Woody Path
+~
+~
+0 -1 10118
 S
 
 #10118
@@ -792,16 +792,16 @@ clearing here, the trees open to the sky above.  Woodland paths leave the
 clearing to the west, south and east.
 ~
 0 0 3
-D 2
-A Woody Path
-~
-~
-0 -1 10124
 D 1
 A Woody Path
 ~
 ~
 0 -1 10126
+D 2
+A Woody Path
+~
+~
+0 -1 10124
 D 3
 A Woody Path
 ~
@@ -836,7 +836,7 @@ sadness here, from the trees and from the creatures of the woods.  To the
 south of the glade is a cairn, surrounded with wild flowers.  You may exit
 the glade to the north.
 ~
-0 4|1024 3
+0 1028 3
 D 0
 A Woody Path
 ~
@@ -919,16 +919,16 @@ A Narrow Corridor
 ~
 ~
 0 -1 10141
-D 2
-Tower Gates
-~
-gate gates~
-1 -1 10114
 D 1
 A Narrow Corridor
 ~
 ~
 0 -1 10131
+D 2
+Tower Gates
+~
+gate gates~
+1 -1 10114
 D 3
 A Narrow Corridor
 ~
@@ -955,7 +955,7 @@ have long since burned out, and the walls and floor are dusty and dirty.  To
 the west the corridor opens into the entrance foyer, to the east the
 corridor opens into a small room.
 ~
-0 1|8 0
+0 9 0
 D 1
 A Library
 ~
@@ -975,7 +975,7 @@ small desk in the south eastern corner.  Most of the room is covered in
 dust, evidence perhaps that the tower's occupants are not interested in
 literary pursuits.  Corridors exit to the north and west.
 ~
-0 4|8 0
+0 12 0
 D 0
 A Narrow Corridor
 ~
@@ -1006,7 +1006,7 @@ You stand in a narrow corridor within the tower.  The torches on the walls
 have long since burned out, and the walls and floor are dusty and dirty.  To
 the north is a small junction, to the south the corridor opens into a room.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Narrow Corridor
 ~
@@ -1026,7 +1026,7 @@ here, although less is something of a relative term in here.  The corridor
 splits into three here, you may head north, west or south.  The corridor to
 the south is more dirty and dusty than the ones leading north and west.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Narrow Corridor
 ~
@@ -1051,7 +1051,7 @@ the remains of a few burnt out torches litter the ground.  The walls and
 floor are dusty and dirty but show signs of semi-recent passage.  To the
 south is a small junction, to the north the corridor opens into a room.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Library
 ~
@@ -1071,7 +1071,7 @@ stacked from floor to ceiling.  There is a writing desk in the north eastern
 corner, and a large stone table dominates the centre of the room.  Exits
 lead out to the west and south.
 ~
-0 1|8 0
+0 9 0
 D 2
 A Narrow Corridor
 ~
@@ -1110,7 +1110,7 @@ the remains of a few burnt out torches litter the ground.  The walls and
 floor are dusty and dirty but show signs of passage.  The corridor opens
 into rooms to the east and west.
 ~
-0 1|8 0
+0 9 0
 D 1
 A Library
 ~
@@ -1131,17 +1131,17 @@ damaged.  The remains of moth-eaten couches and seats line the other three
 walls.  Broken glass litters the floor around the remains of a drinks
 cabinet in the southeastern corner.  Exits lead south, east and west.
 ~
-0 1|8 0
-D 2
-A Narrow Corridor
-~
-~
-0 -1 10139
+0 9 0
 D 1
 A Narrow Corridor
 ~
 ~
 0 -1 10137
+D 2
+A Narrow Corridor
+~
+~
+0 -1 10139
 D 3
 A Narrow Corridor
 ~
@@ -1176,7 +1176,7 @@ the remains of a few burnt out torches litter the ground.  The walls and
 floor are dusty and dirty but show signs of passage.  The corridor opens
 into a room to the north and into a grand stairway to the south.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Lounge
 ~
@@ -1197,22 +1197,22 @@ sweep upwards to the landing above.  The floor here is mostly free of dust,
 although it's far from clean.  You can climb the stairs or leave to the
 north, south, east or west.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Narrow Corridor
 ~
 ~
 0 -1 10139
-D 2
-A Narrow Corridor
-~
-~
-0 -1 10141
 D 1
 A Narrow Corridor
 ~
 ~
 0 -1 10150
+D 2
+A Narrow Corridor
+~
+~
+0 -1 10141
 D 3
 A Narrow Corridor
 ~
@@ -1240,7 +1240,7 @@ floor are dusty and dirty and show few signs of recent passage.  To the
 north the corridor opens into a room with a magnificent stairway, to the
 south the corridor opens into the main foyer.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Grand Stairway
 ~
@@ -1260,7 +1260,7 @@ the ground is dirty and dusty.  A small rat scurries about amongst rubbish
 on the ground but scuttles away at your approach.  To the east the corridor
 opens into the main foyer, to the west the corridor ends in a room.
 ~
-0 1|8 0
+0 9 0
 D 1
 Entrance Foyer
 ~
@@ -1281,7 +1281,7 @@ mattress and sheets have certainly seen better days.  On the western wall is
 a fireplace, it doesn't appear to have been used for some time.  Exits lead
 from the room to the north and east.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Narrow Corridor
 ~
@@ -1314,7 +1314,7 @@ looking rodent lurks in the shadows near the walls, showing no fear in your
 presence.  To the south the corridors opens into a room, to the north you
 see an intersection.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Narrow Corridor
 ~
@@ -1335,22 +1335,22 @@ corridor splits into three here, you may head north, east or south.  The
 corridor to the south is more dirty and dusty than the ones leading north
 and east.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Narrow Corridor
 ~
 ~
 0 -1 10147
-D 2
-A Narrow Corridor
-~
-~
-0 -1 10144
 D 1
 A Narrow Corridor
 ~
 ~
 0 -1 10146
+D 2
+A Narrow Corridor
+~
+~
+0 -1 10144
 S
 
 #10146
@@ -1381,7 +1381,7 @@ see several old blood stains as if something has been dragged across the
 floor here.  To the south the corridor reaches an intersection, to the north
 the corridor opens into a room.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Laboratory
 ~
@@ -1404,17 +1404,17 @@ disturbs you more is the blood.  The ceiling, floor and walls are covered in
 dried blood and hair, and you can taste death in the air.  Exits lead from
 the room to the south and east.
 ~
-0 1|8|256 0
-D 2
-A Narrow Corridor
-~
-~
-0 -1 10147
+0 265 0
 D 1
 A Narrow Corridor
 ~
 ~
 0 -1 10149
+D 2
+A Narrow Corridor
+~
+~
+0 -1 10147
 E
 shelf shelves~
 The shelves are covered with all manner of things, some interesting, some
@@ -1440,7 +1440,7 @@ stale, the room seems to press in upon you.  The floor shows some signs of
 recent passage, you spot a couple of humanoid foot prints in the dust.  To
 the east and west the corridor opens into rooms.
 ~
-0 1|8 0
+0 9 0
 D 1
 A Lounge
 ~
@@ -1459,7 +1459,7 @@ You stand in a narrow corridor within the tower.  The corridor is very dusty
 here and the only sign of passage is that of your own.  To the west you can
 see a grand stairway, to the east the corridor reaches an intersection.
 ~
-0 1|4|8 0
+0 13 0
 D 1
 A Narrow Corridor
 ~
@@ -1479,7 +1479,7 @@ with the remains of murals, time and neglect reducing them to a memory of
 their original glory.  The staircase curves gracefully downwards, and exits
 lead off to the north and south.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Narrow Corridor
 ~
@@ -1517,7 +1517,7 @@ You stand in a narrow corridor within the tower.  The floor shows no signs
 of recent passage, the only footprints in the dust are yours.  To the north
 the corridor arrives at a junction, and to the south is the grand stairway.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Small Junction
 ~
@@ -1536,17 +1536,17 @@ You stand at a small junction of corridors within the tower.  The floor
 shows no signs of recent passage, the dust is inches thick.  The corridor
 continues to the west, south, and east.
 ~
-0 1|8 0
-D 2
-A Narrow Corridor
-~
-~
-0 -1 10152
+0 9 0
 D 1
 A Narrow Corridor
 ~
 ~
 0 -1 10154
+D 2
+A Narrow Corridor
+~
+~
+0 -1 10152
 D 3
 A Narrow Corridor
 ~
@@ -1561,7 +1561,7 @@ of recent passage, the only footprints in the dust are yours.  To the west
 the corridor arrives at a junction, and to the east is a room.  You feel a
 terrible sense of evil coming from the room to the east.
 ~
-0 1|8 0
+0 9 0
 D 1
 A Shrine
 ~
@@ -1582,7 +1582,7 @@ corner is a shrine, to what god or gods you don't know.  There is also a
 small stone bench along the eastern wall.  Exits lead from the room to the
 south and west.
 ~
-0 1|8 0
+0 9 0
 D 2
 A Narrow Corridor
 ~
@@ -1613,7 +1613,7 @@ of recent passage, the only footprints in the dust are yours.  To the south
 the corridor continues, and to the north is a room.  You feel a terrible
 sense of evil coming from the room to the north.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Shrine
 ~
@@ -1632,7 +1632,7 @@ You stand in a narrow corridor within the tower.  The floor shows no signs
 of recent passage, the only footprints in the dust are yours.  The corridor
 continues to the north and south.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Narrow Corridor
 ~
@@ -1651,7 +1651,7 @@ You stand in a narrow corridor within the tower.  The floor shows no signs
 of recent passage, the only footprints in the dust are yours.  The corridor
 continues to the north, to south is a small room.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Narrow Corridor
 ~
@@ -1671,7 +1671,7 @@ stacked from floor to ceiling.  There is a small desk in the south eastern
 corner, and a large stone table dominates the centre of the room.  Exits
 lead out to the north and west.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Narrow Corridor
 ~
@@ -1709,7 +1709,7 @@ You stand in a narrow corridor within the tower.  The floor shows no signs
 of recent passage, the only footprints in the dust are yours.  The corridor
 continues to the west, to east is a small room.
 ~
-0 1|8 0
+0 9 0
 D 1
 A Library
 ~
@@ -1728,7 +1728,7 @@ You stand at a small junction of corridors within the tower.  The floor
 shows no signs of recent passage, the dust is inches thick.  The corridor
 continues to the north, east, and west.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Narrow Corridor
 ~
@@ -1752,7 +1752,7 @@ You stand in a narrow corridor within the tower.  The floor shows no signs
 of recent passage, the only footprints in the dust are yours.  To the north
 the corridor arrives at a grand stairway, to the south is a small junction.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Grand Stairway
 ~
@@ -1771,7 +1771,7 @@ You stand in a narrow corridor within the tower.  The floor shows no signs
 of recent passage, the only footprints in the dust are yours.  The corridor
 continues to the west, to east is a small room.
 ~
-0 1|8 0
+0 9 0
 D 1
 A Small Junction
 ~
@@ -1791,7 +1791,7 @@ dominates the southern wall, a small set of drawers is beside the bed.
 Against the western wall is what was once a grand full length mirror, now it
 is cracked and badly damaged.  Exits lead out to the north and east.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Narrow Corridor
 ~
@@ -1830,7 +1830,7 @@ You stand in a narrow corridor within the tower.  The floor shows no signs
 of recent passage, the only footprints in the dust are yours.  The corridor
 continues to the north, to the south is a small room.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Narrow Corridor
 ~
@@ -1849,7 +1849,7 @@ You stand in a narrow corridor within the tower.  The floor shows no signs
 of recent passage, the only footprints in the dust are yours.  The corridor
 continues to the north and south.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Narrow Corridor
 ~
@@ -1869,7 +1869,7 @@ of recent passage, the only footprints in the dust are yours.  Suddenly you
 come over all cold and you shiver uncontrollably.  The corridor continues to
 the south, to the north is a small room.
 ~
-0 1|8 0
+0 9 0
 D 0
 A Study
 ~
@@ -1890,17 +1890,17 @@ northern wall.  A small candelabrum sits on top.  The scent of evil is strong
 in the air here and you feel the hairs on the back of your neck twitching.
 Exits lead out to the south and east.
 ~
-0 1|8 0
-D 2
-A Narrow Corridor
-~
-~
-0 -1 10167
+0 9 0
 D 1
 A Narrow Corridor
 ~
 ~
 0 -1 10169
+D 2
+A Narrow Corridor
+~
+~
+0 -1 10167
 E
 desk~
 The desk is in good condition all things considered.  The surface is covered
@@ -1930,7 +1930,7 @@ of recent passage, the only footprints in the dust are yours.  Suddenly you
 feel cold and a shiver runs up your spine.  To the east the corridor arrives
 at a junction, to the west is a small room.
 ~
-0 1|8 0
+0 9 0
 D 1
 A Small Junction
 ~

@@ -1,6 +1,5 @@
-#AREA   Raff~    Dwarven Catacombs~
+#AREA Raff~ Dwarven Catacombs~
 10 20 0 100
-
 
 #MOBILES
 #2001
@@ -220,8 +219,6 @@ You see nothing more than the sense of darkness and evil.
 < darkenbeast~ boss~
 #0
 
-
-
 #OBJECTS
 #2001
 glowing key~
@@ -380,8 +377,6 @@ A sword made of wood has been left here.~
 A
 18 1
 #0
-
-
 
 #ROOMS
 #2001
@@ -1603,8 +1598,6 @@ D0
 S
 #0
 
-
-
 #RESETS
 M 0 2001 6 2052   \* loads bat *\
 M 0 2001 6 2052   \* loads bat *\
@@ -1729,15 +1722,11 @@ D 0 2001 4 1     \* closes exit from north entrance *\
 D 0 2065 4 1     \* closes exit from south entrance *\
 S
 
-
-
 #SPECIALS
 M  2011 spec_cast_mage
 M  2014 spec_cast_undead
 M  2015 spec_cast_cleric
 M  2017 spec_poison
 S
-
-
 
 #$

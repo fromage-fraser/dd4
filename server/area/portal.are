@@ -1,4 +1,4 @@
-#AREA   Brutus~  The Portal~
+#AREA Brutus~ The Portal~
 80 95 70 100
 
 #MOBILES
@@ -367,7 +367,6 @@ rip any opponent in half.
 8 8 1
 < three_headed_dragon~ elite~
 #0
-
 
 #OBJECTS
 #14800
@@ -867,7 +866,6 @@ A set of hydra claws lie here.~
 0~ 1~ 6~ 5~
 5 0 0
 #0
-
 
 #ROOMS
 #14800
@@ -3138,7 +3136,6 @@ You are standing in room #14918.
 S
 #0
 
-
 #RESETS
 D 1 14847 1 2           ; Glowing Hall. Lock East
 D 1 14804 3 2           ; Before the Pillars. Lock West
@@ -3266,7 +3263,6 @@ E 1 14833 100 11
 E 1 14831 100 16
 S
 
-
 #SPECIALS
 N 14805 1 spec_breath_acid
 N 14805 2 spec_cast_mage
@@ -3278,6 +3274,5 @@ N 14808 2 spec_stiffening_gaze
 N 14808 3 spec_medusa_snake_bite
 P 14808 70 20 10
 S
-
 
 #$

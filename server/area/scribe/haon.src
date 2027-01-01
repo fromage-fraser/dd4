@@ -1,0 +1,2555 @@
+$area
+bv 0
+au Diku
+ti Haon Dor
+ls 5
+us 10
+le 0
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+reset_msg A fell wind blows through the forest.
+~
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native MOBILES END_NATIVE_MOBILES
+#6000
+john lumberjack~
+John the Lumberjack~
+John the Lumberjack is here, looking for some trees to chop down.
+~
+He is six feet tall and looks quite strong, muscles bulging under his heavy,
+chequered shirt.  His features are worn with hard work and his expression is
+one of a peaceful man leading a simple life.
+~
+64 0 350 S
+5 15 7 5d5+50 1d8+2
+0 600
+8 8 1
+< human~ common~
+MobHeight 183
+MobWeight 95
+#6002
+bear~
+the brown bear~
+A big, brown, angry-looking bear is here.
+~
+The bear is a big, brown, furry animal with very large claws and very sharp
+teeth.  It doesn't resemble those cute little thingies from toy shops at all.
+~
+96 0 -50 S
+8 13 3 8d8+80 2d6+2
+0 2000
+4 8 0
+< brown_bear~ common~
+#6003
+rabbit~
+the ferocious rabbit~
+A ferocious rabbit is here, glaring hungrily at you.
+~
+This small, furry creature with long ears and big feet has been attacked by
+the dreaded rabbit rabies, a horrible disease that turns helpless and innocent
+rabbits into ferocious and bloodthirsty monsters.
+~
+96 0 -150 S
+3 17 6 1d4+26 1d8+0
+0 350
+4 8 0
+< rabbit~ common~
+#6004
+deer~
+the fallow deer~
+A fallow deer is grazing peacefully here.
+~
+She is a graceful creature on long, slender legs, and with large, brown eyes
+looking back at you with an air of watchful interest.
+~
+66 0 350 S
+2 19 2 2d8+2 1d6+0
+0 200
+8 8 2
+< deer~ common~
+#6005
+fox~
+the brown fox~
+A brown fox is here, looking for some rabbits to chew up.
+~
+It is a large fox with beautiful, red-brown fur and a long, thick brush.
+~
+64 0 -50 S
+2 18 6 1d4+18 1d6+0
+0 200
+8 8 0
+< fox~ common~
+MobHeight 45
+MobWeight 10
+MobLength 120
+#6100
+warg vicious~
+the vicious warg~
+A vicious warg is here, snarling angrily at you.
+~
+It is an exceptionally large wolf with thick, black fur.  Saliva is dripping
+quickly from its long, white fangs.  It looks quite dangerous and very angry.
+~
+96 0 -350 S
+5 16 5 1d12+60 2d4+0
+0 800
+8 8 0
+< warg~ common~
+#6101
+warg ferocious~
+the ferocious warg~
+A ferocious warg is here, snarling angrily at you.
+~
+It is an exceptionally large wolf with thick, black fur.  Saliva is dripping
+quickly from its long, white fangs.  It looks quite dangerous and very angry.
+~
+96 0 -350 S
+5 16 5 1d12+60 2d4+0
+0 800
+8 8 0
+< warg~ common~
+#6102
+wolf grey~
+the large, grey wolf~
+A large, grey wolf is here, glaring hungrily at you.
+~
+The large, grey wolf eyes you with interest while licking its lips.
+~
+96 0 -150 S
+3 18 7 1d12+35 1d7+0
+0 450
+8 8 0
+< wolf~ common~
+#6103
+wolf black~
+the large, black wolf~
+A large, black wolf is here, glaring hungrily at you.
+~
+The large, black wolf eyes you with interest while licking its lips.
+~
+96 0 -150 S
+3 18 7 1d12+35 1d7+0
+0 450
+8 8 0
+< wolf~ common~
+#6112
+dragon green~
+the huge, green dragon~
+A huge green dragon is here, its narrow yellow eyes glowing with rage.
+~
+This enormous winged serpent has dark green scales covering most of its
+colossal body.  Numerous holes in its heavy wings tell of many fights as do
+the nicks in the horns on its head.  It smells as disgusting as only dragons
+do.
+~
+99|16384 0 -1000 S
+25 -5 -7 25r25+250 2d6+18
+0 200000
+8 8 0
+< adult_green_dragon~ boss~
+#6115
+shargugh brownie~
+Shargugh~
+Shargugh the Forest Brownie is here, grinning broadly at you.
+~
+This little fellow is only three feet tall with wild matted brown hair and a long,
+tangled brown beard.  He wears ragged brown and green clothing and looks as if
+he is having great fun.
+~
+132 32776 1000 S
+10 1 -10 10d10+100 1d8+2
+0 3000
+8 8 1
+< brownie~ rare~
+MobHeight 91
+MobWeight 18
+#6116
+elder druid~
+the elder druid~
+The elder druid is here ... he looks very upset at your presence in his home.
+~
+The druid looks quite old.  You would think him venerable, but you know
+he would be a tough foe.
+~
+38 8 0 S
+17 4 -7 17d17+170 2d8+2
+0 20000
+8 8 1
+< human~ rare~
+MobWeight 70
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#6000
+axe lumber~
+a lumber axe~
+A heavy lumber axe lies here.~
+~
+5 0 8193
+0~ 2~ 6~ 1~
+10 50 15
+E
+axe lumber~
+It is a heavy axe of the kind lumberjacks use to chop down trees.
+~
+#6001
+shirt~
+a chequered shirt~
+A chequered shirt lies here.~
+~
+9 0 9
+3~ 0~ 0~ 0~
+2 20 8
+E
+shirt~
+It is an extra large, chequered shirt made from heavy cloth.
+~
+#6002
+boots~
+a pair of leather boots~
+A pair of leather boots lies here.~
+~
+9 0 65
+3~ 0~ 0~ 0~
+4 60 20
+E
+boots~
+They are fashioned from rough leather that has been oiled frequently to make
+it stay waterproof.  They look worn but quite functional.
+~
+#6003
+fireplace~
+a fireplace~
+A fireplace made from stone is set against the east wall.~
+~
+15 0 0
+200~ 0~ 0~ 0~
+0 0 0
+E
+fireplace~
+It is fashioned from stones of various sizes that have been stacked on top of
+each other and fastened with mortar.  Its chimney is constructed likewise and
+leads the smoke out through the low cabin ceiling.
+~
+#6005
+chest~
+a wooden chest~
+A wooden chest stands in the corner.~
+~
+15 0 1
+100~ 13~ 6006~ 0~
+40 100 30
+E
+chest~
+It is a robust chest made from short, heavy planks that have been fastened
+together with tenons.  It is equipped with a simple brass lock.
+~
+#6006
+key~
+a small brass key~
+A small brass key lies here.~
+~
+18 0 1
+6005~ 0~ 0~ 0~
+1 10 4
+E
+key~
+It is a small, simple brass key with no inscriptions or marks of any kind.
+~
+#6007
+coins gold~
+a heap of gold coins~
+Some gold coins lie piled up in a heap on the floor.~
+~
+20 0 1
+0~ 0~ 37~ 0~
+0 0 0
+E
+coins~
+The coins seem to be gold.  They are obviously valuable.
+~
+#6010
+blackberries~
+some blackberries~
+Some blackberries grow on a bush nearby.~
+~
+19 0 1
+3~ 0~ 0~ 0~
+1 10 10
+E
+blackberries~
+They look very tasty indeed.
+~
+#6011
+mushroom~
+a mushroom~
+A small mushroom grows nearby.~
+~
+19 0 1
+6~ 0~ 0~ 0~
+1 10 10
+E
+mushroom~
+It is a tasty little thing.
+~
+#6013
+water barrel~
+the barrel~
+A water barrel has been left here.~
+~
+17 0 1
+50~ 50~ 0~ 0~
+65 60 20
+#6102
+tree opening~
+a colossal tree~
+A colossal tree blocks the way westwards.~
+~
+15 0 0
+1000~ 0~ 0~ 0~
+0 0 0
+E
+tree~
+This enormous tree must be a thousand years old.  Its rough bark looks grey
+and pale and is decorated with scratches and claw marks.  On its west side is a
+small opening just above ground level.
+~
+E
+opening~
+The opening is far too narrow for you to squeeze through but it looks as if the
+tree is hollow.
+~
+#6103
+branch~
+a long, grey branch~
+A long, grey branch rests heavily on the ground.~
+~
+1 0 16385
+0~ 0~ 25~ 0~
+20 1 3
+#6104
+branch~
+a long, grey branch~
+A long, grey branch rests heavily on the ground.~
+~
+5 0 8193
+0~ 2~ 5~ 7~
+30 60 20
+A
+18 -2
+#6105
+branch~
+a long, grey branch~
+A long, grey branch rests heavily on the ground.~
+~
+13 0 1
+0~ 0~ 0~ 0~
+40 0 0
+#6106
+toadstool~
+a toadstool~
+A large toadstool grows nearby.~
+~
+19 0 1
+12~ 0~ 0~ 0~
+5 20 20
+E
+toadstool~
+It is a large, brown boletus that must weigh nearly five pounds.  The top
+surface is covered in a thin layer of transparent slime that emits a weak,
+musty smell.  Not the most delicious thing you have seen.
+~
+#6107
+toadstool~
+a toadstool~
+A large toadstool grows nearby.~
+~
+19 0 1
+12~ 0~ 0~ 1~
+5 20 20
+E
+toadstool~
+It is a large, brown boletus that must weigh nearly five pounds.  It has small
+white spots and the top surface is covered in a thin layer of transparent slime
+that emits a weak, musty smell.  Not the most delicious thing you have seen.
+~
+#6110
+potion yellow~
+a yellow potion~
+A yellow potion has been left here.~
+~
+10 64 1
+35~ giant strength~ ~ ~
+2 1000 300
+E
+potion yellow~
+It has a deep yellow colour and a strong spicy smell.
+~
+#6111
+shield large~
+a large round shield~
+A large round shield has been left here.~
+~
+9 0 513
+5~ 0~ 0~ 0~
+15 300 100
+E
+shield large~
+It is made from hard wood that has been reinforced with heavy iron bands.
+~
+#6112
+crown iron~
+an iron crown~
+An iron crown rests on the ground.~
+~
+9 64 17
+4~ 0~ 0~ 0~
+10 5000 1500
+A
+4 3
+E
+crown iron~
+It is a heavy human-sized crown made from solid iron.
+~
+#6114
+ring iron~
+an iron ring~
+An iron ring has been left here.~
+~
+9 64 3
+1~ 0~ 0~ 0~
+1 5000 1500
+A
+2 1
+E
+ring iron~
+It is a quite heavy human-sized ring made from solid iron.  It lacks
+decorations of any kind.
+~
+#6155
+morning-star star morning~
+the morning star~
+the morning star is here collecting dust while it lies on the ground.~
+~
+5 64 8193
+0~ 2~ 8~ 8~
+10 15000 2500
+A
+18 4
+A
+19 -1
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 6000
+nm The edge of the forest
+de
+You are standing at the eastern edge of a big forest.  To the east is the West
+Gate of Midgaard and to the west is a narrow trail, leading in through the
+forest.  A dimly lit path leads north, while a rock outcropping is to the
+south.
+~
+rf 4
+st 2
+an 60
+n 1100
+nde
+You see a dimly lit path.
+~
+nke 0
+e 3052
+ede
+You see the West Gate of the City of Midgaard.
+~
+w 6001
+wde
+You see the narrow forest trail winding westwards in between the trees.
+~
+ed trail
+The forest trail winds westwards through the trees.
+~
+ed tree trees
+The trees are quite tall considering most of them appear to be quite young.
+On one of the trees, crude letters forming the word "Haon-Dor" have been
+carved into the bark.
+~
+
+$room
+vn 6001
+nm A trail through the light forest
+de
+You are on a trail leading through the forest.  To the east is the forest edge
+and to the west, the trail leads further into the forest.
+~
+rf 0
+st 3
+an 60
+e 6000
+ede
+The trail continues eastwards out of the forest.
+~
+w 6002
+wde
+You see the narrow forest trail winding westwards in between the trees.
+~
+ed trail
+The forest trail winds east-west through the trees.
+~
+ed tree trees
+The trees here are quite young and fresh.  They seem to accommodate many kinds
+of birds, insects and other small animals.
+~
+ed birds insects animals
+Very cute little creatures, they seem to enjoy life.
+~
+
+$room
+vn 6002
+nm A trail through the light forest
+de
+You are on a narrow trail leading east and west through the forest.  To the
+west, the forest gradually becomes more dense.  A small forest path leads
+south.
+~
+rf 0
+st 3
+an 60
+e 6001
+ede
+The trail continues eastwards through the young trees.
+~
+s 6011
+sde
+The small path leads south through the young trees.
+~
+w 6003
+wde
+You see the narrow forest trail winding westwards into the dense forest.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed trail
+The forest trail winds east-west through the trees.
+~
+ed tree trees
+The young, slender trees look beautiful, their fresh, green leaves moving
+lightly in the wind.
+~
+
+$room
+vn 6003
+nm A trail through the dense forest
+de
+You are on a trail leading east and west through the dense forest.  To the
+east, the forest gradually seems to become lighter.
+~
+rf 0
+st 3
+an 60
+e 6002
+ede
+The trail continues eastwards to the younger part of the forest.
+~
+w 6004
+wde
+You see the narrow trail winding westwards through the dense forest.
+~
+ed trail
+The forest trail seems almost fragile compared to the massive trunks.
+~
+ed tree trees
+The dense crowns of the mature trees leave only a fraction of the sky to be
+seen through the leaves.
+~
+
+$room
+vn 6004
+nm A trail through the dense forest
+de
+You are on a trail leading east and west through the dense forest.  To the
+west, the trees are so huge and their crowns so dense that forest remains in
+total darkness.  A small path leads south through the trees.
+~
+rf 1
+st 3
+an 60
+e 6003
+ede
+The trail continues eastwards through the dense forest.
+~
+s 6005
+sde
+The small path leads south through the trees.
+~
+w 6100
+wde
+The narrow trail almost seems to disappear between the enormous trunks.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed trail
+The forest trail seems almost fragile compared to the massive trunks.
+~
+ed tree trees
+The crowns of the old trees almost cut out all light.
+~
+
+$room
+vn 6005
+nm A small path in the dense forest
+de
+You are on a small path leading through the dense forest.  The crowns of the
+old trees leave the forest in an unreal twilight illumination.  The path
+continues north and south.
+~
+rf 0
+st 3
+an 60
+n 6004
+nde
+The small path leads north through the trees.
+~
+s 6006
+sde
+The small path leads south through the trees.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees
+The trees are mostly old beeches and oaks.
+~
+
+$room
+vn 6006
+nm A small path in the dense forest
+de
+You are on a small path leading through the dense forest.  The crowns of the
+old trees leave the forest in an unreal twilight illumination.  The path
+continues north and east. There is a very small path leading south.
+~
+rf 0
+st 3
+an 60
+n 6005
+nde
+The small path leads north through the trees.
+~
+e 6007
+ede
+The small path leads east through the trees.
+~
+s 29950
+sde
+A small path with little footprints on it leads south.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees
+The trees are mostly old beeches and oaks.
+~
+
+$room
+vn 6007
+nm An intersection in the dense forest
+de
+You are on a small path leading through the dense forest.  The crowns of the
+old trees leave the forest in an unreal twilight illumination.  The forest
+gradually lightens to the east.  Paths lead east, west and south.
+~
+rf 0
+st 3
+an 60
+e 6008
+ede
+You can barely make out a clearing to the east.
+~
+s 6012
+sde
+The small path leads south through the trees.
+~
+w 6006
+wde
+The small path leads west through the trees.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees
+The trees are mostly old beeches and oaks.
+~
+
+$room
+vn 6008
+nm The forest clearing
+de
+You are in a clearing in the forest.  Lots of fresh stumps of varying sizes
+protrude from the ground and heavy logs are stacked neatly in a big pile
+supported by stakes set into the ground.  Paths lead north, east and west.
+There is also a hole down.
+~
+rf 0
+st 3
+an 60
+n 6011
+nde
+The small path leads north through the trees.
+~
+e 6009
+ede
+The small path leads east through the trees.
+~
+w 6007
+wde
+The small path leads west through the trees.
+~
+d 130
+dde
+You see a small hole.
+~
+ed log logs
+Even though the logs have been chopped to shorter pieces, they are quite heavy
+as they are fresh and still filled with sap.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed stake stakes
+The stakes keep the logs from rolling down.
+~
+ed stump stumps
+There are more stumps than logs and some of the stumps are partly covered in
+moss.
+~
+ed tree trees
+The trees are mostly old beeches and oaks.
+~
+
+$room
+vn 6009
+nm Outside a small cabin in the forest
+de
+You are outside a small cabin built entirely from heavy logs.  There is a
+wooden door to the north and small paths lead west and south through the trees.
+~
+rf 0
+st 3
+an 60
+n 6010
+nde
+The wooden door is quite sturdy but does not appear to be equipped with a lock.
+~
+nnm door wooden
+nlo 1
+s 6014
+sde
+The small path leads south through the dense forest.
+~
+w 6008
+wde
+The small path leads west through the light forest.
+~
+ed cabin logs
+It looks simple but comfortable and the slender trees make the whole place seem
+pretty idyllic.  It's a cabin built from logs.  Wooden logs, not system logs.
+~
+ed path paths
+The path is probably used by the cabin's inhabitants.
+~
+ed tree trees
+The trees are fairly young, not much more than a hundred years or so.
+~
+
+$room
+vn 6010
+nm Inside the cabin
+de
+You are inside a small one-room cabin made entirely from heavy logs.  It is
+very sparsely furnished, containing only most basic housekeeping equipment,
+such as a bed, a chair and a table.
+~
+rf 1
+st 0
+an 60
+s 6009
+sde
+The wooden door leads south.
+~
+snm door wooden
+slo 1
+ed bed
+It is definitely not the most comfortable bed you have seen in your life.
+~
+ed chair
+It is made from oak and looks strong and sturdy.
+~
+ed table
+A heavy table that doesn't even appear to rock.
+~
+
+$room
+vn 6011
+nm A small path through the light forest
+de
+You are on a small path leading through the forest.  The trees are tall and
+slender.  Paths lead north and south.
+~
+rf 0
+st 3
+an 60
+n 6002
+nde
+The path leads north through the young trees.
+~
+s 6008
+sde
+The path leads south through the young trees.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees
+The trees are fairly young, not much more than a hundred years or so.
+~
+
+$room
+vn 6012
+nm An intersection in the dense forest
+de
+You are on a small path leading through the dense forest.  The crowns of the
+old trees leave the forest floor in an unreal twilight illumination.  Paths
+lead north, east and south.
+~
+rf 0
+st 3
+an 60
+n 6007
+nde
+The small path leads north through the trees.
+~
+e 6013
+ede
+The small path leads east through the trees.
+~
+s 6021
+sde
+The small path leads south through the trees.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees
+The trees are mostly old beeches and oaks.
+~
+
+$room
+vn 6013
+nm A small path in the dense forest
+de
+You are on a small path leading through the dense forest.  The crowns of the
+old trees leave the forest in an unreal twilight illumination.  The path
+continues east and west.
+~
+rf 0
+st 3
+an 60
+e 6014
+ede
+The small path leads east through the trees.
+~
+w 6012
+wde
+The small path leads west through the trees.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees
+The trees are mostly old beeches and oaks.
+~
+
+$room
+vn 6014
+nm An intersection in the dense forest
+de
+You are on a small path leading through the dense forest.  The forest gradually
+lightens to the north.  Paths lead north, east and west.
+~
+rf 0
+st 3
+an 60
+n 6009
+nde
+The path leads north to a lighter part of the forest.
+~
+e 6015
+ede
+The small path leads east through the trees.
+~
+w 6013
+wde
+The small path leads west through the trees.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees
+The crowns of the old trees leave the forest in an unreal twilight
+illumination.
+~
+
+$room
+vn 6015
+nm A small path in the dense forest
+de
+You are on a small path leading through the dense forest.  The crowns of the
+old trees leave the forest in an unreal twilight illumination.  The path
+continues south and west.
+~
+rf 0
+st 3
+an 60
+s 6016
+sde
+The small path leads south through the trees.
+~
+w 6014
+wde
+The small path leads west through the trees.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees
+The trees are mostly old beeches and oaks.
+~
+
+$room
+vn 6016
+nm A small path in the dense forest
+de
+You are on a small path leading through the dense forest.  The crowns of the
+old trees leave the forest in an unreal twilight illumination.  The path
+continues north and south.
+~
+rf 0
+st 3
+an 60
+n 6015
+nde
+The small path leads north through the trees.
+~
+s 6017
+sde
+The small path leads south through the trees.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees
+The trees are mostly old beeches and oaks.
+~
+
+$room
+vn 6017
+nm A small path in the dense forest
+de
+You are on a small path leading through the dense forest.  The forest seems to
+become lighter to the west.  The path continues north and west.
+~
+rf 0
+st 3
+an 60
+n 6016
+nde
+The small path leads north through the trees.
+~
+w 6018
+wde
+The small path leads west through the trees to a lighter part of the forest.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees
+The crowns of the old trees leave the forest in an unreal twilight
+illumination.
+~
+
+$room
+vn 6018
+nm An intersection in the light forest
+de
+You are on a small path leading through the forest.  A path leads north to a
+small field and other paths lead east and west into the dense forest.
+~
+rf 0
+st 3
+an 60
+n 6023
+nde
+The path leads north to a small, grassy field.
+~
+e 6017
+ede
+The path leads east to a dense part of the forest.
+~
+w 6019
+wde
+The path leads west to a dense part of the forest.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees
+The tall trees are young and slender, not much more than a hundred years or so.
+~
+
+$room
+vn 6019
+nm A small path in the dense forest
+de
+You are on a small path leading through the dense forest.  The forest seems to
+become lighter to the east.  The path continues north and east.
+~
+rf 0
+st 3
+an 60
+n 6020
+nde
+The small path leads north through the trees.
+~
+e 6018
+ede
+The small path leads east through the trees to a lighter part of the forest.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees
+The crowns of the old trees leave the forest in an unreal twilight
+illumination.
+~
+
+$room
+vn 6020
+nm A small path in the dense forest
+de
+You are on a small path leading through the dense forest.  The crowns of the
+old trees leave the forest in an unreal twilight illumination.  The path
+continues south and west.
+~
+rf 0
+st 3
+an 60
+s 6019
+sde
+The small path leads south through the trees.
+~
+w 6021
+wde
+The small path leads west through the trees.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees
+The trees are mostly old beeches and oaks.
+~
+
+$room
+vn 6021
+nm A small path in the dense forest
+de
+You are on a small path leading through the dense forest.  To the west there is
+a cave entrance.  The path continues north and east.
+~
+rf 0
+st 3
+an 60
+n 6012
+nde
+The small path leads north through the trees.
+~
+e 6020
+ede
+The small path leads east through the trees.
+~
+w 6022
+wde
+The cave is very dark.
+~
+ed path paths
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees
+The crowns of the old trees leave the forest in an unreal twilight
+illumination.
+~
+ed cave entrance
+The irregular opening is eight feet wide and six feet tall.  An acrid smell
+emanates from within.
+~
+
+$room
+vn 6022
+nm Inside the cave
+de
+You are in a natural cave.  Various sorts of debris cover the stone floor,
+emitting a rather unpleasant smell that makes the air thick and hard to
+breathe.  The only obvious exit is east.
+~
+rf 9
+st 0
+an 60
+e 6021
+ede
+The cave opening is to the east.
+~
+ed debris
+It consists mostly of gnawed bones mixed with small pieces of torn fur.
+~
+ed cave walls floor stone
+Quite uninteresting.
+~
+ed air smell
+Kind of transparent, but quite noticeable nevertheless.
+~
+
+$room
+vn 6023
+nm On a small, grassy field
+de
+You are in a small, grassy field somewhere in the forest.  The tall grass
+nearly reaches your waist, and the surrounding oaks and beeches form an almost
+wall-like thicket on all sides of the field.  A small path leads south through
+the trees.
+~
+rf 0
+st 2
+an 60
+s 6018
+sde
+The small path leads south in between the trees.
+~
+ed grass
+The tall grass makes a nice hiding place for animals.
+~
+ed path
+The narrow path is probably used by the animals living in the forest.
+~
+ed tree trees thicket
+The trees form a close thicket.
+~
+
+$room
+vn 6100
+nm A narrow trail through the deep, dark forest
+de
+You are on a narrow trail winding its way between the enormous, grey trunks.
+The crowns of the trees must be very dense, as they leave the forest floor in
+utter darkness.  The trail leads east and west.
+~
+rf 1
+st 3
+an 61
+e 6004
+ede
+The narrow trail leads east to a somewhat lighter part of the forest.
+~
+w 6101
+wde
+The narrow, dusty trail leads west through the forest.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+ed tree trees trunk trunks
+These ancient trees must have been here for many, many years.  It is impossible
+to catch even a glimpse of anything above the lowest branches.
+~
+
+$room
+vn 6101
+nm A narrow trail through the deep, dark forest
+de
+You are on a dusty trail winding its way east-west between huge, ancient trees
+whose grey trunks remind you of ancient pillars in an enormous, deserted hall.
+To the south, a frail path leads away from the trail.
+~
+rf 1
+st 3
+an 61
+e 6100
+ede
+The narrow, dusty trail leads east through the forest.
+~
+s 6104
+sde
+The path leads south - away from the trail.
+~
+w 6102
+wde
+The narrow, dusty trail leads west through the forest.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+ed path
+The path seems fragile and unsafe compared to the enormous trunks that loom
+around it.
+~
+ed tree trees trunk trunks
+These ancient trees must have been here for many, many years.  It is impossible
+to catch even a glimpse of anything above the lowest branches.
+~
+
+$room
+vn 6102
+nm A narrow trail through the deep, dark forest
+de
+You are on a dusty trail winding its way east-west between huge, ancient trees
+that stand close on all sides.  Not a sound is to be heard - everything is
+ominously quiet.
+~
+rf 1
+st 3
+an 61
+e 6101
+ede
+The narrow, dusty trail leads east through the forest.
+~
+w 6103
+wde
+The narrow, dusty trail leads west through the forest.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+ed path
+The path seems fragile and unsafe compared to the enormous trunks that loom
+around it.
+~
+ed tree trees trunk trunks
+These ancient trees must have been here for many, many years.  It is impossible
+to catch even a glimpse of anything above the lowest branches.
+~
+
+$room
+vn 6103
+nm A narrow trail through the deep, dark forest
+de
+You are where the dusty trail bends, as to avoid conflict with a colossal
+trunk to the west.  Not a sound is to be heard - everything is ominously quiet.
+The trail leads east and south.  A faint path leads to the north.
+~
+rf 1
+st 3
+an 68
+n 6150
+nde
+You see a dark trail north.
+~
+nke 0
+e 6102
+ede
+The narrow, dusty trail leads east through the forest.
+~
+s 6108
+sde
+The narrow, dusty trail leads south through the forest.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+ed trees trunks
+These ancient trees must have been here for many, many years.  It is impossible
+to catch even a glimpse of anything above the lowest branches.
+~
+
+$room
+vn 6104
+nm A small path in the deep, dark forest
+de
+You are on a narrow path leading through the deep, dark forest.  You feel as if
+the ancient trees observe you in watchful silence.  The path continues north
+and south.
+~
+rf 1
+st 3
+an 61
+n 6101
+nde
+The narrow path winds its way through the trees to the north.
+~
+s 6105
+sde
+The narrow path winds its way through the trees to the south.
+~
+ed tree trees trunk trunks
+The ancient grey giants seem to observe you silently.
+~
+ed path
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6105
+nm A small path in the deep, dark forest
+de
+You are on a narrow path leading through the deep, dark forest.  Ancient grey
+trees loom all around you.  The path continues north and west.
+~
+rf 1
+st 3
+an 61
+n 6104
+nde
+The narrow path winds its way through the trees to the north.
+~
+w 6106
+wde
+The narrow path winds its way through the trees to the west.
+~
+ed tree trees trunk trunks
+The ancient grey giants seem to observe you silently.
+~
+ed path
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6106
+nm A junction in the deep, dark forest
+de
+You are by a junction where three paths meet.  Ancient grey trees tower above
+you on all sides.  Paths lead east, south and west.
+~
+rf 1
+st 3
+an 61
+e 6105
+ede
+The narrow path winds its way through the trees to the east.
+~
+s 6117
+sde
+The narrow path winds its way through the trees to the south.
+~
+w 6107
+wde
+The narrow path winds its way through the trees to the west.
+~
+ed tree trees trunk trunks
+The ancient grey giants seem to observe you silently.
+~
+ed path paths
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6107
+nm A small path in the deep, dark forest
+de
+You are on a narrow path leading through the deep, dark forest.  Ancient grey
+trees loom all around you.  The path continues north and east.
+~
+rf 1
+st 3
+an 61
+n 6108
+nde
+The narrow path winds its way through the trees to the north.
+~
+e 6106
+ede
+The narrow path winds its way through the trees to the east.
+~
+ed tree trees trunk trunks
+The ancient grey giants seem to observe you silently.
+~
+ed path
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6108
+nm A narrow trail through the deep, dark forest
+de
+You are on a dusty trail winding its way between huge, ancient trees
+standing close on all sides.  The trail leads north and west and to the south,
+a frail path leads away from the trail.
+~
+rf 1
+st 3
+an 61
+n 6103
+nde
+The narrow, dusty trail leads north through the forest.
+~
+s 6107
+sde
+The path leads south - away from the trail.
+~
+w 6109
+wde
+The narrow, dusty trail leads west through the forest.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+ed path
+The path seems fragile and unsafe compared to the enormous trunks that loom
+around it.
+~
+ed tree trees trunk trunks
+These ancient trees must have been here for many, many years.  It is impossible
+to catch even a glimpse of anything above the lowest branches.
+~
+
+$room
+vn 6109
+nm A narrow trail through the deep, dark forest
+de
+You are on a dusty trail winding its way east-west between huge, ancient trees
+that stand close on all sides.  Not a sound is to be heard - everything is
+ominously quiet.
+~
+rf 1
+st 3
+an 61
+e 6108
+ede
+The narrow, dusty trail leads east through the forest.
+~
+w 6110
+wde
+The narrow, dusty trail leads west through the forest.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+ed tree trees trunk trunks
+These ancient trees must have been here for many, many years.  It is impossible
+to catch even a glimpse of anything above the lowest branches.
+~
+
+$room
+vn 6110
+nm A narrow trail through the deep, dark forest
+de
+You are on a dusty trail winding its way between huge, ancient trees that stand
+close on all sides.  The trail leads east and south.  To the north, a narrow
+path leads away from the trail.
+~
+rf 1
+st 3
+an 61
+n 6144
+nde
+The narrow path leads west between the giant trees.
+~
+e 6109
+ede
+The narrow, dusty trail leads east through the forest.
+~
+s 6111
+sde
+The narrow, dusty trail leads south through the forest.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+ed path
+The path seems fragile and unsafe compared to the enormous trunks that loom
+around it.
+~
+ed tree trees trunk trunks
+Some of the trunks to the west are covered in a thin, almost transparent
+substance.  It looks like small threads woven carefully together.
+~
+
+$room
+vn 6111
+nm A narrow trail through the deep, dark forest
+de
+You are on a dusty trail winding its way north-south between huge, ancient
+trees that loom ominously above you.
+~
+rf 1
+st 3
+an 61
+n 6110
+nde
+The narrow, dusty trail leads north through the forest.
+~
+s 6112
+sde
+The narrow, dusty trail leads south through the forest.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+ed tree trees trunk trunks
+These ancient trees must have been here for many, many years.  It is impossible
+to catch even a glimpse of anything above the lowest branches.
+~
+
+$room
+vn 6112
+nm A narrow trail through the deep, dark forest
+de
+You are on a dusty trail winding its way between huge, ancient trees
+standing close on all sides.  The trail leads north and west and to the east,
+a frail path leads away from the trail.
+~
+rf 1
+st 3
+an 61
+n 6111
+nde
+The narrow, dusty trail leads north through the forest.
+~
+e 6113
+ede
+The path leads east - away from the trail.
+~
+w 6127
+wde
+The narrow, dusty trail leads west through the forest.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+ed path
+The path seems fragile and unsafe compared to the enormous trunks that loom
+around it.
+~
+ed tree trees trunk trunks
+These ancient trees must have been here for many, many years.  It is impossible
+to catch even a glimpse of anything above the lowest branches.
+~
+
+$room
+vn 6113
+nm A small path in the deep, dark forest
+de
+You are on a narrow path leading through the deep, dark forest.  Ancient grey
+trees loom in all directions.  The path continues south and west.
+~
+rf 1
+st 3
+an 61
+s 6114
+sde
+The narrow path winds its way through the trees to the south.
+~
+w 6112
+wde
+The narrow path winds its way through the trees to the west.
+~
+ed tree trees trunk trunks
+The ancient grey giants seem to observe you silently.
+~
+ed path
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6114
+nm A junction in the deep, dark forest
+de
+You are by a junction where three paths meet.  Ancient grey trees tower above
+you on all sides.  Paths lead north, east and west.
+~
+rf 1
+st 3
+an 61
+n 6113
+nde
+The narrow path winds its way through the trees to the north.
+~
+e 6115
+ede
+The narrow path winds its way through the trees to the east.
+~
+w 6122
+wde
+The narrow path winds its way through the trees to the west.
+~
+ed tree trees trunk trunks
+The ancient grey giants seem to observe you silently.
+~
+ed path paths
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6115
+nm A small path in the deep, dark forest
+de
+You are on a narrow path leading through the deep, dark forest.  You feel as
+if the ancient trees observe you in watchful silence.  The path continues north
+and west.
+~
+rf 1
+st 3
+an 61
+n 6116
+nde
+The narrow path winds its way through the trees to the north.
+~
+w 6114
+wde
+The narrow path winds its way through the trees to the west.
+~
+ed tree trees trunk trunks
+The ancient grey giants seem to observe you silently.
+~
+ed path
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6116
+nm A small path in the deep, dark forest
+de
+You are on a narrow path leading through the deep, dark forest.  Giant, grey
+trees loom ominously on all sides.  The path continues east and south.
+~
+rf 1
+st 3
+an 61
+e 6117
+ede
+The narrow path winds its way through the trees to the east.
+~
+s 6115
+sde
+The narrow path winds its way through the trees to the south.
+~
+ed tree trees trunk trunks
+The ancient grey giants seem to observe you silently.
+~
+ed path
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6117
+nm A junction in the deep, dark forest
+de
+You are by a junction where three paths meet.  Ancient, grey trees seem to
+observe you silently from all sides.  Paths lead north, east and west.
+~
+rf 1
+st 3
+an 61
+n 6106
+nde
+The narrow path winds its way through the trees to the north.
+~
+e 6118
+ede
+The narrow path winds its way through the trees to the east.
+~
+w 6116
+wde
+The narrow path winds its way through the trees to the west.
+~
+ed tree trees trunk trunks
+The ancient grey giants seem to observe you silently.
+~
+ed path paths
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6118
+nm A small path in the deep, dark forest
+de
+You are on a narrow path leading through the deep, dark forest.  Ancient,
+grey trees loom everywhere.  The path continues south and west.
+~
+rf 1
+st 3
+an 61
+s 6119
+sde
+The narrow path winds its way through the trees to the south.
+~
+w 6117
+wde
+The narrow path winds its way through the trees to the west.
+~
+ed tree trees trunk trunks
+The ancient grey giants seem to observe you silently.
+~
+ed path
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6119
+nm A small path in the deep, dark forest
+de
+You are on a narrow path leading through the deep, dark forest.  Huge, ancient
+trees are on all sides.  The path continues north and south.
+~
+rf 1
+st 3
+an 61
+n 6118
+nde
+The narrow path winds its way through the trees to the north.
+~
+s 6120
+sde
+The narrow path winds its way through the trees to the south.
+~
+ed tree trees trunk trunks
+You feel as if they are watching you.
+~
+ed path
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6120
+nm On the river bank in the deep, dark forest
+de
+You are on a narrow path leading through the deep, dark forest.  To the south a
+fast river is flowing westwards through the forest.  Ancient grey trees loom on
+both banks.  The path continues north and west.
+~
+rf 1
+st 3
+an 61
+n 6119
+nde
+The narrow path winds its way through the trees to the north.
+~
+w 6121
+wde
+The narrow path winds its way through the trees to the west.
+~
+ed river
+The river flows fast and strong.  It is black or looks so in the gloom.
+~
+ed bank banks tree trees trunk trunks
+The ancient crowns of trees on both banks reach together forming a dense roof
+above the dark river.
+~
+ed path
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6121
+nm A dead end path on the river bank in the deep, dark forest
+de
+You are on a narrow path leading through the deep, dark forest.  The ancient
+trees stand so close that the path disappears between the dusty roots.  To the
+south a dark river flows from east to west.  The only exit appears to be east.
+~
+rf 1
+st 3
+an 61
+e 6120
+ede
+The narrow path winds its way through the trees to the east.
+~
+ed river
+The river flows fast and strong.  It is black or looks so in the gloom.
+~
+ed bank banks tree trees trunk trunks
+The ancient crowns of trees on both banks reach together forming a dense roof
+above the dark river.
+~
+ed path
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6122
+nm A small path in the deep, dark forest
+de
+You are on a narrow path leading through the deep, dark forest.  Giant, grey
+trees loom ominously all around.  The path continues east and south.
+~
+rf 1
+st 3
+an 61
+e 6114
+ede
+The narrow path winds its way through the trees to the east.
+~
+s 6123
+sde
+The narrow path winds its way through the trees to the south.
+~
+ed tree trees trunk trunks
+The ancient grey giants seem to observe you silently.
+~
+ed path
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6123
+nm A junction on the river bank in the deep, dark forest
+de
+You are by a junction where three paths meet.  Ancient, grey trees seem to
+observe you silently from all around.  To the south a dark river flows from
+east to west through the forest.  Paths lead north, east and west.
+~
+rf 1
+st 3
+an 61
+n 6122
+nde
+The narrow path winds its way through the trees to the north.
+~
+e 6124
+ede
+The narrow path winds its way through the trees to the east.
+~
+w 6125
+wde
+The narrow path winds its way through the trees to the west.
+~
+ed river
+The river flows fast and strong.  It is black or looks so in the gloom.
+~
+ed bank banks tree trees trunk trunks
+The ancient crowns of trees on both banks reach together forming a dense roof
+above the dark river.
+~
+ed path paths
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6124
+nm A dead end path in the deep, dark forest
+de
+You are on a narrow path leading through the deep, dark forest.  The ancient
+trees stand so close that the path disappears between the dusty roots.  To the
+south a dark river flows from east to west.  The only exit appears to be west,
+but a sour draught seeps through a gap in the roots to the south.
+~
+rf 1
+st 3
+an 61
+s 2801
+sde
+It stinks in there.
+~
+w 6123
+wde
+The narrow path winds its way through the trees to the west.
+~
+ed river
+The river flows fast and strong.  It is black or looks so in the gloom.
+~
+ed bank banks tree trees trunk trunks
+The ancient crowns of trees on both banks reach together forming a dense roof
+above the dark river.
+~
+ed path
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6125
+nm A small path on the river bank in the deep, dark forest
+de
+You are on a narrow path leading through the deep, dark forest.  Ancient grey
+trees loom everywhere.  To the south you smell marsh gas.  The path continues
+north and east.
+~
+rf 1
+st 3
+an 61
+n 6126
+nde
+The narrow path winds its way through the trees to the north.
+~
+e 6123
+ede
+The narrow path winds its way through the trees to the east.
+~
+s 8301
+sde
+You smell marsh gas.
+~
+ed river
+The river flows fast and strong.  It is black or looks so in the gloom.
+~
+ed bank banks tree trees trunk trunks
+The ancient crowns of trees on both banks reach together forming a dense roof
+above the dark river.
+~
+ed path
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6126
+nm A narrow trail through the deep, dark forest
+de
+You are on a dusty trail winding its way between huge, ancient trees standing
+close on all sides.  The trail leads north and west, and to the south a frail
+path leads away from the trail.
+~
+rf 1
+st 3
+an 61
+n 6127
+nde
+The narrow, dusty trail leads north through the forest.
+~
+s 6125
+sde
+The path leads south - away from the trail.
+~
+w 6128
+wde
+The narrow, dusty trail leads west through the forest.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+ed path
+The path seems fragile and unsafe compared to the enormous trunks that loom
+around it.
+~
+ed tree trees trunk trunks
+These ancient trees must have been here for many, many years.  It is impossible
+to catch even a glimpse of anything above the lowest branches.
+~
+
+$room
+vn 6127
+nm A narrow trail through the deep, dark forest
+de
+You are on a dusty trail winding its way between huge, ancient trees
+standing close on all sides.  The trail leads east and south.
+~
+rf 1
+st 3
+an 61
+e 6112
+ede
+The narrow, dusty trail leads east through the forest.
+~
+s 6126
+sde
+The narrow, dusty trail leads south through the forest.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+ed tree trees trunk trunks
+These ancient trees must have been here for many, many years.  It is impossible
+to catch even a glimpse of anything above the lowest branches.
+~
+
+$room
+vn 6128
+nm A narrow trail through the deep, dark forest
+de
+You are on a dusty trail winding its way east-west between huge, ancient trees
+that stand close on all sides.  Not a sound is to be heard - everything is
+ominously quiet.
+~
+rf 1
+st 3
+an 61
+e 6126
+ede
+The narrow, dusty trail leads east through the forest.
+~
+w 6129
+wde
+The narrow, dusty trail leads west through the forest.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+ed tree trees trunk trunks
+These ancient trees must have been here for many, many years.  It is impossible
+to catch even a glimpse of anything above the lowest branches.
+~
+
+$room
+vn 6129
+nm A narrow trail through the deep, dark forest
+de
+You are on a dusty trail winding its way east-west between huge, ancient trees
+that stand close on all sides.  Not a sound is to be heard - everything is
+ominously quiet.
+~
+rf 1
+st 3
+an 61
+e 6128
+ede
+The narrow, dusty trail leads east through the forest.
+~
+w 6135
+wde
+The narrow, dusty trail leads west through the forest.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+ed tree trees trunk trunks
+These ancient trees must have been here for many, many years.  It is impossible
+to catch even a glimpse of anything above the lowest branches.
+~
+
+$room
+vn 6130
+nm A narrow trail through the deep, dark forest
+de
+You are on a dusty trail winding its way westwards just below huge sticky
+wires suspended like ropes between the trees.  To the west the path seems to
+be completely covered in a giant web made from huge threads covered with glue.
+This place gives you the creeps.
+~
+rf 1
+st 3
+an 61
+e 6144
+ede
+The narrow, dusty trail leads east through the forest, away from the web.
+~
+w 6131
+wde
+The structure to the west looks most of all like an immense spider web.
+It does not look as if you can go further without getting caught in it.
+~
+u 6132
+ude
+Thick, sticky strands run up the trunk.  You could climb them to the web above.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+ed substance wire wires rope ropes tree trees trunk trunks
+The sticky substance is hanging like ropes between the ancient trees, crossing
+the path just out of reach.  It might be possible to climb one of the sticky
+trunks.
+~
+
+$room
+vn 6131
+nm The spider web
+de
+You are walking along the narrow path, ducking under the sticky ropes as you
+advance...
+
+>
+A huge, poisonous spider drops from above!
+A huge, poisonous spider drops from above!
+A huge, poisonous spider drops from above!
+
+>
+The huge, poisonous spider stings you!  You resist the poison!
+The huge, poisonous spider stings you!  You are poisoned!
+The huge, poisonous spider stings you!  You are poisoned!
+
+>
+You've fallen, and you can't get up!!!!!
+~
+rf 4
+st 3
+an 61
+
+$room
+vn 6132
+nm Up in the tree
+de
+You are hanging on the outside of a huge tree trunk covered in a sticky
+substance.  Directly to the west is an immense spider web suspended
+between several of the giant trees, including the one you are clinging to.
+~
+rf 13
+st 3
+an 61
+w 6133
+wde
+To the west is the immense spider web.  It seems to move softly.
+~
+d 6130
+dde
+Downwards is the narrow forest path.
+~
+ed web
+The spider web stretches out to the west.  It looks as if it is possible to
+walk on it.
+~
+
+$room
+vn 6133
+nm On the spider web
+de
+You are balancing carefully on the giant sticky threads that hold the
+giant web in place.  To the east is a giant tree trunk and to the west is
+an entrance to a cave-like structure made from many layers of spider web.
+~
+rf 0
+st 3
+an 61
+n 6200
+nde
+The web continues to the north.
+~
+e 6132
+ede
+To the east is the giant tree trunk.
+~
+w 6134
+wde
+To the west is the entrance to the cave-like structure.
+~
+ed web
+The immense spider web moves softly.
+~
+ed cave structure
+It covers a ground area corresponding to an irregular circle with a diameter of
+about 20 feet and is nearly 10 feet tall.  It looks very old.
+~
+
+$room
+vn 6134
+nm The Den of the Queen Spider
+de
+You are inside a cave-like structure that seems to be made entirely from
+countless layers of spider web.  The heat and humidity make it hard to
+breathe the foul air that lingers here.  The walls are covered with open
+cocoons.
+~
+rf 1048585
+st 0
+an 61
+e 6133
+ede
+Compared to this place the east exit looks inviting.
+~
+ed web wall walls
+The sticky walls are covered with open cocoons.
+~
+ed cocoon cocoons
+The cocoons are burst open as if something inside really wanted to get out.
+They are at the size of a human head.
+~
+
+$room
+vn 6135
+nm A dusty trail in the deep, dark forest
+de
+You are on a dusty trail leading through the deep, dark forest.  Ancient grey
+trees loom all around you.  The trail continues north and east.
+~
+rf 1
+st 3
+an 61
+n 6136
+nde
+The dusty trail leads north through the trees.
+~
+e 6129
+ede
+The dusty trail leads east through the trees.
+~
+ed tree trees trunk trunks
+The ancient grey giants seem to observe you silently.
+~
+
+$room
+vn 6136
+nm A dusty trail in the deep, dark forest
+de
+You are on a dusty trail leading through the deep, dark forest.  Ancient,
+grey trees loom everywhere.  The trail continues south and west.  A broad
+irregular path leads eastwards away from the trail.
+~
+rf 1
+st 3
+an 61
+e 6142
+ede
+The trees standing on the sides of the path have scratch marks on them.
+~
+s 6135
+sde
+The dusty trail leads south through the trees.
+~
+w 6137
+wde
+The dusty trail leads west through the trees.
+~
+ed tree trees trunk trunks
+To the east the ancient grey giants have many marks as if something with huge
+claws has been tearing at them in rage.
+~
+ed path
+The trees standing on the sides of the path have scratch marks on them.
+~
+ed trail
+The dark and dusty trail seems fragile compared to the massive trunks, and in
+some places, giant grey roots have broken up through its surface.
+~
+
+$room
+vn 6137
+nm At the end of the trail through the deep, dark forest
+de
+You are on a dusty trail leading through the deep, dark forest.  Ancient grey
+trees loom all around you.  You see a dark grove north of you.
+To the west, an overgrown path can barely be seen.
+~
+rf 1
+st 3
+an 61
+n 1300
+nde
+You see a dark grove north.
+~
+nke 0
+e 6136
+ede
+The dusty trail leads east through the trees.
+~
+w 25400
+wde
+An overgrown path.
+~
+ed tree trees trunk trunks
+The ancient grey giants seem to observe you silently.
+~
+
+$room
+vn 6142
+nm Outside a cave in the deep, dark forest
+de
+You are at the end of a broad, irregular path.  To the north is a very large
+ominous-looking cave opening.  The trees here have many marks as if something
+with huge claws has been tearing at them in rage.
+~
+rf 1
+st 3
+an 61
+n 6143
+nde
+The disgusting smell of a large reptile emanates from the cave opening.
+~
+w 6136
+wde
+The path winds its way westwards.
+~
+ed tree trees
+The ancient grey giants have many marks as if something with huge claws has
+been tearing at them in rage.
+~
+ed cave opening
+The disgusting smell of a large reptile emanates from the cave opening.
+~
+
+$room
+vn 6143
+nm The cave of the Green Dragon
+de
+You are in a big natural cave.  The floor is littered with bones of all sorts
+and the stench is so massive that you could cut it with a knife.  The only
+exit is through the mouth of the cave to the south.
+~
+rf 9
+st 5
+an 61
+s 6142
+sde
+The exit leads out into the forest.
+~
+ed bone bones floor
+Most of the bones on the floor appear to be of human origin.
+~
+
+$room
+vn 6144
+nm A small path in the deep, dark forest
+de
+You are on a narrow path leading through the deep, dark forest.  Ancient,
+grey trees loom everywhere.  The tree trunks here seem to be covered in some
+sticky substance.  The path continues south and west.
+~
+rf 1
+st 3
+an 61
+s 6110
+sde
+The narrow path winds its way through the trees to the south.
+~
+w 6130
+wde
+The narrow path winds its way through the trees to the west.
+~
+ed substance rope ropes thread threads
+The substance reminds you of giant threads covered with glue.  If it had not
+been for the size you could have sworn it was part of a spider web.
+~
+ed tree trees trunk trunks
+The ancient grey giants seem to observe you silently.
+~
+ed path
+The path seems all too frail.  One of the giant roots could probably crush it
+in a single blow.
+~
+
+$room
+vn 6150
+nm The narrow trail.
+de
+This trail looks much spookier than any other you have seen.  The usual
+animal claw marks and bites on the trees are getting few and far between. The
+trail continues north.
+~
+rf 1
+st 3
+an 61
+n 6151
+nde
+the narrow trail continues north.
+~
+s 6103
+sde
+the trail intersects the main forest path.
+~
+
+$room
+vn 6151
+nm The narrow trail.
+de
+This area of the trail is also very peculiar.  You can see no signs of animal
+life whatsoever.  The structure of the surrounding trees forces the path to
+make a sharp turn to the east.
+~
+rf 1
+st 3
+an 61
+e 6152
+ede
+the trail bends east.
+~
+s 6150
+sde
+the start of the trail.
+~
+
+$room
+vn 6152
+nm The circle of trees.
+de
+The trees here seem to form a circle around a HUGE tree that is in the center
+of them.  You notice a wooden door carved into the huge tree to the east.  The
+trail that you followed to get here seems to end at the base of the tree.
+~
+rf 1
+st 3
+an 61
+e 6153
+ede
+The tree door is carved beautifully.
+~
+enm door
+elo 1
+w 6151
+wde
+the bend on the trail.
+~
+
+$room
+vn 6153
+nm Inside the great tree.
+de
+You have stepped inside of this hollowed tree.  From here steps lead down into
+darkness or you can exit the tree by going west.
+~
+rf 9
+st 3
+an 61
+w 6152
+wde
+the door is carved beautifully.
+~
+wnm door
+wlo 1
+d 6154
+dde
+The steps look sturdy enough to bear your weight.
+~
+
+$room
+vn 6154
+nm The underground hallway.
+de
+This hallway is apparently one of the roots of the tree hollowed out.  The hall
+leads south to a room where you hear strange noises or you can go up the steps.
+~
+rf 9
+st 3
+an 61
+s 6155
+sde
+the hallway looks quite grand.
+~
+slo 1
+u 6153
+ude
+the steps appear like they will hold your weight.
+~
+
+$room
+vn 6155
+nm The cultist temple.
+de
+This temple is built to some god that you don't worship.  It is a nice place
+to visit but you feel very uncomfortable about spending much time here.
+The wooden altar seems almost to glow as you enter the room.  The only exit is
+the way you came in.
+~
+rf 9
+st 3
+an 61
+n 6154
+nde
+the hallway looks quite grand.
+~
+nlo 1
+
+
+$native ROOMS_AMBIENT END_NATIVE_ROOMS_AMBIENT
+6143 ambient/room/6143.mp3 30
+$
+END_NATIVE_ROOMS_AMBIENT
+
+
+$native RESETS END_NATIVE_RESETS
+*
+* Light section
+*
+M 0 6000 1 6009  John the Lumberjack
+E 1 6000 10 16     axe Equipped (WIELD)
+E 1 6001 10 5      shirt Equipped (BODY)
+E 1 6002 10 8      boots Equipped (FEET)
+D 0 6009 0 1     Cabin door must be closed
+D 0 6010 2 1     Close the cabin door from inside too
+M 0 309 5 6012  Rabbit 1
+E 1 313 0 16  equip rabbit teeth
+M 0 309 5 6015         2
+E 1 313 0 16  equip rabbit teeth
+M 0 309 5 6017         3
+E 1 313 0 16  equip rabbit teeth
+M 0 309 5 6019         4
+E 1 313 0 16  equip rabbit teeth
+M 0 6002 1 6022  Brown bear
+M 0 6004 1 6023  Fallow deer
+M 0 6005 2 6014  Brown fox
+*
+O 0 6003 1 6010  John's fireplace
+O 0 6005 1 6010  John's wooden chest
+P 1 6007 1 6005    Coins (In chest)
+P 1 6006 1 6003  John's brass key (In fireplace)
+O 0 6013 3 6010  Water barrel
+O 0 6010 2 6023  Blackberries
+O 0 6011 3 6006  Mushroom 1
+O 0 6011 3 6013           2
+O 0 6011 3 6016           3
+*
+* Dark section
+*
+M 0 6100 2 6116  Vicious warg
+M 0 6100 2 6116  Vicious warg
+M 0 6101 2 6127  Ferocious warg
+M 0 6101 2 6127  Ferocious warg
+M 0 6102 4 6108  Grey wolf 1
+M 0 6102 4 6108  Grey wolf 1
+M 0 6102 4 6104            2
+M 0 6102 4 6104            2
+M 0 6103 4 6112  Black wolf 1
+M 0 6103 4 6112  Black wolf 1
+M 0 6103 4 6118             2
+M 0 6103 4 6118             2
+M 0 6112 1 6143  Green dragon
+G 1 6110 10        Strength potion
+G 1 6112 10        Iron crown
+G 1 6111 10        Shield
+M 0 6115 1 6100  Shargugh the Forest Brownie
+E 1 6114 3 1       Iron ring (Equipped (FINGER_R))
+M 0 6116 1 6155  The druid
+E 1 6155 1 16      the morning star
+D 1 6152 1 1     Close the door
+D 1 6153 3 1     Close the door
+*
+O 0 6102 1 6103  Hollow tree
+O 0 6103 1 6113  Branch, light
+O 0 6104 1 6125  Branch, weapon
+O 0 6105 1 6105  Branch, unusable
+O 0 6106 4 6104  Toadstool 1.1
+O 0 6106 4 6111            1.2
+O 0 6106 4 6122            1.3
+O 0 6107 4 6119            2.1 (poisonous)
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M  6116 spec_cast_cleric
+S
+END_NATIVE_SPECIALS
+

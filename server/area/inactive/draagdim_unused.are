@@ -1,8 +1,9 @@
-#AREA   Jammer~  Draagdim Streets~
+#AREA Jammer~ Draagdim Streets~
 -2 -2 0 100
 
 #RECALL
 28121
+
 #MOBILES
 #28100
 gate watch guard~
@@ -32,70 +33,74 @@ guarding the palace.  They are all veterans and remain alert.
 
 #0
 
-
 #OBJECTS
 #28100
 sword~
 an Elite Sword~
 A sword bearing the symbol of the Draagdim elite guard rests here.~
 ~
-5 64|1024 1|8192
+5 1088 8193
 0~ 1~ 6~ 11~
 5 0 0
 A
 19 10
+
 #28101
 breastplate~
 an Elite Breastplate~
 A breastplate bearing the symbol of the Draagdim Elite guard lies here...~
 ~
-9 64|1024 1|8
+9 1088 9
 0~ 1~ 6~ 11~
 5 0 0
 A
 17 -20
 A
 13 20
+
 #28102
 helm~
 an Elite Helm~
 A helmet bearing the symbol of the Draagdim Elite guard lies here...~
 ~
-9 64|1024 1|16
+9 1088 17
 0~ 1~ 6~ 11~
 1 0 0
 A
 17 -10
 A
 18 10
+
 #28103
 axe battle battleaxe~
 a City Battleaxe~
 A large and carefully sharpened battleaxe rests here.~
 ~
-5 64|2048 1|8192
+5 2112 8193
 0~ 1~ 6~ 13~
 5 0 0
 A
 19 20
+
 #28104
 jerkin city leather~
 a City Leather Jerkin~
 A leather jerkin bearing the symbol of Draagdim lies here.~
 ~
-9 64|1024 1|8
+9 1088 9
 0~ 1~ 6~ 11~
 2 0 0
 A
 17 -10
 A
 5 2
+
 #28105
 shield~
 an Elite Shield~
 A shield bearing the symbol of the Draagdim elite guard lies here.~
 ~
-9 64|1024|2048 1|512
+9 3136 513
 0~ 1~ 6~ 11~
 2 0 0
 A
@@ -103,7 +108,6 @@ A
 A
 18 10
 #0
-
 
 #ROOMS
 #28100
@@ -113,15 +117,16 @@ city unfolds before your eyes.  Northwards,  you see the arch of the
 massive north gate.
 ~
 0 1024 1
-D0
+D 0
 ~
 ~
 0 -1 28124
-D2
+D 2
 ~
 ~
 0 -1 28101
 S
+
 #28101
 The North Road~
 You are standing on the North Road.  To the East,  a wall runs
@@ -130,19 +135,20 @@ of the city.  The North Gate is a short walk northwards and, to the
 south, the road runs further into the city.
 ~
 0 4 1
-D0
+D 0
 ~
 ~
 0 -1 28100
-D2
+D 2
 ~
 ~
 0 -1 28102
-D3
+D 3
 ~
 ~
 0 -1 28121
 S
+
 #28102
 The North Road~
 You are standing on the North Road.  The High Wall is to the east and
@@ -150,19 +156,20 @@ the gateway is a short distance off to the north and the road
 continues south into the heart of the city.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 28101
-D2
+D 2
 ~
 ~
 0 -1 28103
-D3
+D 3
 ~
 ~
 0 -1 28122
 S
+
 #28103
 The North Road~
 You are standing on the North Road.  Eastwards,  the High Wall runs
@@ -172,19 +179,20 @@ the High Quarter gates as the road continues further into the heart
 of the city.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 28102
-D2
+D 2
 ~
 ~
 0 -1 28104
-D3
+D 3
 ~
 ~
 0 -1 28123
 S
+
 #28104
 The Inner Gates~
 You are standing at the Inner Gate.  A gateway into the High Quarter
@@ -193,158 +201,167 @@ out of the chaos of dwellings and shops that make up this huge city.
 Northwards,  the High Wall runs towards the North Gate.
 ~
 0 4 1
-D0
+D 0
 ~
 ~
 0 -1 28103
-D1
+D 1
 ~
 ~
 0 -1 28000
-D2
+D 2
 ~
 ~
 0 -1 28105
 S
+
 #28105
 The North Cross~
 You are standing at an intersection.  Northwards, the North Road
 leads to the North Gate.  West and East directions take you around
 the Palace Moat.
 ~
-0 0|8192 1
-D0
+0 8192 1
+D 0
 ~
 ~
 0 -1 28104
-D1
+D 1
 ~
 ~
 0 -1 28112
-D3
+D 3
 ~
 ~
 0 -1 28106
 S
+
 #28106
 The Palace Square~
 You are standing at the northwest corner of the Palace Square.  The
 road leads either east or south.
 ~
-0 0|8192 1
-D1
+0 8192 1
+D 1
 ~
 ~
 0 -1 28105
-D2
+D 2
 ~
 ~
 0 -1 28107
 S
+
 #28107
 The West Cross~
 You are standing at an intersection.  Westwards,  the road leads
 towards the West Gate.  North and south roads take you around the
 city palace.
 ~
-0 0|8192 1
-D0
+0 8192 1
+D 0
 ~
 ~
 0 -1 28106
-D2
+D 2
 ~
 ~
 0 -1 28108
-D3
+D 3
 ~
 ~
 0 -1 28120
 S
+
 #28108
 The Palace Square~
 You are standing at the South Western corner of the Palace Square.
 The road leads either north or east.
 ~
-0 0|8192 1
-D0
+0 8192 1
+D 0
 ~
 ~
 0 -1 28107
-D1
+D 1
 ~
 ~
 0 -1 28109
 S
+
 #28109
 The South Cross~
 You are standing at an intersection.  Southwards,  the road leads
 towards the South Gate.  East and west directions take you around the
 city palace.
 ~
-0 0|8192 1
-D1
+0 8192 1
+D 1
 ~
 ~
 0 -1 28110
-D2
+D 2
 ~
 ~
 0 -1 28119
-D3
+D 3
 ~
 ~
 0 -1 28108
 S
+
 #28110
 The Palace Square~
 You are standing at the Southeastern corner of the Palace Square.
 The road leads either north or west.
 ~
-0 0|8192 1
-D0
+0 8192 1
+D 0
 ~
 ~
 0 -1 28111
-D3
+D 3
 ~
 ~
 0 -1 28109
 S
+
 #28111
 The East Cross~
 You are standing at an intersection.  The road leads Eastwards
 towards the East Gate or north-south around the city palace.
 ~
-0 0|8192 1
-D0
+0 8192 1
+D 0
 ~
 ~
 0 -1 28112
-D1
+D 1
 ~
 ~
 0 -1 28113
-D2
+D 2
 ~
 ~
 0 -1 28110
 S
+
 #28112
 The Palace Square~
 You are standing at the Northeastern corner of the Palace Square.
 The road leads either south or west.
 ~
-0 0|8192 1
-D2
+0 8192 1
+D 2
 ~
 ~
 0 -1 28111
-D3
+D 3
 ~
 ~
 0 -1 28105
 S
+
 #28113
 The Inner Gates~
 You are standing on the East Road.  North of you is South Lock,  the
@@ -354,23 +371,24 @@ Westwards, you can see the city palace rise out of the chaotic urban
 sprawl. Southwards, you can see the seedy streets of the port quarter.
 ~
 0 4 1
-D0
+D 0
 ~
 ~
 0 -1 28014
-D1
+D 1
 ~
 ~
 0 -1 28114
-D2
+D 2
 ~
 ~
 0 -1 28213
-D3
+D 3
 ~
 ~
 0 -1 28111
 S
+
 #28114
 The East Road~
 You are standing on the East Road.  Eastwards, the High Wall follows
@@ -379,15 +397,16 @@ the High Wall.  Southwards,  the port quarter bustles with activity
 no matter what time of day.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 28115
-D3
+D 3
 ~
 ~
 0 -1 28113
 S
+
 #28115
 The East Road~
 You are standing on the High Road.  The East Gate is a short distance
@@ -396,15 +415,16 @@ North of you is the wall surrounding the High Quarter and south is
 the port quarter, so you'd better watch your step!
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 28116
-D3
+D 3
 ~
 ~
 0 -1 28114
 S
+
 #28116
 The East Road~
 You are standing on the East Road.  Westwards,  the road runs just
@@ -413,15 +433,16 @@ road leads out to the East Gate.  The smell coming from the south can
 only be made by fish.  The port quarter lies south of you.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 28117
-D3
+D 3
 ~
 ~
 0 -1 28115
 S
+
 #28117
 The East Road~
 You are standing on the East Road.  Northwards,  a wall runs west
@@ -429,15 +450,16 @@ from the city walls around the elite and exclusive High Quarter.  The
 road runs west alongside the wall or east towards the East Gate.
 ~
 0 4 1
-D1
+D 1
 ~
 ~
 0 -1 28118
-D3
+D 3
 ~
 ~
 0 -1 28116
 S
+
 #28118
 The East Gate~
 You are standing at the massive East Gate.  Westwards the city rolls
@@ -446,15 +468,16 @@ archway in the mighty city wall leading out into the surrounding
 wilderness.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 700
-D3
+D 3
 ~
 ~
 0 -1 28117
 S
+
 #28119
 The Inner Gates~
 You are on the south road.  Northwards,  you can see the splendor of
@@ -465,15 +488,16 @@ you can see large square rigged ships that ply the great ocean to the
 far east tied up.
 ~
 0 4 1
-D0
+D 0
 ~
 ~
 0 -1 28109
-D2
+D 2
 ~
 ~
 0 -1 28125
 S
+
 #28120
 The Inner Gates~
 You are standing on the West Road.  To the east you can see the
@@ -484,15 +508,16 @@ volcano Mt Supmylo as it makes its way west towards the west city
 gate.
 ~
 0 4 1
-D1
+D 1
 ~
 ~
 0 -1 28107
-D3
+D 3
 ~
 ~
 0 -1 28131
 S
+
 #28121
 Temple of Brutus~
 You are standing in a small temple,  dedicated to the GOD of the MUD.
@@ -501,11 +526,12 @@ off lands,  strange runic figures and the strangest four wheeled
 chariot you have ever seen.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 28101
 S
+
 #28122
 Temple of Jammer~
 You are standing a small shrine dedicated to the GOD Jammer.  Soft
@@ -516,11 +542,12 @@ familiar.  A large word hangs over the doorway leading to the street.
 It reads: "Marshall(tm)".  Its meaning escapes you.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 28102
 S
+
 #28123
 Temple of the Gods~
 This room has a number of alcoves spotted around it.  Inside are
@@ -530,11 +557,12 @@ Geshp),  a cross-eyed rubbish bin (Madboy),  and others belonging
 to Jihad,  Rufus and Sacrifis.
 ~
 0 8 0
-D1
+D 1
 ~
 ~
 0 -1 28103
 S
+
 #28124
 Gateway to the city~
 You are standing inside the city wall that surround the city of
@@ -544,16 +572,17 @@ stands as a rampart holding the wilderness of the surrounds at bay
 from the civility within.
 North you small swamp gas....
 ~
-0 4|8 0
-D0
+0 12 0
+D 0
 ~
 ~
 0 -1 31400
-D2
+D 2
 ~
 ~
 0 -1 28100
 S
+
 #28125
 The South Road~
 The south road runs north and south from here.  To the west you spot
@@ -562,15 +591,16 @@ Southwards,  the road runs alongside the estuary to the east to the
 south gate.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 28119
-D2
+D 2
 ~
 ~
 0 -1 28126
 S
+
 #28126
 The South Road~
 You are standing on Draagdim's south road.  This is the major trade
@@ -580,15 +610,16 @@ city and to the north, you can see the spires of the city palace
 looming out of the urban sprawl.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 28125
-D2
+D 2
 ~
 ~
 0 -1 28127
 S
+
 #28127
 The South Road~
 The South Road runs straight from the south gate to the palace square
@@ -597,15 +628,16 @@ mighty city.  You notice,  to the west,  a small entranceway into the
 massive shantytown that is the Draagdim market.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 28126
-D2
+D 2
 ~
 ~
 0 -1 28128
 S
+
 #28128
 The South Road~
 The South Road runs straight from the south gate to the palace square
@@ -613,15 +645,16 @@ alongside the tidal inlet that is the only entrance by sea into the
 mighty city.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 28127
-D2
+D 2
 ~
 ~
 0 -1 28129
 S
+
 #28129
 The South Road~
 You are standing inside the huge city walls that surround the proud
@@ -632,15 +665,16 @@ Market are so tightly jammed together in the space you cannot find a
 space to get in.
 ~
 0 4 1
-D0
+D 0
 ~
 ~
 0 -1 28128
-D2
+D 2
 ~
 ~
 0 -1 28130
 S
+
 #28130
 The South Gate~
 You are standing within the citywalls.  South,  the gate leads out into a dark
@@ -648,15 +682,16 @@ and foreboding forest. North,  the sights,  sounds and smells of this continent'
 largest city tempt the senses.
 ~
 0 0 1
-D0
+D 0
 ~
 ~
 0 -1 28129
-D2
+D 2
 ~
 ~
 0 -1 29000
 S
+
 #28131
 The West Road~
 To the south,  you notice a small alley leading directly into the
@@ -665,15 +700,16 @@ continues along the foot of Mt Supmylo west towards the West Gate,
 or east to the city palace.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 28120
-D3
+D 3
 ~
 ~
 0 -1 28132
 S
+
 #28132
 The West Road~
 The West Road heads east straight for the heart of the city or
@@ -681,15 +717,16 @@ west towards the the entrance to the city gates, whilst carefully
 skirting the mass of shops that make up the famous Draagdim market.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 28131
-D3
+D 3
 ~
 ~
 0 -1 28133
 S
+
 #28133
 The West Road~
 The West Road runs westwards out the western side of the city and
@@ -698,15 +735,16 @@ of activity any time of day.  East,  the tall spires of the city
 palace loom ominously.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 28132
-D3
+D 3
 ~
 ~
 0 -1 28134
 S
+
 #28134
 The West Road~
 The tall Volcano Mt Supmylo looms north of you as the road runs
@@ -715,15 +753,16 @@ South of you the tents and shops open up to reveal a small road
 leading into their depths.
 ~
 0 0 1
-D1
+D 1
 ~
 ~
 0 -1 28133
-D3
+D 3
 ~
 ~
 0 -1 28135
 S
+
 #28135
 The West Road~
 You are standing just inside the city walls.  The wall runs up the
@@ -733,33 +772,33 @@ famous Draagdim market.  Through the middle of these two extremes,
 the West Road runs into the heart of the mighty city.
 ~
 0 4 1
-D1
+D 1
 ~
 ~
 0 -1 28134
-D3
+D 3
 ~
 ~
 0 -1 28136
 S
+
 #28136
 The West Gate~
 You are standing inside the huge city walls.  You can see the Western
 Trade Road run west out from the city gates into the surrounding
 lands.
 ~
-0 1|8 0
-D1
+0 9 0
+D 1
 ~
 ~
 0 -1 28135
-D3
+D 3
 ~
 ~
 0 -1 28150
 S
 #0
-
 
 #RESETS
 *
@@ -820,11 +859,9 @@ E 1 28105 100 11
 E 1 28100 100 16
 S
 
-
 #SPECIALS
 M  28100 spec_cast_psionicist           the Gate Guard
 M  28101 spec_cast_psionicist           the Elite Guard
 S
-
 
 #$

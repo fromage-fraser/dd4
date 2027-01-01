@@ -1,4 +1,4 @@
-#AREA   Yaegar~  Ghost Town~
+#AREA Yaegar~ Ghost Town~
 55 80 0 100
 
 #AREA_SPECIAL
@@ -23,7 +23,6 @@ be considered impossible. Either way, have fun.
 ~
 
 0 $~
-
 
 #MOBILES
 #8800
@@ -523,7 +522,6 @@ disturbance, they have risen again!
 < vampire~ elite~
 #0
 
-
 #OBJECTS
 #8800
 rod orcus~
@@ -806,7 +804,6 @@ A
 A
 19 10
 #0
-
 
 #ROOMS
 #8800
@@ -2657,7 +2654,6 @@ D2
 0 -1 8898
 S
 #0
-
 
 #RESETS
 *

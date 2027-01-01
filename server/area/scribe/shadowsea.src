@@ -1,0 +1,1739 @@
+$area
+bv 0
+au Owl
+ti Shadowsea
+ls 20
+us 30
+le 10
+ue 100
+
+
+$native AREA_SPECIAL END_NATIVE_AREA_SPECIAL
+exp_mod 115
+ambient ambient/area/shadowsea.mp3
+ambient_vol 30
+reset_msg A tremor passes through the dark water.
+~
+$
+END_NATIVE_AREA_SPECIAL
+
+
+$native MOBILES END_NATIVE_MOBILES
+#27101
+duppy spirit malevolent drowned sailor spirit~
+a duppy~
+{CThe malevolent spirit of a sailor glides through the abyss.{x
+~
+The duppy has the recognisable (if ghostly) form of a human man, but with its
+face twisted into an expression that speaks only of rage and malevolence.
+
+You have heard of the belief that every person possesses two souls--one good,
+and one earthly.  The good soul rises to heaven after death to be judged, while
+the earthly soul remains amongst humanity for a time, dissolving 3 days after
+burial.  If a corpse is NOT buried, however, the earthly soul can escape and
+live on as a duppy such as you see before you now: a malevolent haunting spirit.
+~
+64 1024|32768|524288|1048576|67108864 -800 S
+25 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< ghost~ common~
+#27102
+duppy spirit malevolent drowned woman spirit~
+a duppy~
+{CThe malevolent spirit of a woman glides through the abyss.{x
+~
+The duppy has the recognisable (if ghostly) form of a human woman, but with
+its face twisted into an expression that speaks only of rage and malevolence.
+
+You have heard of the belief that every person possesses two souls--one good,
+and one earthly.  The good soul rises to heaven after death to be judged, while
+the earthly soul remains amongst humanity for a time, dissolving 3 days after
+burial.  If a corpse is NOT buried, however, the earthly soul can escape and
+live on as a duppy such as you see before you now; a malevolent haunting spirit.
+~
+64 1024|32768|524288|1048576|67108864 -900 S
+25 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< ghost~ common~
+#27103
+rolling calf cow huge ghostly figure~
+the rolling calf~
+{RA huge ghostly figure in the form of a cow drags an enormous chain.{x
+~
+You see a huge ghost in the shape of a cow, which sports two enormous fiery
+eyes and has acrid black smoke pouring constantly from its nostrils; a truly
+terrifying apparition.
+
+It drags a gigantic chain behind it.
+~
+32|64 8|32|512|1024|1048576 -550 S
+26 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+>all_greet_prog 5~
+moocow $n
+~
+|
+< rolling_calf~ common~
+#27104
+horse three legged three-legged tripod~
+the three-legged horse~
+{WA three-legged horse gallops about at breakneck speed.{x
+~
+Before you is a malevolent undead spirit that takes the form of a
+three-legged horse. Legends tell of such a horse that had poisonous
+breath and, despite its missing limb, could outrun anything.
+
+It looks terrified, and acts as though it is trying to escape from
+the undersea environment itself.
+~
+64|128|131072 1050152 -600 S
+28 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< three_legged_spirit_horse~ common~
+#27105
+jumbee shadow human~
+a jumbee~
+{gA shadow with a vaguely human outline flits from place to place.{x
+~
+A jumbee is a dark spirit that was once a human, but a human so wretched they
+were denied final judgment.  They are cursed to forever haunt the living,
+sowing fear and suffering amongst them.
+~
+64 2|8|32|1024|32768|524288|67108864 -700 S
+27 0 0 0d0+0 0d0+0
+0 0
+8 8 0
+< ghost~ common~
+#27106
+old higue magical fireball~
+Old Higue~
+{RA magical fireball hurtles through the dark sea.{x
+~
+The fireball is the predatory form of Old Higue, a shape-shifting creature that
+appears in the form of a solitary old woman by day. At night however, she strips
+off her wrinkled skin and puts it in a mortar. She then transforms into a magical
+ball of unquenchable fire, and roams the realm in search of unsuspecting victims,
+whose blood she drains while they sleep.
+~
+32|64 552 -600 S
+30 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< higue_fire_form~ rare~
+#27107
+tokoloshe leering dwarf~
+a tokoloshe~
+{yA leering dwarf-like creature stares at you.{x
+~
+The tokoloshe is a dwarf-like water sprite with a reputation for mischief
+and malevolence.  It enjoys nothing more than sneaking about while invisible and
+biting off the thumbs of sleeping people, which it then strings onto a necklace
+with those of its previous victims.  It regards you with an unwholesome leer.
+~
+64 33320 -650 S
+27 0 0 0d0+0 0d0+0
+64 0
+8 8 1
+< tokoloshe~ common~
+#27108
+mami wata topless woman~
+Mami Wata~
+{GA topless woman wrapped in a giant snake is grooming herself here. {x
+~
+Mami Wata is a beautiful woman, with long dark hair that cascades down her back
+and piercing eyes.  She has a giant snake draped across her bare shoulders, but
+acts as if it isn't there, focusing on combing her hair and studying her
+reflection in a silver mirror she holds in her hand.
+
+She stares at you directly with a complete lack of fear or concern when she
+becomes aware of you studying her, as if daring you to make a first move.
+~
+2|64|4096 1082139324 0 S
+29 0 0 0d0+0 0d0+0
+96 0
+8 8 2
+< water_spirit_avatar~ rare~
+#27109
+tritoness green-skinned woman~
+a Tritoness~
+A {Ggreen-skinned{x woman with webbed hands and feet swims through the deep.
+~
+You recognise this green-skinned, fairly-attractive-if-vaguely-fishy-looking
+woman as a Tritoness, a member of a very distinctive race of undersea-dwelling
+folk. You know that Triton dedicate themselves to protecting magical portals
+from sahuagin, kraken, and other monstrous beings of the sea and so tend towards
+being of lawful and good alignment, but that this also means they're likely to
+be extremely haughty and arrogant.  You hope she's in a forgiving mood.
+~
+64 1614815784 425 S
+26 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+< triton~ common~
+#27110
+triton man blue-skinned~
+a Triton~
+A {Bblue-skinned{x man with webbed hands and feet swims through the deep.
+~
+You recognise this blue-skinned, fairly-handsome-if-vaguely-fishy-looking
+man as a Triton, a member of a very distinctive race of undersea-dwelling
+folk. You know that Triton dedicate themselves to protecting magical portals
+from sahuagin, kraken, and other monstrous beings of the sea and so tend towards
+being of lawful and good alignment, but that this also means they're likely to
+be extremely haughty and arrogant.  You hope he's in a forgiving mood.
+~
+64 1077944872 600 S
+26 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+< triton~ common~
+#27111
+selkie male seal~
+a male seal~
+{yA large male seal swims playfully through the water.{x
+~
+You catch this seal's eye and start, as he regards you with unmistakeably
+human intelligence.  Could this be one of the legendary shapeshifting selkie?
+Seal folk who can shed their skins and transform into humans, walking about
+unrecognised on dry land?
+~
+64 552 -75 S
+29 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>death_prog 100~
+mpecho {YAs the seal dies, he casts off his seal skin and reveals his human form!{x
+    mpmload 27116
+~
+|
+< selkie_seal_form~ common~
+MobWeight 105
+MobLength 180
+#27112
+selkie seal female~
+a female seal~
+{yA female seal swims playfully through the water.{x
+~
+You catch this seal's eye and start, as she regards you with unmistakeably
+human intelligence and curiosity.  Could this be one of the legendary
+shapeshifting selkie? Seal folk who can shed their skins and transform into
+humans, walking about unrecognised on dry land?
+~
+64 552 -100 S
+29 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+>death_prog 100~
+mpecho {YAs the seal dies, she casts off her seal skin and reveals her human form!{x
+    mpmload 27117
+~
+|
+< selkie_seal_form~ common~
+MobWeight 80
+MobLength 160
+#27113
+jonah horned terrifying fiend~
+Jonah~
+{RA terrifying horned fiend rises up through the crushing gloom.{x
+~
+This is the wretched spirit form of Jonah; once a man, but one who long ago lost
+the last vestiges of his humanity.  Now he rules over the fiends of the deep with
+mercurial cruelty.
+
+Roughly man-sized, he has huge, saucer-like eyes, three rows of sharp teeth,
+razor-sharp pointed horns, a long, smooth tail ending in a point.  He travels
+everywhere in a thick miasma of blue smoke that pours ceaselessly from his
+nostrils, mixing with the water around him and distorting his appearance.
+
+He swigs constantly from a dark bottle he carries in his right hand, despite
+his lack of corporeal form.
+~
+2|32|64 8|32|512|1024|1048576|67108864 -1000 S
+30 0 0 0d0+0 0d0+0
+53687091200 0
+8 8 1
+>rand_prog 2~
+mpecho {RJonah takes a swig from a filthy bottle.{x
+~
+|
+< ghost~ elite~
+MobHeight 180
+#27114
+one bubby susan demon woman~
+One Bubby Susan~
+A demon in the form of an old, one-breasted woman drifts through the water.
+~
+This unsettling demon has the form of an old, naked woman with one breast missing.
+She leers at you balefully, her black eyes full of venomous intent.
+~
+64 8|32|512|1024|524288|1048576 -800 S
+25 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+>all_greet_prog 2~
+grin $n
+~
+>rand_prog 1~
+lick
+~
+|
+< demon~ common~
+MobHeight 158
+MobWeight 50
+#27115
+whooping boy ghostly~
+the Whooping Boy~
+{CThe ghostly form of a young boy whoops and hollers.{x
+~
+Resembling a ghostly young boy, the Whooping Boy is particularly mischievous and
+deadly, often found chasing people to their deaths on his three-legged horse, or
+stealing their belongings when they aren't looking.  He throws his head back and
+hollers when he sees you, but there is no joy in his laughter.
+~
+64 8|32|512|1024|1048576|67108864 -425 S
+26 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>all_greet_prog 3~
+say Have you seen my hoss? Heeeeeere Tripod!
+~
+>rand_prog 3~
+say hahaHAHAHhahaAHAHAHAHAAAAA!
+roar
+~
+>all_greet_prog 1~
+cackle $n
+~
+>all_greet_prog 1~
+scream $n
+~
+>all_greet_prog 1~
+squeal $n
+~
+>all_greet_prog 1~
+tongue $n
+~
+>all_greet_prog 1~
+say Oh say, wassat over thar?
+poke $n
+~
+|
+< ghost~ common~
+MobHeight 135
+MobSize 0
+#27116
+selkie human male gloober~
+a male selkie~
+{WA male selkie in his human form is here, incandescent with rage!{x
+~
+This selkie is in his human form, and appears to you as a handsome, muscular
+adult man.  He seems furious with you and is gasping for air!
+~
+2|32|64 8|32|8192|8388608 -75 S
+29 0 0 0d0+0 0d0+0
+0 0
+8 8 1
+>all_greet_prog 100~
+mpecho {YThe male selkie hurls himself at you furiously!{x
+mpkill $n
+~
+|
+< selkie_human_form~ common~
+MobHeight 182
+MobWeight 83
+#27117
+selkie human form female woman gloober~
+a female selkie~
+{WA female selkie in her human form is here, incandescent with rage!{x
+~
+This selkie is in her human form, and appears to you as a beautiful, svelte
+adult woman.  She seems furious with you and is gasping for air!
+~
+2|32|64 8|32|8192|8388608 -100 S
+29 0 0 0d0+0 0d0+0
+0 0
+8 8 2
+>all_greet_prog 100~
+mpecho {YThe female selkie hurls herself at you furiously!{x
+mpkill $n
+~
+|
+< selkie_human_form~ common~
+MobHeight 165
+MobWeight 58
+#0
+END_NATIVE_MOBILES
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#27101
+chain length huge~
+a huge length of chain~
+A huge length of glowing chain is here, radiating evil.~
+~
+5 1|16|4096 1|8192
+0~ 1~ 6~ 4~
+50 0 0
+A
+1 3
+A
+36 -1
+#27102
+mortar sinister~
+a sinister mortar~
+A sinister mortar rests here, radiating evil.~
+~
+15 16 1|16384
+0~ 1~ 6~ 11~
+5 0 0
+A
+9 250
+A
+39 -400
+E
+mortar~
+This mortar is covered in arcane writings you have no hope of deciphering.
+You believe it to be the container that Old Higue uses to store her wrinkled
+skin when she sheds it to assume her predatory form as a bloodsucking
+mystical fireball.  You shudder at the thought.~
+#27103
+pile wrinkled skin~
+a pile of wrinkled skin~
+A pile of wrinkled skin is here.~
+~
+9 16|64|512|2048 1|1024
+0~ 1~ 6~ 11~
+5 0 0
+A
+12 30
+A
+9 250
+A
+14 -10
+A
+24 -5
+A
+36 -1
+E
+pile wrinkled skin~
+This skin belongs to Old Higue, who sheds it nightly to assume her predatory
+form as a bloodsucking magical fireball.  It is repulsive and distasteful on
+every imaginable level.~
+#27104
+necklace severed thumbs~
+a necklace of severed thumbs~
+A hideous necklace made of severed thumbs is here.~
+~
+9 16|512|2048 1|4
+0~ 1~ 6~ 11~
+1 0 0
+A
+19 4
+A
+17 5
+A
+4 -1
+E
+necklace severed thumbs~
+This necklace is a truly hideous creation, consisting of the chewed-off thumbs
+of people roughly strung together on a piece of string.  It radiates evil and
+malevolence.~
+#27105
+silver mirror~
+a silver mirror~
+A silver mirror lies here, covered in detailed etching.~
+~
+3 1 1|16384
+30~ 6~ 6~ chain lightning~
+2 0 0
+A
+4 -1
+A
+9 -10
+A
+24 -10
+E
+detailed etching~
+Truly, the mirror is the work of a master craftsman.
+You have rarely seen one so fine.~
+#27106
+ornate comb~
+an ornate comb~
+An ornate comb lies here.~
+~
+8 64 1|16384
+0~ 1~ 6~ 11~
+1 0 0
+A
+24 -12
+A
+3 3
+E
+ornate comb~
+The comb is a work of incredible craftsmanship, and is decorated with pearls
+and mother-of-pearl.  It hums with magic.~
+#27107
+tiara seaweed~
+a seaweed tiara~
+A tiara fashioned from seaweed lies here.~
+~
+9 64 1|16
+0~ 1~ 6~ 11~
+2 0 0
+A
+4 3
+A
+17 -5
+E
+tiara seaweed~
+This tiara has been expertly fashioned from a very dense, hard kind of seaweed.
+It contains a clear stone set in its centre that pulses and lights up when you
+touch it.~
+E
+clear stone~
+It pulses and lights up a subdued turquoise colour when you touch it.
+Magic is at work here.~
+#27108
+driftwood staff~
+a driftwood staff~
+A fighting staff carved from driftwood is here.~
+~
+5 64 1|8192
+0~ 1~ 6~ 0~
+6 0 0
+A
+24 -10
+A
+37 -1
+E
+driftwood staff~
+The staff is carved from a hard piece of driftwood and has a clear stone set in
+one end of it.  The stone pulses and lights up when you touch it.~
+E
+clear stone~
+The stone is firmly set into one end of the staff and glows with a soft
+turquoise light when you touch it.  Magic is at work here.~
+#27109
+seaweed robe~
+a seaweed robe~
+A long, flowing robe made from seaweed is here.~
+~
+9 0 1|1024
+0~ 1~ 6~ 11~
+3 0 0
+A
+17 -10
+#27110
+wickedly-sharp trident~
+a wickedly-sharp trident~
+A wickedly-sharp three-pronged trident is here.~
+~
+5 1024|16777216 1|8192
+0~ 1~ 6~ 2~
+7 0 0
+A
+19 7
+A
+18 1
+#27111
+scaled mail~
+scaled mail~
+A scaled mail breastplate of aquatic design lies here.~
+~
+9 0 1|8
+0~ 1~ 6~ 11~
+15 0 0
+A
+17 -20
+E
+scaled mail~
+The scales on it look like they might be organic, perhaps belonging to some
+monstrous undersea creature?~
+#27112
+belt shark teeth~
+a belt of shark's teeth~
+A belt made of shark's teeth lies here.~
+~
+9 1024 1|2048
+0~ 1~ 6~ 11~
+4 0 0
+A
+19 3
+A
+37 -1
+#27113
+seal skin sealskin~
+a seal skin~
+The skin of a seal lies here in a pile.~
+~
+9 64|4096 1|8
+0~ 1~ 6~ 11~
+50 0 0
+A
+24 -12
+A
+37 -1
+E
+seal skin sealskin~
+This looks like the complete pelt of a seal, but you see no evidence of cutting
+or flensing on it; it looks as if it were simply shed whole in a single piece.
+Mysterious.~
+#27114
+smoky brew liquid smoke dark~
+a smoky brew~
+A bottle full of dark, liquid smoke is here.~
+~
+10 16|64 1|16384
+30~ combat mind~ inertial barrier~ detect good~
+2 0 0
+#27115
+cruel horns~
+cruel horns~
+The sharp, cruel horns of some large animal are here.~
+~
+9 16|512|16777216 1|16
+0~ 1~ 6~ 11~
+10 0 0
+A
+5 3
+#27116
+bag coins~
+a bag of coins~
+A bag of coins is here.~
+~
+20 0 1|16384
+310~ 38~ 10~ 2~
+5 0 0
+#27117
+tattered filthy dress~
+a tattered, filthy dress~
+A tattered, filthy dress is here, stinking up the joint.~
+~
+9 16|512 1|8
+0~ 1~ 6~ 11~
+1 0 0
+A
+23 -10
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 27101
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27130
+e 27137
+s 27103
+w 27102
+u 27075
+d 27650
+
+$room
+vn 27102
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27128
+e 27101
+s 27104
+w 27132
+u 27073
+d 27649
+
+$room
+vn 27103
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27101
+e 27138
+s 27108
+w 27104
+u 27076
+d 27644
+
+$room
+vn 27104
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27102
+e 27103
+s 27107
+w 27105
+u 27072
+d 27643
+
+$room
+vn 27105
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27132
+e 27104
+s 27106
+w 27136
+u 27071
+d 27642
+
+$room
+vn 27106
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27105
+e 27107
+s 27111
+w 27135
+u 27070
+d 27637
+
+$room
+vn 27107
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27104
+e 27108
+s 27110
+w 27106
+u 27074
+d 27638
+
+$room
+vn 27108
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27103
+e 27140
+s 27109
+w 27107
+u 27077
+d 27639
+
+$room
+vn 27109
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27108
+e 27141
+s 27114
+w 27110
+u 27079
+d 27634
+
+$room
+vn 27110
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27107
+e 27109
+s 27113
+w 27111
+u 27078
+d 27633
+
+$room
+vn 27111
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27106
+e 27110
+s 27112
+w 27134
+u 27069
+d 27632
+
+$room
+vn 27112
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is a little more turbulent
+here than usual, but not a great deal. It is too dark to see much above or
+around you. Far below, you can make out lights, movement and the ruined
+outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27111
+e 27113
+s 27117
+w 27119
+u 27068
+d 27628
+
+$room
+vn 27113
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27110
+e 27114
+s 27116
+w 27112
+u 27080
+d 27629
+
+$room
+vn 27114
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27109
+e 27142
+s 27115
+w 27113
+u 27081
+d 27630
+
+$room
+vn 27115
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27114
+e 27143
+s 27131
+w 27116
+u 27056
+d 27625
+
+$room
+vn 27116
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27113
+e 27115
+s 27129
+w 27117
+u 27057
+d 27624
+
+$room
+vn 27117
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is a little more turbulent
+here than usual, but not a great deal. It is too dark to see much above or
+around you. Far below, you can make out lights, movement and the ruined
+outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27112
+e 27116
+s 27125
+w 27118
+u 27058
+d 27623
+
+$room
+vn 27118
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27119
+e 27117
+s 27124
+w 27120
+u 27066
+d 27622
+
+$room
+vn 27119
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27134
+e 27112
+s 27118
+w 27146
+u 27067
+d 27627
+
+$room
+vn 27120
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27146
+e 27118
+s 27123
+w 27121
+u 27065
+d 27621
+
+$room
+vn 27121
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27147
+e 27120
+s 27122
+w 27144
+u 27064
+d 27621
+
+$room
+vn 27122
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27121
+e 27123
+s 27149
+w 27145
+u 27053
+d 27615
+
+$room
+vn 27123
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27120
+e 27124
+s 27126
+w 27122
+u 27063
+d 27617
+
+$room
+vn 27124
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27118
+e 27125
+s 27127
+w 27123
+u 27060
+d 27617
+
+$room
+vn 27125
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27117
+e 27129
+s 27133
+w 27124
+u 27059
+d 27619
+
+$room
+vn 27126
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27123
+e 27127
+s 27148
+w 27149
+u 27062
+d 27611
+
+$room
+vn 27127
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27124
+e 27133
+s 27139
+w 27126
+u 27061
+d 27613
+
+$room
+vn 27128
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27129
+e 27130
+s 27102
+w 27130
+u 27073
+d 27649
+
+$room
+vn 27129
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27116
+e 27131
+s 27128
+w 27125
+u 27057
+d 27620
+
+$room
+vn 27130
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27131
+e 27128
+s 27101
+w 27128
+u 27075
+d 27650
+
+$room
+vn 27131
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27115
+e 27145
+s 27130
+w 27129
+u 27056
+d 27620
+
+$room
+vn 27132
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27133
+e 27102
+s 27105
+w 27137
+u 27071
+d 27648
+
+$room
+vn 27133
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27125
+e 27149
+s 27132
+w 27127
+u 27059
+d 27614
+
+$room
+vn 27134
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27135
+e 27111
+s 27119
+w 27141
+u 27069
+d 27631
+
+$room
+vn 27135
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27136
+e 27106
+s 27134
+w 27140
+u 27070
+d 27636
+
+$room
+vn 27136
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27139
+e 27105
+s 27135
+w 27138
+u 27071
+d 27641
+
+$room
+vn 27137
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27143
+e 27132
+s 27138
+w 27101
+u 27075
+d 27652
+
+$room
+vn 27138
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27137
+e 27136
+s 27140
+w 27103
+u 27076
+d 27646
+
+$room
+vn 27139
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27127
+e 27148
+s 27136
+w 27148
+u 27061
+d 27609
+
+$room
+vn 27140
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27138
+e 27135
+s 27141
+w 27108
+u 27077
+d 27640
+
+$room
+vn 27141
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27140
+e 27134
+s 27142
+w 27109
+u 27079
+d 27635
+
+$room
+vn 27142
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27141
+e 27147
+s 27143
+w 27114
+u 27081
+d 27630
+
+$room
+vn 27143
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27142
+e 27144
+s 27137
+w 27115
+u 27056
+d 27625
+
+$room
+vn 27144
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27145
+e 27121
+s 27145
+w 27143
+u 27064
+d 27621
+
+$room
+vn 27145
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27144
+e 27122
+s 27144
+w 27131
+u 27053
+d 27616
+
+$room
+vn 27146
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27148
+e 27119
+s 27120
+w 27147
+u 27065
+d 27626
+
+$room
+vn 27147
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27149
+e 27146
+s 27121
+w 27142
+u 27064
+d 27626
+
+$room
+vn 27148
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27126
+e 27139
+s 27146
+w 27139
+u 27062
+d 27608
+
+$room
+vn 27149
+nm {BThe Eerie Deep{x
+de
+{bThe water pressure at this depth is overwhelming, and the entire
+environment feels unnatural and oppressive.  It is too dark to see much
+above or around you. Far below, you can make out lights, movement and the
+ruined outlines of a vast undersea city, but with bizarrely overlapping
+imagery, as if you are seeing multiple locations in the city
+simultaneously.  Foul magiks are at play.
+
+You can move in any direction.{x
+~
+rf 8193
+st 8
+n 27122
+e 27126
+s 27147
+w 27133
+u 27062
+d 27612
+
+
+$native RESETS END_NATIVE_RESETS
+*
+M 1 27101 3 27101			a male duppy
+*
+M 1 27101 3 27135			a male duppy
+*
+M 1 27101 3 27119			a male duppy
+*
+M 1 27102 3 27114			a female duppy
+*
+M 1 27102 3 27123			a female duppy
+*
+M 1 27102 3 27139			a female duppy
+*
+M 1 27103 1 27113			the rolling calf
+E 1 27101 100 16
+*
+M 1 27104 1 27118			the three-legged horse
+*
+M 1 27105 4 27107			a jumbee
+*
+M 1 27105 4 27116			a jumbee
+*
+M 1 27105 4 27132			a jumbee
+*
+M 1 27105 4 27121			a jumbee
+*
+M 1 27106 1 27141			Old Higue
+G 1 27102 100
+P 1 27103 100 27102     wrinkled skin to mortar
+*
+M 1 27107 3 27149			a tokoloshe
+*
+M 1 27107 3 27111			a tokoloshe
+*
+M 1 27107 3 27140			a tokoloshe
+E 1 27104 100 3
+*
+M 1 27108 1 27142			Mami Wata
+E 1 27105 100 17
+G 1 27106 100
+*
+M 1 27109 1 27104			a Tritoness
+E 1 27107 100 6
+E 1 27108 100 16
+E 1 27109 100 12
+*
+M 1 27110 1 27133			a Triton
+E 1 27111 100 5
+E 1 27110 100 16
+E 1 27112 100 13
+*
+M 1 27112 2 27126			a female selkie
+E 1 27113 100 5
+*
+M 1 27112 2 27105			a female selkie
+E 1 27113 100 5
+*
+M 1 27111 1 27109			a male selkie
+E 1 27113 100 5
+*
+M 1 27113 1 27144			Jonah
+E 1 27114 100 17
+E 1 27115 100 6
+*
+M 1 27114 1 27129			One Bubby Susan
+E 1 27117 100 5
+*
+M 1 27115 1 27108			the Whooping Boy
+G 1 27116 100
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M  27101 spec_cast_undead			a duppy
+M  27102 spec_cast_undead			a duppy
+M  27105 spec_cast_undead			a jumbee
+M  27107 spec_cast_mage			    a tokoloshe
+M  27108 spec_cast_priestess		Mami Wata
+M  27111 spec_fido			        a selkie
+M  27113 spec_breath_acid			Jonah
+M  27115 spec_thief			        the Whooping Boy
+M  27116 spec_warrior			a selkie in his human form
+M  27117 spec_warrior			a selkie in her human form
+S
+END_NATIVE_SPECIALS
+

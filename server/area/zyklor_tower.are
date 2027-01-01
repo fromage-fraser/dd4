@@ -1,4 +1,4 @@
-#AREA    Brutus~  Zyklor's Tower~
+#AREA Brutus~ Zyklor's Tower~
 60 100 0 100
 
 #AREA_SPECIAL
@@ -56,7 +56,6 @@ Matt
 ~
 
 0 $~
-
 
 #MOBILES
 #14500
@@ -1180,7 +1179,6 @@ Lying..."
 < riddle_imp~ common~
 
 #0
-
 
 #OBJECTS
 #14500
@@ -2544,7 +2542,6 @@ A massive bone club lies here.~
 0~ 30~ 40~ 7~
 25 0 0
 #0
-
 
 #ROOMS
 #14500
@@ -7757,7 +7754,6 @@ D5
 S
 #0
 
-
 #RESETS
 D 1 14586 0 1      ; Close the wall from the secret room
 D 1 14644 1 1      ; Close the laboratory door
@@ -8174,7 +8170,6 @@ O 1 14539 100 14751                     an arm to Limestone Cavern
 O 1 14538 100 14755                     a human torso to 4-way junction
 S
 
-
 #SPECIALS
 M 14537 none
 M  14503 spec_cast_mage                         the hobbit
@@ -8194,6 +8189,5 @@ M  14557 spec_poison_tail                            a giant scorpion
 M  14562 spec_cast_archmage                     Zyklor
 M  14564 spec_warrior                           Arms-master
 S
-
 
 #$

@@ -14,7 +14,8 @@ class AreaError(ValueError):
 
 
 class Reader:
-    def __init__(self, text):
+    def __init__(self, text, *, keep_newlines=False):
+        self.keep_newlines = keep_newlines
         self.text = text
         self.pos = 0
 
@@ -44,7 +45,7 @@ class Reader:
             raise AreaError("Unterminated area string")
         value = self.text[self.pos:end]
         self.pos = end + 1
-        return value.rstrip("\r\n")
+        return value if self.keep_newlines else value.rstrip("\r\n")
 
     def line(self):
         self.skip()
@@ -176,8 +177,8 @@ def rooms(reader):
         result.append(row)
 
 
-def read_sections(text):
-    reader = Reader(text)
+def read_sections(text, *, keep_newlines=False):
+    reader = Reader(text, keep_newlines=keep_newlines)
     sections = []
     while True:
         token = reader.word()
@@ -249,7 +250,7 @@ def field(name, value):
     value = str(value)
     if "\n" in value or "\r" in value or "~" in value:
         raise AreaError("This field needs native syntax")
-    return name + " " + value + "\n"
+    return name + (" " + value if value else "") + "\n"
 
 
 def text_field(name, value):
@@ -279,7 +280,7 @@ def friendly(section):
                     or row["format"] != "S" or row["other"]):
                 raise AreaError("Mobile contains native legacy fields")
             names = row["text"]
-            output.append("$mob\n" + field("vn", row["vnum"]))
+            output.append("\n$mob\n" + field("vn", row["vnum"]))
             output.extend(field(k, v) for k, v in zip(["nm", "sh", "lo"], names[:3]))
             output.append(text_field("de", names[3]))
             output.extend(field(k, v) for k, v in zip(["act", "aff", "al"], row["flags"]))
@@ -297,19 +298,22 @@ def friendly(section):
                 output.append(text_field("mp " + kind + " " + argument, program))
     elif section.name == "OBJECTS":
         for row in section.data:
-            if row["text"][3] or row["tail"][1] or row["other"]:
+            if row["text"][3] or row["other"]:
                 raise AreaError("Object contains native legacy fields")
-            output.append("$obj\n" + field("vn", row["vnum"]))
+            output.append("\n$obj\n" + field("vn", row["vnum"]))
             output.extend(field(k, v) for k, v in zip(["nm", "sh", "lo"], row["text"][:3]))
             output.extend([field("ty", row["type"]), field("ex", row["extra"]), field("we", row["wear"]),
                            field("wg", row["tail"][0]), field("osl", row["tail"][2])])
+            if row["tail"][1]:
+                output.append(field("cost", row["tail"][1]))
             if row["ego"] is not None:
                 output.append(field("eg", row["ego"]))
             if row["trap"]:
                 trigger, damage, charges = row["trap"]
                 output.extend([field("trt", trigger), field("trd", damage + 1), field("trc", charges)])
             for i, value in enumerate(row["values"]):
-                output.append(field("v" + str(i), value))
+                if value:
+                    output.append(field("v" + str(i), value))
             for key, description in row["extra_descriptions"]:
                 output.append(text_field("ed " + key, description))
             for location, modifier in row["applies"]:
@@ -320,23 +324,31 @@ def friendly(section):
                 output.append(field("mt", row["material"]))
     elif section.name == "ROOMS":
         for row in section.data:
-            if row["numbers"][0] or row["other"]:
+            if row["other"]:
                 raise AreaError("Room contains native legacy fields")
-            output.extend(["$room\n", field("vn", row["vnum"]), field("nm", row["text"][0]),
+            output.extend(["\n$room\n", field("vn", row["vnum"]), field("nm", row["text"][0]),
                            text_field("de", row["text"][1]), field("rf", row["numbers"][1]),
                            field("st", row["numbers"][2])])
+            if row["numbers"][0]:
+                output.append(field("an", row["numbers"][0]))
             for direction, description, keyword, locks, key, destination in row["exits"]:
                 if direction < 0 or direction > 5:
                     raise AreaError("Exit direction needs native syntax")
                 name = "neswud"[direction]
-                output.extend([field(name, destination), text_field(name + "de", description),
-                               field(name + "nm", keyword), field(name + "lo", locks),
-                               field(name + "ke", key)])
+                output.append(field(name, destination))
+                if description:
+                    output.append(text_field(name + "de", description))
+                if keyword:
+                    output.append(field(name + "nm", keyword))
+                if locks:
+                    output.append(field(name + "lo", locks))
+                if key != -1:
+                    output.append(field(name + "ke", key))
             for keyword, description in row["extra_descriptions"]:
                 output.append(text_field("ed " + keyword, description))
     else:
         raise AreaError("This section uses native source syntax")
-    return "\n".join(output)
+    return "".join(output).lstrip("\n")
 
 
 def native(section):
@@ -361,6 +373,8 @@ def compile_source(source, compiler, folder):
 def convert(text, compiler):
     try:
         sections = read_sections(text)
+        # DD4 keeps the newlines immediately before a string's tilde.
+        original = read_sections(text, keep_newlines=True)
     except AreaError:
         return retain_file(text, compiler)
     areas = [s for s in sections if s.name == "AREA"]
@@ -372,23 +386,24 @@ def convert(text, compiler):
     chunks, retained = [header], []
     with tempfile.TemporaryDirectory(prefix="dd4-are2src-") as directory:
         folder = Path(directory)
-        for section in sections:
+        for section, record in zip(sections, original):
             if section.name == "AREA":
                 continue
             try:
                 candidate = friendly(section)
-                checked = read_sections(compile_source(header + "\n" + candidate, compiler, folder))
+                checked = read_sections(compile_source(header + "\n" + candidate, compiler, folder),
+                                        keep_newlines=True)
                 generated = [s for s in checked if s.name == section.name]
-                if len(generated) != 1 or generated[0].data != section.data:
+                if len(generated) != 1 or generated[0].data != record.data:
                     raise AreaError("Scribe would change native data")
                 chunks.append(candidate)
             except AreaError:
                 chunks.append(native(section))
                 retained.append(section.name)
         result = "\n\n".join(chunks) + "\n"
-        rebuilt = read_sections(compile_source(result, compiler, folder))
+        rebuilt = read_sections(compile_source(result, compiler, folder), keep_newlines=True)
         # Section order may change; order inside a native reset table stays exact.
-        expected = sorted((s.name, repr(s.data)) for s in sections)
+        expected = sorted((s.name, repr(s.data)) for s in original)
         actual = sorted((s.name, repr(s.data)) for s in rebuilt)
         if expected != actual:
             raise AreaError("Round-trip comparison failed; destination was not written")
@@ -407,14 +422,26 @@ def retain_file(text, compiler):
     return result, ["FILE (legacy data retained verbatim)"]
 
 
+def source_path(area):
+    """Mirror the area directory, including archived areas, under scribe."""
+    if area.suffix.lower() != ".are":
+        raise AreaError("Expected an .are file")
+    folder = area.parent
+    if folder.name.lower() == "inactive":
+        return folder.parent / "scribe" / "inactive" / area.with_suffix(".src").name
+    return folder / "scribe" / area.with_suffix(".src").name
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("area", type=Path)
-    parser.add_argument("source", type=Path)
+    parser.add_argument("source", type=Path, nargs="?", help="default: scribe/<area>.src")
     parser.add_argument("--scribe", type=Path, default=Path(__file__).with_name("scribe.pl"))
     parser.add_argument("--force", action="store_true", help="replace an existing destination")
     args = parser.parse_args()
     try:
+        if args.source is None:
+            args.source = source_path(args.area)
         if args.area.resolve() == args.source.resolve() or args.source.resolve() == args.scribe.resolve():
             raise AreaError("Choose a separate destination")
         if args.source.exists() and not args.force:

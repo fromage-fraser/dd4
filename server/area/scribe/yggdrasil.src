@@ -1,0 +1,918 @@
+$area
+bv 0
+au Glop
+ti Yggdrasil
+ls 15
+us 35
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#9900
+hollyphant~
+a Hollyphant~
+A Hollyphant is delivering a message here.
+~
+It looks like a large, winged, furry elephant.  It emits an
+aura of goodness.
+~
+64 8 1000 S
+16 4 -100 6d50+25 3d8+11
+0 35000
+8 8 0
+< hollyphant~ common~
+MobHeight 150
+MobWeight 500
+MobLength 240
+MobSize 2
+#9901
+planetar~
+a planetar~
+A planetar is here watching out for his master's interest.
+~
+Humanoid in appearance, the planetar has wings and is
+hairless.  He is on a mission from his deity.
+~
+2|64 4|8|128 900 S
+30 -10 -200 10d20+500 4d10+5
+0 180000
+8 8 1
+< planetar~ rare~
+#9902
+shedu~
+a Shedu~
+A Shedu is here fighting evil.
+~
+The Shedu has a human head, short feathered wings and a
+stocky, mule-like body.  It looks for evil wherever it may
+be and will hunt it down until death is the result.
+~
+64 32|8388608 850 S
+25 -5 -180 2d10+470 6d7+6
+0 110000
+8 8 0
+< lesser_shedu~ common~
+#9903
+dretch demon~
+a dretch~
+A dretch is here slobbering on you.
+~
+A pathetic, slobbering thing.  The dretch is constantly
+picked on by its more powerful, demon brothers.
+~
+4|64|128 8|32 -800 S
+10 10 0 2d10+140 2d15+5
+0 10000
+8 8 1
+< dretch~ common~
+#9904
+chasme fly demon~
+a chasme~
+A chasme is flying around here.
+~
+The chasme or fly demon is half-human and half-fly.  They
+don't like anyone, not even other demons.
+~
+4|64 8|32 -900 S
+20 0 -120 4d10+310 3d10+7
+0 70000
+8 8 1
+< chasme~ common~
+#9905
+babau ebony~
+a babau~
+A babau is standing here looking for food.
+~
+The babau or one-horned horror is a demon of considerable
+fright.  He resembles a skeleton covered in black leathery
+skin.  He is constantly searching for flesh to eat.
+~
+64 128 -1000 S
+15 5 -140 2d25+225 5d7+0
+0 48000
+8 8 1
+< babau~ common~
+#9906
+yagnodemon demon yagnoloth~
+a yagnodemon~
+A yagnodemon is here flexing his giant-sized arm.
+~
+The yagnodemon has one man-sized and one giant-sized arm.
+With the giant-sized arm it can wield huge weapons.  He is
+not in a good mood right now.
+~
+4|64 8|16|32 -950 S
+25 -5 -140 4d25+400 4d6+12
+0 120000
+8 8 1
+< yagnoloth~ common~
+#9907
+kostchtchie demon kost~
+Kostchtchie~
+Kostchtchie is here resting on his journey of evil.
+~
+Kostchtchie, a powerful demon lord, is here.  Obviously
+derived from giant stock, he is very powerful.  And he does
+not like to be interrupted.
+~
+2|32|64 8|32|128 -1000 S
+40 -20 -280 4d50+700 4d10+15
+0 250000
+5 5 1
+< kostchtchie_avatar~ boss~
+#9908
+nabassu demon~
+a nabassu~
+A nabassu is here looking to upgrade his status.
+~
+A tall, thin demon, the nabassu are very bat-like in
+appearance.  He seems to have an intense interest in you.
+~
+4|64 8 -950 S
+15 5 -90 2d10+240 6d5+2
+0 40000
+8 8 1
+< nabassu~ common~
+#9909
+dragon cloud~
+a cloud dragon~
+A cloud dragon is here wanting to be left alone.
+~
+This dragon is as large as a red dragon, but does not like
+to get involved in the struggle between good and evil.  It
+wants to be left alone.
+~
+2|64 8|32|128 0 S
+35 -15 -230 2d30+650 10d3+12
+0 200000
+8 8 0
+< cloud_dragon~ common~
+#9910
+solar~
+a solar~
+A solar is here contemplating the fight against evil.
+~
+A beautiful being, the solar is totally dedicated to the
+continuation of the good beings.
+~
+2|64 4|8|32|128 1000 S
+35 -15 -220 2d40+650 10d4+10
+0 200000
+8 8 1
+< solar~ elite~
+#9911
+wemic~
+a wemic~
+A wemic is hunting here.
+~
+With a human upper torso and the four-legged lower body
+of a lion, the wemic is a creature not to be taken lightly.
+~
+4|64 32 100 S
+10 10 -40 2d10+180 3d6+4
+0 15000
+8 8 1
+< wemic~ common~
+#9912
+frost giant~
+a frost giant~
+A frost giant is here looking for treasure.
+~
+Large members of the giant family, the frost giants are
+ravenous collectors of treasure.  They don't like to share
+this treasure with anyone.
+~
+2|32|64 8|32 -300 S
+25 -5 -140 4d40+400 3d12+5
+0 110000
+8 8 1
+< frost_giant~ common~
+#9913
+gorgimera~
+a gorgimera~
+A gorgimera is here flexing its wings.
+~
+This winged monster has the heads of a lion, a red dragon
+and a gorgon, with lion forequarters, gorgon hindquarters
+and a scaled dragon body.  It is waiting to rip the head
+off its latest victim to add to its collection.  Watch out
+for its breath attacks.
+~
+2|32|64 8 -750 S
+20 0 -100 2d25+330 4d5+10
+0 90000
+8 8 0
+< gorgimera~ common~
+#9914
+ratatosk~
+Ratatosk~
+Ratatosk is here delivering the Gods' messages.
+~
+You see a giant squirrel carrying greetings and tidings from
+the various deities residing in these realms.  He does not
+want to be delayed in his task.
+~
+4|64 4|8|32|128 200 S
+35 -15 -230 2d50+600 10d7+1
+0 250000
+8 8 1
+< giant_squirrel~ rare~
+#0
+END_NATIVE_MOBILES
+
+
+$obj
+vn 9900
+nm polearm body wrecker
+sh a body-wrecker
+lo A body-wrecker polearm lies here.
+ty 5
+ex 134217728
+we 8193
+wg 27
+osl 5
+cost 30000
+v0 0
+v1 4
+v2 6
+v3 11
+
+$obj
+vn 9901
+nm hammer iron
+sh a huge hammer of cold iron
+lo A hammer of iron with silver and nickel detail lies here.
+ty 5
+ex 4294967824
+we 8193
+wg 25
+osl 5
+cost 100000
+v0 0
+v1 3
+v2 10
+v3 7
+
+$obj
+vn 9902
+nm bastard sword
+sh a holy bastard sword
+lo A beautiful sword lies on the ground here.
+ty 5
+ex 1089
+we 8193
+wg 19
+osl 5
+cost 76000
+v0 0
+v1 4
+v2 5
+v3 3
+ap 13 25
+ap 24 2
+
+$obj
+vn 9903
+nm looking glass
+sh a looking glass
+lo A looking glass lies here.
+ty 4
+ex 64
+we 16385
+wg 2
+osl 5
+cost 4000
+v0 10
+v1 10
+v2 10
+v3 detect invis
+
+$obj
+vn 9904
+nm cloudy staff
+sh a cloudy glass staff
+lo A staff made of cloudy glass lies here.
+ty 4
+ex 32
+we 16385
+wg 4
+osl 5
+cost 5000
+v0 10
+v1 8
+v2 4
+v3 sleep
+
+$obj
+vn 9905
+nm crystal sleeves
+sh a set of sleeves of crystal
+lo Some sleeves made of crystal lie here.
+ty 9
+ex 32
+we 257
+wg 10
+osl 5
+cost 50000
+v0 20
+v1 0
+v2 0
+v3 0
+ap 19 2
+
+$obj
+vn 9906
+nm sparkling green potion
+sh a sparkling green potion
+lo A green potion is lying here sparkling.
+ty 10
+ex 65
+we 1
+wg 1
+osl 5
+cost 5000
+v0 10
+v1 detect evil
+v2 detect invis
+v3 detect magic
+
+$obj
+vn 9907
+nm paper triangle
+sh a paper triangle
+lo A piece of paper in the shape of a triangle is here.
+ty 2
+ex 32
+we 1
+wg 1
+osl 1
+cost 3500
+v0 50
+v1 armor
+v2 bless
+
+$obj
+vn 9908
+nm hollyphant tusk
+sh a hollyphant tusk
+lo A tusk of a hollyphant lies here.
+ty 3
+ex 1025
+we 16385
+wg 1
+osl 1
+cost 1000
+v0 10
+v1 15
+v2 10
+v3 dispel evil
+
+$obj
+vn 9909
+nm girth cast iron
+sh a cast iron girth
+lo A cast iron girth lies here.
+ty 9
+ex 2
+we 2049
+wg 10
+osl 5
+cost 4000
+v0 45
+v1 0
+v2 0
+v3 0
+ap 3 -4
+
+
+$room
+vn 9900
+nm The Entrance to Yggdrasil
+de
+This is the entrance to Yggdrasil, the World Ash.  Through
+this tree are conduits to many other planes of existence.  The way back
+to the forest is to the west.
+~
+rf 0
+st 3
+an 99
+w 18041
+wde
+You see the way back to the forest.
+~
+wke 0
+u 9901
+ude
+You see the trunk rising up into the sky.
+~
+d 9907
+dde
+You see the trunk descending down into the depths of the
+earth.
+~
+
+$room
+vn 9901
+nm The Trunk of Yggdrasil
+de
+You are traveling in Yggdrasil, the World Ash.  Who knows
+what other travelers you may encounter?
+~
+rf 0
+st 3
+an 99
+u 9902
+ude
+The trunk continues to go up here.
+~
+d 9900
+dde
+The entrance to the tree is below.
+~
+
+$room
+vn 9902
+nm The Lower Trunk of Yggdrasil
+de
+You are in the lower reaches of Yggdrasil.  The treetop
+cannot be seen.  Lesser astral travelers can be seen moving
+about.
+~
+rf 0
+st 3
+an 99
+n 9903
+nde
+A limb branches off in this direction.
+~
+e 9906
+ede
+A limb branches off in this direction.
+~
+s 9911
+sde
+A limb branches off in this direction.
+~
+w 9905
+wde
+A limb branches off in this direction.
+~
+u 9917
+ude
+The trunk continues up the tree.
+~
+d 9901
+dde
+The way down the tree is this way.
+~
+
+$room
+vn 9903
+nm A Lower Branch of Yggdrasil
+de
+You are on a limb on the lower level of Yggdrasil.
+~
+rf 0
+st 3
+an 99
+s 9902
+sde
+The main trunk is in this direction.
+~
+
+$room
+vn 9904
+nm The Crest of Yggdrasil
+de
+You are on the top of the World Ash.  You can see in the
+distance many realms and dimensions.  This is definitely a
+crossroads to the gods.
+~
+rf 0
+st 3
+an 99
+d 9918
+dde
+The way down the trunk of Yggdrasil lies this way.
+~
+
+$room
+vn 9905
+nm A Lower Branch of Yggdrasil
+de
+You are on a limb on the lower level of Yggdrasil.
+~
+rf 0
+st 3
+an 99
+e 9902
+ede
+The main trunk is in this direction.
+~
+
+$room
+vn 9906
+nm A Lower Branch of Yggdrasil
+de
+You are on a limb on the lower level of Yggdrasil.
+~
+rf 0
+st 3
+an 99
+w 9902
+wde
+The main trunk is in this direction.
+~
+
+$room
+vn 9907
+nm The Roots of Yggdrasil
+de
+You are under the ground among the roots of Yggdrasil.  You
+sense a greater preponderance of evil in this area.  Your
+fellow travelers also tend to be of the evil persuasion.
+~
+rf 0
+st 3
+an 99
+n 9923
+nde
+The roots lead off in this direction.
+~
+e 9909
+ede
+The roots lead off in this direction.
+~
+s 9908
+sde
+The roots lead off in this direction.
+~
+w 9910
+wde
+The roots lead off in this direction.
+~
+u 9900
+ude
+The entrance to the tree is in this direction.
+~
+d 9912
+dde
+The deepest part of the tree is down here.
+~
+
+$room
+vn 9908
+nm The Roots of Yggdrasil
+de
+You are in the roots of the great tree.  Many odd creatures
+can be seen and felt wandering in the area.
+~
+rf 0
+st 3
+an 99
+n 9907
+nde
+The roots continue in this direction.
+~
+
+$room
+vn 9909
+nm The Roots of Yggdrasil
+de
+You are in the roots of the great tree.  Many odd creatures
+can be seen and felt wandering in the area.
+~
+rf 0
+st 3
+an 99
+w 9907
+wde
+The roots continue in this direction.
+~
+
+$room
+vn 9910
+nm The Roots of Yggdrasil
+de
+You are in the roots of the great tree.  Many odd creatures
+can be seen and felt wandering in the area.
+~
+rf 0
+st 3
+an 99
+e 9907
+ede
+The roots continue in this direction.
+~
+
+$room
+vn 9911
+nm A Lower Branch of Yggdrasil
+de
+You are on a limb on the lower level of Yggdrasil.
+~
+rf 0
+st 3
+an 99
+n 9902
+nde
+The main trunk is in this direction.
+~
+
+$room
+vn 9912
+nm The Deepest Roots of Yggdrasil
+de
+You are at the tree's deepest point.  Looking down from here
+you can almost see the foul and evil realms of the followers
+of evil.  You can faintly hear the screams of their tortured
+victims.
+~
+rf 0
+st 3
+an 99
+u 9907
+ude
+You see the roots of the tree continue in this direction.
+~
+
+$room
+vn 9913
+nm A Middle Branch of Yggdrasil
+de
+You are on a limb on the middle level of Yggdrasil.
+~
+rf 0
+st 3
+an 99
+e 9917
+ede
+The main trunk is in this direction.
+~
+
+$room
+vn 9914
+nm A Middle Branch of Yggdrasil
+de
+You are on a limb on the middle level of Yggdrasil.
+~
+rf 0
+st 3
+an 99
+s 9917
+sde
+The main trunk is in this direction.
+~
+
+$room
+vn 9915
+nm A Middle Branch of Yggdrasil
+de
+You are on a limb on the middle level of Yggdrasil.
+~
+rf 0
+st 3
+an 99
+w 9917
+wde
+The main trunk is in this direction.
+~
+
+$room
+vn 9916
+nm A Middle Branch of Yggdrasil
+de
+You are on a limb on the middle level of Yggdrasil.
+~
+rf 0
+st 3
+an 99
+n 9917
+nde
+The main trunk is in this direction.
+~
+
+$room
+vn 9917
+nm The Middle Trunk of Yggdrasil
+de
+You are in the middle parts of Yggdrasil.  The treetop
+still cannot be seen.  Many travelers are passing you in
+fulfillment of their quests.
+~
+rf 0
+st 3
+an 99
+n 9914
+nde
+A limb branches off in this direction.
+~
+e 9915
+ede
+A limb branches off in this direction.
+~
+s 9916
+sde
+A limb branches off in this direction.
+~
+w 9913
+wde
+A limb branches off in this direction.
+~
+u 9918
+ude
+The trunk continues towards the heavens.
+~
+d 9902
+dde
+The way down the tree is this way.
+~
+
+$room
+vn 9918
+nm The Upper Trunk of Yggdrasil
+de
+You are in the topmost section of Yggdrasil.  The treetop
+is just above you.  Great power can be sensed in this area.
+There is also goodness here.
+~
+rf 0
+st 3
+an 99
+n 9921
+nde
+A limb branches off in this direction.
+~
+e 9922
+ede
+A limb branches off in this direction.
+~
+s 9919
+sde
+A limb branches off in this direction.
+~
+w 9920
+wde
+A limb branches off in this direction.
+~
+u 9904
+ude
+The top of the tree can be seen here.
+~
+d 9917
+dde
+The way down the tree is this way.
+~
+
+$room
+vn 9919
+nm An Upper Branch of Yggdrasil
+de
+You are on a limb on the upper level of Yggdrasil.
+~
+rf 0
+st 3
+an 99
+n 9918
+nde
+The main trunk is in this direction.
+~
+
+$room
+vn 9920
+nm An Upper Branch of Yggdrasil
+de
+You are on a limb on the upper level of Yggdrasil.
+~
+rf 0
+st 3
+an 99
+e 9918
+ede
+The main trunk is in this direction.
+~
+
+$room
+vn 9921
+nm An Upper Branch of Yggdrasil
+de
+You are on a limb on the upper level of Yggdrasil.
+~
+rf 0
+st 3
+an 99
+s 9918
+sde
+The main trunk is in this direction.
+~
+
+$room
+vn 9922
+nm An Upper Branch of Yggdrasil
+de
+You are on a limb on the upper level of Yggdrasil.
+~
+rf 0
+st 3
+an 99
+w 9918
+wde
+The main trunk is in this direction.
+~
+
+$room
+vn 9923
+nm The Roots of Yggdrasil
+de
+You are in the roots of the great tree.  Many odd creatures
+can be seen and felt wandering in the area.
+~
+rf 0
+st 3
+an 99
+s 9907
+sde
+The roots continue in this direction.
+~
+
+
+$native RESETS END_NATIVE_RESETS
+M 0 9900 6 9914
+G 1 9908 80
+M 0 9900 6 9914
+G 1 9908 80
+*
+M 0 9901 1 9922
+E 1 9902 99 16
+*
+M 0 9902 6 9920
+G 1 9904 99
+M 0 9902 6 9913
+*
+M 0 9903 10 9907
+M 0 9903 10 9907
+*
+M 0 9904 8 9906
+M 0 9904 8 9906
+*
+M 0 9905 10 9903
+M 0 9905 10 9903
+*
+M 0 9906 4 9923
+E 1 9900 99 16
+M 0 9906 4 9923
+E 1 9900 99 16
+*
+M 0 9907 1 9908
+E 1 9901 30 16
+*
+M 0 9908 8 9911
+G 1 9906 99
+M 0 9908 8 9911
+*
+M 0 9909 1 9915
+*
+M 0 9910 1 9921
+G 1 9905 80
+*
+M 0 9911 10 9901
+G 1 9903 99
+M 0 9911 10 9917
+*
+M 0 9912 4 9910
+G 1 9909 99
+M 0 9912 4 9910
+M 0 9912 4 9916
+G 1 9907 99
+M 0 9912 4 9916
+*
+M 0 9913 2 9912
+*
+M 0 9914 1 9918
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M 9900 spec_cast_cleric
+N 9900 2 spec_holy_trumpet
+P 9900 70 30 0
+M 9901 spec_cast_mage
+M 9903 spec_demon
+M 9904 spec_demon
+N 9904 2 spec_lulling_drone
+P 9904 70 30 0
+M 9905 spec_demon
+M 9906 spec_demon
+M 9907 spec_demon
+M 9908 spec_demon
+M 9909 spec_breath_frost_anatomical
+M 9910 spec_cast_cleric
+M 9911 spec_thief
+M 9913 spec_breath_fire_anatomical
+N 9913 2 spec_paralysing_gas
+P 9913 50 50 0
+S
+END_NATIVE_SPECIALS
+

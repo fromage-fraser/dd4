@@ -1,4 +1,4 @@
-#AREA   Gezhp~   Kahsis~
+#AREA Gezhp~ Kahsis~
 35 60 0 100
 
 #AREA_SPECIAL
@@ -485,7 +485,6 @@ incantations you now no longer understand, Kahsis rears for her final victory.
 < serpent_avatar~ rare~
 
 #0
-
 
 #OBJECTS
 #25000
@@ -1585,7 +1584,6 @@ A workbench for magical crafting stands here.~
 15~ 0~ 0~ 0~
 1000 0 0
 #0
-
 
 #ROOMS
 #25000
@@ -4316,7 +4314,6 @@ your next life you will behave with a little more common sense.
 S
 #0
 
-
 #RESETS
 O 1 25069 100 25107             ; a magical workbench to Transformation Lab
 D 1 25011 0 2                   ; The Seal Lock North
@@ -5138,7 +5135,6 @@ D 1 25119 0 1                   ; Apparition Close North
 D 1 25119 2 2                   ; Apparition Lock South
 S
 
-
 #SPECIALS
 M  25001 spec_cast_archmage                 Skah Makuit
 M  25002 spec_poison_bite                    Pain
@@ -5157,6 +5153,5 @@ M  25026 spec_sahuagin                       a Kahsis stormtrooper
 M  25027 spec_breath_any_anatomical                        Agony
 M  25028 spec_cast_priestess                 Kahsis
 S
-
 
 #$

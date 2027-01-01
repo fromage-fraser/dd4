@@ -1,6 +1,5 @@
-#AREA  Glop~    Yggdrasil~
+#AREA Glop~ Yggdrasil~
 15 35 0 100
-
 
 #MOBILES
 #9900
@@ -214,8 +213,6 @@ want to be delayed in his task.
 < giant_squirrel~ rare~
 #0
 
-
-
 #OBJECTS
 #9900
 polearm body wrecker~
@@ -225,14 +222,16 @@ A body-wrecker polearm lies here.~
 5 134217728 8193
 0~ 4~ 6~ 11~
 27 30000 5
+
 #9901
 hammer iron~
 a huge hammer of cold iron~
 A hammer of iron with silver and nickel detail lies here.~
 ~
-5 528|4294967296 8193
+5 4294967824 8193
 0~ 3~ 10~ 7~
 25 100000 5
+
 #9902
 bastard sword~
 a holy bastard sword~
@@ -245,6 +244,7 @@ A
 13 25
 A
 24 2
+
 #9903
 looking glass~
 a looking glass~
@@ -253,6 +253,7 @@ A looking glass lies here.~
 4 64 16385
 10~ 10~ 10~ detect invis~
 2 4000 5
+
 #9904
 cloudy staff~
 a cloudy glass staff~
@@ -261,6 +262,7 @@ A staff made of cloudy glass lies here.~
 4 32 16385
 10~ 8~ 4~ sleep~
 4 5000 5
+
 #9905
 crystal sleeves~
 a set of sleeves of crystal~
@@ -271,6 +273,7 @@ Some sleeves made of crystal lie here.~
 10 50000 5
 A
 19 2
+
 #9906
 sparkling green potion~
 a sparkling green potion~
@@ -279,6 +282,7 @@ A green potion is lying here sparkling.~
 10 65 1
 10~ detect evil~ detect invis~ detect magic~
 1 5000 5
+
 #9907
 paper triangle~
 a paper triangle~
@@ -287,6 +291,7 @@ A piece of paper in the shape of a triangle is here.~
 2 32 1
 50~ armor~ bless~ ~
 1 3500 1
+
 #9908
 hollyphant tusk~
 a hollyphant tusk~
@@ -295,6 +300,7 @@ A tusk of a hollyphant lies here.~
 3 1025 16385
 10~ 15~ 10~ dispel evil~
 1 1000 1
+
 #9909
 girth cast iron~
 a cast iron girth~
@@ -307,8 +313,6 @@ A
 3 -4
 #0
 
-
-
 #ROOMS
 #9900
 The Entrance to Yggdrasil~
@@ -317,40 +321,42 @@ this tree are conduits to many other planes of existence.  The way back
 to the forest is to the west.
 ~
 99 0 3
-D3
+D 3
 You see the way back to the forest.
 ~
 ~
 0 0 18041
-D4
+D 4
 You see the trunk rising up into the sky.
 ~
 ~
 0 -1 9901
-D5
+D 5
 You see the trunk descending down into the depths of the
 earth.
 ~
 ~
 0 -1 9907
 S
+
 #9901
 The Trunk of Yggdrasil~
 You are traveling in Yggdrasil, the World Ash.  Who knows
 what other travelers you may encounter?
 ~
 99 0 3
-D4
+D 4
 The trunk continues to go up here.
 ~
 ~
 0 -1 9902
-D5
+D 5
 The entrance to the tree is below.
 ~
 ~
 0 -1 9900
 S
+
 #9902
 The Lower Trunk of Yggdrasil~
 You are in the lower reaches of Yggdrasil.  The treetop
@@ -358,48 +364,50 @@ cannot be seen.  Lesser astral travelers can be seen moving
 about.
 ~
 99 0 3
-D0
+D 0
 A limb branches off in this direction.
 ~
 ~
 0 -1 9903
-D1
+D 1
 A limb branches off in this direction.
 ~
 ~
 0 -1 9906
-D2
+D 2
 A limb branches off in this direction.
 ~
 ~
 0 -1 9911
-D3
+D 3
 A limb branches off in this direction.
 ~
 ~
 0 -1 9905
-D4
+D 4
 The trunk continues up the tree.
 ~
 ~
 0 -1 9917
-D5
+D 5
 The way down the tree is this way.
 ~
 ~
 0 -1 9901
 S
+
 #9903
 A Lower Branch of Yggdrasil~
 You are on a limb on the lower level of Yggdrasil.
 ~
 99 0 3
-D2
+D 2
 The main trunk is in this direction.
 ~
 ~
 0 -1 9902
 S
+
 #9904
 The Crest of Yggdrasil~
 You are on the top of the World Ash.  You can see in the
@@ -407,34 +415,37 @@ distance many realms and dimensions.  This is definitely a
 crossroads to the gods.
 ~
 99 0 3
-D5
+D 5
 The way down the trunk of Yggdrasil lies this way.
 ~
 ~
 0 -1 9918
 S
+
 #9905
 A Lower Branch of Yggdrasil~
 You are on a limb on the lower level of Yggdrasil.
 ~
 99 0 3
-D1
+D 1
 The main trunk is in this direction.
 ~
 ~
 0 -1 9902
 S
+
 #9906
 A Lower Branch of Yggdrasil~
 You are on a limb on the lower level of Yggdrasil.
 ~
 99 0 3
-D3
+D 3
 The main trunk is in this direction.
 ~
 ~
 0 -1 9902
 S
+
 #9907
 The Roots of Yggdrasil~
 You are under the ground among the roots of Yggdrasil.  You
@@ -442,84 +453,89 @@ sense a greater preponderance of evil in this area.  Your
 fellow travelers also tend to be of the evil persuasion.
 ~
 99 0 3
-D0
+D 0
 The roots lead off in this direction.
 ~
 ~
 0 -1 9923
-D1
+D 1
 The roots lead off in this direction.
 ~
 ~
 0 -1 9909
-D2
+D 2
 The roots lead off in this direction.
 ~
 ~
 0 -1 9908
-D3
+D 3
 The roots lead off in this direction.
 ~
 ~
 0 -1 9910
-D4
+D 4
 The entrance to the tree is in this direction.
 ~
 ~
 0 -1 9900
-D5
+D 5
 The deepest part of the tree is down here.
 ~
 ~
 0 -1 9912
 S
+
 #9908
 The Roots of Yggdrasil~
 You are in the roots of the great tree.  Many odd creatures
 can be seen and felt wandering in the area.
 ~
 99 0 3
-D0
+D 0
 The roots continue in this direction.
 ~
 ~
 0 -1 9907
 S
+
 #9909
 The Roots of Yggdrasil~
 You are in the roots of the great tree.  Many odd creatures
 can be seen and felt wandering in the area.
 ~
 99 0 3
-D3
+D 3
 The roots continue in this direction.
 ~
 ~
 0 -1 9907
 S
+
 #9910
 The Roots of Yggdrasil~
 You are in the roots of the great tree.  Many odd creatures
 can be seen and felt wandering in the area.
 ~
 99 0 3
-D1
+D 1
 The roots continue in this direction.
 ~
 ~
 0 -1 9907
 S
+
 #9911
 A Lower Branch of Yggdrasil~
 You are on a limb on the lower level of Yggdrasil.
 ~
 99 0 3
-D0
+D 0
 The main trunk is in this direction.
 ~
 ~
 0 -1 9902
 S
+
 #9912
 The Deepest Roots of Yggdrasil~
 You are at the tree's deepest point.  Looking down from here
@@ -528,56 +544,61 @@ of evil.  You can faintly hear the screams of their tortured
 victims.
 ~
 99 0 3
-D4
+D 4
 You see the roots of the tree continue in this direction.
 ~
 ~
 0 -1 9907
 S
+
 #9913
 A Middle Branch of Yggdrasil~
 You are on a limb on the middle level of Yggdrasil.
 ~
 99 0 3
-D1
+D 1
 The main trunk is in this direction.
 ~
 ~
 0 -1 9917
 S
+
 #9914
 A Middle Branch of Yggdrasil~
 You are on a limb on the middle level of Yggdrasil.
 ~
 99 0 3
-D2
+D 2
 The main trunk is in this direction.
 ~
 ~
 0 -1 9917
 S
+
 #9915
 A Middle Branch of Yggdrasil~
 You are on a limb on the middle level of Yggdrasil.
 ~
 99 0 3
-D3
+D 3
 The main trunk is in this direction.
 ~
 ~
 0 -1 9917
 S
+
 #9916
 A Middle Branch of Yggdrasil~
 You are on a limb on the middle level of Yggdrasil.
 ~
 99 0 3
-D0
+D 0
 The main trunk is in this direction.
 ~
 ~
 0 -1 9917
 S
+
 #9917
 The Middle Trunk of Yggdrasil~
 You are in the middle parts of Yggdrasil.  The treetop
@@ -585,37 +606,38 @@ still cannot be seen.  Many travelers are passing you in
 fulfillment of their quests.
 ~
 99 0 3
-D0
+D 0
 A limb branches off in this direction.
 ~
 ~
 0 -1 9914
-D1
+D 1
 A limb branches off in this direction.
 ~
 ~
 0 -1 9915
-D2
+D 2
 A limb branches off in this direction.
 ~
 ~
 0 -1 9916
-D3
+D 3
 A limb branches off in this direction.
 ~
 ~
 0 -1 9913
-D4
+D 4
 The trunk continues towards the heavens.
 ~
 ~
 0 -1 9918
-D5
+D 5
 The way down the tree is this way.
 ~
 ~
 0 -1 9902
 S
+
 #9918
 The Upper Trunk of Yggdrasil~
 You are in the topmost section of Yggdrasil.  The treetop
@@ -623,94 +645,100 @@ is just above you.  Great power can be sensed in this area.
 There is also goodness here.
 ~
 99 0 3
-D0
+D 0
 A limb branches off in this direction.
 ~
 ~
 0 -1 9921
-D1
+D 1
 A limb branches off in this direction.
 ~
 ~
 0 -1 9922
-D2
+D 2
 A limb branches off in this direction.
 ~
 ~
 0 -1 9919
-D3
+D 3
 A limb branches off in this direction.
 ~
 ~
 0 -1 9920
-D4
+D 4
 The top of the tree can be seen here.
 ~
 ~
 0 -1 9904
-D5
+D 5
 The way down the tree is this way.
 ~
 ~
 0 -1 9917
 S
+
 #9919
 An Upper Branch of Yggdrasil~
 You are on a limb on the upper level of Yggdrasil.
 ~
 99 0 3
-D0
+D 0
 The main trunk is in this direction.
 ~
 ~
 0 -1 9918
 S
+
 #9920
 An Upper Branch of Yggdrasil~
 You are on a limb on the upper level of Yggdrasil.
 ~
 99 0 3
-D1
+D 1
 The main trunk is in this direction.
 ~
 ~
 0 -1 9918
 S
+
 #9921
 An Upper Branch of Yggdrasil~
 You are on a limb on the upper level of Yggdrasil.
 ~
 99 0 3
-D2
+D 2
 The main trunk is in this direction.
 ~
 ~
 0 -1 9918
 S
+
 #9922
 An Upper Branch of Yggdrasil~
 You are on a limb on the upper level of Yggdrasil.
 ~
 99 0 3
-D3
+D 3
 The main trunk is in this direction.
 ~
 ~
 0 -1 9918
 S
+
 #9923
 The Roots of Yggdrasil~
 You are in the roots of the great tree.  Many odd creatures
 can be seen and felt wandering in the area.
 ~
 99 0 3
-D2
+D 2
 The roots continue in this direction.
 ~
 ~
 0 -1 9907
 S
 #0
+
 #RESETS
 M 0 9900 6 9914
 G 1 9908 80
@@ -765,6 +793,7 @@ M 0 9913 2 9912
 *
 M 0 9914 1 9918
 S
+
 #SPECIALS
 M 9900 spec_cast_cleric
 N 9900 2 spec_holy_trumpet
@@ -785,4 +814,5 @@ M 9913 spec_breath_fire_anatomical
 N 9913 2 spec_paralysing_gas
 P 9913 50 50 0
 S
+
 #$

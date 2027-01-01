@@ -38,19 +38,19 @@ A giant Manticore with the body of a lion and a human face prowls before you,
 baring its sharp teeth and waving its barbed tail in a rather disturbing
 manner.
 ~
-2|512|4096|4194304 2|8|16|32|128|32768|65536 0 S
+4198914 98490 0 S
 60 0 0 0d0+0 0d0+0
 0 0
 0 0 0
 >death_prog 100~
-    mpecho CHAT Masters, I have failed you!   The Clan has been INVADED!
+mpecho CHAT Masters, I have failed you!   The Clan has been INVADED!
 ~
 |
-
 < manticore~ common~
 MobHeight 210
 MobLength 550
 MobWeight 700
+
 #471
 myrithin knight~
 Myrithin~
@@ -61,12 +61,12 @@ chair, atop the dais.  He is young-looking, but his silver hair and serious
 demeanor betray his true age.  He is armored as if for war, and wears a long
 blue surcoat, bordered with gold.
 ~
-2|512|4096 8|32|128|8388608 0 S
+4610 8388776 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
 >speech_prog bless~
-            if clan($n) == som
+if clan($n) == som
                 cast bless $n
                 break
             else
@@ -74,15 +74,15 @@ blue surcoat, bordered with gold.
             endif
 ~
 >speech_prog bye~
-            if clan($n) == som
+if clan($n) == som
                 mpecho Myrithin smiles at you, and you suddenly find yourself outside the clanhall.
                 mptransfer $n 18207
                 break
             endif
 ~
 |
-
 < human~ common~
+
 #473
 som wizinvis guy~
 SOM wizinvis guy~
@@ -90,18 +90,18 @@ SOM wizinvis guy drops Crystal Sword.
 ~
 I am sleepy....zzzzZZZZzzzz.....
 ~
-2|4096|65536 8|32|8388608 0 S
+69634 8388648 0 S
 500 0 0 0d0+0 0d0+0
 0 0
 0 0 1
 >rand_prog 100~
-    drop som
+drop som
     mpgoto 537
     meditate
 ~
 |
-
 < script_controller~ common~
+
 #472
 wolfstar sunsoar angel~
 WolfStar SunSoar~
@@ -110,7 +110,7 @@ WolfStar SunSoar stands majestically before you.
 WolfStar SunSoar is a large winged man with long black and silver wings.  He
 has silver streaks in his long black hair.
 ~
-2|512|4096|1048740 8|32|8388608 0 S
+1053350 8388648 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -241,7 +241,7 @@ niches in the wall, you notice a few beady eyes staring at you, and some not
 so beady...your mind sparks what could be here, and a soft, low growl makes
 you wonder even more...
 ~
-0 1|8 0
+0 9 0
 D 0
 There is a door to the north.
 ~
@@ -264,22 +264,22 @@ turned up, and their faces looking skyward, calling a heavenly plea for all
 eternity. You notice a dais further on and a door to the east. The torches
 are evenly spaced along the walls. One sits crooked in its sconce.
 ~
-0 8|4194304 0
+0 4194312 0
 D 0
 You see a dais to the north.
 ~
 dais north~
 0 -1 474
-D 2
-There is a door to the south.
-~
-door south~
-8 470 470
 D 1
 There is a door to the east.
 ~
 door east~
 8 -1 472
+D 2
+There is a door to the south.
+~
+door south~
+8 470 470
 D 4
 ~
 torch sconce~
@@ -336,16 +336,16 @@ D 0
 ~
 dais step~
 11 -1 477
-D 2
-The Great Hall continues to the south.
-~
-south~
-0 -1 471
 D 1
 You see a door to the east.
 ~
 door east~
 8 -1 475
+D 2
+The Great Hall continues to the south.
+~
+south~
+0 -1 471
 D 3
 You see a door to the west.
 ~
@@ -397,7 +397,7 @@ Various things hum and make weird metallic sounds, making you wonder what
 they're used for. As you wonder what these various items do, you think you
 hear the distinct sound of a vault door closing behind you...
 ~
-0 1|8 0
+0 9 0
 D 2
 ~
 vault~

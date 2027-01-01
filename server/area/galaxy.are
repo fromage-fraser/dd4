@@ -1,4 +1,4 @@
-#AREA   Doctor~  Galaxy~
+#AREA Doctor~ Galaxy~
 20 45 0 100
 
 #AREA_SPECIAL
@@ -460,8 +460,6 @@ here at all?
 < stellar_being~ boss~
 #0
 
-
-
 #OBJECTS
 #9301
 comet's tail~
@@ -829,8 +827,6 @@ chains~
 They certainly look important!
 ~
 #0
-
-
 
 #ROOMS
 #9301
@@ -1858,7 +1854,6 @@ S
 9320 ambient/room/9320.mp3 40
 $
 
-
 #RESETS
 M 0 9301 1 9313
 M 0 9301 1 9322
@@ -1957,8 +1952,6 @@ D 0 9359 1 2
 D 0 9363 2 2
 S
 
-
-
 #SPECIALS
 M 9309 spec_warrior
 M 9311 spec_warrior
@@ -1984,7 +1977,5 @@ M  9330 spec_cast_mage
 M  9331 spec_cast_mage
 M  9332 spec_breath_acid
 S
-
-
 
 #$

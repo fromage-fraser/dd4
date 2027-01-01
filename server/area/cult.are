@@ -1,4 +1,4 @@
-#AREA   Sandman~ Dragon Cult~
+#AREA Sandman~ Dragon Cult~
 5 25 0 100
 
 #MOBILES
@@ -242,7 +242,6 @@ He has rotten teeth.
 0 0 1
 < human~ common~
 #0
-
 
 #OBJECTS
 #9825
@@ -505,7 +504,6 @@ The brochure reads:
 ~
 #0
 
-
 #ROOMS
 #9850
 The Reception Area~
@@ -515,12 +513,12 @@ make it out because it is what these new artist fools call abstract.  There
 is a small sign here and a door to the north.
 ~
 98 8 0
-D0
+D 0
 A door leads into the temple.
 ~
 door~
 1 9825 9851
-D2
+D 2
 You see a road.
 ~
 ~
@@ -531,7 +529,7 @@ You think it looks a bit like a dragon.
 ~
 E
 sign~
-          ********  WARNING  ********
+********  WARNING  ********
 This area is not for level grubbers.  It can be very
 dangerous, and you could die, and even lose your
 corpse.  It was designed to be a challenging area
@@ -540,6 +538,7 @@ on an easy ride forget it, it's not here.
 - Sandman
 ~
 S
+
 #9851
 A dimly lit corridor~
 Except for the fact that there is not much light here, this corridor looks
@@ -547,17 +546,18 @@ very plain.  To the south is the reception desk, and to the north the
 corridor continues.
 ~
 98 8 0
-D0
+D 0
 The Corridor continues North.
 ~
 ~
 0 -1 9852
-D2
+D 2
 A door leads into the Reception Area.
 ~
 door~
 1 9825 9850
 S
+
 #9852
 Dragon Hall~
 The walls in this room are definitely lined with paintings of Dragons and
@@ -565,13 +565,13 @@ battles with Dragons.  In the latter, it always appears the Dragons are
 winning.  To the north there is an office and to the south there is a
 corridor.
 ~
-98 4|8 0
-D0
+98 12 0
+D 0
 You see an office.
 ~
 ~
 0 -1 9853
-D2
+D 2
 You see a corridor.
 ~
 ~
@@ -583,6 +583,7 @@ of the good dragons in the paintings though, they are all of famous evil
 dragons like Tiamat the Five-Headed.
 ~
 S
+
 #9853
 Tourist Office~
 Brochures everywhere!  Wow...  You wonder where they printed all of this
@@ -591,22 +592,22 @@ Hall.  There is a room to the west and a door to the east.  There is a very
 prominent plaque on the wall.
 ~
 98 8 0
-D1
+D 1
 There is a door to the east.
 ~
 door~
 1 -1 9880
-D2
+D 2
 You see Dragon Hall.
 ~
 ~
 0 -1 9852
-D3
+D 3
 You see the waiting room.
 ~
 ~
 0 -1 9871
-D5
+D 5
 There is a trapdoor leading down.
 ~
 trapdoor~
@@ -648,38 +649,40 @@ The brochure reads:
       |__________________________________|
 ~
 S
+
 #9854
 A five-way intersection~
 Not much to say about this room.  There are exits north, south, east, west
 and up.  There is a bright light coming from the south.
 ~
-98 4|8 0
-D0
+98 12 0
+D 0
 There is an exit.
 ~
 ~
 0 -1 9856
-D1
+D 1
 A hallway leads east.
 ~
 ~
 0 -1 9857
-D2
+D 2
 You see a bright light.
 ~
 ~
 0 -1 9855
-D3
+D 3
 You see a hallway.
 ~
 ~
 0 -1 9859
-D4
+D 4
 As you look up you can see a trapdoor.
 ~
 trapdoor~
 1 -1 9853
 S
+
 #9855
 A Shrine~
 So THIS is where the light came from.  There are candles everywhere.  In
@@ -688,12 +691,13 @@ of it.  It appears to be a place of worship.  The only exit is to the
 north.
 ~
 98 8 0
-D0
+D 0
 You see the intersection.
 ~
 ~
 0 -1 9854
 S
+
 #9856
 The Tapestry Room~
 The walls of this room are covered with tapestries depicting, you guessed
@@ -703,38 +707,40 @@ air is still.  You feel uncomfortable here.  You had better leave.  The
 only obvious exit is to the south.
 ~
 98 8 0
-D1
+D 1
 ~
 secret tapestry~
 10 -1 9886
-D2
+D 2
 You see the intersection.
 ~
 ~
 0 -1 9854
 S
+
 #9857
 A VERY ordinary hallway~
 This hallway is SO ordinary it almost BORES you to death.  The intersection
 lies to the west, a door to the east and a small shop to the north.
 ~
 98 8 0
-D0
+D 0
 You see a small store.
 ~
 ~
 0 -1 9892
-D1
+D 1
 You see a door.
 ~
 door~
 1 -1 9858
-D3
+D 3
 You see the intersection.
 ~
 ~
 0 -1 9854
 S
+
 #9858
 The Bathroom~
 Well, even cultists have to take a dump every once in a while!  There is a
@@ -742,12 +748,13 @@ horrible stench that is rising from the toilet.  You don't even want to
 think about what this guy had for lunch.  The only exit lies to the west.
 ~
 98 8 0
-D3
+D 3
 You see a door.
 ~
 door~
 1 -1 9857
 S
+
 #9859
 A hallway~
 This portion of the hallway is lit by a strange glow that seems to be
@@ -756,34 +763,36 @@ which is very odd, because you are not hot at all.  The hallway leads both
 east and west.
 ~
 98 8 0
-D1
+D 1
 You see the intersection.
 ~
 ~
 0 -1 9854
-D3
+D 3
 You see a bend in the hallway.
 ~
 ~
 0 -1 9860
 S
+
 #9860
 Bend in the hallway~
 You wonder what lies around the corner to the north.  You could always head
 back by going east.
 ~
 98 8 0
-D0
+D 0
 Its too far to make out.
 ~
 ~
 0 -1 9861
-D1
+D 1
 You see a hallway.
 ~
 ~
 0 -1 9859
 S
+
 #9861
 A place of worship~
 This must be where the cultists conduct their ceremonies, glorifying the
@@ -794,39 +803,41 @@ staircase rises to the north, and the hallway lies to the south.  And to
 think the cult wanted you to join!
 ~
 98 8 0
-D0
+D 0
 You see a staircase.
 ~
 ~
 0 -1 9894
-D2
+D 2
 You still can run back to the hallway.
 ~
 ~
 0 -1 9860
-D5
+D 5
 After searching you find a trapdoor.
 ~
 trapdoor~
 1 -1 9862
 S
+
 #9862
 Dark Room~
 This room is very dark.  There is a ladder leading up and an exit to the
 south.
 ~
-98 1|4|8 0
-D2
+98 13 0
+D 2
 It's too dark to see anything.
 ~
 ~
 0 -1 9863
-D4
+D 4
 You see a trapdoor.
 ~
 trapdoor~
 1 -1 9861
 S
+
 #9863
 The Inner Circle~
 This is where plans for the future of the Dragon Cult are made.  Only High
@@ -834,22 +845,23 @@ Priests are allowed in here.  Oh, yeah, and someone else.  There are exits
 to the north, east and west.
 ~
 98 8 0
-D0
+D 0
 It's very dark.
 ~
 ~
 0 -1 9862
-D1
+D 1
 You see a room.
 ~
 ~
 0 -1 9864
-D3
+D 3
 You see a corridor.
 ~
 ~
 0 -1 9865
 S
+
 #9864
 Priests' Quarters~
 The Priests of the Dragon Cult sleep here.  The room is very neat and tidy,
@@ -857,69 +869,73 @@ except for one large tile on the floor with dirt around the edges.  The
 only obvious way out is west.
 ~
 98 8 0
-D3
+D 3
 You see the inner circle.
 ~
 ~
 0 -1 9863
-D5
+D 5
 You see an opening in the floor.
 ~
 tile~
 10 -1 9887
 S
+
 #9865
 A foreboding corridor~
 Whew, this place really gives you the chills.  Exits lead east and west.
 There is a cell to the north.  You hear a soft weeping coming from the
 cell.
 ~
-98 1|8 0
-D0
+98 9 0
+D 0
 There is a cell door here.
 ~
 cell~
 1 9826 9866
-D1
+D 1
 You see the inner circle.
 ~
 ~
 0 -1 9863
-D3
+D 3
 It's not a safe place to go.
 ~
 ~
 0 -1 9867
 S
+
 #9866
 The Cell~
 This dark, damp place is the cell where they keep the Virgin Sacrifices.
 Beyond the door to the south is a foreboding corridor.
 ~
-98 1|8 0
-D2
+98 9 0
+D 2
 You see a cell door.
 ~
 cell~
 1 -1 9865
 S
+
 #9867
 An even MORE foreboding corridor~
 You are really getting somewhere now.  You can tell by the knots forming in
 your stomach.  You can go east or, if you REALLY wish to go on, west.
 ~
 98 8 0
-D1
+D 1
 It's the hallway you just came from.
 ~
 ~
 0 -1 9865
-D3
+D 3
 Better not go that way.
 ~
 door~
 1 -1 9868
 S
+
 #9868
 The Chamber of the High Priestess~
 You have entered the bedchamber of the High Priestess.  Now you're in
@@ -928,18 +944,19 @@ even say that she is half Dragon herself...  but half-dragons and Dragons
 in Midgaard?  Impossible.
 ~
 98 8 0
-D0
+D 0
 That way smells REALLY bad.
 ~
 ~
 0 -1 9869
-D1
+D 1
 The foreboding hallway isn't NEARLY as foreboding as what lies beyond
 it.
 ~
 door~
 1 -1 9867
 S
+
 #9869
 A foul-smelling hallway~
 WHERE IS THAT AWFUL STENCH COMING FROM?
@@ -947,18 +964,19 @@ WHAT COULD PRODUCE SUCH A SMELL?
 I don't know, but it must be BIG!  A steel door stands to the north.  The
 passage south smells much better.
 ~
-98 8|1048576 0
-D0
+98 1048584 0
+D 0
 You see A BIG STEEL DOOR.
 ~
 door~
 1 9827 9870
-D2
+D 2
 You see the room in which the High Priestess resides.
 ~
 ~
 0 -1 9868
 S
+
 #9870
 Chamber of the Wyrmling~
 You have discovered what the Cult was hiding.  If the Black Dragon Wyrmling
@@ -968,12 +986,13 @@ creature.  You shudder to think what this Wyrmling will be like if it ever
 grows up.  The only exit is to the south.
 ~
 98 8 0
-D2
+D 2
 You see a BIG STEEL DOOR, probably meant to keep the Wyrmling IN.
 ~
 door~
 1 9827 9869
 S
+
 #9871
 The Waiting Room~
 This room is filled with chairs, coffee tables and magazines.  You may sit
@@ -984,22 +1003,23 @@ the main offices are to the north.  An evil glow seeps under the western
 door.
 ~
 98 8 0
-D0
+D 0
 The main office.
 ~
 ~
 0 -1 9872
-D1
+D 1
 You see the tourist office.
 ~
 ~
 0 -1 9853
-D3
+D 3
 You see an evil glow.
 ~
 door~
 1 -1 9873
 S
+
 #9872
 Entranceway to the Main Office~
 As you enter this place, you feel it gets stranger and stranger.  People
@@ -1009,35 +1029,36 @@ hold them up to their ears and mouths.  This sort of place is not meant to
 exist.
 ~
 98 8 0
-D0
+D 0
 You see a hallway in the office.
 ~
 ~
 0 -1 9874
-D1
+D 1
 You see the middle of the office.
 ~
 ~
 0 -1 9878
-D2
+D 2
 You see the waiting room.
 ~
 ~
 0 -1 9871
-D3
+D 3
 You see a sales booth.
 ~
 ~
 0 -1 9879
 S
+
 #9873
 A strange room~
 The door snaps shut and you are left standing, locked in a small, tight
 room...  It does not look like there is any way out so you may as well lie
 down on the rug that covers the floor.
 ~
-98 8|8192 0
-D5
+98 8200 0
+D 5
 ~
 trapdoor~
 10 -1 9866
@@ -1051,6 +1072,7 @@ under~
 Yep, you found it. A trapdoor!
 ~
 S
+
 #9874
 A hallway in the office~
 This is a pretty normal place in an odd sort of way.  The craftsmanship
@@ -1061,22 +1083,23 @@ north.  To the west is a glass wall with an open door.  There is some
 lettering on the glass.
 ~
 98 8 0
-D0
+D 0
 You see a staircase.
 ~
 ~
 0 -1 9893
-D2
+D 2
 You see the main office.
 ~
 ~
 0 -1 9872
-D3
+D 3
 You see Gale's office.
 ~
 ~
 0 -1 9875
 S
+
 #9875
 Gale's Office~
 Gale's office is very neat and organised, almost to the point of obsession.
@@ -1087,12 +1110,13 @@ There is a desk here with some papers on it and some certificates on the
 wall.  The only way out is back to the east.
 ~
 98 8 0
-D1
+D 1
 You see a hallway in the office.
 ~
 ~
 0 -1 9874
 S
+
 #9876
 Fred's Office~
 What a mess!  Fred's office is the epitome of disarray.  There are papers,
@@ -1102,12 +1126,13 @@ does get done in here.  A huge desk is in the middle of the room, and the
 only way out is south.
 ~
 98 8 0
-D2
+D 2
 You see the middle of the office.
 ~
 ~
 0 -1 9878
 S
+
 #9877
 The break room~
 This heavily used room has all the necessary components of a perfect break
@@ -1116,12 +1141,13 @@ here, because she really doesn't have that much to do.  The only exit is
 south.
 ~
 98 8 0
-D2
+D 2
 You see the copy room.
 ~
 ~
 0 -1 9882
 S
+
 #9878
 The middle of the office~
 This is an area where the employees try to work on the various desks
@@ -1131,22 +1157,23 @@ this area from his office to the north.  The entrance lies west and there
 is a copy room to the east.
 ~
 98 8 0
-D0
+D 0
 You see Fred's office
 ~
 ~
 0 -1 9876
-D1
+D 1
 You see the copy room.
 ~
 ~
 0 -1 9882
-D3
+D 3
 The entranceway to the office.
 ~
 ~
 0 -1 9872
 S
+
 #9879
 A sales booth~
 This is a small room in which the salesman for the...  ummm...
@@ -1156,12 +1183,13 @@ Somehow you feel like a trapped animal in this room.  The only exit is
 east.
 ~
 98 8 0
-D1
+D 1
 You see the entranceway to the office.
 ~
 ~
 0 -1 9872
 S
+
 #9880
 A back hallway~
 This is a hallway for people to sneak around in.  It is not used very much,
@@ -1174,17 +1202,18 @@ Marie, wishing Marie looked like Cindy (no, there is no Cindy in this
 area).  Oh well, maybe this hallway is used a lot.
 ~
 98 8 0
-D0
+D 0
 The hallway ends.
 ~
 ~
 0 -1 9881
-D3
+D 3
 You see a door.
 ~
 door~
 1 -1 9853
 S
+
 #9881
 End of the hallway~
 This is the end of a back hallway that is used for dubious purposes.  There
@@ -1192,22 +1221,23 @@ are doors north and west, and the hallway continues south.  A draught
 whistles beneath the northern door.
 ~
 98 8 0
-D0
+D 0
 You see a rather important door.
 ~
 door~
 1 -1 9885
-D2
+D 2
 You see the beginning of the hallway where Fred and Marie are....
 ~
 ~
 0 -1 9880
-D3
+D 3
 You see a door.
 ~
 door~
 1 -1 9882
 S
+
 #9882
 The copy room~
 This is the all-important room in the office, the copy room.  It contains a
@@ -1217,22 +1247,23 @@ What, someone actually has their desk here?  Weird.  The middle of the
 office is west, the break room is north, and there is a door to the east.
 ~
 98 8 0
-D0
+D 0
 You see the break room.
 ~
 ~
 0 -1 9877
-D1
+D 1
 You see a door.
 ~
 door~
 1 -1 9881
-D3
+D 3
 You see the middle of the office.
 ~
 ~
 0 -1 9878
 S
+
 #9883
 The dungeon~
 This is a dark, dismal cell.  It looks like the only way out is a locked
@@ -1240,29 +1271,31 @@ door to the west.  The slide opens up about 15 feet above you, but it's way
 too slick to try and climb up.
 ~
 9 8 0
-D3
+D 3
 You see a big rusty iron door.
 ~
 door~
 1 9837 9884
 S
+
 #9884
 The torture chamber~
 All sorts of horrible implements of pain are strewn about the room.  A
 skeleton rots on a rack.  A scrape marks the floor by the northern wall.
 The only visible exit is the cell door to the east.
 ~
-98 8|8388608 0
-D0
+98 8388616 0
+D 0
 ~
 secret~
 10 -1 9886
-D1
+D 1
 You see a big rusty iron door.
 ~
 door~
 1 9837 9883
 S
+
 #9885
 sliding~
 AH! You're falling!  You managed to catch yourself about midway down
@@ -1270,13 +1303,14 @@ the slide.  But there is really only one way to get out of this mess and
 that is to let the slide take you to wherever its destination is.  Or you
 could just sit here...
 ~
-98 8|8192 0
-D5
+98 8200 0
+D 5
 Well you wish you knew.
 ~
 ~
 0 -1 9883
 S
+
 #9886
 A secret passageway~
 This is a dark, damp passageway with spiders and cobwebs all around.  After
@@ -1284,17 +1318,18 @@ all its twists and turns, the passage has a door to the south and another
 to the west.
 ~
 98 8 0
-D2
+D 2
 You see the inside of a secret door.
 ~
 secret~
 1 -1 9884
-D3
+D 3
 You see the inside of a secret door.
 ~
 secret~
 1 -1 9856
 S
+
 #9887
 A Downward Tunnel~
 Something about this place is not right.  There is great danger below,
@@ -1303,35 +1338,37 @@ is the stench of human flesh that rises into your nostrils, making you
 ill.  Whatever is downward, is not going to like your presence.  You can go
 up and down, though to go down you'd have to be a fool.
 ~
-98 1|4|8 0
-D4
+98 13 0
+D 4
 You see a dim light through the opening.
 ~
 tile~
 1 -1 9864
-D5
+D 5
 It is too dark to see.
 ~
 ~
 0 -1 9888
 S
+
 #9888
 Deeper into the pit~
 There is a great evil that radiates from the earth below.  It is very
 dark down there, an unnatural darkness.  Go back up while you still can.
 ~
-98 1|8 0
-D4
+98 9 0
+D 4
 It is too dark to see.
 ~
 ~
 0 -1 9887
-D5
+D 5
 It is too dark to see.
 ~
 ~
 0 -1 9889
 S
+
 #9889
 Before the Jaws of Dark Death~
 The mud on the eastern wall is cracked around the edges.  This is your last
@@ -1339,114 +1376,120 @@ chance to turn away and leave the evil below.  It would not be cowardly to
 turn from danger such as this.  Go back and live to tell of this close
 encounter with death.
 ~
-98 1|8 0
-D1
+98 9 0
+D 1
 It is too dark to see.
 ~
 mud~
 10 -1 9890
-D4
+D 4
 It is too dark to see.
 ~
 ~
 0 -1 9888
-D5
+D 5
 It is too dark to see.
 ~
 ~
 0 -1 9891
 S
+
 #9890
 A hidden alcove~
 This small hidden area must have been the home to some sort of
 creature. It looks long abandoned.
 ~
-98 1|8 0
-D3
+98 9 0
+D 3
 It is too dark to see.
 ~
 mud~
 1 -1 9889
 S
+
 #9891
 The bottom of the pit~
 You look around and see torn human skeletons.  A damp chill sinks into your
 spine as you realise the full magnitude of what you've stumbled upon.  This
 is the home of a Lich, and a powerful one at that.
 ~
-98 1|8 0
-D4
+98 9 0
+D 4
 It is too dark to see.
 ~
 ~
 0 -1 9889
 S
+
 #9892
 Candy Store~
 This is the cult's very own candy shop.  You might want to try it, but be
 careful.  Some of the candies are known for their strange effects.
 ~
 98 8 0
-D2
+D 2
 You see the hallway.
 ~
 ~
 0 -1 9857
 S
+
 #9893
 Top of the staircase~
 This is a staircase that leads downwards into another part of the temple.
 The walls change from the white office type walls to a dark stone wall.
 Perhaps that is a sign of what lies below.  Exits are south and down.
 ~
-98 4|8 0
-D2
+98 12 0
+D 2
 You see a hallway in the office.
 ~
 ~
 0 -1 9874
-D5
+D 5
 You see the bottom of the staircase.
 ~
 ~
 0 -1 9894
 S
+
 #9894
 Bottom of the staircase~
 The staircase ends here.  The room is quiet and dismal, but there are
 strange sounds, possibly chants coming from the south.  The only other way
 out is up.
 ~
-98 4|8 0
-D2
+98 12 0
+D 2
 It is too blurred to see anything of note.
 ~
 ~
 0 -1 9861
-D4
+D 4
 You see the top of the staircase.
 ~
 ~
 0 -1 9893
 S
+
 #9898
 Morpheus's Study~
 You have the rare pleasure of seeing Morpheus's study.  The room is small
 but not cramped.  There are reclining armchairs about the room.  The walls
 are composed of bookshelves which are filled with texts from far-off lands.
 ~
-99 4|8|512|1024|2048 0
+99 3596 0
 S
+
 #9899
 Sandman's Study~
 You have the rare pleasure of seeing Sandman's study.  The room is small
 but not cramped.  There are reclining armchairs about the room.  The walls
 are composed of bookshelves which are filled with texts from far-off lands.
 ~
-99 4|8|512|1024|2048 0
+99 3596 0
 S
 #0
-
 
 #RESETS
 * DOORS
@@ -1549,12 +1592,9 @@ O 0 9840 1 9877     coffee
 * Hatchet 4/21/94
 S
 
-
 #SHOPS
 9817       0  0  0  0  0         400 400         0  23 ; The Old Monk
 0
-
-
 
 #SPECIALS
 M  9804  spec_cast_priestess
@@ -1565,8 +1605,4 @@ N 9816 3 none
 P 9816 70 30 0
 S
 
-
-
 #$
-
-

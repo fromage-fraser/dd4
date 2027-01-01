@@ -1,0 +1,5094 @@
+$area
+bv 0
+au Samxin
+ti Arcanum Castle
+ls 75
+us 100
+le 0
+ue 100
+
+
+$mob
+vn 26001
+nm guard castle
+sh a castle door guard
+lo A castle door guard smiles at you.
+de
+He's dressed in a standard issue uniform and doesn't appear to be concerned
+about anything.
+~
+act 514
+aff 8
+al 0
+bf 0
+lv 1
+sx 1
+archetype human
+rnk common
+mp all_greet_prog 100
+say What's the password?
+~
+mp speech_prog p I don't know.
+say Exactly.
+   mpoload 26017
+   unlock north
+   open north
+   mpjunk key
+~
+
+$mob
+vn 26002
+nm small black critter
+sh a small black critter
+lo A small black critter scuttles around.
+de
+Standing just a foot tall and so dark it seems to absorb light, it's
+the most wicked little thing you've ever seen.
+~
+act 33282
+aff 8390696
+al 0
+bf 0
+lv 1
+sx 0
+archetype small_humanoid
+rnk common
+height 30
+weight 3
+mp all_greet_prog 100
+say {bRiddle! I have! Yes yes, I have! Want to hear?{x
+~
+mp speech_prog p Yes.
+say {b'I am a Master Thief and am never caught. I am a Master Thief
+   say {b'and yet am always found. I am a Master Thief and yet I break
+   say {b'no laws. I am?'......... Well? You know answer?
+~
+mp speech_prog p Yeah.
+say {b'I am a Master Thief and am never caught. I am a Master Thief
+   say {b'and yet am always found. I am a Master Thief and yet I break
+   say {b'no laws. I am?'......... Well? You know answer?
+~
+mp speech_prog p Death.
+say {b And you go POOF!{x
+   cackle
+   mptransfer $n 26021
+~
+
+$mob
+vn 26003
+nm cloaked figure
+sh a cloaked figure
+lo A cloaked figure shifts slightly as you enter.
+de
+He is cloaked from head to foot in dark garb and you can't make out any of his features.
+~
+act 32770
+aff 2048
+al 0
+bf 64
+lv 101
+sx 1
+archetype planar_avatar
+rnk rare
+mp all_greet_prog 100
+mpecho Out of the silence a barely audible whisper rises up from the figure.
+   say {dThe Challenge awaits......
+   say {dIf you are a true Hero, speak the solution to this:
+   say {dI am a window, I am a lamp, I am clouded, I am shining, and I am
+   say {dcoloured. I say much, but I have no words. I am?{x
+~
+mp speech_prog p Eye.
+if level($n) < 100
+   say {dYou have not earned the right to attempt the Test.{x
+   else
+   say {dGood luck wise one...you may wish to LOOK around in a second...
+   mptransfer $n 26081
+   endif
+~
+mp speech_prog p A eye.
+if level($n) < 100
+   say {dYou have not earned the right to attempt the Test.{x
+   else
+   say {dGood luck wise one...you may wish to LOOK around in a second...
+   mptransfer $n 26081
+   endif
+~
+mp speech_prog p An eye.
+if level($n) < 100
+   say {dYou have not earned the right to attempt the Test.{x
+   else
+   say {dGood luck wise one...you may wish to LOOK around in a second...
+   mptransfer $n 26081
+   endif
+~
+mp speech_prog p Eyes.
+if level($n) < 100
+   say {dYou have not earned the right to attempt the Test.{x
+   else
+   say {dGood luck wise one...you may wish to LOOK around in a second...
+   mptransfer $n 26081
+   endif
+endif
+~
+
+$mob
+vn 26004
+nm cyan guard
+sh a cyan guard
+lo A {Ccyan{x guard stands here, guarding the door.
+de
+Clad in sturdy {Ccyan{x armor from head to toe and with a sour expression
+on his face, he appears to take his job seriously.
+~
+act 34
+aff 8388616
+al 0
+bf 0
+lv 70
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26005
+nm purple guard
+sh a purple guard
+lo A {Mpurple{x guard stands here, guarding the door.
+de
+Clad in sturdy {Mpurple{x armor from head to toe and with a sour expression
+on his face, he appears to take his job seriously.
+~
+act 34
+aff 8388616
+al 0
+bf 0
+lv 70
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26006
+nm female servant
+sh a female servant
+lo A female servant is here doing her duties.
+de
+Dressed simply in a servants uniform, she doesn't look threatening.
+She looks busy and ignores you when you try and talk to her.
+~
+act 0
+aff 0
+al 0
+bf 0
+lv 75
+sx 2
+archetype human
+rnk common
+
+$mob
+vn 26007
+nm give up mob
+sh giver upper mob
+lo Transfers players out when they give up
+de
+blah blah cant see him (note to self: REMEMBER TO FLAG WIZINVIS!)
+~
+act 67174402
+aff 0
+al 0
+bf 0
+lv 201
+sx 1
+archetype script_controller
+rnk common
+mp speech_prog p I can not do it.
+mptransfer $n 26004
+~
+
+$mob
+vn 26008
+nm yellow guard
+sh a yellow guard
+lo A {Yyellow{x guard stands here, guarding the door.
+de
+Clad in sturdy {Yyellow{x armor from head to toe and with a sour expression
+on his face, he appears to take his job seriously.
+~
+act 34
+aff 8388616
+al 0
+bf 0
+lv 70
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26009
+nm orange guard
+sh an orange guard
+lo An {yorange{x guard stands here, guarding the door.
+de
+Clad in sturdy {yorange{x armor from head to toe and with a sour expression
+on his face, he appears to take his job seriously.
+~
+act 34
+aff 8388616
+al 0
+bf 0
+lv 70
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26010
+nm green guard
+sh a green guard
+lo A {Ggreen{x guard stands here, guarding the door.
+de
+Clad in sturdy {Ggreen{x armor from head to toe and with a sour expression
+on his face, he appears to take his job seriously.
+~
+act 34
+aff 8388616
+al 0
+bf 0
+lv 70
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26011
+nm male servant
+sh a male servant
+lo A male servant is here doing his duties.
+de
+Dressed in simple servants clothes he doesn't appear formidable.
+He looks busy and ignores you when you try and talk to him.
+~
+act 0
+aff 0
+al 0
+bf 0
+lv 80
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26012
+nm beginning combatant
+sh a beginning combatant
+lo A beginning combatant is here training.
+de
+Clearly a student, he wields his weapons with determination.
+He doesn't appear too proficient in what he's doing, but seems
+to be learning quickly.
+~
+act 2
+aff 0
+al 0
+bf 0
+lv 85
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26073
+nm beginning combatant
+sh a beginning combatant
+lo A beginning combatant is here training.
+de
+Clearly a student, he wields his weapons with determination.
+He doesn't appear too proficient in what he's doing, but seems
+to be learning quickly.
+~
+act 2
+aff 0
+al 0
+bf 0
+lv 85
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26074
+nm beginning combatant
+sh a beginning combatant
+lo A beginning combatant is here training.
+de
+Clearly a student, he wields his weapons with determination.
+He doesn't appear too proficient in what he's doing, but seems
+to be learning quickly.
+~
+act 0
+aff 0
+al 0
+bf 0
+lv 85
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26075
+nm beginning combatant
+sh a beginning combatant
+lo A beginning combatant is here training.
+de
+Clearly a student, he wields his weapons with determination.
+He doesn't appear too proficient in what he's doing, but seems
+to be learning quickly.
+~
+act 2
+aff 0
+al 0
+bf 0
+lv 85
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26076
+nm beginning combatant
+sh a beginning combatant
+lo A beginning combatant is here training.
+de
+Clearly a student, he wields his weapons with determination.
+He doesn't appear too proficient in what he's doing, but seems
+to be learning quickly.
+~
+act 0
+aff 0
+al 0
+bf 0
+lv 85
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26013
+nm intermediate combatant
+sh a intermediate combatant
+lo An intermediate combatant is here training.
+de
+Surprisingly, she seems to be doing as well as the men.
+She appears slightly proficient in what she's doing and seems
+to be learning just as quickly.
+~
+act 0
+aff 0
+al 0
+bf 0
+lv 90
+sx 2
+archetype human
+rnk common
+
+$mob
+vn 26014
+nm expert combatant
+sh a expert combatant
+lo An expert combatant is here training.
+de
+This person strikes and parries with a confident grace.
+He appears to be proficient in what he's doing and knows it.
+~
+act 0
+aff 0
+al 0
+bf 0
+lv 95
+sx 1
+archetype human
+rnk common
+mp fight_prog 42
+dirt $n
+~
+
+$mob
+vn 26015
+nm master combatant
+sh a master combatant
+lo A master combatant is here training.
+de
+His skill is, in a word, masterful.
+~
+act 0
+aff 0
+al 0
+bf 0
+lv 100
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26016
+nm beginning combatants teacher
+sh the beginning combatant's teacher
+lo The beginning combatant's teacher stands here looking fearsome.
+de
+Scars criss-cross his face and arms, and he doesn't look overly friendly.
+He looks big and tough.
+~
+act 2
+aff 8192
+al 0
+bf 0
+lv 101
+sx 1
+archetype human
+rnk rare
+height 190
+weight 110
+
+$mob
+vn 26017
+nm intermediate combatants teacher
+sh the intermediate combatant's teacher
+lo The intermediate combatant's teacher rests against the wall..
+de
+Slightly smaller in stature than you'd expect, he has an unmistakable aura about
+him. You decide he looks intimidating after all.
+~
+act 2
+aff 16785408
+al 0
+bf 0
+lv 102
+sx 1
+archetype medium_humanoid
+rnk rare
+height 160
+weight 65
+
+$mob
+vn 26018
+nm expert combatants teacher
+sh the expert combatant's teacher
+lo The expert combatant's teacher is going through fighting stances.
+de
+He looks like he could kill you without breaking the rhythm of his poses he's
+going through.
+~
+act 2
+aff 16785536
+al 0
+bf 0
+lv 103
+sx 1
+archetype human
+rnk rare
+
+$mob
+vn 26019
+nm master combatants teacher
+sh the master combatant's teacher
+lo The master combatant's teacher sits here meditating.
+de
+He looks..well, rather small. But he radiates...danger.
+~
+act 514
+aff 24576
+al 0
+bf 0
+lv 1
+sx 1
+archetype human
+rnk common
+height 155
+weight 55
+mp death_prog 100
+mpecho {gThe master combatant's teacher guffaws at your 'victory'..{x
+   mpgoto 26153
+   mpmload 26023
+   mpforce master mpoload 26090
+   mpforce master wield air
+   mpforce master mpgoto 26080
+~
+
+$mob
+vn 26020
+nm stable master
+sh the stable master
+lo The stable master is here doing business.
+de
+Dressed in a dingy uniform of unrecognizable origin, he appears to be the
+one in charge of taking care of the mounts.
+~
+act 2
+aff 2048
+al 1000
+bf 0
+lv 87
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26021
+nm scarren
+sh a scarren
+lo A scarren stands here, ready to kill you.
+de
+He appears humanoid, with an elongated skull like a dog and
+claws. His skin appears to be scale-like and rather tough.
+~
+act 514
+aff 0
+al 0
+bf 0
+lv 95
+sx 1
+archetype scarren
+rnk common
+
+$mob
+vn 26022
+nm moogle
+sh a moogle
+lo A {wwhite{x moogle bobs up and down slightly.
+de
+A small {Wwhite{x creature with tiny wings. It stands only about a foot tall,
+has small eyes and hovers a little above the ground.
+~
+act 514
+aff 0
+al 1000
+bf 0
+lv 500
+sx 1
+archetype moogle
+rnk common
+mp all_greet_prog 100
+say Solve the following 'word puzzle'
+   say (M.D. + M.D.)= ?
+~
+mp speech_prog p A paradox.
+say Wisely done.
+   mpoload 26037
+   unlock east
+   open east
+   mpjunk key
+~
+mp speech_prog p Paradox.
+say Wisely done.
+   mpoload 26037
+   unlock east
+   open east
+   mpjunk key
+~
+
+$mob
+vn 26023
+nm master combatants teacher
+sh the master combatant's teacher
+lo The master combatant's teacher sits here meditating.
+de
+He looks like death incarnate. He also looks like he's going to
+tear you apart, so why are you stopping to look at him? RUN!
+~
+act 16418
+aff 524288
+al 0
+bf 0
+lv 105
+sx 1
+archetype human
+rnk boss
+height 155
+weight 55
+mp fight_prog 40
+cast 'dispel magic' $n
+~
+mp fight_prog 20
+if isnpc($n)
+or subclass($n) != 12
+   cast 'energy drain' $n
+endif
+~
+mp fight_prog 30
+cast 'prismatic spray' $n
+~
+mp fight_prog 30
+headbutt
+~
+mp fight_prog 10
+cast blindness $n
+~
+
+$mob
+vn 26024
+nm crazed gerbil
+sh a crazed gerbil
+lo a crazed gerbil lunges!
+de
+A furry little rodent of surprisingly disturbing temperament.
+~
+act 546
+aff 8388648
+al 0
+bf 0
+lv 90
+sx 2
+archetype gerbil
+rnk common
+
+$mob
+vn 26025
+nm raging stork
+sh a raging stork
+lo A raging stork tries to tear you apart!
+de
+Its all beak, claws and feathers.
+~
+act 546
+aff 8388648
+al 0
+bf 0
+lv 91
+sx 1
+archetype stork
+rnk common
+
+$mob
+vn 26026
+nm bloodthirsty anteater
+sh a bloodthirsty anteater
+lo An anteater tries to devour you!
+de
+Its long nose and large body streak towards you with surprising speed.
+~
+act 546
+aff 8388648
+al 0
+bf 0
+lv 92
+sx 2
+archetype anteater
+rnk common
+
+$mob
+vn 26027
+nm budong
+sh a budong
+lo A HUGE monster tries to swallow you!
+de
+This thing is massive! It's bigger than the entire castle! How it's in here
+you don't have time to think about, as it's trying to swallow you!
+~
+act 546
+aff 8388648
+al 0
+bf 0
+lv 95
+sx 0
+archetype budong
+rnk common
+mp death_prog 100
+mpoload 26038
+~
+
+$mob
+vn 26028
+nm explanation moogle
+sh an explanation moogle
+lo a {Rred{x moogle stands here.
+de
+A {Rred{x little creature with tiny wings. It stands only about a foot tall,
+has small eyes and hovers a little above the ground.
+~
+act 33282
+aff 0
+al 0
+bf 0
+lv 1
+sx 1
+archetype moogle
+rnk common
+mp all_greet_prog 100
+say {RWe'll ask you riddles or explain certain things as you go. Answer
+say {Rthe riddles (like the one given to you here) to proceed and pay
+say {Rattention to the explanations.{x
+~
+
+$mob
+vn 26029
+nm moogle
+sh a moogle
+lo a {Yyellow{x moogle.
+de
+A {Yyellow{x one. It stands only about a foot tall,
+has small eyes and hovers a little above the ground.
+~
+act 514
+aff 0
+al 0
+bf 0
+lv 89
+sx 1
+archetype moogle
+rnk common
+mp all_greet_prog 100
+say {YEnter the portal. And hope you end up at the next test.{x
+~
+
+$mob
+vn 26030
+nm moogle
+sh a moogle
+lo a {Ggreen{x moogle.
+de
+A {Ggreen{x one. It stands only about a foot tall,
+has small eyes and hovers a little above the ground.
+~
+act 514
+aff 0
+al 1000
+bf 0
+lv 87
+sx 1
+archetype moogle
+rnk common
+mp all_greet_prog 100
+say {YTo go on, you must answer this: When Hesad the illusionist dies
+   say {Ywhat do you and his body get sucked through?{x
+~
+mp speech_prog p A gateway.
+say {YCorrect.{x
+   mpoload 26039
+   unlock east
+   open east
+   mpjunk key
+~
+mp speech_prog p Gateway.
+say {YCorrect.{x
+   mpoload 26039
+   unlock east
+   open east
+   mpjunk key
+~
+
+$mob
+vn 26031
+nm a purple moogle
+sh a purple moogle
+lo a {Mpurple{x moogle flutters a bit.
+de
+A {Mpurple{x one. It stands only about a foot tall,
+has small eyes and hovers a little above the ground.
+~
+act 514
+aff 0
+al 1000
+bf 0
+lv 99
+sx 2
+archetype moogle
+rnk common
+mp all_greet_prog 100
+say {MLet your actions speak for you. Dispose of one of them.{x
+~
+
+$mob
+vn 26032
+nm moogle
+sh a blue moogle
+lo a {Bblue{x moogle watches you.
+de
+A {Bblue{x one. It stands only about a foot tall,
+has small eyes and hovers a little above the ground.
+~
+act 514
+aff 0
+al 0
+bf 0
+lv 81
+sx 2
+archetype moogle
+rnk common
+mp all_greet_prog 100
+say {BTime to see how determined you are. Once you go east,
+   say {Byou will DIE. Yes, die. So, proceed if you're willing
+   say {Bto make the sacrifice.{x
+~
+
+$mob
+vn 26033
+nm healer moogle
+sh a healer moogle
+lo A healer moogle is here to refresh you.
+de
+Looks like the others, small with tiny wings. It stands only about a foot tall,
+has small eyes and hovers a little above the ground. This one is also
+{Wwhite{x.
+~
+act 514
+aff 128
+al 1000
+bf 0
+lv 150
+sx 2
+archetype moogle
+rnk common
+
+$mob
+vn 26034
+nm gray moogle
+sh a gray moogle
+lo A {dgray{x moogle hovers a tad.
+de
+A {dgray{x one. It stands only about a foot tall,
+has small eyes and hovers a little above the ground.
+~
+act 514
+aff 0
+al 1000
+bf 0
+lv 95
+sx 1
+archetype moogle
+rnk common
+mp all_greet_prog 100
+say {dOften talked of, never seen,
+   say {dEver coming, never been,
+   say {dDaily looked for, never here,
+   say {dStill approaching, coming near,
+   say {dThousands for its visit wait
+   say {dBut alas for their fate,
+   say {dTho' they expect me to appear,
+   say {dThey will never find me here.
+   say {d..................
+   say {dThis poem is about what?
+~
+mp speech_prog p Tomorrow.
+say {dThat is right.{x
+   mpoload 26043
+   unlock east
+   open east
+   mpjunk key
+~
+
+$mob
+vn 26035
+nm a moogle
+sh a moogle
+lo a {Wmoogle{x flies over your shoulder and lands in front of you.
+de
+Yet another {Wwhite{x one. It stands only about a foot tall,
+has small eyes and hovers a little above the ground.
+~
+act 514
+aff 0
+al 789
+bf 0
+lv 99
+sx 1
+archetype moogle
+rnk common
+mp all_greet_prog 100
+say You're at the last test. It's a rather simple one.
+   say The gods and a certain individual gifted you with
+   say this bit of a journey. And you're about to get
+   say some pretty decent loot, too. So, some verbal
+   say appreciation would be welcome...
+~
+mp speech_prog p Thank you.
+say You're welcome.
+   say Oh, you really want to MAKE SURE YOU HAVE AT LEAST 4 OPEN
+   say SPOTS IN YOUR INVENTORY before you ask for your rewards.
+   mpoload 26044
+   unlock east
+   open east
+   mpjunk key
+~
+mp speech_prog p Thanks.
+say You're welcome.
+   say Oh, you really want to MAKE SURE YOU HAVE AT LEAST 4 OPEN
+   say SPOTS IN YOUR INVENTORY before you ask for your rewards.
+   mpoload 26044
+   unlock east
+   open east
+   mpjunk key
+~
+mp speech_prog p Thanks a lot.
+say You're welcome.
+   say Oh, you really want to MAKE SURE YOU HAVE AT LEAST 4 OPEN
+   say SPOTS IN YOUR INVENTORY before you ask for your rewards.
+   mpoload 26044
+   unlock east
+   open east
+   mpjunk key
+~
+
+$mob
+vn 26036
+nm vorc
+sh a vorc
+lo A vorc stands here, its pointy ears wobbling around a bit.
+de
+It's E.T.'ish, with big pointy ears, and pink. It occasionally makes some
+high pitched screech-like sounds.
+~
+act 33282
+aff 0
+al 1000
+bf 0
+lv 100
+sx 0
+archetype vorc
+rnk common
+mp all_greet_prog 100
+say (roughly translated){c <<Good job. You want prize now?>{x
+~
+mp speech_prog any yes yes. yeah yeah.
+mpoload 26034
+   mpoload 26034
+   give ring $n
+   give ring $n
+   mpoload 26048
+   give plat $n
+   mpoload 26061
+   give crystal $n
+   mpecho {cThe vorc twitches its ears.{x
+   mptransfer $n 26002
+~
+
+$mob
+vn 26037
+nm king's guard
+sh a kings guard
+lo A king's guard patrols the halls.
+de
+Wielding sturdier weapons and armor than you've seen so far you notice
+he looks to be decently armed, if not really expecting any trouble.
+~
+act 0
+aff 0
+al 0
+bf 0
+lv 101
+sx 1
+archetype human
+rnk common
+mp rand_prog 10
+say {rFor the king!{x
+~
+
+$mob
+vn 26038
+nm queen's guard
+sh a queen's guard
+lo A queen's guard patrols the halls.
+de
+Wielding sturdier weapons and armor than you've seen so far you notice
+she looks to be decently armed, if not really expecting any trouble.
+~
+act 0
+aff 0
+al 0
+bf 0
+lv 100
+sx 2
+archetype human
+rnk common
+mp rand_prog 10
+say {rFor the queen!{x
+~
+
+$mob
+vn 26039
+nm king door guard
+sh the kings door guard
+lo The kings door guard stands here, guarding the kings and queens door.
+de
+He is even more heavily armed than the other guards you've seen so far.
+Looks like his function is to keep people from passing through the doors...
+~
+act 2
+aff 128
+al 0
+bf 0
+lv 103
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26040
+nm queen door guard
+sh the queen door guard
+lo The queen's door guards stand here, guarding the kings and queens door.
+de
+She is even more heavily armed than the other guards you've seen so far.
+Chances are she's here to keep you from using the doors she's standing
+in front of.
+~
+act 2
+aff 128
+al 0
+bf 0
+lv 103
+sx 2
+archetype human
+rnk common
+
+$mob
+vn 26047
+nm visiting noble
+sh a visiting noble
+lo A visiting noble glares at you.
+de
+He looks rich. Expensive robe, rings and a really ugly hat.
+~
+act 2
+aff 0
+al 0
+bf 0
+lv 84
+sx 1
+archetype human
+rnk common
+
+$mob
+vn 26048
+nm visiting noble
+sh a visiting noble
+lo A visiting noble stares at you.
+de
+She looks rich. Expensive dress, rings, necklace and everything else about her.
+~
+act 2
+aff 0
+al 0
+bf 0
+lv 84
+sx 2
+archetype human
+rnk common
+
+$mob
+vn 26049
+nm king
+sh the king
+lo The king stands here looking kingly.
+de
+He's dressed in grand robes and a huge gold crown. He looks to hate wearing
+the crown, though. He occasionally fingers his side and you think you detect
+the shape of a sword under his robes.
+~
+act 2
+aff 16777344
+al 0
+bf 0
+lv 89
+sx 1
+archetype human
+rnk elite
+
+$mob
+vn 26050
+nm queen
+sh the queen
+lo The queen stands here looking queenly.
+de
+She's dressed in an extremely beautiful dress and a small gold crown. After a
+moment, you think you just see the hilt of a dagger sticking up from her bodice!
+~
+act 2
+aff 16777344
+al 0
+bf 0
+lv 87
+sx 2
+archetype human
+rnk elite
+
+$mob
+vn 26052
+nm reaper
+sh The Reaper of the Dead
+lo The Reaper of the Dead awaits here to decide your fate.
+de
+Ever smiling, he doesn't seem to mind being stuck here for eternity.
+~
+act 2
+aff 128
+al 0
+bf 0
+lv 100
+sx 1
+archetype planar_avatar
+rnk common
+
+$mob
+vn 26053
+nm scruffy rat
+sh a scruffy rat
+lo a scruffy rat scampers along.
+de
+It's small and rodent looking, nothing too exciting. You've seen one rat,
+you've seen them all. Except for the kind that breath fire or are 40 feet
+tall, etc...
+~
+act 516
+aff 32768
+al 0
+bf 0
+lv 1
+sx 0
+archetype rat
+rnk common
+
+$mob
+vn 26054
+nm scruffy rat
+sh a scruffy rat
+lo a scruffy rat scampers along.
+de
+It's small and rodent looking, nothing too exciting. You've seen one rat,
+you've seen them all. Except for the kind that breath fire or are 40 feet
+tall, etc...
+~
+act 516
+aff 32768
+al 0
+bf 0
+lv 1
+sx 0
+archetype rat
+rnk common
+
+$mob
+vn 26055
+nm disintegration monster
+sh the disintegration monster
+lo A {rdisintegration{x monster prepares to disintegrate you.
+de
+He isn't wearing anything. Nothing at all...except...except for some fine
+fine powder that occasionally falls off him. Could that be......old equipment?
+~
+act 514
+aff 0
+al 0
+bf 0
+lv 98
+sx 1
+archetype medium_humanoid
+rnk common
+mp fight_prog 60
+mpecho The disintegration monster's disintegrate misses you.
+~
+mp fight_prog 10
+cast disintegrate $n
+~
+mp death_prog 100
+mpoload 26042
+~
+
+$mob
+vn 26056
+nm poor tormented man
+sh a poor tormented man
+lo a poor tormented man lies here, being tortured by Krissy.
+de
+He looks half dead. Blood runs from numerous wounds on left side while his
+right looks to be in perfect condition. Seems Krissy is tormenting him for
+as long as possible.
+~
+act 514
+aff 256
+al 1000
+bf 0
+lv 1
+sx 1
+archetype human
+rnk common
+mp death_prog 100
+mpecho {yYou are not worthy!{x
+   mppurge
+   mptransfer all 26004
+~
+
+$mob
+vn 26057
+nm Krissy witch
+sh Krissy the evil witch
+lo Krissy the evil witch tortures a man here.
+de
+She has blond hair, blues eyes and is a total witch! She kicks at the
+man's left side as he lies bleeding.
+~
+act 514
+aff 0
+al -1000
+bf 0
+lv 1
+sx 2
+archetype human
+rnk common
+mp death_prog 100
+mpecho {rCurse you! You're worthy to go forward!{x
+   mpoload 26041
+~
+
+$mob
+vn 26058
+nm Dalag
+sh Dalag
+lo Dalag is here, pacing his cell.
+de
+He looks like he's been here awhile and doesn't plan on getting out soon.
+~
+act 2
+aff 0
+al 100
+bf 0
+lv 100
+sx 1
+archetype medium_humanoid
+rnk common
+
+$mob
+vn 26059
+nm Xyr
+sh Xyr
+lo Xyr sits in the middle of the cell.
+de
+He looks like he hasn't been here too long. He occasionally tries the door
+to his cell and when it doesn't give he kicks it.
+~
+act 2
+aff 0
+al 0
+bf 0
+lv 100
+sx 1
+archetype medium_humanoid
+rnk common
+
+$mob
+vn 26060
+nm Isebada
+sh Isebada
+lo Isebada appears to have been half beaten to death.
+de
+He looks like he's half dead but not willing to give up. He ties another
+bandage around his head as you watch.
+~
+act 2
+aff 0
+al 1000
+bf 0
+lv 100
+sx 1
+archetype medium_humanoid
+rnk common
+
+$mob
+vn 26061
+nm Nykkard
+sh Nykkard
+lo Nykkard seems to be just relaxing here, not worried at all.
+de
+He doesn't appear to be here against his will. In fact, it seems like
+he could leave at any time he wished.
+~
+act 2
+aff 0
+al 1000
+bf 0
+lv 100
+sx 1
+archetype medium_humanoid
+rnk common
+mp rand_prog 5
+mpecho Nykkard suddenly winks out of existence!
+   mpgoto 26118
+   mpecho Nykkard suddenly winks into existence!
+~
+mp rand_prog 28
+mpecho Nykkard suddenly winks out of existence!
+   mpgoto 26130
+   mpecho Nykkard suddenly winks into existence!
+~
+
+$mob
+vn 26062
+nm Phzeg
+sh Phzeg
+lo Phzeg is in charge of making the prisoners lives hell.
+de
+He looks kinda like a cross between an umpaloompa and David Hasselhoff, with
+just a tad of Dwarf thrown in.
+~
+act 2
+aff 0
+al -1000
+bf 0
+lv 101
+sx 1
+archetype dwarf
+rnk elite
+height 120
+weight 65
+mp rand_prog 1
+yell Dwarves rule!
+~
+
+$mob
+vn 26063
+nm Rzzrdehcurfn
+sh Rzzrdehcurfn
+lo Rzzrdehcurfn cowers in fear as you open he door.
+de
+He looks like he seems to be scared, but you get the sense it's an act. His
+gaze seems to challenge you to call the bluff.
+~
+act 2
+aff 0
+al 1000
+bf 0
+lv 100
+sx 1
+archetype medium_humanoid
+rnk elite
+
+$mob
+vn 26064
+nm milo dungeon guard dog
+sh Milo
+lo Milo, the dungeon guard dog, snarls at Phzeg from across the dungeon.
+de
+It's a medium sized brown dog wearing a glowing collar.
+~
+act 514
+aff 0
+al 1000
+bf 0
+lv 198
+sx 1
+archetype dog
+rnk common
+mp all_greet_prog 100
+mpecho Milo wags his tail as he spots you.
+   cast 'complete heal'
+~
+mp give_prog tug war rope
+lick $n
+   mpoload 26047
+   give collar $n
+   mpjunk rope
+~
+
+$mob
+vn 26065
+nm 65
+sh a giant gold dragon
+lo A giant {ygold{x dragon lies  here.
+de
+Covered in radiant {ygold{x scales, it's blinding to look at.
+~
+act 131074
+aff 8192
+al 0
+bf 0
+lv 96
+sx 1
+archetype adult_gold_dragon
+rnk common
+
+$mob
+vn 26066
+nm tweety bird
+sh a tweety bird
+lo A little tweety bird flutters around.
+de
+It's small and yellow and really cute. It flutters about as you try and
+swat it.
+~
+act 131074
+aff 16785408
+al 1000
+bf 0
+lv 97
+sx 1
+archetype songbird
+rnk common
+
+$mob
+vn 26067
+nm ice wibble
+sh An Ice Wibble
+lo An Ice Wibble sways back and forth wibbling here.
+de
+It has pearly white scales and eyes the color of a winter sky. It looks at you
+curiously, then breathes a cloud of frost into the air that ices its
+immediate surroundings slightly. It seems to look pleased with itself.
+~
+act 131074
+aff 16785536
+al 1000
+bf 0
+lv 100
+sx 1
+archetype ice_wibble
+rnk common
+mp rand_prog 15
+emote ices its immediate vicinity.
+~
+
+$mob
+vn 26068
+nm giant green caterpillar
+sh A giant green caterpillar
+lo A giant green caterpillar ripples along.
+de
+It's really big and really {ggreen{x. REALLY big and REALLY {Ggreen{x.
+Otherwise, it's a normal old caterpillar.
+~
+act 131074
+aff 2048
+al 0
+bf 0
+lv 98
+sx 0
+archetype giant_caterpillar
+rnk common
+mp rand_prog 1
+mpecho Suddenly, the caterpillar goes crazy, thrashing the ground!
+   mpforce all rest
+~
+
+$mob
+vn 26070
+nm emerald guard
+sh the emerald guard
+lo The emerald guard protects the emerald.
+de
+He's clad in plenty of armor and weaponry. He doesn't appear
+to want to give up the emerald.
+~
+act 2
+aff 2176
+al 0
+bf 0
+lv 100
+sx 1
+archetype human
+rnk rare
+
+$mob
+vn 26071
+nm moogle
+sh a moogle
+lo A moogle watches you enter.
+de
+It looks like the rest. It stands only about a foot tall,
+has small eyes and hovers a little above the ground.
+~
+act 514
+aff 0
+al 0
+bf 0
+lv 78
+sx 1
+archetype moogle
+rnk common
+mp all_greet_prog 100
+say Choose. Go on or Gold. Pick up your choice and hand it to me.
+~
+mp give_prog shiny key
+say You pass.
+   mpoload 26040
+   unlock east
+   open east
+   mpjunk key
+   mpjunk key
+~
+mp give_prog pile gleaming gold
+say You have not the will to go on.
+   mptransfer $n 26004
+~
+
+$mob
+vn 26083
+nm king's guard
+sh a kings guard
+lo A king's guard patrols the halls.
+de
+Wielding sturdier weapons and armor than you've seen so far you notice
+he looks to be decently armed, if not really expecting any trouble.
+~
+act 2
+aff 0
+al 0
+bf 0
+lv 101
+sx 1
+archetype human
+rnk common
+mp rand_prog 10
+say {rFor the king!{x
+~
+
+
+$native OBJECTS END_NATIVE_OBJECTS
+#26001
+yellow pedestal~
+a yellow pedestal~
+A {Yyellow{x pedestal sits here.~
+~
+15 0 0
+100~ 0~ -1~ ~
+1 0 0
+
+#26002
+purple pedestal~
+a purple pedestal~
+A {Mpurple{x pedestal sits here.~
+~
+15 0 0
+100~ 0~ -1~ ~
+1 0 0
+
+#26003
+cyan pedestal~
+a cyan pedestal~
+A {Ccyan{x pedestal sits here.~
+~
+15 0 0
+100~ 0~ -1~ ~
+1 0 0
+
+#26004
+orange pedestal~
+an orange pedestal~
+An {yorange{x pedestal sits here.~
+~
+15 0 0
+100~ 0~ -1~ ~
+1 0 0
+
+#26005
+green pedestal~
+a green pedestal~
+A {Ggreen{x pedestal sits here.~
+~
+15 0 0
+100~ 0~ -1~ ~
+1 0 0
+
+#26006
+red stone~
+a {Rred{x stone~
+~
+~
+18 0 1
+~ ~ ~ ~
+1 0 0
+
+#26007
+yellow stone~
+a {Yyellow{x stone~
+~
+~
+18 0 1
+~ ~ ~ ~
+1 0 0
+
+#26008
+blue stone~
+a {Bblue{x stone~
+~
+~
+18 0 1
+~ ~ ~ ~
+1 0 0
+
+#26009
+green stone~
+a {Ggreen{x stone~
+~
+~
+18 0 1
+~ ~ ~ ~
+1 0 0
+
+#26010
+yellow key~
+a {Yyellow{x key~
+A {Yyellow{x key sits here.~
+~
+18 0 1
+26019~ ~ ~ ~
+1 0 0
+
+#26011
+purple key~
+a {Mpurple{x key~
+A {Mpurple{x key sits here.~
+~
+18 0 1
+26018~ ~ ~ ~
+1 0 0
+
+#26012
+cyan key~
+a {Ccyan{x key~
+A {Ccyan{x key sits here.~
+~
+18 0 1
+26017~ ~ ~ ~
+1 0 0
+
+#26013
+orange key~
+a {yorange{x key~
+An {yorange{x key sits here.~
+~
+18 0 1
+26020~ ~ ~ ~
+1 0 0
+
+#26014
+green key~
+a {Ggreen{x key~
+A {Ggreen{x key sits here.~
+~
+18 0 1
+26014~ ~ ~ ~
+1 0 0
+
+#26015
+emerald~
+a shining {Gemerald{x~
+A shining {Gemerald{x sits in the middle of the room, throwing off light.~
+~
+4 1|2|64 1|16384
+100~ 4~ 4~ protection~
+1 0 0
+
+#26016
+ancient tapestry~
+a ancient and rare tapestry~
+An ancient and rare tapestry hangs on the wall here.~
+~
+8 0 1
+~ ~ ~ ~
+1 0 0
+
+#26017
+castle key~
+castle key~
+The castle key.~
+~
+18 32 1
+26001~ ~ ~ ~
+0 0 0
+
+#26018
+king queen room key~
+Key to the king and queens room~
+The key to the king and queens throne room.~
+~
+18 0 1
+26017~ ~ ~ ~
+1 0 0
+
+#26019
+small corroded key~
+a small corroded key~
+a small-corroded key has been lost here.~
+~
+18 0 1
+26018~ ~ ~ ~
+1 0 0
+
+#26020
+portal~
+a portal~
+A softly glowing portal leads from the Underworld.~
+~
+33 1 0
+26096~ -1~ 1~ 100~
+1 0 0
+
+#26021
+wand cleansing~
+a wand of cleansing~
+A wand of cleansing has been discarded here.~
+~
+3 64 1|16384
+100~ 4~ 4~ remove curse~
+1 0 0
+
+#26022
+dog collar~
+the best damn dog collar in the universe~
+THE dog collar of the universe.~
+~
+9 8|131072|524288|268435456|536870912 4
+~ ~ ~ ~
+1 0 0
+A
+1 50
+A
+3 50
+A
+4 50
+A
+5 50
+A
+2 50
+A
+13 60000
+A
+12 10000
+A
+14 10000
+A
+17 -1000
+A
+18 1000
+A
+19 1000
+A
+24 -1000
+A
+23 -1000
+A
+27 1
+A
+26 1
+A
+33 1
+A
+28 1
+A
+29 1
+A
+30 1
+A
+31 1
+A
+32 1
+A
+34 1
+A
+25 1
+
+#26023
+tug war rope~
+a tug of war rope~
+A tug of war rope has been thrown here.~
+~
+13 0 1
+~ ~ ~ ~
+1 0 0
+
+#26024
+stone x~
+a stone with an "X" marked on it~
+~
+~
+18 0 1
+26122~ ~ ~ ~
+1 0 0
+
+#26025
+stone e~
+a stone with an "e" marked on it~
+~
+~
+18 0 1
+26143~ ~ ~ ~
+1 0 0
+
+#26026
+stone d~
+a stone with a "d" marked on it~
+~
+~
+18 0 1
+26144~ ~ ~ ~
+1 0 0
+
+#26027
+stone d~
+a stone with a "d" marked on it~
+~
+~
+18 0 1
+26145~ ~ ~ ~
+1 0 0
+
+#26028
+stone i~
+a stone with an "i" marked on it~
+~
+~
+18 0 1
+26146~ ~ ~ ~
+1 0 0
+
+#26029
+stone c~
+a stone with a "c" marked on it~
+~
+~
+18 0 1
+26147~ ~ ~ ~
+1 0 0
+
+#26030
+stone u~
+a stone with a "u" marked on it~
+~
+~
+18 0 1
+26148~ ~ ~ ~
+1 0 0
+
+#26031
+stone s~
+a stone with an "s" marked on it~
+~
+~
+18 0 1
+26149~ ~ ~ ~
+1 0 0
+
+#26032
+black powder~
+some black powder~
+Some black powder is here.~
+~
+34 0 1
+~ ~ ~ ~
+1 0 0
+
+#26084
+black powder~
+some black powder~
+Some black powder is here.~
+~
+34 0 1
+~ ~ ~ ~
+1 0 0
+
+#26085
+black powder~
+some black powder~
+Some black powder is here.~
+~
+34 0 1
+~ ~ ~ ~
+1 0 0
+
+#26033
+blue harmonica~
+a bright {Bblue{x harmonica~
+A bright {Bblue{x harmonica lies here.~
+~
+36 1 1|16384
+~ ~ ~ ~
+1 0 0
+A
+19 12
+A
+18 12
+
+#26034
+ethereal ring~
+an ethereal ring~
+An ethereal ring rests here, light passing through it.~
+~
+9 0 1|2
+~ ~ ~ ~
+1 0 0
+A
+13 151
+
+#26035
+dusty belt~
+a dusty belt~
+A dusty belt lies here, half buried in the ground.~
+~
+9 128|1024|2048 1|2048
+~ ~ ~ ~
+1 0 0
+A
+18 10
+A
+19 10
+A
+13 151
+
+#26036
+key next test~
+key to the next test~
+The key to the next test.~
+~
+18 0 1
+26088~ ~ ~ ~
+1 0 0
+
+#26037
+key next test~
+key to the next test~
+The key to the next test.~
+~
+18 0 1
+26089~ ~ ~ ~
+1 0 0
+
+#26038
+key next test~
+key to the next test~
+The key to the next test.~
+~
+18 0 1
+26091~ ~ ~ ~
+1 0 0
+
+#26039
+key next test~
+key to the next test~
+The key to the next test.~
+~
+18 0 1
+26092~ ~ ~ ~
+1 0 0
+
+#26040
+key next test~
+key to the next test~
+The key to the next test.~
+~
+18 0 1
+26093~ ~ ~ ~
+1 0 0
+
+#26041
+key next test~
+key to the next test~
+The key to the next test.~
+~
+18 0 1
+26094~ ~ ~ ~
+1 0 0
+
+#26042
+key next test~
+key to the next test~
+The key to the next test.~
+~
+18 0 1
+26097~ ~ ~ ~
+1 0 0
+
+#26043
+key next test~
+key to the next test~
+The key to the next test.~
+~
+18 0 1
+26098~ ~ ~ ~
+1 0 0
+
+#26044
+key next test~
+key to the next test~
+The key to the next test.~
+~
+18 0 1
+26099~ ~ ~ ~
+1 0 0
+
+#26045
+pile gleaming gold~
+a gleaming pile of gold~
+A gleaming pile of gold lies here.~
+~
+13 0 1
+~ ~ ~ ~
+1 0 0
+
+#26046
+shiny key~
+a shiny key~
+The key to the next test lies here.~
+~
+18 0 1
+~ ~ ~ ~
+1 0 0
+
+#26047
+shard collar~
+shard of a collar {Y*The collar glows softly*{x~
+The shard of a collar glimmers here. {Y*The collar glows softly*{x~
+~
+9 1 1|4
+~ ~ ~ ~
+1 0 0
+E
+shard collar~
+It glows faintly as you touch it and fills you with the sense that it
+is part of something greater, that it will {Yunlock{x your {Rmind{x at
+the right time and place, that...the collar dims and these thoughts leave
+you.
+~
+A
+29 1
+A
+30 1
+A
+24 -50
+
+#26048
+platinum~
+some platinum~
+A bunch of platinum coins.~
+~
+20 0 1
+0~ 0~ 0~ 100~
+1 0 0
+
+#26049
+portal of chance~
+the portal of chance~
+The portal of chance has been erected here.~
+~
+33 1|2 0
+26088~ 26091~ 100~ 100~
+1 0 0
+
+#26050
+king's sword~
+a king's sword~
+A king's sword has been laid here.~
+~
+5 0 1|8192
+~ ~ ~ 15~
+1 0 0
+A
+19 10
+A
+18 -30
+
+#26051
+queen's sword~
+a queen's sword~
+A queen's sword has been laid here.~
+~
+5 0 1|8192
+~ ~ ~ 15~
+1 0 0
+A
+19 -10
+A
+18 30
+
+#26052
+king's armor~
+king's armor~
+Some king's armor has been discarded here.~
+~
+9 0 1|8
+~ ~ ~ ~
+1 0 0
+A
+19 10
+A
+18 -30
+
+#26053
+queen's armor~
+queens armor~
+Some queen's armor has been discarded here.~
+~
+9 0 1|8
+~ ~ ~ ~
+1 0 0
+A
+19 -10
+A
+18 30
+
+#26054
+king's helm~
+king's helm~
+A king's helm has been tossed here.~
+~
+9 0 1|16
+~ ~ ~ ~
+1 0 0
+A
+19 11
+A
+18 -31
+
+#26055
+queen's helm~
+queen's helm~
+A queen's helm has been tossed here.~
+~
+9 0 1|16
+~ ~ ~ ~
+1 0 0
+A
+19 -11
+A
+18 31
+
+#26056
+glimmering sword~
+a glimmering sword~
+A glimmering sword has been lost here.~
+~
+5 0 1|8192
+~ ~ ~ 1~
+1 0 0
+A
+19 17
+A
+18 20
+
+#26057
+glimmering breastplate~
+a glimmering breastplate~
+A glimmering breastplate rests here.~
+~
+9 0 1|8
+~ ~ ~ ~
+1 0 0
+A
+18 5
+A
+19 5
+
+#26058
+glimmering leg guards~
+a pair of glimmering leg guards~
+A pair of glimmering leg guards have been dropped here.~
+~
+9 0 1|32
+~ ~ ~ ~
+1 0 0
+A
+18 5
+A
+19 5
+
+#26059
+Silver armor~
+silver {darmor{x~
+{dSome{x silver{d armor has been misplaced here.{x~
+~
+9 0 1|8
+~ ~ ~ ~
+1 0 0
+A
+18 1
+A
+19 1
+
+#26060
+huge crescent battleaxe~
+a huge crescent battleaxe~
+A huge crescent battleaxe has been flung here.~
+~
+5 0 1|8192
+~ ~ ~ 1~
+1 0 0
+A
+19 1
+
+#26061
+crystal empyrosis~
+crystal of empyrosis~
+A crystal of empyrosis~
+~
+9 2048 1|32768
+~ ~ ~ ~
+1 0 0
+A
+13 125
+
+#26067
+dust pan~
+a dust pan~
+A dust pan has been dropped by a servant here.~
+~
+5 16777216 1|8192
+~ ~ ~ 7~
+5 0 0
+
+#26068
+servant's uniform~
+a servant's uniform~
+A servant must be running around naked, as one's uniform lies here.~
+~
+9 0 1|1024
+~ ~ ~ ~
+1 0 0
+
+#26069
+servant's pin~
+a servant's pin~
+A servant's pin is spinning around here.~
+~
+9 33554432 1|4
+~ ~ ~ ~
+1 0 0
+A
+19 10
+A
+18 10
+
+#26070
+dust rag~
+a dust rag~
+A dust rag is wadded up here.~
+~
+9 128|4096 1|16384
+~ ~ ~ ~
+1 0 0
+A
+2 10
+A
+3 -10
+
+#26071
+ring fortitude~
+a ring of fortitude~
+A ring of fortitude has been taken from its rightful owner.~
+~
+9 1|2|32 1|2
+~ ~ ~ ~
+1 0 0
+A
+17 -200
+A
+19 -30
+A
+2 4
+A
+1 -10
+
+#26072
+pointy sword~
+a pointy sword~
+a pointy sword is being pointy here.~
+~
+5 256 1|8192
+~ ~ ~ 2~
+6 0 0
+A
+18 5
+A
+19 13
+
+#26073
+a dull sword~
+a dull sword~
+A dull sword rusts away here.~
+~
+5 16384|262144 0
+~ ~ ~ 15~
+7 0 0
+A
+19 -5
+A
+18 20
+
+#26074
+leather padding~
+a leather padding~
+Some leather padding has been discarded here.~
+~
+9 1|2|64 1|8
+~ ~ ~ ~
+10 0 0
+A
+14 -5000
+A
+17 -200
+
+#26075
+tin foil~
+some tin foil~
+A thin sheet of metal lies here.~
+~
+9 1 1|16
+~ ~ ~ ~
+1 0 0
+A
+24 -25
+A
+23 -25
+
+#26076
+metallic metal~
+some metallic metal~
+Some metallic metal is here being all metallic-like.~
+~
+9 2097152|33554432 1|2 4 100 1|32
+~ ~ ~ ~
+30 0 0
+
+#26078
+some scratches~
+some scratches~
+How can scratches be off a person you ask? Hell if I know.~
+~
+9 128|4096 0
+~ ~ ~ ~
+1 0 0
+A
+13 -1
+A
+17 1
+A
+2 1
+A
+19 5
+A
+18 5
+
+#26079
+bruise~
+a bruise~
+A bruise on the ground. Impressive, huh?~
+~
+9 128|4096 0
+~ ~ ~ ~
+1 0 0
+A
+25 1
+
+#26086
+glowing tablet~
+A {Yglowing{x tablet~
+A {Yglowing{x tablet calls to you from the shelf.~
+~
+13 0 1
+~ ~ ~ ~
+1 0 0
+E
+glowing tablet~
+{mThe consecration will occur. Upon the advent of The Genesis unlock your mind
+and the domain of the setting sun to release the way from nothingness and breach
+the boundaries of non-existence.{x
+~
+
+#26087
+partizan~
+a blood-stained partizan flecked with gore~
+A blood-stained partizan flecked with gore has been stolen from Phzeg.~
+~
+5 0 1|8192
+~ ~ ~ 3~
+10 0 0
+A
+19 10
+
+#26088
+bindings~
+some kind of bindings~
+Some kind of bindings exist here.~
+~
+5 0 1|8192
+~ ~ ~ 7~
+10 0 0
+A
+19 10
+
+#26089
+aura confidence~
+an aura of confidence~
+An aura of confidence.~
+~
+9 0 1|2048
+~ ~ ~ ~
+1 0 0
+A
+18 20
+A
+19 6
+
+#26090
+air mastery~
+an air of mastery~
+An air of mastery.~
+~
+5 0 1|8192
+~ ~ ~ 0~
+1 0 0
+A
+18 6
+A
+19 6
+
+#26091
+fully functioning sword~
+a fully functioning sword~
+A fully functioning sword appears fully functional.~
+~
+5 0 1|8192
+~ ~ ~ 3~
+5 0 0
+A
+18 10
+A
+19 10
+
+#26092
+transparent red dirk~
+a transparent {Rred{x dirk~
+A transparent {Rred{x dirk sticks out of the ground.~
+~
+5 0 1|8192
+~ ~ ~ 3~
+5 0 0
+A
+18 10
+A
+19 10
+
+#26093
+king burden~
+a king's burden~
+A king's burden has been dropped.~
+~
+9 0 0
+~ ~ ~ ~
+100 0 0
+A
+18 40
+A
+19 5
+A
+14 -1000
+
+#26094
+queen concern~
+a queen's concern~
+A queen's concern has been dropped here.~
+~
+9 0 0
+~ ~ ~ ~
+100 0 0
+A
+18 40
+A
+19 5
+
+#26095
+gaping maw~
+a gaping maw~
+The gaping maw of some creature lies here.~
+~
+5 67108864 0
+1~ ~ ~ 10~
+200 0 0
+A
+19 20
+A
+18 40
+
+#26096
+long nose~
+a long nose~
+The long nose of some creature lies here.~
+~
+5 67108864 0
+1~ ~ ~ 4~
+5 0 0
+A
+19 5
+A
+18 10
+
+#26097
+sharp beak~
+a sharp break~
+The sharp beak of some creature lies here.~
+~
+5 67108864 0
+1~ ~ ~ 2~
+3 0 0
+A
+19 10
+
+#26098
+prickly teeth~
+prickly teeth~
+A prickly set of teeth lie here.~
+~
+5 67108864 0
+1~ ~ ~ 10~
+1 0 0
+A
+19 2
+A
+18 30
+#26099
+impression expertise~
+an impression of expertise~
+An impression of expertise.~
+~
+9 1|64 1|512
+0~ 1~ 6~ 11~
+10 0 0
+A
+19 8
+#0
+END_NATIVE_OBJECTS
+
+
+$room
+vn 26001
+nm Entrance to the Castle
+de
+You have come to the entrance of a castle. A guard appears to be on duty and
+there is a {Ysign{x next to the locked steel door.
+~
+rf 0
+st 2
+n 26002
+nnm door steel
+nlo 8
+nke 26017
+s 743
+w 26137
+ed door
+Read the sign.
+~
+ed sign
+The password is "I don't know."
+~
+
+$room
+vn 26002
+nm Just inside the castle
+de
+It appears to be a fairly ancient castle. The walls are not crumbling or
+anything, they look freshly cleaned in fact. But they give off the sense
+of time, even so. You can go in all directions from here.
+~
+rf 8
+st 0
+n 26005
+e 26004
+s 26001
+snm door steel
+slo 1
+w 26003
+
+$room
+vn 26003
+nm A black room
+de
+This room is bathed in {ddarkness{x. A single creature sits in the middle
+of it.
+~
+rf 8
+st 0
+e 26002
+
+$room
+vn 26004
+nm Some kind of room
+de
+This room is of simple design. Standing in the middle of it is a tall
+figure cloaked in...something. You just can't seem to make out his
+features.
+~
+rf 8
+st 0
+w 26002
+
+$room
+vn 26005
+nm Stone walled
+de
+The walls of this hallway are made of cold grey stone. Your footsteps echo
+off the walls with each step.
+~
+rf 8
+st 0
+n 26006
+s 26002
+
+$room
+vn 26006
+nm More of the same
+de
+The hallway continues on, the echoes of your movements following. Or is that
+guards coming to disembowel you?
+~
+rf 8
+st 0
+n 26007
+s 26005
+
+$room
+vn 26007
+nm The {Ccyan{x door
+de
+A guard in a {Ccyan{x uniform stands at his post, slowly scanning
+the area before a {Ccyan{x door looking for trouble. (That would be you.)
+~
+rf 8
+st 0
+n 26084
+nnm door cyan
+nlo 1
+e 26009
+s 26006
+w 26008
+
+$room
+vn 26008
+nm The {Mpurple{x door
+de
+A guard in a {Mpurple{x uniform stands at attention before a {Mpurple{x door.
+He seems intent on not letting anyone pass.
+~
+rf 8
+st 0
+n 26083
+nnm door purple
+nlo 1
+e 26007
+w 26011
+
+$room
+vn 26009
+nm The {yOrange{x door
+de
+A guard in an {yorange{x uniform patrols back and forth before an {yorange{x
+door.
+~
+rf 8
+st 0
+n 26085
+nnm door orange
+nlo 1
+e 26010
+w 26007
+
+$room
+vn 26010
+nm The {GGreen{x door
+de
+A guard in a {Ggreen{x uniform occupies the space in front of a {Ggreen{x
+door, as you expected him to.
+~
+rf 8
+st 0
+n 26086
+nnm door green
+nlo 1
+w 26009
+
+$room
+vn 26082
+nm {YYellow{x door
+de
+Another guard has been posted here to guard yet another door. You briefly
+wonder what is the point of all the colours.
+~
+rf 8
+st 0
+n 26012
+nnm door yellow
+nlo 1
+s 26011
+snm door yellow
+slo 1
+
+$room
+vn 26083
+nm {MPurple{x door
+de
+Yet another guard. They seem to be everywhere. Like the others, he seems to be
+guarding a door.
+~
+rf 8
+st 0
+n 26013
+nnm door purple
+nlo 1
+s 26008
+snm door purple
+slo 1
+
+$room
+vn 26084
+nm {CCyan{x door
+de
+You come to another doorway and the now-common guard guarding it. Maybe
+this one will be more friendly... or not.
+~
+rf 8
+st 0
+n 26014
+nnm door cyan
+nlo 1
+s 26007
+snm door cyan
+slo 1
+
+$room
+vn 26085
+nm {yOrange{x door
+de
+Another guard does his duty here. This time he's in {yorange{x armour and
+guarding an {yorange{x door.
+~
+rf 8
+st 0
+n 26015
+nnm door orange
+nlo 1
+s 26009
+snm door orange
+slo 1
+
+$room
+vn 26086
+nm {GGreen{x door
+de
+A {Ggreen{x door stands before you along with its attending {Ggreen{x guard.
+~
+rf 8
+st 0
+n 26016
+nnm door green
+nlo 1
+s 26010
+snm door green
+slo 1
+
+$room
+vn 26011
+nm The {Yyellow{x door
+de
+A guard in a {Yyellow{x uniform stands before a {Yyellow{x door. You're
+starting to really hate anything other than black and white.
+~
+rf 8
+st 0
+n 26082
+nnm door yellow
+nlo 1
+e 26008
+
+$room
+vn 26012
+nm {YYellow{x key room
+de
+In the centre of the strangely bare room is a pedestal. A yellow key sits upon
+it and glows with a strange light.
+~
+rf 8
+st 0
+s 26082
+snm door yellow
+slo 1
+
+$room
+vn 26013
+nm {MPurple{x key room
+de
+In the centre of the strangely bare room is a pedestal. A purple key sits upon
+it and glows with an odd light.
+~
+rf 8
+st 0
+s 26083
+snm door purple
+slo 1
+
+$room
+vn 26014
+nm {CCyan{x key room
+de
+In the centre of the strangely bare room is a pedestal. A cyan key sits upon
+it and glows with an odd light.
+A {Ggreen{x door blocks the way north.
+~
+rf 8
+st 0
+n 26017
+nnm door green
+nlo 8
+nke 26014
+s 26084
+snm door cyan
+slo 1
+
+$room
+vn 26015
+nm {yOrange{x key room
+de
+In the centre of the strangely bare room is a pedestal. An orange key sits
+upon it and glows with an odd light.
+~
+rf 8
+st 0
+s 26085
+snm door orange
+slo 1
+
+$room
+vn 26016
+nm {GGreen{x key room
+de
+In the centre of the strangely bare room is a pedestal. A green key sits upon
+it and glows with an odd light.
+~
+rf 8
+st 0
+s 26086
+snm door green
+slo 1
+
+$room
+vn 26017
+nm {CAnnoyingly{x locked room
+de
+A {Ccyan{x door blocks your way. It appears to be locked tight. Given its
+colour, though, it's obvious the doors are colour-coded with their keys.
+~
+rf 8
+st 0
+n 26018
+nnm door cyan
+nlo 8
+nke 26012
+s 26014
+
+$room
+vn 26018
+nm {MAnnoyingly{x locked room
+de
+A {Mpurple{x door blocks your way. It appears to be locked tight. Given its
+colour, though, it's obvious the doors are colour-coded with their keys.
+~
+rf 8
+st 0
+n 26019
+nnm door purple
+nlo 8
+nke 26011
+s 26017
+snm door cyan
+slo 1
+
+$room
+vn 26019
+nm {YAnnoyingly{x locked room.
+de
+A {Yyellow{x door blocks your way. It appears to be locked tight. Given its
+colour, though, it's obvious the doors are colour-coded with their keys.
+~
+rf 8
+st 0
+n 26020
+nnm door yellow
+nlo 8
+nke 26010
+s 26018
+snm door purple
+slo 1
+
+$room
+vn 26020
+nm {x{yAnnoyingly{x locked room
+de
+An {yorange{x door blocks your way. It appears to be locked tight. Given its
+colour, though, it's obvious the doors are colour-coded with their keys.
+~
+rf 12
+st 0
+n 26021
+nnm door orange
+nlo 8
+nke 26013
+s 26019
+snm door yellow
+slo 1
+
+$room
+vn 26021
+nm A hallway
+de
+You've finally made it into the castle proper. Or at least a hallway.
+Portraits line the walls and servants line the hall itself.
+~
+rf 8
+st 0
+e 26022
+s 26020
+w 26023
+
+$room
+vn 26022
+nm More hallway
+de
+The portraits and servants continue running east and west along the hallway.
+~
+rf 8
+st 0
+e 26024
+w 26021
+
+$room
+vn 26023
+nm More hallway
+de
+The castle runs east and west from here. It appears there is no shortage of
+servants about the place, for they are at work here also.
+~
+rf 8
+st 0
+e 26021
+w 26027
+
+$room
+vn 26024
+nm The hallway goes on
+de
+The hallway is still here and still going. The servants are also continuing in
+their duty.
+~
+rf 8
+st 0
+e 26025
+w 26022
+
+$room
+vn 26025
+nm The hallway continues
+de
+More servants go about the various tasks of their existence along this place.
+~
+rf 8
+st 0
+e 26026
+w 26024
+
+$room
+vn 26026
+nm Hallway again
+de
+Here the hallway turns north sharply. You wonder if there are more servants on
+the other side. You bet there are.
+~
+rf 8
+st 0
+n 26038
+w 26025
+
+$room
+vn 26027
+nm The Hallway
+de
+It runs east and west and contains various people who appear to be servants of
+the castle.
+~
+rf 8
+st 0
+e 26023
+w 26028
+
+$room
+vn 26028
+nm The Hallway
+de
+East and west, both directions seem to be full of more of this
+hallway and the frequent servants.
+~
+rf 8
+st 0
+e 26027
+w 26029
+
+$room
+vn 26029
+nm Another part of the hallway
+de
+The hallway turns to the north into even more hallway and even more servants,
+you are certain.
+~
+rf 8
+st 0
+n 26030
+e 26028
+
+$room
+vn 26030
+nm Some more hallway
+de
+The hallway goes south and east, as do the servants. They seem to be
+everywhere and it kind of creeps you out.
+~
+rf 8
+st 0
+e 26031
+s 26029
+
+$room
+vn 26031
+nm More hallway
+de
+Believe it or not, the hallway runs on. And unsurprisingly, so do all the
+servants. They seem to be EVERYWHERE.
+~
+rf 8
+st 0
+n 26087
+nlo 10
+e 26032
+w 26030
+
+$room
+vn 26032
+nm The hallway rises slightly
+de
+The hallway starts to slope gently upwards here. You actually like this, as it
+is a welcome change to the uniformity of the place thus far.
+~
+rf 8
+st 0
+e 26033
+w 26031
+
+$room
+vn 26033
+nm Rising continues
+de
+The hallway continues its upwards trek. There is a servant even here and you
+wonder if there is a part of the castle they don't occupy.
+~
+rf 8
+st 0
+e 26034
+w 26032
+
+$room
+vn 26034
+nm End of the hallway
+de
+The hallway meets its other side here at the foot of some stairs that lead up
+to the next floor. And thank God, there are no...oh wait, you see it. A
+servant rubbing away at a wall...sigh...
+~
+rf 8
+st 0
+n 26039
+e 26035
+w 26033
+
+$room
+vn 26035
+nm Hallway rises a bit
+de
+The hallway rises slightly and you think you spot a staircase ahead. This is a
+welcome sight as it may provide a way out of Servant Hell.
+~
+rf 8
+st 0
+e 26036
+w 26034
+
+$room
+vn 26036
+nm Slight rise
+de
+The hallway starts to rise a little. You wonder if it's due to a geographical
+feature or if they built it over the fallen bodies of past servants who worked
+until they dropped here...
+~
+rf 8
+st 0
+e 26037
+w 26035
+
+$room
+vn 26037
+nm The hallway goes on from here
+de
+The hallway goes on to more servants. East there are servants. West there are
+servants. You just want to scream.
+~
+rf 8
+st 0
+e 26038
+w 26036
+
+$room
+vn 26038
+nm Turn in the hallway
+de
+The hallway goes south and west. And so do the damn servants! You look to the
+south again then back to the west. Same thing still. You mutter a curse and
+move on.
+~
+rf 8
+st 0
+s 26026
+w 26037
+
+$room
+vn 26039
+nm Stairs up
+de
+A staircase is here that leads to another floor of the castle.  You swear to
+level this whole place if there's a servant anywhere  in sight once you reach
+the next floor.
+~
+rf 12
+st 0
+s 26034
+u 26040
+d 26124
+
+$room
+vn 26040
+nm On the top of the staircase
+de
+You reach the second floor, ready to cleave the first servant you see in
+half...and stop dead. At first you can't understand what you're seeing, then
+you figure it's better than more bloody servants and walk forward.
+~
+rf 12
+st 0
+n 26041
+d 26039
+
+$room
+vn 26041
+nm Sparring arena
+de
+It appears almost the entire second level of the castle is a large open area
+used for duelling.
+~
+rf 8
+st 0
+n 26054
+e 26042
+s 26040
+w 26046
+
+$room
+vn 26042
+nm Another part of the arena
+de
+The large arena stretches far in every direction. Men and women and things you
+can't name fight here and there. It's...odd.
+~
+rf 8
+st 0
+e 26043
+w 26041
+
+$room
+vn 26043
+nm Another part of the arena
+de
+The arena expands quite a distance in all directions. Most anyway. You don't
+see a way to go up or down, but then you don't have time to really search as
+people hack and slash and thrust and parry about you.
+~
+rf 8
+st 0
+n 26056
+e 26044
+w 26042
+
+$room
+vn 26044
+nm Another part of the arena
+de
+The arena goes on. That's not so bad, but so do all the people around you.
+You've had to duck a number of times now from beginners losing their swords
+and having the sword fly uncomfortably towards your head.
+~
+rf 8
+st 0
+e 26045
+w 26043
+
+$room
+vn 26045
+nm Corner of the arena
+de
+The arena finally comes to an end here but runs off to the north and west.
+The walls are covered in slash marks and gouges and you decide against
+resting in a corner for a moment.
+~
+rf 8
+st 0
+n 26058
+w 26044
+
+$room
+vn 26046
+nm The arena
+de
+You stand in the arena of the castle. You stand in the arena of the castle
+that makes up the second story of this place. You go back to the first way of
+thinking of it, otherwise it's too weird.
+~
+rf 8
+st 0
+e 26041
+w 26047
+
+$room
+vn 26047
+nm Arena in the castle
+de
+You almost have a sword driven through your back as someone rushes by. You
+figure you must be around a bunch of learning students. Or else a lot of
+people trying to assassinate you.
+~
+rf 8
+st 0
+n 26052
+e 26046
+w 26048
+
+$room
+vn 26048
+nm Castle arena
+de
+The castle area is all around you. You glance up and are shocked
+not only to see the ceiling with various hack marks in it, but actual
+swords still stuck in it! You quickly move off in search of a safer
+spot.
+~
+rf 8
+st 0
+e 26047
+w 26049
+
+$room
+vn 26049
+nm Corner of the arena
+de
+The arena finally stops here but runs north and east. In the corner two people
+practise parrying each other's attacks.
+~
+rf 8
+st 0
+n 26050
+e 26048
+
+$room
+vn 26050
+nm The arena goes on
+de
+The arena is massive. It continues on in all directions. You feel slightly
+safer here as there are a few less hack marks all over the place.
+~
+rf 8
+st 0
+n 26059
+e 26051
+s 26049
+
+$room
+vn 26051
+nm More of the arena
+de
+The people in this place seem dedicated, you'll give them that. You watch as a
+person loses his balance apparently trying to perform some kind of recovery
+move a dozen times before finally getting it right.
+~
+rf 8
+st 0
+n 26060
+e 26052
+w 26050
+
+$room
+vn 26052
+nm The arena
+de
+The arena is everywhere. As are the people in it. Seems almost every inch of
+it is occupied by someone training.
+~
+rf 8
+st 0
+e 26053
+s 26047
+w 26051
+
+$room
+vn 26053
+nm Arena in the castle
+de
+WHOA! You barely dodge in time as a dagger comes flying through the air. You
+look back at the dagger as it sticks into the wall and vanishes! You turn to
+see the man who threw it stab himself playfully with a twin of the vanished
+dagger. It simply is gone where it touches him. Damn Mages!
+~
+rf 8
+st 0
+n 26062
+e 26054
+w 26052
+
+$room
+vn 26054
+nm Castle arena
+de
+This time you are ready to dodge past whatever comes your way but nothing
+does. You are sure this just means something bad is going to happen soon.
+~
+rf 8
+st 0
+e 26055
+s 26041
+w 26053
+
+$room
+vn 26055
+nm Arena in the castle
+de
+The size of this thing simply amazes you. You can barely make out
+the walls from side to side. Of course, all the people swinging
+about with swords, axes and all kinds of weapons aren't helping any.
+~
+rf 8
+st 0
+n 26064
+e 26056
+w 26054
+
+$room
+vn 26056
+nm The arena
+de
+The arena runs all around in all directions, except of course up or down. The
+arena appears to be flat to aid footing.
+~
+rf 8
+st 0
+e 26057
+s 26043
+w 26055
+
+$room
+vn 26057
+nm The continuing arena
+de
+You calmly walk by as someone tries to take the head off of their imagined
+opponent.
+~
+rf 8
+st 0
+n 26066
+e 26058
+w 26056
+
+$room
+vn 26058
+nm East wall of the arena
+de
+You come to the east wall of the arena. Affixed to the wall is a huge target
+that several bowmen fire at. Some of them appear to actually be hitting the
+wall...
+~
+rf 8
+st 0
+n 26067
+s 26045
+w 26057
+
+$room
+vn 26059
+nm West wall of the arena
+de
+The west wall of the arena runs along here. In various spots along it you spot
+arrows, dirks and other throwing weapons stuck in it.
+~
+rf 8
+st 0
+n 26076
+e 26060
+s 26050
+
+$room
+vn 26060
+nm Arena
+de
+More people are engaged in combat here. They seem to know what they're doing
+and the fighting is somewhat of a dance.
+~
+rf 8
+st 0
+n 26074
+e 26061
+s 26051
+w 26059
+
+$room
+vn 26061
+nm More fighting
+de
+A lot of people seem to take advantage of the impressive arena. You wonder
+just exactly how many this place can hold.
+~
+rf 8
+st 0
+e 26062
+w 26060
+
+$room
+vn 26062
+nm A fighter practising
+de
+A combatant trains here. He looks to be training with a staff weapon.
+~
+rf 8
+st 0
+n 26073
+e 26063
+s 26053
+w 26061
+
+$room
+vn 26063
+nm A {Rvicious{x warrior
+de
+A man who looks pissed and prepared to fight stares at you. You were wondering
+when this would happen....
+~
+rf 8
+st 0
+n 26072
+e 26064
+w 26062
+d 26139
+dnm dust hole
+dlo 12
+
+$room
+vn 26064
+nm Another fight, another part of the arena
+de
+Another person enjoying the arena. Well, not so much enjoying it as getting
+the crap kicked out of themselves while in it.
+~
+rf 8
+st 0
+n 26070
+e 26065
+s 26055
+w 26063
+
+$room
+vn 26065
+nm Arena
+de
+The arena goes on, as do the combatants. The combatants especially seem to
+go on and on, and you wonder how no one has been killed yet.
+~
+rf 8
+st 0
+e 26066
+w 26064
+
+$room
+vn 26066
+nm Another person in the arena
+de
+An individual wishing to learn the ways of combat practises here. You wonder
+where exactly this place leads.
+~
+rf 8
+st 0
+n 26069
+e 26067
+s 26057
+w 26065
+
+$room
+vn 26067
+nm East wall of the arena
+de
+The east wall here is surprisingly smooth without mark. Maybe it's been
+recently repaired.
+~
+rf 8
+st 0
+n 26068
+s 26058
+w 26066
+
+$room
+vn 26068
+nm Another corner of the arena.
+de
+The arena comes to a point here and runs south and west. In the corner a woman
+twirls... something so fast and so nimbly you can't make it out.
+~
+rf 8
+st 0
+s 26067
+w 26069
+
+$room
+vn 26069
+nm The arena again
+de
+There are people everywhere in here. It's amazing. Almost as amazing as the
+skill of the thing in front of you with that dagger he's throwing around with
+practised ease.
+~
+rf 8
+st 0
+e 26068
+s 26066
+w 26070
+
+$room
+vn 26070
+nm A person in the arena
+de
+Yet again you find another person in here. This time though, they're not
+fighting but sitting quietly.
+~
+rf 8
+st 0
+e 26069
+s 26064
+w 26071
+
+$room
+vn 26071
+nm The huge arena
+de
+This thing is simply HUGE. Whoever built it must have spent forever upon the
+project.
+~
+rf 8
+st 0
+e 26070
+w 26072
+
+$room
+vn 26072
+nm Exit from the arena
+de
+You weren't sure if it even existed, but at last to the north you see a second
+way out of the arena.
+~
+rf 8
+st 0
+n 26077
+e 26071
+s 26063
+w 26073
+
+$room
+vn 26073
+nm A man in the arena
+de
+The arena provides a place for many people to practise. The person here seems
+to be taking advantage of this fact with great skill.
+~
+rf 8
+st 0
+e 26072
+s 26062
+w 26074
+
+$room
+vn 26074
+nm More of the huge arena
+de
+The arena is massive. As are some of the people in it. The thing in front of
+you fits that bill. It seems to be crushing rocks with its hands.
+~
+rf 8
+st 0
+e 26073
+s 26060
+w 26075
+
+$room
+vn 26075
+nm A part of the arena
+de
+As large as this place is, it's packed. People are everywhere. But no one
+seems to be getting seriously injured. It's weird.
+~
+rf 8
+st 0
+e 26074
+w 26076
+
+$room
+vn 26076
+nm Another corner of the arena
+de
+The arena corner stands before you, but the arena continues off to the east
+and south. The corner is occupied by a woman with a short sword moving with an
+air of mastery.
+~
+rf 8
+st 0
+e 26075
+s 26059
+
+$room
+vn 26077
+nm The teacher of the beginning combatants
+de
+The teacher of the beginning combatants stands here, surveying your every
+move.
+~
+rf 12
+st 0
+n 26078
+s 26072
+
+$room
+vn 26078
+nm The teacher of the intermediate combatants
+de
+The teacher of the intermediate combatants watches you with eyes like a hawk.
+~
+rf 8
+st 0
+n 26079
+s 26077
+
+$room
+vn 26079
+nm The teacher of the expert combatants
+de
+The teacher of the expert combatants barely glances at you as you enter.
+~
+rf 8
+st 0
+n 26080
+s 26078
+
+$room
+vn 26080
+nm The teacher of the master combatants
+de
+The teacher of the master combatants doesn't even seem to notice you've even
+entered the room. You do notice the stairway leading up he's resting upon,
+though.
+~
+rf 8
+st 0
+s 26079
+u 26101
+
+$room
+vn 26081
+nm The Test
+de
+You appear in a simple stone room. A sign on the wall reads:
+{rTo quit from a test room, say {x"{gI can not do it.{x"{r
+In Purgatory and the judgement room, you must find your own way out.{x
+~
+rf 8200
+st 0
+e 26088
+
+$room
+vn 26087
+nm Secret stairwell
+de
+You've found a shortcut to the 3rd floor. A small staircase leads upwards.
+~
+rf 8
+st 0
+s 26031
+u 26115
+
+$room
+vn 26088
+nm Test of combat
+de
+The test of combat awaits you.
+~
+rf 8200
+st 0
+e 26089
+elo 8
+eke 26036
+
+$room
+vn 26089
+nm Test of thought
+de
+The test of thought awaits you.
+~
+rf 8200
+st 0
+e 26090
+elo 8
+eke 26037
+
+$room
+vn 26090
+nm Test of luck
+de
+The test of luck awaits you.
+~
+rf 8200
+st 0
+
+$room
+vn 26091
+nm Test of endurance
+de
+The test of endurance awaits you.
+~
+rf 8200
+st 0
+e 26092
+elo 8
+eke 26038
+
+$room
+vn 26092
+nm Test of knowledge
+de
+The test of knowledge awaits you.
+~
+rf 8200
+st 0
+e 26093
+elo 8
+eke 26039
+
+$room
+vn 26093
+nm Test of will
+de
+The test of will awaits you.
+~
+rf 8200
+st 0
+e 26094
+elo 8
+eke 26040
+
+$room
+vn 26094
+nm Test of morals
+de
+The test of morals awaits you.
+~
+rf 8200
+st 0
+e 26095
+elo 8
+eke 26041
+
+$room
+vn 26095
+nm Test of determination
+de
+The test of determination awaits you.
+~
+rf 8200
+st 0
+e 26132
+
+$room
+vn 26096
+nm Healer
+de
+A room to briefly take a respite from the test. It's covered in
+a calming essence and even seems to have a healer.
+~
+rf 8200
+st 0
+e 26097
+
+$room
+vn 26097
+nm Test of disintegration
+de
+The test of disintegration awaits you.
+~
+rf 8200
+st 0
+e 26098
+elo 8
+eke 26042
+
+$room
+vn 26098
+nm The test of deduction
+de
+The test of deduction awaits you.
+~
+rf 8200
+st 0
+e 26099
+elo 8
+eke 26043
+
+$room
+vn 26099
+nm Test of gratitude
+de
+The test of gratitude awaits you.
+~
+rf 8200
+st 0
+e 26100
+elo 8
+eke 26044
+
+$room
+vn 26100
+nm The prize
+de
+You made it! Congratulations! Here are the rewards for your efforts.
+You earned them.
+~
+rf 8200
+st 0
+
+$room
+vn 26101
+nm Top of the stairs
+de
+You reach the top of the stairs and the 3rd level of the
+Castle.
+~
+rf 8
+st 0
+n 26102
+d 26080
+
+$room
+vn 26102
+nm Third floor hallway
+de
+The third floor hallway runs north and south. To the east and west
+doors lead to rooms marked "Servants' Quarters" and "Armoury" respectively.
+~
+rf 8
+st 0
+n 26105
+e 26103
+elo 1
+s 26101
+w 26104
+wnm door armoury armory
+wlo 1
+
+$room
+vn 26103
+nm Servants' quarters
+de
+This must be where the servants keep the various things they need
+to do their job. Rags and buckets lie around on shelves.
+~
+rf 8
+st 0
+w 26102
+wlo 1
+
+$room
+vn 26104
+nm Armoury
+de
+This room holds the various weapons and armour the combatants
+use as they train in the arena.
+~
+rf 8
+st 0
+e 26102
+enm door armoury armory
+elo 1
+
+$room
+vn 26105
+nm Third floor hallway
+de
+The third floor hallway runs north and south while two more doors to the
+east and west are in each wall.
+~
+rf 8
+st 0
+n 26142
+e 26107
+elo 1
+s 26102
+w 26106
+wlo 1
+
+$room
+vn 26106
+nm Combatant's quarters
+de
+This room is used to house the various pieces of equipment the combatant's use
+in the arena. Dented shields and nicked swords lie scattered about.
+~
+rf 8
+st 0
+n 26140
+e 26105
+elo 1
+
+$room
+vn 26107
+nm Combatant's quarters
+de
+This room must be used to store the weapons, armour and other things the people
+who train in the arena require.
+~
+rf 8
+st 0
+n 26141
+w 26105
+wlo 1
+
+$room
+vn 26108
+nm Third floor hallway continues
+de
+The third floor hallway still goes on and there are more doors to the east and
+west. You momentarily have a servant flashback...
+~
+rf 8
+st 0
+n 26111
+e 26109
+elo 1
+s 26142
+w 26110
+wlo 1
+
+$room
+vn 26109
+nm Combatant's quarters
+de
+Yet another room for the patrons of the arena to keep equipment. This one
+doesn't look like it gets much use, though.
+~
+rf 8
+st 0
+s 26141
+w 26108
+wlo 1
+
+$room
+vn 26110
+nm Combatant's quarters
+de
+This room is also used to store things. Swords, shields and various other
+pieces of equipment are stacked along the walls.
+~
+rf 8
+st 0
+e 26108
+elo 1
+s 26140
+
+$room
+vn 26111
+nm End of the third floor hallway
+de
+You come to the end of the hallway. To the east and west are lavatories,
+while to the north you see a guard posted in front of a staircase that
+you assume leads up to another level.
+~
+rf 12
+st 0
+n 26114
+e 26113
+elo 1
+s 26108
+w 26112
+wlo 1
+
+$room
+vn 26112
+nm Lavatory
+de
+You enter the lavatory and notice nothing special about it.
+Simple design and nothing too fancy.
+~
+rf 8
+st 0
+e 26111
+elo 1
+
+$room
+vn 26113
+nm Lavatory
+de
+You enter the lavatory and notice nothing special about it.
+Simple design and nothing too fancy.
+~
+rf 8
+st 0
+w 26111
+wlo 1
+
+$room
+vn 26114
+nm Stairs up
+de
+These stairs lead up to the private 4th level. A guard posted at the foot
+of them assures it stays private. At least, in theory.
+~
+rf 12
+st 0
+s 26111
+u 26116
+
+$room
+vn 26115
+nm Secret stairwell
+de
+You reach the top of the secret stairwell to the 3rd floor. The north wall
+seems to be able to open from this side...
+~
+rf 8
+st 0
+n 26101
+nnm wall
+nlo 1
+
+$room
+vn 26116
+nm Fourth floor hallway
+de
+The fourth floor hallway is much grander than the others. It also has
+guards in it, unlike the others. Except for those rainbow boys out front, but
+they weren't exactly in a hallway.
+~
+rf 8
+st 0
+n 26120
+e 26117
+w 26118
+d 26114
+
+$room
+vn 26117
+nm Guard room
+de
+This room seems to be used by the guards to rest and relax. A table with cards
+and a pitcher of some drink is in the middle of the room and a small fireplace
+is set into the north wall.
+~
+rf 8
+st 0
+w 26116
+
+$room
+vn 26118
+nm Guard room
+de
+Another room for the guards to do what they want to do in. This one has a
+weapons rack in it to apparently hold the guards' weapons while they are off
+duty.
+~
+rf 8
+st 0
+e 26116
+
+$room
+vn 26119
+nm Nobles room
+de
+This room is used to house visiting nobles and other important people.
+You assume so anyway, since it seems to be furnished with all the
+fancy useless adornment nobles and such seem to prefer.
+~
+rf 8
+st 0
+e 26120
+elo 1
+
+$room
+vn 26120
+nm End of the fourth floor hallway.
+de
+The hallway ends here. A door to the king and queen's room stands before
+you, as do a few guards. To each side is a door.
+~
+rf 8
+st 0
+n 26122
+nnm door royal
+nlo 1
+nke 26018
+e 26121
+elo 1
+s 26116
+w 26119
+wlo 1
+
+$room
+vn 26121
+nm Nobles room
+de
+This room is where visiting nobles and such stay. In fact, there's a noble in
+it right now and they don't look too happy to have you in here.
+~
+rf 8
+st 0
+w 26120
+wlo 1
+
+$room
+vn 26122
+nm King and Queen's room
+de
+This is where the king and queen take audience. In the middle of the room is a
+large {Gemerald{x held by a guard along with a sign that reads: "{RDO NOT
+TOUCH. PROPERTY OF THE KING AND QUEEN.{X"
+~
+rf 8
+st 0
+e 26123
+elo 1
+s 26120
+snm door royal
+slo 1
+w 26143
+wlo 11
+wke 26024
+
+$room
+vn 26123
+nm King and Queen's bedroom
+de
+This is where the king and queen retire to after an audience. It is
+a lot...simpler than you were expecting. In fact, it's not as gaudy as the
+rooms the nobles stay in.
+~
+rf 8
+st 0
+w 26122
+wlo 1
+
+$room
+vn 26124
+nm Dungeon entrance
+de
+The castle's dungeon starts here. The only light is provided by a few torches
+in brackets along the damp grey walls. You hear coughs and echoes from
+what you assume are prisoners.
+~
+rf 8
+st 0
+s 26125
+u 26039
+
+$room
+vn 26125
+nm The dungeon
+de
+Two cells are to the east and west. The doors are closed and chances are,
+locked. The dungeon continues to the south.
+~
+rf 8
+st 0
+n 26124
+e 26127
+elo 8
+eke 26019
+s 26129
+w 26126
+wlo 8
+wke 26019
+
+$room
+vn 26126
+nm A cell in the dungeon
+de
+This is a small cell in the dungeon. It's rather dingy and dank. A prisoner is
+locked up here.
+~
+rf 8
+st 0
+e 26125
+elo 1
+
+$room
+vn 26127
+nm Another cell
+de
+This is another cell occupied by another prisoner. A small pile of straw seems
+to be the only bit of 'comfort'.
+~
+rf 8
+st 0
+w 26125
+wlo 1
+
+$room
+vn 26128
+nm Cell
+de
+The cell is small and in it is a captured prisoner. Markings on the wall seem
+to indicate the passage of time as the prisoner has been stuck here.
+~
+rf 8
+st 0
+e 26129
+elo 1
+
+$room
+vn 26129
+nm The dungeon
+de
+Three more cells are to the east, south and west. Rats scurry around at your
+feet and you briefly wonder how many of them get eaten by the poor souls in
+the cells.
+~
+rf 8
+st 0
+n 26125
+e 26130
+elo 8
+eke 26019
+s 26131
+slo 8
+ske 26019
+w 26128
+wlo 8
+wke 26019
+
+$room
+vn 26130
+nm Yet another cell
+de
+This cell is occupied too. Who could all these people be? Thieves? Murderers?
+Mudders?
+~
+rf 8
+st 0
+w 26129
+wlo 1
+
+$room
+vn 26131
+nm The last cell
+de
+This is the last cell and also the last prisoner. You can barely see in this
+cell as the torchlight doesn't reach back to here very well.
+~
+rf 8
+st 0
+n 26129
+nlo 1
+
+$room
+vn 26132
+nm The Purgatory
+de
+Clouds of white mist fill the whole place.  There's no telling where you
+are and what's around this area.  From a distance, you hear screams and
+wails of other suffering souls. You feel cold, hungry and hopelessly lost.
+A small note is posted here.
+~
+rf 8
+st 0
+n 26135
+nde
+You can see nothing but more mist.
+~
+e 26134
+ede
+You can see nothing but more mist.
+~
+s 26133
+sde
+You can see nothing but more mist.
+~
+w 26136
+wde
+You can barely make out a figure through the mist.
+~
+u 26132
+ude
+You can see nothing but more mist.
+~
+d 26132
+dde
+You can see nothing but more mist.
+~
+ed note
+Hint:
+
+Try going north!
+~
+
+$room
+vn 26133
+nm The Purgatory
+de
+Clouds of white mist fill the whole place.  There's no telling where you
+are and what's around this area.  From a distance, you hear screams and
+wails of other suffering souls. You feel cold, hungry and hopelessly lost.
+~
+rf 8
+st 0
+n 26132
+nde
+You can see nothing but more mist.
+~
+e 26133
+ede
+You can see nothing but more mist.
+~
+s 26133
+sde
+You can see nothing but more mist.
+~
+w 26133
+wde
+You can see nothing but more mist.
+~
+u 26133
+ude
+You can see nothing but more mist.
+~
+d 26133
+dde
+You can see nothing but more mist.
+~
+
+$room
+vn 26134
+nm The Purgatory
+de
+Clouds of white mist fill the whole place.  There's no telling where you
+are and what's around this area.  From a distance, you hear screams and
+wails of other suffering souls. You feel cold, hungry and hopelessly lost.
+~
+rf 8
+st 0
+n 26134
+nde
+You can see nothing but more mist.
+~
+e 26134
+ede
+You can see nothing but more mist.
+~
+s 26134
+sde
+You can see nothing but more mist.
+~
+w 26132
+wde
+You can see nothing but more mist.
+~
+u 26134
+ude
+You can see nothing but more mist.
+~
+d 26134
+dde
+You can see nothing but more mist.
+~
+
+$room
+vn 26135
+nm The Purgatory
+de
+Clouds of white mist fill the whole place.  There's no telling where you
+are and what's around this area.  From a distance, you hear screams and
+wails of other suffering souls. You feel cold, hungry and hopelessly lost.
+~
+rf 8
+st 0
+n 26135
+nde
+You can see nothing but more mist.
+~
+e 26135
+ede
+You can see nothing but more mist.
+~
+s 26132
+sde
+You can see nothing but more mist.
+~
+w 26135
+wde
+You can see nothing but more mist.
+~
+u 26135
+ude
+You can see nothing but more mist.
+~
+d 26135
+dde
+You can see nothing but more mist.
+~
+
+$room
+vn 26136
+nm The Judgment Room
+de
+This is where you'll face your final judgment.  Your fate will depend on
+your past karma. Silently, you curse yourself for being such a jerk when
+you were alive.  With tears streaming down your face, you beg for mercy
+and search desperately for your corpse.  Good luck!
+~
+rf 8
+st 0
+
+$room
+vn 26137
+nm The garden
+de
+You walk through the castle's lush garden. Flowers and plants of all kinds
+surround you. To the west you make out the stable.
+~
+rf 0
+st 2
+e 26001
+w 26138
+
+$room
+vn 26138
+nm The stable
+de
+You come to the stable. You see an array of animals. Standing out front is a
+man who appears to be in charge of selling the animals.
+~
+rf 0
+st 2
+e 26137
+
+$room
+vn 26139
+nm A shallow hole
+de
+You move some dirt and find a small shallow hole, more an indent really, in
+the arena.
+~
+rf 8
+st 0
+u 26063
+
+$room
+vn 26140
+nm A kitchen area
+de
+This place is one of two rooms used to prepare meals for the various people who
+frequent the castle. Tables of raw ingredients cover the floor.
+~
+rf 8
+st 0
+n 26110
+e 26142
+s 26106
+
+$room
+vn 26141
+nm Another kitchen
+de
+This is the second area that is used to prepare food for guests. Some
+of those ever present and freaky servants scurry around here.
+~
+rf 8
+st 0
+n 26109
+s 26107
+w 26142
+
+$room
+vn 26142
+nm Dining hall
+de
+The hallway opens up into a large dining hall, complete with long table
+and glimmering chandelier. The chandelier seems a little out of place though,
+as it appears mostly fighters and such use the table after a workout in the
+arena.
+~
+rf 8
+st 0
+n 26108
+e 26141
+s 26105
+w 26140
+
+$room
+vn 26143
+nm Secret passageway in the castle
+de
+You step through the entrance in the wall and find yourself in a small
+passageway that runs a short way before coming to another locked door.
+A single torch provides light, but it's an oddly {wwhite{x light. You
+decide it must be magical.
+~
+rf 8
+st 0
+e 26122
+w 26144
+wlo 8
+wke 26025
+
+$room
+vn 26144
+nm Another short passageway
+de
+Again the passageway runs a short distance then comes to a locked door.
+A single torch provides light, but it's an oddly {wwhite{x light. You
+decide it must be magical.
+~
+rf 8
+st 0
+e 26143
+w 26145
+wlo 8
+wke 26026
+
+$room
+vn 26145
+nm Continuing passageway-doors
+de
+Again the pattern repeats, except this time the passageway turns south
+before coming to a locked door. A single torch provides light, but it's
+a oddly {wwhite{x light. You decide it must be magical.
+~
+rf 8
+st 0
+e 26144
+s 26146
+slo 8
+ske 26027
+
+$room
+vn 26146
+nm Southwards in the secret passageway
+de
+You walk south a bit before once again coming to another locked door.
+A single torch provides light, but it's an oddly {wwhite{x light. You
+decide it must be magical.
+~
+rf 8
+st 0
+n 26145
+s 26147
+slo 8
+ske 26028
+
+$room
+vn 26147
+nm South some more and a door
+de
+You find, surprise, another locked door. A single torch provides light, but
+it's an oddly {wwhite{x light. You decide it must be magical.
+~
+rf 8
+st 0
+n 26146
+s 26148
+slo 8
+ske 26029
+
+$room
+vn 26148
+nm Finally, a door that {YISN'T{x locked... kidding!
+de
+Same thing as the last seven...you wonder if anyone has actually ever
+made it to the end of these things. A single torch provides light, but
+it's an oddly {wwhite{x light. You decide it must be magical.
+~
+rf 8
+st 0
+n 26147
+s 26149
+slo 8
+ske 26030
+
+$room
+vn 26149
+nm The last door
+de
+Finally, you've made it to the last door. You know this because someone has
+written "{cNote to self: One of these days, make the bloody secret passageway
+shorter! Too many damn keys to get to this last door...{x" on the door.
+Seems whoever wrote it still hasn't gotten to doing that yet.
+~
+rf 8
+st 0
+n 26148
+s 26150
+slo 8
+ske 26031
+
+$room
+vn 26150
+nm A place
+de
+You open the last door and find...{RANOTHER DOOR!{x Just kidding. You see a
+few shelves on the wall with various items sitting on them. After a moment
+you feel slightly dizzy and it becomes hard to focus. It clears up almost
+instantly, but your head feels slightly...fogged.
+~
+rf 8
+st 0
+n 26149
+
+$room
+vn 26151
+nm Place for the emerald guard to sit so he wears eq
+de
+See title.
+~
+rf 0
+st 0
+
+$room
+vn 26153
+nm Master Combatants Teacher's Room
+de
+This is where the master combatants teacher loads himself.
+~
+rf 1028
+st 0
+
+
+$native RESETS END_NATIVE_RESETS
+D 0 26001 0 2                   lock north in Entrance to the Castle
+D 0 26002 2 1                   close south in Just inside the castle
+D 0 26007 0 1                   close north in The {Ccyan{x door
+D 0 26008 0 1                   close north in The {Mpurple{x door
+D 0 26009 0 1                   close north in The {yOrange{x door
+D 0 26010 0 1                   close north in The {GGreen{x door
+D 0 26082 2 1                   close south in {YYellow{x door
+D 0 26082 0 1                   close north in {YYellow{x door
+D 0 26083 2 1                   close south in {MPurple{x door
+D 0 26083 0 1                   close north in {MPurple{x door
+D 0 26084 2 1                   close south in {CCyan{x door
+D 0 26084 0 1                   close north in {CCyan{x door
+D 0 26085 2 1                   close south in {yOrange{x door
+D 0 26085 0 1                   close north in {yOrange{x door
+D 0 26086 2 1                   close south in {GGreen{x door
+D 0 26086 0 1                   close north in {GGreen{x door
+D 0 26011 0 1                   close north in The {Yyellow{x door
+D 0 26012 2 1                   close south in {YYellow{x key room
+D 0 26013 2 1                   close south in {MPurple{x key room
+D 0 26014 0 2                   lock north in {CCyan{x key room
+D 0 26014 2 1                   close south in {CCyan{x key room
+D 0 26015 2 1                   close south in {yOrange{x key room
+D 0 26016 2 1                   close south in {GGreen{x key room
+D 0 26017 0 2                   lock north in {CAnnoyingly{x locked room
+D 0 26018 0 2                   lock north in {MAnnoyingly{x locked room
+D 0 26018 2 1                   close south in {MAnnoyingly{x locked room
+D 0 26019 0 2                   lock north in {YAnnoyingly{x locked room.
+D 0 26019 2 1                   close south in {YAnnoyingly{x locked room.
+D 0 26020 0 2                   lock north in {yAnnoyingly{x locked room
+D 0 26020 2 1                   close south in {yAnnoyingly{x locked room
+D 0 26031 0 1                   close north in More hallway
+D 0 26088 1 2                   lock east in Test of combat
+D 0 26089 1 2                   lock east in Test of thought
+D 0 26091 1 2                   lock east in Test of endurance
+D 0 26092 1 2                   lock east in Test of knowledge
+D 0 26093 1 2                   lock east in Test of will
+D 0 26094 1 2                   lock east in Test of morals
+D 0 26097 1 2                   lock east in Test of disintegration
+D 0 26098 1 2                   lock east in The test of deduction
+D 0 26099 1 2                   lock east in Test of gratitude
+D 0 26102 1 1                   close east in 3rd floor hallway
+D 0 26102 3 1                   close west in 3rd floor hallway
+D 0 26104 1 1                   close east in the armoury
+D 0 26103 3 1                   close west in Servants' quarters
+D 0 26105 1 1                   close east in Third floor hallway
+D 0 26105 3 1                   close west in Third floor hallway
+D 0 26106 1 1                   close east in Combatant's quarters
+D 0 26107 3 1                   close west in Combatant's quarters
+D 0 26108 1 1                   close east in Third floor hallway continues
+D 0 26108 3 1                   close west in Third floor hallway continues
+D 0 26109 3 1                   close west in Combatant's quarters
+D 0 26110 1 1                   close east in Combatant's quarters
+D 0 26111 1 1                   close east in End of the third floor hallway
+D 0 26111 3 1                   close west in End of the third floor hallway
+D 0 26112 1 1                   close east in Lavatory
+D 0 26113 3 1                   close west in Lavatory
+D 0 26115 0 1                   close north in Secret stairwell
+D 0 26119 1 1                   close east in Nobles room
+D 0 26120 0 2                   lock north in End of the fourth floor hallway.
+D 0 26120 1 1                   close east in End of the fourth floor hallway.
+D 0 26120 3 1                   close west in End of the fourth floor hallway.
+D 0 26121 3 1                   close west in Nobles room
+D 0 26122 2 1                   close south in King and Queen's room
+D 0 26122 1 1                   close east in King and Queen's room
+D 0 26122 3 2                   lock west in King and Queen's room
+D 0 26123 3 1                   close west in King and Queen's bedroom
+D 0 26125 1 2                   lock east in The dungeon
+D 0 26125 3 2                   lock west in The dungeon
+D 0 26126 1 1                   close east in A cell in the dungeon
+D 0 26127 3 1                   close west in Another cell
+D 0 26128 1 1                   close east in Cell
+D 0 26129 2 2                   lock south in The dungeon
+D 0 26129 1 2                   lock east in The dungeon
+D 0 26129 3 2                   lock west in The dungeon
+D 0 26130 3 1                   close west in Yet another cell
+D 0 26131 0 1                   close north in The last cell
+R 0 26132 6                     randomise exits in The Purgatory
+R 0 26133 6                     randomise exits in The Purgatory
+R 0 26134 6                     randomise exits in The Purgatory
+R 0 26135 6                     randomise exits in The Purgatory
+D 0 26143 3 2                   lock west in Secret passageway in the castle
+D 0 26144 3 2                   lock west in Another short passageway
+D 0 26145 2 2                   lock south in Continuing passageway-doors
+D 0 26146 2 2                   lock south in Southwards in the secret passageway
+D 0 26147 2 2                   lock south in South some more and a door
+D 0 26148 2 2                   lock south in Finally, a door that {YISN'T{x locked....kidding. :)
+D 0 26149 2 2                   lock south in The last door
+M 0 26001 1 26001               add a castle door guard to Entrance to the Castle
+M 0 26002 1 26003               add a small black critter to A black room
+M 0 26003 1 26004               add a cloaked figure to Some kind of room
+M 0 26004 2 26007               add a cyan guard to The {Ccyan{x door
+M 0 26004 2 26084               add a cyan guard to {CCyan{x door
+M 0 26005 2 26008               add a purple guard to The {Mpurple{x door
+M 0 26005 2 26083               add a purple guard to {MPurple{x door
+M 0 26006 5 26021               add a female servant to A hallway
+E 0 26071 0 1                       equip a ring of fortitude (finger1)
+E 0 26067 0 16                      equip a dust pan (wield)
+E 0 26070 0 17                      equip a dust rag (hold)
+M 0 26006 5 26023               add a female servant to More hallway
+E 0 26071 0 1                       equip a ring of fortitude (finger1)
+E 0 26067 0 16                      equip a dust pan (wield)
+E 0 26070 0 17                      equip a dust rag (hold)
+M 0 26006 5 26025               add a female servant to The hallway continues
+E 0 26071 0 1                       equip a ring of fortitude (finger1)
+E 0 26067 0 16                      equip a dust pan (wield)
+E 0 26070 0 17                      equip a dust rag (hold)
+M 0 26006 5 26027               add a female servant to The Hallway
+E 0 26071 0 1                       equip a ring of fortitude (finger1)
+E 0 26067 0 16                      equip a dust pan (wield)
+E 0 26070 0 17                      equip a dust rag (hold)
+M 0 26006 5 26029               add a female servant to Another part of the hallway
+E 0 26071 0 1                       equip a ring of fortitude (finger1)
+E 0 26067 0 16                      equip a dust pan (wield)
+E 0 26070 0 17                      equip a dust rag (hold)
+M 0 26007 13 26081              add giver upper mob to The Test
+M 0 26007 13 26088              add giver upper mob to Test of combat
+M 0 26007 13 26089              add giver upper mob to Test of thought
+M 0 26007 13 26090              add giver upper mob to Test of luck
+M 0 26007 13 26091              add giver upper mob to Test of endurance
+M 0 26007 13 26092              add giver upper mob to Test of knowledge
+M 0 26007 13 26093              add giver upper mob to Test of will
+M 0 26007 13 26094              add giver upper mob to Test of morals
+M 0 26007 13 26095              add giver upper mob to Test of determination
+M 0 26007 13 26096              add giver upper mob to Healer
+M 0 26007 13 26097              add giver upper mob to Test of disintegration
+M 0 26007 13 26098              add giver upper mob to The test of deduction
+M 0 26007 13 26099              add giver upper mob to Test of gratitude
+M 0 26008 2 26011               add a yellow guard to The {Yyellow{x door
+M 0 26008 2 26082               add a yellow guard to {YYellow{x door
+M 0 26009 2 26009               add an orange guard to The {yOrange{x door
+M 0 26009 2 26085               add an orange guard to {yOrange{x door
+M 0 26010 2 26010               add a green guard to The {GGreen{x door
+M 0 26010 2 26086               add a green guard to {GGreen{x door
+M 0 26011 5 26030               add a male servant to Some more hallway
+E 0 26071 0 1                       equip a ring of fortitude (finger1)
+E 0 26069 0 3                       equip a servants pin (neck1)
+E 0 26068 0 5                       equip a servants uniform (body)
+E 0 26067 0 16                      equip a dust pan (wield)
+E 0 26070 0 17                      equip a dust rag (hold)
+M 0 26011 5 26032               add a male servant to The hallway rises slightly
+E 0 26071 0 1                       equip a ring of fortitude (finger1)
+E 0 26069 0 3                       equip a servants pin (neck1)
+E 0 26068 0 5                       equip a servants uniform (body)
+E 0 26067 0 16                      equip a dust pan (wield)
+E 0 26070 0 17                      equip a dust rag (hold)
+M 0 26011 5 26034               add a male servant to End of the hallway
+E 0 26071 0 1                       equip a ring of fortitude (finger1)
+E 0 26069 0 3                       equip a servants pin (neck1)
+E 0 26068 0 5                       equip a servants uniform (body)
+E 0 26067 0 16                      equip a dust pan (wield)
+E 0 26070 0 17                      equip a dust rag (hold)
+M 0 26011 5 26036               add a male servant to Slight rise
+E 0 26071 0 1                       equip a ring of fortitude (finger1)
+E 0 26069 0 3                       equip a servants pin (neck1)
+E 0 26068 0 5                       equip a servants uniform (body)
+E 0 26067 0 16                      equip a dust pan (wield)
+E 0 26070 0 17                      equip a dust rag (hold)
+M 0 26011 5 26038               add a male servant to Turn in the hallway
+E 0 26071 0 1                       equip a ring of fortitude (finger1)
+E 0 26069 0 3                       equip a servants pin (neck1)
+E 0 26068 0 5                       equip a servants uniform (body)
+E 0 26067 0 16                      equip a dust pan (wield)
+E 0 26070 0 17                      equip a dust rag (hold)
+M 0 26012 1 26041               add a beginning combatant to Sparring arena
+E 0 26078 0 5                       equip some scratches (body)
+E 0 26072 0 16                      equip a pointy sword (wield)
+M 0 26073 1 26042               add a beginning combatant to Another part of the arena
+E 0 26075 0 6                       equip some tin foil (head)
+E 0 26079 0 7                       equip a bruise (legs)
+E 0 26073 0 16                      equip a dull sword (wield)
+M 0 26074 1 26043               add a beginning combatant to Another part of the arena
+E 0 26076 0 7                       equip some metallic metal (legs)
+E 0 26072 0 16                      equip a pointy sword (wield)
+M 0 26075 1 26044               add a beginning combatant to Another part of the arena
+E 0 26074 0 5                       equip a leather padding (body)
+E 0 26075 0 6                       equip some tin foil (head)
+E 0 26076 0 7                       equip some metallic metal (legs)
+E 0 26079 0 9                       equip a bruise (hands)
+M 0 26076 1 26045               add a beginning combatant to Corner of the arena
+E 0 26079 0 5                       equip a bruise (body)
+E 0 26072 0 16                      equip a pointy sword (wield)
+E 0 26073 0 18                      equip a dull sword (dual)
+M 0 26076 2 26046               add a beginning combatant to The arena
+E 0 26072 0 16                      equip a pointy sword (wield)
+M 0 26013 5 26050               add a intermediate combatant to The arena goes on
+E 0 26074 0 5                       equip a leather padding (body)
+E 0 26073 0 16                      equip a dull sword (wield)
+M 0 26013 5 26052               add a intermediate combatant to The arena
+E 0 26074 0 5                       equip a leather padding (body)
+E 0 26073 0 16                      equip a dull sword (wield)
+M 0 26013 5 26053               add a intermediate combatant to Arena in the castle
+E 0 26074 0 5                       equip a leather padding (body)
+E 0 26073 0 16                      equip a dull sword (wield)
+M 0 26013 5 26055               add a intermediate combatant to Arena in the castle
+E 0 26074 0 5                       equip a leather padding (body)
+E 0 26073 0 16                      equip a dull sword (wield)
+M 0 26013 5 26058               add a intermediate combatant to East wall of the arena
+E 0 26074 0 5                       equip a leather padding (body)
+E 0 26073 0 16                      equip a dull sword (wield)
+M 0 26014 5 26059               add a expert combatant to West wall of the arena
+E 0 26079 0 3                       equip a bruise (neck1)
+E 0 26076 0 7                       equip some metallic metal (legs)
+M 0 26014 5 26062               add a expert combatant to A fighter practicing
+E 0 26079 0 3                       equip a bruise (neck1)
+E 0 26076 0 7                       equip some metallic metal (legs)
+M 0 26014 5 26063               add a expert combatant to A {Rviscious{x warrior
+E 0 26079 0 3                       equip a bruise (neck1)
+E 0 26076 0 7                       equip some metallic metal (legs)
+M 0 26014 5 26066               add a expert combatant to Another person in the arena
+E 0 26079 0 3                       equip a bruise (neck1)
+E 0 26076 0 7                       equip some metallic metal (legs)
+M 0 26014 5 26067               add a expert combatant to East wall of the arena
+E 0 26079 0 3                       equip a bruise (neck1)
+E 0 26076 0 7                       equip some metallic metal (legs)
+M 0 26015 5 26068               add a master combatant to Another corner of the arena.
+E 0 26078 0 3                       equip some scratches (neck1)
+E 0 26074 0 5                       equip a leather padding (body)
+E 0 26079 0 10                      equip a bruise (arms)
+E 0 26072 0 16                      equip a pointy sword (wield)
+E 0 26073 0 18                      equip a dull sword (dual)
+M 0 26015 5 26070               add a master combatant to A person in the arena
+E 0 26078 0 3                       equip some scratches (neck1)
+E 0 26074 0 5                       equip a leather padding (body)
+E 0 26079 0 10                      equip a bruise (arms)
+E 0 26072 0 16                      equip a pointy sword (wield)
+E 0 26073 0 18                      equip a dull sword (dual)
+M 0 26015 5 26072               add a master combatant to Exit from the arena
+E 0 26078 0 3                       equip some scratches (neck1)
+E 0 26074 0 5                       equip a leather padding (body)
+E 0 26079 0 10                      equip a bruise (arms)
+E 0 26072 0 16                      equip a pointy sword (wield)
+E 0 26073 0 18                      equip a dull sword (dual)
+M 0 26015 5 26074               add a master combatant to More of the huge arena
+E 0 26078 0 3                       equip some scratches (neck1)
+E 0 26074 0 5                       equip a leather padding (body)
+E 0 26079 0 10                      equip a bruise (arms)
+E 0 26072 0 16                      equip a pointy sword (wield)
+E 0 26073 0 18                      equip a dull sword (dual)
+M 0 26015 5 26076               add a master combatant to Another corner of the arena
+E 0 26078 0 3                       equip some scratches (neck1)
+E 0 26074 0 5                       equip a leather padding (body)
+E 0 26079 0 10                      equip a bruise (arms)
+E 0 26072 0 16                      equip a pointy sword (wield)
+E 0 26073 0 18                      equip a dull sword (dual)
+M 0 26016 1 26077               add the beginning combatant's teacher to The teacher of the beginning combatants
+E 0 26089 0 12                      equip an aura of confidence (about)
+E 0 26090 0 16                      equip an air of mastery (wield)
+E 0 26099 0 11                      equip an impression of expertise (shield)
+M 0 26017 1 26078               add the intermediate combatant's teacher to The teacher of the intermediate combatants
+E 0 26089 0 12                      equip an aura of confidence (about)
+E 0 26090 0 16                      equip an air of mastery (wield)
+E 0 26099 0 11                      equip an impression of expertise (shield)
+M 0 26018 1 26079               add the expert combatant's teacher to The teacher of the expert combatants
+E 0 26089 0 12                      equip an aura of confidence (about)
+E 0 26090 0 16                      equip an air of mastery (wield)
+E 0 26099 0 11                      equip an impression of expertise (shield)
+G 0 26028 0                         carry a stone with an "i" marked on it
+M 0 26019 1 26080               add the master combatant's teacher to The teacher of the master combatants
+M 0 26020 1 26138               add the stable master to The stable
+M 0 26021 1 26088               add a scarren to Test of combat
+E 0 26072 0 16                      equip a pointy sword (wield)
+G 0 26036 0                         carry key to the next test
+M 0 26022 1 26089               add a moogle to Test of thought
+M 0 26024 1 26091               add a crazed gerbil to Test of endurance
+E 0 26098 0 16                      equip prickly teeth (wield)
+M 0 26025 1 26091               add a raging stork to Test of endurance
+E 0 26097 0 16                      equip a sharp break (wield)
+M 0 26026 1 26091               add a bloodthirsty anteater to Test of endurance
+E 0 26096 0 16                      equip a long nose (wield)
+M 0 26027 1 26091               add a budong to Test of endurance
+E 0 26095 0 16                      equip a gaping maw (wield)
+M 0 26028 1 26089               add a explanation moogle to Test of thought
+M 0 26029 1 26090               add a moogle to Test of luck
+M 0 26030 1 26092               add a moogle to Test of knowledge
+M 0 26031 1 26094               add a purple moogle to Test of morals
+M 0 26032 1 26095               add a blue moogle to Test of determination
+M 0 26033 1 26096               add a healer moogle to Healer
+M 0 26034 1 26098               add a gray moogle to The test of deduction
+M 0 26035 1 26099               add a moogle to Test of gratitude
+M 0 26036 1 26100               add a vorc to The prize
+M 0 26037 2 26114               add a kings guard to Stairs up
+E 0 26052 0 5                       equip kings armor (body)
+E 0 26050 0 16                      equip a kings sword (wield)
+M 0 26037 2 26116               add a kings guard to Fourth floor hallway
+E 0 26052 0 5                       equip kings armor (body)
+E 0 26050 0 16                      equip a kings sword (wield)
+M 0 26038 2 26114               add a queen's guard to Stairs up
+E 0 26053 0 5                       equip queens armor (body)
+E 0 26051 0 16                      equip a queens sword (wield)
+M 0 26038 2 26118               add a queen's guard to Guard room
+E 0 26053 0 5                       equip queens armor (body)
+E 0 26051 0 16                      equip a queens sword (wield)
+M 0 26039 1 26120               add the kings door guard to End of the fourth floor hallway.
+E 0 26052 0 5                       equip kings armor (body)
+E 0 26054 0 6                       equip kings helm (head)
+E 0 26050 0 16                      equip a kings sword (wield)
+G 0 26018 0                         carry Key to the king and queens room
+M 0 26040 1 26120               add the queen door guard to End of the fourth floor hallway.
+E 0 26053 0 5                       equip queens armor (body)
+E 0 26055 0 6                       equip queens helm (head)
+E 0 26051 0 16                      equip a queens sword (wield)
+G 0 26018 0                         carry Key to the king and queens room
+M 0 26047 1 26119               add a visiting noble to Nobles room
+M 0 26048 1 26121               add a visiting noble to Nobles room
+G 0 26029 0                         carry a stone with a "c" marked on it
+M 0 26049 1 26123               add the king to King and Queen's bedroom
+E 0 26093 0 5                       equip a kings burden (body)
+E 0 26091 0 16                      equip a fully functioning sword (wield)
+M 0 26050 1 26123               add the queen to King and Queen's bedroom
+E 0 26094 0 5                       equip a queens concern (body)
+E 0 26092 0 16                      equip a transparent {Rred{x dirk (wield)
+M 0 26052 1 26136               add The Reaper of the Dead to The Judgment Room
+M 0 26053 2 26125               add a scruffy rat to The dungeon
+M 0 26053 2 26128               add a scruffy rat to Cell
+M 0 26054 1 26129               add a scruffy rat to The dungeon
+G 0 26019 0                         carry a small corroded key
+M 0 26055 1 26097               add the disintegration monster to Test of disintegration
+M 0 26056 1 26094               add a poor tormented man to Test of morals
+M 0 26057 1 26094               add Krissy the evil witch to Test of morals
+E 0 26059 0 5                       equip silver {darmor{x (body)
+E 0 26060 0 16                      equip a huge crescent battleaxe (wield)
+M 0 26058 1 26126               add Dalag to A cell in the dungeon
+E 0 26088 0 16                      equip some kind of bindings (wield)
+M 0 26059 1 26127               add Xyr to Another cell
+E 0 26088 0 16                      equip some kind of bindings (wield)
+M 0 26060 1 26128               add Isebada to Cell
+E 0 26088 0 16                      equip some kind of bindings (wield)
+M 0 26061 1 26130               add Nykkard to Yet another cell
+E 0 26088 0 16                      equip some kind of bindings (wield)
+M 0 26062 1 26124               add Phzeg to Dungeon entrance
+E 0 26087 0 16                      equip a blood-stained partizan flecked with gore (wield)
+G 0 26027 0                         carry a stone with a "d" marked on it
+M 0 26063 1 26131               add Rzzrdehcurfn to The last cell
+E 0 26088 0 16                      equip some kind of bindings (wield)
+M 0 26064 1 26129               add Milo to The dungeon
+E 0 26022 0 3                       equip the best damn dog collar in the universe (neck1)
+M 0 26065 1 26138               add a giant gold dragon to The stable
+M 0 26066 1 26138               add a tweety bird to The stable
+M 0 26067 1 26138               add An Ice Wibble to The stable
+M 0 26068 1 26138               add A giant green caterpillar to The stable
+M 0 26070 1 26122               add the emerald guard to King and Queen's room
+E 0 26057 0 5                       equip a glimmering breastplate (body)
+E 0 26058 0 7                       equip a pair of glimmering leg guards (legs)
+E 0 26056 0 16                      equip a glimmering sword (wield)
+E 0 26015 0 17                      equip a shining {Gemerald{x (hold)
+M 0 26071 1 26093               add a moogle to Test of will
+M 0 26083 1 26114               add a kings guard to Stairs up
+E 0 26052 0 5                       equip kings armor (body)
+E 0 26050 0 16                      equip a kings sword (wield)
+I 26001 1 26012 1               A yellow pedestal to {YYellow{x key room
+I 26002 1 26013 1               A purple pedestal to {MPurple{x key room
+I 26003 1 26014 1               A cyan pedestal to {CCyan{x key room
+I 26004 1 26015 1               A orange pedestal to {yOrange{x key room
+I 26005 1 26016 1               A green pedestal to {GGreen{x key room
+I 26006 1 26011 1               a {Rred{x stone to The {Yyellow{x door
+I 26007 1 26008 1               a {Yyellow{x stone to The {Mpurple{x door
+I 26008 1 26009 1               a {Bblue{x stone to The {yOrange{x door
+I 26009 1 26010 1               a {Ggreen{x stone to The {GGreen{x door
+P 0 26010 0 26001               put a {Yyellow{x key inside A yellow pedestal
+P 0 26011 0 26002               put a {Mpurple{x key inside A purple pedestal
+P 0 26012 0 26003               put a {Ccyan{x key inside A cyan pedestal
+P 0 26013 0 26004               put a {yorange{x key inside A orange pedestal
+P 0 26014 0 26005               put a {Ggreen{x key inside A green pedestal
+I 26016 90 26021 1              a ancient and rare tapestry to A hallway
+I 26016 90 26022 1              a ancient and rare tapestry to More hallway
+I 26016 90 26023 1              a ancient and rare tapestry to More hallway
+I 26016 90 26024 1              a ancient and rare tapestry to The hallway goes on
+I 26016 90 26025 1              a ancient and rare tapestry to The hallway continues
+I 26016 90 26026 1              a ancient and rare tapestry to Hallway again
+I 26016 90 26027 1              a ancient and rare tapestry to The Hallway
+I 26016 90 26028 1              a ancient and rare tapestry to The Hallway
+I 26016 90 26029 1              a ancient and rare tapestry to Another part of the hallway
+I 26016 90 26030 1              a ancient and rare tapestry to Some more hallway
+I 26016 90 26031 1              a ancient and rare tapestry to More hallway
+I 26016 90 26032 1              a ancient and rare tapestry to The hallway rises slightly
+I 26016 90 26033 1              a ancient and rare tapestry to Rising continues
+I 26016 90 26034 1              a ancient and rare tapestry to End of the hallway
+I 26016 90 26035 1              a ancient and rare tapestry to Hallway rises a bit
+I 26016 90 26036 1              a ancient and rare tapestry to Slight rise
+I 26016 90 26037 1              a ancient and rare tapestry to The hallway goes on from here
+I 26016 90 26038 1              a ancient and rare tapestry to Turn in the hallway
+I 26020 1 26136 1               a portal to The Judgment Room
+I 26023 1 26123 1               a tug of war rope to King and Queen's bedroom
+I 26024 1 26112 1               a stone with an "X" marked on it to Lavatory
+I 26025 1 26023 1               a stone with an "e" marked on it to More hallway
+I 26026 1 26074 1               a stone with a "d" marked on it to More of the huge arena
+I 26030 1 26002 1               a stone with a "u" marked on it to Just inside the castle
+I 26031 1 26056 1               a stone with an "s" marked on it to The arena
+I 26032 1 26150 1               some black powder to A place
+I 26084 1 26150 1               some black powder to A place
+I 26085 1 26150 1               some black powder to A place
+I 26033 65 26123 1              a bright {Bblue{x harmonica to King and Queen's bedroom
+I 26035 100 26139 1             a dusty belt to A shallow hole
+I 26045 100 26093 1             a gleaming pile of gold to Test of will
+I 26046 100 26093 1             a shiny key to Test of will
+I 26049 100 26090 1             The portal of chance to Test of luck
+I 26086 100 26150 1             A {Yglowing{x tablet to A place
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M 26003 spec_breath_fire_anatomical        a cloaked figure
+M 26015 spec_warrior            a master combatant
+M 26016 spec_warrior            the beginning combatant's teacher
+M 26017 spec_warrior            the intermediate combatant's teacher
+M 26018 spec_warrior            the expert combatant's teacher
+M 26019 spec_warrior            the master combatant's teacher
+M 26033 spec_cast_adept         a healer moogle
+M 26061 spec_breath_any_anatomical         Nykkard
+M 26063 spec_cast_archmage      Rzzrdehcurfn
+S
+END_NATIVE_SPECIALS
+

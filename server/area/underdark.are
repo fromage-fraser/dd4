@@ -1,4 +1,4 @@
-#AREA   Silence~  Underdark~
+#AREA Silence~ Underdark~
 20 60 0 100
 
 #AREA_SPECIAL
@@ -2298,7 +2298,6 @@ up and buy something or leave.
 
 #0
 
-
 #OBJECTS
 #16001
 scale enforcer~
@@ -3452,7 +3451,6 @@ A gleaming pickaxe of duergar make lies ready.~
 19~ 43~ 129~ 90~
 1 10000 70
 #0
-
 
 #ROOMS
 #16000
@@ -15524,7 +15522,6 @@ The street of the gods
 S
 #0
 
-
 #RESETS
 D 1 16401 2 1
 D 1 16077 0 1
@@ -16543,7 +16540,6 @@ G 1 549 100
 
 S
 
-
 #SHOPS
 16021 5 0 0 0 0 110 90 0 23         ; bar keep
 16049 9 0 0 0 0 110 90 0 23         ; inn keeper
@@ -16557,7 +16553,6 @@ S
 16118 0 0 0 0 0 150 75 0 23         ; inn keep
 16132 52 53 54 0 0 150 70 0 23      ; The fidgety drow
 0
-
 
 #SPECIALS
 M  16004 spec_cast_mage         The great enforcing eye
@@ -16619,6 +16614,5 @@ M  16126 spec_demon             The hezron
 M  16130 spec_repairman         A young woman with fiery red hair
 M 16002 spec_thief
 S
-
 
 #$

@@ -803,7 +803,7 @@ frozen mist~
 a Frozen Mist~
 A {cFrozen{x Mist hovers around here.
 ~
-        {c
+{c
                          (`  ).                   _
                         (     ).              .:(`  )`.
                        _(       '`.          :(   .    )
@@ -1735,7 +1735,6 @@ mpmload 55052
 < humanoid_avatar~ common~
 MobHeight 185
 MobWeight 95
-
 #0
 
 #OBJECTS
@@ -2490,19 +2489,19 @@ In the {gjungle{x~
 A jungle presses in all around you and things cry out in pain in the
 distance.
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55010
-D 2
-~
-~
-0 -1 55101
 D 1
 ~
 ~
 0 -1 55001
+D 2
+~
+~
+0 -1 55101
 E
 north south east west up down~
 You see nothing but more jungle.
@@ -2533,7 +2532,7 @@ S
 In the {gjungle{x~
 The {gjungle{x presses in around you, and you hear...something...moving.
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
@@ -2556,7 +2555,7 @@ S
 In the {gjungle{x~
 Sounds whirl through the green landscape and shadows creep toward you.
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
@@ -2580,7 +2579,7 @@ In the {gjungle{x~
 Bugs crawl down the vines and leaves around you and larger {rthings{x keep
 just out of view...for now.
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
@@ -2604,7 +2603,7 @@ In the {gjungle{x~
 The {ggreen{x is almost uninterrupted but for the flittering shadows that
 streak by in a wave of apprehension.
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
@@ -2628,7 +2627,7 @@ In the {gjungle{x~
 The jungle sprawls in all directions and various guttural noises in the
 distance make it to your ears...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
@@ -2652,7 +2651,7 @@ In the {gjungle{x~
 Something slams into your back, but when you whirl around you catch only a
 glimpse of a dark shape disappearing into the dense jungle.
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
@@ -2676,7 +2675,7 @@ In the {gjungle{x~
 You spot some {rblood{x splattered across the green of the all encompassing
 jungle. What did that?
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
@@ -2700,7 +2699,7 @@ In the {gjungle{x~
 Something seems to be following you up in the trees. You can hear it. However,
 when you look up, there's nothing there...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
@@ -2723,7 +2722,7 @@ S
 In the {gjungle{x~
 It's eerily quiet...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
@@ -2743,19 +2742,19 @@ In the {gjungle{x~
 The jungle sprawls in all directions and various guttural noises in the
 distance make it to your ears...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55020
-D 2
-~
-~
-0 -1 55000
 D 1
 ~
 ~
 0 -1 55011
+D 2
+~
+~
+0 -1 55000
 E
 north south east west up down~
 You see nothing but more jungle.
@@ -2767,19 +2766,19 @@ In the {gjungle{x~
 You hear creatures growling just out of view. Of course, anything not right in
 front of you is out of view...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55021
-D 2
-~
-~
-0 -1 55001
 D 1
 ~
 ~
 0 -1 55012
+D 2
+~
+~
+0 -1 55001
 D 3
 ~
 ~
@@ -2795,19 +2794,19 @@ In the {gjungle{x~
 Shadows unnaturally stretch across the landscape at all angles and you hear
 things growl and roar, you think...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55022
-D 2
-~
-~
-0 -1 55002
 D 1
 ~
 ~
 0 -1 55013
+D 2
+~
+~
+0 -1 55002
 D 3
 ~
 ~
@@ -2822,19 +2821,19 @@ S
 In the {gjungle{x~
 It's eerily quiet...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55023
-D 2
-~
-~
-0 -1 55003
 D 1
 ~
 ~
 0 -1 55014
+D 2
+~
+~
+0 -1 55003
 D 3
 ~
 ~
@@ -2850,19 +2849,19 @@ In the {gjungle{x~
 You spot some {rblood{x splattered across the green of the all encompassing
 jungle. What did that?
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55024
-D 2
-~
-~
-0 -1 55004
 D 1
 ~
 ~
 0 -1 55015
+D 2
+~
+~
+0 -1 55004
 D 3
 ~
 ~
@@ -2878,19 +2877,19 @@ In the {gjungle{x~
 The jungle sprawls in all directions and various guttural noises in the
 distance make it to your ears...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55025
-D 2
-~
-~
-0 -1 55005
 D 1
 ~
 ~
 0 -1 55016
+D 2
+~
+~
+0 -1 55005
 D 3
 ~
 ~
@@ -2906,19 +2905,19 @@ In the {gjungle{x~
 Something seems to be following you up in the trees, you can hear it. However,
 when you look up, there's nothing there...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55026
-D 2
-~
-~
-0 -1 55006
 D 1
 ~
 ~
 0 -1 55017
+D 2
+~
+~
+0 -1 55006
 D 3
 ~
 ~
@@ -2934,19 +2933,19 @@ In the {gjungle{x~
 Something slams into your back, but when you whirl around you catch only a
 glimpse of a dark shape disappearing into the dense jungle.
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55027
-D 2
-~
-~
-0 -1 55007
 D 1
 ~
 ~
 0 -1 55018
+D 2
+~
+~
+0 -1 55007
 D 3
 ~
 ~
@@ -2962,19 +2961,19 @@ In the {gjungle{x~
 Shadows unnaturally stretch across the landscape in all angles, and you hear
 things growl and roar, you think...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55028
-D 2
-~
-~
-0 -1 55008
 D 1
 ~
 ~
 0 -1 55019
+D 2
+~
+~
+0 -1 55008
 D 3
 ~
 ~
@@ -2990,7 +2989,7 @@ In the {gjungle{x~
 Something slams into your back, but when you whirl around you catch only a
 glimpse of a dark shape disappearing into the dense jungle.
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
@@ -3014,19 +3013,19 @@ In the {gjungle{x~
 The jungle sprawls in all directions and various guttural noises in the
 distance make it to your ears...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55030
-D 2
-~
-~
-0 -1 55010
 D 1
 ~
 ~
 0 -1 55021
+D 2
+~
+~
+0 -1 55010
 E
 north south east west up down~
 You see nothing but more jungle.
@@ -3038,19 +3037,19 @@ In the {gjungle{x~
 You see a trail of {rblood{x across the path you are trying to follow. You
 don't see anything dead near by, but then, you don't see much of anything.
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55031
-D 2
-~
-~
-0 -1 55011
 D 1
 ~
 ~
 0 -1 55022
+D 2
+~
+~
+0 -1 55011
 D 3
 ~
 ~
@@ -3066,19 +3065,19 @@ In the {gjungle{x~
 You see a lot of {ggreen{x, but not much else. This place is a huge maze,
 apparently.
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55032
-D 2
-~
-~
-0 -1 55012
 D 1
 ~
 ~
 0 -1 55023
+D 2
+~
+~
+0 -1 55012
 D 3
 ~
 ~
@@ -3094,19 +3093,19 @@ In the {gjungle{x~
 Something swoops by over head and you get the distinct impression it had nice
 long razor-sharp claws.
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55033
-D 2
-~
-~
-0 -1 55013
 D 1
 ~
 ~
 0 -1 55024
+D 2
+~
+~
+0 -1 55013
 D 3
 ~
 ~
@@ -3122,19 +3121,19 @@ In the {gjungle{x~
 Shadows unnaturally stretch across the landscape at all angles, and you hear
 things growl and roar, you think...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55034
-D 2
-~
-~
-0 -1 55014
 D 1
 ~
 ~
 0 -1 55025
+D 2
+~
+~
+0 -1 55014
 D 3
 ~
 ~
@@ -3150,19 +3149,19 @@ In the {gjungle{x~
 The jungle sprawls in all directions and various guttural noises in the
 distance make it to your ears...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55035
-D 2
-~
-~
-0 -1 55015
 D 1
 ~
 ~
 0 -1 55026
+D 2
+~
+~
+0 -1 55015
 D 3
 ~
 ~
@@ -3178,19 +3177,19 @@ In the {gjungle{x~
 Something slams into your back, but when you whirl around you catch only a
 glimpse of a dark shape disappearing into the dense jungle.
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55036
-D 2
-~
-~
-0 -1 55016
 D 1
 ~
 ~
 0 -1 55027
+D 2
+~
+~
+0 -1 55016
 D 3
 ~
 ~
@@ -3205,19 +3204,19 @@ S
 In the {gjungle{x~
 It's eerily quiet...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55037
-D 2
-~
-~
-0 -1 55017
 D 1
 ~
 ~
 0 -1 55028
+D 2
+~
+~
+0 -1 55017
 D 3
 ~
 ~
@@ -3233,19 +3232,19 @@ In the {gjungle{x~
 You spot some {rblood{x splattered across the green of the all encompassing
 jungle. What did that?
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55038
-D 2
-~
-~
-0 -1 55018
 D 1
 ~
 ~
 0 -1 55029
+D 2
+~
+~
+0 -1 55018
 D 3
 ~
 ~
@@ -3261,7 +3260,7 @@ In the {gjungle{x~
 Something slams into your back, but when you whirl around you catch only a
 glimpse of a dark shape disappearing into the dense jungle.
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
@@ -3285,15 +3284,15 @@ In the {gjungle{x~
 The jungle sprawls in all directions and various guttural noises in the
 distance make it to your ears...
 ~
-0 1|8192 3
-D 2
-~
-~
-0 -1 55020
+0 8193 3
 D 1
 ~
 ~
 0 -1 55031
+D 2
+~
+~
+0 -1 55020
 E
 north south east west up down~
 You see nothing but more jungle.
@@ -3305,15 +3304,15 @@ In the {gjungle{x~
 Something slams into your back, but when you whirl around you catch only a
 glimpse of a dark shape disappearing into the dense jungle.
 ~
-0 1|8192 3
-D 2
-~
-~
-0 -1 55021
+0 8193 3
 D 1
 ~
 ~
 0 -1 55032
+D 2
+~
+~
+0 -1 55021
 D 3
 ~
 ~
@@ -3328,15 +3327,15 @@ S
 In the {gjungle{x~
 You sense...{bevil{x at this place. It seems to come from every direction...
 ~
-0 1|8192 3
-D 2
-~
-~
-0 -1 55022
+0 8193 3
 D 1
 ~
 ~
 0 -1 55033
+D 2
+~
+~
+0 -1 55022
 D 3
 ~
 ~
@@ -3352,15 +3351,15 @@ In the {gjungle{x~
 It almost seems like the {gvegetation{x is...{ypulling{x at you. In the corner
 of your eye it seems to shift towards you, but when you look there's nothing.
 ~
-0 1|8192 3
-D 2
-~
-~
-0 -1 55023
+0 8193 3
 D 1
 ~
 ~
 0 -1 55034
+D 2
+~
+~
+0 -1 55023
 D 3
 ~
 ~
@@ -3376,20 +3375,20 @@ In the {gjungle{x~
 You spot some {rblood{x splattered across the green of the all encompassing
 jungle. What did that?
 ~
-0 1|8192 3
+0 8193 3
 D 0
 The jungle things out ahead.
 ~
 ~
 0 -1 55040
-D 2
-~
-~
-0 -1 55024
 D 1
 ~
 ~
 0 -1 55035
+D 2
+~
+~
+0 -1 55024
 D 3
 ~
 ~
@@ -3405,20 +3404,20 @@ In the {gjungle{x~
 The jungle sprawls in all directions and various guttural noises in the
 distance make it to your ears...
 ~
-0 1|8192 3
+0 8193 3
 D 0
 The jungle thins out ahead.
 ~
 ~
 0 -1 55041
-D 2
-~
-~
-0 -1 55025
 D 1
 ~
 ~
 0 -1 55036
+D 2
+~
+~
+0 -1 55025
 D 3
 ~
 ~
@@ -3434,15 +3433,15 @@ In the {gjungle{x~
 Shadows unnaturally stretch across the landscape at all angles, and you hear
 things growl and roar, you think...
 ~
-0 1|8192 3
-D 2
-~
-~
-0 -1 55026
+0 8193 3
 D 1
 ~
 ~
 0 -1 55037
+D 2
+~
+~
+0 -1 55026
 D 3
 ~
 ~
@@ -3457,15 +3456,15 @@ S
 In the {gjungle{x~
 It's eerily quiet...
 ~
-0 1|8192 3
-D 2
-~
-~
-0 -1 55027
+0 8193 3
 D 1
 ~
 ~
 0 -1 55038
+D 2
+~
+~
+0 -1 55027
 D 3
 ~
 ~
@@ -3481,15 +3480,15 @@ In the {gjungle{x~
 Something seems to be following you up in the trees, you can hear it. However,
 when you look up, there's nothing there...
 ~
-0 1|8192 3
-D 2
-~
-~
-0 -1 55028
+0 8193 3
 D 1
 ~
 ~
 0 -1 55039
+D 2
+~
+~
+0 -1 55028
 D 3
 ~
 ~
@@ -3505,7 +3504,7 @@ In the {gjungle{x~
 Something slams into your back, but when you whirl around you catch only a
 glimpse of a dark shape disappearing into the dense jungle.
 ~
-0 1|8192 3
+0 8193 3
 D 2
 ~
 ~
@@ -3525,19 +3524,19 @@ Way out of the jungle~
 The jungle finally starts to thin out here, leading towards what looks like a
 clearing to the north.
 ~
-0 4|8192 2
+0 8196 2
 D 0
 ~
 ~
 0 -1 55042
-D 2
-~
-~
-0 -1 55034
 D 1
 ~
 ~
 0 -1 55041
+D 2
+~
+~
+0 -1 55034
 E
 north south east west up down~
 You see nothing but more jungle.
@@ -3549,7 +3548,7 @@ Way out of the jungle~
 The jungle finally starts to thin out here, leading towards what looks like a
 clearing to the north.
 ~
-0 4|8192 2
+0 8196 2
 D 0
 ~
 ~
@@ -3568,19 +3567,19 @@ S
 A clearing~
 You emerge into a small clearing. It appears to be empty...mostly.
 ~
-0 1|8192 2
+0 8193 2
 D 0
 ~
 ~
 0 -1 55045
-D 2
-~
-~
-0 -1 55040
 D 1
 ~
 ~
 0 -1 55043
+D 2
+~
+~
+0 -1 55040
 E
 clearing mostly~
 Three distinct sets of tracks are spread throughout the clearing.
@@ -3629,19 +3628,19 @@ A small grove~
 You step into a small grove of trees that spread east and west. To the north
 you see a darkness that may be the opening to a cave or something.
 ~
-0 1|8192 3
+0 8193 3
 D 0
 ~
 ~
 0 -1 55048
-D 2
-~
-~
-0 -1 55042
 D 1
 ~
 ~
 0 -1 55046
+D 2
+~
+~
+0 -1 55042
 D 3
 ~
 ~
@@ -3654,15 +3653,15 @@ The grove stretches east and west. Through the trees to the northwest, you
 can just make out what might be a cave mouth. You'd have to go west to get
 a closer look.
 ~
-0 1|8192 3
-D 2
-~
-~
-0 -1 55043
+0 8193 3
 D 1
 ~
 ~
 0 -1 55047
+D 2
+~
+~
+0 -1 55043
 D 3
 ~
 ~
@@ -3674,7 +3673,7 @@ A small grove~
 You come across a rather hostile creature, but not in the physical sense...for
 now, anyway.
 ~
-0 1|8192 3
+0 8193 3
 D 3
 ~
 ~
@@ -3686,7 +3685,7 @@ Large cavern~
 You step into a large open cavern. It LOOKS safe enough...the odd door towards
 the back is {yglowing{x slightly, though.
 ~
-0 1|8|8192 0
+0 8201 0
 D 0
 ~
 ~
@@ -3702,7 +3701,7 @@ Large cavern~
 You step into another large open cavern. This one has a glowing door in the
 back as well.
 ~
-0 1|8|8192 0
+0 8201 0
 D 0
 ~
 ~
@@ -3746,7 +3745,7 @@ A skull statue and inside a temple~
 {x          q__p
 {x          q__p
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
@@ -3758,7 +3757,7 @@ Stone steps~
 Stone steps rise up from here, apparently leading up to another floor of the
 temple. If this is, in fact, a temple...
 ~
-0 4|8|8192 0
+0 8204 0
 D 1
 ~
 ~
@@ -3775,7 +3774,7 @@ The stone walls of the hallway appear to be in perfect condition here. Odd.
 You smell various fragrances, some good and some not so good, coming from
 the north. To the west is a stone door.
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
@@ -3796,19 +3795,19 @@ It appears you're in some sort of temple. It seems to be in fairly good
 condition, except for the slight slash marks here and there and a splatter of
 {rblood{x...
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
 0 -1 55057
-D 2
-~
-~
-0 -1 55050
 D 1
 ~
 ~
 0 -1 55054
+D 2
+~
+~
+0 -1 55050
 D 3
 ~
 ~
@@ -3821,7 +3820,7 @@ The temple stretches on ahead. From the look of the place, there's a battle
 going on, or there was one not long ago. You can't hear any fighting, so
 maybe it's over. For now.
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
@@ -3841,7 +3840,7 @@ A temple hallway~
 The hallway appears empty, yet you get a sense of not being alone...it's
 eerie.
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
@@ -3859,7 +3858,7 @@ concoctions. Doubtless, some of them were pretty nasty. The different vials of
 liquid line the walls on small shelves, while pots of different colors of
 powder sit on a bench.
 ~
-0 8|8192 0
+0 8200 0
 D 2
 ~
 ~
@@ -3871,7 +3870,7 @@ A destroyed room~
 There's a burning table in this room as well as rubble on the ground. This
 appears to be a sure sign that something has gone on, and recently.
 ~
-0 8|8192 0
+0 8200 0
 D 2
 ~
 ~
@@ -3883,7 +3882,7 @@ Among the rubble~
 Bits of rubble from some sort of explosion or impact litter the floor
 of this room.
 ~
-0 8|8192 0
+0 8200 0
 D 2
 ~
 ~
@@ -3896,7 +3895,7 @@ Here there is a definite sign of a battle of some sort having been fought.
 There are scorch marks on the top of the walls and the roof seems to have been
 blasted apart and has fallen in.
 ~
-0 8|8192 0
+0 8200 0
 D 2
 ~
 ~
@@ -3909,7 +3908,7 @@ The walls of this room seem to be glowing with some sort of...energy. It's
 much brighter than the other rooms so far, but then, the prior rooms aren't
 that bright.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -3924,7 +3923,7 @@ S
 A stone hallway~
 Fresh cracks and chips mark the stone walls of the hallway.
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
@@ -3940,7 +3939,7 @@ Signs of battle~
 There's no mistaking the signs of battle this time. The room yields the fresh
 corpse of... something and a burning table that hasn't been long aflame.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -3951,19 +3950,19 @@ S
 A stone hallway~
 Fresh cracks and chips mark the stone walls of the hallway.
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
 0 -1 55066
-D 2
-~
-~
-0 -1 55061
 D 1
 ~
 ~
 0 -1 55064
+D 2
+~
+~
+0 -1 55061
 D 3
 ~
 ~
@@ -3975,7 +3974,7 @@ Room of keys~
 This room contains some sort of bizarre creature that apparently feeds
 on metal...
 ~
-0 8|8192 0
+0 8200 0
 D 3
 ~
 ~
@@ -3987,7 +3986,7 @@ Dark hallway~
 The hallway suddenly turns near to {dpitch black{x here. It feels {ccolder{x,
 as well. Something isn't right...
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
@@ -4003,15 +4002,15 @@ A stone hallway~
 Fresh cracks and chips mark the stone walls of the hallway. A door with a
 large gouge in it sits to the east.
 ~
-0 8|8192 0
-D 2
-~
-~
-0 -1 55063
+0 8200 0
 D 1
 ~
 ~
 1 -1 55067
+D 2
+~
+~
+0 -1 55063
 D 3
 ~
 ~
@@ -4023,7 +4022,7 @@ Broken mirrors~
 This room contains half a dozen mirrors, all smashed. A few of them look to
 have been thrown...
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
@@ -4039,7 +4038,7 @@ A frantic goblin~
 A frantic goblin runs around here. He seems to be scared out of his mind or
 crazy. Or both.
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
@@ -4054,15 +4053,15 @@ S
 A stone hallway~
 Fresh cracks and chips mark the stone walls of the hallway.
 ~
-0 8|8192 0
-D 2
-~
-~
-1 -1 55070
+0 8200 0
 D 1
 ~
 ~
 0 -1 55071
+D 2
+~
+~
+1 -1 55070
 D 3
 ~
 ~
@@ -4077,7 +4076,7 @@ range.
 After the shock of the cold starts to wear off you notice there is something
 drifting around the room...
 ~
-0 8|8192|131072 0
+0 139272 0
 D 0
 ~
 ~
@@ -4093,7 +4092,7 @@ An angry werewolf~
 A large creature spins toward you as you enter the room and lunges at
 you, fangs glistening.
 ~
-0 8|8192 0
+0 8200 0
 D 3
 ~
 ~
@@ -4105,7 +4104,7 @@ Death~
 My GOD! They're horrifying! They're ravenous! They're really {dANGRY
 SQUIRRELS{x! Don't piss them off!
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -4117,7 +4116,7 @@ A warning~
 Some kind of creature stands up from its resting position as you enter the
 room. It towers over you and its voice booms out with a warning.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -4133,7 +4132,7 @@ A sense of doom~
 Suddenly, a sense of...wrongness washes over you. You can just feel something
 is wrong ahead. Your steps falter for a moment...
 ~
-0 8|8192 0
+0 8200 0
 D 2
 ~
 ~
@@ -4149,7 +4148,7 @@ Damaged hall~
 The hallway here is covered in hacks and slashes, while large holes are here
 and there.
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
@@ -4165,7 +4164,7 @@ An unseen force~
 You get the feeling something's watching you, but this room isn't very big and
 you see nothing...
 ~
-0 8|8192 0
+0 8200 0
 D 2
 ~
 ~
@@ -4181,15 +4180,15 @@ A {rBlood{c Minion{x~
 This room is covered in {r{oblood{x! There's some kind of thing in the
 middle of it, trailing it as it moves.
 ~
-0 8|8192 0
-D 2
-~
-~
-0 -1 55068
+0 8200 0
 D 1
 ~
 ~
 0 -1 55078
+D 2
+~
+~
+0 -1 55068
 S
 
 #55078
@@ -4198,7 +4197,7 @@ The east wall here has been struck by a tremendous force, apparently. There's
 a huge crack running through the center and up out of the room. It looks large
 enough to easily enter and climb.
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
@@ -4214,7 +4213,7 @@ Some kind of vault~
 You climb out of the crack into a room full of money. The only way out
 seems to be back through the crack.
 ~
-0 8|8192 0
+0 8200 0
 S
 
 #55079
@@ -4223,7 +4222,7 @@ You almost fall as the floor gives way beneath your feet. This room
 looks... very old. Whatever held the rest of the temple still in time seems
 to have missed this room. It continues to the east.
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
@@ -4240,7 +4239,7 @@ In this part of the room the floor is almost completely gone, exposing beams
 and holes to what most likely is the floor below. You pay extra attention to
 your footing as you cross.
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
@@ -4256,22 +4255,22 @@ Toppled statues~
 Large statues of someone that is no longer recognizable lie toppled about the
 floor in this room.
 ~
-0 8|8192 0
-D 2
-~
-~
-1 -1 55075
+0 8200 0
 D 1
 ~
 ~
 1 -1 55082
+D 2
+~
+~
+1 -1 55075
 S
 
 #55082
 Stone hallway~
 Fresh cracks and chips mark the stone walls of the hallway.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -4287,7 +4286,7 @@ A noise from the north~
 As you come to this intersection you faintly hear a voice coming from the
 north. You can't quite make out what it's saying.
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
@@ -4307,15 +4306,15 @@ Stone hallway~
 Fresh cracks and chips mark the stone walls of the hallway. A door hangs
 slightly ajar to the east.
 ~
-0 8|8192 0
-D 2
-~
-~
-0 -1 55078
+0 8200 0
 D 1
 ~
 ~
 1 -1 55085
+D 2
+~
+~
+0 -1 55078
 D 3
 ~
 ~
@@ -4326,7 +4325,7 @@ S
 An empty room~
 This room contains a few rugs, but it appears to be completely bare otherwise.
 ~
-0 8|8192 0
+0 8200 0
 D 2
 ~
 ~
@@ -4343,15 +4342,15 @@ This part of the hallway seems to have kept with the flow of time, as well.
 However, it appears only extremely dusty and old, rather than deteriorated.
 Oddly, there is a pile of items strewn across the hall that look fairly new...
 ~
-0 4|8|8192 0
-D 2
-~
-~
-0 -1 55080
+0 8204 0
 D 1
 ~
 ~
 0 -1 55087
+D 2
+~
+~
+0 -1 55080
 S
 
 #55087
@@ -4362,7 +4361,7 @@ The logic of him being a God-like being wanting to trade items and him
 choosing to do so here escapes you. It must be one of those things mere
 mortals aren't meant to understand.
 ~
-0 8|8192 0
+0 8200 0
 D 3
 ~
 ~
@@ -4385,7 +4384,7 @@ This room has been totally obliterated. The walls are barely standing and
 anything the room held has been completely destroyed. Amazingly, there seems
 to be something alive in here. It's practically in multiple pieces, but alive.
 ~
-0 8|8192 0
+0 8200 0
 D 0
 ~
 ~
@@ -4402,7 +4401,7 @@ As you enter this room you can clearly make out what sounds like a voice
 coming from the west. It sounds as if someone is calling for {yhelp{x and
 warning of {rdanger{x.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -4418,7 +4417,7 @@ A wounded creature~
 A wounded creature of some kind lies against the wall. It seems to be
 healing itself somehow.
 ~
-0 8|8192 0
+0 8200 0
 D 2
 ~
 ~
@@ -4435,7 +4434,7 @@ This room seems oddly...tranquil. There doesn't look to be much damage. The
 old slashes and blast marks on the wall are minor compared to some of what
 you've seen so far.
 ~
-0 4|8|8192 0
+0 8204 0
 D 0
 ~
 ~
@@ -4453,15 +4452,15 @@ everywhere you look. A figure stands in the middle of the room, in a blinding
 outfit complete with a slim blade of the purest white that matches the room.
 There seems to be a slight alcove to the east.
 ~
-0 8|8192 0
-D 2
-~
-~
-0 -1 55091
+0 8200 0
 D 1
 ~
 ~
 0 -1 55104
+D 2
+~
+~
+0 -1 55091
 S
 
 #55093
@@ -4469,7 +4468,7 @@ Adonis~
 The room is as simple as the previous one, with the exception of this
 one being occupied.
 ~
-0 8|8192 0
+0 8200 0
 D 1
 ~
 ~
@@ -4483,7 +4482,7 @@ chaotic storm of madness. Everywhere you look, forces seem to crash, split,
 shift. A sword sticks out of the ground in the middle of the room. The only
 patch of calm is right around the blade.
 ~
-0 8|8192 0
+0 8200 0
 D 3
 ~
 ~
@@ -4494,14 +4493,14 @@ S
 Vesta's Room~
 Vesta sits in here.
 ~
-0 8|8192 0
+0 8200 0
 S
 
 #55097
 Tynan~
 Tynan sits here.
 ~
-0 8|8192 0
+0 8200 0
 S
 
 #55098
@@ -4510,7 +4509,7 @@ You appear in a simple room that appears to be part of the temple you
 were just in. There doesn't seem to be a door or any other connection
 back, though.
 ~
-0 8|8192 0
+0 8200 0
 D 3
 ~
 ~
@@ -4523,7 +4522,7 @@ This must be where the god-like Trader keeps all his inventory. Some of the
 stuff seems to have extra security measures and vanishes upon your entry, but
 a few items remain.
 ~
-0 8|8192 0
+0 8200 0
 D 4
 ~
 ~
@@ -4537,15 +4536,15 @@ everywhere you look. A figure stands in the middle of the room, in a
 blinding outfit complete with a slim blade of the purest white that matches
 the room. There seems to be a slight alcove to the east.
 ~
-0 8|8192 0
-D 2
-~
-~
-0 -1 55091
+0 8200 0
 D 1
 ~
 ~
 0 -1 55105
+D 2
+~
+~
+0 -1 55091
 S
 
 #55103
@@ -4554,7 +4553,7 @@ This room seems oddly...tranquil. There doesn't look to be much damage. The
 old slashes and blast marks on the wall are minor compared to some of what
 you've seen so far.
 ~
-0 4|8|8192 0
+0 8204 0
 D 0
 ~
 ~
@@ -4572,7 +4571,7 @@ closer to the wall you feel a slight tingle. After a moment it goes away.
 Nothing seems to be changed...The only thing that seems to stand out from all
 the pure, holy whiteness is a softly {rp{xul{Rs{xing rock by the wall.
 ~
-0 8|8192 0
+0 8200 0
 D 3
 ~
 ~
@@ -4586,7 +4585,7 @@ closer to the wall you feel a slight tingle. After a moment it goes away.
 Nothing seems to be changed...The only thing that seems to stand out from all
 the pure, holy whiteness is a softly {rp{xul{Rs{xing rock by the wall.
 ~
-0 8|8192 0
+0 8200 0
 D 3
 ~
 ~
@@ -4866,4 +4865,3 @@ M 55051 spec_cast_mage          Adonis
 S
 
 #$
-

@@ -29,3 +29,4 @@
 # Local-only regression suites.
 /server/tests/
 /builder/scribe/tests/
+/builder/scribe/__pycache__/

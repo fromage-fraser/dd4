@@ -899,14 +899,14 @@ Just inside the castle~
 You step past the large statue of the dragon and into the dwelling.
 ~
 0 0 1
-D 2
-~
-door~
-10 -1 39003
 D 1
 ~
 ~
 0 -1 39002
+D 2
+~
+door~
+10 -1 39003
 D 3
 ~
 ~
@@ -959,14 +959,14 @@ D 0
 ~
 ~
 0 -1 39002
-D 2
-~
-~
-0 -1 39006
 D 1
 ~
 ~
 0 -1 39005
+D 2
+~
+~
+0 -1 39006
 D 3
 ~
 ~
@@ -1002,14 +1002,14 @@ D 0
 ~
 ~
 0 -1 39004
-D 2
-~
-~
-0 -1 39010
 D 1
 ~
 ~
 0 -1 39008
+D 2
+~
+~
+0 -1 39010
 D 3
 ~
 ~
@@ -1023,8 +1023,9 @@ S
 
 #39007
 Darkness~
+
 ~
-0 1|8 0
+0 9 0
 D 1
 ~
 ~
@@ -1105,14 +1106,14 @@ D 0
 ~
 ~
 0 -1 39006
-D 2
-~
-~
-12 -1 39071
 D 1
 ~
 ~
 0 -1 39011
+D 2
+~
+~
+12 -1 39071
 D 3
 ~
 ~
@@ -1162,7 +1163,7 @@ S
 This room is engulfed in {rflames{x. The heat instantly starts to {rburn{x
 you.
 ~
-0 8|262144 0
+0 262152 0
 D 2
 ~
 ~
@@ -1200,14 +1201,14 @@ S
 Suddenly, you find yourself {bunderwater{x!
 ~
 0 8 8
-D 2
-~
-~
-0 -1 39016
 D 1
 ~
 ~
 0 -1 39011
+D 2
+~
+~
+0 -1 39016
 E
 water~
 It looks wet.
@@ -1274,14 +1275,14 @@ D 0
 ~
 ~
 0 -1 39017
-D 2
-~
-~
-0 -1 39020
 D 1
 ~
 ~
 0 -1 39021
+D 2
+~
+~
+0 -1 39020
 S
 
 #39020
@@ -1308,14 +1309,14 @@ Yes, there's a psionic here. No, she can't disint. Yes, I know you don't
 believe that. No, I don't care. ;)
 ~
 0 8 1
-D 2
-~
-~
-0 -1 39022
 D 1
 ~
 ~
 0 -1 39023
+D 2
+~
+~
+0 -1 39022
 D 3
 ~
 ~
@@ -1349,14 +1350,14 @@ S
 A brawler takes a swing at you as you enter.
 ~
 0 8 1
-D 2
-~
-~
-0 -1 39024
 D 1
 ~
 ~
 0 -1 39025
+D 2
+~
+~
+0 -1 39024
 D 3
 ~
 ~
@@ -1389,14 +1390,14 @@ S
 There's a thief practicing backstabbing here.
 ~
 0 8 1
-D 2
-~
-~
-0 -1 39026
 D 1
 ~
 ~
 0 -1 39027
+D 2
+~
+~
+0 -1 39026
 D 3
 ~
 ~
@@ -1424,7 +1425,7 @@ S
 What's this!~
 A tumbling ball of light spins at high speeds here.
 ~
-0 4|8 1
+0 12 1
 D 1
 ~
 ~
@@ -1448,14 +1449,14 @@ S
 You guessed it, there's a shapeshifter here.
 ~
 0 8 1
-D 2
-~
-~
-0 -1 39029
 D 1
 ~
 ~
 0 -1 39030
+D 2
+~
+~
+0 -1 39029
 D 3
 ~
 ~
@@ -1478,14 +1479,14 @@ S
 A cleric wanders around the room.
 ~
 0 8 1
-D 2
-~
-~
-0 -1 39031
 D 1
 ~
 ~
 0 -1 39032
+D 2
+~
+~
+0 -1 39031
 D 3
 ~
 ~
@@ -1512,14 +1513,14 @@ S
 Uh-oh. You've stumbled upon a mage's room....
 ~
 0 8 1
-D 2
-~
-~
-0 -1 39033
 D 1
 ~
 ~
 0 -1 39034
+D 2
+~
+~
+0 -1 39033
 D 3
 ~
 ~
@@ -1622,7 +1623,7 @@ S
 End of the lake~
 As you come to the edge of the lake, you see a...hallway up ahead.
 ~
-0 4|131072 7
+0 131076 7
 D 0
 ~
 ~
@@ -1642,7 +1643,7 @@ A...hallway??~
 You step out of the lake and onto solid ground. In front of you is
 in fact an entrance to a hallway.
 ~
-0 4|8 1
+0 12 1
 D 0
 ~
 ~
@@ -1663,14 +1664,14 @@ D 0
 ~
 ~
 0 -1 39039
-D 2
-~
-~
-0 -1 39041
 D 1
 ~
 ~
 0 -1 39047
+D 2
+~
+~
+0 -1 39041
 D 3
 ~
 ~
@@ -1698,14 +1699,14 @@ This room matches the hallway in elegance. The bed in the center of
 the room looks fit for a king.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 39043
 D 1
 ~
 ~
 0 -1 39040
+D 2
+~
+~
+0 -1 39043
 D 3
 ~
 ~
@@ -1757,14 +1758,14 @@ ordinary, if that. A simple table and a pallet of straw are all
 there is.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 39044
 D 1
 ~
 ~
 0 -1 39042
+D 2
+~
+~
+0 -1 39044
 S
 
 #39046
@@ -1786,7 +1787,7 @@ S
 A {rred {Wroom{x~
 This room is bathed in {rred{x light.
 ~
-0 4|262144 10
+0 262148 10
 D 1
 ~
 ~
@@ -1881,7 +1882,7 @@ S
 A {ym{cu{rl{bt{gi{yc{co{rl{yo{cr{re{bd{W light{x~
 This room is bathed in {ym{cu{rl{bt{gi{yc{co{rl{yo{cr{re{bd{x light.
 ~
-0 4|8192|16384|65536|262144 0
+0 352260 0
 D 2
 ~
 ~
@@ -1896,7 +1897,7 @@ S
 A library~
 You exit the stairs and find yourself in the middle of a quiet library.
 ~
-0 4|8 0
+0 12 0
 D 0
 ~
 ~
@@ -1945,14 +1946,14 @@ D 0
 ~
 ~
 0 -1 39056
-D 2
-~
-~
-0 -1 39058
 D 1
 ~
 ~
 0 -1 39053
+D 2
+~
+~
+0 -1 39058
 E
 fireplace~
 It has a steady burning flame inside, but you see nothing burning to
@@ -1970,14 +1971,14 @@ D 0
 ~
 door~
 1 -1 39057
-D 2
-~
-~
-0 -1 39055
 D 1
 ~
 ~
 0 -1 39054
+D 2
+~
+~
+0 -1 39055
 E
 door~
 It looks simple.
@@ -2082,14 +2083,14 @@ A bare, squarish room of stone. Some of the rooms seem to have
 vanished altogether.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 39060
 D 1
 ~
 ~
 0 -1 39064
+D 2
+~
+~
+0 -1 39060
 E
 wall room~
 It's plain stone. Not a trace of anything else.
@@ -2153,14 +2154,14 @@ D 0
 ~
 ~
 0 -1 39066
-D 2
-~
-~
-0 -1 39064
 D 1
 ~
 ~
 0 -1 39069
+D 2
+~
+~
+0 -1 39064
 E
 wall room~
 It's plain stone. Not a trace of anything else.
@@ -2195,14 +2196,14 @@ A bare, squarish room of stone. Some of the rooms seem to have
 vanished altogether.
 ~
 0 8 0
-D 2
-~
-~
-0 -1 39068
 D 1
 ~
 ~
 0 -1 39066
+D 2
+~
+~
+0 -1 39068
 D 3
 ~
 ~

@@ -39,7 +39,6 @@ Assassinations and war can be bought for a price.
 ~
 0 $~
 
-
 #MOBILES
 #450
 miyamoto musashi~
@@ -50,16 +49,16 @@ An Asian of medium height stands here with a weapon in each hand. Judging by
 the way he carries them you assume that he means business.  His eyes have
 never left you as you move, as if he is sizing you up.
 ~
-2|512|4096|4194304 2|8|16|32|128|512|65536|8388608 0 S
+4198914 8454842 0 S
 60 0 0 0d0+0 0d0+0
 0 0
 0 0 1
 >death_prog 100~
-    mpecho CHAT Masters, I have failed you!   The Clan has been INVADED!
+mpecho CHAT Masters, I have failed you!   The Clan has been INVADED!
 ~
 |
-
 < human~ common~
+
 #451
 acupuncturist~
 the Acupuncturist~
@@ -70,12 +69,12 @@ of needles on his wrist. His hands are very steady as he sticks the needles
 precisely into the body of the man on the table. "If you wish healing lie down
 on that table," he says, "I'll be right with you."
 ~
-2|512|4096 8|32|128|8388608 0 S
+4610 8388776 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
 >speech_prog bless~
-            if clan($n) == loe
+if clan($n) == loe
                 cast bless $n
                 break
             else
@@ -83,7 +82,7 @@ on that table," he says, "I'll be right with you."
             endif
 ~
 >speech_prog bye~
-            if clan($n) == loe
+if clan($n) == loe
                 mpecho The Acupuncturist bows to you, and you find yourself outside the headquarters.
                 mptransfer $n 18138
                 break
@@ -92,8 +91,8 @@ on that table," he says, "I'll be right with you."
             endif
 ~
 |
-
 < human~ common~
+
 #453
 loe wizinvis guy~
 LOE wizinvis guy~
@@ -101,18 +100,18 @@ LOE wizinvis guy drops Masamune.
 ~
 I am sleepy....zzzzZZZZzzzz.....
 ~
-2|4096|65536 8|32|8388608 0 S
+69634 8388648 0 S
 500 0 0 0d0+0 0d0+0
 0 0
 0 0 1
 >rand_prog 100~
-    drop loe
+drop loe
     mpgoto 537
     meditate
 ~
 |
-
 < script_controller~ common~
+
 #452
 smith kensai~
 Kensai Smith~
@@ -122,7 +121,7 @@ This man is wearing a simple leather apron and gloves.  His eyes are covered by
 smoked lenses used in the forge. His arms and chest are massively muscled from
 working with the forge.
 ~
-2|512|4096|1048740 8|32|8388608 0 S
+1053350 8388648 0 S
 100 0 0 0d0+0 0d0+0
 0 0
 0 0 1
@@ -285,14 +284,14 @@ boulder.  In the middle of the boulder there is a crescent-moon shaped
 indentation.
 ~
 0 8 5
-D 5
-~
-boulder~
-8 450 451
 D 0
 ~
 ~
 0 -1 18143
+D 5
+~
+boulder~
+8 450 451
 S
 
 #451

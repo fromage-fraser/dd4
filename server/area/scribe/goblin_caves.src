@@ -1,0 +1,992 @@
+$area
+bv 0
+au Manx
+ti Goblin Caves
+ls 10
+us 26
+le 0
+ue 100
+
+
+$native MOBILES END_NATIVE_MOBILES
+#20000
+sentry~
+The Sentry to the Goblin Caves~
+The Sentry to the Goblin Caves stands at attention here.
+~
+He looks like a powerful man that could easily defeat an opponent.
+The Sentry to the Goblin Caves tells you, 'Abandon all hope ye who enter here'
+~
+2|32 128 500 S
+19 3 0 10d10+100 10d10+100
+0 900
+0 0 1
+< human~ common~
+
+#20001
+wizard~
+An Ancient Wizard~
+An Ancient Wizard stands here to prevent you from entering the caves.
+~
+You realize as you look upon this wizened Wizard, that you must defeat him in
+combat before you can enter the caves.  Why waste the effort?  You should really
+take the easy way out and leave.
+~
+2 8192 0 S
+10 3 0 10d9+50 10d9+70
+0 900
+0 0 1
+< human~ common~
+
+#20002
+goblin~
+Goblin Soldier~
+A loyal soldier of the Goblin King stands at attention here.
+~
+You have never in your life seen anything so ugly!!!
+~
+34 8192 0 S
+10 3 40 2d7+1 2d7+5
+0 900
+0 0 1
+< goblin~ common~
+
+#20003
+goblin~
+Goblin Soldier~
+A loyal soldier of the Goblin King stands at attention here.
+~
+You have never in your life seen anything so ugly!!!
+~
+34 8192 0 S
+10 3 40 2d7+1 2d7+5
+0 900
+0 0 1
+< goblin~ common~
+
+#20004
+goblin~
+Goblin Soldier~
+A loyal soldier of the Goblin King stands at attention here.
+~
+You have never in your life seen anything so ugly!!!
+~
+32 8192 0 S
+10 3 40 2d7+1 2d7+5
+0 900
+0 0 1
+< goblin~ common~
+
+#20005
+goblin~
+Goblin Soldier~
+A loyal soldier of the Goblin King stands at attention here.
+~
+You have never in your life seen anything so ugly!!!
+~
+32 8192 0 S
+10 3 40 2d7+1 2d7+5
+0 900
+0 0 1
+< goblin~ common~
+
+#20006
+goblin~
+Goblin Soldier~
+A loyal soldier of the Goblin King stands at attention here.
+~
+You have never in your life seen anything so ugly!!!
+~
+32 8192 0 S
+10 3 40 2d7+1 2d7+5
+0 900
+0 0 1
+< goblin~ common~
+
+#20007
+goblin~
+Goblin Soldier~
+A loyal soldier of the Goblin King stands at attention here.
+~
+You have never in your life seen anything so ugly!!!
+~
+32 8192 0 S
+10 3 40 2d7+1 2d7+5
+0 900
+0 0 1
+< goblin~ common~
+
+#20008
+goblin~
+Goblin Soldier~
+A loyal soldier of the Goblin King stands at attention here.
+~
+You have never in your life seen anything so ugly!!!
+~
+32 8192 0 S
+10 3 40 2d7+1 2d7+5
+0 900
+0 0 1
+< goblin~ common~
+
+#20009
+goblin~
+A Goblin Soldier~
+A loyal soldier of the Goblin King stands at attention here.
+~
+You have never in your life seen anything so ugly!!!
+~
+32 8192 0 S
+12 3 20 3d11+5 3d17+9
+0 900
+0 0 1
+< goblin~ common~
+
+#20010
+goblin~
+A Goblin Soldier~
+A loyal soldier of the Goblin King stands at attention here.
+~
+You have never in your life seen anything so ugly!!!
+~
+32 8192 0 S
+12 3 20 3d11+5 3d17+9
+0 900
+0 0 1
+< goblin~ common~
+
+#20011
+goblin~
+A Goblin Soldier~
+A loyal soldier of the Goblin King stands at attention here.
+~
+You have never in your life seen anything so ugly!!!
+~
+32 8192 0 S
+13 3 20 3d11+5 3d17+9
+0 900
+0 0 1
+< goblin~ common~
+
+#20012
+goblin~
+A Goblin Soldier~
+A loyal soldier of the Goblin King stands at attention here.
+~
+You have never in your life seen anything so ugly!!!
+~
+32 8192 0 S
+13 3 20 3d11+5 3d17+9
+0 900
+0 0 1
+< goblin~ common~
+
+#20013
+goblin~
+A Goblin Soldier~
+A loyal soldier of the Goblin King stands at attention here.
+~
+You have never in your life seen anything so ugly!!!
+~
+32 8192 0 S
+13 3 0 6d9+11 6d9+15
+0 900
+0 0 1
+< goblin~ common~
+
+#20014
+goblin~
+A Goblin Soldier~
+A loyal soldier of the Goblin King stands at attention here.
+~
+You have never in your life seen anything so ugly!!!
+~
+32 8192 0 S
+13 3 0 6d9+11 6d9+15
+0 900
+0 0 1
+< goblin~ common~
+
+#20015
+goblin king~
+Goblin King~
+The Goblin King is here ordering you to kneel.
+~
+As you bow toward this king you end up falling over in a fit of laughter.
+~
+2 8192 0 S
+23 3 40 9b17+11 9d17+15
+0 900
+0 0 1
+< goblin~ boss~
+
+#20016
+goblin captain~
+Captain of the Goblin Soldiers~
+The Captain of the Goblin Soldiers stands here.
+~
+The Captain of the Goblin Guard appears to be drunk...
+~
+32 8192 0 S
+17 3 40 2r7+1 2d7+5
+0 900
+0 0 1
+< goblin~ rare~
+
+#20017
+captive creature~
+Captive of the Goblins~
+A poor defenceless creature is here, urging you to look at it.
+~
+The Creature tells you, 'Please kill me, my life is over and I can't take the
+torture any more.  In return I shall give you the key to a secret doorway that
+leads to the king.  This door is .....'.  The poor creature faints.
+~
+2 8192 0 S
+1 3 40 2d7+1 2d7+5
+0 900
+0 0 1
+< human~ common~
+
+#0
+END_NATIVE_MOBILES
+
+
+$obj
+vn 20000
+nm key granite
+sh a granite key
+lo The key to the Goblin Caves lies here.
+ty 18
+ex 0
+we 1
+wg 1
+osl 0
+v0 20006
+v1 0
+v2 0
+v3 0
+
+$obj
+vn 20001
+nm key stone
+sh a stone key
+lo A strange stone key is here.
+ty 18
+ex 0
+we 1
+wg 1
+osl 0
+v0 20010
+v1 0
+v2 0
+v3 0
+
+$obj
+vn 20002
+nm key
+sh the jailor's key
+lo The key to some horrible place of torture is here.
+ty 18
+ex 0
+we 1
+wg 1
+osl 0
+v0 20014
+v1 0
+v2 0
+v3 0
+
+$obj
+vn 20003
+nm key dust
+sh a secret looking key
+lo There is some dust on the ground here.
+ty 18
+ex 0
+we 1
+wg 1
+osl 0
+v0 20018
+v1 0
+v2 0
+v3 0
+
+$obj
+vn 20004
+nm sword goblin
+sh a Goblin Sword
+lo A plain but effective Goblin Sword lies here.
+ty 5
+ex 512
+we 8193
+wg 20
+osl 3
+cost 100
+v0 0
+v1 10
+v2 25
+v3 3
+ap 19 1
+
+$obj
+vn 20005
+nm plate
+sh a Goblin Breast Plate
+lo Some plain looking armor lies here.
+ty 9
+ex 512
+we 9
+wg 20
+osl 3
+cost 100
+v0 0
+v1 0
+v2 0
+v3 0
+
+$obj
+vn 20006
+nm sword
+sh a Goblin Sentry's Sword
+lo A deadly-looking Goblin Sentry's Sword lies here.
+ty 5
+ex 1024
+we 8193
+wg 20
+osl 3
+cost 100
+v0 0
+v1 10
+v2 25
+v3 3
+ap 19 3
+
+
+$room
+vn 20000
+nm Base of the Mountain
+de
+You are standing at the base of the infamous Goblin Caves.
+~
+rf 4
+st 4
+s 5278
+ske 0
+u 20001
+uke 0
+
+$room
+vn 20001
+nm On the Mountain Path
+de
+You are walking along an old and dusty path.
+~
+rf 0
+st 4
+u 20002
+uke 0
+d 20000
+dke 0
+
+$room
+vn 20002
+nm On the Mountain Path
+de
+You are walking along an old and dusty path.
+~
+rf 0
+st 4
+u 20003
+uke 0
+d 20001
+dke 0
+
+$room
+vn 20003
+nm On the Mountain Path
+de
+You are walking along an old and dusty path.
+~
+rf 0
+st 4
+u 20004
+uke 0
+d 20002
+dke 0
+
+$room
+vn 20004
+nm Path to the Caves
+de
+After the long climb, you see the path bend north towards the caves.
+~
+rf 0
+st 4
+n 20005
+nke 0
+d 20003
+dke 0
+
+$room
+vn 20005
+nm Atop the mountain and before the caves
+de
+The path turns east along the mountainside towards the cave entrance.
+~
+rf 0
+st 4
+e 20006
+eke 0
+s 20004
+ske 0
+
+$room
+vn 20006
+nm At the entrance
+de
+Before you stands the entrance to the infamous Goblin Caves.  Legend has it
+that many a brave adventurer has set foot within, but few have ever returned.
+"Yeah, as if!" you think to yourself.
+~
+rf 0
+st 4
+w 20005
+wke 0
+d 20007
+dde
+A huge granite door is here daring you to enter.
+~
+dnm door granite
+dlo 2
+dke 20000
+ed door
+A huge granite door is here daring you to enter.
+~
+
+$room
+vn 20007
+nm Within the Entrance
+de
+You stand inside the entrance to some very dank, dark and smelly caves.
+~
+rf 9
+st 0
+n 20008
+nke 0
+u 20006
+ude
+A huge granite door leads back up to the mountainside.
+~
+unm door granite
+ulo 2
+uke 20000
+ed door
+The huge granite door leads back outside.  Rumour has it there's another
+way out beyond the Goblin King.
+~
+
+$room
+vn 20008
+nm Hallway
+de
+You stand in one of the many hallways that traverse the caves.
+~
+rf 9
+st 0
+n 20012
+nke 0
+e 20009
+eke 0
+s 20007
+ske 0
+
+$room
+vn 20009
+nm Hallway
+de
+The hallway turns south here.  In the distance you hear a low mumbling
+that sounds very much like voices...
+~
+rf 9
+st 0
+s 20010
+ske 0
+w 20008
+wke 0
+
+$room
+vn 20010
+nm End of the Hallway
+de
+You have finally reached the end of the hallway.  And although it appears to
+be a dead end, there seems to be something very odd about the east wall...
+You can hear faint sounds coming from behind it.
+~
+rf 9
+st 0
+n 20009
+nke 0
+e 20011
+ede
+A strange looking wall.
+~
+enm wall
+elo 1
+eke 20001
+
+$room
+vn 20011
+nm Armory
+de
+I don't know how you did it, but you have reached the goblins' armory.
+The goblins store their swords and breastplates here.  Against
+the east wall there is a huge fire burning steadily, obviously for the
+ironworking.
+~
+rf 9
+st 0
+w 20010
+wde
+A strange looking wall.
+~
+wnm wall
+wlo 1
+wke 20001
+
+$room
+vn 20012
+nm Intersection
+de
+You have reached an intersection in the hallway.  To the west, you can just
+make out a door at the end of the hallway.  To the north, you can hear moans
+and voices talking.  You also hear the footsteps of several creatures walking
+about, grunting to each other.
+~
+rf 9
+st 0
+n 20017
+nke 0
+s 20008
+ske 0
+w 20013
+wke 0
+
+$room
+vn 20013
+nm Hallway
+de
+You are walking down a narrow hallway made of stone.  Slime coats the walls,
+as well as blood stains.  Some of the blood on the walls is very fresh!  As
+if someone had been through here today!  To the west you see a cell door, and
+to the east, you can see an intersection.
+~
+rf 9
+st 0
+e 20012
+eke 0
+w 20014
+wke 0
+
+$room
+vn 20014
+nm End of the Hallway
+de
+You have reached the end of the hallway.  A room opens to the north, and
+a barred door blocks the way west.  Very faintly, you can hear grunts and
+mumbling from all around, as if the walls were alive!
+~
+rf 9
+st 0
+n 20015
+nke 0
+e 20013
+eke 0
+w 20016
+wde
+A dark, metal cell door lies upon the west wall.
+~
+wnm cell door
+wlo 1
+wke 20002
+
+$room
+vn 20015
+nm Guard Room
+de
+You have entered a guard room.  Its furnishings are crude, and unimpressive.
+There are a few tables, a couple of chairs and little else that
+seems important.  There is a large pile of dung in the corner of the room,
+which smells particularly bad.  Rusted swords lie about, and it seems that a
+strange game involving sticks had been played upon the table.
+~
+rf 9
+st 0
+s 20014
+ske 0
+
+$room
+vn 20016
+nm Dark Cell
+de
+You are standing in a dark and dank cell.  There is barely any light coming
+from the hallway.  Slime covers everything in sight, and there is a small and
+rotted bench on the far wall.  Rats scurry back and forth, and almost attack
+you as you walk through the sludge.  A hallway leads east from this cell.
+~
+rf 9
+st 0
+e 20014
+ede
+A dark, metal cell door lies upon the east wall.
+~
+enm cell door
+elo 1
+eke 20002
+
+$room
+vn 20017
+nm Hallway
+de
+You have come to another intersection in the dungeon.  Hallways lead off to
+the east, and to the south.  Mumbling and footsteps can be heard in the far
+distance, as well as the very faint sound of water rushing.  You cannot tell
+exactly where it is coming from, but it is a definite sound.
+~
+rf 9
+st 0
+e 20018
+eke 0
+s 20012
+ske 0
+
+$room
+vn 20018
+nm Alcove
+de
+You have reached a small alcove in the dungeon.  There is nothing interesting
+to be said here.  It's a small, oddly-carved niche in the wall, which has been
+smoothed out, and used as storage.  There is a small bench against the north
+wall, and a few strange rocks, but other than that, there is nothing strange.
+~
+rf 9
+st 0
+e 20019
+ede
+Secret Doorway
+~
+enm secret
+elo 1
+eke 20003
+w 20017
+wke 0
+
+$room
+vn 20019
+nm Stairway
+de
+You have entered a newer part of the dungeon, made only recently!  A narrow,
+twisting stairway leads down into darkness.  From below, you can hear the
+sounds of voices, and rushing water.  A passage leads back to the west.
+~
+rf 9
+st 0
+w 20018
+wde
+Secret Doorway
+~
+wnm secret
+wlo 1
+wke 20003
+d 20020
+dke 0
+
+$room
+vn 20020
+nm Lower caves
+de
+You have reached the bottom of the stairway.  The walls here are made of very
+smooth stone, almost as if it had been eroded away by large amounts of quickly
+moving water.  In the distance, you can hear footsteps, but they are almost
+covered by the incessant roar of a waterfall nearby!
+~
+rf 9
+st 0
+s 20021
+ske 0
+u 20019
+uke 0
+
+$room
+vn 20021
+nm Eroded Hallway
+de
+The walls of this hallway are smooth, as if worn away by running water.
+To the east, there is a narrow passage, and to the
+south you can make out a cave-like entrance.  The sound of the waterfall is
+quite loud here, and seems to be coming from all around.
+~
+rf 9
+st 0
+n 20020
+nke 0
+e 20026
+eke 0
+s 20022
+ske 0
+
+$room
+vn 20022
+nm Cavern Entrance
+de
+You have come to the entrance of a very large cavern.  Inside, you can hear
+the sound of water rushing quickly.  The walls of the cavern are extraordinarily
+smooth, due to the effects of erosion.  This cavern sends a chill through your
+spine, and you can feel evil within it.  A passage leads south into the dark
+cavern, and north to a hallway.
+~
+rf 9
+st 0
+n 20021
+nke 0
+s 20023
+ske 0
+
+$room
+vn 20023
+nm Dark Tunnel
+de
+You are walking through a dark tunnel running north, and east.  Pools of water
+lie at your feet, and a heavy dampness lies in the air.  The cool spray of
+water seems to be coming from the far east, as does the roaring sound of the
+waterfall.  To the north, lies the entrance to this cavern underground.
+~
+rf 9
+st 0
+n 20022
+nke 0
+e 20024
+eke 0
+
+$room
+vn 20024
+nm Cavern Opening
+de
+You are crawling along a dark tunnel, and to the east you see an immense
+cavern, and the sounds of the waterfall are deafening.  Vapor and dampness
+cover the walls, and the rocks are slippery.  To the west, there is another
+dark tunnel, which looks considerably drier.
+~
+rf 9
+st 0
+e 20025
+eke 0
+w 20023
+wke 0
+
+$room
+vn 20025
+nm Great Waterfall
+de
+You are standing on a large rock, which looks over the cliff.  Gallons of water
+flow over the edge, falling hundreds of feet to the bottom of the cavern below.
+The sound of the waterfall is deafening, and you cover your ears to cut the
+noise down.  You notice a series of rocks, following the cliff downwards.
+To the north, the river continues.
+~
+rf 9
+st 0
+n 20028
+nke 0
+w 20024
+wke 0
+d 20029
+dke 0
+
+$room
+vn 20026
+nm Underground River
+de
+You have come to a very large, underground river.  The water is quite deep in
+places, and is moving rather quickly to the south.  From the south, a fresh
+cloud of water vapor covers your body in a cool dampness.  The river is at a
+dangerously wild state.  A passage leads back to the west.
+~
+rf 9
+st 0
+s 20027
+ske 0
+w 20021
+wke 0
+
+$room
+vn 20027
+nm Underground Pool
+de
+You are standing on a small ledge of rock, which follows its way along these
+cavern walls.  Before you lies the largest pool of water you have ever seen.
+It seems to span the entire cavern, and the waters splash back and forth, as
+a mighty river from the north pours into the room.  As you look east, you see
+that a larger river seems to be flowing eastwards, very quickly.
+~
+rf 9
+st 0
+n 20026
+nke 0
+e 20028
+eke 0
+
+$room
+vn 20028
+nm Underground River
+de
+You have come to a large river, spanning the cavern.  To the south, the river
+seems to soar off of the cliff, forming a large waterfall, over a drop of at
+least a hundred feet.  The swirling river waters are extremely swift, and deep
+even near the edge.  To the west you see a large pool, from which this river
+seems to originate.
+~
+rf 9
+st 0
+s 20025
+ske 0
+w 20027
+wke 0
+
+$room
+vn 20029
+nm Below Waterfall
+de
+You have arrived on the cavern floor, just near the waterfall.  From here, you
+notice that there is a small path, leading into a large cavern to the south,
+just behind the waterfall.  You can hear the strange noises of grunts, and
+screaming coming from within the cave.  A set of rocks lies against the wall
+of the cliffside here.
+~
+rf 9
+st 0
+s 20030
+ske 0
+u 20025
+uke 0
+
+$room
+vn 20030
+nm Large Cave
+de
+You have reached a large, smooth cave, behind the waterfall.  A small fire
+burns in the center of the room.  The walls are very smooth, and there is no
+water to be found.  Bones litter the floor, and there are several tables set
+up in the room.  Against the northern wall, there is a large, stone throne,
+and against the western wall, you see a rather large chest.  Also, you notice
+a smaller cave to the east.
+~
+rf 9
+st 0
+n 20029
+nke 0
+e 20031
+eke 0
+
+$room
+vn 20031
+nm Storage Cave
+de
+You have entered a large storage cave of some kind.  Rocks, rusted weaponry,
+and all other kinds of junk litter the floor.  There is really nothing of great
+value here.  This cave is completely dry, and it almost feels warm.  A larger
+cave opens up to the west.  A large portal glows in the south wall.
+~
+rf 9
+st 0
+s 20000
+sde
+A large, glowing portal lies against the south wall.
+~
+snm portal
+slo 1
+w 20030
+wke 0
+
+
+$native RESETS END_NATIVE_RESETS
+D 0 20006 5 2
+D 0 20007 4 2
+D 0 20010 1 2
+D 0 20011 3 2
+D 0 20016 1 2
+D 0 20014 3 2
+D 0 20018 1 2
+D 0 20019 3 2
+D 0 20031 2 1
+*
+O 0 20005 0 20011
+O 0 20004 0 20011
+*
+M 0 20000 1 20000
+E 1 20006 0 16
+*
+M 0 20001 1 20006
+G 1 20000 100
+*
+M 0 20002 1 20007
+E 1 20004 0 16
+G 1 20001 100
+*
+M 0 20003 1 20007
+E 1 20004 0 16
+*
+M 0 20004 1 20009
+E 1 20004 0 16
+*
+M 0 20005 1 20011
+E 1 20004 0 16
+*
+M 0 20006 1 20012
+E 1 20004 0 16
+*
+M 0 20007 1 20018
+E 1 20004 0 16
+*
+M 0 20008 1 20014
+E 1 20004 0 16
+*
+M 0 20009 1 20021
+E 1 20004 0 16
+*
+M 0 20010 1 20023
+E 1 20004 0 16
+*
+M 0 20011 1 20025
+E 1 20004 0 16
+*
+M 0 20012 1 20027
+E 1 20004 0 16
+*
+M 0 20013 1 20029
+E 1 20004 0 16
+*
+M 0 20014 1 20031
+E 1 20004 0 16
+E 1 20005 0 5
+*
+M 0 20015 1 20030
+E 1 20004 0 16
+*
+M 0 20016 1 20015
+E 1 20004 0 16
+E 1 20005 0 5
+G 1 20002 100
+*
+M 0 20017 1 20016
+G 1 20003 100
+
+S
+END_NATIVE_RESETS
+
+
+$native SPECIALS END_NATIVE_SPECIALS
+M 20001 spec_cast_mage
+S
+END_NATIVE_SPECIALS
+
